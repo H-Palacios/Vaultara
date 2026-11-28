@@ -56,6 +56,9 @@ class GoogleAccountPicker {
         throw error;
       });
 
+  /// Sets the plugin up, for other Google features such as Drive backup.
+  static Future<void> ensureReady() => _initialize();
+
   /// Shows the picker and turns the chosen account into a credential for
   /// Firebase.
   static Future<GooglePick> pick() async {

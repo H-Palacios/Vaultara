@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/cupertino.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_ids.dart';
@@ -27,6 +29,7 @@ import 'package:vaultara/features/travel/data/nationality_repository.dart';
 import 'package:vaultara/features/travel/view/visa_section.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/services/tutorial_controller.dart';
+import 'package:vaultara/features/staff/services/staff_consent_store.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
@@ -61,6 +64,8 @@ class _FamilyScreenState extends State<FamilyScreen> {
     super.initState();
     _tierStream = PlanRepository.tierStream();
     NationalityRepository.start();
+    // Whether each staff member said yes to reminder emails.
+    StaffConsentStore.refresh();
     TutorialController.instance
       ..register(TutorialStep.familyMe, _meKey)
       ..register(TutorialStep.familyAddPerson, _addKey)
@@ -170,6 +175,8 @@ class _FamilyScreenState extends State<FamilyScreen> {
         if (input.email != null) {
           await StaffEmailService.rememberLocale(loc.localeName);
         }
+        // A new address waits for its own yes.
+        unawaited(StaffConsentStore.refresh());
       }
     } catch (_) {
       _showError();
@@ -881,7 +888,7 @@ class _NameSheetState extends State<_NameSheet> {
                 const SizedBox(width: 6),
                 Expanded(
                   child: Text(
-                    loc.staffEmailConsent,
+                    loc.staffEmailAskFirst,
                     style: TextStyle(
                       fontSize: 12,
                       height: 1.35,

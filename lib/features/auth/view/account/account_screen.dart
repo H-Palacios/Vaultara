@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/features/auth/view/passkeys/passkeys_screen.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -56,6 +57,17 @@ class AccountScreen extends StatelessWidget {
                 const SizedBox(height: 8),
               ],
               const TwoStepTile(),
+              const SizedBox(height: 8),
+              SettingsTile(
+                icon: Icons.key_rounded,
+                title: loc.passkeysTitle,
+                subtitle: loc.passkeysTileSubtitle,
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const PasskeysScreen(),
+                  ),
+                ),
+              ),
               const SizedBox(height: 16),
             ],
           ),

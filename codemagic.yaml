@@ -23,6 +23,16 @@ workflows:
       xcode: latest
       cocoapods: default
     scripts:
+      # The home screen widget and Siri shortcuts. Off until the widget's
+      # App ID, the App Group and their profiles exist in the Apple Developer
+      # account; then set VAULTARA_IOS_EXTRAS=1 in the app_store group.
+      - name: Add the widget and Siri shortcuts
+        script: |
+          if [ "$VAULTARA_IOS_EXTRAS" = "1" ]; then
+            cd ios && ruby scripts/add_ios_extras.rb
+          else
+            echo "VAULTARA_IOS_EXTRAS is not 1: building without the widget."
+          fi
       - name: Use the App Store signing files
         script: xcode-project use-profiles
       - name: Get Flutter packages

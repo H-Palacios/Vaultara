@@ -3,6 +3,7 @@ import 'package:vaultara/core/data/models/person.dart';
 import 'package:vaultara/features/family/view/person_avatar.dart';
 import 'package:vaultara/features/staff/view/role_line.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
+import 'package:vaultara/features/staff/view/staff_consent_badge.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What the menu on a person's row can do.
@@ -98,28 +99,7 @@ class PersonRow extends StatelessWidget {
                   ],
                   if (person?.getsEmailReminders == true) ...[
                     const SizedBox(height: 3),
-                    Row(
-                      children: [
-                        Icon(
-                          Icons.mark_email_read_rounded,
-                          size: 13,
-                          color: scheme.primary,
-                        ),
-                        const SizedBox(width: 4),
-                        Flexible(
-                          child: Text(
-                            loc.staffEmailOnBadge,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: scheme.primary,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
+                    StaffConsentBadge(personId: person!.id),
                   ],
                 ],
               ),

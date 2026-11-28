@@ -38,6 +38,11 @@
                 android:name="io.flutter.embedding.android.NormalTheme"
                 android:resource="@style/NormalTheme" />
 
+            <!-- Google Assistant: "Hey Google, ask Vaultara ..." (res/xml/shortcuts.xml). -->
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -78,6 +83,15 @@
                     android:scheme="https"
                     android:host="vaultara-f49ab.web.app"
                     android:pathPrefix="/r/" />
+            </intent-filter>
+
+            <!-- vaultara://ask?q=... from Google Assistant: opens Ask Vaultara
+                 with the question in the text box. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="vaultara" android:host="ask" />
             </intent-filter>
 
             <intent-filter>

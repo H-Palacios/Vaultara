@@ -10,6 +10,7 @@ import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/family/view/family_screen.dart';
 import 'package:vaultara/features/household/view/household_records_screen.dart';
 import 'package:vaultara/features/records/view/records/records_screen.dart';
+import 'package:vaultara/features/inbox/view/inbox_screen.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/shell/shell_state.dart';
 
@@ -28,6 +29,9 @@ class PushRouter {
   /// A security alert (new sign-in, two-step turned off): opens Ask
   /// Vaultara and asks it what happened and what to do.
   static const String typeSecurity = 'security';
+
+  /// A forwarded email is waiting with a suggested record (inbound-email.js).
+  static const String typeInbox = 'inbox';
 
   static const String _kind = 'vaultaraOpen';
   static const List<String> _keys = <String>['type', 'recordId', 'householdId'];
@@ -89,6 +93,7 @@ class PushRouter {
       type == typeHousehold ||
       type == typeHome ||
       type == typeUpdateRequest ||
+      type == typeInbox ||
       type == typeMonthAhead ||
       type == typeSecurity;
 
@@ -136,6 +141,14 @@ class PushRouter {
     shell.onNavTap(0);
   }
 
+  static void _openInbox(ShellState shell) {
+    final navigator = Navigator.of(shell.context);
+    navigator.popUntil((route) => route.isFirst);
+    unawaited(navigator.push(
+      MaterialPageRoute<void>(builder: (_) => const InboxScreen()),
+    ));
+  }
+
   static void _openFamily(ShellState shell) {
     final navigator = Navigator.of(shell.context);
     navigator.popUntil((route) => route.isFirst);
@@ -180,6 +193,11 @@ class PushRouter {
 
     if (type == typeUpdateRequest) {
       _openFamily(shell);
+      return;
+    }
+
+    if (type == typeInbox) {
+      _openInbox(shell);
       return;
     }
 

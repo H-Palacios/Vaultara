@@ -18,12 +18,7 @@ import 'package:vaultara/l10n/app_localizations.dart';
 class TravelActions {
   const TravelActions._();
 
-  static String? categoryFor(String group) {
-    for (final entry in PresetCatalog.groupsByCategory.entries) {
-      if (entry.value.contains(group)) return entry.key;
-    }
-    return null;
-  }
+  static String? categoryFor(String group) => PresetCatalog.categoryOf(group);
 
   static void _limitReached(BuildContext context, bool isPremium) {
     ActionFeedbackSnackbar.showLimitReached(

@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
+import 'package:vaultara/features/backup/view/backup_screen.dart';
+import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
+import 'package:vaultara/features/inbox/view/inbox_screen.dart';
 import 'package:vaultara/features/profile/view/export_calendar_screen.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_page_route.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_section.dart';
@@ -43,6 +46,27 @@ class ProfileYourDataSection extends StatelessWidget {
           title: t.csvImportTileTitle,
           subtitle: t.csvImportTileSubtitle,
           onTap: () => ImportScreen.open(context),
+        ),
+        SettingsTile(
+          icon: Icons.forward_to_inbox_rounded,
+          title: t.inboxTitle,
+          subtitle: t.inboxTileSubtitle,
+          trailing: isPremium
+              ? null
+              : Icon(
+                  Icons.lock_rounded,
+                  size: 18,
+                  color: Theme.of(context).colorScheme.onSurfaceVariant,
+                ),
+          onTap: () => isPremium
+              ? openProfilePage<void>(context, const InboxScreen())
+              : openPlans(context),
+        ),
+        SettingsTile(
+          icon: Icons.cloud_upload_rounded,
+          title: t.backupTitle,
+          subtitle: t.backupTileSubtitle,
+          onTap: () => openProfilePage<void>(context, const BackupScreen()),
         ),
         SettingsTile(
           icon: Icons.ios_share_rounded,

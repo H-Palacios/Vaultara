@@ -5,6 +5,8 @@ import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/tools/data/life_plan_repository.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:flutter/material.dart';
+import 'package:vaultara/features/assistant/services/voice_question_link.dart';
+import 'package:vaultara/features/backup/logic/backup_runner.dart';
 import 'package:quick_actions/quick_actions.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vaultara/features/referrals/services/referral_link_service.dart';
@@ -89,6 +91,10 @@ class ShellState extends State<Shell> {
     HouseholdLinkService.pendingCode.addListener(_onJoinCode);
     ShareIntake.start();
     ShareIntake.pending.addListener(_onShared);
+    VoiceQuestionLink.start();
+    VoiceQuestionLink.pending.addListener(_onVoiceQuestion);
+    // The monthly encrypted backup, when it is on and due.
+    unawaited(BackupRunner.runIfDue());
     _preload();
     _listenToPlan();
     TutorialController.instance.addListener(_onTutorialChanged);
@@ -101,6 +107,7 @@ class ShellState extends State<Shell> {
     ReferralLinkService.detach();
     HouseholdLinkService.pendingCode.removeListener(_onJoinCode);
     ShareIntake.pending.removeListener(_onShared);
+    VoiceQuestionLink.pending.removeListener(_onVoiceQuestion);
     PlanStore.current.removeListener(_onPlan);
     TutorialController.instance.removeListener(_onTutorialChanged);
     TutorialController.instance.unregister(TutorialStep.addRecordFab);
@@ -117,10 +124,33 @@ class ShellState extends State<Shell> {
     if (step == null) {
       _onJoinCode();
       _onShared();
+      _onVoiceQuestion();
     }
   }
 
   bool _handlingShare = false;
+
+  // A question from Siri or Google Assistant.
+  void _onVoiceQuestion() {
+    if (!mounted || !isReady || tutorialActive) return;
+    if (VoiceQuestionLink.pending.value == null) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      try {
+        await _planKnown.future.timeout(const Duration(seconds: 6));
+      } catch (_) {}
+      if (!mounted || tutorialActive) return;
+      final question = VoiceQuestionLink.take();
+      if (question == null) return;
+      unawaited(
+        openAskVaultara(
+          context,
+          isPremium: isPremium,
+          sharedText: question.isEmpty ? null : question,
+          startTalk: question.isEmpty,
+        ),
+      );
+    });
+  }
 
   void _onShared() {
     if (!mounted || !isReady || tutorialActive || _handlingShare) return;
@@ -212,6 +242,7 @@ class ShellState extends State<Shell> {
       if (!mounted) return;
       _onJoinCode();
       _onShared();
+      _onVoiceQuestion();
       unawaited(HomeWidgetSync.update(context));
       unawaited(SecurityStartup.run(context));
     });

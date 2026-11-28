@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Assistant App Actions. "Hey Google, ask Vaultara when my passport
+     expires" opens vaultara://ask?q=when my passport expires, and the app
+     opens Ask Vaultara with that question in the text box. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <capability android:name="actions.intent.GET_THING">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.vaultara.app"
+            android:targetClass="com.vaultara.app.MainActivity">
+            <url-template android:value="vaultara://ask{?q}" />
+            <parameter
+                android:name="thing.name"
+                android:key="q" />
+        </intent>
+    </capability>
+</shortcuts>

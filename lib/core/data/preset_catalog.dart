@@ -18,6 +18,15 @@ class PresetCatalog {
     'pets_and_animals',
   ];
 
+  /// The preset category a group belongs to, or null for a group of the
+  /// user's own.
+  static String? categoryOf(String group) {
+    for (final entry in groupsByCategory.entries) {
+      if (entry.value.contains(group)) return entry.key;
+    }
+    return null;
+  }
+
   static const Map<String, List<String>> groupsByCategory =
       <String, List<String>>{
         'personal_identification': <String>[

@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vaultara/features/auth/view/widget/passkey_sign_in_button.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/theme/app_input_decorations.dart';
@@ -321,6 +322,13 @@ class _LoginScreenState extends State<LoginScreen> {
                 child: AutofillGroup(
                   child: Column(
                     children: [
+                      PasskeySignInButton(
+                        enabled: !isBusy,
+                        onSignedIn: () {
+                          _finishAuthNavigate();
+                          _warmUpAfterLogin();
+                        },
+                      ),
                       SocialSignInButtons(
                         enabled: !isBusy,
                         onSignedIn: () {
