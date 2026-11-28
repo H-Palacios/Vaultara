@@ -10981,4 +10981,158 @@ class AppLocalizationsHa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Ba za a iya amfani da wannan hoton allo ba. Gwada wani, ko aika ba tare da shi ba.';
+
+  @override
+  String get staffConsentWaiting => 'Ana jiran amincewarsu';
+
+  @override
+  String get staffConsentDeclined => 'Sun ƙi imel';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara tana fara aika musu imel tana tambaya ko suna son tunatarwa. Ba a aika wani abu har sai sun amince.';
+
+  @override
+  String get inboxTitle => 'Imel da aka tura';
+
+  @override
+  String get inboxTileSubtitle => 'Tura imel na sabuntawa kuma Vaultara za ta nemo ranar ƙarewa';
+
+  @override
+  String get inboxAddressTitle => 'Adireshin turawarka';
+
+  @override
+  String get inboxAddressBody => 'Tura imel game da sabuntawa, lasisi ko tsare-tsaren inshora zuwa wannan adireshin. Vaultara tana karanta su kuma tana ba da shawarar rikodi da za ka duba.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Imel da aka tura daga $email kaɗai ake karantawa.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Samu sabon adireshi';
+
+  @override
+  String get inboxNewAddressBody => 'Adireshinka na yanzu zai daina aiki nan take. Yi amfani da wannan idan wani ya san shi.';
+
+  @override
+  String get inboxEmpty => 'Babu komai a nan tukuna. Imel da aka tura suna zama a nan kwana 30.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Ƙarewa $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Ba a sami ranar ƙarewa ba';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Ba a karanta haɗe-haɗe, rubutun imel kaɗai.';
+
+  @override
+  String get inboxError => 'Ba a iya loda imel da aka tura ba. Sake gwadawa daga baya.';
+
+  @override
+  String get backupTitle => 'Ajiyar kwafi';
+
+  @override
+  String get backupTileSubtitle => 'Kwafi mai ɓoyewa a Google Drive ɗinka, kowane wata';
+
+  @override
+  String get backupIntro => 'Sau ɗaya a wata, Vaultara tana ajiye kwafi mai ɓoyewa na rikodinka a Google Drive ɗinka. Kalmar sirrin ajiyarka kaɗai ke buɗe shi. Vaultara ba ta taɓa ganin wannan kalmar sirri ba, don haka idan ka manta, ba za a iya buɗe ajiyar ba.';
+
+  @override
+  String get backupNever => 'Babu ajiya tukuna';
+
+  @override
+  String backupLast(String date) {
+    return 'Ajiya ta ƙarshe: $date';
+  }
+
+  @override
+  String get backupAttention => 'Ajiya ta atomatik ta ƙarshe ba ta kai Google Drive ba. Taɓa Yi ajiya yanzu.';
+
+  @override
+  String get backupTurnOn => 'Kunna ajiya';
+
+  @override
+  String get backupNow => 'Yi ajiya yanzu';
+
+  @override
+  String get backupDone => 'An ajiye kwafin a Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara tana buƙatar damar shiga Google Drive don ajiye kwafin.';
+
+  @override
+  String get backupFailed => 'Ajiyar ba ta yi aiki ba. Sake gwadawa daga baya.';
+
+  @override
+  String get backupNoBackups => 'Babu ajiya a Google Drive ɗinka tukuna.';
+
+  @override
+  String backupRestored(String count) {
+    return 'An dawo da abubuwa $count. Waɗanda kake da su tun da farko an bar su yadda suke.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Wannan kalmar sirri ba ta buɗe wannan ajiyar.';
+
+  @override
+  String get backupPasswordTitle => 'Zaɓi kalmar sirrin ajiya';
+
+  @override
+  String get backupPasswordBody => 'Yi amfani da aƙalla haruffa 10 kuma ka ajiye ta a wuri mai aminci. Ba tare da ita ba, ba za a iya buɗe ajiyar ba.';
+
+  @override
+  String get backupPasswordAgain => 'Kalmar sirri kuma';
+
+  @override
+  String get backupPasswordShort => 'Yi amfani da aƙalla haruffa 10.';
+
+  @override
+  String get backupPasswordMismatch => 'Kalmomin sirri ba su dace ba.';
+
+  @override
+  String get passkeysTitle => 'Maɓallan shiga';
+
+  @override
+  String get passkeysTileSubtitle => 'Shiga da zanen yatsa, fuska ko makullin allo';
+
+  @override
+  String get passkeysIntro => 'Maɓallin shiga yana ba ka damar shiga da zanen yatsa, fuska ko makullin allo maimakon kalmar sirri. Yana zama a wayarka ko a manajan kalmomin sirri kuma yana aiki da Vaultara kaɗai.';
+
+  @override
+  String get passkeysNone => 'Babu maɓallan shiga tukuna.';
+
+  @override
+  String get passkeyAdd => 'Ƙara maɓallin shiga';
+
+  @override
+  String get passkeyAdded => 'An ƙara maɓallin shiga.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'An ƙara $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Bai yi aiki ba. Sake gwadawa.';
+
+  @override
+  String get passkeyRemoveTitle => 'A cire wannan maɓallin shiga?';
+
+  @override
+  String get passkeyRemoveBody => 'Ba za ka iya shiga da shi ba kuma. Har yanzu za ka iya shiga kamar dā.';
+
+  @override
+  String get passkeySignIn => 'Shiga da maɓallin shiga';
+
+  @override
+  String get passkeyNotRecognised => 'Wannan maɓallin shiga ba a haɗa shi da wani asusun Vaultara ba.';
+
+  @override
+  String get passkeyUnsupported => 'Ba za a iya amfani da maɓallan shiga a wannan wayar ba.';
+
+  @override
+  String get passkeyTooMany => 'Ƙoƙari ya yi yawa. Jira kaɗan sannan ka sake gwadawa.';
 }

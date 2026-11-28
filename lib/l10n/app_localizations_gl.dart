@@ -10986,4 +10986,158 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Esa captura non se pode usar. Proba con outra ou envía sen ela.';
+
+  @override
+  String get staffConsentWaiting => 'Agardando o seu si';
+
+  @override
+  String get staffConsentDeclined => 'Rexeitou os correos';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara pregúntalle primeiro por correo se quere recordatorios. Non se envía nada máis ata que diga que si.';
+
+  @override
+  String get inboxTitle => 'Correos reenviados';
+
+  @override
+  String get inboxTileSubtitle => 'Reenvía un correo de renovación e Vaultara atopa a data de caducidade';
+
+  @override
+  String get inboxAddressTitle => 'O teu enderezo de reenvío';
+
+  @override
+  String get inboxAddressBody => 'Reenvía a este enderezo correos sobre renovacións, licenzas ou pólizas. Vaultara leos e proponche un rexistro para revisar.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Só se len os correos reenviados desde $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Obter un enderezo novo';
+
+  @override
+  String get inboxNewAddressBody => 'O enderezo actual deixa de funcionar ao momento. Usa isto se outra persoa o coñece.';
+
+  @override
+  String get inboxEmpty => 'Aínda non hai nada. Os correos reenviados quedan aquí 30 días.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Caduca o $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Non se atopou a data de caducidade';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Os anexos non se len, só o texto do correo.';
+
+  @override
+  String get inboxError => 'Non se puideron cargar os correos reenviados. Téntao máis tarde.';
+
+  @override
+  String get backupTitle => 'Copia de seguranza';
+
+  @override
+  String get backupTileSubtitle => 'Unha copia cifrada no teu Google Drive, cada mes';
+
+  @override
+  String get backupIntro => 'Unha vez ao mes, Vaultara garda unha copia cifrada dos teus rexistros no teu propio Google Drive. Só o teu contrasinal de copia a abre. Vaultara nunca ve ese contrasinal, así que se o esqueces, a copia non se pode abrir.';
+
+  @override
+  String get backupNever => 'Aínda non hai copia';
+
+  @override
+  String backupLast(String date) {
+    return 'Última copia: $date';
+  }
+
+  @override
+  String get backupAttention => 'A última copia automática non chegou a Google Drive. Toca Facer copia agora.';
+
+  @override
+  String get backupTurnOn => 'Activar a copia de seguranza';
+
+  @override
+  String get backupNow => 'Facer copia agora';
+
+  @override
+  String get backupDone => 'Copia gardada en Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara necesita acceso a Google Drive para gardar a copia.';
+
+  @override
+  String get backupFailed => 'A copia non funcionou. Téntao máis tarde.';
+
+  @override
+  String get backupNoBackups => 'Aínda non hai copias no teu Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Restauráronse $count elementos. Os que xa tiñas quedaron como estaban.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ese contrasinal non abre esta copia.';
+
+  @override
+  String get backupPasswordTitle => 'Escolle un contrasinal para a copia';
+
+  @override
+  String get backupPasswordBody => 'Usa polo menos 10 caracteres e gárdao nun lugar seguro. Sen el, a copia non se pode abrir.';
+
+  @override
+  String get backupPasswordAgain => 'Repite o contrasinal';
+
+  @override
+  String get backupPasswordShort => 'Usa polo menos 10 caracteres.';
+
+  @override
+  String get backupPasswordMismatch => 'Os contrasinais non coinciden.';
+
+  @override
+  String get passkeysTitle => 'Claves de acceso';
+
+  @override
+  String get passkeysTileSubtitle => 'Inicia sesión coa pegada, a cara ou o bloqueo de pantalla';
+
+  @override
+  String get passkeysIntro => 'Unha clave de acceso permíteche iniciar sesión coa pegada, a cara ou o bloqueo de pantalla en lugar dun contrasinal. Queda no teu teléfono ou no xestor de contrasinais e só funciona con Vaultara.';
+
+  @override
+  String get passkeysNone => 'Aínda non hai claves de acceso.';
+
+  @override
+  String get passkeyAdd => 'Engadir unha clave de acceso';
+
+  @override
+  String get passkeyAdded => 'Engadiuse a clave de acceso.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Engadida o $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Non funcionou. Téntao de novo.';
+
+  @override
+  String get passkeyRemoveTitle => 'Quitar esta clave de acceso?';
+
+  @override
+  String get passkeyRemoveBody => 'Xa non poderás iniciar sesión con ela. Aínda podes iniciar sesión como antes.';
+
+  @override
+  String get passkeySignIn => 'Iniciar sesión cunha clave de acceso';
+
+  @override
+  String get passkeyNotRecognised => 'Esta clave de acceso non está ligada a ningunha conta de Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'As claves de acceso non se poden usar neste teléfono.';
+
+  @override
+  String get passkeyTooMany => 'Demasiados intentos. Agarda un pouco e téntao de novo.';
 }

@@ -11053,4 +11053,158 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Šo ekrānuzņēmumu nevar izmantot. Mēģiniet citu vai sūtiet bez.';
+
+  @override
+  String get staffConsentWaiting => 'Gaida piekrišanu';
+
+  @override
+  String get staffConsentDeclined => 'Atteicās no e-pasta';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara vispirms nosūta e-pastu un jautā, vai viņi vēlas atgādinājumus. Nekas cits netiek sūtīts, kamēr viņi nepiekrīt.';
+
+  @override
+  String get inboxTitle => 'Pārsūtītie e-pasti';
+
+  @override
+  String get inboxTileSubtitle => 'Pārsūti atjaunošanas e-pastu, un Vaultara atradīs derīguma termiņu';
+
+  @override
+  String get inboxAddressTitle => 'Tava pārsūtīšanas adrese';
+
+  @override
+  String get inboxAddressBody => 'Pārsūti uz šo adresi e-pastus par atjaunošanu, licencēm vai polisēm. Vaultara tos izlasa un iesaka ierakstu, ko pārbaudīt.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Tiek lasīti tikai e-pasti, kas pārsūtīti no $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Iegūt jaunu adresi';
+
+  @override
+  String get inboxNewAddressBody => 'Pašreizējā adrese uzreiz pārstāj darboties. Izmanto to, ja kāds cits to zina.';
+
+  @override
+  String get inboxEmpty => 'Šeit vēl nekā nav. Pārsūtītie e-pasti šeit paliek 30 dienas.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Derīgs līdz $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Derīguma termiņš netika atrasts';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Pielikumi netiek lasīti, tikai e-pasta teksts.';
+
+  @override
+  String get inboxError => 'Pārsūtītos e-pastus neizdevās ielādēt. Mēģini vēlāk vēlreiz.';
+
+  @override
+  String get backupTitle => 'Dublējums';
+
+  @override
+  String get backupTileSubtitle => 'Šifrēta kopija tavā Google Drive katru mēnesi';
+
+  @override
+  String get backupIntro => 'Reizi mēnesī Vaultara saglabā tavu ierakstu šifrētu kopiju tavā Google Drive. To atver tikai tava dublējuma parole. Vaultara šo paroli nekad neredz, tāpēc, ja to aizmirsīsi, dublējumu nevarēs atvērt.';
+
+  @override
+  String get backupNever => 'Vēl nav dublējuma';
+
+  @override
+  String backupLast(String date) {
+    return 'Pēdējais dublējums: $date';
+  }
+
+  @override
+  String get backupAttention => 'Pēdējais automātiskais dublējums nevarēja sasniegt Google Drive. Pieskaries Dublēt tagad.';
+
+  @override
+  String get backupTurnOn => 'Ieslēgt dublēšanu';
+
+  @override
+  String get backupNow => 'Dublēt tagad';
+
+  @override
+  String get backupDone => 'Dublējums saglabāts Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara vajag piekļuvi Google Drive, lai saglabātu dublējumu.';
+
+  @override
+  String get backupFailed => 'Dublēšana neizdevās. Mēģini vēlāk vēlreiz.';
+
+  @override
+  String get backupNoBackups => 'Tavā Google Drive vēl nav dublējumu.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Atjaunoti $count vienumi. Tie, kas jau bija, palika nemainīti.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Šī parole neatver šo dublējumu.';
+
+  @override
+  String get backupPasswordTitle => 'Izvēlies dublējuma paroli';
+
+  @override
+  String get backupPasswordBody => 'Izmanto vismaz 10 rakstzīmes un glabā to drošā vietā. Bez tās dublējumu nevar atvērt.';
+
+  @override
+  String get backupPasswordAgain => 'Parole vēlreiz';
+
+  @override
+  String get backupPasswordShort => 'Izmanto vismaz 10 rakstzīmes.';
+
+  @override
+  String get backupPasswordMismatch => 'Paroles nesakrīt.';
+
+  @override
+  String get passkeysTitle => 'Piekļuves atslēgas';
+
+  @override
+  String get passkeysTileSubtitle => 'Pieraksties ar pirkstu nospiedumu, seju vai ekrāna bloķēšanu';
+
+  @override
+  String get passkeysIntro => 'Ar piekļuves atslēgu tu pieraksties ar pirkstu nospiedumu, seju vai ekrāna bloķēšanu paroles vietā. Tā paliek tavā tālrunī vai paroļu pārvaldniekā un darbojas tikai ar Vaultara.';
+
+  @override
+  String get passkeysNone => 'Vēl nav piekļuves atslēgu.';
+
+  @override
+  String get passkeyAdd => 'Pievienot piekļuves atslēgu';
+
+  @override
+  String get passkeyAdded => 'Piekļuves atslēga pievienota.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Pievienota $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Neizdevās. Mēģini vēlreiz.';
+
+  @override
+  String get passkeyRemoveTitle => 'Noņemt šo piekļuves atslēgu?';
+
+  @override
+  String get passkeyRemoveBody => 'Ar to vairs nevarēsi pierakstīties. Joprojām vari pierakstīties tāpat kā iepriekš.';
+
+  @override
+  String get passkeySignIn => 'Pierakstīties ar piekļuves atslēgu';
+
+  @override
+  String get passkeyNotRecognised => 'Šī piekļuves atslēga nav saistīta ne ar vienu Vaultara kontu.';
+
+  @override
+  String get passkeyUnsupported => 'Šajā tālrunī piekļuves atslēgas nevar izmantot.';
+
+  @override
+  String get passkeyTooMany => 'Pārāk daudz mēģinājumu. Pagaidi brīdi un mēģini vēlreiz.';
 }

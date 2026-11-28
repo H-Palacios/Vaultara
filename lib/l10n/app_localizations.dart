@@ -18768,6 +18768,294 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'That screenshot can\'t be used. Try another one, or send without.'**
   String get supportShotUnusable;
+
+  /// Badge on a staff member: Vaultara asked them by email if they want reminders and they have not answered yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for their yes'**
+  String get staffConsentWaiting;
+
+  /// Badge on a staff member: they said no to reminder emails.
+  ///
+  /// In en, this message translates to:
+  /// **'Said no to emails'**
+  String get staffConsentDeclined;
+
+  /// Under the staff email field: the person is asked first, by email, before any reminders are sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaultara emails them first to ask if they want reminders. Nothing else is sent until they say yes.'**
+  String get staffEmailAskFirst;
+
+  /// Title of the screen with emails the user forwarded to Vaultara, and of its Profile tile.
+  ///
+  /// In en, this message translates to:
+  /// **'Forwarded emails'**
+  String get inboxTitle;
+
+  /// Profile tile under Forwarded emails.
+  ///
+  /// In en, this message translates to:
+  /// **'Forward a renewal email and Vaultara finds the expiry date'**
+  String get inboxTileSubtitle;
+
+  /// Card title: the private email address the user forwards emails to.
+  ///
+  /// In en, this message translates to:
+  /// **'Your forwarding address'**
+  String get inboxAddressTitle;
+
+  /// Card text: what to forward and what Vaultara does with it.
+  ///
+  /// In en, this message translates to:
+  /// **'Forward emails about renewals, licences or policies to this address. Vaultara reads them and suggests a record for you to check.'**
+  String get inboxAddressBody;
+
+  /// Card text. {email} is the account email address; emails from other addresses are ignored.
+  ///
+  /// In en, this message translates to:
+  /// **'Only emails forwarded from {email} are read.'**
+  String inboxFromOnly(String email);
+
+  /// Button and dialog title: replace the forwarding address with a new one.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a new address'**
+  String get inboxNewAddress;
+
+  /// Dialog text before getting a new forwarding address.
+  ///
+  /// In en, this message translates to:
+  /// **'Your current address stops working straight away. Use this if someone else knows it.'**
+  String get inboxNewAddressBody;
+
+  /// Shown when there are no forwarded emails.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet. Forwarded emails stay here for 30 days.'**
+  String get inboxEmpty;
+
+  /// Under a forwarded email: the expiry date Vaultara found. {date} is a formatted date.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires {date}'**
+  String inboxExpires(String date);
+
+  /// Under a forwarded email: no expiry date was found in it.
+  ///
+  /// In en, this message translates to:
+  /// **'No expiry date found'**
+  String get inboxNoDate;
+
+  /// Under a forwarded email with attachments.
+  ///
+  /// In en, this message translates to:
+  /// **'Attachments are not read, only the email text.'**
+  String get inboxAttachmentsNotRead;
+
+  /// Shown when the forwarded emails cannot be loaded.
+  ///
+  /// In en, this message translates to:
+  /// **'Your forwarded emails couldn\'t be loaded. Try again later.'**
+  String get inboxError;
+
+  /// Title of the automatic backup screen and its Profile tile.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup'**
+  String get backupTitle;
+
+  /// Profile tile under Backup.
+  ///
+  /// In en, this message translates to:
+  /// **'An encrypted copy in your Google Drive, every month'**
+  String get backupTileSubtitle;
+
+  /// Backup screen: what the backup is and that a forgotten password cannot be recovered.
+  ///
+  /// In en, this message translates to:
+  /// **'Once a month, Vaultara saves an encrypted copy of your records in your own Google Drive. Only your backup password opens it. Vaultara never sees that password, so if you forget it, the backup can\'t be opened.'**
+  String get backupIntro;
+
+  /// Backup screen: no backup was made yet.
+  ///
+  /// In en, this message translates to:
+  /// **'No backup yet'**
+  String get backupNever;
+
+  /// Backup screen. {date} is the date of the last backup.
+  ///
+  /// In en, this message translates to:
+  /// **'Last backup: {date}'**
+  String backupLast(String date);
+
+  /// Backup screen: the monthly backup could not run.
+  ///
+  /// In en, this message translates to:
+  /// **'The last automatic backup couldn\'t reach Google Drive. Tap Back up now.'**
+  String get backupAttention;
+
+  /// Button: turn automatic backup on (asks for a password, then Google Drive access).
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on backup'**
+  String get backupTurnOn;
+
+  /// Button: make a backup now.
+  ///
+  /// In en, this message translates to:
+  /// **'Back up now'**
+  String get backupNow;
+
+  /// Snack bar after a backup was saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup saved to Google Drive.'**
+  String get backupDone;
+
+  /// Snack bar: Google Drive access was not given.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaultara needs access to Google Drive to save the backup.'**
+  String get backupDriveNeeded;
+
+  /// Snack bar: the backup or restore did not work.
+  ///
+  /// In en, this message translates to:
+  /// **'The backup didn\'t work. Try again later.'**
+  String get backupFailed;
+
+  /// Snack bar: no backups were found to restore.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no backups in your Google Drive yet.'**
+  String get backupNoBackups;
+
+  /// Snack bar after restoring. {count} is a number of items.
+  ///
+  /// In en, this message translates to:
+  /// **'Restored {count} items. Items you already had were left as they are.'**
+  String backupRestored(String count);
+
+  /// Snack bar: the password typed does not open the backup.
+  ///
+  /// In en, this message translates to:
+  /// **'That password doesn\'t open this backup.'**
+  String get backupWrongPassword;
+
+  /// Sheet title: choose the password that encrypts backups.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a backup password'**
+  String get backupPasswordTitle;
+
+  /// Sheet text under the backup password title.
+  ///
+  /// In en, this message translates to:
+  /// **'Use at least 10 characters and keep it somewhere safe. Without it, the backup can\'t be opened.'**
+  String get backupPasswordBody;
+
+  /// Second password field, to type it again.
+  ///
+  /// In en, this message translates to:
+  /// **'Password again'**
+  String get backupPasswordAgain;
+
+  /// Error: the backup password is too short.
+  ///
+  /// In en, this message translates to:
+  /// **'Use at least 10 characters.'**
+  String get backupPasswordShort;
+
+  /// Error: the two passwords are not the same.
+  ///
+  /// In en, this message translates to:
+  /// **'The passwords don\'t match.'**
+  String get backupPasswordMismatch;
+
+  /// Title of the passkeys screen and its tile on the account screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Passkeys'**
+  String get passkeysTitle;
+
+  /// Account screen tile under Passkeys.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with your fingerprint, face or screen lock'**
+  String get passkeysTileSubtitle;
+
+  /// Passkeys screen: what a passkey is.
+  ///
+  /// In en, this message translates to:
+  /// **'A passkey lets you sign in with your fingerprint, face or screen lock instead of a password. It stays on your phone or in your password manager and only works with Vaultara.'**
+  String get passkeysIntro;
+
+  /// Passkeys screen: the account has no passkeys.
+  ///
+  /// In en, this message translates to:
+  /// **'No passkeys yet.'**
+  String get passkeysNone;
+
+  /// Button: make a passkey for this phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a passkey'**
+  String get passkeyAdd;
+
+  /// Snack bar after a passkey was added.
+  ///
+  /// In en, this message translates to:
+  /// **'Passkey added.'**
+  String get passkeyAdded;
+
+  /// Under a passkey in the list. {date} is a formatted date.
+  ///
+  /// In en, this message translates to:
+  /// **'Added {date}'**
+  String passkeyAddedOn(String date);
+
+  /// Snack bar: adding or removing a passkey did not work.
+  ///
+  /// In en, this message translates to:
+  /// **'That didn\'t work. Try again.'**
+  String get passkeyAddFailed;
+
+  /// Dialog title before removing a passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this passkey?'**
+  String get passkeyRemoveTitle;
+
+  /// Dialog text before removing a passkey.
+  ///
+  /// In en, this message translates to:
+  /// **'You won\'t be able to sign in with it any more. You can still sign in the way you did before.'**
+  String get passkeyRemoveBody;
+
+  /// Button on the sign-in screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with a passkey'**
+  String get passkeySignIn;
+
+  /// Snack bar: the passkey chosen is not on any Vaultara account (it may have been removed).
+  ///
+  /// In en, this message translates to:
+  /// **'This passkey isn\'t linked to a Vaultara account.'**
+  String get passkeyNotRecognised;
+
+  /// Passkeys do not work on this phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Passkeys can\'t be used on this phone.'**
+  String get passkeyUnsupported;
+
+  /// Snack bar: too many passkey attempts.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many tries. Wait a while and try again.'**
+  String get passkeyTooMany;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

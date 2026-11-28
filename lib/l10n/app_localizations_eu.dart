@@ -10986,4 +10986,158 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Pantaila-argazki hori ezin da erabili. Saiatu beste batekin, edo bidali gabe.';
+
+  @override
+  String get staffConsentWaiting => 'Baiezkoaren zain';
+
+  @override
+  String get staffConsentDeclined => 'Mezu elektronikoei ezetz esan die';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultarak lehenik posta elektronikoz galdetzen die oroigarriak nahi dituzten. Ez da beste ezer bidaltzen baietz esan arte.';
+
+  @override
+  String get inboxTitle => 'Birbidalitako mezuak';
+
+  @override
+  String get inboxTileSubtitle => 'Birbidali berritze-mezu bat eta Vaultarak iraungitze-data aurkituko du';
+
+  @override
+  String get inboxAddressTitle => 'Zure birbidaltze-helbidea';
+
+  @override
+  String get inboxAddressBody => 'Birbidali helbide honetara berritzeei, lizentziei edo polizei buruzko mezuak. Vaultarak irakurri eta erregistro bat proposatzen dizu egiaztatzeko.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email helbidetik birbidalitako mezuak bakarrik irakurtzen dira.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Lortu helbide berria';
+
+  @override
+  String get inboxNewAddressBody => 'Zure uneko helbideak berehala utziko dio funtzionatzeari. Erabili hau beste norbaitek ezagutzen badu.';
+
+  @override
+  String get inboxEmpty => 'Oraindik ez dago ezer. Birbidalitako mezuak 30 egunez geratzen dira hemen.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Iraungitzea: $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Ez da iraungitze-datarik aurkitu';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Eranskinak ez dira irakurtzen, mezuaren testua bakarrik.';
+
+  @override
+  String get inboxError => 'Ezin izan dira birbidalitako mezuak kargatu. Saiatu berriro geroago.';
+
+  @override
+  String get backupTitle => 'Babeskopia';
+
+  @override
+  String get backupTileSubtitle => 'Kopia enkriptatu bat zure Google Drive-n, hilero';
+
+  @override
+  String get backupIntro => 'Hilean behin, Vaultarak zure erregistroen kopia enkriptatu bat gordetzen du zure Google Drive-n. Zure babeskopia-pasahitzak bakarrik irekitzen du. Vaultarak ez du inoiz pasahitz hori ikusten; beraz, ahazten baduzu, ezin da babeskopia ireki.';
+
+  @override
+  String get backupNever => 'Oraindik ez dago babeskopiarik';
+
+  @override
+  String backupLast(String date) {
+    return 'Azken babeskopia: $date';
+  }
+
+  @override
+  String get backupAttention => 'Azken babeskopia automatikoak ezin izan du Google Drive-ra iritsi. Sakatu Egin babeskopia orain.';
+
+  @override
+  String get backupTurnOn => 'Aktibatu babeskopia';
+
+  @override
+  String get backupNow => 'Egin babeskopia orain';
+
+  @override
+  String get backupDone => 'Babeskopia Google Drive-n gorde da.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultarak Google Drive-rako sarbidea behar du babeskopia gordetzeko.';
+
+  @override
+  String get backupFailed => 'Babeskopiak ez du funtzionatu. Saiatu berriro geroago.';
+
+  @override
+  String get backupNoBackups => 'Oraindik ez dago babeskopiarik zure Google Drive-n.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count elementu leheneratu dira. Lehendik zenituenak zeuden bezala utzi dira.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Pasahitz horrek ez du babeskopia hau irekitzen.';
+
+  @override
+  String get backupPasswordTitle => 'Aukeratu babeskopia-pasahitz bat';
+
+  @override
+  String get backupPasswordBody => 'Erabili gutxienez 10 karaktere eta gorde leku seguru batean. Hura gabe, ezin da babeskopia ireki.';
+
+  @override
+  String get backupPasswordAgain => 'Pasahitza berriro';
+
+  @override
+  String get backupPasswordShort => 'Erabili gutxienez 10 karaktere.';
+
+  @override
+  String get backupPasswordMismatch => 'Pasahitzak ez datoz bat.';
+
+  @override
+  String get passkeysTitle => 'Sarbide-gakoak';
+
+  @override
+  String get passkeysTileSubtitle => 'Hasi saioa hatz-markarekin, aurpegiarekin edo pantailaren blokeoarekin';
+
+  @override
+  String get passkeysIntro => 'Sarbide-gako batekin, hatz-markarekin, aurpegiarekin edo pantailaren blokeoarekin hasten duzu saioa, pasahitzaren ordez. Zure telefonoan edo pasahitz-kudeatzailean geratzen da, eta Vaultararekin bakarrik dabil.';
+
+  @override
+  String get passkeysNone => 'Oraindik ez dago sarbide-gakorik.';
+
+  @override
+  String get passkeyAdd => 'Gehitu sarbide-gako bat';
+
+  @override
+  String get passkeyAdded => 'Sarbide-gakoa gehitu da.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Gehitze-data: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Ez du funtzionatu. Saiatu berriro.';
+
+  @override
+  String get passkeyRemoveTitle => 'Sarbide-gako hau kendu?';
+
+  @override
+  String get passkeyRemoveBody => 'Ezingo duzu harekin saioa hasi. Lehen bezala has dezakezu saioa oraindik.';
+
+  @override
+  String get passkeySignIn => 'Hasi saioa sarbide-gako batekin';
+
+  @override
+  String get passkeyNotRecognised => 'Sarbide-gako hau ez dago Vaultarako inongo konturi lotuta.';
+
+  @override
+  String get passkeyUnsupported => 'Telefono honetan ezin dira sarbide-gakoak erabili.';
+
+  @override
+  String get passkeyTooMany => 'Saiakera gehiegi. Itxaron pixka bat eta saiatu berriro.';
 }

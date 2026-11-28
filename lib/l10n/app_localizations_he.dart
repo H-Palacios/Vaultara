@@ -11045,4 +11045,158 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'אי אפשר להשתמש בצילום המסך הזה. נסו אחר או שלחו בלי.';
+
+  @override
+  String get staffConsentWaiting => 'ממתין להסכמה';
+
+  @override
+  String get staffConsentDeclined => 'סירב לקבל מיילים';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara שולחת להם קודם מייל ושואלת אם הם רוצים תזכורות. שום דבר אחר לא נשלח עד שהם מסכימים.';
+
+  @override
+  String get inboxTitle => 'מיילים שהועברו';
+
+  @override
+  String get inboxTileSubtitle => 'העבירו מייל חידוש ו-Vaultara תמצא את תאריך התפוגה';
+
+  @override
+  String get inboxAddressTitle => 'כתובת ההעברה שלך';
+
+  @override
+  String get inboxAddressBody => 'העבירו לכתובת הזו מיילים על חידושים, רישיונות או פוליסות. Vaultara קוראת אותם ומציעה רשומה שתבדקו.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'נקראים רק מיילים שהועברו מ-$email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'קבלת כתובת חדשה';
+
+  @override
+  String get inboxNewAddressBody => 'הכתובת הנוכחית תפסיק לעבוד מיד. השתמשו בזה אם מישהו אחר מכיר אותה.';
+
+  @override
+  String get inboxEmpty => 'אין כאן עדיין כלום. מיילים שהועברו נשמרים כאן 30 יום.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'פג תוקף ב-$date';
+  }
+
+  @override
+  String get inboxNoDate => 'לא נמצא תאריך תפוגה';
+
+  @override
+  String get inboxAttachmentsNotRead => 'קבצים מצורפים לא נקראים, רק טקסט המייל.';
+
+  @override
+  String get inboxError => 'לא ניתן היה לטעון את המיילים שהועברו. נסו שוב מאוחר יותר.';
+
+  @override
+  String get backupTitle => 'גיבוי';
+
+  @override
+  String get backupTileSubtitle => 'עותק מוצפן ב-Google Drive שלך, כל חודש';
+
+  @override
+  String get backupIntro => 'פעם בחודש Vaultara שומרת עותק מוצפן של הרשומות שלך ב-Google Drive שלך. רק סיסמת הגיבוי שלך פותחת אותו. Vaultara אף פעם לא רואה את הסיסמה הזו, כך שאם תשכחו אותה, לא ניתן יהיה לפתוח את הגיבוי.';
+
+  @override
+  String get backupNever => 'אין עדיין גיבוי';
+
+  @override
+  String backupLast(String date) {
+    return 'גיבוי אחרון: $date';
+  }
+
+  @override
+  String get backupAttention => 'הגיבוי האוטומטי האחרון לא הגיע ל-Google Drive. הקישו על גיבוי עכשיו.';
+
+  @override
+  String get backupTurnOn => 'הפעלת גיבוי';
+
+  @override
+  String get backupNow => 'גיבוי עכשיו';
+
+  @override
+  String get backupDone => 'הגיבוי נשמר ב-Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara צריכה גישה ל-Google Drive כדי לשמור את הגיבוי.';
+
+  @override
+  String get backupFailed => 'הגיבוי לא הצליח. נסו שוב מאוחר יותר.';
+
+  @override
+  String get backupNoBackups => 'אין עדיין גיבויים ב-Google Drive שלך.';
+
+  @override
+  String backupRestored(String count) {
+    return 'שוחזרו $count פריטים. מה שכבר היה לך נשאר כמו שהיה.';
+  }
+
+  @override
+  String get backupWrongPassword => 'הסיסמה הזו לא פותחת את הגיבוי הזה.';
+
+  @override
+  String get backupPasswordTitle => 'בחירת סיסמת גיבוי';
+
+  @override
+  String get backupPasswordBody => 'השתמשו ב-10 תווים לפחות ושמרו אותה במקום בטוח. בלעדיה לא ניתן לפתוח את הגיבוי.';
+
+  @override
+  String get backupPasswordAgain => 'שוב את הסיסמה';
+
+  @override
+  String get backupPasswordShort => 'השתמשו ב-10 תווים לפחות.';
+
+  @override
+  String get backupPasswordMismatch => 'הסיסמאות לא תואמות.';
+
+  @override
+  String get passkeysTitle => 'מפתחות גישה';
+
+  @override
+  String get passkeysTileSubtitle => 'כניסה בטביעת אצבע, בזיהוי פנים או בנעילת המסך';
+
+  @override
+  String get passkeysIntro => 'מפתח גישה מאפשר להיכנס בטביעת אצבע, בזיהוי פנים או בנעילת המסך במקום סיסמה. הוא נשאר בטלפון או במנהל הסיסמאות שלך ועובד רק עם Vaultara.';
+
+  @override
+  String get passkeysNone => 'אין עדיין מפתחות גישה.';
+
+  @override
+  String get passkeyAdd => 'הוספת מפתח גישה';
+
+  @override
+  String get passkeyAdded => 'מפתח הגישה נוסף.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'נוסף ב-$date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'זה לא הצליח. נסו שוב.';
+
+  @override
+  String get passkeyRemoveTitle => 'להסיר את מפתח הגישה הזה?';
+
+  @override
+  String get passkeyRemoveBody => 'לא תוכלו עוד להיכנס איתו. עדיין אפשר להיכנס כמו קודם.';
+
+  @override
+  String get passkeySignIn => 'כניסה עם מפתח גישה';
+
+  @override
+  String get passkeyNotRecognised => 'מפתח הגישה הזה לא מקושר לאף חשבון Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'לא ניתן להשתמש במפתחות גישה בטלפון הזה.';
+
+  @override
+  String get passkeyTooMany => 'יותר מדי ניסיונות. המתינו קצת ונסו שוב.';
 }

@@ -10981,4 +10981,158 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ამ ანაბეჭდის გამოყენება შეუძლებელია. სცადეთ სხვა ან გაგზავნეთ მის გარეშე.';
+
+  @override
+  String get staffConsentWaiting => 'ელოდება თანხმობას';
+
+  @override
+  String get staffConsentDeclined => 'უარი თქვა ელფოსტაზე';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara ჯერ ელფოსტით ეკითხება, სურთ თუ არა შეხსენებები. სხვა არაფერი იგზავნება, სანამ არ დაეთანხმებიან.';
+
+  @override
+  String get inboxTitle => 'გადამისამართებული წერილები';
+
+  @override
+  String get inboxTileSubtitle => 'გადაამისამართეთ განახლების წერილი და Vaultara იპოვის ვადის გასვლის თარიღს';
+
+  @override
+  String get inboxAddressTitle => 'თქვენი გადამისამართების მისამართი';
+
+  @override
+  String get inboxAddressBody => 'ამ მისამართზე გადაამისამართეთ წერილები განახლებების, ლიცენზიების ან პოლისების შესახებ. Vaultara კითხულობს მათ და გთავაზობთ ჩანაწერს შესამოწმებლად.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'იკითხება მხოლოდ $email-დან გადამისამართებული წერილები.';
+  }
+
+  @override
+  String get inboxNewAddress => 'ახალი მისამართის აღება';
+
+  @override
+  String get inboxNewAddressBody => 'მიმდინარე მისამართი მაშინვე შეწყვეტს მუშაობას. გამოიყენეთ ეს, თუ ის სხვამაც იცის.';
+
+  @override
+  String get inboxEmpty => 'აქ ჯერ არაფერია. გადამისამართებული წერილები აქ 30 დღე რჩება.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'ვადა იწურება $date';
+  }
+
+  @override
+  String get inboxNoDate => 'ვადის გასვლის თარიღი ვერ მოიძებნა';
+
+  @override
+  String get inboxAttachmentsNotRead => 'დანართები არ იკითხება, მხოლოდ წერილის ტექსტი.';
+
+  @override
+  String get inboxError => 'გადამისამართებული წერილები ვერ ჩაიტვირთა. სცადეთ მოგვიანებით.';
+
+  @override
+  String get backupTitle => 'სარეზერვო ასლი';
+
+  @override
+  String get backupTileSubtitle => 'დაშიფრული ასლი თქვენს Google Drive-ში, ყოველთვე';
+
+  @override
+  String get backupIntro => 'თვეში ერთხელ Vaultara თქვენი ჩანაწერების დაშიფრულ ასლს ინახავს თქვენს Google Drive-ში. მას მხოლოდ თქვენი სარეზერვო პაროლი ხსნის. Vaultara ამ პაროლს ვერასოდეს ხედავს, ამიტომ თუ დაგავიწყდებათ, ასლის გახსნა შეუძლებელი იქნება.';
+
+  @override
+  String get backupNever => 'სარეზერვო ასლი ჯერ არ არის';
+
+  @override
+  String backupLast(String date) {
+    return 'ბოლო ასლი: $date';
+  }
+
+  @override
+  String get backupAttention => 'ბოლო ავტომატურმა ასლმა Google Drive-მდე ვერ მიაღწია. შეეხეთ „ასლის შექმნა ახლა“.';
+
+  @override
+  String get backupTurnOn => 'სარეზერვო ასლის ჩართვა';
+
+  @override
+  String get backupNow => 'ასლის შექმნა ახლა';
+
+  @override
+  String get backupDone => 'ასლი შენახულია Google Drive-ში.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara-ს ასლის შესანახად Google Drive-ზე წვდომა სჭირდება.';
+
+  @override
+  String get backupFailed => 'ასლის შექმნა ვერ მოხერხდა. სცადეთ მოგვიანებით.';
+
+  @override
+  String get backupNoBackups => 'თქვენს Google Drive-ში ჯერ სარეზერვო ასლები არ არის.';
+
+  @override
+  String backupRestored(String count) {
+    return 'აღდგა $count ელემენტი. რაც უკვე გქონდათ, უცვლელი დარჩა.';
+  }
+
+  @override
+  String get backupWrongPassword => 'ეს პაროლი ამ ასლს ვერ ხსნის.';
+
+  @override
+  String get backupPasswordTitle => 'აირჩიეთ სარეზერვო პაროლი';
+
+  @override
+  String get backupPasswordBody => 'გამოიყენეთ მინიმუმ 10 სიმბოლო და შეინახეთ უსაფრთხო ადგილას. მის გარეშე ასლის გახსნა შეუძლებელია.';
+
+  @override
+  String get backupPasswordAgain => 'პაროლი ხელახლა';
+
+  @override
+  String get backupPasswordShort => 'გამოიყენეთ მინიმუმ 10 სიმბოლო.';
+
+  @override
+  String get backupPasswordMismatch => 'პაროლები არ ემთხვევა.';
+
+  @override
+  String get passkeysTitle => 'წვდომის გასაღებები';
+
+  @override
+  String get passkeysTileSubtitle => 'შედით თითის ანაბეჭდით, სახით ან ეკრანის დაბლოკვით';
+
+  @override
+  String get passkeysIntro => 'წვდომის გასაღებით შედიხართ თითის ანაბეჭდით, სახით ან ეკრანის დაბლოკვით პაროლის ნაცვლად. ის რჩება თქვენს ტელეფონში ან პაროლების მენეჯერში და მუშაობს მხოლოდ Vaultara-სთან.';
+
+  @override
+  String get passkeysNone => 'წვდომის გასაღებები ჯერ არ არის.';
+
+  @override
+  String get passkeyAdd => 'წვდომის გასაღების დამატება';
+
+  @override
+  String get passkeyAdded => 'წვდომის გასაღები დაემატა.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'დამატებულია $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'ვერ მოხერხდა. სცადეთ ხელახლა.';
+
+  @override
+  String get passkeyRemoveTitle => 'წაიშალოს ეს წვდომის გასაღები?';
+
+  @override
+  String get passkeyRemoveBody => 'მასით ვეღარ შეხვალთ. კვლავ შეგიძლიათ შესვლა ისე, როგორც ადრე.';
+
+  @override
+  String get passkeySignIn => 'შესვლა წვდომის გასაღებით';
+
+  @override
+  String get passkeyNotRecognised => 'ეს წვდომის გასაღები არ არის დაკავშირებული Vaultara-ს არცერთ ანგარიშთან.';
+
+  @override
+  String get passkeyUnsupported => 'ამ ტელეფონზე წვდომის გასაღებების გამოყენება შეუძლებელია.';
+
+  @override
+  String get passkeyTooMany => 'ძალიან ბევრი მცდელობა. ცოტა მოიცადეთ და სცადეთ ხელახლა.';
 }

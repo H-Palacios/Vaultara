@@ -10915,4 +10915,158 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ဤမျက်နှာပြင်ဓာတ်ပုံကို အသုံးမပြုနိုင်ပါ။ အခြားတစ်ပုံ စမ်းကြည့်ပါ သို့မဟုတ် မပါဘဲ ပို့ပါ။';
+
+  @override
+  String get staffConsentWaiting => 'သူတို့၏ သဘောတူညီချက်ကို စောင့်နေသည်';
+
+  @override
+  String get staffConsentDeclined => 'အီးမေးလ်များကို ငြင်းထားသည်';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara သည် သတိပေးချက်များ လိုချင်သလားဟု ဦးစွာ အီးမေးလ်ဖြင့် မေးသည်။ သူတို့ သဘောတူသည်အထိ အခြားဘာမျှ မပို့ပါ။';
+
+  @override
+  String get inboxTitle => 'ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များ';
+
+  @override
+  String get inboxTileSubtitle => 'သက်တမ်းတိုးအီးမေးလ်ကို ထပ်ဆင့်ပို့ပါ၊ Vaultara က သက်တမ်းကုန်ရက်ကို ရှာပေးမည်';
+
+  @override
+  String get inboxAddressTitle => 'သင်၏ ထပ်ဆင့်ပို့ရန် လိပ်စာ';
+
+  @override
+  String get inboxAddressBody => 'သက်တမ်းတိုးခြင်း၊ လိုင်စင် သို့မဟုတ် အာမခံများအကြောင်း အီးမေးလ်များကို ဤလိပ်စာသို့ ထပ်ဆင့်ပို့ပါ။ Vaultara က ဖတ်ပြီး သင်စစ်ဆေးရန် မှတ်တမ်းတစ်ခု အကြံပြုသည်။';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email မှ ထပ်ဆင့်ပို့သော အီးမေးလ်များကိုသာ ဖတ်သည်။';
+  }
+
+  @override
+  String get inboxNewAddress => 'လိပ်စာအသစ် ရယူရန်';
+
+  @override
+  String get inboxNewAddressBody => 'သင်၏ လက်ရှိလိပ်စာသည် ချက်ချင်း အလုပ်မလုပ်တော့ပါ။ အခြားသူ သိနေပါက ဤအရာကို သုံးပါ။';
+
+  @override
+  String get inboxEmpty => 'ဤနေရာတွင် မရှိသေးပါ။ ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များ ဤနေရာတွင် ရက် 30 ကြာ ရှိနေမည်။';
+
+  @override
+  String inboxExpires(String date) {
+    return 'သက်တမ်းကုန် $date';
+  }
+
+  @override
+  String get inboxNoDate => 'သက်တမ်းကုန်ရက် မတွေ့ပါ';
+
+  @override
+  String get inboxAttachmentsNotRead => 'ပူးတွဲဖိုင်များကို မဖတ်ပါ၊ အီးမေးလ်စာသားကိုသာ ဖတ်သည်။';
+
+  @override
+  String get inboxError => 'ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များကို ဖွင့်မရပါ။ နောက်မှ ထပ်ကြိုးစားပါ။';
+
+  @override
+  String get backupTitle => 'အရန်ကူးယူမှု';
+
+  @override
+  String get backupTileSubtitle => 'လစဉ် သင်၏ Google Drive တွင် ကုဒ်ဝှက်ထားသော မိတ္တူ';
+
+  @override
+  String get backupIntro => 'တစ်လလျှင် တစ်ကြိမ် Vaultara သည် သင်၏ မှတ်တမ်းများ၏ ကုဒ်ဝှက်ထားသော မိတ္တူကို သင့်ကိုယ်ပိုင် Google Drive တွင် သိမ်းသည်။ သင်၏ အရန်စကားဝှက်သာ ၎င်းကို ဖွင့်နိုင်သည်။ Vaultara သည် ထိုစကားဝှက်ကို ဘယ်တော့မှ မမြင်ရသောကြောင့် မေ့သွားပါက အရန်ကို ဖွင့်၍ မရပါ။';
+
+  @override
+  String get backupNever => 'အရန်ကူးယူမှု မရှိသေးပါ';
+
+  @override
+  String backupLast(String date) {
+    return 'နောက်ဆုံး အရန်: $date';
+  }
+
+  @override
+  String get backupAttention => 'နောက်ဆုံး အလိုအလျောက် အရန်သည် Google Drive သို့ မရောက်ပါ။ ယခု အရန်ကူးရန် ကို နှိပ်ပါ။';
+
+  @override
+  String get backupTurnOn => 'အရန်ကူးယူမှု ဖွင့်ရန်';
+
+  @override
+  String get backupNow => 'ယခု အရန်ကူးရန်';
+
+  @override
+  String get backupDone => 'အရန်ကို Google Drive တွင် သိမ်းပြီးပါပြီ။';
+
+  @override
+  String get backupDriveNeeded => 'အရန်ကို သိမ်းရန် Vaultara သည် Google Drive ဝင်ခွင့် လိုအပ်သည်။';
+
+  @override
+  String get backupFailed => 'အရန်ကူးယူမှု မအောင်မြင်ပါ။ နောက်မှ ထပ်ကြိုးစားပါ။';
+
+  @override
+  String get backupNoBackups => 'သင်၏ Google Drive တွင် အရန်များ မရှိသေးပါ။';
+
+  @override
+  String backupRestored(String count) {
+    return 'အရာ $count ခုကို ပြန်ယူပြီးပါပြီ။ ရှိပြီးသားများကို မူလအတိုင်း ထားခဲ့သည်။';
+  }
+
+  @override
+  String get backupWrongPassword => 'ထိုစကားဝှက်သည် ဤအရန်ကို မဖွင့်ပါ။';
+
+  @override
+  String get backupPasswordTitle => 'အရန်စကားဝှက် ရွေးပါ';
+
+  @override
+  String get backupPasswordBody => 'အနည်းဆုံး စာလုံး 10 လုံး သုံးပြီး လုံခြုံသောနေရာတွင် သိမ်းပါ။ ၎င်းမရှိဘဲ အရန်ကို ဖွင့်၍ မရပါ။';
+
+  @override
+  String get backupPasswordAgain => 'စကားဝှက် ထပ်မံ';
+
+  @override
+  String get backupPasswordShort => 'အနည်းဆုံး စာလုံး 10 လုံး သုံးပါ။';
+
+  @override
+  String get backupPasswordMismatch => 'စကားဝှက်များ မကိုက်ညီပါ။';
+
+  @override
+  String get passkeysTitle => 'Passkey များ';
+
+  @override
+  String get passkeysTileSubtitle => 'လက်ဗွေ၊ မျက်နှာ သို့မဟုတ် မျက်နှာပြင်လော့ခ်ဖြင့် ဝင်ရောက်ပါ';
+
+  @override
+  String get passkeysIntro => 'Passkey ဖြင့် စကားဝှက်အစား လက်ဗွေ၊ မျက်နှာ သို့မဟုတ် မျက်နှာပြင်လော့ခ်ဖြင့် ဝင်ရောက်နိုင်သည်။ ၎င်းသည် သင့်ဖုန်း သို့မဟုတ် စကားဝှက်မန်နေဂျာတွင် ရှိနေပြီး Vaultara နှင့်သာ အလုပ်လုပ်သည်။';
+
+  @override
+  String get passkeysNone => 'Passkey မရှိသေးပါ။';
+
+  @override
+  String get passkeyAdd => 'Passkey ထည့်ရန်';
+
+  @override
+  String get passkeyAdded => 'Passkey ထည့်ပြီးပါပြီ။';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date တွင် ထည့်ခဲ့သည်';
+  }
+
+  @override
+  String get passkeyAddFailed => 'မအောင်မြင်ပါ။ ထပ်ကြိုးစားပါ။';
+
+  @override
+  String get passkeyRemoveTitle => 'ဤ passkey ကို ဖယ်ရှားမလား?';
+
+  @override
+  String get passkeyRemoveBody => '၎င်းဖြင့် ထပ်မံ ဝင်ရောက်နိုင်တော့မည် မဟုတ်ပါ။ ယခင်ကဲ့သို့ ဝင်ရောက်နိုင်ပါသေးသည်။';
+
+  @override
+  String get passkeySignIn => 'Passkey ဖြင့် ဝင်ရောက်ရန်';
+
+  @override
+  String get passkeyNotRecognised => 'ဤ passkey သည် မည်သည့် Vaultara အကောင့်နှင့်မျှ ချိတ်ဆက်မထားပါ။';
+
+  @override
+  String get passkeyUnsupported => 'ဤဖုန်းတွင် passkey များ သုံး၍ မရပါ။';
+
+  @override
+  String get passkeyTooMany => 'ကြိုးစားမှု များလွန်းသည်။ ခဏစောင့်ပြီး ထပ်ကြိုးစားပါ။';
 }

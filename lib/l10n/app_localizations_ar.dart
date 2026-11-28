@@ -11239,4 +11239,158 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'لا يمكن استخدام لقطة الشاشة هذه. جرّب لقطة أخرى أو أرسل بدونها.';
+
+  @override
+  String get staffConsentWaiting => 'في انتظار موافقته';
+
+  @override
+  String get staffConsentDeclined => 'رفض الرسائل';
+
+  @override
+  String get staffEmailAskFirst => 'يرسل Vaultara إليهم أولاً رسالة يسأل فيها إن كانوا يريدون تذكيرات. لا يُرسل أي شيء آخر حتى يوافقوا.';
+
+  @override
+  String get inboxTitle => 'الرسائل المُعاد توجيهها';
+
+  @override
+  String get inboxTileSubtitle => 'أعد توجيه رسالة تجديد وسيجد Vaultara تاريخ الانتهاء';
+
+  @override
+  String get inboxAddressTitle => 'عنوان إعادة التوجيه الخاص بك';
+
+  @override
+  String get inboxAddressBody => 'أعد توجيه الرسائل المتعلقة بالتجديدات أو التراخيص أو البوالص إلى هذا العنوان. يقرؤها Vaultara ويقترح سجلاً لتراجعه.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'تُقرأ فقط الرسائل المُعاد توجيهها من $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'الحصول على عنوان جديد';
+
+  @override
+  String get inboxNewAddressBody => 'سيتوقف عنوانك الحالي عن العمل فوراً. استخدم هذا إذا كان شخص آخر يعرفه.';
+
+  @override
+  String get inboxEmpty => 'لا يوجد شيء بعد. تبقى الرسائل المُعاد توجيهها هنا 30 يوماً.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'ينتهي في $date';
+  }
+
+  @override
+  String get inboxNoDate => 'لم يُعثر على تاريخ انتهاء';
+
+  @override
+  String get inboxAttachmentsNotRead => 'لا تُقرأ المرفقات، فقط نص الرسالة.';
+
+  @override
+  String get inboxError => 'تعذر تحميل الرسائل المُعاد توجيهها. حاول لاحقاً.';
+
+  @override
+  String get backupTitle => 'النسخ الاحتياطي';
+
+  @override
+  String get backupTileSubtitle => 'نسخة مشفرة في Google Drive الخاص بك كل شهر';
+
+  @override
+  String get backupIntro => 'مرة كل شهر، يحفظ Vaultara نسخة مشفرة من سجلاتك في Google Drive الخاص بك. لا يفتحها إلا كلمة مرور النسخة الاحتياطية. لا يرى Vaultara كلمة المرور هذه أبداً، لذا إن نسيتها فلن يمكن فتح النسخة.';
+
+  @override
+  String get backupNever => 'لا توجد نسخة احتياطية بعد';
+
+  @override
+  String backupLast(String date) {
+    return 'آخر نسخة: $date';
+  }
+
+  @override
+  String get backupAttention => 'تعذر وصول آخر نسخة تلقائية إلى Google Drive. اضغط على نسخ احتياطي الآن.';
+
+  @override
+  String get backupTurnOn => 'تشغيل النسخ الاحتياطي';
+
+  @override
+  String get backupNow => 'نسخ احتياطي الآن';
+
+  @override
+  String get backupDone => 'حُفظت النسخة في Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'يحتاج Vaultara إلى الوصول إلى Google Drive لحفظ النسخة.';
+
+  @override
+  String get backupFailed => 'لم ينجح النسخ الاحتياطي. حاول لاحقاً.';
+
+  @override
+  String get backupNoBackups => 'لا توجد نسخ احتياطية في Google Drive الخاص بك بعد.';
+
+  @override
+  String backupRestored(String count) {
+    return 'تمت استعادة $count عنصراً. ما كان لديك بالفعل بقي كما هو.';
+  }
+
+  @override
+  String get backupWrongPassword => 'كلمة المرور هذه لا تفتح هذه النسخة.';
+
+  @override
+  String get backupPasswordTitle => 'اختر كلمة مرور للنسخة الاحتياطية';
+
+  @override
+  String get backupPasswordBody => 'استخدم 10 أحرف على الأقل واحفظها في مكان آمن. من دونها لا يمكن فتح النسخة.';
+
+  @override
+  String get backupPasswordAgain => 'كلمة المرور مرة أخرى';
+
+  @override
+  String get backupPasswordShort => 'استخدم 10 أحرف على الأقل.';
+
+  @override
+  String get backupPasswordMismatch => 'كلمتا المرور غير متطابقتين.';
+
+  @override
+  String get passkeysTitle => 'مفاتيح المرور';
+
+  @override
+  String get passkeysTileSubtitle => 'سجّل الدخول ببصمة إصبعك أو وجهك أو قفل الشاشة';
+
+  @override
+  String get passkeysIntro => 'يتيح لك مفتاح المرور تسجيل الدخول ببصمة إصبعك أو وجهك أو قفل الشاشة بدلاً من كلمة المرور. يبقى على هاتفك أو في مدير كلمات المرور ويعمل مع Vaultara فقط.';
+
+  @override
+  String get passkeysNone => 'لا توجد مفاتيح مرور بعد.';
+
+  @override
+  String get passkeyAdd => 'إضافة مفتاح مرور';
+
+  @override
+  String get passkeyAdded => 'تمت إضافة مفتاح المرور.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'أضيف في $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'لم ينجح ذلك. حاول مرة أخرى.';
+
+  @override
+  String get passkeyRemoveTitle => 'إزالة مفتاح المرور هذا؟';
+
+  @override
+  String get passkeyRemoveBody => 'لن تتمكن من تسجيل الدخول به بعد الآن. لا يزال بإمكانك تسجيل الدخول كما كنت تفعل.';
+
+  @override
+  String get passkeySignIn => 'تسجيل الدخول بمفتاح مرور';
+
+  @override
+  String get passkeyNotRecognised => 'مفتاح المرور هذا غير مرتبط بأي حساب في Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'لا يمكن استخدام مفاتيح المرور على هذا الهاتف.';
+
+  @override
+  String get passkeyTooMany => 'محاولات كثيرة جداً. انتظر قليلاً وحاول مرة أخرى.';
 }

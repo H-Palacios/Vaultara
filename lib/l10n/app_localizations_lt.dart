@@ -11140,4 +11140,158 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Šios ekrano kopijos negalima naudoti. Pabandykite kitą arba siųskite be jos.';
+
+  @override
+  String get staffConsentWaiting => 'Laukiama sutikimo';
+
+  @override
+  String get staffConsentDeclined => 'Atsisakė el. laiškų';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara pirmiausia el. laišku paklausia, ar jie nori priminimų. Nieko daugiau nesiunčiama, kol jie nesutinka.';
+
+  @override
+  String get inboxTitle => 'Persiųsti el. laiškai';
+
+  @override
+  String get inboxTileSubtitle => 'Persiųskite atnaujinimo laišką ir Vaultara ras galiojimo pabaigos datą';
+
+  @override
+  String get inboxAddressTitle => 'Jūsų persiuntimo adresas';
+
+  @override
+  String get inboxAddressBody => 'Persiųskite šiuo adresu laiškus apie atnaujinimus, licencijas ar polisus. Vaultara juos perskaito ir pasiūlo įrašą, kurį patikrinsite.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Skaitomi tik laiškai, persiųsti iš $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Gauti naują adresą';
+
+  @override
+  String get inboxNewAddressBody => 'Dabartinis adresas iškart nustoja veikti. Naudokite tai, jei jį žino kas nors kitas.';
+
+  @override
+  String get inboxEmpty => 'Čia dar nieko nėra. Persiųsti laiškai čia lieka 30 dienų.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Galioja iki $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Galiojimo pabaigos data nerasta';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Priedai neskaitomi, tik laiško tekstas.';
+
+  @override
+  String get inboxError => 'Nepavyko įkelti persiųstų laiškų. Bandykite vėliau.';
+
+  @override
+  String get backupTitle => 'Atsarginė kopija';
+
+  @override
+  String get backupTileSubtitle => 'Užšifruota kopija jūsų Google Drive kas mėnesį';
+
+  @override
+  String get backupIntro => 'Kartą per mėnesį Vaultara išsaugo užšifruotą jūsų įrašų kopiją jūsų Google Drive. Ją atidaro tik jūsų atsarginės kopijos slaptažodis. Vaultara šio slaptažodžio niekada nemato, todėl jį pamiršus kopijos atidaryti nepavyks.';
+
+  @override
+  String get backupNever => 'Atsarginės kopijos dar nėra';
+
+  @override
+  String backupLast(String date) {
+    return 'Paskutinė atsarginė kopija: $date';
+  }
+
+  @override
+  String get backupAttention => 'Paskutinė automatinė atsarginė kopija nepasiekė Google Drive. Bakstelėkite Kurti kopiją dabar.';
+
+  @override
+  String get backupTurnOn => 'Įjungti atsargines kopijas';
+
+  @override
+  String get backupNow => 'Kurti kopiją dabar';
+
+  @override
+  String get backupDone => 'Atsarginė kopija išsaugota Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara reikia prieigos prie Google Drive, kad išsaugotų kopiją.';
+
+  @override
+  String get backupFailed => 'Atsarginės kopijos sukurti nepavyko. Bandykite vėliau.';
+
+  @override
+  String get backupNoBackups => 'Jūsų Google Drive dar nėra atsarginių kopijų.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Atkurta elementų: $count. Jau turėti elementai liko nepakeisti.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Šis slaptažodis neatidaro šios kopijos.';
+
+  @override
+  String get backupPasswordTitle => 'Pasirinkite atsarginės kopijos slaptažodį';
+
+  @override
+  String get backupPasswordBody => 'Naudokite bent 10 simbolių ir laikykite jį saugioje vietoje. Be jo kopijos atidaryti nepavyks.';
+
+  @override
+  String get backupPasswordAgain => 'Slaptažodis dar kartą';
+
+  @override
+  String get backupPasswordShort => 'Naudokite bent 10 simbolių.';
+
+  @override
+  String get backupPasswordMismatch => 'Slaptažodžiai nesutampa.';
+
+  @override
+  String get passkeysTitle => 'Prieigos raktai';
+
+  @override
+  String get passkeysTileSubtitle => 'Prisijunkite pirštų atspaudu, veidu arba ekrano užraktu';
+
+  @override
+  String get passkeysIntro => 'Su prieigos raktu prisijungiate pirštų atspaudu, veidu arba ekrano užraktu vietoj slaptažodžio. Jis lieka jūsų telefone arba slaptažodžių tvarkyklėje ir veikia tik su Vaultara.';
+
+  @override
+  String get passkeysNone => 'Prieigos raktų dar nėra.';
+
+  @override
+  String get passkeyAdd => 'Pridėti prieigos raktą';
+
+  @override
+  String get passkeyAdded => 'Prieigos raktas pridėtas.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Pridėtas $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nepavyko. Bandykite dar kartą.';
+
+  @override
+  String get passkeyRemoveTitle => 'Pašalinti šį prieigos raktą?';
+
+  @override
+  String get passkeyRemoveBody => 'Juo nebegalėsite prisijungti. Vis tiek galėsite prisijungti kaip anksčiau.';
+
+  @override
+  String get passkeySignIn => 'Prisijungti su prieigos raktu';
+
+  @override
+  String get passkeyNotRecognised => 'Šis prieigos raktas nesusietas su jokia Vaultara paskyra.';
+
+  @override
+  String get passkeyUnsupported => 'Šiame telefone prieigos raktų naudoti negalima.';
+
+  @override
+  String get passkeyTooMany => 'Per daug bandymų. Palaukite ir bandykite dar kartą.';
 }

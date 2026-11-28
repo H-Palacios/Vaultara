@@ -10974,4 +10974,158 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Hindi magagamit ang screenshot na iyon. Subukan ang iba, o ipadala nang wala.';
+
+  @override
+  String get staffConsentWaiting => 'Hinihintay ang kanilang pagsang-ayon';
+
+  @override
+  String get staffConsentDeclined => 'Tumanggi sa mga email';
+
+  @override
+  String get staffEmailAskFirst => 'Unang nag-e-email ang Vaultara para itanong kung gusto nila ng mga paalala. Walang ibang ipapadala hangga\'t hindi sila pumapayag.';
+
+  @override
+  String get inboxTitle => 'Mga ipinasang email';
+
+  @override
+  String get inboxTileSubtitle => 'Ipasa ang email ng renewal at hahanapin ng Vaultara ang petsa ng pag-expire';
+
+  @override
+  String get inboxAddressTitle => 'Ang iyong forwarding address';
+
+  @override
+  String get inboxAddressBody => 'Ipasa sa address na ito ang mga email tungkol sa renewal, lisensya o polisiya. Binabasa ito ng Vaultara at nagmumungkahi ng rekord na susuriin mo.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Ang mga email lang na ipinasa mula sa $email ang binabasa.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Kumuha ng bagong address';
+
+  @override
+  String get inboxNewAddressBody => 'Agad na hihinto sa paggana ang kasalukuyan mong address. Gamitin ito kung may ibang nakakaalam nito.';
+
+  @override
+  String get inboxEmpty => 'Wala pang laman dito. Nananatili rito ang mga ipinasang email nang 30 araw.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Mag-e-expire sa $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Walang nakitang petsa ng pag-expire';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Hindi binabasa ang mga attachment, ang teksto lang ng email.';
+
+  @override
+  String get inboxError => 'Hindi ma-load ang mga ipinasang email. Subukan ulit mamaya.';
+
+  @override
+  String get backupTitle => 'Backup';
+
+  @override
+  String get backupTileSubtitle => 'Isang naka-encrypt na kopya sa iyong Google Drive, buwan-buwan';
+
+  @override
+  String get backupIntro => 'Isang beses kada buwan, nagse-save ang Vaultara ng naka-encrypt na kopya ng iyong mga rekord sa sarili mong Google Drive. Ang backup password mo lang ang nakakapagbukas nito. Hindi kailanman nakikita ng Vaultara ang password na iyon, kaya kapag nakalimutan mo ito, hindi na mabubuksan ang backup.';
+
+  @override
+  String get backupNever => 'Wala pang backup';
+
+  @override
+  String backupLast(String date) {
+    return 'Huling backup: $date';
+  }
+
+  @override
+  String get backupAttention => 'Hindi nakarating sa Google Drive ang huling awtomatikong backup. I-tap ang Mag-backup ngayon.';
+
+  @override
+  String get backupTurnOn => 'I-on ang backup';
+
+  @override
+  String get backupNow => 'Mag-backup ngayon';
+
+  @override
+  String get backupDone => 'Na-save ang backup sa Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Kailangan ng Vaultara ng access sa Google Drive para i-save ang backup.';
+
+  @override
+  String get backupFailed => 'Hindi gumana ang backup. Subukan ulit mamaya.';
+
+  @override
+  String get backupNoBackups => 'Wala pang mga backup sa iyong Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Naibalik ang $count item. Hindi ginalaw ang mga mayroon ka na.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Hindi nabubuksan ng password na iyan ang backup na ito.';
+
+  @override
+  String get backupPasswordTitle => 'Pumili ng backup password';
+
+  @override
+  String get backupPasswordBody => 'Gumamit ng hindi bababa sa 10 character at itago ito sa ligtas na lugar. Kung wala ito, hindi mabubuksan ang backup.';
+
+  @override
+  String get backupPasswordAgain => 'Password ulit';
+
+  @override
+  String get backupPasswordShort => 'Gumamit ng hindi bababa sa 10 character.';
+
+  @override
+  String get backupPasswordMismatch => 'Hindi magkatugma ang mga password.';
+
+  @override
+  String get passkeysTitle => 'Mga passkey';
+
+  @override
+  String get passkeysTileSubtitle => 'Mag-sign in gamit ang fingerprint, mukha o screen lock';
+
+  @override
+  String get passkeysIntro => 'Sa passkey, nagsa-sign in ka gamit ang fingerprint, mukha o screen lock sa halip na password. Nananatili ito sa iyong telepono o password manager at gumagana lang sa Vaultara.';
+
+  @override
+  String get passkeysNone => 'Wala pang mga passkey.';
+
+  @override
+  String get passkeyAdd => 'Magdagdag ng passkey';
+
+  @override
+  String get passkeyAdded => 'Naidagdag ang passkey.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Idinagdag noong $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Hindi iyon gumana. Subukan ulit.';
+
+  @override
+  String get passkeyRemoveTitle => 'Alisin ang passkey na ito?';
+
+  @override
+  String get passkeyRemoveBody => 'Hindi ka na makakapag-sign in gamit ito. Makakapag-sign in ka pa rin gaya ng dati.';
+
+  @override
+  String get passkeySignIn => 'Mag-sign in gamit ang passkey';
+
+  @override
+  String get passkeyNotRecognised => 'Hindi naka-link ang passkey na ito sa anumang Vaultara account.';
+
+  @override
+  String get passkeyUnsupported => 'Hindi magagamit ang mga passkey sa teleponong ito.';
+
+  @override
+  String get passkeyTooMany => 'Masyadong maraming pagsubok. Maghintay sandali at subukan ulit.';
 }

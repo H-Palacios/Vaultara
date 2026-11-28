@@ -10980,4 +10980,158 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Bu ekran görüntüsündən istifadə etmək olmur. Başqasını sınayın və ya onsuz göndərin.';
+
+  @override
+  String get staffConsentWaiting => 'Razılığını gözləyir';
+
+  @override
+  String get staffConsentDeclined => 'E-poçtlardan imtina etdi';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara əvvəlcə e-poçtla onlardan xatırlatma istəyib-istəmədiklərini soruşur. Razı olana qədər başqa heç nə göndərilmir.';
+
+  @override
+  String get inboxTitle => 'Yönləndirilmiş e-poçtlar';
+
+  @override
+  String get inboxTileSubtitle => 'Yeniləmə e-poçtunu yönləndir, Vaultara bitmə tarixini tapsın';
+
+  @override
+  String get inboxAddressTitle => 'Yönləndirmə ünvanın';
+
+  @override
+  String get inboxAddressBody => 'Yeniləmə, lisenziya və ya sığorta haqqında e-poçtları bu ünvana yönləndir. Vaultara onları oxuyur və yoxlamağın üçün sənəd təklif edir.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Yalnız $email ünvanından yönləndirilən e-poçtlar oxunur.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Yeni ünvan al';
+
+  @override
+  String get inboxNewAddressBody => 'Hazırkı ünvanın dərhal işləməyi dayandırır. Başqası onu bilirsə bundan istifadə et.';
+
+  @override
+  String get inboxEmpty => 'Burada hələ heç nə yoxdur. Yönləndirilmiş e-poçtlar burada 30 gün qalır.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Bitir: $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Bitmə tarixi tapılmadı';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Qoşmalar oxunmur, yalnız e-poçtun mətni.';
+
+  @override
+  String get inboxError => 'Yönləndirilmiş e-poçtlar yüklənmədi. Sonra yenidən cəhd et.';
+
+  @override
+  String get backupTitle => 'Ehtiyat nüsxə';
+
+  @override
+  String get backupTileSubtitle => 'Hər ay Google Drive-da şifrələnmiş nüsxə';
+
+  @override
+  String get backupIntro => 'Vaultara ayda bir dəfə sənədlərinin şifrələnmiş nüsxəsini öz Google Drive-ında saxlayır. Onu yalnız ehtiyat nüsxə şifrən açır. Vaultara bu şifrəni heç vaxt görmür, ona görə unutsan, nüsxə açılmaz.';
+
+  @override
+  String get backupNever => 'Hələ ehtiyat nüsxə yoxdur';
+
+  @override
+  String backupLast(String date) {
+    return 'Son nüsxə: $date';
+  }
+
+  @override
+  String get backupAttention => 'Son avtomatik nüsxə Google Drive-a çatmadı. İndi nüsxə çıxar düyməsinə toxun.';
+
+  @override
+  String get backupTurnOn => 'Ehtiyat nüsxəni yandır';
+
+  @override
+  String get backupNow => 'İndi nüsxə çıxar';
+
+  @override
+  String get backupDone => 'Nüsxə Google Drive-da saxlanıldı.';
+
+  @override
+  String get backupDriveNeeded => 'Nüsxəni saxlamaq üçün Vaultara-ya Google Drive girişi lazımdır.';
+
+  @override
+  String get backupFailed => 'Nüsxə alınmadı. Sonra yenidən cəhd et.';
+
+  @override
+  String get backupNoBackups => 'Google Drive-ında hələ ehtiyat nüsxə yoxdur.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count element bərpa olundu. Artıq olanlar olduğu kimi qaldı.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Bu şifrə bu nüsxəni açmır.';
+
+  @override
+  String get backupPasswordTitle => 'Ehtiyat nüsxə şifrəsi seç';
+
+  @override
+  String get backupPasswordBody => 'Ən azı 10 simvol istifadə et və təhlükəsiz yerdə saxla. Onsuz nüsxə açılmaz.';
+
+  @override
+  String get backupPasswordAgain => 'Şifrə yenidən';
+
+  @override
+  String get backupPasswordShort => 'Ən azı 10 simvol istifadə et.';
+
+  @override
+  String get backupPasswordMismatch => 'Şifrələr uyğun gəlmir.';
+
+  @override
+  String get passkeysTitle => 'Giriş açarları';
+
+  @override
+  String get passkeysTileSubtitle => 'Barmaq izi, üz və ya ekran kilidi ilə daxil ol';
+
+  @override
+  String get passkeysIntro => 'Giriş açarı ilə şifrə əvəzinə barmaq izi, üz və ya ekran kilidi ilə daxil olursan. O, telefonunda və ya şifrə menecerində qalır və yalnız Vaultara ilə işləyir.';
+
+  @override
+  String get passkeysNone => 'Hələ giriş açarı yoxdur.';
+
+  @override
+  String get passkeyAdd => 'Giriş açarı əlavə et';
+
+  @override
+  String get passkeyAdded => 'Giriş açarı əlavə olundu.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Əlavə olunub: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Alınmadı. Yenidən cəhd et.';
+
+  @override
+  String get passkeyRemoveTitle => 'Bu giriş açarı silinsin?';
+
+  @override
+  String get passkeyRemoveBody => 'Artıq onunla daxil ola bilməyəcəksən. Əvvəlki kimi daxil olmağa davam edə bilərsən.';
+
+  @override
+  String get passkeySignIn => 'Giriş açarı ilə daxil ol';
+
+  @override
+  String get passkeyNotRecognised => 'Bu giriş açarı heç bir Vaultara hesabına bağlı deyil.';
+
+  @override
+  String get passkeyUnsupported => 'Bu telefonda giriş açarlarından istifadə etmək olmur.';
+
+  @override
+  String get passkeyTooMany => 'Çox cəhd. Bir az gözlə və yenidən cəhd et.';
 }

@@ -10929,4 +10929,158 @@ class AppLocalizationsIg extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'A pụghị iji foto ihuenyo a. Gbalịa nke ọzọ, ma ọ bụ zipu na-enweghị ya.';
+
+  @override
+  String get staffConsentWaiting => 'Na-eche nkwenye ha';
+
+  @override
+  String get staffConsentDeclined => 'Ọ jụrụ ozi email';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara na-ebu ụzọ zitere ha email ịjụ ma ha chọrọ ncheta. Ọ dịghị ihe ọzọ a na-eziga ruo mgbe ha kwere.';
+
+  @override
+  String get inboxTitle => 'Email ezigagara';
+
+  @override
+  String get inboxTileSubtitle => 'Zigaga email mmeghari ọhụrụ, Vaultara ga-achọta ụbọchị ngwụcha';
+
+  @override
+  String get inboxAddressTitle => 'Adreesị nzigaga gị';
+
+  @override
+  String get inboxAddressBody => 'Zigaga email gbasara mmeghari ọhụrụ, ikike ma ọ bụ iwu mkpuchi na adreesị a. Vaultara na-agụ ha ma tụọ aro ndekọ ị ga-elele.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Naanị email ezigagara site na $email ka a na-agụ.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Nweta adreesị ọhụrụ';
+
+  @override
+  String get inboxNewAddressBody => 'Adreesị gị ugbu a ga-akwụsị ọrụ ozugbo. Jiri nke a ma ọ bụrụ na onye ọzọ ma ya.';
+
+  @override
+  String get inboxEmpty => 'Ọ dịghị ihe ebe a ugbu a. Email ezigagara na-anọ ebe a ụbọchị 30.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Ngwụcha $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Achọtaghị ụbọchị ngwụcha';
+
+  @override
+  String get inboxAttachmentsNotRead => 'A naghị agụ mgbakwunye, naanị ederede email ahụ.';
+
+  @override
+  String get inboxError => 'Enweghị ike ibunye email ezigagara. Nwaa ọzọ ma emechaa.';
+
+  @override
+  String get backupTitle => 'Ndabere';
+
+  @override
+  String get backupTileSubtitle => 'Otu mbipụta ezoro ezo na Google Drive gị, kwa ọnwa';
+
+  @override
+  String get backupIntro => 'Otu ugboro n\'ọnwa, Vaultara na-echekwa mbipụta ezoro ezo nke ndekọ gị na Google Drive nke gị. Naanị paswọọdụ ndabere gị na-emepe ya. Vaultara anaghị ahụ paswọọdụ ahụ, ya mere ọ bụrụ na i chefuo ya, a gaghị emepe ndabere ahụ.';
+
+  @override
+  String get backupNever => 'Enweghị ndabere ugbu a';
+
+  @override
+  String backupLast(String date) {
+    return 'Ndabere ikpeazụ: $date';
+  }
+
+  @override
+  String get backupAttention => 'Ndabere akpaaka ikpeazụ erughị Google Drive. Pịa Mee ndabere ugbu a.';
+
+  @override
+  String get backupTurnOn => 'Gbanye ndabere';
+
+  @override
+  String get backupNow => 'Mee ndabere ugbu a';
+
+  @override
+  String get backupDone => 'Echekwara ndabere na Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara chọrọ ohere Google Drive iji chekwaa ndabere ahụ.';
+
+  @override
+  String get backupFailed => 'Ndabere arụghị ọrụ. Nwaa ọzọ ma emechaa.';
+
+  @override
+  String get backupNoBackups => 'Enweghị ndabere na Google Drive gị ugbu a.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Eweghachiri ihe $count. Ndị ị nwerelarị ka a hapụrụ otu ha dị.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Paswọọdụ a anaghị emepe ndabere a.';
+
+  @override
+  String get backupPasswordTitle => 'Họrọ paswọọdụ ndabere';
+
+  @override
+  String get backupPasswordBody => 'Jiri opekata mpe mkpụrụedemede 10 ma debe ya n\'ebe nchekwa. Na-enweghị ya, a gaghị emepe ndabere ahụ.';
+
+  @override
+  String get backupPasswordAgain => 'Paswọọdụ ọzọ';
+
+  @override
+  String get backupPasswordShort => 'Jiri opekata mpe mkpụrụedemede 10.';
+
+  @override
+  String get backupPasswordMismatch => 'Paswọọdụ ndị ahụ adabaghị.';
+
+  @override
+  String get passkeysTitle => 'Igodo nbanye';
+
+  @override
+  String get passkeysTileSubtitle => 'Banye site na mkpịsị aka, ihu ma ọ bụ mkpọchi ihuenyo';
+
+  @override
+  String get passkeysIntro => 'Igodo nbanye na-ekwe ka ị banye site na mkpịsị aka, ihu ma ọ bụ mkpọchi ihuenyo kama paswọọdụ. Ọ na-anọ na ekwentị gị ma ọ bụ na njikwa paswọọdụ gị ma na-arụ ọrụ naanị na Vaultara.';
+
+  @override
+  String get passkeysNone => 'Enweghị igodo nbanye ugbu a.';
+
+  @override
+  String get passkeyAdd => 'Tinye igodo nbanye';
+
+  @override
+  String get passkeyAdded => 'Etinyela igodo nbanye.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Etinyere $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nke ahụ arụghị ọrụ. Nwaa ọzọ.';
+
+  @override
+  String get passkeyRemoveTitle => 'Wepụ igodo nbanye a?';
+
+  @override
+  String get passkeyRemoveBody => 'Ị gaghị enwe ike iji ya banye ọzọ. Ị ka nwere ike ịbanye dị ka i mere na mbụ.';
+
+  @override
+  String get passkeySignIn => 'Banye site na igodo nbanye';
+
+  @override
+  String get passkeyNotRecognised => 'Igodo nbanye a ejikọtaghị na akaụntụ Vaultara ọ bụla.';
+
+  @override
+  String get passkeyUnsupported => 'A pụghị iji igodo nbanye na ekwentị a.';
+
+  @override
+  String get passkeyTooMany => 'Mgbalị karịrị akarị. Chere ntakịrị ma nwaa ọzọ.';
 }

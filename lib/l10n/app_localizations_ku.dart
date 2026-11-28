@@ -10981,4 +10981,158 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Ev wêneya ekranê nayê bikaranîn. Yeke din biceribîne an bêyî wê bişîne.';
+
+  @override
+  String get staffConsentWaiting => 'Li benda erêkirina wan';
+
+  @override
+  String get staffConsentDeclined => 'E-name red kirin';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara pêşî bi e-nameyê ji wan dipirse ka ew bîranînan dixwazin. Heta ku ew erê nebêjin, tiştekî din nayê şandin.';
+
+  @override
+  String get inboxTitle => 'E-nameyên şandî';
+
+  @override
+  String get inboxTileSubtitle => 'E-nameyeke nûkirinê bişîne û Vaultara dê dîroka qedandinê bibîne';
+
+  @override
+  String get inboxAddressTitle => 'Navnîşana te ya şandinê';
+
+  @override
+  String get inboxAddressBody => 'E-nameyên derbarê nûkirin, destûrname an polîsan de bişîne vê navnîşanê. Vaultara wan dixwîne û tomarekê ji bo kontrolkirinê pêşniyar dike.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Tenê e-nameyên ku ji $email hatine şandin têne xwendin.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Navnîşaneke nû bistîne';
+
+  @override
+  String get inboxNewAddressBody => 'Navnîşana te ya niha yekser dev ji xebatê berdide. Ger kesekî din wê dizane vê bikar bîne.';
+
+  @override
+  String get inboxEmpty => 'Hêj tiştek li vir tune. E-nameyên şandî 30 rojan li vir dimînin.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Diqede $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Dîroka qedandinê nehat dîtin';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Pêvek nayên xwendin, tenê nivîsa e-nameyê.';
+
+  @override
+  String get inboxError => 'E-nameyên şandî nehatin barkirin. Paşê dîsa biceribîne.';
+
+  @override
+  String get backupTitle => 'Paşeqeyd';
+
+  @override
+  String get backupTileSubtitle => 'Kopiyeke şîfrekirî di Google Drive ya te de, her meh';
+
+  @override
+  String get backupIntro => 'Mehê carekê Vaultara kopiyeke şîfrekirî ya tomarên te di Google Drive ya te bi xwe de tomar dike. Tenê şîfreya paşeqeydê ya te wê vedike. Vaultara qet wê şîfreyê nabîne, ji ber vê yekê ger tu ji bîr bikî, paşeqeyd nayê vekirin.';
+
+  @override
+  String get backupNever => 'Hêj paşeqeyd tune';
+
+  @override
+  String backupLast(String date) {
+    return 'Paşeqeyda dawî: $date';
+  }
+
+  @override
+  String get backupAttention => 'Paşeqeyda xweber a dawî negihîşt Google Drive. Li Niha paşeqeyd bike bitikîne.';
+
+  @override
+  String get backupTurnOn => 'Paşeqeydê veke';
+
+  @override
+  String get backupNow => 'Niha paşeqeyd bike';
+
+  @override
+  String get backupDone => 'Paşeqeyd di Google Drive de hat tomarkirin.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara ji bo tomarkirina paşeqeydê pêdivî bi gihîştina Google Drive heye.';
+
+  @override
+  String get backupFailed => 'Paşeqeyd bi ser neket. Paşê dîsa biceribîne.';
+
+  @override
+  String get backupNoBackups => 'Hêj di Google Drive ya te de paşeqeyd tune.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count tişt hatin vegerandin. Yên ku berê te hebûn wek xwe man.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ev şîfre vê paşeqeydê venake.';
+
+  @override
+  String get backupPasswordTitle => 'Şîfreyeke paşeqeydê hilbijêre';
+
+  @override
+  String get backupPasswordBody => 'Herî kêm 10 tîpan bikar bîne û li cihekî ewle biparêze. Bê wê paşeqeyd nayê vekirin.';
+
+  @override
+  String get backupPasswordAgain => 'Şîfre dîsa';
+
+  @override
+  String get backupPasswordShort => 'Herî kêm 10 tîpan bikar bîne.';
+
+  @override
+  String get backupPasswordMismatch => 'Şîfre li hev nayên.';
+
+  @override
+  String get passkeysTitle => 'Mifteyên derbasbûnê';
+
+  @override
+  String get passkeysTileSubtitle => 'Bi şopa tiliyê, rû an kilîda ekranê têkeve';
+
+  @override
+  String get passkeysIntro => 'Bi mifteya derbasbûnê tu li şûna şîfreyê bi şopa tiliyê, rû an kilîda ekranê têdikevî. Ew li ser telefona te an di rêveberê şîfreyan de dimîne û tenê bi Vaultara re dixebite.';
+
+  @override
+  String get passkeysNone => 'Hêj mifteyên derbasbûnê tune.';
+
+  @override
+  String get passkeyAdd => 'Mifteya derbasbûnê zêde bike';
+
+  @override
+  String get passkeyAdded => 'Mifteya derbasbûnê hat zêdekirin.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Hat zêdekirin $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Bi ser neket. Dîsa biceribîne.';
+
+  @override
+  String get passkeyRemoveTitle => 'Ev mifteya derbasbûnê were rakirin?';
+
+  @override
+  String get passkeyRemoveBody => 'Êdî tu nikarî pê têkevî. Tu hêj dikarî wek berê têkevî.';
+
+  @override
+  String get passkeySignIn => 'Bi mifteya derbasbûnê têkeve';
+
+  @override
+  String get passkeyNotRecognised => 'Ev mifteya derbasbûnê bi tu hesabekî Vaultara ve girêdayî nîne.';
+
+  @override
+  String get passkeyUnsupported => 'Mifteyên derbasbûnê li ser vê telefonê nayên bikaranîn.';
+
+  @override
+  String get passkeyTooMany => 'Gelek hewldan. Hinekî bisekine û dîsa biceribîne.';
 }

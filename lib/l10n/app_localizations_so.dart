@@ -10980,4 +10980,158 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Sawirkan lama isticmaali karo. Isku day mid kale, ama dir isaga la\'aantiis.';
+
+  @override
+  String get staffConsentWaiting => 'Waxaa la sugayaa oggolaanshahooda';
+
+  @override
+  String get staffConsentDeclined => 'Waxay diideen iimaylada';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara marka hore iimayl ayay u dirtaa iyadoo weydiinaysa inay xasuusin rabaan. Wax kale lama diro ilaa ay oggolaadaan.';
+
+  @override
+  String get inboxTitle => 'Iimaylada la gudbiyay';
+
+  @override
+  String get inboxTileSubtitle => 'Gudbi iimaylka cusboonaysiinta, Vaultara ayaa helaysa taariikhda dhicitaanka';
+
+  @override
+  String get inboxAddressTitle => 'Cinwaankaaga gudbinta';
+
+  @override
+  String get inboxAddressBody => 'Iimaylada ku saabsan cusboonaysiinta, ruqsadaha ama caymiska u gudbi cinwaankan. Vaultara ayaa akhrisa oo kuu soo jeedisa diiwaan aad hubiso.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Iimaylada laga gudbiyay $email oo keliya ayaa la akhriyaa.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Hel cinwaan cusub';
+
+  @override
+  String get inboxNewAddressBody => 'Cinwaankaaga hadda wuu joojinayaa shaqada isla markiiba. Isticmaal tan haddii qof kale yaqaan.';
+
+  @override
+  String get inboxEmpty => 'Weli halkan waxba ma jiraan. Iimaylada la gudbiyay halkan ayay joogaan 30 maalmood.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Dhacaya $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Taariikhda dhicitaanka lama helin';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Lifaaqyada lama akhriyo, qoraalka iimaylka oo keliya.';
+
+  @override
+  String get inboxError => 'Iimaylada la gudbiyay lama soo dejin karin. Mar kale isku day goor dambe.';
+
+  @override
+  String get backupTitle => 'Kayd';
+
+  @override
+  String get backupTileSubtitle => 'Nuqul sir ah oo ku jira Google Drive-kaaga, bil kasta';
+
+  @override
+  String get backupIntro => 'Bishiiba mar, Vaultara waxay nuqul sir ah oo diiwaannadaada ah ku kaydisaa Google Drive-kaaga. Furaha sirta kaydka oo keliya ayaa fura. Vaultara weligeed ma aragto furahaas, sidaa darteed haddii aad illowdo, kaydka lama furi karo.';
+
+  @override
+  String get backupNever => 'Weli kayd ma jiro';
+
+  @override
+  String backupLast(String date) {
+    return 'Kaydkii ugu dambeeyay: $date';
+  }
+
+  @override
+  String get backupAttention => 'Kaydkii tooska ahaa ee ugu dambeeyay ma gaarin Google Drive. Taabo Kaydi hadda.';
+
+  @override
+  String get backupTurnOn => 'Daar kaydinta';
+
+  @override
+  String get backupNow => 'Kaydi hadda';
+
+  @override
+  String get backupDone => 'Kaydka waxaa lagu kaydiyay Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara waxay u baahan tahay gelitaanka Google Drive si ay u kaydiso nuqulka.';
+
+  @override
+  String get backupFailed => 'Kaydinta ma shaqayn. Mar kale isku day goor dambe.';
+
+  @override
+  String get backupNoBackups => 'Weli kayd kuma jiro Google Drive-kaaga.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count shay ayaa la soo celiyay. Kuwii horey kuu jiray sidoodii ayaa looga tagay.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Furahan sirta ah ma furo kaydkan.';
+
+  @override
+  String get backupPasswordTitle => 'Dooro furaha sirta kaydka';
+
+  @override
+  String get backupPasswordBody => 'Isticmaal ugu yaraan 10 xaraf oo meel ammaan ah ku hay. La\'aantiis kaydka lama furi karo.';
+
+  @override
+  String get backupPasswordAgain => 'Furaha sirta mar kale';
+
+  @override
+  String get backupPasswordShort => 'Isticmaal ugu yaraan 10 xaraf.';
+
+  @override
+  String get backupPasswordMismatch => 'Furayaasha sirta ma iswaafaqaan.';
+
+  @override
+  String get passkeysTitle => 'Furayaasha gelitaanka';
+
+  @override
+  String get passkeysTileSubtitle => 'Ku gal faraha, wejiga ama quufulka shaashadda';
+
+  @override
+  String get passkeysIntro => 'Furaha gelitaanka wuxuu kuu oggolaanayaa inaad ku gasho faraha, wejiga ama quufulka shaashadda halkii furaha sirta. Wuxuu ku jiraa taleefankaaga ama maamulaha furayaasha sirta, wuxuuna la shaqeeyaa Vaultara oo keliya.';
+
+  @override
+  String get passkeysNone => 'Weli furayaal gelitaan ma jiraan.';
+
+  @override
+  String get passkeyAdd => 'Ku dar fure gelitaan';
+
+  @override
+  String get passkeyAdded => 'Furaha gelitaanka waa la daray.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'La daray $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Ma shaqayn. Mar kale isku day.';
+
+  @override
+  String get passkeyRemoveTitle => 'Ma la saaraa furahan gelitaanka?';
+
+  @override
+  String get passkeyRemoveBody => 'Mar dambe kuma geli kartid. Weli waad geli kartaa sidii hore.';
+
+  @override
+  String get passkeySignIn => 'Ku gal fure gelitaan';
+
+  @override
+  String get passkeyNotRecognised => 'Furahan gelitaanka kuma xirna akoon Vaultara ah.';
+
+  @override
+  String get passkeyUnsupported => 'Furayaasha gelitaanka laguma isticmaali karo taleefankan.';
+
+  @override
+  String get passkeyTooMany => 'Isku dayo aad u badan. Wax yar sug oo mar kale isku day.';
 }

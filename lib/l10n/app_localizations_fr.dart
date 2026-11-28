@@ -10996,4 +10996,158 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Cette capture d\'écran ne peut pas être utilisée. Essayez-en une autre ou envoyez sans.';
+
+  @override
+  String get staffConsentWaiting => 'En attente de son accord';
+
+  @override
+  String get staffConsentDeclined => 'A refusé les e-mails';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara lui écrit d\'abord pour demander s\'il veut des rappels. Rien d\'autre n\'est envoyé avant son accord.';
+
+  @override
+  String get inboxTitle => 'E-mails transférés';
+
+  @override
+  String get inboxTileSubtitle => 'Transférez un e-mail de renouvellement et Vaultara trouve la date d\'expiration';
+
+  @override
+  String get inboxAddressTitle => 'Votre adresse de transfert';
+
+  @override
+  String get inboxAddressBody => 'Transférez à cette adresse les e-mails sur les renouvellements, permis ou contrats. Vaultara les lit et propose un enregistrement à vérifier.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Seuls les e-mails transférés depuis $email sont lus.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Obtenir une nouvelle adresse';
+
+  @override
+  String get inboxNewAddressBody => 'Votre adresse actuelle cesse de fonctionner immédiatement. Utilisez ceci si quelqu\'un d\'autre la connaît.';
+
+  @override
+  String get inboxEmpty => 'Rien pour l\'instant. Les e-mails transférés restent ici 30 jours.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Expire le $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Aucune date d\'expiration trouvée';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Les pièces jointes ne sont pas lues, seulement le texte de l\'e-mail.';
+
+  @override
+  String get inboxError => 'Impossible de charger vos e-mails transférés. Réessayez plus tard.';
+
+  @override
+  String get backupTitle => 'Sauvegarde';
+
+  @override
+  String get backupTileSubtitle => 'Une copie chiffrée dans votre Google Drive, chaque mois';
+
+  @override
+  String get backupIntro => 'Une fois par mois, Vaultara enregistre une copie chiffrée de vos enregistrements dans votre propre Google Drive. Seul votre mot de passe de sauvegarde l\'ouvre. Vaultara ne voit jamais ce mot de passe : si vous l\'oubliez, la sauvegarde ne peut pas être ouverte.';
+
+  @override
+  String get backupNever => 'Aucune sauvegarde pour l\'instant';
+
+  @override
+  String backupLast(String date) {
+    return 'Dernière sauvegarde : $date';
+  }
+
+  @override
+  String get backupAttention => 'La dernière sauvegarde automatique n\'a pas pu joindre Google Drive. Touchez Sauvegarder maintenant.';
+
+  @override
+  String get backupTurnOn => 'Activer la sauvegarde';
+
+  @override
+  String get backupNow => 'Sauvegarder maintenant';
+
+  @override
+  String get backupDone => 'Sauvegarde enregistrée dans Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara a besoin d\'accéder à Google Drive pour enregistrer la sauvegarde.';
+
+  @override
+  String get backupFailed => 'La sauvegarde n\'a pas fonctionné. Réessayez plus tard.';
+
+  @override
+  String get backupNoBackups => 'Il n\'y a encore aucune sauvegarde dans votre Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count éléments restaurés. Ceux que vous aviez déjà sont restés tels quels.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ce mot de passe n\'ouvre pas cette sauvegarde.';
+
+  @override
+  String get backupPasswordTitle => 'Choisir un mot de passe de sauvegarde';
+
+  @override
+  String get backupPasswordBody => 'Utilisez au moins 10 caractères et gardez-le en lieu sûr. Sans lui, la sauvegarde ne peut pas être ouverte.';
+
+  @override
+  String get backupPasswordAgain => 'Mot de passe à nouveau';
+
+  @override
+  String get backupPasswordShort => 'Utilisez au moins 10 caractères.';
+
+  @override
+  String get backupPasswordMismatch => 'Les mots de passe ne correspondent pas.';
+
+  @override
+  String get passkeysTitle => 'Clés d\'accès';
+
+  @override
+  String get passkeysTileSubtitle => 'Connectez-vous avec votre empreinte, votre visage ou le verrouillage de l\'écran';
+
+  @override
+  String get passkeysIntro => 'Une clé d\'accès vous permet de vous connecter avec votre empreinte, votre visage ou le verrouillage de l\'écran au lieu d\'un mot de passe. Elle reste sur votre téléphone ou dans votre gestionnaire de mots de passe et ne fonctionne qu\'avec Vaultara.';
+
+  @override
+  String get passkeysNone => 'Aucune clé d\'accès pour l\'instant.';
+
+  @override
+  String get passkeyAdd => 'Ajouter une clé d\'accès';
+
+  @override
+  String get passkeyAdded => 'Clé d\'accès ajoutée.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Ajoutée le $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Cela n\'a pas fonctionné. Réessayez.';
+
+  @override
+  String get passkeyRemoveTitle => 'Supprimer cette clé d\'accès ?';
+
+  @override
+  String get passkeyRemoveBody => 'Vous ne pourrez plus vous connecter avec. Vous pouvez toujours vous connecter comme avant.';
+
+  @override
+  String get passkeySignIn => 'Se connecter avec une clé d\'accès';
+
+  @override
+  String get passkeyNotRecognised => 'Cette clé d\'accès n\'est liée à aucun compte Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Les clés d\'accès ne fonctionnent pas sur ce téléphone.';
+
+  @override
+  String get passkeyTooMany => 'Trop de tentatives. Patientez un moment et réessayez.';
 }

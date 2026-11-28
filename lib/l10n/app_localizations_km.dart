@@ -10915,4 +10915,158 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'មិនអាចប្រើរូបថតអេក្រង់នេះបានទេ។ សាកល្បងមួយផ្សេងទៀត ឬផ្ញើដោយគ្មានវា។';
+
+  @override
+  String get staffConsentWaiting => 'កំពុងរង់ចាំការយល់ព្រម';
+
+  @override
+  String get staffConsentDeclined => 'បានបដិសេធអ៊ីមែល';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara ផ្ញើអ៊ីមែលសួរពួកគេជាមុនថាចង់បានការរំលឹកឬទេ។ គ្មានអ្វីផ្សេងទៀតត្រូវបានផ្ញើទេ រហូតដល់ពួកគេយល់ព្រម។';
+
+  @override
+  String get inboxTitle => 'អ៊ីមែលដែលបានបញ្ជូនបន្ត';
+
+  @override
+  String get inboxTileSubtitle => 'បញ្ជូនបន្តអ៊ីមែលបន្តសុពលភាព ហើយ Vaultara នឹងរកកាលបរិច្ឆេទផុតកំណត់';
+
+  @override
+  String get inboxAddressTitle => 'អាសយដ្ឋានបញ្ជូនបន្តរបស់អ្នក';
+
+  @override
+  String get inboxAddressBody => 'បញ្ជូនបន្តអ៊ីមែលអំពីការបន្តសុពលភាព អាជ្ញាប័ណ្ណ ឬបណ្ណសន្យារ៉ាប់រងមកអាសយដ្ឋាននេះ។ Vaultara អានវា ហើយស្នើកំណត់ត្រាមួយឱ្យអ្នកពិនិត្យ។';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'អានតែអ៊ីមែលដែលបញ្ជូនបន្តពី $email ប៉ុណ្ណោះ។';
+  }
+
+  @override
+  String get inboxNewAddress => 'យកអាសយដ្ឋានថ្មី';
+
+  @override
+  String get inboxNewAddressBody => 'អាសយដ្ឋានបច្ចុប្បន្នឈប់ដំណើរការភ្លាមៗ។ ប្រើវាប្រសិនបើមាននរណាម្នាក់ផ្សេងដឹង។';
+
+  @override
+  String get inboxEmpty => 'មិនទាន់មានអ្វីនៅទីនេះទេ។ អ៊ីមែលដែលបញ្ជូនបន្តនៅទីនេះ 30 ថ្ងៃ។';
+
+  @override
+  String inboxExpires(String date) {
+    return 'ផុតកំណត់ $date';
+  }
+
+  @override
+  String get inboxNoDate => 'រកមិនឃើញកាលបរិច្ឆេទផុតកំណត់';
+
+  @override
+  String get inboxAttachmentsNotRead => 'ឯកសារភ្ជាប់មិនត្រូវបានអានទេ មានតែអត្ថបទអ៊ីមែល។';
+
+  @override
+  String get inboxError => 'មិនអាចផ្ទុកអ៊ីមែលដែលបញ្ជូនបន្តបានទេ។ សាកម្ដងទៀតពេលក្រោយ។';
+
+  @override
+  String get backupTitle => 'ការបម្រុងទុក';
+
+  @override
+  String get backupTileSubtitle => 'ច្បាប់ចម្លងដែលបានអ៊ិនគ្រីបក្នុង Google Drive របស់អ្នក រៀងរាល់ខែ';
+
+  @override
+  String get backupIntro => 'ម្ដងក្នុងមួយខែ Vaultara រក្សាទុកច្បាប់ចម្លងដែលបានអ៊ិនគ្រីបនៃកំណត់ត្រារបស់អ្នកក្នុង Google Drive ផ្ទាល់ខ្លួនរបស់អ្នក។ មានតែពាក្យសម្ងាត់បម្រុងទុករបស់អ្នកទេដែលបើកវាបាន។ Vaultara មិនដែលឃើញពាក្យសម្ងាត់នោះទេ ដូច្នេះបើអ្នកភ្លេច ការបម្រុងទុកនឹងមិនអាចបើកបានទេ។';
+
+  @override
+  String get backupNever => 'មិនទាន់មានការបម្រុងទុកទេ';
+
+  @override
+  String backupLast(String date) {
+    return 'ការបម្រុងទុកចុងក្រោយ៖ $date';
+  }
+
+  @override
+  String get backupAttention => 'ការបម្រុងទុកស្វ័យប្រវត្តិចុងក្រោយមិនបានទៅដល់ Google Drive ទេ។ ចុច បម្រុងទុកឥឡូវ។';
+
+  @override
+  String get backupTurnOn => 'បើកការបម្រុងទុក';
+
+  @override
+  String get backupNow => 'បម្រុងទុកឥឡូវ';
+
+  @override
+  String get backupDone => 'បានរក្សាទុកការបម្រុងទុកក្នុង Google Drive។';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara ត្រូវការសិទ្ធិចូល Google Drive ដើម្បីរក្សាទុកការបម្រុងទុក។';
+
+  @override
+  String get backupFailed => 'ការបម្រុងទុកមិនបានជោគជ័យទេ។ សាកម្ដងទៀតពេលក្រោយ។';
+
+  @override
+  String get backupNoBackups => 'មិនទាន់មានការបម្រុងទុកក្នុង Google Drive របស់អ្នកទេ។';
+
+  @override
+  String backupRestored(String count) {
+    return 'បានស្ដារ $count ធាតុ។ ធាតុដែលអ្នកមានរួចហើយនៅដដែល។';
+  }
+
+  @override
+  String get backupWrongPassword => 'ពាក្យសម្ងាត់នោះមិនបើកការបម្រុងទុកនេះទេ។';
+
+  @override
+  String get backupPasswordTitle => 'ជ្រើសពាក្យសម្ងាត់បម្រុងទុក';
+
+  @override
+  String get backupPasswordBody => 'ប្រើយ៉ាងហោចណាស់ 10 តួអក្សរ ហើយរក្សាទុកនៅកន្លែងសុវត្ថិភាព។ បើគ្មានវា ការបម្រុងទុកមិនអាចបើកបានទេ។';
+
+  @override
+  String get backupPasswordAgain => 'ពាក្យសម្ងាត់ម្ដងទៀត';
+
+  @override
+  String get backupPasswordShort => 'ប្រើយ៉ាងហោចណាស់ 10 តួអក្សរ។';
+
+  @override
+  String get backupPasswordMismatch => 'ពាក្យសម្ងាត់មិនដូចគ្នាទេ។';
+
+  @override
+  String get passkeysTitle => 'Passkey';
+
+  @override
+  String get passkeysTileSubtitle => 'ចូលដោយស្នាមម្រាមដៃ មុខ ឬការចាក់សោអេក្រង់';
+
+  @override
+  String get passkeysIntro => 'Passkey អនុញ្ញាតឱ្យអ្នកចូលដោយស្នាមម្រាមដៃ មុខ ឬការចាក់សោអេក្រង់ ជំនួសពាក្យសម្ងាត់។ វានៅលើទូរសព្ទ ឬក្នុងកម្មវិធីគ្រប់គ្រងពាក្យសម្ងាត់របស់អ្នក ហើយដំណើរការតែជាមួយ Vaultara។';
+
+  @override
+  String get passkeysNone => 'មិនទាន់មាន passkey ទេ។';
+
+  @override
+  String get passkeyAdd => 'បន្ថែម passkey';
+
+  @override
+  String get passkeyAdded => 'បានបន្ថែម passkey។';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'បានបន្ថែម $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'មិនបានសម្រេចទេ។ សាកម្ដងទៀត។';
+
+  @override
+  String get passkeyRemoveTitle => 'លុប passkey នេះឬ?';
+
+  @override
+  String get passkeyRemoveBody => 'អ្នកនឹងមិនអាចចូលដោយវាទៀតទេ។ អ្នកនៅតែអាចចូលដូចពីមុន។';
+
+  @override
+  String get passkeySignIn => 'ចូលដោយ passkey';
+
+  @override
+  String get passkeyNotRecognised => 'Passkey នេះមិនបានភ្ជាប់ជាមួយគណនី Vaultara ណាមួយទេ។';
+
+  @override
+  String get passkeyUnsupported => 'មិនអាចប្រើ passkey លើទូរសព្ទនេះបានទេ។';
+
+  @override
+  String get passkeyTooMany => 'ព្យាយាមច្រើនដងពេក។ រង់ចាំបន្តិច ហើយសាកម្ដងទៀត។';
 }

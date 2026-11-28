@@ -10981,4 +10981,158 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'دا انځور نه شي کارول کېدای. بل یو هڅه وکړئ یا پرته له هغه ولېږئ.';
+
+  @override
+  String get staffConsentWaiting => 'د هغوی د هو انتظار';
+
+  @override
+  String get staffConsentDeclined => 'برېښنالیکونو ته یې نه وویل';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara لومړی هغوی ته برېښنالیک لېږي او پوښتي چې یادونې غواړي که نه. تر هغه چې هو ونه وايي، بل څه نه لېږل کېږي.';
+
+  @override
+  String get inboxTitle => 'لېږدول شوي برېښنالیکونه';
+
+  @override
+  String get inboxTileSubtitle => 'د نوي کولو برېښنالیک ولېږدوئ او Vaultara به د پای نېټه ومومي';
+
+  @override
+  String get inboxAddressTitle => 'ستاسو د لېږد پته';
+
+  @override
+  String get inboxAddressBody => 'د نوي کولو، جوازونو یا پالیسیو په اړه برېښنالیکونه دې پتې ته ولېږدوئ. Vaultara یې لولي او د کتلو لپاره یو ریکارډ وړاندیز کوي.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'یوازې له $email څخه لېږدول شوي برېښنالیکونه لوستل کېږي.';
+  }
+
+  @override
+  String get inboxNewAddress => 'نوې پته واخلئ';
+
+  @override
+  String get inboxNewAddressBody => 'ستاسو اوسنۍ پته سمدستي کار بندوي. که بل څوک یې پېژني، دا وکاروئ.';
+
+  @override
+  String get inboxEmpty => 'دلته لا څه نشته. لېږدول شوي برېښنالیکونه دلته 30 ورځې پاتې کېږي.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'پای نېټه $date';
+  }
+
+  @override
+  String get inboxNoDate => 'د پای نېټه ونه موندل شوه';
+
+  @override
+  String get inboxAttachmentsNotRead => 'ضمیمې نه لوستل کېږي، یوازې د برېښنالیک متن.';
+
+  @override
+  String get inboxError => 'لېږدول شوي برېښنالیکونه پورته نه شول. وروسته بیا هڅه وکړئ.';
+
+  @override
+  String get backupTitle => 'بیک اپ';
+
+  @override
+  String get backupTileSubtitle => 'هره میاشت ستاسو په Google Drive کې یوه کوډ شوې کاپي';
+
+  @override
+  String get backupIntro => 'Vaultara په میاشت کې یو ځل ستاسو د ریکارډونو یوه کوډ شوې کاپي ستاسو په خپل Google Drive کې ساتي. یوازې ستاسو د بیک اپ پټ نوم یې خلاصوي. Vaultara دا پټ نوم هېڅکله نه ویني، نو که مو هېر کړ، بیک اپ نه شي خلاصېدای.';
+
+  @override
+  String get backupNever => 'لا بیک اپ نشته';
+
+  @override
+  String backupLast(String date) {
+    return 'وروستی بیک اپ: $date';
+  }
+
+  @override
+  String get backupAttention => 'وروستی خپلکاره بیک اپ Google Drive ته ونه رسېد. اوس بیک اپ واخلئ باندې ټک وکړئ.';
+
+  @override
+  String get backupTurnOn => 'بیک اپ چالان کړئ';
+
+  @override
+  String get backupNow => 'اوس بیک اپ واخلئ';
+
+  @override
+  String get backupDone => 'بیک اپ په Google Drive کې خوندي شو.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara د بیک اپ ساتلو لپاره Google Drive ته لاسرسي ته اړتیا لري.';
+
+  @override
+  String get backupFailed => 'بیک اپ کار ونه کړ. وروسته بیا هڅه وکړئ.';
+
+  @override
+  String get backupNoBackups => 'ستاسو په Google Drive کې لا بیک اپونه نشته.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count توکي بېرته راوستل شول. هغه چې مخکې مو درلودل، همداسې پاتې شول.';
+  }
+
+  @override
+  String get backupWrongPassword => 'دا پټ نوم دا بیک اپ نه خلاصوي.';
+
+  @override
+  String get backupPasswordTitle => 'د بیک اپ پټ نوم وټاکئ';
+
+  @override
+  String get backupPasswordBody => 'لږ تر لږه 10 توري وکاروئ او په خوندي ځای کې یې وساتئ. له هغه پرته بیک اپ نه شي خلاصېدای.';
+
+  @override
+  String get backupPasswordAgain => 'پټ نوم بیا';
+
+  @override
+  String get backupPasswordShort => 'لږ تر لږه 10 توري وکاروئ.';
+
+  @override
+  String get backupPasswordMismatch => 'پټ نومونه سره سمون نه خوري.';
+
+  @override
+  String get passkeysTitle => 'پاس کیز';
+
+  @override
+  String get passkeysTileSubtitle => 'د ګوتې نښې، مخ یا سکرین لاک سره ننوځئ';
+
+  @override
+  String get passkeysIntro => 'پاس کي تاسو ته اجازه درکوي چې د پټ نوم پر ځای د ګوتې نښې، مخ یا سکرین لاک سره ننوځئ. دا ستاسو په تلیفون یا د پټ نوم مدیر کې پاتې کېږي او یوازې له Vaultara سره کار کوي.';
+
+  @override
+  String get passkeysNone => 'لا پاس کي نشته.';
+
+  @override
+  String get passkeyAdd => 'پاس کي اضافه کړئ';
+
+  @override
+  String get passkeyAdded => 'پاس کي اضافه شو.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'اضافه شوی $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'کار یې ونه کړ. بیا هڅه وکړئ.';
+
+  @override
+  String get passkeyRemoveTitle => 'دا پاس کي لرې کړئ؟';
+
+  @override
+  String get passkeyRemoveBody => 'نور به ورسره ننوتلای نه شئ. لا هم کولای شئ لکه مخکې ننوځئ.';
+
+  @override
+  String get passkeySignIn => 'د پاس کي سره ننوتل';
+
+  @override
+  String get passkeyNotRecognised => 'دا پاس کي له هېڅ Vaultara حساب سره تړلی نه دی.';
+
+  @override
+  String get passkeyUnsupported => 'پاس کیز په دې تلیفون کې نه شي کارېدای.';
+
+  @override
+  String get passkeyTooMany => 'ډېرې هڅې. لږ انتظار وکړئ او بیا هڅه وکړئ.';
 }

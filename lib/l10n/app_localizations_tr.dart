@@ -10981,4 +10981,158 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Bu ekran görüntüsü kullanılamıyor. Başka birini deneyin veya eklemeden gönderin.';
+
+  @override
+  String get staffConsentWaiting => 'Onay bekleniyor';
+
+  @override
+  String get staffConsentDeclined => 'E-postaları reddetti';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara önce e-postayla hatırlatma isteyip istemediklerini sorar. Evet diyene kadar başka bir şey gönderilmez.';
+
+  @override
+  String get inboxTitle => 'İletilen e-postalar';
+
+  @override
+  String get inboxTileSubtitle => 'Bir yenileme e-postasını ilet, Vaultara son kullanma tarihini bulsun';
+
+  @override
+  String get inboxAddressTitle => 'İletme adresin';
+
+  @override
+  String get inboxAddressBody => 'Yenileme, lisans veya poliçelerle ilgili e-postaları bu adrese ilet. Vaultara bunları okur ve kontrol etmen için bir kayıt önerir.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Yalnızca $email adresinden iletilen e-postalar okunur.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Yeni adres al';
+
+  @override
+  String get inboxNewAddressBody => 'Şu anki adresin hemen çalışmayı bırakır. Başka biri biliyorsa bunu kullan.';
+
+  @override
+  String get inboxEmpty => 'Burada henüz bir şey yok. İletilen e-postalar burada 30 gün kalır.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Son tarih $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Son kullanma tarihi bulunamadı';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Ekler okunmaz, yalnızca e-postanın metni okunur.';
+
+  @override
+  String get inboxError => 'İletilen e-postalar yüklenemedi. Daha sonra tekrar dene.';
+
+  @override
+  String get backupTitle => 'Yedekleme';
+
+  @override
+  String get backupTileSubtitle => 'Her ay Google Drive\'ında şifreli bir kopya';
+
+  @override
+  String get backupIntro => 'Vaultara ayda bir kez kayıtlarının şifreli bir kopyasını kendi Google Drive\'ına kaydeder. Onu yalnızca yedek şifren açar. Vaultara bu şifreyi asla görmez; unutursan yedek açılamaz.';
+
+  @override
+  String get backupNever => 'Henüz yedek yok';
+
+  @override
+  String backupLast(String date) {
+    return 'Son yedek: $date';
+  }
+
+  @override
+  String get backupAttention => 'Son otomatik yedek Google Drive\'a ulaşamadı. Şimdi yedekle\'ye dokun.';
+
+  @override
+  String get backupTurnOn => 'Yedeklemeyi aç';
+
+  @override
+  String get backupNow => 'Şimdi yedekle';
+
+  @override
+  String get backupDone => 'Yedek Google Drive\'a kaydedildi.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara\'nın yedeği kaydetmek için Google Drive erişimine ihtiyacı var.';
+
+  @override
+  String get backupFailed => 'Yedekleme olmadı. Daha sonra tekrar dene.';
+
+  @override
+  String get backupNoBackups => 'Google Drive\'ında henüz yedek yok.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count öğe geri yüklendi. Zaten sahip olduklarına dokunulmadı.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Bu şifre bu yedeği açmıyor.';
+
+  @override
+  String get backupPasswordTitle => 'Bir yedek şifresi seç';
+
+  @override
+  String get backupPasswordBody => 'En az 10 karakter kullan ve güvenli bir yerde sakla. O olmadan yedek açılamaz.';
+
+  @override
+  String get backupPasswordAgain => 'Şifreyi tekrar gir';
+
+  @override
+  String get backupPasswordShort => 'En az 10 karakter kullan.';
+
+  @override
+  String get backupPasswordMismatch => 'Şifreler eşleşmiyor.';
+
+  @override
+  String get passkeysTitle => 'Geçiş anahtarları';
+
+  @override
+  String get passkeysTileSubtitle => 'Parmak izi, yüz veya ekran kilidiyle giriş yap';
+
+  @override
+  String get passkeysIntro => 'Geçiş anahtarıyla şifre yerine parmak izi, yüz veya ekran kilidiyle giriş yaparsın. Telefonunda veya şifre yöneticinde kalır ve yalnızca Vaultara ile çalışır.';
+
+  @override
+  String get passkeysNone => 'Henüz geçiş anahtarı yok.';
+
+  @override
+  String get passkeyAdd => 'Geçiş anahtarı ekle';
+
+  @override
+  String get passkeyAdded => 'Geçiş anahtarı eklendi.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Eklenme: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Olmadı. Tekrar dene.';
+
+  @override
+  String get passkeyRemoveTitle => 'Bu geçiş anahtarı kaldırılsın mı?';
+
+  @override
+  String get passkeyRemoveBody => 'Artık onunla giriş yapamazsın. Önceki gibi giriş yapmaya devam edebilirsin.';
+
+  @override
+  String get passkeySignIn => 'Geçiş anahtarıyla giriş yap';
+
+  @override
+  String get passkeyNotRecognised => 'Bu geçiş anahtarı hiçbir Vaultara hesabına bağlı değil.';
+
+  @override
+  String get passkeyUnsupported => 'Bu telefonda geçiş anahtarları kullanılamıyor.';
+
+  @override
+  String get passkeyTooMany => 'Çok fazla deneme. Biraz bekleyip tekrar dene.';
 }

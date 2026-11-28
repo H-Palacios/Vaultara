@@ -10917,4 +10917,158 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Không dùng được ảnh chụp màn hình này. Hãy thử ảnh khác hoặc gửi không kèm ảnh.';
+
+  @override
+  String get staffConsentWaiting => 'Đang chờ họ đồng ý';
+
+  @override
+  String get staffConsentDeclined => 'Đã từ chối email';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara gửi email hỏi họ trước xem có muốn nhận lời nhắc không. Không gửi gì khác cho đến khi họ đồng ý.';
+
+  @override
+  String get inboxTitle => 'Email đã chuyển tiếp';
+
+  @override
+  String get inboxTileSubtitle => 'Chuyển tiếp email gia hạn và Vaultara sẽ tìm ngày hết hạn';
+
+  @override
+  String get inboxAddressTitle => 'Địa chỉ chuyển tiếp của bạn';
+
+  @override
+  String get inboxAddressBody => 'Chuyển tiếp email về gia hạn, giấy phép hoặc hợp đồng bảo hiểm tới địa chỉ này. Vaultara đọc chúng và đề xuất một bản ghi để bạn kiểm tra.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Chỉ email được chuyển tiếp từ $email mới được đọc.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Lấy địa chỉ mới';
+
+  @override
+  String get inboxNewAddressBody => 'Địa chỉ hiện tại sẽ ngừng hoạt động ngay. Dùng mục này nếu người khác biết địa chỉ đó.';
+
+  @override
+  String get inboxEmpty => 'Chưa có gì ở đây. Email đã chuyển tiếp được giữ ở đây 30 ngày.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Hết hạn $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Không tìm thấy ngày hết hạn';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Tệp đính kèm không được đọc, chỉ đọc nội dung email.';
+
+  @override
+  String get inboxError => 'Không tải được email đã chuyển tiếp. Hãy thử lại sau.';
+
+  @override
+  String get backupTitle => 'Sao lưu';
+
+  @override
+  String get backupTileSubtitle => 'Một bản sao được mã hóa trong Google Drive của bạn, mỗi tháng';
+
+  @override
+  String get backupIntro => 'Mỗi tháng một lần, Vaultara lưu một bản sao được mã hóa các bản ghi của bạn vào Google Drive của chính bạn. Chỉ mật khẩu sao lưu của bạn mở được nó. Vaultara không bao giờ thấy mật khẩu đó, nên nếu bạn quên thì không thể mở bản sao lưu.';
+
+  @override
+  String get backupNever => 'Chưa có bản sao lưu';
+
+  @override
+  String backupLast(String date) {
+    return 'Bản sao lưu gần nhất: $date';
+  }
+
+  @override
+  String get backupAttention => 'Bản sao lưu tự động gần nhất không tới được Google Drive. Nhấn Sao lưu ngay.';
+
+  @override
+  String get backupTurnOn => 'Bật sao lưu';
+
+  @override
+  String get backupNow => 'Sao lưu ngay';
+
+  @override
+  String get backupDone => 'Đã lưu bản sao lưu vào Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara cần quyền truy cập Google Drive để lưu bản sao lưu.';
+
+  @override
+  String get backupFailed => 'Sao lưu không thành công. Hãy thử lại sau.';
+
+  @override
+  String get backupNoBackups => 'Chưa có bản sao lưu nào trong Google Drive của bạn.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Đã khôi phục $count mục. Những mục bạn đã có được giữ nguyên.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Mật khẩu đó không mở được bản sao lưu này.';
+
+  @override
+  String get backupPasswordTitle => 'Chọn mật khẩu sao lưu';
+
+  @override
+  String get backupPasswordBody => 'Dùng ít nhất 10 ký tự và cất ở nơi an toàn. Không có nó thì không mở được bản sao lưu.';
+
+  @override
+  String get backupPasswordAgain => 'Nhập lại mật khẩu';
+
+  @override
+  String get backupPasswordShort => 'Dùng ít nhất 10 ký tự.';
+
+  @override
+  String get backupPasswordMismatch => 'Mật khẩu không khớp.';
+
+  @override
+  String get passkeysTitle => 'Khóa truy cập';
+
+  @override
+  String get passkeysTileSubtitle => 'Đăng nhập bằng vân tay, khuôn mặt hoặc khóa màn hình';
+
+  @override
+  String get passkeysIntro => 'Khóa truy cập cho phép bạn đăng nhập bằng vân tay, khuôn mặt hoặc khóa màn hình thay cho mật khẩu. Nó nằm trên điện thoại hoặc trong trình quản lý mật khẩu của bạn và chỉ dùng được với Vaultara.';
+
+  @override
+  String get passkeysNone => 'Chưa có khóa truy cập.';
+
+  @override
+  String get passkeyAdd => 'Thêm khóa truy cập';
+
+  @override
+  String get passkeyAdded => 'Đã thêm khóa truy cập.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Đã thêm ngày $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Không thành công. Hãy thử lại.';
+
+  @override
+  String get passkeyRemoveTitle => 'Xóa khóa truy cập này?';
+
+  @override
+  String get passkeyRemoveBody => 'Bạn sẽ không đăng nhập bằng nó được nữa. Bạn vẫn có thể đăng nhập như trước.';
+
+  @override
+  String get passkeySignIn => 'Đăng nhập bằng khóa truy cập';
+
+  @override
+  String get passkeyNotRecognised => 'Khóa truy cập này không được liên kết với tài khoản Vaultara nào.';
+
+  @override
+  String get passkeyUnsupported => 'Không thể dùng khóa truy cập trên điện thoại này.';
+
+  @override
+  String get passkeyTooMany => 'Quá nhiều lần thử. Hãy đợi một lúc rồi thử lại.';
 }

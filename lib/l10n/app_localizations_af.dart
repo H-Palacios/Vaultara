@@ -10985,4 +10985,158 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Daardie skermskoot kan nie gebruik word nie. Probeer \'n ander een, of stuur sonder.';
+
+  @override
+  String get staffConsentWaiting => 'Wag vir hul ja';
+
+  @override
+  String get staffConsentDeclined => 'Het nee gesê vir e-posse';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara e-pos hulle eers om te vra of hulle herinneringe wil hê. Niks anders word gestuur totdat hulle ja sê nie.';
+
+  @override
+  String get inboxTitle => 'Aangestuurde e-posse';
+
+  @override
+  String get inboxTileSubtitle => 'Stuur \'n hernuwings-e-pos aan en Vaultara vind die vervaldatum';
+
+  @override
+  String get inboxAddressTitle => 'Jou aanstuuradres';
+
+  @override
+  String get inboxAddressBody => 'Stuur e-posse oor hernuwings, lisensies of polisse na hierdie adres aan. Vaultara lees dit en stel \'n rekord voor wat jy kan nagaan.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Net e-posse wat van $email aangestuur is, word gelees.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Kry \'n nuwe adres';
+
+  @override
+  String get inboxNewAddressBody => 'Jou huidige adres hou dadelik op werk. Gebruik dit as iemand anders dit ken.';
+
+  @override
+  String get inboxEmpty => 'Nog niks hier nie. Aangestuurde e-posse bly 30 dae hier.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Verval $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Geen vervaldatum gevind nie';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Aanhegsels word nie gelees nie, net die e-posteks.';
+
+  @override
+  String get inboxError => 'Jou aangestuurde e-posse kon nie gelaai word nie. Probeer later weer.';
+
+  @override
+  String get backupTitle => 'Rugsteun';
+
+  @override
+  String get backupTileSubtitle => '\'n Geënkripteerde kopie in jou Google Drive, elke maand';
+
+  @override
+  String get backupIntro => 'Een keer per maand stoor Vaultara \'n geënkripteerde kopie van jou rekords in jou eie Google Drive. Net jou rugsteunwagwoord maak dit oop. Vaultara sien nooit daardie wagwoord nie, so as jy dit vergeet, kan die rugsteun nie oopgemaak word nie.';
+
+  @override
+  String get backupNever => 'Nog geen rugsteun nie';
+
+  @override
+  String backupLast(String date) {
+    return 'Laaste rugsteun: $date';
+  }
+
+  @override
+  String get backupAttention => 'Die laaste outomatiese rugsteun kon nie Google Drive bereik nie. Tik op Rugsteun nou.';
+
+  @override
+  String get backupTurnOn => 'Skakel rugsteun aan';
+
+  @override
+  String get backupNow => 'Rugsteun nou';
+
+  @override
+  String get backupDone => 'Rugsteun in Google Drive gestoor.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara het toegang tot Google Drive nodig om die rugsteun te stoor.';
+
+  @override
+  String get backupFailed => 'Die rugsteun het nie gewerk nie. Probeer later weer.';
+
+  @override
+  String get backupNoBackups => 'Daar is nog geen rugsteune in jou Google Drive nie.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count items herstel. Items wat jy reeds gehad het, is gelaat soos hulle is.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Daardie wagwoord maak nie hierdie rugsteun oop nie.';
+
+  @override
+  String get backupPasswordTitle => 'Kies \'n rugsteunwagwoord';
+
+  @override
+  String get backupPasswordBody => 'Gebruik minstens 10 karakters en hou dit êrens veilig. Sonder dit kan die rugsteun nie oopgemaak word nie.';
+
+  @override
+  String get backupPasswordAgain => 'Wagwoord weer';
+
+  @override
+  String get backupPasswordShort => 'Gebruik minstens 10 karakters.';
+
+  @override
+  String get backupPasswordMismatch => 'Die wagwoorde stem nie ooreen nie.';
+
+  @override
+  String get passkeysTitle => 'Wagwoordsleutels';
+
+  @override
+  String get passkeysTileSubtitle => 'Meld aan met jou vingerafdruk, gesig of skermslot';
+
+  @override
+  String get passkeysIntro => '\'n Wagwoordsleutel laat jou aanmeld met jou vingerafdruk, gesig of skermslot in plaas van \'n wagwoord. Dit bly op jou foon of in jou wagwoordbestuurder en werk net met Vaultara.';
+
+  @override
+  String get passkeysNone => 'Nog geen wagwoordsleutels nie.';
+
+  @override
+  String get passkeyAdd => 'Voeg \'n wagwoordsleutel by';
+
+  @override
+  String get passkeyAdded => 'Wagwoordsleutel bygevoeg.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Bygevoeg $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Dit het nie gewerk nie. Probeer weer.';
+
+  @override
+  String get passkeyRemoveTitle => 'Verwyder hierdie wagwoordsleutel?';
+
+  @override
+  String get passkeyRemoveBody => 'Jy sal nie meer daarmee kan aanmeld nie. Jy kan steeds aanmeld soos voorheen.';
+
+  @override
+  String get passkeySignIn => 'Meld aan met \'n wagwoordsleutel';
+
+  @override
+  String get passkeyNotRecognised => 'Hierdie wagwoordsleutel is nie aan \'n Vaultara-rekening gekoppel nie.';
+
+  @override
+  String get passkeyUnsupported => 'Wagwoordsleutels kan nie op hierdie foon gebruik word nie.';
+
+  @override
+  String get passkeyTooMany => 'Te veel pogings. Wag \'n rukkie en probeer weer.';
 }

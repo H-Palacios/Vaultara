@@ -10980,4 +10980,158 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Бұл скриншотты пайдалану мүмкін емес. Басқасын көріңіз немесе онсыз жіберіңіз.';
+
+  @override
+  String get staffConsentWaiting => 'Келісімін күтуде';
+
+  @override
+  String get staffConsentDeclined => 'Хаттардан бас тартты';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara алдымен оларға хат жазып, еске салғыштар керек пе деп сұрайды. Олар келіскенше басқа ештеңе жіберілмейді.';
+
+  @override
+  String get inboxTitle => 'Қайта жіберілген хаттар';
+
+  @override
+  String get inboxTileSubtitle => 'Жаңарту туралы хатты қайта жіберіңіз, Vaultara мерзімнің аяқталу күнін табады';
+
+  @override
+  String get inboxAddressTitle => 'Қайта жіберу мекенжайыңыз';
+
+  @override
+  String get inboxAddressBody => 'Жаңарту, лицензия немесе полис туралы хаттарды осы мекенжайға қайта жіберіңіз. Vaultara оларды оқып, тексеру үшін жазба ұсынады.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Тек $email мекенжайынан қайта жіберілген хаттар оқылады.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Жаңа мекенжай алу';
+
+  @override
+  String get inboxNewAddressBody => 'Қазіргі мекенжайыңыз бірден жұмысын тоқтатады. Оны басқа біреу білсе, осыны қолданыңыз.';
+
+  @override
+  String get inboxEmpty => 'Мұнда әзірге ештеңе жоқ. Қайта жіберілген хаттар мұнда 30 күн тұрады.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Мерзімі $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Мерзімнің аяқталу күні табылмады';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Тіркемелер оқылмайды, тек хаттың мәтіні.';
+
+  @override
+  String get inboxError => 'Қайта жіберілген хаттарды жүктеу мүмкін болмады. Кейінірек қайталаңыз.';
+
+  @override
+  String get backupTitle => 'Сақтық көшірме';
+
+  @override
+  String get backupTileSubtitle => 'Ай сайын Google Drive-та шифрланған көшірме';
+
+  @override
+  String get backupIntro => 'Айына бір рет Vaultara жазбаларыңыздың шифрланған көшірмесін өз Google Drive-ыңызға сақтайды. Оны тек сақтық көшірме құпиясөзіңіз ашады. Vaultara бұл құпиясөзді ешқашан көрмейді, сондықтан ұмытып қалсаңыз, көшірмені ашу мүмкін болмайды.';
+
+  @override
+  String get backupNever => 'Әзірге сақтық көшірме жоқ';
+
+  @override
+  String backupLast(String date) {
+    return 'Соңғы көшірме: $date';
+  }
+
+  @override
+  String get backupAttention => 'Соңғы автоматты көшірме Google Drive-қа жетпеді. «Қазір көшірме жасау» түймесін түртіңіз.';
+
+  @override
+  String get backupTurnOn => 'Сақтық көшірмені қосу';
+
+  @override
+  String get backupNow => 'Қазір көшірме жасау';
+
+  @override
+  String get backupDone => 'Көшірме Google Drive-қа сақталды.';
+
+  @override
+  String get backupDriveNeeded => 'Көшірмені сақтау үшін Vaultara-ға Google Drive-қа қолжетімділік керек.';
+
+  @override
+  String get backupFailed => 'Көшірме жасалмады. Кейінірек қайталаңыз.';
+
+  @override
+  String get backupNoBackups => 'Google Drive-ыңызда әзірге сақтық көшірме жоқ.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count элемент қалпына келтірілді. Бұрыннан барлары өзгеріссіз қалды.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Бұл құпиясөз бұл көшірмені ашпайды.';
+
+  @override
+  String get backupPasswordTitle => 'Сақтық көшірме құпиясөзін таңдаңыз';
+
+  @override
+  String get backupPasswordBody => 'Кемінде 10 таңба қолданып, қауіпсіз жерде сақтаңыз. Онсыз көшірмені ашу мүмкін емес.';
+
+  @override
+  String get backupPasswordAgain => 'Құпиясөз қайта';
+
+  @override
+  String get backupPasswordShort => 'Кемінде 10 таңба қолданыңыз.';
+
+  @override
+  String get backupPasswordMismatch => 'Құпиясөздер сәйкес емес.';
+
+  @override
+  String get passkeysTitle => 'Кіру кілттері';
+
+  @override
+  String get passkeysTileSubtitle => 'Саусақ ізімен, бетпен немесе экран құлпымен кіріңіз';
+
+  @override
+  String get passkeysIntro => 'Кіру кілтімен құпиясөздің орнына саусақ ізімен, бетпен немесе экран құлпымен кіресіз. Ол телефоныңызда немесе құпиясөз менеджерінде қалады және тек Vaultara-мен жұмыс істейді.';
+
+  @override
+  String get passkeysNone => 'Әзірге кіру кілттері жоқ.';
+
+  @override
+  String get passkeyAdd => 'Кіру кілтін қосу';
+
+  @override
+  String get passkeyAdded => 'Кіру кілті қосылды.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Қосылды: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Болмады. Қайталап көріңіз.';
+
+  @override
+  String get passkeyRemoveTitle => 'Бұл кіру кілтін жою керек пе?';
+
+  @override
+  String get passkeyRemoveBody => 'Енді онымен кіре алмайсыз. Бұрынғыдай кіре бересіз.';
+
+  @override
+  String get passkeySignIn => 'Кіру кілтімен кіру';
+
+  @override
+  String get passkeyNotRecognised => 'Бұл кіру кілті ешбір Vaultara аккаунтына байланбаған.';
+
+  @override
+  String get passkeyUnsupported => 'Бұл телефонда кіру кілттерін қолдану мүмкін емес.';
+
+  @override
+  String get passkeyTooMany => 'Тым көп әрекет. Біраз күтіп, қайталаңыз.';
 }

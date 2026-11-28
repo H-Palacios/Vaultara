@@ -11189,4 +11189,158 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Ní féidir an ghabháil scáileáin sin a úsáid. Bain triail as ceann eile, nó seol gan í.';
+
+  @override
+  String get staffConsentWaiting => 'Ag fanacht lena dtoiliú';
+
+  @override
+  String get staffConsentDeclined => 'Dhiúltaigh sé do ríomhphoist';
+
+  @override
+  String get staffEmailAskFirst => 'Seolann Vaultara ríomhphost chucu ar dtús ag fiafraí an bhfuil meabhrúcháin uathu. Ní sheoltar aon rud eile go dtí go n-aontaíonn siad.';
+
+  @override
+  String get inboxTitle => 'Ríomhphoist curtha ar aghaidh';
+
+  @override
+  String get inboxTileSubtitle => 'Cuir ríomhphost athnuachana ar aghaidh agus aimseoidh Vaultara an dáta éaga';
+
+  @override
+  String get inboxAddressTitle => 'Do sheoladh cur ar aghaidh';
+
+  @override
+  String get inboxAddressBody => 'Cuir ríomhphoist faoi athnuachan, ceadúnais nó polasaithe ar aghaidh chuig an seoladh seo. Léann Vaultara iad agus molann sé taifead duit le seiceáil.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Ní léitear ach ríomhphoist a cuireadh ar aghaidh ó $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Faigh seoladh nua';
+
+  @override
+  String get inboxNewAddressBody => 'Stopfaidh do sheoladh reatha ag obair láithreach. Úsáid é seo má tá a fhios ag duine eile é.';
+
+  @override
+  String get inboxEmpty => 'Níl aon rud anseo fós. Fanann ríomhphoist curtha ar aghaidh anseo ar feadh 30 lá.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Rachaidh in éag $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Níor aimsíodh dáta éaga';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Ní léitear ceangaltáin, ach téacs an ríomhphoist amháin.';
+
+  @override
+  String get inboxError => 'Níorbh fhéidir do ríomhphoist curtha ar aghaidh a lódáil. Bain triail eile as ar ball.';
+
+  @override
+  String get backupTitle => 'Cúltaca';
+
+  @override
+  String get backupTileSubtitle => 'Cóip chriptithe i do Google Drive, gach mí';
+
+  @override
+  String get backupIntro => 'Uair sa mhí, sábhálann Vaultara cóip chriptithe de do thaifid i do Google Drive féin. Ní osclaíonn ach do phasfhocal cúltaca í. Ní fheiceann Vaultara an pasfhocal sin riamh, mar sin má dhéanann tú dearmad air, ní féidir an cúltaca a oscailt.';
+
+  @override
+  String get backupNever => 'Níl aon chúltaca fós';
+
+  @override
+  String backupLast(String date) {
+    return 'Cúltaca deireanach: $date';
+  }
+
+  @override
+  String get backupAttention => 'Níor shroich an cúltaca uathoibríoch deireanach Google Drive. Tapáil Déan cúltaca anois.';
+
+  @override
+  String get backupTurnOn => 'Cas air an cúltaca';
+
+  @override
+  String get backupNow => 'Déan cúltaca anois';
+
+  @override
+  String get backupDone => 'Sábháladh an cúltaca i Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Teastaíonn rochtain ar Google Drive ó Vaultara chun an cúltaca a shábháil.';
+
+  @override
+  String get backupFailed => 'Níor oibrigh an cúltaca. Bain triail eile as ar ball.';
+
+  @override
+  String get backupNoBackups => 'Níl aon chúltacaí i do Google Drive fós.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Athchóiríodh $count mír. Fágadh na míreanna a bhí agat cheana mar a bhí siad.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ní osclaíonn an pasfhocal sin an cúltaca seo.';
+
+  @override
+  String get backupPasswordTitle => 'Roghnaigh pasfhocal cúltaca';
+
+  @override
+  String get backupPasswordBody => 'Úsáid 10 gcarachtar ar a laghad agus coinnigh é in áit shábháilte. Gan é, ní féidir an cúltaca a oscailt.';
+
+  @override
+  String get backupPasswordAgain => 'Pasfhocal arís';
+
+  @override
+  String get backupPasswordShort => 'Úsáid 10 gcarachtar ar a laghad.';
+
+  @override
+  String get backupPasswordMismatch => 'Ní hionann na pasfhocail.';
+
+  @override
+  String get passkeysTitle => 'Eochracha rochtana';
+
+  @override
+  String get passkeysTileSubtitle => 'Sínigh isteach le do mhéarlorg, d\'aghaidh nó glas an scáileáin';
+
+  @override
+  String get passkeysIntro => 'Le heochair rochtana síníonn tú isteach le do mhéarlorg, d\'aghaidh nó glas an scáileáin in ionad pasfhocail. Fanann sí ar do ghuthán nó i do bhainisteoir pasfhocal agus ní oibríonn sí ach le Vaultara.';
+
+  @override
+  String get passkeysNone => 'Níl aon eochracha rochtana fós.';
+
+  @override
+  String get passkeyAdd => 'Cuir eochair rochtana leis';
+
+  @override
+  String get passkeyAdded => 'Cuireadh eochair rochtana leis.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Curtha leis $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Níor oibrigh sé sin. Bain triail eile as.';
+
+  @override
+  String get passkeyRemoveTitle => 'Bain an eochair rochtana seo?';
+
+  @override
+  String get passkeyRemoveBody => 'Ní bheidh tú in ann síniú isteach léi níos mó. Is féidir leat síniú isteach mar a rinne tú roimhe fós.';
+
+  @override
+  String get passkeySignIn => 'Sínigh isteach le heochair rochtana';
+
+  @override
+  String get passkeyNotRecognised => 'Níl an eochair rochtana seo nasctha le cuntas Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Ní féidir eochracha rochtana a úsáid ar an nguthán seo.';
+
+  @override
+  String get passkeyTooMany => 'An iomarca iarrachtaí. Fan tamall agus bain triail eile as.';
 }

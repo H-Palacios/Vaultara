@@ -10981,4 +10981,158 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ఈ స్క్రీన్‌షాట్‌ను ఉపయోగించలేము. మరొకటి ప్రయత్నించండి లేదా అది లేకుండా పంపండి.';
+
+  @override
+  String get staffConsentWaiting => 'వారి అంగీకారం కోసం వేచి ఉంది';
+
+  @override
+  String get staffConsentDeclined => 'ఇమెయిల్‌లను తిరస్కరించారు';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara ముందుగా వారికి ఇమెయిల్ చేసి రిమైండర్‌లు కావాలా అని అడుగుతుంది. వారు అంగీకరించే వరకు ఇంకేమీ పంపదు.';
+
+  @override
+  String get inboxTitle => 'ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు';
+
+  @override
+  String get inboxTileSubtitle => 'పునరుద్ధరణ ఇమెయిల్‌ను ఫార్వర్డ్ చేయండి, Vaultara గడువు తేదీని కనుగొంటుంది';
+
+  @override
+  String get inboxAddressTitle => 'మీ ఫార్వర్డింగ్ చిరునామా';
+
+  @override
+  String get inboxAddressBody => 'పునరుద్ధరణలు, లైసెన్స్‌లు లేదా పాలసీల గురించిన ఇమెయిల్‌లను ఈ చిరునామాకు ఫార్వర్డ్ చేయండి. Vaultara వాటిని చదివి మీరు తనిఖీ చేయడానికి ఒక రికార్డును సూచిస్తుంది.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email నుండి ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు మాత్రమే చదవబడతాయి.';
+  }
+
+  @override
+  String get inboxNewAddress => 'కొత్త చిరునామా పొందండి';
+
+  @override
+  String get inboxNewAddressBody => 'మీ ప్రస్తుత చిరునామా వెంటనే పనిచేయడం ఆగిపోతుంది. ఇంకెవరికైనా తెలిస్తే దీన్ని ఉపయోగించండి.';
+
+  @override
+  String get inboxEmpty => 'ఇక్కడ ఇంకా ఏమీ లేదు. ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు 30 రోజులు ఇక్కడ ఉంటాయి.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'గడువు $date';
+  }
+
+  @override
+  String get inboxNoDate => 'గడువు తేదీ కనుగొనబడలేదు';
+
+  @override
+  String get inboxAttachmentsNotRead => 'అటాచ్‌మెంట్‌లు చదవబడవు, ఇమెయిల్ టెక్స్ట్ మాత్రమే.';
+
+  @override
+  String get inboxError => 'ఫార్వర్డ్ చేసిన ఇమెయిల్‌లను లోడ్ చేయలేకపోయాం. తర్వాత మళ్లీ ప్రయత్నించండి.';
+
+  @override
+  String get backupTitle => 'బ్యాకప్';
+
+  @override
+  String get backupTileSubtitle => 'ప్రతి నెలా మీ Google Drive లో ఎన్‌క్రిప్ట్ చేసిన కాపీ';
+
+  @override
+  String get backupIntro => 'నెలకు ఒకసారి Vaultara మీ రికార్డుల ఎన్‌క్రిప్ట్ చేసిన కాపీని మీ సొంత Google Drive లో సేవ్ చేస్తుంది. మీ బ్యాకప్ పాస్‌వర్డ్ మాత్రమే దాన్ని తెరుస్తుంది. Vaultara ఆ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు, కాబట్టి మర్చిపోతే బ్యాకప్‌ను తెరవలేరు.';
+
+  @override
+  String get backupNever => 'ఇంకా బ్యాకప్ లేదు';
+
+  @override
+  String backupLast(String date) {
+    return 'చివరి బ్యాకప్: $date';
+  }
+
+  @override
+  String get backupAttention => 'చివరి ఆటోమేటిక్ బ్యాకప్ Google Drive కు చేరలేదు. ఇప్పుడే బ్యాకప్ చేయండిని నొక్కండి.';
+
+  @override
+  String get backupTurnOn => 'బ్యాకప్‌ను ఆన్ చేయండి';
+
+  @override
+  String get backupNow => 'ఇప్పుడే బ్యాకప్ చేయండి';
+
+  @override
+  String get backupDone => 'బ్యాకప్ Google Drive లో సేవ్ అయింది.';
+
+  @override
+  String get backupDriveNeeded => 'బ్యాకప్ సేవ్ చేయడానికి Vaultara కు Google Drive యాక్సెస్ కావాలి.';
+
+  @override
+  String get backupFailed => 'బ్యాకప్ పని చేయలేదు. తర్వాత మళ్లీ ప్రయత్నించండి.';
+
+  @override
+  String get backupNoBackups => 'మీ Google Drive లో ఇంకా బ్యాకప్‌లు లేవు.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count అంశాలు పునరుద్ధరించబడ్డాయి. ఇప్పటికే ఉన్నవి అలాగే ఉంచబడ్డాయి.';
+  }
+
+  @override
+  String get backupWrongPassword => 'ఈ పాస్‌వర్డ్ ఈ బ్యాకప్‌ను తెరవదు.';
+
+  @override
+  String get backupPasswordTitle => 'బ్యాకప్ పాస్‌వర్డ్‌ను ఎంచుకోండి';
+
+  @override
+  String get backupPasswordBody => 'కనీసం 10 అక్షరాలు ఉపయోగించి సురక్షితమైన చోట ఉంచండి. అది లేకుండా బ్యాకప్‌ను తెరవలేరు.';
+
+  @override
+  String get backupPasswordAgain => 'పాస్‌వర్డ్ మళ్లీ';
+
+  @override
+  String get backupPasswordShort => 'కనీసం 10 అక్షరాలు ఉపయోగించండి.';
+
+  @override
+  String get backupPasswordMismatch => 'పాస్‌వర్డ్‌లు సరిపోలలేదు.';
+
+  @override
+  String get passkeysTitle => 'పాస్‌కీలు';
+
+  @override
+  String get passkeysTileSubtitle => 'వేలిముద్ర, ముఖం లేదా స్క్రీన్ లాక్‌తో సైన్ ఇన్ చేయండి';
+
+  @override
+  String get passkeysIntro => 'పాస్‌కీతో మీరు పాస్‌వర్డ్‌కు బదులుగా వేలిముద్ర, ముఖం లేదా స్క్రీన్ లాక్‌తో సైన్ ఇన్ చేస్తారు. ఇది మీ ఫోన్‌లో లేదా పాస్‌వర్డ్ మేనేజర్‌లో ఉంటుంది, Vaultara తో మాత్రమే పనిచేస్తుంది.';
+
+  @override
+  String get passkeysNone => 'ఇంకా పాస్‌కీలు లేవు.';
+
+  @override
+  String get passkeyAdd => 'పాస్‌కీని జోడించండి';
+
+  @override
+  String get passkeyAdded => 'పాస్‌కీ జోడించబడింది.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date న జోడించబడింది';
+  }
+
+  @override
+  String get passkeyAddFailed => 'అది పని చేయలేదు. మళ్లీ ప్రయత్నించండి.';
+
+  @override
+  String get passkeyRemoveTitle => 'ఈ పాస్‌కీని తీసివేయాలా?';
+
+  @override
+  String get passkeyRemoveBody => 'ఇకపై దీనితో సైన్ ఇన్ చేయలేరు. మునుపటిలాగే సైన్ ఇన్ చేయవచ్చు.';
+
+  @override
+  String get passkeySignIn => 'పాస్‌కీతో సైన్ ఇన్ చేయండి';
+
+  @override
+  String get passkeyNotRecognised => 'ఈ పాస్‌కీ ఏ Vaultara ఖాతాకూ లింక్ కాలేదు.';
+
+  @override
+  String get passkeyUnsupported => 'ఈ ఫోన్‌లో పాస్‌కీలను ఉపయోగించలేరు.';
+
+  @override
+  String get passkeyTooMany => 'చాలా ఎక్కువ ప్రయత్నాలు. కొంచెం ఆగి మళ్లీ ప్రయత్నించండి.';
 }

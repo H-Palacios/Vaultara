@@ -10981,4 +10981,158 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'यह स्क्रीनशॉट इस्तेमाल नहीं हो सकता। कोई दूसरा आज़माएँ या बिना भेजें।';
+
+  @override
+  String get staffConsentWaiting => 'उनकी हाँ का इंतज़ार';
+
+  @override
+  String get staffConsentDeclined => 'ईमेल से मना किया';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara पहले उन्हें ईमेल करके पूछता है कि क्या वे रिमाइंडर चाहते हैं। जब तक वे हाँ नहीं कहते, कुछ और नहीं भेजा जाता।';
+
+  @override
+  String get inboxTitle => 'फ़ॉरवर्ड किए गए ईमेल';
+
+  @override
+  String get inboxTileSubtitle => 'नवीनीकरण का ईमेल फ़ॉरवर्ड करें और Vaultara समाप्ति तिथि ढूँढ लेगा';
+
+  @override
+  String get inboxAddressTitle => 'आपका फ़ॉरवर्डिंग पता';
+
+  @override
+  String get inboxAddressBody => 'नवीनीकरण, लाइसेंस या पॉलिसी के ईमेल इस पते पर फ़ॉरवर्ड करें। Vaultara उन्हें पढ़कर जाँचने के लिए एक रिकॉर्ड सुझाता है।';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'सिर्फ़ $email से फ़ॉरवर्ड किए गए ईमेल पढ़े जाते हैं।';
+  }
+
+  @override
+  String get inboxNewAddress => 'नया पता लें';
+
+  @override
+  String get inboxNewAddressBody => 'आपका मौजूदा पता तुरंत काम करना बंद कर देगा। अगर कोई और इसे जानता है तो इसका इस्तेमाल करें।';
+
+  @override
+  String get inboxEmpty => 'अभी यहाँ कुछ नहीं है। फ़ॉरवर्ड किए गए ईमेल यहाँ 30 दिन रहते हैं।';
+
+  @override
+  String inboxExpires(String date) {
+    return 'समाप्ति $date';
+  }
+
+  @override
+  String get inboxNoDate => 'कोई समाप्ति तिथि नहीं मिली';
+
+  @override
+  String get inboxAttachmentsNotRead => 'अटैचमेंट नहीं पढ़े जाते, सिर्फ़ ईमेल का टेक्स्ट।';
+
+  @override
+  String get inboxError => 'फ़ॉरवर्ड किए गए ईमेल लोड नहीं हो सके। बाद में फिर कोशिश करें।';
+
+  @override
+  String get backupTitle => 'बैकअप';
+
+  @override
+  String get backupTileSubtitle => 'हर महीने आपकी Google Drive में एक एन्क्रिप्टेड कॉपी';
+
+  @override
+  String get backupIntro => 'महीने में एक बार Vaultara आपके रिकॉर्ड की एक एन्क्रिप्टेड कॉपी आपकी अपनी Google Drive में सहेजता है। इसे सिर्फ़ आपका बैकअप पासवर्ड खोलता है। Vaultara यह पासवर्ड कभी नहीं देखता, इसलिए अगर आप इसे भूल गए तो बैकअप नहीं खुल सकता।';
+
+  @override
+  String get backupNever => 'अभी कोई बैकअप नहीं';
+
+  @override
+  String backupLast(String date) {
+    return 'पिछला बैकअप: $date';
+  }
+
+  @override
+  String get backupAttention => 'पिछला अपने-आप बैकअप Google Drive तक नहीं पहुँच सका। अभी बैकअप लें पर टैप करें।';
+
+  @override
+  String get backupTurnOn => 'बैकअप चालू करें';
+
+  @override
+  String get backupNow => 'अभी बैकअप लें';
+
+  @override
+  String get backupDone => 'बैकअप Google Drive में सहेजा गया।';
+
+  @override
+  String get backupDriveNeeded => 'बैकअप सहेजने के लिए Vaultara को Google Drive की पहुँच चाहिए।';
+
+  @override
+  String get backupFailed => 'बैकअप नहीं हो सका। बाद में फिर कोशिश करें।';
+
+  @override
+  String get backupNoBackups => 'आपकी Google Drive में अभी कोई बैकअप नहीं है।';
+
+  @override
+  String backupRestored(String count) {
+    return '$count आइटम वापस लाए गए। जो पहले से आपके पास थे, वे वैसे ही रहे।';
+  }
+
+  @override
+  String get backupWrongPassword => 'यह पासवर्ड इस बैकअप को नहीं खोलता।';
+
+  @override
+  String get backupPasswordTitle => 'बैकअप पासवर्ड चुनें';
+
+  @override
+  String get backupPasswordBody => 'कम से कम 10 अक्षर इस्तेमाल करें और इसे सुरक्षित जगह रखें। इसके बिना बैकअप नहीं खुल सकता।';
+
+  @override
+  String get backupPasswordAgain => 'पासवर्ड दोबारा';
+
+  @override
+  String get backupPasswordShort => 'कम से कम 10 अक्षर इस्तेमाल करें।';
+
+  @override
+  String get backupPasswordMismatch => 'पासवर्ड मेल नहीं खाते।';
+
+  @override
+  String get passkeysTitle => 'पासकी';
+
+  @override
+  String get passkeysTileSubtitle => 'फ़िंगरप्रिंट, चेहरे या स्क्रीन लॉक से साइन इन करें';
+
+  @override
+  String get passkeysIntro => 'पासकी से आप पासवर्ड की जगह फ़िंगरप्रिंट, चेहरे या स्क्रीन लॉक से साइन इन करते हैं। यह आपके फ़ोन या पासवर्ड मैनेजर में रहती है और सिर्फ़ Vaultara के साथ काम करती है।';
+
+  @override
+  String get passkeysNone => 'अभी कोई पासकी नहीं।';
+
+  @override
+  String get passkeyAdd => 'पासकी जोड़ें';
+
+  @override
+  String get passkeyAdded => 'पासकी जोड़ दी गई।';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date को जोड़ी गई';
+  }
+
+  @override
+  String get passkeyAddFailed => 'यह नहीं हो सका। फिर कोशिश करें।';
+
+  @override
+  String get passkeyRemoveTitle => 'यह पासकी हटाएँ?';
+
+  @override
+  String get passkeyRemoveBody => 'आप इससे अब साइन इन नहीं कर पाएँगे। आप पहले की तरह साइन इन कर सकते हैं।';
+
+  @override
+  String get passkeySignIn => 'पासकी से साइन इन करें';
+
+  @override
+  String get passkeyNotRecognised => 'यह पासकी किसी Vaultara खाते से जुड़ी नहीं है।';
+
+  @override
+  String get passkeyUnsupported => 'इस फ़ोन पर पासकी इस्तेमाल नहीं हो सकती।';
+
+  @override
+  String get passkeyTooMany => 'बहुत ज़्यादा कोशिशें। थोड़ी देर रुककर फिर कोशिश करें।';
 }

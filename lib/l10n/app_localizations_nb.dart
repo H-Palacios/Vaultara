@@ -10986,4 +10986,158 @@ class AppLocalizationsNb extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Det skjermbildet kan ikke brukes. Prøv et annet, eller send uten.';
+
+  @override
+  String get staffConsentWaiting => 'Venter på ja';
+
+  @override
+  String get staffConsentDeclined => 'Sa nei til e-post';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara sender dem først en e-post og spør om de vil ha påminnelser. Ingenting annet sendes før de sier ja.';
+
+  @override
+  String get inboxTitle => 'Videresendt e-post';
+
+  @override
+  String get inboxTileSubtitle => 'Videresend en fornyelses-e-post, så finner Vaultara utløpsdatoen';
+
+  @override
+  String get inboxAddressTitle => 'Videresendingsadressen din';
+
+  @override
+  String get inboxAddressBody => 'Videresend e-post om fornyelser, lisenser eller forsikringer til denne adressen. Vaultara leser dem og foreslår en oppføring som du sjekker.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Bare e-post videresendt fra $email blir lest.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Få en ny adresse';
+
+  @override
+  String get inboxNewAddressBody => 'Den nåværende adressen slutter å virke med en gang. Bruk dette hvis noen andre kjenner den.';
+
+  @override
+  String get inboxEmpty => 'Ingenting her ennå. Videresendt e-post blir liggende her i 30 dager.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Utløper $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Fant ingen utløpsdato';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Vedlegg blir ikke lest, bare teksten i e-posten.';
+
+  @override
+  String get inboxError => 'Den videresendte e-posten din kunne ikke lastes inn. Prøv igjen senere.';
+
+  @override
+  String get backupTitle => 'Sikkerhetskopi';
+
+  @override
+  String get backupTileSubtitle => 'En kryptert kopi i Google Drive hver måned';
+
+  @override
+  String get backupIntro => 'En gang i måneden lagrer Vaultara en kryptert kopi av oppføringene dine i din egen Google Drive. Bare passordet for sikkerhetskopien åpner den. Vaultara ser aldri dette passordet, så hvis du glemmer det, kan ikke sikkerhetskopien åpnes.';
+
+  @override
+  String get backupNever => 'Ingen sikkerhetskopi ennå';
+
+  @override
+  String backupLast(String date) {
+    return 'Siste sikkerhetskopi: $date';
+  }
+
+  @override
+  String get backupAttention => 'Den siste automatiske sikkerhetskopien kom ikke fram til Google Drive. Trykk på Ta sikkerhetskopi nå.';
+
+  @override
+  String get backupTurnOn => 'Slå på sikkerhetskopi';
+
+  @override
+  String get backupNow => 'Ta sikkerhetskopi nå';
+
+  @override
+  String get backupDone => 'Sikkerhetskopien er lagret i Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara trenger tilgang til Google Drive for å lagre sikkerhetskopien.';
+
+  @override
+  String get backupFailed => 'Sikkerhetskopien virket ikke. Prøv igjen senere.';
+
+  @override
+  String get backupNoBackups => 'Det finnes ingen sikkerhetskopier i Google Drive ennå.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count elementer gjenopprettet. Det du allerede hadde, ble latt være som det var.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Det passordet åpner ikke denne sikkerhetskopien.';
+
+  @override
+  String get backupPasswordTitle => 'Velg et passord for sikkerhetskopien';
+
+  @override
+  String get backupPasswordBody => 'Bruk minst 10 tegn, og ta vare på det et trygt sted. Uten det kan ikke sikkerhetskopien åpnes.';
+
+  @override
+  String get backupPasswordAgain => 'Passord igjen';
+
+  @override
+  String get backupPasswordShort => 'Bruk minst 10 tegn.';
+
+  @override
+  String get backupPasswordMismatch => 'Passordene er ikke like.';
+
+  @override
+  String get passkeysTitle => 'Tilgangsnøkler';
+
+  @override
+  String get passkeysTileSubtitle => 'Logg på med fingeravtrykk, ansikt eller skjermlås';
+
+  @override
+  String get passkeysIntro => 'Med en tilgangsnøkkel logger du på med fingeravtrykk, ansikt eller skjermlås i stedet for et passord. Den blir på telefonen eller i passordbehandleren din og virker bare med Vaultara.';
+
+  @override
+  String get passkeysNone => 'Ingen tilgangsnøkler ennå.';
+
+  @override
+  String get passkeyAdd => 'Legg til en tilgangsnøkkel';
+
+  @override
+  String get passkeyAdded => 'Tilgangsnøkkel lagt til.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Lagt til $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Det virket ikke. Prøv igjen.';
+
+  @override
+  String get passkeyRemoveTitle => 'Fjerne denne tilgangsnøkkelen?';
+
+  @override
+  String get passkeyRemoveBody => 'Du kan ikke lenger logge på med den. Du kan fortsatt logge på slik du gjorde før.';
+
+  @override
+  String get passkeySignIn => 'Logg på med en tilgangsnøkkel';
+
+  @override
+  String get passkeyNotRecognised => 'Denne tilgangsnøkkelen er ikke knyttet til en Vaultara-konto.';
+
+  @override
+  String get passkeyUnsupported => 'Tilgangsnøkler kan ikke brukes på denne telefonen.';
+
+  @override
+  String get passkeyTooMany => 'For mange forsøk. Vent litt og prøv igjen.';
 }

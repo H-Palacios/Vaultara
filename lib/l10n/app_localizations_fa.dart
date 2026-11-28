@@ -10980,4 +10980,158 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'از این اسکرین‌شات نمی‌توان استفاده کرد. یکی دیگر را امتحان کنید یا بدون آن بفرستید.';
+
+  @override
+  String get staffConsentWaiting => 'در انتظار موافقت';
+
+  @override
+  String get staffConsentDeclined => 'ایمیل‌ها را رد کرد';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara اول با ایمیل از آن‌ها می‌پرسد که آیا یادآوری می‌خواهند. تا وقتی موافقت نکنند، چیز دیگری فرستاده نمی‌شود.';
+
+  @override
+  String get inboxTitle => 'ایمیل‌های بازارسال‌شده';
+
+  @override
+  String get inboxTileSubtitle => 'یک ایمیل تمدید را بازارسال کنید تا Vaultara تاریخ انقضا را پیدا کند';
+
+  @override
+  String get inboxAddressTitle => 'نشانی بازارسال شما';
+
+  @override
+  String get inboxAddressBody => 'ایمیل‌های مربوط به تمدید، مجوز یا بیمه‌نامه را به این نشانی بازارسال کنید. Vaultara آن‌ها را می‌خواند و رکوردی برای بررسی پیشنهاد می‌کند.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'فقط ایمیل‌هایی که از $email بازارسال شده‌اند خوانده می‌شوند.';
+  }
+
+  @override
+  String get inboxNewAddress => 'گرفتن نشانی جدید';
+
+  @override
+  String get inboxNewAddressBody => 'نشانی فعلی بلافاصله از کار می‌افتد. اگر کس دیگری آن را می‌داند از این استفاده کنید.';
+
+  @override
+  String get inboxEmpty => 'هنوز چیزی اینجا نیست. ایمیل‌های بازارسال‌شده ۳۰ روز اینجا می‌مانند.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'انقضا در $date';
+  }
+
+  @override
+  String get inboxNoDate => 'تاریخ انقضا پیدا نشد';
+
+  @override
+  String get inboxAttachmentsNotRead => 'پیوست‌ها خوانده نمی‌شوند، فقط متن ایمیل.';
+
+  @override
+  String get inboxError => 'ایمیل‌های بازارسال‌شده بارگیری نشدند. بعداً دوباره امتحان کنید.';
+
+  @override
+  String get backupTitle => 'پشتیبان';
+
+  @override
+  String get backupTileSubtitle => 'یک نسخهٔ رمزگذاری‌شده در Google Drive شما، هر ماه';
+
+  @override
+  String get backupIntro => 'Vaultara ماهی یک بار نسخهٔ رمزگذاری‌شده‌ای از رکوردهای شما را در Google Drive خودتان ذخیره می‌کند. فقط رمز پشتیبان شما آن را باز می‌کند. Vaultara هرگز این رمز را نمی‌بیند، پس اگر فراموشش کنید، پشتیبان باز نمی‌شود.';
+
+  @override
+  String get backupNever => 'هنوز پشتیبانی نیست';
+
+  @override
+  String backupLast(String date) {
+    return 'آخرین پشتیبان: $date';
+  }
+
+  @override
+  String get backupAttention => 'آخرین پشتیبان خودکار به Google Drive نرسید. روی پشتیبان‌گیری اکنون بزنید.';
+
+  @override
+  String get backupTurnOn => 'روشن کردن پشتیبان‌گیری';
+
+  @override
+  String get backupNow => 'پشتیبان‌گیری اکنون';
+
+  @override
+  String get backupDone => 'پشتیبان در Google Drive ذخیره شد.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara برای ذخیرهٔ پشتیبان به Google Drive دسترسی لازم دارد.';
+
+  @override
+  String get backupFailed => 'پشتیبان‌گیری انجام نشد. بعداً دوباره امتحان کنید.';
+
+  @override
+  String get backupNoBackups => 'هنوز هیچ پشتیبانی در Google Drive شما نیست.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count مورد بازیابی شد. آنچه از قبل داشتید دست‌نخورده ماند.';
+  }
+
+  @override
+  String get backupWrongPassword => 'این رمز این پشتیبان را باز نمی‌کند.';
+
+  @override
+  String get backupPasswordTitle => 'یک رمز پشتیبان انتخاب کنید';
+
+  @override
+  String get backupPasswordBody => 'دست‌کم ۱۰ نویسه به کار ببرید و آن را جای امنی نگه دارید. بدون آن پشتیبان باز نمی‌شود.';
+
+  @override
+  String get backupPasswordAgain => 'تکرار رمز';
+
+  @override
+  String get backupPasswordShort => 'دست‌کم ۱۰ نویسه به کار ببرید.';
+
+  @override
+  String get backupPasswordMismatch => 'رمزها یکسان نیستند.';
+
+  @override
+  String get passkeysTitle => 'کلیدهای عبور';
+
+  @override
+  String get passkeysTileSubtitle => 'با اثر انگشت، چهره یا قفل صفحه وارد شوید';
+
+  @override
+  String get passkeysIntro => 'با کلید عبور به‌جای رمز، با اثر انگشت، چهره یا قفل صفحه وارد می‌شوید. روی گوشی یا در مدیر رمز شما می‌ماند و فقط با Vaultara کار می‌کند.';
+
+  @override
+  String get passkeysNone => 'هنوز کلید عبوری نیست.';
+
+  @override
+  String get passkeyAdd => 'افزودن کلید عبور';
+
+  @override
+  String get passkeyAdded => 'کلید عبور افزوده شد.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'افزوده‌شده در $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'انجام نشد. دوباره امتحان کنید.';
+
+  @override
+  String get passkeyRemoveTitle => 'این کلید عبور حذف شود؟';
+
+  @override
+  String get passkeyRemoveBody => 'دیگر نمی‌توانید با آن وارد شوید. همچنان می‌توانید مثل قبل وارد شوید.';
+
+  @override
+  String get passkeySignIn => 'ورود با کلید عبور';
+
+  @override
+  String get passkeyNotRecognised => 'این کلید عبور به هیچ حساب Vaultara وصل نیست.';
+
+  @override
+  String get passkeyUnsupported => 'کلیدهای عبور روی این گوشی کار نمی‌کنند.';
+
+  @override
+  String get passkeyTooMany => 'تلاش‌های بیش از حد. کمی صبر کنید و دوباره امتحان کنید.';
 }

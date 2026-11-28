@@ -10979,4 +10979,158 @@ class AppLocalizationsAm extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ይህን ፎቶ መጠቀም አይቻልም። ሌላ ይሞክሩ ወይም ያለ እሱ ይላኩ።';
+
+  @override
+  String get staffConsentWaiting => 'ፈቃዳቸውን በመጠበቅ ላይ';
+
+  @override
+  String get staffConsentDeclined => 'ኢሜይሎችን አልተቀበሉም';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara መጀመሪያ ማሳሰቢያዎችን ይፈልጉ እንደሆነ በኢሜይል ይጠይቃቸዋል። እስኪስማሙ ድረስ ሌላ ምንም አይላክም።';
+
+  @override
+  String get inboxTitle => 'የተላለፉ ኢሜይሎች';
+
+  @override
+  String get inboxTileSubtitle => 'የእድሳት ኢሜይል ያስተላልፉ፣ Vaultara የሚያበቃበትን ቀን ያገኛል';
+
+  @override
+  String get inboxAddressTitle => 'የማስተላለፊያ አድራሻዎ';
+
+  @override
+  String get inboxAddressBody => 'ስለ እድሳቶች፣ ፈቃዶች ወይም ፖሊሲዎች ያሉ ኢሜይሎችን ወደዚህ አድራሻ ያስተላልፉ። Vaultara ያነባቸዋል እና እንዲፈትሹት መዝገብ ይጠቁማል።';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'ከ$email የተላለፉ ኢሜይሎች ብቻ ይነበባሉ።';
+  }
+
+  @override
+  String get inboxNewAddress => 'አዲስ አድራሻ ያግኙ';
+
+  @override
+  String get inboxNewAddressBody => 'የአሁኑ አድራሻዎ ወዲያውኑ መስራት ያቆማል። ሌላ ሰው ካወቀው ይህን ይጠቀሙ።';
+
+  @override
+  String get inboxEmpty => 'እዚህ ገና ምንም የለም። የተላለፉ ኢሜይሎች እዚህ ለ30 ቀናት ይቆያሉ።';
+
+  @override
+  String inboxExpires(String date) {
+    return 'የሚያበቃው $date';
+  }
+
+  @override
+  String get inboxNoDate => 'የሚያበቃበት ቀን አልተገኘም';
+
+  @override
+  String get inboxAttachmentsNotRead => 'አባሪዎች አይነበቡም፣ የኢሜይሉ ጽሑፍ ብቻ።';
+
+  @override
+  String get inboxError => 'የተላለፉ ኢሜይሎች መጫን አልተቻለም። ቆይተው እንደገና ይሞክሩ።';
+
+  @override
+  String get backupTitle => 'ምትኬ';
+
+  @override
+  String get backupTileSubtitle => 'በየወሩ በGoogle Drive ውስጥ የተመሰጠረ ቅጂ';
+
+  @override
+  String get backupIntro => 'Vaultara በወር አንድ ጊዜ የመዝገቦችዎን የተመሰጠረ ቅጂ በራስዎ Google Drive ያስቀምጣል። የሚከፍተው የምትኬ የይለፍ ቃልዎ ብቻ ነው። Vaultara ያንን የይለፍ ቃል በጭራሽ አያየውም፣ ስለዚህ ከረሱት ምትኬው ሊከፈት አይችልም።';
+
+  @override
+  String get backupNever => 'ገና ምትኬ የለም';
+
+  @override
+  String backupLast(String date) {
+    return 'የመጨረሻ ምትኬ፦ $date';
+  }
+
+  @override
+  String get backupAttention => 'የመጨረሻው ራስ-ሰር ምትኬ Google Drive ላይ አልደረሰም። አሁን ምትኬ ያስቀምጡ የሚለውን ይንኩ።';
+
+  @override
+  String get backupTurnOn => 'ምትኬን ያብሩ';
+
+  @override
+  String get backupNow => 'አሁን ምትኬ ያስቀምጡ';
+
+  @override
+  String get backupDone => 'ምትኬው በGoogle Drive ተቀምጧል።';
+
+  @override
+  String get backupDriveNeeded => 'ምትኬውን ለማስቀመጥ Vaultara የGoogle Drive መዳረሻ ያስፈልገዋል።';
+
+  @override
+  String get backupFailed => 'ምትኬው አልሰራም። ቆይተው እንደገና ይሞክሩ።';
+
+  @override
+  String get backupNoBackups => 'በGoogle Drive ውስጥ ገና ምትኬዎች የሉም።';
+
+  @override
+  String backupRestored(String count) {
+    return '$count ንጥሎች ተመልሰዋል። ቀድሞ የነበሩት እንዳሉ ቀርተዋል።';
+  }
+
+  @override
+  String get backupWrongPassword => 'ይህ የይለፍ ቃል ይህን ምትኬ አይከፍትም።';
+
+  @override
+  String get backupPasswordTitle => 'የምትኬ የይለፍ ቃል ይምረጡ';
+
+  @override
+  String get backupPasswordBody => 'ቢያንስ 10 ቁምፊዎችን ይጠቀሙ እና ደህንነቱ በተጠበቀ ቦታ ያስቀምጡት። ያለ እሱ ምትኬው ሊከፈት አይችልም።';
+
+  @override
+  String get backupPasswordAgain => 'የይለፍ ቃል እንደገና';
+
+  @override
+  String get backupPasswordShort => 'ቢያንስ 10 ቁምፊዎችን ይጠቀሙ።';
+
+  @override
+  String get backupPasswordMismatch => 'የይለፍ ቃላቱ አይዛመዱም።';
+
+  @override
+  String get passkeysTitle => 'የመግቢያ ቁልፎች';
+
+  @override
+  String get passkeysTileSubtitle => 'በጣት አሻራ፣ በፊት ወይም በማያ ገጽ መቆለፊያ ይግቡ';
+
+  @override
+  String get passkeysIntro => 'በመግቢያ ቁልፍ በይለፍ ቃል ፈንታ በጣት አሻራ፣ በፊት ወይም በማያ ገጽ መቆለፊያ ይገባሉ። በስልክዎ ወይም በይለፍ ቃል አቀናባሪዎ ውስጥ ይቆያል እና ከVaultara ጋር ብቻ ይሰራል።';
+
+  @override
+  String get passkeysNone => 'ገና የመግቢያ ቁልፎች የሉም።';
+
+  @override
+  String get passkeyAdd => 'የመግቢያ ቁልፍ ያክሉ';
+
+  @override
+  String get passkeyAdded => 'የመግቢያ ቁልፍ ታክሏል።';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'የታከለው $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'አልሰራም። እንደገና ይሞክሩ።';
+
+  @override
+  String get passkeyRemoveTitle => 'ይህን የመግቢያ ቁልፍ ይወገድ?';
+
+  @override
+  String get passkeyRemoveBody => 'ከእንግዲህ በእሱ መግባት አይችሉም። እንደበፊቱ መግባት ይችላሉ።';
+
+  @override
+  String get passkeySignIn => 'በመግቢያ ቁልፍ ይግቡ';
+
+  @override
+  String get passkeyNotRecognised => 'ይህ የመግቢያ ቁልፍ ከማንኛውም የVaultara መለያ ጋር አልተገናኘም።';
+
+  @override
+  String get passkeyUnsupported => 'በዚህ ስልክ ላይ የመግቢያ ቁልፎችን መጠቀም አይቻልም።';
+
+  @override
+  String get passkeyTooMany => 'በጣም ብዙ ሙከራዎች። ትንሽ ቆይተው እንደገና ይሞክሩ።';
 }

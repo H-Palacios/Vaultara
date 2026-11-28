@@ -11066,6 +11066,160 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Тај снимак не може да се користи. Покушајте са другим или пошаљите без.';
+
+  @override
+  String get staffConsentWaiting => 'Чека пристанак';
+
+  @override
+  String get staffConsentDeclined => 'Одбио је имејлове';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara их прво имејлом пита да ли желе подсетнике. Ништа друго се не шаље док не пристану.';
+
+  @override
+  String get inboxTitle => 'Прослеђени имејлови';
+
+  @override
+  String get inboxTileSubtitle => 'Проследите имејл о обнови и Vaultara проналази датум истека';
+
+  @override
+  String get inboxAddressTitle => 'Ваша адреса за прослеђивање';
+
+  @override
+  String get inboxAddressBody => 'На ову адресу проследите имејлове о обновама, лиценцама или полисама. Vaultara их чита и предлаже запис који проверите.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Читају се само имејлови прослеђени са $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Узми нову адресу';
+
+  @override
+  String get inboxNewAddressBody => 'Тренутна адреса одмах престаје да ради. Користите ово ако је зна неко други.';
+
+  @override
+  String get inboxEmpty => 'Овде још нема ничега. Прослеђени имејлови остају овде 30 дана.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Истиче $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Датум истека није пронађен';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Прилози се не читају, само текст имејла.';
+
+  @override
+  String get inboxError => 'Прослеђене имејлове није било могуће учитати. Покушајте касније.';
+
+  @override
+  String get backupTitle => 'Резервна копија';
+
+  @override
+  String get backupTileSubtitle => 'Шифрована копија на вашем Google Drive-у сваког месеца';
+
+  @override
+  String get backupIntro => 'Једном месечно Vaultara чува шифровану копију ваших записа на вашем Google Drive-у. Отвара је само лозинка резервне копије. Vaultara никада не види ту лозинку, па ако је заборавите, копија не може да се отвори.';
+
+  @override
+  String get backupNever => 'Још нема резервне копије';
+
+  @override
+  String backupLast(String date) {
+    return 'Последња резервна копија: $date';
+  }
+
+  @override
+  String get backupAttention => 'Последња аутоматска резервна копија није стигла до Google Drive-а. Додирните Направи копију сада.';
+
+  @override
+  String get backupTurnOn => 'Укључи резервне копије';
+
+  @override
+  String get backupNow => 'Направи копију сада';
+
+  @override
+  String get backupDone => 'Резервна копија је сачувана на Google Drive-у.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara треба приступ Google Drive-у да би сачувала копију.';
+
+  @override
+  String get backupFailed => 'Прављење копије није успело. Покушајте касније.';
+
+  @override
+  String get backupNoBackups => 'На вашем Google Drive-у још нема резервних копија.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Враћено ставки: $count. Оно што сте већ имали остало је какво је било.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Та лозинка не отвара ову копију.';
+
+  @override
+  String get backupPasswordTitle => 'Изаберите лозинку резервне копије';
+
+  @override
+  String get backupPasswordBody => 'Користите најмање 10 знакова и чувајте је на сигурном. Без ње копија не може да се отвори.';
+
+  @override
+  String get backupPasswordAgain => 'Лозинка поново';
+
+  @override
+  String get backupPasswordShort => 'Користите најмање 10 знакова.';
+
+  @override
+  String get backupPasswordMismatch => 'Лозинке се не поклапају.';
+
+  @override
+  String get passkeysTitle => 'Приступни кључеви';
+
+  @override
+  String get passkeysTileSubtitle => 'Пријавите се отиском прста, лицем или закључавањем екрана';
+
+  @override
+  String get passkeysIntro => 'Приступним кључем се пријављујете отиском прста, лицем или закључавањем екрана уместо лозинком. Остаје на вашем телефону или у менаџеру лозинки и ради само са Ваултаром.';
+
+  @override
+  String get passkeysNone => 'Још нема приступних кључева.';
+
+  @override
+  String get passkeyAdd => 'Додај приступни кључ';
+
+  @override
+  String get passkeyAdded => 'Приступни кључ је додат.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Додато $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Није успело. Покушајте поново.';
+
+  @override
+  String get passkeyRemoveTitle => 'Уклонити овај приступни кључ?';
+
+  @override
+  String get passkeyRemoveBody => 'Њиме више нећете моћи да се пријавите. И даље можете да се пријавите као пре.';
+
+  @override
+  String get passkeySignIn => 'Пријава приступним кључем';
+
+  @override
+  String get passkeyNotRecognised => 'Овај приступни кључ није повезан ни са једним Vaultara налогом.';
+
+  @override
+  String get passkeyUnsupported => 'Приступни кључеви не могу да се користе на овом телефону.';
+
+  @override
+  String get passkeyTooMany => 'Превише покушаја. Сачекајте мало и покушајте поново.';
 }
 
 /// The translations for Serbian, using the Cyrillic script (`sr_Cyrl`).
@@ -22129,6 +22283,160 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
 
   @override
   String get supportShotUnusable => 'Тај снимак не може да се користи. Покушајте са другим или пошаљите без.';
+
+  @override
+  String get staffConsentWaiting => 'Чека пристанак';
+
+  @override
+  String get staffConsentDeclined => 'Одбио је имејлове';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara их прво имејлом пита да ли желе подсетнике. Ништа друго се не шаље док не пристану.';
+
+  @override
+  String get inboxTitle => 'Прослеђени имејлови';
+
+  @override
+  String get inboxTileSubtitle => 'Проследите имејл о обнови и Vaultara проналази датум истека';
+
+  @override
+  String get inboxAddressTitle => 'Ваша адреса за прослеђивање';
+
+  @override
+  String get inboxAddressBody => 'На ову адресу проследите имејлове о обновама, лиценцама или полисама. Vaultara их чита и предлаже запис који проверите.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Читају се само имејлови прослеђени са $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Узми нову адресу';
+
+  @override
+  String get inboxNewAddressBody => 'Тренутна адреса одмах престаје да ради. Користите ово ако је зна неко други.';
+
+  @override
+  String get inboxEmpty => 'Овде још нема ничега. Прослеђени имејлови остају овде 30 дана.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Истиче $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Датум истека није пронађен';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Прилози се не читају, само текст имејла.';
+
+  @override
+  String get inboxError => 'Прослеђене имејлове није било могуће учитати. Покушајте касније.';
+
+  @override
+  String get backupTitle => 'Резервна копија';
+
+  @override
+  String get backupTileSubtitle => 'Шифрована копија на вашем Google Drive-у сваког месеца';
+
+  @override
+  String get backupIntro => 'Једном месечно Vaultara чува шифровану копију ваших записа на вашем Google Drive-у. Отвара је само лозинка резервне копије. Vaultara никада не види ту лозинку, па ако је заборавите, копија не може да се отвори.';
+
+  @override
+  String get backupNever => 'Још нема резервне копије';
+
+  @override
+  String backupLast(String date) {
+    return 'Последња резервна копија: $date';
+  }
+
+  @override
+  String get backupAttention => 'Последња аутоматска резервна копија није стигла до Google Drive-а. Додирните Направи копију сада.';
+
+  @override
+  String get backupTurnOn => 'Укључи резервне копије';
+
+  @override
+  String get backupNow => 'Направи копију сада';
+
+  @override
+  String get backupDone => 'Резервна копија је сачувана на Google Drive-у.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara треба приступ Google Drive-у да би сачувала копију.';
+
+  @override
+  String get backupFailed => 'Прављење копије није успело. Покушајте касније.';
+
+  @override
+  String get backupNoBackups => 'На вашем Google Drive-у још нема резервних копија.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Враћено ставки: $count. Оно што сте већ имали остало је какво је било.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Та лозинка не отвара ову копију.';
+
+  @override
+  String get backupPasswordTitle => 'Изаберите лозинку резервне копије';
+
+  @override
+  String get backupPasswordBody => 'Користите најмање 10 знакова и чувајте је на сигурном. Без ње копија не може да се отвори.';
+
+  @override
+  String get backupPasswordAgain => 'Лозинка поново';
+
+  @override
+  String get backupPasswordShort => 'Користите најмање 10 знакова.';
+
+  @override
+  String get backupPasswordMismatch => 'Лозинке се не поклапају.';
+
+  @override
+  String get passkeysTitle => 'Приступни кључеви';
+
+  @override
+  String get passkeysTileSubtitle => 'Пријавите се отиском прста, лицем или закључавањем екрана';
+
+  @override
+  String get passkeysIntro => 'Приступним кључем се пријављујете отиском прста, лицем или закључавањем екрана уместо лозинком. Остаје на вашем телефону или у менаџеру лозинки и ради само са Ваултаром.';
+
+  @override
+  String get passkeysNone => 'Још нема приступних кључева.';
+
+  @override
+  String get passkeyAdd => 'Додај приступни кључ';
+
+  @override
+  String get passkeyAdded => 'Приступни кључ је додат.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Додато $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Није успело. Покушајте поново.';
+
+  @override
+  String get passkeyRemoveTitle => 'Уклонити овај приступни кључ?';
+
+  @override
+  String get passkeyRemoveBody => 'Њиме више нећете моћи да се пријавите. И даље можете да се пријавите као пре.';
+
+  @override
+  String get passkeySignIn => 'Пријава приступним кључем';
+
+  @override
+  String get passkeyNotRecognised => 'Овај приступни кључ није повезан ни са једним Vaultara налогом.';
+
+  @override
+  String get passkeyUnsupported => 'Приступни кључеви не могу да се користе на овом телефону.';
+
+  @override
+  String get passkeyTooMany => 'Превише покушаја. Сачекајте мало и покушајте поново.';
 }
 
 /// The translations for Serbian, using the Latin script (`sr_Latn`).
@@ -33188,4 +33496,158 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
 
   @override
   String get supportShotUnusable => 'Taj snimak ne može da se koristi. Pokušajte sa drugim ili pošaljite bez.';
+
+  @override
+  String get staffConsentWaiting => 'Čeka pristanak';
+
+  @override
+  String get staffConsentDeclined => 'Odbio je imejlove';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara ih prvo imejlom pita da li žele podsetnike. Ništa drugo se ne šalje dok ne pristanu.';
+
+  @override
+  String get inboxTitle => 'Prosleđeni imejlovi';
+
+  @override
+  String get inboxTileSubtitle => 'Prosledite imejl o obnovi i Vaultara pronalazi datum isteka';
+
+  @override
+  String get inboxAddressTitle => 'Vaša adresa za prosleđivanje';
+
+  @override
+  String get inboxAddressBody => 'Na ovu adresu prosledite imejlove o obnovama, licencama ili polisama. Vaultara ih čita i predlaže zapis koji proverite.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Čitaju se samo imejlovi prosleđeni sa $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Uzmi novu adresu';
+
+  @override
+  String get inboxNewAddressBody => 'Trenutna adresa odmah prestaje da radi. Koristite ovo ako je zna neko drugi.';
+
+  @override
+  String get inboxEmpty => 'Ovde još nema ničega. Prosleđeni imejlovi ostaju ovde 30 dana.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Ističe $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Datum isteka nije pronađen';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Prilozi se ne čitaju, samo tekst imejla.';
+
+  @override
+  String get inboxError => 'Prosleđene imejlove nije bilo moguće učitati. Pokušajte kasnije.';
+
+  @override
+  String get backupTitle => 'Rezervna kopija';
+
+  @override
+  String get backupTileSubtitle => 'Šifrovana kopija na vašem Google Drive-u svakog meseca';
+
+  @override
+  String get backupIntro => 'Jednom mesečno Vaultara čuva šifrovanu kopiju vaših zapisa na vašem Google Drive-u. Otvara je samo lozinka rezervne kopije. Vaultara nikada ne vidi tu lozinku, pa ako je zaboravite, kopija ne može da se otvori.';
+
+  @override
+  String get backupNever => 'Još nema rezervne kopije';
+
+  @override
+  String backupLast(String date) {
+    return 'Poslednja rezervna kopija: $date';
+  }
+
+  @override
+  String get backupAttention => 'Poslednja automatska rezervna kopija nije stigla do Google Drive-a. Dodirnite Napravi kopiju sada.';
+
+  @override
+  String get backupTurnOn => 'Uključi rezervne kopije';
+
+  @override
+  String get backupNow => 'Napravi kopiju sada';
+
+  @override
+  String get backupDone => 'Rezervna kopija je sačuvana na Google Drive-u.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara treba pristup Google Drive-u da bi sačuvala kopiju.';
+
+  @override
+  String get backupFailed => 'Pravljenje kopije nije uspelo. Pokušajte kasnije.';
+
+  @override
+  String get backupNoBackups => 'Na vašem Google Drive-u još nema rezervnih kopija.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Vraćeno stavki: $count. Ono što ste već imali ostalo je kakvo je bilo.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ta lozinka ne otvara ovu kopiju.';
+
+  @override
+  String get backupPasswordTitle => 'Izaberite lozinku rezervne kopije';
+
+  @override
+  String get backupPasswordBody => 'Koristite najmanje 10 znakova i čuvajte je na sigurnom. Bez nje kopija ne može da se otvori.';
+
+  @override
+  String get backupPasswordAgain => 'Lozinka ponovo';
+
+  @override
+  String get backupPasswordShort => 'Koristite najmanje 10 znakova.';
+
+  @override
+  String get backupPasswordMismatch => 'Lozinke se ne poklapaju.';
+
+  @override
+  String get passkeysTitle => 'Pristupni ključevi';
+
+  @override
+  String get passkeysTileSubtitle => 'Prijavite se otiskom prsta, licem ili zaključavanjem ekrana';
+
+  @override
+  String get passkeysIntro => 'Pristupnim ključem se prijavljujete otiskom prsta, licem ili zaključavanjem ekrana umesto lozinkom. Ostaje na vašem telefonu ili u menadžeru lozinki i radi samo sa Vaultarom.';
+
+  @override
+  String get passkeysNone => 'Još nema pristupnih ključeva.';
+
+  @override
+  String get passkeyAdd => 'Dodaj pristupni ključ';
+
+  @override
+  String get passkeyAdded => 'Pristupni ključ je dodat.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Dodato $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nije uspelo. Pokušajte ponovo.';
+
+  @override
+  String get passkeyRemoveTitle => 'Ukloniti ovaj pristupni ključ?';
+
+  @override
+  String get passkeyRemoveBody => 'Njime više nećete moći da se prijavite. I dalje možete da se prijavite kao pre.';
+
+  @override
+  String get passkeySignIn => 'Prijava pristupnim ključem';
+
+  @override
+  String get passkeyNotRecognised => 'Ovaj pristupni ključ nije povezan ni sa jednim Vaultara nalogom.';
+
+  @override
+  String get passkeyUnsupported => 'Pristupni ključevi ne mogu da se koriste na ovom telefonu.';
+
+  @override
+  String get passkeyTooMany => 'Previše pokušaja. Sačekajte malo i pokušajte ponovo.';
 }

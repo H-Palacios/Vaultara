@@ -10912,4 +10912,158 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Tangkapan layar itu tidak bisa dipakai. Coba yang lain, atau kirim tanpa.';
+
+  @override
+  String get staffConsentWaiting => 'Menunggu persetujuannya';
+
+  @override
+  String get staffConsentDeclined => 'Menolak email';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara lebih dulu mengirim email untuk menanyakan apakah mereka mau pengingat. Tidak ada yang lain dikirim sampai mereka setuju.';
+
+  @override
+  String get inboxTitle => 'Email yang diteruskan';
+
+  @override
+  String get inboxTileSubtitle => 'Teruskan email perpanjangan dan Vaultara menemukan tanggal kedaluwarsanya';
+
+  @override
+  String get inboxAddressTitle => 'Alamat penerusan Anda';
+
+  @override
+  String get inboxAddressBody => 'Teruskan email tentang perpanjangan, lisensi, atau polis ke alamat ini. Vaultara membacanya dan menyarankan catatan untuk Anda periksa.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Hanya email yang diteruskan dari $email yang dibaca.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Dapatkan alamat baru';
+
+  @override
+  String get inboxNewAddressBody => 'Alamat Anda saat ini langsung berhenti bekerja. Gunakan ini jika orang lain mengetahuinya.';
+
+  @override
+  String get inboxEmpty => 'Belum ada apa-apa di sini. Email yang diteruskan tersimpan di sini selama 30 hari.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Kedaluwarsa $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Tanggal kedaluwarsa tidak ditemukan';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Lampiran tidak dibaca, hanya teks email.';
+
+  @override
+  String get inboxError => 'Email yang diteruskan tidak dapat dimuat. Coba lagi nanti.';
+
+  @override
+  String get backupTitle => 'Cadangan';
+
+  @override
+  String get backupTileSubtitle => 'Salinan terenkripsi di Google Drive Anda, setiap bulan';
+
+  @override
+  String get backupIntro => 'Sebulan sekali, Vaultara menyimpan salinan terenkripsi catatan Anda di Google Drive milik Anda sendiri. Hanya kata sandi cadangan Anda yang bisa membukanya. Vaultara tidak pernah melihat kata sandi itu, jadi jika Anda lupa, cadangan tidak bisa dibuka.';
+
+  @override
+  String get backupNever => 'Belum ada cadangan';
+
+  @override
+  String backupLast(String date) {
+    return 'Cadangan terakhir: $date';
+  }
+
+  @override
+  String get backupAttention => 'Cadangan otomatis terakhir tidak sampai ke Google Drive. Ketuk Cadangkan sekarang.';
+
+  @override
+  String get backupTurnOn => 'Aktifkan cadangan';
+
+  @override
+  String get backupNow => 'Cadangkan sekarang';
+
+  @override
+  String get backupDone => 'Cadangan disimpan di Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara memerlukan akses ke Google Drive untuk menyimpan cadangan.';
+
+  @override
+  String get backupFailed => 'Pencadangan tidak berhasil. Coba lagi nanti.';
+
+  @override
+  String get backupNoBackups => 'Belum ada cadangan di Google Drive Anda.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count item dipulihkan. Yang sudah Anda miliki dibiarkan seperti semula.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Kata sandi itu tidak membuka cadangan ini.';
+
+  @override
+  String get backupPasswordTitle => 'Pilih kata sandi cadangan';
+
+  @override
+  String get backupPasswordBody => 'Gunakan minimal 10 karakter dan simpan di tempat yang aman. Tanpanya, cadangan tidak bisa dibuka.';
+
+  @override
+  String get backupPasswordAgain => 'Kata sandi lagi';
+
+  @override
+  String get backupPasswordShort => 'Gunakan minimal 10 karakter.';
+
+  @override
+  String get backupPasswordMismatch => 'Kata sandi tidak cocok.';
+
+  @override
+  String get passkeysTitle => 'Kunci sandi';
+
+  @override
+  String get passkeysTileSubtitle => 'Masuk dengan sidik jari, wajah, atau kunci layar';
+
+  @override
+  String get passkeysIntro => 'Kunci sandi memungkinkan Anda masuk dengan sidik jari, wajah, atau kunci layar, bukan kata sandi. Kunci ini tetap di ponsel atau pengelola kata sandi Anda dan hanya berfungsi dengan Vaultara.';
+
+  @override
+  String get passkeysNone => 'Belum ada kunci sandi.';
+
+  @override
+  String get passkeyAdd => 'Tambahkan kunci sandi';
+
+  @override
+  String get passkeyAdded => 'Kunci sandi ditambahkan.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Ditambahkan $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Tidak berhasil. Coba lagi.';
+
+  @override
+  String get passkeyRemoveTitle => 'Hapus kunci sandi ini?';
+
+  @override
+  String get passkeyRemoveBody => 'Anda tidak bisa masuk dengannya lagi. Anda tetap bisa masuk seperti sebelumnya.';
+
+  @override
+  String get passkeySignIn => 'Masuk dengan kunci sandi';
+
+  @override
+  String get passkeyNotRecognised => 'Kunci sandi ini tidak terhubung ke akun Vaultara mana pun.';
+
+  @override
+  String get passkeyUnsupported => 'Kunci sandi tidak dapat digunakan di ponsel ini.';
+
+  @override
+  String get passkeyTooMany => 'Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi.';
 }

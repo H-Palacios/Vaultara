@@ -10986,4 +10986,158 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Dieser Screenshot kann nicht verwendet werden. Versuche einen anderen oder sende ohne.';
+
+  @override
+  String get staffConsentWaiting => 'Wartet auf Zustimmung';
+
+  @override
+  String get staffConsentDeclined => 'Hat E-Mails abgelehnt';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara fragt die Person zuerst per E-Mail, ob sie Erinnerungen möchte. Bis sie zustimmt, wird nichts anderes gesendet.';
+
+  @override
+  String get inboxTitle => 'Weitergeleitete E-Mails';
+
+  @override
+  String get inboxTileSubtitle => 'Leite eine Verlängerungs-E-Mail weiter und Vaultara findet das Ablaufdatum';
+
+  @override
+  String get inboxAddressTitle => 'Deine Weiterleitungsadresse';
+
+  @override
+  String get inboxAddressBody => 'Leite E-Mails zu Verlängerungen, Lizenzen oder Policen an diese Adresse weiter. Vaultara liest sie und schlägt einen Eintrag vor, den du prüfst.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Nur von $email weitergeleitete E-Mails werden gelesen.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Neue Adresse holen';
+
+  @override
+  String get inboxNewAddressBody => 'Deine aktuelle Adresse funktioniert sofort nicht mehr. Nutze das, wenn jemand anderes sie kennt.';
+
+  @override
+  String get inboxEmpty => 'Noch nichts hier. Weitergeleitete E-Mails bleiben 30 Tage hier.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Läuft ab am $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Kein Ablaufdatum gefunden';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Anhänge werden nicht gelesen, nur der Text der E-Mail.';
+
+  @override
+  String get inboxError => 'Deine weitergeleiteten E-Mails konnten nicht geladen werden. Versuche es später noch einmal.';
+
+  @override
+  String get backupTitle => 'Sicherung';
+
+  @override
+  String get backupTileSubtitle => 'Eine verschlüsselte Kopie in deinem Google Drive, jeden Monat';
+
+  @override
+  String get backupIntro => 'Einmal im Monat speichert Vaultara eine verschlüsselte Kopie deiner Einträge in deinem eigenen Google Drive. Nur dein Sicherungspasswort öffnet sie. Vaultara sieht dieses Passwort nie. Wenn du es vergisst, lässt sich die Sicherung nicht öffnen.';
+
+  @override
+  String get backupNever => 'Noch keine Sicherung';
+
+  @override
+  String backupLast(String date) {
+    return 'Letzte Sicherung: $date';
+  }
+
+  @override
+  String get backupAttention => 'Die letzte automatische Sicherung konnte Google Drive nicht erreichen. Tippe auf Jetzt sichern.';
+
+  @override
+  String get backupTurnOn => 'Sicherung einschalten';
+
+  @override
+  String get backupNow => 'Jetzt sichern';
+
+  @override
+  String get backupDone => 'Sicherung in Google Drive gespeichert.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara braucht Zugriff auf Google Drive, um die Sicherung zu speichern.';
+
+  @override
+  String get backupFailed => 'Die Sicherung hat nicht funktioniert. Versuche es später noch einmal.';
+
+  @override
+  String get backupNoBackups => 'In deinem Google Drive gibt es noch keine Sicherungen.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count Elemente wiederhergestellt. Was du schon hattest, blieb unverändert.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Dieses Passwort öffnet diese Sicherung nicht.';
+
+  @override
+  String get backupPasswordTitle => 'Sicherungspasswort wählen';
+
+  @override
+  String get backupPasswordBody => 'Nutze mindestens 10 Zeichen und bewahre es sicher auf. Ohne es lässt sich die Sicherung nicht öffnen.';
+
+  @override
+  String get backupPasswordAgain => 'Passwort wiederholen';
+
+  @override
+  String get backupPasswordShort => 'Nutze mindestens 10 Zeichen.';
+
+  @override
+  String get backupPasswordMismatch => 'Die Passwörter stimmen nicht überein.';
+
+  @override
+  String get passkeysTitle => 'Passkeys';
+
+  @override
+  String get passkeysTileSubtitle => 'Mit Fingerabdruck, Gesicht oder Displaysperre anmelden';
+
+  @override
+  String get passkeysIntro => 'Mit einem Passkey meldest du dich mit Fingerabdruck, Gesicht oder Displaysperre an statt mit einem Passwort. Er bleibt auf deinem Handy oder in deinem Passwortmanager und funktioniert nur mit Vaultara.';
+
+  @override
+  String get passkeysNone => 'Noch keine Passkeys.';
+
+  @override
+  String get passkeyAdd => 'Passkey hinzufügen';
+
+  @override
+  String get passkeyAdded => 'Passkey hinzugefügt.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Hinzugefügt am $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Das hat nicht geklappt. Versuche es noch einmal.';
+
+  @override
+  String get passkeyRemoveTitle => 'Diesen Passkey entfernen?';
+
+  @override
+  String get passkeyRemoveBody => 'Du kannst dich dann nicht mehr damit anmelden. Anmelden wie bisher geht weiterhin.';
+
+  @override
+  String get passkeySignIn => 'Mit Passkey anmelden';
+
+  @override
+  String get passkeyNotRecognised => 'Dieser Passkey gehört zu keinem Vaultara-Konto.';
+
+  @override
+  String get passkeyUnsupported => 'Passkeys funktionieren auf diesem Handy nicht.';
+
+  @override
+  String get passkeyTooMany => 'Zu viele Versuche. Warte eine Weile und versuche es noch einmal.';
 }

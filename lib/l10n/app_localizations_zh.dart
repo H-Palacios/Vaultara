@@ -10917,6 +10917,160 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get supportShotUnusable => '这张截图无法使用。请换一张，或不加截图发送。';
+
+  @override
+  String get staffConsentWaiting => '等待对方同意';
+
+  @override
+  String get staffConsentDeclined => '已拒绝邮件';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara 会先发邮件询问对方是否需要提醒。对方同意之前不会发送其他内容。';
+
+  @override
+  String get inboxTitle => '转发的邮件';
+
+  @override
+  String get inboxTileSubtitle => '转发续期邮件，Vaultara 会找出到期日期';
+
+  @override
+  String get inboxAddressTitle => '你的转发地址';
+
+  @override
+  String get inboxAddressBody => '把关于续期、执照或保单的邮件转发到这个地址。Vaultara 会读取并建议一条记录供你核对。';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '只读取从 $email 转发的邮件。';
+  }
+
+  @override
+  String get inboxNewAddress => '获取新地址';
+
+  @override
+  String get inboxNewAddressBody => '当前地址会立即停用。如果有其他人知道它，请使用此项。';
+
+  @override
+  String get inboxEmpty => '这里还没有内容。转发的邮件会在这里保留 30 天。';
+
+  @override
+  String inboxExpires(String date) {
+    return '$date 到期';
+  }
+
+  @override
+  String get inboxNoDate => '未找到到期日期';
+
+  @override
+  String get inboxAttachmentsNotRead => '不读取附件，只读取邮件正文。';
+
+  @override
+  String get inboxError => '无法加载转发的邮件。请稍后再试。';
+
+  @override
+  String get backupTitle => '备份';
+
+  @override
+  String get backupTileSubtitle => '每月在你的 Google Drive 中保存一份加密副本';
+
+  @override
+  String get backupIntro => 'Vaultara 每月一次将你的记录加密后保存到你自己的 Google Drive。只有你的备份密码能打开它。Vaultara 从不知道这个密码，所以如果你忘了它，备份就无法打开。';
+
+  @override
+  String get backupNever => '还没有备份';
+
+  @override
+  String backupLast(String date) {
+    return '上次备份：$date';
+  }
+
+  @override
+  String get backupAttention => '上次自动备份未能到达 Google Drive。请点按“立即备份”。';
+
+  @override
+  String get backupTurnOn => '开启备份';
+
+  @override
+  String get backupNow => '立即备份';
+
+  @override
+  String get backupDone => '备份已保存到 Google Drive。';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara 需要访问 Google Drive 才能保存备份。';
+
+  @override
+  String get backupFailed => '备份失败。请稍后再试。';
+
+  @override
+  String get backupNoBackups => '你的 Google Drive 中还没有备份。';
+
+  @override
+  String backupRestored(String count) {
+    return '已恢复 $count 项。已有的内容保持不变。';
+  }
+
+  @override
+  String get backupWrongPassword => '这个密码打不开此备份。';
+
+  @override
+  String get backupPasswordTitle => '设置备份密码';
+
+  @override
+  String get backupPasswordBody => '至少使用 10 个字符，并保存在安全的地方。没有它就无法打开备份。';
+
+  @override
+  String get backupPasswordAgain => '再次输入密码';
+
+  @override
+  String get backupPasswordShort => '至少使用 10 个字符。';
+
+  @override
+  String get backupPasswordMismatch => '两次输入的密码不一致。';
+
+  @override
+  String get passkeysTitle => '通行密钥';
+
+  @override
+  String get passkeysTileSubtitle => '用指纹、面容或屏幕锁登录';
+
+  @override
+  String get passkeysIntro => '通行密钥让你可以用指纹、面容或屏幕锁代替密码登录。它保存在你的手机或密码管理器中，只能用于 Vaultara。';
+
+  @override
+  String get passkeysNone => '还没有通行密钥。';
+
+  @override
+  String get passkeyAdd => '添加通行密钥';
+
+  @override
+  String get passkeyAdded => '已添加通行密钥。';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '添加于 $date';
+  }
+
+  @override
+  String get passkeyAddFailed => '没有成功。请重试。';
+
+  @override
+  String get passkeyRemoveTitle => '移除此通行密钥？';
+
+  @override
+  String get passkeyRemoveBody => '你将无法再用它登录。你仍可以用原来的方式登录。';
+
+  @override
+  String get passkeySignIn => '使用通行密钥登录';
+
+  @override
+  String get passkeyNotRecognised => '此通行密钥未关联任何 Vaultara 账户。';
+
+  @override
+  String get passkeyUnsupported => '此手机无法使用通行密钥。';
+
+  @override
+  String get passkeyTooMany => '尝试次数过多。请稍等后再试。';
 }
 
 /// The translations for Chinese, as used in China (`zh_CN`).
@@ -21820,6 +21974,160 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
 
   @override
   String get supportShotUnusable => '这张截图无法使用。请换一张，或不加截图发送。';
+
+  @override
+  String get staffConsentWaiting => '等待对方同意';
+
+  @override
+  String get staffConsentDeclined => '已拒绝邮件';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara 会先发邮件询问对方是否需要提醒。对方同意之前不会发送其他内容。';
+
+  @override
+  String get inboxTitle => '转发的邮件';
+
+  @override
+  String get inboxTileSubtitle => '转发续期邮件，Vaultara 会找出到期日期';
+
+  @override
+  String get inboxAddressTitle => '你的转发地址';
+
+  @override
+  String get inboxAddressBody => '把关于续期、执照或保单的邮件转发到这个地址。Vaultara 会读取并建议一条记录供你核对。';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '只读取从 $email 转发的邮件。';
+  }
+
+  @override
+  String get inboxNewAddress => '获取新地址';
+
+  @override
+  String get inboxNewAddressBody => '当前地址会立即停用。如果有其他人知道它，请使用此项。';
+
+  @override
+  String get inboxEmpty => '这里还没有内容。转发的邮件会在这里保留 30 天。';
+
+  @override
+  String inboxExpires(String date) {
+    return '$date 到期';
+  }
+
+  @override
+  String get inboxNoDate => '未找到到期日期';
+
+  @override
+  String get inboxAttachmentsNotRead => '不读取附件，只读取邮件正文。';
+
+  @override
+  String get inboxError => '无法加载转发的邮件。请稍后再试。';
+
+  @override
+  String get backupTitle => '备份';
+
+  @override
+  String get backupTileSubtitle => '每月在你的 Google Drive 中保存一份加密副本';
+
+  @override
+  String get backupIntro => 'Vaultara 每月一次将你的记录加密后保存到你自己的 Google Drive。只有你的备份密码能打开它。Vaultara 从不知道这个密码，所以如果你忘了它，备份就无法打开。';
+
+  @override
+  String get backupNever => '还没有备份';
+
+  @override
+  String backupLast(String date) {
+    return '上次备份：$date';
+  }
+
+  @override
+  String get backupAttention => '上次自动备份未能到达 Google Drive。请点按“立即备份”。';
+
+  @override
+  String get backupTurnOn => '开启备份';
+
+  @override
+  String get backupNow => '立即备份';
+
+  @override
+  String get backupDone => '备份已保存到 Google Drive。';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara 需要访问 Google Drive 才能保存备份。';
+
+  @override
+  String get backupFailed => '备份失败。请稍后再试。';
+
+  @override
+  String get backupNoBackups => '你的 Google Drive 中还没有备份。';
+
+  @override
+  String backupRestored(String count) {
+    return '已恢复 $count 项。已有的内容保持不变。';
+  }
+
+  @override
+  String get backupWrongPassword => '这个密码打不开此备份。';
+
+  @override
+  String get backupPasswordTitle => '设置备份密码';
+
+  @override
+  String get backupPasswordBody => '至少使用 10 个字符，并保存在安全的地方。没有它就无法打开备份。';
+
+  @override
+  String get backupPasswordAgain => '再次输入密码';
+
+  @override
+  String get backupPasswordShort => '至少使用 10 个字符。';
+
+  @override
+  String get backupPasswordMismatch => '两次输入的密码不一致。';
+
+  @override
+  String get passkeysTitle => '通行密钥';
+
+  @override
+  String get passkeysTileSubtitle => '用指纹、面容或屏幕锁登录';
+
+  @override
+  String get passkeysIntro => '通行密钥让你可以用指纹、面容或屏幕锁代替密码登录。它保存在你的手机或密码管理器中，只能用于 Vaultara。';
+
+  @override
+  String get passkeysNone => '还没有通行密钥。';
+
+  @override
+  String get passkeyAdd => '添加通行密钥';
+
+  @override
+  String get passkeyAdded => '已添加通行密钥。';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '添加于 $date';
+  }
+
+  @override
+  String get passkeyAddFailed => '没有成功。请重试。';
+
+  @override
+  String get passkeyRemoveTitle => '移除此通行密钥？';
+
+  @override
+  String get passkeyRemoveBody => '你将无法再用它登录。你仍可以用原来的方式登录。';
+
+  @override
+  String get passkeySignIn => '使用通行密钥登录';
+
+  @override
+  String get passkeyNotRecognised => '此通行密钥未关联任何 Vaultara 账户。';
+
+  @override
+  String get passkeyUnsupported => '此手机无法使用通行密钥。';
+
+  @override
+  String get passkeyTooMany => '尝试次数过多。请稍等后再试。';
 }
 
 /// The translations for Chinese, as used in Taiwan (`zh_TW`).
@@ -32723,4 +33031,158 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get supportShotUnusable => '這張截圖無法使用。請換一張，或不加截圖傳送。';
+
+  @override
+  String get staffConsentWaiting => '等待對方同意';
+
+  @override
+  String get staffConsentDeclined => '已拒絕郵件';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara 會先寄信詢問對方是否需要提醒。對方同意之前不會寄送其他內容。';
+
+  @override
+  String get inboxTitle => '轉寄的郵件';
+
+  @override
+  String get inboxTileSubtitle => '轉寄續約郵件，Vaultara 會找出到期日';
+
+  @override
+  String get inboxAddressTitle => '你的轉寄地址';
+
+  @override
+  String get inboxAddressBody => '把關於續約、執照或保單的郵件轉寄到這個地址。Vaultara 會讀取並建議一筆記錄供你核對。';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '只讀取從 $email 轉寄的郵件。';
+  }
+
+  @override
+  String get inboxNewAddress => '取得新地址';
+
+  @override
+  String get inboxNewAddressBody => '目前的地址會立即停用。如果有其他人知道它，請使用此項。';
+
+  @override
+  String get inboxEmpty => '這裡還沒有內容。轉寄的郵件會在這裡保留 30 天。';
+
+  @override
+  String inboxExpires(String date) {
+    return '$date 到期';
+  }
+
+  @override
+  String get inboxNoDate => '找不到到期日';
+
+  @override
+  String get inboxAttachmentsNotRead => '不讀取附件，只讀取郵件內文。';
+
+  @override
+  String get inboxError => '無法載入轉寄的郵件。請稍後再試。';
+
+  @override
+  String get backupTitle => '備份';
+
+  @override
+  String get backupTileSubtitle => '每月在你的 Google Drive 中保存一份加密副本';
+
+  @override
+  String get backupIntro => 'Vaultara 每月一次將你的記錄加密後保存到你自己的 Google Drive。只有你的備份密碼能開啟它。Vaultara 從不知道這個密碼，所以如果你忘了它，備份就無法開啟。';
+
+  @override
+  String get backupNever => '還沒有備份';
+
+  @override
+  String backupLast(String date) {
+    return '上次備份：$date';
+  }
+
+  @override
+  String get backupAttention => '上次自動備份未能送達 Google Drive。請點按「立即備份」。';
+
+  @override
+  String get backupTurnOn => '開啟備份';
+
+  @override
+  String get backupNow => '立即備份';
+
+  @override
+  String get backupDone => '備份已保存到 Google Drive。';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara 需要存取 Google Drive 才能保存備份。';
+
+  @override
+  String get backupFailed => '備份失敗。請稍後再試。';
+
+  @override
+  String get backupNoBackups => '你的 Google Drive 中還沒有備份。';
+
+  @override
+  String backupRestored(String count) {
+    return '已還原 $count 項。原有的內容保持不變。';
+  }
+
+  @override
+  String get backupWrongPassword => '這個密碼無法開啟此備份。';
+
+  @override
+  String get backupPasswordTitle => '設定備份密碼';
+
+  @override
+  String get backupPasswordBody => '至少使用 10 個字元，並存放在安全的地方。沒有它就無法開啟備份。';
+
+  @override
+  String get backupPasswordAgain => '再次輸入密碼';
+
+  @override
+  String get backupPasswordShort => '至少使用 10 個字元。';
+
+  @override
+  String get backupPasswordMismatch => '兩次輸入的密碼不一致。';
+
+  @override
+  String get passkeysTitle => '通行金鑰';
+
+  @override
+  String get passkeysTileSubtitle => '用指紋、臉孔或螢幕鎖定登入';
+
+  @override
+  String get passkeysIntro => '通行金鑰讓你可以用指紋、臉孔或螢幕鎖定代替密碼登入。它保存在你的手機或密碼管理工具中，只能用於 Vaultara。';
+
+  @override
+  String get passkeysNone => '還沒有通行金鑰。';
+
+  @override
+  String get passkeyAdd => '新增通行金鑰';
+
+  @override
+  String get passkeyAdded => '已新增通行金鑰。';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '新增於 $date';
+  }
+
+  @override
+  String get passkeyAddFailed => '沒有成功。請再試一次。';
+
+  @override
+  String get passkeyRemoveTitle => '移除此通行金鑰？';
+
+  @override
+  String get passkeyRemoveBody => '你將無法再用它登入。你仍可用原本的方式登入。';
+
+  @override
+  String get passkeySignIn => '使用通行金鑰登入';
+
+  @override
+  String get passkeyNotRecognised => '此通行金鑰未連結任何 Vaultara 帳戶。';
+
+  @override
+  String get passkeyUnsupported => '此手機無法使用通行金鑰。';
+
+  @override
+  String get passkeyTooMany => '嘗試次數過多。請稍候再試。';
 }

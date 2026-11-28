@@ -11142,4 +11142,158 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Túto snímku nemožno použiť. Skúste inú alebo odošlite bez.';
+
+  @override
+  String get staffConsentWaiting => 'Čaká na súhlas';
+
+  @override
+  String get staffConsentDeclined => 'Odmietol e-maily';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara sa ho najprv e-mailom spýta, či chce pripomienky. Nič iné sa nepošle, kým nesúhlasí.';
+
+  @override
+  String get inboxTitle => 'Preposlané e-maily';
+
+  @override
+  String get inboxTileSubtitle => 'Prepošlite e-mail o obnovení a Vaultara nájde dátum platnosti';
+
+  @override
+  String get inboxAddressTitle => 'Vaša adresa na preposielanie';
+
+  @override
+  String get inboxAddressBody => 'Preposielajte na túto adresu e-maily o obnoveniach, licenciách alebo poistkách. Vaultara ich prečíta a navrhne záznam na kontrolu.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Čítajú sa len e-maily preposlané z $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Získať novú adresu';
+
+  @override
+  String get inboxNewAddressBody => 'Súčasná adresa okamžite prestane fungovať. Použite to, ak ju pozná niekto iný.';
+
+  @override
+  String get inboxEmpty => 'Zatiaľ tu nič nie je. Preposlané e-maily tu zostávajú 30 dní.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Platnosť do $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Dátum platnosti sa nenašiel';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Prílohy sa nečítajú, len text e-mailu.';
+
+  @override
+  String get inboxError => 'Preposlané e-maily sa nepodarilo načítať. Skúste to neskôr.';
+
+  @override
+  String get backupTitle => 'Záloha';
+
+  @override
+  String get backupTileSubtitle => 'Šifrovaná kópia na vašom Google Drive každý mesiac';
+
+  @override
+  String get backupIntro => 'Raz za mesiac Vaultara uloží šifrovanú kópiu vašich záznamov do vášho Google Drive. Otvorí ju len vaše heslo zálohy. Vaultara toto heslo nikdy nevidí, takže ak ho zabudnete, zálohu nemožno otvoriť.';
+
+  @override
+  String get backupNever => 'Zatiaľ žiadna záloha';
+
+  @override
+  String backupLast(String date) {
+    return 'Posledná záloha: $date';
+  }
+
+  @override
+  String get backupAttention => 'Posledná automatická záloha sa nedostala na Google Drive. Ťuknite na Zálohovať teraz.';
+
+  @override
+  String get backupTurnOn => 'Zapnúť zálohovanie';
+
+  @override
+  String get backupNow => 'Zálohovať teraz';
+
+  @override
+  String get backupDone => 'Záloha uložená na Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara potrebuje prístup ku Google Drive, aby mohla zálohu uložiť.';
+
+  @override
+  String get backupFailed => 'Zálohovanie sa nepodarilo. Skúste to neskôr.';
+
+  @override
+  String get backupNoBackups => 'Na vašom Google Drive zatiaľ nie sú žiadne zálohy.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Obnovené položky: $count. Čo ste už mali, zostalo bez zmeny.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Toto heslo túto zálohu neotvorí.';
+
+  @override
+  String get backupPasswordTitle => 'Zvoľte heslo zálohy';
+
+  @override
+  String get backupPasswordBody => 'Použite aspoň 10 znakov a uložte ho na bezpečné miesto. Bez neho zálohu nemožno otvoriť.';
+
+  @override
+  String get backupPasswordAgain => 'Heslo znova';
+
+  @override
+  String get backupPasswordShort => 'Použite aspoň 10 znakov.';
+
+  @override
+  String get backupPasswordMismatch => 'Heslá sa nezhodujú.';
+
+  @override
+  String get passkeysTitle => 'Prístupové kľúče';
+
+  @override
+  String get passkeysTileSubtitle => 'Prihláste sa odtlačkom prsta, tvárou alebo zámkou obrazovky';
+
+  @override
+  String get passkeysIntro => 'Prístupový kľúč vám umožní prihlásiť sa odtlačkom prsta, tvárou alebo zámkou obrazovky namiesto hesla. Zostáva vo vašom telefóne alebo správcovi hesiel a funguje len s Vaultara.';
+
+  @override
+  String get passkeysNone => 'Zatiaľ žiadne prístupové kľúče.';
+
+  @override
+  String get passkeyAdd => 'Pridať prístupový kľúč';
+
+  @override
+  String get passkeyAdded => 'Prístupový kľúč pridaný.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Pridané $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nepodarilo sa. Skúste to znova.';
+
+  @override
+  String get passkeyRemoveTitle => 'Odstrániť tento prístupový kľúč?';
+
+  @override
+  String get passkeyRemoveBody => 'Už sa ním neprihlásite. Stále sa môžete prihlásiť ako predtým.';
+
+  @override
+  String get passkeySignIn => 'Prihlásiť sa prístupovým kľúčom';
+
+  @override
+  String get passkeyNotRecognised => 'Tento prístupový kľúč nie je prepojený so žiadnym účtom Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Na tomto telefóne nemožno prístupové kľúče používať.';
+
+  @override
+  String get passkeyTooMany => 'Príliš veľa pokusov. Chvíľu počkajte a skúste to znova.';
 }

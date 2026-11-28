@@ -10980,4 +10980,158 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'මෙම තිර රුව භාවිත කළ නොහැක. වෙනත් එකක් උත්සාහ කරන්න, නැතහොත් එය නැතිව යවන්න.';
+
+  @override
+  String get staffConsentWaiting => 'ඔවුන්ගේ කැමැත්ත එනතුරු';
+
+  @override
+  String get staffConsentDeclined => 'ඊමේල් ප්‍රතික්ෂේප කළා';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara මුලින්ම ඔවුන්ට ඊමේල් කර සිහිකැඳවීම් අවශ්‍යදැයි අසයි. ඔවුන් එකඟ වන තුරු වෙන කිසිවක් යවන්නේ නැත.';
+
+  @override
+  String get inboxTitle => 'ඉදිරියට යැවූ ඊමේල්';
+
+  @override
+  String get inboxTileSubtitle => 'අලුත් කිරීමේ ඊමේල් එකක් ඉදිරියට යවන්න, Vaultara කල් ඉකුත් වන දිනය සොයා ගනී';
+
+  @override
+  String get inboxAddressTitle => 'ඔබේ ඉදිරියට යැවීමේ ලිපිනය';
+
+  @override
+  String get inboxAddressBody => 'අලුත් කිරීම්, බලපත්‍ර හෝ ප්‍රතිපත්ති ගැන ඊමේල් මෙම ලිපිනයට ඉදිරියට යවන්න. Vaultara ඒවා කියවා පරීක්ෂා කිරීමට වාර්තාවක් යෝජනා කරයි.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email වෙතින් ඉදිරියට යැවූ ඊමේල් පමණක් කියවනු ලැබේ.';
+  }
+
+  @override
+  String get inboxNewAddress => 'නව ලිපිනයක් ගන්න';
+
+  @override
+  String get inboxNewAddressBody => 'ඔබේ වත්මන් ලිපිනය වහාම ක්‍රියා කිරීම නවතී. වෙනත් කෙනෙකු එය දන්නේ නම් මෙය භාවිත කරන්න.';
+
+  @override
+  String get inboxEmpty => 'මෙහි තවම කිසිවක් නැත. ඉදිරියට යැවූ ඊමේල් දින 30ක් මෙහි තිබේ.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'කල් ඉකුත් වන්නේ $date';
+  }
+
+  @override
+  String get inboxNoDate => 'කල් ඉකුත් වන දිනයක් හමු නොවීය';
+
+  @override
+  String get inboxAttachmentsNotRead => 'ඇමුණුම් කියවන්නේ නැත, ඊමේල් පෙළ පමණි.';
+
+  @override
+  String get inboxError => 'ඉදිරියට යැවූ ඊමේල් පූරණය කළ නොහැකි විය. පසුව නැවත උත්සාහ කරන්න.';
+
+  @override
+  String get backupTitle => 'උපස්ථය';
+
+  @override
+  String get backupTileSubtitle => 'සෑම මසකම ඔබේ Google Drive හි සංකේතනය කළ පිටපතක්';
+
+  @override
+  String get backupIntro => 'මසකට වරක් Vaultara ඔබේ වාර්තාවල සංකේතනය කළ පිටපතක් ඔබේම Google Drive හි සුරකියි. එය විවෘත කරන්නේ ඔබේ උපස්ථ මුරපදය පමණි. Vaultara කිසිදා එම මුරපදය නොදකී, එබැවින් ඔබට අමතක වුවහොත් උපස්ථය විවෘත කළ නොහැක.';
+
+  @override
+  String get backupNever => 'තවම උපස්ථයක් නැත';
+
+  @override
+  String backupLast(String date) {
+    return 'අවසන් උපස්ථය: $date';
+  }
+
+  @override
+  String get backupAttention => 'අවසන් ස්වයංක්‍රීය උපස්ථය Google Drive වෙත ළඟා නොවීය. දැන් උපස්ථ කරන්න තට්ටු කරන්න.';
+
+  @override
+  String get backupTurnOn => 'උපස්ථය සක්‍රිය කරන්න';
+
+  @override
+  String get backupNow => 'දැන් උපස්ථ කරන්න';
+
+  @override
+  String get backupDone => 'උපස්ථය Google Drive හි සුරකින ලදී.';
+
+  @override
+  String get backupDriveNeeded => 'උපස්ථය සුරැකීමට Vaultara ට Google Drive ප්‍රවේශය අවශ්‍යයි.';
+
+  @override
+  String get backupFailed => 'උපස්ථය සාර්ථක නොවීය. පසුව නැවත උත්සාහ කරන්න.';
+
+  @override
+  String get backupNoBackups => 'ඔබේ Google Drive හි තවම උපස්ථ නැත.';
+
+  @override
+  String backupRestored(String count) {
+    return 'අයිතම $countක් ප්‍රතිසාධනය කළා. දැනටමත් තිබූ ඒවා එලෙසම තැබුවා.';
+  }
+
+  @override
+  String get backupWrongPassword => 'මෙම මුරපදය මෙම උපස්ථය විවෘත නොකරයි.';
+
+  @override
+  String get backupPasswordTitle => 'උපස්ථ මුරපදයක් තෝරන්න';
+
+  @override
+  String get backupPasswordBody => 'අවම වශයෙන් අකුරු 10ක් භාවිත කර එය ආරක්ෂිත තැනක තබන්න. එය නැතිව උපස්ථය විවෘත කළ නොහැක.';
+
+  @override
+  String get backupPasswordAgain => 'මුරපදය නැවත';
+
+  @override
+  String get backupPasswordShort => 'අවම වශයෙන් අකුරු 10ක් භාවිත කරන්න.';
+
+  @override
+  String get backupPasswordMismatch => 'මුරපද නොගැළපේ.';
+
+  @override
+  String get passkeysTitle => 'මුරයතුරු';
+
+  @override
+  String get passkeysTileSubtitle => 'ඇඟිලි සලකුණ, මුහුණ හෝ තිර අගුල මගින් පුරනය වන්න';
+
+  @override
+  String get passkeysIntro => 'මුරයතුරකින් ඔබ මුරපදය වෙනුවට ඇඟිලි සලකුණ, මුහුණ හෝ තිර අගුල මගින් පුරනය වෙයි. එය ඔබේ දුරකථනයේ හෝ මුරපද කළමනාකරුවේ රැඳී Vaultara සමඟ පමණක් ක්‍රියා කරයි.';
+
+  @override
+  String get passkeysNone => 'තවම මුරයතුරු නැත.';
+
+  @override
+  String get passkeyAdd => 'මුරයතුරක් එක් කරන්න';
+
+  @override
+  String get passkeyAdded => 'මුරයතුර එක් කළා.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date එක් කළා';
+  }
+
+  @override
+  String get passkeyAddFailed => 'එය සාර්ථක නොවීය. නැවත උත්සාහ කරන්න.';
+
+  @override
+  String get passkeyRemoveTitle => 'මෙම මුරයතුර ඉවත් කරන්නද?';
+
+  @override
+  String get passkeyRemoveBody => 'ඔබට තවදුරටත් එයින් පුරනය විය නොහැක. පෙර මෙන් පුරනය විය හැක.';
+
+  @override
+  String get passkeySignIn => 'මුරයතුරකින් පුරනය වන්න';
+
+  @override
+  String get passkeyNotRecognised => 'මෙම මුරයතුර කිසිදු Vaultara ගිණුමකට සම්බන්ධ නැත.';
+
+  @override
+  String get passkeyUnsupported => 'මෙම දුරකථනයේ මුරයතුරු භාවිත කළ නොහැක.';
+
+  @override
+  String get passkeyTooMany => 'උත්සාහ ඕනෑවට වඩා. ටිකක් රැඳී නැවත උත්සාහ කරන්න.';
 }

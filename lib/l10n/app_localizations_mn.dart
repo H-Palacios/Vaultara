@@ -10971,4 +10971,158 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Энэ дэлгэцийн зургийг ашиглах боломжгүй. Өөр зураг сонгох эсвэл зураггүй илгээнэ үү.';
+
+  @override
+  String get staffConsentWaiting => 'Зөвшөөрлийг хүлээж байна';
+
+  @override
+  String get staffConsentDeclined => 'Имэйлээс татгалзсан';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara эхлээд тэдэнд имэйл илгээж сануулга хүсэх эсэхийг асууна. Тэд зөвшөөрөх хүртэл өөр юу ч илгээхгүй.';
+
+  @override
+  String get inboxTitle => 'Дамжуулсан имэйлүүд';
+
+  @override
+  String get inboxTileSubtitle => 'Сунгалтын имэйлийг дамжуулбал Vaultara дуусах огноог олно';
+
+  @override
+  String get inboxAddressTitle => 'Таны дамжуулах хаяг';
+
+  @override
+  String get inboxAddressBody => 'Сунгалт, тусгай зөвшөөрөл, даатгалын тухай имэйлүүдийг энэ хаяг руу дамжуулна уу. Vaultara тэдгээрийг уншиж, шалгах бичлэг санал болгоно.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Зөвхөн $email хаягаас дамжуулсан имэйлийг уншина.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Шинэ хаяг авах';
+
+  @override
+  String get inboxNewAddressBody => 'Одоогийн хаяг тань шууд ажиллахаа болино. Өөр хэн нэгэн мэддэг бол үүнийг ашиглаарай.';
+
+  @override
+  String get inboxEmpty => 'Энд одоогоор юу ч алга. Дамжуулсан имэйлүүд энд 30 хоног хадгалагдана.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Дуусах: $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Дуусах огноо олдсонгүй';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Хавсралтыг уншихгүй, зөвхөн имэйлийн текстийг уншина.';
+
+  @override
+  String get inboxError => 'Дамжуулсан имэйлүүдийг ачаалж чадсангүй. Дараа дахин оролдоно уу.';
+
+  @override
+  String get backupTitle => 'Нөөц хуулбар';
+
+  @override
+  String get backupTileSubtitle => 'Сар бүр таны Google Drive-д шифрлэгдсэн хуулбар';
+
+  @override
+  String get backupIntro => 'Сард нэг удаа Vaultara таны бичлэгүүдийн шифрлэгдсэн хуулбарыг таны өөрийн Google Drive-д хадгална. Үүнийг зөвхөн таны нөөцийн нууц үг нээнэ. Vaultara энэ нууц үгийг хэзээ ч хардаггүй тул мартвал нөөцийг нээх боломжгүй.';
+
+  @override
+  String get backupNever => 'Одоогоор нөөц алга';
+
+  @override
+  String backupLast(String date) {
+    return 'Сүүлийн нөөц: $date';
+  }
+
+  @override
+  String get backupAttention => 'Сүүлийн автомат нөөц Google Drive-д хүрсэнгүй. «Одоо нөөцлөх»-ийг товшино уу.';
+
+  @override
+  String get backupTurnOn => 'Нөөцлөлтийг асаах';
+
+  @override
+  String get backupNow => 'Одоо нөөцлөх';
+
+  @override
+  String get backupDone => 'Нөөц Google Drive-д хадгалагдлаа.';
+
+  @override
+  String get backupDriveNeeded => 'Нөөцийг хадгалахын тулд Vaultara-д Google Drive-ийн хандалт хэрэгтэй.';
+
+  @override
+  String get backupFailed => 'Нөөцлөлт амжилтгүй боллоо. Дараа дахин оролдоно уу.';
+
+  @override
+  String get backupNoBackups => 'Таны Google Drive-д одоогоор нөөц алга.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count зүйл сэргээгдлээ. Аль хэдийн байсан нь хэвээрээ үлдлээ.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Энэ нууц үг энэ нөөцийг нээхгүй.';
+
+  @override
+  String get backupPasswordTitle => 'Нөөцийн нууц үг сонгоно уу';
+
+  @override
+  String get backupPasswordBody => 'Дор хаяж 10 тэмдэгт ашиглаж, аюулгүй газар хадгална уу. Үүнгүйгээр нөөцийг нээх боломжгүй.';
+
+  @override
+  String get backupPasswordAgain => 'Нууц үг дахин';
+
+  @override
+  String get backupPasswordShort => 'Дор хаяж 10 тэмдэгт ашиглана уу.';
+
+  @override
+  String get backupPasswordMismatch => 'Нууц үгнүүд таарахгүй байна.';
+
+  @override
+  String get passkeysTitle => 'Нэвтрэх түлхүүрүүд';
+
+  @override
+  String get passkeysTileSubtitle => 'Хурууны хээ, царай эсвэл дэлгэцийн түгжээгээр нэвтрэх';
+
+  @override
+  String get passkeysIntro => 'Нэвтрэх түлхүүрээр нууц үгийн оронд хурууны хээ, царай эсвэл дэлгэцийн түгжээгээр нэвтэрнэ. Энэ нь таны утас эсвэл нууц үгийн менежерт үлдэж, зөвхөн Vaultara-тай ажиллана.';
+
+  @override
+  String get passkeysNone => 'Одоогоор нэвтрэх түлхүүр алга.';
+
+  @override
+  String get passkeyAdd => 'Нэвтрэх түлхүүр нэмэх';
+
+  @override
+  String get passkeyAdded => 'Нэвтрэх түлхүүр нэмэгдлээ.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Нэмсэн: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Болсонгүй. Дахин оролдоно уу.';
+
+  @override
+  String get passkeyRemoveTitle => 'Энэ нэвтрэх түлхүүрийг устгах уу?';
+
+  @override
+  String get passkeyRemoveBody => 'Та цаашид үүгээр нэвтэрч чадахгүй. Өмнөх шигээ нэвтэрч болно.';
+
+  @override
+  String get passkeySignIn => 'Нэвтрэх түлхүүрээр нэвтрэх';
+
+  @override
+  String get passkeyNotRecognised => 'Энэ нэвтрэх түлхүүр ямар ч Vaultara бүртгэлтэй холбоогүй.';
+
+  @override
+  String get passkeyUnsupported => 'Энэ утсанд нэвтрэх түлхүүр ашиглах боломжгүй.';
+
+  @override
+  String get passkeyTooMany => 'Хэт олон оролдлого. Түр хүлээгээд дахин оролдоно уу.';
 }

@@ -10986,4 +10986,158 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Αυτό το στιγμιότυπο δεν μπορεί να χρησιμοποιηθεί. Δοκιμάστε άλλο ή στείλτε χωρίς.';
+
+  @override
+  String get staffConsentWaiting => 'Περιμένει συγκατάθεση';
+
+  @override
+  String get staffConsentDeclined => 'Αρνήθηκε τα email';
+
+  @override
+  String get staffEmailAskFirst => 'Το Vaultara ρωτά πρώτα με email αν θέλουν υπενθυμίσεις. Δεν στέλνεται τίποτα άλλο μέχρι να πουν ναι.';
+
+  @override
+  String get inboxTitle => 'Email που προωθήθηκαν';
+
+  @override
+  String get inboxTileSubtitle => 'Προωθήστε ένα email ανανέωσης και το Vaultara βρίσκει την ημερομηνία λήξης';
+
+  @override
+  String get inboxAddressTitle => 'Η διεύθυνση προώθησής σας';
+
+  @override
+  String get inboxAddressBody => 'Προωθήστε σε αυτή τη διεύθυνση email για ανανεώσεις, άδειες ή συμβόλαια. Το Vaultara τα διαβάζει και προτείνει μια εγγραφή για έλεγχο.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Διαβάζονται μόνο email που προωθήθηκαν από $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Νέα διεύθυνση';
+
+  @override
+  String get inboxNewAddressBody => 'Η τρέχουσα διεύθυνση σταματά αμέσως να λειτουργεί. Χρησιμοποιήστε το αν την ξέρει κάποιος άλλος.';
+
+  @override
+  String get inboxEmpty => 'Δεν υπάρχει τίποτα ακόμα. Τα προωθημένα email μένουν εδώ 30 ημέρες.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Λήγει $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Δεν βρέθηκε ημερομηνία λήξης';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Τα συνημμένα δεν διαβάζονται, μόνο το κείμενο του email.';
+
+  @override
+  String get inboxError => 'Δεν ήταν δυνατή η φόρτωση των προωθημένων email. Δοκιμάστε αργότερα.';
+
+  @override
+  String get backupTitle => 'Αντίγραφο ασφαλείας';
+
+  @override
+  String get backupTileSubtitle => 'Ένα κρυπτογραφημένο αντίγραφο στο Google Drive σας, κάθε μήνα';
+
+  @override
+  String get backupIntro => 'Μία φορά τον μήνα, το Vaultara αποθηκεύει ένα κρυπτογραφημένο αντίγραφο των εγγραφών σας στο δικό σας Google Drive. Το ανοίγει μόνο ο κωδικός του αντιγράφου. Το Vaultara δεν βλέπει ποτέ αυτόν τον κωδικό, οπότε αν τον ξεχάσετε, το αντίγραφο δεν ανοίγει.';
+
+  @override
+  String get backupNever => 'Δεν υπάρχει ακόμα αντίγραφο';
+
+  @override
+  String backupLast(String date) {
+    return 'Τελευταίο αντίγραφο: $date';
+  }
+
+  @override
+  String get backupAttention => 'Το τελευταίο αυτόματο αντίγραφο δεν έφτασε στο Google Drive. Πατήστε Αντίγραφο τώρα.';
+
+  @override
+  String get backupTurnOn => 'Ενεργοποίηση αντιγράφων ασφαλείας';
+
+  @override
+  String get backupNow => 'Αντίγραφο τώρα';
+
+  @override
+  String get backupDone => 'Το αντίγραφο αποθηκεύτηκε στο Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Το Vaultara χρειάζεται πρόσβαση στο Google Drive για να αποθηκεύσει το αντίγραφο.';
+
+  @override
+  String get backupFailed => 'Το αντίγραφο δεν έγινε. Δοκιμάστε αργότερα.';
+
+  @override
+  String get backupNoBackups => 'Δεν υπάρχουν ακόμα αντίγραφα στο Google Drive σας.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Επαναφέρθηκαν $count στοιχεία. Όσα είχατε ήδη έμειναν όπως ήταν.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Αυτός ο κωδικός δεν ανοίγει αυτό το αντίγραφο.';
+
+  @override
+  String get backupPasswordTitle => 'Επιλέξτε κωδικό αντιγράφου';
+
+  @override
+  String get backupPasswordBody => 'Χρησιμοποιήστε τουλάχιστον 10 χαρακτήρες και φυλάξτε τον κάπου ασφαλές. Χωρίς αυτόν, το αντίγραφο δεν ανοίγει.';
+
+  @override
+  String get backupPasswordAgain => 'Ξανά ο κωδικός';
+
+  @override
+  String get backupPasswordShort => 'Χρησιμοποιήστε τουλάχιστον 10 χαρακτήρες.';
+
+  @override
+  String get backupPasswordMismatch => 'Οι κωδικοί δεν ταιριάζουν.';
+
+  @override
+  String get passkeysTitle => 'Κλειδιά πρόσβασης';
+
+  @override
+  String get passkeysTileSubtitle => 'Συνδεθείτε με δακτυλικό αποτύπωμα, πρόσωπο ή κλείδωμα οθόνης';
+
+  @override
+  String get passkeysIntro => 'Με ένα κλειδί πρόσβασης συνδέεστε με δακτυλικό αποτύπωμα, πρόσωπο ή κλείδωμα οθόνης αντί για κωδικό. Μένει στο τηλέφωνό σας ή στη διαχείριση κωδικών και λειτουργεί μόνο με το Vaultara.';
+
+  @override
+  String get passkeysNone => 'Δεν υπάρχουν ακόμα κλειδιά πρόσβασης.';
+
+  @override
+  String get passkeyAdd => 'Προσθήκη κλειδιού πρόσβασης';
+
+  @override
+  String get passkeyAdded => 'Το κλειδί πρόσβασης προστέθηκε.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Προστέθηκε $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Δεν πέτυχε. Δοκιμάστε ξανά.';
+
+  @override
+  String get passkeyRemoveTitle => 'Αφαίρεση αυτού του κλειδιού πρόσβασης;';
+
+  @override
+  String get passkeyRemoveBody => 'Δεν θα μπορείτε πια να συνδέεστε με αυτό. Μπορείτε ακόμα να συνδέεστε όπως πριν.';
+
+  @override
+  String get passkeySignIn => 'Σύνδεση με κλειδί πρόσβασης';
+
+  @override
+  String get passkeyNotRecognised => 'Αυτό το κλειδί πρόσβασης δεν συνδέεται με κανέναν λογαριασμό Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Τα κλειδιά πρόσβασης δεν λειτουργούν σε αυτό το τηλέφωνο.';
+
+  @override
+  String get passkeyTooMany => 'Πάρα πολλές προσπάθειες. Περιμένετε λίγο και δοκιμάστε ξανά.';
 }

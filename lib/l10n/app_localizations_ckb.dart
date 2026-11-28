@@ -10980,4 +10980,158 @@ class AppLocalizationsCkb extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ناتوانرێت ئەم وێنەیە بەکاربهێنرێت. یەکێکی تر تاقی بکەرەوە یان بەبێ ئەو بینێرە.';
+
+  @override
+  String get staffConsentWaiting => 'چاوەڕێی ڕەزامەندییە';
+
+  @override
+  String get staffConsentDeclined => 'ئیمەیڵەکانی ڕەتکردەوە';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara سەرەتا ئیمەیڵیان بۆ دەنێرێت و دەپرسێت ئایا بیرخستنەوەیان دەوێت. تا بڵێن بەڵێ هیچی تر نانێردرێت.';
+
+  @override
+  String get inboxTitle => 'ئیمەیڵە ناردراوەکان';
+
+  @override
+  String get inboxTileSubtitle => 'ئیمەیڵێکی نوێکردنەوە بنێرە و Vaultara بەرواری بەسەرچوون دەدۆزێتەوە';
+
+  @override
+  String get inboxAddressTitle => 'ناونیشانی ناردنەوەت';
+
+  @override
+  String get inboxAddressBody => 'ئیمەیڵەکانی دەربارەی نوێکردنەوە، مۆڵەت یان پۆلیسە بنێرە بۆ ئەم ناونیشانە. Vaultara دەیانخوێنێتەوە و تۆمارێک پێشنیار دەکات بۆ پشکنین.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'تەنها ئەو ئیمەیڵانە دەخوێندرێنەوە کە لە $emailەوە ناردراون.';
+  }
+
+  @override
+  String get inboxNewAddress => 'ناونیشانێکی نوێ وەربگرە';
+
+  @override
+  String get inboxNewAddressBody => 'ناونیشانی ئێستات دەستبەجێ کار ناکات. ئەمە بەکاربهێنە ئەگەر کەسێکی تر دەیزانێت.';
+
+  @override
+  String get inboxEmpty => 'هێشتا هیچ لێرە نییە. ئیمەیڵە ناردراوەکان 30 ڕۆژ لێرە دەمێننەوە.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'بەسەردەچێت لە $date';
+  }
+
+  @override
+  String get inboxNoDate => 'بەرواری بەسەرچوون نەدۆزرایەوە';
+
+  @override
+  String get inboxAttachmentsNotRead => 'هاوپێچەکان ناخوێندرێنەوە، تەنها دەقی ئیمەیڵەکە.';
+
+  @override
+  String get inboxError => 'ئیمەیڵە ناردراوەکان بار نەکران. دواتر دووبارە هەوڵ بدەرەوە.';
+
+  @override
+  String get backupTitle => 'باکئەپ';
+
+  @override
+  String get backupTileSubtitle => 'کۆپییەکی شفرەکراو لە Google Driveی خۆت، هەموو مانگێک';
+
+  @override
+  String get backupIntro => 'مانگی جارێک Vaultara کۆپییەکی شفرەکراوی تۆمارەکانت لە Google Driveی خۆت پاشەکەوت دەکات. تەنها وشەی نهێنی باکئەپەکەت دەیکاتەوە. Vaultara هەرگیز ئەو وشە نهێنییە نابینێت، بۆیە ئەگەر لەبیرت بچێت باکئەپەکە ناکرێتەوە.';
+
+  @override
+  String get backupNever => 'هێشتا باکئەپ نییە';
+
+  @override
+  String backupLast(String date) {
+    return 'دوایین باکئەپ: $date';
+  }
+
+  @override
+  String get backupAttention => 'دوایین باکئەپی خۆکار نەگەیشتە Google Drive. لە باکئەپ ئێستا بدە.';
+
+  @override
+  String get backupTurnOn => 'باکئەپ هەڵبکە';
+
+  @override
+  String get backupNow => 'باکئەپ ئێستا';
+
+  @override
+  String get backupDone => 'باکئەپ لە Google Drive پاشەکەوت کرا.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara پێویستی بە دەستگەیشتن بە Google Drive هەیە بۆ پاشەکەوتکردنی باکئەپ.';
+
+  @override
+  String get backupFailed => 'باکئەپ سەرکەوتوو نەبوو. دواتر دووبارە هەوڵ بدەرەوە.';
+
+  @override
+  String get backupNoBackups => 'هێشتا هیچ باکئەپێک لە Google Driveەکەتدا نییە.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count بڕگە گەڕێنرایەوە. ئەوانەی پێشتر هەتبوو وەک خۆیان مانەوە.';
+  }
+
+  @override
+  String get backupWrongPassword => 'ئەو وشە نهێنییە ئەم باکئەپە ناکاتەوە.';
+
+  @override
+  String get backupPasswordTitle => 'وشەی نهێنی باکئەپ هەڵبژێرە';
+
+  @override
+  String get backupPasswordBody => 'لانیکەم 10 پیت بەکاربهێنە و لە شوێنێکی پارێزراو هەڵیبگرە. بەبێ ئەو باکئەپەکە ناکرێتەوە.';
+
+  @override
+  String get backupPasswordAgain => 'وشەی نهێنی دووبارە';
+
+  @override
+  String get backupPasswordShort => 'لانیکەم 10 پیت بەکاربهێنە.';
+
+  @override
+  String get backupPasswordMismatch => 'وشە نهێنییەکان وەک یەک نین.';
+
+  @override
+  String get passkeysTitle => 'کلیلی چوونەژوورەوە';
+
+  @override
+  String get passkeysTileSubtitle => 'بە پەنجەمۆر، ڕوخسار یان قوفڵی شاشە بچۆ ژوورەوە';
+
+  @override
+  String get passkeysIntro => 'کلیلی چوونەژوورەوە ڕێگەت پێدەدات لە جیاتی وشەی نهێنی بە پەنجەمۆر، ڕوخسار یان قوفڵی شاشە بچیتە ژوورەوە. لە مۆبایلەکەت یان بەڕێوەبەری وشە نهێنییەکانتدا دەمێنێتەوە و تەنها لەگەڵ Vaultara کار دەکات.';
+
+  @override
+  String get passkeysNone => 'هێشتا کلیلی چوونەژوورەوە نییە.';
+
+  @override
+  String get passkeyAdd => 'زیادکردنی کلیلی چوونەژوورەوە';
+
+  @override
+  String get passkeyAdded => 'کلیلی چوونەژوورەوە زیاد کرا.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'زیادکراوە لە $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'سەرکەوتوو نەبوو. دووبارە هەوڵ بدەرەوە.';
+
+  @override
+  String get passkeyRemoveTitle => 'ئەم کلیلە لاببرێت؟';
+
+  @override
+  String get passkeyRemoveBody => 'چیتر ناتوانیت پێی بچیتە ژوورەوە. هێشتا دەتوانیت وەک پێشتر بچیتە ژوورەوە.';
+
+  @override
+  String get passkeySignIn => 'چوونەژوورەوە بە کلیلی چوونەژوورەوە';
+
+  @override
+  String get passkeyNotRecognised => 'ئەم کلیلە بە هیچ هەژمارێکی Vaultara بەستراوە نییە.';
+
+  @override
+  String get passkeyUnsupported => 'کلیلی چوونەژوورەوە لەم مۆبایلەدا بەکارنایەت.';
+
+  @override
+  String get passkeyTooMany => 'هەوڵی زۆر. کەمێک چاوەڕێ بکە و دووبارە هەوڵ بدەرەوە.';
 }

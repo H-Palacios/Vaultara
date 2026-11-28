@@ -10981,4 +10981,158 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Picha hiyo ya skrini haiwezi kutumika. Jaribu nyingine, au tuma bila picha.';
+
+  @override
+  String get staffConsentWaiting => 'Inasubiri idhini yao';
+
+  @override
+  String get staffConsentDeclined => 'Amekataa barua pepe';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara kwanza inawatumia barua pepe kuuliza kama wanataka vikumbusho. Hakuna kingine kinachotumwa hadi wakubali.';
+
+  @override
+  String get inboxTitle => 'Barua pepe zilizosambazwa';
+
+  @override
+  String get inboxTileSubtitle => 'Sambaza barua pepe ya kusasisha na Vaultara itapata tarehe ya kuisha';
+
+  @override
+  String get inboxAddressTitle => 'Anwani yako ya kusambaza';
+
+  @override
+  String get inboxAddressBody => 'Sambaza barua pepe kuhusu usasishaji, leseni au sera kwa anwani hii. Vaultara inazisoma na kupendekeza rekodi uikague.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Barua pepe zilizosambazwa kutoka $email pekee ndizo husomwa.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Pata anwani mpya';
+
+  @override
+  String get inboxNewAddressBody => 'Anwani yako ya sasa itaacha kufanya kazi mara moja. Tumia hii kama mtu mwingine anaijua.';
+
+  @override
+  String get inboxEmpty => 'Hakuna kitu hapa bado. Barua pepe zilizosambazwa hukaa hapa siku 30.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Inaisha $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Hakuna tarehe ya kuisha iliyopatikana';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Viambatisho havisomwi, maandishi ya barua pepe pekee.';
+
+  @override
+  String get inboxError => 'Barua pepe zilizosambazwa hazikuweza kupakiwa. Jaribu tena baadaye.';
+
+  @override
+  String get backupTitle => 'Hifadhi rudufu';
+
+  @override
+  String get backupTileSubtitle => 'Nakala iliyosimbwa katika Google Drive yako, kila mwezi';
+
+  @override
+  String get backupIntro => 'Mara moja kwa mwezi, Vaultara huhifadhi nakala iliyosimbwa ya rekodi zako katika Google Drive yako mwenyewe. Nenosiri lako la hifadhi rudufu pekee ndilo huifungua. Vaultara haioni kamwe nenosiri hilo, kwa hivyo ukilisahau, hifadhi rudufu haiwezi kufunguliwa.';
+
+  @override
+  String get backupNever => 'Bado hakuna hifadhi rudufu';
+
+  @override
+  String backupLast(String date) {
+    return 'Hifadhi rudufu ya mwisho: $date';
+  }
+
+  @override
+  String get backupAttention => 'Hifadhi rudufu ya kiotomatiki ya mwisho haikufika Google Drive. Gusa Hifadhi sasa.';
+
+  @override
+  String get backupTurnOn => 'Washa hifadhi rudufu';
+
+  @override
+  String get backupNow => 'Hifadhi sasa';
+
+  @override
+  String get backupDone => 'Hifadhi rudufu imehifadhiwa katika Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara inahitaji ruhusa ya Google Drive ili kuhifadhi nakala.';
+
+  @override
+  String get backupFailed => 'Hifadhi rudufu haikufanya kazi. Jaribu tena baadaye.';
+
+  @override
+  String get backupNoBackups => 'Bado hakuna hifadhi rudufu katika Google Drive yako.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Vipengee $count vimerejeshwa. Ulivyokuwa navyo tayari viliachwa kama vilivyo.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Nenosiri hilo halifungui hifadhi rudufu hii.';
+
+  @override
+  String get backupPasswordTitle => 'Chagua nenosiri la hifadhi rudufu';
+
+  @override
+  String get backupPasswordBody => 'Tumia angalau herufi 10 na ulihifadhi mahali salama. Bila hilo, hifadhi rudufu haiwezi kufunguliwa.';
+
+  @override
+  String get backupPasswordAgain => 'Nenosiri tena';
+
+  @override
+  String get backupPasswordShort => 'Tumia angalau herufi 10.';
+
+  @override
+  String get backupPasswordMismatch => 'Manenosiri hayalingani.';
+
+  @override
+  String get passkeysTitle => 'Funguo za siri';
+
+  @override
+  String get passkeysTileSubtitle => 'Ingia kwa alama ya kidole, uso au kufuli ya skrini';
+
+  @override
+  String get passkeysIntro => 'Ufunguo wa siri hukuwezesha kuingia kwa alama ya kidole, uso au kufuli ya skrini badala ya nenosiri. Hukaa kwenye simu yako au kidhibiti cha manenosiri na hufanya kazi na Vaultara pekee.';
+
+  @override
+  String get passkeysNone => 'Bado hakuna funguo za siri.';
+
+  @override
+  String get passkeyAdd => 'Ongeza ufunguo wa siri';
+
+  @override
+  String get passkeyAdded => 'Ufunguo wa siri umeongezwa.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Uliongezwa $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Haikufanya kazi. Jaribu tena.';
+
+  @override
+  String get passkeyRemoveTitle => 'Ondoa ufunguo huu wa siri?';
+
+  @override
+  String get passkeyRemoveBody => 'Hutaweza tena kuingia nao. Bado unaweza kuingia kama ulivyofanya awali.';
+
+  @override
+  String get passkeySignIn => 'Ingia kwa ufunguo wa siri';
+
+  @override
+  String get passkeyNotRecognised => 'Ufunguo huu wa siri haujaunganishwa na akaunti yoyote ya Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Funguo za siri haziwezi kutumika kwenye simu hii.';
+
+  @override
+  String get passkeyTooMany => 'Majaribio mengi mno. Subiri kidogo kisha ujaribu tena.';
 }

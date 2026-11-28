@@ -10986,4 +10986,158 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Aquesta captura no es pot fer servir. Proveu-ne una altra o envieu sense.';
+
+  @override
+  String get staffConsentWaiting => 'Esperant el seu sí';
+
+  @override
+  String get staffConsentDeclined => 'Ha rebutjat els correus';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara primer li escriu per preguntar si vol recordatoris. No s\'envia res més fins que digui que sí.';
+
+  @override
+  String get inboxTitle => 'Correus reenviats';
+
+  @override
+  String get inboxTileSubtitle => 'Reenvia un correu de renovació i Vaultara troba la data de caducitat';
+
+  @override
+  String get inboxAddressTitle => 'La teva adreça de reenviament';
+
+  @override
+  String get inboxAddressBody => 'Reenvia a aquesta adreça correus sobre renovacions, llicències o pòlisses. Vaultara els llegeix i et proposa un registre per revisar.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Només es llegeixen els correus reenviats des de $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Obtén una adreça nova';
+
+  @override
+  String get inboxNewAddressBody => 'L\'adreça actual deixa de funcionar a l\'instant. Fes-ho servir si algú altre la coneix.';
+
+  @override
+  String get inboxEmpty => 'Encara no hi ha res. Els correus reenviats es queden aquí 30 dies.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Caduca el $date';
+  }
+
+  @override
+  String get inboxNoDate => 'No s\'ha trobat cap data de caducitat';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Els fitxers adjunts no es llegeixen, només el text del correu.';
+
+  @override
+  String get inboxError => 'No s\'han pogut carregar els correus reenviats. Torna-ho a provar més tard.';
+
+  @override
+  String get backupTitle => 'Còpia de seguretat';
+
+  @override
+  String get backupTileSubtitle => 'Una còpia xifrada al teu Google Drive, cada mes';
+
+  @override
+  String get backupIntro => 'Un cop al mes, Vaultara desa una còpia xifrada dels teus registres al teu propi Google Drive. Només la teva contrasenya de còpia l\'obre. Vaultara no veu mai aquesta contrasenya, així que si l\'oblides, la còpia no es pot obrir.';
+
+  @override
+  String get backupNever => 'Encara no hi ha còpia';
+
+  @override
+  String backupLast(String date) {
+    return 'Última còpia: $date';
+  }
+
+  @override
+  String get backupAttention => 'L\'última còpia automàtica no ha pogut arribar a Google Drive. Toca Fes una còpia ara.';
+
+  @override
+  String get backupTurnOn => 'Activa la còpia de seguretat';
+
+  @override
+  String get backupNow => 'Fes una còpia ara';
+
+  @override
+  String get backupDone => 'Còpia desada a Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara necessita accés a Google Drive per desar la còpia.';
+
+  @override
+  String get backupFailed => 'La còpia no ha funcionat. Torna-ho a provar més tard.';
+
+  @override
+  String get backupNoBackups => 'Encara no hi ha còpies al teu Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return 'S\'han restaurat $count elements. Els que ja tenies s\'han deixat com estaven.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Aquesta contrasenya no obre aquesta còpia.';
+
+  @override
+  String get backupPasswordTitle => 'Tria una contrasenya per a la còpia';
+
+  @override
+  String get backupPasswordBody => 'Fes servir almenys 10 caràcters i guarda-la en un lloc segur. Sense ella, la còpia no es pot obrir.';
+
+  @override
+  String get backupPasswordAgain => 'Repeteix la contrasenya';
+
+  @override
+  String get backupPasswordShort => 'Fes servir almenys 10 caràcters.';
+
+  @override
+  String get backupPasswordMismatch => 'Les contrasenyes no coincideixen.';
+
+  @override
+  String get passkeysTitle => 'Claus d\'accés';
+
+  @override
+  String get passkeysTileSubtitle => 'Inicia la sessió amb l\'empremta, la cara o el bloqueig de pantalla';
+
+  @override
+  String get passkeysIntro => 'Una clau d\'accés et permet iniciar la sessió amb l\'empremta, la cara o el bloqueig de pantalla en lloc d\'una contrasenya. Es queda al telèfon o al gestor de contrasenyes i només funciona amb Vaultara.';
+
+  @override
+  String get passkeysNone => 'Encara no hi ha claus d\'accés.';
+
+  @override
+  String get passkeyAdd => 'Afegeix una clau d\'accés';
+
+  @override
+  String get passkeyAdded => 'S\'ha afegit la clau d\'accés.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Afegida el $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'No ha funcionat. Torna-ho a provar.';
+
+  @override
+  String get passkeyRemoveTitle => 'Vols suprimir aquesta clau d\'accés?';
+
+  @override
+  String get passkeyRemoveBody => 'Ja no podràs iniciar la sessió amb ella. Encara pots iniciar la sessió com abans.';
+
+  @override
+  String get passkeySignIn => 'Inicia la sessió amb una clau d\'accés';
+
+  @override
+  String get passkeyNotRecognised => 'Aquesta clau d\'accés no està vinculada a cap compte de Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Les claus d\'accés no es poden fer servir en aquest telèfon.';
+
+  @override
+  String get passkeyTooMany => 'Massa intents. Espera una estona i torna-ho a provar.';
 }

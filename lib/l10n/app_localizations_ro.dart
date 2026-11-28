@@ -11068,4 +11068,158 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Captura nu poate fi folosită. Încercați alta sau trimiteți fără.';
+
+  @override
+  String get staffConsentWaiting => 'Așteaptă acordul';
+
+  @override
+  String get staffConsentDeclined => 'A refuzat e-mailurile';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara îi întreabă întâi pe e-mail dacă vor mementouri. Nu se trimite nimic altceva până nu spun da.';
+
+  @override
+  String get inboxTitle => 'E-mailuri redirecționate';
+
+  @override
+  String get inboxTileSubtitle => 'Redirecționează un e-mail de reînnoire și Vaultara găsește data expirării';
+
+  @override
+  String get inboxAddressTitle => 'Adresa ta de redirecționare';
+
+  @override
+  String get inboxAddressBody => 'Redirecționează la această adresă e-mailuri despre reînnoiri, licențe sau polițe. Vaultara le citește și îți propune o înregistrare de verificat.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Sunt citite doar e-mailurile redirecționate de la $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Obține o adresă nouă';
+
+  @override
+  String get inboxNewAddressBody => 'Adresa actuală nu mai funcționează imediat. Folosește asta dacă o mai știe cineva.';
+
+  @override
+  String get inboxEmpty => 'Încă nu e nimic aici. E-mailurile redirecționate rămân aici 30 de zile.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Expiră pe $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Nu s-a găsit data expirării';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Atașamentele nu sunt citite, doar textul e-mailului.';
+
+  @override
+  String get inboxError => 'E-mailurile redirecționate nu au putut fi încărcate. Încearcă mai târziu.';
+
+  @override
+  String get backupTitle => 'Copie de rezervă';
+
+  @override
+  String get backupTileSubtitle => 'O copie criptată în Google Drive, în fiecare lună';
+
+  @override
+  String get backupIntro => 'O dată pe lună, Vaultara salvează o copie criptată a înregistrărilor tale în propriul tău Google Drive. Doar parola copiei de rezervă o deschide. Vaultara nu vede niciodată această parolă, așa că dacă o uiți, copia nu poate fi deschisă.';
+
+  @override
+  String get backupNever => 'Încă nu există o copie de rezervă';
+
+  @override
+  String backupLast(String date) {
+    return 'Ultima copie: $date';
+  }
+
+  @override
+  String get backupAttention => 'Ultima copie automată nu a putut ajunge în Google Drive. Atinge Fă o copie acum.';
+
+  @override
+  String get backupTurnOn => 'Activează copia de rezervă';
+
+  @override
+  String get backupNow => 'Fă o copie acum';
+
+  @override
+  String get backupDone => 'Copia a fost salvată în Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara are nevoie de acces la Google Drive pentru a salva copia.';
+
+  @override
+  String get backupFailed => 'Copia nu a reușit. Încearcă mai târziu.';
+
+  @override
+  String get backupNoBackups => 'Încă nu există copii de rezervă în Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Au fost restaurate $count elemente. Ce aveai deja a rămas neschimbat.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Această parolă nu deschide această copie.';
+
+  @override
+  String get backupPasswordTitle => 'Alege o parolă pentru copia de rezervă';
+
+  @override
+  String get backupPasswordBody => 'Folosește cel puțin 10 caractere și păstreaz-o într-un loc sigur. Fără ea, copia nu poate fi deschisă.';
+
+  @override
+  String get backupPasswordAgain => 'Parola din nou';
+
+  @override
+  String get backupPasswordShort => 'Folosește cel puțin 10 caractere.';
+
+  @override
+  String get backupPasswordMismatch => 'Parolele nu se potrivesc.';
+
+  @override
+  String get passkeysTitle => 'Chei de acces';
+
+  @override
+  String get passkeysTileSubtitle => 'Conectează-te cu amprenta, fața sau blocarea ecranului';
+
+  @override
+  String get passkeysIntro => 'O cheie de acces te lasă să te conectezi cu amprenta, fața sau blocarea ecranului în loc de parolă. Rămâne pe telefon sau în managerul de parole și funcționează doar cu Vaultara.';
+
+  @override
+  String get passkeysNone => 'Încă nu există chei de acces.';
+
+  @override
+  String get passkeyAdd => 'Adaugă o cheie de acces';
+
+  @override
+  String get passkeyAdded => 'Cheia de acces a fost adăugată.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Adăugată pe $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nu a funcționat. Încearcă din nou.';
+
+  @override
+  String get passkeyRemoveTitle => 'Elimini această cheie de acces?';
+
+  @override
+  String get passkeyRemoveBody => 'Nu te vei mai putea conecta cu ea. Te poți conecta în continuare ca înainte.';
+
+  @override
+  String get passkeySignIn => 'Conectează-te cu o cheie de acces';
+
+  @override
+  String get passkeyNotRecognised => 'Această cheie de acces nu este legată de niciun cont Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Cheile de acces nu pot fi folosite pe acest telefon.';
+
+  @override
+  String get passkeyTooMany => 'Prea multe încercări. Așteaptă puțin și încearcă din nou.';
 }

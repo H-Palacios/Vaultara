@@ -10981,4 +10981,158 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Bu skrinshotdan foydalanib bo\'lmaydi. Boshqasini sinab ko\'ring yoki usiz yuboring.';
+
+  @override
+  String get staffConsentWaiting => 'Roziligini kutmoqda';
+
+  @override
+  String get staffConsentDeclined => 'Xatlardan voz kechdi';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara avval ularga xat yozib, eslatmalar kerakmi deb soʻraydi. Ular rozi boʻlmaguncha boshqa hech narsa yuborilmaydi.';
+
+  @override
+  String get inboxTitle => 'Yoʻnaltirilgan xatlar';
+
+  @override
+  String get inboxTileSubtitle => 'Yangilash xatini yoʻnaltiring, Vaultara amal qilish muddati tugash sanasini topadi';
+
+  @override
+  String get inboxAddressTitle => 'Yoʻnaltirish manzilingiz';
+
+  @override
+  String get inboxAddressBody => 'Yangilash, litsenziya yoki polislar haqidagi xatlarni shu manzilga yoʻnaltiring. Vaultara ularni oʻqib, tekshirish uchun yozuv taklif qiladi.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Faqat $email manzilidan yoʻnaltirilgan xatlar oʻqiladi.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Yangi manzil olish';
+
+  @override
+  String get inboxNewAddressBody => 'Joriy manzilingiz darhol ishlashdan toʻxtaydi. Uni boshqa birov bilsa, shundan foydalaning.';
+
+  @override
+  String get inboxEmpty => 'Bu yerda hali hech narsa yoʻq. Yoʻnaltirilgan xatlar bu yerda 30 kun turadi.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Muddati $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Muddati tugash sanasi topilmadi';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Ilovalar oʻqilmaydi, faqat xat matni.';
+
+  @override
+  String get inboxError => 'Yoʻnaltirilgan xatlarni yuklab boʻlmadi. Keyinroq qayta urining.';
+
+  @override
+  String get backupTitle => 'Zaxira nusxa';
+
+  @override
+  String get backupTileSubtitle => 'Har oy Google Drive’ingizda shifrlangan nusxa';
+
+  @override
+  String get backupIntro => 'Vaultara oyiga bir marta yozuvlaringizning shifrlangan nusxasini oʻzingizning Google Drive’ingizga saqlaydi. Uni faqat zaxira nusxa parolingiz ochadi. Vaultara bu parolni hech qachon koʻrmaydi, shuning uchun uni unutsangiz, nusxani ochib boʻlmaydi.';
+
+  @override
+  String get backupNever => 'Hali zaxira nusxa yoʻq';
+
+  @override
+  String backupLast(String date) {
+    return 'Oxirgi nusxa: $date';
+  }
+
+  @override
+  String get backupAttention => 'Oxirgi avtomatik nusxa Google Drive’ga yetib bormadi. Hozir nusxa olish tugmasini bosing.';
+
+  @override
+  String get backupTurnOn => 'Zaxira nusxani yoqish';
+
+  @override
+  String get backupNow => 'Hozir nusxa olish';
+
+  @override
+  String get backupDone => 'Nusxa Google Drive’ga saqlandi.';
+
+  @override
+  String get backupDriveNeeded => 'Nusxani saqlash uchun Vaultara’ga Google Drive’ga kirish kerak.';
+
+  @override
+  String get backupFailed => 'Nusxa olinmadi. Keyinroq qayta urining.';
+
+  @override
+  String get backupNoBackups => 'Google Drive’ingizda hali zaxira nusxalar yoʻq.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count ta element tiklandi. Oldindan borlari oʻzgarishsiz qoldi.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Bu parol bu nusxani ochmaydi.';
+
+  @override
+  String get backupPasswordTitle => 'Zaxira nusxa parolini tanlang';
+
+  @override
+  String get backupPasswordBody => 'Kamida 10 ta belgi ishlating va xavfsiz joyda saqlang. Usiz nusxani ochib boʻlmaydi.';
+
+  @override
+  String get backupPasswordAgain => 'Parol qayta';
+
+  @override
+  String get backupPasswordShort => 'Kamida 10 ta belgi ishlating.';
+
+  @override
+  String get backupPasswordMismatch => 'Parollar mos kelmadi.';
+
+  @override
+  String get passkeysTitle => 'Kirish kalitlari';
+
+  @override
+  String get passkeysTileSubtitle => 'Barmoq izi, yuz yoki ekran qulfi bilan kiring';
+
+  @override
+  String get passkeysIntro => 'Kirish kaliti bilan parol oʻrniga barmoq izi, yuz yoki ekran qulfi bilan kirasiz. U telefoningizda yoki parol menejerida qoladi va faqat Vaultara bilan ishlaydi.';
+
+  @override
+  String get passkeysNone => 'Hali kirish kalitlari yoʻq.';
+
+  @override
+  String get passkeyAdd => 'Kirish kalitini qoʻshish';
+
+  @override
+  String get passkeyAdded => 'Kirish kaliti qoʻshildi.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Qoʻshilgan: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Boʻlmadi. Qayta urining.';
+
+  @override
+  String get passkeyRemoveTitle => 'Bu kirish kaliti oʻchirilsinmi?';
+
+  @override
+  String get passkeyRemoveBody => 'Endi u bilan kira olmaysiz. Avvalgidek kirishda davom etishingiz mumkin.';
+
+  @override
+  String get passkeySignIn => 'Kirish kaliti bilan kirish';
+
+  @override
+  String get passkeyNotRecognised => 'Bu kirish kaliti hech qaysi Vaultara hisobiga bogʻlanmagan.';
+
+  @override
+  String get passkeyUnsupported => 'Bu telefonda kirish kalitlaridan foydalanib boʻlmaydi.';
+
+  @override
+  String get passkeyTooMany => 'Juda koʻp urinish. Biroz kuting va qayta urining.';
 }

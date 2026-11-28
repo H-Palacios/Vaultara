@@ -10985,4 +10985,158 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Tätä kuvakaappausta ei voi käyttää. Kokeile toista tai lähetä ilman.';
+
+  @override
+  String get staffConsentWaiting => 'Odottaa suostumusta';
+
+  @override
+  String get staffConsentDeclined => 'Kieltäytyi sähköposteista';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara kysyy häneltä ensin sähköpostilla, haluaako hän muistutuksia. Mitään muuta ei lähetetä ennen kuin hän suostuu.';
+
+  @override
+  String get inboxTitle => 'Välitetyt sähköpostit';
+
+  @override
+  String get inboxTileSubtitle => 'Välitä uusimisviesti, niin Vaultara löytää viimeisen voimassaolopäivän';
+
+  @override
+  String get inboxAddressTitle => 'Välitysosoitteesi';
+
+  @override
+  String get inboxAddressBody => 'Välitä tähän osoitteeseen sähköposteja uusimisista, luvista tai vakuutuksista. Vaultara lukee ne ja ehdottaa tietuetta, jonka tarkistat.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Vain osoitteesta $email välitetyt viestit luetaan.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Hae uusi osoite';
+
+  @override
+  String get inboxNewAddressBody => 'Nykyinen osoitteesi lakkaa toimimasta heti. Käytä tätä, jos joku muu tietää sen.';
+
+  @override
+  String get inboxEmpty => 'Täällä ei ole vielä mitään. Välitetyt viestit pysyvät täällä 30 päivää.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Vanhenee $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Voimassaolopäivää ei löytynyt';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Liitteitä ei lueta, vain viestin teksti.';
+
+  @override
+  String get inboxError => 'Välitettyjä viestejäsi ei voitu ladata. Yritä myöhemmin uudelleen.';
+
+  @override
+  String get backupTitle => 'Varmuuskopio';
+
+  @override
+  String get backupTileSubtitle => 'Salattu kopio Google Driveesi joka kuukausi';
+
+  @override
+  String get backupIntro => 'Kerran kuukaudessa Vaultara tallentaa salatun kopion tietueistasi omaan Google Driveesi. Vain varmuuskopion salasanasi avaa sen. Vaultara ei koskaan näe salasanaa, joten jos unohdat sen, varmuuskopiota ei voi avata.';
+
+  @override
+  String get backupNever => 'Ei vielä varmuuskopiota';
+
+  @override
+  String backupLast(String date) {
+    return 'Viimeisin varmuuskopio: $date';
+  }
+
+  @override
+  String get backupAttention => 'Viimeisin automaattinen varmuuskopio ei tavoittanut Google Drivea. Napauta Varmuuskopioi nyt.';
+
+  @override
+  String get backupTurnOn => 'Ota varmuuskopiointi käyttöön';
+
+  @override
+  String get backupNow => 'Varmuuskopioi nyt';
+
+  @override
+  String get backupDone => 'Varmuuskopio tallennettiin Google Driveen.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara tarvitsee pääsyn Google Driveen tallentaakseen varmuuskopion.';
+
+  @override
+  String get backupFailed => 'Varmuuskopiointi ei onnistunut. Yritä myöhemmin uudelleen.';
+
+  @override
+  String get backupNoBackups => 'Google Drivessasi ei ole vielä varmuuskopioita.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count kohdetta palautettiin. Jo olemassa olleet jätettiin ennalleen.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Tuo salasana ei avaa tätä varmuuskopiota.';
+
+  @override
+  String get backupPasswordTitle => 'Valitse varmuuskopion salasana';
+
+  @override
+  String get backupPasswordBody => 'Käytä vähintään 10 merkkiä ja säilytä se turvassa. Ilman sitä varmuuskopiota ei voi avata.';
+
+  @override
+  String get backupPasswordAgain => 'Salasana uudelleen';
+
+  @override
+  String get backupPasswordShort => 'Käytä vähintään 10 merkkiä.';
+
+  @override
+  String get backupPasswordMismatch => 'Salasanat eivät täsmää.';
+
+  @override
+  String get passkeysTitle => 'Pääsyavaimet';
+
+  @override
+  String get passkeysTileSubtitle => 'Kirjaudu sormenjäljellä, kasvoilla tai näytön lukituksella';
+
+  @override
+  String get passkeysIntro => 'Pääsyavaimella kirjaudut sormenjäljellä, kasvoilla tai näytön lukituksella salasanan sijaan. Se pysyy puhelimessasi tai salasanojen hallinnassa ja toimii vain Vaultaran kanssa.';
+
+  @override
+  String get passkeysNone => 'Ei vielä pääsyavaimia.';
+
+  @override
+  String get passkeyAdd => 'Lisää pääsyavain';
+
+  @override
+  String get passkeyAdded => 'Pääsyavain lisätty.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Lisätty $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Se ei onnistunut. Yritä uudelleen.';
+
+  @override
+  String get passkeyRemoveTitle => 'Poistetaanko tämä pääsyavain?';
+
+  @override
+  String get passkeyRemoveBody => 'Et voi enää kirjautua sillä. Voit yhä kirjautua kuten ennenkin.';
+
+  @override
+  String get passkeySignIn => 'Kirjaudu pääsyavaimella';
+
+  @override
+  String get passkeyNotRecognised => 'Tätä pääsyavainta ei ole liitetty mihinkään Vaultara-tiliin.';
+
+  @override
+  String get passkeyUnsupported => 'Pääsyavaimia ei voi käyttää tässä puhelimessa.';
+
+  @override
+  String get passkeyTooMany => 'Liian monta yritystä. Odota hetki ja yritä uudelleen.';
 }

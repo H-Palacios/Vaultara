@@ -10981,4 +10981,158 @@ class AppLocalizationsXh extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Lo mfanekiso wesikrini awunakusetyenziswa. Zama omnye, okanye uthumele ngaphandle kwawo.';
+
+  @override
+  String get staffConsentWaiting => 'Kulindelwe imvume yabo';
+
+  @override
+  String get staffConsentDeclined => 'Wala ii-imeyile';
+
+  @override
+  String get staffEmailAskFirst => 'I-Vaultara iqala ibathumelele i-imeyile ibuza ukuba bafuna izikhumbuzo na. Akukho nto yimbi ithunyelwayo de bavume.';
+
+  @override
+  String get inboxTitle => 'Ii-imeyile ezidluliselweyo';
+
+  @override
+  String get inboxTileSubtitle => 'Dlulisela i-imeyile yohlaziyo, i-Vaultara iza kufumana umhla wokuphelelwa';
+
+  @override
+  String get inboxAddressTitle => 'Idilesi yakho yokudlulisela';
+
+  @override
+  String get inboxAddressBody => 'Dlulisela kule dilesi ii-imeyile ezimalunga nohlaziyo, iilayisensi okanye iipolisi. I-Vaultara iyazifunda ize icebise irekhodi ukuba ulijonge.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Kufundwa kuphela ii-imeyile ezidluliselwe ukusuka ku-$email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Fumana idilesi entsha';
+
+  @override
+  String get inboxNewAddressBody => 'Idilesi yakho yangoku iza kuyeka ukusebenza kwangoko. Sebenzisa oku ukuba omnye umntu uyayazi.';
+
+  @override
+  String get inboxEmpty => 'Akukho nto apha okwangoku. Ii-imeyile ezidluliselweyo zihlala apha iintsuku ezingama-30.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Iphelelwa ngo-$date';
+  }
+
+  @override
+  String get inboxNoDate => 'Akufunyanwanga mhla wokuphelelwa';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Izihombiso azifundwa, kufundwa umbhalo we-imeyile kuphela.';
+
+  @override
+  String get inboxError => 'Ii-imeyile ezidluliselweyo azikwazanga ukulayishwa. Zama kwakhona emva kwexesha.';
+
+  @override
+  String get backupTitle => 'Ugcino';
+
+  @override
+  String get backupTileSubtitle => 'Ikopi efihliweyo kwi-Google Drive yakho, inyanga nganye';
+
+  @override
+  String get backupIntro => 'Kanye ngenyanga, i-Vaultara igcina ikopi efihliweyo yeerekhodi zakho kwi-Google Drive yakho. Ivulwa kuphela yiphasiwedi yogcino lwakho. I-Vaultara ayiyiboni loo phasiwedi, ngoko ukuba uyilibala, ugcino alunakuvulwa.';
+
+  @override
+  String get backupNever => 'Akukabikho gcino';
+
+  @override
+  String backupLast(String date) {
+    return 'Ugcino lokugqibela: $date';
+  }
+
+  @override
+  String get backupAttention => 'Ugcino oluzenzekelayo lokugqibela alufikanga kwi-Google Drive. Cofa Gcina ngoku.';
+
+  @override
+  String get backupTurnOn => 'Vula ugcino';
+
+  @override
+  String get backupNow => 'Gcina ngoku';
+
+  @override
+  String get backupDone => 'Ugcino lugcinwe kwi-Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'I-Vaultara idinga ukufikelela kwi-Google Drive ukuze igcine ikopi.';
+
+  @override
+  String get backupFailed => 'Ugcino alusebenzanga. Zama kwakhona emva kwexesha.';
+
+  @override
+  String get backupNoBackups => 'Akukabikho gcino kwi-Google Drive yakho.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Kubuyiselwe izinto ezingama-$count. Ezo ubusele unazo zishiywe njengoko zinjalo.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Le phasiwedi ayivuli olu gcino.';
+
+  @override
+  String get backupPasswordTitle => 'Khetha iphasiwedi yogcino';
+
+  @override
+  String get backupPasswordBody => 'Sebenzisa ubuncinane oonobumba aba-10 uyigcine kwindawo ekhuselekileyo. Ngaphandle kwayo, ugcino alunakuvulwa.';
+
+  @override
+  String get backupPasswordAgain => 'Iphasiwedi kwakhona';
+
+  @override
+  String get backupPasswordShort => 'Sebenzisa ubuncinane oonobumba aba-10.';
+
+  @override
+  String get backupPasswordMismatch => 'Iiphasiwedi azifani.';
+
+  @override
+  String get passkeysTitle => 'Izitshixo zokungena';
+
+  @override
+  String get passkeysTileSubtitle => 'Ngena ngomnwe, ngobuso okanye ngesitshixo sesikrini';
+
+  @override
+  String get passkeysIntro => 'Isitshixo sokungena sikuvumela ukuba ungene ngomnwe, ngobuso okanye ngesitshixo sesikrini endaweni yephasiwedi. Sihlala kwifowuni yakho okanye kumphathi wephasiwedi kwaye sisebenza neVaultara kuphela.';
+
+  @override
+  String get passkeysNone => 'Akukabikho zitshixo zokungena.';
+
+  @override
+  String get passkeyAdd => 'Yongeza isitshixo sokungena';
+
+  @override
+  String get passkeyAdded => 'Isitshixo sokungena songeziwe.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Songezwe ngo-$date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Akusebenzanga. Zama kwakhona.';
+
+  @override
+  String get passkeyRemoveTitle => 'Susa esi sitshixo sokungena?';
+
+  @override
+  String get passkeyRemoveBody => 'Awusayi kukwazi ukungena ngaso. Usenako ukungena njengangaphambili.';
+
+  @override
+  String get passkeySignIn => 'Ngena ngesitshixo sokungena';
+
+  @override
+  String get passkeyNotRecognised => 'Esi sitshixo sokungena asidibaniswanga nayo nayiphi na iakhawunti yeVaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Izitshixo zokungena azinakusetyenziswa kule fowuni.';
+
+  @override
+  String get passkeyTooMany => 'Imizamo emininzi kakhulu. Linda kancinci uzame kwakhona.';
 }

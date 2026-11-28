@@ -10986,4 +10986,158 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Det skærmbillede kan ikke bruges. Prøv et andet, eller send uden.';
+
+  @override
+  String get staffConsentWaiting => 'Venter på deres ja';
+
+  @override
+  String get staffConsentDeclined => 'Sagde nej til mails';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara mailer dem først og spørger, om de vil have påmindelser. Der sendes ikke andet, før de siger ja.';
+
+  @override
+  String get inboxTitle => 'Videresendte mails';
+
+  @override
+  String get inboxTileSubtitle => 'Videresend en fornyelsesmail, så finder Vaultara udløbsdatoen';
+
+  @override
+  String get inboxAddressTitle => 'Din videresendelsesadresse';
+
+  @override
+  String get inboxAddressBody => 'Videresend mails om fornyelser, licenser eller policer til denne adresse. Vaultara læser dem og foreslår en post, som du tjekker.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Kun mails videresendt fra $email bliver læst.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Få en ny adresse';
+
+  @override
+  String get inboxNewAddressBody => 'Din nuværende adresse holder op med at virke med det samme. Brug dette, hvis en anden kender den.';
+
+  @override
+  String get inboxEmpty => 'Intet her endnu. Videresendte mails bliver her i 30 dage.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Udløber $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Ingen udløbsdato fundet';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Vedhæftede filer bliver ikke læst, kun mailens tekst.';
+
+  @override
+  String get inboxError => 'Dine videresendte mails kunne ikke indlæses. Prøv igen senere.';
+
+  @override
+  String get backupTitle => 'Sikkerhedskopi';
+
+  @override
+  String get backupTileSubtitle => 'En krypteret kopi i dit Google Drive hver måned';
+
+  @override
+  String get backupIntro => 'En gang om måneden gemmer Vaultara en krypteret kopi af dine poster i dit eget Google Drive. Kun din adgangskode til sikkerhedskopien åbner den. Vaultara ser aldrig adgangskoden, så hvis du glemmer den, kan sikkerhedskopien ikke åbnes.';
+
+  @override
+  String get backupNever => 'Ingen sikkerhedskopi endnu';
+
+  @override
+  String backupLast(String date) {
+    return 'Seneste sikkerhedskopi: $date';
+  }
+
+  @override
+  String get backupAttention => 'Den seneste automatiske sikkerhedskopi kunne ikke nå Google Drive. Tryk på Tag sikkerhedskopi nu.';
+
+  @override
+  String get backupTurnOn => 'Slå sikkerhedskopi til';
+
+  @override
+  String get backupNow => 'Tag sikkerhedskopi nu';
+
+  @override
+  String get backupDone => 'Sikkerhedskopien er gemt i Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara skal have adgang til Google Drive for at gemme sikkerhedskopien.';
+
+  @override
+  String get backupFailed => 'Sikkerhedskopien virkede ikke. Prøv igen senere.';
+
+  @override
+  String get backupNoBackups => 'Der er ingen sikkerhedskopier i dit Google Drive endnu.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count elementer gendannet. Det, du allerede havde, blev ladt som det var.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Den adgangskode åbner ikke denne sikkerhedskopi.';
+
+  @override
+  String get backupPasswordTitle => 'Vælg en adgangskode til sikkerhedskopien';
+
+  @override
+  String get backupPasswordBody => 'Brug mindst 10 tegn, og gem den et sikkert sted. Uden den kan sikkerhedskopien ikke åbnes.';
+
+  @override
+  String get backupPasswordAgain => 'Adgangskode igen';
+
+  @override
+  String get backupPasswordShort => 'Brug mindst 10 tegn.';
+
+  @override
+  String get backupPasswordMismatch => 'Adgangskoderne er ikke ens.';
+
+  @override
+  String get passkeysTitle => 'Adgangsnøgler';
+
+  @override
+  String get passkeysTileSubtitle => 'Log ind med fingeraftryk, ansigt eller skærmlås';
+
+  @override
+  String get passkeysIntro => 'Med en adgangsnøgle logger du ind med fingeraftryk, ansigt eller skærmlås i stedet for en adgangskode. Den bliver på din telefon eller i din adgangskodeadministrator og virker kun med Vaultara.';
+
+  @override
+  String get passkeysNone => 'Ingen adgangsnøgler endnu.';
+
+  @override
+  String get passkeyAdd => 'Tilføj en adgangsnøgle';
+
+  @override
+  String get passkeyAdded => 'Adgangsnøgle tilføjet.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Tilføjet $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Det virkede ikke. Prøv igen.';
+
+  @override
+  String get passkeyRemoveTitle => 'Fjern denne adgangsnøgle?';
+
+  @override
+  String get passkeyRemoveBody => 'Du kan ikke længere logge ind med den. Du kan stadig logge ind som før.';
+
+  @override
+  String get passkeySignIn => 'Log ind med en adgangsnøgle';
+
+  @override
+  String get passkeyNotRecognised => 'Denne adgangsnøgle er ikke knyttet til en Vaultara-konto.';
+
+  @override
+  String get passkeyUnsupported => 'Adgangsnøgler kan ikke bruges på denne telefon.';
+
+  @override
+  String get passkeyTooMany => 'For mange forsøg. Vent lidt, og prøv igen.';
 }

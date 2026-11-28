@@ -10917,4 +10917,158 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'ໃຊ້ພາບໜ້າຈໍນີ້ບໍ່ໄດ້. ລອງພາບອື່ນ ຫຼື ສົ່ງໂດຍບໍ່ມີພາບ.';
+
+  @override
+  String get staffConsentWaiting => 'ລໍຖ້າການຍິນຍອມ';
+
+  @override
+  String get staffConsentDeclined => 'ປະຕິເສດອີເມວ';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara ຈະສົ່ງອີເມວຖາມກ່ອນວ່າຕ້ອງການການແຈ້ງເຕືອນບໍ່. ຈະບໍ່ສົ່ງຫຍັງອື່ນຈົນກວ່າເຂົາເຈົ້າຕົກລົງ.';
+
+  @override
+  String get inboxTitle => 'ອີເມວທີ່ສົ່ງຕໍ່';
+
+  @override
+  String get inboxTileSubtitle => 'ສົ່ງຕໍ່ອີເມວການຕໍ່ອາຍຸ ແລ້ວ Vaultara ຈະຊອກຫາວັນໝົດອາຍຸ';
+
+  @override
+  String get inboxAddressTitle => 'ທີ່ຢູ່ສົ່ງຕໍ່ຂອງທ່ານ';
+
+  @override
+  String get inboxAddressBody => 'ສົ່ງຕໍ່ອີເມວກ່ຽວກັບການຕໍ່ອາຍຸ, ໃບອະນຸຍາດ ຫຼື ກົມທັນມາທີ່ຢູ່ນີ້. Vaultara ຈະອ່ານ ແລະ ສະເໜີບັນທຶກໃຫ້ທ່ານກວດ.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'ອ່ານສະເພາະອີເມວທີ່ສົ່ງຕໍ່ມາຈາກ $email ເທົ່ານັ້ນ.';
+  }
+
+  @override
+  String get inboxNewAddress => 'ຮັບທີ່ຢູ່ໃໝ່';
+
+  @override
+  String get inboxNewAddressBody => 'ທີ່ຢູ່ປັດຈຸບັນຈະໃຊ້ບໍ່ໄດ້ທັນທີ. ໃຊ້ອັນນີ້ຖ້າມີຄົນອື່ນຮູ້.';
+
+  @override
+  String get inboxEmpty => 'ຍັງບໍ່ມີຫຍັງຢູ່ນີ້. ອີເມວທີ່ສົ່ງຕໍ່ຈະຢູ່ນີ້ 30 ມື້.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'ໝົດອາຍຸ $date';
+  }
+
+  @override
+  String get inboxNoDate => 'ບໍ່ພົບວັນໝົດອາຍຸ';
+
+  @override
+  String get inboxAttachmentsNotRead => 'ບໍ່ອ່ານໄຟລ໌ແນບ, ອ່ານສະເພາະຂໍ້ຄວາມອີເມວ.';
+
+  @override
+  String get inboxError => 'ໂຫຼດອີເມວທີ່ສົ່ງຕໍ່ບໍ່ໄດ້. ລອງໃໝ່ພາຍຫຼັງ.';
+
+  @override
+  String get backupTitle => 'ສຳຮອງຂໍ້ມູນ';
+
+  @override
+  String get backupTileSubtitle => 'ສຳເນົາທີ່ເຂົ້າລະຫັດໃນ Google Drive ຂອງທ່ານ, ທຸກເດືອນ';
+
+  @override
+  String get backupIntro => 'ເດືອນລະເທື່ອ Vaultara ຈະບັນທຶກສຳເນົາທີ່ເຂົ້າລະຫັດຂອງບັນທຶກທ່ານໄວ້ໃນ Google Drive ຂອງທ່ານເອງ. ມີແຕ່ລະຫັດຜ່ານສຳຮອງຂອງທ່ານທີ່ເປີດໄດ້. Vaultara ບໍ່ເຄີຍເຫັນລະຫັດຜ່ານນັ້ນ, ສະນັ້ນຖ້າທ່ານລືມ ຈະເປີດສຳຮອງບໍ່ໄດ້.';
+
+  @override
+  String get backupNever => 'ຍັງບໍ່ມີສຳຮອງ';
+
+  @override
+  String backupLast(String date) {
+    return 'ສຳຮອງຫຼ້າສຸດ: $date';
+  }
+
+  @override
+  String get backupAttention => 'ການສຳຮອງອັດຕະໂນມັດຫຼ້າສຸດໄປບໍ່ເຖິງ Google Drive. ແຕະ ສຳຮອງດຽວນີ້.';
+
+  @override
+  String get backupTurnOn => 'ເປີດການສຳຮອງ';
+
+  @override
+  String get backupNow => 'ສຳຮອງດຽວນີ້';
+
+  @override
+  String get backupDone => 'ບັນທຶກສຳຮອງໃນ Google Drive ແລ້ວ.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara ຕ້ອງການເຂົ້າເຖິງ Google Drive ເພື່ອບັນທຶກສຳຮອງ.';
+
+  @override
+  String get backupFailed => 'ສຳຮອງບໍ່ສຳເລັດ. ລອງໃໝ່ພາຍຫຼັງ.';
+
+  @override
+  String get backupNoBackups => 'ຍັງບໍ່ມີສຳຮອງໃນ Google Drive ຂອງທ່ານ.';
+
+  @override
+  String backupRestored(String count) {
+    return 'ກູ້ຄືນ $count ລາຍການແລ້ວ. ລາຍການທີ່ມີຢູ່ແລ້ວຄົງເດີມ.';
+  }
+
+  @override
+  String get backupWrongPassword => 'ລະຫັດຜ່ານນັ້ນເປີດສຳຮອງນີ້ບໍ່ໄດ້.';
+
+  @override
+  String get backupPasswordTitle => 'ເລືອກລະຫັດຜ່ານສຳຮອງ';
+
+  @override
+  String get backupPasswordBody => 'ໃຊ້ຢ່າງໜ້ອຍ 10 ຕົວອັກສອນ ແລະ ເກັບໄວ້ບ່ອນປອດໄພ. ຖ້າບໍ່ມີ ຈະເປີດສຳຮອງບໍ່ໄດ້.';
+
+  @override
+  String get backupPasswordAgain => 'ລະຫັດຜ່ານອີກຄັ້ງ';
+
+  @override
+  String get backupPasswordShort => 'ໃຊ້ຢ່າງໜ້ອຍ 10 ຕົວອັກສອນ.';
+
+  @override
+  String get backupPasswordMismatch => 'ລະຫັດຜ່ານບໍ່ກົງກັນ.';
+
+  @override
+  String get passkeysTitle => 'ພາສຄີ';
+
+  @override
+  String get passkeysTileSubtitle => 'ເຂົ້າສູ່ລະບົບດ້ວຍລາຍນິ້ວມື, ໃບໜ້າ ຫຼື ການລັອກໜ້າຈໍ';
+
+  @override
+  String get passkeysIntro => 'ພາສຄີໃຫ້ທ່ານເຂົ້າສູ່ລະບົບດ້ວຍລາຍນິ້ວມື, ໃບໜ້າ ຫຼື ການລັອກໜ້າຈໍແທນລະຫັດຜ່ານ. ມັນຢູ່ໃນໂທລະສັບ ຫຼື ຕົວຈັດການລະຫັດຜ່ານຂອງທ່ານ ແລະ ໃຊ້ໄດ້ກັບ Vaultara ເທົ່ານັ້ນ.';
+
+  @override
+  String get passkeysNone => 'ຍັງບໍ່ມີພາສຄີ.';
+
+  @override
+  String get passkeyAdd => 'ເພີ່ມພາສຄີ';
+
+  @override
+  String get passkeyAdded => 'ເພີ່ມພາສຄີແລ້ວ.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'ເພີ່ມເມື່ອ $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'ບໍ່ສຳເລັດ. ລອງອີກຄັ້ງ.';
+
+  @override
+  String get passkeyRemoveTitle => 'ລຶບພາສຄີນີ້ບໍ່?';
+
+  @override
+  String get passkeyRemoveBody => 'ທ່ານຈະເຂົ້າສູ່ລະບົບດ້ວຍມັນບໍ່ໄດ້ອີກ. ທ່ານຍັງເຂົ້າສູ່ລະບົບແບບເກົ່າໄດ້.';
+
+  @override
+  String get passkeySignIn => 'ເຂົ້າສູ່ລະບົບດ້ວຍພາສຄີ';
+
+  @override
+  String get passkeyNotRecognised => 'ພາສຄີນີ້ບໍ່ໄດ້ເຊື່ອມກັບບັນຊີ Vaultara ໃດ.';
+
+  @override
+  String get passkeyUnsupported => 'ໃຊ້ພາສຄີໃນໂທລະສັບນີ້ບໍ່ໄດ້.';
+
+  @override
+  String get passkeyTooMany => 'ລອງຫຼາຍເທື່ອເກີນໄປ. ລໍຖ້າຈັກໜ້ອຍແລ້ວລອງອີກຄັ້ງ.';
 }

@@ -14214,5 +14214,227 @@
   "supportShotUnusable": "That screenshot can't be used. Try another one, or send without.",
   "@supportShotUnusable": {
     "description": "Shown when the chosen screenshot cannot be read or is over 2 MB."
+  },
+  "staffConsentWaiting": "Waiting for their yes",
+  "@staffConsentWaiting": {
+    "description": "Badge on a staff member: Vaultara asked them by email if they want reminders and they have not answered yet."
+  },
+  "staffConsentDeclined": "Said no to emails",
+  "@staffConsentDeclined": {
+    "description": "Badge on a staff member: they said no to reminder emails."
+  },
+  "staffEmailAskFirst": "Vaultara emails them first to ask if they want reminders. Nothing else is sent until they say yes.",
+  "@staffEmailAskFirst": {
+    "description": "Under the staff email field: the person is asked first, by email, before any reminders are sent."
+  },
+  "inboxTitle": "Forwarded emails",
+  "@inboxTitle": {
+    "description": "Title of the screen with emails the user forwarded to Vaultara, and of its Profile tile."
+  },
+  "inboxTileSubtitle": "Forward a renewal email and Vaultara finds the expiry date",
+  "@inboxTileSubtitle": {
+    "description": "Profile tile under Forwarded emails."
+  },
+  "inboxAddressTitle": "Your forwarding address",
+  "@inboxAddressTitle": {
+    "description": "Card title: the private email address the user forwards emails to."
+  },
+  "inboxAddressBody": "Forward emails about renewals, licences or policies to this address. Vaultara reads them and suggests a record for you to check.",
+  "@inboxAddressBody": {
+    "description": "Card text: what to forward and what Vaultara does with it."
+  },
+  "inboxFromOnly": "Only emails forwarded from {email} are read.",
+  "@inboxFromOnly": {
+    "description": "Card text. {email} is the account email address; emails from other addresses are ignored.",
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "rico@example.com"
+      }
+    }
+  },
+  "inboxNewAddress": "Get a new address",
+  "@inboxNewAddress": {
+    "description": "Button and dialog title: replace the forwarding address with a new one."
+  },
+  "inboxNewAddressBody": "Your current address stops working straight away. Use this if someone else knows it.",
+  "@inboxNewAddressBody": {
+    "description": "Dialog text before getting a new forwarding address."
+  },
+  "inboxEmpty": "Nothing here yet. Forwarded emails stay here for 30 days.",
+  "@inboxEmpty": {
+    "description": "Shown when there are no forwarded emails."
+  },
+  "inboxExpires": "Expires {date}",
+  "@inboxExpires": {
+    "description": "Under a forwarded email: the expiry date Vaultara found. {date} is a formatted date.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "1 Mar 2027"
+      }
+    }
+  },
+  "inboxNoDate": "No expiry date found",
+  "@inboxNoDate": {
+    "description": "Under a forwarded email: no expiry date was found in it."
+  },
+  "inboxAttachmentsNotRead": "Attachments are not read, only the email text.",
+  "@inboxAttachmentsNotRead": {
+    "description": "Under a forwarded email with attachments."
+  },
+  "inboxError": "Your forwarded emails couldn't be loaded. Try again later.",
+  "@inboxError": {
+    "description": "Shown when the forwarded emails cannot be loaded."
+  },
+  "backupTitle": "Backup",
+  "@backupTitle": {
+    "description": "Title of the automatic backup screen and its Profile tile."
+  },
+  "backupTileSubtitle": "An encrypted copy in your Google Drive, every month",
+  "@backupTileSubtitle": {
+    "description": "Profile tile under Backup."
+  },
+  "backupIntro": "Once a month, Vaultara saves an encrypted copy of your records in your own Google Drive. Only your backup password opens it. Vaultara never sees that password, so if you forget it, the backup can't be opened.",
+  "@backupIntro": {
+    "description": "Backup screen: what the backup is and that a forgotten password cannot be recovered."
+  },
+  "backupNever": "No backup yet",
+  "@backupNever": {
+    "description": "Backup screen: no backup was made yet."
+  },
+  "backupLast": "Last backup: {date}",
+  "@backupLast": {
+    "description": "Backup screen. {date} is the date of the last backup.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "28 Nov 2026"
+      }
+    }
+  },
+  "backupAttention": "The last automatic backup couldn't reach Google Drive. Tap Back up now.",
+  "@backupAttention": {
+    "description": "Backup screen: the monthly backup could not run."
+  },
+  "backupTurnOn": "Turn on backup",
+  "@backupTurnOn": {
+    "description": "Button: turn automatic backup on (asks for a password, then Google Drive access)."
+  },
+  "backupNow": "Back up now",
+  "@backupNow": {
+    "description": "Button: make a backup now."
+  },
+  "backupDone": "Backup saved to Google Drive.",
+  "@backupDone": {
+    "description": "Snack bar after a backup was saved."
+  },
+  "backupDriveNeeded": "Vaultara needs access to Google Drive to save the backup.",
+  "@backupDriveNeeded": {
+    "description": "Snack bar: Google Drive access was not given."
+  },
+  "backupFailed": "The backup didn't work. Try again later.",
+  "@backupFailed": {
+    "description": "Snack bar: the backup or restore did not work."
+  },
+  "backupNoBackups": "There are no backups in your Google Drive yet.",
+  "@backupNoBackups": {
+    "description": "Snack bar: no backups were found to restore."
+  },
+  "backupRestored": "Restored {count} items. Items you already had were left as they are.",
+  "@backupRestored": {
+    "description": "Snack bar after restoring. {count} is a number of items.",
+    "placeholders": {
+      "count": {
+        "type": "String",
+        "example": "42"
+      }
+    }
+  },
+  "backupWrongPassword": "That password doesn't open this backup.",
+  "@backupWrongPassword": {
+    "description": "Snack bar: the password typed does not open the backup."
+  },
+  "backupPasswordTitle": "Choose a backup password",
+  "@backupPasswordTitle": {
+    "description": "Sheet title: choose the password that encrypts backups."
+  },
+  "backupPasswordBody": "Use at least 10 characters and keep it somewhere safe. Without it, the backup can't be opened.",
+  "@backupPasswordBody": {
+    "description": "Sheet text under the backup password title."
+  },
+  "backupPasswordAgain": "Password again",
+  "@backupPasswordAgain": {
+    "description": "Second password field, to type it again."
+  },
+  "backupPasswordShort": "Use at least 10 characters.",
+  "@backupPasswordShort": {
+    "description": "Error: the backup password is too short."
+  },
+  "backupPasswordMismatch": "The passwords don't match.",
+  "@backupPasswordMismatch": {
+    "description": "Error: the two passwords are not the same."
+  },
+  "passkeysTitle": "Passkeys",
+  "@passkeysTitle": {
+    "description": "Title of the passkeys screen and its tile on the account screen."
+  },
+  "passkeysTileSubtitle": "Sign in with your fingerprint, face or screen lock",
+  "@passkeysTileSubtitle": {
+    "description": "Account screen tile under Passkeys."
+  },
+  "passkeysIntro": "A passkey lets you sign in with your fingerprint, face or screen lock instead of a password. It stays on your phone or in your password manager and only works with Vaultara.",
+  "@passkeysIntro": {
+    "description": "Passkeys screen: what a passkey is."
+  },
+  "passkeysNone": "No passkeys yet.",
+  "@passkeysNone": {
+    "description": "Passkeys screen: the account has no passkeys."
+  },
+  "passkeyAdd": "Add a passkey",
+  "@passkeyAdd": {
+    "description": "Button: make a passkey for this phone."
+  },
+  "passkeyAdded": "Passkey added.",
+  "@passkeyAdded": {
+    "description": "Snack bar after a passkey was added."
+  },
+  "passkeyAddedOn": "Added {date}",
+  "@passkeyAddedOn": {
+    "description": "Under a passkey in the list. {date} is a formatted date.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "28 Nov 2026"
+      }
+    }
+  },
+  "passkeyAddFailed": "That didn't work. Try again.",
+  "@passkeyAddFailed": {
+    "description": "Snack bar: adding or removing a passkey did not work."
+  },
+  "passkeyRemoveTitle": "Remove this passkey?",
+  "@passkeyRemoveTitle": {
+    "description": "Dialog title before removing a passkey."
+  },
+  "passkeyRemoveBody": "You won't be able to sign in with it any more. You can still sign in the way you did before.",
+  "@passkeyRemoveBody": {
+    "description": "Dialog text before removing a passkey."
+  },
+  "passkeySignIn": "Sign in with a passkey",
+  "@passkeySignIn": {
+    "description": "Button on the sign-in screen."
+  },
+  "passkeyNotRecognised": "This passkey isn't linked to a Vaultara account.",
+  "@passkeyNotRecognised": {
+    "description": "Snack bar: the passkey chosen is not on any Vaultara account (it may have been removed)."
+  },
+  "passkeyUnsupported": "Passkeys can't be used on this phone.",
+  "@passkeyUnsupported": {
+    "description": "Passkeys do not work on this phone."
+  },
+  "passkeyTooMany": "Too many tries. Wait a while and try again.",
+  "@passkeyTooMany": {
+    "description": "Snack bar: too many passkey attempts."
   }
 }

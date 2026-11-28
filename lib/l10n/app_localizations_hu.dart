@@ -10981,4 +10981,158 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Ez a képernyőkép nem használható. Próbáljon másikat, vagy küldje nélküle.';
+
+  @override
+  String get staffConsentWaiting => 'Hozzájárulásra vár';
+
+  @override
+  String get staffConsentDeclined => 'Elutasította az e-maileket';
+
+  @override
+  String get staffEmailAskFirst => 'A Vaultara először e-mailben megkérdezi, kér-e emlékeztetőket. Amíg igent nem mond, semmi más nem megy ki.';
+
+  @override
+  String get inboxTitle => 'Továbbított e-mailek';
+
+  @override
+  String get inboxTileSubtitle => 'Továbbíts egy megújítási e-mailt, és a Vaultara megtalálja a lejárati dátumot';
+
+  @override
+  String get inboxAddressTitle => 'A továbbítási címed';
+
+  @override
+  String get inboxAddressBody => 'Erre a címre továbbíts megújításokról, engedélyekről vagy kötvényekről szóló e-maileket. A Vaultara elolvassa őket, és javasol egy bejegyzést, amelyet ellenőrizhetsz.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Csak a(z) $email címről továbbított e-maileket olvassuk.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Új cím kérése';
+
+  @override
+  String get inboxNewAddressBody => 'A jelenlegi címed azonnal megszűnik működni. Akkor használd, ha más is ismeri.';
+
+  @override
+  String get inboxEmpty => 'Még nincs itt semmi. A továbbított e-mailek 30 napig maradnak itt.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Lejár: $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Nem található lejárati dátum';
+
+  @override
+  String get inboxAttachmentsNotRead => 'A mellékleteket nem olvassuk, csak az e-mail szövegét.';
+
+  @override
+  String get inboxError => 'Nem sikerült betölteni a továbbított e-maileket. Próbáld újra később.';
+
+  @override
+  String get backupTitle => 'Biztonsági mentés';
+
+  @override
+  String get backupTileSubtitle => 'Titkosított másolat a Google Drive-odon minden hónapban';
+
+  @override
+  String get backupIntro => 'A Vaultara havonta egyszer titkosított másolatot ment a bejegyzéseidről a saját Google Drive-odra. Csak a mentési jelszavad nyitja meg. A Vaultara soha nem látja ezt a jelszót, így ha elfelejted, a mentés nem nyitható meg.';
+
+  @override
+  String get backupNever => 'Még nincs biztonsági mentés';
+
+  @override
+  String backupLast(String date) {
+    return 'Utolsó mentés: $date';
+  }
+
+  @override
+  String get backupAttention => 'Az utolsó automatikus mentés nem érte el a Google Drive-ot. Koppints a Mentés most gombra.';
+
+  @override
+  String get backupTurnOn => 'Biztonsági mentés bekapcsolása';
+
+  @override
+  String get backupNow => 'Mentés most';
+
+  @override
+  String get backupDone => 'A mentés elkészült a Google Drive-on.';
+
+  @override
+  String get backupDriveNeeded => 'A Vaultarának hozzáférés kell a Google Drive-hoz a mentés tárolásához.';
+
+  @override
+  String get backupFailed => 'A mentés nem sikerült. Próbáld újra később.';
+
+  @override
+  String get backupNoBackups => 'A Google Drive-odon még nincsenek mentések.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count elem visszaállítva. Ami már megvolt, változatlan maradt.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ez a jelszó nem nyitja meg ezt a mentést.';
+
+  @override
+  String get backupPasswordTitle => 'Válassz mentési jelszót';
+
+  @override
+  String get backupPasswordBody => 'Legalább 10 karaktert használj, és tartsd biztonságos helyen. Nélküle a mentés nem nyitható meg.';
+
+  @override
+  String get backupPasswordAgain => 'Jelszó újra';
+
+  @override
+  String get backupPasswordShort => 'Legalább 10 karaktert használj.';
+
+  @override
+  String get backupPasswordMismatch => 'A jelszavak nem egyeznek.';
+
+  @override
+  String get passkeysTitle => 'Azonosítókulcsok';
+
+  @override
+  String get passkeysTileSubtitle => 'Bejelentkezés ujjlenyomattal, arccal vagy képernyőzárral';
+
+  @override
+  String get passkeysIntro => 'Azonosítókulccsal jelszó helyett ujjlenyomattal, arccal vagy képernyőzárral jelentkezhetsz be. A telefonodon vagy a jelszókezelődben marad, és csak a Vaultarával működik.';
+
+  @override
+  String get passkeysNone => 'Még nincsenek azonosítókulcsok.';
+
+  @override
+  String get passkeyAdd => 'Azonosítókulcs hozzáadása';
+
+  @override
+  String get passkeyAdded => 'Azonosítókulcs hozzáadva.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Hozzáadva: $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Ez nem sikerült. Próbáld újra.';
+
+  @override
+  String get passkeyRemoveTitle => 'Eltávolítod ezt az azonosítókulcsot?';
+
+  @override
+  String get passkeyRemoveBody => 'Többé nem tudsz vele bejelentkezni. A korábbi módon továbbra is bejelentkezhetsz.';
+
+  @override
+  String get passkeySignIn => 'Bejelentkezés azonosítókulccsal';
+
+  @override
+  String get passkeyNotRecognised => 'Ez az azonosítókulcs nincs Vaultara-fiókhoz kapcsolva.';
+
+  @override
+  String get passkeyUnsupported => 'Ezen a telefonon nem használhatók azonosítókulcsok.';
+
+  @override
+  String get passkeyTooMany => 'Túl sok próbálkozás. Várj egy kicsit, és próbáld újra.';
 }

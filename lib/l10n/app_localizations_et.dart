@@ -10986,4 +10986,158 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Seda ekraanipilti ei saa kasutada. Proovi teist või saada ilma.';
+
+  @override
+  String get staffConsentWaiting => 'Ootab nõusolekut';
+
+  @override
+  String get staffConsentDeclined => 'Keeldus e-kirjadest';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara küsib temalt esmalt e-kirjaga, kas ta soovib meeldetuletusi. Midagi muud ei saadeta enne, kui ta nõustub.';
+
+  @override
+  String get inboxTitle => 'Edastatud e-kirjad';
+
+  @override
+  String get inboxTileSubtitle => 'Edasta uuendamise e-kiri ja Vaultara leiab aegumiskuupäeva';
+
+  @override
+  String get inboxAddressTitle => 'Sinu edastusaadress';
+
+  @override
+  String get inboxAddressBody => 'Edasta sellele aadressile e-kirju uuenduste, lubade või kindlustuste kohta. Vaultara loeb need ja pakub kirje, mille üle vaatad.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Loetakse ainult aadressilt $email edastatud kirju.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Võta uus aadress';
+
+  @override
+  String get inboxNewAddressBody => 'Praegune aadress lakkab kohe töötamast. Kasuta seda, kui keegi teine seda teab.';
+
+  @override
+  String get inboxEmpty => 'Siin pole veel midagi. Edastatud kirjad püsivad siin 30 päeva.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Aegub $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Aegumiskuupäeva ei leitud';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Manuseid ei loeta, ainult kirja teksti.';
+
+  @override
+  String get inboxError => 'Edastatud kirju ei õnnestunud laadida. Proovi hiljem uuesti.';
+
+  @override
+  String get backupTitle => 'Varukoopia';
+
+  @override
+  String get backupTileSubtitle => 'Krüptitud koopia sinu Google Drive\'is igal kuul';
+
+  @override
+  String get backupIntro => 'Kord kuus salvestab Vaultara sinu kirjete krüptitud koopia sinu enda Google Drive\'i. Ainult sinu varukoopia parool avab selle. Vaultara ei näe seda parooli kunagi, nii et kui unustad selle, ei saa varukoopiat avada.';
+
+  @override
+  String get backupNever => 'Varukoopiat veel pole';
+
+  @override
+  String backupLast(String date) {
+    return 'Viimane varukoopia: $date';
+  }
+
+  @override
+  String get backupAttention => 'Viimane automaatne varukoopia ei jõudnud Google Drive\'i. Puuduta Tee varukoopia kohe.';
+
+  @override
+  String get backupTurnOn => 'Lülita varundus sisse';
+
+  @override
+  String get backupNow => 'Tee varukoopia kohe';
+
+  @override
+  String get backupDone => 'Varukoopia salvestati Google Drive\'i.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara vajab varukoopia salvestamiseks juurdepääsu Google Drive\'ile.';
+
+  @override
+  String get backupFailed => 'Varundamine ei õnnestunud. Proovi hiljem uuesti.';
+
+  @override
+  String get backupNoBackups => 'Sinu Google Drive\'is pole veel varukoopiaid.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Taastati $count üksust. Juba olemas olnud jäeti nii, nagu need olid.';
+  }
+
+  @override
+  String get backupWrongPassword => 'See parool ei ava seda varukoopiat.';
+
+  @override
+  String get backupPasswordTitle => 'Vali varukoopia parool';
+
+  @override
+  String get backupPasswordBody => 'Kasuta vähemalt 10 märki ja hoia seda kindlas kohas. Ilma selleta ei saa varukoopiat avada.';
+
+  @override
+  String get backupPasswordAgain => 'Parool uuesti';
+
+  @override
+  String get backupPasswordShort => 'Kasuta vähemalt 10 märki.';
+
+  @override
+  String get backupPasswordMismatch => 'Paroolid ei kattu.';
+
+  @override
+  String get passkeysTitle => 'Pääsuvõtmed';
+
+  @override
+  String get passkeysTileSubtitle => 'Logi sisse sõrmejälje, näo või ekraanilukuga';
+
+  @override
+  String get passkeysIntro => 'Pääsuvõtmega logid sisse sõrmejälje, näo või ekraanilukuga, mitte parooliga. See jääb sinu telefoni või paroolihaldurisse ja töötab ainult Vaultaraga.';
+
+  @override
+  String get passkeysNone => 'Pääsuvõtmeid veel pole.';
+
+  @override
+  String get passkeyAdd => 'Lisa pääsuvõti';
+
+  @override
+  String get passkeyAdded => 'Pääsuvõti lisatud.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Lisatud $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'See ei õnnestunud. Proovi uuesti.';
+
+  @override
+  String get passkeyRemoveTitle => 'Kas eemaldada see pääsuvõti?';
+
+  @override
+  String get passkeyRemoveBody => 'Sellega ei saa enam sisse logida. Saad endiselt sisse logida nii nagu varem.';
+
+  @override
+  String get passkeySignIn => 'Logi sisse pääsuvõtmega';
+
+  @override
+  String get passkeyNotRecognised => 'See pääsuvõti pole seotud ühegi Vaultara kontoga.';
+
+  @override
+  String get passkeyUnsupported => 'Pääsuvõtmeid ei saa selles telefonis kasutada.';
+
+  @override
+  String get passkeyTooMany => 'Liiga palju katseid. Oota veidi ja proovi uuesti.';
 }

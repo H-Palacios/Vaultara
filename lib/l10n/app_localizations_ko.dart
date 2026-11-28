@@ -10917,4 +10917,158 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get supportShotUnusable => '이 스크린샷은 사용할 수 없습니다. 다른 것을 선택하거나 없이 보내세요.';
+
+  @override
+  String get staffConsentWaiting => '동의를 기다리는 중';
+
+  @override
+  String get staffConsentDeclined => '이메일을 거절함';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara는 먼저 이메일로 알림을 원하는지 묻습니다. 동의하기 전에는 다른 것을 보내지 않습니다.';
+
+  @override
+  String get inboxTitle => '전달된 이메일';
+
+  @override
+  String get inboxTileSubtitle => '갱신 이메일을 전달하면 Vaultara가 만료일을 찾아 줍니다';
+
+  @override
+  String get inboxAddressTitle => '나의 전달 주소';
+
+  @override
+  String get inboxAddressBody => '갱신, 면허 또는 보험 증권에 관한 이메일을 이 주소로 전달하세요. Vaultara가 읽고 확인할 기록을 제안합니다.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email에서 전달된 이메일만 읽습니다.';
+  }
+
+  @override
+  String get inboxNewAddress => '새 주소 받기';
+
+  @override
+  String get inboxNewAddressBody => '현재 주소는 즉시 사용할 수 없게 됩니다. 다른 사람이 알고 있다면 이것을 사용하세요.';
+
+  @override
+  String get inboxEmpty => '아직 아무것도 없습니다. 전달된 이메일은 여기에 30일 동안 남아 있습니다.';
+
+  @override
+  String inboxExpires(String date) {
+    return '만료 $date';
+  }
+
+  @override
+  String get inboxNoDate => '만료일을 찾지 못했습니다';
+
+  @override
+  String get inboxAttachmentsNotRead => '첨부 파일은 읽지 않고 이메일 본문만 읽습니다.';
+
+  @override
+  String get inboxError => '전달된 이메일을 불러오지 못했습니다. 나중에 다시 시도하세요.';
+
+  @override
+  String get backupTitle => '백업';
+
+  @override
+  String get backupTileSubtitle => '매달 내 Google Drive에 암호화된 사본';
+
+  @override
+  String get backupIntro => 'Vaultara는 한 달에 한 번 기록의 암호화된 사본을 내 Google Drive에 저장합니다. 백업 비밀번호로만 열 수 있습니다. Vaultara는 이 비밀번호를 절대 볼 수 없으므로 잊어버리면 백업을 열 수 없습니다.';
+
+  @override
+  String get backupNever => '아직 백업 없음';
+
+  @override
+  String backupLast(String date) {
+    return '마지막 백업: $date';
+  }
+
+  @override
+  String get backupAttention => '마지막 자동 백업이 Google Drive에 도달하지 못했습니다. 지금 백업을 탭하세요.';
+
+  @override
+  String get backupTurnOn => '백업 켜기';
+
+  @override
+  String get backupNow => '지금 백업';
+
+  @override
+  String get backupDone => '백업을 Google Drive에 저장했습니다.';
+
+  @override
+  String get backupDriveNeeded => '백업을 저장하려면 Vaultara에 Google Drive 접근 권한이 필요합니다.';
+
+  @override
+  String get backupFailed => '백업하지 못했습니다. 나중에 다시 시도하세요.';
+
+  @override
+  String get backupNoBackups => 'Google Drive에 아직 백업이 없습니다.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count개 항목을 복원했습니다. 이미 있던 항목은 그대로 두었습니다.';
+  }
+
+  @override
+  String get backupWrongPassword => '이 비밀번호로는 이 백업을 열 수 없습니다.';
+
+  @override
+  String get backupPasswordTitle => '백업 비밀번호 정하기';
+
+  @override
+  String get backupPasswordBody => '10자 이상으로 정하고 안전한 곳에 보관하세요. 없으면 백업을 열 수 없습니다.';
+
+  @override
+  String get backupPasswordAgain => '비밀번호 다시 입력';
+
+  @override
+  String get backupPasswordShort => '10자 이상으로 정하세요.';
+
+  @override
+  String get backupPasswordMismatch => '비밀번호가 일치하지 않습니다.';
+
+  @override
+  String get passkeysTitle => '패스키';
+
+  @override
+  String get passkeysTileSubtitle => '지문, 얼굴 또는 화면 잠금으로 로그인';
+
+  @override
+  String get passkeysIntro => '패스키를 사용하면 비밀번호 대신 지문, 얼굴 또는 화면 잠금으로 로그인할 수 있습니다. 휴대폰이나 비밀번호 관리자에 저장되며 Vaultara에서만 작동합니다.';
+
+  @override
+  String get passkeysNone => '아직 패스키가 없습니다.';
+
+  @override
+  String get passkeyAdd => '패스키 추가';
+
+  @override
+  String get passkeyAdded => '패스키를 추가했습니다.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date에 추가됨';
+  }
+
+  @override
+  String get passkeyAddFailed => '실패했습니다. 다시 시도하세요.';
+
+  @override
+  String get passkeyRemoveTitle => '이 패스키를 삭제할까요?';
+
+  @override
+  String get passkeyRemoveBody => '이 패스키로는 더 이상 로그인할 수 없습니다. 기존 방식으로는 계속 로그인할 수 있습니다.';
+
+  @override
+  String get passkeySignIn => '패스키로 로그인';
+
+  @override
+  String get passkeyNotRecognised => '이 패스키는 어떤 Vaultara 계정에도 연결되어 있지 않습니다.';
+
+  @override
+  String get passkeyUnsupported => '이 휴대폰에서는 패스키를 사용할 수 없습니다.';
+
+  @override
+  String get passkeyTooMany => '시도 횟수가 너무 많습니다. 잠시 후 다시 시도하세요.';
 }

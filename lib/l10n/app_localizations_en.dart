@@ -11006,4 +11006,158 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'That screenshot can\'t be used. Try another one, or send without.';
+
+  @override
+  String get staffConsentWaiting => 'Waiting for their yes';
+
+  @override
+  String get staffConsentDeclined => 'Said no to emails';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara emails them first to ask if they want reminders. Nothing else is sent until they say yes.';
+
+  @override
+  String get inboxTitle => 'Forwarded emails';
+
+  @override
+  String get inboxTileSubtitle => 'Forward a renewal email and Vaultara finds the expiry date';
+
+  @override
+  String get inboxAddressTitle => 'Your forwarding address';
+
+  @override
+  String get inboxAddressBody => 'Forward emails about renewals, licences or policies to this address. Vaultara reads them and suggests a record for you to check.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Only emails forwarded from $email are read.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Get a new address';
+
+  @override
+  String get inboxNewAddressBody => 'Your current address stops working straight away. Use this if someone else knows it.';
+
+  @override
+  String get inboxEmpty => 'Nothing here yet. Forwarded emails stay here for 30 days.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Expires $date';
+  }
+
+  @override
+  String get inboxNoDate => 'No expiry date found';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Attachments are not read, only the email text.';
+
+  @override
+  String get inboxError => 'Your forwarded emails couldn\'t be loaded. Try again later.';
+
+  @override
+  String get backupTitle => 'Backup';
+
+  @override
+  String get backupTileSubtitle => 'An encrypted copy in your Google Drive, every month';
+
+  @override
+  String get backupIntro => 'Once a month, Vaultara saves an encrypted copy of your records in your own Google Drive. Only your backup password opens it. Vaultara never sees that password, so if you forget it, the backup can\'t be opened.';
+
+  @override
+  String get backupNever => 'No backup yet';
+
+  @override
+  String backupLast(String date) {
+    return 'Last backup: $date';
+  }
+
+  @override
+  String get backupAttention => 'The last automatic backup couldn\'t reach Google Drive. Tap Back up now.';
+
+  @override
+  String get backupTurnOn => 'Turn on backup';
+
+  @override
+  String get backupNow => 'Back up now';
+
+  @override
+  String get backupDone => 'Backup saved to Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara needs access to Google Drive to save the backup.';
+
+  @override
+  String get backupFailed => 'The backup didn\'t work. Try again later.';
+
+  @override
+  String get backupNoBackups => 'There are no backups in your Google Drive yet.';
+
+  @override
+  String backupRestored(String count) {
+    return 'Restored $count items. Items you already had were left as they are.';
+  }
+
+  @override
+  String get backupWrongPassword => 'That password doesn\'t open this backup.';
+
+  @override
+  String get backupPasswordTitle => 'Choose a backup password';
+
+  @override
+  String get backupPasswordBody => 'Use at least 10 characters and keep it somewhere safe. Without it, the backup can\'t be opened.';
+
+  @override
+  String get backupPasswordAgain => 'Password again';
+
+  @override
+  String get backupPasswordShort => 'Use at least 10 characters.';
+
+  @override
+  String get backupPasswordMismatch => 'The passwords don\'t match.';
+
+  @override
+  String get passkeysTitle => 'Passkeys';
+
+  @override
+  String get passkeysTileSubtitle => 'Sign in with your fingerprint, face or screen lock';
+
+  @override
+  String get passkeysIntro => 'A passkey lets you sign in with your fingerprint, face or screen lock instead of a password. It stays on your phone or in your password manager and only works with Vaultara.';
+
+  @override
+  String get passkeysNone => 'No passkeys yet.';
+
+  @override
+  String get passkeyAdd => 'Add a passkey';
+
+  @override
+  String get passkeyAdded => 'Passkey added.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Added $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'That didn\'t work. Try again.';
+
+  @override
+  String get passkeyRemoveTitle => 'Remove this passkey?';
+
+  @override
+  String get passkeyRemoveBody => 'You won\'t be able to sign in with it any more. You can still sign in the way you did before.';
+
+  @override
+  String get passkeySignIn => 'Sign in with a passkey';
+
+  @override
+  String get passkeyNotRecognised => 'This passkey isn\'t linked to a Vaultara account.';
+
+  @override
+  String get passkeyUnsupported => 'Passkeys can\'t be used on this phone.';
+
+  @override
+  String get passkeyTooMany => 'Too many tries. Wait a while and try again.';
 }

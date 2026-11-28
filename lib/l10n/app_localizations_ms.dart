@@ -10917,4 +10917,158 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Tangkapan skrin itu tidak boleh digunakan. Cuba yang lain, atau hantar tanpanya.';
+
+  @override
+  String get staffConsentWaiting => 'Menunggu persetujuan mereka';
+
+  @override
+  String get staffConsentDeclined => 'Menolak e-mel';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara terlebih dahulu menghantar e-mel untuk bertanya sama ada mereka mahu peringatan. Tiada apa-apa lagi dihantar sehingga mereka bersetuju.';
+
+  @override
+  String get inboxTitle => 'E-mel yang dimajukan';
+
+  @override
+  String get inboxTileSubtitle => 'Majukan e-mel pembaharuan dan Vaultara akan mencari tarikh tamat tempoh';
+
+  @override
+  String get inboxAddressTitle => 'Alamat pemajuan anda';
+
+  @override
+  String get inboxAddressBody => 'Majukan e-mel tentang pembaharuan, lesen atau polisi ke alamat ini. Vaultara membacanya dan mencadangkan rekod untuk anda semak.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Hanya e-mel yang dimajukan dari $email dibaca.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Dapatkan alamat baharu';
+
+  @override
+  String get inboxNewAddressBody => 'Alamat semasa anda berhenti berfungsi serta-merta. Gunakan ini jika orang lain mengetahuinya.';
+
+  @override
+  String get inboxEmpty => 'Belum ada apa-apa di sini. E-mel yang dimajukan kekal di sini selama 30 hari.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Tamat $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Tiada tarikh tamat tempoh ditemui';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Lampiran tidak dibaca, hanya teks e-mel.';
+
+  @override
+  String get inboxError => 'E-mel yang dimajukan tidak dapat dimuatkan. Cuba lagi kemudian.';
+
+  @override
+  String get backupTitle => 'Sandaran';
+
+  @override
+  String get backupTileSubtitle => 'Salinan disulitkan dalam Google Drive anda, setiap bulan';
+
+  @override
+  String get backupIntro => 'Sebulan sekali, Vaultara menyimpan salinan disulitkan rekod anda dalam Google Drive anda sendiri. Hanya kata laluan sandaran anda yang membukanya. Vaultara tidak pernah melihat kata laluan itu, jadi jika anda terlupa, sandaran tidak boleh dibuka.';
+
+  @override
+  String get backupNever => 'Belum ada sandaran';
+
+  @override
+  String backupLast(String date) {
+    return 'Sandaran terakhir: $date';
+  }
+
+  @override
+  String get backupAttention => 'Sandaran automatik terakhir tidak sampai ke Google Drive. Ketik Sandarkan sekarang.';
+
+  @override
+  String get backupTurnOn => 'Hidupkan sandaran';
+
+  @override
+  String get backupNow => 'Sandarkan sekarang';
+
+  @override
+  String get backupDone => 'Sandaran disimpan dalam Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara memerlukan akses ke Google Drive untuk menyimpan sandaran.';
+
+  @override
+  String get backupFailed => 'Sandaran tidak berjaya. Cuba lagi kemudian.';
+
+  @override
+  String get backupNoBackups => 'Belum ada sandaran dalam Google Drive anda.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count item dipulihkan. Yang sedia ada dibiarkan seperti asal.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Kata laluan itu tidak membuka sandaran ini.';
+
+  @override
+  String get backupPasswordTitle => 'Pilih kata laluan sandaran';
+
+  @override
+  String get backupPasswordBody => 'Gunakan sekurang-kurangnya 10 aksara dan simpan di tempat yang selamat. Tanpanya, sandaran tidak boleh dibuka.';
+
+  @override
+  String get backupPasswordAgain => 'Kata laluan sekali lagi';
+
+  @override
+  String get backupPasswordShort => 'Gunakan sekurang-kurangnya 10 aksara.';
+
+  @override
+  String get backupPasswordMismatch => 'Kata laluan tidak sepadan.';
+
+  @override
+  String get passkeysTitle => 'Kunci laluan';
+
+  @override
+  String get passkeysTileSubtitle => 'Log masuk dengan cap jari, wajah atau kunci skrin';
+
+  @override
+  String get passkeysIntro => 'Kunci laluan membolehkan anda log masuk dengan cap jari, wajah atau kunci skrin dan bukannya kata laluan. Ia kekal di telefon atau pengurus kata laluan anda dan hanya berfungsi dengan Vaultara.';
+
+  @override
+  String get passkeysNone => 'Belum ada kunci laluan.';
+
+  @override
+  String get passkeyAdd => 'Tambah kunci laluan';
+
+  @override
+  String get passkeyAdded => 'Kunci laluan ditambah.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Ditambah $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Tidak berjaya. Cuba lagi.';
+
+  @override
+  String get passkeyRemoveTitle => 'Alih keluar kunci laluan ini?';
+
+  @override
+  String get passkeyRemoveBody => 'Anda tidak lagi boleh log masuk dengannya. Anda masih boleh log masuk seperti sebelum ini.';
+
+  @override
+  String get passkeySignIn => 'Log masuk dengan kunci laluan';
+
+  @override
+  String get passkeyNotRecognised => 'Kunci laluan ini tidak dipautkan ke mana-mana akaun Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Kunci laluan tidak boleh digunakan pada telefon ini.';
+
+  @override
+  String get passkeyTooMany => 'Terlalu banyak cubaan. Tunggu sebentar dan cuba lagi.';
 }

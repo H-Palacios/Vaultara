@@ -10981,4 +10981,158 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Այդ նկարը չի կարող օգտագործվել։ Փորձեք մեկ ուրիշը կամ ուղարկեք առանց։';
+
+  @override
+  String get staffConsentWaiting => 'Սպասում է համաձայնության';
+
+  @override
+  String get staffConsentDeclined => 'Հրաժարվել է նամակներից';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara-ն նախ նամակով հարցնում է՝ արդյոք նրանք հիշեցումներ են ուզում։ Ուրիշ ոչինչ չի ուղարկվում, մինչև նրանք չհամաձայնեն։';
+
+  @override
+  String get inboxTitle => 'Վերահասցեավորված նամակներ';
+
+  @override
+  String get inboxTileSubtitle => 'Վերահասցեավորեք թարմացման նամակը, և Vaultara-ն կգտնի ժամկետի ավարտը';
+
+  @override
+  String get inboxAddressTitle => 'Ձեր վերահասցեավորման հասցեն';
+
+  @override
+  String get inboxAddressBody => 'Այս հասցեին վերահասցեավորեք թարմացումների, լիցենզիաների կամ պոլիսների մասին նամակներ։ Vaultara-ն կարդում է դրանք և առաջարկում գրառում՝ ստուգելու համար։';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Կարդացվում են միայն $email-ից վերահասցեավորված նամակները։';
+  }
+
+  @override
+  String get inboxNewAddress => 'Ստանալ նոր հասցե';
+
+  @override
+  String get inboxNewAddressBody => 'Ներկայիս հասցեն անմիջապես կդադարի աշխատել։ Օգտագործեք սա, եթե այն ուրիշ մեկը գիտի։';
+
+  @override
+  String get inboxEmpty => 'Այստեղ դեռ ոչինչ չկա։ Վերահասցեավորված նամակները մնում են այստեղ 30 օր։';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Ավարտվում է $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Ժամկետի ավարտ չի գտնվել';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Կցորդները չեն կարդացվում, միայն նամակի տեքստը։';
+
+  @override
+  String get inboxError => 'Չհաջողվեց բեռնել վերահասցեավորված նամակները։ Փորձեք ավելի ուշ։';
+
+  @override
+  String get backupTitle => 'Պահուստային պատճեն';
+
+  @override
+  String get backupTileSubtitle => 'Գաղտնագրված պատճեն ձեր Google Drive-ում ամեն ամիս';
+
+  @override
+  String get backupIntro => 'Ամիսը մեկ անգամ Vaultara-ն ձեր գրառումների գաղտնագրված պատճենը պահում է ձեր սեփական Google Drive-ում։ Այն բացում է միայն ձեր պահուստի գաղտնաբառը։ Vaultara-ն երբեք չի տեսնում այդ գաղտնաբառը, այնպես որ, եթե մոռանաք այն, պատճենը հնարավոր չի լինի բացել։';
+
+  @override
+  String get backupNever => 'Դեռ պահուստային պատճեն չկա';
+
+  @override
+  String backupLast(String date) {
+    return 'Վերջին պատճենը՝ $date';
+  }
+
+  @override
+  String get backupAttention => 'Վերջին ավտոմատ պատճենը չհասավ Google Drive։ Հպեք «Պատճենել հիմա»։';
+
+  @override
+  String get backupTurnOn => 'Միացնել պահուստավորումը';
+
+  @override
+  String get backupNow => 'Պատճենել հիմա';
+
+  @override
+  String get backupDone => 'Պատճենը պահվեց Google Drive-ում։';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara-ին պետք է Google Drive-ի հասանելիություն՝ պատճենը պահելու համար։';
+
+  @override
+  String get backupFailed => 'Պատճենումը չստացվեց։ Փորձեք ավելի ուշ։';
+
+  @override
+  String get backupNoBackups => 'Ձեր Google Drive-ում դեռ պատճեններ չկան։';
+
+  @override
+  String backupRestored(String count) {
+    return 'Վերականգնվեց $count տարր։ Այն, ինչ արդեն ունեիք, մնաց անփոփոխ։';
+  }
+
+  @override
+  String get backupWrongPassword => 'Այդ գաղտնաբառը չի բացում այս պատճենը։';
+
+  @override
+  String get backupPasswordTitle => 'Ընտրեք պահուստի գաղտնաբառ';
+
+  @override
+  String get backupPasswordBody => 'Օգտագործեք առնվազն 10 նիշ և պահեք այն ապահով տեղում։ Առանց դրա պատճենը հնարավոր չէ բացել։';
+
+  @override
+  String get backupPasswordAgain => 'Գաղտնաբառը կրկին';
+
+  @override
+  String get backupPasswordShort => 'Օգտագործեք առնվազն 10 նիշ։';
+
+  @override
+  String get backupPasswordMismatch => 'Գաղտնաբառերը չեն համընկնում։';
+
+  @override
+  String get passkeysTitle => 'Մուտքի բանալիներ';
+
+  @override
+  String get passkeysTileSubtitle => 'Մուտք գործեք մատնահետքով, դեմքով կամ էկրանի կողպեքով';
+
+  @override
+  String get passkeysIntro => 'Մուտքի բանալին թույլ է տալիս մուտք գործել մատնահետքով, դեմքով կամ էկրանի կողպեքով՝ գաղտնաբառի փոխարեն։ Այն մնում է ձեր հեռախոսում կամ գաղտնաբառերի կառավարիչում և աշխատում է միայն Vaultara-ի հետ։';
+
+  @override
+  String get passkeysNone => 'Դեռ մուտքի բանալիներ չկան։';
+
+  @override
+  String get passkeyAdd => 'Ավելացնել մուտքի բանալի';
+
+  @override
+  String get passkeyAdded => 'Մուտքի բանալին ավելացվեց։';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Ավելացվել է $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Չստացվեց։ Կրկին փորձեք։';
+
+  @override
+  String get passkeyRemoveTitle => 'Հեռացնե՞լ այս մուտքի բանալին։';
+
+  @override
+  String get passkeyRemoveBody => 'Դուք այլևս չեք կարող մուտք գործել դրանով։ Դեռ կարող եք մուտք գործել ինչպես նախկինում։';
+
+  @override
+  String get passkeySignIn => 'Մուտք գործել մուտքի բանալիով';
+
+  @override
+  String get passkeyNotRecognised => 'Այս մուտքի բանալին կապված չէ որևէ Vaultara հաշվի հետ։';
+
+  @override
+  String get passkeyUnsupported => 'Այս հեռախոսում մուտքի բանալիները չեն կարող օգտագործվել։';
+
+  @override
+  String get passkeyTooMany => 'Չափազանց շատ փորձեր։ Մի քիչ սպասեք և կրկին փորձեք։';
 }

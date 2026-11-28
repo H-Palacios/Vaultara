@@ -10986,4 +10986,158 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Kjo pamje ekrani nuk mund të përdoret. Provo një tjetër ose dërgo pa të.';
+
+  @override
+  String get staffConsentWaiting => 'Në pritje të pëlqimit';
+
+  @override
+  String get staffConsentDeclined => 'Refuzoi email-et';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara i pyet fillimisht me email nëse duan kujtesa. Nuk dërgohet asgjë tjetër derisa të thonë po.';
+
+  @override
+  String get inboxTitle => 'Email-et e përcjella';
+
+  @override
+  String get inboxTileSubtitle => 'Përcill një email rinovimi dhe Vaultara gjen datën e skadimit';
+
+  @override
+  String get inboxAddressTitle => 'Adresa jote e përcjelljes';
+
+  @override
+  String get inboxAddressBody => 'Përcill në këtë adresë email-e për rinovime, licenca ose policë. Vaultara i lexon dhe të propozon një regjistrim për ta kontrolluar.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Lexohen vetëm email-et e përcjella nga $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Merr një adresë të re';
+
+  @override
+  String get inboxNewAddressBody => 'Adresa aktuale ndalon së punuari menjëherë. Përdore këtë nëse e di dikush tjetër.';
+
+  @override
+  String get inboxEmpty => 'Ende s\'ka asgjë këtu. Email-et e përcjella qëndrojnë këtu 30 ditë.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Skadon më $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Nuk u gjet data e skadimit';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Bashkëngjitjet nuk lexohen, vetëm teksti i email-it.';
+
+  @override
+  String get inboxError => 'Email-et e përcjella nuk u ngarkuan. Provo përsëri më vonë.';
+
+  @override
+  String get backupTitle => 'Kopje rezervë';
+
+  @override
+  String get backupTileSubtitle => 'Një kopje e enkriptuar në Google Drive, çdo muaj';
+
+  @override
+  String get backupIntro => 'Një herë në muaj, Vaultara ruan një kopje të enkriptuar të regjistrimeve të tua në Google Drive-in tënd. Vetëm fjalëkalimi i kopjes e hap. Vaultara nuk e sheh kurrë atë fjalëkalim, prandaj nëse e harron, kopja nuk mund të hapet.';
+
+  @override
+  String get backupNever => 'Ende s\'ka kopje rezervë';
+
+  @override
+  String backupLast(String date) {
+    return 'Kopja e fundit: $date';
+  }
+
+  @override
+  String get backupAttention => 'Kopja e fundit automatike nuk arriti në Google Drive. Prek Bëj kopje tani.';
+
+  @override
+  String get backupTurnOn => 'Aktivizo kopjen rezervë';
+
+  @override
+  String get backupNow => 'Bëj kopje tani';
+
+  @override
+  String get backupDone => 'Kopja u ruajt në Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara ka nevojë për qasje në Google Drive për të ruajtur kopjen.';
+
+  @override
+  String get backupFailed => 'Kopja nuk funksionoi. Provo përsëri më vonë.';
+
+  @override
+  String get backupNoBackups => 'Ende s\'ka kopje në Google Drive-in tënd.';
+
+  @override
+  String backupRestored(String count) {
+    return 'U rikthyen $count elemente. Ato që i kishe tashmë mbetën siç ishin.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Ky fjalëkalim nuk e hap këtë kopje.';
+
+  @override
+  String get backupPasswordTitle => 'Zgjidh një fjalëkalim për kopjen';
+
+  @override
+  String get backupPasswordBody => 'Përdor të paktën 10 karaktere dhe ruaje në një vend të sigurt. Pa të, kopja nuk mund të hapet.';
+
+  @override
+  String get backupPasswordAgain => 'Fjalëkalimi përsëri';
+
+  @override
+  String get backupPasswordShort => 'Përdor të paktën 10 karaktere.';
+
+  @override
+  String get backupPasswordMismatch => 'Fjalëkalimet nuk përputhen.';
+
+  @override
+  String get passkeysTitle => 'Çelësat e kalimit';
+
+  @override
+  String get passkeysTileSubtitle => 'Hyr me shenjën e gishtit, fytyrën ose kyçjen e ekranit';
+
+  @override
+  String get passkeysIntro => 'Me një çelës kalimi hyn me shenjën e gishtit, fytyrën ose kyçjen e ekranit në vend të fjalëkalimit. Qëndron në telefonin tënd ose në menaxherin e fjalëkalimeve dhe punon vetëm me Vaultara.';
+
+  @override
+  String get passkeysNone => 'Ende s\'ka çelësa kalimi.';
+
+  @override
+  String get passkeyAdd => 'Shto një çelës kalimi';
+
+  @override
+  String get passkeyAdded => 'Çelësi i kalimit u shtua.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Shtuar më $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Nuk funksionoi. Provo përsëri.';
+
+  @override
+  String get passkeyRemoveTitle => 'Të hiqet ky çelës kalimi?';
+
+  @override
+  String get passkeyRemoveBody => 'Nuk do të mund të hysh më me të. Mund të hysh ende si më parë.';
+
+  @override
+  String get passkeySignIn => 'Hyr me një çelës kalimi';
+
+  @override
+  String get passkeyNotRecognised => 'Ky çelës kalimi nuk është i lidhur me asnjë llogari Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'Çelësat e kalimit nuk mund të përdoren në këtë telefon.';
+
+  @override
+  String get passkeyTooMany => 'Shumë përpjekje. Prit pak dhe provo përsëri.';
 }

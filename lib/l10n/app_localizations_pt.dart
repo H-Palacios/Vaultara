@@ -10987,4 +10987,158 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Essa captura não pode ser usada. Experimente outra ou envie sem.';
+
+  @override
+  String get staffConsentWaiting => 'À espera do sim';
+
+  @override
+  String get staffConsentDeclined => 'Recusou os e-mails';
+
+  @override
+  String get staffEmailAskFirst => 'O Vaultara envia-lhe primeiro um e-mail a perguntar se quer lembretes. Nada mais é enviado até dizer que sim.';
+
+  @override
+  String get inboxTitle => 'E-mails reencaminhados';
+
+  @override
+  String get inboxTileSubtitle => 'Reencaminhe um e-mail de renovação e o Vaultara encontra a data de validade';
+
+  @override
+  String get inboxAddressTitle => 'O seu endereço de reencaminhamento';
+
+  @override
+  String get inboxAddressBody => 'Reencaminhe para este endereço e-mails sobre renovações, licenças ou apólices. O Vaultara lê-os e sugere um registo para verificar.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Só são lidos os e-mails reencaminhados de $email.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Obter um novo endereço';
+
+  @override
+  String get inboxNewAddressBody => 'O seu endereço atual deixa de funcionar imediatamente. Use isto se outra pessoa o conhecer.';
+
+  @override
+  String get inboxEmpty => 'Ainda não há nada. Os e-mails reencaminhados ficam aqui 30 dias.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Expira a $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Nenhuma data de validade encontrada';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Os anexos não são lidos, só o texto do e-mail.';
+
+  @override
+  String get inboxError => 'Não foi possível carregar os seus e-mails reencaminhados. Tente mais tarde.';
+
+  @override
+  String get backupTitle => 'Cópia de segurança';
+
+  @override
+  String get backupTileSubtitle => 'Uma cópia encriptada no seu Google Drive, todos os meses';
+
+  @override
+  String get backupIntro => 'Uma vez por mês, o Vaultara guarda uma cópia encriptada dos seus registos no seu próprio Google Drive. Só a sua palavra-passe de cópia a abre. O Vaultara nunca vê essa palavra-passe, por isso, se a esquecer, a cópia não pode ser aberta.';
+
+  @override
+  String get backupNever => 'Ainda não há cópia';
+
+  @override
+  String backupLast(String date) {
+    return 'Última cópia: $date';
+  }
+
+  @override
+  String get backupAttention => 'A última cópia automática não conseguiu chegar ao Google Drive. Toque em Fazer cópia agora.';
+
+  @override
+  String get backupTurnOn => 'Ativar cópia de segurança';
+
+  @override
+  String get backupNow => 'Fazer cópia agora';
+
+  @override
+  String get backupDone => 'Cópia guardada no Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'O Vaultara precisa de acesso ao Google Drive para guardar a cópia.';
+
+  @override
+  String get backupFailed => 'A cópia não funcionou. Tente mais tarde.';
+
+  @override
+  String get backupNoBackups => 'Ainda não há cópias no seu Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count itens restaurados. Os que já tinha ficaram como estavam.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Essa palavra-passe não abre esta cópia.';
+
+  @override
+  String get backupPasswordTitle => 'Escolha uma palavra-passe de cópia';
+
+  @override
+  String get backupPasswordBody => 'Use pelo menos 10 caracteres e guarde-a num local seguro. Sem ela, a cópia não pode ser aberta.';
+
+  @override
+  String get backupPasswordAgain => 'Palavra-passe novamente';
+
+  @override
+  String get backupPasswordShort => 'Use pelo menos 10 caracteres.';
+
+  @override
+  String get backupPasswordMismatch => 'As palavras-passe não coincidem.';
+
+  @override
+  String get passkeysTitle => 'Chaves de acesso';
+
+  @override
+  String get passkeysTileSubtitle => 'Inicie sessão com a impressão digital, o rosto ou o bloqueio de ecrã';
+
+  @override
+  String get passkeysIntro => 'Uma chave de acesso permite iniciar sessão com a impressão digital, o rosto ou o bloqueio de ecrã em vez de uma palavra-passe. Fica no seu telemóvel ou no seu gestor de palavras-passe e só funciona com o Vaultara.';
+
+  @override
+  String get passkeysNone => 'Ainda não há chaves de acesso.';
+
+  @override
+  String get passkeyAdd => 'Adicionar uma chave de acesso';
+
+  @override
+  String get passkeyAdded => 'Chave de acesso adicionada.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Adicionada a $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Não funcionou. Tente novamente.';
+
+  @override
+  String get passkeyRemoveTitle => 'Remover esta chave de acesso?';
+
+  @override
+  String get passkeyRemoveBody => 'Deixará de poder iniciar sessão com ela. Continua a poder iniciar sessão como antes.';
+
+  @override
+  String get passkeySignIn => 'Iniciar sessão com uma chave de acesso';
+
+  @override
+  String get passkeyNotRecognised => 'Esta chave de acesso não está ligada a nenhuma conta Vaultara.';
+
+  @override
+  String get passkeyUnsupported => 'As chaves de acesso não funcionam neste telemóvel.';
+
+  @override
+  String get passkeyTooMany => 'Demasiadas tentativas. Aguarde um pouco e tente novamente.';
 }

@@ -10985,4 +10985,158 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Den skärmbilden kan inte användas. Prova en annan, eller skicka utan.';
+
+  @override
+  String get staffConsentWaiting => 'Väntar på deras ja';
+
+  @override
+  String get staffConsentDeclined => 'Sa nej till mejl';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara mejlar dem först och frågar om de vill ha påminnelser. Inget annat skickas förrän de säger ja.';
+
+  @override
+  String get inboxTitle => 'Vidarebefordrade mejl';
+
+  @override
+  String get inboxTileSubtitle => 'Vidarebefordra ett förnyelsemejl så hittar Vaultara utgångsdatumet';
+
+  @override
+  String get inboxAddressTitle => 'Din vidarebefordringsadress';
+
+  @override
+  String get inboxAddressBody => 'Vidarebefordra mejl om förnyelser, licenser eller försäkringar till den här adressen. Vaultara läser dem och föreslår en post som du kontrollerar.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Bara mejl som vidarebefordras från $email läses.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Hämta en ny adress';
+
+  @override
+  String get inboxNewAddressBody => 'Din nuvarande adress slutar fungera direkt. Använd detta om någon annan känner till den.';
+
+  @override
+  String get inboxEmpty => 'Inget här än. Vidarebefordrade mejl ligger kvar här i 30 dagar.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Går ut $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Inget utgångsdatum hittades';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Bilagor läses inte, bara mejlets text.';
+
+  @override
+  String get inboxError => 'Dina vidarebefordrade mejl kunde inte läsas in. Försök igen senare.';
+
+  @override
+  String get backupTitle => 'Säkerhetskopia';
+
+  @override
+  String get backupTileSubtitle => 'En krypterad kopia i din Google Drive, varje månad';
+
+  @override
+  String get backupIntro => 'En gång i månaden sparar Vaultara en krypterad kopia av dina poster i din egen Google Drive. Bara ditt lösenord för säkerhetskopian öppnar den. Vaultara ser aldrig lösenordet, så om du glömmer det kan säkerhetskopian inte öppnas.';
+
+  @override
+  String get backupNever => 'Ingen säkerhetskopia än';
+
+  @override
+  String backupLast(String date) {
+    return 'Senaste säkerhetskopia: $date';
+  }
+
+  @override
+  String get backupAttention => 'Den senaste automatiska säkerhetskopian nådde inte Google Drive. Tryck på Säkerhetskopiera nu.';
+
+  @override
+  String get backupTurnOn => 'Slå på säkerhetskopiering';
+
+  @override
+  String get backupNow => 'Säkerhetskopiera nu';
+
+  @override
+  String get backupDone => 'Säkerhetskopian sparades i Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara behöver åtkomst till Google Drive för att spara säkerhetskopian.';
+
+  @override
+  String get backupFailed => 'Säkerhetskopieringen fungerade inte. Försök igen senare.';
+
+  @override
+  String get backupNoBackups => 'Det finns inga säkerhetskopior i din Google Drive än.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count objekt återställdes. Det du redan hade lämnades som det var.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Det lösenordet öppnar inte den här säkerhetskopian.';
+
+  @override
+  String get backupPasswordTitle => 'Välj ett lösenord för säkerhetskopian';
+
+  @override
+  String get backupPasswordBody => 'Använd minst 10 tecken och förvara det säkert. Utan det kan säkerhetskopian inte öppnas.';
+
+  @override
+  String get backupPasswordAgain => 'Lösenordet igen';
+
+  @override
+  String get backupPasswordShort => 'Använd minst 10 tecken.';
+
+  @override
+  String get backupPasswordMismatch => 'Lösenorden stämmer inte överens.';
+
+  @override
+  String get passkeysTitle => 'Nycklar';
+
+  @override
+  String get passkeysTileSubtitle => 'Logga in med fingeravtryck, ansikte eller skärmlås';
+
+  @override
+  String get passkeysIntro => 'Med en nyckel loggar du in med fingeravtryck, ansikte eller skärmlås i stället för ett lösenord. Den stannar på din telefon eller i din lösenordshanterare och fungerar bara med Vaultara.';
+
+  @override
+  String get passkeysNone => 'Inga nycklar än.';
+
+  @override
+  String get passkeyAdd => 'Lägg till en nyckel';
+
+  @override
+  String get passkeyAdded => 'Nyckeln har lagts till.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Tillagd $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Det fungerade inte. Försök igen.';
+
+  @override
+  String get passkeyRemoveTitle => 'Ta bort den här nyckeln?';
+
+  @override
+  String get passkeyRemoveBody => 'Du kan inte längre logga in med den. Du kan fortfarande logga in som tidigare.';
+
+  @override
+  String get passkeySignIn => 'Logga in med en nyckel';
+
+  @override
+  String get passkeyNotRecognised => 'Den här nyckeln är inte kopplad till något Vaultara-konto.';
+
+  @override
+  String get passkeyUnsupported => 'Nycklar kan inte användas på den här telefonen.';
+
+  @override
+  String get passkeyTooMany => 'För många försök. Vänta en stund och försök igen.';
 }

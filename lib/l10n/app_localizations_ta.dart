@@ -10981,4 +10981,158 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'இந்தத் திரைப்பிடிப்பைப் பயன்படுத்த முடியாது. வேறொன்றை முயலவும் அல்லது அது இல்லாமல் அனுப்பவும்.';
+
+  @override
+  String get staffConsentWaiting => 'அவர்களின் ஒப்புதலுக்குக் காத்திருக்கிறது';
+
+  @override
+  String get staffConsentDeclined => 'மின்னஞ்சல்களை மறுத்தார்';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara முதலில் அவர்களுக்கு மின்னஞ்சல் அனுப்பி நினைவூட்டல்கள் வேண்டுமா என்று கேட்கும். அவர்கள் ஒப்புக்கொள்ளும் வரை வேறு எதுவும் அனுப்பப்படாது.';
+
+  @override
+  String get inboxTitle => 'முன்னனுப்பிய மின்னஞ்சல்கள்';
+
+  @override
+  String get inboxTileSubtitle => 'புதுப்பிப்பு மின்னஞ்சலை முன்னனுப்புங்கள், Vaultara காலாவதி தேதியைக் கண்டறியும்';
+
+  @override
+  String get inboxAddressTitle => 'உங்கள் முன்னனுப்பும் முகவரி';
+
+  @override
+  String get inboxAddressBody => 'புதுப்பிப்புகள், உரிமங்கள் அல்லது பாலிசிகள் பற்றிய மின்னஞ்சல்களை இந்த முகவரிக்கு முன்னனுப்புங்கள். Vaultara அவற்றைப் படித்து நீங்கள் சரிபார்க்க ஒரு பதிவைப் பரிந்துரைக்கும்.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return '$email இலிருந்து முன்னனுப்பிய மின்னஞ்சல்கள் மட்டுமே படிக்கப்படும்.';
+  }
+
+  @override
+  String get inboxNewAddress => 'புதிய முகவரி பெறுக';
+
+  @override
+  String get inboxNewAddressBody => 'உங்கள் தற்போதைய முகவரி உடனே வேலை செய்வதை நிறுத்தும். வேறு யாருக்காவது தெரிந்தால் இதைப் பயன்படுத்துங்கள்.';
+
+  @override
+  String get inboxEmpty => 'இங்கே இன்னும் எதுவும் இல்லை. முன்னனுப்பிய மின்னஞ்சல்கள் 30 நாட்கள் இங்கே இருக்கும்.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'காலாவதி $date';
+  }
+
+  @override
+  String get inboxNoDate => 'காலாவதி தேதி கிடைக்கவில்லை';
+
+  @override
+  String get inboxAttachmentsNotRead => 'இணைப்புகள் படிக்கப்படாது, மின்னஞ்சலின் உரை மட்டுமே.';
+
+  @override
+  String get inboxError => 'முன்னனுப்பிய மின்னஞ்சல்களை ஏற்ற முடியவில்லை. பிறகு மீண்டும் முயலுங்கள்.';
+
+  @override
+  String get backupTitle => 'காப்புப்பிரதி';
+
+  @override
+  String get backupTileSubtitle => 'ஒவ்வொரு மாதமும் உங்கள் Google Drive இல் மறையாக்கப்பட்ட நகல்';
+
+  @override
+  String get backupIntro => 'மாதம் ஒருமுறை Vaultara உங்கள் பதிவுகளின் மறையாக்கப்பட்ட நகலை உங்கள் சொந்த Google Drive இல் சேமிக்கும். உங்கள் காப்புப்பிரதி கடவுச்சொல் மட்டுமே அதைத் திறக்கும். Vaultara அந்தக் கடவுச்சொல்லை ஒருபோதும் பார்க்காது, எனவே மறந்துவிட்டால் காப்புப்பிரதியைத் திறக்க முடியாது.';
+
+  @override
+  String get backupNever => 'இன்னும் காப்புப்பிரதி இல்லை';
+
+  @override
+  String backupLast(String date) {
+    return 'கடைசி காப்புப்பிரதி: $date';
+  }
+
+  @override
+  String get backupAttention => 'கடைசி தானியங்கு காப்புப்பிரதி Google Drive ஐ அடையவில்லை. இப்போது காப்புப்பிரதி எடு என்பதைத் தட்டுங்கள்.';
+
+  @override
+  String get backupTurnOn => 'காப்புப்பிரதியை இயக்கு';
+
+  @override
+  String get backupNow => 'இப்போது காப்புப்பிரதி எடு';
+
+  @override
+  String get backupDone => 'காப்புப்பிரதி Google Drive இல் சேமிக்கப்பட்டது.';
+
+  @override
+  String get backupDriveNeeded => 'காப்புப்பிரதியைச் சேமிக்க Vaultara க்கு Google Drive அணுகல் தேவை.';
+
+  @override
+  String get backupFailed => 'காப்புப்பிரதி வேலை செய்யவில்லை. பிறகு மீண்டும் முயலுங்கள்.';
+
+  @override
+  String get backupNoBackups => 'உங்கள் Google Drive இல் இன்னும் காப்புப்பிரதிகள் இல்லை.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count உருப்படிகள் மீட்டமைக்கப்பட்டன. ஏற்கெனவே இருந்தவை அப்படியே விடப்பட்டன.';
+  }
+
+  @override
+  String get backupWrongPassword => 'இந்தக் கடவுச்சொல் இந்தக் காப்புப்பிரதியைத் திறக்காது.';
+
+  @override
+  String get backupPasswordTitle => 'காப்புப்பிரதி கடவுச்சொல்லைத் தேர்ந்தெடுங்கள்';
+
+  @override
+  String get backupPasswordBody => 'குறைந்தது 10 எழுத்துகளைப் பயன்படுத்தி பாதுகாப்பான இடத்தில் வையுங்கள். அது இல்லாமல் காப்புப்பிரதியைத் திறக்க முடியாது.';
+
+  @override
+  String get backupPasswordAgain => 'கடவுச்சொல் மீண்டும்';
+
+  @override
+  String get backupPasswordShort => 'குறைந்தது 10 எழுத்துகளைப் பயன்படுத்துங்கள்.';
+
+  @override
+  String get backupPasswordMismatch => 'கடவுச்சொற்கள் பொருந்தவில்லை.';
+
+  @override
+  String get passkeysTitle => 'பாஸ்கீகள்';
+
+  @override
+  String get passkeysTileSubtitle => 'கைரேகை, முகம் அல்லது திரைப் பூட்டு மூலம் உள்நுழையுங்கள்';
+
+  @override
+  String get passkeysIntro => 'பாஸ்கீ மூலம் கடவுச்சொல்லுக்குப் பதிலாக கைரேகை, முகம் அல்லது திரைப் பூட்டு மூலம் உள்நுழையலாம். அது உங்கள் ஃபோனில் அல்லது கடவுச்சொல் நிர்வாகியில் இருக்கும், Vaultara உடன் மட்டுமே வேலை செய்யும்.';
+
+  @override
+  String get passkeysNone => 'இன்னும் பாஸ்கீகள் இல்லை.';
+
+  @override
+  String get passkeyAdd => 'பாஸ்கீ சேர்';
+
+  @override
+  String get passkeyAdded => 'பாஸ்கீ சேர்க்கப்பட்டது.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return '$date அன்று சேர்க்கப்பட்டது';
+  }
+
+  @override
+  String get passkeyAddFailed => 'அது வேலை செய்யவில்லை. மீண்டும் முயலுங்கள்.';
+
+  @override
+  String get passkeyRemoveTitle => 'இந்தப் பாஸ்கீயை அகற்றவா?';
+
+  @override
+  String get passkeyRemoveBody => 'இனி இதன் மூலம் உள்நுழைய முடியாது. முன்பு போலவே உள்நுழையலாம்.';
+
+  @override
+  String get passkeySignIn => 'பாஸ்கீ மூலம் உள்நுழை';
+
+  @override
+  String get passkeyNotRecognised => 'இந்தப் பாஸ்கீ எந்த Vaultara கணக்குடனும் இணைக்கப்படவில்லை.';
+
+  @override
+  String get passkeyUnsupported => 'இந்த ஃபோனில் பாஸ்கீகளைப் பயன்படுத்த முடியாது.';
+
+  @override
+  String get passkeyTooMany => 'அதிக முயற்சிகள். சிறிது நேரம் காத்திருந்து மீண்டும் முயலுங்கள்.';
 }

@@ -10986,4 +10986,158 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Die screenshot kan niet worden gebruikt. Probeer een andere, of verstuur zonder.';
+
+  @override
+  String get staffConsentWaiting => 'Wacht op hun ja';
+
+  @override
+  String get staffConsentDeclined => 'Zei nee tegen e-mails';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara mailt ze eerst om te vragen of ze herinneringen willen. Er wordt niets anders gestuurd tot ze ja zeggen.';
+
+  @override
+  String get inboxTitle => 'Doorgestuurde e-mails';
+
+  @override
+  String get inboxTileSubtitle => 'Stuur een verlengingsmail door en Vaultara vindt de vervaldatum';
+
+  @override
+  String get inboxAddressTitle => 'Je doorstuuradres';
+
+  @override
+  String get inboxAddressBody => 'Stuur e-mails over verlengingen, vergunningen of polissen door naar dit adres. Vaultara leest ze en stelt een record voor dat je controleert.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Alleen e-mails doorgestuurd vanaf $email worden gelezen.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Nieuw adres nemen';
+
+  @override
+  String get inboxNewAddressBody => 'Je huidige adres werkt meteen niet meer. Gebruik dit als iemand anders het kent.';
+
+  @override
+  String get inboxEmpty => 'Nog niets hier. Doorgestuurde e-mails blijven hier 30 dagen.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Verloopt $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Geen vervaldatum gevonden';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Bijlagen worden niet gelezen, alleen de tekst van de e-mail.';
+
+  @override
+  String get inboxError => 'Je doorgestuurde e-mails konden niet worden geladen. Probeer het later opnieuw.';
+
+  @override
+  String get backupTitle => 'Back-up';
+
+  @override
+  String get backupTileSubtitle => 'Elke maand een versleutelde kopie in je Google Drive';
+
+  @override
+  String get backupIntro => 'Eén keer per maand bewaart Vaultara een versleutelde kopie van je records in je eigen Google Drive. Alleen je back-upwachtwoord opent hem. Vaultara ziet dat wachtwoord nooit, dus als je het vergeet, kan de back-up niet worden geopend.';
+
+  @override
+  String get backupNever => 'Nog geen back-up';
+
+  @override
+  String backupLast(String date) {
+    return 'Laatste back-up: $date';
+  }
+
+  @override
+  String get backupAttention => 'De laatste automatische back-up kon Google Drive niet bereiken. Tik op Nu back-up maken.';
+
+  @override
+  String get backupTurnOn => 'Back-up aanzetten';
+
+  @override
+  String get backupNow => 'Nu back-up maken';
+
+  @override
+  String get backupDone => 'Back-up opgeslagen in Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara heeft toegang tot Google Drive nodig om de back-up op te slaan.';
+
+  @override
+  String get backupFailed => 'De back-up is niet gelukt. Probeer het later opnieuw.';
+
+  @override
+  String get backupNoBackups => 'Er staan nog geen back-ups in je Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count items teruggezet. Wat je al had, is gebleven zoals het was.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Dat wachtwoord opent deze back-up niet.';
+
+  @override
+  String get backupPasswordTitle => 'Kies een back-upwachtwoord';
+
+  @override
+  String get backupPasswordBody => 'Gebruik minstens 10 tekens en bewaar het op een veilige plek. Zonder dit wachtwoord kan de back-up niet worden geopend.';
+
+  @override
+  String get backupPasswordAgain => 'Wachtwoord nogmaals';
+
+  @override
+  String get backupPasswordShort => 'Gebruik minstens 10 tekens.';
+
+  @override
+  String get backupPasswordMismatch => 'De wachtwoorden komen niet overeen.';
+
+  @override
+  String get passkeysTitle => 'Passkeys';
+
+  @override
+  String get passkeysTileSubtitle => 'Log in met je vingerafdruk, gezicht of schermvergrendeling';
+
+  @override
+  String get passkeysIntro => 'Met een passkey log je in met je vingerafdruk, gezicht of schermvergrendeling in plaats van een wachtwoord. Hij blijft op je telefoon of in je wachtwoordbeheerder en werkt alleen met Vaultara.';
+
+  @override
+  String get passkeysNone => 'Nog geen passkeys.';
+
+  @override
+  String get passkeyAdd => 'Passkey toevoegen';
+
+  @override
+  String get passkeyAdded => 'Passkey toegevoegd.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Toegevoegd op $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Dat is niet gelukt. Probeer het opnieuw.';
+
+  @override
+  String get passkeyRemoveTitle => 'Deze passkey verwijderen?';
+
+  @override
+  String get passkeyRemoveBody => 'Je kunt er dan niet meer mee inloggen. Inloggen zoals eerst blijft werken.';
+
+  @override
+  String get passkeySignIn => 'Inloggen met een passkey';
+
+  @override
+  String get passkeyNotRecognised => 'Deze passkey hoort bij geen enkel Vaultara-account.';
+
+  @override
+  String get passkeyUnsupported => 'Passkeys werken niet op deze telefoon.';
+
+  @override
+  String get passkeyTooMany => 'Te veel pogingen. Wacht even en probeer het opnieuw.';
 }

@@ -10980,4 +10980,158 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get supportShotUnusable => 'Ekki er hægt að nota þessa skjámynd. Prófaðu aðra eða sendu án.';
+
+  @override
+  String get staffConsentWaiting => 'Bíður eftir samþykki';
+
+  @override
+  String get staffConsentDeclined => 'Hafnaði tölvupósti';
+
+  @override
+  String get staffEmailAskFirst => 'Vaultara sendir þeim fyrst tölvupóst og spyr hvort þau vilji áminningar. Ekkert annað er sent fyrr en þau segja já.';
+
+  @override
+  String get inboxTitle => 'Áframsendur tölvupóstur';
+
+  @override
+  String get inboxTileSubtitle => 'Áframsendu tölvupóst um endurnýjun og Vaultara finnur gildistímann';
+
+  @override
+  String get inboxAddressTitle => 'Áframsendingarnetfangið þitt';
+
+  @override
+  String get inboxAddressBody => 'Áframsendu tölvupóst um endurnýjanir, leyfi eða tryggingar á þetta netfang. Vaultara les hann og stingur upp á færslu sem þú yfirferð.';
+
+  @override
+  String inboxFromOnly(String email) {
+    return 'Aðeins tölvupóstur áframsendur frá $email er lesinn.';
+  }
+
+  @override
+  String get inboxNewAddress => 'Fá nýtt netfang';
+
+  @override
+  String get inboxNewAddressBody => 'Núverandi netfang hættir strax að virka. Notaðu þetta ef einhver annar þekkir það.';
+
+  @override
+  String get inboxEmpty => 'Ekkert hér enn. Áframsendur tölvupóstur er hér í 30 daga.';
+
+  @override
+  String inboxExpires(String date) {
+    return 'Rennur út $date';
+  }
+
+  @override
+  String get inboxNoDate => 'Enginn gildistími fannst';
+
+  @override
+  String get inboxAttachmentsNotRead => 'Viðhengi eru ekki lesin, aðeins texti tölvupóstsins.';
+
+  @override
+  String get inboxError => 'Ekki tókst að hlaða áframsendum tölvupósti. Reyndu aftur síðar.';
+
+  @override
+  String get backupTitle => 'Öryggisafrit';
+
+  @override
+  String get backupTileSubtitle => 'Dulkóðað afrit í Google Drive í hverjum mánuði';
+
+  @override
+  String get backupIntro => 'Einu sinni í mánuði vistar Vaultara dulkóðað afrit af færslunum þínum í þínu eigin Google Drive. Aðeins lykilorð afritsins opnar það. Vaultara sér aldrei það lykilorð, svo ef þú gleymir því er ekki hægt að opna afritið.';
+
+  @override
+  String get backupNever => 'Ekkert öryggisafrit enn';
+
+  @override
+  String backupLast(String date) {
+    return 'Síðasta öryggisafrit: $date';
+  }
+
+  @override
+  String get backupAttention => 'Síðasta sjálfvirka öryggisafritið náði ekki til Google Drive. Ýttu á Taka afrit núna.';
+
+  @override
+  String get backupTurnOn => 'Kveikja á öryggisafritun';
+
+  @override
+  String get backupNow => 'Taka afrit núna';
+
+  @override
+  String get backupDone => 'Öryggisafrit vistað í Google Drive.';
+
+  @override
+  String get backupDriveNeeded => 'Vaultara þarf aðgang að Google Drive til að vista afritið.';
+
+  @override
+  String get backupFailed => 'Öryggisafritunin tókst ekki. Reyndu aftur síðar.';
+
+  @override
+  String get backupNoBackups => 'Engin öryggisafrit eru enn í Google Drive.';
+
+  @override
+  String backupRestored(String count) {
+    return '$count atriði endurheimt. Það sem þú áttir fyrir var látið óbreytt.';
+  }
+
+  @override
+  String get backupWrongPassword => 'Þetta lykilorð opnar ekki þetta afrit.';
+
+  @override
+  String get backupPasswordTitle => 'Veldu lykilorð fyrir öryggisafrit';
+
+  @override
+  String get backupPasswordBody => 'Notaðu að minnsta kosti 10 stafi og geymdu það á öruggum stað. Án þess er ekki hægt að opna afritið.';
+
+  @override
+  String get backupPasswordAgain => 'Lykilorð aftur';
+
+  @override
+  String get backupPasswordShort => 'Notaðu að minnsta kosti 10 stafi.';
+
+  @override
+  String get backupPasswordMismatch => 'Lykilorðin eru ekki eins.';
+
+  @override
+  String get passkeysTitle => 'Aðgangslyklar';
+
+  @override
+  String get passkeysTileSubtitle => 'Skráðu þig inn með fingrafari, andliti eða skjálás';
+
+  @override
+  String get passkeysIntro => 'Með aðgangslykli skráir þú þig inn með fingrafari, andliti eða skjálás í stað lykilorðs. Hann er geymdur í símanum eða lykilorðastjóranum þínum og virkar aðeins með Vaultara.';
+
+  @override
+  String get passkeysNone => 'Engir aðgangslyklar enn.';
+
+  @override
+  String get passkeyAdd => 'Bæta við aðgangslykli';
+
+  @override
+  String get passkeyAdded => 'Aðgangslykli bætt við.';
+
+  @override
+  String passkeyAddedOn(String date) {
+    return 'Bætt við $date';
+  }
+
+  @override
+  String get passkeyAddFailed => 'Það tókst ekki. Reyndu aftur.';
+
+  @override
+  String get passkeyRemoveTitle => 'Fjarlægja þennan aðgangslykil?';
+
+  @override
+  String get passkeyRemoveBody => 'Þú getur ekki lengur skráð þig inn með honum. Þú getur enn skráð þig inn eins og áður.';
+
+  @override
+  String get passkeySignIn => 'Skrá inn með aðgangslykli';
+
+  @override
+  String get passkeyNotRecognised => 'Þessi aðgangslykill er ekki tengdur neinum Vaultara-reikningi.';
+
+  @override
+  String get passkeyUnsupported => 'Ekki er hægt að nota aðgangslykla í þessum síma.';
+
+  @override
+  String get passkeyTooMany => 'Of margar tilraunir. Bíddu aðeins og reyndu aftur.';
 }
