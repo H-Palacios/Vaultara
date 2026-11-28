@@ -95,5 +95,8 @@
   "noAccountBody": "Valaki kérte a Vaultara-jelszó visszaállítását ehhez az e-mail-címhez, de nem tartozik hozzá Vaultara-fiók. Ha te voltál, talán másik e-mail-címmel regisztráltál, vagy létrehozhatsz egy fiókot az alkalmazásban.",
   "noAccountNotYou": "Ha nem te voltál, nyugodtan figyelmen kívül hagyhatod ezt az e-mailt.",
   "previousPlanLabel": "Előző csomag",
-  "openAppButton": "Vaultara megnyitása"
+  "openAppButton": "Vaultara megnyitása",
+  "passkeyAddedSubject": "Azonosítókulcsot adtak a fiókodhoz",
+  "passkeyAddedHeading": "Azonosítókulcs hozzáadva",
+  "passkeyAddedBody": "Épp most azonosítókulcsot adtak a Vaultara-fiókodhoz. Ezzel jelszó nélkül is be lehet jelentkezni."
 }

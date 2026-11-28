@@ -3175,6 +3175,9 @@ exports.forgetAssistantWords = onCall(CALLABLE, async (request) => {
 });
 
 // For unit tests only.
+// The group keys Ask Vaultara knows, for readers of forwarded emails.
+exports.GROUP_KEYS = Object.keys(GROUPS_V9);
+
 exports._test = {
   runTool,
   UserData,

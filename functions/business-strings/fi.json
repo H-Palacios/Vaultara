@@ -57,5 +57,17 @@
   "requestCurrent": "Nykyinen vanhentumispäivä: {date}",
   "requestButton": "Lähetä päivitys",
   "requestValidity": "Tämä linkki toimii 7 päivää, ja sen voi käyttää kerran.",
-  "requestFooterWhy": "Saatte tämän sähköpostin, koska {company} pyysi päivitystä asiakirjaan, jota se seuraa puolestanne. Jos ette odottaneet tätä, voitte jättää sähköpostin huomiotta."
+  "requestFooterWhy": "Saatte tämän sähköpostin, koska {company} pyysi päivitystä asiakirjaan, jota se seuraa puolestanne. Jos ette odottaneet tätä, voitte jättää sähköpostin huomiotta.",
+  "consentSubject": "Haluatko asiakirjamuistutuksia yritykseltä {company}?",
+  "consentHeading": "Haluatko nämä muistutukset?",
+  "consentBody": "{company} käyttää Vaultaraa asiakirjojen, kuten lupien, lisenssien ja todistusten, seurantaan. He haluaisivat, että Vaultara lähettää sinulle sähköpostia ennen kuin omasi vanhenevat.",
+  "consentAnswer": "Valitse kyllä tai ei",
+  "consentNothing": "Jos et tee mitään, et saa muistutuksia.",
+  "consentWhy": "Sait tämän viestin, koska {company} lisäsi sähköpostiosoitteesi Vaultaraan.",
+  "consentYes": "Kyllä, lähetä muistutuksia",
+  "consentNo": "Ei kiitos",
+  "consentYesTitle": "Muistutukset ovat päällä",
+  "consentYesBody": "Vaultara lähettää sinulle sähköpostia ennen asiakirjojesi vanhenemista yrityksen {company} puolesta. Jokaisessa viestissä on linkki niiden lopettamiseen.",
+  "consentNoTitle": "Ei muistutuksia",
+  "consentNoBody": "Et saa yrityksen {company} muistutuksia Vaultaran kautta."
 }

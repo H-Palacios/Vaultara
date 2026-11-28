@@ -95,5 +95,8 @@
   "noAccountBody": "යමෙක් මෙම ඊමේල් ලිපිනයේ Vaultara මුරපදය යළි සැකසීමට ඉල්ලා සිටියේය, නමුත් ඒ සඳහා Vaultara ගිණුමක් නැත. එය ඔබ නම්, ඔබ වෙනත් ඊමේල් ලිපිනයකින් ලියාපදිංචි වූවා විය හැක, නැතහොත් යෙදුමේ ගිණුමක් සෑදිය හැක.",
   "noAccountNotYou": "එය ඔබ නොවේ නම්, මෙම ඊමේලය නොසලකා හැරිය හැක.",
   "previousPlanLabel": "පෙර සැලසුම",
-  "openAppButton": "Vaultara විවෘත කරන්න"
+  "openAppButton": "Vaultara විවෘත කරන්න",
+  "passkeyAddedSubject": "ඔබේ ගිණුමට මුරයතුරක් එක් කළා",
+  "passkeyAddedHeading": "මුරයතුර එක් කළා",
+  "passkeyAddedBody": "ඔබේ Vaultara ගිණුමට මුරයතුරක් දැන් එක් කළා. එයින් ඔබේ මුරපදය නොමැතිව පුරනය විය හැක."
 }

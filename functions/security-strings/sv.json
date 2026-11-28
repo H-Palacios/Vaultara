@@ -95,5 +95,8 @@
   "noAccountBody": "Någon bad om att återställa Vaultara-lösenordet för den här e-postadressen, men det finns inget Vaultara-konto för den. Om det var du registrerade du dig kanske med en annan e-postadress, eller så kan du skapa ett konto i appen.",
   "noAccountNotYou": "Om det inte var du kan du ignorera det här mejlet.",
   "previousPlanLabel": "Tidigare abonnemang",
-  "openAppButton": "Öppna Vaultara"
+  "openAppButton": "Öppna Vaultara",
+  "passkeyAddedSubject": "En nyckel har lagts till i ditt konto",
+  "passkeyAddedHeading": "Nyckel tillagd",
+  "passkeyAddedBody": "En nyckel har just lagts till i ditt Vaultara-konto. Den kan användas för att logga in utan ditt lösenord."
 }

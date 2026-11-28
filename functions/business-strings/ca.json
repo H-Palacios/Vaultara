@@ -57,5 +57,17 @@
   "requestCurrent": "Caducitat actual: {date}",
   "requestButton": "Envia l’actualització",
   "requestValidity": "Aquest enllaç funciona 7 dies i només es pot fer servir una vegada.",
-  "requestFooterWhy": "Rep aquest correu perquè {company} ha demanat una actualització d’un document que gestiona per a vostè. Si no n’esperava cap, pot ignorar aquest correu."
+  "requestFooterWhy": "Rep aquest correu perquè {company} ha demanat una actualització d’un document que gestiona per a vostè. Si no n’esperava cap, pot ignorar aquest correu.",
+  "consentSubject": "Vols recordatoris de documents de {company}?",
+  "consentHeading": "Vols aquests recordatoris?",
+  "consentBody": "{company} fa servir Vaultara per fer el seguiment de documents com permisos, llicències i certificats. Els agradaria que Vaultara t'escrivís abans que caduquin els teus.",
+  "consentAnswer": "Tria sí o no",
+  "consentNothing": "Si no fas res, no rebràs cap recordatori.",
+  "consentWhy": "Reps aquest correu perquè {company} ha afegit la teva adreça electrònica a Vaultara.",
+  "consentYes": "Sí, envieu-me recordatoris",
+  "consentNo": "No, gràcies",
+  "consentYesTitle": "Els recordatoris estan activats",
+  "consentYesBody": "Vaultara t'escriurà abans que caduquin els teus documents, en nom de {company}. Cada correu té un enllaç per aturar-los.",
+  "consentNoTitle": "Sense recordatoris",
+  "consentNoBody": "No rebràs recordatoris de {company} a través de Vaultara."
 }

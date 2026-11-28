@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "ဒီလ သက်တမ်းတိုးရန်: {count}၊ ခန့်မှန်း {cost}။ နောက် ၆ ပတ်အတွင်း ခရီးများ: {trips}။ ဘာလုပ်ရမလဲ ကြည့်ရန် နှိပ်ပါ။",
   "monthAheadBodyTrips": "ဒီလ သက်တမ်းတိုးရန် မရှိပါ။ နောက် ၆ ပတ်အတွင်း ခရီးများ: {trips}။ ဘာလုပ်ရမလဲ ကြည့်ရန် နှိပ်ပါ။",
   "securityTwoStepOffTitle": "နှစ်ဆင့်လက်မှတ်ထိုးဝင်ခြင်းကို ပိတ်လိုက်ပါပြီ",
-  "securityTwoStepOffBody": "သင်မဟုတ်ပါက သင့်အကောင့်ကို ကာကွယ်ရန် Vaultara ကို ယခုဖွင့်ပါ။"
+  "securityTwoStepOffBody": "သင်မဟုတ်ပါက သင့်အကောင့်ကို ကာကွယ်ရန် Vaultara ကို ယခုဖွင့်ပါ။",
+  "inboxPushTitle": "ထပ်ဆင့်ပို့သော အီးမေးလ် ရရှိပါပြီ",
+  "inboxPushBody": "{subject}: Vaultara က သက်တမ်းကုန်ရက်ကို တွေ့သည်။ စစ်ဆေးပြီး မှတ်တမ်းကို ထည့်ပါ။",
+  "inboxPushNoDate": "{subject}: မှတ်တမ်းထည့်ရန် ဖွင့်ပါ။"
 }

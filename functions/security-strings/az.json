@@ -95,5 +95,8 @@
   "noAccountBody": "Kimsə bu e-poçt ünvanı üçün Vaultara parolunun sıfırlanmasını istədi, lakin onun üçün Vaultara hesabı yoxdur. Bu sizsinizsə, bəlkə başqa e-poçt ünvanı ilə qeydiyyatdan keçmisiniz və ya tətbiqdə hesab yarada bilərsiniz.",
   "noAccountNotYou": "Bu siz deyilsinizsə, bu məktubu nəzərə almaya bilərsiniz.",
   "previousPlanLabel": "Əvvəlki plan",
-  "openAppButton": "Vaultara-nı açın"
+  "openAppButton": "Vaultara-nı açın",
+  "passkeyAddedSubject": "Hesabına giriş açarı əlavə olundu",
+  "passkeyAddedHeading": "Giriş açarı əlavə olundu",
+  "passkeyAddedBody": "Vaultara hesabına indicə giriş açarı əlavə olundu. Onunla şifrən olmadan daxil olmaq mümkündür."
 }

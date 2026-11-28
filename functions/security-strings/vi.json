@@ -95,5 +95,8 @@
   "noAccountBody": "Ai đó đã yêu cầu đặt lại mật khẩu Vaultara cho địa chỉ email này, nhưng không có tài khoản Vaultara nào cho nó. Nếu đó là bạn, có thể bạn đã đăng ký bằng địa chỉ email khác, hoặc bạn có thể tạo tài khoản trong ứng dụng.",
   "noAccountNotYou": "Nếu đó không phải bạn, bạn có thể bỏ qua email này.",
   "previousPlanLabel": "Gói trước đây",
-  "openAppButton": "Mở Vaultara"
+  "openAppButton": "Mở Vaultara",
+  "passkeyAddedSubject": "Một khóa truy cập đã được thêm vào tài khoản của bạn",
+  "passkeyAddedHeading": "Đã thêm khóa truy cập",
+  "passkeyAddedBody": "Một khóa truy cập vừa được thêm vào tài khoản Vaultara của bạn. Có thể dùng nó để đăng nhập mà không cần mật khẩu của bạn."
 }

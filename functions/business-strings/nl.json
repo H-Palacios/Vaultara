@@ -57,5 +57,17 @@
   "requestCurrent": "Huidige vervaldatum: {date}",
   "requestButton": "Update versturen",
   "requestValidity": "Deze link werkt 7 dagen en kan één keer worden gebruikt.",
-  "requestFooterWhy": "U ontvangt deze e-mail omdat {company} om een update heeft gevraagd van een document dat het voor u bijhoudt. Als u dit niet verwachtte, kunt u deze e-mail negeren."
+  "requestFooterWhy": "U ontvangt deze e-mail omdat {company} om een update heeft gevraagd van een document dat het voor u bijhoudt. Als u dit niet verwachtte, kunt u deze e-mail negeren.",
+  "consentSubject": "Wil je documentherinneringen van {company}?",
+  "consentHeading": "Wil je deze herinneringen?",
+  "consentBody": "{company} gebruikt Vaultara om documenten zoals vergunningen, licenties en certificaten bij te houden. Ze willen dat Vaultara je mailt voordat die van jou verlopen.",
+  "consentAnswer": "Kies ja of nee",
+  "consentNothing": "Als je niets doet, krijg je geen herinneringen.",
+  "consentWhy": "Je krijgt deze e-mail omdat {company} je e-mailadres in Vaultara heeft toegevoegd.",
+  "consentYes": "Ja, stuur me herinneringen",
+  "consentNo": "Nee, bedankt",
+  "consentYesTitle": "Herinneringen staan aan",
+  "consentYesBody": "Vaultara mailt je namens {company} voordat je documenten verlopen. Elke e-mail heeft een link om ermee te stoppen.",
+  "consentNoTitle": "Geen herinneringen",
+  "consentNoBody": "Je krijgt via Vaultara geen herinneringen van {company}."
 }

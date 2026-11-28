@@ -95,5 +95,8 @@
   "noAccountBody": "طلب شخص ما إعادة تعيين كلمة مرور Vaultara لعنوان البريد هذا، لكن لا يوجد حساب Vaultara له. إذا كنت أنت، فربما سجلت بعنوان بريد آخر، أو يمكنك إنشاء حساب في التطبيق.",
   "noAccountNotYou": "إذا لم تكن أنت، يمكنك تجاهل هذه الرسالة.",
   "previousPlanLabel": "الخطة السابقة",
-  "openAppButton": "افتح Vaultara"
+  "openAppButton": "افتح Vaultara",
+  "passkeyAddedSubject": "أضيف مفتاح مرور إلى حسابك",
+  "passkeyAddedHeading": "تمت إضافة مفتاح المرور",
+  "passkeyAddedBody": "أضيف للتو مفتاح مرور إلى حسابك في Vaultara. يمكن استخدامه لتسجيل الدخول دون كلمة المرور."
 }

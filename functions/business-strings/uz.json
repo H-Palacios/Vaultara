@@ -57,5 +57,17 @@
   "requestCurrent": "Joriy tugash sanasi: {date}",
   "requestButton": "Yangilanishni yuborish",
   "requestValidity": "Bu havola 7 kun ishlaydi va bir marta ishlatiladi.",
-  "requestFooterWhy": "Bu xatni olyapsiz, chunki {company} siz uchun kuzatib boradigan hujjat boʻyicha yangilanish soʻradi. Kutmagan boʻlsangiz, bu xatga eʼtibor bermasligingiz mumkin."
+  "requestFooterWhy": "Bu xatni olyapsiz, chunki {company} siz uchun kuzatib boradigan hujjat boʻyicha yangilanish soʻradi. Kutmagan boʻlsangiz, bu xatga eʼtibor bermasligingiz mumkin.",
+  "consentSubject": "{company} kompaniyasidan hujjat eslatmalarini olishni xohlaysizmi?",
+  "consentHeading": "Bu eslatmalarni xohlaysizmi?",
+  "consentBody": "{company} ruxsatnomalar, litsenziyalar va sertifikatlar kabi hujjatlarni kuzatish uchun Vaultara’dan foydalanadi. Ular sizniki muddati tugashidan oldin Vaultara sizga xat yozishini xohlashadi.",
+  "consentAnswer": "Ha yoki yoʻqni tanlang",
+  "consentNothing": "Hech narsa qilmasangiz, eslatmalar kelmaydi.",
+  "consentWhy": "Bu xatni {company} elektron pochta manzilingizni Vaultara’ga qoʻshgani uchun oldingiz.",
+  "consentYes": "Ha, menga eslatmalar yuboring",
+  "consentNo": "Yoʻq, rahmat",
+  "consentYesTitle": "Eslatmalar yoqilgan",
+  "consentYesBody": "Vaultara hujjatlaringiz muddati tugashidan oldin {company} nomidan sizga xat yozadi. Har bir xatda ularni toʻxtatish havolasi bor.",
+  "consentNoTitle": "Eslatmalar yoʻq",
+  "consentNoBody": "Vaultara orqali {company} kompaniyasidan eslatmalar olmaysiz."
 }

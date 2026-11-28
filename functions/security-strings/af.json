@@ -95,5 +95,8 @@
   "noAccountBody": "Iemand het gevra om die Vaultara-wagwoord vir hierdie e-posadres terug te stel, maar daar is geen Vaultara-rekening daarvoor nie. As dit jy was, het jy dalk met 'n ander e-posadres aangemeld, of jy kan 'n rekening in die app skep.",
   "noAccountNotYou": "As dit nie jy was nie, kan jy hierdie e-pos ignoreer.",
   "previousPlanLabel": "Vorige plan",
-  "openAppButton": "Maak Vaultara oop"
+  "openAppButton": "Maak Vaultara oop",
+  "passkeyAddedSubject": "'n Wagwoordsleutel is by jou rekening gevoeg",
+  "passkeyAddedHeading": "Wagwoordsleutel bygevoeg",
+  "passkeyAddedBody": "'n Wagwoordsleutel is so pas by jou Vaultara-rekening gevoeg. Dit kan gebruik word om sonder jou wagwoord aan te meld."
 }

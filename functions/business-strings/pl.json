@@ -57,5 +57,17 @@
  "requestCurrent": "Obecna data wygaśnięcia: {date}",
  "requestButton": "Wyślij aktualizację",
  "requestValidity": "Ten link działa przez 7 dni i można go użyć tylko raz.",
- "requestFooterWhy": "Ta wiadomość została wysłana, ponieważ firma {company} poprosiła o aktualizację dokumentu, który śledzi w aplikacji Vaultara. Jeśli wiadomość jest nieoczekiwana, można ją zignorować."
+ "requestFooterWhy": "Ta wiadomość została wysłana, ponieważ firma {company} poprosiła o aktualizację dokumentu, który śledzi w aplikacji Vaultara. Jeśli wiadomość jest nieoczekiwana, można ją zignorować.",
+ "consentSubject": "Czy chcesz przypomnienia o dokumentach od {company}?",
+ "consentHeading": "Czy chcesz te przypomnienia?",
+ "consentBody": "{company} używa Vaultara do pilnowania dokumentów, takich jak zezwolenia, licencje i certyfikaty. Chcą, aby Vaultara wysyłała Ci e-mail, zanim Twoje stracą ważność.",
+ "consentAnswer": "Wybierz tak lub nie",
+ "consentNothing": "Jeśli nic nie zrobisz, nie dostaniesz przypomnień.",
+ "consentWhy": "Otrzymujesz ten e-mail, ponieważ {company} dodała Twój adres e-mail w Vaultara.",
+ "consentYes": "Tak, wysyłajcie mi przypomnienia",
+ "consentNo": "Nie, dziękuję",
+ "consentYesTitle": "Przypomnienia są włączone",
+ "consentYesBody": "Vaultara wyśle Ci e-mail, zanim Twoje dokumenty stracą ważność, w imieniu {company}. Każdy e-mail zawiera link, by je zatrzymać.",
+ "consentNoTitle": "Brak przypomnień",
+ "consentNoBody": "Nie będziesz dostawać przypomnień od {company} przez Vaultara."
 }

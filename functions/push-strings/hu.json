@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Megújítandó ebben a hónapban: {count}, kb. {cost}. Utazások a következő 6 hétben: {trips}. Koppintson, és nézze meg, mi a teendő.",
   "monthAheadBodyTrips": "Ebben a hónapban nincs mit megújítani. Utazások a következő 6 hétben: {trips}. Koppintson, és nézze meg, mi a teendő.",
   "securityTwoStepOffTitle": "A kétlépcsős bejelentkezés ki lett kapcsolva",
-  "securityTwoStepOffBody": "Ha nem te voltál, nyisd meg most a Vaultarát, és védd meg a fiókodat."
+  "securityTwoStepOffBody": "Ha nem te voltál, nyisd meg most a Vaultarát, és védd meg a fiókodat.",
+  "inboxPushTitle": "Továbbított e-mail érkezett",
+  "inboxPushBody": "{subject}: a Vaultara talált egy lejárati dátumot. Ellenőrizd, és add hozzá a bejegyzést.",
+  "inboxPushNoDate": "{subject}: nyisd meg a bejegyzés hozzáadásához."
 }

@@ -57,5 +57,17 @@
   "requestCurrent": "Mevcut son kullanma tarihi: {date}",
   "requestButton": "Güncelleme gönder",
   "requestValidity": "Bu bağlantı 7 gün çalışır ve yalnızca bir kez kullanılabilir.",
-  "requestFooterWhy": "Bu e-postayı, {company} sizin için takip ettiği bir belgenin güncellenmesini istediği için alıyorsunuz. Beklemiyorsanız bu e-postayı yok sayabilirsiniz."
+  "requestFooterWhy": "Bu e-postayı, {company} sizin için takip ettiği bir belgenin güncellenmesini istediği için alıyorsunuz. Beklemiyorsanız bu e-postayı yok sayabilirsiniz.",
+  "consentSubject": "{company} şirketinden belge hatırlatmaları ister misin?",
+  "consentHeading": "Bu hatırlatmaları ister misin?",
+  "consentBody": "{company}, izin, lisans ve sertifika gibi belgeleri takip etmek için Vaultara kullanıyor. Seninkilerin süresi dolmadan Vaultara'nın sana e-posta göndermesini istiyorlar.",
+  "consentAnswer": "Evet ya da hayır seç",
+  "consentNothing": "Hiçbir şey yapmazsan hatırlatma almazsın.",
+  "consentWhy": "Bu e-postayı, {company} e-posta adresini Vaultara'ya eklediği için aldın.",
+  "consentYes": "Evet, hatırlatma gönderin",
+  "consentNo": "Hayır, teşekkürler",
+  "consentYesTitle": "Hatırlatmalar açık",
+  "consentYesBody": "Vaultara, {company} adına belgelerinin süresi dolmadan sana e-posta gönderecek. Her e-postada bunları durdurmak için bir bağlantı var.",
+  "consentNoTitle": "Hatırlatma yok",
+  "consentNoBody": "Vaultara üzerinden {company} şirketinden hatırlatma almayacaksın."
 }

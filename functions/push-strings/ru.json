@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Продлить в этом месяце: {count}, около {cost}. Поездки в ближайшие 6 недель: {trips}. Нажмите, чтобы посмотреть, что делать.",
   "monthAheadBodyTrips": "В этом месяце продлевать нечего. Поездки в ближайшие 6 недель: {trips}. Нажмите, чтобы посмотреть, что делать.",
   "securityTwoStepOffTitle": "Двухэтапный вход отключён",
-  "securityTwoStepOffBody": "Если это были не вы, откройте Vaultara прямо сейчас и защитите аккаунт."
+  "securityTwoStepOffBody": "Если это были не вы, откройте Vaultara прямо сейчас и защитите аккаунт.",
+  "inboxPushTitle": "Получено пересланное письмо",
+  "inboxPushBody": "{subject}: Vaultara нашла срок действия. Проверьте его и добавьте запись.",
+  "inboxPushNoDate": "{subject}: откройте, чтобы добавить запись."
 }

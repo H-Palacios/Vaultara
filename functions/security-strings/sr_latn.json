@@ -95,5 +95,8 @@
   "noAccountBody": "Neko je zatražio resetovanje Vaultara lozinke za ovu imejl adresu, ali za nju ne postoji Vaultara nalog. Ako ste to bili vi, možda ste se registrovali drugom adresom ili možete da napravite nalog u aplikaciji.",
   "noAccountNotYou": "Ako to niste bili vi, možete zanemariti ovu poruku.",
   "previousPlanLabel": "Prethodni plan",
-  "openAppButton": "Otvori Vaultaru"
+  "openAppButton": "Otvori Vaultaru",
+  "passkeyAddedSubject": "Vašem nalogu je dodat pristupni ključ",
+  "passkeyAddedHeading": "Pristupni ključ je dodat",
+  "passkeyAddedBody": "Vašem Vaultara nalogu upravo je dodat pristupni ključ. Njime može da se prijavi bez vaše lozinke."
 }

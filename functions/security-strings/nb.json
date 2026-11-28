@@ -95,5 +95,8 @@
   "noAccountBody": "Noen ba om å tilbakestille Vaultara-passordet for denne e-postadressen, men det finnes ingen Vaultara-konto for den. Hvis det var deg, registrerte du deg kanskje med en annen e-postadresse, eller du kan opprette en konto i appen.",
   "noAccountNotYou": "Hvis det ikke var deg, kan du se bort fra denne e-posten.",
   "previousPlanLabel": "Tidligere abonnement",
-  "openAppButton": "Åpne Vaultara"
+  "openAppButton": "Åpne Vaultara",
+  "passkeyAddedSubject": "En tilgangsnøkkel er lagt til i kontoen din",
+  "passkeyAddedHeading": "Tilgangsnøkkel lagt til",
+  "passkeyAddedBody": "En tilgangsnøkkel ble nettopp lagt til i Vaultara-kontoen din. Den kan brukes til å logge på uten passordet ditt."
 }

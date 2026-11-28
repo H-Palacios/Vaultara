@@ -57,5 +57,17 @@
   "requestCurrent": "Expiration actuelle : {date}",
   "requestButton": "Envoyer la mise à jour",
   "requestValidity": "Ce lien est valable 7 jours et ne peut être utilisé qu’une fois.",
-  "requestFooterWhy": "Vous recevez cet e-mail car {company} a demandé la mise à jour d’un document qu’elle suit pour vous. Si vous ne vous y attendiez pas, vous pouvez ignorer cet e-mail."
+  "requestFooterWhy": "Vous recevez cet e-mail car {company} a demandé la mise à jour d’un document qu’elle suit pour vous. Si vous ne vous y attendiez pas, vous pouvez ignorer cet e-mail.",
+  "consentSubject": "Voulez-vous des rappels de documents de {company} ?",
+  "consentHeading": "Voulez-vous ces rappels ?",
+  "consentBody": "{company} utilise Vaultara pour suivre des documents comme les permis, licences et certificats. Ils aimeraient que Vaultara vous écrive avant que les vôtres expirent.",
+  "consentAnswer": "Choisissez oui ou non",
+  "consentNothing": "Si vous ne faites rien, vous ne recevrez aucun rappel.",
+  "consentWhy": "Vous recevez cet e-mail parce que {company} a ajouté votre adresse e-mail dans Vaultara.",
+  "consentYes": "Oui, envoyez-moi des rappels",
+  "consentNo": "Non, merci",
+  "consentYesTitle": "Les rappels sont activés",
+  "consentYesBody": "Vaultara vous écrira avant l'expiration de vos documents, pour {company}. Chaque e-mail contient un lien pour les arrêter.",
+  "consentNoTitle": "Aucun rappel",
+  "consentNoBody": "Vous ne recevrez pas de rappels de {company} via Vaultara."
 }

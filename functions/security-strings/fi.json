@@ -95,5 +95,8 @@
   "noAccountBody": "Joku pyysi Vaultara-salasanan palautusta tälle sähköpostiosoitteelle, mutta sille ei ole Vaultara-tiliä. Jos se olit sinä, rekisteröidyit ehkä toisella osoitteella, tai voit luoda tilin sovelluksessa.",
   "noAccountNotYou": "Jos se et ollut sinä, voit ohittaa tämän viestin.",
   "previousPlanLabel": "Aiempi tilaus",
-  "openAppButton": "Avaa Vaultara"
+  "openAppButton": "Avaa Vaultara",
+  "passkeyAddedSubject": "Tiliisi lisättiin pääsyavain",
+  "passkeyAddedHeading": "Pääsyavain lisätty",
+  "passkeyAddedBody": "Vaultara-tiliisi lisättiin juuri pääsyavain. Sillä voi kirjautua ilman salasanaasi."
 }

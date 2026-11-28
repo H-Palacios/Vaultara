@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Okuzovuselelwa kule nyanga: {count}, cishe {cost}. Uhambo emavikini angu-6 ezayo: {trips}. Thepha ukuze ubone okufanele ukwenze.",
   "monthAheadBodyTrips": "Akukho okuzovuselelwa kule nyanga. Uhambo emavikini angu-6 ezayo: {trips}. Thepha ukuze ubone okufanele ukwenze.",
   "securityTwoStepOffTitle": "Ukungena ngezinyathelo ezimbili kuvaliwe",
-  "securityTwoStepOffBody": "Uma kungewena, vula i-Vaultara manje ukuze uvikele i-akhawunti yakho."
+  "securityTwoStepOffBody": "Uma kungewena, vula i-Vaultara manje ukuze uvikele i-akhawunti yakho.",
+  "inboxPushTitle": "Kufike i-imeyili edluliselwe",
+  "inboxPushBody": "{subject}: I-Vaultara ithole usuku lokuphelelwa. Luhlole bese wengeza irekhodi.",
+  "inboxPushNoDate": "{subject}: yivule ukuze wengeze irekhodi."
 }

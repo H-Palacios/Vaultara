@@ -95,5 +95,8 @@
   "noAccountBody": "Iemand vroeg om het Vaultara-wachtwoord voor dit e-mailadres opnieuw in te stellen, maar er is geen Vaultara-account voor. Was jij dit, dan heb je je misschien met een ander e-mailadres aangemeld, of je kunt een account maken in de app.",
   "noAccountNotYou": "Was jij dit niet, dan kun je deze e-mail negeren.",
   "previousPlanLabel": "Vorig abonnement",
-  "openAppButton": "Vaultara openen"
+  "openAppButton": "Vaultara openen",
+  "passkeyAddedSubject": "Er is een passkey aan je account toegevoegd",
+  "passkeyAddedHeading": "Passkey toegevoegd",
+  "passkeyAddedBody": "Er is zojuist een passkey aan je Vaultara-account toegevoegd. Daarmee kan worden ingelogd zonder je wachtwoord."
 }

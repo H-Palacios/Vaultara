@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "K obnovení tento měsíc: {count}, asi {cost}. Cesty v příštích 6 týdnech: {trips}. Klepněte a podívejte se, co udělat.",
   "monthAheadBodyTrips": "Tento měsíc není co obnovovat. Cesty v příštích 6 týdnech: {trips}. Klepněte a podívejte se, co udělat.",
   "securityTwoStepOffTitle": "Dvoufázové přihlášení bylo vypnuto",
-  "securityTwoStepOffBody": "Pokud jste to nebyli vy, otevřete hned Vaultara a zabezpečte účet."
+  "securityTwoStepOffBody": "Pokud jste to nebyli vy, otevřete hned Vaultara a zabezpečte účet.",
+  "inboxPushTitle": "Přijat přeposlaný e-mail",
+  "inboxPushBody": "{subject}: Vaultara našla datum platnosti. Zkontrolujte ho a přidejte záznam.",
+  "inboxPushNoDate": "{subject}: otevřete ho a přidejte záznam."
 }

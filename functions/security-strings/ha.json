@@ -95,5 +95,8 @@
   "noAccountBody": "Wani ya nemi a sake saita kalmar sirrin Vaultara na wannan adireshin imel, amma babu asusun Vaultara a gare shi. Idan kai ne, wataƙila ka yi rajista da wani adireshin imel, ko za ka iya ƙirƙirar asusu a manhajar.",
   "noAccountNotYou": "Idan ba kai ba ne, za ka iya yin watsi da wannan imel.",
   "previousPlanLabel": "Tsarin da ya gabata",
-  "openAppButton": "Buɗe Vaultara"
+  "openAppButton": "Buɗe Vaultara",
+  "passkeyAddedSubject": "An ƙara maɓallin shiga a asusunka",
+  "passkeyAddedHeading": "An ƙara maɓallin shiga",
+  "passkeyAddedBody": "Yanzu an ƙara maɓallin shiga a asusunka na Vaultara. Ana iya amfani da shi don shiga ba tare da kalmar sirrinka ba."
 }

@@ -57,5 +57,17 @@
   "requestCurrent": "Scadenza attuale: {date}",
   "requestButton": "Invia aggiornamento",
   "requestValidity": "Questo link funziona per 7 giorni e può essere usato una sola volta.",
-  "requestFooterWhy": "Riceve questa email perché {company} ha chiesto un aggiornamento di un documento di cui tiene traccia per lei. Se non se lo aspettava, può ignorare questa email."
+  "requestFooterWhy": "Riceve questa email perché {company} ha chiesto un aggiornamento di un documento di cui tiene traccia per lei. Se non se lo aspettava, può ignorare questa email.",
+  "consentSubject": "Vuoi promemoria sui documenti da {company}?",
+  "consentHeading": "Vuoi questi promemoria?",
+  "consentBody": "{company} usa Vaultara per tenere traccia di documenti come permessi, licenze e certificati. Vorrebbero che Vaultara ti scrivesse prima che i tuoi scadano.",
+  "consentAnswer": "Scegli sì o no",
+  "consentNothing": "Se non fai nulla, non riceverai promemoria.",
+  "consentWhy": "Hai ricevuto questa e-mail perché {company} ha aggiunto il tuo indirizzo e-mail in Vaultara.",
+  "consentYes": "Sì, inviatemi i promemoria",
+  "consentNo": "No, grazie",
+  "consentYesTitle": "I promemoria sono attivi",
+  "consentYesBody": "Vaultara ti scriverà prima della scadenza dei tuoi documenti, per conto di {company}. Ogni e-mail ha un link per interromperli.",
+  "consentNoTitle": "Nessun promemoria",
+  "consentNoBody": "Non riceverai promemoria da {company} tramite Vaultara."
 }

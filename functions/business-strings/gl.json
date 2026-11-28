@@ -57,5 +57,17 @@
   "requestCurrent": "Caducidade actual: {date}",
   "requestButton": "Enviar actualización",
   "requestValidity": "Esta ligazón funciona durante 7 días e pódese usar unha vez.",
-  "requestFooterWhy": "Recibe este correo porque {company} pediu unha actualización dun documento que controla para vostede. Se non o esperaba, pode ignorar este correo."
+  "requestFooterWhy": "Recibe este correo porque {company} pediu unha actualización dun documento que controla para vostede. Se non o esperaba, pode ignorar este correo.",
+  "consentSubject": "Queres recordatorios de documentos de {company}?",
+  "consentHeading": "Queres estes recordatorios?",
+  "consentBody": "{company} usa Vaultara para facer o seguimento de documentos como permisos, licenzas e certificados. Gustaríalles que Vaultara che escribise antes de que caduquen os teus.",
+  "consentAnswer": "Escolle si ou non",
+  "consentNothing": "Se non fas nada, non recibirás recordatorios.",
+  "consentWhy": "Recibes este correo porque {company} engadiu o teu enderezo de correo en Vaultara.",
+  "consentYes": "Si, enviádeme recordatorios",
+  "consentNo": "Non, grazas",
+  "consentYesTitle": "Os recordatorios están activados",
+  "consentYesBody": "Vaultara escribirache antes de que caduquen os teus documentos, en nome de {company}. Cada correo ten unha ligazón para detelos.",
+  "consentNoTitle": "Sen recordatorios",
+  "consentNoBody": "Non recibirás recordatorios de {company} a través de Vaultara."
 }

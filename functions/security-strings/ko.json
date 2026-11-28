@@ -95,5 +95,8 @@
   "noAccountBody": "누군가 이 이메일 주소의 Vaultara 비밀번호 재설정을 요청했지만, 해당하는 Vaultara 계정이 없습니다. 본인이라면 다른 이메일 주소로 가입하셨을 수 있습니다. 앱에서 계정을 만들 수도 있습니다.",
   "noAccountNotYou": "본인이 아니라면 이 이메일은 무시하셔도 됩니다.",
   "previousPlanLabel": "이전 플랜",
-  "openAppButton": "Vaultara 열기"
+  "openAppButton": "Vaultara 열기",
+  "passkeyAddedSubject": "계정에 패스키가 추가되었습니다",
+  "passkeyAddedHeading": "패스키 추가됨",
+  "passkeyAddedBody": "방금 Vaultara 계정에 패스키가 추가되었습니다. 비밀번호 없이 로그인하는 데 사용할 수 있습니다."
 }

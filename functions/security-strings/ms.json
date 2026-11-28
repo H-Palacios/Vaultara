@@ -95,5 +95,8 @@
   "noAccountBody": "Seseorang meminta untuk menetapkan semula kata laluan Vaultara bagi alamat e-mel ini, tetapi tiada akaun Vaultara untuknya. Jika itu anda, mungkin anda mendaftar dengan alamat e-mel lain, atau anda boleh membuat akaun dalam aplikasi.",
   "noAccountNotYou": "Jika itu bukan anda, abaikan e-mel ini.",
   "previousPlanLabel": "Pelan sebelumnya",
-  "openAppButton": "Buka Vaultara"
+  "openAppButton": "Buka Vaultara",
+  "passkeyAddedSubject": "Kunci laluan telah ditambah pada akaun anda",
+  "passkeyAddedHeading": "Kunci laluan ditambah",
+  "passkeyAddedBody": "Kunci laluan baru sahaja ditambah pada akaun Vaultara anda. Ia boleh digunakan untuk log masuk tanpa kata laluan anda."
 }

@@ -95,5 +95,8 @@
   "noAccountBody": "Alguém pediu para redefinir a senha do Vaultara deste endereço de e-mail, mas não existe conta Vaultara para ele. Se foi você, talvez tenha se cadastrado com outro endereço, ou você pode criar uma conta no app.",
   "noAccountNotYou": "Se não foi você, pode ignorar este e-mail.",
   "previousPlanLabel": "Plano anterior",
-  "openAppButton": "Abrir o Vaultara"
+  "openAppButton": "Abrir o Vaultara",
+  "passkeyAddedSubject": "Foi adicionada uma chave de acesso à sua conta",
+  "passkeyAddedHeading": "Chave de acesso adicionada",
+  "passkeyAddedBody": "Acabou de ser adicionada uma chave de acesso à sua conta Vaultara. Pode ser usada para iniciar sessão sem a sua palavra-passe."
 }

@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "ಈ ತಿಂಗಳು ನವೀಕರಿಸಬೇಕಾದವು: {count}, ಸುಮಾರು {cost}. ಮುಂದಿನ 6 ವಾರಗಳ ಪ್ರವಾಸಗಳು: {trips}. ಏನು ಮಾಡಬೇಕೆಂದು ನೋಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ.",
   "monthAheadBodyTrips": "ಈ ತಿಂಗಳು ನವೀಕರಿಸಲು ಏನೂ ಇಲ್ಲ. ಮುಂದಿನ 6 ವಾರಗಳ ಪ್ರವಾಸಗಳು: {trips}. ಏನು ಮಾಡಬೇಕೆಂದು ನೋಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ.",
   "securityTwoStepOffTitle": "ಎರಡು ಹಂತದ ಸೈನ್-ಇನ್ ಆಫ್ ಆಗಿದೆ",
-  "securityTwoStepOffBody": "ಇದು ನೀವಲ್ಲದಿದ್ದರೆ, ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಲು ಈಗಲೇ Vaultara ತೆರೆಯಿರಿ."
+  "securityTwoStepOffBody": "ಇದು ನೀವಲ್ಲದಿದ್ದರೆ, ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಲು ಈಗಲೇ Vaultara ತೆರೆಯಿರಿ.",
+  "inboxPushTitle": "ಫಾರ್ವರ್ಡ್ ಮಾಡಿದ ಇಮೇಲ್ ಬಂದಿದೆ",
+  "inboxPushBody": "{subject}: Vaultara ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಕಂಡುಹಿಡಿದಿದೆ. ಪರಿಶೀಲಿಸಿ ದಾಖಲೆ ಸೇರಿಸಿ.",
+  "inboxPushNoDate": "{subject}: ದಾಖಲೆ ಸೇರಿಸಲು ಇದನ್ನು ತೆರೆಯಿರಿ."
 }

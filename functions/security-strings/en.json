@@ -110,5 +110,8 @@
   "noAccountSubject": "There is no Vaultara account for this email",
   "noAccountHeading": "No account with this email",
   "noAccountBody": "Someone asked to reset the Vaultara password for this email address, but there is no Vaultara account for it. If it was you, you may have signed up with a different email address, or you can create an account in the app.",
-  "noAccountNotYou": "If this was not you, you can ignore this email."
+  "noAccountNotYou": "If this was not you, you can ignore this email.",
+  "passkeyAddedSubject": "A passkey was added to your account",
+  "passkeyAddedHeading": "Passkey added",
+  "passkeyAddedBody": "A passkey was just added to your Vaultara account. It can be used to sign in without your password."
 }

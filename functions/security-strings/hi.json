@@ -95,5 +95,8 @@
   "noAccountBody": "किसी ने इस ईमेल पते का Vaultara पासवर्ड रीसेट करने को कहा, लेकिन इसके लिए कोई Vaultara खाता नहीं है। अगर यह आप थे, तो शायद आपने किसी दूसरे ईमेल पते से साइन अप किया था, या आप ऐप में खाता बना सकते हैं।",
   "noAccountNotYou": "अगर यह आप नहीं थे, तो इस ईमेल को अनदेखा कर सकते हैं।",
   "previousPlanLabel": "पिछला प्लान",
-  "openAppButton": "Vaultara खोलें"
+  "openAppButton": "Vaultara खोलें",
+  "passkeyAddedSubject": "आपके खाते में एक पासकी जोड़ी गई",
+  "passkeyAddedHeading": "पासकी जोड़ी गई",
+  "passkeyAddedBody": "अभी आपके Vaultara खाते में एक पासकी जोड़ी गई है। इससे आपके पासवर्ड के बिना साइन इन किया जा सकता है।"
 }

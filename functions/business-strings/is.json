@@ -57,5 +57,17 @@
   "requestCurrent": "Núverandi gildistími: {date}",
   "requestButton": "Senda uppfærslu",
   "requestValidity": "Þessi tengill virkar í 7 daga og má nota einu sinni.",
-  "requestFooterWhy": "Þú færð þennan tölvupóst vegna þess að {company} bað um uppfærslu á skjali sem fyrirtækið heldur utan um fyrir þig. Ef þú áttir ekki von á honum getur þú hunsað hann."
+  "requestFooterWhy": "Þú færð þennan tölvupóst vegna þess að {company} bað um uppfærslu á skjali sem fyrirtækið heldur utan um fyrir þig. Ef þú áttir ekki von á honum getur þú hunsað hann.",
+  "consentSubject": "Viltu fá áminningar um skjöl frá {company}?",
+  "consentHeading": "Viltu fá þessar áminningar?",
+  "consentBody": "{company} notar Vaultara til að halda utan um skjöl eins og leyfi og vottorð. Þau vilja að Vaultara sendi þér tölvupóst áður en þín renna út.",
+  "consentAnswer": "Veldu já eða nei",
+  "consentNothing": "Ef þú gerir ekkert færðu engar áminningar.",
+  "consentWhy": "Þú fékkst þennan tölvupóst af því að {company} bætti netfanginu þínu við í Vaultara.",
+  "consentYes": "Já, sendið mér áminningar",
+  "consentNo": "Nei, takk",
+  "consentYesTitle": "Áminningar eru virkar",
+  "consentYesBody": "Vaultara sendir þér tölvupóst áður en skjölin þín renna út, fyrir hönd {company}. Hver tölvupóstur er með tengil til að stöðva þær.",
+  "consentNoTitle": "Engar áminningar",
+  "consentNoBody": "Þú færð ekki áminningar frá {company} í gegnum Vaultara."
 }

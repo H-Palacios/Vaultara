@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Deze maand te verlengen: {count}, ongeveer {cost}. Reizen in de komende 6 weken: {trips}. Tik om te zien wat je moet doen.",
   "monthAheadBodyTrips": "Deze maand hoeft niets verlengd te worden. Reizen in de komende 6 weken: {trips}. Tik om te zien wat je moet doen.",
   "securityTwoStepOffTitle": "Inloggen in twee stappen is uitgezet",
-  "securityTwoStepOffBody": "Was jij dit niet? Open Vaultara nu om je account te beveiligen."
+  "securityTwoStepOffBody": "Was jij dit niet? Open Vaultara nu om je account te beveiligen.",
+  "inboxPushTitle": "Doorgestuurde e-mail ontvangen",
+  "inboxPushBody": "{subject}: Vaultara heeft een vervaldatum gevonden. Controleer het en voeg het record toe.",
+  "inboxPushNoDate": "{subject}: open het om het record toe te voegen."
 }

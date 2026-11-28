@@ -57,5 +57,17 @@
   "requestCurrent": "Tarehe ya sasa ya kuisha muda: {date}",
   "requestButton": "Tuma usasishaji",
   "requestValidity": "Kiungo hiki hufanya kazi kwa siku 7 na kinaweza kutumika mara moja.",
-  "requestFooterWhy": "Unapokea barua pepe hii kwa sababu {company} imeomba usasishaji wa hati wanayoifuatilia kwa ajili yako. Kama hukutarajia, unaweza kupuuza barua pepe hii."
+  "requestFooterWhy": "Unapokea barua pepe hii kwa sababu {company} imeomba usasishaji wa hati wanayoifuatilia kwa ajili yako. Kama hukutarajia, unaweza kupuuza barua pepe hii.",
+  "consentSubject": "Je, unataka vikumbusho vya hati kutoka {company}?",
+  "consentHeading": "Je, unataka vikumbusho hivi?",
+  "consentBody": "{company} hutumia Vaultara kufuatilia hati kama vibali, leseni na vyeti. Wangependa Vaultara ikutumie barua pepe kabla zako hazijaisha muda.",
+  "consentAnswer": "Chagua ndiyo au hapana",
+  "consentNothing": "Usipofanya chochote, hutapata vikumbusho.",
+  "consentWhy": "Umepata barua pepe hii kwa sababu {company} iliongeza anwani yako ya barua pepe katika Vaultara.",
+  "consentYes": "Ndiyo, nitumieni vikumbusho",
+  "consentNo": "Hapana, asante",
+  "consentYesTitle": "Vikumbusho vimewashwa",
+  "consentYesBody": "Vaultara itakutumia barua pepe kabla hati zako hazijaisha muda, kwa niaba ya {company}. Kila barua pepe ina kiungo cha kuvisimamisha.",
+  "consentNoTitle": "Hakuna vikumbusho",
+  "consentNoBody": "Hutapata vikumbusho kutoka {company} kupitia Vaultara."
 }

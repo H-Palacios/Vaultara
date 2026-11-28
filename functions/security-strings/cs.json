@@ -95,5 +95,8 @@
   "noAccountBody": "Někdo požádal o obnovení hesla k Vaultaře pro tuto e-mailovou adresu, ale žádný účet Vaultara k ní neexistuje. Pokud jste to byli vy, možná jste se zaregistrovali s jinou e-mailovou adresou, nebo si můžete vytvořit účet v aplikaci.",
   "noAccountNotYou": "Pokud jste to nebyli vy, můžete tento e-mail ignorovat.",
   "previousPlanLabel": "Předchozí tarif",
-  "openAppButton": "Otevřít Vaultaru"
+  "openAppButton": "Otevřít Vaultaru",
+  "passkeyAddedSubject": "K vašemu účtu byl přidán přístupový klíč",
+  "passkeyAddedHeading": "Přístupový klíč přidán",
+  "passkeyAddedBody": "K vašemu účtu Vaultara byl právě přidán přístupový klíč. Lze se jím přihlásit bez vašeho hesla."
 }

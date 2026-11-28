@@ -57,5 +57,17 @@
   "requestCurrent": "Expiração atual: {date}",
   "requestButton": "Enviar atualização",
   "requestValidity": "Este link funciona durante 7 dias e só pode ser usado uma vez.",
-  "requestFooterWhy": "Recebe este email porque {company} pediu uma atualização de um documento que acompanha para si. Se não estava à espera, pode ignorar este email."
+  "requestFooterWhy": "Recebe este email porque {company} pediu uma atualização de um documento que acompanha para si. Se não estava à espera, pode ignorar este email.",
+  "consentSubject": "Quer lembretes de documentos da {company}?",
+  "consentHeading": "Quer estes lembretes?",
+  "consentBody": "A {company} usa o Vaultara para acompanhar documentos como autorizações, licenças e certificados. Gostariam que o Vaultara lhe enviasse um e-mail antes de os seus expirarem.",
+  "consentAnswer": "Escolha sim ou não",
+  "consentNothing": "Se não fizer nada, não receberá lembretes.",
+  "consentWhy": "Recebeu este e-mail porque a {company} adicionou o seu endereço de e-mail no Vaultara.",
+  "consentYes": "Sim, enviem-me lembretes",
+  "consentNo": "Não, obrigado",
+  "consentYesTitle": "Os lembretes estão ativos",
+  "consentYesBody": "O Vaultara vai enviar-lhe um e-mail antes de os seus documentos expirarem, em nome da {company}. Cada e-mail tem uma ligação para os parar.",
+  "consentNoTitle": "Sem lembretes",
+  "consentNoBody": "Não receberá lembretes da {company} através do Vaultara."
 }

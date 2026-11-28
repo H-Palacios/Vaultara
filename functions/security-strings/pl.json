@@ -95,5 +95,8 @@
   "noAccountBody": "Ktoś poprosił o zresetowanie hasła Vaultara dla tego adresu e-mail, ale nie ma dla niego konta Vaultara. Jeśli to Ty, może zarejestrowałeś się innym adresem albo możesz założyć konto w aplikacji.",
   "noAccountNotYou": "Jeśli to nie Ty, możesz zignorować tego e-maila.",
   "previousPlanLabel": "Poprzedni plan",
-  "openAppButton": "Otwórz Vaultarę"
+  "openAppButton": "Otwórz Vaultarę",
+  "passkeyAddedSubject": "Do Twojego konta dodano klucz dostępu",
+  "passkeyAddedHeading": "Dodano klucz dostępu",
+  "passkeyAddedBody": "Do Twojego konta Vaultara właśnie dodano klucz dostępu. Można nim zalogować się bez Twojego hasła."
 }

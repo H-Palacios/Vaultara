@@ -57,5 +57,17 @@
   "requestCurrent": "Současná expirace: {date}",
   "requestButton": "Odeslat aktualizaci",
   "requestValidity": "Tento odkaz funguje 7 dní a lze ho použít jen jednou.",
-  "requestFooterWhy": "Tento e-mail dostáváte, protože společnost {company} požádala o aktualizaci dokumentu, který pro vás sleduje. Pokud jste ho nečekali, můžete tento e-mail ignorovat."
+  "requestFooterWhy": "Tento e-mail dostáváte, protože společnost {company} požádala o aktualizaci dokumentu, který pro vás sleduje. Pokud jste ho nečekali, můžete tento e-mail ignorovat.",
+  "consentSubject": "Chcete připomínky dokumentů od {company}?",
+  "consentHeading": "Chcete tyto připomínky?",
+  "consentBody": "{company} používá Vaultara ke sledování dokumentů, jako jsou povolení, licence a certifikáty. Chtěli by, aby vám Vaultara napsala e-mail, než ty vaše vyprší.",
+  "consentAnswer": "Zvolte ano nebo ne",
+  "consentNothing": "Pokud nic neuděláte, žádné připomínky nedostanete.",
+  "consentWhy": "Tento e-mail jste dostali, protože {company} přidala vaši e-mailovou adresu do Vaultara.",
+  "consentYes": "Ano, posílejte mi připomínky",
+  "consentNo": "Ne, děkuji",
+  "consentYesTitle": "Připomínky jsou zapnuté",
+  "consentYesBody": "Vaultara vám napíše před vypršením vašich dokumentů, jménem {company}. Každý e-mail obsahuje odkaz pro jejich zastavení.",
+  "consentNoTitle": "Žádné připomínky",
+  "consentNoBody": "Od {company} přes Vaultara žádné připomínky nedostanete."
 }

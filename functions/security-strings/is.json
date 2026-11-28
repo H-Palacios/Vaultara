@@ -95,5 +95,8 @@
   "noAccountBody": "Einhver bað um að endurstilla Vaultara-lykilorðið fyrir þetta netfang, en enginn Vaultara-aðgangur er til fyrir það. Ef þetta varst þú skráðirðu þig kannski með öðru netfangi, eða þú getur stofnað aðgang í appinu.",
   "noAccountNotYou": "Ef þetta varst ekki þú geturðu hunsað þennan tölvupóst.",
   "previousPlanLabel": "Fyrri áskrift",
-  "openAppButton": "Opna Vaultara"
+  "openAppButton": "Opna Vaultara",
+  "passkeyAddedSubject": "Aðgangslykli var bætt við reikninginn þinn",
+  "passkeyAddedHeading": "Aðgangslykli bætt við",
+  "passkeyAddedBody": "Aðgangslykli var rétt í þessu bætt við Vaultara-reikninginn þinn. Hægt er að nota hann til að skrá sig inn án lykilorðsins."
 }

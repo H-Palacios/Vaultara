@@ -211,6 +211,7 @@ const SECURITY_TYPES = {
   },
   twoStepDisabled: { subject: "twoStepDisabledSubject", heading: "twoStepDisabledHeading", body: "twoStepDisabledBody" },
   sessionsRevoked: { subject: "sessionsRevokedSubject", heading: "sessionsRevokedHeading", body: "sessionsRevokedBody" },
+  passkeyAdded: { subject: "passkeyAddedSubject", heading: "passkeyAddedHeading", body: "passkeyAddedBody" },
 };
 
 function hasSecurityEmail(type) {

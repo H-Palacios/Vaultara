@@ -57,5 +57,17 @@
   "requestCurrent": "Ukuphelelwa kwangoku: {date}",
   "requestButton": "Thumela uhlaziyo",
   "requestValidity": "Eli khonkco lisebenza iintsuku ezi-7 kwaye lingasetyenziswa kube kanye kuphela.",
-  "requestFooterWhy": "Ufumana le imeyile kuba i-{company} icele uhlaziyo loxwebhu abalandelela ngenxa yakho. Ukuba ubungayilindelanga, ungayiyeka le imeyile."
+  "requestFooterWhy": "Ufumana le imeyile kuba i-{company} icele uhlaziyo loxwebhu abalandelela ngenxa yakho. Ukuba ubungayilindelanga, ungayiyeka le imeyile.",
+  "consentSubject": "Ingaba ufuna izikhumbuzo zamaxwebhu ezivela ku-{company}?",
+  "consentHeading": "Ingaba ufuna ezi zikhumbuzo?",
+  "consentBody": "{company} isebenzisa i-Vaultara ukulandelela amaxwebhu afana neemvume, iilayisensi nezatifikethi. Bangathanda ukuba i-Vaultara ikuthumelele i-imeyile phambi kokuba awakho aphelelwe.",
+  "consentAnswer": "Khetha ewe okanye hayi",
+  "consentNothing": "Ukuba akwenzi nto, awuyi kufumana zikhumbuzo.",
+  "consentWhy": "Ufumene le imeyile kuba {company} yongeze idilesi yakho ye-imeyile kwi-Vaultara.",
+  "consentYes": "Ewe, ndithumelele izikhumbuzo",
+  "consentNo": "Hayi, enkosi",
+  "consentYesTitle": "Izikhumbuzo zivuliwe",
+  "consentYesBody": "I-Vaultara iza kukuthumelela i-imeyile phambi kokuba amaxwebhu akho aphelelwe, egameni lika-{company}. I-imeyile nganye inekhonkco lokuziyekisa.",
+  "consentNoTitle": "Akukho zikhumbuzo",
+  "consentNoBody": "Awuyi kufumana zikhumbuzo zivela ku-{company} ngeVaultara."
 }

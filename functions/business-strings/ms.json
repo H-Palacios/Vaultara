@@ -57,5 +57,17 @@
   "requestCurrent": "Tamat tempoh semasa: {date}",
   "requestButton": "Hantar kemas kini",
   "requestValidity": "Pautan ini sah selama 7 hari dan boleh digunakan sekali sahaja.",
-  "requestFooterWhy": "Anda menerima e-mel ini kerana {company} meminta kemas kini bagi dokumen yang mereka jejaki untuk anda. Jika anda tidak menjangkakannya, anda boleh mengabaikan e-mel ini."
+  "requestFooterWhy": "Anda menerima e-mel ini kerana {company} meminta kemas kini bagi dokumen yang mereka jejaki untuk anda. Jika anda tidak menjangkakannya, anda boleh mengabaikan e-mel ini.",
+  "consentSubject": "Adakah anda mahu peringatan dokumen daripada {company}?",
+  "consentHeading": "Adakah anda mahu peringatan ini?",
+  "consentBody": "{company} menggunakan Vaultara untuk menjejaki dokumen seperti permit, lesen dan sijil. Mereka mahu Vaultara menghantar e-mel kepada anda sebelum dokumen anda tamat tempoh.",
+  "consentAnswer": "Pilih ya atau tidak",
+  "consentNothing": "Jika anda tidak berbuat apa-apa, anda tidak akan mendapat peringatan.",
+  "consentWhy": "Anda menerima e-mel ini kerana {company} menambah alamat e-mel anda dalam Vaultara.",
+  "consentYes": "Ya, hantarkan saya peringatan",
+  "consentNo": "Tidak, terima kasih",
+  "consentYesTitle": "Peringatan dihidupkan",
+  "consentYesBody": "Vaultara akan menghantar e-mel kepada anda sebelum dokumen anda tamat tempoh, bagi pihak {company}. Setiap e-mel ada pautan untuk menghentikannya.",
+  "consentNoTitle": "Tiada peringatan",
+  "consentNoBody": "Anda tidak akan menerima peringatan daripada {company} melalui Vaultara."
 }

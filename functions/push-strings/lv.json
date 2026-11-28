@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Šomēnes jāatjauno: {count}, aptuveni {cost}. Braucieni nākamajās 6 nedēļās: {trips}. Pieskarieties, lai redzētu, kas jādara.",
   "monthAheadBodyTrips": "Šomēnes nekas nav jāatjauno. Braucieni nākamajās 6 nedēļās: {trips}. Pieskarieties, lai redzētu, kas jādara.",
   "securityTwoStepOffTitle": "Divpakāpju pierakstīšanās tika izslēgta",
-  "securityTwoStepOffBody": "Ja tas nebiji tu, atver Vaultara tagad, lai aizsargātu savu kontu."
+  "securityTwoStepOffBody": "Ja tas nebiji tu, atver Vaultara tagad, lai aizsargātu savu kontu.",
+  "inboxPushTitle": "Saņemts pārsūtīts e-pasts",
+  "inboxPushBody": "{subject}: Vaultara atrada derīguma termiņu. Pārbaudi to un pievieno ierakstu.",
+  "inboxPushNoDate": "{subject}: atver to, lai pievienotu ierakstu."
 }

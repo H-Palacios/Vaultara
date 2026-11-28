@@ -57,5 +57,17 @@
   "requestCurrent": "当前到期日期：{date}",
   "requestButton": "发送更新",
   "requestValidity": "此链接有效期 7 天，只能使用一次。",
-  "requestFooterWhy": "您收到此邮件，是因为 {company} 请求更新一份为您管理的文件。如果您并未预期此邮件，可以忽略。"
+  "requestFooterWhy": "您收到此邮件，是因为 {company} 请求更新一份为您管理的文件。如果您并未预期此邮件，可以忽略。",
+  "consentSubject": "你想接收来自 {company} 的证件提醒吗？",
+  "consentHeading": "你想接收这些提醒吗？",
+  "consentBody": "{company} 使用 Vaultara 管理许可证、执照和证书等证件。他们希望 Vaultara 在你的证件到期前给你发邮件。",
+  "consentAnswer": "请选择是或否",
+  "consentNothing": "如果你什么都不做，就不会收到任何提醒。",
+  "consentWhy": "你收到这封邮件，是因为 {company} 在 Vaultara 中添加了你的邮箱地址。",
+  "consentYes": "是，给我发送提醒",
+  "consentNo": "不用了，谢谢",
+  "consentYesTitle": "提醒已开启",
+  "consentYesBody": "Vaultara 会代表 {company} 在你的证件到期前给你发邮件。每封邮件都有停止提醒的链接。",
+  "consentNoTitle": "没有提醒",
+  "consentNoBody": "你不会通过 Vaultara 收到来自 {company} 的提醒。"
 }

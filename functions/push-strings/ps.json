@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "پدې میاشت کې د نوي کولو لپاره: {count}، شاوخوا {cost}. په راتلونکو ۶ اونیو کې سفرونه: {trips}. د دې لپاره ټک وکړئ چې وګورئ څه وکړئ.",
   "monthAheadBodyTrips": "پدې میاشت کې د نوي کولو لپاره هېڅ نشته. په راتلونکو ۶ اونیو کې سفرونه: {trips}. د دې لپاره ټک وکړئ چې وګورئ څه وکړئ.",
   "securityTwoStepOffTitle": "دوه پړاوه ننوتل بند شو",
-  "securityTwoStepOffBody": "که دا تاسو نه وئ، خپل حساب د خوندي کولو لپاره همدا اوس Vaultara پرانیزئ."
+  "securityTwoStepOffBody": "که دا تاسو نه وئ، خپل حساب د خوندي کولو لپاره همدا اوس Vaultara پرانیزئ.",
+  "inboxPushTitle": "لېږدول شوی برېښنالیک ترلاسه شو",
+  "inboxPushBody": "{subject}: Vaultara د پای نېټه وموندله. وې ګورئ او ریکارډ اضافه کړئ.",
+  "inboxPushNoDate": "{subject}: د ریکارډ اضافه کولو لپاره یې خلاص کړئ."
 }

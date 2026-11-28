@@ -95,5 +95,8 @@
   "noAccountBody": "አንድ ሰው ለዚህ ኢሜይል አድራሻ የVaultara የይለፍ ቃል ዳግም እንዲጀመር ጠይቋል፣ ግን ለእሱ የVaultara መለያ የለም። እርስዎ ከሆኑ በሌላ ኢሜይል አድራሻ ተመዝግበው ሊሆን ይችላል፣ ወይም በመተግበሪያው ውስጥ መለያ መፍጠር ይችላሉ።",
   "noAccountNotYou": "እርስዎ ካልሆኑ ይህን ኢሜይል ችላ ማለት ይችላሉ።",
   "previousPlanLabel": "የቀድሞ ዕቅድ",
-  "openAppButton": "Vaultaraን ይክፈቱ"
+  "openAppButton": "Vaultaraን ይክፈቱ",
+  "passkeyAddedSubject": "ወደ መለያዎ የመግቢያ ቁልፍ ታክሏል",
+  "passkeyAddedHeading": "የመግቢያ ቁልፍ ታክሏል",
+  "passkeyAddedBody": "አሁን ወደ Vaultara መለያዎ የመግቢያ ቁልፍ ታክሏል። ያለ የይለፍ ቃልዎ ለመግባት ሊያገለግል ይችላል።"
 }

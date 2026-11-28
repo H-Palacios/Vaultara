@@ -95,5 +95,8 @@
   "noAccountBody": "Kāds lūdza atiestatīt Vaultara paroli šai e-pasta adresei, taču tai nav Vaultara konta. Ja tas bijāt jūs, iespējams, reģistrējāties ar citu e-pasta adresi, vai arī varat izveidot kontu lietotnē.",
   "noAccountNotYou": "Ja tas nebijāt jūs, varat ignorēt šo vēstuli.",
   "previousPlanLabel": "Iepriekšējais plāns",
-  "openAppButton": "Atvērt Vaultara"
+  "openAppButton": "Atvērt Vaultara",
+  "passkeyAddedSubject": "Tavam kontam tika pievienota piekļuves atslēga",
+  "passkeyAddedHeading": "Piekļuves atslēga pievienota",
+  "passkeyAddedBody": "Tavam Vaultara kontam tikko tika pievienota piekļuves atslēga. Ar to var pierakstīties bez tavas paroles."
 }

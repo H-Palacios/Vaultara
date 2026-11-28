@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Осы айда жаңарту: {count}, шамамен {cost}. Алдағы 6 аптадағы сапарлар: {trips}. Не істеу керегін көру үшін түртіңіз.",
   "monthAheadBodyTrips": "Осы айда жаңартатын ештеңе жоқ. Алдағы 6 аптадағы сапарлар: {trips}. Не істеу керегін көру үшін түртіңіз.",
   "securityTwoStepOffTitle": "Екі қадамды кіру өшірілді",
-  "securityTwoStepOffBody": "Егер бұл сіз болмасаңыз, аккаунтыңызды қорғау үшін Vaultara-ны қазір ашыңыз."
+  "securityTwoStepOffBody": "Егер бұл сіз болмасаңыз, аккаунтыңызды қорғау үшін Vaultara-ны қазір ашыңыз.",
+  "inboxPushTitle": "Қайта жіберілген хат келді",
+  "inboxPushBody": "{subject}: Vaultara мерзімнің аяқталу күнін тапты. Тексеріп, жазбаны қосыңыз.",
+  "inboxPushNoDate": "{subject}: жазбаны қосу үшін ашыңыз."
 }

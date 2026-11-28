@@ -57,5 +57,17 @@
   "requestCurrent": "Dhicitaanka hadda: {date}",
   "requestButton": "Dir cusboonaysiin",
   "requestValidity": "Link-gan wuxuu shaqeeyaa 7 maalmood, mar keliya ayaana la isticmaali karaa.",
-  "requestFooterWhy": "Iimaylkan waad heshay sababtoo ah {company} ayaa codsatay cusboonaysiinta dukumenti ay kuu raacraacayso. Haddii aadan filayn, iimaylkan ka tag."
+  "requestFooterWhy": "Iimaylkan waad heshay sababtoo ah {company} ayaa codsatay cusboonaysiinta dukumenti ay kuu raacraacayso. Haddii aadan filayn, iimaylkan ka tag.",
+  "consentSubject": "Ma rabtaa xasuusinta dukumentiyada ee {company}?",
+  "consentHeading": "Ma rabtaa xasuusintan?",
+  "consentBody": "{company} waxay u isticmaashaa Vaultara si ay ula socoto dukumentiyada sida oggolaanshaha, ruqsadaha iyo shahaadooyinka. Waxay jeclaan lahaayeen in Vaultara ay kuu soo dirto iimayl ka hor inta kuwaagu aysan dhicin.",
+  "consentAnswer": "Dooro haa ama maya",
+  "consentNothing": "Haddii aadan waxba samayn, xasuusin ma heli doontid.",
+  "consentWhy": "Iimaylkan waad heshay sababtoo ah {company} waxay cinwaankaaga iimaylka ku dartay Vaultara.",
+  "consentYes": "Haa, ii soo dir xasuusin",
+  "consentNo": "Maya, mahadsanid",
+  "consentYesTitle": "Xasuusintu way shidan tahay",
+  "consentYesBody": "Vaultara waxay kuu soo diri doontaa iimayl ka hor inta dukumentiyadaadu aysan dhicin, iyadoo ka wakiil ah {company}. Iimayl kasta wuxuu leeyahay xiriiriye lagu joojiyo.",
+  "consentNoTitle": "Xasuusin ma jirto",
+  "consentNoBody": "Kama heli doontid xasuusin {company} adigoo maraya Vaultara."
 }

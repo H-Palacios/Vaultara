@@ -95,5 +95,8 @@
   "noAccountBody": "Qualcuno ha chiesto di reimpostare la password di Vaultara per questo indirizzo email, ma non esiste un account Vaultara associato. Se sei stato tu, forse ti sei registrato con un altro indirizzo, oppure puoi creare un account nell'app.",
   "noAccountNotYou": "Se non sei stato tu, puoi ignorare questa email.",
   "previousPlanLabel": "Piano precedente",
-  "openAppButton": "Apri Vaultara"
+  "openAppButton": "Apri Vaultara",
+  "passkeyAddedSubject": "Al tuo account è stata aggiunta una passkey",
+  "passkeyAddedHeading": "Passkey aggiunta",
+  "passkeyAddedBody": "Al tuo account Vaultara è appena stata aggiunta una passkey. Può essere usata per accedere senza la tua password."
 }

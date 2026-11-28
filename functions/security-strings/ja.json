@@ -95,5 +95,8 @@
   "noAccountBody": "このメールアドレスの Vaultara パスワードのリセットがリクエストされましたが、該当する Vaultara アカウントはありません。ご本人の場合は、別のメールアドレスで登録された可能性があります。アプリでアカウントを作成することもできます。",
   "noAccountNotYou": "お心当たりがない場合は、このメールを無視してください。",
   "previousPlanLabel": "以前のプラン",
-  "openAppButton": "Vaultara を開く"
+  "openAppButton": "Vaultara を開く",
+  "passkeyAddedSubject": "アカウントにパスキーが追加されました",
+  "passkeyAddedHeading": "パスキーが追加されました",
+  "passkeyAddedBody": "あなたの Vaultara アカウントにパスキーが追加されました。パスワードなしでサインインに使えます。"
 }

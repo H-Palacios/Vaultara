@@ -95,5 +95,8 @@
   "noAccountBody": "Nekdo je zahteval ponastavitev gesla za Vaultaro za ta e-poštni naslov, vendar zanj ni računa Vaultara. Če ste bili vi, ste se morda registrirali z drugim naslovom, ali pa lahko ustvarite račun v aplikaciji.",
   "noAccountNotYou": "Če to niste bili vi, lahko to sporočilo prezrete.",
   "previousPlanLabel": "Prejšnji paket",
-  "openAppButton": "Odpri Vaultaro"
+  "openAppButton": "Odpri Vaultaro",
+  "passkeyAddedSubject": "V vaš račun je bil dodan ključ za dostop",
+  "passkeyAddedHeading": "Ključ za dostop je dodan",
+  "passkeyAddedBody": "V vaš račun Vaultara je bil pravkar dodan ključ za dostop. Z njim se je mogoče prijaviti brez vašega gesla."
 }

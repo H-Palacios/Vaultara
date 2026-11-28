@@ -57,5 +57,17 @@
   "requestCurrent": "Huidige vervaldatum: {date}",
   "requestButton": "Stuur opdatering",
   "requestValidity": "Hierdie skakel werk 7 dae en kan een keer gebruik word.",
-  "requestFooterWhy": "U kry hierdie e-pos omdat {company} gevra het vir 'n opdatering van 'n dokument wat hulle vir u dophou. As u dit nie verwag het nie, kan u hierdie e-pos ignoreer."
+  "requestFooterWhy": "U kry hierdie e-pos omdat {company} gevra het vir 'n opdatering van 'n dokument wat hulle vir u dophou. As u dit nie verwag het nie, kan u hierdie e-pos ignoreer.",
+  "consentSubject": "Wil jy dokumentherinneringe van {company} kry?",
+  "consentHeading": "Wil jy hierdie herinneringe hê?",
+  "consentBody": "{company} gebruik Vaultara om rekord te hou van dokumente soos permitte, lisensies en sertifikate. Hulle wil hê Vaultara moet jou e-pos voordat joune verval.",
+  "consentAnswer": "Kies ja of nee",
+  "consentNothing": "As jy niks doen nie, sal jy geen herinneringe kry nie.",
+  "consentWhy": "Jy het hierdie e-pos gekry omdat {company} jou e-posadres in Vaultara bygevoeg het.",
+  "consentYes": "Ja, stuur vir my herinneringe",
+  "consentNo": "Nee, dankie",
+  "consentYesTitle": "Herinneringe is aan",
+  "consentYesBody": "Vaultara sal jou e-pos voordat jou dokumente verval, namens {company}. Elke e-pos het 'n skakel om dit te stop.",
+  "consentNoTitle": "Geen herinneringe nie",
+  "consentNoBody": "Jy sal nie herinneringe van {company} deur Vaultara kry nie."
 }

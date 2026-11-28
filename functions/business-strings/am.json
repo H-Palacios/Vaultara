@@ -57,5 +57,17 @@
   "requestCurrent": "የአሁኑ የማብቂያ ቀን፦ {date}",
   "requestButton": "ዝማኔ ላክ",
   "requestValidity": "ይህ ሊንክ ለ7 ቀናት ይሰራል እና አንድ ጊዜ ብቻ መጠቀም ይቻላል።",
-  "requestFooterWhy": "{company} ለእርስዎ የሚከታተለውን ሰነድ ዝማኔ ስለጠየቀ ይህን ኢሜይል ደርሶዎታል። ካልጠበቁት ይህን ኢሜይል ችላ ማለት ይችላሉ።"
+  "requestFooterWhy": "{company} ለእርስዎ የሚከታተለውን ሰነድ ዝማኔ ስለጠየቀ ይህን ኢሜይል ደርሶዎታል። ካልጠበቁት ይህን ኢሜይል ችላ ማለት ይችላሉ።",
+  "consentSubject": "ከ{company} የሰነድ ማሳሰቢያዎችን ይፈልጋሉ?",
+  "consentHeading": "እነዚህን ማሳሰቢያዎች ይፈልጋሉ?",
+  "consentBody": "{company} እንደ ፈቃዶች፣ ሊሰንሶች እና የምስክር ወረቀቶች ያሉ ሰነዶችን ለመከታተል Vaultaraን ይጠቀማል። የእርስዎ ጊዜያቸው ከማለፉ በፊት Vaultara ኢሜይል እንዲልክልዎ ይፈልጋሉ።",
+  "consentAnswer": "አዎ ወይም አይ ይምረጡ",
+  "consentNothing": "ምንም ካላደረጉ ማሳሰቢያዎች አይደርስዎትም።",
+  "consentWhy": "ይህ ኢሜይል የደረሰዎት {company} የኢሜይል አድራሻዎን በVaultara ስላከለ ነው።",
+  "consentYes": "አዎ፣ ማሳሰቢያዎችን ላኩልኝ",
+  "consentNo": "አይ፣ አመሰግናለሁ",
+  "consentYesTitle": "ማሳሰቢያዎች በርተዋል",
+  "consentYesBody": "ሰነዶችዎ ጊዜያቸው ከማለፉ በፊት Vaultara በ{company} ስም ኢሜይል ይልክልዎታል። እያንዳንዱ ኢሜይል እነሱን ለማቆም አገናኝ አለው።",
+  "consentNoTitle": "ማሳሰቢያዎች የሉም",
+  "consentNoBody": "በVaultara በኩል ከ{company} ማሳሰቢያዎች አይደርስዎትም።"
 }

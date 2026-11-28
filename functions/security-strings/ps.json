@@ -95,5 +95,8 @@
   "noAccountBody": "یو چا غوښتنه وکړه چې د دې برېښنالیک پتې د Vaultara پټنوم بیا تنظیم شي، خو د هغې لپاره د Vaultara حساب نشته. که تاسو وئ، ښايي په بل برېښنالیک پته مو نوم لیکنه کړې وي، یا په اپ کې حساب جوړولی شئ.",
   "noAccountNotYou": "که تاسو نه وئ، دا برېښنالیک له پامه غورځولی شئ.",
   "previousPlanLabel": "پخوانی پلان",
-  "openAppButton": "Vaultara پرانیزئ"
+  "openAppButton": "Vaultara پرانیزئ",
+  "passkeyAddedSubject": "ستاسو حساب ته یو پاس کي اضافه شو",
+  "passkeyAddedHeading": "پاس کي اضافه شو",
+  "passkeyAddedBody": "همدا اوس ستاسو د Vaultara حساب ته یو پاس کي اضافه شو. ورسره ستاسو له پټ نوم پرته ننوتل کېدای شي."
 }

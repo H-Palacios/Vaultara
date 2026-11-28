@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Энэ сард сунгах: {count}, ойролцоогоор {cost}. Ирэх 6 долоо хоногийн аялал: {trips}. Юу хийхээ харахын тулд товшино уу.",
   "monthAheadBodyTrips": "Энэ сард сунгах зүйл алга. Ирэх 6 долоо хоногийн аялал: {trips}. Юу хийхээ харахын тулд товшино уу.",
   "securityTwoStepOffTitle": "Хоёр алхамт нэвтрэлтийг унтраасан",
-  "securityTwoStepOffBody": "Хэрэв энэ та биш байсан бол бүртгэлээ хамгаалахын тулд одоо Vaultara-г нээнэ үү."
+  "securityTwoStepOffBody": "Хэрэв энэ та биш байсан бол бүртгэлээ хамгаалахын тулд одоо Vaultara-г нээнэ үү.",
+  "inboxPushTitle": "Дамжуулсан имэйл ирлээ",
+  "inboxPushBody": "{subject}: Vaultara дуусах огноо оллоо. Шалгаад бичлэгийг нэмнэ үү.",
+  "inboxPushNoDate": "{subject}: бичлэг нэмэхийн тулд нээнэ үү."
 }

@@ -57,5 +57,17 @@
   "requestCurrent": "Praegune aegumiskuupäev: {date}",
   "requestButton": "Saada uuendus",
   "requestValidity": "See link kehtib 7 päeva ja seda saab kasutada ühe korra.",
-  "requestFooterWhy": "Saate selle e-kirja, sest {company} palus uuendust dokumendi kohta, mida nad teie jaoks jälgivad. Kui te seda ei oodanud, võite selle e-kirja ignoreerida."
+  "requestFooterWhy": "Saate selle e-kirja, sest {company} palus uuendust dokumendi kohta, mida nad teie jaoks jälgivad. Kui te seda ei oodanud, võite selle e-kirja ignoreerida.",
+  "consentSubject": "Kas soovid ettevõttelt {company} dokumentide meeldetuletusi?",
+  "consentHeading": "Kas soovid neid meeldetuletusi?",
+  "consentBody": "{company} kasutab Vaultarat, et jälgida dokumente nagu load, litsentsid ja sertifikaadid. Nad soovivad, et Vaultara saadaks sulle e-kirja enne, kui sinu omad aeguvad.",
+  "consentAnswer": "Vali jah või ei",
+  "consentNothing": "Kui sa midagi ei tee, ei saa sa meeldetuletusi.",
+  "consentWhy": "Said selle e-kirja, sest {company} lisas sinu e-posti aadressi Vaultarasse.",
+  "consentYes": "Jah, saatke mulle meeldetuletusi",
+  "consentNo": "Ei, aitäh",
+  "consentYesTitle": "Meeldetuletused on sees",
+  "consentYesBody": "Vaultara saadab sulle ettevõtte {company} nimel e-kirja enne, kui sinu dokumendid aeguvad. Igas kirjas on link nende peatamiseks.",
+  "consentNoTitle": "Meeldetuletusi pole",
+  "consentNoBody": "Sa ei saa ettevõttelt {company} Vaultara kaudu meeldetuletusi."
 }

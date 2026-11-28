@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Bu ay yenilənəcək: {count}, təxminən {cost}. Növbəti 6 həftədə səfərlər: {trips}. Nə etməli olduğunuzu görmək üçün toxunun.",
   "monthAheadBodyTrips": "Bu ay yenilənəcək heç nə yoxdur. Növbəti 6 həftədə səfərlər: {trips}. Nə etməli olduğunuzu görmək üçün toxunun.",
   "securityTwoStepOffTitle": "İki addımlı giriş söndürüldü",
-  "securityTwoStepOffBody": "Bu siz deyildinizsə, hesabınızı qorumaq üçün indi Vaultara-nı açın."
+  "securityTwoStepOffBody": "Bu siz deyildinizsə, hesabınızı qorumaq üçün indi Vaultara-nı açın.",
+  "inboxPushTitle": "Yönləndirilmiş e-poçt gəldi",
+  "inboxPushBody": "{subject}: Vaultara bitmə tarixi tapdı. Yoxla və sənədi əlavə et.",
+  "inboxPushNoDate": "{subject}: sənədi əlavə etmək üçün aç."
 }

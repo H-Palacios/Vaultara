@@ -95,5 +95,8 @@
   "noAccountBody": "מישהו ביקש לאפס את סיסמת Vaultara לכתובת האימייל הזו, אבל אין לה חשבון Vaultara. אם זה הייתם אתם, אולי נרשמתם עם כתובת אחרת, או שאפשר ליצור חשבון באפליקציה.",
   "noAccountNotYou": "אם זה לא הייתם אתם, אפשר להתעלם מהאימייל הזה.",
   "previousPlanLabel": "התוכנית הקודמת",
-  "openAppButton": "פתיחת Vaultara"
+  "openAppButton": "פתיחת Vaultara",
+  "passkeyAddedSubject": "מפתח גישה נוסף לחשבון שלך",
+  "passkeyAddedHeading": "מפתח הגישה נוסף",
+  "passkeyAddedBody": "מפתח גישה נוסף עכשיו לחשבון Vaultara שלך. אפשר להשתמש בו כדי להיכנס בלי הסיסמה שלך."
 }

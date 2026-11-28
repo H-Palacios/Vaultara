@@ -95,5 +95,8 @@
   "noAccountBody": "Kažkas paprašė atkurti Vaultara slaptažodį šiam el. pašto adresui, tačiau jam nėra Vaultara paskyros. Jei tai buvote jūs, galbūt užsiregistravote kitu el. pašto adresu arba galite sukurti paskyrą programoje.",
   "noAccountNotYou": "Jei tai buvote ne jūs, šį laišką galite ignoruoti.",
   "previousPlanLabel": "Ankstesnis planas",
-  "openAppButton": "Atidaryti Vaultara"
+  "openAppButton": "Atidaryti Vaultara",
+  "passkeyAddedSubject": "Prie jūsų paskyros pridėtas prieigos raktas",
+  "passkeyAddedHeading": "Prieigos raktas pridėtas",
+  "passkeyAddedBody": "Prie jūsų Vaultara paskyros ką tik pridėtas prieigos raktas. Juo galima prisijungti be jūsų slaptažodžio."
 }

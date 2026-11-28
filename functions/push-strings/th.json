@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "ต้องต่ออายุเดือนนี้: {count} ประมาณ {cost} ทริปใน 6 สัปดาห์ข้างหน้า: {trips} แตะเพื่อดูว่าต้องทำอะไร",
   "monthAheadBodyTrips": "เดือนนี้ไม่มีอะไรต้องต่ออายุ ทริปใน 6 สัปดาห์ข้างหน้า: {trips} แตะเพื่อดูว่าต้องทำอะไร",
   "securityTwoStepOffTitle": "ปิดการลงชื่อเข้าใช้แบบสองขั้นตอนแล้ว",
-  "securityTwoStepOffBody": "หากไม่ใช่คุณ ให้เปิด Vaultara ตอนนี้เพื่อปกป้องบัญชีของคุณ"
+  "securityTwoStepOffBody": "หากไม่ใช่คุณ ให้เปิด Vaultara ตอนนี้เพื่อปกป้องบัญชีของคุณ",
+  "inboxPushTitle": "ได้รับอีเมลที่ส่งต่อแล้ว",
+  "inboxPushBody": "{subject}: Vaultara พบวันหมดอายุ ตรวจสอบแล้วเพิ่มรายการ",
+  "inboxPushNoDate": "{subject}: เปิดเพื่อเพิ่มรายการ"
 }

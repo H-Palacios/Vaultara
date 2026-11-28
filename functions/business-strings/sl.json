@@ -57,5 +57,17 @@
   "requestCurrent": "Trenutni datum poteka: {date}",
   "requestButton": "Pošlji posodobitev",
   "requestValidity": "Ta povezava velja 7 dni in jo je mogoče uporabiti enkrat.",
-  "requestFooterWhy": "To e-pošto prejemate, ker je podjetje {company} zaprosilo za posodobitev dokumenta, ki ga spremlja za vas. Če te e-pošte niste pričakovali, jo lahko prezrete."
+  "requestFooterWhy": "To e-pošto prejemate, ker je podjetje {company} zaprosilo za posodobitev dokumenta, ki ga spremlja za vas. Če te e-pošte niste pričakovali, jo lahko prezrete.",
+  "consentSubject": "Ali želite opomnike za dokumente od {company}?",
+  "consentHeading": "Ali želite te opomnike?",
+  "consentBody": "{company} uporablja Vaultara za spremljanje dokumentov, kot so dovoljenja, licence in potrdila. Želijo, da vam Vaultara pošlje e-pošto, preden vaši potečejo.",
+  "consentAnswer": "Izberite da ali ne",
+  "consentNothing": "Če ne storite ničesar, ne boste prejeli opomnikov.",
+  "consentWhy": "To sporočilo ste prejeli, ker je {company} vaš e-poštni naslov dodala v Vaultara.",
+  "consentYes": "Da, pošiljajte mi opomnike",
+  "consentNo": "Ne, hvala",
+  "consentYesTitle": "Opomniki so vklopljeni",
+  "consentYesBody": "Vaultara vam bo v imenu {company} pisala, preden vaši dokumenti potečejo. Vsako sporočilo ima povezavo za njihovo ustavitev.",
+  "consentNoTitle": "Brez opomnikov",
+  "consentNoBody": "Od {company} prek Vaultara ne boste prejemali opomnikov."
 }

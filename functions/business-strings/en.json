@@ -57,5 +57,17 @@
   "requestCurrent": "Current expiry: {date}",
   "requestButton": "Send update",
   "requestValidity": "This link works for 7 days and can be used once.",
-  "requestFooterWhy": "You get this email because {company} asked for an update to a document they keep track of for you. If you did not expect it, you can ignore this email."
+  "requestFooterWhy": "You get this email because {company} asked for an update to a document they keep track of for you. If you did not expect it, you can ignore this email.",
+  "consentSubject": "Do you want document reminders from {company}?",
+  "consentHeading": "Do you want these reminders?",
+  "consentBody": "{company} uses Vaultara to keep track of documents such as permits, licences and certificates. They would like Vaultara to email you before yours expire.",
+  "consentAnswer": "Choose yes or no",
+  "consentNothing": "If you do nothing, you will not get any reminders.",
+  "consentWhy": "You got this email because {company} added your email address in Vaultara.",
+  "consentYes": "Yes, send me reminders",
+  "consentNo": "No, thanks",
+  "consentYesTitle": "Reminders are on",
+  "consentYesBody": "Vaultara will email you before your documents expire, for {company}. Every email has a link to stop them.",
+  "consentNoTitle": "No reminders",
+  "consentNoBody": "You will not get reminders from {company} through Vaultara."
 }

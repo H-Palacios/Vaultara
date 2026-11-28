@@ -95,5 +95,8 @@
   "noAccountBody": "有人要求為這個電子郵件地址重設 Vaultara 密碼，但這個地址沒有 Vaultara 帳戶。如果是你本人，你可能用其他電子郵件地址註冊過，也可以在應用程式中建立帳戶。",
   "noAccountNotYou": "如果不是你本人，可以忽略這封郵件。",
   "previousPlanLabel": "之前的方案",
-  "openAppButton": "開啟 Vaultara"
+  "openAppButton": "開啟 Vaultara",
+  "passkeyAddedSubject": "你的帳戶新增了一個通行金鑰",
+  "passkeyAddedHeading": "已新增通行金鑰",
+  "passkeyAddedBody": "你的 Vaultara 帳戶剛剛新增了一個通行金鑰。它可以在不用密碼的情況下登入。"
 }

@@ -95,5 +95,8 @@
   "noAccountBody": "May humiling na i-reset ang Vaultara password para sa email address na ito, pero walang Vaultara account para dito. Kung ikaw iyon, baka ibang email address ang ginamit mo sa pag-sign up, o puwede kang gumawa ng account sa app.",
   "noAccountNotYou": "Kung hindi ikaw iyon, puwede mong balewalain ang email na ito.",
   "previousPlanLabel": "Dating plan",
-  "openAppButton": "Buksan ang Vaultara"
+  "openAppButton": "Buksan ang Vaultara",
+  "passkeyAddedSubject": "May idinagdag na passkey sa iyong account",
+  "passkeyAddedHeading": "Naidagdag ang passkey",
+  "passkeyAddedBody": "Kakadagdag lang ng passkey sa iyong Vaultara account. Magagamit ito para mag-sign in nang walang password mo."
 }

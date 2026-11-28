@@ -95,5 +95,8 @@
   "noAccountBody": "Jemand wollte das Vaultara-Passwort für diese E-Mail-Adresse zurücksetzen, aber dafür gibt es kein Vaultara-Konto. Wenn du das warst, hast du dich vielleicht mit einer anderen E-Mail-Adresse registriert, oder du kannst in der App ein Konto erstellen.",
   "noAccountNotYou": "Wenn du das nicht warst, kannst du diese E-Mail ignorieren.",
   "previousPlanLabel": "Bisheriges Abo",
-  "openAppButton": "Vaultara öffnen"
+  "openAppButton": "Vaultara öffnen",
+  "passkeyAddedSubject": "Deinem Konto wurde ein Passkey hinzugefügt",
+  "passkeyAddedHeading": "Passkey hinzugefügt",
+  "passkeyAddedBody": "Deinem Vaultara-Konto wurde gerade ein Passkey hinzugefügt. Damit kann man sich ohne dein Passwort anmelden."
 }

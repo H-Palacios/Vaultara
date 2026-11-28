@@ -57,5 +57,17 @@
   "requestCurrent": "Ụbọchị ọ ga-agwụ ugbu a: {date}",
   "requestButton": "Zipu mmelite",
   "requestValidity": "Njikọ a na-arụ ọrụ ụbọchị 7 ma enwere ike iji ya otu ugboro.",
-  "requestFooterWhy": "Ị na-enweta email a n’ihi na {company} rịọrọ mmelite nke akwụkwọ ha na-eso maka gị. Ọ bụrụ na ị tụghị anya ya, ị nwere ike ileghara email a anya."
+  "requestFooterWhy": "Ị na-enweta email a n’ihi na {company} rịọrọ mmelite nke akwụkwọ ha na-eso maka gị. Ọ bụrụ na ị tụghị anya ya, ị nwere ike ileghara email a anya.",
+  "consentSubject": "Ị chọrọ ncheta akwụkwọ site na {company}?",
+  "consentHeading": "Ị chọrọ ncheta ndị a?",
+  "consentBody": "{company} na-eji Vaultara elekọta akwụkwọ dị ka ikike, akwụkwọ ikike na asambodo. Ha ga-achọ ka Vaultara zitere gị email tupu nke gị agwụ.",
+  "consentAnswer": "Họrọ ee ma ọ bụ mba",
+  "consentNothing": "Ọ bụrụ na i meghị ihe ọ bụla, ị gaghị enweta ncheta.",
+  "consentWhy": "I nwetara email a n'ihi na {company} tinyere adreesị email gị na Vaultara.",
+  "consentYes": "Ee, zitere m ncheta",
+  "consentNo": "Mba, daalụ",
+  "consentYesTitle": "Ncheta gbanyere",
+  "consentYesBody": "Vaultara ga-ezitere gị email tupu akwụkwọ gị agwụ, n'aha {company}. Email ọ bụla nwere njikọ iji kwụsị ha.",
+  "consentNoTitle": "Enweghị ncheta",
+  "consentNoBody": "Ị gaghị enweta ncheta site na {company} site na Vaultara."
 }

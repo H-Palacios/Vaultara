@@ -95,5 +95,8 @@
   "noAccountBody": "Seseorang meminta reset kata sandi Vaultara untuk alamat email ini, tetapi tidak ada akun Vaultara untuknya. Jika itu Anda, mungkin Anda mendaftar dengan alamat email lain, atau Anda bisa membuat akun di aplikasi.",
   "noAccountNotYou": "Jika itu bukan Anda, abaikan email ini.",
   "previousPlanLabel": "Paket sebelumnya",
-  "openAppButton": "Buka Vaultara"
+  "openAppButton": "Buka Vaultara",
+  "passkeyAddedSubject": "Kunci sandi ditambahkan ke akun Anda",
+  "passkeyAddedHeading": "Kunci sandi ditambahkan",
+  "passkeyAddedBody": "Kunci sandi baru saja ditambahkan ke akun Vaultara Anda. Kunci ini bisa dipakai untuk masuk tanpa kata sandi Anda."
 }

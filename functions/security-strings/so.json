@@ -95,5 +95,8 @@
   "noAccountBody": "Qof ayaa codsaday in dib loo dejiyo erayga sirta ah ee Vaultara ee cinwaankan iimaylka, laakiin akoon Vaultara oo isaga ah ma jiro. Haddii adiga ahayd, waxaa laga yaabaa inaad iska diiwaangelisay cinwaan kale, ama waxaad akoon ka samayn kartaa abka.",
   "noAccountNotYou": "Haddii aanad adiga ahayn, iska indho tir iimaylkan.",
   "previousPlanLabel": "Qorshihii hore",
-  "openAppButton": "Fur Vaultara"
+  "openAppButton": "Fur Vaultara",
+  "passkeyAddedSubject": "Fure gelitaan ayaa lagu daray akoonkaaga",
+  "passkeyAddedHeading": "Furaha gelitaanka waa la daray",
+  "passkeyAddedBody": "Hadda ayaa fure gelitaan lagu daray akoonkaaga Vaultara. Waxaa loo isticmaali karaa in lagu galo iyadoo aan furaha sirtaada la isticmaalin."
 }

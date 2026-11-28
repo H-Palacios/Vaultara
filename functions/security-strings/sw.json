@@ -95,5 +95,8 @@
   "noAccountBody": "Mtu ameomba kuweka upya nenosiri la Vaultara la anwani hii ya barua pepe, lakini hakuna akaunti ya Vaultara yake. Ikiwa ni wewe, huenda ulijisajili kwa anwani nyingine ya barua pepe, au unaweza kuunda akaunti kwenye programu.",
   "noAccountNotYou": "Ikiwa si wewe, unaweza kupuuza barua pepe hii.",
   "previousPlanLabel": "Mpango wa awali",
-  "openAppButton": "Fungua Vaultara"
+  "openAppButton": "Fungua Vaultara",
+  "passkeyAddedSubject": "Ufunguo wa siri umeongezwa kwenye akaunti yako",
+  "passkeyAddedHeading": "Ufunguo wa siri umeongezwa",
+  "passkeyAddedBody": "Ufunguo wa siri umeongezwa sasa hivi kwenye akaunti yako ya Vaultara. Unaweza kutumiwa kuingia bila nenosiri lako."
 }

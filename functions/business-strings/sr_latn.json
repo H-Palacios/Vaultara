@@ -57,5 +57,17 @@
   "requestCurrent": "Trenutni datum isteka: {date}",
   "requestButton": "Pošalji izmenu",
   "requestValidity": "Ovaj link važi 7 dana i može se iskoristiti jednom.",
-  "requestFooterWhy": "Ovu poruku primate jer je firma {company} zatražila izmenu dokumenta koji prati za vas. Ako to niste očekivali, možete zanemariti ovu poruku."
+  "requestFooterWhy": "Ovu poruku primate jer je firma {company} zatražila izmenu dokumenta koji prati za vas. Ako to niste očekivali, možete zanemariti ovu poruku.",
+  "consentSubject": "Da li želite podsetnike za dokumente od {company}?",
+  "consentHeading": "Da li želite ove podsetnike?",
+  "consentBody": "{company} koristi Vaultaru za praćenje dokumenata kao što su dozvole, licence i sertifikati. Želeli bi da vam Vaultara pošalje imejl pre nego što vaši isteknu.",
+  "consentAnswer": "Izaberite da ili ne",
+  "consentNothing": "Ako ništa ne uradite, nećete dobijati podsetnike.",
+  "consentWhy": "Ovaj imejl ste dobili jer je {company} dodala vašu imejl adresu u Vaultaru.",
+  "consentYes": "Da, šaljite mi podsetnike",
+  "consentNo": "Ne, hvala",
+  "consentYesTitle": "Podsetnici su uključeni",
+  "consentYesBody": "Vaultara će vam pisati pre isteka vaših dokumenata, u ime {company}. Svaki imejl ima link za njihovo zaustavljanje.",
+  "consentNoTitle": "Bez podsetnika",
+  "consentNoBody": "Nećete dobijati podsetnike od {company} preko Vaultare."
 }

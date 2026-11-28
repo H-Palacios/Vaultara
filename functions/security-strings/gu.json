@@ -95,5 +95,8 @@
   "noAccountBody": "કોઈએ આ ઇમેઇલ સરનામા માટે Vaultara પાસવર્ડ રીસેટ કરવાનું કહ્યું, પરંતુ તેના માટે કોઈ Vaultara એકાઉન્ટ નથી. જો તે તમે હતા, તો કદાચ તમે બીજા ઇમેઇલ સરનામાથી સાઇન અપ કર્યું હતું, અથવા એપમાં એકાઉન્ટ બનાવી શકો છો.",
   "noAccountNotYou": "જો તે તમે ન હતા, તો આ ઇમેઇલને અવગણી શકો છો.",
   "previousPlanLabel": "અગાઉનો પ્લાન",
-  "openAppButton": "Vaultara ખોલો"
+  "openAppButton": "Vaultara ખોલો",
+  "passkeyAddedSubject": "તમારા એકાઉન્ટમાં પાસકી ઉમેરાઈ",
+  "passkeyAddedHeading": "પાસકી ઉમેરાઈ",
+  "passkeyAddedBody": "હમણાં જ તમારા Vaultara એકાઉન્ટમાં પાસકી ઉમેરાઈ છે. તેનાથી તમારા પાસવર્ડ વિના સાઇન ઇન કરી શકાય છે."
 }

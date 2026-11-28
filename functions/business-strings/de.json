@@ -57,5 +57,17 @@
   "requestCurrent": "Aktuelles Ablaufdatum: {date}",
   "requestButton": "Update senden",
   "requestValidity": "Dieser Link gilt 7 Tage und kann einmal verwendet werden.",
-  "requestFooterWhy": "Sie erhalten diese E-Mail, weil {company} um ein Update zu einem Dokument gebeten hat, das für Sie verwaltet wird. Wenn Sie nicht damit gerechnet haben, können Sie diese E-Mail ignorieren."
+  "requestFooterWhy": "Sie erhalten diese E-Mail, weil {company} um ein Update zu einem Dokument gebeten hat, das für Sie verwaltet wird. Wenn Sie nicht damit gerechnet haben, können Sie diese E-Mail ignorieren.",
+  "consentSubject": "Möchtest du Dokumentenerinnerungen von {company}?",
+  "consentHeading": "Möchtest du diese Erinnerungen?",
+  "consentBody": "{company} nutzt Vaultara, um Dokumente wie Genehmigungen, Lizenzen und Zertifikate im Blick zu behalten. Sie möchten, dass Vaultara dir eine E-Mail schickt, bevor deine ablaufen.",
+  "consentAnswer": "Wähle Ja oder Nein",
+  "consentNothing": "Wenn du nichts tust, bekommst du keine Erinnerungen.",
+  "consentWhy": "Du hast diese E-Mail bekommen, weil {company} deine E-Mail-Adresse in Vaultara eingetragen hat.",
+  "consentYes": "Ja, schickt mir Erinnerungen",
+  "consentNo": "Nein, danke",
+  "consentYesTitle": "Erinnerungen sind an",
+  "consentYesBody": "Vaultara schickt dir für {company} eine E-Mail, bevor deine Dokumente ablaufen. Jede E-Mail hat einen Link zum Abbestellen.",
+  "consentNoTitle": "Keine Erinnerungen",
+  "consentNoBody": "Du bekommst über Vaultara keine Erinnerungen von {company}."
 }

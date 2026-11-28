@@ -57,5 +57,17 @@
   "requestCurrent": "Jelenlegi lejárat: {date}",
   "requestButton": "Frissítés küldése",
   "requestValidity": "Ez a link 7 napig működik, és egyszer használható.",
-  "requestFooterWhy": "Azért kapja ezt az e-mailt, mert a(z) {company} frissítést kért egy dokumentumhoz, amelyet az Ön számára követ. Ha nem várt ilyet, nyugodtan figyelmen kívül hagyhatja ezt az e-mailt."
+  "requestFooterWhy": "Azért kapja ezt az e-mailt, mert a(z) {company} frissítést kért egy dokumentumhoz, amelyet az Ön számára követ. Ha nem várt ilyet, nyugodtan figyelmen kívül hagyhatja ezt az e-mailt.",
+  "consentSubject": "Kérsz dokumentum-emlékeztetőket tőle: {company}?",
+  "consentHeading": "Kéred ezeket az emlékeztetőket?",
+  "consentBody": "A(z) {company} a Vaultarával követi nyomon az olyan dokumentumokat, mint az engedélyek, licencek és tanúsítványok. Szeretnék, ha a Vaultara e-mailt küldene neked, mielőtt a tieid lejárnak.",
+  "consentAnswer": "Válassz igent vagy nemet",
+  "consentNothing": "Ha nem teszel semmit, nem kapsz emlékeztetőket.",
+  "consentWhy": "Azért kaptad ezt az e-mailt, mert a(z) {company} megadta az e-mail-címedet a Vaultarában.",
+  "consentYes": "Igen, kérek emlékeztetőket",
+  "consentNo": "Nem, köszönöm",
+  "consentYesTitle": "Az emlékeztetők be vannak kapcsolva",
+  "consentYesBody": "A Vaultara e-mailt küld neked, mielőtt a dokumentumaid lejárnak, a(z) {company} nevében. Minden e-mailben van egy link a leállításukhoz.",
+  "consentNoTitle": "Nincsenek emlékeztetők",
+  "consentNoBody": "Nem kapsz emlékeztetőket a(z) {company} részéről a Vaultarán keresztül."
 }

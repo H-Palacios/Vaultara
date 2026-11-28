@@ -57,5 +57,17 @@
   "requestCurrent": "現在の有効期限：{date}",
   "requestButton": "更新を送る",
   "requestValidity": "このリンクは7日間有効で、1回だけ使えます。",
-  "requestFooterWhy": "このメールは、{company}がお客様の書類の更新を依頼したためお送りしています。心当たりがない場合は、このメールを無視してください。"
+  "requestFooterWhy": "このメールは、{company}がお客様の書類の更新を依頼したためお送りしています。心当たりがない場合は、このメールを無視してください。",
+  "consentSubject": "{company} からの書類リマインダーを受け取りますか？",
+  "consentHeading": "これらのリマインダーを受け取りますか？",
+  "consentBody": "{company} は、許可証、免許、証明書などの書類を管理するために Vaultara を使っています。あなたの書類の期限が切れる前に Vaultara からメールを送りたいと考えています。",
+  "consentAnswer": "はいかいいえを選んでください",
+  "consentNothing": "何もしなければ、リマインダーは届きません。",
+  "consentWhy": "{company} があなたのメールアドレスを Vaultara に追加したため、このメールが届きました。",
+  "consentYes": "はい、リマインダーを送ってください",
+  "consentNo": "いいえ、結構です",
+  "consentYesTitle": "リマインダーはオンです",
+  "consentYesBody": "Vaultara は {company} に代わって、書類の期限が切れる前にメールをお送りします。各メールに停止用のリンクがあります。",
+  "consentNoTitle": "リマインダーなし",
+  "consentNoBody": "Vaultara から {company} のリマインダーは届きません。"
 }

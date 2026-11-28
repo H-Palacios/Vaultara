@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "برای تمدید در این ماه: {count}، حدود {cost}. سفرها در ۶ هفتهٔ آینده: {trips}. برای دیدن کارهای لازم ضربه بزنید.",
   "monthAheadBodyTrips": "این ماه چیزی برای تمدید نیست. سفرها در ۶ هفتهٔ آینده: {trips}. برای دیدن کارهای لازم ضربه بزنید.",
   "securityTwoStepOffTitle": "ورود دومرحله‌ای خاموش شد",
-  "securityTwoStepOffBody": "اگر شما نبودید، همین حالا Vaultara را باز کنید تا حسابتان را ایمن کنید."
+  "securityTwoStepOffBody": "اگر شما نبودید، همین حالا Vaultara را باز کنید تا حسابتان را ایمن کنید.",
+  "inboxPushTitle": "ایمیل بازارسال‌شده رسید",
+  "inboxPushBody": "{subject}: Vaultara یک تاریخ انقضا پیدا کرد. آن را بررسی کنید و رکورد را بیفزایید.",
+  "inboxPushNoDate": "{subject}: برای افزودن رکورد آن را باز کنید."
 }

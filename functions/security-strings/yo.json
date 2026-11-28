@@ -95,5 +95,8 @@
   "noAccountBody": "Ẹnìkan béèrè láti tún ọ̀rọ̀ aṣínà Vaultara ṣe fún àdírẹ́sì ímeèlì yìí, ṣùgbọ́n kò sí àkáǹtì Vaultara fún un. Bí ìwọ ni, bóyá o forúkọsílẹ̀ pẹ̀lú àdírẹ́sì ímeèlì mìíràn, tàbí o lè ṣe àkáǹtì nínú áàpù náà.",
   "noAccountNotYou": "Bí kì í ṣe ìwọ, o lè fojú fo ímeèlì yìí.",
   "previousPlanLabel": "Ètò ti tẹ́lẹ̀",
-  "openAppButton": "Ṣí Vaultara"
+  "openAppButton": "Ṣí Vaultara",
+  "passkeyAddedSubject": "A ṣafikun kọ́kọ́rọ́ ìwọlé sí àkọọ́lẹ̀ rẹ",
+  "passkeyAddedHeading": "A ti ṣafikun kọ́kọ́rọ́ ìwọlé",
+  "passkeyAddedBody": "A ṣẹ̀ṣẹ̀ ṣafikun kọ́kọ́rọ́ ìwọlé sí àkọọ́lẹ̀ Vaultara rẹ. A lè fi wọlé láìsí ọ̀rọ̀ aṣínà rẹ."
 }

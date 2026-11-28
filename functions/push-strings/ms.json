@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Perlu diperbaharui bulan ini: {count}, kira-kira {cost}. Perjalanan dalam 6 minggu akan datang: {trips}. Ketik untuk melihat apa yang perlu dibuat.",
   "monthAheadBodyTrips": "Tiada apa perlu diperbaharui bulan ini. Perjalanan dalam 6 minggu akan datang: {trips}. Ketik untuk melihat apa yang perlu dibuat.",
   "securityTwoStepOffTitle": "Log masuk dua langkah telah dimatikan",
-  "securityTwoStepOffBody": "Jika ini bukan anda, buka Vaultara sekarang untuk melindungi akaun anda."
+  "securityTwoStepOffBody": "Jika ini bukan anda, buka Vaultara sekarang untuk melindungi akaun anda.",
+  "inboxPushTitle": "E-mel yang dimajukan diterima",
+  "inboxPushBody": "{subject}: Vaultara menemui tarikh tamat tempoh. Semak dan tambah rekod.",
+  "inboxPushNoDate": "{subject}: buka untuk menambah rekod."
 }

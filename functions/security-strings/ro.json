@@ -95,5 +95,8 @@
   "noAccountBody": "Cineva a cerut resetarea parolei Vaultara pentru această adresă de e-mail, dar nu există niciun cont Vaultara pentru ea. Dacă ai fost tu, poate te-ai înregistrat cu altă adresă sau poți crea un cont în aplicație.",
   "noAccountNotYou": "Dacă nu ai fost tu, poți ignora acest e-mail.",
   "previousPlanLabel": "Planul anterior",
-  "openAppButton": "Deschide Vaultara"
+  "openAppButton": "Deschide Vaultara",
+  "passkeyAddedSubject": "O cheie de acces a fost adăugată în contul tău",
+  "passkeyAddedHeading": "Cheie de acces adăugată",
+  "passkeyAddedBody": "Tocmai a fost adăugată o cheie de acces în contul tău Vaultara. Poate fi folosită pentru conectare fără parola ta."
 }

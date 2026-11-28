@@ -95,5 +95,8 @@
   "noAccountBody": "Kesek xwest şîfreya Vaultara ya vê navnîşana e-nameyê nû bike, lê ji bo wê hesabekî Vaultara tune. Heke ew tu bûyî, dibe ku te bi navnîşanek din xwe tomar kiribe, an tu dikarî di sepanê de hesabekî çêbikî.",
   "noAccountNotYou": "Heke ew ne tu bûyî, tu dikarî vê e-nameyê paşguh bikî.",
   "previousPlanLabel": "Plana berê",
-  "openAppButton": "Vaultara veke"
+  "openAppButton": "Vaultara veke",
+  "passkeyAddedSubject": "Mifteyeke derbasbûnê li hesabê te hat zêdekirin",
+  "passkeyAddedHeading": "Mifteya derbasbûnê hat zêdekirin",
+  "passkeyAddedBody": "Niha mifteyeke derbasbûnê li hesabê te yê Vaultara hat zêdekirin. Bi wê bê şîfreya te têketin dibe."
 }

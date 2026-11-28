@@ -95,5 +95,8 @@
   "noAccountBody": "Alguien pidió restablecer la contraseña de Vaultara para esta dirección de correo, pero no hay ninguna cuenta de Vaultara asociada. Si fuiste tú, quizá te registraste con otra dirección, o puedes crear una cuenta en la app.",
   "noAccountNotYou": "Si no fuiste tú, puedes ignorar este correo.",
   "previousPlanLabel": "Plan anterior",
-  "openAppButton": "Abrir Vaultara"
+  "openAppButton": "Abrir Vaultara",
+  "passkeyAddedSubject": "Se añadió una llave de acceso a tu cuenta",
+  "passkeyAddedHeading": "Llave de acceso añadida",
+  "passkeyAddedBody": "Se acaba de añadir una llave de acceso a tu cuenta de Vaultara. Sirve para iniciar sesión sin tu contraseña."
 }

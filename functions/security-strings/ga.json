@@ -95,5 +95,8 @@
   "noAccountBody": "D'iarr duine éigin pasfhocal Vaultara an tseolta ríomhphoist seo a athshocrú, ach níl aon chuntas Vaultara aige. Más tusa a bhí ann, b'fhéidir gur chláraigh tú le seoladh eile, nó is féidir leat cuntas a chruthú san aip.",
   "noAccountNotYou": "Murab tusa a bhí ann, is féidir leat neamhaird a dhéanamh den ríomhphost seo.",
   "previousPlanLabel": "Plean roimhe seo",
-  "openAppButton": "Oscail Vaultara"
+  "openAppButton": "Oscail Vaultara",
+  "passkeyAddedSubject": "Cuireadh eochair rochtana le do chuntas",
+  "passkeyAddedHeading": "Cuireadh eochair rochtana leis",
+  "passkeyAddedBody": "Cuireadh eochair rochtana le do chuntas Vaultara díreach anois. Is féidir í a úsáid chun síniú isteach gan do phasfhocal."
 }

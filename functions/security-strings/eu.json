@@ -95,5 +95,8 @@
   "noAccountBody": "Norbaitek helbide honen Vaultara pasahitza berrezartzeko eskatu du, baina ez dago Vaultara konturik harentzat. Zu izan bazara, agian beste helbide batekin erregistratu zinen, edo kontu bat sor dezakezu aplikazioan.",
   "noAccountNotYou": "Zu izan ez bazara, mezu honi ez ikusiarena egin diezaiokezu.",
   "previousPlanLabel": "Aurreko plana",
-  "openAppButton": "Ireki Vaultara"
+  "openAppButton": "Ireki Vaultara",
+  "passkeyAddedSubject": "Sarbide-gako bat gehitu da zure kontuan",
+  "passkeyAddedHeading": "Sarbide-gakoa gehitu da",
+  "passkeyAddedBody": "Sarbide-gako bat gehitu berri da zure Vaultara kontuan. Zure pasahitzik gabe saioa hasteko erabil daiteke."
 }

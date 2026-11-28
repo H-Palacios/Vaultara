@@ -57,5 +57,17 @@
   "requestCurrent": "Ranar karewa ta yanzu: {date}",
   "requestButton": "Aika sabuntawa",
   "requestValidity": "Wannan hanyar haɗin tana aiki na kwana 7 kuma ana iya amfani da ita sau ɗaya.",
-  "requestFooterWhy": "Kuna karɓar wannan imel ɗin saboda {company} ta nemi sabuntawar takardar da take bibiya muku. Idan ba ku yi tsammanin sa ba, kuna iya share wannan imel ɗin."
+  "requestFooterWhy": "Kuna karɓar wannan imel ɗin saboda {company} ta nemi sabuntawar takardar da take bibiya muku. Idan ba ku yi tsammanin sa ba, kuna iya share wannan imel ɗin.",
+  "consentSubject": "Kana son tunatarwar takardu daga {company}?",
+  "consentHeading": "Kana son waɗannan tunatarwar?",
+  "consentBody": "{company} tana amfani da Vaultara don bin diddigin takardu kamar izini, lasisi da takaddun shaida. Suna son Vaultara ta aiko maka imel kafin naka su ƙare.",
+  "consentAnswer": "Zaɓi eh ko a'a",
+  "consentNothing": "Idan ba ka yi komai ba, ba za ka sami tunatarwa ba.",
+  "consentWhy": "Ka sami wannan imel ne saboda {company} ta ƙara adireshin imel ɗinka a Vaultara.",
+  "consentYes": "Eh, aiko min da tunatarwa",
+  "consentNo": "A'a, na gode",
+  "consentYesTitle": "Tunatarwa suna kunne",
+  "consentYesBody": "Vaultara za ta aiko maka imel kafin takardunka su ƙare, a madadin {company}. Kowane imel yana da hanyar tsayar da su.",
+  "consentNoTitle": "Babu tunatarwa",
+  "consentNoBody": "Ba za ka sami tunatarwa daga {company} ta Vaultara ba."
 }

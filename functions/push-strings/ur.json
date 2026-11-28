@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "اس مہینے تجدید کے لیے: {count}، تقریباً {cost}۔ اگلے 6 ہفتوں میں سفر: {trips}۔ کیا کرنا ہے دیکھنے کے لیے تھپتھپائیں۔",
   "monthAheadBodyTrips": "اس مہینے تجدید کے لیے کچھ نہیں۔ اگلے 6 ہفتوں میں سفر: {trips}۔ کیا کرنا ہے دیکھنے کے لیے تھپتھپائیں۔",
   "securityTwoStepOffTitle": "دو مرحلہ سائن ان بند کر دیا گیا",
-  "securityTwoStepOffBody": "اگر یہ آپ نہیں تھے تو اپنا اکاؤنٹ محفوظ کرنے کے لیے ابھی Vaultara کھولیں۔"
+  "securityTwoStepOffBody": "اگر یہ آپ نہیں تھے تو اپنا اکاؤنٹ محفوظ کرنے کے لیے ابھی Vaultara کھولیں۔",
+  "inboxPushTitle": "فارورڈ کی گئی ای میل موصول ہوئی",
+  "inboxPushBody": "{subject}: Vaultara کو میعاد کی تاریخ ملی ہے۔ اسے جانچیں اور ریکارڈ شامل کریں۔",
+  "inboxPushNoDate": "{subject}: ریکارڈ شامل کرنے کے لیے اسے کھولیں۔"
 }

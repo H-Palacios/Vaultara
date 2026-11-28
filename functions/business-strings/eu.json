@@ -57,5 +57,17 @@
   "requestCurrent": "Uneko iraungitze-data: {date}",
   "requestButton": "Bidali eguneratzea",
   "requestValidity": "Esteka honek 7 egunez funtzionatzen du eta behin bakarrik erabil daiteke.",
-  "requestFooterWhy": "Mezu hau jaso duzu {company} enpresak zuretzat jarraipena egiten duen dokumentu baten eguneratzea eskatu duelako. Espero ez bazenuen, mezu hau ez ikusi egin dezakezu."
+  "requestFooterWhy": "Mezu hau jaso duzu {company} enpresak zuretzat jarraipena egiten duen dokumentu baten eguneratzea eskatu duelako. Espero ez bazenuen, mezu hau ez ikusi egin dezakezu.",
+  "consentSubject": "{company} enpresaren dokumentu-oroigarriak nahi dituzu?",
+  "consentHeading": "Oroigarri hauek nahi dituzu?",
+  "consentBody": "{company} enpresak Vaultara erabiltzen du baimenak, lizentziak eta ziurtagiriak bezalako dokumentuak kontrolatzeko. Zureak iraungi aurretik Vaultarak mezu bat bidaltzea nahi lukete.",
+  "consentAnswer": "Aukeratu bai edo ez",
+  "consentNothing": "Ezer egiten ez baduzu, ez duzu oroigarririk jasoko.",
+  "consentWhy": "Mezu hau jaso duzu {company} enpresak zure helbide elektronikoa Vaultaran gehitu duelako.",
+  "consentYes": "Bai, bidali oroigarriak",
+  "consentNo": "Ez, eskerrik asko",
+  "consentYesTitle": "Oroigarriak aktibatuta daude",
+  "consentYesBody": "Vaultarak mezu bat bidaliko dizu zure dokumentuak iraungi aurretik, {company} enpresaren izenean. Mezu bakoitzak gelditzeko esteka bat du.",
+  "consentNoTitle": "Oroigarririk ez",
+  "consentNoBody": "Ez duzu {company} enpresaren oroigarririk jasoko Vaultararen bidez."
 }

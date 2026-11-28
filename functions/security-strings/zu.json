@@ -95,5 +95,8 @@
   "noAccountBody": "Othile ucele ukusetha kabusha iphasiwedi ye-Vaultara yaleli kheli le-imeyili, kodwa ayikho i-akhawunti ye-Vaultara yalo. Uma bekunguwe, mhlawumbe wabhalisa ngelinye ikheli le-imeyili, noma ungenza i-akhawunti kuhlelo lokusebenza.",
   "noAccountNotYou": "Uma bekungeyena wena, ungayishaya indiva le imeyili.",
   "previousPlanLabel": "Uhlelo lwangaphambilini",
-  "openAppButton": "Vula i-Vaultara"
+  "openAppButton": "Vula i-Vaultara",
+  "passkeyAddedSubject": "Kwengezwe ukhiye wokungena ku-akhawunti yakho",
+  "passkeyAddedHeading": "Ukhiye wokungena wengeziwe",
+  "passkeyAddedBody": "Kusanda kwengezwa ukhiye wokungena ku-akhawunti yakho ye-Vaultara. Ungasetshenziswa ukungena ngaphandle kwephasiwedi yakho."
 }

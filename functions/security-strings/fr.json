@@ -95,5 +95,8 @@
   "noAccountBody": "Quelqu'un a demandé à réinitialiser le mot de passe Vaultara de cette adresse e-mail, mais aucun compte Vaultara n'y est associé. Si c'était vous, vous vous êtes peut-être inscrit avec une autre adresse, ou vous pouvez créer un compte dans l'application.",
   "noAccountNotYou": "Si ce n'était pas vous, vous pouvez ignorer cet e-mail.",
   "previousPlanLabel": "Offre précédente",
-  "openAppButton": "Ouvrir Vaultara"
+  "openAppButton": "Ouvrir Vaultara",
+  "passkeyAddedSubject": "Une clé d'accès a été ajoutée à votre compte",
+  "passkeyAddedHeading": "Clé d'accès ajoutée",
+  "passkeyAddedBody": "Une clé d'accès vient d'être ajoutée à votre compte Vaultara. Elle permet de se connecter sans votre mot de passe."
 }

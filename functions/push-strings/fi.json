@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Uusittavaa tässä kuussa: {count}, noin {cost}. Matkoja seuraavan 6 viikon aikana: {trips}. Napauta ja katso, mitä tehdä.",
   "monthAheadBodyTrips": "Ei uusittavaa tässä kuussa. Matkoja seuraavan 6 viikon aikana: {trips}. Napauta ja katso, mitä tehdä.",
   "securityTwoStepOffTitle": "Kaksivaiheinen kirjautuminen poistettiin käytöstä",
-  "securityTwoStepOffBody": "Jos se et ollut sinä, avaa Vaultara nyt ja suojaa tilisi."
+  "securityTwoStepOffBody": "Jos se et ollut sinä, avaa Vaultara nyt ja suojaa tilisi.",
+  "inboxPushTitle": "Välitetty sähköposti vastaanotettu",
+  "inboxPushBody": "{subject}: Vaultara löysi viimeisen voimassaolopäivän. Tarkista se ja lisää tietue.",
+  "inboxPushNoDate": "{subject}: avaa se lisätäksesi tietueen."
 }

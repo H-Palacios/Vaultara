@@ -95,5 +95,8 @@
   "noAccountBody": "Dikush kërkoi të rivendosë fjalëkalimin Vaultara për këtë adresë email-i, por nuk ka llogari Vaultara për të. Nëse ishit ju, ndoshta u regjistruat me një adresë tjetër, ose mund të krijoni llogari në aplikacion.",
   "noAccountNotYou": "Nëse nuk ishit ju, mund ta shpërfillni këtë email.",
   "previousPlanLabel": "Plani i mëparshëm",
-  "openAppButton": "Hap Vaultara"
+  "openAppButton": "Hap Vaultara",
+  "passkeyAddedSubject": "Një çelës kalimi u shtua në llogarinë tënde",
+  "passkeyAddedHeading": "Çelësi i kalimit u shtua",
+  "passkeyAddedBody": "Sapo u shtua një çelës kalimi në llogarinë tënde Vaultara. Mund të përdoret për të hyrë pa fjalëkalimin tënd."
 }

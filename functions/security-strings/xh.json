@@ -95,5 +95,8 @@
   "noAccountBody": "Umntu othile ucele ukuseta kwakhona igama lokugqitha le-Vaultara kule dilesi ye-imeyile, kodwa akukho akhawunti ye-Vaultara yayo. Ukuba ibinguwe, mhlawumbi wabhalisa ngenye idilesi ye-imeyile, okanye ungenza i-akhawunti kwi-app.",
   "noAccountNotYou": "Ukuba ibingengowe, ungayihoya le imeyile.",
   "previousPlanLabel": "Isicwangciso sangaphambili",
-  "openAppButton": "Vula iVaultara"
+  "openAppButton": "Vula iVaultara",
+  "passkeyAddedSubject": "Kongezwe isitshixo sokungena kwiakhawunti yakho",
+  "passkeyAddedHeading": "Isitshixo sokungena songeziwe",
+  "passkeyAddedBody": "Kusanda kongezwa isitshixo sokungena kwiakhawunti yakho yeVaultara. Singasetyenziswa ukungena ngaphandle kwephasiwedi yakho."
 }

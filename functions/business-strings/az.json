@@ -57,5 +57,17 @@
   "requestCurrent": "Cari bitmə tarixi: {date}",
   "requestButton": "Yeniləməni göndər",
   "requestValidity": "Bu keçid 7 gün işləyir və bir dəfə istifadə oluna bilər.",
-  "requestFooterWhy": "Bu e-poçtu alırsınız, çünki {company} sizin üçün izlədiyi sənədin yenilənməsini istəyib. Gözləmirdinizsə, bu e-poçta məhəl qoymaya bilərsiniz."
+  "requestFooterWhy": "Bu e-poçtu alırsınız, çünki {company} sizin üçün izlədiyi sənədin yenilənməsini istəyib. Gözləmirdinizsə, bu e-poçta məhəl qoymaya bilərsiniz.",
+  "consentSubject": "{company} şirkətindən sənəd xatırlatmaları istəyirsən?",
+  "consentHeading": "Bu xatırlatmaları istəyirsən?",
+  "consentBody": "{company} icazələr, lisenziyalar və sertifikatlar kimi sənədləri izləmək üçün Vaultara-dan istifadə edir. Onlar səninkilərin müddəti bitmədən Vaultara-nın sənə e-poçt göndərməsini istəyirlər.",
+  "consentAnswer": "Bəli və ya xeyr seç",
+  "consentNothing": "Heç nə etməsən, xatırlatma almayacaqsan.",
+  "consentWhy": "Bu e-poçtu aldın, çünki {company} e-poçt ünvanını Vaultara-ya əlavə edib.",
+  "consentYes": "Bəli, mənə xatırlatma göndərin",
+  "consentNo": "Xeyr, təşəkkürlər",
+  "consentYesTitle": "Xatırlatmalar aktivdir",
+  "consentYesBody": "Vaultara sənədlərinin müddəti bitmədən {company} adından sənə e-poçt göndərəcək. Hər e-poçtda onları dayandırmaq üçün keçid var.",
+  "consentNoTitle": "Xatırlatma yoxdur",
+  "consentNoBody": "Vaultara vasitəsilə {company} şirkətindən xatırlatma almayacaqsan."
 }

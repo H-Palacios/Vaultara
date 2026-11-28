@@ -95,5 +95,8 @@
   "noAccountBody": "Nogen har bedt om at nulstille Vaultara-adgangskoden til denne e-mailadresse, men der er ingen Vaultara-konto til den. Hvis det var dig, har du måske tilmeldt dig med en anden e-mailadresse, eller du kan oprette en konto i appen.",
   "noAccountNotYou": "Hvis det ikke var dig, kan du ignorere denne e-mail.",
   "previousPlanLabel": "Tidligere abonnement",
-  "openAppButton": "Åbn Vaultara"
+  "openAppButton": "Åbn Vaultara",
+  "passkeyAddedSubject": "Der er tilføjet en adgangsnøgle til din konto",
+  "passkeyAddedHeading": "Adgangsnøgle tilføjet",
+  "passkeyAddedBody": "Der er netop tilføjet en adgangsnøgle til din Vaultara-konto. Den kan bruges til at logge ind uden din adgangskode."
 }

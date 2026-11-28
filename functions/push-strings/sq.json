@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Për t'u rinovuar këtë muaj: {count}, rreth {cost}. Udhëtime në 6 javët e ardhshme: {trips}. Prekni për të parë çfarë të bëni.",
   "monthAheadBodyTrips": "Asgjë për t'u rinovuar këtë muaj. Udhëtime në 6 javët e ardhshme: {trips}. Prekni për të parë çfarë të bëni.",
   "securityTwoStepOffTitle": "Hyrja me dy hapa u çaktivizua",
-  "securityTwoStepOffBody": "Nëse nuk ishe ti, hape Vaultara tani për të mbrojtur llogarinë."
+  "securityTwoStepOffBody": "Nëse nuk ishe ti, hape Vaultara tani për të mbrojtur llogarinë.",
+  "inboxPushTitle": "U mor një email i përcjellë",
+  "inboxPushBody": "{subject}: Vaultara gjeti një datë skadimi. Kontrolloje dhe shto regjistrimin.",
+  "inboxPushNoDate": "{subject}: hape për të shtuar regjistrimin."
 }

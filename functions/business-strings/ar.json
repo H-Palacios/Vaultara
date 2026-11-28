@@ -57,5 +57,17 @@
   "requestCurrent": "تاريخ الانتهاء الحالي: {date}",
   "requestButton": "إرسال التحديث",
   "requestValidity": "يعمل هذا الرابط لمدة 7 أيام ويمكن استخدامه مرة واحدة.",
-  "requestFooterWhy": "تصلك هذه الرسالة لأن {company} طلبت تحديث مستند تتابعه من أجلك. إذا لم تكن تتوقعها، يمكنك تجاهل هذه الرسالة."
+  "requestFooterWhy": "تصلك هذه الرسالة لأن {company} طلبت تحديث مستند تتابعه من أجلك. إذا لم تكن تتوقعها، يمكنك تجاهل هذه الرسالة.",
+  "consentSubject": "هل تريد تذكيرات بالمستندات من {company}؟",
+  "consentHeading": "هل تريد هذه التذكيرات؟",
+  "consentBody": "تستخدم {company} تطبيق Vaultara لمتابعة مستندات مثل التصاريح والتراخيص والشهادات. ويودّون أن يراسلك Vaultara قبل انتهاء مستنداتك.",
+  "consentAnswer": "اختر نعم أو لا",
+  "consentNothing": "إذا لم تفعل شيئاً، فلن تصلك أي تذكيرات.",
+  "consentWhy": "وصلتك هذه الرسالة لأن {company} أضافت عنوان بريدك الإلكتروني في Vaultara.",
+  "consentYes": "نعم، أرسلوا لي التذكيرات",
+  "consentNo": "لا، شكراً",
+  "consentYesTitle": "التذكيرات مفعّلة",
+  "consentYesBody": "سيراسلك Vaultara قبل انتهاء مستنداتك نيابة عن {company}. في كل رسالة رابط لإيقافها.",
+  "consentNoTitle": "لا تذكيرات",
+  "consentNoBody": "لن تصلك تذكيرات من {company} عبر Vaultara."
 }

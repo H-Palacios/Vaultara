@@ -95,5 +95,8 @@
   "noAccountBody": "Keegi palus selle e-posti aadressi Vaultara parooli lähtestada, kuid sellele pole Vaultara kontot. Kui see olid sina, registreerusid ehk teise e-posti aadressiga või saad rakenduses konto luua.",
   "noAccountNotYou": "Kui see polnud sina, võid seda kirja eirata.",
   "previousPlanLabel": "Eelmine pakett",
-  "openAppButton": "Ava Vaultara"
+  "openAppButton": "Ava Vaultara",
+  "passkeyAddedSubject": "Sinu kontole lisati pääsuvõti",
+  "passkeyAddedHeading": "Pääsuvõti lisatud",
+  "passkeyAddedBody": "Sinu Vaultara kontole lisati just pääsuvõti. Sellega saab sisse logida ilma sinu paroolita."
 }

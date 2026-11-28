@@ -57,5 +57,17 @@
   "requestCurrent": "Kasalukuyang petsa ng pag-expire: {date}",
   "requestButton": "Ipadala ang update",
   "requestValidity": "Gumagana ang link na ito sa loob ng 7 araw at isang beses lang magagamit.",
-  "requestFooterWhy": "Natanggap ninyo ang email na ito dahil humiling ang {company} ng update sa isang dokumentong sinusubaybayan nila para sa inyo. Kung hindi ninyo ito inaasahan, maaari ninyong balewalain ang email na ito."
+  "requestFooterWhy": "Natanggap ninyo ang email na ito dahil humiling ang {company} ng update sa isang dokumentong sinusubaybayan nila para sa inyo. Kung hindi ninyo ito inaasahan, maaari ninyong balewalain ang email na ito.",
+  "consentSubject": "Gusto mo ba ng mga paalala sa dokumento mula sa {company}?",
+  "consentHeading": "Gusto mo ba ang mga paalalang ito?",
+  "consentBody": "Gumagamit ang {company} ng Vaultara para subaybayan ang mga dokumento gaya ng permit, lisensya at sertipiko. Gusto nilang i-email ka ng Vaultara bago mag-expire ang sa iyo.",
+  "consentAnswer": "Pumili ng oo o hindi",
+  "consentNothing": "Kung wala kang gagawin, hindi ka makakatanggap ng mga paalala.",
+  "consentWhy": "Natanggap mo ang email na ito dahil idinagdag ng {company} ang email address mo sa Vaultara.",
+  "consentYes": "Oo, padalhan ako ng mga paalala",
+  "consentNo": "Hindi, salamat",
+  "consentYesTitle": "Naka-on ang mga paalala",
+  "consentYesBody": "Ie-email ka ng Vaultara bago mag-expire ang mga dokumento mo, para sa {company}. May link ang bawat email para ihinto ang mga ito.",
+  "consentNoTitle": "Walang paalala",
+  "consentNoBody": "Hindi ka makakatanggap ng mga paalala mula sa {company} sa pamamagitan ng Vaultara."
 }

@@ -95,5 +95,8 @@
   "noAccountBody": "Neko je zatražio poništavanje Vaultara lozinke za ovu adresu e-pošte, ali za nju ne postoji Vaultara račun. Ako ste to bili vi, možda ste se registrovali drugom adresom e-pošte ili možete napraviti račun u aplikaciji.",
   "noAccountNotYou": "Ako to niste bili vi, možete zanemariti ovu poruku.",
   "previousPlanLabel": "Prethodni plan",
-  "openAppButton": "Otvori Vaultaru"
+  "openAppButton": "Otvori Vaultaru",
+  "passkeyAddedSubject": "Vašem računu je dodan pristupni ključ",
+  "passkeyAddedHeading": "Pristupni ključ je dodan",
+  "passkeyAddedBody": "Vašem Vaultara računu upravo je dodan pristupni ključ. Njime se može prijaviti bez vaše lozinke."
 }

@@ -57,5 +57,17 @@
   "requestCurrent": "Bidawîbûna heyî: {date}",
   "requestButton": "Nûvekirinê bişîne",
   "requestValidity": "Ev girêdan 7 rojan dixebite û tenê carekê dikare were bikaranîn.",
-  "requestFooterWhy": "Hûn vê e-nameyê distînin ji ber ku {company} nûvekirina belgeyekê ya ku ji bo we dişopîne xwestiye. Heke we li bendê nebû, hûn dikarin vê e-nameyê paşguh bikin."
+  "requestFooterWhy": "Hûn vê e-nameyê distînin ji ber ku {company} nûvekirina belgeyekê ya ku ji bo we dişopîne xwestiye. Heke we li bendê nebû, hûn dikarin vê e-nameyê paşguh bikin.",
+  "consentSubject": "Tu bîranînên belgeyan ji {company} dixwazî?",
+  "consentHeading": "Tu van bîranînan dixwazî?",
+  "consentBody": "{company} Vaultara bikar tîne da ku belgeyên wek destûr, lîsans û sertîfîkayan bişopîne. Ew dixwazin ku Vaultara berî ku yên te biqedin e-nameyekê ji te re bişîne.",
+  "consentAnswer": "Erê an na hilbijêre",
+  "consentNothing": "Ger tu tiştekî nekî, tu bîranînan nastînî.",
+  "consentWhy": "Te ev e-name stend ji ber ku {company} navnîşana e-nameya te li Vaultara zêde kir.",
+  "consentYes": "Erê, bîranînan ji min re bişînin",
+  "consentNo": "Na, spas",
+  "consentYesTitle": "Bîranîn vekirî ne",
+  "consentYesBody": "Vaultara dê berî ku belgeyên te biqedin, li ser navê {company} e-nameyê ji te re bişîne. Di her e-nameyê de girêdanek ji bo rawestandinê heye.",
+  "consentNoTitle": "Bîranîn tune",
+  "consentNoBody": "Tu bi rêya Vaultara bîranînan ji {company} nastînî."
 }

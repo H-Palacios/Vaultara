@@ -57,5 +57,17 @@
   "requestCurrent": "Expirare curentă: {date}",
   "requestButton": "Trimite actualizarea",
   "requestValidity": "Acest link funcționează 7 zile și poate fi folosit o singură dată.",
-  "requestFooterWhy": "Primiți acest email deoarece firma {company} a cerut actualizarea unui document pe care îl urmărește pentru dumneavoastră. Dacă nu vă așteptați la el, puteți ignora acest email."
+  "requestFooterWhy": "Primiți acest email deoarece firma {company} a cerut actualizarea unui document pe care îl urmărește pentru dumneavoastră. Dacă nu vă așteptați la el, puteți ignora acest email.",
+  "consentSubject": "Vrei mementouri pentru documente de la {company}?",
+  "consentHeading": "Vrei aceste mementouri?",
+  "consentBody": "{company} folosește Vaultara pentru a ține evidența documentelor precum autorizații, licențe și certificate. Ar dori ca Vaultara să îți trimită un e-mail înainte să expire ale tale.",
+  "consentAnswer": "Alege da sau nu",
+  "consentNothing": "Dacă nu faci nimic, nu vei primi mementouri.",
+  "consentWhy": "Ai primit acest e-mail pentru că {company} a adăugat adresa ta de e-mail în Vaultara.",
+  "consentYes": "Da, trimiteți-mi mementouri",
+  "consentNo": "Nu, mulțumesc",
+  "consentYesTitle": "Mementourile sunt active",
+  "consentYesBody": "Vaultara îți va trimite un e-mail înainte să expire documentele tale, în numele {company}. Fiecare e-mail are un link pentru a le opri.",
+  "consentNoTitle": "Fără mementouri",
+  "consentNoBody": "Nu vei primi mementouri de la {company} prin Vaultara."
 }

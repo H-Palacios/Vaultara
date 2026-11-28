@@ -57,5 +57,17 @@
   "requestCurrent": "Kedaluwarsa saat ini: {date}",
   "requestButton": "Kirim pembaruan",
   "requestValidity": "Tautan ini berlaku 7 hari dan hanya dapat dipakai sekali.",
-  "requestFooterWhy": "Anda menerima email ini karena {company} meminta pembaruan untuk dokumen yang mereka pantau untuk Anda. Jika Anda tidak mengharapkannya, abaikan saja email ini."
+  "requestFooterWhy": "Anda menerima email ini karena {company} meminta pembaruan untuk dokumen yang mereka pantau untuk Anda. Jika Anda tidak mengharapkannya, abaikan saja email ini.",
+  "consentSubject": "Apakah Anda ingin pengingat dokumen dari {company}?",
+  "consentHeading": "Apakah Anda ingin pengingat ini?",
+  "consentBody": "{company} menggunakan Vaultara untuk memantau dokumen seperti izin, lisensi, dan sertifikat. Mereka ingin Vaultara mengirimi Anda email sebelum dokumen Anda kedaluwarsa.",
+  "consentAnswer": "Pilih ya atau tidak",
+  "consentNothing": "Jika Anda tidak melakukan apa-apa, Anda tidak akan mendapat pengingat.",
+  "consentWhy": "Anda menerima email ini karena {company} menambahkan alamat email Anda di Vaultara.",
+  "consentYes": "Ya, kirimi saya pengingat",
+  "consentNo": "Tidak, terima kasih",
+  "consentYesTitle": "Pengingat aktif",
+  "consentYesBody": "Vaultara akan mengirimi Anda email sebelum dokumen Anda kedaluwarsa, atas nama {company}. Setiap email berisi tautan untuk menghentikannya.",
+  "consentNoTitle": "Tanpa pengingat",
+  "consentNoBody": "Anda tidak akan menerima pengingat dari {company} melalui Vaultara."
 }

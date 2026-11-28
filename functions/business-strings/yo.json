@@ -57,5 +57,17 @@
   "requestCurrent": "Ọjọ́ ìparí lọ́wọ́lọ́wọ́: {date}",
   "requestButton": "Fi àtúnṣe ránṣẹ́",
   "requestValidity": "Ọ̀nà asopọ̀ yìí ń ṣiṣẹ́ fún ọjọ́ 7 a sì lè lò ó lẹ́ẹ̀kan péré.",
-  "requestFooterWhy": "Ẹ ń gba ímeèlì yìí nítorí pé {company} ti béèrè fún àtúnṣe ìwé kan tí wọ́n ń tọpa fún yín. Tí ẹ kò bá retí rẹ̀, ẹ lè kọ ímeèlì yìí sílẹ̀."
+  "requestFooterWhy": "Ẹ ń gba ímeèlì yìí nítorí pé {company} ti béèrè fún àtúnṣe ìwé kan tí wọ́n ń tọpa fún yín. Tí ẹ kò bá retí rẹ̀, ẹ lè kọ ímeèlì yìí sílẹ̀.",
+  "consentSubject": "Ṣé o fẹ́ ìrántí ìwé láti ọ̀dọ̀ {company}?",
+  "consentHeading": "Ṣé o fẹ́ àwọn ìrántí wọ̀nyí?",
+  "consentBody": "{company} ń lo Vaultara láti tọpinpin àwọn ìwé bí ìwé àṣẹ, ìwé ẹ̀rí àti ìwé ìdánilójú. Wọ́n fẹ́ kí Vaultara fi ìmẹ́èlì ránṣẹ́ sí ọ kí tìrẹ tó parí.",
+  "consentAnswer": "Yan bẹ́ẹ̀ni tàbí bẹ́ẹ̀kọ́",
+  "consentNothing": "Bí o kò bá ṣe nǹkankan, o kò ní gba ìrántí.",
+  "consentWhy": "O gba ìmẹ́èlì yìí nítorí pé {company} ṣafikun àdírẹ́sì ìmẹ́èlì rẹ sínú Vaultara.",
+  "consentYes": "Bẹ́ẹ̀ni, fi ìrántí ránṣẹ́ sí mi",
+  "consentNo": "Bẹ́ẹ̀kọ́, ẹ ṣé",
+  "consentYesTitle": "Ìrántí ti tàn",
+  "consentYesBody": "Vaultara yóò fi ìmẹ́èlì ránṣẹ́ sí ọ kí àwọn ìwé rẹ tó parí, ní orúkọ {company}. Ìmẹ́èlì kọ̀ọ̀kan ní ìjápọ̀ láti dá wọn dúró.",
+  "consentNoTitle": "Kò sí ìrántí",
+  "consentNoBody": "O kò ní gba ìrántí láti ọ̀dọ̀ {company} nípasẹ̀ Vaultara."
 }

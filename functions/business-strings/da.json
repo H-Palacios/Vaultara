@@ -57,5 +57,17 @@
   "requestCurrent": "Nuværende udløbsdato: {date}",
   "requestButton": "Send opdatering",
   "requestValidity": "Dette link virker i 7 dage og kan bruges én gang.",
-  "requestFooterWhy": "Du får denne e-mail, fordi {company} har bedt om en opdatering af et dokument, de holder styr på for dig. Hvis du ikke forventede den, kan du ignorere denne e-mail."
+  "requestFooterWhy": "Du får denne e-mail, fordi {company} har bedt om en opdatering af et dokument, de holder styr på for dig. Hvis du ikke forventede den, kan du ignorere denne e-mail.",
+  "consentSubject": "Vil du have dokumentpåmindelser fra {company}?",
+  "consentHeading": "Vil du have disse påmindelser?",
+  "consentBody": "{company} bruger Vaultara til at holde styr på dokumenter som tilladelser, licenser og certifikater. De vil gerne have, at Vaultara mailer dig, før dine udløber.",
+  "consentAnswer": "Vælg ja eller nej",
+  "consentNothing": "Hvis du ikke gør noget, får du ingen påmindelser.",
+  "consentWhy": "Du har fået denne mail, fordi {company} har tilføjet din mailadresse i Vaultara.",
+  "consentYes": "Ja, send mig påmindelser",
+  "consentNo": "Nej tak",
+  "consentYesTitle": "Påmindelser er slået til",
+  "consentYesBody": "Vaultara mailer dig, før dine dokumenter udløber, på vegne af {company}. Hver mail har et link til at stoppe dem.",
+  "consentNoTitle": "Ingen påmindelser",
+  "consentNoBody": "Du får ikke påmindelser fra {company} gennem Vaultara."
 }

@@ -32,6 +32,7 @@ const {
   paragraph,
   renderPage,
 } = require("./business-common");
+const { statesFor, normalEmail, askIfNeeded } = require("./staff-consent");
 
 const REMINDER_DAYS = new Set([30, 14, 7, 1, 0]);
 const PAGE_SIZE = 50;
@@ -160,6 +161,18 @@ async function processOwner(doc, authUser, transporter, now, today) {
     .map((p) => ({ id: p.id, ...(p.data() || {}) }))
     .filter((p) => p.emailReminders === true && validEmail(p.email));
   if (staff.length === 0) return { sent: 0, failed: 0 };
+  // Only people who said yes to the consent email (staff-consent.js).
+  const consent = await statesFor(uid, staff.map((p) => p.email));
+  const agreed = staff.filter((p) => consent.get(normalEmail(p.email)) === "yes");
+  // Staff added before consent existed, or who have not answered: ask them
+  // (at most once a week, three times in all), and send them nothing else.
+  for (const p of staff) {
+    const state = consent.get(normalEmail(p.email));
+    if (state === null || state === "asked") {
+      await askIfNeeded(uid, p.id, p, now).catch((err) => logger.warn("staff consent ask failed", { message: err?.message }));
+    }
+  }
+  if (agreed.length === 0) return { sent: 0, failed: 0 };
 
   const offset = userOffset(userData);
   const lang = userLanguage(userData);
@@ -184,7 +197,7 @@ async function processOwner(doc, authUser, transporter, now, today) {
 
   let sent = 0;
   let failed = 0;
-  for (const person of staff) {
+  for (const person of agreed) {
     const items = byHolder.get(person.id);
     if (!items || items.length === 0) continue;
     items.sort((a, b) => a.days - b.days || a.name.localeCompare(b.name));

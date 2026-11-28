@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Ihe a ga-emeghari n'ọnwa a: {count}, ihe dịka {cost}. Njem n'ime izu 6 na-abịa: {trips}. Pịa ka ịhụ ihe ị ga-eme.",
   "monthAheadBodyTrips": "Ọ dịghị ihe a ga-emeghari n'ọnwa a. Njem n'ime izu 6 na-abịa: {trips}. Pịa ka ịhụ ihe ị ga-eme.",
   "securityTwoStepOffTitle": "Agbanyụọla nbanye nzọụkwụ abụọ",
-  "securityTwoStepOffBody": "Ọ bụrụ na ọ bụghị gị, mepee Vaultara ugbu a iji chekwaa akaụntụ gị."
+  "securityTwoStepOffBody": "Ọ bụrụ na ọ bụghị gị, mepee Vaultara ugbu a iji chekwaa akaụntụ gị.",
+  "inboxPushTitle": "Email ezigagara abatala",
+  "inboxPushBody": "{subject}: Vaultara chọtara ụbọchị ngwụcha. Lelee ya ma tinye ndekọ ahụ.",
+  "inboxPushNoDate": "{subject}: mepee ya iji tinye ndekọ ahụ."
 }

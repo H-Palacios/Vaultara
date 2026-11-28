@@ -57,5 +57,17 @@
   "requestCurrent": "Ngày hết hạn hiện tại: {date}",
   "requestButton": "Gửi cập nhật",
   "requestValidity": "Liên kết này có hiệu lực trong 7 ngày và chỉ dùng được một lần.",
-  "requestFooterWhy": "Bạn nhận email này vì {company} đã đề nghị cập nhật một giấy tờ mà họ theo dõi cho bạn. Nếu bạn không mong đợi email này, bạn có thể bỏ qua."
+  "requestFooterWhy": "Bạn nhận email này vì {company} đã đề nghị cập nhật một giấy tờ mà họ theo dõi cho bạn. Nếu bạn không mong đợi email này, bạn có thể bỏ qua.",
+  "consentSubject": "Bạn có muốn nhận lời nhắc giấy tờ từ {company} không?",
+  "consentHeading": "Bạn có muốn nhận những lời nhắc này không?",
+  "consentBody": "{company} dùng Vaultara để theo dõi giấy tờ như giấy phép, chứng chỉ và văn bằng. Họ muốn Vaultara gửi email cho bạn trước khi giấy tờ của bạn hết hạn.",
+  "consentAnswer": "Chọn có hoặc không",
+  "consentNothing": "Nếu bạn không làm gì, bạn sẽ không nhận được lời nhắc nào.",
+  "consentWhy": "Bạn nhận được email này vì {company} đã thêm địa chỉ email của bạn vào Vaultara.",
+  "consentYes": "Có, hãy gửi lời nhắc cho tôi",
+  "consentNo": "Không, cảm ơn",
+  "consentYesTitle": "Lời nhắc đang bật",
+  "consentYesBody": "Vaultara sẽ gửi email cho bạn trước khi giấy tờ của bạn hết hạn, thay mặt {company}. Mỗi email đều có liên kết để dừng nhận.",
+  "consentNoTitle": "Không có lời nhắc",
+  "consentNoBody": "Bạn sẽ không nhận lời nhắc từ {company} qua Vaultara."
 }

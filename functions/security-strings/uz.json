@@ -95,5 +95,8 @@
   "noAccountBody": "Kimdir bu pochta manzili uchun Vaultara parolini tiklashni so‘radi, lekin unga Vaultara hisobi yo‘q. Agar bu siz bo‘lsangiz, ehtimol boshqa pochta bilan ro‘yxatdan o‘tgansiz yoki ilovada hisob yaratishingiz mumkin.",
   "noAccountNotYou": "Agar bu siz bo‘lmasangiz, bu xatni e’tiborsiz qoldirishingiz mumkin.",
   "previousPlanLabel": "Avvalgi reja",
-  "openAppButton": "Vaultara’ni ochish"
+  "openAppButton": "Vaultara’ni ochish",
+  "passkeyAddedSubject": "Hisobingizga kirish kaliti qoʻshildi",
+  "passkeyAddedHeading": "Kirish kaliti qoʻshildi",
+  "passkeyAddedBody": "Vaultara hisobingizga hozirgina kirish kaliti qoʻshildi. U bilan parolingizsiz kirish mumkin."
 }

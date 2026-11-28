@@ -57,5 +57,17 @@
   "requestCurrent": "Dabartinė galiojimo data: {date}",
   "requestButton": "Siųsti atnaujinimą",
   "requestValidity": "Ši nuoroda veikia 7 dienas ir gali būti panaudota tik vieną kartą.",
-  "requestFooterWhy": "Šį laišką gaunate, nes {company} paprašė atnaujinti dokumentą, kurį seka jūsų vardu. Jei to nesitikėjote, galite šio laiško nepaisyti."
+  "requestFooterWhy": "Šį laišką gaunate, nes {company} paprašė atnaujinti dokumentą, kurį seka jūsų vardu. Jei to nesitikėjote, galite šio laiško nepaisyti.",
+  "consentSubject": "Ar norite dokumentų priminimų iš {company}?",
+  "consentHeading": "Ar norite šių priminimų?",
+  "consentBody": "{company} naudoja Vaultara dokumentams, pavyzdžiui, leidimams, licencijoms ir sertifikatams, sekti. Jie norėtų, kad Vaultara jums parašytų prieš baigiantis jūsiškių galiojimui.",
+  "consentAnswer": "Pasirinkite taip arba ne",
+  "consentNothing": "Jei nieko nedarysite, priminimų negausite.",
+  "consentWhy": "Gavote šį laišką, nes {company} pridėjo jūsų el. pašto adresą Vaultara.",
+  "consentYes": "Taip, siųskite man priminimus",
+  "consentNo": "Ne, ačiū",
+  "consentYesTitle": "Priminimai įjungti",
+  "consentYesBody": "Vaultara jums parašys prieš baigiantis jūsų dokumentų galiojimui, {company} vardu. Kiekviename laiške yra nuoroda jiems sustabdyti.",
+  "consentNoTitle": "Priminimų nėra",
+  "consentNoBody": "Negausite {company} priminimų per Vaultara."
 }

@@ -34,5 +34,8 @@
   "monthAheadBodyCostTrips": "Le hathnuachan an mhí seo: {count}, thart ar {cost}. Turais sna 6 seachtaine atá romhainn: {trips}. Tapáil chun a fheiceáil cad atá le déanamh.",
   "monthAheadBodyTrips": "Níl aon rud le hathnuachan an mhí seo. Turais sna 6 seachtaine atá romhainn: {trips}. Tapáil chun a fheiceáil cad atá le déanamh.",
   "securityTwoStepOffTitle": "Múchadh síniú isteach dhá chéim",
-  "securityTwoStepOffBody": "Murarbh tusa a bhí ann, oscail Vaultara anois chun do chuntas a dhaingniú."
+  "securityTwoStepOffBody": "Murarbh tusa a bhí ann, oscail Vaultara anois chun do chuntas a dhaingniú.",
+  "inboxPushTitle": "Fuarthas ríomhphost curtha ar aghaidh",
+  "inboxPushBody": "{subject}: d'aimsigh Vaultara dáta éaga. Seiceáil é agus cuir an taifead leis.",
+  "inboxPushNoDate": "{subject}: oscail é chun an taifead a chur leis."
 }

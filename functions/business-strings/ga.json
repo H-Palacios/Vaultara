@@ -57,5 +57,17 @@
   "requestCurrent": "Dáta éaga reatha: {date}",
   "requestButton": "Seol nuashonrú",
   "requestValidity": "Oibríonn an nasc seo ar feadh 7 lá agus is féidir é a úsáid uair amháin.",
-  "requestFooterWhy": "Faigheann tú an ríomhphost seo mar gur iarr {company} nuashonrú ar dhoiciméad a choinníonn siad súil air duit. Mura raibh tú ag súil leis, is féidir leat neamhaird a dhéanamh den ríomhphost seo."
+  "requestFooterWhy": "Faigheann tú an ríomhphost seo mar gur iarr {company} nuashonrú ar dhoiciméad a choinníonn siad súil air duit. Mura raibh tú ag súil leis, is féidir leat neamhaird a dhéanamh den ríomhphost seo.",
+  "consentSubject": "An bhfuil meabhrúcháin doiciméad uait ó {company}?",
+  "consentHeading": "An bhfuil na meabhrúcháin seo uait?",
+  "consentBody": "Úsáideann {company} Vaultara chun súil a choinneáil ar dhoiciméid mar cheadanna, cheadúnais agus theastais. Ba mhaith leo go seolfadh Vaultara ríomhphost chugat sula rachaidh do chuid in éag.",
+  "consentAnswer": "Roghnaigh tá nó níl",
+  "consentNothing": "Mura ndéanann tú faic, ní bhfaighidh tú meabhrúcháin.",
+  "consentWhy": "Fuair tú an ríomhphost seo mar gur chuir {company} do sheoladh ríomhphoist le Vaultara.",
+  "consentYes": "Tá, seol meabhrúcháin chugam",
+  "consentNo": "Níl, go raibh maith agat",
+  "consentYesTitle": "Tá meabhrúcháin ar siúl",
+  "consentYesBody": "Seolfaidh Vaultara ríomhphost chugat sula rachaidh do dhoiciméid in éag, thar ceann {company}. Tá nasc i ngach ríomhphost chun iad a stopadh.",
+  "consentNoTitle": "Gan meabhrúcháin",
+  "consentNoBody": "Ní bhfaighidh tú meabhrúcháin ó {company} trí Vaultara."
 }

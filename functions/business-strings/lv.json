@@ -57,5 +57,17 @@
   "requestCurrent": "Pašreizējais derīguma termiņš: {date}",
   "requestButton": "Nosūtīt atjauninājumu",
   "requestValidity": "Šī saite darbojas 7 dienas, un to var izmantot vienu reizi.",
-  "requestFooterWhy": "Jūs saņemat šo e-pastu, jo {company} lūdza atjaunināt dokumentu, kam tā seko jūsu vārdā. Ja negaidījāt šo e-pastu, varat to ignorēt."
+  "requestFooterWhy": "Jūs saņemat šo e-pastu, jo {company} lūdza atjaunināt dokumentu, kam tā seko jūsu vārdā. Ja negaidījāt šo e-pastu, varat to ignorēt.",
+  "consentSubject": "Vai vēlies dokumentu atgādinājumus no {company}?",
+  "consentHeading": "Vai vēlies šos atgādinājumus?",
+  "consentBody": "{company} izmanto Vaultara, lai sekotu līdzi dokumentiem, piemēram, atļaujām, licencēm un sertifikātiem. Viņi vēlas, lai Vaultara tev nosūtītu e-pastu, pirms tavējie beidzas.",
+  "consentAnswer": "Izvēlies jā vai nē",
+  "consentNothing": "Ja neko nedarīsi, atgādinājumus nesaņemsi.",
+  "consentWhy": "Tu saņēmi šo e-pastu, jo {company} pievienoja tavu e-pasta adresi Vaultara.",
+  "consentYes": "Jā, sūtiet man atgādinājumus",
+  "consentNo": "Nē, paldies",
+  "consentYesTitle": "Atgādinājumi ir ieslēgti",
+  "consentYesBody": "Vaultara tev nosūtīs e-pastu pirms tavu dokumentu termiņa beigām {company} vārdā. Katrā e-pastā ir saite, lai tos apturētu.",
+  "consentNoTitle": "Nav atgādinājumu",
+  "consentNoBody": "Tu nesaņemsi atgādinājumus no {company} caur Vaultara."
 }

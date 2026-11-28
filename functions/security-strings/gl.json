@@ -95,5 +95,8 @@
   "noAccountBody": "Alguén pediu restablecer o contrasinal de Vaultara deste enderezo de correo, pero non hai ningunha conta de Vaultara asociada. Se fuches ti, quizais te rexistraches con outro enderezo, ou podes crear unha conta na aplicación.",
   "noAccountNotYou": "Se non fuches ti, podes ignorar este correo.",
   "previousPlanLabel": "Plan anterior",
-  "openAppButton": "Abrir Vaultara"
+  "openAppButton": "Abrir Vaultara",
+  "passkeyAddedSubject": "Engadiuse unha clave de acceso á túa conta",
+  "passkeyAddedHeading": "Clave de acceso engadida",
+  "passkeyAddedBody": "Acaba de engadirse unha clave de acceso á túa conta de Vaultara. Pódese usar para iniciar sesión sen o teu contrasinal."
 }

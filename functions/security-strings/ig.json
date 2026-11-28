@@ -95,5 +95,8 @@
   "noAccountBody": "Mmadụ rịọrọ ka a tọgharịa paswọọdụ Vaultara maka adreesị email a, mana enweghị akaụntụ Vaultara maka ya. Ọ bụrụ na ọ bụ gị, ikekwe ị debanyere aha site na adreesị email ọzọ, ma ọ bụ ị nwere ike ịmepụta akaụntụ na ngwa ahụ.",
   "noAccountNotYou": "Ọ bụrụ na ọ bụghị gị, ị nwere ike ileghara email a anya.",
   "previousPlanLabel": "Atụmatụ gara aga",
-  "openAppButton": "Mepee Vaultara"
+  "openAppButton": "Mepee Vaultara",
+  "passkeyAddedSubject": "Etinyere igodo nbanye na akaụntụ gị",
+  "passkeyAddedHeading": "Etinyela igodo nbanye",
+  "passkeyAddedBody": "Etinyere igodo nbanye na akaụntụ Vaultara gị ugbu a. Enwere ike iji ya banye na-enweghị paswọọdụ gị."
 }

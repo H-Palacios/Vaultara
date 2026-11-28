@@ -57,5 +57,17 @@
   "requestCurrent": "Skadimi aktual: {date}",
   "requestButton": "Dërgo përditësimin",
   "requestValidity": "Kjo lidhje funksionon për 7 ditë dhe mund të përdoret vetëm një herë.",
-  "requestFooterWhy": "E merrni këtë email sepse {company} kërkoi një përditësim për një dokument që ndjek për ju. Nëse nuk e prisnit, mund ta shpërfillni këtë email."
+  "requestFooterWhy": "E merrni këtë email sepse {company} kërkoi një përditësim për një dokument që ndjek për ju. Nëse nuk e prisnit, mund ta shpërfillni këtë email.",
+  "consentSubject": "Dëshiron kujtesa për dokumente nga {company}?",
+  "consentHeading": "Dëshiron këto kujtesa?",
+  "consentBody": "{company} përdor Vaultara për të ndjekur dokumente si leje, licenca dhe certifikata. Do të donin që Vaultara të të dërgonte email para se të skadojnë të tuat.",
+  "consentAnswer": "Zgjidh po ose jo",
+  "consentNothing": "Nëse nuk bën asgjë, nuk do të marrësh kujtesa.",
+  "consentWhy": "E more këtë email sepse {company} shtoi adresën tënde të email-it në Vaultara.",
+  "consentYes": "Po, më dërgoni kujtesa",
+  "consentNo": "Jo, faleminderit",
+  "consentYesTitle": "Kujtesat janë aktive",
+  "consentYesBody": "Vaultara do të të dërgojë email para se të skadojnë dokumentet e tua, në emër të {company}. Çdo email ka një lidhje për t'i ndaluar.",
+  "consentNoTitle": "Pa kujtesa",
+  "consentNoBody": "Nuk do të marrësh kujtesa nga {company} përmes Vaultara."
 }

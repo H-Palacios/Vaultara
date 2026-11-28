@@ -118,6 +118,15 @@ async function deleteUserData(uid) {
     logger.error("calendar feed cleanup failed", { message: err?.message });
     throw err;
   }
+  // Server-only data of features that keep it outside users/{uid}.
+  for (const feature of ["./inbound-address", "./staff-consent", "./passkeys"]) {
+    try {
+      await require(feature).deleteForUser(uid);
+    } catch (err) {
+      logger.error("feature cleanup failed", { feature, message: err?.message });
+      throw err;
+    }
+  }
   try {
     await db.recursiveDelete(db.collection("users").doc(uid));
   } catch (err) {
