@@ -2,9 +2,20 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["MG5PJJ6H68.com.vaultara.app"],
-        "components": [{ "/": "/verify" }]
+        "appIDs": [
+          "MG5PJJ6H68.com.vaultara.app"
+        ],
+        "components": [
+          {
+            "/": "/verify"
+          }
+        ]
       }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "MG5PJJ6H68.com.vaultara.app"
     ]
   }
 }

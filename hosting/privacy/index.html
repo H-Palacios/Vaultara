@@ -269,6 +269,7 @@
   <li>Staff who want to use their rights should contact their employer first. If they contact us, we will pass the request to the business.</li>
 </ul>
 <p><strong>Client links (Business plan):</strong> a business can share a read-only link that shows a client whether its staff's documents are up to date. The page shows only staff names, document names, expiry dates and a status, read live from the business's account; it never shows document numbers, photos, email addresses or the business owner's own records. A link works for 1, 7 or 30 days, can be stopped at any time from the app, and stops working if the account is no longer on the Business plan. Expired links are deleted automatically.</p>
+<p><strong>Staff are asked first:</strong> when a business adds a staff member's email address, Vaultara sends that person one email asking whether they want reminders, with a Yes and a No button. No reminder is emailed until they choose Yes. If they choose No, or do not answer, they get no reminders; Vaultara asks at most 3 times, a week apart. We keep their answer, the date and a scrambled copy of the email address, so the business cannot ask again after a No, and every reminder still has a link to stop them.</p>
 <p>Staff who receive reminder emails from Vaultara can contact us at <a href="mailto:privacy@vorkalis.com">privacy@vorkalis.com</a> if they have questions.</p>
 <p class="back-top"><a href="#top">Back to top</a></p>
 
@@ -301,15 +302,21 @@
     </tr>
     <tr>
       <td>Anthropic PBC</td>
-      <td>Powers the optional Ask Vaultara assistant on paid plans, suggests an icon for a new category, and reads documents that your phone could not read with certainty</td>
-      <td>The messages you send to the assistant, and the details of your records, people and trips that the assistant looks up to answer them (see <a href="#ai-assistant">section 13</a>). Nothing is sent if you do not use it. When you type a name for a new category or words into the icon search, that text only (see <a href="#icon-suggestions">section 13.1</a>). If you agree when scanning a document, the text read from the photo, with long numbers hidden (see <a href="#document-reading">section 13.2</a>).</td>
+      <td>Powers the optional Ask Vaultara assistant on paid plans, suggests an icon for a new category, reads documents that your phone could not read with certainty, and reads emails you forward to Vaultara</td>
+      <td>The messages you send to the assistant, and the details of your records, people and trips that the assistant looks up to answer them (see <a href="#ai-assistant">section 13</a>). Nothing is sent if you do not use it. When you type a name for a new category or words into the icon search, that text only (see <a href="#icon-suggestions">section 13.1</a>). If you agree when scanning a document, the text read from the photo, with long numbers hidden (see <a href="#document-reading">section 13.2</a>). If you forward an email to your Vaultara address, its subject and text, with long numbers hidden (see <a href="#forwarded-emails">section 13.3</a>).</td>
       <td>United States</td>
     </tr>
     <tr>
       <td>Namecheap, Inc. (Private Email)</td>
-      <td>Sends our emails (reminders, monthly summaries, staff reminders, security alerts and billing emails)</td>
+      <td>Sends our emails (reminders, monthly summaries, staff reminders and the question asking staff whether they want them, security alerts and billing emails)</td>
       <td>Recipient email address, name and the content of the email</td>
       <td>United States</td>
+    </tr>
+    <tr>
+      <td>Cloudflare, Inc. (Email Routing and Workers)</td>
+      <td>Receives emails you forward to your Vaultara address and passes them straight to our servers</td>
+      <td>The forwarded email while it is passed on: sender, recipient, subject, text and the names and sizes of attachments. Cloudflare does not store the email for us.</td>
+      <td>United States and Cloudflare's global network</td>
     </tr>
   </tbody>
 </table>
@@ -337,7 +344,7 @@
 
 <!-- 10 -->
 <h2 id="transfers">10. Transfers outside South Africa</h2>
-<p>Your information is stored on Google Cloud servers in the United States. If you use the Ask Vaultara assistant, your messages and the record details it looks up are also sent to Anthropic in the United States, as is the name you type for a new category, or the words you type into the icon search, so that icons can be suggested, and, if you agree, the text read from a document photo that your phone could not read with certainty.</p>
+<p>Your information is stored on Google Cloud servers in the United States. If you use the Ask Vaultara assistant, your messages and the record details it looks up are also sent to Anthropic in the United States, as is the name you type for a new category, or the words you type into the icon search, so that icons can be suggested, and, if you agree, the text read from a document photo that your phone could not read with certainty. Emails you forward to your Vaultara address pass through Cloudflare and their text is read by Anthropic, both in the United States.</p>
 <h3>Under POPIA</h3>
 <p>Section 72 of POPIA allows us to transfer personal information to another country if certain conditions are met. We rely on:</p>
 <ul>
@@ -417,6 +424,22 @@
       <td>Until you clear them with Forget learned words in Chat history, or delete your account</td>
     </tr>
     <tr>
+      <td>Forwarded emails</td>
+      <td>The subject, sender, a short excerpt and the suggested record, for 30 days, then deleted automatically. The full email is not kept. Getting a new forwarding address stops the old one straight away.</td>
+    </tr>
+    <tr>
+      <td>Staff answers to the reminder question (Business plan)</td>
+      <td>Until the business owner deletes their account</td>
+    </tr>
+    <tr>
+      <td>Passkeys</td>
+      <td>The public part of each passkey, until you remove it or delete your account. One-time sign-in challenges are deleted within minutes.</td>
+    </tr>
+    <tr>
+      <td>Your own encrypted backups</td>
+      <td>Kept in your Google Drive, not by us. Vaultara keeps the 6 newest and removes older ones. You can delete them in Google Drive at any time.</td>
+    </tr>
+    <tr>
       <td>Emails we send</td>
       <td>Delivery logs kept by Namecheap, Inc. (Private Email) under its own policy</td>
     </tr>
@@ -437,10 +460,12 @@
   <li><strong>Encryption:</strong> information is encrypted in transit (HTTPS/TLS) and at rest on Google's servers.</li>
   <li><strong>End-to-end encrypted photos (optional):</strong> photos are encrypted on your device with a key that only you hold. We cannot read them. If you lose your key, we cannot recover these photos for you.</li>
   <li><strong>Two-step sign-in:</strong> you can require a code from an authenticator app when you sign in. Backup codes let you sign in if you lose your phone; using one turns two-step sign-in off, sends you a security alert and asks you to set it up again.</li>
+  <li><strong>Passkeys (optional):</strong> you can sign in with your phone's fingerprint, face or screen lock instead of a password. The private part of a passkey never leaves your phone or password manager; we store only the public part, which cannot be used to sign in. Adding a passkey is only possible shortly after a full sign-in and sends you a security alert.</li>
+  <li><strong>Encrypted backups (optional):</strong> once a month the app can save a copy of your records to your own Google Drive, encrypted on your phone with a backup password that only you know (AES-256). We never see the password or the backup. Vaultara can only reach the files it made in your Drive, not your other files. If you forget the password, the backup cannot be opened.</li>
   <li><strong>Sign-in protection:</strong> a wrong email or password always gets the same message, so the sign-in screen does not reveal whether an account exists, and repeated wrong attempts are slowed down.</li>
   <li><strong>App lock:</strong> you can lock the app with your phone's fingerprint or face unlock.</li>
   <li><strong>Screenshot blocking:</strong> the app blocks screenshots and screen recording on sensitive screens.</li>
-  <li><strong>Sign-in alerts:</strong> we send you a security alert email when your account is signed in to on a device we have not seen before. We also send an alert when your password is changed, when two-step sign-in is turned off, when someone asks to change your email address, and when all other devices are signed out.</li>
+  <li><strong>Sign-in alerts:</strong> we send you a security alert email when your account is signed in to on a device we have not seen before. We also send an alert when your password is changed, when two-step sign-in is turned off, when someone asks to change your email address, when a passkey is added, and when all other devices are signed out.</li>
   <li><strong>Device list and remote sign-out:</strong> you can see every device signed in to your account and sign any of them out.</li>
   <li><strong>App Check:</strong> requests to our servers must come from a genuine copy of the app.</li>
   <li><strong>Strict database rules:</strong> our database and storage rules allow each person to reach only the information they are allowed to see.</li>
@@ -491,6 +516,17 @@
   <li>We do not save the text with the request and do not log it. Only the details you choose to save in the record are stored in your account.</li>
   <li>The answer only fills in the form. You check it before saving, and an expiry date is used only if it is printed in the text.</li>
   <li>If you do not agree, or have no internet connection, the app keeps what your phone read. The same deletion and training terms apply as for the assistant above.</li>
+</ul>
+<p class="back-top"><a href="#top">Back to top</a></p>
+
+<h3 id="forwarded-emails">13.3 Forwarded emails (paid plans)</h3>
+<p>On a paid plan you get a private Vaultara email address. When you forward an email about a renewal, licence or policy to it, Vaultara suggests a record for you to check.</p>
+<ul>
+  <li>Only emails forwarded from your own account email address are read, and only when the sending service confirms that they really came from it. Other emails are refused.</li>
+  <li>Cloudflare receives the email and passes it straight to our servers. Attachments are not read; only their number is noted.</li>
+  <li>Before the text is sent to Anthropic's AI model, every long number, such as ID, policy, account and card numbers, is replaced with # characters. Anthropic says what the document is and which date is the expiry date.</li>
+  <li>We keep the subject, sender, a short excerpt and the suggestion for 30 days so you can add the record, then delete them. Nothing is added to your records until you check it and save it.</li>
+  <li>You can get a new address at any time, which stops the old one straight away. The same deletion and training terms apply as for the assistant above.</li>
 </ul>
 <p class="back-top"><a href="#top">Back to top</a></p>
 
