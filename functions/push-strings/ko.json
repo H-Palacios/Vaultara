@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "이번 달 갱신할 항목: {count}개, 약 {cost}. 앞으로 6주간 여행: {trips}건. 탭하여 할 일을 확인하세요.",
   "monthAheadBodyTrips": "이번 달에는 갱신할 항목이 없습니다. 앞으로 6주간 여행: {trips}건. 탭하여 할 일을 확인하세요.",
   "securityTwoStepOffTitle": "2단계 로그인이 꺼졌습니다",
-  "securityTwoStepOffBody": "본인이 아니라면 지금 Vaultara를 열어 계정을 보호하세요.",
-  "inboxPushTitle": "전달된 이메일 도착",
-  "inboxPushBody": "{subject}: Vaultara가 만료일을 찾았습니다. 확인하고 기록을 추가하세요.",
-  "inboxPushNoDate": "{subject}: 열어서 기록을 추가하세요."
+  "securityTwoStepOffBody": "본인이 아니라면 지금 Vaultara를 열어 계정을 보호하세요."
 }

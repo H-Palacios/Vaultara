@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "በዚህ ወር የሚታደሱ፦ {count}፣ በግምት {cost}። በሚቀጥሉት 6 ሳምንታት ጉዞዎች፦ {trips}። ምን ማድረግ እንዳለብዎት ለማየት ይንኩ።",
   "monthAheadBodyTrips": "በዚህ ወር የሚታደስ ነገር የለም። በሚቀጥሉት 6 ሳምንታት ጉዞዎች፦ {trips}። ምን ማድረግ እንዳለብዎት ለማየት ይንኩ።",
   "securityTwoStepOffTitle": "ባለሁለት ደረጃ መግቢያ ጠፍቷል",
-  "securityTwoStepOffBody": "ይህ እርስዎ ካልነበሩ መለያዎን ለመጠበቅ አሁኑኑ Vaultaraን ይክፈቱ።",
-  "inboxPushTitle": "የተላለፈ ኢሜይል ደርሷል",
-  "inboxPushBody": "{subject}፦ Vaultara የሚያበቃበትን ቀን አግኝቷል። ይፈትሹት እና መዝገቡን ያክሉ።",
-  "inboxPushNoDate": "{subject}፦ መዝገቡን ለማከል ይክፈቱት።"
+  "securityTwoStepOffBody": "ይህ እርስዎ ካልነበሩ መለያዎን ለመጠበቅ አሁኑኑ Vaultaraን ይክፈቱ።"
 }

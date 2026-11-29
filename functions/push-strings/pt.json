@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Para renovar este mês: {count}, cerca de {cost}. Viagens nas próximas 6 semanas: {trips}. Toque para ver o que fazer.",
   "monthAheadBodyTrips": "Nada para renovar este mês. Viagens nas próximas 6 semanas: {trips}. Toque para ver o que fazer.",
   "securityTwoStepOffTitle": "O início de sessão em dois passos foi desativado",
-  "securityTwoStepOffBody": "Se não foi você, abra o Vaultara agora para proteger a sua conta.",
-  "inboxPushTitle": "E-mail reencaminhado recebido",
-  "inboxPushBody": "{subject}: o Vaultara encontrou uma data de validade. Verifique-a e adicione o registo.",
-  "inboxPushNoDate": "{subject}: abra-o para adicionar o registo."
+  "securityTwoStepOffBody": "Se não foi você, abra o Vaultara agora para proteger a sua conta."
 }

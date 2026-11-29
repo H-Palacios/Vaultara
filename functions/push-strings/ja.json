@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "今月更新するもの：{count} 件、約 {cost}。今後 6 週間の旅行：{trips} 件。タップしてやることを確認。",
   "monthAheadBodyTrips": "今月更新するものはありません。今後 6 週間の旅行：{trips} 件。タップしてやることを確認。",
   "securityTwoStepOffTitle": "2段階ログインがオフになりました",
-  "securityTwoStepOffBody": "心当たりがない場合は、今すぐVaultaraを開いてアカウントを保護してください。",
-  "inboxPushTitle": "転送されたメールを受信しました",
-  "inboxPushBody": "{subject}：Vaultara が有効期限を見つけました。確認して記録を追加してください。",
-  "inboxPushNoDate": "{subject}：開いて記録を追加してください。"
+  "securityTwoStepOffBody": "心当たりがない場合は、今すぐVaultaraを開いてアカウントを保護してください。"
 }

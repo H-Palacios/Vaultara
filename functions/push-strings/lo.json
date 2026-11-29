@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "ຕ້ອງຕໍ່ອາຍຸເດືອນນີ້: {count}, ປະມານ {cost}. ການເດີນທາງໃນ 6 ອາທິດຂ້າງໜ້າ: {trips}. ແຕະເພື່ອເບິ່ງວ່າຕ້ອງເຮັດຫຍັງ.",
   "monthAheadBodyTrips": "ເດືອນນີ້ບໍ່ມີຫຍັງຕ້ອງຕໍ່ອາຍຸ. ການເດີນທາງໃນ 6 ອາທິດຂ້າງໜ້າ: {trips}. ແຕະເພື່ອເບິ່ງວ່າຕ້ອງເຮັດຫຍັງ.",
   "securityTwoStepOffTitle": "ການເຂົ້າສູ່ລະບົບສອງຂັ້ນຕອນຖືກປິດແລ້ວ",
-  "securityTwoStepOffBody": "ຖ້າບໍ່ແມ່ນທ່ານ, ເປີດ Vaultara ດຽວນີ້ເພື່ອປົກປ້ອງບັນຊີຂອງທ່ານ.",
-  "inboxPushTitle": "ໄດ້ຮັບອີເມວທີ່ສົ່ງຕໍ່ແລ້ວ",
-  "inboxPushBody": "{subject}: Vaultara ພົບວັນໝົດອາຍຸ. ກວດເບິ່ງແລ້ວເພີ່ມບັນທຶກ.",
-  "inboxPushNoDate": "{subject}: ເປີດເພື່ອເພີ່ມບັນທຶກ."
+  "securityTwoStepOffBody": "ຖ້າບໍ່ແມ່ນທ່ານ, ເປີດ Vaultara ດຽວນີ້ເພື່ອປົກປ້ອງບັນຊີຂອງທ່ານ."
 }

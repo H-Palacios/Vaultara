@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Para renovar este mes: {count}, uns {cost}. Viaxes nas próximas 6 semanas: {trips}. Toca para ver que facer.",
   "monthAheadBodyTrips": "Nada que renovar este mes. Viaxes nas próximas 6 semanas: {trips}. Toca para ver que facer.",
   "securityTwoStepOffTitle": "Desactivouse o inicio de sesión en dous pasos",
-  "securityTwoStepOffBody": "Se non fuches ti, abre Vaultara agora para protexer a túa conta.",
-  "inboxPushTitle": "Recibiuse un correo reenviado",
-  "inboxPushBody": "{subject}: Vaultara atopou unha data de caducidade. Revísaa e engade o rexistro.",
-  "inboxPushNoDate": "{subject}: ábreo para engadir o rexistro."
+  "securityTwoStepOffBody": "Se non fuches ti, abre Vaultara agora para protexer a túa conta."
 }

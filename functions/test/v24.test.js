@@ -1,6 +1,6 @@
 // Run with: node functions/test/v24.test.js (no packages needed)
-// Update 24: staff are asked before reminder emails, forwarded emails,
-// and passkeys. Passkeys are checked against a real simulated
+// Update 24: staff are asked before reminder emails, and passkeys.
+// Passkeys are checked against a real simulated
 // authenticator: real P-256 keys, real signatures, real CBOR.
 const assert = require("assert");
 const crypto = require("crypto");
@@ -163,9 +163,6 @@ require(path.join(root, "mail")).createTransport = () => ({
 
 const webauthn = require(path.join(root, "webauthn"));
 const passkeys = require(path.join(root, "passkeys"))._test;
-const inbound = require(path.join(root, "inbound-email"))._test;
-const address = require(path.join(root, "inbound-address"))._test;
-const { maskNumbers, cleanEmailText } = require(path.join(root, "inbound-reader"));
 const consent = require(path.join(root, "staff-consent"))._test;
 
 const tests = [];
@@ -378,84 +375,6 @@ test("a broken or hostile CBOR value is refused, not crashed on", () => {
   let deep = Buffer.from([0x01]);
   for (let i = 0; i < 20; i++) deep = Buffer.concat([Buffer.from([0x81]), deep]);
   assert.throws(() => webauthn.readCbor(deep), /bad_cbor/);
-});
-
-// ---- Forwarded emails ----
-test("the Cloudflare signature must match the body and be fresh", () => {
-  const body = JSON.stringify({ to: "v-abc@in.vorkalis.com" });
-  const time = String(NOW);
-  const sig = inbound.sign("s3cret", time, body);
-  assert.ok(inbound.signatureOk("s3cret", time, sig, body, NOW));
-  assert.ok(!inbound.signatureOk("s3cret", time, sig, body.replace("abc", "abd"), NOW), "a changed body fails");
-  assert.ok(!inbound.signatureOk("other", time, sig, body, NOW), "another secret fails");
-  assert.ok(!inbound.signatureOk("s3cret", time, sig, body, NOW + inbound.MAX_AGE_MS + 1000), "an old request fails");
-});
-
-test("only emails the account owner forwarded, that passed the sender checks, are taken", () => {
-  assert.ok(inbound.fromOwner({ from: "Alice <ALICE@example.com>", headerFrom: "alice@example.com" }, "alice@example.com"));
-  assert.ok(!inbound.fromOwner({ from: "mallory@example.com", headerFrom: "alice@example.com" }, "alice@example.com"));
-  assert.ok(inbound.senderChecksOk("mx.cloudflare.net; spf=pass; dkim=pass; dmarc=pass"));
-  assert.ok(!inbound.senderChecksOk("mx.cloudflare.net; spf=fail; dkim=fail; dmarc=fail"));
-  assert.ok(!inbound.senderChecksOk(""));
-});
-
-test("long numbers are hidden before the text leaves, dates are kept", () => {
-  const out = maskNumbers("Passport A12345678 ID 8001015009087 card 4111 1111 1111 1111 expires 2027-03-01");
-  assert.ok(!/8001015009087|4111 1111 1111 1111/.test(out), out);
-  assert.ok(out.includes("2027-03-01"), "the date stays");
-  const { subject, text } = cleanEmailText("Fwd: Renewal", "Policy 99887766 renews 01/03/2027");
-  assert.ok(!text.includes("99887766") && text.includes("01/03/2027"), text);
-  assert.ok(subject.length > 0);
-});
-
-test("a forwarded email from the owner is read and saved for 30 days, then a push says so", async () => {
-  fake.users.set("dana", { uid: "dana", email: "dana@example.com", emailVerified: true });
-  await fake.db.collection("users").doc("dana").set({ plan: "premium", preferredLanguage: "de" });
-  await fake.db.collection("inboundAddresses").doc("a1b2c3d4e5f6a7b8c9d0e1f2").set({ uid: "dana" });
-  const pushes = [];
-  const reads = [];
-  const result = await inbound.takeEmail({
-    to: "v-a1b2c3d4e5f6a7b8c9d0e1f2@in.vorkalis.com",
-    from: "dana@example.com",
-    headerFrom: "Dana <dana@example.com>",
-    subject: "Fwd: Your licence renewal",
-    text: "Licence 1234567890 expires on 2027-05-31.",
-    authResults: "spf=pass; dkim=pass; dmarc=pass",
-    attachments: [{ name: "a.pdf", size: 1 }],
-  }, {
-    now: NOW,
-    read: async (_c, input) => {
-      reads.push(input);
-      return { name: "Driving licence", group: "vehicle", expiry: "2027-05-31" };
-    },
-    push: async (uid, m) => pushes.push({ uid, m }),
-  });
-  assert.strictEqual(result, "saved");
-  assert.ok(!reads[0].text.includes("1234567890"), "the number was hidden before reading");
-  assert.strictEqual(reads[0].locale, "de");
-  const saved = [...fake.docs.entries()].find(([k]) => k.startsWith("users/dana/inbox/"))[1];
-  assert.strictEqual(saved.status, "new");
-  assert.strictEqual(saved.attachments, 1);
-  assert.strictEqual(saved.suggestion.expiry, "2027-05-31");
-  assert.strictEqual(saved.expireAt.__ts, NOW + inbound.KEEP_MS);
-  assert.deepStrictEqual(pushes[0], { uid: "dana", m: { titleKey: "inboxPushTitle", bodyKey: "inboxPushBody", params: { subject: "Your licence renewal" }, data: { type: "inbox" } } });
-});
-
-test("emails to an unknown address, from someone else, or on the free plan are refused", async () => {
-  const base = { to: "v-a1b2c3d4e5f6a7b8c9d0e1f2@in.vorkalis.com", from: "dana@example.com", headerFrom: "dana@example.com", subject: "x", text: "y", authResults: "dmarc=pass" };
-  const never = async () => assert.fail("must not be read");
-  assert.strictEqual(await inbound.takeEmail({ ...base, to: "v-ffffffffffffffffffffffff@in.vorkalis.com" }, { now: NOW, read: never }), "unknown_address");
-  assert.strictEqual(await inbound.takeEmail({ ...base, from: "mallory@evil.example" }, { now: NOW, read: never }), "not_from_owner");
-  assert.strictEqual(await inbound.takeEmail({ ...base, authResults: "dmarc=fail" }, { now: NOW, read: never }), "failed_sender_checks");
-  await fake.db.collection("users").doc("dana").set({ plan: "free" });
-  assert.strictEqual(await inbound.takeEmail(base, { now: NOW, read: never }), "not_paid");
-});
-
-test("forwarding addresses have a fixed shape and nothing else is accepted", () => {
-  assert.strictEqual(address.tokenFrom("V-A1B2C3D4E5F6A7B8C9D0E1F2@in.vorkalis.com"), "a1b2c3d4e5f6a7b8c9d0e1f2");
-  assert.strictEqual(address.tokenFrom("v-short@in.vorkalis.com"), null);
-  assert.strictEqual(address.tokenFrom("someone@example.com"), null);
-  assert.ok(address.TOKEN_PATTERN.test(address.newToken()));
 });
 
 // ---- Staff are asked first ----

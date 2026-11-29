@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Bu oy yangilash kerak: {count}, taxminan {cost}. Keyingi 6 haftadagi safarlar: {trips}. Nima qilish kerakligini koʻrish uchun bosing.",
   "monthAheadBodyTrips": "Bu oy yangilash kerak boʻlgan narsa yoʻq. Keyingi 6 haftadagi safarlar: {trips}. Nima qilish kerakligini koʻrish uchun bosing.",
   "securityTwoStepOffTitle": "Ikki bosqichli kirish oʻchirildi",
-  "securityTwoStepOffBody": "Agar bu siz boʻlmasangiz, hisobingizni himoya qilish uchun hozir Vaultara'ni oching.",
-  "inboxPushTitle": "Yoʻnaltirilgan xat keldi",
-  "inboxPushBody": "{subject}: Vaultara muddati tugash sanasini topdi. Tekshiring va yozuvni qoʻshing.",
-  "inboxPushNoDate": "{subject}: yozuvni qoʻshish uchun oching."
+  "securityTwoStepOffBody": "Agar bu siz boʻlmasangiz, hisobingizni himoya qilish uchun hozir Vaultara'ni oching."
 }

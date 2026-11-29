@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "À renouveler ce mois-ci : {count}, environ {cost}. Voyages dans les 6 prochaines semaines : {trips}. Touchez pour voir quoi faire.",
   "monthAheadBodyTrips": "Rien à renouveler ce mois-ci. Voyages dans les 6 prochaines semaines : {trips}. Touchez pour voir quoi faire.",
   "securityTwoStepOffTitle": "La connexion en deux étapes a été désactivée",
-  "securityTwoStepOffBody": "Si ce n'était pas vous, ouvrez Vaultara maintenant pour sécuriser votre compte.",
-  "inboxPushTitle": "E-mail transféré reçu",
-  "inboxPushBody": "{subject} : Vaultara a trouvé une date d'expiration. Vérifiez-la et ajoutez l'enregistrement.",
-  "inboxPushNoDate": "{subject} : ouvrez-le pour ajouter l'enregistrement."
+  "securityTwoStepOffBody": "Si ce n'était pas vous, ouvrez Vaultara maintenant pour sécuriser votre compte."
 }

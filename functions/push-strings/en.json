@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "To renew this month: {count}, about {cost}. Trips in the next 6 weeks: {trips}. Tap to see what to do.",
   "monthAheadBodyTrips": "Nothing to renew this month. Trips in the next 6 weeks: {trips}. Tap to see what to do.",
   "securityTwoStepOffTitle": "Two-step sign-in was turned off",
-  "securityTwoStepOffBody": "If this wasn't you, open Vaultara now to secure your account.",
-  "inboxPushTitle": "Forwarded email received",
-  "inboxPushBody": "{subject}: Vaultara found an expiry date. Check it and add the record.",
-  "inboxPushNoDate": "{subject}: open it to add the record."
+  "securityTwoStepOffBody": "If this wasn't you, open Vaultara now to secure your account."
 }

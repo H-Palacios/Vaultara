@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Skal fornyast denne månaden: {count}, om lag {cost}. Reiser dei neste 6 vekene: {trips}. Trykk for å sjå kva du må gjere.",
   "monthAheadBodyTrips": "Ingenting skal fornyast denne månaden. Reiser dei neste 6 vekene: {trips}. Trykk for å sjå kva du må gjere.",
   "securityTwoStepOffTitle": "Pålogging i to steg vart slått av",
-  "securityTwoStepOffBody": "Viss dette ikkje var deg, opne Vaultara no for å sikre kontoen din.",
-  "inboxPushTitle": "Vidaresend e-post motteken",
-  "inboxPushBody": "{subject}: Vaultara fann ein utløpsdato. Sjekk han og legg til oppføringa.",
-  "inboxPushNoDate": "{subject}: opne han for å leggje til oppføringa."
+  "securityTwoStepOffBody": "Viss dette ikkje var deg, opne Vaultara no for å sikre kontoen din."
 }

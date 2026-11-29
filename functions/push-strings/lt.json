@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Atnaujinti šį mėnesį: {count}, apie {cost}. Kelionės per ateinančias 6 savaites: {trips}. Palieskite ir pažiūrėkite, ką daryti.",
   "monthAheadBodyTrips": "Šį mėnesį nieko nereikia atnaujinti. Kelionės per ateinančias 6 savaites: {trips}. Palieskite ir pažiūrėkite, ką daryti.",
   "securityTwoStepOffTitle": "Dviejų veiksmų prisijungimas išjungtas",
-  "securityTwoStepOffBody": "Jei tai buvai ne tu, atidaryk Vaultara dabar ir apsaugok paskyrą.",
-  "inboxPushTitle": "Gautas persiųstas laiškas",
-  "inboxPushBody": "{subject}: Vaultara rado galiojimo pabaigos datą. Patikrinkite ją ir pridėkite įrašą.",
-  "inboxPushNoDate": "{subject}: atidarykite, kad pridėtumėte įrašą."
+  "securityTwoStepOffBody": "Jei tai buvai ne tu, atidaryk Vaultara dabar ir apsaugok paskyrą."
 }

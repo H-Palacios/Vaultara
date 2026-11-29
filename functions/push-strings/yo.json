@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Láti sọ dọ̀tun ní oṣù yìí: {count}, nǹkan bí {cost}. Ìrìn àjò ní ọ̀sẹ̀ 6 tó ń bọ̀: {trips}. Tẹ̀ ẹ́ láti rí ohun tí o máa ṣe.",
   "monthAheadBodyTrips": "Kò sí ohun tí a máa sọ dọ̀tun ní oṣù yìí. Ìrìn àjò ní ọ̀sẹ̀ 6 tó ń bọ̀: {trips}. Tẹ̀ ẹ́ láti rí ohun tí o máa ṣe.",
   "securityTwoStepOffTitle": "A ti pa ìwọlé onígbésẹ̀-méjì",
-  "securityTwoStepOffBody": "Tí kì í bá ṣe ìwọ, ṣí Vaultara báyìí láti dáàbò bo àkáǹtì rẹ.",
-  "inboxPushTitle": "Ìmẹ́èlì tí a dárí ti dé",
-  "inboxPushBody": "{subject}: Vaultara ti rí ọjọ́ ìparí. Ṣàyẹ̀wò rẹ̀ kí o sì ṣafikun ìgbasilẹ̀ náà.",
-  "inboxPushNoDate": "{subject}: ṣí i láti ṣafikun ìgbasilẹ̀ náà."
+  "securityTwoStepOffBody": "Tí kì í bá ṣe ìwọ, ṣí Vaultara báyìí láti dáàbò bo àkáǹtì rẹ."
 }

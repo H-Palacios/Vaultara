@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Att förnya den här månaden: {count}, cirka {cost}. Resor de kommande 6 veckorna: {trips}. Tryck för att se vad du ska göra.",
   "monthAheadBodyTrips": "Inget att förnya den här månaden. Resor de kommande 6 veckorna: {trips}. Tryck för att se vad du ska göra.",
   "securityTwoStepOffTitle": "Inloggning i två steg har stängts av",
-  "securityTwoStepOffBody": "Om det inte var du, öppna Vaultara nu och skydda ditt konto.",
-  "inboxPushTitle": "Vidarebefordrat mejl mottaget",
-  "inboxPushBody": "{subject}: Vaultara hittade ett utgångsdatum. Kontrollera det och lägg till posten.",
-  "inboxPushNoDate": "{subject}: öppna det för att lägga till posten."
+  "securityTwoStepOffBody": "Om det inte var du, öppna Vaultara nu och skydda ditt konto."
 }

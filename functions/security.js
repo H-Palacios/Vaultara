@@ -119,7 +119,7 @@ async function deleteUserData(uid) {
     throw err;
   }
   // Server-only data of features that keep it outside users/{uid}.
-  for (const feature of ["./inbound-address", "./staff-consent", "./passkeys"]) {
+  for (const feature of ["./staff-consent", "./passkeys"]) {
     try {
       await require(feature).deleteForUser(uid);
     } catch (err) {

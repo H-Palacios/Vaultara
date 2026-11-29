@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Diesen Monat zu erneuern: {count}, etwa {cost}. Reisen in den nächsten 6 Wochen: {trips}. Tippe, um zu sehen, was zu tun ist.",
   "monthAheadBodyTrips": "Diesen Monat ist nichts zu erneuern. Reisen in den nächsten 6 Wochen: {trips}. Tippe, um zu sehen, was zu tun ist.",
   "securityTwoStepOffTitle": "Die Anmeldung in zwei Schritten wurde deaktiviert",
-  "securityTwoStepOffBody": "Wenn du das nicht warst, öffne jetzt Vaultara, um dein Konto zu schützen.",
-  "inboxPushTitle": "Weitergeleitete E-Mail erhalten",
-  "inboxPushBody": "{subject}: Vaultara hat ein Ablaufdatum gefunden. Prüfe es und füge den Eintrag hinzu.",
-  "inboxPushNoDate": "{subject}: Öffne sie, um den Eintrag hinzuzufügen."
+  "securityTwoStepOffBody": "Wenn du das nicht warst, öffne jetzt Vaultara, um dein Konto zu schützen."
 }

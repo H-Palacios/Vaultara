@@ -732,18 +732,6 @@ service cloud.firestore {
         allow write: if false;
       }
 
-      // Emails the user forwarded to Vaultara, with a suggested record.
-      // Only the server adds them (inbound-email.js). The user can only mark
-      // one as added or dismissed, or delete it.
-      match /inbox/{itemId} {
-        allow read: if isOwner(uid);
-        allow create: if false;
-        allow update: if isVerifiedOwner(uid)
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
-          && request.resource.data.status in ['added', 'dismissed'];
-        allow delete: if isOwner(uid);
-      }
-
       match /people/{personId} {
         allow read: if isOwner(uid);
         allow delete: if isVerifiedOwner(uid);

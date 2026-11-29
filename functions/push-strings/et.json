@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Sel kuul uuendada: {count}, umbes {cost}. Reisid järgmise 6 nädala jooksul: {trips}. Puuduta, et näha, mida teha.",
   "monthAheadBodyTrips": "Sel kuul pole midagi uuendada. Reisid järgmise 6 nädala jooksul: {trips}. Puuduta, et näha, mida teha.",
   "securityTwoStepOffTitle": "Kaheastmeline sisselogimine lülitati välja",
-  "securityTwoStepOffBody": "Kui see polnud sina, ava kohe Vaultara ja kaitse oma kontot.",
-  "inboxPushTitle": "Edastatud e-kiri saabus",
-  "inboxPushBody": "{subject}: Vaultara leidis aegumiskuupäeva. Kontrolli seda ja lisa kirje.",
-  "inboxPushNoDate": "{subject}: ava see, et kirje lisada."
+  "securityTwoStepOffBody": "Kui see polnud sina, ava kohe Vaultara ja kaitse oma kontot."
 }

@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Ire-renew ngayong buwan: {count}, mga {cost}. Mga biyahe sa susunod na 6 na linggo: {trips}. I-tap para makita ang gagawin.",
   "monthAheadBodyTrips": "Walang ire-renew ngayong buwan. Mga biyahe sa susunod na 6 na linggo: {trips}. I-tap para makita ang gagawin.",
   "securityTwoStepOffTitle": "Na-off ang two-step sign-in",
-  "securityTwoStepOffBody": "Kung hindi ikaw ito, buksan ang Vaultara ngayon para protektahan ang iyong account.",
-  "inboxPushTitle": "Natanggap ang ipinasang email",
-  "inboxPushBody": "{subject}: May nakitang petsa ng pag-expire ang Vaultara. Suriin ito at idagdag ang rekord.",
-  "inboxPushNoDate": "{subject}: buksan ito para idagdag ang rekord."
+  "securityTwoStepOffBody": "Kung hindi ikaw ito, buksan ang Vaultara ngayon para protektahan ang iyong account."
 }

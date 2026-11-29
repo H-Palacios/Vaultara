@@ -34,8 +34,5 @@
   "monthAheadBodyCostTrips": "Za obnovu ovog meseca: {count}, oko {cost}. Putovanja u narednih 6 nedelja: {trips}. Dodirnite da vidite šta treba uraditi.",
   "monthAheadBodyTrips": "Ovog meseca nema ništa za obnovu. Putovanja u narednih 6 nedelja: {trips}. Dodirnite da vidite šta treba uraditi.",
   "securityTwoStepOffTitle": "Prijava u dva koraka je isključena",
-  "securityTwoStepOffBody": "Ako to niste bili vi, odmah otvorite Vaultara i zaštitite nalog.",
-  "inboxPushTitle": "Primljen prosleđeni imejl",
-  "inboxPushBody": "{subject}: Vaultara je pronašla datum isteka. Proverite ga i dodajte zapis.",
-  "inboxPushNoDate": "{subject}: otvorite ga da dodate zapis."
+  "securityTwoStepOffBody": "Ako to niste bili vi, odmah otvorite Vaultara i zaštitite nalog."
 }
