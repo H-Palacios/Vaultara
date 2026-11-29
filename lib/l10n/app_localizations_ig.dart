@@ -10940,46 +10940,6 @@ class AppLocalizationsIg extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara na-ebu ụzọ zitere ha email ịjụ ma ha chọrọ ncheta. Ọ dịghị ihe ọzọ a na-eziga ruo mgbe ha kwere.';
 
   @override
-  String get inboxTitle => 'Email ezigagara';
-
-  @override
-  String get inboxTileSubtitle => 'Zigaga email mmeghari ọhụrụ, Vaultara ga-achọta ụbọchị ngwụcha';
-
-  @override
-  String get inboxAddressTitle => 'Adreesị nzigaga gị';
-
-  @override
-  String get inboxAddressBody => 'Zigaga email gbasara mmeghari ọhụrụ, ikike ma ọ bụ iwu mkpuchi na adreesị a. Vaultara na-agụ ha ma tụọ aro ndekọ ị ga-elele.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Naanị email ezigagara site na $email ka a na-agụ.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Nweta adreesị ọhụrụ';
-
-  @override
-  String get inboxNewAddressBody => 'Adreesị gị ugbu a ga-akwụsị ọrụ ozugbo. Jiri nke a ma ọ bụrụ na onye ọzọ ma ya.';
-
-  @override
-  String get inboxEmpty => 'Ọ dịghị ihe ebe a ugbu a. Email ezigagara na-anọ ebe a ụbọchị 30.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Ngwụcha $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Achọtaghị ụbọchị ngwụcha';
-
-  @override
-  String get inboxAttachmentsNotRead => 'A naghị agụ mgbakwunye, naanị ederede email ahụ.';
-
-  @override
-  String get inboxError => 'Enweghị ike ibunye email ezigagara. Nwaa ọzọ ma emechaa.';
-
-  @override
   String get backupTitle => 'Ndabere';
 
   @override

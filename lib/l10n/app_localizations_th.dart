@@ -10916,46 +10916,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara จะส่งอีเมลถามก่อนว่าต้องการการแจ้งเตือนหรือไม่ จะไม่ส่งอะไรอื่นจนกว่าจะตอบตกลง';
 
   @override
-  String get inboxTitle => 'อีเมลที่ส่งต่อ';
-
-  @override
-  String get inboxTileSubtitle => 'ส่งต่ออีเมลการต่ออายุ แล้ว Vaultara จะหาวันหมดอายุให้';
-
-  @override
-  String get inboxAddressTitle => 'ที่อยู่สำหรับส่งต่อของคุณ';
-
-  @override
-  String get inboxAddressBody => 'ส่งต่ออีเมลเกี่ยวกับการต่ออายุ ใบอนุญาต หรือกรมธรรม์มาที่อยู่นี้ Vaultara จะอ่านและเสนอรายการให้คุณตรวจสอบ';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'อ่านเฉพาะอีเมลที่ส่งต่อมาจาก $email';
-  }
-
-  @override
-  String get inboxNewAddress => 'รับที่อยู่ใหม่';
-
-  @override
-  String get inboxNewAddressBody => 'ที่อยู่ปัจจุบันจะใช้ไม่ได้ทันที ใช้ตัวเลือกนี้หากมีคนอื่นรู้ที่อยู่นี้';
-
-  @override
-  String get inboxEmpty => 'ยังไม่มีอะไรที่นี่ อีเมลที่ส่งต่อจะอยู่ที่นี่ 30 วัน';
-
-  @override
-  String inboxExpires(String date) {
-    return 'หมดอายุ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'ไม่พบวันหมดอายุ';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ไม่อ่านไฟล์แนบ อ่านเฉพาะข้อความในอีเมล';
-
-  @override
-  String get inboxError => 'โหลดอีเมลที่ส่งต่อไม่ได้ ลองใหม่ภายหลัง';
-
-  @override
   String get backupTitle => 'สำรองข้อมูล';
 
   @override

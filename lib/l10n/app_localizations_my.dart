@@ -10926,46 +10926,6 @@ class AppLocalizationsMy extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara သည် သတိပေးချက်များ လိုချင်သလားဟု ဦးစွာ အီးမေးလ်ဖြင့် မေးသည်။ သူတို့ သဘောတူသည်အထိ အခြားဘာမျှ မပို့ပါ။';
 
   @override
-  String get inboxTitle => 'ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များ';
-
-  @override
-  String get inboxTileSubtitle => 'သက်တမ်းတိုးအီးမေးလ်ကို ထပ်ဆင့်ပို့ပါ၊ Vaultara က သက်တမ်းကုန်ရက်ကို ရှာပေးမည်';
-
-  @override
-  String get inboxAddressTitle => 'သင်၏ ထပ်ဆင့်ပို့ရန် လိပ်စာ';
-
-  @override
-  String get inboxAddressBody => 'သက်တမ်းတိုးခြင်း၊ လိုင်စင် သို့မဟုတ် အာမခံများအကြောင်း အီးမေးလ်များကို ဤလိပ်စာသို့ ထပ်ဆင့်ပို့ပါ။ Vaultara က ဖတ်ပြီး သင်စစ်ဆေးရန် မှတ်တမ်းတစ်ခု အကြံပြုသည်။';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email မှ ထပ်ဆင့်ပို့သော အီးမေးလ်များကိုသာ ဖတ်သည်။';
-  }
-
-  @override
-  String get inboxNewAddress => 'လိပ်စာအသစ် ရယူရန်';
-
-  @override
-  String get inboxNewAddressBody => 'သင်၏ လက်ရှိလိပ်စာသည် ချက်ချင်း အလုပ်မလုပ်တော့ပါ။ အခြားသူ သိနေပါက ဤအရာကို သုံးပါ။';
-
-  @override
-  String get inboxEmpty => 'ဤနေရာတွင် မရှိသေးပါ။ ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များ ဤနေရာတွင် ရက် 30 ကြာ ရှိနေမည်။';
-
-  @override
-  String inboxExpires(String date) {
-    return 'သက်တမ်းကုန် $date';
-  }
-
-  @override
-  String get inboxNoDate => 'သက်တမ်းကုန်ရက် မတွေ့ပါ';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ပူးတွဲဖိုင်များကို မဖတ်ပါ၊ အီးမေးလ်စာသားကိုသာ ဖတ်သည်။';
-
-  @override
-  String get inboxError => 'ထပ်ဆင့်ပို့ထားသော အီးမေးလ်များကို ဖွင့်မရပါ။ နောက်မှ ထပ်ကြိုးစားပါ။';
-
-  @override
   String get backupTitle => 'အရန်ကူးယူမှု';
 
   @override

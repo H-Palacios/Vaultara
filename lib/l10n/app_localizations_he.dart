@@ -11056,46 +11056,6 @@ class AppLocalizationsHe extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara שולחת להם קודם מייל ושואלת אם הם רוצים תזכורות. שום דבר אחר לא נשלח עד שהם מסכימים.';
 
   @override
-  String get inboxTitle => 'מיילים שהועברו';
-
-  @override
-  String get inboxTileSubtitle => 'העבירו מייל חידוש ו-Vaultara תמצא את תאריך התפוגה';
-
-  @override
-  String get inboxAddressTitle => 'כתובת ההעברה שלך';
-
-  @override
-  String get inboxAddressBody => 'העבירו לכתובת הזו מיילים על חידושים, רישיונות או פוליסות. Vaultara קוראת אותם ומציעה רשומה שתבדקו.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'נקראים רק מיילים שהועברו מ-$email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'קבלת כתובת חדשה';
-
-  @override
-  String get inboxNewAddressBody => 'הכתובת הנוכחית תפסיק לעבוד מיד. השתמשו בזה אם מישהו אחר מכיר אותה.';
-
-  @override
-  String get inboxEmpty => 'אין כאן עדיין כלום. מיילים שהועברו נשמרים כאן 30 יום.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'פג תוקף ב-$date';
-  }
-
-  @override
-  String get inboxNoDate => 'לא נמצא תאריך תפוגה';
-
-  @override
-  String get inboxAttachmentsNotRead => 'קבצים מצורפים לא נקראים, רק טקסט המייל.';
-
-  @override
-  String get inboxError => 'לא ניתן היה לטעון את המיילים שהועברו. נסו שוב מאוחר יותר.';
-
-  @override
   String get backupTitle => 'גיבוי';
 
   @override

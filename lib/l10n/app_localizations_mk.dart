@@ -10991,46 +10991,6 @@ class AppLocalizationsMk extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara прво ги прашува по е-пошта дали сакаат потсетници. Ништо друго не се праќа додека не се согласат.';
 
   @override
-  String get inboxTitle => 'Препратени е-пораки';
-
-  @override
-  String get inboxTileSubtitle => 'Препратете е-порака за обновување и Vaultara ќе го најде датумот на истек';
-
-  @override
-  String get inboxAddressTitle => 'Вашата адреса за препраќање';
-
-  @override
-  String get inboxAddressBody => 'Препраќајте на оваа адреса е-пораки за обновувања, лиценци или полиси. Vaultara ги чита и предлага запис што ќе го проверите.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Се читаат само е-пораки препратени од $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Земи нова адреса';
-
-  @override
-  String get inboxNewAddressBody => 'Тековната адреса веднаш престанува да работи. Користете го ова ако некој друг ја знае.';
-
-  @override
-  String get inboxEmpty => 'Тука сè уште нема ништо. Препратените пораки остануваат тука 30 дена.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Истекува на $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Не е најден датум на истек';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Прилозите не се читаат, само текстот на пораката.';
-
-  @override
-  String get inboxError => 'Препратените пораки не можеа да се вчитаат. Обидете се подоцна.';
-
-  @override
   String get backupTitle => 'Резервна копија';
 
   @override

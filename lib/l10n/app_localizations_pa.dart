@@ -10992,46 +10992,6 @@ class AppLocalizationsPa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਈਮੇਲ ਕਰਕੇ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕੀ ਉਹ ਰਿਮਾਈਂਡਰ ਚਾਹੁੰਦੇ ਹਨ। ਹਾਂ ਕਹਿਣ ਤੱਕ ਹੋਰ ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।';
 
   @override
-  String get inboxTitle => 'ਫਾਰਵਰਡ ਕੀਤੀਆਂ ਈਮੇਲਾਂ';
-
-  @override
-  String get inboxTileSubtitle => 'ਨਵੀਨੀਕਰਨ ਦੀ ਈਮੇਲ ਫਾਰਵਰਡ ਕਰੋ ਅਤੇ Vaultara ਮਿਆਦ ਖ਼ਤਮ ਹੋਣ ਦੀ ਮਿਤੀ ਲੱਭ ਲਵੇਗਾ';
-
-  @override
-  String get inboxAddressTitle => 'ਤੁਹਾਡਾ ਫਾਰਵਰਡਿੰਗ ਪਤਾ';
-
-  @override
-  String get inboxAddressBody => 'ਨਵੀਨੀਕਰਨ, ਲਾਇਸੰਸ ਜਾਂ ਪਾਲਿਸੀਆਂ ਬਾਰੇ ਈਮੇਲਾਂ ਇਸ ਪਤੇ \'ਤੇ ਫਾਰਵਰਡ ਕਰੋ। Vaultara ਉਨ੍ਹਾਂ ਨੂੰ ਪੜ੍ਹ ਕੇ ਜਾਂਚਣ ਲਈ ਇੱਕ ਰਿਕਾਰਡ ਸੁਝਾਉਂਦਾ ਹੈ।';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'ਸਿਰਫ਼ $email ਤੋਂ ਫਾਰਵਰਡ ਕੀਤੀਆਂ ਈਮੇਲਾਂ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।';
-  }
-
-  @override
-  String get inboxNewAddress => 'ਨਵਾਂ ਪਤਾ ਲਓ';
-
-  @override
-  String get inboxNewAddressBody => 'ਤੁਹਾਡਾ ਮੌਜੂਦਾ ਪਤਾ ਤੁਰੰਤ ਕੰਮ ਕਰਨਾ ਬੰਦ ਕਰ ਦੇਵੇਗਾ। ਜੇ ਕੋਈ ਹੋਰ ਇਸ ਨੂੰ ਜਾਣਦਾ ਹੈ ਤਾਂ ਇਹ ਵਰਤੋ।';
-
-  @override
-  String get inboxEmpty => 'ਇੱਥੇ ਅਜੇ ਕੁਝ ਨਹੀਂ। ਫਾਰਵਰਡ ਕੀਤੀਆਂ ਈਮੇਲਾਂ ਇੱਥੇ 30 ਦਿਨ ਰਹਿੰਦੀਆਂ ਹਨ।';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ਮਿਆਦ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'ਮਿਆਦ ਖ਼ਤਮ ਹੋਣ ਦੀ ਮਿਤੀ ਨਹੀਂ ਮਿਲੀ';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ਅਟੈਚਮੈਂਟ ਨਹੀਂ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ, ਸਿਰਫ਼ ਈਮੇਲ ਦਾ ਟੈਕਸਟ।';
-
-  @override
-  String get inboxError => 'ਫਾਰਵਰਡ ਕੀਤੀਆਂ ਈਮੇਲਾਂ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀਆਂ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।';
-
-  @override
   String get backupTitle => 'ਬੈਕਅੱਪ';
 
   @override

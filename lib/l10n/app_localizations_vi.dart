@@ -10928,46 +10928,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara gửi email hỏi họ trước xem có muốn nhận lời nhắc không. Không gửi gì khác cho đến khi họ đồng ý.';
 
   @override
-  String get inboxTitle => 'Email đã chuyển tiếp';
-
-  @override
-  String get inboxTileSubtitle => 'Chuyển tiếp email gia hạn và Vaultara sẽ tìm ngày hết hạn';
-
-  @override
-  String get inboxAddressTitle => 'Địa chỉ chuyển tiếp của bạn';
-
-  @override
-  String get inboxAddressBody => 'Chuyển tiếp email về gia hạn, giấy phép hoặc hợp đồng bảo hiểm tới địa chỉ này. Vaultara đọc chúng và đề xuất một bản ghi để bạn kiểm tra.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Chỉ email được chuyển tiếp từ $email mới được đọc.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Lấy địa chỉ mới';
-
-  @override
-  String get inboxNewAddressBody => 'Địa chỉ hiện tại sẽ ngừng hoạt động ngay. Dùng mục này nếu người khác biết địa chỉ đó.';
-
-  @override
-  String get inboxEmpty => 'Chưa có gì ở đây. Email đã chuyển tiếp được giữ ở đây 30 ngày.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Hết hạn $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Không tìm thấy ngày hết hạn';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Tệp đính kèm không được đọc, chỉ đọc nội dung email.';
-
-  @override
-  String get inboxError => 'Không tải được email đã chuyển tiếp. Hãy thử lại sau.';
-
-  @override
   String get backupTitle => 'Sao lưu';
 
   @override

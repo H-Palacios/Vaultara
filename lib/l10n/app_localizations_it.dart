@@ -11004,46 +11004,6 @@ class AppLocalizationsIt extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara gli scrive prima per chiedere se vuole promemoria. Non viene inviato altro finché non dice di sì.';
 
   @override
-  String get inboxTitle => 'E-mail inoltrate';
-
-  @override
-  String get inboxTileSubtitle => 'Inoltra un\'e-mail di rinnovo e Vaultara trova la data di scadenza';
-
-  @override
-  String get inboxAddressTitle => 'Il tuo indirizzo di inoltro';
-
-  @override
-  String get inboxAddressBody => 'Inoltra a questo indirizzo le e-mail su rinnovi, licenze o polizze. Vaultara le legge e ti propone un record da controllare.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Vengono lette solo le e-mail inoltrate da $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Ottieni un nuovo indirizzo';
-
-  @override
-  String get inboxNewAddressBody => 'L\'indirizzo attuale smette subito di funzionare. Usalo se qualcun altro lo conosce.';
-
-  @override
-  String get inboxEmpty => 'Ancora niente. Le e-mail inoltrate restano qui per 30 giorni.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Scade il $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nessuna data di scadenza trovata';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Gli allegati non vengono letti, solo il testo dell\'e-mail.';
-
-  @override
-  String get inboxError => 'Impossibile caricare le e-mail inoltrate. Riprova più tardi.';
-
-  @override
   String get backupTitle => 'Backup';
 
   @override

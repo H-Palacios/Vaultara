@@ -10997,46 +10997,6 @@ class AppLocalizationsEl extends AppLocalizations {
   String get staffEmailAskFirst => 'Το Vaultara ρωτά πρώτα με email αν θέλουν υπενθυμίσεις. Δεν στέλνεται τίποτα άλλο μέχρι να πουν ναι.';
 
   @override
-  String get inboxTitle => 'Email που προωθήθηκαν';
-
-  @override
-  String get inboxTileSubtitle => 'Προωθήστε ένα email ανανέωσης και το Vaultara βρίσκει την ημερομηνία λήξης';
-
-  @override
-  String get inboxAddressTitle => 'Η διεύθυνση προώθησής σας';
-
-  @override
-  String get inboxAddressBody => 'Προωθήστε σε αυτή τη διεύθυνση email για ανανεώσεις, άδειες ή συμβόλαια. Το Vaultara τα διαβάζει και προτείνει μια εγγραφή για έλεγχο.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Διαβάζονται μόνο email που προωθήθηκαν από $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Νέα διεύθυνση';
-
-  @override
-  String get inboxNewAddressBody => 'Η τρέχουσα διεύθυνση σταματά αμέσως να λειτουργεί. Χρησιμοποιήστε το αν την ξέρει κάποιος άλλος.';
-
-  @override
-  String get inboxEmpty => 'Δεν υπάρχει τίποτα ακόμα. Τα προωθημένα email μένουν εδώ 30 ημέρες.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Λήγει $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Δεν βρέθηκε ημερομηνία λήξης';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Τα συνημμένα δεν διαβάζονται, μόνο το κείμενο του email.';
-
-  @override
-  String get inboxError => 'Δεν ήταν δυνατή η φόρτωση των προωθημένων email. Δοκιμάστε αργότερα.';
-
-  @override
   String get backupTitle => 'Αντίγραφο ασφαλείας';
 
   @override

@@ -10997,46 +10997,6 @@ class AppLocalizationsNl extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara mailt ze eerst om te vragen of ze herinneringen willen. Er wordt niets anders gestuurd tot ze ja zeggen.';
 
   @override
-  String get inboxTitle => 'Doorgestuurde e-mails';
-
-  @override
-  String get inboxTileSubtitle => 'Stuur een verlengingsmail door en Vaultara vindt de vervaldatum';
-
-  @override
-  String get inboxAddressTitle => 'Je doorstuuradres';
-
-  @override
-  String get inboxAddressBody => 'Stuur e-mails over verlengingen, vergunningen of polissen door naar dit adres. Vaultara leest ze en stelt een record voor dat je controleert.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Alleen e-mails doorgestuurd vanaf $email worden gelezen.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Nieuw adres nemen';
-
-  @override
-  String get inboxNewAddressBody => 'Je huidige adres werkt meteen niet meer. Gebruik dit als iemand anders het kent.';
-
-  @override
-  String get inboxEmpty => 'Nog niets hier. Doorgestuurde e-mails blijven hier 30 dagen.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Verloopt $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Geen vervaldatum gevonden';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Bijlagen worden niet gelezen, alleen de tekst van de e-mail.';
-
-  @override
-  String get inboxError => 'Je doorgestuurde e-mails konden niet worden geladen. Probeer het later opnieuw.';
-
-  @override
   String get backupTitle => 'Back-up';
 
   @override

@@ -10992,46 +10992,6 @@ class AppLocalizationsHy extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara-ն նախ նամակով հարցնում է՝ արդյոք նրանք հիշեցումներ են ուզում։ Ուրիշ ոչինչ չի ուղարկվում, մինչև նրանք չհամաձայնեն։';
 
   @override
-  String get inboxTitle => 'Վերահասցեավորված նամակներ';
-
-  @override
-  String get inboxTileSubtitle => 'Վերահասցեավորեք թարմացման նամակը, և Vaultara-ն կգտնի ժամկետի ավարտը';
-
-  @override
-  String get inboxAddressTitle => 'Ձեր վերահասցեավորման հասցեն';
-
-  @override
-  String get inboxAddressBody => 'Այս հասցեին վերահասցեավորեք թարմացումների, լիցենզիաների կամ պոլիսների մասին նամակներ։ Vaultara-ն կարդում է դրանք և առաջարկում գրառում՝ ստուգելու համար։';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Կարդացվում են միայն $email-ից վերահասցեավորված նամակները։';
-  }
-
-  @override
-  String get inboxNewAddress => 'Ստանալ նոր հասցե';
-
-  @override
-  String get inboxNewAddressBody => 'Ներկայիս հասցեն անմիջապես կդադարի աշխատել։ Օգտագործեք սա, եթե այն ուրիշ մեկը գիտի։';
-
-  @override
-  String get inboxEmpty => 'Այստեղ դեռ ոչինչ չկա։ Վերահասցեավորված նամակները մնում են այստեղ 30 օր։';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Ավարտվում է $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Ժամկետի ավարտ չի գտնվել';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Կցորդները չեն կարդացվում, միայն նամակի տեքստը։';
-
-  @override
-  String get inboxError => 'Չհաջողվեց բեռնել վերահասցեավորված նամակները։ Փորձեք ավելի ուշ։';
-
-  @override
   String get backupTitle => 'Պահուստային պատճեն';
 
   @override

@@ -10991,46 +10991,6 @@ class AppLocalizationsSi extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara මුලින්ම ඔවුන්ට ඊමේල් කර සිහිකැඳවීම් අවශ්‍යදැයි අසයි. ඔවුන් එකඟ වන තුරු වෙන කිසිවක් යවන්නේ නැත.';
 
   @override
-  String get inboxTitle => 'ඉදිරියට යැවූ ඊමේල්';
-
-  @override
-  String get inboxTileSubtitle => 'අලුත් කිරීමේ ඊමේල් එකක් ඉදිරියට යවන්න, Vaultara කල් ඉකුත් වන දිනය සොයා ගනී';
-
-  @override
-  String get inboxAddressTitle => 'ඔබේ ඉදිරියට යැවීමේ ලිපිනය';
-
-  @override
-  String get inboxAddressBody => 'අලුත් කිරීම්, බලපත්‍ර හෝ ප්‍රතිපත්ති ගැන ඊමේල් මෙම ලිපිනයට ඉදිරියට යවන්න. Vaultara ඒවා කියවා පරීක්ෂා කිරීමට වාර්තාවක් යෝජනා කරයි.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email වෙතින් ඉදිරියට යැවූ ඊමේල් පමණක් කියවනු ලැබේ.';
-  }
-
-  @override
-  String get inboxNewAddress => 'නව ලිපිනයක් ගන්න';
-
-  @override
-  String get inboxNewAddressBody => 'ඔබේ වත්මන් ලිපිනය වහාම ක්‍රියා කිරීම නවතී. වෙනත් කෙනෙකු එය දන්නේ නම් මෙය භාවිත කරන්න.';
-
-  @override
-  String get inboxEmpty => 'මෙහි තවම කිසිවක් නැත. ඉදිරියට යැවූ ඊමේල් දින 30ක් මෙහි තිබේ.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'කල් ඉකුත් වන්නේ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'කල් ඉකුත් වන දිනයක් හමු නොවීය';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ඇමුණුම් කියවන්නේ නැත, ඊමේල් පෙළ පමණි.';
-
-  @override
-  String get inboxError => 'ඉදිරියට යැවූ ඊමේල් පූරණය කළ නොහැකි විය. පසුව නැවත උත්සාහ කරන්න.';
-
-  @override
   String get backupTitle => 'උපස්ථය';
 
   @override

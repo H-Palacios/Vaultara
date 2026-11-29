@@ -10991,46 +10991,6 @@ class AppLocalizationsAz extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara əvvəlcə e-poçtla onlardan xatırlatma istəyib-istəmədiklərini soruşur. Razı olana qədər başqa heç nə göndərilmir.';
 
   @override
-  String get inboxTitle => 'Yönləndirilmiş e-poçtlar';
-
-  @override
-  String get inboxTileSubtitle => 'Yeniləmə e-poçtunu yönləndir, Vaultara bitmə tarixini tapsın';
-
-  @override
-  String get inboxAddressTitle => 'Yönləndirmə ünvanın';
-
-  @override
-  String get inboxAddressBody => 'Yeniləmə, lisenziya və ya sığorta haqqında e-poçtları bu ünvana yönləndir. Vaultara onları oxuyur və yoxlamağın üçün sənəd təklif edir.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Yalnız $email ünvanından yönləndirilən e-poçtlar oxunur.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Yeni ünvan al';
-
-  @override
-  String get inboxNewAddressBody => 'Hazırkı ünvanın dərhal işləməyi dayandırır. Başqası onu bilirsə bundan istifadə et.';
-
-  @override
-  String get inboxEmpty => 'Burada hələ heç nə yoxdur. Yönləndirilmiş e-poçtlar burada 30 gün qalır.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Bitir: $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Bitmə tarixi tapılmadı';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Qoşmalar oxunmur, yalnız e-poçtun mətni.';
-
-  @override
-  String get inboxError => 'Yönləndirilmiş e-poçtlar yüklənmədi. Sonra yenidən cəhd et.';
-
-  @override
   String get backupTitle => 'Ehtiyat nüsxə';
 
   @override

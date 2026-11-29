@@ -10992,46 +10992,6 @@ class AppLocalizationsHa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara tana fara aika musu imel tana tambaya ko suna son tunatarwa. Ba a aika wani abu har sai sun amince.';
 
   @override
-  String get inboxTitle => 'Imel da aka tura';
-
-  @override
-  String get inboxTileSubtitle => 'Tura imel na sabuntawa kuma Vaultara za ta nemo ranar ƙarewa';
-
-  @override
-  String get inboxAddressTitle => 'Adireshin turawarka';
-
-  @override
-  String get inboxAddressBody => 'Tura imel game da sabuntawa, lasisi ko tsare-tsaren inshora zuwa wannan adireshin. Vaultara tana karanta su kuma tana ba da shawarar rikodi da za ka duba.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Imel da aka tura daga $email kaɗai ake karantawa.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Samu sabon adireshi';
-
-  @override
-  String get inboxNewAddressBody => 'Adireshinka na yanzu zai daina aiki nan take. Yi amfani da wannan idan wani ya san shi.';
-
-  @override
-  String get inboxEmpty => 'Babu komai a nan tukuna. Imel da aka tura suna zama a nan kwana 30.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Ƙarewa $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Ba a sami ranar ƙarewa ba';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Ba a karanta haɗe-haɗe, rubutun imel kaɗai.';
-
-  @override
-  String get inboxError => 'Ba a iya loda imel da aka tura ba. Sake gwadawa daga baya.';
-
-  @override
   String get backupTitle => 'Ajiyar kwafi';
 
   @override

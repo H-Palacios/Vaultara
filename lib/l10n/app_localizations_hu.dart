@@ -10992,46 +10992,6 @@ class AppLocalizationsHu extends AppLocalizations {
   String get staffEmailAskFirst => 'A Vaultara először e-mailben megkérdezi, kér-e emlékeztetőket. Amíg igent nem mond, semmi más nem megy ki.';
 
   @override
-  String get inboxTitle => 'Továbbított e-mailek';
-
-  @override
-  String get inboxTileSubtitle => 'Továbbíts egy megújítási e-mailt, és a Vaultara megtalálja a lejárati dátumot';
-
-  @override
-  String get inboxAddressTitle => 'A továbbítási címed';
-
-  @override
-  String get inboxAddressBody => 'Erre a címre továbbíts megújításokról, engedélyekről vagy kötvényekről szóló e-maileket. A Vaultara elolvassa őket, és javasol egy bejegyzést, amelyet ellenőrizhetsz.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Csak a(z) $email címről továbbított e-maileket olvassuk.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Új cím kérése';
-
-  @override
-  String get inboxNewAddressBody => 'A jelenlegi címed azonnal megszűnik működni. Akkor használd, ha más is ismeri.';
-
-  @override
-  String get inboxEmpty => 'Még nincs itt semmi. A továbbított e-mailek 30 napig maradnak itt.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Lejár: $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nem található lejárati dátum';
-
-  @override
-  String get inboxAttachmentsNotRead => 'A mellékleteket nem olvassuk, csak az e-mail szövegét.';
-
-  @override
-  String get inboxError => 'Nem sikerült betölteni a továbbított e-maileket. Próbáld újra később.';
-
-  @override
   String get backupTitle => 'Biztonsági mentés';
 
   @override

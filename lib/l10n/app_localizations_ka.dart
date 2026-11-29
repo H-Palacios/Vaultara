@@ -10992,46 +10992,6 @@ class AppLocalizationsKa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ჯერ ელფოსტით ეკითხება, სურთ თუ არა შეხსენებები. სხვა არაფერი იგზავნება, სანამ არ დაეთანხმებიან.';
 
   @override
-  String get inboxTitle => 'გადამისამართებული წერილები';
-
-  @override
-  String get inboxTileSubtitle => 'გადაამისამართეთ განახლების წერილი და Vaultara იპოვის ვადის გასვლის თარიღს';
-
-  @override
-  String get inboxAddressTitle => 'თქვენი გადამისამართების მისამართი';
-
-  @override
-  String get inboxAddressBody => 'ამ მისამართზე გადაამისამართეთ წერილები განახლებების, ლიცენზიების ან პოლისების შესახებ. Vaultara კითხულობს მათ და გთავაზობთ ჩანაწერს შესამოწმებლად.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'იკითხება მხოლოდ $email-დან გადამისამართებული წერილები.';
-  }
-
-  @override
-  String get inboxNewAddress => 'ახალი მისამართის აღება';
-
-  @override
-  String get inboxNewAddressBody => 'მიმდინარე მისამართი მაშინვე შეწყვეტს მუშაობას. გამოიყენეთ ეს, თუ ის სხვამაც იცის.';
-
-  @override
-  String get inboxEmpty => 'აქ ჯერ არაფერია. გადამისამართებული წერილები აქ 30 დღე რჩება.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ვადა იწურება $date';
-  }
-
-  @override
-  String get inboxNoDate => 'ვადის გასვლის თარიღი ვერ მოიძებნა';
-
-  @override
-  String get inboxAttachmentsNotRead => 'დანართები არ იკითხება, მხოლოდ წერილის ტექსტი.';
-
-  @override
-  String get inboxError => 'გადამისამართებული წერილები ვერ ჩაიტვირთა. სცადეთ მოგვიანებით.';
-
-  @override
   String get backupTitle => 'სარეზერვო ასლი';
 
   @override

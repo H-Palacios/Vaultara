@@ -10928,46 +10928,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara terlebih dahulu menghantar e-mel untuk bertanya sama ada mereka mahu peringatan. Tiada apa-apa lagi dihantar sehingga mereka bersetuju.';
 
   @override
-  String get inboxTitle => 'E-mel yang dimajukan';
-
-  @override
-  String get inboxTileSubtitle => 'Majukan e-mel pembaharuan dan Vaultara akan mencari tarikh tamat tempoh';
-
-  @override
-  String get inboxAddressTitle => 'Alamat pemajuan anda';
-
-  @override
-  String get inboxAddressBody => 'Majukan e-mel tentang pembaharuan, lesen atau polisi ke alamat ini. Vaultara membacanya dan mencadangkan rekod untuk anda semak.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Hanya e-mel yang dimajukan dari $email dibaca.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Dapatkan alamat baharu';
-
-  @override
-  String get inboxNewAddressBody => 'Alamat semasa anda berhenti berfungsi serta-merta. Gunakan ini jika orang lain mengetahuinya.';
-
-  @override
-  String get inboxEmpty => 'Belum ada apa-apa di sini. E-mel yang dimajukan kekal di sini selama 30 hari.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Tamat $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Tiada tarikh tamat tempoh ditemui';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Lampiran tidak dibaca, hanya teks e-mel.';
-
-  @override
-  String get inboxError => 'E-mel yang dimajukan tidak dapat dimuatkan. Cuba lagi kemudian.';
-
-  @override
   String get backupTitle => 'Sandaran';
 
   @override

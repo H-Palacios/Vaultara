@@ -10992,46 +10992,6 @@ class AppLocalizationsMl extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ആദ്യം അവർക്ക് ഇമെയിൽ അയച്ച് ഓർമ്മപ്പെടുത്തലുകൾ വേണോ എന്ന് ചോദിക്കുന്നു. അവർ സമ്മതിക്കുന്നതുവരെ മറ്റൊന്നും അയയ്ക്കില്ല.';
 
   @override
-  String get inboxTitle => 'ഫോർവേഡ് ചെയ്ത ഇമെയിലുകൾ';
-
-  @override
-  String get inboxTileSubtitle => 'പുതുക്കലിന്റെ ഇമെയിൽ ഫോർവേഡ് ചെയ്യൂ, Vaultara കാലാവധി തീയതി കണ്ടെത്തും';
-
-  @override
-  String get inboxAddressTitle => 'നിങ്ങളുടെ ഫോർവേഡിംഗ് വിലാസം';
-
-  @override
-  String get inboxAddressBody => 'പുതുക്കലുകൾ, ലൈസൻസുകൾ, പോളിസികൾ എന്നിവയെക്കുറിച്ചുള്ള ഇമെയിലുകൾ ഈ വിലാസത്തിലേക്ക് ഫോർവേഡ് ചെയ്യൂ. Vaultara അവ വായിച്ച് പരിശോധിക്കാൻ ഒരു റെക്കോർഡ് നിർദ്ദേശിക്കുന്നു.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email ൽ നിന്ന് ഫോർവേഡ് ചെയ്ത ഇമെയിലുകൾ മാത്രമേ വായിക്കൂ.';
-  }
-
-  @override
-  String get inboxNewAddress => 'പുതിയ വിലാസം നേടുക';
-
-  @override
-  String get inboxNewAddressBody => 'നിലവിലെ വിലാസം ഉടനടി പ്രവർത്തനം നിർത്തും. മറ്റാരെങ്കിലും അറിയുന്നുണ്ടെങ്കിൽ ഇത് ഉപയോഗിക്കുക.';
-
-  @override
-  String get inboxEmpty => 'ഇവിടെ ഇതുവരെ ഒന്നുമില്ല. ഫോർവേഡ് ചെയ്ത ഇമെയിലുകൾ 30 ദിവസം ഇവിടെ ഉണ്ടാകും.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'കാലാവധി $date';
-  }
-
-  @override
-  String get inboxNoDate => 'കാലാവധി തീയതി കണ്ടെത്തിയില്ല';
-
-  @override
-  String get inboxAttachmentsNotRead => 'അറ്റാച്ച്മെന്റുകൾ വായിക്കില്ല, ഇമെയിലിന്റെ ടെക്സ്റ്റ് മാത്രം.';
-
-  @override
-  String get inboxError => 'ഫോർവേഡ് ചെയ്ത ഇമെയിലുകൾ ലോഡ് ചെയ്യാനായില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.';
-
-  @override
   String get backupTitle => 'ബാക്കപ്പ്';
 
   @override

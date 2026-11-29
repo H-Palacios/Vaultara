@@ -10996,46 +10996,6 @@ class AppLocalizationsSv extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara mejlar dem först och frågar om de vill ha påminnelser. Inget annat skickas förrän de säger ja.';
 
   @override
-  String get inboxTitle => 'Vidarebefordrade mejl';
-
-  @override
-  String get inboxTileSubtitle => 'Vidarebefordra ett förnyelsemejl så hittar Vaultara utgångsdatumet';
-
-  @override
-  String get inboxAddressTitle => 'Din vidarebefordringsadress';
-
-  @override
-  String get inboxAddressBody => 'Vidarebefordra mejl om förnyelser, licenser eller försäkringar till den här adressen. Vaultara läser dem och föreslår en post som du kontrollerar.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Bara mejl som vidarebefordras från $email läses.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Hämta en ny adress';
-
-  @override
-  String get inboxNewAddressBody => 'Din nuvarande adress slutar fungera direkt. Använd detta om någon annan känner till den.';
-
-  @override
-  String get inboxEmpty => 'Inget här än. Vidarebefordrade mejl ligger kvar här i 30 dagar.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Går ut $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Inget utgångsdatum hittades';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Bilagor läses inte, bara mejlets text.';
-
-  @override
-  String get inboxError => 'Dina vidarebefordrade mejl kunde inte läsas in. Försök igen senare.';
-
-  @override
   String get backupTitle => 'Säkerhetskopia';
 
   @override

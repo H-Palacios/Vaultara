@@ -10992,46 +10992,6 @@ class AppLocalizationsGu extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara પહેલાં તેમને ઇમેઇલ કરીને પૂછે છે કે શું તેઓ રિમાઇન્ડર ઇચ્છે છે. તેઓ હા ન કહે ત્યાં સુધી બીજું કંઈ મોકલાતું નથી.';
 
   @override
-  String get inboxTitle => 'ફોરવર્ડ કરેલા ઇમેઇલ';
-
-  @override
-  String get inboxTileSubtitle => 'રિન્યૂઅલનો ઇમેઇલ ફોરવર્ડ કરો અને Vaultara સમાપ્તિ તારીખ શોધી લેશે';
-
-  @override
-  String get inboxAddressTitle => 'તમારું ફોરવર્ડિંગ સરનામું';
-
-  @override
-  String get inboxAddressBody => 'રિન્યૂઅલ, લાઇસન્સ અથવા પૉલિસી વિશેના ઇમેઇલ આ સરનામે ફોરવર્ડ કરો. Vaultara તે વાંચીને તપાસવા માટે એક રેકોર્ડ સૂચવે છે.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'ફક્ત $email પરથી ફોરવર્ડ કરેલા ઇમેઇલ વંચાય છે.';
-  }
-
-  @override
-  String get inboxNewAddress => 'નવું સરનામું મેળવો';
-
-  @override
-  String get inboxNewAddressBody => 'તમારું વર્તમાન સરનામું તરત કામ કરવાનું બંધ કરશે. જો બીજું કોઈ તે જાણતું હોય તો આનો ઉપયોગ કરો.';
-
-  @override
-  String get inboxEmpty => 'અહીં હજી કંઈ નથી. ફોરવર્ડ કરેલા ઇમેઇલ અહીં 30 દિવસ રહે છે.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'સમાપ્તિ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'કોઈ સમાપ્તિ તારીખ મળી નથી';
-
-  @override
-  String get inboxAttachmentsNotRead => 'જોડાણો વંચાતા નથી, ફક્ત ઇમેઇલનો ટેક્સ્ટ.';
-
-  @override
-  String get inboxError => 'ફોરવર્ડ કરેલા ઇમેઇલ લોડ થઈ શક્યા નહીં. પછી ફરી પ્રયાસ કરો.';
-
-  @override
   String get backupTitle => 'બેકઅપ';
 
   @override

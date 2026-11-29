@@ -11160,46 +11160,6 @@ class AppLocalizationsSl extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara jih najprej po e-pošti vpraša, ali želijo opomnike. Nič drugega se ne pošlje, dokler ne privolijo.';
 
   @override
-  String get inboxTitle => 'Posredovana e-pošta';
-
-  @override
-  String get inboxTileSubtitle => 'Posredujte e-pošto o podaljšanju in Vaultara najde datum poteka';
-
-  @override
-  String get inboxAddressTitle => 'Vaš naslov za posredovanje';
-
-  @override
-  String get inboxAddressBody => 'Na ta naslov posredujte e-pošto o podaljšanjih, licencah ali policah. Vaultara jo prebere in predlaga zapis, ki ga preverite.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Berejo se samo sporočila, posredovana z $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Pridobi nov naslov';
-
-  @override
-  String get inboxNewAddressBody => 'Trenutni naslov takoj preneha delovati. To uporabite, če ga pozna še kdo drug.';
-
-  @override
-  String get inboxEmpty => 'Tu še ni ničesar. Posredovana sporočila ostanejo tu 30 dni.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Poteče $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Datum poteka ni bil najden';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Priponke se ne berejo, samo besedilo sporočila.';
-
-  @override
-  String get inboxError => 'Posredovanih sporočil ni bilo mogoče naložiti. Poskusite pozneje.';
-
-  @override
   String get backupTitle => 'Varnostna kopija';
 
   @override

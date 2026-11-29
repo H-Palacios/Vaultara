@@ -10992,46 +10992,6 @@ class AppLocalizationsPs extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara لومړی هغوی ته برېښنالیک لېږي او پوښتي چې یادونې غواړي که نه. تر هغه چې هو ونه وايي، بل څه نه لېږل کېږي.';
 
   @override
-  String get inboxTitle => 'لېږدول شوي برېښنالیکونه';
-
-  @override
-  String get inboxTileSubtitle => 'د نوي کولو برېښنالیک ولېږدوئ او Vaultara به د پای نېټه ومومي';
-
-  @override
-  String get inboxAddressTitle => 'ستاسو د لېږد پته';
-
-  @override
-  String get inboxAddressBody => 'د نوي کولو، جوازونو یا پالیسیو په اړه برېښنالیکونه دې پتې ته ولېږدوئ. Vaultara یې لولي او د کتلو لپاره یو ریکارډ وړاندیز کوي.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'یوازې له $email څخه لېږدول شوي برېښنالیکونه لوستل کېږي.';
-  }
-
-  @override
-  String get inboxNewAddress => 'نوې پته واخلئ';
-
-  @override
-  String get inboxNewAddressBody => 'ستاسو اوسنۍ پته سمدستي کار بندوي. که بل څوک یې پېژني، دا وکاروئ.';
-
-  @override
-  String get inboxEmpty => 'دلته لا څه نشته. لېږدول شوي برېښنالیکونه دلته 30 ورځې پاتې کېږي.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'پای نېټه $date';
-  }
-
-  @override
-  String get inboxNoDate => 'د پای نېټه ونه موندل شوه';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ضمیمې نه لوستل کېږي، یوازې د برېښنالیک متن.';
-
-  @override
-  String get inboxError => 'لېږدول شوي برېښنالیکونه پورته نه شول. وروسته بیا هڅه وکړئ.';
-
-  @override
   String get backupTitle => 'بیک اپ';
 
   @override

@@ -10997,46 +10997,6 @@ class AppLocalizationsEt extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara küsib temalt esmalt e-kirjaga, kas ta soovib meeldetuletusi. Midagi muud ei saadeta enne, kui ta nõustub.';
 
   @override
-  String get inboxTitle => 'Edastatud e-kirjad';
-
-  @override
-  String get inboxTileSubtitle => 'Edasta uuendamise e-kiri ja Vaultara leiab aegumiskuupäeva';
-
-  @override
-  String get inboxAddressTitle => 'Sinu edastusaadress';
-
-  @override
-  String get inboxAddressBody => 'Edasta sellele aadressile e-kirju uuenduste, lubade või kindlustuste kohta. Vaultara loeb need ja pakub kirje, mille üle vaatad.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Loetakse ainult aadressilt $email edastatud kirju.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Võta uus aadress';
-
-  @override
-  String get inboxNewAddressBody => 'Praegune aadress lakkab kohe töötamast. Kasuta seda, kui keegi teine seda teab.';
-
-  @override
-  String get inboxEmpty => 'Siin pole veel midagi. Edastatud kirjad püsivad siin 30 päeva.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Aegub $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Aegumiskuupäeva ei leitud';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Manuseid ei loeta, ainult kirja teksti.';
-
-  @override
-  String get inboxError => 'Edastatud kirju ei õnnestunud laadida. Proovi hiljem uuesti.';
-
-  @override
   String get backupTitle => 'Varukoopia';
 
   @override

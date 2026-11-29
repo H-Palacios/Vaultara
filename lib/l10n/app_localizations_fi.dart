@@ -10996,46 +10996,6 @@ class AppLocalizationsFi extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara kysyy häneltä ensin sähköpostilla, haluaako hän muistutuksia. Mitään muuta ei lähetetä ennen kuin hän suostuu.';
 
   @override
-  String get inboxTitle => 'Välitetyt sähköpostit';
-
-  @override
-  String get inboxTileSubtitle => 'Välitä uusimisviesti, niin Vaultara löytää viimeisen voimassaolopäivän';
-
-  @override
-  String get inboxAddressTitle => 'Välitysosoitteesi';
-
-  @override
-  String get inboxAddressBody => 'Välitä tähän osoitteeseen sähköposteja uusimisista, luvista tai vakuutuksista. Vaultara lukee ne ja ehdottaa tietuetta, jonka tarkistat.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Vain osoitteesta $email välitetyt viestit luetaan.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Hae uusi osoite';
-
-  @override
-  String get inboxNewAddressBody => 'Nykyinen osoitteesi lakkaa toimimasta heti. Käytä tätä, jos joku muu tietää sen.';
-
-  @override
-  String get inboxEmpty => 'Täällä ei ole vielä mitään. Välitetyt viestit pysyvät täällä 30 päivää.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Vanhenee $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Voimassaolopäivää ei löytynyt';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Liitteitä ei lueta, vain viestin teksti.';
-
-  @override
-  String get inboxError => 'Välitettyjä viestejäsi ei voitu ladata. Yritä myöhemmin uudelleen.';
-
-  @override
   String get backupTitle => 'Varmuuskopio';
 
   @override

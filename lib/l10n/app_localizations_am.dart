@@ -10990,46 +10990,6 @@ class AppLocalizationsAm extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara መጀመሪያ ማሳሰቢያዎችን ይፈልጉ እንደሆነ በኢሜይል ይጠይቃቸዋል። እስኪስማሙ ድረስ ሌላ ምንም አይላክም።';
 
   @override
-  String get inboxTitle => 'የተላለፉ ኢሜይሎች';
-
-  @override
-  String get inboxTileSubtitle => 'የእድሳት ኢሜይል ያስተላልፉ፣ Vaultara የሚያበቃበትን ቀን ያገኛል';
-
-  @override
-  String get inboxAddressTitle => 'የማስተላለፊያ አድራሻዎ';
-
-  @override
-  String get inboxAddressBody => 'ስለ እድሳቶች፣ ፈቃዶች ወይም ፖሊሲዎች ያሉ ኢሜይሎችን ወደዚህ አድራሻ ያስተላልፉ። Vaultara ያነባቸዋል እና እንዲፈትሹት መዝገብ ይጠቁማል።';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'ከ$email የተላለፉ ኢሜይሎች ብቻ ይነበባሉ።';
-  }
-
-  @override
-  String get inboxNewAddress => 'አዲስ አድራሻ ያግኙ';
-
-  @override
-  String get inboxNewAddressBody => 'የአሁኑ አድራሻዎ ወዲያውኑ መስራት ያቆማል። ሌላ ሰው ካወቀው ይህን ይጠቀሙ።';
-
-  @override
-  String get inboxEmpty => 'እዚህ ገና ምንም የለም። የተላለፉ ኢሜይሎች እዚህ ለ30 ቀናት ይቆያሉ።';
-
-  @override
-  String inboxExpires(String date) {
-    return 'የሚያበቃው $date';
-  }
-
-  @override
-  String get inboxNoDate => 'የሚያበቃበት ቀን አልተገኘም';
-
-  @override
-  String get inboxAttachmentsNotRead => 'አባሪዎች አይነበቡም፣ የኢሜይሉ ጽሑፍ ብቻ።';
-
-  @override
-  String get inboxError => 'የተላለፉ ኢሜይሎች መጫን አልተቻለም። ቆይተው እንደገና ይሞክሩ።';
-
-  @override
   String get backupTitle => 'ምትኬ';
 
   @override

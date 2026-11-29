@@ -11200,46 +11200,6 @@ class AppLocalizationsGa extends AppLocalizations {
   String get staffEmailAskFirst => 'Seolann Vaultara ríomhphost chucu ar dtús ag fiafraí an bhfuil meabhrúcháin uathu. Ní sheoltar aon rud eile go dtí go n-aontaíonn siad.';
 
   @override
-  String get inboxTitle => 'Ríomhphoist curtha ar aghaidh';
-
-  @override
-  String get inboxTileSubtitle => 'Cuir ríomhphost athnuachana ar aghaidh agus aimseoidh Vaultara an dáta éaga';
-
-  @override
-  String get inboxAddressTitle => 'Do sheoladh cur ar aghaidh';
-
-  @override
-  String get inboxAddressBody => 'Cuir ríomhphoist faoi athnuachan, ceadúnais nó polasaithe ar aghaidh chuig an seoladh seo. Léann Vaultara iad agus molann sé taifead duit le seiceáil.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Ní léitear ach ríomhphoist a cuireadh ar aghaidh ó $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Faigh seoladh nua';
-
-  @override
-  String get inboxNewAddressBody => 'Stopfaidh do sheoladh reatha ag obair láithreach. Úsáid é seo má tá a fhios ag duine eile é.';
-
-  @override
-  String get inboxEmpty => 'Níl aon rud anseo fós. Fanann ríomhphoist curtha ar aghaidh anseo ar feadh 30 lá.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Rachaidh in éag $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Níor aimsíodh dáta éaga';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Ní léitear ceangaltáin, ach téacs an ríomhphoist amháin.';
-
-  @override
-  String get inboxError => 'Níorbh fhéidir do ríomhphoist curtha ar aghaidh a lódáil. Bain triail eile as ar ball.';
-
-  @override
   String get backupTitle => 'Cúltaca';
 
   @override

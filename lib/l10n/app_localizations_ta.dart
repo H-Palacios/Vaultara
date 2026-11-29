@@ -10992,46 +10992,6 @@ class AppLocalizationsTa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara முதலில் அவர்களுக்கு மின்னஞ்சல் அனுப்பி நினைவூட்டல்கள் வேண்டுமா என்று கேட்கும். அவர்கள் ஒப்புக்கொள்ளும் வரை வேறு எதுவும் அனுப்பப்படாது.';
 
   @override
-  String get inboxTitle => 'முன்னனுப்பிய மின்னஞ்சல்கள்';
-
-  @override
-  String get inboxTileSubtitle => 'புதுப்பிப்பு மின்னஞ்சலை முன்னனுப்புங்கள், Vaultara காலாவதி தேதியைக் கண்டறியும்';
-
-  @override
-  String get inboxAddressTitle => 'உங்கள் முன்னனுப்பும் முகவரி';
-
-  @override
-  String get inboxAddressBody => 'புதுப்பிப்புகள், உரிமங்கள் அல்லது பாலிசிகள் பற்றிய மின்னஞ்சல்களை இந்த முகவரிக்கு முன்னனுப்புங்கள். Vaultara அவற்றைப் படித்து நீங்கள் சரிபார்க்க ஒரு பதிவைப் பரிந்துரைக்கும்.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email இலிருந்து முன்னனுப்பிய மின்னஞ்சல்கள் மட்டுமே படிக்கப்படும்.';
-  }
-
-  @override
-  String get inboxNewAddress => 'புதிய முகவரி பெறுக';
-
-  @override
-  String get inboxNewAddressBody => 'உங்கள் தற்போதைய முகவரி உடனே வேலை செய்வதை நிறுத்தும். வேறு யாருக்காவது தெரிந்தால் இதைப் பயன்படுத்துங்கள்.';
-
-  @override
-  String get inboxEmpty => 'இங்கே இன்னும் எதுவும் இல்லை. முன்னனுப்பிய மின்னஞ்சல்கள் 30 நாட்கள் இங்கே இருக்கும்.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'காலாவதி $date';
-  }
-
-  @override
-  String get inboxNoDate => 'காலாவதி தேதி கிடைக்கவில்லை';
-
-  @override
-  String get inboxAttachmentsNotRead => 'இணைப்புகள் படிக்கப்படாது, மின்னஞ்சலின் உரை மட்டுமே.';
-
-  @override
-  String get inboxError => 'முன்னனுப்பிய மின்னஞ்சல்களை ஏற்ற முடியவில்லை. பிறகு மீண்டும் முயலுங்கள்.';
-
-  @override
   String get backupTitle => 'காப்புப்பிரதி';
 
   @override

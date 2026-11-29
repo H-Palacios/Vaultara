@@ -10992,46 +10992,6 @@ class AppLocalizationsMr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara आधी त्यांना ईमेल करून विचारते की त्यांना स्मरणपत्रे हवी आहेत का. ते हो म्हणेपर्यंत दुसरे काहीही पाठवले जात नाही.';
 
   @override
-  String get inboxTitle => 'फॉरवर्ड केलेले ईमेल';
-
-  @override
-  String get inboxTileSubtitle => 'नूतनीकरणाचा ईमेल फॉरवर्ड करा आणि Vaultara मुदत संपण्याची तारीख शोधेल';
-
-  @override
-  String get inboxAddressTitle => 'तुमचा फॉरवर्डिंग पत्ता';
-
-  @override
-  String get inboxAddressBody => 'नूतनीकरण, परवाने किंवा पॉलिसींबद्दलचे ईमेल या पत्त्यावर फॉरवर्ड करा. Vaultara ते वाचून तपासण्यासाठी एक नोंद सुचवते.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'फक्त $email वरून फॉरवर्ड केलेले ईमेल वाचले जातात.';
-  }
-
-  @override
-  String get inboxNewAddress => 'नवीन पत्ता घ्या';
-
-  @override
-  String get inboxNewAddressBody => 'तुमचा सध्याचा पत्ता लगेच काम करणे थांबवेल. दुसऱ्या कोणाला तो माहीत असल्यास हे वापरा.';
-
-  @override
-  String get inboxEmpty => 'इथे अजून काही नाही. फॉरवर्ड केलेले ईमेल इथे 30 दिवस राहतात.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'मुदत $date';
-  }
-
-  @override
-  String get inboxNoDate => 'मुदत संपण्याची तारीख सापडली नाही';
-
-  @override
-  String get inboxAttachmentsNotRead => 'संलग्नके वाचली जात नाहीत, फक्त ईमेलचा मजकूर.';
-
-  @override
-  String get inboxError => 'फॉरवर्ड केलेले ईमेल लोड करता आले नाहीत. नंतर पुन्हा प्रयत्न करा.';
-
-  @override
   String get backupTitle => 'बॅकअप';
 
   @override

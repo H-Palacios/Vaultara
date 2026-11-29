@@ -10928,46 +10928,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara는 먼저 이메일로 알림을 원하는지 묻습니다. 동의하기 전에는 다른 것을 보내지 않습니다.';
 
   @override
-  String get inboxTitle => '전달된 이메일';
-
-  @override
-  String get inboxTileSubtitle => '갱신 이메일을 전달하면 Vaultara가 만료일을 찾아 줍니다';
-
-  @override
-  String get inboxAddressTitle => '나의 전달 주소';
-
-  @override
-  String get inboxAddressBody => '갱신, 면허 또는 보험 증권에 관한 이메일을 이 주소로 전달하세요. Vaultara가 읽고 확인할 기록을 제안합니다.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email에서 전달된 이메일만 읽습니다.';
-  }
-
-  @override
-  String get inboxNewAddress => '새 주소 받기';
-
-  @override
-  String get inboxNewAddressBody => '현재 주소는 즉시 사용할 수 없게 됩니다. 다른 사람이 알고 있다면 이것을 사용하세요.';
-
-  @override
-  String get inboxEmpty => '아직 아무것도 없습니다. 전달된 이메일은 여기에 30일 동안 남아 있습니다.';
-
-  @override
-  String inboxExpires(String date) {
-    return '만료 $date';
-  }
-
-  @override
-  String get inboxNoDate => '만료일을 찾지 못했습니다';
-
-  @override
-  String get inboxAttachmentsNotRead => '첨부 파일은 읽지 않고 이메일 본문만 읽습니다.';
-
-  @override
-  String get inboxError => '전달된 이메일을 불러오지 못했습니다. 나중에 다시 시도하세요.';
-
-  @override
   String get backupTitle => '백업';
 
   @override

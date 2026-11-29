@@ -10992,46 +10992,6 @@ class AppLocalizationsUr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara پہلے انہیں ای میل کر کے پوچھتا ہے کہ کیا وہ یاد دہانیاں چاہتے ہیں۔ ہاں کہنے تک کچھ اور نہیں بھیجا جاتا۔';
 
   @override
-  String get inboxTitle => 'فارورڈ کی گئی ای میلز';
-
-  @override
-  String get inboxTileSubtitle => 'تجدید کی ای میل فارورڈ کریں اور Vaultara میعاد ختم ہونے کی تاریخ ڈھونڈ لے گا';
-
-  @override
-  String get inboxAddressTitle => 'آپ کا فارورڈنگ پتہ';
-
-  @override
-  String get inboxAddressBody => 'تجدید، لائسنس یا پالیسی کے بارے میں ای میلز اس پتے پر فارورڈ کریں۔ Vaultara انہیں پڑھ کر جانچنے کے لیے ایک ریکارڈ تجویز کرتا ہے۔';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'صرف $email سے فارورڈ کی گئی ای میلز پڑھی جاتی ہیں۔';
-  }
-
-  @override
-  String get inboxNewAddress => 'نیا پتہ لیں';
-
-  @override
-  String get inboxNewAddressBody => 'آپ کا موجودہ پتہ فوراً کام کرنا بند کر دے گا۔ اگر کوئی اور اسے جانتا ہے تو یہ استعمال کریں۔';
-
-  @override
-  String get inboxEmpty => 'ابھی یہاں کچھ نہیں۔ فارورڈ کی گئی ای میلز یہاں 30 دن رہتی ہیں۔';
-
-  @override
-  String inboxExpires(String date) {
-    return 'میعاد $date';
-  }
-
-  @override
-  String get inboxNoDate => 'میعاد کی تاریخ نہیں ملی';
-
-  @override
-  String get inboxAttachmentsNotRead => 'منسلکات نہیں پڑھے جاتے، صرف ای میل کا متن۔';
-
-  @override
-  String get inboxError => 'فارورڈ کی گئی ای میلز لوڈ نہیں ہو سکیں۔ بعد میں دوبارہ کوشش کریں۔';
-
-  @override
   String get backupTitle => 'بیک اپ';
 
   @override

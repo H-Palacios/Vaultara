@@ -14227,66 +14227,6 @@
   "@staffEmailAskFirst": {
     "description": "Under the staff email field: the person is asked first, by email, before any reminders are sent."
   },
-  "inboxTitle": "Forwarded emails",
-  "@inboxTitle": {
-    "description": "Title of the screen with emails the user forwarded to Vaultara, and of its Profile tile."
-  },
-  "inboxTileSubtitle": "Forward a renewal email and Vaultara finds the expiry date",
-  "@inboxTileSubtitle": {
-    "description": "Profile tile under Forwarded emails."
-  },
-  "inboxAddressTitle": "Your forwarding address",
-  "@inboxAddressTitle": {
-    "description": "Card title: the private email address the user forwards emails to."
-  },
-  "inboxAddressBody": "Forward emails about renewals, licences or policies to this address. Vaultara reads them and suggests a record for you to check.",
-  "@inboxAddressBody": {
-    "description": "Card text: what to forward and what Vaultara does with it."
-  },
-  "inboxFromOnly": "Only emails forwarded from {email} are read.",
-  "@inboxFromOnly": {
-    "description": "Card text. {email} is the account email address; emails from other addresses are ignored.",
-    "placeholders": {
-      "email": {
-        "type": "String",
-        "example": "rico@example.com"
-      }
-    }
-  },
-  "inboxNewAddress": "Get a new address",
-  "@inboxNewAddress": {
-    "description": "Button and dialog title: replace the forwarding address with a new one."
-  },
-  "inboxNewAddressBody": "Your current address stops working straight away. Use this if someone else knows it.",
-  "@inboxNewAddressBody": {
-    "description": "Dialog text before getting a new forwarding address."
-  },
-  "inboxEmpty": "Nothing here yet. Forwarded emails stay here for 30 days.",
-  "@inboxEmpty": {
-    "description": "Shown when there are no forwarded emails."
-  },
-  "inboxExpires": "Expires {date}",
-  "@inboxExpires": {
-    "description": "Under a forwarded email: the expiry date Vaultara found. {date} is a formatted date.",
-    "placeholders": {
-      "date": {
-        "type": "String",
-        "example": "1 Mar 2027"
-      }
-    }
-  },
-  "inboxNoDate": "No expiry date found",
-  "@inboxNoDate": {
-    "description": "Under a forwarded email: no expiry date was found in it."
-  },
-  "inboxAttachmentsNotRead": "Attachments are not read, only the email text.",
-  "@inboxAttachmentsNotRead": {
-    "description": "Under a forwarded email with attachments."
-  },
-  "inboxError": "Your forwarded emails couldn't be loaded. Try again later.",
-  "@inboxError": {
-    "description": "Shown when the forwarded emails cannot be loaded."
-  },
   "backupTitle": "Backup",
   "@backupTitle": {
     "description": "Title of the automatic backup screen and its Profile tile."

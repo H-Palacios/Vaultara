@@ -10992,46 +10992,6 @@ class AppLocalizationsUz extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara avval ularga xat yozib, eslatmalar kerakmi deb soʻraydi. Ular rozi boʻlmaguncha boshqa hech narsa yuborilmaydi.';
 
   @override
-  String get inboxTitle => 'Yoʻnaltirilgan xatlar';
-
-  @override
-  String get inboxTileSubtitle => 'Yangilash xatini yoʻnaltiring, Vaultara amal qilish muddati tugash sanasini topadi';
-
-  @override
-  String get inboxAddressTitle => 'Yoʻnaltirish manzilingiz';
-
-  @override
-  String get inboxAddressBody => 'Yangilash, litsenziya yoki polislar haqidagi xatlarni shu manzilga yoʻnaltiring. Vaultara ularni oʻqib, tekshirish uchun yozuv taklif qiladi.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Faqat $email manzilidan yoʻnaltirilgan xatlar oʻqiladi.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Yangi manzil olish';
-
-  @override
-  String get inboxNewAddressBody => 'Joriy manzilingiz darhol ishlashdan toʻxtaydi. Uni boshqa birov bilsa, shundan foydalaning.';
-
-  @override
-  String get inboxEmpty => 'Bu yerda hali hech narsa yoʻq. Yoʻnaltirilgan xatlar bu yerda 30 kun turadi.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Muddati $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Muddati tugash sanasi topilmadi';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Ilovalar oʻqilmaydi, faqat xat matni.';
-
-  @override
-  String get inboxError => 'Yoʻnaltirilgan xatlarni yuklab boʻlmadi. Keyinroq qayta urining.';
-
-  @override
   String get backupTitle => 'Zaxira nusxa';
 
   @override

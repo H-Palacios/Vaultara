@@ -11175,46 +11175,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara сначала спрашивает по почте, хочет ли человек получать напоминания. Больше ничего не отправляется, пока он не согласится.';
 
   @override
-  String get inboxTitle => 'Пересланные письма';
-
-  @override
-  String get inboxTileSubtitle => 'Перешлите письмо о продлении, и Vaultara найдёт срок действия';
-
-  @override
-  String get inboxAddressTitle => 'Ваш адрес для пересылки';
-
-  @override
-  String get inboxAddressBody => 'Пересылайте на этот адрес письма о продлениях, лицензиях или полисах. Vaultara читает их и предлагает запись для проверки.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Читаются только письма, пересланные с $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Получить новый адрес';
-
-  @override
-  String get inboxNewAddressBody => 'Текущий адрес сразу перестанет работать. Используйте это, если его знает кто-то ещё.';
-
-  @override
-  String get inboxEmpty => 'Здесь пока пусто. Пересланные письма хранятся здесь 30 дней.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Истекает $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Срок действия не найден';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Вложения не читаются, только текст письма.';
-
-  @override
-  String get inboxError => 'Не удалось загрузить пересланные письма. Попробуйте позже.';
-
-  @override
   String get backupTitle => 'Резервная копия';
 
   @override

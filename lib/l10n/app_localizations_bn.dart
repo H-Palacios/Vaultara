@@ -10991,46 +10991,6 @@ class AppLocalizationsBn extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara প্রথমে তাদের ইমেল করে জিজ্ঞেস করে তারা রিমাইন্ডার চায় কি না। তারা হ্যাঁ না বলা পর্যন্ত আর কিছু পাঠানো হয় না।';
 
   @override
-  String get inboxTitle => 'ফরোয়ার্ড করা ইমেল';
-
-  @override
-  String get inboxTileSubtitle => 'একটি নবায়নের ইমেল ফরোয়ার্ড করুন, Vaultara মেয়াদ শেষের তারিখ খুঁজে নেবে';
-
-  @override
-  String get inboxAddressTitle => 'আপনার ফরোয়ার্ডিং ঠিকানা';
-
-  @override
-  String get inboxAddressBody => 'নবায়ন, লাইসেন্স বা পলিসি নিয়ে ইমেল এই ঠিকানায় ফরোয়ার্ড করুন। Vaultara সেগুলো পড়ে যাচাই করার জন্য একটি রেকর্ডের পরামর্শ দেয়।';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'শুধু $email থেকে ফরোয়ার্ড করা ইমেল পড়া হয়।';
-  }
-
-  @override
-  String get inboxNewAddress => 'নতুন ঠিকানা নিন';
-
-  @override
-  String get inboxNewAddressBody => 'আপনার বর্তমান ঠিকানা সঙ্গে সঙ্গে কাজ করা বন্ধ করবে। অন্য কেউ জানলে এটি ব্যবহার করুন।';
-
-  @override
-  String get inboxEmpty => 'এখানে এখনও কিছু নেই। ফরোয়ার্ড করা ইমেল এখানে 30 দিন থাকে।';
-
-  @override
-  String inboxExpires(String date) {
-    return 'মেয়াদ শেষ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'মেয়াদ শেষের তারিখ পাওয়া যায়নি';
-
-  @override
-  String get inboxAttachmentsNotRead => 'সংযুক্তি পড়া হয় না, শুধু ইমেলের লেখা।';
-
-  @override
-  String get inboxError => 'ফরোয়ার্ড করা ইমেল লোড করা যায়নি। পরে আবার চেষ্টা করুন।';
-
-  @override
   String get backupTitle => 'ব্যাকআপ';
 
   @override

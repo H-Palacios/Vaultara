@@ -10991,46 +10991,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara اول با ایمیل از آن‌ها می‌پرسد که آیا یادآوری می‌خواهند. تا وقتی موافقت نکنند، چیز دیگری فرستاده نمی‌شود.';
 
   @override
-  String get inboxTitle => 'ایمیل‌های بازارسال‌شده';
-
-  @override
-  String get inboxTileSubtitle => 'یک ایمیل تمدید را بازارسال کنید تا Vaultara تاریخ انقضا را پیدا کند';
-
-  @override
-  String get inboxAddressTitle => 'نشانی بازارسال شما';
-
-  @override
-  String get inboxAddressBody => 'ایمیل‌های مربوط به تمدید، مجوز یا بیمه‌نامه را به این نشانی بازارسال کنید. Vaultara آن‌ها را می‌خواند و رکوردی برای بررسی پیشنهاد می‌کند.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'فقط ایمیل‌هایی که از $email بازارسال شده‌اند خوانده می‌شوند.';
-  }
-
-  @override
-  String get inboxNewAddress => 'گرفتن نشانی جدید';
-
-  @override
-  String get inboxNewAddressBody => 'نشانی فعلی بلافاصله از کار می‌افتد. اگر کس دیگری آن را می‌داند از این استفاده کنید.';
-
-  @override
-  String get inboxEmpty => 'هنوز چیزی اینجا نیست. ایمیل‌های بازارسال‌شده ۳۰ روز اینجا می‌مانند.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'انقضا در $date';
-  }
-
-  @override
-  String get inboxNoDate => 'تاریخ انقضا پیدا نشد';
-
-  @override
-  String get inboxAttachmentsNotRead => 'پیوست‌ها خوانده نمی‌شوند، فقط متن ایمیل.';
-
-  @override
-  String get inboxError => 'ایمیل‌های بازارسال‌شده بارگیری نشدند. بعداً دوباره امتحان کنید.';
-
-  @override
   String get backupTitle => 'پشتیبان';
 
   @override

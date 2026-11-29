@@ -10991,46 +10991,6 @@ class AppLocalizationsIs extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara sendir þeim fyrst tölvupóst og spyr hvort þau vilji áminningar. Ekkert annað er sent fyrr en þau segja já.';
 
   @override
-  String get inboxTitle => 'Áframsendur tölvupóstur';
-
-  @override
-  String get inboxTileSubtitle => 'Áframsendu tölvupóst um endurnýjun og Vaultara finnur gildistímann';
-
-  @override
-  String get inboxAddressTitle => 'Áframsendingarnetfangið þitt';
-
-  @override
-  String get inboxAddressBody => 'Áframsendu tölvupóst um endurnýjanir, leyfi eða tryggingar á þetta netfang. Vaultara les hann og stingur upp á færslu sem þú yfirferð.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Aðeins tölvupóstur áframsendur frá $email er lesinn.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Fá nýtt netfang';
-
-  @override
-  String get inboxNewAddressBody => 'Núverandi netfang hættir strax að virka. Notaðu þetta ef einhver annar þekkir það.';
-
-  @override
-  String get inboxEmpty => 'Ekkert hér enn. Áframsendur tölvupóstur er hér í 30 daga.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Rennur út $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Enginn gildistími fannst';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Viðhengi eru ekki lesin, aðeins texti tölvupóstsins.';
-
-  @override
-  String get inboxError => 'Ekki tókst að hlaða áframsendum tölvupósti. Reyndu aftur síðar.';
-
-  @override
   String get backupTitle => 'Öryggisafrit';
 
   @override

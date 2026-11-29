@@ -10940,46 +10940,6 @@ class AppLocalizationsYo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara kọ́kọ́ fi ìmẹ́èlì béèrè bóyá wọ́n fẹ́ ìrántí. Kò sí ohun mìíràn tí a ó fi ránṣẹ́ títí wọ́n á fi gbà.';
 
   @override
-  String get inboxTitle => 'Àwọn ìmẹ́èlì tí a dárí';
-
-  @override
-  String get inboxTileSubtitle => 'Dárí ìmẹ́èlì ìsọdọ̀tun, Vaultara yóò rí ọjọ́ ìparí';
-
-  @override
-  String get inboxAddressTitle => 'Àdírẹ́sì ìdárí rẹ';
-
-  @override
-  String get inboxAddressBody => 'Dárí àwọn ìmẹ́èlì nípa ìsọdọ̀tun, ìwé àṣẹ tàbí ìlànà ìbánigbófò sí àdírẹ́sì yìí. Vaultara ń kà wọ́n, ó sì ń dábàá ìgbasilẹ̀ kan tí o ó ṣàyẹ̀wò.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Ìmẹ́èlì tí a dárí láti $email nìkan ni a ń kà.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Gba àdírẹ́sì tuntun';
-
-  @override
-  String get inboxNewAddressBody => 'Àdírẹ́sì rẹ lọ́wọ́lọ́wọ́ yóò dẹ́kun iṣẹ́ lẹ́sẹ̀kẹsẹ̀. Lo èyí bí ẹlòmíràn bá mọ̀ ọ́n.';
-
-  @override
-  String get inboxEmpty => 'Kò sí nǹkan kan níbí síbẹ̀. Àwọn ìmẹ́èlì tí a dárí ń wà níbí fún ọjọ́ 30.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Ó parí $date';
-  }
-
-  @override
-  String get inboxNoDate => 'A kò rí ọjọ́ ìparí';
-
-  @override
-  String get inboxAttachmentsNotRead => 'A kò ka àwọn àfikún, ọ̀rọ̀ ìmẹ́èlì nìkan.';
-
-  @override
-  String get inboxError => 'A kò lè gbé àwọn ìmẹ́èlì tí a dárí wọlé. Gbìyànjú lẹ́ẹ̀kan sí i nígbà míì.';
-
-  @override
   String get backupTitle => 'Ẹ̀dà ìpamọ́';
 
   @override

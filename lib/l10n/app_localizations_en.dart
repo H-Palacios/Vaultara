@@ -11017,46 +11017,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara emails them first to ask if they want reminders. Nothing else is sent until they say yes.';
 
   @override
-  String get inboxTitle => 'Forwarded emails';
-
-  @override
-  String get inboxTileSubtitle => 'Forward a renewal email and Vaultara finds the expiry date';
-
-  @override
-  String get inboxAddressTitle => 'Your forwarding address';
-
-  @override
-  String get inboxAddressBody => 'Forward emails about renewals, licences or policies to this address. Vaultara reads them and suggests a record for you to check.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Only emails forwarded from $email are read.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Get a new address';
-
-  @override
-  String get inboxNewAddressBody => 'Your current address stops working straight away. Use this if someone else knows it.';
-
-  @override
-  String get inboxEmpty => 'Nothing here yet. Forwarded emails stay here for 30 days.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Expires $date';
-  }
-
-  @override
-  String get inboxNoDate => 'No expiry date found';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Attachments are not read, only the email text.';
-
-  @override
-  String get inboxError => 'Your forwarded emails couldn\'t be loaded. Try again later.';
-
-  @override
   String get backupTitle => 'Backup';
 
   @override

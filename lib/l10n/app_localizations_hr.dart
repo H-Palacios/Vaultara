@@ -11072,46 +11072,6 @@ class AppLocalizationsHr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ih najprije e-poštom pita žele li podsjetnike. Ništa drugo se ne šalje dok ne pristanu.';
 
   @override
-  String get inboxTitle => 'Proslijeđena e-pošta';
-
-  @override
-  String get inboxTileSubtitle => 'Proslijedite e-poruku o obnovi i Vaultara pronalazi datum isteka';
-
-  @override
-  String get inboxAddressTitle => 'Vaša adresa za prosljeđivanje';
-
-  @override
-  String get inboxAddressBody => 'Na ovu adresu proslijedite e-poštu o obnovama, licencama ili policama. Vaultara je čita i predlaže zapis koji provjerite.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Čita se samo e-pošta proslijeđena s $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Nabavi novu adresu';
-
-  @override
-  String get inboxNewAddressBody => 'Trenutačna adresa odmah prestaje raditi. Koristite ovo ako je zna netko drugi.';
-
-  @override
-  String get inboxEmpty => 'Ovdje još nema ničega. Proslijeđene poruke ostaju ovdje 30 dana.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Istječe $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Datum isteka nije pronađen';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Privici se ne čitaju, samo tekst poruke.';
-
-  @override
-  String get inboxError => 'Proslijeđene poruke nije bilo moguće učitati. Pokušajte kasnije.';
-
-  @override
   String get backupTitle => 'Sigurnosna kopija';
 
   @override

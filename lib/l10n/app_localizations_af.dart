@@ -10996,46 +10996,6 @@ class AppLocalizationsAf extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara e-pos hulle eers om te vra of hulle herinneringe wil hê. Niks anders word gestuur totdat hulle ja sê nie.';
 
   @override
-  String get inboxTitle => 'Aangestuurde e-posse';
-
-  @override
-  String get inboxTileSubtitle => 'Stuur \'n hernuwings-e-pos aan en Vaultara vind die vervaldatum';
-
-  @override
-  String get inboxAddressTitle => 'Jou aanstuuradres';
-
-  @override
-  String get inboxAddressBody => 'Stuur e-posse oor hernuwings, lisensies of polisse na hierdie adres aan. Vaultara lees dit en stel \'n rekord voor wat jy kan nagaan.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Net e-posse wat van $email aangestuur is, word gelees.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Kry \'n nuwe adres';
-
-  @override
-  String get inboxNewAddressBody => 'Jou huidige adres hou dadelik op werk. Gebruik dit as iemand anders dit ken.';
-
-  @override
-  String get inboxEmpty => 'Nog niks hier nie. Aangestuurde e-posse bly 30 dae hier.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Verval $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Geen vervaldatum gevind nie';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Aanhegsels word nie gelees nie, net die e-posteks.';
-
-  @override
-  String get inboxError => 'Jou aangestuurde e-posse kon nie gelaai word nie. Probeer later weer.';
-
-  @override
   String get backupTitle => 'Rugsteun';
 
   @override

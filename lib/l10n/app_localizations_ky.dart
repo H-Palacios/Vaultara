@@ -10991,46 +10991,6 @@ class AppLocalizationsKy extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara адегенде аларга кат жазып, эскертмелер керекпи деп сурайт. Алар макул болмоюнча башка эч нерсе жөнөтүлбөйт.';
 
   @override
-  String get inboxTitle => 'Багытталган каттар';
-
-  @override
-  String get inboxTileSubtitle => 'Жаңыртуу катын багыттаңыз, Vaultara мөөнөтүнүн бүтүү күнүн табат';
-
-  @override
-  String get inboxAddressTitle => 'Багыттоо дарегиңиз';
-
-  @override
-  String get inboxAddressBody => 'Жаңыртуу, лицензия же полис тууралуу каттарды ушул дарекке багыттаңыз. Vaultara аларды окуп, текшерүү үчүн жазуу сунуштайт.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email дарегинен багытталган каттар гана окулат.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Жаңы дарек алуу';
-
-  @override
-  String get inboxNewAddressBody => 'Азыркы дарегиңиз дароо иштебей калат. Аны башка бирөө билсе, муну колдонуңуз.';
-
-  @override
-  String get inboxEmpty => 'Бул жерде азырынча эч нерсе жок. Багытталган каттар бул жерде 30 күн турат.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Мөөнөтү $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Мөөнөтүнүн бүтүү күнү табылган жок';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Тиркемелер окулбайт, каттын тексти гана.';
-
-  @override
-  String get inboxError => 'Багытталган каттар жүктөлгөн жок. Кийинчерээк кайталаңыз.';
-
-  @override
   String get backupTitle => 'Камдык көчүрмө';
 
   @override

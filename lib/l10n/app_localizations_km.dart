@@ -10926,46 +10926,6 @@ class AppLocalizationsKm extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ផ្ញើអ៊ីមែលសួរពួកគេជាមុនថាចង់បានការរំលឹកឬទេ។ គ្មានអ្វីផ្សេងទៀតត្រូវបានផ្ញើទេ រហូតដល់ពួកគេយល់ព្រម។';
 
   @override
-  String get inboxTitle => 'អ៊ីមែលដែលបានបញ្ជូនបន្ត';
-
-  @override
-  String get inboxTileSubtitle => 'បញ្ជូនបន្តអ៊ីមែលបន្តសុពលភាព ហើយ Vaultara នឹងរកកាលបរិច្ឆេទផុតកំណត់';
-
-  @override
-  String get inboxAddressTitle => 'អាសយដ្ឋានបញ្ជូនបន្តរបស់អ្នក';
-
-  @override
-  String get inboxAddressBody => 'បញ្ជូនបន្តអ៊ីមែលអំពីការបន្តសុពលភាព អាជ្ញាប័ណ្ណ ឬបណ្ណសន្យារ៉ាប់រងមកអាសយដ្ឋាននេះ។ Vaultara អានវា ហើយស្នើកំណត់ត្រាមួយឱ្យអ្នកពិនិត្យ។';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'អានតែអ៊ីមែលដែលបញ្ជូនបន្តពី $email ប៉ុណ្ណោះ។';
-  }
-
-  @override
-  String get inboxNewAddress => 'យកអាសយដ្ឋានថ្មី';
-
-  @override
-  String get inboxNewAddressBody => 'អាសយដ្ឋានបច្ចុប្បន្នឈប់ដំណើរការភ្លាមៗ។ ប្រើវាប្រសិនបើមាននរណាម្នាក់ផ្សេងដឹង។';
-
-  @override
-  String get inboxEmpty => 'មិនទាន់មានអ្វីនៅទីនេះទេ។ អ៊ីមែលដែលបញ្ជូនបន្តនៅទីនេះ 30 ថ្ងៃ។';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ផុតកំណត់ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'រកមិនឃើញកាលបរិច្ឆេទផុតកំណត់';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ឯកសារភ្ជាប់មិនត្រូវបានអានទេ មានតែអត្ថបទអ៊ីមែល។';
-
-  @override
-  String get inboxError => 'មិនអាចផ្ទុកអ៊ីមែលដែលបញ្ជូនបន្តបានទេ។ សាកម្ដងទៀតពេលក្រោយ។';
-
-  @override
   String get backupTitle => 'ការបម្រុងទុក';
 
   @override

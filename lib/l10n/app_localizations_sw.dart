@@ -10992,46 +10992,6 @@ class AppLocalizationsSw extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara kwanza inawatumia barua pepe kuuliza kama wanataka vikumbusho. Hakuna kingine kinachotumwa hadi wakubali.';
 
   @override
-  String get inboxTitle => 'Barua pepe zilizosambazwa';
-
-  @override
-  String get inboxTileSubtitle => 'Sambaza barua pepe ya kusasisha na Vaultara itapata tarehe ya kuisha';
-
-  @override
-  String get inboxAddressTitle => 'Anwani yako ya kusambaza';
-
-  @override
-  String get inboxAddressBody => 'Sambaza barua pepe kuhusu usasishaji, leseni au sera kwa anwani hii. Vaultara inazisoma na kupendekeza rekodi uikague.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Barua pepe zilizosambazwa kutoka $email pekee ndizo husomwa.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Pata anwani mpya';
-
-  @override
-  String get inboxNewAddressBody => 'Anwani yako ya sasa itaacha kufanya kazi mara moja. Tumia hii kama mtu mwingine anaijua.';
-
-  @override
-  String get inboxEmpty => 'Hakuna kitu hapa bado. Barua pepe zilizosambazwa hukaa hapa siku 30.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Inaisha $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Hakuna tarehe ya kuisha iliyopatikana';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Viambatisho havisomwi, maandishi ya barua pepe pekee.';
-
-  @override
-  String get inboxError => 'Barua pepe zilizosambazwa hazikuweza kupakiwa. Jaribu tena baadaye.';
-
-  @override
   String get backupTitle => 'Hifadhi rudufu';
 
   @override

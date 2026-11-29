@@ -10992,46 +10992,6 @@ class AppLocalizationsNe extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ले पहिले उनीहरूलाई इमेल गरेर रिमाइन्डर चाहिन्छ कि भनेर सोध्छ। उनीहरूले हो नभनेसम्म अरू केही पठाइँदैन।';
 
   @override
-  String get inboxTitle => 'फर्वार्ड गरिएका इमेल';
-
-  @override
-  String get inboxTileSubtitle => 'नवीकरणको इमेल फर्वार्ड गर्नुहोस्, Vaultara ले म्याद सकिने मिति भेट्टाउँछ';
-
-  @override
-  String get inboxAddressTitle => 'तपाईंको फर्वार्डिङ ठेगाना';
-
-  @override
-  String get inboxAddressBody => 'नवीकरण, इजाजतपत्र वा बिमाबारे इमेल यो ठेगानामा फर्वार्ड गर्नुहोस्। Vaultara ले ती पढेर जाँच्नका लागि एउटा रेकर्ड सुझाउँछ।';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email बाट फर्वार्ड गरिएका इमेल मात्र पढिन्छन्।';
-  }
-
-  @override
-  String get inboxNewAddress => 'नयाँ ठेगाना लिनुहोस्';
-
-  @override
-  String get inboxNewAddressBody => 'तपाईंको हालको ठेगानाले तुरुन्तै काम गर्न छोड्छ। अरू कसैले थाहा पाएको छ भने यो प्रयोग गर्नुहोस्।';
-
-  @override
-  String get inboxEmpty => 'यहाँ अहिलेसम्म केही छैन। फर्वार्ड गरिएका इमेल यहाँ 30 दिन रहन्छन्।';
-
-  @override
-  String inboxExpires(String date) {
-    return 'म्याद $date';
-  }
-
-  @override
-  String get inboxNoDate => 'म्याद सकिने मिति भेटिएन';
-
-  @override
-  String get inboxAttachmentsNotRead => 'संलग्नकहरू पढिँदैनन्, इमेलको पाठ मात्र।';
-
-  @override
-  String get inboxError => 'फर्वार्ड गरिएका इमेल लोड हुन सकेनन्। पछि फेरि प्रयास गर्नुहोस्।';
-
-  @override
   String get backupTitle => 'ब्याकअप';
 
   @override

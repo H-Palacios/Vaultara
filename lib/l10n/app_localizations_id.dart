@@ -10923,46 +10923,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara lebih dulu mengirim email untuk menanyakan apakah mereka mau pengingat. Tidak ada yang lain dikirim sampai mereka setuju.';
 
   @override
-  String get inboxTitle => 'Email yang diteruskan';
-
-  @override
-  String get inboxTileSubtitle => 'Teruskan email perpanjangan dan Vaultara menemukan tanggal kedaluwarsanya';
-
-  @override
-  String get inboxAddressTitle => 'Alamat penerusan Anda';
-
-  @override
-  String get inboxAddressBody => 'Teruskan email tentang perpanjangan, lisensi, atau polis ke alamat ini. Vaultara membacanya dan menyarankan catatan untuk Anda periksa.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Hanya email yang diteruskan dari $email yang dibaca.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Dapatkan alamat baru';
-
-  @override
-  String get inboxNewAddressBody => 'Alamat Anda saat ini langsung berhenti bekerja. Gunakan ini jika orang lain mengetahuinya.';
-
-  @override
-  String get inboxEmpty => 'Belum ada apa-apa di sini. Email yang diteruskan tersimpan di sini selama 30 hari.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Kedaluwarsa $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Tanggal kedaluwarsa tidak ditemukan';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Lampiran tidak dibaca, hanya teks email.';
-
-  @override
-  String get inboxError => 'Email yang diteruskan tidak dapat dimuat. Coba lagi nanti.';
-
-  @override
   String get backupTitle => 'Cadangan';
 
   @override

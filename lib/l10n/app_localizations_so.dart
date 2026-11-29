@@ -10991,46 +10991,6 @@ class AppLocalizationsSo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara marka hore iimayl ayay u dirtaa iyadoo weydiinaysa inay xasuusin rabaan. Wax kale lama diro ilaa ay oggolaadaan.';
 
   @override
-  String get inboxTitle => 'Iimaylada la gudbiyay';
-
-  @override
-  String get inboxTileSubtitle => 'Gudbi iimaylka cusboonaysiinta, Vaultara ayaa helaysa taariikhda dhicitaanka';
-
-  @override
-  String get inboxAddressTitle => 'Cinwaankaaga gudbinta';
-
-  @override
-  String get inboxAddressBody => 'Iimaylada ku saabsan cusboonaysiinta, ruqsadaha ama caymiska u gudbi cinwaankan. Vaultara ayaa akhrisa oo kuu soo jeedisa diiwaan aad hubiso.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Iimaylada laga gudbiyay $email oo keliya ayaa la akhriyaa.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Hel cinwaan cusub';
-
-  @override
-  String get inboxNewAddressBody => 'Cinwaankaaga hadda wuu joojinayaa shaqada isla markiiba. Isticmaal tan haddii qof kale yaqaan.';
-
-  @override
-  String get inboxEmpty => 'Weli halkan waxba ma jiraan. Iimaylada la gudbiyay halkan ayay joogaan 30 maalmood.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Dhacaya $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Taariikhda dhicitaanka lama helin';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Lifaaqyada lama akhriyo, qoraalka iimaylka oo keliya.';
-
-  @override
-  String get inboxError => 'Iimaylada la gudbiyay lama soo dejin karin. Mar kale isku day goor dambe.';
-
-  @override
   String get backupTitle => 'Kayd';
 
   @override

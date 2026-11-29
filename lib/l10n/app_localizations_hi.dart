@@ -10992,46 +10992,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara पहले उन्हें ईमेल करके पूछता है कि क्या वे रिमाइंडर चाहते हैं। जब तक वे हाँ नहीं कहते, कुछ और नहीं भेजा जाता।';
 
   @override
-  String get inboxTitle => 'फ़ॉरवर्ड किए गए ईमेल';
-
-  @override
-  String get inboxTileSubtitle => 'नवीनीकरण का ईमेल फ़ॉरवर्ड करें और Vaultara समाप्ति तिथि ढूँढ लेगा';
-
-  @override
-  String get inboxAddressTitle => 'आपका फ़ॉरवर्डिंग पता';
-
-  @override
-  String get inboxAddressBody => 'नवीनीकरण, लाइसेंस या पॉलिसी के ईमेल इस पते पर फ़ॉरवर्ड करें। Vaultara उन्हें पढ़कर जाँचने के लिए एक रिकॉर्ड सुझाता है।';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'सिर्फ़ $email से फ़ॉरवर्ड किए गए ईमेल पढ़े जाते हैं।';
-  }
-
-  @override
-  String get inboxNewAddress => 'नया पता लें';
-
-  @override
-  String get inboxNewAddressBody => 'आपका मौजूदा पता तुरंत काम करना बंद कर देगा। अगर कोई और इसे जानता है तो इसका इस्तेमाल करें।';
-
-  @override
-  String get inboxEmpty => 'अभी यहाँ कुछ नहीं है। फ़ॉरवर्ड किए गए ईमेल यहाँ 30 दिन रहते हैं।';
-
-  @override
-  String inboxExpires(String date) {
-    return 'समाप्ति $date';
-  }
-
-  @override
-  String get inboxNoDate => 'कोई समाप्ति तिथि नहीं मिली';
-
-  @override
-  String get inboxAttachmentsNotRead => 'अटैचमेंट नहीं पढ़े जाते, सिर्फ़ ईमेल का टेक्स्ट।';
-
-  @override
-  String get inboxError => 'फ़ॉरवर्ड किए गए ईमेल लोड नहीं हो सके। बाद में फिर कोशिश करें।';
-
-  @override
   String get backupTitle => 'बैकअप';
 
   @override

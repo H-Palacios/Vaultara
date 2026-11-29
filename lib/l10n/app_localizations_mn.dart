@@ -10982,46 +10982,6 @@ class AppLocalizationsMn extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara эхлээд тэдэнд имэйл илгээж сануулга хүсэх эсэхийг асууна. Тэд зөвшөөрөх хүртэл өөр юу ч илгээхгүй.';
 
   @override
-  String get inboxTitle => 'Дамжуулсан имэйлүүд';
-
-  @override
-  String get inboxTileSubtitle => 'Сунгалтын имэйлийг дамжуулбал Vaultara дуусах огноог олно';
-
-  @override
-  String get inboxAddressTitle => 'Таны дамжуулах хаяг';
-
-  @override
-  String get inboxAddressBody => 'Сунгалт, тусгай зөвшөөрөл, даатгалын тухай имэйлүүдийг энэ хаяг руу дамжуулна уу. Vaultara тэдгээрийг уншиж, шалгах бичлэг санал болгоно.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Зөвхөн $email хаягаас дамжуулсан имэйлийг уншина.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Шинэ хаяг авах';
-
-  @override
-  String get inboxNewAddressBody => 'Одоогийн хаяг тань шууд ажиллахаа болино. Өөр хэн нэгэн мэддэг бол үүнийг ашиглаарай.';
-
-  @override
-  String get inboxEmpty => 'Энд одоогоор юу ч алга. Дамжуулсан имэйлүүд энд 30 хоног хадгалагдана.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Дуусах: $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Дуусах огноо олдсонгүй';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Хавсралтыг уншихгүй, зөвхөн имэйлийн текстийг уншина.';
-
-  @override
-  String get inboxError => 'Дамжуулсан имэйлүүдийг ачаалж чадсангүй. Дараа дахин оролдоно уу.';
-
-  @override
   String get backupTitle => 'Нөөц хуулбар';
 
   @override

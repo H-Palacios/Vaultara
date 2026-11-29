@@ -10992,46 +10992,6 @@ class AppLocalizationsKu extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara pêşî bi e-nameyê ji wan dipirse ka ew bîranînan dixwazin. Heta ku ew erê nebêjin, tiştekî din nayê şandin.';
 
   @override
-  String get inboxTitle => 'E-nameyên şandî';
-
-  @override
-  String get inboxTileSubtitle => 'E-nameyeke nûkirinê bişîne û Vaultara dê dîroka qedandinê bibîne';
-
-  @override
-  String get inboxAddressTitle => 'Navnîşana te ya şandinê';
-
-  @override
-  String get inboxAddressBody => 'E-nameyên derbarê nûkirin, destûrname an polîsan de bişîne vê navnîşanê. Vaultara wan dixwîne û tomarekê ji bo kontrolkirinê pêşniyar dike.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Tenê e-nameyên ku ji $email hatine şandin têne xwendin.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Navnîşaneke nû bistîne';
-
-  @override
-  String get inboxNewAddressBody => 'Navnîşana te ya niha yekser dev ji xebatê berdide. Ger kesekî din wê dizane vê bikar bîne.';
-
-  @override
-  String get inboxEmpty => 'Hêj tiştek li vir tune. E-nameyên şandî 30 rojan li vir dimînin.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Diqede $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Dîroka qedandinê nehat dîtin';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Pêvek nayên xwendin, tenê nivîsa e-nameyê.';
-
-  @override
-  String get inboxError => 'E-nameyên şandî nehatin barkirin. Paşê dîsa biceribîne.';
-
-  @override
   String get backupTitle => 'Paşeqeyd';
 
   @override

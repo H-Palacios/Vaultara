@@ -11151,46 +11151,6 @@ class AppLocalizationsLt extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara pirmiausia el. laišku paklausia, ar jie nori priminimų. Nieko daugiau nesiunčiama, kol jie nesutinka.';
 
   @override
-  String get inboxTitle => 'Persiųsti el. laiškai';
-
-  @override
-  String get inboxTileSubtitle => 'Persiųskite atnaujinimo laišką ir Vaultara ras galiojimo pabaigos datą';
-
-  @override
-  String get inboxAddressTitle => 'Jūsų persiuntimo adresas';
-
-  @override
-  String get inboxAddressBody => 'Persiųskite šiuo adresu laiškus apie atnaujinimus, licencijas ar polisus. Vaultara juos perskaito ir pasiūlo įrašą, kurį patikrinsite.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Skaitomi tik laiškai, persiųsti iš $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Gauti naują adresą';
-
-  @override
-  String get inboxNewAddressBody => 'Dabartinis adresas iškart nustoja veikti. Naudokite tai, jei jį žino kas nors kitas.';
-
-  @override
-  String get inboxEmpty => 'Čia dar nieko nėra. Persiųsti laiškai čia lieka 30 dienų.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Galioja iki $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Galiojimo pabaigos data nerasta';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Priedai neskaitomi, tik laiško tekstas.';
-
-  @override
-  String get inboxError => 'Nepavyko įkelti persiųstų laiškų. Bandykite vėliau.';
-
-  @override
   String get backupTitle => 'Atsarginė kopija';
 
   @override

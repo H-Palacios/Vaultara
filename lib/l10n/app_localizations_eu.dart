@@ -10997,46 +10997,6 @@ class AppLocalizationsEu extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultarak lehenik posta elektronikoz galdetzen die oroigarriak nahi dituzten. Ez da beste ezer bidaltzen baietz esan arte.';
 
   @override
-  String get inboxTitle => 'Birbidalitako mezuak';
-
-  @override
-  String get inboxTileSubtitle => 'Birbidali berritze-mezu bat eta Vaultarak iraungitze-data aurkituko du';
-
-  @override
-  String get inboxAddressTitle => 'Zure birbidaltze-helbidea';
-
-  @override
-  String get inboxAddressBody => 'Birbidali helbide honetara berritzeei, lizentziei edo polizei buruzko mezuak. Vaultarak irakurri eta erregistro bat proposatzen dizu egiaztatzeko.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email helbidetik birbidalitako mezuak bakarrik irakurtzen dira.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Lortu helbide berria';
-
-  @override
-  String get inboxNewAddressBody => 'Zure uneko helbideak berehala utziko dio funtzionatzeari. Erabili hau beste norbaitek ezagutzen badu.';
-
-  @override
-  String get inboxEmpty => 'Oraindik ez dago ezer. Birbidalitako mezuak 30 egunez geratzen dira hemen.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Iraungitzea: $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Ez da iraungitze-datarik aurkitu';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Eranskinak ez dira irakurtzen, mezuaren testua bakarrik.';
-
-  @override
-  String get inboxError => 'Ezin izan dira birbidalitako mezuak kargatu. Saiatu berriro geroago.';
-
-  @override
   String get backupTitle => 'Babeskopia';
 
   @override

@@ -10992,46 +10992,6 @@ class AppLocalizationsXh extends AppLocalizations {
   String get staffEmailAskFirst => 'I-Vaultara iqala ibathumelele i-imeyile ibuza ukuba bafuna izikhumbuzo na. Akukho nto yimbi ithunyelwayo de bavume.';
 
   @override
-  String get inboxTitle => 'Ii-imeyile ezidluliselweyo';
-
-  @override
-  String get inboxTileSubtitle => 'Dlulisela i-imeyile yohlaziyo, i-Vaultara iza kufumana umhla wokuphelelwa';
-
-  @override
-  String get inboxAddressTitle => 'Idilesi yakho yokudlulisela';
-
-  @override
-  String get inboxAddressBody => 'Dlulisela kule dilesi ii-imeyile ezimalunga nohlaziyo, iilayisensi okanye iipolisi. I-Vaultara iyazifunda ize icebise irekhodi ukuba ulijonge.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Kufundwa kuphela ii-imeyile ezidluliselwe ukusuka ku-$email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Fumana idilesi entsha';
-
-  @override
-  String get inboxNewAddressBody => 'Idilesi yakho yangoku iza kuyeka ukusebenza kwangoko. Sebenzisa oku ukuba omnye umntu uyayazi.';
-
-  @override
-  String get inboxEmpty => 'Akukho nto apha okwangoku. Ii-imeyile ezidluliselweyo zihlala apha iintsuku ezingama-30.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Iphelelwa ngo-$date';
-  }
-
-  @override
-  String get inboxNoDate => 'Akufunyanwanga mhla wokuphelelwa';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Izihombiso azifundwa, kufundwa umbhalo we-imeyile kuphela.';
-
-  @override
-  String get inboxError => 'Ii-imeyile ezidluliselweyo azikwazanga ukulayishwa. Zama kwakhona emva kwexesha.';
-
-  @override
   String get backupTitle => 'Ugcino';
 
   @override

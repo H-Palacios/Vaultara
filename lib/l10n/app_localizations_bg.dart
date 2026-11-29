@@ -10993,46 +10993,6 @@ class AppLocalizationsBg extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara първо пита по имейл дали искат напомняния. Нищо друго не се изпраща, докато не се съгласят.';
 
   @override
-  String get inboxTitle => 'Препратени имейли';
-
-  @override
-  String get inboxTileSubtitle => 'Препратете имейл за подновяване и Vaultara ще намери крайната дата';
-
-  @override
-  String get inboxAddressTitle => 'Вашият адрес за препращане';
-
-  @override
-  String get inboxAddressBody => 'Препращайте на този адрес имейли за подновявания, лицензи или полици. Vaultara ги чете и предлага запис, който да проверите.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Четат се само имейли, препратени от $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Вземете нов адрес';
-
-  @override
-  String get inboxNewAddressBody => 'Текущият адрес спира да работи веднага. Използвайте това, ако някой друг го знае.';
-
-  @override
-  String get inboxEmpty => 'Тук още няма нищо. Препратените имейли остават тук 30 дни.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Изтича на $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Не е намерена крайна дата';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Прикачените файлове не се четат, само текстът на имейла.';
-
-  @override
-  String get inboxError => 'Препратените имейли не можаха да се заредят. Опитайте по-късно.';
-
-  @override
   String get backupTitle => 'Резервно копие';
 
   @override

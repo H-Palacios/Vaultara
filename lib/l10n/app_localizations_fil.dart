@@ -10985,46 +10985,6 @@ class AppLocalizationsFil extends AppLocalizations {
   String get staffEmailAskFirst => 'Unang nag-e-email ang Vaultara para itanong kung gusto nila ng mga paalala. Walang ibang ipapadala hangga\'t hindi sila pumapayag.';
 
   @override
-  String get inboxTitle => 'Mga ipinasang email';
-
-  @override
-  String get inboxTileSubtitle => 'Ipasa ang email ng renewal at hahanapin ng Vaultara ang petsa ng pag-expire';
-
-  @override
-  String get inboxAddressTitle => 'Ang iyong forwarding address';
-
-  @override
-  String get inboxAddressBody => 'Ipasa sa address na ito ang mga email tungkol sa renewal, lisensya o polisiya. Binabasa ito ng Vaultara at nagmumungkahi ng rekord na susuriin mo.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Ang mga email lang na ipinasa mula sa $email ang binabasa.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Kumuha ng bagong address';
-
-  @override
-  String get inboxNewAddressBody => 'Agad na hihinto sa paggana ang kasalukuyan mong address. Gamitin ito kung may ibang nakakaalam nito.';
-
-  @override
-  String get inboxEmpty => 'Wala pang laman dito. Nananatili rito ang mga ipinasang email nang 30 araw.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Mag-e-expire sa $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Walang nakitang petsa ng pag-expire';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Hindi binabasa ang mga attachment, ang teksto lang ng email.';
-
-  @override
-  String get inboxError => 'Hindi ma-load ang mga ipinasang email. Subukan ulit mamaya.';
-
-  @override
   String get backupTitle => 'Backup';
 
   @override

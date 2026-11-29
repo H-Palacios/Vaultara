@@ -10997,46 +10997,6 @@ class AppLocalizationsSq extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara i pyet fillimisht me email nëse duan kujtesa. Nuk dërgohet asgjë tjetër derisa të thonë po.';
 
   @override
-  String get inboxTitle => 'Email-et e përcjella';
-
-  @override
-  String get inboxTileSubtitle => 'Përcill një email rinovimi dhe Vaultara gjen datën e skadimit';
-
-  @override
-  String get inboxAddressTitle => 'Adresa jote e përcjelljes';
-
-  @override
-  String get inboxAddressBody => 'Përcill në këtë adresë email-e për rinovime, licenca ose policë. Vaultara i lexon dhe të propozon një regjistrim për ta kontrolluar.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Lexohen vetëm email-et e përcjella nga $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Merr një adresë të re';
-
-  @override
-  String get inboxNewAddressBody => 'Adresa aktuale ndalon së punuari menjëherë. Përdore këtë nëse e di dikush tjetër.';
-
-  @override
-  String get inboxEmpty => 'Ende s\'ka asgjë këtu. Email-et e përcjella qëndrojnë këtu 30 ditë.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Skadon më $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nuk u gjet data e skadimit';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Bashkëngjitjet nuk lexohen, vetëm teksti i email-it.';
-
-  @override
-  String get inboxError => 'Email-et e përcjella nuk u ngarkuan. Provo përsëri më vonë.';
-
-  @override
   String get backupTitle => 'Kopje rezervë';
 
   @override

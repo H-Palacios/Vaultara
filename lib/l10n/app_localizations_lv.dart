@@ -11064,46 +11064,6 @@ class AppLocalizationsLv extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara vispirms nosūta e-pastu un jautā, vai viņi vēlas atgādinājumus. Nekas cits netiek sūtīts, kamēr viņi nepiekrīt.';
 
   @override
-  String get inboxTitle => 'Pārsūtītie e-pasti';
-
-  @override
-  String get inboxTileSubtitle => 'Pārsūti atjaunošanas e-pastu, un Vaultara atradīs derīguma termiņu';
-
-  @override
-  String get inboxAddressTitle => 'Tava pārsūtīšanas adrese';
-
-  @override
-  String get inboxAddressBody => 'Pārsūti uz šo adresi e-pastus par atjaunošanu, licencēm vai polisēm. Vaultara tos izlasa un iesaka ierakstu, ko pārbaudīt.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Tiek lasīti tikai e-pasti, kas pārsūtīti no $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Iegūt jaunu adresi';
-
-  @override
-  String get inboxNewAddressBody => 'Pašreizējā adrese uzreiz pārstāj darboties. Izmanto to, ja kāds cits to zina.';
-
-  @override
-  String get inboxEmpty => 'Šeit vēl nekā nav. Pārsūtītie e-pasti šeit paliek 30 dienas.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Derīgs līdz $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Derīguma termiņš netika atrasts';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Pielikumi netiek lasīti, tikai e-pasta teksts.';
-
-  @override
-  String get inboxError => 'Pārsūtītos e-pastus neizdevās ielādēt. Mēģini vēlāk vēlreiz.';
-
-  @override
   String get backupTitle => 'Dublējums';
 
   @override

@@ -10992,46 +10992,6 @@ class AppLocalizationsTe extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ముందుగా వారికి ఇమెయిల్ చేసి రిమైండర్‌లు కావాలా అని అడుగుతుంది. వారు అంగీకరించే వరకు ఇంకేమీ పంపదు.';
 
   @override
-  String get inboxTitle => 'ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు';
-
-  @override
-  String get inboxTileSubtitle => 'పునరుద్ధరణ ఇమెయిల్‌ను ఫార్వర్డ్ చేయండి, Vaultara గడువు తేదీని కనుగొంటుంది';
-
-  @override
-  String get inboxAddressTitle => 'మీ ఫార్వర్డింగ్ చిరునామా';
-
-  @override
-  String get inboxAddressBody => 'పునరుద్ధరణలు, లైసెన్స్‌లు లేదా పాలసీల గురించిన ఇమెయిల్‌లను ఈ చిరునామాకు ఫార్వర్డ్ చేయండి. Vaultara వాటిని చదివి మీరు తనిఖీ చేయడానికి ఒక రికార్డును సూచిస్తుంది.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email నుండి ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు మాత్రమే చదవబడతాయి.';
-  }
-
-  @override
-  String get inboxNewAddress => 'కొత్త చిరునామా పొందండి';
-
-  @override
-  String get inboxNewAddressBody => 'మీ ప్రస్తుత చిరునామా వెంటనే పనిచేయడం ఆగిపోతుంది. ఇంకెవరికైనా తెలిస్తే దీన్ని ఉపయోగించండి.';
-
-  @override
-  String get inboxEmpty => 'ఇక్కడ ఇంకా ఏమీ లేదు. ఫార్వర్డ్ చేసిన ఇమెయిల్‌లు 30 రోజులు ఇక్కడ ఉంటాయి.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'గడువు $date';
-  }
-
-  @override
-  String get inboxNoDate => 'గడువు తేదీ కనుగొనబడలేదు';
-
-  @override
-  String get inboxAttachmentsNotRead => 'అటాచ్‌మెంట్‌లు చదవబడవు, ఇమెయిల్ టెక్స్ట్ మాత్రమే.';
-
-  @override
-  String get inboxError => 'ఫార్వర్డ్ చేసిన ఇమెయిల్‌లను లోడ్ చేయలేకపోయాం. తర్వాత మళ్లీ ప్రయత్నించండి.';
-
-  @override
   String get backupTitle => 'బ్యాకప్';
 
   @override

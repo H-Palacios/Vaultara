@@ -10928,46 +10928,6 @@ class AppLocalizationsLo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ຈະສົ່ງອີເມວຖາມກ່ອນວ່າຕ້ອງການການແຈ້ງເຕືອນບໍ່. ຈະບໍ່ສົ່ງຫຍັງອື່ນຈົນກວ່າເຂົາເຈົ້າຕົກລົງ.';
 
   @override
-  String get inboxTitle => 'ອີເມວທີ່ສົ່ງຕໍ່';
-
-  @override
-  String get inboxTileSubtitle => 'ສົ່ງຕໍ່ອີເມວການຕໍ່ອາຍຸ ແລ້ວ Vaultara ຈະຊອກຫາວັນໝົດອາຍຸ';
-
-  @override
-  String get inboxAddressTitle => 'ທີ່ຢູ່ສົ່ງຕໍ່ຂອງທ່ານ';
-
-  @override
-  String get inboxAddressBody => 'ສົ່ງຕໍ່ອີເມວກ່ຽວກັບການຕໍ່ອາຍຸ, ໃບອະນຸຍາດ ຫຼື ກົມທັນມາທີ່ຢູ່ນີ້. Vaultara ຈະອ່ານ ແລະ ສະເໜີບັນທຶກໃຫ້ທ່ານກວດ.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'ອ່ານສະເພາະອີເມວທີ່ສົ່ງຕໍ່ມາຈາກ $email ເທົ່ານັ້ນ.';
-  }
-
-  @override
-  String get inboxNewAddress => 'ຮັບທີ່ຢູ່ໃໝ່';
-
-  @override
-  String get inboxNewAddressBody => 'ທີ່ຢູ່ປັດຈຸບັນຈະໃຊ້ບໍ່ໄດ້ທັນທີ. ໃຊ້ອັນນີ້ຖ້າມີຄົນອື່ນຮູ້.';
-
-  @override
-  String get inboxEmpty => 'ຍັງບໍ່ມີຫຍັງຢູ່ນີ້. ອີເມວທີ່ສົ່ງຕໍ່ຈະຢູ່ນີ້ 30 ມື້.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ໝົດອາຍຸ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'ບໍ່ພົບວັນໝົດອາຍຸ';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ບໍ່ອ່ານໄຟລ໌ແນບ, ອ່ານສະເພາະຂໍ້ຄວາມອີເມວ.';
-
-  @override
-  String get inboxError => 'ໂຫຼດອີເມວທີ່ສົ່ງຕໍ່ບໍ່ໄດ້. ລອງໃໝ່ພາຍຫຼັງ.';
-
-  @override
   String get backupTitle => 'ສຳຮອງຂໍ້ມູນ';
 
   @override

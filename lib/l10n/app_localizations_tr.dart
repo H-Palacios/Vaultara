@@ -10992,46 +10992,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara önce e-postayla hatırlatma isteyip istemediklerini sorar. Evet diyene kadar başka bir şey gönderilmez.';
 
   @override
-  String get inboxTitle => 'İletilen e-postalar';
-
-  @override
-  String get inboxTileSubtitle => 'Bir yenileme e-postasını ilet, Vaultara son kullanma tarihini bulsun';
-
-  @override
-  String get inboxAddressTitle => 'İletme adresin';
-
-  @override
-  String get inboxAddressBody => 'Yenileme, lisans veya poliçelerle ilgili e-postaları bu adrese ilet. Vaultara bunları okur ve kontrol etmen için bir kayıt önerir.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Yalnızca $email adresinden iletilen e-postalar okunur.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Yeni adres al';
-
-  @override
-  String get inboxNewAddressBody => 'Şu anki adresin hemen çalışmayı bırakır. Başka biri biliyorsa bunu kullan.';
-
-  @override
-  String get inboxEmpty => 'Burada henüz bir şey yok. İletilen e-postalar burada 30 gün kalır.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Son tarih $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Son kullanma tarihi bulunamadı';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Ekler okunmaz, yalnızca e-postanın metni okunur.';
-
-  @override
-  String get inboxError => 'İletilen e-postalar yüklenemedi. Daha sonra tekrar dene.';
-
-  @override
   String get backupTitle => 'Yedekleme';
 
   @override

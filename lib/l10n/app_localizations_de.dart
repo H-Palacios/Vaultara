@@ -10997,46 +10997,6 @@ class AppLocalizationsDe extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara fragt die Person zuerst per E-Mail, ob sie Erinnerungen möchte. Bis sie zustimmt, wird nichts anderes gesendet.';
 
   @override
-  String get inboxTitle => 'Weitergeleitete E-Mails';
-
-  @override
-  String get inboxTileSubtitle => 'Leite eine Verlängerungs-E-Mail weiter und Vaultara findet das Ablaufdatum';
-
-  @override
-  String get inboxAddressTitle => 'Deine Weiterleitungsadresse';
-
-  @override
-  String get inboxAddressBody => 'Leite E-Mails zu Verlängerungen, Lizenzen oder Policen an diese Adresse weiter. Vaultara liest sie und schlägt einen Eintrag vor, den du prüfst.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Nur von $email weitergeleitete E-Mails werden gelesen.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Neue Adresse holen';
-
-  @override
-  String get inboxNewAddressBody => 'Deine aktuelle Adresse funktioniert sofort nicht mehr. Nutze das, wenn jemand anderes sie kennt.';
-
-  @override
-  String get inboxEmpty => 'Noch nichts hier. Weitergeleitete E-Mails bleiben 30 Tage hier.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Läuft ab am $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Kein Ablaufdatum gefunden';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Anhänge werden nicht gelesen, nur der Text der E-Mail.';
-
-  @override
-  String get inboxError => 'Deine weitergeleiteten E-Mails konnten nicht geladen werden. Versuche es später noch einmal.';
-
-  @override
   String get backupTitle => 'Sicherung';
 
   @override

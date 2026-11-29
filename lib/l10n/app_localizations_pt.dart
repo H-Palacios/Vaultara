@@ -10998,46 +10998,6 @@ class AppLocalizationsPt extends AppLocalizations {
   String get staffEmailAskFirst => 'O Vaultara envia-lhe primeiro um e-mail a perguntar se quer lembretes. Nada mais é enviado até dizer que sim.';
 
   @override
-  String get inboxTitle => 'E-mails reencaminhados';
-
-  @override
-  String get inboxTileSubtitle => 'Reencaminhe um e-mail de renovação e o Vaultara encontra a data de validade';
-
-  @override
-  String get inboxAddressTitle => 'O seu endereço de reencaminhamento';
-
-  @override
-  String get inboxAddressBody => 'Reencaminhe para este endereço e-mails sobre renovações, licenças ou apólices. O Vaultara lê-os e sugere um registo para verificar.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Só são lidos os e-mails reencaminhados de $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Obter um novo endereço';
-
-  @override
-  String get inboxNewAddressBody => 'O seu endereço atual deixa de funcionar imediatamente. Use isto se outra pessoa o conhecer.';
-
-  @override
-  String get inboxEmpty => 'Ainda não há nada. Os e-mails reencaminhados ficam aqui 30 dias.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Expira a $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nenhuma data de validade encontrada';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Os anexos não são lidos, só o texto do e-mail.';
-
-  @override
-  String get inboxError => 'Não foi possível carregar os seus e-mails reencaminhados. Tente mais tarde.';
-
-  @override
   String get backupTitle => 'Cópia de segurança';
 
   @override

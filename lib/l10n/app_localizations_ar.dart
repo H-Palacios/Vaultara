@@ -11250,46 +11250,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get staffEmailAskFirst => 'يرسل Vaultara إليهم أولاً رسالة يسأل فيها إن كانوا يريدون تذكيرات. لا يُرسل أي شيء آخر حتى يوافقوا.';
 
   @override
-  String get inboxTitle => 'الرسائل المُعاد توجيهها';
-
-  @override
-  String get inboxTileSubtitle => 'أعد توجيه رسالة تجديد وسيجد Vaultara تاريخ الانتهاء';
-
-  @override
-  String get inboxAddressTitle => 'عنوان إعادة التوجيه الخاص بك';
-
-  @override
-  String get inboxAddressBody => 'أعد توجيه الرسائل المتعلقة بالتجديدات أو التراخيص أو البوالص إلى هذا العنوان. يقرؤها Vaultara ويقترح سجلاً لتراجعه.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'تُقرأ فقط الرسائل المُعاد توجيهها من $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'الحصول على عنوان جديد';
-
-  @override
-  String get inboxNewAddressBody => 'سيتوقف عنوانك الحالي عن العمل فوراً. استخدم هذا إذا كان شخص آخر يعرفه.';
-
-  @override
-  String get inboxEmpty => 'لا يوجد شيء بعد. تبقى الرسائل المُعاد توجيهها هنا 30 يوماً.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ينتهي في $date';
-  }
-
-  @override
-  String get inboxNoDate => 'لم يُعثر على تاريخ انتهاء';
-
-  @override
-  String get inboxAttachmentsNotRead => 'لا تُقرأ المرفقات، فقط نص الرسالة.';
-
-  @override
-  String get inboxError => 'تعذر تحميل الرسائل المُعاد توجيهها. حاول لاحقاً.';
-
-  @override
   String get backupTitle => 'النسخ الاحتياطي';
 
   @override

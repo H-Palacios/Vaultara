@@ -11174,46 +11174,6 @@ class AppLocalizationsPl extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara najpierw pyta tę osobę e-mailem, czy chce przypomnienia. Nic więcej nie zostanie wysłane, dopóki się nie zgodzi.';
 
   @override
-  String get inboxTitle => 'Przekazane e-maile';
-
-  @override
-  String get inboxTileSubtitle => 'Przekaż e-mail o odnowieniu, a Vaultara znajdzie datę ważności';
-
-  @override
-  String get inboxAddressTitle => 'Twój adres do przekazywania';
-
-  @override
-  String get inboxAddressBody => 'Przekazuj na ten adres e-maile o odnowieniach, licencjach lub polisach. Vaultara je czyta i proponuje rekord do sprawdzenia.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Czytane są tylko e-maile przekazane z $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Uzyskaj nowy adres';
-
-  @override
-  String get inboxNewAddressBody => 'Obecny adres od razu przestanie działać. Użyj tego, jeśli zna go ktoś inny.';
-
-  @override
-  String get inboxEmpty => 'Na razie nic tu nie ma. Przekazane e-maile zostają tu przez 30 dni.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Wygasa $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nie znaleziono daty ważności';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Załączniki nie są czytane, tylko tekst e-maila.';
-
-  @override
-  String get inboxError => 'Nie udało się wczytać przekazanych e-maili. Spróbuj później.';
-
-  @override
   String get backupTitle => 'Kopia zapasowa';
 
   @override

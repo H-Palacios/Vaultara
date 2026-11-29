@@ -11007,46 +11007,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara lui écrit d\'abord pour demander s\'il veut des rappels. Rien d\'autre n\'est envoyé avant son accord.';
 
   @override
-  String get inboxTitle => 'E-mails transférés';
-
-  @override
-  String get inboxTileSubtitle => 'Transférez un e-mail de renouvellement et Vaultara trouve la date d\'expiration';
-
-  @override
-  String get inboxAddressTitle => 'Votre adresse de transfert';
-
-  @override
-  String get inboxAddressBody => 'Transférez à cette adresse les e-mails sur les renouvellements, permis ou contrats. Vaultara les lit et propose un enregistrement à vérifier.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Seuls les e-mails transférés depuis $email sont lus.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Obtenir une nouvelle adresse';
-
-  @override
-  String get inboxNewAddressBody => 'Votre adresse actuelle cesse de fonctionner immédiatement. Utilisez ceci si quelqu\'un d\'autre la connaît.';
-
-  @override
-  String get inboxEmpty => 'Rien pour l\'instant. Les e-mails transférés restent ici 30 jours.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Expire le $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Aucune date d\'expiration trouvée';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Les pièces jointes ne sont pas lues, seulement le texte de l\'e-mail.';
-
-  @override
-  String get inboxError => 'Impossible de charger vos e-mails transférés. Réessayez plus tard.';
-
-  @override
   String get backupTitle => 'Sauvegarde';
 
   @override

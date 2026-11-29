@@ -11155,46 +11155,6 @@ class AppLocalizationsCs extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara se ho nejdřív e-mailem zeptá, jestli chce připomínky. Nic dalšího se nepošle, dokud nesouhlasí.';
 
   @override
-  String get inboxTitle => 'Přeposlané e-maily';
-
-  @override
-  String get inboxTileSubtitle => 'Přepošlete e-mail o obnovení a Vaultara najde datum platnosti';
-
-  @override
-  String get inboxAddressTitle => 'Vaše adresa pro přeposílání';
-
-  @override
-  String get inboxAddressBody => 'Přeposílejte na tuto adresu e-maily o obnoveních, licencích nebo pojistkách. Vaultara je přečte a navrhne záznam ke kontrole.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Čtou se jen e-maily přeposlané z $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Získat novou adresu';
-
-  @override
-  String get inboxNewAddressBody => 'Současná adresa okamžitě přestane fungovat. Použijte to, pokud ji zná někdo jiný.';
-
-  @override
-  String get inboxEmpty => 'Zatím tu nic není. Přeposlané e-maily tu zůstávají 30 dní.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Platnost do $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Datum platnosti nenalezeno';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Přílohy se nečtou, jen text e-mailu.';
-
-  @override
-  String get inboxError => 'Přeposlané e-maily se nepodařilo načíst. Zkuste to později.';
-
-  @override
   String get backupTitle => 'Záloha';
 
   @override

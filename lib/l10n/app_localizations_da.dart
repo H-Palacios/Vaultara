@@ -10997,46 +10997,6 @@ class AppLocalizationsDa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara mailer dem først og spørger, om de vil have påmindelser. Der sendes ikke andet, før de siger ja.';
 
   @override
-  String get inboxTitle => 'Videresendte mails';
-
-  @override
-  String get inboxTileSubtitle => 'Videresend en fornyelsesmail, så finder Vaultara udløbsdatoen';
-
-  @override
-  String get inboxAddressTitle => 'Din videresendelsesadresse';
-
-  @override
-  String get inboxAddressBody => 'Videresend mails om fornyelser, licenser eller policer til denne adresse. Vaultara læser dem og foreslår en post, som du tjekker.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Kun mails videresendt fra $email bliver læst.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Få en ny adresse';
-
-  @override
-  String get inboxNewAddressBody => 'Din nuværende adresse holder op med at virke med det samme. Brug dette, hvis en anden kender den.';
-
-  @override
-  String get inboxEmpty => 'Intet her endnu. Videresendte mails bliver her i 30 dage.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Udløber $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Ingen udløbsdato fundet';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Vedhæftede filer bliver ikke læst, kun mailens tekst.';
-
-  @override
-  String get inboxError => 'Dine videresendte mails kunne ikke indlæses. Prøv igen senere.';
-
-  @override
   String get backupTitle => 'Sikkerhedskopi';
 
   @override

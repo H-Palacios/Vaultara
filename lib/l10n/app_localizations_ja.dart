@@ -10916,46 +10916,6 @@ class AppLocalizationsJa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara は最初に、リマインダーが必要かどうかをメールで確認します。同意するまで、ほかには何も送りません。';
 
   @override
-  String get inboxTitle => '転送されたメール';
-
-  @override
-  String get inboxTileSubtitle => '更新のメールを転送すると、Vaultara が有効期限を見つけます';
-
-  @override
-  String get inboxAddressTitle => 'あなたの転送用アドレス';
-
-  @override
-  String get inboxAddressBody => '更新、免許、保険証券についてのメールをこのアドレスに転送してください。Vaultara が読み取り、確認用の記録を提案します。';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email から転送されたメールだけが読まれます。';
-  }
-
-  @override
-  String get inboxNewAddress => '新しいアドレスを取得';
-
-  @override
-  String get inboxNewAddressBody => '今のアドレスはすぐに使えなくなります。ほかの人に知られている場合に使ってください。';
-
-  @override
-  String get inboxEmpty => 'まだ何もありません。転送されたメールはここに30日間残ります。';
-
-  @override
-  String inboxExpires(String date) {
-    return '有効期限 $date';
-  }
-
-  @override
-  String get inboxNoDate => '有効期限が見つかりません';
-
-  @override
-  String get inboxAttachmentsNotRead => '添付ファイルは読まず、メールの本文だけを読みます。';
-
-  @override
-  String get inboxError => '転送されたメールを読み込めませんでした。後でもう一度お試しください。';
-
-  @override
   String get backupTitle => 'バックアップ';
 
   @override

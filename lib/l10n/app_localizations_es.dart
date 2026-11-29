@@ -11021,46 +11021,6 @@ class AppLocalizationsEs extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara le escribe primero para preguntar si quiere recordatorios. No se envía nada más hasta que diga que sí.';
 
   @override
-  String get inboxTitle => 'Correos reenviados';
-
-  @override
-  String get inboxTileSubtitle => 'Reenvía un correo de renovación y Vaultara encuentra la fecha de vencimiento';
-
-  @override
-  String get inboxAddressTitle => 'Tu dirección de reenvío';
-
-  @override
-  String get inboxAddressBody => 'Reenvía a esta dirección los correos sobre renovaciones, licencias o pólizas. Vaultara los lee y te sugiere un registro para revisar.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Solo se leen los correos reenviados desde $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Obtener una dirección nueva';
-
-  @override
-  String get inboxNewAddressBody => 'Tu dirección actual deja de funcionar al instante. Úsalo si otra persona la conoce.';
-
-  @override
-  String get inboxEmpty => 'Aún no hay nada. Los correos reenviados se quedan aquí 30 días.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Vence el $date';
-  }
-
-  @override
-  String get inboxNoDate => 'No se encontró fecha de vencimiento';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Los adjuntos no se leen, solo el texto del correo.';
-
-  @override
-  String get inboxError => 'No se pudieron cargar tus correos reenviados. Inténtalo más tarde.';
-
-  @override
   String get backupTitle => 'Copia de seguridad';
 
   @override

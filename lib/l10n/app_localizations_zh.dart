@@ -10928,46 +10928,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara 会先发邮件询问对方是否需要提醒。对方同意之前不会发送其他内容。';
 
   @override
-  String get inboxTitle => '转发的邮件';
-
-  @override
-  String get inboxTileSubtitle => '转发续期邮件，Vaultara 会找出到期日期';
-
-  @override
-  String get inboxAddressTitle => '你的转发地址';
-
-  @override
-  String get inboxAddressBody => '把关于续期、执照或保单的邮件转发到这个地址。Vaultara 会读取并建议一条记录供你核对。';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '只读取从 $email 转发的邮件。';
-  }
-
-  @override
-  String get inboxNewAddress => '获取新地址';
-
-  @override
-  String get inboxNewAddressBody => '当前地址会立即停用。如果有其他人知道它，请使用此项。';
-
-  @override
-  String get inboxEmpty => '这里还没有内容。转发的邮件会在这里保留 30 天。';
-
-  @override
-  String inboxExpires(String date) {
-    return '$date 到期';
-  }
-
-  @override
-  String get inboxNoDate => '未找到到期日期';
-
-  @override
-  String get inboxAttachmentsNotRead => '不读取附件，只读取邮件正文。';
-
-  @override
-  String get inboxError => '无法加载转发的邮件。请稍后再试。';
-
-  @override
   String get backupTitle => '备份';
 
   @override
@@ -21985,46 +21945,6 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get staffEmailAskFirst => 'Vaultara 会先发邮件询问对方是否需要提醒。对方同意之前不会发送其他内容。';
 
   @override
-  String get inboxTitle => '转发的邮件';
-
-  @override
-  String get inboxTileSubtitle => '转发续期邮件，Vaultara 会找出到期日期';
-
-  @override
-  String get inboxAddressTitle => '你的转发地址';
-
-  @override
-  String get inboxAddressBody => '把关于续期、执照或保单的邮件转发到这个地址。Vaultara 会读取并建议一条记录供你核对。';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '只读取从 $email 转发的邮件。';
-  }
-
-  @override
-  String get inboxNewAddress => '获取新地址';
-
-  @override
-  String get inboxNewAddressBody => '当前地址会立即停用。如果有其他人知道它，请使用此项。';
-
-  @override
-  String get inboxEmpty => '这里还没有内容。转发的邮件会在这里保留 30 天。';
-
-  @override
-  String inboxExpires(String date) {
-    return '$date 到期';
-  }
-
-  @override
-  String get inboxNoDate => '未找到到期日期';
-
-  @override
-  String get inboxAttachmentsNotRead => '不读取附件，只读取邮件正文。';
-
-  @override
-  String get inboxError => '无法加载转发的邮件。请稍后再试。';
-
-  @override
   String get backupTitle => '备份';
 
   @override
@@ -33040,46 +32960,6 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get staffEmailAskFirst => 'Vaultara 會先寄信詢問對方是否需要提醒。對方同意之前不會寄送其他內容。';
-
-  @override
-  String get inboxTitle => '轉寄的郵件';
-
-  @override
-  String get inboxTileSubtitle => '轉寄續約郵件，Vaultara 會找出到期日';
-
-  @override
-  String get inboxAddressTitle => '你的轉寄地址';
-
-  @override
-  String get inboxAddressBody => '把關於續約、執照或保單的郵件轉寄到這個地址。Vaultara 會讀取並建議一筆記錄供你核對。';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '只讀取從 $email 轉寄的郵件。';
-  }
-
-  @override
-  String get inboxNewAddress => '取得新地址';
-
-  @override
-  String get inboxNewAddressBody => '目前的地址會立即停用。如果有其他人知道它，請使用此項。';
-
-  @override
-  String get inboxEmpty => '這裡還沒有內容。轉寄的郵件會在這裡保留 30 天。';
-
-  @override
-  String inboxExpires(String date) {
-    return '$date 到期';
-  }
-
-  @override
-  String get inboxNoDate => '找不到到期日';
-
-  @override
-  String get inboxAttachmentsNotRead => '不讀取附件，只讀取郵件內文。';
-
-  @override
-  String get inboxError => '無法載入轉寄的郵件。請稍後再試。';
 
   @override
   String get backupTitle => '備份';

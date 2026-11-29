@@ -11169,46 +11169,6 @@ class AppLocalizationsUk extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara спершу питає листом, чи людина хоче нагадування. Нічого іншого не надсилається, доки вона не погодиться.';
 
   @override
-  String get inboxTitle => 'Переслані листи';
-
-  @override
-  String get inboxTileSubtitle => 'Перешліть лист про продовження, і Vaultara знайде термін дії';
-
-  @override
-  String get inboxAddressTitle => 'Ваша адреса для пересилання';
-
-  @override
-  String get inboxAddressBody => 'Пересилайте на цю адресу листи про продовження, ліцензії чи поліси. Vaultara читає їх і пропонує запис для перевірки.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Читаються лише листи, переслані з $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Отримати нову адресу';
-
-  @override
-  String get inboxNewAddressBody => 'Поточна адреса одразу перестане працювати. Скористайтеся цим, якщо її знає хтось інший.';
-
-  @override
-  String get inboxEmpty => 'Тут поки порожньо. Переслані листи зберігаються тут 30 днів.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Спливає $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Термін дії не знайдено';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Вкладення не читаються, лише текст листа.';
-
-  @override
-  String get inboxError => 'Не вдалося завантажити переслані листи. Спробуйте пізніше.';
-
-  @override
   String get backupTitle => 'Резервна копія';
 
   @override

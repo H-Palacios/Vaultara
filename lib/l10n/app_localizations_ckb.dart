@@ -10991,46 +10991,6 @@ class AppLocalizationsCkb extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara سەرەتا ئیمەیڵیان بۆ دەنێرێت و دەپرسێت ئایا بیرخستنەوەیان دەوێت. تا بڵێن بەڵێ هیچی تر نانێردرێت.';
 
   @override
-  String get inboxTitle => 'ئیمەیڵە ناردراوەکان';
-
-  @override
-  String get inboxTileSubtitle => 'ئیمەیڵێکی نوێکردنەوە بنێرە و Vaultara بەرواری بەسەرچوون دەدۆزێتەوە';
-
-  @override
-  String get inboxAddressTitle => 'ناونیشانی ناردنەوەت';
-
-  @override
-  String get inboxAddressBody => 'ئیمەیڵەکانی دەربارەی نوێکردنەوە، مۆڵەت یان پۆلیسە بنێرە بۆ ئەم ناونیشانە. Vaultara دەیانخوێنێتەوە و تۆمارێک پێشنیار دەکات بۆ پشکنین.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'تەنها ئەو ئیمەیڵانە دەخوێندرێنەوە کە لە $emailەوە ناردراون.';
-  }
-
-  @override
-  String get inboxNewAddress => 'ناونیشانێکی نوێ وەربگرە';
-
-  @override
-  String get inboxNewAddressBody => 'ناونیشانی ئێستات دەستبەجێ کار ناکات. ئەمە بەکاربهێنە ئەگەر کەسێکی تر دەیزانێت.';
-
-  @override
-  String get inboxEmpty => 'هێشتا هیچ لێرە نییە. ئیمەیڵە ناردراوەکان 30 ڕۆژ لێرە دەمێننەوە.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'بەسەردەچێت لە $date';
-  }
-
-  @override
-  String get inboxNoDate => 'بەرواری بەسەرچوون نەدۆزرایەوە';
-
-  @override
-  String get inboxAttachmentsNotRead => 'هاوپێچەکان ناخوێندرێنەوە، تەنها دەقی ئیمەیڵەکە.';
-
-  @override
-  String get inboxError => 'ئیمەیڵە ناردراوەکان بار نەکران. دواتر دووبارە هەوڵ بدەرەوە.';
-
-  @override
   String get backupTitle => 'باکئەپ';
 
   @override

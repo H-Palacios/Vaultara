@@ -11079,46 +11079,6 @@ class AppLocalizationsRo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara îi întreabă întâi pe e-mail dacă vor mementouri. Nu se trimite nimic altceva până nu spun da.';
 
   @override
-  String get inboxTitle => 'E-mailuri redirecționate';
-
-  @override
-  String get inboxTileSubtitle => 'Redirecționează un e-mail de reînnoire și Vaultara găsește data expirării';
-
-  @override
-  String get inboxAddressTitle => 'Adresa ta de redirecționare';
-
-  @override
-  String get inboxAddressBody => 'Redirecționează la această adresă e-mailuri despre reînnoiri, licențe sau polițe. Vaultara le citește și îți propune o înregistrare de verificat.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Sunt citite doar e-mailurile redirecționate de la $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Obține o adresă nouă';
-
-  @override
-  String get inboxNewAddressBody => 'Adresa actuală nu mai funcționează imediat. Folosește asta dacă o mai știe cineva.';
-
-  @override
-  String get inboxEmpty => 'Încă nu e nimic aici. E-mailurile redirecționate rămân aici 30 de zile.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Expiră pe $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Nu s-a găsit data expirării';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Atașamentele nu sunt citite, doar textul e-mailului.';
-
-  @override
-  String get inboxError => 'E-mailurile redirecționate nu au putut fi încărcate. Încearcă mai târziu.';
-
-  @override
   String get backupTitle => 'Copie de rezervă';
 
   @override

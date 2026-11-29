@@ -11153,46 +11153,6 @@ class AppLocalizationsSk extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara sa ho najprv e-mailom spýta, či chce pripomienky. Nič iné sa nepošle, kým nesúhlasí.';
 
   @override
-  String get inboxTitle => 'Preposlané e-maily';
-
-  @override
-  String get inboxTileSubtitle => 'Prepošlite e-mail o obnovení a Vaultara nájde dátum platnosti';
-
-  @override
-  String get inboxAddressTitle => 'Vaša adresa na preposielanie';
-
-  @override
-  String get inboxAddressBody => 'Preposielajte na túto adresu e-maily o obnoveniach, licenciách alebo poistkách. Vaultara ich prečíta a navrhne záznam na kontrolu.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Čítajú sa len e-maily preposlané z $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Získať novú adresu';
-
-  @override
-  String get inboxNewAddressBody => 'Súčasná adresa okamžite prestane fungovať. Použite to, ak ju pozná niekto iný.';
-
-  @override
-  String get inboxEmpty => 'Zatiaľ tu nič nie je. Preposlané e-maily tu zostávajú 30 dní.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Platnosť do $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Dátum platnosti sa nenašiel';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Prílohy sa nečítajú, len text e-mailu.';
-
-  @override
-  String get inboxError => 'Preposlané e-maily sa nepodarilo načítať. Skúste to neskôr.';
-
-  @override
   String get backupTitle => 'Záloha';
 
   @override

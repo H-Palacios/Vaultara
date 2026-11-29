@@ -11077,46 +11077,6 @@ class AppLocalizationsSr extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara их прво имејлом пита да ли желе подсетнике. Ништа друго се не шаље док не пристану.';
 
   @override
-  String get inboxTitle => 'Прослеђени имејлови';
-
-  @override
-  String get inboxTileSubtitle => 'Проследите имејл о обнови и Vaultara проналази датум истека';
-
-  @override
-  String get inboxAddressTitle => 'Ваша адреса за прослеђивање';
-
-  @override
-  String get inboxAddressBody => 'На ову адресу проследите имејлове о обновама, лиценцама или полисама. Vaultara их чита и предлаже запис који проверите.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Читају се само имејлови прослеђени са $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Узми нову адресу';
-
-  @override
-  String get inboxNewAddressBody => 'Тренутна адреса одмах престаје да ради. Користите ово ако је зна неко други.';
-
-  @override
-  String get inboxEmpty => 'Овде још нема ничега. Прослеђени имејлови остају овде 30 дана.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Истиче $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Датум истека није пронађен';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Прилози се не читају, само текст имејла.';
-
-  @override
-  String get inboxError => 'Прослеђене имејлове није било могуће учитати. Покушајте касније.';
-
-  @override
   String get backupTitle => 'Резервна копија';
 
   @override
@@ -22294,46 +22254,6 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
   String get staffEmailAskFirst => 'Vaultara их прво имејлом пита да ли желе подсетнике. Ништа друго се не шаље док не пристану.';
 
   @override
-  String get inboxTitle => 'Прослеђени имејлови';
-
-  @override
-  String get inboxTileSubtitle => 'Проследите имејл о обнови и Vaultara проналази датум истека';
-
-  @override
-  String get inboxAddressTitle => 'Ваша адреса за прослеђивање';
-
-  @override
-  String get inboxAddressBody => 'На ову адресу проследите имејлове о обновама, лиценцама или полисама. Vaultara их чита и предлаже запис који проверите.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Читају се само имејлови прослеђени са $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Узми нову адресу';
-
-  @override
-  String get inboxNewAddressBody => 'Тренутна адреса одмах престаје да ради. Користите ово ако је зна неко други.';
-
-  @override
-  String get inboxEmpty => 'Овде још нема ничега. Прослеђени имејлови остају овде 30 дана.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Истиче $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Датум истека није пронађен';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Прилози се не читају, само текст имејла.';
-
-  @override
-  String get inboxError => 'Прослеђене имејлове није било могуће учитати. Покушајте касније.';
-
-  @override
   String get backupTitle => 'Резервна копија';
 
   @override
@@ -33505,46 +33425,6 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
 
   @override
   String get staffEmailAskFirst => 'Vaultara ih prvo imejlom pita da li žele podsetnike. Ništa drugo se ne šalje dok ne pristanu.';
-
-  @override
-  String get inboxTitle => 'Prosleđeni imejlovi';
-
-  @override
-  String get inboxTileSubtitle => 'Prosledite imejl o obnovi i Vaultara pronalazi datum isteka';
-
-  @override
-  String get inboxAddressTitle => 'Vaša adresa za prosleđivanje';
-
-  @override
-  String get inboxAddressBody => 'Na ovu adresu prosledite imejlove o obnovama, licencama ili polisama. Vaultara ih čita i predlaže zapis koji proverite.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Čitaju se samo imejlovi prosleđeni sa $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Uzmi novu adresu';
-
-  @override
-  String get inboxNewAddressBody => 'Trenutna adresa odmah prestaje da radi. Koristite ovo ako je zna neko drugi.';
-
-  @override
-  String get inboxEmpty => 'Ovde još nema ničega. Prosleđeni imejlovi ostaju ovde 30 dana.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Ističe $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Datum isteka nije pronađen';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Prilozi se ne čitaju, samo tekst imejla.';
-
-  @override
-  String get inboxError => 'Prosleđene imejlove nije bilo moguće učitati. Pokušajte kasnije.';
 
   @override
   String get backupTitle => 'Rezervna kopija';

@@ -10991,46 +10991,6 @@ class AppLocalizationsKk extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara алдымен оларға хат жазып, еске салғыштар керек пе деп сұрайды. Олар келіскенше басқа ештеңе жіберілмейді.';
 
   @override
-  String get inboxTitle => 'Қайта жіберілген хаттар';
-
-  @override
-  String get inboxTileSubtitle => 'Жаңарту туралы хатты қайта жіберіңіз, Vaultara мерзімнің аяқталу күнін табады';
-
-  @override
-  String get inboxAddressTitle => 'Қайта жіберу мекенжайыңыз';
-
-  @override
-  String get inboxAddressBody => 'Жаңарту, лицензия немесе полис туралы хаттарды осы мекенжайға қайта жіберіңіз. Vaultara оларды оқып, тексеру үшін жазба ұсынады.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Тек $email мекенжайынан қайта жіберілген хаттар оқылады.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Жаңа мекенжай алу';
-
-  @override
-  String get inboxNewAddressBody => 'Қазіргі мекенжайыңыз бірден жұмысын тоқтатады. Оны басқа біреу білсе, осыны қолданыңыз.';
-
-  @override
-  String get inboxEmpty => 'Мұнда әзірге ештеңе жоқ. Қайта жіберілген хаттар мұнда 30 күн тұрады.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Мерзімі $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Мерзімнің аяқталу күні табылмады';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Тіркемелер оқылмайды, тек хаттың мәтіні.';
-
-  @override
-  String get inboxError => 'Қайта жіберілген хаттарды жүктеу мүмкін болмады. Кейінірек қайталаңыз.';
-
-  @override
   String get backupTitle => 'Сақтық көшірме';
 
   @override

@@ -10997,46 +10997,6 @@ class AppLocalizationsCa extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara primer li escriu per preguntar si vol recordatoris. No s\'envia res més fins que digui que sí.';
 
   @override
-  String get inboxTitle => 'Correus reenviats';
-
-  @override
-  String get inboxTileSubtitle => 'Reenvia un correu de renovació i Vaultara troba la data de caducitat';
-
-  @override
-  String get inboxAddressTitle => 'La teva adreça de reenviament';
-
-  @override
-  String get inboxAddressBody => 'Reenvia a aquesta adreça correus sobre renovacions, llicències o pòlisses. Vaultara els llegeix i et proposa un registre per revisar.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Només es llegeixen els correus reenviats des de $email.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Obtén una adreça nova';
-
-  @override
-  String get inboxNewAddressBody => 'L\'adreça actual deixa de funcionar a l\'instant. Fes-ho servir si algú altre la coneix.';
-
-  @override
-  String get inboxEmpty => 'Encara no hi ha res. Els correus reenviats es queden aquí 30 dies.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Caduca el $date';
-  }
-
-  @override
-  String get inboxNoDate => 'No s\'ha trobat cap data de caducitat';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Els fitxers adjunts no es llegeixen, només el text del correu.';
-
-  @override
-  String get inboxError => 'No s\'han pogut carregar els correus reenviats. Torna-ho a provar més tard.';
-
-  @override
   String get backupTitle => 'Còpia de seguretat';
 
   @override

@@ -10997,46 +10997,6 @@ class AppLocalizationsNo extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara sender dem først en e-post og spør om de vil ha påminnelser. Ingenting annet sendes før de sier ja.';
 
   @override
-  String get inboxTitle => 'Videresendt e-post';
-
-  @override
-  String get inboxTileSubtitle => 'Videresend en fornyelses-e-post, så finner Vaultara utløpsdatoen';
-
-  @override
-  String get inboxAddressTitle => 'Videresendingsadressen din';
-
-  @override
-  String get inboxAddressBody => 'Videresend e-post om fornyelser, lisenser eller forsikringer til denne adressen. Vaultara leser dem og foreslår en oppføring som du sjekker.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return 'Bare e-post videresendt fra $email blir lest.';
-  }
-
-  @override
-  String get inboxNewAddress => 'Få en ny adresse';
-
-  @override
-  String get inboxNewAddressBody => 'Den nåværende adressen slutter å virke med en gang. Bruk dette hvis noen andre kjenner den.';
-
-  @override
-  String get inboxEmpty => 'Ingenting her ennå. Videresendt e-post blir liggende her i 30 dager.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'Utløper $date';
-  }
-
-  @override
-  String get inboxNoDate => 'Fant ingen utløpsdato';
-
-  @override
-  String get inboxAttachmentsNotRead => 'Vedlegg blir ikke lest, bare teksten i e-posten.';
-
-  @override
-  String get inboxError => 'Den videresendte e-posten din kunne ikke lastes inn. Prøv igjen senere.';
-
-  @override
   String get backupTitle => 'Sikkerhetskopi';
 
   @override

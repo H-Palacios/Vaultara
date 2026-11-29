@@ -10992,46 +10992,6 @@ class AppLocalizationsKn extends AppLocalizations {
   String get staffEmailAskFirst => 'Vaultara ಮೊದಲು ಅವರಿಗೆ ಇಮೇಲ್ ಮಾಡಿ ಜ್ಞಾಪನೆಗಳು ಬೇಕೇ ಎಂದು ಕೇಳುತ್ತದೆ. ಅವರು ಹೌದು ಎನ್ನುವವರೆಗೆ ಬೇರೇನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.';
 
   @override
-  String get inboxTitle => 'ಫಾರ್ವರ್ಡ್ ಮಾಡಿದ ಇಮೇಲ್‌ಗಳು';
-
-  @override
-  String get inboxTileSubtitle => 'ನವೀಕರಣದ ಇಮೇಲ್ ಫಾರ್ವರ್ಡ್ ಮಾಡಿ, Vaultara ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಹುಡುಕುತ್ತದೆ';
-
-  @override
-  String get inboxAddressTitle => 'ನಿಮ್ಮ ಫಾರ್ವರ್ಡಿಂಗ್ ವಿಳಾಸ';
-
-  @override
-  String get inboxAddressBody => 'ನವೀಕರಣ, ಪರವಾನಗಿ ಅಥವಾ ಪಾಲಿಸಿಗಳ ಇಮೇಲ್‌ಗಳನ್ನು ಈ ವಿಳಾಸಕ್ಕೆ ಫಾರ್ವರ್ಡ್ ಮಾಡಿ. Vaultara ಅವುಗಳನ್ನು ಓದಿ ಪರಿಶೀಲಿಸಲು ಒಂದು ದಾಖಲೆ ಸೂಚಿಸುತ್ತದೆ.';
-
-  @override
-  String inboxFromOnly(String email) {
-    return '$email ನಿಂದ ಫಾರ್ವರ್ಡ್ ಮಾಡಿದ ಇಮೇಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಓದಲಾಗುತ್ತದೆ.';
-  }
-
-  @override
-  String get inboxNewAddress => 'ಹೊಸ ವಿಳಾಸ ಪಡೆಯಿರಿ';
-
-  @override
-  String get inboxNewAddressBody => 'ನಿಮ್ಮ ಈಗಿನ ವಿಳಾಸ ತಕ್ಷಣ ಕೆಲಸ ನಿಲ್ಲಿಸುತ್ತದೆ. ಬೇರೆ ಯಾರಿಗಾದರೂ ಅದು ತಿಳಿದಿದ್ದರೆ ಇದನ್ನು ಬಳಸಿ.';
-
-  @override
-  String get inboxEmpty => 'ಇಲ್ಲಿ ಇನ್ನೂ ಏನೂ ಇಲ್ಲ. ಫಾರ್ವರ್ಡ್ ಮಾಡಿದ ಇಮೇಲ್‌ಗಳು ಇಲ್ಲಿ 30 ದಿನ ಇರುತ್ತವೆ.';
-
-  @override
-  String inboxExpires(String date) {
-    return 'ಅವಧಿ ಮುಕ್ತಾಯ $date';
-  }
-
-  @override
-  String get inboxNoDate => 'ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಸಿಗಲಿಲ್ಲ';
-
-  @override
-  String get inboxAttachmentsNotRead => 'ಲಗತ್ತುಗಳನ್ನು ಓದುವುದಿಲ್ಲ, ಇಮೇಲ್‌ನ ಪಠ್ಯ ಮಾತ್ರ.';
-
-  @override
-  String get inboxError => 'ಫಾರ್ವರ್ಡ್ ಮಾಡಿದ ಇಮೇಲ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.';
-
-  @override
   String get backupTitle => 'ಬ್ಯಾಕಪ್';
 
   @override
