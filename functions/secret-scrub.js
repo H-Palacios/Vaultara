@@ -3,7 +3,8 @@
 // on the server, for older apps and anything that slips past: they are
 // replaced before the chat is read.
 
-const { isNationalId } = require("./id-number-check");
+const { luhn } = require("./id-number-check");
+const { isCardNumber, labelledNotCard } = require("./card-number");
 
 const CARD = /\b(?:\d[ -]?){12,18}\d\b/g;
 const CODE_WORDS = "(?:otp|one[- ]time (?:code|pin|password)|verification code|security code|auth(?:entication)? code|login code|sign[- ]in code|pin)";
@@ -13,33 +14,14 @@ const CODE = new RegExp(`(\\b${CODE_WORDS}\\b\\s*(?:(?:is|was)\\s+)?[:=#-]?\\s*)
 // Words that say how a password is ("my password is expired") are not one.
 const PASSWORD = /(\b(?:password|passcode|passwd|pwd|pw)\b\s*(?:is|was|=|:)\s*)(?!(?:expired|wrong|weak|strong|leaked|incorrect|safe|correct|working|changed|reset|forgotten|compromised|invalid|short|long|same|different|still|stolen|hacked|locked|blocked|easy|simple|good|fine|okay|secure|unsafe|old|new|there|saved|stored)\b)(\S{4,})/gi;
 
-// The Luhn check every card number passes, so dates and phone numbers are
-// left alone.
-function luhn(digits) {
-  let sum = 0;
-  let double = false;
-  for (let i = digits.length - 1; i >= 0; i--) {
-    let d = digits.charCodeAt(i) - 48;
-    if (double) {
-      d *= 2;
-      if (d > 9) d -= 9;
-    }
-    sum += d;
-    double = !double;
-  }
-  return sum % 10 === 0;
-}
-
 // The text with any secret replaced, and which kinds were found.
 function scrubSecrets(text) {
   if (typeof text !== "string" || !text) return { text: text || "", found: [] };
   const found = new Set();
-  let out = text.replace(CARD, (match) => {
-    const digits = match.replace(/\D/g, "");
-    if (digits.length < 13 || digits.length > 19 || !luhn(digits)) return match;
-    // A South African ID number (and a JMBG) also passes the card check; its
-    // birth date and citizenship digit tell it apart, and it is not removed.
-    if (isNationalId(digits)) return match;
+  let out = text.replace(CARD, (match, offset, whole) => {
+    // Only a number shaped like a real card (network, length and checksum,
+    // card-number.js), so microchips, IMEIs and ID numbers stay.
+    if (!isCardNumber(match) || labelledNotCard(whole.slice(0, offset))) return match;
     found.add("card");
     return "[card number removed]";
   });
