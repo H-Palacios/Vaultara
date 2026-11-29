@@ -34,6 +34,7 @@ import 'package:vaultara/features/assistant/services/assistant_service.dart';
 import 'package:vaultara/features/assistant/services/talk_voice.dart';
 import 'package:vaultara/features/assistant/services/voice_input.dart';
 import 'package:vaultara/features/assistant/logic/talk_words.dart';
+import 'package:vaultara/features/assistant/view/widgets/assistant_question_chip.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_source_links.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_talk_panel.dart';
 import 'package:vaultara/features/assistant/view/assistant_chat_panel.dart';
@@ -2046,14 +2047,10 @@ class _EmptyState extends StatelessWidget {
           runSpacing: 8,
           children: [
             for (final text in suggestions)
-              ActionChip(
-                avatar: Icon(
-                  Icons.chat_bubble_outline_rounded,
-                  size: 16,
-                  color: scheme.primary,
-                ),
-                label: Text(text),
-                onPressed: () => onSuggestion(text),
+              AssistantQuestionChip(
+                icon: Icons.chat_bubble_outline_rounded,
+                text: text,
+                onTap: () => onSuggestion(text),
               ),
           ],
         ),

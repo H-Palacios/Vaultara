@@ -1,4 +1,4 @@
-import 'package:vaultara/features/records/logic/id_number_check.dart';
+import 'package:vaultara/features/assistant/logic/card_number_check.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What kind of secret a message holds.
@@ -24,33 +24,12 @@ class AssistantSecretGuard {
     caseSensitive: false,
   );
 
-  /// The Luhn check every card number passes, so dates and phone numbers
-  /// are left alone.
-  static bool luhn(String digits) {
-    var sum = 0;
-    var double = false;
-    for (var i = digits.length - 1; i >= 0; i--) {
-      var d = digits.codeUnitAt(i) - 48;
-      if (d < 0 || d > 9) return false;
-      if (double) {
-        d *= 2;
-        if (d > 9) d -= 9;
-      }
-      sum += d;
-      double = !double;
-    }
-    return sum % 10 == 0;
-  }
-
   static AssistantSecret? find(String text) {
     for (final match in _card.allMatches(text)) {
-      final digits = match.group(0)!.replaceAll(RegExp(r'\D'), '');
-      // A South African ID number also passes the card check; its birth
-      // date and citizenship digit tell it apart.
-      if (digits.length >= 13 &&
-          digits.length <= 19 &&
-          luhn(digits) &&
-          !IdNumberCheck.isNationalId(digits)) {
+      // Only a number shaped like a real card (network, length and
+      // checksum), so microchips, IMEIs and ID numbers are let through.
+      if (CardNumberCheck.isCardNumber(match.group(0)!) &&
+          !CardNumberCheck.labelledNotCard(text.substring(0, match.start))) {
         return AssistantSecret.card;
       }
     }

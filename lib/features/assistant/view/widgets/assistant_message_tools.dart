@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:vaultara/features/assistant/view/widgets/assistant_question_chip.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -130,7 +131,6 @@ class AssistantReplyChips extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
     return Padding(
       padding: const EdgeInsets.only(top: 6, bottom: 4),
       child: Wrap(
@@ -138,14 +138,9 @@ class AssistantReplyChips extends StatelessWidget {
         runSpacing: 8,
         children: [
           for (final reply in replies)
-            ActionChip(
-              label: Text(reply),
-              labelStyle: TextStyle(
-                color: scheme.primary,
-                fontWeight: FontWeight.w600,
-              ),
-              side: BorderSide(color: scheme.primary.withValues(alpha: 0.4)),
-              onPressed: enabled ? () => onTap(reply) : null,
+            AssistantQuestionChip(
+              text: reply,
+              onTap: enabled ? () => onTap(reply) : null,
             ),
         ],
       ),
