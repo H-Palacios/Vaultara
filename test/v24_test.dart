@@ -15,8 +15,6 @@ import 'package:vaultara/features/backup/logic/backup_codec.dart';
 import 'package:vaultara/features/backup/logic/backup_runner.dart';
 import 'package:vaultara/features/backup/services/drive_backup_store.dart';
 import 'package:vaultara/features/backup/view/widgets/backup_password_sheet.dart';
-import 'package:vaultara/features/inbox/data/inbox_item.dart';
-import 'package:vaultara/features/inbox/logic/inbox_prefill.dart';
 import 'package:vaultara/features/staff/services/staff_consent_store.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -249,51 +247,6 @@ void main() {
     });
   });
 
-  group('Forwarded emails', () {
-    test('an email with a known group fills in the record form', () {
-      final item = InboxItem.fromMap('i1', <String, dynamic>{
-        'subject': 'Fwd: Licence renewal',
-        'excerpt': 'Licence ######## expires 2027-05-31',
-        'attachments': 2,
-        'suggestion': {
-          'name': 'Driving licence',
-          'group': 'driving_licences',
-          'expiry': '2027-05-31',
-        },
-      });
-      expect(item.isNew, isTrue);
-      expect(item.attachments, 2);
-      final prefill = InboxPrefill.of(item);
-      expect(prefill.name, 'Driving licence');
-      expect(prefill.categoryKey, 'driving_and_vehicles');
-      expect(prefill.groupKey, 'driving_licences');
-      expect(prefill.expiryDate, DateTime(2027, 5, 31));
-    });
-
-    test('without a suggestion, the subject becomes the name without Fwd:', () {
-      final item = InboxItem.fromMap('i2', <String, dynamic>{
-        'subject': 'FW: Fwd: Car insurance policy for 2027',
-        'status': 'added',
-      });
-      expect(item.isNew, isFalse);
-      final prefill = InboxPrefill.of(item);
-      expect(prefill.name, 'Car insurance policy for 2027');
-      expect(prefill.categoryKey, isNull);
-      expect(prefill.expiryDate, isNull);
-    });
-
-    test('an unknown group is left for the user to pick', () {
-      final prefill = InboxPrefill.of(
-        InboxItem.fromMap('i3', <String, dynamic>{
-          'subject': 'x',
-          'suggestion': {'name': 'Gym', 'group': 'made_up_group'},
-        }),
-      );
-      expect(prefill.groupKey, isNull);
-      expect(prefill.categoryKey, isNull);
-    });
-  });
-
   group('Staff consent', () {
     test('only yes and no are answers; anything else is still waiting', () {
       expect(StaffConsentStore.parse('yes'), StaffConsent.yes);
@@ -438,8 +391,6 @@ void main() {
       for (final text in <String>[
         l.backupTitle,
         l.backupIntro,
-        l.inboxTitle,
-        l.inboxFromOnly('a@b.com'),
         l.passkeysTitle,
         l.passkeySignIn,
         l.staffConsentWaiting,
@@ -448,7 +399,7 @@ void main() {
       ]) {
         expect(text.trim(), isNotEmpty, reason: '$locale');
       }
-      expect(l.inboxFromOnly('a@b.com'), contains('a@b.com'));
+      expect(l.backupRestored('3'), contains('3'));
     }
   });
 }
