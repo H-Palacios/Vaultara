@@ -2,22 +2,18 @@ import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
-import 'package:vaultara/core/theme/app_brand.dart';
 import 'package:vaultara/features/auth/data/enums/verify_code_result.dart';
-import 'package:vaultara/features/auth/services/email_app_launcher.dart';
 import 'package:vaultara/features/auth/services/email_verification_service.dart';
 import 'package:vaultara/features/auth/services/verification_code_clipboard.dart';
 import 'package:vaultara/features/auth/services/verification_link_service.dart';
-import 'package:vaultara/features/auth/view/widget/auth_page_layout.dart';
-import 'package:vaultara/features/auth/view/widget/auth_step_intro.dart';
 import 'package:vaultara/features/auth/view/widget/discard_account_dialog.dart';
-import 'package:vaultara/core/view/widgets/app_sheet.dart';
-import 'package:vaultara/features/auth/view/widget/auth_look.dart';
+import 'package:vaultara/features/auth/view/widget/email_code_view.dart';
 
+/// Confirms an email the signed-in account has or is changing to, on the
+/// same code screen as creating an account (see [EmailCodeView]).
 class VerifyEmailScreen extends StatefulWidget {
   final VoidCallback onAuthenticated;
   final String? emailOverride;
@@ -40,8 +36,6 @@ class VerifyEmailScreen extends StatefulWidget {
 class _VerifyEmailScreenState extends State<VerifyEmailScreen>
     with WidgetsBindingObserver {
   static const int _resendCooldownSeconds = 60;
-
-  static const Color _errorOnNavy = Color(0xFFFF8A80);
 
   final TextEditingController _codeController = TextEditingController();
   final FocusNode _codeFocus = FocusNode();
@@ -281,77 +275,6 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen>
     });
   }
 
-  void _showEmailAppNotFound() {
-    final loc = AppLocalizations.of(context)!;
-    ActionFeedbackSnackbar.show(
-      context,
-      loc.emailAppNotFound,
-      kind: SnackKind.notice,
-      icon: Icons.mail_outline_rounded,
-    );
-  }
-
-  Future<EmailInboxApp?> _pickEmailApp(List<EmailInboxApp> apps) {
-    final loc = AppLocalizations.of(context)!;
-
-    return AppSheet.show<EmailInboxApp>(
-      context: context,
-      wideStyle: WideSheetStyle.dialog,
-      showDragHandle: true,
-      backgroundColor: AuthLook.of(context).card,
-      builder: (sheetContext) => Theme(
-        data: AuthLook.of(context).theme,
-        child: SafeArea(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
-                child: Text(
-                  loc.chooseEmailApp,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-              ),
-              for (final app in apps)
-                ListTile(
-                  leading: const Icon(Icons.mail_outline_rounded),
-                  title: Text(app.name),
-                  onTap: () => Navigator.pop(sheetContext, app),
-                ),
-              const SizedBox(height: 8),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  Future<void> _openEmailApp() async {
-    final result = await EmailAppLauncher.openInbox();
-
-    if (!mounted) return;
-
-    switch (result) {
-      case EmailLaunchOpened():
-        return;
-      case EmailLaunchFailed():
-        _showEmailAppNotFound();
-      case EmailLaunchChoice(:final apps):
-        final chosen = await _pickEmailApp(apps);
-        if (chosen == null) return;
-
-        final opened = await EmailAppLauncher.open(chosen);
-        if (!mounted || opened) return;
-
-        _showEmailAppNotFound();
-    }
-  }
-
   Future<void> _resend() async {
     setState(() {
       _sending = true;
@@ -384,13 +307,6 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen>
     if (nav.canPop()) nav.pop();
   }
 
-  OutlineInputBorder _codeBorder(Color color, {double width = 1}) {
-    return OutlineInputBorder(
-      borderRadius: BorderRadius.circular(16),
-      borderSide: BorderSide(color: color, width: width),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
@@ -401,168 +317,26 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen>
         if (didPop) return;
         _onLeaveRequested();
       },
-      child: Theme(
-        data: AuthLook.of(context).theme,
-        child: Scaffold(
-          backgroundColor: AppBrand.navy,
-          body: AuthPageLayout(
-            maxWidth: 520,
-            gap: 28,
-            aside: AuthStepIntro(
-              icon: Icons.mark_email_unread_rounded,
-              title: loc.verifyEmailTitle,
-              intro: loc.verifyCodeIntro,
-              email: _email,
-            ),
-            body: Column(
-              children: [
-                TextField(
-                  controller: _codeController,
-                  focusNode: _codeFocus,
-                  enabled: !_verifying,
-                  keyboardType: TextInputType.number,
-                  autofillHints: const [AutofillHints.oneTimeCode],
-                  inputFormatters: [
-                    FilteringTextInputFormatter.digitsOnly,
-                    LengthLimitingTextInputFormatter(6),
-                  ],
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 28,
-                    fontWeight: FontWeight.w700,
-                    letterSpacing: 12,
-                    color: AuthLook.of(context).codeText,
-                  ),
-                  decoration: InputDecoration(
-                    counterText: '',
-                    hintText: '000000',
-                    hintStyle: TextStyle(
-                      fontSize: 28,
-                      fontWeight: FontWeight.w700,
-                      letterSpacing: 12,
-                      color: AuthLook.of(context).codeHint,
-                    ),
-                    errorText: _codeError,
-                    errorMaxLines: 3,
-                    errorStyle: const TextStyle(
-                      fontSize: 12.5,
-                      letterSpacing: 0,
-                      color: _errorOnNavy,
-                    ),
-                    filled: true,
-                    fillColor: AuthLook.of(context).codeFill,
-                    contentPadding: const EdgeInsets.symmetric(
-                      vertical: 18,
-                    ),
-                    enabledBorder: _codeBorder(
-                      AuthLook.of(context).codeEdge,
-                    ),
-                    disabledBorder: _codeBorder(
-                      AuthLook.of(context).codeEdge,
-                    ),
-                    focusedBorder: _codeBorder(
-                      AppBrand.blue,
-                      width: 2,
-                    ),
-                    errorBorder: _codeBorder(_errorOnNavy),
-                    focusedErrorBorder: _codeBorder(
-                      _errorOnNavy,
-                      width: 2,
-                    ),
-                  ),
-                ),
-                if (_verifying && _verifyingFromLink) ...[
-                  const SizedBox(height: 14),
-                  Text(
-                    loc.verifyEmailLinkVerifying,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: 14,
-                      fontWeight: FontWeight.w600,
-                      color: Colors.white.withValues(alpha: 0.85),
-                    ),
-                  ),
-                ],
-                const SizedBox(height: 20),
-                SizedBox(
-                  width: double.infinity,
-                  height: 52,
-                  child: FilledButton(
-                    style: FilledButton.styleFrom(
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(999),
-                      ),
-                      textStyle: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    onPressed: _verifying
-                        ? null
-                        : () => _verifyCode(),
-                    child: _verifying
-                        ? const SizedBox(
-                            width: 20,
-                            height: 20,
-                            child: CircularProgressIndicator(
-                              strokeWidth: 2.5,
-                              color: Colors.white,
-                            ),
-                          )
-                        : Text(loc.verifyCodeButton),
-                  ),
-                ),
-                const SizedBox(height: 10),
-                TextButton(
-                  onPressed: _openEmailApp,
-                  child: Text(
-                    loc.openEmailApp,
-                    style: const TextStyle(
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 16),
-                TextButton(
-                  style: TextButton.styleFrom(
-                    disabledForegroundColor: Colors.white.withValues(
-                      alpha: 0.38,
-                    ),
-                  ),
-                  onPressed: (_cooldownRemaining <= 0 && !_sending)
-                      ? _resend
-                      : null,
-                  child: Text(
-                    _sending
-                        ? loc.verifyEmailSending
-                        : _cooldownRemaining > 0
-                        ? loc.verifyEmailResendIn(_cooldownRemaining)
-                        : loc.resendCode,
-                  ),
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  loc.verifyEmailSpamHint,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: Colors.white.withValues(alpha: 0.55),
-                  ),
-                ),
-                const SizedBox(height: 24),
-                TextButton(
-                  style: TextButton.styleFrom(
-                    foregroundColor: Colors.white.withValues(
-                      alpha: 0.85,
-                    ),
-                  ),
-                  onPressed: _onLeaveRequested,
-                  child: Text(loc.verifyEmailWrongAddress),
-                ),
-              ],
-            ),
-          ),
-        ),
+      // The same screen as when creating an account, with words for
+      // confirming an email the account already has or is changing to.
+      child: EmailCodeView(
+        email: _email,
+        hint: widget.emailOverride != null
+            ? loc.emailCodeHintNewAddress
+            : loc.emailCodeHintConfirm,
+        controller: _codeController,
+        focusNode: _codeFocus,
+        error: _codeError,
+        status: _verifying && _verifyingFromLink
+            ? loc.verifyEmailLinkVerifying
+            : null,
+        buttonLabel: loc.verifyCodeButton,
+        busy: _verifying,
+        onSubmit: () => _verifyCode(),
+        sending: _sending,
+        cooldownRemaining: _cooldownRemaining,
+        onResend: _resend,
+        onWrongAddress: _onLeaveRequested,
       ),
     );
   }
