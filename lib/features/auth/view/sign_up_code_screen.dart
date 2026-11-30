@@ -363,10 +363,13 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
                   filled: true,
                   fillColor: AuthLook.of(context).codeFill,
                   contentPadding: const EdgeInsets.symmetric(vertical: 18),
-                  suffixIcon: IconButton(
-                    tooltip: loc.twoStepPaste,
-                    icon: const Icon(Icons.content_paste_rounded),
-                    onPressed: _verifying ? null : _paste,
+                  // A word, not a clipboard icon, which read as "copy".
+                  suffixIcon: Padding(
+                    padding: const EdgeInsetsDirectional.only(end: 6),
+                    child: TextButton(
+                      onPressed: _verifying ? null : _paste,
+                      child: Text(loc.twoStepPaste),
+                    ),
                   ),
                   enabledBorder: _border(AuthLook.of(context).codeEdge),
                   disabledBorder: _border(AuthLook.of(context).codeEdge),

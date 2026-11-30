@@ -413,10 +413,13 @@ class _MfaChallengeSheetState extends State<MfaChallengeSheet> {
                         hintText: loc.twoStepCodeLabel,
                         focused: _codeFocus.hasFocus,
                         errorText: _error,
-                        suffixIcon: IconButton(
-                          tooltip: loc.twoStepPaste,
-                          icon: const Icon(Icons.content_paste_rounded),
-                          onPressed: (_busy || _locked) ? null : _paste,
+                        // A word, not a clipboard icon, which read as "copy".
+                        suffixIcon: Padding(
+                          padding: const EdgeInsetsDirectional.only(end: 6),
+                          child: TextButton(
+                            onPressed: (_busy || _locked) ? null : _paste,
+                            child: Text(loc.twoStepPaste),
+                          ),
                         ),
                       ),
                     ),

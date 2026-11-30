@@ -120,28 +120,6 @@ class HelpScreen extends StatelessWidget {
                   subtitle: loc.helpEmailSubtitle,
                   onTap: () => _email(context, premium),
                 ),
-                const SizedBox(height: 20),
-                Row(
-                  children: [
-                    Icon(
-                      Icons.alternate_email_rounded,
-                      size: 18,
-                      color: scheme.onSurfaceVariant,
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: SelectableText(
-                        SupportEmailService.supportEmail,
-                        style: TextStyle(color: scheme.onSurfaceVariant),
-                      ),
-                    ),
-                    TextButton.icon(
-                      onPressed: () => copyAddress(context),
-                      icon: const Icon(Icons.copy_rounded, size: 16),
-                      label: Text(loc.helpCopyAddress),
-                    ),
-                  ],
-                ),
               ],
             ),
           ),
