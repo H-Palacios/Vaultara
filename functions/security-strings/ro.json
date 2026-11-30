@@ -81,6 +81,7 @@
   "deleteFooter": "Îți trimitem acest email pentru că cineva a cerut ștergerea contului Vaultara asociat acestei adrese.",
 
   "signUpCodeSubject": "{code} este codul tău Vaultara",
+  "signUpCodeSubjectPlain": "Codul tău de înregistrare Vaultara",
   "signUpCodeHeading": "Termină de creat contul",
   "signUpCodeBody": "Introdu acest cod în Vaultara ca să termini de creat contul.",
   "signUpCodeExpiry": "Codul expiră în 10 minute. Dacă nu ai încercat să creezi un cont Vaultara, poți ignora acest e-mail. Fără cod nu se creează niciun cont.",

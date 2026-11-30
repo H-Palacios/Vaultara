@@ -81,6 +81,7 @@
   "deleteFooter": "Шаљемо вам овај имејл јер је неко затражио брисање Vaultara налога за ову адресу.",
 
   "signUpCodeSubject": "{code} је ваш Vaultara код",
+  "signUpCodeSubjectPlain": "Ваш код за регистрацију у Vaultari",
   "signUpCodeHeading": "Завршите прављење налога",
   "signUpCodeBody": "Унесите овај код у Vaultaru да завршите прављење налога.",
   "signUpCodeExpiry": "Код истиче за 10 минута. Ако нисте покушали да направите Vaultara налог, можете занемарити ову поруку. Без кода се не прави ниједан налог.",

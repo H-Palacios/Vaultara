@@ -81,6 +81,7 @@
   "deleteFooter": "我们发送此邮件，是因为有人请求删除此地址对应的 Vaultara 账户。",
 
   "signUpCodeSubject": "{code} 是你的 Vaultara 验证码",
+  "signUpCodeSubjectPlain": "您的 Vaultara 注册验证码",
   "signUpCodeHeading": "完成创建你的账户",
   "signUpCodeBody": "在 Vaultara 中输入此验证码，即可完成账户创建。",
   "signUpCodeExpiry": "验证码将在 10 分钟后过期。如果你没有尝试创建 Vaultara 账户，可以忽略这封邮件。没有验证码就不会创建任何账户。",

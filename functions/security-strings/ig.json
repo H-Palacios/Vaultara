@@ -81,6 +81,7 @@
   "deleteFooter": "Anyị na-eziga email a n'ihi na mmadụ rịọrọ ka e hichapụ akaụntụ Vaultara nke adreesị a.",
 
   "signUpCodeSubject": "{code} bụ koodu Vaultara gị",
+  "signUpCodeSubjectPlain": "Koodu ndebanye aha Vaultara gị",
   "signUpCodeHeading": "Mechaa ịmepụta akaụntụ gị",
   "signUpCodeBody": "Tinye koodu a na Vaultara iji mechaa ịmepụta akaụntụ gị.",
   "signUpCodeExpiry": "Koodu ahụ ga-agwụ n'ime nkeji 10. Ọ bụrụ na ị gbalịghị ịmepụta akaụntụ Vaultara, ị nwere ike ileghara email a anya. Enweghị akaụntụ a na-emepụta na-enweghị koodu ahụ.",

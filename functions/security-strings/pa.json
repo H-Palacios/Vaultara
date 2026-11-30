@@ -81,6 +81,7 @@
   "deleteFooter": "ਅਸੀਂ ਇਹ ਈਮੇਲ ਇਸ ਲਈ ਭੇਜਦੇ ਹਾਂ ਕਿਉਂਕਿ ਕਿਸੇ ਨੇ ਇਸ ਪਤੇ ਵਾਲਾ Vaultara ਖਾਤਾ ਮਿਟਾਉਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ।",
 
   "signUpCodeSubject": "{code} ਤੁਹਾਡਾ Vaultara ਕੋਡ ਹੈ",
+  "signUpCodeSubjectPlain": "ਤੁਹਾਡਾ Vaultara ਸਾਈਨ-ਅੱਪ ਕੋਡ",
   "signUpCodeHeading": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਉਣਾ ਪੂਰਾ ਕਰੋ",
   "signUpCodeBody": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਉਣਾ ਪੂਰਾ ਕਰਨ ਲਈ Vaultara ਵਿੱਚ ਇਹ ਕੋਡ ਦਰਜ ਕਰੋ।",
   "signUpCodeExpiry": "ਕੋਡ ਦੀ ਮਿਆਦ 10 ਮਿੰਟਾਂ ਵਿੱਚ ਖਤਮ ਹੋ ਜਾਵੇਗੀ। ਜੇ ਤੁਸੀਂ Vaultara ਖਾਤਾ ਬਣਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਹੀਂ ਕੀਤੀ, ਤਾਂ ਇਸ ਈਮੇਲ ਨੂੰ ਅਣਡਿੱਠ ਕਰ ਸਕਦੇ ਹੋ। ਕੋਡ ਤੋਂ ਬਿਨਾਂ ਕੋਈ ਖਾਤਾ ਨਹੀਂ ਬਣਦਾ।",

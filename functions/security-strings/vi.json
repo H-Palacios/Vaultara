@@ -81,6 +81,7 @@
   "deleteFooter": "Chúng tôi gửi email này vì có người đã yêu cầu xóa tài khoản Vaultara của địa chỉ này.",
 
   "signUpCodeSubject": "{code} là mã Vaultara của bạn",
+  "signUpCodeSubjectPlain": "Mã đăng ký Vaultara của bạn",
   "signUpCodeHeading": "Hoàn tất việc tạo tài khoản",
   "signUpCodeBody": "Nhập mã này trong Vaultara để hoàn tất việc tạo tài khoản.",
   "signUpCodeExpiry": "Mã hết hạn sau 10 phút. Nếu bạn không thử tạo tài khoản Vaultara, bạn có thể bỏ qua email này. Không có tài khoản nào được tạo nếu thiếu mã.",

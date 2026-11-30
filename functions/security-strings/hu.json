@@ -81,6 +81,7 @@
   "deleteFooter": "Ezt az emailt azért küldjük, mert valaki kérte az ehhez a címhez tartozó Vaultara-fiók törlését.",
 
   "signUpCodeSubject": "{code} a Vaultara-kódod",
+  "signUpCodeSubjectPlain": "Vaultara regisztrációs kódod",
   "signUpCodeHeading": "Fejezd be a fiókod létrehozását",
   "signUpCodeBody": "Írd be ezt a kódot a Vaultarában a fiókod létrehozásának befejezéséhez.",
   "signUpCodeExpiry": "A kód 10 perc múlva lejár. Ha nem próbáltál Vaultara-fiókot létrehozni, nyugodtan figyelmen kívül hagyhatod ezt az e-mailt. Kód nélkül nem jön létre fiók.",

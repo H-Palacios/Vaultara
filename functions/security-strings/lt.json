@@ -81,6 +81,7 @@
   "deleteFooter": "Šį el. laišką siunčiame, nes kažkas paprašė ištrinti šio adreso Vaultara paskyrą.",
 
   "signUpCodeSubject": "{code} yra jūsų Vaultara kodas",
+  "signUpCodeSubjectPlain": "Jūsų Vaultara registracijos kodas",
   "signUpCodeHeading": "Užbaikite paskyros kūrimą",
   "signUpCodeBody": "Įveskite šį kodą Vaultara programoje, kad užbaigtumėte paskyros kūrimą.",
   "signUpCodeExpiry": "Kodas nebegalios po 10 minučių. Jei nebandėte sukurti Vaultara paskyros, šį laišką galite ignoruoti. Be kodo paskyra nesukuriama.",

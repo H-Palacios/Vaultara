@@ -81,6 +81,7 @@
   "deleteFooter": "Ons stuur hierdie e-pos omdat iemand gevra het om die Vaultara-rekening vir hierdie adres uit te vee.",
 
   "signUpCodeSubject": "{code} is jou Vaultara-kode",
+  "signUpCodeSubjectPlain": "Jou Vaultara-registrasiekode",
   "signUpCodeHeading": "Voltooi die skep van jou rekening",
   "signUpCodeBody": "Voer hierdie kode in Vaultara in om die skep van jou rekening te voltooi.",
   "signUpCodeExpiry": "Die kode verval oor 10 minute. As jy nie probeer het om 'n Vaultara-rekening te skep nie, kan jy hierdie e-pos ignoreer. Geen rekening word sonder die kode geskep nie.",

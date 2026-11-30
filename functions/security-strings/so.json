@@ -81,6 +81,7 @@
   "deleteFooter": "Waxaan kuu soo dirnay iimaylkan sababtoo ah qof ayaa codsaday in la tirtiro akoonka Vaultara ee cinwaankan.",
 
   "signUpCodeSubject": "{code} waa koodkaaga Vaultara",
+  "signUpCodeSubjectPlain": "Koodhkaaga diiwaangelinta Vaultara",
   "signUpCodeHeading": "Dhammee samaynta akoonkaaga",
   "signUpCodeBody": "Geli koodkan Vaultara si aad u dhammaystirto samaynta akoonkaaga.",
   "signUpCodeExpiry": "Koodku wuxuu dhacayaa 10 daqiiqo gudahood. Haddii aadan isku dayin inaad samayso akoon Vaultara, iska indho tir iimaylkan. Kood la'aan akoon lama sameeyo.",

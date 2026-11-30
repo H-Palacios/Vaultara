@@ -81,6 +81,7 @@
   "deleteFooter": "Ipinadala namin ang email na ito dahil may humiling na tanggalin ang Vaultara account para sa address na ito.",
 
   "signUpCodeSubject": "{code} ang iyong Vaultara code",
+  "signUpCodeSubjectPlain": "Ang iyong sign-up code sa Vaultara",
   "signUpCodeHeading": "Tapusin ang paggawa ng iyong account",
   "signUpCodeBody": "Ilagay ang code na ito sa Vaultara para matapos ang paggawa ng iyong account.",
   "signUpCodeExpiry": "Mag-e-expire ang code sa loob ng 10 minuto. Kung hindi mo sinubukang gumawa ng Vaultara account, puwede mong balewalain ang email na ito. Walang account na gagawin nang walang code.",

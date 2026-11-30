@@ -81,6 +81,7 @@
   "deleteFooter": "हम यह ईमेल इसलिए भेज रहे हैं क्योंकि किसी ने इस पते वाले Vaultara खाते को हटाने का अनुरोध किया है।",
 
   "signUpCodeSubject": "{code} आपका Vaultara कोड है",
+  "signUpCodeSubjectPlain": "आपका Vaultara साइन-अप कोड",
   "signUpCodeHeading": "अपना खाता बनाना पूरा करें",
   "signUpCodeBody": "अपना खाता बनाना पूरा करने के लिए Vaultara में यह कोड दर्ज करें।",
   "signUpCodeExpiry": "कोड 10 मिनट में समाप्त हो जाएगा। अगर आपने Vaultara खाता बनाने की कोशिश नहीं की, तो इस ईमेल को अनदेखा कर सकते हैं। कोड के बिना कोई खाता नहीं बनता।",

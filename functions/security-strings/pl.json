@@ -81,6 +81,7 @@
   "deleteFooter": "Wysyłamy tę wiadomość, ponieważ ktoś poprosił o usunięcie konta Vaultara powiązanego z tym adresem.",
 
   "signUpCodeSubject": "{code} to Twój kod Vaultara",
+  "signUpCodeSubjectPlain": "Twój kod rejestracyjny Vaultara",
   "signUpCodeHeading": "Dokończ zakładanie konta",
   "signUpCodeBody": "Wpisz ten kod w Vaultarze, aby dokończyć zakładanie konta.",
   "signUpCodeExpiry": "Kod wygaśnie za 10 minut. Jeśli nie próbowałeś założyć konta Vaultara, możesz zignorować tego e-maila. Bez kodu konto nie zostanie utworzone.",

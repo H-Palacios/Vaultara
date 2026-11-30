@@ -81,6 +81,7 @@
   "deleteFooter": "Tunakutumia barua pepe hii kwa sababu mtu aliomba kufuta akaunti ya Vaultara ya anwani hii.",
 
   "signUpCodeSubject": "{code} ndio msimbo wako wa Vaultara",
+  "signUpCodeSubjectPlain": "Msimbo wako wa kujisajili wa Vaultara",
   "signUpCodeHeading": "Maliza kuunda akaunti yako",
   "signUpCodeBody": "Weka msimbo huu kwenye Vaultara ili kumaliza kuunda akaunti yako.",
   "signUpCodeExpiry": "Msimbo utaisha muda baada ya dakika 10. Ikiwa hukujaribu kuunda akaunti ya Vaultara, unaweza kupuuza barua pepe hii. Hakuna akaunti inayoundwa bila msimbo.",

@@ -81,6 +81,7 @@
   "deleteFooter": "මෙම ලිපිනය සඳහා වන Vaultara ගිණුම මැකීමට යමෙක් ඉල්ලූ නිසා අපි මෙම ඊමේල් එක එවන්නෙමු.",
 
   "signUpCodeSubject": "{code} ඔබේ Vaultara කේතයයි",
+  "signUpCodeSubjectPlain": "ඔබේ Vaultara ලියාපදිංචි කේතය",
   "signUpCodeHeading": "ඔබේ ගිණුම සෑදීම අවසන් කරන්න",
   "signUpCodeBody": "ඔබේ ගිණුම සෑදීම අවසන් කිරීමට මෙම කේතය Vaultara තුළ ඇතුළු කරන්න.",
   "signUpCodeExpiry": "කේතය මිනිත්තු 10කින් කල් ඉකුත් වේ. ඔබ Vaultara ගිණුමක් සෑදීමට උත්සාහ නොකළේ නම්, මෙම ඊමේලය නොසලකා හැරිය හැක. කේතය නොමැතිව කිසිදු ගිණුමක් සෑදෙන්නේ නැත.",

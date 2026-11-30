@@ -81,6 +81,7 @@
   "deleteFooter": "نرسل هذه الرسالة لأن شخصًا ما طلب حذف حساب Vaultara المرتبط بهذا العنوان.",
 
   "signUpCodeSubject": "{code} هو رمز Vaultara الخاص بك",
+  "signUpCodeSubjectPlain": "رمز التسجيل في Vaultara",
   "signUpCodeHeading": "أكمل إنشاء حسابك",
   "signUpCodeBody": "أدخل هذا الرمز في Vaultara لإكمال إنشاء حسابك.",
   "signUpCodeExpiry": "تنتهي صلاحية الرمز خلال 10 دقائق. إذا لم تحاول إنشاء حساب في Vaultara، يمكنك تجاهل هذه الرسالة. لا يُنشأ أي حساب بدون الرمز.",

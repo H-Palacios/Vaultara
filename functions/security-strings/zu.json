@@ -81,6 +81,7 @@
   "deleteFooter": "Sithumela le imeyili ngoba othile ucele ukususa i-akhawunti ye-Vaultara yaleli kheli.",
 
   "signUpCodeSubject": "{code} yikhodi yakho ye-Vaultara",
+  "signUpCodeSubjectPlain": "Ikhodi yakho yokubhalisa ku-Vaultara",
   "signUpCodeHeading": "Qedela ukwenza i-akhawunti yakho",
   "signUpCodeBody": "Faka le khodi ku-Vaultara ukuze uqedele ukwenza i-akhawunti yakho.",
   "signUpCodeExpiry": "Ikhodi iphelelwa yisikhathi emizuzwini engu-10. Uma ungazamanga ukwenza i-akhawunti ye-Vaultara, ungayishaya indiva le imeyili. Ayikho i-akhawunti eyenziwayo ngaphandle kwekhodi.",

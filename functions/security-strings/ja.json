@@ -81,6 +81,7 @@
   "deleteFooter": "このメールは、このアドレスの Vaultara アカウントの削除がリクエストされたためお送りしています。",
 
   "signUpCodeSubject": "{code} は Vaultara の確認コードです",
+  "signUpCodeSubjectPlain": "Vaultara の登録コード",
   "signUpCodeHeading": "アカウントの作成を完了してください",
   "signUpCodeBody": "このコードを Vaultara に入力して、アカウントの作成を完了してください。",
   "signUpCodeExpiry": "コードの有効期限は 10 分です。Vaultara アカウントを作成しようとしていない場合は、このメールを無視してください。コードがなければアカウントは作成されません。",

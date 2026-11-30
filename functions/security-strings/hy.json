@@ -81,6 +81,7 @@
   "deleteFooter": "Մենք ուղարկում ենք այս նամակը, քանի որ ինչ-որ մեկը խնդրել է ջնջել այս հասցեի Vaultara հաշիվը։",
 
   "signUpCodeSubject": "{code}-ը ձեր Vaultara կոդն է",
+  "signUpCodeSubjectPlain": "Ձեր Vaultara գրանցման կոդը",
   "signUpCodeHeading": "Ավարտեք ձեր հաշվի ստեղծումը",
   "signUpCodeBody": "Մուտքագրեք այս կոդը Vaultara-ում՝ հաշվի ստեղծումն ավարտելու համար։",
   "signUpCodeExpiry": "Կոդի ժամկետը լրանում է 10 րոպեից։ Եթե չեք փորձել Vaultara հաշիվ ստեղծել, կարող եք անտեսել այս նամակը։ Առանց կոդի հաշիվ չի ստեղծվում։",

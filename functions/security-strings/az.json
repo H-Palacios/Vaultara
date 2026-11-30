@@ -81,6 +81,7 @@
   "deleteFooter": "Bu e-poçtu ona görə göndəririk ki, kimsə bu ünvana aid Vaultara hesabının silinməsini istəyib.",
 
   "signUpCodeSubject": "{code} Vaultara kodunuzdur",
+  "signUpCodeSubjectPlain": "Vaultara qeydiyyat kodunuz",
   "signUpCodeHeading": "Hesabınızın yaradılmasını tamamlayın",
   "signUpCodeBody": "Hesabınızın yaradılmasını tamamlamaq üçün bu kodu Vaultara-ya daxil edin.",
   "signUpCodeExpiry": "Kodun müddəti 10 dəqiqəyə bitir. Vaultara hesabı yaratmağa cəhd etməmisinizsə, bu məktubu nəzərə almaya bilərsiniz. Kod olmadan heç bir hesab yaradılmır.",

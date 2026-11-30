@@ -81,6 +81,7 @@
   "deleteFooter": "موږ دا برېښنالیک ځکه لېږو چې یو چا د دې پتې د Vaultara حساب د ړنګولو غوښتنه کړې.",
 
   "signUpCodeSubject": "{code} ستاسو د Vaultara کوډ دی",
+  "signUpCodeSubjectPlain": "ستاسو د Vaultara د نوم لیکنې کوډ",
   "signUpCodeHeading": "د خپل حساب جوړول بشپړ کړئ",
   "signUpCodeBody": "د خپل حساب د جوړولو د بشپړولو لپاره دا کوډ په Vaultara کې ولیکئ.",
   "signUpCodeExpiry": "د کوډ موده په 10 دقیقو کې پای ته رسېږي. که مو د Vaultara حساب جوړولو هڅه نه وي کړې، دا برېښنالیک له پامه غورځولی شئ. له کوډ پرته هېڅ حساب نه جوړېږي.",

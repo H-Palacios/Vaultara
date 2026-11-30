@@ -81,6 +81,7 @@
   "deleteFooter": "เราส่งอีเมลนี้เพราะมีผู้ขอให้ลบบัญชี Vaultara ของที่อยู่อีเมลนี้",
 
   "signUpCodeSubject": "{code} คือรหัส Vaultara ของคุณ",
+  "signUpCodeSubjectPlain": "รหัสลงทะเบียน Vaultara ของคุณ",
   "signUpCodeHeading": "สร้างบัญชีของคุณให้เสร็จ",
   "signUpCodeBody": "ป้อนรหัสนี้ใน Vaultara เพื่อสร้างบัญชีของคุณให้เสร็จ",
   "signUpCodeExpiry": "รหัสจะหมดอายุใน 10 นาที หากคุณไม่ได้พยายามสร้างบัญชี Vaultara คุณสามารถเพิกเฉยต่ออีเมลนี้ได้ ไม่มีบัญชีใดถูกสร้างหากไม่มีรหัส",

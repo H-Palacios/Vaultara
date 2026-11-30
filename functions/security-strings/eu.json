@@ -81,6 +81,7 @@
   "deleteFooter": "Mezu hau bidaltzen dizugu norbaitek helbide honetako Vaultara kontua ezabatzeko eskatu duelako.",
 
   "signUpCodeSubject": "{code} da zure Vaultara kodea",
+  "signUpCodeSubjectPlain": "Zure Vaultara erregistro-kodea",
   "signUpCodeHeading": "Amaitu zure kontua sortzen",
   "signUpCodeBody": "Idatzi kode hau Vaultaran zure kontua sortzen amaitzeko.",
   "signUpCodeExpiry": "Kodea 10 minututan iraungiko da. Vaultara konturik sortzen saiatu ez bazara, mezu honi ez ikusiarena egin diezaiokezu. Koderik gabe ez da konturik sortzen.",

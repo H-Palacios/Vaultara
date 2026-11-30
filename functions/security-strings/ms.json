@@ -81,6 +81,7 @@
   "deleteFooter": "Kami menghantar e-mel ini kerana seseorang meminta untuk memadam akaun Vaultara bagi alamat ini.",
 
   "signUpCodeSubject": "{code} ialah kod Vaultara anda",
+  "signUpCodeSubjectPlain": "Kod pendaftaran Vaultara anda",
   "signUpCodeHeading": "Selesaikan pembuatan akaun anda",
   "signUpCodeBody": "Masukkan kod ini dalam Vaultara untuk menyelesaikan pembuatan akaun anda.",
   "signUpCodeExpiry": "Kod tamat tempoh dalam 10 minit. Jika anda tidak cuba membuat akaun Vaultara, abaikan e-mel ini. Tiada akaun dibuat tanpa kod ini.",

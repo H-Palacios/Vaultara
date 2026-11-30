@@ -81,6 +81,7 @@
   "deleteFooter": "Bu xatni kimdir ushbu manzil uchun Vaultara hisobini oʻchirishni soʻragani sababli yuboryapmiz.",
 
   "signUpCodeSubject": "{code} – sizning Vaultara kodingiz",
+  "signUpCodeSubjectPlain": "Vaultara roʻyxatdan oʻtish kodingiz",
   "signUpCodeHeading": "Hisobingizni yaratishni yakunlang",
   "signUpCodeBody": "Hisobingizni yaratishni yakunlash uchun bu kodni Vaultara’ga kiriting.",
   "signUpCodeExpiry": "Kodning amal qilish muddati 10 daqiqada tugaydi. Agar Vaultara hisobini yaratishga urinmagan bo‘lsangiz, bu xatni e’tiborsiz qoldirishingiz mumkin. Kodsiz hech qanday hisob yaratilmaydi.",

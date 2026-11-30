@@ -81,6 +81,7 @@
   "deleteFooter": "Enviamos este email porque alguém pediu para eliminar a conta Vaultara associada a este endereço.",
 
   "signUpCodeSubject": "{code} é o seu código do Vaultara",
+  "signUpCodeSubjectPlain": "O seu código de registo do Vaultara",
   "signUpCodeHeading": "Termine de criar sua conta",
   "signUpCodeBody": "Digite este código no Vaultara para terminar de criar sua conta.",
   "signUpCodeExpiry": "O código expira em 10 minutos. Se você não tentou criar uma conta Vaultara, pode ignorar este e-mail. Nenhuma conta é criada sem o código.",

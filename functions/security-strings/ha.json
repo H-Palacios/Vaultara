@@ -81,6 +81,7 @@
   "deleteFooter": "Muna aiko maka da wannan imel ne saboda wani ya nemi a share asusun Vaultara na wannan adireshin.",
 
   "signUpCodeSubject": "{code} ita ce lambar Vaultara ɗinka",
+  "signUpCodeSubjectPlain": "Lambar rajistar ku ta Vaultara",
   "signUpCodeHeading": "Kammala ƙirƙirar asusunka",
   "signUpCodeBody": "Shigar da wannan lambar a Vaultara don kammala ƙirƙirar asusunka.",
   "signUpCodeExpiry": "Lambar za ta ƙare cikin minti 10. Idan ba ka yi ƙoƙarin ƙirƙirar asusun Vaultara ba, za ka iya yin watsi da wannan imel. Ba a ƙirƙirar asusu ba tare da lambar ba.",

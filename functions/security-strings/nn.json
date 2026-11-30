@@ -81,6 +81,7 @@
   "deleteFooter": "Vi sender denne e-posten fordi nokon bad om å slette Vaultara-kontoen for denne adressa.",
 
   "signUpCodeSubject": "{code} er Vaultara-koden din",
+  "signUpCodeSubjectPlain": "Registreringskoden din for Vaultara",
   "signUpCodeHeading": "Fullfør opprettinga av kontoen din",
   "signUpCodeBody": "Skriv inn denne koden i Vaultara for å fullføre opprettinga av kontoen.",
   "signUpCodeExpiry": "Koden går ut om 10 minutt. Dersom du ikkje prøvde å opprette ein Vaultara-konto, kan du sjå bort frå denne e-posten. Ingen konto blir oppretta utan koden.",

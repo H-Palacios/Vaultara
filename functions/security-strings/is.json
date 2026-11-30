@@ -81,6 +81,7 @@
   "deleteFooter": "Við sendum þennan tölvupóst vegna þess að einhver bað um að Vaultara-reikningnum fyrir þetta netfang yrði eytt.",
 
   "signUpCodeSubject": "{code} er Vaultara-kóðinn þinn",
+  "signUpCodeSubjectPlain": "Skráningarkóðinn þinn fyrir Vaultara",
   "signUpCodeHeading": "Kláraðu að stofna aðganginn",
   "signUpCodeBody": "Sláðu þennan kóða inn í Vaultara til að klára að stofna aðganginn.",
   "signUpCodeExpiry": "Kóðinn rennur út eftir 10 mínútur. Ef þú reyndir ekki að stofna Vaultara-aðgang geturðu hunsað þennan tölvupóst. Enginn aðgangur er stofnaður án kóðans.",

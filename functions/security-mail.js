@@ -344,15 +344,26 @@ async function sendDeletionEmail({ email, userData, link, lang }, transporter) {
 // Sign-up and password help emails. The app shows the same "check your
 // email" screen whether or not an address has an account; only these emails,
 // which reach the owner of the address, say which case it is.
+// The code is no longer in the subject, where it showed on a locked phone's
+// notifications and in inbox previews. The button opens the app with the
+// code filled in; it only finishes signing up on the phone that started it,
+// because the app also needs the email and password typed there. Anywhere
+// else (a forwarded email, a computer) the page just shows the code.
+function signUpCodeLink(code, lang) {
+  return `${HOSTING_BASE}/verify?code=${encodeURIComponent(code)}&lang=${encodeURIComponent(deletionPageLang(lang))}`;
+}
+
 async function sendSignUpCodeEmail({ email, code, lang }, transporter) {
-  const s = securityStrings(cleanLanguage(lang) || "en");
+  const chosen = cleanLanguage(lang) || "en";
+  const s = securityStrings(chosen);
   const message = compose(s, {
-    subject: s.t("signUpCodeSubject", { code }),
+    subject: s.t("signUpCodeSubjectPlain"),
     heading: s.t("signUpCodeHeading"),
     name: "",
     paragraphs: [s.t("signUpCodeBody")],
     code,
     rows: [],
+    buttonBlock: { url: signUpCodeLink(code, chosen), label: s.t("openAppButton") },
     after: { after: [s.t("signUpCodeExpiry")] },
     footer: s.t("securityFooter"),
   });
@@ -390,6 +401,7 @@ async function sendNoAccountEmail({ email, lang }, transporter) {
 
 module.exports = {
   sendSignUpCodeEmail,
+  signUpCodeLink,
   sendAlreadyRegisteredEmail,
   sendNoAccountEmail,
   supportEmailParam,

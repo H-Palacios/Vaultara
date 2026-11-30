@@ -81,6 +81,7 @@
   "deleteFooter": "我們寄送這封電子郵件，是因為有人要求刪除此地址的 Vaultara 帳戶。",
 
   "signUpCodeSubject": "{code} 是你的 Vaultara 驗證碼",
+  "signUpCodeSubjectPlain": "您的 Vaultara 註冊驗證碼",
   "signUpCodeHeading": "完成建立你的帳戶",
   "signUpCodeBody": "在 Vaultara 中輸入這個驗證碼，即可完成建立帳戶。",
   "signUpCodeExpiry": "驗證碼將在 10 分鐘後失效。如果你沒有嘗試建立 Vaultara 帳戶，可以忽略這封郵件。沒有驗證碼就不會建立任何帳戶。",

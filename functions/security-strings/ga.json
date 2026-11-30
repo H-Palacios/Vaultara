@@ -81,6 +81,7 @@
   "deleteFooter": "Seolaimid an ríomhphost seo mar gur iarr duine éigin an cuntas Vaultara don seoladh seo a scriosadh.",
 
   "signUpCodeSubject": "Is é {code} do chód Vaultara",
+  "signUpCodeSubjectPlain": "Do chód clárúcháin Vaultara",
   "signUpCodeHeading": "Críochnaigh do chuntas a chruthú",
   "signUpCodeBody": "Cuir an cód seo isteach i Vaultara chun do chuntas a chruthú.",
   "signUpCodeExpiry": "Rachaidh an cód in éag i gceann 10 nóiméad. Mura ndearna tú iarracht cuntas Vaultara a chruthú, is féidir leat neamhaird a dhéanamh den ríomhphost seo. Ní chruthaítear aon chuntas gan an cód.",

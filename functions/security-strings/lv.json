@@ -81,6 +81,7 @@
   "deleteFooter": "Mēs sūtām šo e-pastu, jo kāds pieprasīja dzēst Vaultara kontu šai adresei.",
 
   "signUpCodeSubject": "{code} ir jūsu Vaultara kods",
+  "signUpCodeSubjectPlain": "Jūsu Vaultara reģistrācijas kods",
   "signUpCodeHeading": "Pabeidziet konta izveidi",
   "signUpCodeBody": "Ievadiet šo kodu Vaultara, lai pabeigtu konta izveidi.",
   "signUpCodeExpiry": "Kods beigsies pēc 10 minūtēm. Ja nemēģinājāt izveidot Vaultara kontu, varat ignorēt šo vēstuli. Bez koda konts netiek izveidots.",

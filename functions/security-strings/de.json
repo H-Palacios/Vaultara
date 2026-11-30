@@ -81,6 +81,7 @@
   "deleteFooter": "Wir senden diese E-Mail, weil jemand angefordert hat, das Vaultara-Konto für diese Adresse zu löschen.",
 
   "signUpCodeSubject": "{code} ist dein Vaultara-Code",
+  "signUpCodeSubjectPlain": "Dein Vaultara-Registrierungscode",
   "signUpCodeHeading": "Schließe die Erstellung deines Kontos ab",
   "signUpCodeBody": "Gib diesen Code in Vaultara ein, um die Erstellung deines Kontos abzuschließen.",
   "signUpCodeExpiry": "Der Code läuft in 10 Minuten ab. Wenn du kein Vaultara-Konto erstellen wolltest, kannst du diese E-Mail ignorieren. Ohne den Code wird kein Konto erstellt.",

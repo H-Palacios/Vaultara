@@ -81,6 +81,7 @@
   "deleteFooter": "אנחנו שולחים את הודעת הדוא״ל הזו כי מישהו ביקש למחוק את חשבון Vaultara של הכתובת הזו.",
 
   "signUpCodeSubject": "{code} הוא קוד ה-Vaultara שלכם",
+  "signUpCodeSubjectPlain": "קוד ההרשמה שלך ל-Vaultara",
   "signUpCodeHeading": "סיימו ליצור את החשבון",
   "signUpCodeBody": "הזינו את הקוד הזה ב-Vaultara כדי לסיים ליצור את החשבון.",
   "signUpCodeExpiry": "הקוד יפוג בעוד 10 דקות. אם לא ניסיתם ליצור חשבון Vaultara, אפשר להתעלם מהאימייל הזה. בלי הקוד לא נוצר חשבון.",

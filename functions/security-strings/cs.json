@@ -81,6 +81,7 @@
   "deleteFooter": "Tento e-mail posíláme, protože někdo požádal o smazání účtu Vaultara pro tuto adresu.",
 
   "signUpCodeSubject": "{code} je váš kód pro Vaultaru",
+  "signUpCodeSubjectPlain": "Váš registrační kód pro Vaultara",
   "signUpCodeHeading": "Dokončete vytvoření účtu",
   "signUpCodeBody": "Zadejte tento kód ve Vaultaře a dokončete vytvoření účtu.",
   "signUpCodeExpiry": "Kód vyprší za 10 minut. Pokud jste se nepokoušeli vytvořit účet Vaultara, můžete tento e-mail ignorovat. Bez kódu se žádný účet nevytvoří.",

@@ -81,6 +81,7 @@
   "deleteFooter": "Saadame selle e-kirja, sest keegi palus kustutada selle aadressiga seotud Vaultara konto.",
 
   "signUpCodeSubject": "{code} on sinu Vaultara kood",
+  "signUpCodeSubjectPlain": "Sinu Vaultara registreerimiskood",
   "signUpCodeHeading": "Lõpeta oma konto loomine",
   "signUpCodeBody": "Sisesta see kood Vaultarasse, et konto loomine lõpetada.",
   "signUpCodeExpiry": "Kood aegub 10 minuti pärast. Kui sa ei proovinud Vaultara kontot luua, võid seda kirja eirata. Ilma koodita kontot ei looda.",

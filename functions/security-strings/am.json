@@ -81,6 +81,7 @@
   "deleteFooter": "ይህን ኢሜይል የምንልከው አንድ ሰው የዚህን አድራሻ የVaultara መለያ እንዲሰረዝ ስለጠየቀ ነው።",
 
   "signUpCodeSubject": "{code} የእርስዎ የVaultara ኮድ ነው",
+  "signUpCodeSubjectPlain": "የVaultara የምዝገባ ኮድዎ",
   "signUpCodeHeading": "መለያዎን መፍጠር ያጠናቅቁ",
   "signUpCodeBody": "መለያዎን መፍጠር ለማጠናቀቅ ይህን ኮድ በVaultara ውስጥ ያስገቡ።",
   "signUpCodeExpiry": "ኮዱ በ10 ደቂቃ ውስጥ ጊዜው ያልፋል። የVaultara መለያ ለመፍጠር ካልሞከሩ ይህን ኢሜይል ችላ ማለት ይችላሉ። ያለ ኮዱ ምንም መለያ አይፈጠርም።",
