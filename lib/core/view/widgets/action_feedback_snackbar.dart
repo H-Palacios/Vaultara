@@ -152,7 +152,7 @@ class ActionFeedbackSnackbar {
       message: switch (tier) {
         PlanTier.family => loc.snackFamilyEnabled,
         PlanTier.business => loc.snackBusinessEnabled,
-        _ => loc.snackPremiumEnabled,
+        _ => loc.snackIndividualEnabled,
       },
       icon: switch (tier) {
         PlanTier.family => Icons.family_restroom_rounded,
@@ -171,7 +171,7 @@ class ActionFeedbackSnackbar {
       message: switch (tier) {
         PlanTier.family => loc.snackFamilyRestored,
         PlanTier.business => loc.snackBusinessRestored,
-        _ => loc.snackPremiumRestored,
+        _ => loc.snackIndividualRestored,
       },
       icon: Icons.refresh_rounded,
     );

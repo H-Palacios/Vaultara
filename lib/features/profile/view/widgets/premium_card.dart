@@ -27,7 +27,15 @@ class PremiumCard extends StatelessWidget {
   String _activeTitle(AppLocalizations t) => switch (tier) {
     PlanTier.family => t.profileFamilyActiveTitle,
     PlanTier.business => t.profileBusinessActiveTitle,
-    _ => t.profile_premium_active_title,
+    _ => t.profileIndividualActiveTitle,
+  };
+
+  /// What the plan gives, so the card does not read as if only one part
+  /// of it were unlocked.
+  String _activeSubtitle(AppLocalizations t) => switch (tier) {
+    PlanTier.family => t.profileFamilyActiveSubtitle,
+    PlanTier.business => t.profileBusinessActiveSubtitle,
+    _ => t.profileIndividualActiveSubtitle,
   };
 
   bool get viaHousehold => planSource == 'household';
@@ -109,7 +117,7 @@ class PremiumCard extends StatelessWidget {
                             HouseholdRepository.household.value,
                           )
                         : isPremium
-                        ? t.profile_premium_active_subtitle
+                        ? _activeSubtitle(t)
                         : t.profile_premium_upgrade_subtitle,
                     style: text.bodySmall!.copyWith(
                       color: scheme.onSurfaceVariant,
