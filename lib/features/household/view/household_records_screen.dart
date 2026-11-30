@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/chip_choices.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -225,27 +226,18 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                         ],
                         if (people.isNotEmpty && !focused) ...[
                           const SizedBox(height: 12),
-                          Wrap(
-                            spacing: 8,
-                            runSpacing: 8,
-                            children: [
-                              FilterChip(
-                                showCheckmark: false,
-                                label: Text(loc.filterAll),
-                                selected: person == null,
-                                onSelected: (_) =>
-                                    setState(() => _person = null),
-                              ),
+                          // Wraps, and a long household or team becomes one
+                          // chip that opens the full list.
+                          ChipChoices(
+                            listTitle: loc.profileSectionPeople,
+                            toggleOff: true,
+                            selected: person,
+                            onChanged: (value) =>
+                                setState(() => _person = value),
+                            choices: [
+                              ChipChoice(label: loc.filterAll, value: null),
                               for (final name in people)
-                                FilterChip(
-                                  showCheckmark: false,
-                                  label: Text(name),
-                                  selected: person == name,
-                                  onSelected: (_) => setState(
-                                    () =>
-                                        _person = person == name ? null : name,
-                                  ),
-                                ),
+                                ChipChoice(label: name, value: name),
                             ],
                           ),
                         ],

@@ -6,6 +6,7 @@ import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/view/pet_avatar.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/util/initials.dart';
+import 'package:vaultara/core/view/widgets/chip_choices.dart';
 
 class PersonPicker extends StatelessWidget {
   final String? holderId;
@@ -56,49 +57,30 @@ class PersonPicker extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 8),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                ChoiceChip(
+            // Chips for a family; past 8 choices (a Business team) one
+            // field that opens a searchable list.
+            ChipChoices(
+              listTitle: loc.familyPickerLabel,
+              enabled: enabled,
+              selected: holderId,
+              onChanged: onChanged,
+              choices: [
+                ChipChoice(
+                  label: loc.familyMe,
+                  value: null,
                   avatar: const PersonAvatar(person: null, size: 20),
-                  label: Text(loc.familyMe),
-                  selected: holderId == null,
-                  showCheckmark: false,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(999),
-                  ),
-                  onSelected: enabled ? (_) => onChanged(null) : null,
                 ),
                 for (final person in people)
-                  ChoiceChip(
+                  ChipChoice(
+                    label: short[person.id] ?? person.name,
+                    value: person.id,
                     avatar: PersonAvatar(person: person, size: 20),
-                    label: Text(
-                      short[person.id] ?? person.name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                    selected: holderId == person.id,
-                    showCheckmark: false,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(999),
-                    ),
-                    onSelected: enabled ? (_) => onChanged(person.id) : null,
                   ),
                 for (final pet in pets)
-                  ChoiceChip(
+                  ChipChoice(
+                    label: pet.name,
+                    value: pet.id,
                     avatar: PetAvatar(pet: pet, size: 20),
-                    label: Text(
-                      pet.name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                    selected: holderId == pet.id,
-                    showCheckmark: false,
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(999),
-                    ),
-                    onSelected: enabled ? (_) => onChanged(pet.id) : null,
                   ),
               ],
             ),
