@@ -809,6 +809,9 @@ class AppLocalizationsFil extends AppLocalizations {
   String get expiryTimelineTitle => 'Timeline ng pag-expire';
 
   @override
+  String get insightsYourYear => 'Ang iyong taon';
+
+  @override
   String get expiryTimelineSubtitle => 'I-tap ang isang buwan para makita ang mga record na mag-eexpire sa buwang iyon';
 
   @override
@@ -8442,6 +8445,24 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Kailangang asikasuhin';
+
+  @override
+  String get petsComingUp => 'Paparating';
+
+  @override
+  String get petBadgeVaccines => 'Bakuna';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Lisensya';
+
+  @override
+  String get petBadgeInsurance => 'Insurance';
+
+  @override
+  String get petBadgePassport => 'Pasaporte';
 
   @override
   String petRemoveConfirm(String name) {

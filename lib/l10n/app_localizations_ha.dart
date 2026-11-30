@@ -809,6 +809,9 @@ class AppLocalizationsHa extends AppLocalizations {
   String get expiryTimelineTitle => 'Layin lokacin ƙarewa';
 
   @override
+  String get insightsYourYear => 'Shekararka';
+
+  @override
   String get expiryTimelineSubtitle => 'Latsa wata don ganin rikodin da suka ƙare a wannan watan';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsHa extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Yana bukatar kulawa';
+
+  @override
+  String get petsComingUp => 'Masu zuwa';
+
+  @override
+  String get petBadgeVaccines => 'Alluran rigakafi';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Lasisi';
+
+  @override
+  String get petBadgeInsurance => 'Inshora';
+
+  @override
+  String get petBadgePassport => 'Fasfo';
 
   @override
   String petRemoveConfirm(String name) {

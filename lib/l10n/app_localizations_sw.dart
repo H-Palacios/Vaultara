@@ -809,6 +809,9 @@ class AppLocalizationsSw extends AppLocalizations {
   String get expiryTimelineTitle => 'Rekodi ya muda wa kuisha';
 
   @override
+  String get insightsYourYear => 'Mwaka wako';
+
+  @override
   String get expiryTimelineSubtitle => 'Gusa mwezi ili kuona rekodi zinazoisha katika mwezi huo';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Inahitaji kushughulikiwa';
+
+  @override
+  String get petsComingUp => 'Yanayokuja';
+
+  @override
+  String get petBadgeVaccines => 'Chanjo';
+
+  @override
+  String get petBadgeChip => 'Chipu';
+
+  @override
+  String get petBadgeLicence => 'Leseni';
+
+  @override
+  String get petBadgeInsurance => 'Bima';
+
+  @override
+  String get petBadgePassport => 'Pasipoti';
 
   @override
   String petRemoveConfirm(String name) {

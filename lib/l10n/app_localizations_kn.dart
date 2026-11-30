@@ -809,6 +809,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get expiryTimelineTitle => 'ಮುಕ್ತಾಯ ಟೈಮ್‌ಲೈನ್';
 
   @override
+  String get insightsYourYear => 'ನಿಮ್ಮ ವರ್ಷ';
+
+  @override
   String get expiryTimelineSubtitle => 'ಆ ತಿಂಗಳಲ್ಲಿ ಮುಕ್ತಾಯಗೊಳ್ಳುವ ದಾಖಲೆಗಳನ್ನು ನೋಡಲು ಒಂದು ತಿಂಗಳನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ಗಮನ ಬೇಕು';
+
+  @override
+  String get petsComingUp => 'ಮುಂಬರುವ';
+
+  @override
+  String get petBadgeVaccines => 'ಲಸಿಕೆಗಳು';
+
+  @override
+  String get petBadgeChip => 'ಚಿಪ್';
+
+  @override
+  String get petBadgeLicence => 'ಪರವಾನಗಿ';
+
+  @override
+  String get petBadgeInsurance => 'ವಿಮೆ';
+
+  @override
+  String get petBadgePassport => 'ಪಾಸ್‌ಪೋರ್ಟ್';
 
   @override
   String petRemoveConfirm(String name) {

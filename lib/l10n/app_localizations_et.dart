@@ -809,6 +809,9 @@ class AppLocalizationsEt extends AppLocalizations {
   String get expiryTimelineTitle => 'Aegumise ajatelg';
 
   @override
+  String get insightsYourYear => 'Sinu aasta';
+
+  @override
   String get expiryTimelineSubtitle => 'Puuduta kuud, et näha selles kuus aeguvaid kirjeid';
 
   @override
@@ -8452,6 +8455,24 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Vajab tähelepanu';
+
+  @override
+  String get petsComingUp => 'Tulekul';
+
+  @override
+  String get petBadgeVaccines => 'Vaktsiinid';
+
+  @override
+  String get petBadgeChip => 'Kiip';
+
+  @override
+  String get petBadgeLicence => 'Litsents';
+
+  @override
+  String get petBadgeInsurance => 'Kindlustus';
+
+  @override
+  String get petBadgePassport => 'Pass';
 
   @override
   String petRemoveConfirm(String name) {

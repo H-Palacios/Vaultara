@@ -809,6 +809,9 @@ class AppLocalizationsNl extends AppLocalizations {
   String get expiryTimelineTitle => 'Vervaltijdlijn';
 
   @override
+  String get insightsYourYear => 'Jouw jaar';
+
+  @override
   String get expiryTimelineSubtitle => 'Tik op een maand om de records te zien die in die maand verlopen';
 
   @override
@@ -8452,6 +8455,24 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Vraagt aandacht';
+
+  @override
+  String get petsComingUp => 'Binnenkort';
+
+  @override
+  String get petBadgeVaccines => 'Vaccinaties';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Vergunning';
+
+  @override
+  String get petBadgeInsurance => 'Verzekering';
+
+  @override
+  String get petBadgePassport => 'Paspoort';
 
   @override
   String petRemoveConfirm(String name) {

@@ -809,6 +809,9 @@ class AppLocalizationsKk extends AppLocalizations {
   String get expiryTimelineTitle => 'Аяқталу уақыт шкаласы';
 
   @override
+  String get insightsYourYear => 'Сіздің жылыңыз';
+
+  @override
   String get expiryTimelineSubtitle => 'Сол айда аяқталатын жазбаларды көру үшін айды басыңыз';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Назар аудару қажет';
+
+  @override
+  String get petsComingUp => 'Алдағы';
+
+  @override
+  String get petBadgeVaccines => 'Вакциналар';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Лицензия';
+
+  @override
+  String get petBadgeInsurance => 'Сақтандыру';
+
+  @override
+  String get petBadgePassport => 'Төлқұжат';
 
   @override
   String petRemoveConfirm(String name) {

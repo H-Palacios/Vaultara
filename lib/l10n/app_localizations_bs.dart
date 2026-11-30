@@ -810,6 +810,9 @@ class AppLocalizationsBs extends AppLocalizations {
   String get expiryTimelineTitle => 'Vremenska linija isteka';
 
   @override
+  String get insightsYourYear => 'Vaša godina';
+
+  @override
   String get expiryTimelineSubtitle => 'Dodirnite mjesec da vidite zapise koji ističu u tom mjesecu';
 
   @override
@@ -8517,6 +8520,24 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Treba pažnju';
+
+  @override
+  String get petsComingUp => 'Uskoro';
+
+  @override
+  String get petBadgeVaccines => 'Vakcine';
+
+  @override
+  String get petBadgeChip => 'Čip';
+
+  @override
+  String get petBadgeLicence => 'Dozvola';
+
+  @override
+  String get petBadgeInsurance => 'Osiguranje';
+
+  @override
+  String get petBadgePassport => 'Pasoš';
 
   @override
   String petRemoveConfirm(String name) {

@@ -813,6 +813,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get expiryTimelineTitle => 'Časová osa vypršení';
 
   @override
+  String get insightsYourYear => 'Váš rok';
+
+  @override
   String get expiryTimelineSubtitle => 'Klepněte na měsíc a zobrazte záznamy, kterým vyprší platnost v daném měsíci';
 
   @override
@@ -8583,6 +8586,24 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Vyžaduje pozornost';
+
+  @override
+  String get petsComingUp => 'Brzy na řadě';
+
+  @override
+  String get petBadgeVaccines => 'Očkování';
+
+  @override
+  String get petBadgeChip => 'Čip';
+
+  @override
+  String get petBadgeLicence => 'Licence';
+
+  @override
+  String get petBadgeInsurance => 'Pojištění';
+
+  @override
+  String get petBadgePassport => 'Pas';
 
   @override
   String petRemoveConfirm(String name) {

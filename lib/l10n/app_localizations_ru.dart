@@ -813,6 +813,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get expiryTimelineTitle => 'Временная шкала истечения';
 
   @override
+  String get insightsYourYear => 'Ваш год';
+
+  @override
   String get expiryTimelineSubtitle => 'Коснитесь месяца, чтобы увидеть записи, истекающие в этом месяце';
 
   @override
@@ -8597,6 +8600,24 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Требует внимания';
+
+  @override
+  String get petsComingUp => 'Скоро';
+
+  @override
+  String get petBadgeVaccines => 'Прививки';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Лицензия';
+
+  @override
+  String get petBadgeInsurance => 'Страховка';
+
+  @override
+  String get petBadgePassport => 'Паспорт';
 
   @override
   String petRemoveConfirm(String name) {

@@ -809,6 +809,9 @@ class AppLocalizationsPs extends AppLocalizations {
   String get expiryTimelineTitle => 'د پای ته رسیدو مهالویش';
 
   @override
+  String get insightsYourYear => 'ستاسو کال';
+
+  @override
   String get expiryTimelineSubtitle => 'په هغه میاشت کې د پای ته رسیدونکو ریکارډونو لیدلو لپاره میاشت ټک کړئ';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'پاملرنې ته اړتیا لري';
+
+  @override
+  String get petsComingUp => 'ژر راتلونکي';
+
+  @override
+  String get petBadgeVaccines => 'واکسینونه';
+
+  @override
+  String get petBadgeChip => 'چپ';
+
+  @override
+  String get petBadgeLicence => 'جواز';
+
+  @override
+  String get petBadgeInsurance => 'بیمه';
+
+  @override
+  String get petBadgePassport => 'پاسپورټ';
 
   @override
   String petRemoveConfirm(String name) {

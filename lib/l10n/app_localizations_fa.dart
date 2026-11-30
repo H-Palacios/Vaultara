@@ -809,6 +809,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get expiryTimelineTitle => 'خط زمانی انقضا';
 
   @override
+  String get insightsYourYear => 'سال شما';
+
+  @override
   String get expiryTimelineSubtitle => 'روی یک ماه ضربه بزنید تا رکوردهایی که در آن ماه منقضی می‌شوند را ببینید';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'نیاز به توجه دارد';
+
+  @override
+  String get petsComingUp => 'به‌زودی';
+
+  @override
+  String get petBadgeVaccines => 'واکسن‌ها';
+
+  @override
+  String get petBadgeChip => 'تراشه';
+
+  @override
+  String get petBadgeLicence => 'مجوز';
+
+  @override
+  String get petBadgeInsurance => 'بیمه';
+
+  @override
+  String get petBadgePassport => 'گذرنامه';
 
   @override
   String petRemoveConfirm(String name) {

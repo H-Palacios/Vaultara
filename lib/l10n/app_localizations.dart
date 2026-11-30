@@ -1723,6 +1723,12 @@ abstract class AppLocalizations {
   /// **'Expiry timeline'**
   String get expiryTimelineTitle;
 
+  /// Insights: label beside the one year picker that the expiry timeline and renewal costs both follow
+  ///
+  /// In en, this message translates to:
+  /// **'Your year'**
+  String get insightsYourYear;
+
   /// No description provided for @expiryTimelineSubtitle.
   ///
   /// In en, this message translates to:
@@ -14622,6 +14628,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Needs attention'**
   String get petsNeedsAttention;
+
+  /// Pets screen heading above the care and documents due soon, for every pet
+  ///
+  /// In en, this message translates to:
+  /// **'Coming up'**
+  String get petsComingUp;
+
+  /// Short label under the vaccines badge on a pet card
+  ///
+  /// In en, this message translates to:
+  /// **'Vaccines'**
+  String get petBadgeVaccines;
+
+  /// Short label under the microchip badge on a pet card
+  ///
+  /// In en, this message translates to:
+  /// **'Chip'**
+  String get petBadgeChip;
+
+  /// Short label under the pet licence badge on a pet card
+  ///
+  /// In en, this message translates to:
+  /// **'Licence'**
+  String get petBadgeLicence;
+
+  /// Short label under the pet insurance badge on a pet card
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance'**
+  String get petBadgeInsurance;
+
+  /// Short label under the pet passport badge on a pet card
+  ///
+  /// In en, this message translates to:
+  /// **'Passport'**
+  String get petBadgePassport;
 
   /// Pets: petRemoveConfirm
   ///

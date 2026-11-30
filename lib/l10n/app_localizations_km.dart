@@ -807,6 +807,9 @@ class AppLocalizationsKm extends AppLocalizations {
   String get expiryTimelineTitle => 'បន្ទាត់ពេលវេលានៃការផុតកំណត់';
 
   @override
+  String get insightsYourYear => 'ឆ្នាំរបស់អ្នក';
+
+  @override
   String get expiryTimelineSubtitle => 'ចុចលើខែមួយ ដើម្បីមើលកំណត់ត្រាដែលផុតកំណត់ក្នុងខែនោះ';
 
   @override
@@ -8389,6 +8392,24 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ត្រូវការការយកចិត្តទុកដាក់';
+
+  @override
+  String get petsComingUp => 'ខាងមុខ';
+
+  @override
+  String get petBadgeVaccines => 'វ៉ាក់សាំង';
+
+  @override
+  String get petBadgeChip => 'ឈីប';
+
+  @override
+  String get petBadgeLicence => 'អាជ្ញាប័ណ្ណ';
+
+  @override
+  String get petBadgeInsurance => 'ធានារ៉ាប់រង';
+
+  @override
+  String get petBadgePassport => 'លិខិតឆ្លងដែន';
 
   @override
   String petRemoveConfirm(String name) {

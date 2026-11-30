@@ -809,6 +809,9 @@ class AppLocalizationsLv extends AppLocalizations {
   String get expiryTimelineTitle => 'Derīguma termiņa laika līnija';
 
   @override
+  String get insightsYourYear => 'Jūsu gads';
+
+  @override
   String get expiryTimelineSubtitle => 'Pieskarieties mēnesim, lai redzētu ierakstus, kuriem beidzas derīgums tajā mēnesī';
 
   @override
@@ -8514,6 +8517,24 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Nepieciešama uzmanība';
+
+  @override
+  String get petsComingUp => 'Gaidāmie';
+
+  @override
+  String get petBadgeVaccines => 'Vakcīnas';
+
+  @override
+  String get petBadgeChip => 'Čips';
+
+  @override
+  String get petBadgeLicence => 'Licence';
+
+  @override
+  String get petBadgeInsurance => 'Apdrošināšana';
+
+  @override
+  String get petBadgePassport => 'Pase';
 
   @override
   String petRemoveConfirm(String name) {

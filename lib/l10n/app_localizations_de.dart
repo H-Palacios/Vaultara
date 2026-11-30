@@ -809,6 +809,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get expiryTimelineTitle => 'Ablauf-Zeitleiste';
 
   @override
+  String get insightsYourYear => 'Dein Jahr';
+
+  @override
   String get expiryTimelineSubtitle => 'Tippe auf einen Monat, um die Einträge zu sehen, die in diesem Monat ablaufen';
 
   @override
@@ -8452,6 +8455,24 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Braucht Aufmerksamkeit';
+
+  @override
+  String get petsComingUp => 'Demnächst';
+
+  @override
+  String get petBadgeVaccines => 'Impfungen';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Lizenz';
+
+  @override
+  String get petBadgeInsurance => 'Versicherung';
+
+  @override
+  String get petBadgePassport => 'Pass';
 
   @override
   String petRemoveConfirm(String name) {

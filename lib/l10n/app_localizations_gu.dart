@@ -809,6 +809,9 @@ class AppLocalizationsGu extends AppLocalizations {
   String get expiryTimelineTitle => 'સમાપ્તિ ટાઇમલાઇન';
 
   @override
+  String get insightsYourYear => 'તમારું વર્ષ';
+
+  @override
   String get expiryTimelineSubtitle => 'તે મહિનામાં સમાપ્ત થતા રેકોર્ડ જોવા માટે કોઈ મહિના પર ટૅપ કરો';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ધ્યાન આપવાની જરૂર છે';
+
+  @override
+  String get petsComingUp => 'આવનારું';
+
+  @override
+  String get petBadgeVaccines => 'રસીઓ';
+
+  @override
+  String get petBadgeChip => 'ચિપ';
+
+  @override
+  String get petBadgeLicence => 'લાઇસન્સ';
+
+  @override
+  String get petBadgeInsurance => 'વીમો';
+
+  @override
+  String get petBadgePassport => 'પાસપોર્ટ';
 
   @override
   String petRemoveConfirm(String name) {

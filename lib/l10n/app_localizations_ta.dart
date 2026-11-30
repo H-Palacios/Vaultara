@@ -809,6 +809,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get expiryTimelineTitle => 'காலாவதி காலவரிசை';
 
   @override
+  String get insightsYourYear => 'உங்கள் ஆண்டு';
+
+  @override
   String get expiryTimelineSubtitle => 'அந்த மாதத்தில் காலாவதியாகும் பதிவுகளைப் பார்க்க மாதத்தைத் தட்டவும்';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'கவனம் தேவை';
+
+  @override
+  String get petsComingUp => 'வரவிருப்பவை';
+
+  @override
+  String get petBadgeVaccines => 'தடுப்பூசிகள்';
+
+  @override
+  String get petBadgeChip => 'சிப்';
+
+  @override
+  String get petBadgeLicence => 'உரிமம்';
+
+  @override
+  String get petBadgeInsurance => 'காப்பீடு';
+
+  @override
+  String get petBadgePassport => 'கடவுச்சீட்டு';
 
   @override
   String petRemoveConfirm(String name) {

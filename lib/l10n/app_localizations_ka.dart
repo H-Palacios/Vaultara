@@ -809,6 +809,9 @@ class AppLocalizationsKa extends AppLocalizations {
   String get expiryTimelineTitle => 'ვადის ამოწურვის ვადები';
 
   @override
+  String get insightsYourYear => 'თქვენი წელი';
+
+  @override
   String get expiryTimelineSubtitle => 'შეეხეთ თვეს, რომ ნახოთ ჩანაწერები, რომელთა ვადა იწურება იმ თვეში';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'საჭიროებს ყურადღებას';
+
+  @override
+  String get petsComingUp => 'მოახლოებული';
+
+  @override
+  String get petBadgeVaccines => 'ვაქცინები';
+
+  @override
+  String get petBadgeChip => 'ჩიპი';
+
+  @override
+  String get petBadgeLicence => 'ლიცენზია';
+
+  @override
+  String get petBadgeInsurance => 'დაზღვევა';
+
+  @override
+  String get petBadgePassport => 'პასპორტი';
 
   @override
   String petRemoveConfirm(String name) {

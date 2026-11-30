@@ -809,6 +809,9 @@ class AppLocalizationsIg extends AppLocalizations {
   String get expiryTimelineTitle => 'Usoro oge ngwụcha';
 
   @override
+  String get insightsYourYear => 'Afọ gị';
+
+  @override
   String get expiryTimelineSubtitle => 'Pịa ọnwa iji hụ ndekọ ndị na-akwụsị n\'ọnwa ahụ';
 
   @override
@@ -8397,6 +8400,24 @@ class AppLocalizationsIg extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Chọrọ nlebara anya';
+
+  @override
+  String get petsComingUp => 'Na-abịa';
+
+  @override
+  String get petBadgeVaccines => 'Ọgwụ mgbochi';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Ikike';
+
+  @override
+  String get petBadgeInsurance => 'Mkpuchi';
+
+  @override
+  String get petBadgePassport => 'Paspọtụ';
 
   @override
   String petRemoveConfirm(String name) {

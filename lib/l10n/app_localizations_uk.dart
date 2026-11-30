@@ -813,6 +813,9 @@ class AppLocalizationsUk extends AppLocalizations {
   String get expiryTimelineTitle => 'Хронологія закінчення';
 
   @override
+  String get insightsYourYear => 'Ваш рік';
+
+  @override
   String get expiryTimelineSubtitle => 'Натисніть місяць, щоб побачити записи, які закінчуються в цьому місяці';
 
   @override
@@ -8595,6 +8598,24 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Потребує уваги';
+
+  @override
+  String get petsComingUp => 'Незабаром';
+
+  @override
+  String get petBadgeVaccines => 'Щеплення';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Ліцензія';
+
+  @override
+  String get petBadgeInsurance => 'Страхування';
+
+  @override
+  String get petBadgePassport => 'Паспорт';
 
   @override
   String petRemoveConfirm(String name) {

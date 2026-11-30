@@ -811,6 +811,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get expiryTimelineTitle => 'Cronologie expirare';
 
   @override
+  String get insightsYourYear => 'Anul tău';
+
+  @override
   String get expiryTimelineSubtitle => 'Atinge o lună pentru a vedea înregistrările care expiră în acea lună';
 
   @override
@@ -8525,6 +8528,24 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Necesită atenție';
+
+  @override
+  String get petsComingUp => 'Urmează';
+
+  @override
+  String get petBadgeVaccines => 'Vaccinuri';
+
+  @override
+  String get petBadgeChip => 'Cip';
+
+  @override
+  String get petBadgeLicence => 'Licență';
+
+  @override
+  String get petBadgeInsurance => 'Asigurare';
+
+  @override
+  String get petBadgePassport => 'Pașaport';
 
   @override
   String petRemoveConfirm(String name) {

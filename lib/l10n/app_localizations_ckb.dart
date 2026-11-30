@@ -809,6 +809,9 @@ class AppLocalizationsCkb extends AppLocalizations {
   String get expiryTimelineTitle => 'هێڵی کاتی بەسەرچوون';
 
   @override
+  String get insightsYourYear => 'ساڵەکەت';
+
+  @override
   String get expiryTimelineSubtitle => 'لەسەر مانگێک بکە بۆ بینینی ئەو تۆمارانەی لەو مانگەدا بەسەر دەچن';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsCkb extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'پێویستی بە سەرنجە';
+
+  @override
+  String get petsComingUp => 'بەم زووانە';
+
+  @override
+  String get petBadgeVaccines => 'کوتاکان';
+
+  @override
+  String get petBadgeChip => 'چیپ';
+
+  @override
+  String get petBadgeLicence => 'مۆڵەت';
+
+  @override
+  String get petBadgeInsurance => 'بیمە';
+
+  @override
+  String get petBadgePassport => 'پاسپۆرت';
 
   @override
   String petRemoveConfirm(String name) {

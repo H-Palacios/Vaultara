@@ -809,6 +809,9 @@ class AppLocalizationsLo extends AppLocalizations {
   String get expiryTimelineTitle => 'ໄລຍະເວລາໝົດອາຍຸ';
 
   @override
+  String get insightsYourYear => 'ປີຂອງທ່ານ';
+
+  @override
   String get expiryTimelineSubtitle => 'ແຕະເດືອນເພື່ອເບິ່ງບັນທຶກທີ່ໝົດອາຍຸໃນເດືອນນັ້ນ';
 
   @override
@@ -8391,6 +8394,24 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ຕ້ອງໄດ້ເອົາໃຈໃສ່';
+
+  @override
+  String get petsComingUp => 'ກຳລັງຈະມາ';
+
+  @override
+  String get petBadgeVaccines => 'ວັກຊີນ';
+
+  @override
+  String get petBadgeChip => 'ຊິບ';
+
+  @override
+  String get petBadgeLicence => 'ໃບອະນຸຍາດ';
+
+  @override
+  String get petBadgeInsurance => 'ປະກັນໄພ';
+
+  @override
+  String get petBadgePassport => 'ໜັງສືຜ່ານແດນ';
 
   @override
   String petRemoveConfirm(String name) {

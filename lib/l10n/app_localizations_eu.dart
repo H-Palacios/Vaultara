@@ -809,6 +809,9 @@ class AppLocalizationsEu extends AppLocalizations {
   String get expiryTimelineTitle => 'Iraungitzeen kronologia';
 
   @override
+  String get insightsYourYear => 'Zure urtea';
+
+  @override
   String get expiryTimelineSubtitle => 'Sakatu hilabete bat hil horretan iraungitzen diren erregistroak ikusteko';
 
   @override
@@ -8452,6 +8455,24 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Arreta behar du';
+
+  @override
+  String get petsComingUp => 'Laster';
+
+  @override
+  String get petBadgeVaccines => 'Txertoak';
+
+  @override
+  String get petBadgeChip => 'Txipa';
+
+  @override
+  String get petBadgeLicence => 'Lizentzia';
+
+  @override
+  String get petBadgeInsurance => 'Asegurua';
+
+  @override
+  String get petBadgePassport => 'Pasaportea';
 
   @override
   String petRemoveConfirm(String name) {

@@ -809,6 +809,9 @@ class AppLocalizationsIs extends AppLocalizations {
   String get expiryTimelineTitle => 'Tímalína fyrninga';
 
   @override
+  String get insightsYourYear => 'Árið þitt';
+
+  @override
   String get expiryTimelineSubtitle => 'Smelltu á mánuð til að sjá færslurnar sem renna út í þeim mánuði';
 
   @override
@@ -8447,6 +8450,24 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Þarfnast athygli';
+
+  @override
+  String get petsComingUp => 'Á næstunni';
+
+  @override
+  String get petBadgeVaccines => 'Bólusetningar';
+
+  @override
+  String get petBadgeChip => 'Örmerki';
+
+  @override
+  String get petBadgeLicence => 'Leyfi';
+
+  @override
+  String get petBadgeInsurance => 'Trygging';
+
+  @override
+  String get petBadgePassport => 'Vegabréf';
 
   @override
   String petRemoveConfirm(String name) {

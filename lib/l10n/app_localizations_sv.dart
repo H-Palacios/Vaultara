@@ -809,6 +809,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get expiryTimelineTitle => 'Utgångstidslinje';
 
   @override
+  String get insightsYourYear => 'Ditt år';
+
+  @override
   String get expiryTimelineSubtitle => 'Tryck på en månad för att se posterna som går ut den månaden';
 
   @override
@@ -8451,6 +8454,24 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Behöver åtgärdas';
+
+  @override
+  String get petsComingUp => 'Kommande';
+
+  @override
+  String get petBadgeVaccines => 'Vacciner';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Licens';
+
+  @override
+  String get petBadgeInsurance => 'Försäkring';
+
+  @override
+  String get petBadgePassport => 'Pass';
 
   @override
   String petRemoveConfirm(String name) {

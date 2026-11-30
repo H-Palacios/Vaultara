@@ -809,6 +809,9 @@ class AppLocalizationsZu extends AppLocalizations {
   String get expiryTimelineTitle => 'Uhlu lwesikhathi sokuphelelwa';
 
   @override
+  String get insightsYourYear => 'Unyaka wakho';
+
+  @override
   String get expiryTimelineSubtitle => 'Thepha inyanga ukubona amarekhodi aphelelwa kuleyo nyanga';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsZu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Kudinga ukunakwa';
+
+  @override
+  String get petsComingUp => 'Okuzayo';
+
+  @override
+  String get petBadgeVaccines => 'Imigomo';
+
+  @override
+  String get petBadgeChip => 'Ishiphu';
+
+  @override
+  String get petBadgeLicence => 'Ilayisensi';
+
+  @override
+  String get petBadgeInsurance => 'Umshwalense';
+
+  @override
+  String get petBadgePassport => 'Iphasipoti';
 
   @override
   String petRemoveConfirm(String name) {

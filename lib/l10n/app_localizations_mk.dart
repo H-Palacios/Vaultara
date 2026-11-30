@@ -809,6 +809,9 @@ class AppLocalizationsMk extends AppLocalizations {
   String get expiryTimelineTitle => 'Временска линија на истекување';
 
   @override
+  String get insightsYourYear => 'Вашата година';
+
+  @override
   String get expiryTimelineSubtitle => 'Допрете месец за да ги видите записите што истекуваат во тој месец';
 
   @override
@@ -8446,6 +8449,24 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Бара внимание';
+
+  @override
+  String get petsComingUp => 'Наскоро';
+
+  @override
+  String get petBadgeVaccines => 'Вакцини';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Дозвола';
+
+  @override
+  String get petBadgeInsurance => 'Осигурување';
+
+  @override
+  String get petBadgePassport => 'Пасош';
 
   @override
   String petRemoveConfirm(String name) {

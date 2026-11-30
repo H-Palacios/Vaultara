@@ -809,6 +809,9 @@ class AppLocalizationsGa extends AppLocalizations {
   String get expiryTimelineTitle => 'Amlíne éaga';
 
   @override
+  String get insightsYourYear => 'Do bhliain';
+
+  @override
   String get expiryTimelineSubtitle => 'Tapáil mí chun na taifid a éagann an mhí sin a fheiceáil';
 
   @override
@@ -8632,6 +8635,24 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Teastaíonn aird';
+
+  @override
+  String get petsComingUp => 'Ag teacht';
+
+  @override
+  String get petBadgeVaccines => 'Vacsaíní';
+
+  @override
+  String get petBadgeChip => 'Sliseanna';
+
+  @override
+  String get petBadgeLicence => 'Ceadúnas';
+
+  @override
+  String get petBadgeInsurance => 'Árachas';
+
+  @override
+  String get petBadgePassport => 'Pas';
 
   @override
   String petRemoveConfirm(String name) {

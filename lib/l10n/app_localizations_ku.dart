@@ -809,6 +809,9 @@ class AppLocalizationsKu extends AppLocalizations {
   String get expiryTimelineTitle => 'Xeta dema bidawîbûnê';
 
   @override
+  String get insightsYourYear => 'Sala te';
+
+  @override
   String get expiryTimelineSubtitle => 'Li mehekê bitikîne da ku tomarên wê mehê bidawî dibin bibînî';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Hewceyê balê ye';
+
+  @override
+  String get petsComingUp => 'Nêzîk';
+
+  @override
+  String get petBadgeVaccines => 'Derzî';
+
+  @override
+  String get petBadgeChip => 'Çîp';
+
+  @override
+  String get petBadgeLicence => 'Destûr';
+
+  @override
+  String get petBadgeInsurance => 'Sîgorte';
+
+  @override
+  String get petBadgePassport => 'Pasaport';
 
   @override
   String petRemoveConfirm(String name) {

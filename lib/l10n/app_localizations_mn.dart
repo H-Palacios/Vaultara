@@ -809,6 +809,9 @@ class AppLocalizationsMn extends AppLocalizations {
   String get expiryTimelineTitle => 'Дуусах хугацааны шугам';
 
   @override
+  String get insightsYourYear => 'Таны жил';
+
+  @override
   String get expiryTimelineSubtitle => 'Тухайн сард дуусах бичлэгүүдийг харахын тулд сар дээр товшино уу';
 
   @override
@@ -8438,6 +8441,24 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Анхаарал шаардлагатай';
+
+  @override
+  String get petsComingUp => 'Удахгүй';
+
+  @override
+  String get petBadgeVaccines => 'Вакцин';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Зөвшөөрөл';
+
+  @override
+  String get petBadgeInsurance => 'Даатгал';
+
+  @override
+  String get petBadgePassport => 'Паспорт';
 
   @override
   String petRemoveConfirm(String name) {

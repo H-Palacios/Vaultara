@@ -809,6 +809,9 @@ class AppLocalizationsSi extends AppLocalizations {
   String get expiryTimelineTitle => 'කල් ඉකුත්වීමේ කාල රේඛාව';
 
   @override
+  String get insightsYourYear => 'ඔබේ වසර';
+
+  @override
   String get expiryTimelineSubtitle => 'එම මාසයේ කල් ඉකුත්වන වාර්තා බැලීමට මාසය මත තට්ටු කරන්න';
 
   @override
@@ -8447,6 +8450,24 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'අවධානය අවශ්‍යයි';
+
+  @override
+  String get petsComingUp => 'ඉදිරියට';
+
+  @override
+  String get petBadgeVaccines => 'එන්නත්';
+
+  @override
+  String get petBadgeChip => 'චිප්';
+
+  @override
+  String get petBadgeLicence => 'බලපත්‍රය';
+
+  @override
+  String get petBadgeInsurance => 'රක්ෂණය';
+
+  @override
+  String get petBadgePassport => 'ගමන් බලපත්‍රය';
 
   @override
   String petRemoveConfirm(String name) {

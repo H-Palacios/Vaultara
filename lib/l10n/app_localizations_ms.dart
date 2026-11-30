@@ -809,6 +809,9 @@ class AppLocalizationsMs extends AppLocalizations {
   String get expiryTimelineTitle => 'Garis masa tamat tempoh';
 
   @override
+  String get insightsYourYear => 'Tahun anda';
+
+  @override
   String get expiryTimelineSubtitle => 'Ketik bulan untuk melihat rekod yang tamat tempoh pada bulan tersebut';
 
   @override
@@ -8391,6 +8394,24 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Perlu perhatian';
+
+  @override
+  String get petsComingUp => 'Akan datang';
+
+  @override
+  String get petBadgeVaccines => 'Vaksin';
+
+  @override
+  String get petBadgeChip => 'Cip';
+
+  @override
+  String get petBadgeLicence => 'Lesen';
+
+  @override
+  String get petBadgeInsurance => 'Insurans';
+
+  @override
+  String get petBadgePassport => 'Pasport';
 
   @override
   String petRemoveConfirm(String name) {

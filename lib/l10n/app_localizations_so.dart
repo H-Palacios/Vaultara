@@ -809,6 +809,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String get expiryTimelineTitle => 'Jadwalka dhammaadka';
 
   @override
+  String get insightsYourYear => 'Sannadkaaga';
+
+  @override
   String get expiryTimelineSubtitle => 'Taabo bil si aad u aragto diiwaanada dhamaada bishaas';
 
   @override
@@ -8447,6 +8450,24 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Waxay u baahan tahay feejignaan';
+
+  @override
+  String get petsComingUp => 'Soo socda';
+
+  @override
+  String get petBadgeVaccines => 'Tallaalo';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Ruqsad';
+
+  @override
+  String get petBadgeInsurance => 'Caymis';
+
+  @override
+  String get petBadgePassport => 'Baasaboor';
 
   @override
   String petRemoveConfirm(String name) {

@@ -807,6 +807,9 @@ class AppLocalizationsMy extends AppLocalizations {
   String get expiryTimelineTitle => 'သက်တမ်းကုန်ရက် အချိန်လိုင်း';
 
   @override
+  String get insightsYourYear => 'သင့်နှစ်';
+
+  @override
   String get expiryTimelineSubtitle => 'ထိုလတွင် သက်တမ်းကုန်မည့် မှတ်တမ်းများကို ကြည့်ရန် လတစ်လကို တို့ပါ';
 
   @override
@@ -8389,6 +8392,24 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ဂရုပြုရန်လိုအပ်သည်';
+
+  @override
+  String get petsComingUp => 'လာမည့်အရာများ';
+
+  @override
+  String get petBadgeVaccines => 'ကာကွယ်ဆေး';
+
+  @override
+  String get petBadgeChip => 'ချစ်';
+
+  @override
+  String get petBadgeLicence => 'လိုင်စင်';
+
+  @override
+  String get petBadgeInsurance => 'အာမခံ';
+
+  @override
+  String get petBadgePassport => 'ပတ်စ်ပို့';
 
   @override
   String petRemoveConfirm(String name) {

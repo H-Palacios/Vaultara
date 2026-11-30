@@ -809,6 +809,9 @@ class AppLocalizationsHe extends AppLocalizations {
   String get expiryTimelineTitle => 'ציר זמן של תפוגה';
 
   @override
+  String get insightsYourYear => 'השנה שלך';
+
+  @override
   String get expiryTimelineSubtitle => 'הקש על חודש כדי לראות את הרשומות שפג תוקפן באותו חודש';
 
   @override
@@ -8501,6 +8504,24 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'דורש תשומת לב';
+
+  @override
+  String get petsComingUp => 'בקרוב';
+
+  @override
+  String get petBadgeVaccines => 'חיסונים';
+
+  @override
+  String get petBadgeChip => 'שבב';
+
+  @override
+  String get petBadgeLicence => 'רישיון';
+
+  @override
+  String get petBadgeInsurance => 'ביטוח';
+
+  @override
+  String get petBadgePassport => 'דרכון';
 
   @override
   String petRemoveConfirm(String name) {

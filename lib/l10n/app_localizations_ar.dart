@@ -809,6 +809,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get expiryTimelineTitle => 'الجدول الزمني لانتهاء الصلاحية';
 
   @override
+  String get insightsYourYear => 'سنتك';
+
+  @override
   String get expiryTimelineSubtitle => 'انقر على شهر لمشاهدة السجلات التي تنتهي في ذلك الشهر';
 
   @override
@@ -8673,6 +8676,24 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'يحتاج إلى انتباه';
+
+  @override
+  String get petsComingUp => 'قريبًا';
+
+  @override
+  String get petBadgeVaccines => 'اللقاحات';
+
+  @override
+  String get petBadgeChip => 'الشريحة';
+
+  @override
+  String get petBadgeLicence => 'الترخيص';
+
+  @override
+  String get petBadgeInsurance => 'التأمين';
+
+  @override
+  String get petBadgePassport => 'الجواز';
 
   @override
   String petRemoveConfirm(String name) {

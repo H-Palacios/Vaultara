@@ -809,6 +809,9 @@ class AppLocalizationsHy extends AppLocalizations {
   String get expiryTimelineTitle => 'Ժամկետների ժամանակագիծ';
 
   @override
+  String get insightsYourYear => 'Ձեր տարին';
+
+  @override
   String get expiryTimelineSubtitle => 'Հպեք ամսվան՝ այդ ամսում լրացող ժամկետով գրառումները տեսնելու համար';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Ուշադրության կարիք ունի';
+
+  @override
+  String get petsComingUp => 'Մոտակա';
+
+  @override
+  String get petBadgeVaccines => 'Պատվաստումներ';
+
+  @override
+  String get petBadgeChip => 'Չիպ';
+
+  @override
+  String get petBadgeLicence => 'Լիցենզիա';
+
+  @override
+  String get petBadgeInsurance => 'Ապահովագրություն';
+
+  @override
+  String get petBadgePassport => 'Անձնագիր';
 
   @override
   String petRemoveConfirm(String name) {

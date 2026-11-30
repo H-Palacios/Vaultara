@@ -809,6 +809,9 @@ class AppLocalizationsFi extends AppLocalizations {
   String get expiryTimelineTitle => 'Vanhentumisaikajana';
 
   @override
+  String get insightsYourYear => 'Vuotesi';
+
+  @override
   String get expiryTimelineSubtitle => 'Napauta kuukautta nähdäksesi kyseisenä kuukautena vanhenevat tietueet';
 
   @override
@@ -8452,6 +8455,24 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Vaatii huomiota';
+
+  @override
+  String get petsComingUp => 'Tulossa';
+
+  @override
+  String get petBadgeVaccines => 'Rokotteet';
+
+  @override
+  String get petBadgeChip => 'Siru';
+
+  @override
+  String get petBadgeLicence => 'Lupa';
+
+  @override
+  String get petBadgeInsurance => 'Vakuutus';
+
+  @override
+  String get petBadgePassport => 'Passi';
 
   @override
   String petRemoveConfirm(String name) {

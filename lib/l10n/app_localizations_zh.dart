@@ -809,6 +809,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get expiryTimelineTitle => '到期时间线';
 
   @override
+  String get insightsYourYear => '你的年度';
+
+  @override
   String get expiryTimelineSubtitle => '点击月份查看该月到期的记录';
 
   @override
@@ -8393,6 +8396,24 @@ class AppLocalizationsZh extends AppLocalizations {
   String get petsNeedsAttention => '需要处理';
 
   @override
+  String get petsComingUp => '即将到来';
+
+  @override
+  String get petBadgeVaccines => '疫苗';
+
+  @override
+  String get petBadgeChip => '芯片';
+
+  @override
+  String get petBadgeLicence => '登记证';
+
+  @override
+  String get petBadgeInsurance => '保险';
+
+  @override
+  String get petBadgePassport => '护照';
+
+  @override
   String petRemoveConfirm(String name) {
     return '删除$name？证件会保留在 Vaultara 中。';
   }
@@ -11836,6 +11857,9 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
 
   @override
   String get expiryTimelineTitle => '到期时间线';
+
+  @override
+  String get insightsYourYear => '你的年度';
 
   @override
   String get expiryTimelineSubtitle => '点击月份查看该月到期的记录';
@@ -19410,6 +19434,24 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get petsNeedsAttention => '需要处理';
 
   @override
+  String get petsComingUp => '即将到来';
+
+  @override
+  String get petBadgeVaccines => '疫苗';
+
+  @override
+  String get petBadgeChip => '芯片';
+
+  @override
+  String get petBadgeLicence => '登记证';
+
+  @override
+  String get petBadgeInsurance => '保险';
+
+  @override
+  String get petBadgePassport => '护照';
+
+  @override
   String petRemoveConfirm(String name) {
     return '删除$name？证件会保留在 Vaultara 中。';
   }
@@ -22853,6 +22895,9 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get expiryTimelineTitle => '到期時間線';
+
+  @override
+  String get insightsYourYear => '你的年度';
 
   @override
   String get expiryTimelineSubtitle => '點擊月份查看該月到期的記錄';
@@ -30425,6 +30470,24 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get petsNeedsAttention => '需要處理';
+
+  @override
+  String get petsComingUp => '即將到來';
+
+  @override
+  String get petBadgeVaccines => '疫苗';
+
+  @override
+  String get petBadgeChip => '晶片';
+
+  @override
+  String get petBadgeLicence => '登記證';
+
+  @override
+  String get petBadgeInsurance => '保險';
+
+  @override
+  String get petBadgePassport => '護照';
 
   @override
   String petRemoveConfirm(String name) {

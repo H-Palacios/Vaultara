@@ -809,6 +809,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get expiryTimelineTitle => 'Cronologia scadenze';
 
   @override
+  String get insightsYourYear => 'Il tuo anno';
+
+  @override
   String get expiryTimelineSubtitle => 'Tocca un mese per vedere i record in scadenza in quel mese';
 
   @override
@@ -8459,6 +8462,24 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Richiede attenzione';
+
+  @override
+  String get petsComingUp => 'In arrivo';
+
+  @override
+  String get petBadgeVaccines => 'Vaccini';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Licenza';
+
+  @override
+  String get petBadgeInsurance => 'Assicurazione';
+
+  @override
+  String get petBadgePassport => 'Passaporto';
 
   @override
   String petRemoveConfirm(String name) {

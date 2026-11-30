@@ -809,6 +809,9 @@ class AppLocalizationsAm extends AppLocalizations {
   String get expiryTimelineTitle => 'የማብቂያ የጊዜ መስመር';
 
   @override
+  String get insightsYourYear => 'የእርስዎ ዓመት';
+
+  @override
   String get expiryTimelineSubtitle => 'በዚያ ወር ጊዜያቸው የሚያበቃ መዝገቦችን ለማየት ወር መታ ያድርጉ';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsAm extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ትኩረት ያስፈልጋል';
+
+  @override
+  String get petsComingUp => 'በቅርቡ';
+
+  @override
+  String get petBadgeVaccines => 'ክትባቶች';
+
+  @override
+  String get petBadgeChip => 'ቺፕ';
+
+  @override
+  String get petBadgeLicence => 'ፈቃድ';
+
+  @override
+  String get petBadgeInsurance => 'ኢንሹራንስ';
+
+  @override
+  String get petBadgePassport => 'ፓስፖርት';
 
   @override
   String petRemoveConfirm(String name) {

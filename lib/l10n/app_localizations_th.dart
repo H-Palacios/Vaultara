@@ -809,6 +809,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get expiryTimelineTitle => 'ไทม์ไลน์การหมดอายุ';
 
   @override
+  String get insightsYourYear => 'ปีของคุณ';
+
+  @override
   String get expiryTimelineSubtitle => 'แตะเดือนเพื่อดูรายการที่หมดอายุในเดือนนั้น';
 
   @override
@@ -8379,6 +8382,24 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'ต้องดำเนินการ';
+
+  @override
+  String get petsComingUp => 'กำลังจะมาถึง';
+
+  @override
+  String get petBadgeVaccines => 'วัคซีน';
+
+  @override
+  String get petBadgeChip => 'ชิป';
+
+  @override
+  String get petBadgeLicence => 'ใบอนุญาต';
+
+  @override
+  String get petBadgeInsurance => 'ประกัน';
+
+  @override
+  String get petBadgePassport => 'พาสปอร์ต';
 
   @override
   String petRemoveConfirm(String name) {

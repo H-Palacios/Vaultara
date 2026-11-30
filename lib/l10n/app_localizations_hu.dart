@@ -809,6 +809,9 @@ class AppLocalizationsHu extends AppLocalizations {
   String get expiryTimelineTitle => 'Lejárati idővonal';
 
   @override
+  String get insightsYourYear => 'Az éved';
+
+  @override
   String get expiryTimelineSubtitle => 'Koppintson egy hónapra, hogy lássa az adott hónapban lejáró bejegyzéseket';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Figyelmet igényel';
+
+  @override
+  String get petsComingUp => 'Hamarosan';
+
+  @override
+  String get petBadgeVaccines => 'Oltások';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Engedély';
+
+  @override
+  String get petBadgeInsurance => 'Biztosítás';
+
+  @override
+  String get petBadgePassport => 'Útlevél';
 
   @override
   String petRemoveConfirm(String name) {

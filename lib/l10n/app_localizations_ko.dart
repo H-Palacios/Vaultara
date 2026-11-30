@@ -809,6 +809,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get expiryTimelineTitle => '만료 타임라인';
 
   @override
+  String get insightsYourYear => '나의 한 해';
+
+  @override
   String get expiryTimelineSubtitle => '해당 월에 만료되는 기록를 보려면 월을 탭하세요';
 
   @override
@@ -8391,6 +8394,24 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => '확인 필요';
+
+  @override
+  String get petsComingUp => '다가오는 일정';
+
+  @override
+  String get petBadgeVaccines => '백신';
+
+  @override
+  String get petBadgeChip => '칩';
+
+  @override
+  String get petBadgeLicence => '등록증';
+
+  @override
+  String get petBadgeInsurance => '보험';
+
+  @override
+  String get petBadgePassport => '여권';
 
   @override
   String petRemoveConfirm(String name) {

@@ -810,6 +810,9 @@ class AppLocalizationsSr extends AppLocalizations {
   String get expiryTimelineTitle => 'Временска линија истека';
 
   @override
+  String get insightsYourYear => 'Ваша година';
+
+  @override
   String get expiryTimelineSubtitle => 'Додирните месец да видите записе који истичу у том месецу';
 
   @override
@@ -8520,6 +8523,24 @@ class AppLocalizationsSr extends AppLocalizations {
   String get petsNeedsAttention => 'Захтева пажњу';
 
   @override
+  String get petsComingUp => 'Ускоро';
+
+  @override
+  String get petBadgeVaccines => 'Вакцине';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Дозвола';
+
+  @override
+  String get petBadgeInsurance => 'Осигурање';
+
+  @override
+  String get petBadgePassport => 'Пасош';
+
+  @override
   String petRemoveConfirm(String name) {
     return 'Уклонити $name? Документи остају у Vaultara.';
   }
@@ -11985,6 +12006,9 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
 
   @override
   String get expiryTimelineTitle => 'Временска линија истека';
+
+  @override
+  String get insightsYourYear => 'Ваша година';
 
   @override
   String get expiryTimelineSubtitle => 'Додирните месец да видите записе који истичу у том месецу';
@@ -19697,6 +19721,24 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
   String get petsNeedsAttention => 'Захтева пажњу';
 
   @override
+  String get petsComingUp => 'Ускоро';
+
+  @override
+  String get petBadgeVaccines => 'Вакцине';
+
+  @override
+  String get petBadgeChip => 'Чип';
+
+  @override
+  String get petBadgeLicence => 'Дозвола';
+
+  @override
+  String get petBadgeInsurance => 'Осигурање';
+
+  @override
+  String get petBadgePassport => 'Пасош';
+
+  @override
   String petRemoveConfirm(String name) {
     return 'Уклонити $name? Документи остају у Vaultara.';
   }
@@ -23162,6 +23204,9 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
 
   @override
   String get expiryTimelineTitle => 'Vremenska linija isteka';
+
+  @override
+  String get insightsYourYear => 'Vaša godina';
 
   @override
   String get expiryTimelineSubtitle => 'Dodirnite mesec da vidite zapise koji ističu u tom mesecu';
@@ -30868,6 +30913,24 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
 
   @override
   String get petsNeedsAttention => 'Zahteva pažnju';
+
+  @override
+  String get petsComingUp => 'Uskoro';
+
+  @override
+  String get petBadgeVaccines => 'Vakcine';
+
+  @override
+  String get petBadgeChip => 'Čip';
+
+  @override
+  String get petBadgeLicence => 'Dozvola';
+
+  @override
+  String get petBadgeInsurance => 'Osiguranje';
+
+  @override
+  String get petBadgePassport => 'Pasoš';
 
   @override
   String petRemoveConfirm(String name) {

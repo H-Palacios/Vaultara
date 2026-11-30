@@ -809,6 +809,9 @@ class AppLocalizationsAz extends AppLocalizations {
   String get expiryTimelineTitle => 'Bitmə tarixlərinin zaman xətti';
 
   @override
+  String get insightsYourYear => 'Sizin iliniz';
+
+  @override
   String get expiryTimelineSubtitle => 'Həmin ay müddəti bitən sənədləri görmək üçün aya toxunun';
 
   @override
@@ -8448,6 +8451,24 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Diqqət tələb edir';
+
+  @override
+  String get petsComingUp => 'Yaxınlaşanlar';
+
+  @override
+  String get petBadgeVaccines => 'Peyvəndlər';
+
+  @override
+  String get petBadgeChip => 'Çip';
+
+  @override
+  String get petBadgeLicence => 'Lisenziya';
+
+  @override
+  String get petBadgeInsurance => 'Sığorta';
+
+  @override
+  String get petBadgePassport => 'Pasport';
 
   @override
   String petRemoveConfirm(String name) {

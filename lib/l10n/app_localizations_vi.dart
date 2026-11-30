@@ -809,6 +809,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get expiryTimelineTitle => 'Mốc thời gian hết hạn';
 
   @override
+  String get insightsYourYear => 'Năm của bạn';
+
+  @override
   String get expiryTimelineSubtitle => 'Chạm vào một tháng để xem các bản ghi hết hạn trong tháng đó';
 
   @override
@@ -8391,6 +8394,24 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get petsNeedsAttention => 'Cần xử lý';
+
+  @override
+  String get petsComingUp => 'Sắp tới';
+
+  @override
+  String get petBadgeVaccines => 'Vắc-xin';
+
+  @override
+  String get petBadgeChip => 'Chip';
+
+  @override
+  String get petBadgeLicence => 'Giấy phép';
+
+  @override
+  String get petBadgeInsurance => 'Bảo hiểm';
+
+  @override
+  String get petBadgePassport => 'Hộ chiếu';
 
   @override
   String petRemoveConfirm(String name) {
