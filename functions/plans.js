@@ -39,6 +39,20 @@ function entitled(state, expiryMs, now) {
   return false;
 }
 
+// A paid plan given by hand on the user document: planGrant ("premium",
+// "family" or "business") and an optional planGrantUntil. Used for
+// accounts that never buy, such as Google Play and App Store reviewers.
+// Only the Firebase console or a server can write these fields.
+function grantedPlan(userData, now) {
+  const plan = userData?.planGrant;
+  if (!isPaidPlan(plan)) return null;
+  const until = userData.planGrantUntil;
+  if (until == null) return { plan, expiryMs: 0 };
+  const ms = typeof until.toMillis === "function" ? until.toMillis() : Number(until);
+  if (!Number.isFinite(ms) || ms <= now) return null;
+  return { plan, expiryMs: ms };
+}
+
 module.exports = {
   PRODUCTS,
   RANK,
@@ -48,4 +62,5 @@ module.exports = {
   RECOVERABLE_STATES,
   RENEWING_STATES,
   entitled,
+  grantedPlan,
 };

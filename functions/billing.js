@@ -15,6 +15,7 @@ const {
   RECOVERABLE_STATES,
   RENEWING_STATES,
   entitled,
+  grantedPlan,
 } = require("./plans");
 const apple = require("./apple");
 
@@ -199,6 +200,13 @@ async function recomputeUser(uid) {
       best = { plan: "premium", expiryMs: bonusMs, productId: null, platform: null };
       source = "referral";
     }
+  }
+
+  // A plan given by hand only ever raises the plan, never lowers it.
+  const granted = grantedPlan(userData, now);
+  if (granted && RANK[granted.plan] > RANK[best.plan]) {
+    best = { plan: granted.plan, expiryMs: granted.expiryMs, productId: null, platform: null };
+    source = "grant";
   }
 
   const paid = PAID_PLANS.includes(best.plan);
