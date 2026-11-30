@@ -5,7 +5,11 @@ const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
 
-const source = fs.readFileSync(path.join(__dirname, "..", "assistant.js"), "utf8");
+// Line endings are evened out first: on Windows git can check the file out
+// with \r\n, and the patterns below look for \n.
+const source = fs
+  .readFileSync(path.join(__dirname, "..", "assistant.js"), "utf8")
+  .replace(/\r\n/g, "\n");
 const block = source.match(/const RECORD_FIELDS = \[([\s\S]*?)\];/);
 assert.ok(block, "RECORD_FIELDS list not found");
 const fields = new Set([...block[1].matchAll(/"(\w+)"/g)].map((m) => m[1]));
