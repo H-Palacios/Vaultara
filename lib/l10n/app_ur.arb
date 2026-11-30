@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "رسائی کارڈز اور ٹیگز",
   "searchCategories": "زمرے تلاش کریں",
   "filterAll": "سب",
+  "chipChoicesSearchHint": "نام تلاش کریں",
+  "chipChoicesNoMatch": "اس نام سے کوئی مماثل نہیں۔",
   "filterPreset": "پہلے سے مقرر",
   "filterCustom": "حسب ضرورت",
   "noCategoriesFound": "کوئی زمرہ نہیں ملا",

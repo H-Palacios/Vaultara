@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "د لاسرسي کارتونه او ټګونه",
   "searchCategories": "کټګورۍ ولټوئ",
   "filterAll": "ټول",
+  "chipChoicesSearchHint": "نومونه ولټوئ",
+  "chipChoicesNoMatch": "په دې نوم څوک نشته.",
   "filterPreset": "مخکې ټاکل شوي",
   "filterCustom": "شخصي",
   "noCategoriesFound": "هیڅ کټګوري ونه موندل شوه",

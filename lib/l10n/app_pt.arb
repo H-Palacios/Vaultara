@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Cartões e etiquetas de acesso",
   "searchCategories": "Pesquisar categorias",
   "filterAll": "Todos",
+  "chipChoicesSearchHint": "Procurar nomes",
+  "chipChoicesNoMatch": "Ninguém corresponde a esse nome.",
   "filterPreset": "Pré-definidas",
   "filterCustom": "Personalizadas",
   "noCategoriesFound": "Nenhuma categoria encontrada",

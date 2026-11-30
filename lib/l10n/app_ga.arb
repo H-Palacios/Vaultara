@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Cártaí agus clibeanna rochtana",
   "searchCategories": "Cuardaigh catagóirí",
   "filterAll": "Gach ceann",
+  "chipChoicesSearchHint": "Cuardaigh ainmneacha",
+  "chipChoicesNoMatch": "Níl aon duine leis an ainm sin.",
   "filterPreset": "Réamhshocraithe",
   "filterCustom": "Saincheaptha",
   "noCategoriesFound": "Níor aimsíodh aon chatagóirí",

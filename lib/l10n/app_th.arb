@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "บัตรและแท็กการเข้าใช้งาน",
   "searchCategories": "ค้นหาหมวดหมู่",
   "filterAll": "ทั้งหมด",
+  "chipChoicesSearchHint": "ค้นหาชื่อ",
+  "chipChoicesNoMatch": "ไม่มีใครตรงกับชื่อนั้น",
   "filterPreset": "ตั้งไว้ล่วงหน้า",
   "filterCustom": "กำหนดเอง",
   "noCategoriesFound": "ไม่พบหมวดหมู่",

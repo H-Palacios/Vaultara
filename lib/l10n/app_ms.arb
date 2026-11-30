@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Kad dan tag akses",
   "searchCategories": "Cari kategori",
   "filterAll": "Semua",
+  "chipChoicesSearchHint": "Cari nama",
+  "chipChoicesNoMatch": "Tiada sesiapa yang sepadan dengan nama itu.",
   "filterPreset": "Pratetap",
   "filterCustom": "Tersuai",
   "noCategoriesFound": "Tiada kategori ditemui",

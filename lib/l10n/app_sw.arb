@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Kadi na vitambulisho vya ufikiaji",
   "searchCategories": "Tafuta kategoria",
   "filterAll": "Vyote",
+  "chipChoicesSearchHint": "Tafuta majina",
+  "chipChoicesNoMatch": "Hakuna anayelingana na jina hilo.",
   "filterPreset": "Zilizowekwa",
   "filterCustom": "Binafsi",
   "noCategoriesFound": "Hakuna kategoria zilizopatikana",

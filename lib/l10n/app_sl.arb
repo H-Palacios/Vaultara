@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Dostopne kartice in oznake",
   "searchCategories": "Poišči kategorije",
   "filterAll": "Vsi",
+  "chipChoicesSearchHint": "Iskanje imen",
+  "chipChoicesNoMatch": "Nihče se ne ujema s tem imenom.",
   "filterPreset": "Prednastavljene",
   "filterCustom": "Po meri",
   "noCategoriesFound": "Ni najdenih kategorij",

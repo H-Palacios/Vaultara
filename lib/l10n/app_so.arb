@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Kaararka iyo calaamadaha gelitaanka",
   "searchCategories": "Raadi qaybaha",
   "filterAll": "Dhammaan",
+  "chipChoicesSearchHint": "Raadi magacyada",
+  "chipChoicesNoMatch": "Qofna kuma eka magacaas.",
   "filterPreset": "Horay loo dejiyay",
   "filterCustom": "Gaar ah",
   "noCategoriesFound": "Lama helin qaybo",

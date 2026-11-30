@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Aðgangskort og merki",
   "searchCategories": "Leita í flokkum",
   "filterAll": "Allt",
+  "chipChoicesSearchHint": "Leita að nöfnum",
+  "chipChoicesNoMatch": "Enginn passar við þetta nafn.",
   "filterPreset": "Sjálfgefið",
   "filterCustom": "Sérsniðið",
   "noCategoriesFound": "Engir flokkar fundust",

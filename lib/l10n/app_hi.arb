@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "प्रवेश कार्ड और टैग",
   "searchCategories": "श्रेणियाँ खोजें",
   "filterAll": "सभी",
+  "chipChoicesSearchHint": "नाम खोजें",
+  "chipChoicesNoMatch": "इस नाम से कोई मेल नहीं खाता।",
   "filterPreset": "पूर्वनिर्धारित",
   "filterCustom": "कस्टम",
   "noCategoriesFound": "कोई श्रेणी नहीं मिली",

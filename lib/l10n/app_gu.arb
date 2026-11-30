@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "ઍક્સેસ કાર્ડ અને ટૅગ",
   "searchCategories": "કૅટેગરી શોધો",
   "filterAll": "બધા",
+  "chipChoicesSearchHint": "નામ શોધો",
+  "chipChoicesNoMatch": "એ નામ સાથે કોઈ મેળ ખાતું નથી.",
   "filterPreset": "પ્રીસેટ",
   "filterCustom": "કસ્ટમ",
   "noCategoriesFound": "કોઈ કૅટેગરી મળી નથી",

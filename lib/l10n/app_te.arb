@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "యాక్సెస్ కార్డులు మరియు ట్యాగులు",
   "searchCategories": "వర్గాలను శోధించండి",
   "filterAll": "అన్నీ",
+  "chipChoicesSearchHint": "పేర్లను వెతకండి",
+  "chipChoicesNoMatch": "ఆ పేరుతో ఎవరూ సరిపోలలేదు.",
   "filterPreset": "ముందుగా సెట్ చేసినవి",
   "filterCustom": "అనుకూలమైనవి",
   "noCategoriesFound": "వర్గాలు కనబడలేదు",

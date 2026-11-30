@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "ບັດແລະແທັກເຂົ້າໃຊ້",
   "searchCategories": "ຄົ້ນຫາໝວດໝູ່",
   "filterAll": "ທັງໝົດ",
+  "chipChoicesSearchHint": "ຊອກຫາຊື່",
+  "chipChoicesNoMatch": "ບໍ່ມີໃຜກົງກັບຊື່ນັ້ນ.",
   "filterPreset": "ຕັ້ງໄວ້ລ່ວງໜ້າ",
   "filterCustom": "ກຳນົດເອງ",
   "noCategoriesFound": "ບໍ່ພົບໝວດໝູ່",

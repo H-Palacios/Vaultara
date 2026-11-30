@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Kartu dan tag akses",
   "searchCategories": "Cari kategori",
   "filterAll": "Semua",
+  "chipChoicesSearchHint": "Cari nama",
+  "chipChoicesNoMatch": "Tidak ada yang cocok dengan nama itu.",
   "filterPreset": "Bawaan",
   "filterCustom": "Kustom",
   "noCategoriesFound": "Tidak ada kategori ditemukan",

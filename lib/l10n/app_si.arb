@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "ප්‍රවේශ කාඩ්පත් සහ ටැග්",
   "searchCategories": "ප්‍රවර්ග සොයන්න",
   "filterAll": "සියල්ල",
+  "chipChoicesSearchHint": "නම් සොයන්න",
+  "chipChoicesNoMatch": "එම නමට ගැළපෙන කිසිවෙක් නැත.",
   "filterPreset": "පූර්ව නියමිත",
   "filterCustom": "අභිරුචි",
   "noCategoriesFound": "කිසිදු ප්‍රවර්ගයක් හමු නොවීය",

@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Pääsukaardid ja märgised",
   "searchCategories": "Otsi kategooriaid",
   "filterAll": "Kõik",
+  "chipChoicesSearchHint": "Otsi nimesid",
+  "chipChoicesNoMatch": "Selle nimega pole kedagi.",
   "filterPreset": "Eelseadistatud",
   "filterCustom": "Kohandatud",
   "noCategoriesFound": "Kategooriaid ei leitud",

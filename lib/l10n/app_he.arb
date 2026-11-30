@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "כרטיסי ותגי גישה",
   "searchCategories": "חיפוש קטגוריות",
   "filterAll": "הכול",
+  "chipChoicesSearchHint": "חיפוש שמות",
+  "chipChoicesNoMatch": "אין אף אחד עם השם הזה.",
   "filterPreset": "מוגדרות מראש",
   "filterCustom": "מותאמות אישית",
   "noCategoriesFound": "לא נמצאו קטגוריות",

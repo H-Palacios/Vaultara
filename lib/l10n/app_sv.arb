@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Åtkomstkort och taggar",
   "searchCategories": "Sök kategorier",
   "filterAll": "Alla",
+  "chipChoicesSearchHint": "Sök efter namn",
+  "chipChoicesNoMatch": "Ingen matchar det namnet.",
   "filterPreset": "Förinställda",
   "filterCustom": "Anpassade",
   "noCategoriesFound": "Inga kategorier hittades",

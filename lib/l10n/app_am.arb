@@ -104,6 +104,8 @@
   "searchGroups": "ቡድኖችን ፈልግ",
   "addGroupTitle": "ቡድን አክል",
   "filterAll": "ሁሉም",
+  "chipChoicesSearchHint": "ስሞችን ይፈልጉ",
+  "chipChoicesNoMatch": "በዚያ ስም የሚመሳሰል ሰው የለም።",
   "filterExpiringWithin": "በ{days} ቀናት ውስጥ የሚያበቃ",
   "@filterExpiringWithin": {
     "placeholders": {

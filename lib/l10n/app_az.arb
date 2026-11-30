@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "Giriş kartları və brelokları",
   "searchCategories": "Kateqoriyalarda axtar",
   "filterAll": "Hamısı",
+  "chipChoicesSearchHint": "Adları axtar",
+  "chipChoicesNoMatch": "Bu ada uyğun heç kim yoxdur.",
   "filterPreset": "Hazır",
   "filterCustom": "Fərdi",
   "noCategoriesFound": "Heç bir kateqoriya tapılmadı",

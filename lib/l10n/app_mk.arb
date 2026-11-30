@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Картички и тагови за пристап",
   "searchCategories": "Пребарај категории",
   "filterAll": "Сите",
+  "chipChoicesSearchHint": "Пребарај имиња",
+  "chipChoicesNoMatch": "Никој не одговара на тоа име.",
   "filterPreset": "Претходно поставени",
   "filterCustom": "Прилагодени",
   "noCategoriesFound": "Не се пронајдени категории",

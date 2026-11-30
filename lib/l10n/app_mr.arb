@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "ॲक्सेस कार्ड आणि टॅग",
   "searchCategories": "श्रेण्या शोधा",
   "filterAll": "सर्व",
+  "chipChoicesSearchHint": "नावे शोधा",
+  "chipChoicesNoMatch": "त्या नावाशी कोणीही जुळत नाही.",
   "filterPreset": "पूर्वनिर्धारित",
   "filterCustom": "कस्टम",
   "noCategoriesFound": "कोणत्याही श्रेण्या सापडल्या नाहीत",

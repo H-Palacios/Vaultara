@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "کارت و نیشانەکانی گەیشتن",
   "searchCategories": "گەڕان لە هاوپۆلەکان",
   "filterAll": "هەموو",
+  "chipChoicesSearchHint": "ناوەکان بگەڕێ",
+  "chipChoicesNoMatch": "کەس بەو ناوە نییە.",
   "filterPreset": "پێشدانراو",
   "filterCustom": "تایبەت",
   "noCategoriesFound": "هیچ هاوپۆلێک نەدۆزرایەوە",

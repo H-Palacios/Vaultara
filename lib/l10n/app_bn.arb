@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "প্রবেশ কার্ড ও ট্যাগ",
   "searchCategories": "বিভাগ অনুসন্ধান করুন",
   "filterAll": "সব",
+  "chipChoicesSearchHint": "নাম খুঁজুন",
+  "chipChoicesNoMatch": "এই নামে কেউ নেই।",
   "filterPreset": "পূর্বনির্ধারিত",
   "filterCustom": "কাস্টম",
   "noCategoriesFound": "কোনো বিভাগ পাওয়া যায়নি",

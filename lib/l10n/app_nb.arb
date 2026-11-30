@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Adgangskort og brikker",
   "searchCategories": "Søk i kategorier",
   "filterAll": "Alle",
+  "chipChoicesSearchHint": "Søk etter navn",
+  "chipChoicesNoMatch": "Ingen passer med det navnet.",
   "filterPreset": "Forhåndsdefinerte",
   "filterCustom": "Egendefinerte",
   "noCategoriesFound": "Ingen kategorier funnet",

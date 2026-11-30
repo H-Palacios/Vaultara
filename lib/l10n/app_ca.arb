@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Targetes i etiquetes d'accés",
   "searchCategories": "Cerca categories",
   "filterAll": "Tots",
+  "chipChoicesSearchHint": "Cerca noms",
+  "chipChoicesNoMatch": "Ningú no coincideix amb aquest nom.",
   "filterPreset": "Predefinides",
   "filterCustom": "Personalitzades",
   "noCategoriesFound": "No s'han trobat categories",

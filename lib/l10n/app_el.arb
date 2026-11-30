@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Κάρτες πρόσβασης και tags",
   "searchCategories": "Αναζήτηση κατηγοριών",
   "filterAll": "Όλα",
+  "chipChoicesSearchHint": "Αναζήτηση ονομάτων",
+  "chipChoicesNoMatch": "Κανείς δεν ταιριάζει με αυτό το όνομα.",
   "filterPreset": "Προκαθορισμένα",
   "filterCustom": "Προσαρμοσμένα",
   "noCategoriesFound": "Δεν βρέθηκαν κατηγορίες",

@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Erişim kartları ve etiketler",
   "searchCategories": "Kategorileri ara",
   "filterAll": "Tümü",
+  "chipChoicesSearchHint": "İsim ara",
+  "chipChoicesNoMatch": "Bu isimle eşleşen kimse yok.",
   "filterPreset": "Ön ayarlı",
   "filterCustom": "Özel",
   "noCategoriesFound": "Kategori bulunamadı",

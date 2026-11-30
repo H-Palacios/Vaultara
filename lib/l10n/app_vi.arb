@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Thẻ và thẻ truy cập",
   "searchCategories": "Tìm kiếm danh mục",
   "filterAll": "Tất cả",
+  "chipChoicesSearchHint": "Tìm tên",
+  "chipChoicesNoMatch": "Không ai khớp với tên đó.",
   "filterPreset": "Cài sẵn",
   "filterCustom": "Tùy chỉnh",
   "noCategoriesFound": "Không tìm thấy danh mục nào",

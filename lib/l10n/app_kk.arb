@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Кіру карталары мен тегтер",
   "searchCategories": "Санаттарды іздеу",
   "filterAll": "Барлығы",
+  "chipChoicesSearchHint": "Аттарды іздеу",
+  "chipChoicesNoMatch": "Бұл атқа сәйкес ешкім жоқ.",
   "filterPreset": "Алдын ала орнатылған",
   "filterCustom": "Арнайы",
   "noCategoriesFound": "Санаттар табылмады",

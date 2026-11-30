@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Zugangskarten und Anhänger",
   "searchCategories": "Kategorien durchsuchen",
   "filterAll": "Alle",
+  "chipChoicesSearchHint": "Namen suchen",
+  "chipChoicesNoMatch": "Niemand passt zu diesem Namen.",
   "filterPreset": "Voreinstellungen",
   "filterCustom": "Benutzerdefiniert",
   "noCategoriesFound": "Keine Kategorien gefunden",

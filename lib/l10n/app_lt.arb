@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Prieigos kortelės ir žymos",
   "searchCategories": "Ieškoti kategorijų",
   "filterAll": "Visi",
+  "chipChoicesSearchHint": "Ieškoti vardų",
+  "chipChoicesNoMatch": "Niekas neatitinka šio vardo.",
   "filterPreset": "Iš anksto nustatytos",
   "filterCustom": "Individualios",
   "noCategoriesFound": "Kategorijų nerasta",

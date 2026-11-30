@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Katuna da alamar shiga",
   "searchCategories": "Bincika rukunoni",
   "filterAll": "Duka",
+  "chipChoicesSearchHint": "Nemi sunaye",
+  "chipChoicesNoMatch": "Babu wanda ya dace da wannan sunan.",
   "filterPreset": "Na asali",
   "filterCustom": "Na musamman",
   "noCategoriesFound": "Ba a sami rukuni ba",

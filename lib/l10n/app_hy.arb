@@ -104,6 +104,8 @@
   "searchGroups": "Որոնել խմբեր",
   "addGroupTitle": "Ավելացնել խումբ",
   "filterAll": "Բոլորը",
+  "chipChoicesSearchHint": "Որոնել անուններ",
+  "chipChoicesNoMatch": "Այդ անունով ոչ ոք չկա։",
   "filterExpiringWithin": "Լրանում է {days} օրվա ընթացքում",
   "@filterExpiringWithin": {
     "placeholders": {

@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Piekļuves kartes un birkas",
   "searchCategories": "Meklēt kategorijas",
   "filterAll": "Visi",
+  "chipChoicesSearchHint": "Meklēt vārdus",
+  "chipChoicesNoMatch": "Neviens neatbilst šim vārdam.",
   "filterPreset": "Iepriekš iestatītās",
   "filterCustom": "Pielāgotās",
   "noCategoriesFound": "Kategorijas nav atrastas",

@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Awọn kaadi ati ami wiwọle",
   "searchCategories": "Wa àwọn ẹka",
   "filterAll": "Gbogbo rẹ",
+  "chipChoicesSearchHint": "Wá orúkọ",
+  "chipChoicesNoMatch": "Kò sí ẹni tó bá orúkọ yẹn mu.",
   "filterPreset": "Tí a ti ṣètò",
   "filterCustom": "Ti ara ẹni",
   "noCategoriesFound": "A kò rí ẹka kankan",

@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Adgangskort og mærker",
   "searchCategories": "Søg i kategorier",
   "filterAll": "Alle",
+  "chipChoicesSearchHint": "Søg efter navne",
+  "chipChoicesNoMatch": "Ingen matcher det navn.",
   "filterPreset": "Forudindstillede",
   "filterCustom": "Brugerdefinerede",
   "noCategoriesFound": "Ingen kategorier fundet",

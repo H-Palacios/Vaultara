@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "កាត និងស្លាកសម្រាប់ចូល",
   "searchCategories": "ស្វែងរកប្រភេទ",
   "filterAll": "ទាំងអស់",
+  "chipChoicesSearchHint": "ស្វែងរកឈ្មោះ",
+  "chipChoicesNoMatch": "គ្មាននរណាត្រូវនឹងឈ្មោះនោះទេ។",
   "filterPreset": "កំណត់ជាមុន",
   "filterCustom": "ផ្ទាល់ខ្លួន",
   "noCategoriesFound": "រកមិនឃើញប្រភេទទេ",

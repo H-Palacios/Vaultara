@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Prístupové karty a štítky",
   "searchCategories": "Vyhľadať kategórie",
   "filterAll": "Všetky",
+  "chipChoicesSearchHint": "Hľadať mená",
+  "chipChoicesNoMatch": "Nikto s týmto menom nie je.",
   "filterPreset": "Prednastavené",
   "filterCustom": "Vlastné",
   "noCategoriesFound": "Nenašli sa žiadne kategórie",

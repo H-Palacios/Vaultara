@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Cartes et badges d’accès",
   "searchCategories": "Rechercher des catégories",
   "filterAll": "Tous",
+  "chipChoicesSearchHint": "Rechercher un nom",
+  "chipChoicesNoMatch": "Personne ne correspond à ce nom.",
   "filterPreset": "Prédéfinies",
   "filterCustom": "Personnalisées",
   "noCategoriesFound": "Aucune catégorie trouvée",

@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "წვდომის ბარათები და თეგები",
   "searchCategories": "კატეგორიების ძიება",
   "filterAll": "ყველა",
+  "chipChoicesSearchHint": "სახელების ძებნა",
+  "chipChoicesNoMatch": "ამ სახელით არავინ მოიძებნა.",
   "filterPreset": "წინასწარ დაყენებული",
   "filterCustom": "მორგებული",
   "noCategoriesFound": "კატეგორიები ვერ მოიძებნა",

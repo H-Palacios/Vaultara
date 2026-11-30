@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "門禁卡與標籤",
   "searchCategories": "搜尋類別",
   "filterAll": "全部",
+  "chipChoicesSearchHint": "搜尋姓名",
+  "chipChoicesNoMatch": "沒有符合該姓名的人。",
   "filterPreset": "預設",
   "filterCustom": "自訂",
   "noCategoriesFound": "找不到任何類別",

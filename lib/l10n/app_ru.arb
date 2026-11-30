@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Карты и метки доступа",
   "searchCategories": "Поиск категорий",
   "filterAll": "Все",
+  "chipChoicesSearchHint": "Поиск по имени",
+  "chipChoicesNoMatch": "Никого с таким именем нет.",
   "filterPreset": "Предустановленные",
   "filterCustom": "Пользовательские",
   "noCategoriesFound": "Категории не найдены",

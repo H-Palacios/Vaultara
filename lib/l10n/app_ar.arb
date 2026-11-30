@@ -104,6 +104,8 @@
   "searchGroups": "البحث في المجموعات",
   "addGroupTitle": "إضافة مجموعة",
   "filterAll": "الكل",
+  "chipChoicesSearchHint": "ابحث عن الأسماء",
+  "chipChoicesNoMatch": "لا يوجد أحد بهذا الاسم.",
   "filterExpiringWithin": "تنتهي صلاحيتها خلال {days} أيام",
   "@filterExpiringWithin": {
     "placeholders": {

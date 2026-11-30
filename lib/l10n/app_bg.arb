@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "Карти и чипове за достъп",
   "searchCategories": "Търсене в категориите",
   "filterAll": "Всички",
+  "chipChoicesSearchHint": "Търсене на имена",
+  "chipChoicesNoMatch": "Няма никой с това име.",
   "filterPreset": "Стандартни",
   "filterCustom": "Собствени",
   "noCategoriesFound": "Няма намерени категории",

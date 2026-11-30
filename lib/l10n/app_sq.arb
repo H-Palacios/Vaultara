@@ -104,6 +104,8 @@
   "searchGroups": "Kërko grupe",
   "addGroupTitle": "Shto grup",
   "filterAll": "Të gjitha",
+  "chipChoicesSearchHint": "Kërko emra",
+  "chipChoicesNoMatch": "Askush nuk përputhet me këtë emër.",
   "filterExpiringWithin": "Skadojnë brenda {days} ditësh",
   "@filterExpiringWithin": {
     "placeholders": {

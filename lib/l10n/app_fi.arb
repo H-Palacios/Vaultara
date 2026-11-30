@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Kulku- ja tunnistekortit",
   "searchCategories": "Hae kategorioita",
   "filterAll": "Kaikki",
+  "chipChoicesSearchHint": "Hae nimiä",
+  "chipChoicesNoMatch": "Kukaan ei vastaa tätä nimeä.",
   "filterPreset": "Esiasetetut",
   "filterCustom": "Mukautetut",
   "noCategoriesFound": "Kategorioita ei löytynyt",

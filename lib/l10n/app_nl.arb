@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Toegangskaarten en tags",
   "searchCategories": "Categorieën zoeken",
   "filterAll": "Alles",
+  "chipChoicesSearchHint": "Namen zoeken",
+  "chipChoicesNoMatch": "Niemand past bij die naam.",
   "filterPreset": "Vooraf ingesteld",
   "filterCustom": "Aangepast",
   "noCategoriesFound": "Geen categorieën gevonden",

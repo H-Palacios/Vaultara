@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Amakhadi nezimpawu zokungena",
   "searchCategories": "Sesha izigaba",
   "filterAll": "Zonke",
+  "chipChoicesSearchHint": "Sesha amagama",
+  "chipChoicesNoMatch": "Akekho ofanelana naleli gama.",
   "filterPreset": "Okusethiwe",
   "filterCustom": "Okwakho",
   "noCategoriesFound": "Azikho izigaba ezitholakele",

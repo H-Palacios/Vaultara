@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "ಪ್ರವೇಶ ಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಟ್ಯಾಗ್‌ಗಳು",
   "searchCategories": "ವರ್ಗಗಳನ್ನು ಹುಡುಕಿ",
   "filterAll": "ಎಲ್ಲಾ",
+  "chipChoicesSearchHint": "ಹೆಸರುಗಳನ್ನು ಹುಡುಕಿ",
+  "chipChoicesNoMatch": "ಆ ಹೆಸರಿಗೆ ಯಾರೂ ಹೊಂದುತ್ತಿಲ್ಲ.",
   "filterPreset": "ಮೊದಲೇ ಹೊಂದಿಸಿದ",
   "filterCustom": "ಕಸ್ಟಮ್",
   "noCategoriesFound": "ಯಾವುದೇ ವರ್ಗಗಳು ಕಂಡುಬಂದಿಲ್ಲ",

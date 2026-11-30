@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "அணுகல் அட்டைகள் மற்றும் குறிச்சொற்கள்",
   "searchCategories": "வகைகளைத் தேடுங்கள்",
   "filterAll": "அனைத்தும்",
+  "chipChoicesSearchHint": "பெயர்களைத் தேடு",
+  "chipChoicesNoMatch": "அந்தப் பெயருடன் யாரும் பொருந்தவில்லை.",
   "filterPreset": "முன் தேர்வு",
   "filterCustom": "தனிப்பயன்",
   "noCategoriesFound": "எந்த வகைகளும் காணப்படவில்லை",

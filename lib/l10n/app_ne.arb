@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "पहुँच कार्ड र ट्याग",
   "searchCategories": "श्रेणी खोज्नुहोस्",
   "filterAll": "सबै",
+  "chipChoicesSearchHint": "नामहरू खोज्नुहोस्",
+  "chipChoicesNoMatch": "त्यो नामसँग कोही मिल्दैन।",
   "filterPreset": "पूर्वनिर्धारित",
   "filterCustom": "अनुकूल",
   "noCategoriesFound": "कुनै श्रेणी फेला परेन",

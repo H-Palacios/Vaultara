@@ -104,6 +104,8 @@
   "searchGroups": "Bilatu taldeak",
   "addGroupTitle": "Gehitu taldea",
   "filterAll": "Guztiak",
+  "chipChoicesSearchHint": "Bilatu izenak",
+  "chipChoicesNoMatch": "Ez dago izen horrekin inor.",
   "filterExpiringWithin": "{days} egun barru iraungitzen direnak",
   "@filterExpiringWithin": {
     "placeholders": {

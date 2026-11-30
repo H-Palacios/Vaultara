@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Картки та мітки доступу",
   "searchCategories": "Пошук категорій",
   "filterAll": "Усі",
+  "chipChoicesSearchHint": "Пошук за іменем",
+  "chipChoicesNoMatch": "Нікого з таким іменем немає.",
   "filterPreset": "Попередньо встановлені",
   "filterCustom": "Користувацькі",
   "noCategoriesFound": "Категорії не знайдено",

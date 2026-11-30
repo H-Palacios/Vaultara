@@ -102,6 +102,14 @@
   "subcategoryAccessCardsAndTags": "Access cards and tags",
   "searchCategories": "Search categories",
   "filterAll": "All",
+  "chipChoicesSearchHint": "Search names",
+  "@chipChoicesSearchHint": {
+    "description": "Search box in the list of people that opens when there are too many for chips"
+  },
+  "chipChoicesNoMatch": "No one matches that name.",
+  "@chipChoicesNoMatch": {
+    "description": "Shown in that list when the search finds no one"
+  },
   "filterPreset": "Pre-set",
   "filterCustom": "Custom",
   "noCategoriesFound": "No categories found",

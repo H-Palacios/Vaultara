@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Mga access card at tag",
   "searchCategories": "Maghanap ng mga kategorya",
   "filterAll": "Lahat",
+  "chipChoicesSearchHint": "Maghanap ng pangalan",
+  "chipChoicesNoMatch": "Walang tumutugma sa pangalang iyon.",
   "filterPreset": "Naka-preset",
   "filterCustom": "Custom",
   "noCategoriesFound": "Walang nakitang mga kategorya",

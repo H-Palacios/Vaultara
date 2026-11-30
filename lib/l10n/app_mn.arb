@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Нэвтрэх карт ба шошго",
   "searchCategories": "Ангилал хайх",
   "filterAll": "Бүгд",
+  "chipChoicesSearchHint": "Нэр хайх",
+  "chipChoicesNoMatch": "Энэ нэртэй хүн алга.",
   "filterPreset": "Урьдчилан тохируулсан",
   "filterCustom": "Тохируулсан",
   "noCategoriesFound": "Ангилал олдсонгүй",

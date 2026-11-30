@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "アクセスカード・タグ",
   "searchCategories": "カテゴリを検索",
   "filterAll": "すべて",
+  "chipChoicesSearchHint": "名前を検索",
+  "chipChoicesNoMatch": "その名前に一致する人はいません。",
   "filterPreset": "既定",
   "filterCustom": "カスタム",
   "noCategoriesFound": "カテゴリが見つかりません",

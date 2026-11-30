@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Přístupové karty a štítky",
   "searchCategories": "Hledat kategorie",
   "filterAll": "Vše",
+  "chipChoicesSearchHint": "Hledat jména",
+  "chipChoicesNoMatch": "Nikdo s tímto jménem není.",
   "filterPreset": "Přednastavené",
   "filterCustom": "Vlastní",
   "noCategoriesFound": "Nenalezeny žádné kategorie",

@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "کارت‌ها و برچسب‌های دسترسی",
   "searchCategories": "جستجوی دسته‌بندی‌ها",
   "filterAll": "همه",
+  "chipChoicesSearchHint": "جستجوی نام‌ها",
+  "chipChoicesNoMatch": "کسی با این نام نیست.",
   "filterPreset": "از پیش تعیین‌شده",
   "filterCustom": "سفارشی",
   "noCategoriesFound": "هیچ دسته‌بندی‌ای یافت نشد",

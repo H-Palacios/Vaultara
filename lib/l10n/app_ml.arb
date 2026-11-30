@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "ആക്‌സസ് കാർഡുകളും ടാഗുകളും",
   "searchCategories": "വിഭാഗങ്ങൾ തിരയുക",
   "filterAll": "എല്ലാം",
+  "chipChoicesSearchHint": "പേരുകൾ തിരയുക",
+  "chipChoicesNoMatch": "ആ പേരുമായി ആരും പൊരുത്തപ്പെടുന്നില്ല.",
   "filterPreset": "മുൻകൂട്ടി സജ്ജീകരിച്ചവ",
   "filterCustom": "ഇഷ്‌ടാനുസൃതം",
   "noCategoriesFound": "വിഭാഗങ്ങളൊന്നും കണ്ടെത്തിയില്ല",

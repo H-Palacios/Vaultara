@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "Kirish kartalari va breloklar",
   "searchCategories": "Turkumlarni qidirish",
   "filterAll": "Hammasi",
+  "chipChoicesSearchHint": "Ismlarni qidirish",
+  "chipChoicesNoMatch": "Bu ismga mos keladigan hech kim yoʻq.",
   "filterPreset": "Tayyor",
   "filterCustom": "Maxsus",
   "noCategoriesFound": "Turkumlar topilmadi",

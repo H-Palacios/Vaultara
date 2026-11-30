@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "ਐਕਸੈੱਸ ਕਾਰਡ ਅਤੇ ਟੈਗ",
   "searchCategories": "ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਖੋਜੋ",
   "filterAll": "ਸਭ",
+  "chipChoicesSearchHint": "ਨਾਂ ਖੋਜੋ",
+  "chipChoicesNoMatch": "ਉਸ ਨਾਂ ਨਾਲ ਕੋਈ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।",
   "filterPreset": "ਪਹਿਲਾਂ ਤੋਂ ਨਿਰਧਾਰਤ",
   "filterCustom": "ਕਸਟਮ",
   "noCategoriesFound": "ਕੋਈ ਸ਼੍ਰੇਣੀ ਨਹੀਂ ਮਿਲੀ",

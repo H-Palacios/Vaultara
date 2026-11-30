@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Carduri și etichete de acces",
   "searchCategories": "Caută categorii",
   "filterAll": "Toate",
+  "chipChoicesSearchHint": "Caută nume",
+  "chipChoicesNoMatch": "Nimeni nu se potrivește cu acest nume.",
   "filterPreset": "Predefinite",
   "filterCustom": "Personalizate",
   "noCategoriesFound": "Nu a fost găsită nicio categorie",

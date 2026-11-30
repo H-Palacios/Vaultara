@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Belépőkártyák és címkék",
   "searchCategories": "Kategóriák keresése",
   "filterAll": "Összes",
+  "chipChoicesSearchHint": "Nevek keresése",
+  "chipChoicesNoMatch": "Senki sem felel meg ennek a névnek.",
   "filterPreset": "Előre beállított",
   "filterCustom": "Egyéni",
   "noCategoriesFound": "Nem találhatók kategóriák",

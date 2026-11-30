@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Amakhadi neethegi zokufikelela",
   "searchCategories": "Khangela iindidi",
   "filterAll": "Zonke",
+  "chipChoicesSearchHint": "Khangela amagama",
+  "chipChoicesNoMatch": "Akukho mntu uhambelana neli gama.",
   "filterPreset": "Ezilungiselelweyo",
   "filterCustom": "Ezizodwa",
   "noCategoriesFound": "Akukho ndidi zifunyenweyo",

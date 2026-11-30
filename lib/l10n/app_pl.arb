@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Karty i tagi dostępu",
   "searchCategories": "Szukaj kategorii",
   "filterAll": "Wszystkie",
+  "chipChoicesSearchHint": "Szukaj imion",
+  "chipChoicesNoMatch": "Nikt nie pasuje do tego imienia.",
   "filterPreset": "Wstępne",
   "filterCustom": "Własne",
   "noCategoriesFound": "Nie znaleziono kategorii",

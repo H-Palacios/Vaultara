@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Кирүү карталары жана тэгдер",
   "searchCategories": "Категорияларды издөө",
   "filterAll": "Баары",
+  "chipChoicesSearchHint": "Аттарды издөө",
+  "chipChoicesNoMatch": "Бул атка дал келген эч ким жок.",
   "filterPreset": "Алдын ала коюлган",
   "filterCustom": "Жеке",
   "noCategoriesFound": "Категориялар табылган жок",

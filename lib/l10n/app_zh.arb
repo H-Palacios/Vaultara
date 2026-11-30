@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "门禁卡与标签",
   "searchCategories": "搜索类别",
   "filterAll": "全部",
+  "chipChoicesSearchHint": "搜索姓名",
+  "chipChoicesNoMatch": "没有与该姓名匹配的人。",
   "filterPreset": "预设",
   "filterCustom": "自定义",
   "noCategoriesFound": "未找到任何类别",

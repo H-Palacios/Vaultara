@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "출입 카드 및 태그",
   "searchCategories": "카테고리 검색",
   "filterAll": "전체",
+  "chipChoicesSearchHint": "이름 검색",
+  "chipChoicesNoMatch": "그 이름과 일치하는 사람이 없습니다.",
   "filterPreset": "기본",
   "filterCustom": "사용자 정의",
   "noCategoriesFound": "카테고리를 찾을 수 없습니다",

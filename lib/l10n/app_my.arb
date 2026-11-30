@@ -88,6 +88,8 @@
   "subcategoryAccessCardsAndTags": "ဝင်ခွင့်ကတ်နှင့် တက်ဂ်များ",
   "searchCategories": "အမျိုးအစားများ ရှာရန်",
   "filterAll": "အားလုံး",
+  "chipChoicesSearchHint": "အမည်များ ရှာရန်",
+  "chipChoicesNoMatch": "ထိုအမည်နှင့် ကိုက်ညီသူ မရှိပါ။",
   "filterPreset": "ကြိုတင်သတ်မှတ်ထားသော",
   "filterCustom": "စိတ်ကြိုက်",
   "noCategoriesFound": "အမျိုးအစား မတွေ့ပါ",

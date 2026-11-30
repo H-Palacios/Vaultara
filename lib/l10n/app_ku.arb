@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Kart û nîşaneyên gihîştinê",
   "searchCategories": "Li kategoriyan bigere",
   "filterAll": "Hemû",
+  "chipChoicesSearchHint": "Navan bigere",
+  "chipChoicesNoMatch": "Kes bi wî navî re li hev nayê.",
   "filterPreset": "Pêşdiyarkirî",
   "filterCustom": "Taybet",
   "noCategoriesFound": "Tu kategorî nehat dîtin",

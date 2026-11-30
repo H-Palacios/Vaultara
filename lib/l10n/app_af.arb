@@ -104,6 +104,8 @@
   "searchGroups": "Deursoek groepe",
   "addGroupTitle": "Voeg groep by",
   "filterAll": "Alles",
+  "chipChoicesSearchHint": "Soek name",
+  "chipChoicesNoMatch": "Niemand pas by daardie naam nie.",
   "filterExpiringWithin": "Verval binne {days} dae",
   "@filterExpiringWithin": {
     "placeholders": {

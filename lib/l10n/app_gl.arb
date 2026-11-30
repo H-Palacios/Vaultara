@@ -102,6 +102,8 @@
   "subcategoryAccessCardsAndTags": "Tarxetas e etiquetas de acceso",
   "searchCategories": "Buscar categorías",
   "filterAll": "Todos",
+  "chipChoicesSearchHint": "Buscar nomes",
+  "chipChoicesNoMatch": "Ninguén coincide con ese nome.",
   "filterPreset": "Predefinidas",
   "filterCustom": "Personalizadas",
   "noCategoriesFound": "Non se atoparon categorías",

@@ -95,6 +95,8 @@
   "subcategoryAccessCardsAndTags": "Картице и ознаке за приступ",
   "searchCategories": "Претрага категорија",
   "filterAll": "Све",
+  "chipChoicesSearchHint": "Претражи имена",
+  "chipChoicesNoMatch": "Нема никога са тим именом.",
   "filterPreset": "Унапред подешене",
   "filterCustom": "Прилагођене",
   "noCategoriesFound": "Нема пронађених категорија",
