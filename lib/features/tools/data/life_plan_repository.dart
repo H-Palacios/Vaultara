@@ -28,6 +28,11 @@ class LifePlanRepository {
   static final ValueNotifier<List<LifePlan>> plans =
       ValueNotifier<List<LifePlan>>(const <LifePlan>[]);
 
+  /// True once the first list has arrived (from the phone's copy when
+  /// there is one), so Home can wait for it and open with a lost wallet or
+  /// other plan already showing, instead of it appearing a moment later.
+  static final ValueNotifier<bool> loaded = ValueNotifier<bool>(false);
+
   static StreamSubscription<QuerySnapshot<Map<String, dynamic>>>? _sub;
   static String? _uid;
 
@@ -45,6 +50,7 @@ class LifePlanRepository {
     if (uid == null || uid == _uid) return;
     _sub?.cancel();
     _uid = uid;
+    loaded.value = false;
     _sub = _collection()!.snapshots().listen(
       (snap) {
         final list = snap.docs
@@ -52,9 +58,13 @@ class LifePlanRepository {
             .whereType<LifePlan>()
             .toList();
         _publish(list);
+        loaded.value = true;
       },
-      onError: (Object e, StackTrace s) =>
-          ErrorReporter.record(e, s, 'life_plans_listener'),
+      onError: (Object e, StackTrace s) {
+        // Nothing more is coming, so nobody waits for it.
+        loaded.value = true;
+        ErrorReporter.record(e, s, 'life_plans_listener');
+      },
     );
   }
 
@@ -62,6 +72,7 @@ class LifePlanRepository {
     _sub?.cancel();
     _sub = null;
     _uid = null;
+    loaded.value = false;
     plans.value = const <LifePlan>[];
     LifePlanReminders.reset();
   }
