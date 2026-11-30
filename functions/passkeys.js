@@ -41,6 +41,15 @@ const HOUR_MS = 60 * 60 * 1000;
 
 const CALLABLE = { enforceAppCheck: ENFORCE_APP_CHECK, maxInstances: 10 };
 
+// The sign-in screen calls both sign-in functions with { warm: true } as it
+// opens, so they are started before the button is tapped. A warm-up only
+// answers: it reads nothing, writes nothing, uses no rate limit and never
+// returns a challenge or a token.
+function isWarmUp(request) {
+  const data = request.data;
+  return !!data && typeof data === "object" && data.warm === true && Object.keys(data).length === 1;
+}
+
 function requireUid(request) {
   const uid = request.auth?.uid;
   if (!uid) throw new HttpsError("unauthenticated", "Sign in first.");
@@ -190,6 +199,7 @@ async function notifyAdded(uid, nowMs) {
 
 // Step 1 of signing in: a challenge for the phone to sign.
 async function signInOptions(request, { db = admin.firestore(), nowMs = Date.now(), limit = consumeRateLimit } = {}) {
+  if (isWarmUp(request)) return { warm: true };
   const ip = callerIp(request);
   const allowed =
     (await limit("passkey-options-global", 20000, HOUR_MS)) &&
@@ -204,6 +214,7 @@ async function signInOptions(request, { db = admin.firestore(), nowMs = Date.now
 
 // Step 2 of signing in: checks the signature and returns a sign-in token.
 async function signIn(request, { db = admin.firestore(), auth = admin.auth(), nowMs = Date.now(), limit = consumeRateLimit } = {}) {
+  if (isWarmUp(request)) return { warm: true };
   const ip = callerIp(request);
   const allowed =
     (await limit("passkey-signin-global", 10000, HOUR_MS)) &&
@@ -303,6 +314,7 @@ exports._test = {
   registerVerify,
   signInOptions,
   signIn,
+  isWarmUp,
   list,
   remove,
   takeChallenge,

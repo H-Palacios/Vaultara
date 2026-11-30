@@ -2,6 +2,7 @@ import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:passkeys/authenticator.dart';
 import 'package:passkeys/exceptions.dart';
+import 'package:vaultara/core/data/app_prefs.dart';
 import 'package:vaultara/features/auth/logic/passkey_payload.dart';
 
 /// Passkeys: adding one to the account, signing in with one, and the list
@@ -39,12 +40,39 @@ class PasskeyService {
     return const PasskeyException(PasskeyError.other);
   }
 
+  static const String _supportedKey = 'passkeysSupported';
+
+  /// What [supported] said last time on this phone, so the sign-in screen
+  /// can show the button in its first frame. Null on the first run.
+  static bool? get knownSupported => AppPrefs.instance?.getBool(_supportedKey);
+
   /// Whether this phone can make and use passkeys.
   static Future<bool> supported() async {
+    bool ok;
     try {
-      return await _authenticator.canAuthenticate();
+      ok = await _authenticator.canAuthenticate();
     } catch (_) {
-      return false;
+      ok = false;
+    }
+    try {
+      await AppPrefs.instance?.setBool(_supportedKey, ok);
+    } catch (_) {}
+    return ok;
+  }
+
+  static bool _warmed = false;
+
+  /// Starts both sign-in functions while the sign-in screen is open, so
+  /// tapping the button does not wait for them to start. Once per app run;
+  /// the server answers a warm-up without reading or writing anything.
+  static void warmUp() {
+    if (_warmed) return;
+    _warmed = true;
+    for (final name in const ['passkeySignInOptions', 'passkeySignIn']) {
+      _functions
+          .httpsCallable(name)
+          .call(<String, dynamic>{'warm': true})
+          .then((_) {}, onError: (Object _) {});
     }
   }
 
@@ -54,9 +82,7 @@ class PasskeyService {
     final start = PasskeyPayload.registerRequest(
       await _call('passkeyRegisterOptions'),
     );
-    final made = await _phone(
-      () => _authenticator.register(start.request),
-    );
+    final made = await _phone(() => _authenticator.register(start.request));
     await _call('passkeyRegisterVerify', <String, dynamic>{
       'challengeId': start.challengeId,
       'response': PasskeyPayload.registered(made),

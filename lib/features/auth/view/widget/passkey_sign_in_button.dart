@@ -22,7 +22,16 @@ class PasskeySignInButton extends StatefulWidget {
 
 class _PasskeySignInButtonState extends State<PasskeySignInButton> {
   late final Future<bool> _supported = PasskeyService.supported();
+  final bool? _known = PasskeyService.knownSupported;
   bool _busy = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _supported.then((ok) {
+      if (ok) PasskeyService.warmUp();
+    });
+  }
 
   Future<void> _go() async {
     final loc = AppLocalizations.of(context)!;
@@ -54,6 +63,7 @@ class _PasskeySignInButtonState extends State<PasskeySignInButton> {
     final loc = AppLocalizations.of(context)!;
     return FutureBuilder<bool>(
       future: _supported,
+      initialData: _known,
       builder: (context, snap) {
         if (snap.data != true) return const SizedBox.shrink();
         return Padding(

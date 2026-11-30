@@ -1,3 +1,24 @@
+// A passkey sign-in function only needs passkeys.js. Each function runs in
+// its own server, and loading this whole file (every feature and its
+// packages) made the first sign-in after a quiet spell wait several
+// seconds. When the server is one of the passkey functions, only those
+// are loaded. firebase deploy reads the file with no function name set, so
+// it still sees every function.
+const runningFunction = String(process.env.FUNCTION_TARGET || process.env.K_SERVICE || "").toLowerCase();
+if (runningFunction.startsWith("passkey")) {
+  const passkeyServiceAccount = String(process.env.FUNCTIONS_SERVICE_ACCOUNT || "").trim();
+  require("firebase-functions/v2").setGlobalOptions({
+    region: "us-central1",
+    maxInstances: 10,
+    ...(passkeyServiceAccount ? { serviceAccount: passkeyServiceAccount } : {}),
+  });
+  const passkeys = require("./passkeys");
+  for (const name of Object.keys(passkeys)) {
+    if (name.startsWith("passkey")) exports[name] = passkeys[name];
+  }
+  return;
+}
+
 const { setGlobalOptions } = require("firebase-functions/v2");
 const { onRequest, HttpsError } = require("firebase-functions/v2/https");
 const { onCall } = require("./live-call");

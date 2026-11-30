@@ -337,6 +337,20 @@ test("a passkey sent with another account's user id is refused", async () => {
   await rejects(signInWith(phone, { userHandle: passkeys.userHandleOf("alice") }), "not-verified");
 });
 
+test("a warm-up call answers without a challenge, a token, a write or a rate limit", async () => {
+  const noDb = new Proxy({}, { get: () => { throw new Error("database used"); } });
+  const noAuth = new Proxy({}, { get: () => { throw new Error("auth used"); } });
+  const noLimitUsed = async () => { throw new Error("rate limit used"); };
+  const warm = { rawRequest: { ip: "1.2.3.4" }, data: { warm: true } };
+  assert.deepStrictEqual(await passkeys.signInOptions(warm, { db: noDb, limit: noLimitUsed }), { warm: true });
+  assert.deepStrictEqual(await passkeys.signIn(warm, { db: noDb, auth: noAuth, limit: noLimitUsed }), { warm: true });
+  // Anything more than { warm: true } is a real request and goes through every check.
+  const sneaky = { rawRequest: { ip: "1.2.3.4" }, data: { warm: true, challengeId: "x", response: { id: "y" } } };
+  await rejects(passkeys.signIn(sneaky, { db: noDb, auth: noAuth, limit: async () => false }), "too-many");
+  assert.strictEqual(passkeys.isWarmUp({ data: { warm: "true" } }), false);
+  assert.strictEqual(passkeys.isWarmUp({ data: null }), false);
+});
+
 test("a disabled account cannot sign in with its passkey", async () => {
   fake.users.set("carol", { uid: "carol", email: "carol@example.com", emailVerified: true });
   const phone = makeAuthenticator();
