@@ -3,12 +3,17 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/features/referrals/view/widgets/referral_plan_note.dart';
 import 'package:vaultara/features/household/data/household_repository.dart';
 import 'package:vaultara/features/household/logic/household_wording.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
+
 class PremiumCard extends StatelessWidget {
   final bool isPremium;
   final VoidCallback onUpgrade;
   final VoidCallback onManageSubscription;
   final String? planSource;
+
+  /// The paid plan, so the card names it.
+  final PlanTier tier;
 
   const PremiumCard({
     super.key,
@@ -16,7 +21,14 @@ class PremiumCard extends StatelessWidget {
     required this.onUpgrade,
     required this.onManageSubscription,
     this.planSource,
+    this.tier = PlanTier.premium,
   });
+
+  String _activeTitle(AppLocalizations t) => switch (tier) {
+    PlanTier.family => t.profileFamilyActiveTitle,
+    PlanTier.business => t.profileBusinessActiveTitle,
+    _ => t.profile_premium_active_title,
+  };
 
   bool get viaHousehold => planSource == 'household';
 
@@ -80,8 +92,8 @@ class PremiumCard extends StatelessWidget {
                 children: [
                   Text(
                     isPremium
-                            ? t.profile_premium_active_title
-                            : t.profile_premium_upgrade_title,
+                        ? _activeTitle(t)
+                        : t.profile_premium_upgrade_title,
                     style: TextStyle(
                       fontSize: 14.5,
                       fontWeight: FontWeight.w800,
@@ -97,8 +109,8 @@ class PremiumCard extends StatelessWidget {
                             HouseholdRepository.household.value,
                           )
                         : isPremium
-                            ? t.profile_premium_active_subtitle
-                            : t.profile_premium_upgrade_subtitle,
+                        ? t.profile_premium_active_subtitle
+                        : t.profile_premium_upgrade_subtitle,
                     style: text.bodySmall!.copyWith(
                       color: scheme.onSurfaceVariant,
                     ),

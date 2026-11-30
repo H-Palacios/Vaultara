@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
@@ -128,12 +129,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   if (widget.isPremium) ...[
                     ValueListenableBuilder<String?>(
                       valueListenable: HouseholdRepository.planSource,
-                      builder: (context, source, _) => PremiumCard(
-                        isPremium: widget.isPremium,
-                        planSource: source,
-                        onUpgrade: _openPlans,
-                        onManageSubscription: _openSubscriptionManagement,
-                      ),
+                      builder: (context, source, _) =>
+                          ValueListenableBuilder<PlanState?>(
+                            valueListenable: PlanStore.current,
+                            builder: (context, plan, _) => PremiumCard(
+                              isPremium: widget.isPremium,
+                              planSource: source,
+                              tier: plan?.tier ?? PlanTier.premium,
+                              onUpgrade: _openPlans,
+                              onManageSubscription: _openSubscriptionManagement,
+                            ),
+                          ),
                     ),
                     const SizedBox(height: 8),
                   ],

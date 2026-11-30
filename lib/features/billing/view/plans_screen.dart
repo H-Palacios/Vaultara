@@ -63,6 +63,9 @@ class _PlansScreenState extends State<PlansScreen> {
   bool _tabSettled = false;
   bool _yearlySelected = true;
 
+  /// The plan of the product last tapped, until its purchase is confirmed.
+  PlanTier? _boughtTier;
+
   @override
   void initState() {
     super.initState();
@@ -112,6 +115,9 @@ class _PlansScreenState extends State<PlansScreen> {
 
   Future<void> _buy(ProductDetails product) async {
     if (_buying || !_planKnown) return;
+    // The plan being bought names the message after the purchase. The
+    // store's answer for a plan change can still describe the old plan.
+    _boughtTier = tierOfProduct(product.id);
     setState(() => _buying = true);
     try {
       await _service.buySubscription(product, alreadyPaid: _plan.paysInStore);
@@ -139,26 +145,31 @@ class _PlansScreenState extends State<PlansScreen> {
 
       switch (event.type) {
         case SubscriptionUiEventType.premiumEnabled:
+          final bought = _boughtTier ?? event.tier;
+          _boughtTier = null;
           _onPremiumGranted();
-          _returnHomeAfterPurchase(event.tier);
+          _returnHomeAfterPurchase(bought);
           break;
         case SubscriptionUiEventType.premiumRestored:
           ActionFeedbackSnackbar.showPlanRestored(context, event.tier);
           _onPremiumGranted();
           break;
         case SubscriptionUiEventType.otherAccount:
+          _boughtTier = null;
           ActionFeedbackSnackbar.showPurchaseProblem(
             context,
             AppLocalizations.of(context)!.purchaseOtherAccount,
           );
           break;
         case SubscriptionUiEventType.verifyFailed:
+          _boughtTier = null;
           ActionFeedbackSnackbar.showPurchaseProblem(
             context,
             AppLocalizations.of(context)!.purchaseVerifyFailed,
           );
           break;
         case SubscriptionUiEventType.error:
+          _boughtTier = null;
           break;
       }
     });
