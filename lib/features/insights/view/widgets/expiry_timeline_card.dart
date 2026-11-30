@@ -23,11 +23,16 @@ class ExpiryTimelineCard extends StatefulWidget {
   /// the note out, as in the tutorial, which shows sample months only.
   final List<TrackedItem>? upcomingRecords;
 
+  /// The year from the one picker on Insights. When set, the card shows that
+  /// year and leaves out its own arrows. Null keeps the card's own picker.
+  final int? year;
+
   const ExpiryTimelineCard({
     super.key,
     required this.result,
     this.onOpenRecord,
     this.upcomingRecords,
+    this.year,
   });
 
   @override
@@ -37,13 +42,16 @@ class ExpiryTimelineCard extends StatefulWidget {
 class _ExpiryTimelineCardState extends State<ExpiryTimelineCard> {
   late final ExpiryTimelineController _controller = ExpiryTimelineController(
     widget.result,
-  );
+  )..setOutsideYear(widget.year);
 
   @override
   void didUpdateWidget(covariant ExpiryTimelineCard oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (!identical(widget.result, oldWidget.result)) {
       _controller.setResult(widget.result);
+    }
+    if (widget.year != oldWidget.year) {
+      _controller.setOutsideYear(widget.year);
     }
   }
 
@@ -77,15 +85,16 @@ class _ExpiryTimelineCardState extends State<ExpiryTimelineCard> {
               children: [
                 if (widget.upcomingRecords != null)
                   _BusyMonthNote(records: widget.upcomingRecords!),
-                YearNavigator(
-                  year: year,
-                  onPrevious: previousYear == null
-                      ? null
-                      : () => _controller.selectYear(previousYear),
-                  onNext: nextYear == null
-                      ? null
-                      : () => _controller.selectYear(nextYear),
-                ),
+                if (widget.year == null)
+                  YearNavigator(
+                    year: year,
+                    onPrevious: previousYear == null
+                        ? null
+                        : () => _controller.selectYear(previousYear),
+                    onNext: nextYear == null
+                        ? null
+                        : () => _controller.selectYear(nextYear),
+                  ),
                 const SizedBox(height: 6),
                 _TimelineMonthList(
                   months: months,

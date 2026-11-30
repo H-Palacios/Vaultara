@@ -8,6 +8,7 @@ import 'package:vaultara/features/calendar/view/widgets/calendar_list_view.dart'
 import 'package:vaultara/features/insights/data/models/smart_insight.dart';
 import 'package:vaultara/features/insights/data/models/smart_insight_kind.dart';
 import 'package:vaultara/features/insights/logic/insights_summary.dart';
+import 'package:vaultara/features/insights/logic/insights_year.dart';
 import 'package:vaultara/features/insights/logic/weekly_recap.dart';
 import 'package:vaultara/features/insights/services/expiry_timeline_service.dart';
 import 'package:vaultara/features/insights/services/insight_snoozes.dart';
@@ -283,6 +284,26 @@ void main() {
     test('the stored list is capped', () {
       final big = {for (var i = 0; i < 80; i++) 'k$i': 200 + i};
       expect(InsightSnoozes.encode(big).length, InsightSnoozes.maxEntries);
+    });
+  });
+
+  group('One year picker for the timeline and costs', () {
+    test('offers every year either card has, oldest first', () {
+      expect(InsightsYear.years([2026, 2027], [2025, 2026, 2028]), [
+        2025,
+        2026,
+        2027,
+        2028,
+      ]);
+    });
+
+    test('keeps the picked year, else this year, else the next one', () {
+      final years = [2025, 2027, 2028];
+      expect(InsightsYear.pick(2028, years, 2026), 2028);
+      expect(InsightsYear.pick(2030, years, 2025), 2025);
+      expect(InsightsYear.pick(null, years, 2026), 2027);
+      expect(InsightsYear.pick(null, [2020, 2021], 2026), 2021);
+      expect(InsightsYear.pick(null, const [], 2026), isNull);
     });
   });
 }

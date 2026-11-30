@@ -11,6 +11,10 @@ class ExpiryTimelineController extends ChangeNotifier {
 
   ExpiryTimelineResult _result;
   int? _selectedYear;
+
+  /// A year chosen outside the card, by the one year picker on Insights.
+  /// It wins over the card's own choice, even for a year with no expiries.
+  int? _outsideYear;
   final Set<int> _expandedMonths = <int>{};
 
   ExpiryTimelineViewState get state {
@@ -37,6 +41,8 @@ class ExpiryTimelineController extends ChangeNotifier {
   }
 
   int _resolveYear(ExpiryTimelineResult result) {
+    final outside = _outsideYear;
+    if (outside != null) return outside;
     final selected = _selectedYear;
     if (selected != null && result.availableYears.contains(selected)) {
       return selected;
@@ -63,6 +69,15 @@ class ExpiryTimelineController extends ChangeNotifier {
     _selectedYear = year;
     // Expansion is keyed by month number, which means nothing in a
     // different year.
+    _expandedMonths.clear();
+    notifyListeners();
+  }
+
+  /// Follows the year picked outside the card; null goes back to the
+  /// card's own choice.
+  void setOutsideYear(int? year) {
+    if (_outsideYear == year) return;
+    _outsideYear = year;
     _expandedMonths.clear();
     notifyListeners();
   }

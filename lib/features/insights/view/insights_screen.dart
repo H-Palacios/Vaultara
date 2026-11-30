@@ -39,6 +39,9 @@ import 'package:vaultara/features/records/view/renew/renew_sheet.dart';
 import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/features/costs/view/renewal_costs_card.dart';
+import 'package:vaultara/features/costs/logic/cost_forecast.dart';
+import 'package:vaultara/features/insights/logic/insights_year.dart';
+import 'package:vaultara/core/view/widgets/year_navigator.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/guides/view/renewal_guide_sheet.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
@@ -84,6 +87,9 @@ class _InsightsScreenState extends State<InsightsScreen>
 
   /// Whose records to show: null for everyone.
   String? _person;
+
+  /// The year picked in the one picker above the timeline and costs.
+  int? _year;
   String _recapDismissedOn = '';
 
   @override
@@ -478,9 +484,7 @@ class _InsightsScreenState extends State<InsightsScreen>
                 onPause: _handlePause,
                 onAction: widget.isTutorialMode ? null : _handleInsightAction,
                 onSnooze: widget.isTutorialMode ? null : _snooze,
-                onAsk: widget.isTutorialMode || !widget.isPremium
-                    ? null
-                    : _ask,
+                onAsk: widget.isTutorialMode || !widget.isPremium ? null : _ask,
               )
             : SmartInsightCard(
                 insights: insights,
@@ -492,12 +496,54 @@ class _InsightsScreenState extends State<InsightsScreen>
                 onPause: _handlePause,
                 onAction: widget.isTutorialMode ? null : _handleInsightAction,
                 onSnooze: widget.isTutorialMode ? null : _snooze,
-                onAsk: widget.isTutorialMode || !widget.isPremium
-                    ? null
-                    : _ask,
+                onAsk: widget.isTutorialMode || !widget.isPremium ? null : _ask,
               ),
       ),
     );
+
+    // One year for the timeline and the costs, picked above both. The
+    // overview and smart insights above it are about today, so they do not
+    // follow it. The tutorial keeps each card's own picker.
+    final years = widget.isTutorialMode
+        ? const <int>[]
+        : InsightsYear.years(
+            timeline.shouldShow ? timeline.availableYears : const <int>[],
+            widget.isPremium ? CostForecast.years(records) : const <int>[],
+          );
+    final year = InsightsYear.pick(_year, years, now.year);
+    final yearRow = <Widget>[
+      if (year != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: Row(
+            children: [
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsetsDirectional.only(start: 4),
+                  child: Text(
+                    loc.insightsYourYear,
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+              ),
+              YearNavigator(
+                year: year,
+                onPrevious: years.first < year
+                    ? () =>
+                          setState(() => _year = years[years.indexOf(year) - 1])
+                    : null,
+                onNext: years.last > year
+                    ? () =>
+                          setState(() => _year = years[years.indexOf(year) + 1])
+                    : null,
+              ),
+            ],
+          ),
+        ),
+    ];
 
     final timelineCard = Container(
       key: _timelineKey,
@@ -505,6 +551,7 @@ class _InsightsScreenState extends State<InsightsScreen>
         result: timeline,
         onOpenRecord: widget.isTutorialMode ? null : _openTimelineRecord,
         upcomingRecords: widget.isTutorialMode ? null : records,
+        year: year,
       ),
     );
 
@@ -530,6 +577,7 @@ class _InsightsScreenState extends State<InsightsScreen>
             key: ValueKey('renewal-costs-$_dataVersion-${person ?? ''}'),
             isPremium: isPremium,
             records: records,
+            year: year,
           ),
         ),
         const SizedBox(height: 16),
@@ -553,7 +601,12 @@ class _InsightsScreenState extends State<InsightsScreen>
         // and the timeline and costs on the right.
         AdaptiveColumns(
           left: [...overview, smart, const SizedBox(height: 16)],
-          right: [timelineCard, const SizedBox(height: 16), ...costs],
+          right: [
+            ...yearRow,
+            timelineCard,
+            const SizedBox(height: 16),
+            ...costs,
+          ],
         ),
       ],
     );

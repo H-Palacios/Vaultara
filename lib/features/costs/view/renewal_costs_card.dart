@@ -25,7 +25,16 @@ class RenewalCostsCard extends StatefulWidget {
   /// Insights. Null uses every record.
   final List<TrackedItem>? records;
 
-  const RenewalCostsCard({super.key, required this.isPremium, this.records});
+  /// The year from the one picker on Insights. When set, the card shows that
+  /// year and leaves out its own arrows. Null keeps the card's own picker.
+  final int? year;
+
+  const RenewalCostsCard({
+    super.key,
+    required this.isPremium,
+    this.records,
+    this.year,
+  });
 
   @override
   State<RenewalCostsCard> createState() => _RenewalCostsCardState();
@@ -62,6 +71,8 @@ class _RenewalCostsCardState extends State<RenewalCostsCard> {
     var year = _year ?? DateTime.now().year;
     if (year < years.first) year = years.first;
     if (year > years.last) year = years.last;
+    final outside = widget.year;
+    if (outside != null) year = outside;
     final forecast = CostForecast.forYear(records, year);
     final locale = Localizations.localeOf(context);
 
@@ -82,16 +93,18 @@ class _RenewalCostsCardState extends State<RenewalCostsCard> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  YearNavigator(
-                    year: year,
-                    onPrevious: year > years.first
-                        ? () => setState(() => _year = year - 1)
-                        : null,
-                    onNext: year < years.last
-                        ? () => setState(() => _year = year + 1)
-                        : null,
-                  ),
-                  const SizedBox(height: 10),
+                  if (outside == null) ...[
+                    YearNavigator(
+                      year: year,
+                      onPrevious: year > years.first
+                          ? () => setState(() => _year = year - 1)
+                          : null,
+                      onNext: year < years.last
+                          ? () => setState(() => _year = year + 1)
+                          : null,
+                    ),
+                    const SizedBox(height: 10),
+                  ],
                   if (forecast.hasCosts)
                     _ForecastBody(
                       forecast: forecast,
