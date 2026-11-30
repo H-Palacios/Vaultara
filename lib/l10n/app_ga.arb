@@ -3640,6 +3640,8 @@
   "assistantStepVisa": "Rialacha víosa á seiceáil…",
   "signUpCheckEmailTitle": "Seiceáil do ríomhphost",
   "signUpAlreadyHint": "Má tá cuntas Vaultara ag an seoladh seo cheana, míníonn an ríomhphost cad atá le déanamh ina ionad.",
+  "emailCodeHintNewAddress": "Deimhníonn sé seo gur leatsa an seoladh nua sula mbogtar do chuntas chuige.",
+  "emailCodeHintConfirm": "Deimhníonn sé seo gur leatsa an seoladh ríomhphoist seo, ionas gur féidir leat filleadh ar do chuntas i gcónaí.",
   "signUpCodeWrong": "Tá an cód sin mícheart nó imithe in éag. Seiceáil an ríomhphost is déanaí ó Vaultara, nó tapáil Athsheol an cód.",
   "signUpCreatedSignIn": "Tá do chuntas réidh. Téigh ar ais agus sínigh isteach le do ríomhphost agus do phasfhocal.",
   "signUpResent": "Sheolamar ríomhphost nua.",

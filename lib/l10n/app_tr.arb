@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Vize kuralları kontrol ediliyor…",
   "signUpCheckEmailTitle": "E-postanızı kontrol edin",
   "signUpAlreadyHint": "Bu e-postanın zaten bir Vaultara hesabı varsa, e-postada bunun yerine ne yapmanız gerektiği açıklanır.",
+  "emailCodeHintNewAddress": "Bu, hesabınız yeni adrese taşınmadan önce adresin size ait olduğunu doğrular.",
+  "emailCodeHintConfirm": "Bu, e-posta adresinin size ait olduğunu doğrular; böylece hesabınıza her zaman geri dönebilirsiniz.",
   "signUpCodeWrong": "Bu kod yanlış veya süresi dolmuş. Vaultara'dan gelen en yeni e-postaya bakın ya da Kodu tekrar gönder'e dokunun.",
   "signUpCreatedSignIn": "Hesabınız hazır. Geri dönün ve e-postanız ve şifrenizle giriş yapın.",
   "signUpResent": "Yeni bir e-posta gönderdik.",

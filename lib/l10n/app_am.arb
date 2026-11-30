@@ -3666,6 +3666,8 @@
   "assistantStepVisa": "የቪዛ ደንቦችን በመፈተሽ ላይ…",
   "signUpCheckEmailTitle": "ኢሜይልዎን ይመልከቱ",
   "signUpAlreadyHint": "ይህ ኢሜይል አስቀድሞ የVaultara መለያ ካለው፣ ኢሜይሉ በምትኩ ምን ማድረግ እንዳለብዎ ያብራራል።",
+  "emailCodeHintNewAddress": "ይህ መለያዎ ወደ አዲሱ አድራሻ ከመዛወሩ በፊት አድራሻው የእርስዎ መሆኑን ያረጋግጣል።",
+  "emailCodeHintConfirm": "ይህ የኢሜይል አድራሻው የእርስዎ መሆኑን ያረጋግጣል፣ ስለዚህ ሁልጊዜ ወደ መለያዎ መመለስ ይችላሉ።",
   "signUpCodeWrong": "ያ ኮድ የተሳሳተ ነው ወይም ጊዜው አልፏል። ከVaultara የመጣውን አዲሱን ኢሜይል ይመልከቱ ወይም ኮድ እንደገና ላክ የሚለውን ይንኩ።",
   "signUpCreatedSignIn": "መለያዎ ዝግጁ ነው። ይመለሱና በኢሜይልዎ እና በይለፍ ቃልዎ ይግቡ።",
   "signUpResent": "አዲስ ኢሜይል ልከናል።",

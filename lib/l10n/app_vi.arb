@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Đang kiểm tra quy định thị thực…",
   "signUpCheckEmailTitle": "Kiểm tra email của bạn",
   "signUpAlreadyHint": "Nếu email này đã có tài khoản Vaultara, email sẽ giải thích bạn nên làm gì thay vào đó.",
+  "emailCodeHintNewAddress": "Bước này xác nhận địa chỉ mới là của bạn trước khi chuyển tài khoản sang địa chỉ đó.",
+  "emailCodeHintConfirm": "Bước này xác nhận địa chỉ email này là của bạn, để bạn luôn có thể quay lại tài khoản.",
   "signUpCodeWrong": "Mã đó không đúng hoặc đã hết hạn. Hãy xem email mới nhất từ Vaultara, hoặc nhấn Gửi lại mã.",
   "signUpCreatedSignIn": "Tài khoản của bạn đã sẵn sàng. Hãy quay lại và đăng nhập bằng email và mật khẩu.",
   "signUpResent": "Chúng tôi đã gửi email mới.",

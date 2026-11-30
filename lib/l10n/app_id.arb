@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "Memeriksa aturan visa…",
   "signUpCheckEmailTitle": "Periksa email Anda",
   "signUpAlreadyHint": "Jika email ini sudah punya akun Vaultara, email tersebut menjelaskan apa yang perlu dilakukan.",
+  "emailCodeHintNewAddress": "Ini memastikan alamat baru adalah milik Anda sebelum akun Anda dipindahkan ke sana.",
+  "emailCodeHintConfirm": "Ini memastikan alamat email ini milik Anda, agar Anda selalu bisa kembali ke akun Anda.",
   "signUpCodeWrong": "Kode itu salah atau sudah kedaluwarsa. Periksa email terbaru dari Vaultara, atau ketuk Kirim ulang kode.",
   "signUpCreatedSignIn": "Akun Anda sudah siap. Kembali dan masuk dengan email dan kata sandi Anda.",
   "signUpResent": "Kami mengirim email baru.",

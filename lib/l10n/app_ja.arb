@@ -3640,6 +3640,8 @@
   "assistantStepVisa": "ビザの規則を確認しています…",
   "signUpCheckEmailTitle": "メールを確認してください",
   "signUpAlreadyHint": "このメールアドレスにすでに Vaultara アカウントがある場合は、どうすればよいかがメールに書かれています。",
+  "emailCodeHintNewAddress": "アカウントを新しいアドレスに移す前に、そのアドレスがあなたのものか確認します。",
+  "emailCodeHintConfirm": "このメールアドレスがあなたのものか確認し、いつでもアカウントに戻れるようにします。",
   "signUpCodeWrong": "コードが正しくないか、有効期限が切れています。Vaultara からの最新のメールを確認するか、「コードを再送」をタップしてください。",
   "signUpCreatedSignIn": "アカウントの準備ができました。戻ってメールアドレスとパスワードでログインしてください。",
   "signUpResent": "新しいメールを送信しました。",

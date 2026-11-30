@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Visumregels controleren…",
   "signUpCheckEmailTitle": "Controleer je e-mail",
   "signUpAlreadyHint": "Als dit e-mailadres al een Vaultara-account heeft, legt de e-mail uit wat je in plaats daarvan kunt doen.",
+  "emailCodeHintNewAddress": "Zo bevestig je dat het nieuwe adres van jou is voordat je account erheen verhuist.",
+  "emailCodeHintConfirm": "Zo bevestig je dat dit e-mailadres van jou is, zodat je altijd weer in je account komt.",
   "signUpCodeWrong": "Die code is onjuist of verlopen. Bekijk de nieuwste e-mail van Vaultara of tik op Code opnieuw verzenden.",
   "signUpCreatedSignIn": "Je account is klaar. Ga terug en log in met je e-mailadres en wachtwoord.",
   "signUpResent": "We hebben een nieuwe e-mail gestuurd.",

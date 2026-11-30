@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "正在检查签证规定…",
   "signUpCheckEmailTitle": "查看你的邮箱",
   "signUpAlreadyHint": "如果这个邮箱已经有 Vaultara 账户，邮件会说明你该怎么做。",
+  "emailCodeHintNewAddress": "确认新地址属于你，然后再把账户转到这个地址。",
+  "emailCodeHintConfirm": "确认这个邮箱地址属于你，这样你随时都能回到自己的账户。",
   "signUpCodeWrong": "该验证码不正确或已过期。请查看 Vaultara 发来的最新邮件，或点按“重新发送验证码”。",
   "signUpCreatedSignIn": "你的账户已准备就绪。请返回并使用邮箱和密码登录。",
   "signUpResent": "我们已发送一封新邮件。",

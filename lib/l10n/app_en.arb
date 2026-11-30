@@ -12884,6 +12884,14 @@
   "@signUpAlreadyHint": {
     "description": "Note under the email address on the sign-up code screen."
   },
+  "emailCodeHintNewAddress": "This confirms the new address is yours before your account moves to it.",
+  "@emailCodeHintNewAddress": {
+    "description": "Code screen when changing the account email: what the code is for"
+  },
+  "emailCodeHintConfirm": "This confirms the email address is yours, so you can always get back into your account.",
+  "@emailCodeHintConfirm": {
+    "description": "Code screen when confirming the account email from the security checkup or on opening: what the code is for"
+  },
   "signUpCodeWrong": "That code is wrong or has expired. Check the newest email from Vaultara, or tap Resend code.",
   "@signUpCodeWrong": {
     "description": "Error for a wrong, expired or missing sign-up code."

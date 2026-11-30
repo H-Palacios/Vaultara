@@ -3666,6 +3666,8 @@
   "assistantStepVisa": "Kyk na visumreëls…",
   "signUpCheckEmailTitle": "Kyk na jou e-pos",
   "signUpAlreadyHint": "As hierdie e-posadres reeds 'n Vaultara-rekening het, verduidelik die e-pos wat om eerder te doen.",
+  "emailCodeHintNewAddress": "Dit bevestig dat die nuwe adres joune is voordat jou rekening daarna oorskuif.",
+  "emailCodeHintConfirm": "Dit bevestig dat hierdie e-posadres joune is, sodat jy altyd weer by jou rekening kan inkom.",
   "signUpCodeWrong": "Daardie kode is verkeerd of het verval. Kyk na die nuutste e-pos van Vaultara, of tik Stuur kode weer.",
   "signUpCreatedSignIn": "Jou rekening is gereed. Gaan terug en meld aan met jou e-pos en wagwoord.",
   "signUpResent": "Ons het 'n nuwe e-pos gestuur.",

@@ -3620,6 +3620,8 @@
   "assistantStepVisa": "Kuhlolwa imithetho ye-visa…",
   "signUpCheckEmailTitle": "Hlola i-imeyili yakho",
   "signUpAlreadyHint": "Uma le imeyili isivele ine-akhawunti ye-Vaultara, i-imeyili izochaza ukuthi yini okufanele uyenze esikhundleni salokho.",
+  "emailCodeHintNewAddress": "Lokhu kuqinisekisa ukuthi ikheli elisha ngelakho ngaphambi kokuthi i-akhawunti yakho ithuthelwe kulo.",
+  "emailCodeHintConfirm": "Lokhu kuqinisekisa ukuthi leli kheli le-imeyili ngelakho, ukuze uhlale ukwazi ukubuyela ku-akhawunti yakho.",
   "signUpCodeWrong": "Leyo khodi ayilungile noma iphelelwe yisikhathi. Hlola i-imeyili entsha evela ku-Vaultara, noma uthephe Phinda uthumele ikhodi.",
   "signUpCreatedSignIn": "I-akhawunti yakho isilungile. Buyela emuva ungene nge-imeyili nephasiwedi yakho.",
   "signUpResent": "Sithumele i-imeyili entsha.",

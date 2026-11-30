@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Menyemak peraturan visa…",
   "signUpCheckEmailTitle": "Semak e-mel anda",
   "signUpAlreadyHint": "Jika e-mel ini sudah mempunyai akaun Vaultara, e-mel itu menerangkan apa yang perlu dilakukan sebaliknya.",
+  "emailCodeHintNewAddress": "Ini mengesahkan alamat baharu itu milik anda sebelum akaun anda dipindahkan kepadanya.",
+  "emailCodeHintConfirm": "Ini mengesahkan alamat e-mel ini milik anda, supaya anda sentiasa boleh kembali ke akaun anda.",
   "signUpCodeWrong": "Kod itu salah atau sudah tamat tempoh. Semak e-mel terbaharu daripada Vaultara, atau ketik Hantar semula kod.",
   "signUpCreatedSignIn": "Akaun anda sudah sedia. Kembali dan log masuk dengan e-mel dan kata laluan anda.",
   "signUpResent": "Kami telah menghantar e-mel baharu.",

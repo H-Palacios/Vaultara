@@ -3635,6 +3635,8 @@
   "assistantStepVisa": "Revisando las normas de visado…",
   "signUpCheckEmailTitle": "Revisa tu correo",
   "signUpAlreadyHint": "Si este correo ya tiene una cuenta de Vaultara, el mensaje explica qué hacer en su lugar.",
+  "emailCodeHintNewAddress": "Así confirmas que la nueva dirección es tuya antes de pasar tu cuenta a ella.",
+  "emailCodeHintConfirm": "Así confirmas que esta dirección es tuya, para que siempre puedas volver a entrar en tu cuenta.",
   "signUpCodeWrong": "Ese código es incorrecto o ha caducado. Revisa el correo más reciente de Vaultara o toca Reenviar código.",
   "signUpCreatedSignIn": "Tu cuenta está lista. Vuelve atrás e inicia sesión con tu correo y contraseña.",
   "signUpResent": "Te enviamos un correo nuevo.",

@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Ń ṣàyẹ̀wò àwọn òfin físà…",
   "signUpCheckEmailTitle": "Ṣàyẹ̀wò ímeèlì rẹ",
   "signUpAlreadyHint": "Bí ímeèlì yìí bá ti ní àkáǹtì Vaultara tẹ́lẹ̀, ímeèlì náà yóò ṣàlàyé ohun tí o lè ṣe dípò bẹ́ẹ̀.",
+  "emailCodeHintNewAddress": "Èyí jẹ́rìí pé àdírẹ́sì tuntun náà jẹ́ tìrẹ kí a tó gbé àkọọ́lẹ̀ rẹ lọ síbẹ̀.",
+  "emailCodeHintConfirm": "Èyí jẹ́rìí pé àdírẹ́sì ímeèlì yìí jẹ́ tìrẹ, kí o lè máa padà sí àkọọ́lẹ̀ rẹ nígbà gbogbo.",
   "signUpCodeWrong": "Kóòdù yẹn kò tọ̀nà tàbí ó ti parí. Ṣàyẹ̀wò ímeèlì tuntun jùlọ láti Vaultara, tàbí tẹ Tun koodu ranse.",
   "signUpCreatedSignIn": "Àkáǹtì rẹ ti ṣetán. Padà sẹ́yìn kí o wọlé pẹ̀lú ímeèlì àti ọ̀rọ̀ aṣínà rẹ.",
   "signUpResent": "A ti fi ímeèlì tuntun ránṣẹ́.",

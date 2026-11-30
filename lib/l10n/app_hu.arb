@@ -3646,6 +3646,8 @@
   "assistantStepVisa": "Vízumszabályok ellenőrzése…",
   "signUpCheckEmailTitle": "Nézd meg az e-mailjeidet",
   "signUpAlreadyHint": "Ha ehhez az e-mail-címhez már tartozik Vaultara-fiók, az e-mail elmagyarázza, mit tegyél helyette.",
+  "emailCodeHintNewAddress": "Ezzel megerősíti, hogy az új cím az Öné, mielőtt a fiókja átkerül rá.",
+  "emailCodeHintConfirm": "Ezzel megerősíti, hogy ez az e-mail-cím az Öné, így mindig vissza tud lépni a fiókjába.",
   "signUpCodeWrong": "Ez a kód hibás vagy lejárt. Nézd meg a Vaultara legújabb e-mailjét, vagy koppints a Kód újraküldése gombra.",
   "signUpCreatedSignIn": "A fiókod kész. Menj vissza, és jelentkezz be az e-mail-címeddel és a jelszavaddal.",
   "signUpResent": "Új e-mailt küldtünk.",

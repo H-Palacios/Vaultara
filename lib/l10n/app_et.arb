@@ -3793,6 +3793,8 @@
   "assistantStepVisa": "Kontrollin viisareegleid…",
   "signUpCheckEmailTitle": "Vaata oma e-posti",
   "signUpAlreadyHint": "Kui sellel e-posti aadressil on juba Vaultara konto, selgitab kiri, mida selle asemel teha.",
+  "emailCodeHintNewAddress": "See kinnitab, et uus aadress on sinu, enne kui konto sellele üle viiakse.",
+  "emailCodeHintConfirm": "See kinnitab, et see e-posti aadress on sinu, et saaksid alati oma kontole tagasi.",
   "signUpCodeWrong": "See kood on vale või aegunud. Vaata Vaultara uusimat kirja või puuduta Saada kood uuesti.",
   "signUpCreatedSignIn": "Sinu konto on valmis. Mine tagasi ja logi sisse oma e-posti ja parooliga.",
   "signUpResent": "Saatsime uue kirja.",

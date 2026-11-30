@@ -3642,6 +3642,8 @@
   "assistantStepVisa": "Bisa-arauak egiaztatzen…",
   "signUpCheckEmailTitle": "Begiratu zure posta",
   "signUpAlreadyHint": "Helbide honek dagoeneko Vaultara konturen bat badu, mezuak azaltzen du zer egin horren ordez.",
+  "emailCodeHintNewAddress": "Honek helbide berria zurea dela baieztatzen du, kontua hara eraman aurretik.",
+  "emailCodeHintConfirm": "Honek helbide elektroniko hau zurea dela baieztatzen du, zure kontura beti itzuli ahal izateko.",
   "signUpCodeWrong": "Kode hori okerra da edo iraungi egin da. Begiratu Vaultararen azken mezua, edo sakatu Bidali kodea berriro.",
   "signUpCreatedSignIn": "Zure kontua prest dago. Itzuli eta hasi saioa zure posta eta pasahitzarekin.",
   "signUpResent": "Mezu berri bat bidali dizugu.",

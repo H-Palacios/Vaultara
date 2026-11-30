@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Sprawdzanie zasad wizowych…",
   "signUpCheckEmailTitle": "Sprawdź pocztę",
   "signUpAlreadyHint": "Jeśli ten adres ma już konto Vaultara, e-mail wyjaśnia, co zrobić zamiast tego.",
+  "emailCodeHintNewAddress": "To potwierdza, że nowy adres należy do Ciebie, zanim przeniesiemy na niego konto.",
+  "emailCodeHintConfirm": "To potwierdza, że ten adres e-mail należy do Ciebie, abyś zawsze mógł wrócić do swojego konta.",
   "signUpCodeWrong": "Ten kod jest błędny lub wygasł. Sprawdź najnowszego e-maila od Vaultary albo dotknij Wyślij kod ponownie.",
   "signUpCreatedSignIn": "Twoje konto jest gotowe. Wróć i zaloguj się adresem e-mail i hasłem.",
   "signUpResent": "Wysłaliśmy nowego e-maila.",

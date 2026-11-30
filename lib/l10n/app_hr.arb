@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "Provjeravam pravila za vize…",
   "signUpCheckEmailTitle": "Provjerite e-poštu",
   "signUpAlreadyHint": "Ako ova e-pošta već ima Vaultara račun, poruka objašnjava što učiniti umjesto toga.",
+  "emailCodeHintNewAddress": "Time potvrđujete da je nova adresa vaša prije nego što se račun prebaci na nju.",
+  "emailCodeHintConfirm": "Time potvrđujete da je ova adresa e-pošte vaša, kako biste se uvijek mogli vratiti u svoj račun.",
   "signUpCodeWrong": "Taj je kod pogrešan ili je istekao. Provjerite najnoviju poruku od Vaultare ili dodirnite Ponovno pošalji kôd.",
   "signUpCreatedSignIn": "Vaš je račun spreman. Vratite se i prijavite e-poštom i lozinkom.",
   "signUpResent": "Poslali smo novu poruku.",

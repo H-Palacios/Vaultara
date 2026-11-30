@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Verificando regras de visto…",
   "signUpCheckEmailTitle": "Verifique seu e-mail",
   "signUpAlreadyHint": "Se este e-mail já tiver uma conta Vaultara, a mensagem explica o que fazer em vez disso.",
+  "emailCodeHintNewAddress": "Assim confirma que o novo endereço é seu antes de mudarmos a sua conta para ele.",
+  "emailCodeHintConfirm": "Assim confirma que este endereço é seu, para poder voltar sempre à sua conta.",
   "signUpCodeWrong": "Esse código está errado ou expirou. Veja o e-mail mais recente do Vaultara ou toque em Reenviar código.",
   "signUpCreatedSignIn": "Sua conta está pronta. Volte e entre com seu e-mail e senha.",
   "signUpResent": "Enviamos um novo e-mail.",

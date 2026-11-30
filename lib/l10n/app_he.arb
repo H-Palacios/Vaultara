@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "בודקים את כללי הוויזה…",
   "signUpCheckEmailTitle": "בדקו את האימייל",
   "signUpAlreadyHint": "אם לכתובת הזו כבר יש חשבון Vaultara, האימייל מסביר מה לעשות במקום זאת.",
+  "emailCodeHintNewAddress": "כך מאשרים שהכתובת החדשה שלך לפני שהחשבון עובר אליה.",
+  "emailCodeHintConfirm": "כך מאשרים שכתובת האימייל הזו שלך, כדי שתמיד תוכל לחזור לחשבון.",
   "signUpCodeWrong": "הקוד שגוי או שפג תוקפו. בדקו את האימייל האחרון מ-Vaultara, או הקישו על שלח קוד שוב.",
   "signUpCreatedSignIn": "החשבון מוכן. חזרו והתחברו עם האימייל והסיסמה.",
   "signUpResent": "שלחנו אימייל חדש.",

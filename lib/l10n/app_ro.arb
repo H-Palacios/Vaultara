@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Se verifică regulile de viză…",
   "signUpCheckEmailTitle": "Verifică-ți e-mailul",
   "signUpAlreadyHint": "Dacă acest e-mail are deja un cont Vaultara, mesajul explică ce să faci în schimb.",
+  "emailCodeHintNewAddress": "Astfel confirmi că noua adresă îți aparține înainte să-ți mutăm contul pe ea.",
+  "emailCodeHintConfirm": "Astfel confirmi că această adresă îți aparține, ca să poți reveni oricând în cont.",
   "signUpCodeWrong": "Codul este greșit sau a expirat. Verifică cel mai nou e-mail de la Vaultara sau atinge Retrimite codul.",
   "signUpCreatedSignIn": "Contul tău este gata. Întoarce-te și conectează-te cu e-mailul și parola.",
   "signUpResent": "Am trimis un e-mail nou.",

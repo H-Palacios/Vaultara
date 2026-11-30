@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Waxaa la hubinayaa xeerarka fiisaha…",
   "signUpCheckEmailTitle": "Hubi iimaylkaaga",
   "signUpAlreadyHint": "Haddii iimaylkan uu horey u leeyahay akoon Vaultara, iimaylku wuxuu sharxayaa waxa aad samayn lahayd beddelkeeda.",
+  "emailCodeHintNewAddress": "Tani waxay xaqiijinaysaa in cinwaanka cusub uu adiga leedahay ka hor inta aan akoonkaaga loo wareejin.",
+  "emailCodeHintConfirm": "Tani waxay xaqiijinaysaa in cinwaankan iimaylka uu adiga leedahay, si aad had iyo jeer ugu soo laabato akoonkaaga.",
   "signUpCodeWrong": "Koodkaasi waa khalad ama wuu dhacay. Hubi iimaylka ugu cusub ee Vaultara, ama taabo Dir koodka mar kale.",
   "signUpCreatedSignIn": "Akoonkaagu waa diyaar. Dib u laabo oo ku gal iimaylkaaga iyo eraygaaga sirta ah.",
   "signUpResent": "Waxaan dirnay iimayl cusub.",

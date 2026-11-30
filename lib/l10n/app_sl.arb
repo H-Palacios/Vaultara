@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Preverjam pravila za vizume…",
   "signUpCheckEmailTitle": "Preverite e-pošto",
   "signUpAlreadyHint": "Če ima ta e-poštni naslov že račun Vaultara, sporočilo pojasni, kaj storiti namesto tega.",
+  "emailCodeHintNewAddress": "S tem potrdite, da je nov naslov vaš, preden račun preselimo nanj.",
+  "emailCodeHintConfirm": "S tem potrdite, da je ta e-poštni naslov vaš, da se lahko vedno vrnete v svoj račun.",
   "signUpCodeWrong": "Ta koda je napačna ali je potekla. Preverite najnovejše sporočilo od Vaultare ali tapnite Ponovno pošlji kodo.",
   "signUpCreatedSignIn": "Vaš račun je pripravljen. Vrnite se in se prijavite z e-pošto in geslom.",
   "signUpResent": "Poslali smo novo sporočilo.",

@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Rêgezên vîzeyê têne kontrolkirin…",
   "signUpCheckEmailTitle": "E-nameya xwe kontrol bike",
   "signUpAlreadyHint": "Heke ev e-name berê hesabekî Vaultara hebe, e-name dibêje ku li şûna wê çi bikî.",
+  "emailCodeHintNewAddress": "Ev piştrast dike ku navnîşana nû ya te ye berî ku hesabê te bê veguhestin ser wê.",
+  "emailCodeHintConfirm": "Ev piştrast dike ku ev navnîşana e-nameyê ya te ye, da ku tu her dem vegerî hesabê xwe.",
   "signUpCodeWrong": "Ew kod çewt e an dema wê derbas bûye. E-nameya herî nû ya Vaultara kontrol bike, an li Kodê dîsa bişîne bitikîne.",
   "signUpCreatedSignIn": "Hesabê te amade ye. Vegere û bi e-name û şîfreya xwe têkeve.",
   "signUpResent": "Me e-nameyek nû şand.",

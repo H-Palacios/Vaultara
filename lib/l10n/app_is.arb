@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "Athuga reglur um vegabréfsáritanir…",
   "signUpCheckEmailTitle": "Athugaðu tölvupóstinn",
   "signUpAlreadyHint": "Ef þetta netfang er nú þegar með Vaultara-aðgang útskýrir tölvupósturinn hvað þú átt að gera í staðinn.",
+  "emailCodeHintNewAddress": "Þetta staðfestir að nýja netfangið sé þitt áður en reikningurinn er færður yfir á það.",
+  "emailCodeHintConfirm": "Þetta staðfestir að þetta netfang sé þitt, svo þú komist alltaf aftur inn á reikninginn.",
   "signUpCodeWrong": "Þessi kóði er rangur eða útrunninn. Skoðaðu nýjasta tölvupóstinn frá Vaultara eða ýttu á Senda kóða aftur.",
   "signUpCreatedSignIn": "Aðgangurinn þinn er tilbúinn. Farðu til baka og skráðu þig inn með netfangi og lykilorði.",
   "signUpResent": "Við sendum nýjan tölvupóst.",

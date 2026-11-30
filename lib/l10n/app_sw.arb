@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Inakagua sheria za viza…",
   "signUpCheckEmailTitle": "Angalia barua pepe yako",
   "signUpAlreadyHint": "Ikiwa barua pepe hii tayari ina akaunti ya Vaultara, barua pepe itaeleza la kufanya badala yake.",
+  "emailCodeHintNewAddress": "Hii inathibitisha kuwa anwani mpya ni yako kabla akaunti yako haijahamishiwa huko.",
+  "emailCodeHintConfirm": "Hii inathibitisha kuwa anwani hii ya barua pepe ni yako, ili uweze kurudi kwenye akaunti yako wakati wowote.",
   "signUpCodeWrong": "Msimbo huo si sahihi au umeisha muda. Angalia barua pepe mpya zaidi kutoka Vaultara, au gusa Tuma tena nambari ya siri.",
   "signUpCreatedSignIn": "Akaunti yako iko tayari. Rudi nyuma uingie kwa barua pepe na nenosiri lako.",
   "signUpResent": "Tumetuma barua pepe mpya.",

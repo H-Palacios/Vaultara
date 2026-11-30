@@ -3646,6 +3646,8 @@
   "assistantStepVisa": "Tarkistetaan viisumisääntöjä…",
   "signUpCheckEmailTitle": "Tarkista sähköpostisi",
   "signUpAlreadyHint": "Jos tällä sähköpostiosoitteella on jo Vaultara-tili, viestissä kerrotaan, mitä tehdä sen sijaan.",
+  "emailCodeHintNewAddress": "Näin vahvistat, että uusi osoite on sinun, ennen kuin tilisi siirretään siihen.",
+  "emailCodeHintConfirm": "Näin vahvistat, että tämä sähköpostiosoite on sinun, jotta pääset aina takaisin tilillesi.",
   "signUpCodeWrong": "Koodi on väärä tai vanhentunut. Katso uusin viesti Vaultaralta tai napauta Lähetä koodi uudelleen.",
   "signUpCreatedSignIn": "Tilisi on valmis. Palaa takaisin ja kirjaudu sähköpostillasi ja salasanallasi.",
   "signUpResent": "Lähetimme uuden viestin.",

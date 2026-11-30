@@ -3602,6 +3602,8 @@
   "assistantStepVisa": "Proveravam pravila za vize…",
   "signUpCheckEmailTitle": "Proverite imejl",
   "signUpAlreadyHint": "Ako ovaj imejl već ima Vaultara nalog, poruka objašnjava šta da uradite umesto toga.",
+  "emailCodeHintNewAddress": "Ovim potvrđujete da je nova adresa vaša pre nego što se nalog prebaci na nju.",
+  "emailCodeHintConfirm": "Ovim potvrđujete da je ova imejl adresa vaša, kako biste se uvek mogli vratiti na nalog.",
   "signUpCodeWrong": "Taj kod je pogrešan ili je istekao. Proverite najnoviju poruku od Vaultare ili dodirnite Ponovo pošalji kod.",
   "signUpCreatedSignIn": "Vaš nalog je spreman. Vratite se i prijavite se imejlom i lozinkom.",
   "signUpResent": "Poslali smo novu poruku.",

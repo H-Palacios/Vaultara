@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "Controllo delle regole sui visti…",
   "signUpCheckEmailTitle": "Controlla la tua email",
   "signUpAlreadyHint": "Se questa email ha già un account Vaultara, il messaggio spiega cosa fare invece.",
+  "emailCodeHintNewAddress": "Così confermi che il nuovo indirizzo è tuo prima di spostarvi il tuo account.",
+  "emailCodeHintConfirm": "Così confermi che questo indirizzo è tuo, per poter sempre rientrare nel tuo account.",
   "signUpCodeWrong": "Questo codice è errato o scaduto. Controlla l'email più recente di Vaultara oppure tocca Reinvia codice.",
   "signUpCreatedSignIn": "Il tuo account è pronto. Torna indietro e accedi con email e password.",
   "signUpResent": "Ti abbiamo inviato una nuova email.",

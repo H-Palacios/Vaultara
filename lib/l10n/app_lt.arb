@@ -3646,6 +3646,8 @@
   "assistantStepVisa": "Tikrinamos vizų taisyklės…",
   "signUpCheckEmailTitle": "Patikrinkite el. paštą",
   "signUpAlreadyHint": "Jei šis el. paštas jau turi Vaultara paskyrą, laiške paaiškinta, ką daryti vietoj to.",
+  "emailCodeHintNewAddress": "Taip patvirtinate, kad naujas adresas jūsų, prieš perkeliant į jį paskyrą.",
+  "emailCodeHintConfirm": "Taip patvirtinate, kad šis el. pašto adresas jūsų, kad visada galėtumėte grįžti į paskyrą.",
   "signUpCodeWrong": "Šis kodas neteisingas arba nebegalioja. Patikrinkite naujausią Vaultara laišką arba palieskite Siųsti kodą iš naujo.",
   "signUpCreatedSignIn": "Jūsų paskyra paruošta. Grįžkite ir prisijunkite el. paštu ir slaptažodžiu.",
   "signUpResent": "Išsiuntėme naują laišką.",

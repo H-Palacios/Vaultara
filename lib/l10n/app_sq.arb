@@ -3642,6 +3642,8 @@
   "assistantStepVisa": "Po kontrollohen rregullat e vizave…",
   "signUpCheckEmailTitle": "Kontrolloni email-in",
   "signUpAlreadyHint": "Nëse ky email ka tashmë llogari Vaultara, mesazhi shpjegon çfarë të bëni në vend të kësaj.",
+  "emailCodeHintNewAddress": "Kjo konfirmon se adresa e re është jotja para se llogaria të kalojë në të.",
+  "emailCodeHintConfirm": "Kjo konfirmon se kjo adresë emaili është jotja, që të mund të kthehesh gjithmonë në llogari.",
   "signUpCodeWrong": "Ky kod është i gabuar ose ka skaduar. Shikoni email-in më të ri nga Vaultara ose prekni Ridërgo kodin.",
   "signUpCreatedSignIn": "Llogaria juaj është gati. Kthehuni dhe hyni me email-in dhe fjalëkalimin.",
   "signUpResent": "Dërguam një email të ri.",

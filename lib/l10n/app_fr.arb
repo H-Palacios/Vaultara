@@ -3640,6 +3640,8 @@
   "assistantStepVisa": "Vérification des règles de visa…",
   "signUpCheckEmailTitle": "Vérifiez vos e-mails",
   "signUpAlreadyHint": "Si cette adresse a déjà un compte Vaultara, l'e-mail explique quoi faire à la place.",
+  "emailCodeHintNewAddress": "Cela confirme que la nouvelle adresse vous appartient avant d'y transférer votre compte.",
+  "emailCodeHintConfirm": "Cela confirme que cette adresse vous appartient, pour que vous puissiez toujours revenir dans votre compte.",
   "signUpCodeWrong": "Ce code est incorrect ou a expiré. Consultez le dernier e-mail de Vaultara ou touchez Renvoyer le code.",
   "signUpCreatedSignIn": "Votre compte est prêt. Revenez en arrière et connectez-vous avec votre e-mail et votre mot de passe.",
   "signUpResent": "Nous avons envoyé un nouvel e-mail.",

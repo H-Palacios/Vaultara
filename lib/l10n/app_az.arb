@@ -3378,6 +3378,8 @@
   "assistantStepVisa": "Viza qaydaları yoxlanılır…",
   "signUpCheckEmailTitle": "E-poçtunuzu yoxlayın",
   "signUpAlreadyHint": "Bu e-poçtun artıq Vaultara hesabı varsa, məktub bunun əvəzinə nə etməli olduğunuzu izah edir.",
+  "emailCodeHintNewAddress": "Bu, hesabınız yeni ünvana keçməzdən əvvəl ünvanın sizin olduğunu təsdiqləyir.",
+  "emailCodeHintConfirm": "Bu, e-poçt ünvanının sizin olduğunu təsdiqləyir ki, hesabınıza həmişə qayıda biləsiniz.",
   "signUpCodeWrong": "Bu kod səhvdir və ya müddəti bitib. Vaultara-dan gələn ən yeni məktuba baxın və ya Kodu yenidən göndər düyməsinə toxunun.",
   "signUpCreatedSignIn": "Hesabınız hazırdır. Geri qayıdın və e-poçt və parolunuzla daxil olun.",
   "signUpResent": "Yeni məktub göndərdik.",

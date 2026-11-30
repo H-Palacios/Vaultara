@@ -3659,6 +3659,8 @@
   "assistantStepVisa": "Kontroluji vízová pravidla…",
   "signUpCheckEmailTitle": "Zkontrolujte e-mail",
   "signUpAlreadyHint": "Pokud už má tento e-mail účet Vaultara, e-mail vysvětlí, co udělat místo toho.",
+  "emailCodeHintNewAddress": "Tím potvrdíte, že nová adresa patří vám, než na ni účet přesuneme.",
+  "emailCodeHintConfirm": "Tím potvrdíte, že tato e-mailová adresa patří vám, abyste se do účtu mohli vždy vrátit.",
   "signUpCodeWrong": "Tento kód je špatný nebo vypršel. Podívejte se na nejnovější e-mail od Vaultary nebo klepněte na Znovu odeslat kód.",
   "signUpCreatedSignIn": "Váš účet je připravený. Vraťte se a přihlaste se e-mailem a heslem.",
   "signUpResent": "Poslali jsme nový e-mail.",

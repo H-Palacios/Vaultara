@@ -3628,6 +3628,8 @@
   "assistantStepVisa": "Kontrolujem vízové pravidlá…",
   "signUpCheckEmailTitle": "Skontrolujte e-mail",
   "signUpAlreadyHint": "Ak už má tento e-mail účet Vaultara, e-mail vysvetlí, čo urobiť namiesto toho.",
+  "emailCodeHintNewAddress": "Tým potvrdíte, že nová adresa patrí vám, skôr než na ňu presunieme účet.",
+  "emailCodeHintConfirm": "Tým potvrdíte, že táto e-mailová adresa patrí vám, aby ste sa do účtu mohli vždy vrátiť.",
   "signUpCodeWrong": "Tento kód je nesprávny alebo vypršal. Pozrite si najnovší e-mail od Vaultary alebo ťuknite na Znovu odoslať kód.",
   "signUpCreatedSignIn": "Váš účet je pripravený. Vráťte sa a prihláste sa e-mailom a heslom.",
   "signUpResent": "Poslali sme nový e-mail.",

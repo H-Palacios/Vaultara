@@ -3633,6 +3633,8 @@
   "assistantStepVisa": "Na-elele iwu visa…",
   "signUpCheckEmailTitle": "Lelee email gị",
   "signUpAlreadyHint": "Ọ bụrụ na email a nwere akaụntụ Vaultara, email ahụ ga-akọwa ihe ị ga-eme kama nke ahụ.",
+  "emailCodeHintNewAddress": "Nke a na-akwado na adreesị ọhụrụ ahụ bụ nke gị tupu ebugharịa akaụntụ gị gaa n'ya.",
+  "emailCodeHintConfirm": "Nke a na-akwado na adreesị email a bụ nke gị, ka ị nwee ike ịlaghachi n'akaụntụ gị mgbe niile.",
   "signUpCodeWrong": "Koodu ahụ ezighi ezi ma ọ bụ agwụla. Lelee email kachasị ọhụrụ sitere na Vaultara, ma ọ bụ pịa Zipụgharịa nọmba.",
   "signUpCreatedSignIn": "Akaụntụ gị adịla njikere. Laghachi ma banye site na email na paswọọdụ gị.",
   "signUpResent": "Anyị zipụrụ email ọhụrụ.",

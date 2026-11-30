@@ -3659,6 +3659,8 @@
   "assistantStepVisa": "Provjeravam pravila za vize…",
   "signUpCheckEmailTitle": "Provjerite e-poštu",
   "signUpAlreadyHint": "Ako ova e-pošta već ima Vaultara račun, poruka objašnjava šta da uradite umjesto toga.",
+  "emailCodeHintNewAddress": "Ovo potvrđuje da je nova adresa vaša prije nego što se vaš račun prebaci na nju.",
+  "emailCodeHintConfirm": "Ovo potvrđuje da je ova e-mail adresa vaša, kako biste se uvijek mogli vratiti na svoj račun.",
   "signUpCodeWrong": "Taj kod je pogrešan ili je istekao. Provjerite najnoviju poruku od Vaultare ili dodirnite Ponovo pošalji kod.",
   "signUpCreatedSignIn": "Vaš račun je spreman. Vratite se i prijavite se e-poštom i lozinkom.",
   "signUpResent": "Poslali smo novu poruku.",

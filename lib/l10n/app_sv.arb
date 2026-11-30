@@ -3621,6 +3621,8 @@
   "assistantStepVisa": "Kontrollerar visumregler…",
   "signUpCheckEmailTitle": "Kolla din e-post",
   "signUpAlreadyHint": "Om den här e-postadressen redan har ett Vaultara-konto förklarar mejlet vad du ska göra i stället.",
+  "emailCodeHintNewAddress": "Det bekräftar att den nya adressen är din innan kontot flyttas till den.",
+  "emailCodeHintConfirm": "Det bekräftar att den här e-postadressen är din, så att du alltid kommer tillbaka till ditt konto.",
   "signUpCodeWrong": "Koden är fel eller har gått ut. Kolla det senaste mejlet från Vaultara eller tryck på Skicka kod igen.",
   "signUpCreatedSignIn": "Ditt konto är klart. Gå tillbaka och logga in med din e-post och ditt lösenord.",
   "signUpResent": "Vi har skickat ett nytt mejl.",

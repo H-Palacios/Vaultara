@@ -3646,6 +3646,8 @@
   "assistantStepVisa": "Pārbauda vīzu noteikumus…",
   "signUpCheckEmailTitle": "Pārbaudiet e-pastu",
   "signUpAlreadyHint": "Ja šai e-pasta adresei jau ir Vaultara konts, vēstulē ir paskaidrots, ko darīt tā vietā.",
+  "emailCodeHintNewAddress": "Tā jūs apstiprināt, ka jaunā adrese ir jūsu, pirms konts tiek pārcelts uz to.",
+  "emailCodeHintConfirm": "Tā jūs apstiprināt, ka šī e-pasta adrese ir jūsu, lai vienmēr varētu atgriezties savā kontā.",
   "signUpCodeWrong": "Šis kods ir nepareizs vai beidzies. Pārbaudiet jaunāko Vaultara vēstuli vai pieskarieties Nosūtīt kodu vēlreiz.",
   "signUpCreatedSignIn": "Jūsu konts ir gatavs. Atgriezieties un pierakstieties ar savu e-pastu un paroli.",
   "signUpResent": "Mēs nosūtījām jaunu vēstuli.",
