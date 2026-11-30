@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:flutter/services.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
@@ -36,6 +37,9 @@ Future<Pet?> addPetChipNumber(BuildContext context, Pet pet) async {
   final edited = await showPetEditorSheet(context, pet: pet, openDetails: true);
   if (edited == null) return null;
   await PetRepository.save(edited);
+  if (context.mounted) {
+    ActionFeedbackSnackbar.showUpdated(context, edited.name);
+  }
   return edited;
 }
 

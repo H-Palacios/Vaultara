@@ -92,7 +92,9 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
     );
     if (ok != true || !mounted) return;
     await TripRepository.remove(trip);
-    if (mounted) Navigator.of(context).pop();
+    if (!mounted) return;
+    ActionFeedbackSnackbar.showPermanentlyDeleted(context, trip.name);
+    Navigator.of(context).pop();
   }
 
   void _addItem(SavedTrip trip) {

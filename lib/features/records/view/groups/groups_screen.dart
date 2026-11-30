@@ -214,6 +214,7 @@ class _GroupsScreenState extends State<GroupsScreen> {
             to: name,
           );
           await _load(forceReload: false);
+          if (mounted) ActionFeedbackSnackbar.showUpdated(context, name);
         },
       ),
     );
@@ -327,7 +328,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
                             SliverToBoxAdapter(
                               child: Center(
                                 child: ConstrainedBox(
-                                  constraints: BoxConstraints(maxWidth: maxWidth),
+                                  constraints: BoxConstraints(
+                                    maxWidth: maxWidth,
+                                  ),
                                   child: Column(
                                     crossAxisAlignment:
                                         CrossAxisAlignment.stretch,
@@ -357,7 +360,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
                                 hasScrollBody: false,
                                 child: SearchEmptyState(
                                   reason: result.emptyReason,
-                                  noMatchesText: loc.groupsNoMatch(result.query),
+                                  noMatchesText: loc.groupsNoMatch(
+                                    result.query,
+                                  ),
                                   emptyText: loc.noGroupFound,
                                 ),
                               )
@@ -396,9 +401,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
                                                   style: TextStyle(
                                                     fontSize: 13,
                                                     fontWeight: FontWeight.w700,
-                                                    color: Theme.of(
-                                                      context,
-                                                    ).colorScheme.onSurfaceVariant,
+                                                    color: Theme.of(context)
+                                                        .colorScheme
+                                                        .onSurfaceVariant,
                                                   ),
                                                 ),
                                               ),
@@ -419,7 +424,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
                                   ),
                                 ),
                               ),
-                            const SliverToBoxAdapter(child: SizedBox(height: 24)),
+                            const SliverToBoxAdapter(
+                              child: SizedBox(height: 24),
+                            ),
                           ],
                         ),
                       ),

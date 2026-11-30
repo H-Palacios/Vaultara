@@ -143,7 +143,9 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
             : null,
         onSubmit: (name) async {
           await CategoryRepository.renameCategory(category.key, name);
-          if (mounted) setState(() {});
+          if (!mounted) return;
+          setState(() {});
+          ActionFeedbackSnackbar.showUpdated(context, name);
         },
       ),
     );
@@ -245,7 +247,15 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
 
   Future<void> _togglePin(CategoryItem category) async {
     await CategoryRepository.togglePin(category.key);
-    if (mounted) setState(() {});
+    if (!mounted) return;
+    setState(() {});
+    final loc = AppLocalizations.of(context)!;
+    final pinned = CategoryRepository.isPinned(category.key);
+    ActionFeedbackSnackbar.showInfo(
+      context,
+      pinned ? loc.pinnedToHome : loc.unpinnedFromHome,
+      icon: pinned ? Icons.push_pin_rounded : Icons.push_pin_outlined,
+    );
   }
 
   @override

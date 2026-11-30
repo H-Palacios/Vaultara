@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/two_columns.dart';
@@ -76,7 +77,11 @@ class _PetDetailBody extends StatelessWidget {
 
   Future<void> _edit(BuildContext context) async {
     final edited = await showPetEditorSheet(context, pet: pet);
-    if (edited != null) await PetRepository.save(edited);
+    if (edited == null) return;
+    await PetRepository.save(edited);
+    if (context.mounted) {
+      ActionFeedbackSnackbar.showUpdated(context, edited.name);
+    }
   }
 
   Future<void> _remove(BuildContext context) async {
@@ -98,8 +103,20 @@ class _PetDetailBody extends StatelessWidget {
       ),
     );
     if (ok != true || !context.mounted) return;
+    // The screen closes first, so the message goes to the app's messenger.
+    final messenger = ScaffoldMessenger.maybeOf(context);
+    final scheme = Theme.of(context).colorScheme;
+    final done = loc.snackDeletedSuccessfully(pet.name);
     Navigator.of(context).pop();
     await PetRepository.remove(pet);
+    if (messenger != null && messenger.mounted) {
+      ActionFeedbackSnackbar.showOn(
+        messenger,
+        scheme,
+        done,
+        icon: Icons.delete_forever_rounded,
+      );
+    }
   }
 
   @override

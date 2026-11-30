@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
@@ -75,7 +76,13 @@ class TripChecklistCard extends StatelessWidget {
                 secondary: IconButton(
                   icon: const Icon(Icons.close_rounded, size: 18),
                   tooltip: loc.delete,
-                  onPressed: () => TripRepository.removeItem(trip, item.id),
+                  onPressed: () {
+                    TripRepository.removeItem(trip, item.id);
+                    ActionFeedbackSnackbar.showPermanentlyDeleted(
+                      context,
+                      item.label,
+                    );
+                  },
                 ),
               ),
             if (!full)

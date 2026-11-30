@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
@@ -41,7 +42,10 @@ class PetsScreen extends StatelessWidget {
     final draft = await showPetEditorSheet(context);
     if (draft == null) return;
     final pet = await PetRepository.add(draft);
-    if (pet != null && context.mounted) _open(context, pet);
+    if (!context.mounted) return;
+    if (pet == null) return;
+    ActionFeedbackSnackbar.showAdded(context, pet.name);
+    _open(context, pet);
   }
 
   void _open(BuildContext context, Pet pet) {

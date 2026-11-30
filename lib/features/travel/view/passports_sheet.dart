@@ -17,10 +17,12 @@ String _place(String code) =>
 
 List<TrackedItem> _savedPassports(String? holderId) =>
     RecordRepository.allActive()
-        .where((r) =>
-            !r.isDeleted &&
-            r.holderId == holderId &&
-            r.subcategoryName == TravelCheck.passportsGroup)
+        .where(
+          (r) =>
+              !r.isDeleted &&
+              r.holderId == holderId &&
+              r.subcategoryName == TravelCheck.passportsGroup,
+        )
         .toList()
       ..sort((a, b) => b.expiryDate.compareTo(a.expiryDate));
 
@@ -29,7 +31,7 @@ Future<void> showPassportsSheet(BuildContext context, String? holderId) {
     context: context,
     showDragHandle: true,
     builder: (_) => _PassportsSheet(holderId: holderId),
-    );
+  );
 }
 
 class _PassportsSheet extends StatelessWidget {
@@ -47,6 +49,20 @@ class _PassportsSheet extends StatelessWidget {
         context,
         loc.verifyCodeFailed,
         icon: Icons.error_outline_rounded,
+      );
+    }
+  }
+
+  Future<void> _remove(BuildContext context, String code) async {
+    final name = _place(code);
+    final ok = await NationalityRepository.removePassport(holderId, code);
+    if (!context.mounted) return;
+    if (ok) {
+      ActionFeedbackSnackbar.showPermanentlyDeleted(context, name);
+    } else {
+      ActionFeedbackSnackbar.showError(
+        context,
+        AppLocalizations.of(context)!.recordSaveFailed,
       );
     }
   }
@@ -222,7 +238,7 @@ class _PassportsSheet extends StatelessWidget {
               } else if (value == 'unlink') {
                 NationalityRepository.linkRecord(holderId, code, null);
               } else if (value == 'remove') {
-                NationalityRepository.removePassport(holderId, code);
+                _remove(context, code);
               }
             },
             itemBuilder: (_) => [
@@ -307,10 +323,8 @@ class PassportChoice {
       context: context,
       wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
-      builder: (_) => _ChoiceSheet(
-        destination: destination,
-        describe: describe,
-      ),
+      builder: (_) =>
+          _ChoiceSheet(destination: destination, describe: describe),
     );
   }
 

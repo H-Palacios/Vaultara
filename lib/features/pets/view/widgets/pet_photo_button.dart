@@ -66,6 +66,9 @@ class _PetPhotoButtonState extends State<PetPhotoButton> {
       setState(() => _busy = true);
       try {
         await PetPhotoRepository.remove(widget.pet);
+        if (mounted) {
+          ActionFeedbackSnackbar.showUpdated(context, widget.pet.name);
+        }
       } catch (_) {
         if (mounted) _fail(loc.profilePhotoFailed);
       }
@@ -119,7 +122,11 @@ class _PetPhotoButtonState extends State<PetPhotoButton> {
     }
     if (!mounted) return;
     setState(() => _busy = false);
-    if (!ok) _fail(loc.profilePhotoFailed);
+    if (!ok) {
+      _fail(loc.profilePhotoFailed);
+      return;
+    }
+    ActionFeedbackSnackbar.showUpdated(context, widget.pet.name);
   }
 
   @override

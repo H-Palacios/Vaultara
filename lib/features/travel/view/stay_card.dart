@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
@@ -80,6 +81,8 @@ class _StayZoneTile extends StatelessWidget {
     if (picked == null || !context.mounted) return;
     final latest = TripRepository.byId(trip.id) ?? trip;
     await TripRepository.setArrival(latest, zone.key, picked);
+    if (!context.mounted) return;
+    ActionFeedbackSnackbar.showUpdated(context, latest.name);
   }
 
   @override

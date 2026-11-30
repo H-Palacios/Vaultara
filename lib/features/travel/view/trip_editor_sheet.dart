@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/core/data/models/person.dart';
@@ -617,6 +618,11 @@ class _TripEditorSheetState extends State<_TripEditorSheet> {
     }
 
     if (!mounted) return;
+    if (base == null) {
+      ActionFeedbackSnackbar.showAdded(context, saved.name);
+    } else {
+      ActionFeedbackSnackbar.showUpdated(context, saved.name);
+    }
     Navigator.of(context).pop(saved);
   }
 
