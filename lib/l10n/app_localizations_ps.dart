@@ -10607,6 +10607,28 @@ class AppLocalizationsPs extends AppLocalizations {
   String get renewsLabel => 'پخپله نوي کېږي';
 
   @override
+  String get renewsEveryMonth => 'هره میاشت پخپله نوي کېږي';
+
+  @override
+  String get renewsEveryYear => 'هر کال پخپله نوي کېږي';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'هر $months میاشتې پخپله نوي کېږي',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'تکرارېږي';
+
+  @override
+  String get repeatsHelper => 'کله چې یې نوی کړئ، Vaultara راتلونکې نېټه وړاندیز کوي. هېڅکله پخپله نه خوځېږي.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name زیات کړئ';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'یو بند شوی ریکارډ پخپله نوی شو';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara دا له $from نه $to ته یوړ. وګورئ چې رښتیا نوی شوی.';
+  }
+
+  @override
+  String get rolledCheckYes => 'نوی شو';
+
+  @override
+  String get rolledCheckNo => 'نوی نه شو';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date بېرته راغی. نور پخپله نه نوي کېږي.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'د یوې ورځې یادونې ستاسو د یادونې په وخت کې د یوه خبرتیا په توګه راځي. هغه ریکارډونه چې سبا، نن پای ته رسېږي یا رسېدلي، لا هم جلا راځي.';

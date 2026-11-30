@@ -10607,6 +10607,28 @@ class AppLocalizationsUz extends AppLocalizations {
   String get renewsLabel => 'O\'zi yangilanadi';
 
   @override
+  String get renewsEveryMonth => 'Har oy o\'zi yangilanadi';
+
+  @override
+  String get renewsEveryYear => 'Har yili o\'zi yangilanadi';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Har $months oyda o\'zi yangilanadi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Takrorlanadi';
+
+  @override
+  String get repeatsHelper => 'Uni yangilaganingizda Vaultara keyingi sanani taklif qiladi. U hech qachon o\'zi surilmaydi.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name qo\'shish';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Qulflangan yozuv o\'zi yangilandi';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara uni $from sanasidan $to sanasiga surdi. Haqiqatan yangilanganini tekshiring.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Yangilandi';
+
+  @override
+  String get rolledCheckNo => 'Yangilanmadi';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date qaytarildi. Endi o\'zi yangilanmaydi.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Bir kundagi eslatmalar eslatma vaqtingizda bitta bildirishnoma bo\'lib keladi. Ertaga, bugun muddati tugaydigan yoki tugagan yozuvlar alohida keladi.';

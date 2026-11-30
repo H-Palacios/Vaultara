@@ -10606,6 +10606,28 @@ class AppLocalizationsBn extends AppLocalizations {
   String get renewsLabel => 'নিজে থেকে নবায়ন হয়';
 
   @override
+  String get renewsEveryMonth => 'প্রতি মাসে নিজে থেকে নবায়ন হয়';
+
+  @override
+  String get renewsEveryYear => 'প্রতি বছর নিজে থেকে নবায়ন হয়';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'প্রতি $months মাসে নিজে থেকে নবায়ন হয়',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'পুনরাবৃত্তি';
+
+  @override
+  String get repeatsHelper => 'আপনি নবায়ন করলে Vaultara পরের তারিখ প্রস্তাব করে। তারিখ কখনও নিজে থেকে সরে না।';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name যোগ করুন';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'একটি লক করা রেকর্ড নিজে থেকে নবায়ন হয়েছে';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara এটি $from থেকে $to-এ সরিয়েছে। সত্যিই নবায়ন হয়েছে কি না দেখে নিন।';
+  }
+
+  @override
+  String get rolledCheckYes => 'নবায়ন হয়েছে';
+
+  @override
+  String get rolledCheckNo => 'নবায়ন হয়নি';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ফিরে এসেছে। এটি আর নিজে থেকে নবায়ন হবে না।';
+  }
 
   @override
   String get digestGroupedSubtitle => 'একই দিনের রিমাইন্ডারগুলো আপনার রিমাইন্ডার সময়ে একটি নোটিফিকেশন হিসেবে আসে। কাল বা আজ মেয়াদ শেষ হওয়া বা শেষ হয়ে যাওয়া রেকর্ড আলাদা পায়।';

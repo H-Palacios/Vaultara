@@ -10694,6 +10694,28 @@ class AppLocalizationsRo extends AppLocalizations {
   String get renewsLabel => 'Se reînnoiește singur';
 
   @override
+  String get renewsEveryMonth => 'Se reînnoiește singur în fiecare lună';
+
+  @override
+  String get renewsEveryYear => 'Se reînnoiește singur în fiecare an';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Se reînnoiește singur la fiecare $months luni',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Se repetă';
+
+  @override
+  String get repeatsHelper => 'Când îl reînnoiești, Vaultara sugerează data următoare. Nu se mută niciodată singură.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Adaugă $name';
   }
@@ -10721,6 +10743,22 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'O înregistrare blocată s-a reînnoit singură';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara l-a mutat de la $from la $to. Verifică dacă s-a reînnoit cu adevărat.';
+  }
+
+  @override
+  String get rolledCheckYes => 'S-a reînnoit';
+
+  @override
+  String get rolledCheckNo => 'Nu s-a reînnoit';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date a revenit. Nu se mai reînnoiește singur.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Mementourile din aceeași zi vin ca o singură notificare la ora mementourilor. Cele care expiră mâine, azi sau au expirat vin în continuare separat.';

@@ -10607,6 +10607,28 @@ class AppLocalizationsTr extends AppLocalizations {
   String get renewsLabel => 'Kendiliğinden yenilenir';
 
   @override
+  String get renewsEveryMonth => 'Her ay kendiliğinden yenilenir';
+
+  @override
+  String get renewsEveryYear => 'Her yıl kendiliğinden yenilenir';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Her $months ayda bir kendiliğinden yenilenir',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Tekrarlanır';
+
+  @override
+  String get repeatsHelper => 'Yenilediğinizde Vaultara bir sonraki tarihi önerir. Tarih asla kendiliğinden değişmez.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ekle';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Kilitli bir kayıt kendiliğinden yenilendi';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara onu $from tarihinden $to tarihine taşıdı. Gerçekten yenilendiğini kontrol edin.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Yenilendi';
+
+  @override
+  String get rolledCheckNo => 'Yenilenmedi';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date geri geldi. Artık kendiliğinden yenilenmiyor.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Aynı günkü hatırlatıcılar hatırlatma saatinizde tek bildirim olarak gelir. Yarın, bugün süresi dolan veya dolmuş kayıtlar yine ayrı gelir.';

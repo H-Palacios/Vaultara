@@ -10606,6 +10606,28 @@ class AppLocalizationsFa extends AppLocalizations {
   String get renewsLabel => 'خودش تمدید می‌شود';
 
   @override
+  String get renewsEveryMonth => 'هر ماه خودش تمدید می‌شود';
+
+  @override
+  String get renewsEveryYear => 'هر سال خودش تمدید می‌شود';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'هر $months ماه خودش تمدید می‌شود',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'تکرار می‌شود';
+
+  @override
+  String get repeatsHelper => 'وقتی آن را تمدید کنید، Vaultara تاریخ بعدی را پیشنهاد می‌دهد. هرگز خودش جابه‌جا نمی‌شود.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'افزودن $name';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'یک رکورد قفل‌شده خودش تمدید شد';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara آن را از $from به $to منتقل کرد. مطمئن شوید واقعاً تمدید شده است.';
+  }
+
+  @override
+  String get rolledCheckYes => 'تمدید شد';
+
+  @override
+  String get rolledCheckNo => 'تمدید نشد';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date برگشت. دیگر خودش تمدید نمی‌شود.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'یادآوری‌های یک روز به‌صورت یک اعلان در زمان یادآوری شما می‌آیند. مواردی که فردا یا امروز منقضی می‌شوند یا منقضی شده‌اند جداگانه می‌آیند.';

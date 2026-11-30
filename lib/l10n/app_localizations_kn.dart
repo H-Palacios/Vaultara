@@ -10607,6 +10607,28 @@ class AppLocalizationsKn extends AppLocalizations {
   String get renewsLabel => 'ತಾನಾಗಿಯೇ ನವೀಕರಣ';
 
   @override
+  String get renewsEveryMonth => 'ಪ್ರತಿ ತಿಂಗಳು ತಾನಾಗಿಯೇ ನವೀಕರಣ';
+
+  @override
+  String get renewsEveryYear => 'ಪ್ರತಿ ವರ್ಷ ತಾನಾಗಿಯೇ ನವೀಕರಣ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ಪ್ರತಿ $months ತಿಂಗಳಿಗೊಮ್ಮೆ ತಾನಾಗಿಯೇ ನವೀಕರಣ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ಪುನರಾವರ್ತಿಸುತ್ತದೆ';
+
+  @override
+  String get repeatsHelper => 'ನೀವು ನವೀಕರಿಸಿದಾಗ Vaultara ಮುಂದಿನ ದಿನಾಂಕವನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಅದು ಎಂದಿಗೂ ತಾನಾಗಿಯೇ ಸರಿಯುವುದಿಲ್ಲ.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ಸೇರಿಸಿ';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsKn extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ಲಾಕ್ ಮಾಡಿದ ಒಂದು ದಾಖಲೆ ತಾನಾಗಿಯೇ ನವೀಕರಣವಾಯಿತು';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ಅದನ್ನು $from ನಿಂದ $toಕ್ಕೆ ಸರಿಸಿದೆ. ನಿಜವಾಗಿಯೂ ನವೀಕರಣವಾಗಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.';
+  }
+
+  @override
+  String get rolledCheckYes => 'ನವೀಕರಣವಾಗಿದೆ';
+
+  @override
+  String get rolledCheckNo => 'ನವೀಕರಣವಾಗಿಲ್ಲ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ಮರಳಿ ಬಂದಿದೆ. ಇನ್ನು ಅದು ತಾನಾಗಿಯೇ ನವೀಕರಣವಾಗುವುದಿಲ್ಲ.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ಒಂದೇ ದಿನದ ಜ್ಞಾಪನೆಗಳು ನಿಮ್ಮ ಜ್ಞಾಪನೆ ಸಮಯದಲ್ಲಿ ಒಂದು ಅಧಿಸೂಚನೆಯಾಗಿ ಬರುತ್ತವೆ. ನಾಳೆ, ಇಂದು ಮುಗಿಯುವ ಅಥವಾ ಮುಗಿದ ದಾಖಲೆಗಳು ಇನ್ನೂ ಪ್ರತ್ಯೇಕವಾಗಿ ಬರುತ್ತವೆ.';

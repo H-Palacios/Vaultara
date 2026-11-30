@@ -10636,6 +10636,28 @@ class AppLocalizationsEs extends AppLocalizations {
   String get renewsLabel => 'Se renueva solo';
 
   @override
+  String get renewsEveryMonth => 'Se renueva solo cada mes';
+
+  @override
+  String get renewsEveryYear => 'Se renueva solo cada año';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Se renueva solo cada $months meses',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Se repite';
+
+  @override
+  String get repeatsHelper => 'Cuando lo renuevas, Vaultara sugiere la siguiente fecha. Nunca se mueve sola.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Añadir a $name';
   }
@@ -10663,6 +10685,22 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Un registro bloqueado se renovó solo';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara lo movió del $from al $to. Comprueba que se renovó de verdad.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Se renovó';
+
+  @override
+  String get rolledCheckNo => 'No se renovó';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Ha vuelto el $date. Ya no se renueva solo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Los recordatorios del mismo día llegan como una sola notificación a tu hora de recordatorio. Los que vencen mañana, hoy o ya vencieron siguen llegando por separado.';

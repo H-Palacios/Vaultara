@@ -10555,6 +10555,28 @@ class AppLocalizationsYo extends AppLocalizations {
   String get renewsLabel => 'Ó ń sọ ara rẹ̀ di tuntun';
 
   @override
+  String get renewsEveryMonth => 'Ó ń sọ ara rẹ̀ di tuntun lóṣooṣù';
+
+  @override
+  String get renewsEveryYear => 'Ó ń sọ ara rẹ̀ di tuntun lọ́dọọdún';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Ó ń sọ ara rẹ̀ di tuntun ní gbogbo oṣù $months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Ó ń tún ṣẹlẹ̀';
+
+  @override
+  String get repeatsHelper => 'Nígbà tí o bá sọ ọ́ di tuntun, Vaultara yóò dábàá ọjọ́ tó kàn. Kò ní yí padà fúnra rẹ̀ láé.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Fi $name kún';
   }
@@ -10582,6 +10604,22 @@ class AppLocalizationsYo extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Igbasilẹ tí a tì kan ti sọ ara rẹ̀ di tuntun';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ti gbé e láti $from lọ sí $to. Ṣàyẹ̀wò pé ó ti di tuntun lóòótọ́.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Ó ti di tuntun';
+
+  @override
+  String get rolledCheckNo => 'Kò di tuntun';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ti padà. Kò ní sọ ara rẹ̀ di tuntun mọ́.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Àwọn ìrántí ọjọ́ kan náà máa ń wá gẹ́gẹ́ bí ìkìlọ̀ kan ní àkókò ìrántí rẹ. Àwọn àkọsílẹ̀ tí yóò parí ní ọ̀la, lónìí tàbí tí ó ti parí ṣì máa ń gba tiwọn.';

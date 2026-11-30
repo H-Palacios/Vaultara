@@ -10543,6 +10543,28 @@ class AppLocalizationsMs extends AppLocalizations {
   String get renewsLabel => 'Diperbaharui sendiri';
 
   @override
+  String get renewsEveryMonth => 'Diperbaharui sendiri setiap bulan';
+
+  @override
+  String get renewsEveryYear => 'Diperbaharui sendiri setiap tahun';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Diperbaharui sendiri setiap $months bulan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Berulang';
+
+  @override
+  String get repeatsHelper => 'Apabila anda memperbaharuinya, Vaultara mencadangkan tarikh seterusnya. Ia tidak pernah beralih sendiri.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Tambah $name';
   }
@@ -10570,6 +10592,22 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Satu rekod yang dikunci diperbaharui sendiri';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara mengalihkannya dari $from ke $to. Semak bahawa ia benar-benar diperbaharui.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Ia diperbaharui';
+
+  @override
+  String get rolledCheckNo => 'Ia tidak diperbaharui';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date dikembalikan. Ia tidak lagi diperbaharui sendiri.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Peringatan pada hari yang sama datang sebagai satu pemberitahuan pada masa peringatan anda. Rekod yang tamat esok, hari ini atau sudah tamat masih datang sendiri.';

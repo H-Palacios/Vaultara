@@ -4327,6 +4327,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "ต่ออายุเองทุกเดือน",
+  "renewsEveryYear": "ต่ออายุเองทุกปี",
+  "renewsEveryMonths": "{months, plural, other{ต่ออายุเองทุก {months} เดือน}}",
+  "repeatsLabel": "ทำซ้ำ",
+  "repeatsHelper": "เมื่อคุณต่ออายุ Vaultara จะแนะนำวันถัดไป วันที่จะไม่เลื่อนเองเด็ดขาด",
   "scanHolderAdd": "เพิ่ม {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4355,6 +4360,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara เลื่อนจาก {from} เป็น {to} แล้ว โปรดตรวจสอบว่าต่ออายุจริง",
+  "rolledCheckYes": "ต่ออายุแล้ว",
+  "rolledCheckNo": "ไม่ได้ต่ออายุ",
+  "rolledUndone": "กลับไปเป็น {date} แล้ว และจะไม่ต่ออายุเองอีก",
   "digestGroupedSubtitle": "การแจ้งเตือนในวันเดียวกันจะรวมเป็นการแจ้งเตือนเดียวตามเวลาที่ตั้งไว้ รายการที่หมดอายุพรุ่งนี้ วันนี้ หรือหมดอายุแล้ว ยังแจ้งแยกเหมือนเดิม",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

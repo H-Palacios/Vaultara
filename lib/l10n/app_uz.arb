@@ -4060,6 +4060,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Har oy o'zi yangilanadi",
+  "renewsEveryYear": "Har yili o'zi yangilanadi",
+  "renewsEveryMonths": "{months, plural, other{Har {months} oyda o'zi yangilanadi}}",
+  "repeatsLabel": "Takrorlanadi",
+  "repeatsHelper": "Uni yangilaganingizda Vaultara keyingi sanani taklif qiladi. U hech qachon o'zi surilmaydi.",
   "scanHolderAdd": "{name} qo'shish",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4088,6 +4093,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara uni {from} sanasidan {to} sanasiga surdi. Haqiqatan yangilanganini tekshiring.",
+  "rolledCheckYes": "Yangilandi",
+  "rolledCheckNo": "Yangilanmadi",
+  "rolledUndone": "{date} qaytarildi. Endi o'zi yangilanmaydi.",
   "digestGroupedSubtitle": "Bir kundagi eslatmalar eslatma vaqtingizda bitta bildirishnoma bo'lib keladi. Ertaga, bugun muddati tugaydigan yoki tugagan yozuvlar alohida keladi.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

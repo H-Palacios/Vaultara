@@ -10606,6 +10606,28 @@ class AppLocalizationsKk extends AppLocalizations {
   String get renewsLabel => 'Өздігінен жаңартылады';
 
   @override
+  String get renewsEveryMonth => 'Ай сайын өздігінен жаңартылады';
+
+  @override
+  String get renewsEveryYear => 'Жыл сайын өздігінен жаңартылады';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Әр $months ай сайын өздігінен жаңартылады',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Қайталанады';
+
+  @override
+  String get repeatsHelper => 'Оны жаңартқанда Vaultara келесі күнді ұсынады. Ол ешқашан өздігінен жылжымайды.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name қосу';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Құлыпталған жазба өздігінен жаңартылды';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara оны $from күнінен $to күніне жылжытты. Шынымен жаңартылғанын тексеріңіз.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Жаңартылды';
+
+  @override
+  String get rolledCheckNo => 'Жаңартылмады';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date қайтарылды. Енді өздігінен жаңартылмайды.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Бір күндегі еске салғыштар еске салу уақытыңызда бір хабарлама болып келеді. Ертең, бүгін мерзімі бітетін немесе біткен жазбалар бөлек келеді.';

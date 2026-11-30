@@ -10531,6 +10531,28 @@ class AppLocalizationsJa extends AppLocalizations {
   String get renewsLabel => '自動で更新';
 
   @override
+  String get renewsEveryMonth => '毎月自動で更新';
+
+  @override
+  String get renewsEveryYear => '毎年自動で更新';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$monthsか月ごとに自動で更新',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => '繰り返し';
+
+  @override
+  String get repeatsHelper => '更新すると、Vaultara が次の日付を提案します。日付が自動で変わることはありません。';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$nameを追加';
   }
@@ -10558,6 +10580,22 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ロックされた記録が自動で更新されました';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara が $from から $to に更新しました。本当に更新されたか確認してください。';
+  }
+
+  @override
+  String get rolledCheckYes => '更新された';
+
+  @override
+  String get rolledCheckNo => '更新されなかった';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date に戻しました。今後は自動で更新されません。';
+  }
 
   @override
   String get digestGroupedSubtitle => '同じ日のリマインダーは、リマインダー時刻に1つの通知にまとめて届きます。明日や今日が期限のもの、期限切れのものは個別に届きます。';

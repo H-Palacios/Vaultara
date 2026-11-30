@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "ہر ماہ خود بخود تجدید",
+  "renewsEveryYear": "ہر سال خود بخود تجدید",
+  "renewsEveryMonths": "{months, plural, other{ہر {months} ماہ بعد خود بخود تجدید}}",
+  "repeatsLabel": "دہرایا جاتا ہے",
+  "repeatsHelper": "جب آپ اس کی تجدید کرتے ہیں تو Vaultara اگلی تاریخ تجویز کرتا ہے۔ یہ کبھی خود بخود نہیں ہٹتی۔",
   "scanHolderAdd": "{name} شامل کریں",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara نے اسے {from} سے {to} پر منتقل کر دیا۔ تصدیق کریں کہ واقعی تجدید ہوئی۔",
+  "rolledCheckYes": "تجدید ہو گئی",
+  "rolledCheckNo": "تجدید نہیں ہوئی",
+  "rolledUndone": "{date} واپس آ گئی۔ اب یہ خود بخود تجدید نہیں ہوگا۔",
   "digestGroupedSubtitle": "ایک ہی دن کی یاددہانیاں آپ کے وقت پر ایک اطلاع کے طور پر آتی ہیں۔ کل، آج ختم ہونے والے یا ختم ہو چکے ریکارڈ اب بھی الگ آتے ہیں۔",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

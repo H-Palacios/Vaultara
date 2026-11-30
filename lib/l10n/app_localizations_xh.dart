@@ -10607,6 +10607,28 @@ class AppLocalizationsXh extends AppLocalizations {
   String get renewsLabel => 'Iyazihlaziya';
 
   @override
+  String get renewsEveryMonth => 'Iyazihlaziya inyanga nganye';
+
+  @override
+  String get renewsEveryYear => 'Iyazihlaziya unyaka ngamnye';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Iyazihlaziya rhoqo ngeenyanga ezi-$months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Iyaphindaphindwa';
+
+  @override
+  String get repeatsHelper => 'Xa uyihlaziya, iVaultara icebisa umhla olandelayo. Ayize ishukume ngokwayo.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Yongeza $name';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsXh extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Irekhodi etshixiweyo izihlaziyile';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'IVaultara iyihambise ukusuka ku-$from ukuya ku-$to. Qinisekisa ukuba ihlaziywe ngokwenene.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Ihlaziyiwe';
+
+  @override
+  String get rolledCheckNo => 'Ayihlaziywanga';
+
+  @override
+  String rolledUndone(String date) {
+    return 'I-$date ibuyile. Ayisazihlaziyi ngokwayo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Izikhumbuzo zosuku olunye zifika njengesaziso esinye ngexesha lakho lesikhumbuzo. Iirekhodi eziphelelwa ngomso, namhlanje okanye eziphelelweyo zisafumana ezazo.';

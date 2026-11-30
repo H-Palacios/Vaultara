@@ -10687,6 +10687,28 @@ class AppLocalizationsHr extends AppLocalizations {
   String get renewsLabel => 'Obnavlja se samo';
 
   @override
+  String get renewsEveryMonth => 'Obnavlja se samo svaki mjesec';
+
+  @override
+  String get renewsEveryYear => 'Obnavlja se samo svake godine';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Obnavlja se samo svakih $months mjeseci',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Ponavlja se';
+
+  @override
+  String get repeatsHelper => 'Kad ga obnovite, Vaultara predlaže sljedeći datum. Nikad se ne pomiče samo.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Dodaj $name';
   }
@@ -10714,6 +10736,22 @@ class AppLocalizationsHr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Zaključan zapis se sam obnovio';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ga je pomaknula s $from na $to. Provjerite je li stvarno obnovljeno.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Obnovljeno je';
+
+  @override
+  String get rolledCheckNo => 'Nije obnovljeno';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date je vraćen. Više se ne obnavlja samo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Podsjetnici za isti dan stižu kao jedna obavijest u vrijeme podsjetnika. Zapisi koji istječu sutra, danas ili su istekli i dalje dobivaju svoju.';

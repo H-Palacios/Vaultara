@@ -10607,6 +10607,28 @@ class AppLocalizationsNe extends AppLocalizations {
   String get renewsLabel => 'आफैं नवीकरण हुन्छ';
 
   @override
+  String get renewsEveryMonth => 'हरेक महिना आफैं नवीकरण हुन्छ';
+
+  @override
+  String get renewsEveryYear => 'हरेक वर्ष आफैं नवीकरण हुन्छ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'हरेक $months महिनामा आफैं नवीकरण हुन्छ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'दोहोरिन्छ';
+
+  @override
+  String get repeatsHelper => 'तपाईंले नवीकरण गर्दा Vaultara ले अर्को मिति सुझाउँछ। यो कहिल्यै आफैं सर्दैन।';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name थप्नुहोस्';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsNe extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'लक गरिएको एउटा रेकर्ड आफैं नवीकरण भयो';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ले यसलाई $from बाट $to मा सार्यो। साँच्चै नवीकरण भयो कि भएन जाँच्नुहोस्।';
+  }
+
+  @override
+  String get rolledCheckYes => 'नवीकरण भयो';
+
+  @override
+  String get rolledCheckNo => 'नवीकरण भएन';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date फर्कियो। अब यो आफैं नवीकरण हुँदैन।';
+  }
 
   @override
   String get digestGroupedSubtitle => 'एउटै दिनका रिमाइन्डरहरू तपाईंको रिमाइन्डर समयमा एउटा सूचनाको रूपमा आउँछन्। भोलि, आज सकिने वा सकिएका रेकर्डले अझै छुट्टै सूचना पाउँछन्।';

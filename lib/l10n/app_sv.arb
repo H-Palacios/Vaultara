@@ -4303,6 +4303,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Förnyas av sig själv varje månad",
+  "renewsEveryYear": "Förnyas av sig själv varje år",
+  "renewsEveryMonths": "{months, plural, other{Förnyas av sig själv var {months}:e månad}}",
+  "repeatsLabel": "Upprepas",
+  "repeatsHelper": "När du förnyar den föreslår Vaultara nästa datum. Det flyttas aldrig av sig självt.",
   "scanHolderAdd": "Lägg till {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4331,6 +4336,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara flyttade den från {from} till {to}. Kontrollera att den verkligen förnyades.",
+  "rolledCheckYes": "Den förnyades",
+  "rolledCheckNo": "Den förnyades inte",
+  "rolledUndone": "{date} är tillbaka. Den förnyas inte längre av sig själv.",
   "digestGroupedSubtitle": "Påminnelser samma dag kommer som en avisering vid din påminnelsetid. Poster som går ut i morgon, i dag eller redan har gått ut får fortfarande sin egen.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

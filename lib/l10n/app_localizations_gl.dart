@@ -10612,6 +10612,28 @@ class AppLocalizationsGl extends AppLocalizations {
   String get renewsLabel => 'Renóvase só';
 
   @override
+  String get renewsEveryMonth => 'Renóvase só cada mes';
+
+  @override
+  String get renewsEveryYear => 'Renóvase só cada ano';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Renóvase só cada $months meses',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Repítese';
+
+  @override
+  String get repeatsHelper => 'Cando o renovas, Vaultara suxire a seguinte data. Nunca se move soa.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Engadir a $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Un rexistro bloqueado renovouse só';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara moveuno do $from ao $to. Comproba que se renovou de verdade.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Renovouse';
+
+  @override
+  String get rolledCheckNo => 'Non se renovou';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Volveu o $date. Xa non se renova só.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Os recordatorios do mesmo día chegan como unha soa notificación á túa hora de recordatorio. Os que caducan mañá, hoxe ou xa caducaron seguen chegando por separado.';

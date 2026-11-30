@@ -10605,6 +10605,28 @@ class AppLocalizationsAm extends AppLocalizations {
   String get renewsLabel => 'በራሱ ይታደሳል';
 
   @override
+  String get renewsEveryMonth => 'በየወሩ በራሱ ይታደሳል';
+
+  @override
+  String get renewsEveryYear => 'በየዓመቱ በራሱ ይታደሳል';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'በየ$months ወሩ በራሱ ይታደሳል',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ይደገማል';
+
+  @override
+  String get repeatsHelper => 'ሲያድሱት Vaultara ቀጣዩን ቀን ይጠቁማል። በራሱ በፍጹም አይንቀሳቀስም።';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$nameን አክል';
   }
@@ -10632,6 +10654,22 @@ class AppLocalizationsAm extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'የተቆለፈ መዝገብ በራሱ ታድሷል';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ከ$from ወደ $to አንቀሳቅሶታል። በእርግጥ መታደሱን ያረጋግጡ።';
+  }
+
+  @override
+  String get rolledCheckYes => 'ታድሷል';
+
+  @override
+  String get rolledCheckNo => 'አልታደሰም';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ተመልሷል። ከእንግዲህ በራሱ አይታደስም።';
+  }
 
   @override
   String get digestGroupedSubtitle => 'በአንድ ቀን የሚወድቁ ማስታወሻዎች በማስታወሻ ሰዓትዎ እንደ አንድ ማሳወቂያ ይመጣሉ። ነገ ወይም ዛሬ የሚያበቁ ወይም ያበቁ መዝገቦች አሁንም የራሳቸውን ያገኛሉ።';

@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Iskiis ayuu u cusboonaadaa bil kasta",
+  "renewsEveryYear": "Iskiis ayuu u cusboonaadaa sannad kasta",
+  "renewsEveryMonths": "{months, plural, other{Iskiis ayuu u cusboonaadaa {months}-dii biloodba mar}}",
+  "repeatsLabel": "Wuu soo noqnoqdaa",
+  "repeatsHelper": "Markaad cusboonaysiiso, Vaultara waxay soo jeedisaa taariikhda xigta. Weligeed iskeed uma dhaqaaqdo.",
   "scanHolderAdd": "Ku dar {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara waxay ka wareejisay {from} una wareejisay {to}. Hubi inuu runtii cusboonaaday.",
+  "rolledCheckYes": "Wuu cusboonaaday",
+  "rolledCheckNo": "Ma cusboonaan",
+  "rolledUndone": "{date} wuu soo noqday. Mar dambe iskiis uma cusboonaado.",
   "digestGroupedSubtitle": "Xusuusinta isla maalinta waxay u yimaadaan hal ogeysiis waqtiga xusuusintaada. Diiwaannada dhacaya berri, maanta ama dhacay weli waxay helaan kooda.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

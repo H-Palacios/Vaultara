@@ -10606,6 +10606,28 @@ class AppLocalizationsIs extends AppLocalizations {
   String get renewsLabel => 'Endurnýjast sjálft';
 
   @override
+  String get renewsEveryMonth => 'Endurnýjast sjálft í hverjum mánuði';
+
+  @override
+  String get renewsEveryYear => 'Endurnýjast sjálft á hverju ári';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Endurnýjast sjálft á $months mánaða fresti',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Endurtekst';
+
+  @override
+  String get repeatsHelper => 'Þegar þú endurnýjar það stingur Vaultara upp á næstu dagsetningu. Hún færist aldrei sjálf.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Bæta við $name';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsIs extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Læst færsla endurnýjaðist sjálf';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara færði það frá $from til $to. Athugaðu að það hafi örugglega endurnýjast.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Það endurnýjaðist';
+
+  @override
+  String get rolledCheckNo => 'Það endurnýjaðist ekki';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date er komin aftur. Það endurnýjast ekki lengur sjálft.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Áminningar sama dags koma sem ein tilkynning á áminningartíma þínum. Færslur sem renna út á morgun, í dag eða eru útrunnar fá samt sína eigin.';

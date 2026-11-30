@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Blir fornya av seg sjølv kvar månad",
+  "renewsEveryYear": "Blir fornya av seg sjølv kvart år",
+  "renewsEveryMonths": "{months, plural, other{Blir fornya av seg sjølv kvar {months}. månad}}",
+  "repeatsLabel": "Blir gjenteken",
+  "repeatsHelper": "Når du fornyar han, føreslår Vaultara neste dato. Han flyttar seg aldri av seg sjølv.",
   "scanHolderAdd": "Legg til {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara flytta han frå {from} til {to}. Sjekk at han faktisk vart fornya.",
+  "rolledCheckYes": "Han vart fornya",
+  "rolledCheckNo": "Han vart ikkje fornya",
+  "rolledUndone": "{date} er tilbake. Han blir ikkje lenger fornya av seg sjølv.",
   "digestGroupedSubtitle": "Påminningar same dag kjem som eitt varsel på påminningstidspunktet ditt. Oppføringar som går ut i morgon, i dag eller har gått ut, får framleis sitt eige.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

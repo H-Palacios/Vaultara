@@ -10606,6 +10606,28 @@ class AppLocalizationsKy extends AppLocalizations {
   String get renewsLabel => 'Өзү жаңыланат';
 
   @override
+  String get renewsEveryMonth => 'Ай сайын өзү жаңыланат';
+
+  @override
+  String get renewsEveryYear => 'Жыл сайын өзү жаңыланат';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Ар $months айда өзү жаңыланат',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Кайталанат';
+
+  @override
+  String get repeatsHelper => 'Аны жаңыртканда Vaultara кийинки күндү сунуштайт. Ал эч качан өзү жылбайт.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name кошуу';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Кулпуланган жазуу өзү жаңыланды';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara аны $from күнүнөн $to күнүнө жылдырды. Чындап жаңыланганын текшериңиз.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Жаңыланды';
+
+  @override
+  String get rolledCheckNo => 'Жаңыланган жок';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date кайтарылды. Мындан ары өзү жаңыланбайт.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Бир күндөгү эскертүүлөр эскертүү убагыңызда бир билдирүү болуп келет. Эртең, бүгүн мөөнөтү бүтүүчү же бүткөн жазуулар өзүнчө келет.';

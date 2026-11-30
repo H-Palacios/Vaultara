@@ -10607,6 +10607,28 @@ class AppLocalizationsHy extends AppLocalizations {
   String get renewsLabel => 'Թարմացվում է ինքնուրույն';
 
   @override
+  String get renewsEveryMonth => 'Թարմացվում է ինքնուրույն ամեն ամիս';
+
+  @override
+  String get renewsEveryYear => 'Թարմացվում է ինքնուրույն ամեն տարի';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Թարմացվում է ինքնուրույն $months ամիսը մեկ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Կրկնվում է';
+
+  @override
+  String get repeatsHelper => 'Երբ թարմացնեք, Vaultara-ն կառաջարկի հաջորդ ամսաթիվը։ Այն երբեք ինքնուրույն չի տեղաշարժվում։';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Ավելացնել $name';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsHy extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Կողպված գրառումը թարմացվեց ինքնուրույն';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara-ն այն $from-ից տեղափոխեց $to։ Ստուգեք, որ իսկապես թարմացվել է։';
+  }
+
+  @override
+  String get rolledCheckYes => 'Թարմացվել է';
+
+  @override
+  String get rolledCheckNo => 'Չի թարմացվել';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date-ը վերադարձվեց։ Այն այլևս ինքնուրույն չի թարմացվում։';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Նույն օրվա հիշեցումները գալիս են որպես մեկ ծանուցում ձեր հիշեցման ժամին։ Վաղը, այսօր ավարտվող կամ ավարտված գրառումները դեռ առանձին են գալիս։';

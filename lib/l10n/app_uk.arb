@@ -4327,6 +4327,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Поновлюється саме щомісяця",
+  "renewsEveryYear": "Поновлюється саме щороку",
+  "renewsEveryMonths": "{months, plural, other{Поновлюється саме раз на {months} міс.}}",
+  "repeatsLabel": "Повторюється",
+  "repeatsHelper": "Коли ви поновлюєте запис, Vaultara пропонує наступну дату. Сама вона ніколи не зсувається.",
   "scanHolderAdd": "Додати {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4355,6 +4360,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara переніс дату з {from} на {to}. Перевірте, що поновлення справді відбулося.",
+  "rolledCheckYes": "Поновлено",
+  "rolledCheckNo": "Не поновлено",
+  "rolledUndone": "Дату {date} повернуто. Більше не поновлюється саме.",
   "digestGroupedSubtitle": "Нагадування на один день приходять одним сповіщенням у ваш час нагадувань. Записи, що спливають завтра, сьогодні або вже спливли, і далі приходять окремо.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

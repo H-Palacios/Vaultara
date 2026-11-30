@@ -10531,6 +10531,28 @@ class AppLocalizationsTh extends AppLocalizations {
   String get renewsLabel => 'ต่ออายุเอง';
 
   @override
+  String get renewsEveryMonth => 'ต่ออายุเองทุกเดือน';
+
+  @override
+  String get renewsEveryYear => 'ต่ออายุเองทุกปี';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ต่ออายุเองทุก $months เดือน',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ทำซ้ำ';
+
+  @override
+  String get repeatsHelper => 'เมื่อคุณต่ออายุ Vaultara จะแนะนำวันถัดไป วันที่จะไม่เลื่อนเองเด็ดขาด';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'เพิ่ม $name';
   }
@@ -10558,6 +10580,22 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'รายการที่ล็อกหนึ่งรายการต่ออายุเองแล้ว';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara เลื่อนจาก $from เป็น $to แล้ว โปรดตรวจสอบว่าต่ออายุจริง';
+  }
+
+  @override
+  String get rolledCheckYes => 'ต่ออายุแล้ว';
+
+  @override
+  String get rolledCheckNo => 'ไม่ได้ต่ออายุ';
+
+  @override
+  String rolledUndone(String date) {
+    return 'กลับไปเป็น $date แล้ว และจะไม่ต่ออายุเองอีก';
+  }
 
   @override
   String get digestGroupedSubtitle => 'การแจ้งเตือนในวันเดียวกันจะรวมเป็นการแจ้งเตือนเดียวตามเวลาที่ตั้งไว้ รายการที่หมดอายุพรุ่งนี้ วันนี้ หรือหมดอายุแล้ว ยังแจ้งแยกเหมือนเดิม';

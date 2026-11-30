@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Obnovuje sa samo každý mesiac",
+  "renewsEveryYear": "Obnovuje sa samo každý rok",
+  "renewsEveryMonths": "{months, plural, other{Obnovuje sa samo každých {months} mesiacov}}",
+  "repeatsLabel": "Opakuje sa",
+  "repeatsHelper": "Keď ho obnovíte, Vaultara navrhne ďalší dátum. Sám sa nikdy neposunie.",
   "scanHolderAdd": "Pridať {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ho posunula z {from} na {to}. Overte, že sa naozaj obnovilo.",
+  "rolledCheckYes": "Obnovilo sa",
+  "rolledCheckNo": "Neobnovilo sa",
+  "rolledUndone": "Dátum {date} je späť. Už sa neobnovuje samo.",
   "digestGroupedSubtitle": "Pripomienky v rovnaký deň prídu ako jedno upozornenie v čase pripomienok. Záznamy, ktoré vypršia zajtra, dnes alebo už vypršali, dostanú vlastné.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

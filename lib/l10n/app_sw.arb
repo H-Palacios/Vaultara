@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Hujihuisha yenyewe kila mwezi",
+  "renewsEveryYear": "Hujihuisha yenyewe kila mwaka",
+  "renewsEveryMonths": "{months, plural, other{Hujihuisha yenyewe kila miezi {months}}}",
+  "repeatsLabel": "Hujirudia",
+  "repeatsHelper": "Unapoihuisha, Vaultara inapendekeza tarehe inayofuata. Haisogei yenyewe kamwe.",
   "scanHolderAdd": "Ongeza {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara imeisogeza kutoka {from} hadi {to}. Hakikisha kwamba imehuishwa kweli.",
+  "rolledCheckYes": "Imehuishwa",
+  "rolledCheckNo": "Haijahuishwa",
+  "rolledUndone": "{date} imerudi. Haijihuishi yenyewe tena.",
   "digestGroupedSubtitle": "Vikumbusho vya siku moja huja kama arifa moja wakati wako wa kukumbusha. Rekodi zinazoisha kesho, leo au zilizoisha bado hupata zao.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -10784,6 +10784,28 @@ class AppLocalizationsUk extends AppLocalizations {
   String get renewsLabel => 'Поновлюється саме';
 
   @override
+  String get renewsEveryMonth => 'Поновлюється саме щомісяця';
+
+  @override
+  String get renewsEveryYear => 'Поновлюється саме щороку';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Поновлюється саме раз на $months міс.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Повторюється';
+
+  @override
+  String get repeatsHelper => 'Коли ви поновлюєте запис, Vaultara пропонує наступну дату. Сама вона ніколи не зсувається.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Додати $name';
   }
@@ -10811,6 +10833,22 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Заблокований запис поновився сам';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara переніс дату з $from на $to. Перевірте, що поновлення справді відбулося.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Поновлено';
+
+  @override
+  String get rolledCheckNo => 'Не поновлено';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Дату $date повернуто. Більше не поновлюється саме.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Нагадування на один день приходять одним сповіщенням у ваш час нагадувань. Записи, що спливають завтра, сьогодні або вже спливли, і далі приходять окремо.';

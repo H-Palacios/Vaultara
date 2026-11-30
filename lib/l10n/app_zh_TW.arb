@@ -4303,6 +4303,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "每月自動續期",
+  "renewsEveryYear": "每年自動續期",
+  "renewsEveryMonths": "{months, plural, other{每 {months} 個月自動續期}}",
+  "repeatsLabel": "重複",
+  "repeatsHelper": "續期時，Vaultara 會建議下一個日期。日期絕不會自動變更。",
   "scanHolderAdd": "新增{name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4331,6 +4336,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara 已將其從 {from} 順延至 {to}。請確認確實已續期。",
+  "rolledCheckYes": "已續期",
+  "rolledCheckNo": "未續期",
+  "rolledUndone": "已恢復為 {date}，此後不再自動續期。",
   "digestGroupedSubtitle": "同一天的提醒會在你的提醒時間合併為一則通知。明天或今天到期、或已過期的紀錄仍會單獨提醒。",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

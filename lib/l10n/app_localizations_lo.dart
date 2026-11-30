@@ -10543,6 +10543,28 @@ class AppLocalizationsLo extends AppLocalizations {
   String get renewsLabel => 'ຕໍ່ອາຍຸເອງ';
 
   @override
+  String get renewsEveryMonth => 'ຕໍ່ອາຍຸເອງທຸກເດືອນ';
+
+  @override
+  String get renewsEveryYear => 'ຕໍ່ອາຍຸເອງທຸກປີ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ຕໍ່ອາຍຸເອງທຸກ $months ເດືອນ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ຊ້ຳຄືນ';
+
+  @override
+  String get repeatsHelper => 'ເມື່ອທ່ານຕໍ່ອາຍຸ, Vaultara ຈະແນະນຳວັນທີຕໍ່ໄປ. ມັນບໍ່ເຄີຍເລື່ອນເອງ.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'ເພີ່ມ $name';
   }
@@ -10570,6 +10592,22 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ບັນທຶກທີ່ລັອກໜຶ່ງຕໍ່ອາຍຸເອງແລ້ວ';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ໄດ້ເລື່ອນຈາກ $from ໄປ $to. ກວດເບິ່ງວ່າມັນຕໍ່ອາຍຸແທ້.';
+  }
+
+  @override
+  String get rolledCheckYes => 'ຕໍ່ອາຍຸແລ້ວ';
+
+  @override
+  String get rolledCheckNo => 'ບໍ່ໄດ້ຕໍ່ອາຍຸ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ກັບຄືນມາແລ້ວ. ມັນບໍ່ຕໍ່ອາຍຸເອງອີກຕໍ່ໄປ.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ການແຈ້ງເຕືອນມື້ດຽວກັນຈະມາເປັນການແຈ້ງເຕືອນດຽວໃນເວລາເຕືອນຂອງທ່ານ. ລາຍການທີ່ໝົດອາຍຸມື້ອື່ນ, ມື້ນີ້ ຫຼື ໝົດແລ້ວ ຍັງມາແຍກ.';

@@ -10607,6 +10607,28 @@ class AppLocalizationsKa extends AppLocalizations {
   String get renewsLabel => 'თავად ახლდება';
 
   @override
+  String get renewsEveryMonth => 'თავად ახლდება ყოველთვე';
+
+  @override
+  String get renewsEveryYear => 'თავად ახლდება ყოველწლიურად';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'თავად ახლდება ყოველ $months თვეში',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'მეორდება';
+
+  @override
+  String get repeatsHelper => 'განახლებისას Vaultara შემდეგ თარიღს შემოგთავაზებთ. თავად არასოდეს გადაინაცვლებს.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name-ის დამატება';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ჩაკეტილი ჩანაწერი თავად განახლდა';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara-მ ის $from-დან $to-ზე გადაიტანა. შეამოწმეთ, ნამდვილად განახლდა თუ არა.';
+  }
+
+  @override
+  String get rolledCheckYes => 'განახლდა';
+
+  @override
+  String get rolledCheckNo => 'არ განახლდა';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date დაბრუნდა. აღარ ახლდება თავად.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ერთი დღის შეხსენებები ერთ შეტყობინებად მოდის შეხსენების დროს. ხვალ, დღეს ვადაგასული ან უკვე ვადაგასული ჩანაწერები კვლავ ცალკე მოდის.';

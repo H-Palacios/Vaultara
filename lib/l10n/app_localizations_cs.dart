@@ -10770,6 +10770,28 @@ class AppLocalizationsCs extends AppLocalizations {
   String get renewsLabel => 'Obnovuje se samo';
 
   @override
+  String get renewsEveryMonth => 'Obnovuje se samo každý měsíc';
+
+  @override
+  String get renewsEveryYear => 'Obnovuje se samo každý rok';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Obnovuje se samo každých $months měsíců',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Opakuje se';
+
+  @override
+  String get repeatsHelper => 'Když ho obnovíte, Vaultara navrhne další datum. Samo se nikdy neposune.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Přidat $name';
   }
@@ -10797,6 +10819,22 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Zamčený záznam se obnovil sám';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ho posunula z $from na $to. Ověřte, že se opravdu obnovilo.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Obnovilo se';
+
+  @override
+  String get rolledCheckNo => 'Neobnovilo se';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Datum $date je zpět. Už se neobnovuje samo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Připomínky ze stejného dne přijdou jako jedno oznámení v čase připomínek. Záznamy, které vyprší zítra, dnes nebo už vypršely, dostanou vlastní.';

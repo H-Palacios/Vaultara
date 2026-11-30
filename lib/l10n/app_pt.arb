@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Renova-se sozinho todos os meses",
+  "renewsEveryYear": "Renova-se sozinho todos os anos",
+  "renewsEveryMonths": "{months, plural, other{Renova-se sozinho a cada {months} meses}}",
+  "repeatsLabel": "Repete-se",
+  "repeatsHelper": "Quando o renova, o Vaultara sugere a data seguinte. Nunca muda sozinha.",
   "scanHolderAdd": "Adicionar {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "O Vaultara mudou-o de {from} para {to}. Confirme que foi mesmo renovado.",
+  "rolledCheckYes": "Foi renovado",
+  "rolledCheckNo": "Não foi renovado",
+  "rolledUndone": "{date} voltou. Já não se renova sozinho.",
   "digestGroupedSubtitle": "Os lembretes do mesmo dia chegam numa só notificação à sua hora de lembrete. Os que expiram amanhã, hoje ou já expiraram continuam a chegar sozinhos.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

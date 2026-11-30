@@ -10607,6 +10607,28 @@ class AppLocalizationsZu extends AppLocalizations {
   String get renewsLabel => 'Iyazivuselela';
 
   @override
+  String get renewsEveryMonth => 'Iyazivuselela njalo ngenyanga';
+
+  @override
+  String get renewsEveryYear => 'Iyazivuselela njalo ngonyaka';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Iyazivuselela njalo ezinyangeni ezingu-$months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Iyaphindwa';
+
+  @override
+  String get repeatsHelper => 'Uma uyivuselela, i-Vaultara iphakamisa usuku olulandelayo. Ayisoze yanyakaza ngokwayo.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Engeza $name';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsZu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Irekhodi elivaliwe lizivuselele';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'I-Vaultara iyihambise isuka ku-$from iya ku-$to. Qinisekisa ukuthi ivuselelwe ngempela.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Ivuselelwe';
+
+  @override
+  String get rolledCheckNo => 'Ayivuselelwanga';
+
+  @override
+  String rolledUndone(String date) {
+    return 'I-$date ibuyile. Ayisazivuseleli ngokwayo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Izikhumbuzo zosuku olufanayo zifika njengesaziso esisodwa ngesikhathi sakho sesikhumbuzo. Amarekhodi aphelelwa kusasa, namuhla noma aphelelwe asathola awawo.';

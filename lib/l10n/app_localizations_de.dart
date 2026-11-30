@@ -10612,6 +10612,28 @@ class AppLocalizationsDe extends AppLocalizations {
   String get renewsLabel => 'Verlängert sich selbst';
 
   @override
+  String get renewsEveryMonth => 'Verlängert sich jeden Monat selbst';
+
+  @override
+  String get renewsEveryYear => 'Verlängert sich jedes Jahr selbst';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Verlängert sich alle $months Monate selbst',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Wiederholt sich';
+
+  @override
+  String get repeatsHelper => 'Wenn du es erneuerst, schlägt Vaultara das nächste Datum vor. Es verschiebt sich nie von selbst.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name hinzufügen';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Ein gesperrter Eintrag hat sich selbst verlängert';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara hat es vom $from auf den $to verschoben. Prüfe, ob es wirklich verlängert wurde.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Wurde verlängert';
+
+  @override
+  String get rolledCheckNo => 'Wurde nicht verlängert';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ist zurück. Es verlängert sich nicht mehr selbst.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Erinnerungen am selben Tag kommen als eine Mitteilung zu deiner Erinnerungszeit. Einträge, die morgen oder heute ablaufen oder abgelaufen sind, kommen weiter einzeln.';

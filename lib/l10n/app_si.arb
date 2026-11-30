@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "සෑම මසකම තමන්ම අලුත් වේ",
+  "renewsEveryYear": "සෑම වසරකම තමන්ම අලුත් වේ",
+  "renewsEveryMonths": "{months, plural, other{සෑම මාස {months}කට වරක් තමන්ම අලුත් වේ}}",
+  "repeatsLabel": "පුනරාවර්තනය වේ",
+  "repeatsHelper": "ඔබ එය අලුත් කළ විට Vaultara ඊළඟ දිනය යෝජනා කරයි. එය කිසි විටෙක තමන්ම නොසෙලවේ.",
   "scanHolderAdd": "{name} එක් කරන්න",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara එය {from} සිට {to} වෙත ගෙන ගියේය. එය ඇත්තටම අලුත් වූ බව පරීක්ෂා කරන්න.",
+  "rolledCheckYes": "අලුත් විය",
+  "rolledCheckNo": "අලුත් නොවීය",
+  "rolledUndone": "{date} නැවත පැමිණියේය. එය තවදුරටත් තමන්ම අලුත් නොවේ.",
   "digestGroupedSubtitle": "එකම දවසේ මතක් කිරීම් ඔබේ මතක් කිරීමේ වේලාවට එක් දැනුම්දීමක් ලෙස එයි. හෙට, අද කල් ඉකුත් වන හෝ ඉකුත් වූ වාර්තා තවමත් වෙනම එයි.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

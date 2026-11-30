@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Odnawia się samo co miesiąc",
+  "renewsEveryYear": "Odnawia się samo co rok",
+  "renewsEveryMonths": "{months, plural, other{Odnawia się samo co {months} mies.}}",
+  "repeatsLabel": "Powtarza się",
+  "repeatsHelper": "Gdy je odnowisz, Vaultara zaproponuje następną datę. Nigdy nie przesuwa się sama.",
   "scanHolderAdd": "Dodaj {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara przesunęła to z {from} na {to}. Sprawdź, czy naprawdę się odnowiło.",
+  "rolledCheckYes": "Odnowiło się",
+  "rolledCheckNo": "Nie odnowiło się",
+  "rolledUndone": "{date} wróciła. Już nie odnawia się samo.",
   "digestGroupedSubtitle": "Przypomnienia z tego samego dnia przychodzą jako jedno powiadomienie o twojej godzinie. Wpisy wygasające jutro, dziś lub już wygasłe nadal dostają własne.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

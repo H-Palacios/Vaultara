@@ -10607,6 +10607,28 @@ class AppLocalizationsHu extends AppLocalizations {
   String get renewsLabel => 'Magától megújul';
 
   @override
+  String get renewsEveryMonth => 'Havonta magától megújul';
+
+  @override
+  String get renewsEveryYear => 'Évente magától megújul';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months havonta magától megújul',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Ismétlődik';
+
+  @override
+  String get repeatsHelper => 'Amikor megújítod, a Vaultara javasolja a következő dátumot. Soha nem mozdul magától.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name hozzáadása';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Egy zárolt tétel magától megújult';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'A Vaultara $from napról $to napra tette át. Ellenőrizd, hogy valóban megújult.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Megújult';
+
+  @override
+  String get rolledCheckNo => 'Nem újult meg';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date visszaállt. Már nem újul meg magától.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Az egy napra eső emlékeztetők egy értesítésként érkeznek az emlékeztetési időben. A holnap, ma lejáró vagy lejárt tételek továbbra is külön jönnek.';

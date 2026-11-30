@@ -10679,6 +10679,28 @@ class AppLocalizationsLv extends AppLocalizations {
   String get renewsLabel => 'Atjaunojas pats';
 
   @override
+  String get renewsEveryMonth => 'Atjaunojas pats katru mēnesi';
+
+  @override
+  String get renewsEveryYear => 'Atjaunojas pats katru gadu';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Atjaunojas pats ik pēc $months mēnešiem',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Atkārtojas';
+
+  @override
+  String get repeatsHelper => 'Kad to atjaunojat, Vaultara iesaka nākamo datumu. Tas nekad nepārvietojas pats.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Pievienot $name';
   }
@@ -10706,6 +10728,22 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Bloķēts ieraksts atjaunojās pats';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara to pārcēla no $from uz $to. Pārbaudiet, vai tas tiešām atjaunojās.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Atjaunojās';
+
+  @override
+  String get rolledCheckNo => 'Neatjaunojās';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ir atpakaļ. Tas vairs neatjaunojas pats.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Vienas dienas atgādinājumi pienāk kā viens paziņojums jūsu atgādinājumu laikā. Ieraksti, kam termiņš beidzas rīt, šodien vai jau beidzies, joprojām saņem savu.';

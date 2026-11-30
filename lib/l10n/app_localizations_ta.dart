@@ -10607,6 +10607,28 @@ class AppLocalizationsTa extends AppLocalizations {
   String get renewsLabel => 'தானாக புதுப்பிக்கும்';
 
   @override
+  String get renewsEveryMonth => 'ஒவ்வொரு மாதமும் தானாக புதுப்பிக்கும்';
+
+  @override
+  String get renewsEveryYear => 'ஒவ்வொரு ஆண்டும் தானாக புதுப்பிக்கும்';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ஒவ்வொரு $months மாதத்திற்கும் தானாக புதுப்பிக்கும்',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'மீண்டும் வரும்';
+
+  @override
+  String get repeatsHelper => 'நீங்கள் புதுப்பிக்கும்போது Vaultara அடுத்த தேதியைப் பரிந்துரைக்கும். அது ஒருபோதும் தானாக நகராது.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name சேர்';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ஒரு பூட்டிய பதிவு தானாக புதுப்பிக்கப்பட்டது';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara அதை $from இலிருந்து $toக்கு நகர்த்தியது. உண்மையில் புதுப்பிக்கப்பட்டதா என்று சரிபார்க்கவும்.';
+  }
+
+  @override
+  String get rolledCheckYes => 'புதுப்பிக்கப்பட்டது';
+
+  @override
+  String get rolledCheckNo => 'புதுப்பிக்கப்படவில்லை';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date மீண்டும் வந்தது. இனி இது தானாக புதுப்பிக்காது.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ஒரே நாளின் நினைவூட்டல்கள் உங்கள் நினைவூட்டல் நேரத்தில் ஒரே அறிவிப்பாக வரும். நாளை, இன்று காலாவதியாகும் அல்லது காலாவதியானவை இன்னும் தனியாக வரும்.';

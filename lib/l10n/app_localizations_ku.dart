@@ -10607,6 +10607,28 @@ class AppLocalizationsKu extends AppLocalizations {
   String get renewsLabel => 'Xwe nû dike';
 
   @override
+  String get renewsEveryMonth => 'Her meh xwe nû dike';
+
+  @override
+  String get renewsEveryYear => 'Her sal xwe nû dike';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Her $months mehan carekê xwe nû dike',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Dubare dibe';
+
+  @override
+  String get repeatsHelper => 'Dema tu wê nû bikî, Vaultara dîroka din pêşniyar dike. Ew qet bi xwe nalive.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name zêde bike';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Tomareke kilîtkirî xwe nû kir';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ew ji $from bir $to. Kontrol bike ku bi rastî nû bûye.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Nû bû';
+
+  @override
+  String get rolledCheckNo => 'Nû nebû';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date vegeriya. Êdî xwe nû nake.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Bîranînên heman rojê wekî yek agahdarî di dema bîranîna te de tên. Tomarên ku sibê, îro diqedin an qediyane hîn jî bi serê xwe tên.';

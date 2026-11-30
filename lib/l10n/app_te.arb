@@ -4327,6 +4327,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "ప్రతి నెల తనంతట తానే పునరుద్ధరిస్తుంది",
+  "renewsEveryYear": "ప్రతి సంవత్సరం తనంతట తానే పునరుద్ధరిస్తుంది",
+  "renewsEveryMonths": "{months, plural, other{ప్రతి {months} నెలలకు తనంతట తానే పునరుద్ధరిస్తుంది}}",
+  "repeatsLabel": "పునరావృతమవుతుంది",
+  "repeatsHelper": "మీరు పునరుద్ధరించినప్పుడు Vaultara తదుపరి తేదీని సూచిస్తుంది. అది ఎప్పుడూ తనంతట తానే మారదు.",
   "scanHolderAdd": "{name}ను జోడించండి",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4355,6 +4360,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara దాన్ని {from} నుండి {to}కి జరిపింది. నిజంగా పునరుద్ధరించబడిందో చూసుకోండి.",
+  "rolledCheckYes": "పునరుద్ధరించబడింది",
+  "rolledCheckNo": "పునరుద్ధరించబడలేదు",
+  "rolledUndone": "{date} తిరిగి వచ్చింది. ఇకపై ఇది తనంతట తానే పునరుద్ధరించదు.",
   "digestGroupedSubtitle": "ఒకే రోజు రిమైండర్‌లు మీ రిమైండర్ సమయంలో ఒకే నోటిఫికేషన్‌గా వస్తాయి. రేపు, ఈరోజు గడువు ముగిసే లేదా ముగిసిన రికార్డులకు ఇప్పటికీ వేరుగా వస్తుంది.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

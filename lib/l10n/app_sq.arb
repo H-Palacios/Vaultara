@@ -4324,6 +4324,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Rinovohet vetë çdo muaj",
+  "renewsEveryYear": "Rinovohet vetë çdo vit",
+  "renewsEveryMonths": "{months, plural, other{Rinovohet vetë çdo {months} muaj}}",
+  "repeatsLabel": "Përsëritet",
+  "repeatsHelper": "Kur e rinovon, Vaultara sugjeron datën e radhës. Ajo nuk zhvendoset kurrë vetë.",
   "scanHolderAdd": "Shto {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4352,6 +4357,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara e zhvendosi nga {from} në {to}. Kontrollo që u rinovua vërtet.",
+  "rolledCheckYes": "U rinovua",
+  "rolledCheckNo": "Nuk u rinovua",
+  "rolledUndone": "{date} u kthye. Nuk rinovohet më vetë.",
   "digestGroupedSubtitle": "Kujtesat e së njëjtës ditë vijnë si një njoftim në orën e kujtesave. Regjistrimet që skadojnë nesër, sot ose kanë skaduar vijnë ende veçmas.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

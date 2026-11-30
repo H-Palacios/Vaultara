@@ -4302,6 +4302,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Iyazivuselela njalo ngenyanga",
+  "renewsEveryYear": "Iyazivuselela njalo ngonyaka",
+  "renewsEveryMonths": "{months, plural, other{Iyazivuselela njalo ezinyangeni ezingu-{months}}}",
+  "repeatsLabel": "Iyaphindwa",
+  "repeatsHelper": "Uma uyivuselela, i-Vaultara iphakamisa usuku olulandelayo. Ayisoze yanyakaza ngokwayo.",
   "scanHolderAdd": "Engeza {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4330,6 +4335,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "I-Vaultara iyihambise isuka ku-{from} iya ku-{to}. Qinisekisa ukuthi ivuselelwe ngempela.",
+  "rolledCheckYes": "Ivuselelwe",
+  "rolledCheckNo": "Ayivuselelwanga",
+  "rolledUndone": "I-{date} ibuyile. Ayisazivuseleli ngokwayo.",
   "digestGroupedSubtitle": "Izikhumbuzo zosuku olufanayo zifika njengesaziso esisodwa ngesikhathi sakho sesikhumbuzo. Amarekhodi aphelelwa kusasa, namuhla noma aphelelwe asathola awawo.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

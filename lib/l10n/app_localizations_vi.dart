@@ -10543,6 +10543,28 @@ class AppLocalizationsVi extends AppLocalizations {
   String get renewsLabel => 'Tự gia hạn';
 
   @override
+  String get renewsEveryMonth => 'Tự gia hạn mỗi tháng';
+
+  @override
+  String get renewsEveryYear => 'Tự gia hạn mỗi năm';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Tự gia hạn mỗi $months tháng',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Lặp lại';
+
+  @override
+  String get repeatsHelper => 'Khi bạn gia hạn, Vaultara gợi ý ngày tiếp theo. Ngày không bao giờ tự thay đổi.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Thêm $name';
   }
@@ -10570,6 +10592,22 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Một bản ghi bị khóa đã tự gia hạn';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara đã dời từ $from sang $to. Hãy kiểm tra xem đã thật sự gia hạn chưa.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Đã gia hạn';
+
+  @override
+  String get rolledCheckNo => 'Chưa gia hạn';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Đã khôi phục $date. Mục này không còn tự gia hạn nữa.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Các lời nhắc cùng ngày sẽ gộp thành một thông báo vào giờ nhắc của bạn. Mục hết hạn ngày mai, hôm nay hoặc đã hết hạn vẫn được báo riêng.';

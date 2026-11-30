@@ -10612,6 +10612,28 @@ class AppLocalizationsNl extends AppLocalizations {
   String get renewsLabel => 'Verlengt zichzelf';
 
   @override
+  String get renewsEveryMonth => 'Verlengt zichzelf elke maand';
+
+  @override
+  String get renewsEveryYear => 'Verlengt zichzelf elk jaar';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Verlengt zichzelf elke $months maanden',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Herhaalt';
+
+  @override
+  String get repeatsHelper => 'Als je het verlengt, stelt Vaultara de volgende datum voor. Die verschuift nooit vanzelf.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name toevoegen';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Een vergrendeld item is vanzelf verlengd';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara heeft het verplaatst van $from naar $to. Controleer of het echt is verlengd.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Het is verlengd';
+
+  @override
+  String get rolledCheckNo => 'Het is niet verlengd';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date is terug. Het verlengt zichzelf niet meer.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Herinneringen op dezelfde dag komen als één melding op je herinneringstijd. Items die morgen of vandaag verlopen of al verlopen zijn, krijgen nog steeds hun eigen melding.';

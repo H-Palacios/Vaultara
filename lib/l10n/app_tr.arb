@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Her ay kendiliğinden yenilenir",
+  "renewsEveryYear": "Her yıl kendiliğinden yenilenir",
+  "renewsEveryMonths": "{months, plural, other{Her {months} ayda bir kendiliğinden yenilenir}}",
+  "repeatsLabel": "Tekrarlanır",
+  "repeatsHelper": "Yenilediğinizde Vaultara bir sonraki tarihi önerir. Tarih asla kendiliğinden değişmez.",
   "scanHolderAdd": "{name} ekle",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara onu {from} tarihinden {to} tarihine taşıdı. Gerçekten yenilendiğini kontrol edin.",
+  "rolledCheckYes": "Yenilendi",
+  "rolledCheckNo": "Yenilenmedi",
+  "rolledUndone": "{date} geri geldi. Artık kendiliğinden yenilenmiyor.",
   "digestGroupedSubtitle": "Aynı günkü hatırlatıcılar hatırlatma saatinizde tek bildirim olarak gelir. Yarın, bugün süresi dolan veya dolmuş kayıtlar yine ayrı gelir.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

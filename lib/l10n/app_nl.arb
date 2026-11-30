@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Verlengt zichzelf elke maand",
+  "renewsEveryYear": "Verlengt zichzelf elk jaar",
+  "renewsEveryMonths": "{months, plural, other{Verlengt zichzelf elke {months} maanden}}",
+  "repeatsLabel": "Herhaalt",
+  "repeatsHelper": "Als je het verlengt, stelt Vaultara de volgende datum voor. Die verschuift nooit vanzelf.",
   "scanHolderAdd": "{name} toevoegen",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara heeft het verplaatst van {from} naar {to}. Controleer of het echt is verlengd.",
+  "rolledCheckYes": "Het is verlengd",
+  "rolledCheckNo": "Het is niet verlengd",
+  "rolledUndone": "{date} is terug. Het verlengt zichzelf niet meer.",
   "digestGroupedSubtitle": "Herinneringen op dezelfde dag komen als één melding op je herinneringstijd. Items die morgen of vandaag verlopen of al verlopen zijn, krijgen nog steeds hun eigen melding.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

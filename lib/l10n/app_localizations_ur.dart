@@ -10607,6 +10607,28 @@ class AppLocalizationsUr extends AppLocalizations {
   String get renewsLabel => 'خود بخود تجدید';
 
   @override
+  String get renewsEveryMonth => 'ہر ماہ خود بخود تجدید';
+
+  @override
+  String get renewsEveryYear => 'ہر سال خود بخود تجدید';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ہر $months ماہ بعد خود بخود تجدید',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'دہرایا جاتا ہے';
+
+  @override
+  String get repeatsHelper => 'جب آپ اس کی تجدید کرتے ہیں تو Vaultara اگلی تاریخ تجویز کرتا ہے۔ یہ کبھی خود بخود نہیں ہٹتی۔';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name شامل کریں';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ایک مقفل ریکارڈ خود بخود تجدید ہو گیا';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara نے اسے $from سے $to پر منتقل کر دیا۔ تصدیق کریں کہ واقعی تجدید ہوئی۔';
+  }
+
+  @override
+  String get rolledCheckYes => 'تجدید ہو گئی';
+
+  @override
+  String get rolledCheckNo => 'تجدید نہیں ہوئی';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date واپس آ گئی۔ اب یہ خود بخود تجدید نہیں ہوگا۔';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ایک ہی دن کی یاددہانیاں آپ کے وقت پر ایک اطلاع کے طور پر آتی ہیں۔ کل، آج ختم ہونے والے یا ختم ہو چکے ریکارڈ اب بھی الگ آتے ہیں۔';

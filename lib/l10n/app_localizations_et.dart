@@ -10612,6 +10612,28 @@ class AppLocalizationsEt extends AppLocalizations {
   String get renewsLabel => 'Uueneb ise';
 
   @override
+  String get renewsEveryMonth => 'Uueneb ise iga kuu';
+
+  @override
+  String get renewsEveryYear => 'Uueneb ise igal aastal';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Uueneb ise iga $months kuu järel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Kordub';
+
+  @override
+  String get repeatsHelper => 'Kui selle uuendad, pakub Vaultara järgmise kuupäeva. See ei liigu kunagi ise.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Lisa $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsEt extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Lukustatud kirje uuenes ise';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara viis selle kuupäevalt $from kuupäevale $to. Kontrolli, et see tõesti uuenes.';
+  }
+
+  @override
+  String get rolledCheckYes => 'See uuenes';
+
+  @override
+  String get rolledCheckNo => 'See ei uuenenud';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date on tagasi. See ei uuene enam ise.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Sama päeva meeldetuletused tulevad ühe teatena sinu meeldetuletuse ajal. Homme või täna aeguvad ja aegunud kirjed saavad ikka oma teate.';

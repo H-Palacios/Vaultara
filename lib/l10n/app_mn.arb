@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Сар бүр өөрөө сунгагдана",
+  "renewsEveryYear": "Жил бүр өөрөө сунгагдана",
+  "renewsEveryMonths": "{months, plural, other{{months} сар тутам өөрөө сунгагдана}}",
+  "repeatsLabel": "Давтагдана",
+  "repeatsHelper": "Та сунгахад Vaultara дараагийн огноог санал болгоно. Огноо хэзээ ч өөрөө шилжихгүй.",
   "scanHolderAdd": "{name} нэмэх",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara үүнийг {from}-аас {to} руу шилжүүллээ. Үнэхээр сунгагдсан эсэхийг шалгана уу.",
+  "rolledCheckYes": "Сунгагдсан",
+  "rolledCheckNo": "Сунгагдаагүй",
+  "rolledUndone": "{date} буцаж ирлээ. Цаашид өөрөө сунгагдахгүй.",
   "digestGroupedSubtitle": "Нэг өдрийн сануулгууд таны сануулах цагт нэг мэдэгдэл болж ирнэ. Маргааш, өнөөдөр дуусах эсвэл дууссан бичлэгүүд тус тусдаа ирсээр байна.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

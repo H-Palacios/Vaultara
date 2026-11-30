@@ -10607,6 +10607,28 @@ class AppLocalizationsMl extends AppLocalizations {
   String get renewsLabel => 'തനിയെ പുതുക്കുന്നു';
 
   @override
+  String get renewsEveryMonth => 'എല്ലാ മാസവും തനിയെ പുതുക്കുന്നു';
+
+  @override
+  String get renewsEveryYear => 'എല്ലാ വർഷവും തനിയെ പുതുക്കുന്നു';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ഓരോ $months മാസത്തിലും തനിയെ പുതുക്കുന്നു',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ആവർത്തിക്കുന്നു';
+
+  @override
+  String get repeatsHelper => 'നിങ്ങൾ പുതുക്കുമ്പോൾ Vaultara അടുത്ത തീയതി നിർദേശിക്കുന്നു. അത് ഒരിക്കലും തനിയെ മാറില്ല.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ചേർക്കുക';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsMl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ലോക്ക് ചെയ്ത ഒരു രേഖ തനിയെ പുതുക്കി';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara അത് $from-ൽ നിന്ന് $to-ലേക്ക് മാറ്റി. ശരിക്കും പുതുക്കിയോ എന്ന് പരിശോധിക്കുക.';
+  }
+
+  @override
+  String get rolledCheckYes => 'പുതുക്കി';
+
+  @override
+  String get rolledCheckNo => 'പുതുക്കിയില്ല';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date തിരിച്ചെത്തി. ഇനി ഇത് തനിയെ പുതുക്കില്ല.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ഒരേ ദിവസത്തെ ഓർമ്മപ്പെടുത്തലുകൾ നിങ്ങളുടെ സമയത്ത് ഒറ്റ അറിയിപ്പായി വരും. നാളെയോ ഇന്നോ കാലാവധി തീരുന്നവയും തീർന്നവയും ഇപ്പോഴും വെവ്വേറെ വരും.';

@@ -10612,6 +10612,28 @@ class AppLocalizationsEu extends AppLocalizations {
   String get renewsLabel => 'Berez berritzen da';
 
   @override
+  String get renewsEveryMonth => 'Hilero berritzen da berez';
+
+  @override
+  String get renewsEveryYear => 'Urtero berritzen da berez';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months hilabetez behin berritzen da berez',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Errepikatzen da';
+
+  @override
+  String get repeatsHelper => 'Berritzen duzunean, Vaultarak hurrengo data proposatzen du. Ez da inoiz berez mugitzen.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Gehitu $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Erregistro blokeatu bat berez berritu da';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultarak $from datatik $to datara eraman du. Egiaztatu benetan berritu dela.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Berritu da';
+
+  @override
+  String get rolledCheckNo => 'Ez da berritu';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date itzuli da. Jada ez da berez berritzen.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Egun bereko oroigarriak jakinarazpen bakar gisa iristen dira zure oroigarri-orduan. Bihar edo gaur iraungitzen direnek edo iraungitakoek berea jasotzen dute.';

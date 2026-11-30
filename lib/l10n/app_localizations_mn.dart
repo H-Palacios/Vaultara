@@ -10597,6 +10597,28 @@ class AppLocalizationsMn extends AppLocalizations {
   String get renewsLabel => 'Өөрөө сунгагдана';
 
   @override
+  String get renewsEveryMonth => 'Сар бүр өөрөө сунгагдана';
+
+  @override
+  String get renewsEveryYear => 'Жил бүр өөрөө сунгагдана';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months сар тутам өөрөө сунгагдана',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Давтагдана';
+
+  @override
+  String get repeatsHelper => 'Та сунгахад Vaultara дараагийн огноог санал болгоно. Огноо хэзээ ч өөрөө шилжихгүй.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name нэмэх';
   }
@@ -10624,6 +10646,22 @@ class AppLocalizationsMn extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Түгжигдсэн нэг бичлэг өөрөө сунгагдлаа';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara үүнийг $from-аас $to руу шилжүүллээ. Үнэхээр сунгагдсан эсэхийг шалгана уу.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Сунгагдсан';
+
+  @override
+  String get rolledCheckNo => 'Сунгагдаагүй';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date буцаж ирлээ. Цаашид өөрөө сунгагдахгүй.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Нэг өдрийн сануулгууд таны сануулах цагт нэг мэдэгдэл болж ирнэ. Маргааш, өнөөдөр дуусах эсвэл дууссан бичлэгүүд тус тусдаа ирсээр байна.';

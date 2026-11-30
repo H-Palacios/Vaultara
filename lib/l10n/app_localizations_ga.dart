@@ -10815,6 +10815,28 @@ class AppLocalizationsGa extends AppLocalizations {
   String get renewsLabel => 'Athnuann sé féin';
 
   @override
+  String get renewsEveryMonth => 'Athnuann sé féin gach mí';
+
+  @override
+  String get renewsEveryYear => 'Athnuann sé féin gach bliain';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Athnuann sé féin gach $months mhí',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Athdhéantar';
+
+  @override
+  String get repeatsHelper => 'Nuair a athnuann tú é, molann Vaultara an chéad dáta eile. Ní bhogann sé féin riamh.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Cuir $name leis';
   }
@@ -10842,6 +10864,22 @@ class AppLocalizationsGa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'D\'athnuaigh taifead faoi ghlas é féin';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Bhog Vaultara é ó $from go $to. Seiceáil gur athnuadh é i ndáiríre.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Athnuadh é';
+
+  @override
+  String get rolledCheckNo => 'Níor athnuadh é';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Tá $date ar ais. Ní athnuann sé féin a thuilleadh.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Tagann meabhrúcháin an lae chéanna mar fhógra amháin ag d\'am meabhrúcháin. Faigheann taifid a théann in éag amárach, inniu nó atá imithe in éag a gcuid féin fós.';

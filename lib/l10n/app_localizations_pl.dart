@@ -10789,6 +10789,28 @@ class AppLocalizationsPl extends AppLocalizations {
   String get renewsLabel => 'Odnawia się samo';
 
   @override
+  String get renewsEveryMonth => 'Odnawia się samo co miesiąc';
+
+  @override
+  String get renewsEveryYear => 'Odnawia się samo co rok';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Odnawia się samo co $months mies.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Powtarza się';
+
+  @override
+  String get repeatsHelper => 'Gdy je odnowisz, Vaultara zaproponuje następną datę. Nigdy nie przesuwa się sama.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Dodaj $name';
   }
@@ -10816,6 +10838,22 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Zablokowany wpis odnowił się sam';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara przesunęła to z $from na $to. Sprawdź, czy naprawdę się odnowiło.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Odnowiło się';
+
+  @override
+  String get rolledCheckNo => 'Nie odnowiło się';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date wróciła. Już nie odnawia się samo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Przypomnienia z tego samego dnia przychodzą jako jedno powiadomienie o twojej godzinie. Wpisy wygasające jutro, dziś lub już wygasłe nadal dostają własne.';

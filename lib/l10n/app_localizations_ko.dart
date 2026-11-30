@@ -10543,6 +10543,28 @@ class AppLocalizationsKo extends AppLocalizations {
   String get renewsLabel => '자동 갱신';
 
   @override
+  String get renewsEveryMonth => '매월 자동 갱신';
+
+  @override
+  String get renewsEveryYear => '매년 자동 갱신';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months개월마다 자동 갱신',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => '반복';
+
+  @override
+  String get repeatsHelper => '갱신하면 Vaultara가 다음 날짜를 제안합니다. 날짜가 저절로 바뀌지 않습니다.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name 추가';
   }
@@ -10570,6 +10592,22 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => '잠긴 기록이 자동 갱신됨';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara가 $from에서 $to(으)로 옮겼습니다. 실제로 갱신되었는지 확인하세요.';
+  }
+
+  @override
+  String get rolledCheckYes => '갱신됨';
+
+  @override
+  String get rolledCheckNo => '갱신되지 않음';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date(으)로 되돌렸습니다. 더 이상 자동 갱신되지 않습니다.';
+  }
 
   @override
   String get digestGroupedSubtitle => '같은 날의 알림은 알림 시간에 하나로 묶여 도착합니다. 내일이나 오늘 만료되거나 이미 만료된 항목은 따로 알려 드립니다.';

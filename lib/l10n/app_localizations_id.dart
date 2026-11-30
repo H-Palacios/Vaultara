@@ -10538,6 +10538,28 @@ class AppLocalizationsId extends AppLocalizations {
   String get renewsLabel => 'Diperpanjang sendiri';
 
   @override
+  String get renewsEveryMonth => 'Diperpanjang sendiri setiap bulan';
+
+  @override
+  String get renewsEveryYear => 'Diperpanjang sendiri setiap tahun';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Diperpanjang sendiri setiap $months bulan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Berulang';
+
+  @override
+  String get repeatsHelper => 'Saat Anda memperpanjangnya, Vaultara menyarankan tanggal berikutnya. Tanggal tidak pernah berpindah sendiri.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Tambahkan $name';
   }
@@ -10565,6 +10587,22 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Sebuah catatan terkunci diperpanjang sendiri';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara memindahkannya dari $from ke $to. Pastikan benar-benar sudah diperpanjang.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Sudah diperpanjang';
+
+  @override
+  String get rolledCheckNo => 'Tidak diperpanjang';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date dikembalikan. Tidak lagi diperpanjang sendiri.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Pengingat di hari yang sama datang sebagai satu notifikasi pada jam pengingat Anda. Yang jatuh tempo besok, hari ini, atau sudah kedaluwarsa tetap datang sendiri.';

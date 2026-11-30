@@ -10671,6 +10671,28 @@ class AppLocalizationsHe extends AppLocalizations {
   String get renewsLabel => 'מתחדש לבד';
 
   @override
+  String get renewsEveryMonth => 'מתחדש לבד כל חודש';
+
+  @override
+  String get renewsEveryYear => 'מתחדש לבד כל שנה';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'מתחדש לבד כל $months חודשים',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'חוזר';
+
+  @override
+  String get repeatsHelper => 'כשתחדש אותו, Vaultara יציע את התאריך הבא. התאריך אף פעם לא זז לבד.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'הוסף את $name';
   }
@@ -10698,6 +10720,22 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'רשומה נעולה התחדשה לבד';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara העביר אותו מ-$from ל-$to. בדוק שהוא באמת חודש.';
+  }
+
+  @override
+  String get rolledCheckYes => 'הוא חודש';
+
+  @override
+  String get rolledCheckNo => 'הוא לא חודש';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date חזר. הוא כבר לא מתחדש לבד.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'תזכורות באותו יום מגיעות כהתראה אחת בשעת התזכורת שלך. רשומות שפגות מחר, היום או שכבר פגו עדיין מקבלות התראה משלהן.';

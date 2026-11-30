@@ -4060,6 +4060,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "എല്ലാ മാസവും തനിയെ പുതുക്കുന്നു",
+  "renewsEveryYear": "എല്ലാ വർഷവും തനിയെ പുതുക്കുന്നു",
+  "renewsEveryMonths": "{months, plural, other{ഓരോ {months} മാസത്തിലും തനിയെ പുതുക്കുന്നു}}",
+  "repeatsLabel": "ആവർത്തിക്കുന്നു",
+  "repeatsHelper": "നിങ്ങൾ പുതുക്കുമ്പോൾ Vaultara അടുത്ത തീയതി നിർദേശിക്കുന്നു. അത് ഒരിക്കലും തനിയെ മാറില്ല.",
   "scanHolderAdd": "{name} ചേർക്കുക",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4088,6 +4093,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara അത് {from}-ൽ നിന്ന് {to}-ലേക്ക് മാറ്റി. ശരിക്കും പുതുക്കിയോ എന്ന് പരിശോധിക്കുക.",
+  "rolledCheckYes": "പുതുക്കി",
+  "rolledCheckNo": "പുതുക്കിയില്ല",
+  "rolledUndone": "{date} തിരിച്ചെത്തി. ഇനി ഇത് തനിയെ പുതുക്കില്ല.",
   "digestGroupedSubtitle": "ഒരേ ദിവസത്തെ ഓർമ്മപ്പെടുത്തലുകൾ നിങ്ങളുടെ സമയത്ത് ഒറ്റ അറിയിപ്പായി വരും. നാളെയോ ഇന്നോ കാലാവധി തീരുന്നവയും തീർന്നവയും ഇപ്പോഴും വെവ്വേറെ വരും.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

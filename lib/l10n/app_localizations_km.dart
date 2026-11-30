@@ -10541,6 +10541,28 @@ class AppLocalizationsKm extends AppLocalizations {
   String get renewsLabel => 'បន្តដោយខ្លួនឯង';
 
   @override
+  String get renewsEveryMonth => 'បន្តដោយខ្លួនឯងរៀងរាល់ខែ';
+
+  @override
+  String get renewsEveryYear => 'បន្តដោយខ្លួនឯងរៀងរាល់ឆ្នាំ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'បន្តដោយខ្លួនឯងរៀងរាល់ $months ខែ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'កើតឡើងម្ដងទៀត';
+
+  @override
+  String get repeatsHelper => 'នៅពេលអ្នកបន្តវា Vaultara ណែនាំកាលបរិច្ឆេទបន្ទាប់។ វាមិនដែលផ្លាស់ទីដោយខ្លួនឯងទេ។';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'បន្ថែម $name';
   }
@@ -10568,6 +10590,22 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'កំណត់ត្រាដែលបានចាក់សោមួយបានបន្តដោយខ្លួនឯង';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara បានផ្លាស់វាពី $from ទៅ $to។ ពិនិត្យថាវាពិតជាបានបន្ត។';
+  }
+
+  @override
+  String get rolledCheckYes => 'បានបន្តហើយ';
+
+  @override
+  String get rolledCheckNo => 'មិនបានបន្តទេ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date បានត្រឡប់មកវិញ។ វាលែងបន្តដោយខ្លួនឯងទៀតហើយ។';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ការរំលឹកនៅថ្ងៃតែមួយមកជាការជូនដំណឹងតែមួយនៅម៉ោងរំលឹករបស់អ្នក។ កំណត់ត្រាដែលផុតកំណត់ថ្ងៃស្អែក ថ្ងៃនេះ ឬផុតកំណត់ហើយ នៅតែមកដាច់ដោយឡែក។';

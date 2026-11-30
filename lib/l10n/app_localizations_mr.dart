@@ -10607,6 +10607,28 @@ class AppLocalizationsMr extends AppLocalizations {
   String get renewsLabel => 'आपोआप नूतनीकरण';
 
   @override
+  String get renewsEveryMonth => 'दर महिन्याला आपोआप नूतनीकरण';
+
+  @override
+  String get renewsEveryYear => 'दरवर्षी आपोआप नूतनीकरण';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'दर $months महिन्यांनी आपोआप नूतनीकरण',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'पुनरावृत्ती होते';
+
+  @override
+  String get repeatsHelper => 'तुम्ही नूतनीकरण केल्यावर Vaultara पुढील तारीख सुचवते. ती कधीही आपोआप सरकत नाही.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name जोडा';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsMr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'एक लॉक केलेली नोंद आपोआप नूतनीकृत झाली';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ने ते $from वरून $to वर नेले. खरंच नूतनीकरण झाले का ते तपासा.';
+  }
+
+  @override
+  String get rolledCheckYes => 'नूतनीकरण झाले';
+
+  @override
+  String get rolledCheckNo => 'नूतनीकरण झाले नाही';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date परत आली. आता ते आपोआप नूतनीकरण होणार नाही.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'एकाच दिवसाची स्मरणपत्रे तुमच्या स्मरण वेळेला एका सूचनेत येतात. उद्या, आज संपणाऱ्या किंवा संपलेल्या नोंदींना अजूनही स्वतंत्र सूचना मिळते.';

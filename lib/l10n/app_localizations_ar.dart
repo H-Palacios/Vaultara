@@ -10865,6 +10865,28 @@ class AppLocalizationsAr extends AppLocalizations {
   String get renewsLabel => 'يتجدد تلقائيًا';
 
   @override
+  String get renewsEveryMonth => 'يتجدد تلقائيًا كل شهر';
+
+  @override
+  String get renewsEveryYear => 'يتجدد تلقائيًا كل سنة';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'يتجدد تلقائيًا كل $months أشهر',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'يتكرر';
+
+  @override
+  String get repeatsHelper => 'عند تجديده، يقترح Vaultara التاريخ التالي. لا ينتقل التاريخ تلقائيًا أبدًا.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'إضافة $name';
   }
@@ -10892,6 +10914,22 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'تجدد سجل مقفل تلقائيًا';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'نقله Vaultara من $from إلى $to. تأكد من أنه تجدد فعلًا.';
+  }
+
+  @override
+  String get rolledCheckYes => 'تجدد';
+
+  @override
+  String get rolledCheckNo => 'لم يتجدد';
+
+  @override
+  String rolledUndone(String date) {
+    return 'عاد تاريخ $date. لم يعد يتجدد تلقائيًا.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'تصل التذكيرات في اليوم نفسه كإشعار واحد في وقت التذكير. السجلات المستحقة غدًا أو اليوم أو المنتهية تحصل على إشعار خاص بها.';

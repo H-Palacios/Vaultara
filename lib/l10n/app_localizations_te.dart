@@ -10607,6 +10607,28 @@ class AppLocalizationsTe extends AppLocalizations {
   String get renewsLabel => 'తనంతట తానే పునరుద్ధరిస్తుంది';
 
   @override
+  String get renewsEveryMonth => 'ప్రతి నెల తనంతట తానే పునరుద్ధరిస్తుంది';
+
+  @override
+  String get renewsEveryYear => 'ప్రతి సంవత్సరం తనంతట తానే పునరుద్ధరిస్తుంది';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ప్రతి $months నెలలకు తనంతట తానే పునరుద్ధరిస్తుంది',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'పునరావృతమవుతుంది';
+
+  @override
+  String get repeatsHelper => 'మీరు పునరుద్ధరించినప్పుడు Vaultara తదుపరి తేదీని సూచిస్తుంది. అది ఎప్పుడూ తనంతట తానే మారదు.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$nameను జోడించండి';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ఒక లాక్ చేసిన రికార్డ్ తనంతట తానే పునరుద్ధరించబడింది';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara దాన్ని $from నుండి $toకి జరిపింది. నిజంగా పునరుద్ధరించబడిందో చూసుకోండి.';
+  }
+
+  @override
+  String get rolledCheckYes => 'పునరుద్ధరించబడింది';
+
+  @override
+  String get rolledCheckNo => 'పునరుద్ధరించబడలేదు';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date తిరిగి వచ్చింది. ఇకపై ఇది తనంతట తానే పునరుద్ధరించదు.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ఒకే రోజు రిమైండర్‌లు మీ రిమైండర్ సమయంలో ఒకే నోటిఫికేషన్‌గా వస్తాయి. రేపు, ఈరోజు గడువు ముగిసే లేదా ముగిసిన రికార్డులకు ఇప్పటికీ వేరుగా వస్తుంది.';

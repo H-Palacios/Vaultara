@@ -10632,6 +10632,28 @@ class AppLocalizationsEn extends AppLocalizations {
   String get renewsLabel => 'Renews by itself';
 
   @override
+  String get renewsEveryMonth => 'Renews by itself every month';
+
+  @override
+  String get renewsEveryYear => 'Renews by itself every year';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Renews by itself every $months months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Repeats';
+
+  @override
+  String get repeatsHelper => 'When you renew it, Vaultara suggests the next date. It never moves by itself.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Add $name';
   }
@@ -10659,6 +10681,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'A locked record renewed by itself';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara moved it from $from to $to. Check that it really renewed.';
+  }
+
+  @override
+  String get rolledCheckYes => 'It renewed';
+
+  @override
+  String get rolledCheckNo => 'It did not renew';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date is back. It no longer renews by itself.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Reminders on the same day come as one notification at your reminder time. Records due tomorrow, due today or expired still get their own.';

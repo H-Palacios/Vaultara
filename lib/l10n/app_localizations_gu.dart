@@ -10607,6 +10607,28 @@ class AppLocalizationsGu extends AppLocalizations {
   String get renewsLabel => 'જાતે રિન્યૂ થાય છે';
 
   @override
+  String get renewsEveryMonth => 'દર મહિને જાતે રિન્યૂ થાય છે';
+
+  @override
+  String get renewsEveryYear => 'દર વર્ષે જાતે રિન્યૂ થાય છે';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'દર $months મહિને જાતે રિન્યૂ થાય છે',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'પુનરાવર્તિત થાય છે';
+
+  @override
+  String get repeatsHelper => 'તમે રિન્યૂ કરો ત્યારે Vaultara આગલી તારીખ સૂચવે છે. તે ક્યારેય જાતે ખસતું નથી.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ઉમેરો';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsGu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'એક લૉક કરેલો રેકોર્ડ જાતે રિન્યૂ થયો';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultaraએ તેને $from થી $to પર ખસેડ્યું. ખરેખર રિન્યૂ થયું છે કે નહીં તપાસો.';
+  }
+
+  @override
+  String get rolledCheckYes => 'રિન્યૂ થયું';
+
+  @override
+  String get rolledCheckNo => 'રિન્યૂ થયું નથી';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date પાછી આવી. હવે તે જાતે રિન્યૂ થતું નથી.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'એક જ દિવસના રિમાઇન્ડર તમારા રિમાઇન્ડર સમયે એક સૂચના તરીકે આવે છે. આવતીકાલે, આજે સમાપ્ત થતા અથવા સમાપ્ત થયેલા રેકોર્ડને હજી અલગ મળે છે.';

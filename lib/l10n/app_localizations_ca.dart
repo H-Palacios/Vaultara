@@ -10612,6 +10612,28 @@ class AppLocalizationsCa extends AppLocalizations {
   String get renewsLabel => 'Es renova sol';
 
   @override
+  String get renewsEveryMonth => 'Es renova sol cada mes';
+
+  @override
+  String get renewsEveryYear => 'Es renova sol cada any';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Es renova sol cada $months mesos',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Es repeteix';
+
+  @override
+  String get repeatsHelper => 'Quan el renoves, Vaultara suggereix la data següent. Mai es mou sola.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Afegeix $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Un registre bloquejat s\'ha renovat sol';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara l\'ha mogut del $from al $to. Comprova que s\'ha renovat de debò.';
+  }
+
+  @override
+  String get rolledCheckYes => 'S\'ha renovat';
+
+  @override
+  String get rolledCheckNo => 'No s\'ha renovat';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Ha tornat el $date. Ja no es renova sol.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Els recordatoris del mateix dia arriben com una sola notificació a l\'hora de recordatori. Els que caduquen demà, avui o ja han caducat en reben una de pròpia.';

@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "每月自动续期",
+  "renewsEveryYear": "每年自动续期",
+  "renewsEveryMonths": "{months, plural, other{每 {months} 个月自动续期}}",
+  "repeatsLabel": "重复",
+  "repeatsHelper": "续期时，Vaultara 会建议下一个日期。日期绝不会自动变更。",
   "scanHolderAdd": "添加{name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara 已将其从 {from} 顺延至 {to}。请确认确实已续期。",
+  "rolledCheckYes": "已续期",
+  "rolledCheckNo": "未续期",
+  "rolledUndone": "已恢复为 {date}，此后不再自动续期。",
   "digestGroupedSubtitle": "同一天的提醒会在你的提醒时间合并为一条通知。明天或今天到期、或已过期的记录仍会单独提醒。",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

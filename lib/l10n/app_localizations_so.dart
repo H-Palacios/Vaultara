@@ -10606,6 +10606,28 @@ class AppLocalizationsSo extends AppLocalizations {
   String get renewsLabel => 'Iskiis ayuu u cusboonaadaa';
 
   @override
+  String get renewsEveryMonth => 'Iskiis ayuu u cusboonaadaa bil kasta';
+
+  @override
+  String get renewsEveryYear => 'Iskiis ayuu u cusboonaadaa sannad kasta';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Iskiis ayuu u cusboonaadaa $months-dii biloodba mar',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Wuu soo noqnoqdaa';
+
+  @override
+  String get repeatsHelper => 'Markaad cusboonaysiiso, Vaultara waxay soo jeedisaa taariikhda xigta. Weligeed iskeed uma dhaqaaqdo.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Ku dar $name';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Diiwaan xiran ayaa iskiis u cusboonaaday';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara waxay ka wareejisay $from una wareejisay $to. Hubi inuu runtii cusboonaaday.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Wuu cusboonaaday';
+
+  @override
+  String get rolledCheckNo => 'Ma cusboonaan';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date wuu soo noqday. Mar dambe iskiis uma cusboonaado.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Xusuusinta isla maalinta waxay u yimaadaan hal ogeysiis waqtiga xusuusintaada. Diiwaannada dhacaya berri, maanta ama dhacay weli waxay helaan kooda.';

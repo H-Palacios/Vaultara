@@ -10622,6 +10622,28 @@ class AppLocalizationsFr extends AppLocalizations {
   String get renewsLabel => 'Se renouvelle seul';
 
   @override
+  String get renewsEveryMonth => 'Se renouvelle seul chaque mois';
+
+  @override
+  String get renewsEveryYear => 'Se renouvelle seul chaque année';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Se renouvelle seul tous les $months mois',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Se répète';
+
+  @override
+  String get repeatsHelper => 'Quand vous le renouvelez, Vaultara propose la date suivante. Elle ne change jamais seule.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Ajouter $name';
   }
@@ -10649,6 +10671,22 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Un enregistrement verrouillé s\'est renouvelé seul';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara l\'a déplacé du $from au $to. Vérifiez qu\'il a bien été renouvelé.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Il a été renouvelé';
+
+  @override
+  String get rolledCheckNo => 'Il n\'a pas été renouvelé';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Le $date est rétabli. Il ne se renouvelle plus seul.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Les rappels du même jour arrivent en une seule notification à votre heure de rappel. Ceux qui expirent demain, aujourd\'hui ou ont expiré arrivent toujours seuls.';

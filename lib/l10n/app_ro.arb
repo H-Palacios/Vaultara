@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Se reînnoiește singur în fiecare lună",
+  "renewsEveryYear": "Se reînnoiește singur în fiecare an",
+  "renewsEveryMonths": "{months, plural, other{Se reînnoiește singur la fiecare {months} luni}}",
+  "repeatsLabel": "Se repetă",
+  "repeatsHelper": "Când îl reînnoiești, Vaultara sugerează data următoare. Nu se mută niciodată singură.",
   "scanHolderAdd": "Adaugă {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara l-a mutat de la {from} la {to}. Verifică dacă s-a reînnoit cu adevărat.",
+  "rolledCheckYes": "S-a reînnoit",
+  "rolledCheckNo": "Nu s-a reînnoit",
+  "rolledUndone": "{date} a revenit. Nu se mai reînnoiește singur.",
   "digestGroupedSubtitle": "Mementourile din aceeași zi vin ca o singură notificare la ora mementourilor. Cele care expiră mâine, azi sau au expirat vin în continuare separat.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

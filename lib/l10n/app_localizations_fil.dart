@@ -10600,6 +10600,28 @@ class AppLocalizationsFil extends AppLocalizations {
   String get renewsLabel => 'Kusang nagre-renew';
 
   @override
+  String get renewsEveryMonth => 'Kusang nagre-renew bawat buwan';
+
+  @override
+  String get renewsEveryYear => 'Kusang nagre-renew bawat taon';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Kusang nagre-renew bawat $months buwan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Umuulit';
+
+  @override
+  String get repeatsHelper => 'Kapag ni-renew mo ito, magmumungkahi ang Vaultara ng susunod na petsa. Hindi ito kusang gumagalaw.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Idagdag si $name';
   }
@@ -10627,6 +10649,22 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Kusang na-renew ang isang naka-lock na record';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Inilipat ito ng Vaultara mula $from papuntang $to. Tingnan kung talagang na-renew.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Na-renew ito';
+
+  @override
+  String get rolledCheckNo => 'Hindi ito na-renew';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Bumalik ang $date. Hindi na ito kusang nagre-renew.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Ang mga paalala sa parehong araw ay dumarating bilang isang notification sa oras ng iyong paalala. Ang mga mag-e-expire bukas, ngayon o expired na ay may sariling notification pa rin.';

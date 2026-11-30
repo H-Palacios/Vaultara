@@ -10612,6 +10612,28 @@ class AppLocalizationsDa extends AppLocalizations {
   String get renewsLabel => 'Fornyes af sig selv';
 
   @override
+  String get renewsEveryMonth => 'Fornyes af sig selv hver måned';
+
+  @override
+  String get renewsEveryYear => 'Fornyes af sig selv hvert år';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Fornyes af sig selv hver $months. måned',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Gentages';
+
+  @override
+  String get repeatsHelper => 'Når du fornyer den, foreslår Vaultara næste dato. Den flytter sig aldrig af sig selv.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Tilføj $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'En låst post er fornyet af sig selv';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara har flyttet den fra $from til $to. Tjek, at den virkelig er fornyet.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Den er fornyet';
+
+  @override
+  String get rolledCheckNo => 'Den er ikke fornyet';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date er tilbage. Den fornyes ikke længere af sig selv.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Påmindelser samme dag kommer som én notifikation på dit påmindelsestidspunkt. Poster, der udløber i morgen, i dag eller er udløbet, får stadig deres egen.';

@@ -10692,6 +10692,28 @@ class AppLocalizationsSr extends AppLocalizations {
   String get renewsLabel => 'Обнавља се само';
 
   @override
+  String get renewsEveryMonth => 'Обнавља се само сваког месеца';
+
+  @override
+  String get renewsEveryYear => 'Обнавља се само сваке године';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Обнавља се само на сваких $months месеци',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Понавља се';
+
+  @override
+  String get repeatsHelper => 'Када га обновите, Vaultara предлаже следећи датум. Никада се не помера сам.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Додај $name';
   }
@@ -10719,6 +10741,22 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Закључан запис се сам обновио';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara га је померила са $from на $to. Проверите да ли је стварно обновљено.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Обновљено је';
+
+  @override
+  String get rolledCheckNo => 'Није обновљено';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date је враћен. Више се не обнавља само.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Подсетници за исти дан стижу као једно обавештење у време подсетника. Записи који истичу сутра, данас или су истекли и даље добијају своје.';
@@ -21890,6 +21928,28 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
   String get renewsLabel => 'Обнавља се само';
 
   @override
+  String get renewsEveryMonth => 'Обнавља се само сваког месеца';
+
+  @override
+  String get renewsEveryYear => 'Обнавља се само сваке године';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Обнавља се само на сваких $months месеци',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Понавља се';
+
+  @override
+  String get repeatsHelper => 'Када га обновите, Vaultara предлаже следећи датум. Никада се не помера сам.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Додај $name';
   }
@@ -21917,6 +21977,22 @@ class AppLocalizationsSrCyrl extends AppLocalizationsSr {
 
   @override
   String get rolledTitleLocked => 'Закључан запис се сам обновио';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara га је померила са $from на $to. Проверите да ли је стварно обновљено.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Обновљено је';
+
+  @override
+  String get rolledCheckNo => 'Није обновљено';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date је враћен. Више се не обнавља само.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Подсетници за исти дан стижу као једно обавештење у време подсетника. Записи који истичу сутра, данас или су истекли и даље добијају своје.';
@@ -33084,6 +33160,28 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
   String get renewsLabel => 'Obnavlja se samo';
 
   @override
+  String get renewsEveryMonth => 'Obnavlja se samo svakog meseca';
+
+  @override
+  String get renewsEveryYear => 'Obnavlja se samo svake godine';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Obnavlja se samo na svakih $months meseci',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Ponavlja se';
+
+  @override
+  String get repeatsHelper => 'Kada ga obnovite, Vaultara predlaže sledeći datum. Nikada se ne pomera sam.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Dodaj $name';
   }
@@ -33111,6 +33209,22 @@ class AppLocalizationsSrLatn extends AppLocalizationsSr {
 
   @override
   String get rolledTitleLocked => 'Zaključan zapis se sam obnovio';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ga je pomerila sa $from na $to. Proverite da li je stvarno obnovljeno.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Obnovljeno je';
+
+  @override
+  String get rolledCheckNo => 'Nije obnovljeno';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date je vraćen. Više se ne obnavlja samo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Podsetnici za isti dan stižu kao jedno obaveštenje u vreme podsetnika. Zapisi koji ističu sutra, danas ili su istekli i dalje dobijaju svoje.';

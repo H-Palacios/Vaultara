@@ -10790,6 +10790,28 @@ class AppLocalizationsRu extends AppLocalizations {
   String get renewsLabel => 'Продлевается само';
 
   @override
+  String get renewsEveryMonth => 'Продлевается само каждый месяц';
+
+  @override
+  String get renewsEveryYear => 'Продлевается само каждый год';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Продлевается само раз в $months мес.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Повторяется';
+
+  @override
+  String get repeatsHelper => 'Когда вы продлеваете запись, Vaultara предлагает следующую дату. Сама она никогда не сдвигается.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Добавить $name';
   }
@@ -10817,6 +10839,22 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Заблокированная запись продлилась сама';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara перенёс дату с $from на $to. Проверьте, что продление действительно прошло.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Продлено';
+
+  @override
+  String get rolledCheckNo => 'Не продлено';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Дата $date возвращена. Больше не продлевается само.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Напоминания на один день приходят одним уведомлением в ваше время напоминаний. Записи, истекающие завтра, сегодня или уже истёкшие, по-прежнему приходят отдельно.';

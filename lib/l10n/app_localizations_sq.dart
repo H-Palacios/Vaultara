@@ -10612,6 +10612,28 @@ class AppLocalizationsSq extends AppLocalizations {
   String get renewsLabel => 'Rinovohet vetë';
 
   @override
+  String get renewsEveryMonth => 'Rinovohet vetë çdo muaj';
+
+  @override
+  String get renewsEveryYear => 'Rinovohet vetë çdo vit';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Rinovohet vetë çdo $months muaj',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Përsëritet';
+
+  @override
+  String get repeatsHelper => 'Kur e rinovon, Vaultara sugjeron datën e radhës. Ajo nuk zhvendoset kurrë vetë.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Shto $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Një regjistrim i kyçur u rinovua vetë';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara e zhvendosi nga $from në $to. Kontrollo që u rinovua vërtet.';
+  }
+
+  @override
+  String get rolledCheckYes => 'U rinovua';
+
+  @override
+  String get rolledCheckNo => 'Nuk u rinovua';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date u kthye. Nuk rinovohet më vetë.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Kujtesat e së njëjtës ditë vijnë si një njoftim në orën e kujtesave. Regjistrimet që skadojnë nesër, sot ose kanë skaduar vijnë ende veçmas.';

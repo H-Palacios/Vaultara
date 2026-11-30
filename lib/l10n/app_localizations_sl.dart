@@ -10775,6 +10775,28 @@ class AppLocalizationsSl extends AppLocalizations {
   String get renewsLabel => 'Se podaljša samo';
 
   @override
+  String get renewsEveryMonth => 'Se podaljša samo vsak mesec';
+
+  @override
+  String get renewsEveryYear => 'Se podaljša samo vsako leto';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Se podaljša samo vsakih $months mesecev',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Se ponavlja';
+
+  @override
+  String get repeatsHelper => 'Ko ga podaljšate, Vaultara predlaga naslednji datum. Nikoli se ne premakne sam.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Dodaj $name';
   }
@@ -10802,6 +10824,22 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Zaklenjen zapis se je podaljšal sam';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ga je premaknila z $from na $to. Preverite, ali se je res podaljšalo.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Podaljšalo se je';
+
+  @override
+  String get rolledCheckNo => 'Ni se podaljšalo';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date je spet nastavljen. Ne podaljšuje se več samo.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Opomniki za isti dan pridejo kot eno obvestilo ob času opomnikov. Zapisi, ki potečejo jutri, danes ali so že potekli, še vedno dobijo svojega.';

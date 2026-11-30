@@ -10606,6 +10606,28 @@ class AppLocalizationsSi extends AppLocalizations {
   String get renewsLabel => 'තමන්ම අලුත් වේ';
 
   @override
+  String get renewsEveryMonth => 'සෑම මසකම තමන්ම අලුත් වේ';
+
+  @override
+  String get renewsEveryYear => 'සෑම වසරකම තමන්ම අලුත් වේ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'සෑම මාස $monthsකට වරක් තමන්ම අලුත් වේ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'පුනරාවර්තනය වේ';
+
+  @override
+  String get repeatsHelper => 'ඔබ එය අලුත් කළ විට Vaultara ඊළඟ දිනය යෝජනා කරයි. එය කිසි විටෙක තමන්ම නොසෙලවේ.';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name එක් කරන්න';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'අගුළු දමා ඇති වාර්තාවක් තමන්ම අලුත් විය';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara එය $from සිට $to වෙත ගෙන ගියේය. එය ඇත්තටම අලුත් වූ බව පරීක්ෂා කරන්න.';
+  }
+
+  @override
+  String get rolledCheckYes => 'අලුත් විය';
+
+  @override
+  String get rolledCheckNo => 'අලුත් නොවීය';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date නැවත පැමිණියේය. එය තවදුරටත් තමන්ම අලුත් නොවේ.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'එකම දවසේ මතක් කිරීම් ඔබේ මතක් කිරීමේ වේලාවට එක් දැනුම්දීමක් ලෙස එයි. හෙට, අද කල් ඉකුත් වන හෝ ඉකුත් වූ වාර්තා තවමත් වෙනම එයි.';

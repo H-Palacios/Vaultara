@@ -10607,6 +10607,28 @@ class AppLocalizationsHa extends AppLocalizations {
   String get renewsLabel => 'Yana sabunta kansa';
 
   @override
+  String get renewsEveryMonth => 'Yana sabunta kansa kowane wata';
+
+  @override
+  String get renewsEveryYear => 'Yana sabunta kansa kowace shekara';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Yana sabunta kansa kowane wata $months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Yana maimaituwa';
+
+  @override
+  String get repeatsHelper => 'Idan ka sabunta shi, Vaultara tana ba da shawarar kwanan wata na gaba. Ba ya motsawa da kansa.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Ƙara $name';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsHa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Wani rikodi mai kullewa ya sabunta kansa';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ta matsar da shi daga $from zuwa $to. Duba ko an sabunta shi da gaske.';
+  }
+
+  @override
+  String get rolledCheckYes => 'An sabunta shi';
+
+  @override
+  String get rolledCheckNo => 'Ba a sabunta shi ba';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ya dawo. Ba ya sabunta kansa kuma.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Tunatarwa na rana ɗaya suna zuwa a matsayin sanarwa ɗaya a lokacin tunatarwarka. Rikodin da zai ƙare gobe, yau ko ya riga ya ƙare suna samun nasu.';

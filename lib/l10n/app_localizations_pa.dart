@@ -10607,6 +10607,28 @@ class AppLocalizationsPa extends AppLocalizations {
   String get renewsLabel => 'ਆਪਣੇ ਆਪ ਨਵਿਆਉਂਦਾ ਹੈ';
 
   @override
+  String get renewsEveryMonth => 'ਹਰ ਮਹੀਨੇ ਆਪਣੇ ਆਪ ਨਵਿਆਉਂਦਾ ਹੈ';
+
+  @override
+  String get renewsEveryYear => 'ਹਰ ਸਾਲ ਆਪਣੇ ਆਪ ਨਵਿਆਉਂਦਾ ਹੈ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'ਹਰ $months ਮਹੀਨੇ ਆਪਣੇ ਆਪ ਨਵਿਆਉਂਦਾ ਹੈ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ਦੁਹਰਾਉਂਦਾ ਹੈ';
+
+  @override
+  String get repeatsHelper => 'ਜਦੋਂ ਤੁਸੀਂ ਇਸਨੂੰ ਨਵਿਆਉਂਦੇ ਹੋ, Vaultara ਅਗਲੀ ਤਾਰੀਖ ਸੁਝਾਉਂਦਾ ਹੈ। ਇਹ ਕਦੇ ਆਪਣੇ ਆਪ ਨਹੀਂ ਖਿਸਕਦੀ।';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ਸ਼ਾਮਲ ਕਰੋ';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'ਇੱਕ ਲਾਕ ਕੀਤਾ ਰਿਕਾਰਡ ਆਪਣੇ ਆਪ ਨਵਿਆਇਆ ਗਿਆ';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ਨੇ ਇਸਨੂੰ $from ਤੋਂ $to ਤੇ ਕਰ ਦਿੱਤਾ। ਜਾਂਚੋ ਕਿ ਇਹ ਸੱਚਮੁੱਚ ਨਵਿਆਇਆ ਗਿਆ।';
+  }
+
+  @override
+  String get rolledCheckYes => 'ਨਵਿਆਇਆ ਗਿਆ';
+
+  @override
+  String get rolledCheckNo => 'ਨਹੀਂ ਨਵਿਆਇਆ ਗਿਆ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ਵਾਪਸ ਆ ਗਈ। ਹੁਣ ਇਹ ਆਪਣੇ ਆਪ ਨਹੀਂ ਨਵਿਆਏਗਾ।';
+  }
 
   @override
   String get digestGroupedSubtitle => 'ਇੱਕੋ ਦਿਨ ਦੀਆਂ ਯਾਦ-ਦਹਾਨੀਆਂ ਤੁਹਾਡੇ ਸਮੇਂ ਤੇ ਇੱਕ ਸੂਚਨਾ ਵਜੋਂ ਆਉਂਦੀਆਂ ਹਨ। ਕੱਲ੍ਹ, ਅੱਜ ਖਤਮ ਹੋਣ ਵਾਲੇ ਜਾਂ ਖਤਮ ਹੋ ਚੁੱਕੇ ਰਿਕਾਰਡ ਨੂੰ ਅਜੇ ਵੀ ਵੱਖਰੀ ਸੂਚਨਾ ਮਿਲਦੀ ਹੈ।';

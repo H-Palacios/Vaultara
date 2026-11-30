@@ -10612,6 +10612,28 @@ class AppLocalizationsEl extends AppLocalizations {
   String get renewsLabel => 'Ανανεώνεται μόνο του';
 
   @override
+  String get renewsEveryMonth => 'Ανανεώνεται μόνο του κάθε μήνα';
+
+  @override
+  String get renewsEveryYear => 'Ανανεώνεται μόνο του κάθε χρόνο';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Ανανεώνεται μόνο του κάθε $months μήνες',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Επαναλαμβάνεται';
+
+  @override
+  String get repeatsHelper => 'Όταν το ανανεώνετε, το Vaultara προτείνει την επόμενη ημερομηνία. Δεν μετακινείται ποτέ μόνο του.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Προσθήκη $name';
   }
@@ -10639,6 +10661,22 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Μια κλειδωμένη εγγραφή ανανεώθηκε μόνη της';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Το Vaultara το μετέφερε από $from σε $to. Βεβαιωθείτε ότι ανανεώθηκε πραγματικά.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Ανανεώθηκε';
+
+  @override
+  String get rolledCheckNo => 'Δεν ανανεώθηκε';
+
+  @override
+  String rolledUndone(String date) {
+    return 'Η $date επανήλθε. Δεν ανανεώνεται πλέον μόνο του.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Οι υπενθυμίσεις της ίδιας μέρας έρχονται ως μία ειδοποίηση στην ώρα υπενθύμισης. Όσες λήγουν αύριο, σήμερα ή έχουν λήξει έρχονται ξεχωριστά.';

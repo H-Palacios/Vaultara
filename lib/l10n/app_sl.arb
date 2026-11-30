@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Se podaljša samo vsak mesec",
+  "renewsEveryYear": "Se podaljša samo vsako leto",
+  "renewsEveryMonths": "{months, plural, other{Se podaljša samo vsakih {months} mesecev}}",
+  "repeatsLabel": "Se ponavlja",
+  "repeatsHelper": "Ko ga podaljšate, Vaultara predlaga naslednji datum. Nikoli se ne premakne sam.",
   "scanHolderAdd": "Dodaj {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ga je premaknila z {from} na {to}. Preverite, ali se je res podaljšalo.",
+  "rolledCheckYes": "Podaljšalo se je",
+  "rolledCheckNo": "Ni se podaljšalo",
+  "rolledUndone": "{date} je spet nastavljen. Ne podaljšuje se več samo.",
   "digestGroupedSubtitle": "Opomniki za isti dan pridejo kot eno obvestilo ob času opomnikov. Zapisi, ki potečejo jutri, danes ali so že potekli, še vedno dobijo svojega.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -18169,6 +18169,36 @@ abstract class AppLocalizations {
   /// **'Renews by itself'**
   String get renewsLabel;
 
+  /// Record card: the date moves forward by itself every month
+  ///
+  /// In en, this message translates to:
+  /// **'Renews by itself every month'**
+  String get renewsEveryMonth;
+
+  /// Record card: the date moves forward by itself every year
+  ///
+  /// In en, this message translates to:
+  /// **'Renews by itself every year'**
+  String get renewsEveryYear;
+
+  /// Record card: the date moves forward by itself every few months. months is 3 or 6
+  ///
+  /// In en, this message translates to:
+  /// **'{months, plural, other{Renews by itself every {months} months}}'**
+  String renewsEveryMonths(int months);
+
+  /// Record form: label of the repeat field for pet treatments and check-ups, which never move by themselves
+  ///
+  /// In en, this message translates to:
+  /// **'Repeats'**
+  String get repeatsLabel;
+
+  /// Record form: help under the repeat field for pet treatments and check-ups
+  ///
+  /// In en, this message translates to:
+  /// **'When you renew it, Vaultara suggests the next date. It never moves by itself.'**
+  String get repeatsHelper;
+
   /// scanHolderAdd
   ///
   /// In en, this message translates to:
@@ -18210,6 +18240,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A locked record renewed by itself'**
   String get rolledTitleLocked;
+
+  /// Sheet opened from the renewed-by-itself notification. from and to are formatted dates.
+  ///
+  /// In en, this message translates to:
+  /// **'Vaultara moved it from {from} to {to}. Check that it really renewed.'**
+  String rolledCheckBody(String from, String to);
+
+  /// Button: the record really renewed
+  ///
+  /// In en, this message translates to:
+  /// **'It renewed'**
+  String get rolledCheckYes;
+
+  /// Button: the record did not renew, so the old date comes back
+  ///
+  /// In en, this message translates to:
+  /// **'It did not renew'**
+  String get rolledCheckNo;
+
+  /// Message after the old date was put back. date is a formatted date.
+  ///
+  /// In en, this message translates to:
+  /// **'{date} is back. It no longer renews by itself.'**
+  String rolledUndone(String date);
 
   /// digestGroupedSubtitle
   ///

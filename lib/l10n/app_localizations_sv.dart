@@ -10611,6 +10611,28 @@ class AppLocalizationsSv extends AppLocalizations {
   String get renewsLabel => 'Förnyas av sig själv';
 
   @override
+  String get renewsEveryMonth => 'Förnyas av sig själv varje månad';
+
+  @override
+  String get renewsEveryYear => 'Förnyas av sig själv varje år';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Förnyas av sig själv var $months:e månad',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Upprepas';
+
+  @override
+  String get repeatsHelper => 'När du förnyar den föreslår Vaultara nästa datum. Det flyttas aldrig av sig självt.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Lägg till $name';
   }
@@ -10638,6 +10660,22 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'En låst post förnyades av sig själv';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara flyttade den från $from till $to. Kontrollera att den verkligen förnyades.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Den förnyades';
+
+  @override
+  String get rolledCheckNo => 'Den förnyades inte';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date är tillbaka. Den förnyas inte längre av sig själv.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Påminnelser samma dag kommer som en avisering vid din påminnelsetid. Poster som går ut i morgon, i dag eller redan har gått ut får fortfarande sin egen.';

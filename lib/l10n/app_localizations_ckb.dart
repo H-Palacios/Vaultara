@@ -10606,6 +10606,28 @@ class AppLocalizationsCkb extends AppLocalizations {
   String get renewsLabel => 'خۆی نوێ دەبێتەوە';
 
   @override
+  String get renewsEveryMonth => 'هەموو مانگێک خۆی نوێ دەبێتەوە';
+
+  @override
+  String get renewsEveryYear => 'هەموو ساڵێک خۆی نوێ دەبێتەوە';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'هەموو $months مانگ جارێک خۆی نوێ دەبێتەوە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'دووبارە دەبێتەوە';
+
+  @override
+  String get repeatsHelper => 'کاتێک نوێی دەکەیتەوە، Vaultara بەرواری داهاتوو پێشنیار دەکات. هەرگیز خۆی ناجووڵێت.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'زیادکردنی $name';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsCkb extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'تۆمارێکی قفڵکراو خۆی نوێ بووەوە';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara لە $fromەوە بردی بۆ $to. دڵنیابە کە بەڕاستی نوێ بووەتەوە.';
+  }
+
+  @override
+  String get rolledCheckYes => 'نوێ بووەوە';
+
+  @override
+  String get rolledCheckNo => 'نوێ نەبووەوە';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date گەڕایەوە. چیتر خۆی نوێ نابێتەوە.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'بیرخەرەوەکانی هەمان ڕۆژ وەک یەک ئاگادارکردنەوە لە کاتی بیرخستنەوەکەت دێن. تۆمارەکانی سبەی، ئەمڕۆ یان بەسەرچوو هێشتا جیا دێن.';

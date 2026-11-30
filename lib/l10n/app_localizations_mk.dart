@@ -10606,6 +10606,28 @@ class AppLocalizationsMk extends AppLocalizations {
   String get renewsLabel => 'Се обновува само';
 
   @override
+  String get renewsEveryMonth => 'Се обновува само секој месец';
+
+  @override
+  String get renewsEveryYear => 'Се обновува само секоја година';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Се обновува само на секои $months месеци',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Се повторува';
+
+  @override
+  String get repeatsHelper => 'Кога ќе го обновите, Vaultara го предлага следниот датум. Никогаш не се поместува сам.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Додај $name';
   }
@@ -10633,6 +10655,22 @@ class AppLocalizationsMk extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Заклучен запис се обнови сам';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara го премести од $from на $to. Проверете дали навистина е обновено.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Обновено е';
+
+  @override
+  String get rolledCheckNo => 'Не е обновено';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date е вратен. Повеќе не се обновува само.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Потсетниците за ист ден доаѓаат како едно известување во времето за потсетници. Записите што истекуваат утре, денес или истекле добиваат свое.';

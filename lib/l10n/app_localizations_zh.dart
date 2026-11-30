@@ -10543,6 +10543,28 @@ class AppLocalizationsZh extends AppLocalizations {
   String get renewsLabel => '自动续期';
 
   @override
+  String get renewsEveryMonth => '每月自动续期';
+
+  @override
+  String get renewsEveryYear => '每年自动续期';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '每 $months 个月自动续期',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => '重复';
+
+  @override
+  String get repeatsHelper => '续期时，Vaultara 会建议下一个日期。日期绝不会自动变更。';
+
+  @override
   String scanHolderAdd(Object name) {
     return '添加$name';
   }
@@ -10570,6 +10592,22 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => '有一条已锁定的记录已自动续期';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara 已将其从 $from 顺延至 $to。请确认确实已续期。';
+  }
+
+  @override
+  String get rolledCheckYes => '已续期';
+
+  @override
+  String get rolledCheckNo => '未续期';
+
+  @override
+  String rolledUndone(String date) {
+    return '已恢复为 $date，此后不再自动续期。';
+  }
 
   @override
   String get digestGroupedSubtitle => '同一天的提醒会在你的提醒时间合并为一条通知。明天或今天到期、或已过期的记录仍会单独提醒。';
@@ -21581,6 +21619,28 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
   String get renewsLabel => '自动续期';
 
   @override
+  String get renewsEveryMonth => '每月自动续期';
+
+  @override
+  String get renewsEveryYear => '每年自动续期';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '每 $months 个月自动续期',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => '重复';
+
+  @override
+  String get repeatsHelper => '续期时，Vaultara 会建议下一个日期。日期绝不会自动变更。';
+
+  @override
   String scanHolderAdd(Object name) {
     return '添加$name';
   }
@@ -21608,6 +21668,22 @@ class AppLocalizationsZhCn extends AppLocalizationsZh {
 
   @override
   String get rolledTitleLocked => '有一条已锁定的记录已自动续期';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara 已将其从 $from 顺延至 $to。请确认确实已续期。';
+  }
+
+  @override
+  String get rolledCheckYes => '已续期';
+
+  @override
+  String get rolledCheckNo => '未续期';
+
+  @override
+  String rolledUndone(String date) {
+    return '已恢复为 $date，此后不再自动续期。';
+  }
 
   @override
   String get digestGroupedSubtitle => '同一天的提醒会在你的提醒时间合并为一条通知。明天或今天到期、或已过期的记录仍会单独提醒。';
@@ -32619,6 +32695,28 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
   String get renewsLabel => '自動續期';
 
   @override
+  String get renewsEveryMonth => '每月自動續期';
+
+  @override
+  String get renewsEveryYear => '每年自動續期';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '每 $months 個月自動續期',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => '重複';
+
+  @override
+  String get repeatsHelper => '續期時，Vaultara 會建議下一個日期。日期絕不會自動變更。';
+
+  @override
   String scanHolderAdd(Object name) {
     return '新增$name';
   }
@@ -32646,6 +32744,22 @@ class AppLocalizationsZhTw extends AppLocalizationsZh {
 
   @override
   String get rolledTitleLocked => '有一筆已鎖定的紀錄已自動續期';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara 已將其從 $from 順延至 $to。請確認確實已續期。';
+  }
+
+  @override
+  String get rolledCheckYes => '已續期';
+
+  @override
+  String get rolledCheckNo => '未續期';
+
+  @override
+  String rolledUndone(String date) {
+    return '已恢復為 $date，此後不再自動續期。';
+  }
 
   @override
   String get digestGroupedSubtitle => '同一天的提醒會在你的提醒時間合併為一則通知。明天或今天到期、或已過期的紀錄仍會單獨提醒。';

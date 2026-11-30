@@ -10541,6 +10541,28 @@ class AppLocalizationsMy extends AppLocalizations {
   String get renewsLabel => 'အလိုအလျောက် သက်တမ်းတိုး';
 
   @override
+  String get renewsEveryMonth => 'လစဉ် အလိုအလျောက် သက်တမ်းတိုး';
+
+  @override
+  String get renewsEveryYear => 'နှစ်စဉ် အလိုအလျောက် သက်တမ်းတိုး';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: '$months လတိုင်း အလိုအလျောက် သက်တမ်းတိုး',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'ထပ်ခါထပ်ခါ';
+
+  @override
+  String get repeatsHelper => 'သက်တမ်းတိုးသောအခါ Vaultara က နောက်ရက်စွဲကို အကြံပြုသည်။ ၎င်းသည် ဘယ်တော့မှ အလိုအလျောက် မရွှေ့ပါ။';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name ထည့်ရန်';
   }
@@ -10568,6 +10590,22 @@ class AppLocalizationsMy extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'လော့ခ်ချထားသော မှတ်တမ်းတစ်ခု အလိုအလျောက် သက်တမ်းတိုးသွားသည်';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara က $from မှ $to သို့ ရွှေ့လိုက်သည်။ တကယ် သက်တမ်းတိုးထားခြင်း ရှိမရှိ စစ်ဆေးပါ။';
+  }
+
+  @override
+  String get rolledCheckYes => 'သက်တမ်းတိုးပြီး';
+
+  @override
+  String get rolledCheckNo => 'သက်တမ်းမတိုးပါ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date ပြန်ရောက်လာပါပြီ။ နောက်ထပ် အလိုအလျောက် သက်တမ်းမတိုးတော့ပါ။';
+  }
 
   @override
   String get digestGroupedSubtitle => 'တစ်နေ့တည်းရှိ သတိပေးချက်များကို သင့်သတိပေးချိန်တွင် အသိပေးချက်တစ်ခုအဖြစ် ပို့ပါမည်။ မနက်ဖြန်၊ ယနေ့ သက်တမ်းကုန်မည့် သို့ ကုန်ပြီးသော မှတ်တမ်းများကို သီးခြားပို့ပါမည်။';

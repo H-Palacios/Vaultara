@@ -10555,6 +10555,28 @@ class AppLocalizationsIg extends AppLocalizations {
   String get renewsLabel => 'Na-emeghari onwe ya';
 
   @override
+  String get renewsEveryMonth => 'Na-emeghari onwe ya kwa ọnwa';
+
+  @override
+  String get renewsEveryYear => 'Na-emeghari onwe ya kwa afọ';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Na-emeghari onwe ya kwa ọnwa $months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Na-emegharị';
+
+  @override
+  String get repeatsHelper => 'Mgbe ị megharịrị ya, Vaultara na-atụ aro ụbọchị ọzọ. Ọ dịghị mgbe ọ na-akpali onwe ya.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Tinye $name';
   }
@@ -10582,6 +10604,22 @@ class AppLocalizationsIg extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Ndekọ a kpọchiri akpọchi meghariri onwe ya';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara bugara ya site $from gaa $to. Lelee na e megharịrị ya n\'ezie.';
+  }
+
+  @override
+  String get rolledCheckYes => 'E megharịrị ya';
+
+  @override
+  String get rolledCheckNo => 'E megharịghị ya';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date alọghachila. Ọ naghịzi emeghari onwe ya.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Ihe ncheta n\'otu ụbọchị na-abịa dịka otu ọkwa n\'oge ncheta gị. Ndekọ ga-agwụ echi, taa ma ọ bụ nke gwụchara ka na-enweta nke ha.';

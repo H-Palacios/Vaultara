@@ -10611,6 +10611,28 @@ class AppLocalizationsFi extends AppLocalizations {
   String get renewsLabel => 'Uusiutuu itsestään';
 
   @override
+  String get renewsEveryMonth => 'Uusiutuu itsestään joka kuukausi';
+
+  @override
+  String get renewsEveryYear => 'Uusiutuu itsestään joka vuosi';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Uusiutuu itsestään $months kuukauden välein',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Toistuu';
+
+  @override
+  String get repeatsHelper => 'Kun uusit sen, Vaultara ehdottaa seuraavaa päivää. Se ei koskaan siirry itsestään.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Lisää $name';
   }
@@ -10638,6 +10660,22 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Lukittu tietue uusiutui itsestään';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara siirsi sen päivästä $from päivään $to. Tarkista, että se todella uusiutui.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Se uusiutui';
+
+  @override
+  String get rolledCheckNo => 'Se ei uusiutunut';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date on palautettu. Se ei enää uusiudu itsestään.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Saman päivän muistutukset tulevat yhtenä ilmoituksena muistutusaikaasi. Huomenna tai tänään vanhenevat ja vanhentuneet saavat silti omansa.';

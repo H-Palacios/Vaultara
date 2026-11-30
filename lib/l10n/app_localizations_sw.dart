@@ -10607,6 +10607,28 @@ class AppLocalizationsSw extends AppLocalizations {
   String get renewsLabel => 'Hujihuisha yenyewe';
 
   @override
+  String get renewsEveryMonth => 'Hujihuisha yenyewe kila mwezi';
+
+  @override
+  String get renewsEveryYear => 'Hujihuisha yenyewe kila mwaka';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Hujihuisha yenyewe kila miezi $months',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Hujirudia';
+
+  @override
+  String get repeatsHelper => 'Unapoihuisha, Vaultara inapendekeza tarehe inayofuata. Haisogei yenyewe kamwe.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Ongeza $name';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsSw extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Rekodi iliyofungwa imejihuisha yenyewe';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara imeisogeza kutoka $from hadi $to. Hakikisha kwamba imehuishwa kweli.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Imehuishwa';
+
+  @override
+  String get rolledCheckNo => 'Haijahuishwa';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date imerudi. Haijihuishi yenyewe tena.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Vikumbusho vya siku moja huja kama arifa moja wakati wako wa kukumbusha. Rekodi zinazoisha kesho, leo au zilizoisha bado hupata zao.';

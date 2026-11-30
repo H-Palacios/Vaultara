@@ -10611,6 +10611,28 @@ class AppLocalizationsAf extends AppLocalizations {
   String get renewsLabel => 'Hernu vanself';
 
   @override
+  String get renewsEveryMonth => 'Hernu vanself elke maand';
+
+  @override
+  String get renewsEveryYear => 'Hernu vanself elke jaar';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Hernu vanself elke $months maande',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Herhaal';
+
+  @override
+  String get repeatsHelper => 'Wanneer jy dit hernu, stel Vaultara die volgende datum voor. Dit skuif nooit vanself nie.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Voeg $name by';
   }
@@ -10638,6 +10660,22 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => '\'n Gesluite rekord het vanself hernu';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara het dit van $from na $to geskuif. Maak seker dit is regtig hernu.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Dit is hernu';
+
+  @override
+  String get rolledCheckNo => 'Dit is nie hernu nie';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date is terug. Dit hernu nie meer vanself nie.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Herinneringe op dieselfde dag kom as een kennisgewing op jou herinneringstyd. Rekords wat môre of vandag verval, of reeds verval het, kry steeds hul eie.';

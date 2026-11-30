@@ -4060,6 +4060,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "လစဉ် အလိုအလျောက် သက်တမ်းတိုး",
+  "renewsEveryYear": "နှစ်စဉ် အလိုအလျောက် သက်တမ်းတိုး",
+  "renewsEveryMonths": "{months, plural, other{{months} လတိုင်း အလိုအလျောက် သက်တမ်းတိုး}}",
+  "repeatsLabel": "ထပ်ခါထပ်ခါ",
+  "repeatsHelper": "သက်တမ်းတိုးသောအခါ Vaultara က နောက်ရက်စွဲကို အကြံပြုသည်။ ၎င်းသည် ဘယ်တော့မှ အလိုအလျောက် မရွှေ့ပါ။",
   "scanHolderAdd": "{name} ထည့်ရန်",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4088,6 +4093,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara က {from} မှ {to} သို့ ရွှေ့လိုက်သည်။ တကယ် သက်တမ်းတိုးထားခြင်း ရှိမရှိ စစ်ဆေးပါ။",
+  "rolledCheckYes": "သက်တမ်းတိုးပြီး",
+  "rolledCheckNo": "သက်တမ်းမတိုးပါ",
+  "rolledUndone": "{date} ပြန်ရောက်လာပါပြီ။ နောက်ထပ် အလိုအလျောက် သက်တမ်းမတိုးတော့ပါ။",
   "digestGroupedSubtitle": "တစ်နေ့တည်းရှိ သတိပေးချက်များကို သင့်သတိပေးချိန်တွင် အသိပေးချက်တစ်ခုအဖြစ် ပို့ပါမည်။ မနက်ဖြန်၊ ယနေ့ သက်တမ်းကုန်မည့် သို့ ကုန်ပြီးသော မှတ်တမ်းများကို သီးခြားပို့ပါမည်။",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

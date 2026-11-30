@@ -10607,6 +10607,28 @@ class AppLocalizationsHi extends AppLocalizations {
   String get renewsLabel => 'अपने आप नवीनीकृत होता है';
 
   @override
+  String get renewsEveryMonth => 'हर महीने अपने आप नवीनीकृत होता है';
+
+  @override
+  String get renewsEveryYear => 'हर साल अपने आप नवीनीकृत होता है';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'हर $months महीने अपने आप नवीनीकृत होता है',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'दोहराता है';
+
+  @override
+  String get repeatsHelper => 'जब आप इसे नवीनीकृत करते हैं, Vaultara अगली तारीख सुझाता है। यह कभी अपने आप नहीं खिसकता।';
+
+  @override
   String scanHolderAdd(Object name) {
     return '$name जोड़ें';
   }
@@ -10634,6 +10656,22 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'एक लॉक किया गया रिकॉर्ड अपने आप नवीनीकृत हुआ';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara ने इसे $from से $to पर कर दिया। जाँच लें कि यह सच में नवीनीकृत हुआ।';
+  }
+
+  @override
+  String get rolledCheckYes => 'नवीनीकृत हुआ';
+
+  @override
+  String get rolledCheckNo => 'नवीनीकृत नहीं हुआ';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date वापस आ गई। अब यह अपने आप नवीनीकृत नहीं होगा।';
+  }
 
   @override
   String get digestGroupedSubtitle => 'एक ही दिन के रिमाइंडर आपके रिमाइंडर समय पर एक सूचना के रूप में आते हैं। कल, आज समाप्त होने वाले या समाप्त हो चुके रिकॉर्ड को अब भी अलग सूचना मिलती है।';

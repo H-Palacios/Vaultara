@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Tự gia hạn mỗi tháng",
+  "renewsEveryYear": "Tự gia hạn mỗi năm",
+  "renewsEveryMonths": "{months, plural, other{Tự gia hạn mỗi {months} tháng}}",
+  "repeatsLabel": "Lặp lại",
+  "repeatsHelper": "Khi bạn gia hạn, Vaultara gợi ý ngày tiếp theo. Ngày không bao giờ tự thay đổi.",
   "scanHolderAdd": "Thêm {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara đã dời từ {from} sang {to}. Hãy kiểm tra xem đã thật sự gia hạn chưa.",
+  "rolledCheckYes": "Đã gia hạn",
+  "rolledCheckNo": "Chưa gia hạn",
+  "rolledUndone": "Đã khôi phục {date}. Mục này không còn tự gia hạn nữa.",
   "digestGroupedSubtitle": "Các lời nhắc cùng ngày sẽ gộp thành một thông báo vào giờ nhắc của bạn. Mục hết hạn ngày mai, hôm nay hoặc đã hết hạn vẫn được báo riêng.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

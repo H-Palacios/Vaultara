@@ -10766,6 +10766,28 @@ class AppLocalizationsLt extends AppLocalizations {
   String get renewsLabel => 'Atsinaujina pats';
 
   @override
+  String get renewsEveryMonth => 'Atsinaujina pats kas mėnesį';
+
+  @override
+  String get renewsEveryYear => 'Atsinaujina pats kasmet';
+
+  @override
+  String renewsEveryMonths(int months) {
+    String _temp0 = intl.Intl.pluralLogic(
+      months,
+      locale: localeName,
+      other: 'Atsinaujina pats kas $months mėn.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get repeatsLabel => 'Kartojasi';
+
+  @override
+  String get repeatsHelper => 'Kai jį atnaujinate, Vaultara pasiūlo kitą datą. Ji niekada nepasislenka pati.';
+
+  @override
   String scanHolderAdd(Object name) {
     return 'Pridėti $name';
   }
@@ -10793,6 +10815,22 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get rolledTitleLocked => 'Užrakintas įrašas atsinaujino pats';
+
+  @override
+  String rolledCheckBody(String from, String to) {
+    return 'Vaultara perkėlė iš $from į $to. Patikrinkite, ar tikrai atsinaujino.';
+  }
+
+  @override
+  String get rolledCheckYes => 'Atsinaujino';
+
+  @override
+  String get rolledCheckNo => 'Neatsinaujino';
+
+  @override
+  String rolledUndone(String date) {
+    return '$date grąžinta. Daugiau neatsinaujina pats.';
+  }
 
   @override
   String get digestGroupedSubtitle => 'Tos pačios dienos priminimai ateina vienu pranešimu jūsų priminimų laiku. Rytoj, šiandien besibaigiantys ar pasibaigę įrašai vis tiek gauna savo.';
