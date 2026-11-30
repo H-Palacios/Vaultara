@@ -140,35 +140,22 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
       record: record,
       showSharedBadge: false,
       status: RecordStatus.of(record, loc),
-      onEdit: () => RecordLock.guard(
-        context,
-        record,
-        () => _edit(record),
-      ),
-      onRenew: () => RecordLock.guard(
-        context,
-        record,
-        () => _renew(record),
-      ),
-      onDelete: () => RecordLock.guard(
-        context,
-        record,
-        () => _delete(record),
-      ),
+      onEdit: () => RecordLock.guard(context, record, () => _edit(record)),
+      onRenew: () => RecordLock.guard(context, record, () => _renew(record)),
+      onDelete: () => RecordLock.guard(context, record, () => _delete(record)),
       onViewNotes: (record.notes?.trim() ?? '').isEmpty
           ? null
           : () => RecordLock.guard(
+              context,
+              record,
+              () => RecordNotesDialog.show(
                 context,
-                record,
-                () => RecordNotesDialog.show(
-                  context,
-                  title: record.name,
-                  notes: record.notes!.trim(),
-                ),
+                title: record.name,
+                notes: record.notes!.trim(),
               ),
+            ),
       onHowToRenew: () => _guide(record),
-      onAddToCalendar: () =>
-          CalendarExport.addOne(context, record),
+      onAddToCalendar: () => CalendarExport.addOne(context, record),
     );
   }
 
@@ -188,7 +175,9 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
               builder: (context, namesSnapshot) {
                 final memberNames =
                     namesSnapshot.data ?? const <String, String>{};
-                final you = loc.householdYouTag;
+                // The same word as the person chips on Records, Insights and
+                // Calendar, so your own records are "Me" everywhere.
+                final you = loc.familyMe;
                 final me = FirebaseAuth.instance.currentUser?.uid;
                 String ownerOf(TrackedItem record) => RecordOwner.filterName(
                   RecordOwner.of(
@@ -196,7 +185,9 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                     me: me,
                     personById: PeopleRepository.byId,
                     memberNames: memberNames,
-                    unknown: memberNames.isEmpty ? null : loc.recordUnknownMember,
+                    unknown: memberNames.isEmpty
+                        ? null
+                        : loc.recordUnknownMember,
                   ),
                   you,
                 );
@@ -207,9 +198,10 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                     ? all
                     : all.where((r) => ownerOf(r) == person).toList();
                 final readOnly =
-                    HouseholdRepository.isMember && !HouseholdRepository.canEditShared;
+                    HouseholdRepository.isMember &&
+                    !HouseholdRepository.canEditShared;
                 final focused = widget.focusRecordId != null && !_showAll;
-  
+
                 return ListView(
                   padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
                   children: [
@@ -241,7 +233,8 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                                 showCheckmark: false,
                                 label: Text(loc.filterAll),
                                 selected: person == null,
-                                onSelected: (_) => setState(() => _person = null),
+                                onSelected: (_) =>
+                                    setState(() => _person = null),
                               ),
                               for (final name in people)
                                 FilterChip(
@@ -249,7 +242,8 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                                   label: Text(name),
                                   selected: person == name,
                                   onSelected: (_) => setState(
-                                    () => _person = person == name ? null : name,
+                                    () =>
+                                        _person = person == name ? null : name,
                                   ),
                                 ),
                             ],
