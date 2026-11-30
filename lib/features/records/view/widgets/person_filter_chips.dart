@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/models/person.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Chips to show only one person's records: All, Me and each family member
@@ -15,8 +16,16 @@ import 'package:vaultara/l10n/app_localizations.dart';
 ///
 /// The filter value is null for All, [me] for records with no holder, or a
 /// person's id.
+///
+/// Up to [maxChips] chips wrap onto more lines so every name shows; a
+/// sideways row hid the last people off the edge. A longer list (a
+/// Business team) becomes one chip with the current choice that opens the
+/// full list.
 class PersonFilterChips extends StatelessWidget {
   static const String me = '';
+
+  /// The most chips shown as chips; more than this opens a list instead.
+  static const int maxChips = 8;
 
   final List<TrackedItem> records;
   final String? value;
@@ -72,37 +81,107 @@ class PersonFilterChips extends StatelessWidget {
 
         final loc = AppLocalizations.of(context)!;
 
-        Widget chip(String label, String? filter) {
-          final selected = value == filter;
+        final options = <(String, String?)>[
+          (loc.filterAll, null),
+          for (final owner in list)
+            owner == me
+                ? (loc.familyMe, me)
+                : (PeopleRepository.byId(owner)?.name ?? '', owner),
+        ];
+
+        if (options.length <= maxChips) {
           return Padding(
-            padding: const EdgeInsets.only(right: 6),
-            child: ChoiceChip(
-              selected: selected,
-              showCheckmark: false,
-              label: Text(label),
-              onSelected: (_) => onChanged(selected ? null : filter),
+            padding: padding,
+            child: Wrap(
+              spacing: 6,
+              runSpacing: 6,
+              children: [
+                for (final (label, filter) in options)
+                  ChoiceChip(
+                    selected: value == filter,
+                    showCheckmark: false,
+                    label: Text(label),
+                    onSelected: (_) =>
+                        onChanged(value == filter ? null : filter),
+                  ),
+              ],
             ),
           );
         }
 
+        final current = options.firstWhere(
+          (o) => o.$2 == value,
+          orElse: () => options.first,
+        );
         return Padding(
           padding: padding,
-          child: SizedBox(
-            height: 40,
-            child: ListView(
-              scrollDirection: Axis.horizontal,
-              children: [
-                chip(loc.filterAll, null),
-                for (final owner in list)
-                  if (owner == me)
-                    chip(loc.familyMe, me)
-                  else
-                    chip(PeopleRepository.byId(owner)?.name ?? '', owner),
-              ],
+          child: Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: ChoiceChip(
+              selected: value != null,
+              showCheckmark: false,
+              avatar: const Icon(Icons.people_alt_rounded, size: 18),
+              label: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Flexible(
+                    child: Text(current.$1, overflow: TextOverflow.ellipsis),
+                  ),
+                  const Icon(Icons.arrow_drop_down_rounded, size: 20),
+                ],
+              ),
+              onSelected: (_) => _pick(context, loc, options),
             ),
           ),
         );
       },
     );
+  }
+
+  Future<void> _pick(
+    BuildContext context,
+    AppLocalizations loc,
+    List<(String, String?)> options,
+  ) async {
+    final picked = await AppSheet.show<(String, String?)>(
+      context: context,
+      builder: (sheet) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+              child: Text(
+                loc.profileSectionPeople,
+                style: Theme.of(
+                  sheet,
+                ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800),
+              ),
+            ),
+            Flexible(
+              child: ListView(
+                shrinkWrap: true,
+                children: [
+                  for (final option in options)
+                    ListTile(
+                      title: Text(option.$1),
+                      trailing: option.$2 == value
+                          ? Icon(
+                              Icons.check_rounded,
+                              color: Theme.of(sheet).colorScheme.primary,
+                            )
+                          : null,
+                      onTap: () => Navigator.of(sheet).pop(option),
+                    ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 8),
+          ],
+        ),
+      ),
+    );
+    if (picked != null) onChanged(picked.$2);
   }
 }
