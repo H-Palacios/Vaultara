@@ -374,6 +374,22 @@
   "@profileBusinessActiveTitle": {
     "description": "Profile plan card title when the Business plan is active"
   },
+  "profileIndividualActiveTitle": "Individual plan is active",
+  "@profileIndividualActiveTitle": {
+    "description": "Profile plan card title when the Individual plan is active"
+  },
+  "profileIndividualActiveSubtitle": "Ask Vaultara, travel plans, unlimited records and photos.",
+  "@profileIndividualActiveSubtitle": {
+    "description": "Profile plan card: what the Individual plan includes"
+  },
+  "profileFamilyActiveSubtitle": "Everything in Individual, for everyone in your household.",
+  "@profileFamilyActiveSubtitle": {
+    "description": "Profile plan card: what the Family plan includes"
+  },
+  "profileBusinessActiveSubtitle": "Everything in Individual, for your team, with staff records and client links.",
+  "@profileBusinessActiveSubtitle": {
+    "description": "Profile plan card: what the Business plan includes"
+  },
   "profile_premium_upgrade_title": "Upgrade to Premium",
   "profile_premium_active_subtitle": "Advanced reminders unlocked.",
   "profile_premium_upgrade_subtitle": "Ask Vaultara, travel plans, unlimited records and photos.",
@@ -422,6 +438,10 @@
   "@snackBusinessEnabled": {
     "description": "Shown after buying the Business plan."
   },
+  "snackIndividualEnabled": "Individual plan enabled",
+  "@snackIndividualEnabled": {
+    "description": "Snackbar after buying the Individual plan"
+  },
   "snackFamilyRestored": "Family plan restored",
   "@snackFamilyRestored": {
     "description": "Shown after Restore purchases brings back the Family plan."
@@ -429,6 +449,10 @@
   "snackBusinessRestored": "Business plan restored",
   "@snackBusinessRestored": {
     "description": "Shown after Restore purchases brings back the Business plan."
+  },
+  "snackIndividualRestored": "Individual plan restored",
+  "@snackIndividualRestored": {
+    "description": "Snackbar after Restore purchases brings back the Individual plan"
   },
   "passwordNeedLower": "Must contain a lowercase letter",
   "passwordNeedUpper": "Must contain an uppercase letter",
