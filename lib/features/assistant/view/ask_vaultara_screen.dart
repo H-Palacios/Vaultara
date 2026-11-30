@@ -406,7 +406,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       // correct one still waiting.
       final shown = message.isUser
           ? null
-          : AssistantCardNotes.line([...message.archived, ...message.proposals]);
+          : AssistantCardNotes.line([
+              ...message.archived,
+              ...message.proposals,
+            ]);
       final cards = shown == null ? '' : '\n\n$shown';
       turns.add(
         AssistantTurn(fromUser: message.isUser, text: '$text$sources$cards'),
@@ -797,6 +800,105 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     await _toggleMic();
   }
 
+  List<String> _otherLanguageNames() => [
+    for (final id in _voice.otherLanguages)
+      for (final option in _voice.locales)
+        if (option.localeId == id) option.name,
+  ];
+
+  /// Lets the user tick the other languages they speak. On phones that can,
+  /// listening then follows whichever of them is spoken, and the answer is
+  /// read in that language's voice.
+  Future<void> _chooseOtherLanguages() async {
+    final loc = AppLocalizations.of(context)!;
+    final options = _voice.locales
+        .where((o) => o.localeId != _voice.localeId)
+        .toList();
+    if (options.isEmpty) return;
+    final picked = await showModalBottomSheet<List<String>>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (sheetContext) {
+        final chosen = <String>{..._voice.otherLanguages};
+        return StatefulBuilder(
+          builder: (sheetContext, setSheet) => SafeArea(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: MediaQuery.of(sheetContext).size.height * 0.75,
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
+                    child: Text(
+                      loc.voiceOtherLanguagesTitle,
+                      style: const TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+                    child: Text(
+                      loc.voiceOtherLanguagesHint(VoiceInput.maxOtherLanguages),
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: Theme.of(
+                          sheetContext,
+                        ).colorScheme.onSurfaceVariant,
+                      ),
+                    ),
+                  ),
+                  Flexible(
+                    child: ListView(
+                      shrinkWrap: true,
+                      children: [
+                        for (final option in options)
+                          CheckboxListTile(
+                            title: Text(option.name),
+                            value: chosen.contains(option.localeId),
+                            onChanged:
+                                chosen.contains(option.localeId) ||
+                                    chosen.length < VoiceInput.maxOtherLanguages
+                                ? (on) => setSheet(() {
+                                    if (on == true) {
+                                      chosen.add(option.localeId);
+                                    } else {
+                                      chosen.remove(option.localeId);
+                                    }
+                                  })
+                                : null,
+                          ),
+                      ],
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
+                    child: FilledButton(
+                      onPressed: () =>
+                          Navigator.of(sheetContext).pop(chosen.toList()),
+                      child: Text(loc.save),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    );
+    if (picked == null || !mounted) return;
+    await _cancelVoice();
+    await _voice.setOtherLanguages(picked);
+    if (!mounted) return;
+    setState(() {});
+    await _toggleMic();
+  }
+
   // ---------------------------------------------------------------- talk
 
   /// Starts Talk mode: Vaultara answers out loud and listens again after
@@ -868,9 +970,13 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
   /// True while the Talk mode turn started with [token] should go on.
   bool _talkLive(int token) => mounted && _talk && token == _talkToken;
 
-  Future<void> _talkSay(String text, int token) async {
+  /// Says [text]. App phrases use the app's voice; answers pass the
+  /// language the user is speaking, so they are read in that voice.
+  Future<void> _talkSay(String text, int token, {String? language}) async {
     if (!_talkLive(token)) return;
     _talkPhase.value = TalkPhase.speaking;
+    await _talkVoice.useLanguage(language);
+    if (!_talkLive(token)) return;
     await _talkVoice.speak(text);
   }
 
@@ -932,10 +1038,12 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     _talkCaption.value = AssistantNumberMask.hide(
       AssistantPlainText.clean(message.text),
     ).trim();
-    await _talkSay(
-      pending.isNotEmpty && !asks ? '$speech ${loc.talkConfirmAsk}' : speech,
-      token,
-    );
+    // The answer in the voice of the language the user spoke, then the
+    // app's own question in the app's voice.
+    await _talkSay(speech, token, language: _voice.spokenLanguage);
+    if (pending.isNotEmpty && !asks) {
+      await _talkSay(loc.talkConfirmAsk, token);
+    }
     if (!_talkLive(token)) return;
     _talkConfirming = pending.isNotEmpty;
     await _talkListen(token);
@@ -1636,6 +1744,9 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
                                         confirmNeedsWords: true,
                                         onEdit: _editVoice,
                                         onChangeLanguage: _chooseVoiceLanguage,
+                                        onOtherLanguages: _chooseOtherLanguages,
+                                        otherLanguageNames:
+                                            _otherLanguageNames(),
                                       )
                                     : AssistantInputBar(
                                         key: const ValueKey<String>('text'),
@@ -1842,8 +1953,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
           AssistantReplyChips(
             replies: message.replies,
             enabled: !_busy,
-            onTap: (reply) =>
-                _send(reply, prompt: message.replyPrompts[reply]),
+            onTap: (reply) => _send(reply, prompt: message.replyPrompts[reply]),
           ),
       ],
     );

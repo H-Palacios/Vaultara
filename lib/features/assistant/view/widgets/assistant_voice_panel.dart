@@ -38,6 +38,13 @@ class AssistantVoicePanel extends StatelessWidget {
   /// phone cannot listen in the app's language. Hidden when null.
   final VoidCallback? onChangeLanguage;
 
+  /// Opens the choice of other languages the user speaks. Offered on phones
+  /// that can follow several languages while listening. Hidden when null.
+  final VoidCallback? onOtherLanguages;
+
+  /// The names of the other languages chosen, shown on the panel.
+  final List<String> otherLanguageNames;
+
   const AssistantVoicePanel({
     super.key,
     required this.voice,
@@ -47,6 +54,8 @@ class AssistantVoicePanel extends StatelessWidget {
     this.confirmNeedsWords = false,
     this.onEdit,
     this.onChangeLanguage,
+    this.onOtherLanguages,
+    this.otherLanguageNames = const <String>[],
   });
 
   @override
@@ -86,6 +95,50 @@ class AssistantVoicePanel extends StatelessWidget {
                     ),
                     TextButton(
                       onPressed: onChangeLanguage,
+                      style: TextButton.styleFrom(
+                        visualDensity: VisualDensity.compact,
+                      ),
+                      child: Text(loc.voiceLanguageChange),
+                    ),
+                  ],
+                ),
+              );
+            },
+          ),
+        // Phones that can follow several languages: which other languages
+        // are listened for, and a way to choose them.
+        if (onOtherLanguages != null)
+          ValueListenableBuilder<bool>(
+            valueListenable: voice.multiLanguage,
+            builder: (context, multi, _) {
+              if (!multi || voice.fallbackLanguage.value != null) {
+                return const SizedBox.shrink();
+              }
+              return Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.translate_rounded,
+                      size: 16,
+                      color: scheme.onSurfaceVariant,
+                    ),
+                    const SizedBox(width: 6),
+                    Expanded(
+                      child: Text(
+                        otherLanguageNames.isEmpty
+                            ? loc.voiceOtherLanguagesAdd
+                            : loc.voiceOtherLanguagesList(
+                                otherLanguageNames.join(', '),
+                              ),
+                        style: TextStyle(
+                          fontSize: 12.5,
+                          color: scheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ),
+                    TextButton(
+                      onPressed: onOtherLanguages,
                       style: TextButton.styleFrom(
                         visualDensity: VisualDensity.compact,
                       ),

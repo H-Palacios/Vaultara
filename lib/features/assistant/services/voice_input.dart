@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:speech_to_text/speech_recognition_error.dart';
 import 'package:speech_to_text/speech_recognition_result.dart';
 import 'package:speech_to_text/speech_to_text.dart';
+import 'package:vaultara/features/assistant/services/multi_language_speech.dart';
 
 /// Why listening ended without words.
 enum VoiceProblem { noSpeech, failed }
@@ -33,7 +34,9 @@ class VoiceInput {
 
   /// Set when a session ends because nothing was heard or the recogniser
   /// failed. Cleared when listening starts again.
-  final ValueNotifier<VoiceProblem?> problem = ValueNotifier<VoiceProblem?>(null);
+  final ValueNotifier<VoiceProblem?> problem = ValueNotifier<VoiceProblem?>(
+    null,
+  );
 
   /// Set when the phone cannot listen in the app's language: the name of
   /// the language it listens in instead. The voice panel says so and offers
@@ -41,7 +44,40 @@ class VoiceInput {
   /// user picked, is used.
   final ValueNotifier<String?> fallbackLanguage = ValueNotifier<String?>(null);
 
+  /// The language heard last in this session when the phone follows
+  /// several languages, such as "es-ES". Null until one is heard.
+  final ValueNotifier<String?> detectedLanguage = ValueNotifier<String?>(null);
+
+  /// Whether this phone can follow several languages while listening
+  /// (Android 14 and later). Known once listening has been set up.
+  final ValueNotifier<bool> multiLanguage = ValueNotifier<bool>(false);
+
   static const String _chosenKey = 'voiceLocaleId';
+  static const String _otherLanguagesKey = 'voiceOtherLanguages';
+
+  /// The most languages the user can add next to the listening language.
+  static const int maxOtherLanguages = 2;
+
+  final MultiLanguageSpeech _multi = MultiLanguageSpeech();
+  List<String> _otherLanguages = const <String>[];
+
+  /// Other languages the user speaks, as the phone's locale ids. Listening
+  /// follows them as well as [localeId] on phones that can.
+  List<String> get otherLanguages => _otherLanguages;
+
+  /// True for this listening session when the phone follows several
+  /// languages. Falls back to one language if a language is missing.
+  bool _useMulti = false;
+
+  /// The language the user is speaking: the one heard, else the one being
+  /// listened in. The answer is read in this language's voice.
+  String? get spokenLanguage {
+    final heard = detectedLanguage.value;
+    if (heard != null) return heard;
+    final id = _localeId;
+    return id == null ? null : MultiLanguageSpeech.tag(id);
+  }
+
   List<LocaleName> _locales = const <LocaleName>[];
 
   /// The languages the phone can listen in, sorted by name.
@@ -79,6 +115,15 @@ class VoiceInput {
     }
     if (_available) {
       _localeId = await _pickLocale(locale);
+      multiLanguage.value = await MultiLanguageSpeech.available();
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        _otherLanguages = List<String>.unmodifiable(
+          (prefs.getStringList(_otherLanguagesKey) ?? const <String>[])
+              .where((id) => _locales.any((l) => l.localeId == id))
+              .take(maxOtherLanguages),
+        );
+      } catch (_) {}
     }
     return _available;
   }
@@ -137,6 +182,18 @@ class VoiceInput {
     return languageOnly;
   }
 
+  /// The other languages the user speaks; remembered, and followed while
+  /// listening on phones that can.
+  Future<void> setOtherLanguages(List<String> localeIds) async {
+    _otherLanguages = List<String>.unmodifiable(
+      localeIds.where((id) => id != _localeId).toSet().take(maxOtherLanguages),
+    );
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setStringList(_otherLanguagesKey, _otherLanguages);
+    } catch (_) {}
+  }
+
   /// Listens in [localeId] from now on, and remembers the choice.
   Future<void> chooseLocale(String localeId) async {
     _localeId = localeId;
@@ -177,12 +234,19 @@ class VoiceInput {
     }
   }
 
-  void _onError(SpeechRecognitionError error) {
+  void _onError(SpeechRecognitionError error) => _handleError(error.errorMsg);
+
+  void _handleError(String msg) {
     if (_disposed) return;
     listening.value = false;
     level.value = 0;
     _closeRound();
-    final msg = error.errorMsg;
+    if (msg == 'error_language' && _useMulti) {
+      // A chosen language is not on the phone: carry on in one language.
+      _useMulti = false;
+      _continueSoon();
+      return;
+    }
     final silence = msg == 'error_no_match' || msg == 'error_speech_timeout';
     if (silence) {
       _continueSoon();
@@ -247,6 +311,7 @@ class VoiceInput {
     _round++;
     _roundDone = false;
     _current = '';
+    if (_useMulti) return _listenRoundMulti(left);
     try {
       await _speech.listen(
         onResult: (SpeechRecognitionResult result) {
@@ -283,6 +348,57 @@ class VoiceInput {
     }
   }
 
+  /// One listening round that follows the languages the user speaks.
+  Future<bool> _listenRoundMulti(Duration left) async {
+    final primary = MultiLanguageSpeech.tag(_localeId ?? '');
+    final ok = await _multi.listen(
+      primary: primary,
+      allowed: [
+        primary,
+        for (final id in _otherLanguages) MultiLanguageSpeech.tag(id),
+      ],
+      onEvent: (event) {
+        if (_disposed) return;
+        switch (event) {
+          case MultiSpeechStatus(:final value):
+            if (value == 'listening') {
+              listening.value = true;
+            } else {
+              _onStatus(SpeechToText.doneStatus);
+            }
+          case MultiSpeechLevel(:final value):
+            _onLevel(value);
+          case MultiSpeechWords(:final words, :final isFinal):
+            if (_roundDone) return;
+            _current = words;
+            final all = join(_kept, _current);
+            this.words.value = all;
+            _onWords?.call(all, false);
+            if (isFinal) _closeRound();
+          case MultiSpeechLanguage(:final tag):
+            detectedLanguage.value = tag;
+          case MultiSpeechError(:final message):
+            _handleError(message);
+        }
+      },
+    );
+    if (_disposed) return false;
+    if (!ok) {
+      // The phone refused: listen in one language instead.
+      _useMulti = false;
+      return _listenRound();
+    }
+    listening.value = true;
+    Future<void>.delayed(left, () {
+      if (!_disposed && recording.value && _elapsed >= maxLength) {
+        _multi.stop();
+        _closeRound();
+        _reachLimit();
+      }
+    });
+    return true;
+  }
+
   Future<bool> start({
     required Locale locale,
     required void Function(String words, bool isFinal) onWords,
@@ -293,6 +409,9 @@ class VoiceInput {
     problem.value = null;
     words.value = '';
     level.value = 0;
+    detectedLanguage.value = null;
+    _useMulti =
+        multiLanguage.value && _otherLanguages.isNotEmpty && _localeId != null;
     _quiet = double.infinity;
     _loud = double.negativeInfinity;
     _kept = '';
@@ -316,7 +435,11 @@ class VoiceInput {
     recording.value = false;
     _round++;
     try {
-      await _speech.stop();
+      if (_useMulti) {
+        await _multi.stop();
+      } else {
+        await _speech.stop();
+      }
     } catch (_) {}
     // The last words often arrive just after stopping.
     if (!_roundDone) {
@@ -344,6 +467,7 @@ class VoiceInput {
     try {
       await _speech.cancel();
     } catch (_) {}
+    await _multi.cancel();
     if (!_disposed) {
       _kept = '';
       _current = '';
@@ -359,6 +483,7 @@ class VoiceInput {
     try {
       _speech.cancel();
     } catch (_) {}
+    _multi.cancel();
     listening.dispose();
     recording.dispose();
     open.dispose();
@@ -366,5 +491,7 @@ class VoiceInput {
     words.dispose();
     problem.dispose();
     fallbackLanguage.dispose();
+    detectedLanguage.dispose();
+    multiLanguage.dispose();
   }
 }

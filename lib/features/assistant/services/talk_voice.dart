@@ -20,6 +20,11 @@ class TalkVoice {
 
   final ValueNotifier<bool> speaking = ValueNotifier<bool>(false);
 
+  Locale? _base;
+
+  /// The language the voice speaks now, such as "en-GB".
+  String? _current;
+
   Future<bool> init(Locale locale) async {
     if (_started) return available;
     _started = true;
@@ -41,6 +46,7 @@ class TalkVoice {
           );
         } catch (_) {}
       }
+      _base = locale;
       final language = _language(locale);
       final ok = await tts.isLanguageAvailable(language);
       if (ok == false) {
@@ -49,6 +55,7 @@ class TalkVoice {
       }
       await tts.setLanguage(language);
       await _pickVoice(tts, locale);
+      _current = language;
       await tts.setSpeechRate(!kIsWeb && Platform.isIOS ? 0.52 : 0.5);
       tts.setCompletionHandler(_finish);
       tts.setCancelHandler(_finish);
@@ -59,6 +66,32 @@ class TalkVoice {
       available = false;
     }
     return available;
+  }
+
+  /// Switches the voice to [tag] (such as "es-ES"), the language the user
+  /// is speaking, so a Spanish answer is read by a Spanish voice. Null goes
+  /// back to the app's language. Returns false, keeping the voice it has,
+  /// when the phone has no voice for that language.
+  Future<bool> useLanguage(String? tag) async {
+    final tts = _tts;
+    final base = _base;
+    if (_disposed || tts == null || base == null) return false;
+    final wanted = tag == null || tag.isEmpty ? _language(base) : tag;
+    if (wanted == _current) return true;
+    try {
+      final ok = await tts.isLanguageAvailable(wanted);
+      if (ok == false) return false;
+      await tts.setLanguage(wanted);
+      final parts = wanted.split('-');
+      await _pickVoice(
+        tts,
+        Locale(parts.first, parts.length > 1 ? parts[1] : null),
+      );
+      _current = wanted;
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 
   static String _language(Locale locale) {
