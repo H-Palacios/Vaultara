@@ -21,7 +21,7 @@ const supportEmailParam = defineString("SUPPORT_EMAIL", {
   description: "Support address used as Reply-To on security, billing and account emails",
 });
 const billingFromParam = defineString("BILLING_FROM", {
-  description: "Sender for subscription emails, e.g. billing@vorkalis.com (must be an alias of the SMTP mailbox). Empty uses the normal sender.",
+  description: "Sender for subscription emails, e.g. billing@vorkalis.com (any address on the domain verified for sending). Empty uses the normal sender.",
   default: "",
 });
 
