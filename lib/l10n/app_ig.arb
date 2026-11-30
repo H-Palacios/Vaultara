@@ -3177,6 +3177,8 @@
   },
   "weeklyRecapTitle": "Izu gị",
   "weeklyRecapNothing": "Ọ dịghị ihe na-agwụ n'izu a.",
+  "weeklyRecapExpired": "{count, plural, =1{Ndekọ {count} agwụla oge ya.} other{Ndekọ {count} agwụla oge ha.}}",
+  "weeklyRecapNothingNew": "Ọ dịghị ihe ọhụrụ na-agwụ n'izu a.",
   "weeklyRecapExpiring": "{count, plural, =1{Ndekọ {count} na-agwụ n'izu a.} other{Ndekọ {count} na-agwụ n'izu a.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3852,6 +3854,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Ị na-asụ karịa otu asụsụ? Tinye nke gị",
+  "voiceOtherLanguagesList": "Na-egekwa {languages}",
+  "voiceOtherLanguagesTitle": "Asụsụ ndị ọzọ ị na-asụ",
+  "voiceOtherLanguagesHint": "Sụọ nke ọ bụla n'ime ha, Vaultara ga-eso gị ma zaa n'otu asụsụ ahụ. Họrọ ruo {count}.",
   "assistantForgetWords": "Chefuo okwu ndị a mụtara",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

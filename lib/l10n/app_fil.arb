@@ -3184,6 +3184,8 @@
   },
   "weeklyRecapTitle": "Ang linggo mo",
   "weeklyRecapNothing": "Walang mag-e-expire ngayong linggo.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} record ang expired na.} other{{count} record ang expired na.}}",
+  "weeklyRecapNothingNew": "Walang bagong mag-e-expire ngayong linggo.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} record ang mag-e-expire ngayong linggo.} other{{count} record ang mag-e-expire ngayong linggo.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3859,6 +3861,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Higit sa isang wika ang sinasalita mo? Idagdag ang sa iyo",
+  "voiceOtherLanguagesList": "Nakikinig din sa {languages}",
+  "voiceOtherLanguagesTitle": "Iba pang wikang sinasalita mo",
+  "voiceOtherLanguagesHint": "Magsalita sa alinman dito at susunod ang Vaultara, saka sasagot sa parehong wika. Pumili ng hanggang {count}.",
   "assistantForgetWords": "Kalimutan ang mga natutunang salita",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3184,6 +3184,8 @@
   },
   "weeklyRecapTitle": "Do sheachtain",
   "weeklyRecapNothing": "Níl aon rud ag dul in éag an tseachtain seo.",
+  "weeklyRecapExpired": "{count, plural, =1{Tá {count} taifead imithe in éag cheana.} other{Tá {count} taifead imithe in éag cheana.}}",
+  "weeklyRecapNothingNew": "Níl aon rud nua ag dul in éag an tseachtain seo.",
   "weeklyRecapExpiring": "{count, plural, =1{Tá {count} taifead ag dul in éag an tseachtain seo.} other{Tá {count} taifead ag dul in éag an tseachtain seo.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3859,6 +3861,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "An labhraíonn tú níos mó ná teanga amháin? Cuir do chuid leis",
+  "voiceOtherLanguagesList": "Ag éisteacht freisin le {languages}",
+  "voiceOtherLanguagesTitle": "Teangacha eile a labhraíonn tú",
+  "voiceOtherLanguagesHint": "Labhair aon cheann acu agus leanfaidh Vaultara thú, agus freagróidh sé sa teanga chéanna. Roghnaigh suas le {count}.",
   "assistantForgetWords": "Déan dearmad ar fhocail foghlamtha",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

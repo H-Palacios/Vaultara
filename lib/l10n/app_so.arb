@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Toddobaadkaaga",
   "weeklyRecapNothing": "Toddobaadkan waxba ma dhacayaan.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} diiwaan ayaa horeba u dhacay.} other{{count} diiwaan ayaa horeba u dhacay.}}",
+  "weeklyRecapNothingNew": "Toddobaadkan wax cusub ma dhacayaan.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} diiwaan ayaa dhacaya toddobaadkan.} other{{count} diiwaan ayaa dhacaya toddobaadkan.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Ma ku hadashaa luqad ka badan? Ku dar kuwaaga",
+  "voiceOtherLanguagesList": "Sidoo kale wuxuu dhegaystaa {languages}",
+  "voiceOtherLanguagesTitle": "Luqadaha kale ee aad ku hadasho",
+  "voiceOtherLanguagesHint": "Ku hadal mid kasta oo ka mid ah, Vaultara wuu ku raacayaa oo isla luqaddaas ku jawaabaa. Dooro ilaa {count}.",
   "assistantForgetWords": "Iska illow erayada la bartay",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

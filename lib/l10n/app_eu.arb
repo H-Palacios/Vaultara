@@ -3186,6 +3186,8 @@
   },
   "weeklyRecapTitle": "Zure astea",
   "weeklyRecapNothing": "Aste honetan ez da ezer iraungitzen.",
+  "weeklyRecapExpired": "{count, plural, =1{Erregistro {count} iraungita dago dagoeneko.} other{{count} erregistro iraungita daude dagoeneko.}}",
+  "weeklyRecapNothingNew": "Aste honetan ez da ezer berririk iraungitzen.",
   "weeklyRecapExpiring": "{count, plural, =1{Aste honetan {count} erregistro iraungitzen da.} other{Aste honetan {count} erregistro iraungitzen dira.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3861,6 +3863,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Hizkuntza bat baino gehiago hitz egiten duzu? Gehitu zureak",
+  "voiceOtherLanguagesList": "{languages} ere entzuten ditu",
+  "voiceOtherLanguagesTitle": "Hitz egiten dituzun beste hizkuntzak",
+  "voiceOtherLanguagesHint": "Hitz egin horietako edozeinetan eta Vaultarak jarraituko dizu, eta hizkuntza berean erantzungo du. Aukeratu {count} arte.",
   "assistantForgetWords": "Ahaztu ikasitako hitzak",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

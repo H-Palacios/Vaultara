@@ -3186,6 +3186,8 @@
   },
   "weeklyRecapTitle": "Java juaj",
   "weeklyRecapNothing": "Asgjë nuk skadon këtë javë.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} regjistrim ka skaduar tashmë.} other{{count} regjistrime kanë skaduar tashmë.}}",
+  "weeklyRecapNothingNew": "Këtë javë nuk skadon asgjë e re.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} regjistrim skadon këtë javë.} other{{count} regjistrime skadojnë këtë javë.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3861,6 +3863,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Flet më shumë se një gjuhë? Shto tëndet",
+  "voiceOtherLanguagesList": "Dëgjon edhe {languages}",
+  "voiceOtherLanguagesTitle": "Gjuhë të tjera që flet",
+  "voiceOtherLanguagesHint": "Fol në cilëndo prej tyre dhe Vaultara të ndjek, pastaj përgjigjet në të njëjtën gjuhë. Zgjidh deri në {count}.",
   "assistantForgetWords": "Harro fjalët e mësuara",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3203,6 +3203,8 @@
   },
   "weeklyRecapTitle": "La teva setmana",
   "weeklyRecapNothing": "Aquesta setmana no caduca res.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} registre ja ha caducat.} other{{count} registres ja han caducat.}}",
+  "weeklyRecapNothingNew": "Aquesta setmana no caduca res de nou.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} registre caduca aquesta setmana.} other{{count} registres caduquen aquesta setmana.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3878,6 +3880,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Parles més d'una llengua? Afegeix les teves",
+  "voiceOtherLanguagesList": "També escolta en {languages}",
+  "voiceOtherLanguagesTitle": "Altres llengües que parles",
+  "voiceOtherLanguagesHint": "Parla en qualsevol d'aquestes i Vaultara et segueix i respon en la mateixa llengua. Tria'n fins a {count}.",
   "assistantForgetWords": "Oblida les paraules apreses",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

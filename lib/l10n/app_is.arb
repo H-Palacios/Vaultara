@@ -3177,6 +3177,8 @@
   },
   "weeklyRecapTitle": "Vikan þín",
   "weeklyRecapNothing": "Ekkert rennur út í þessari viku.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} færsla er þegar útrunnin.} other{{count} færslur eru þegar útrunnar.}}",
+  "weeklyRecapNothingNew": "Ekkert nýtt rennur út í þessari viku.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} færsla rennur út í þessari viku.} other{{count} færslur renna út í þessari viku.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3852,6 +3854,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Talarðu fleiri en eitt tungumál? Bættu þínum við",
+  "voiceOtherLanguagesList": "Hlustar líka eftir {languages}",
+  "voiceOtherLanguagesTitle": "Önnur tungumál sem þú talar",
+  "voiceOtherLanguagesHint": "Talaðu eitthvert þeirra og Vaultara fylgir og svarar á sama tungumáli. Veldu allt að {count}.",
   "assistantForgetWords": "Gleyma lærðum orðum",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

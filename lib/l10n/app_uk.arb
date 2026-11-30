@@ -3189,6 +3189,8 @@
   },
   "weeklyRecapTitle": "Ваш тиждень",
   "weeklyRecapNothing": "Цього тижня нічого не спливає.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} запис уже закінчився.} other{Уже закінчилося записів: {count}.}}",
+  "weeklyRecapNothingNew": "Цього тижня нічого нового не закінчується.",
   "weeklyRecapExpiring": "{count, plural, =1{Цього тижня спливає записів: {count}.} other{Цього тижня спливає записів: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3864,6 +3866,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Розмовляєте кількома мовами? Додайте свої",
+  "voiceOtherLanguagesList": "Також слухає: {languages}",
+  "voiceOtherLanguagesTitle": "Інші мови, якими ви розмовляєте",
+  "voiceOtherLanguagesHint": "Говоріть будь-якою з них — Vaultara зрозуміє й відповість тією ж мовою. Виберіть до {count}.",
   "assistantForgetWords": "Забути вивчені слова",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3184,6 +3184,8 @@
   },
   "weeklyRecapTitle": "هفته شما",
   "weeklyRecapNothing": "این هفته چیزی منقضی نمی‌شود.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} سابقه از قبل منقضی شده است.} other{{count} سابقه از قبل منقضی شده‌اند.}}",
+  "weeklyRecapNothingNew": "این هفته چیز تازه‌ای منقضی نمی‌شود.",
   "weeklyRecapExpiring": "{count, plural, =1{این هفته {count} مورد منقضی می‌شود.} other{این هفته {count} مورد منقضی می‌شود.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3859,6 +3861,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "به بیش از یک زبان صحبت می‌کنید؟ زبان‌هایتان را اضافه کنید",
+  "voiceOtherLanguagesList": "به {languages} هم گوش می‌دهد",
+  "voiceOtherLanguagesTitle": "زبان‌های دیگری که صحبت می‌کنید",
+  "voiceOtherLanguagesHint": "به هر کدام صحبت کنید، Vaultara دنبال می‌کند و به همان زبان پاسخ می‌دهد. تا {count} زبان انتخاب کنید.",
   "assistantForgetWords": "فراموش کردن واژه‌های آموخته",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

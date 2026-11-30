@@ -3189,6 +3189,8 @@
   },
   "weeklyRecapTitle": "สัปดาห์ของคุณ",
   "weeklyRecapNothing": "สัปดาห์นี้ไม่มีอะไรหมดอายุ",
+  "weeklyRecapExpired": "{count, plural, =1{บันทึก {count} รายการหมดอายุแล้ว} other{บันทึก {count} รายการหมดอายุแล้ว}}",
+  "weeklyRecapNothingNew": "สัปดาห์นี้ไม่มีอะไรใหม่หมดอายุ",
   "weeklyRecapExpiring": "{count, plural, =1{สัปดาห์นี้มี {count} รายการหมดอายุ} other{สัปดาห์นี้มี {count} รายการหมดอายุ}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3864,6 +3866,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "พูดได้มากกว่าหนึ่งภาษาไหม เพิ่มภาษาของคุณ",
+  "voiceOtherLanguagesList": "ฟัง {languages} ด้วย",
+  "voiceOtherLanguagesTitle": "ภาษาอื่นที่คุณพูด",
+  "voiceOtherLanguagesHint": "พูดภาษาใดก็ได้ในนี้ แล้ว Vaultara จะตามและตอบเป็นภาษาเดียวกัน เลือกได้สูงสุด {count} ภาษา",
   "assistantForgetWords": "ลืมคำที่เรียนรู้",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3186,6 +3186,8 @@
   },
   "weeklyRecapTitle": "Ձեր շաբաթը",
   "weeklyRecapNothing": "Այս շաբաթ ոչինչ չի լրանում։",
+  "weeklyRecapExpired": "{count, plural, =1{{count} գրառման ժամկետն արդեն լրացել է։} other{{count} գրառման ժամկետն արդեն լրացել է։}}",
+  "weeklyRecapNothingNew": "Այս շաբաթ նոր բան չի լրանում։",
   "weeklyRecapExpiring": "{count, plural, =1{Այս շաբաթ լրանում է {count} գրառում։} other{Այս շաբաթ լրանում է {count} գրառում։}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3861,6 +3863,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Խոսո՞ւմ եք մեկից ավելի լեզվով։ Ավելացրեք ձերը",
+  "voiceOtherLanguagesList": "Լսում է նաև {languages}",
+  "voiceOtherLanguagesTitle": "Այլ լեզուներ, որոնցով խոսում եք",
+  "voiceOtherLanguagesHint": "Խոսեք դրանցից որևէ մեկով, և Vaultara-ն կհետևի ու կպատասխանի նույն լեզվով։ Ընտրեք մինչև {count}։",
   "assistantForgetWords": "Մոռանալ սովորած բառերը",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

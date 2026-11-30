@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "ອາທິດຂອງທ່ານ",
   "weeklyRecapNothing": "ອາທິດນີ້ບໍ່ມີຫຍັງໝົດອາຍຸ.",
+  "weeklyRecapExpired": "{count, plural, =1{ບັນທຶກ {count} ລາຍການໝົດອາຍຸແລ້ວ.} other{ບັນທຶກ {count} ລາຍການໝົດອາຍຸແລ້ວ.}}",
+  "weeklyRecapNothingNew": "ອາທິດນີ້ບໍ່ມີຫຍັງໃໝ່ໝົດອາຍຸ.",
   "weeklyRecapExpiring": "{count, plural, =1{ອາທິດນີ້ມີ {count} ລາຍການໝົດອາຍຸ.} other{ອາທິດນີ້ມີ {count} ລາຍການໝົດອາຍຸ.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "ເວົ້າຫຼາຍກວ່າໜຶ່ງພາສາບໍ? ເພີ່ມພາສາຂອງທ່ານ",
+  "voiceOtherLanguagesList": "ຟັງ {languages} ນຳ",
+  "voiceOtherLanguagesTitle": "ພາສາອື່ນທີ່ທ່ານເວົ້າ",
+  "voiceOtherLanguagesHint": "ເວົ້າພາສາໃດກໍໄດ້ໃນນີ້ ແລ້ວ Vaultara ຈະຕາມ ແລະ ຕອບເປັນພາສາດຽວກັນ. ເລືອກໄດ້ເຖິງ {count}.",
   "assistantForgetWords": "ລືມຄຳທີ່ຮຽນມາ",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

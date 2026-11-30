@@ -2922,6 +2922,8 @@
   },
   "weeklyRecapTitle": "Вашата седмица",
   "weeklyRecapNothing": "Тази седмица нищо не изтича.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} запис вече е изтекъл.} other{{count} записа вече са изтекли.}}",
+  "weeklyRecapNothingNew": "Нищо ново не изтича тази седмица.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} запис изтича тази седмица.} other{{count} записа изтичат тази седмица.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3597,6 +3599,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Говорите повече от един език? Добавете вашите",
+  "voiceOtherLanguagesList": "Слуша също на {languages}",
+  "voiceOtherLanguagesTitle": "Други езици, които говорите",
+  "voiceOtherLanguagesHint": "Говорете на някой от тях и Vaultara ще ви следва, а после ще отговори на същия език. Изберете до {count}.",
   "assistantForgetWords": "Забрави научените думи",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

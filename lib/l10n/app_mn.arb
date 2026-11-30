@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "Таны долоо хоног",
   "weeklyRecapNothing": "Энэ долоо хоногт юу ч дуусахгүй.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} бүртгэлийн хугацаа аль хэдийн дууссан.} other{{count} бүртгэлийн хугацаа аль хэдийн дууссан.}}",
+  "weeklyRecapNothingNew": "Энэ долоо хоногт шинээр дуусах зүйл алга.",
   "weeklyRecapExpiring": "{count, plural, =1{Энэ долоо хоногт {count} бичлэгийн хугацаа дуусна.} other{Энэ долоо хоногт {count} бичлэгийн хугацаа дуусна.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Нэгээс олон хэлээр ярьдаг уу? Өөрийнхөө хэлийг нэмээрэй",
+  "voiceOtherLanguagesList": "Мөн сонсож байна: {languages}",
+  "voiceOtherLanguagesTitle": "Таны ярьдаг бусад хэл",
+  "voiceOtherLanguagesHint": "Эдгээрийн алинаар нь ч ярь, Vaultara дагаж, ижил хэлээр хариулна. {count} хүртэл сонгоно уу.",
   "assistantForgetWords": "Сурсан үгсийг мартах",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

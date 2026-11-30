@@ -2922,6 +2922,8 @@
   },
   "weeklyRecapTitle": "សប្ដាហ៍របស់អ្នក",
   "weeklyRecapNothing": "សប្ដាហ៍នេះគ្មានអ្វីផុតកំណត់ទេ។",
+  "weeklyRecapExpired": "{count, plural, =1{កំណត់ត្រា {count} បានផុតកំណត់រួចហើយ។} other{កំណត់ត្រា {count} បានផុតកំណត់រួចហើយ។}}",
+  "weeklyRecapNothingNew": "សប្តាហ៍នេះគ្មានអ្វីថ្មីផុតកំណត់ទេ។",
   "weeklyRecapExpiring": "{count, plural, =1{សប្ដាហ៍នេះ កំណត់ត្រា {count} ផុតកំណត់។} other{សប្ដាហ៍នេះ កំណត់ត្រា {count} ផុតកំណត់។}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3597,6 +3599,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "និយាយច្រើនជាងមួយភាសា? បន្ថែមភាសារបស់អ្នក",
+  "voiceOtherLanguagesList": "ស្ដាប់ {languages} ផងដែរ",
+  "voiceOtherLanguagesTitle": "ភាសាផ្សេងទៀតដែលអ្នកនិយាយ",
+  "voiceOtherLanguagesHint": "និយាយភាសាណាមួយក្នុងចំណោមនេះ Vaultara នឹងតាម ហើយឆ្លើយជាភាសាដដែល។ ជ្រើសបានដល់ {count}។",
   "assistantForgetWords": "បំភ្លេចពាក្យដែលបានរៀន",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

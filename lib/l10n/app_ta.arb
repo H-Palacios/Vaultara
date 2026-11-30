@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "உங்கள் வாரம்",
   "weeklyRecapNothing": "இந்த வாரம் எதுவும் காலாவதியாகவில்லை.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} பதிவு ஏற்கனவே காலாவதியானது.} other{{count} பதிவுகள் ஏற்கனவே காலாவதியாயின.}}",
+  "weeklyRecapNothingNew": "இந்த வாரம் புதிதாக எதுவும் காலாவதியாகவில்லை.",
   "weeklyRecapExpiring": "{count, plural, =1{இந்த வாரம் {count} பதிவு காலாவதியாகிறது.} other{இந்த வாரம் {count} பதிவுகள் காலாவதியாகின்றன.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "ஒன்றுக்கு மேற்பட்ட மொழி பேசுவீர்களா? உங்கள் மொழிகளைச் சேர்க்கவும்",
+  "voiceOtherLanguagesList": "{languages} மொழியையும் கேட்கிறது",
+  "voiceOtherLanguagesTitle": "நீங்கள் பேசும் பிற மொழிகள்",
+  "voiceOtherLanguagesHint": "இவற்றில் எதிலும் பேசுங்கள், Vaultara பின்தொடர்ந்து அதே மொழியில் பதிலளிக்கும். {count} வரை தேர்ந்தெடுக்கவும்.",
   "assistantForgetWords": "கற்ற சொற்களை மறக்கவும்",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

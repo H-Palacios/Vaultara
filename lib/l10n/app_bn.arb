@@ -3203,6 +3203,8 @@
   },
   "weeklyRecapTitle": "আপনার সপ্তাহ",
   "weeklyRecapNothing": "এই সপ্তাহে কিছুর মেয়াদ শেষ হচ্ছে না।",
+  "weeklyRecapExpired": "{count, plural, =1{{count}টি রেকর্ডের মেয়াদ ইতিমধ্যে শেষ।} other{{count}টি রেকর্ডের মেয়াদ ইতিমধ্যে শেষ।}}",
+  "weeklyRecapNothingNew": "এই সপ্তাহে নতুন কিছুর মেয়াদ শেষ হচ্ছে না।",
   "weeklyRecapExpiring": "{count, plural, =1{এই সপ্তাহে {count}টি রেকর্ডের মেয়াদ শেষ হচ্ছে।} other{এই সপ্তাহে {count}টি রেকর্ডের মেয়াদ শেষ হচ্ছে।}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3878,6 +3880,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "একাধিক ভাষায় কথা বলেন? আপনার ভাষা যোগ করুন",
+  "voiceOtherLanguagesList": "{languages}-ও শুনছে",
+  "voiceOtherLanguagesTitle": "আপনি আর যেসব ভাষা বলেন",
+  "voiceOtherLanguagesHint": "এর যেকোনোটিতে বলুন, Vaultara বুঝে একই ভাষায় উত্তর দেবে। সর্বোচ্চ {count}টি বেছে নিন।",
   "assistantForgetWords": "শেখা শব্দ ভুলে যান",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "이번 주",
   "weeklyRecapNothing": "이번 주에 만료되는 항목이 없습니다.",
+  "weeklyRecapExpired": "{count, plural, =1{기록 {count}개가 이미 만료되었습니다.} other{기록 {count}개가 이미 만료되었습니다.}}",
+  "weeklyRecapNothingNew": "이번 주에 새로 만료되는 것은 없습니다.",
   "weeklyRecapExpiring": "{count, plural, =1{이번 주에 {count}건이 만료됩니다.} other{이번 주에 {count}건이 만료됩니다.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "여러 언어를 쓰시나요? 추가해 보세요",
+  "voiceOtherLanguagesList": "{languages}도 듣고 있습니다",
+  "voiceOtherLanguagesTitle": "사용하는 다른 언어",
+  "voiceOtherLanguagesHint": "이 중 어떤 언어로 말해도 Vaultara가 따라가고 같은 언어로 답합니다. 최대 {count}개까지 고를 수 있습니다.",
   "assistantForgetWords": "학습한 단어 지우기",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

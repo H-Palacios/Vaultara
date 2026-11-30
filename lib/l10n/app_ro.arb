@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Săptămâna ta",
   "weeklyRecapNothing": "Nimic nu expiră săptămâna aceasta.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} înregistrare a expirat deja.} other{{count} înregistrări au expirat deja.}}",
+  "weeklyRecapNothingNew": "Săptămâna aceasta nu expiră nimic nou.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} înregistrare expiră săptămâna aceasta.} other{{count} înregistrări expiră săptămâna aceasta.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Vorbești mai multe limbi? Adaugă-le pe ale tale",
+  "voiceOtherLanguagesList": "Ascultă și în {languages}",
+  "voiceOtherLanguagesTitle": "Alte limbi pe care le vorbești",
+  "voiceOtherLanguagesHint": "Vorbește în oricare dintre ele și Vaultara te urmează, apoi răspunde în aceeași limbă. Alege până la {count}.",
   "assistantForgetWords": "Uită cuvintele învățate",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

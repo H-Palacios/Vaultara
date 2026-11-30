@@ -3177,6 +3177,8 @@
   },
   "weeklyRecapTitle": "Minggu Anda",
   "weeklyRecapNothing": "Tidak ada yang kedaluwarsa minggu ini.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} catatan sudah kedaluwarsa.} other{{count} catatan sudah kedaluwarsa.}}",
+  "weeklyRecapNothingNew": "Tidak ada yang baru berakhir minggu ini.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} catatan kedaluwarsa minggu ini.} other{{count} catatan kedaluwarsa minggu ini.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3852,6 +3854,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Bicara lebih dari satu bahasa? Tambahkan bahasa Anda",
+  "voiceOtherLanguagesList": "Juga mendengarkan {languages}",
+  "voiceOtherLanguagesTitle": "Bahasa lain yang Anda gunakan",
+  "voiceOtherLanguagesHint": "Bicaralah dalam salah satunya dan Vaultara mengikuti, lalu menjawab dalam bahasa yang sama. Pilih hingga {count}.",
   "assistantForgetWords": "Lupakan kata yang dipelajari",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

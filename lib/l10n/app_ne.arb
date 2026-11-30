@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "तपाईंको हप्ता",
   "weeklyRecapNothing": "यो हप्ता केही पनि म्याद सकिँदैन।",
+  "weeklyRecapExpired": "{count, plural, =1{{count} रेकर्डको म्याद पहिल्यै सकियो।} other{{count} रेकर्डको म्याद पहिल्यै सकियो।}}",
+  "weeklyRecapNothingNew": "यो हप्ता नयाँ केही सकिँदैन।",
   "weeklyRecapExpiring": "{count, plural, =1{यो हप्ता {count} रेकर्डको म्याद सकिन्छ।} other{यो हप्ता {count} रेकर्डको म्याद सकिन्छ।}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "एकभन्दा बढी भाषा बोल्नुहुन्छ? आफ्ना भाषा थप्नुहोस्",
+  "voiceOtherLanguagesList": "{languages} पनि सुन्दैछ",
+  "voiceOtherLanguagesTitle": "तपाईंले बोल्ने अन्य भाषाहरू",
+  "voiceOtherLanguagesHint": "यीमध्ये कुनै पनि बोल्नुहोस्, Vaultara पछ्याउँछ र उही भाषामा जवाफ दिन्छ। {count} सम्म छान्नुहोस्।",
   "assistantForgetWords": "सिकेका शब्दहरू बिर्सनुहोस्",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

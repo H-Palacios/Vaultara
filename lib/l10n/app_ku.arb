@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Hefteya te",
   "weeklyRecapNothing": "Vê hefteyê tiştek naqede.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} tomar berê qediyaye.} other{{count} tomar berê qediyane.}}",
+  "weeklyRecapNothingNew": "Vê hefteyê tiştekî nû naqede.",
   "weeklyRecapExpiring": "{count, plural, =1{Vê hefteyê {count} tomar diqede.} other{Vê hefteyê {count} tomar diqedin.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Bi zêdetirî zimanekî dipeyivî? Yên xwe zêde bike",
+  "voiceOtherLanguagesList": "Her wiha guh dide {languages}",
+  "voiceOtherLanguagesTitle": "Zimanên din ên ku tu pê dipeyivî",
+  "voiceOtherLanguagesHint": "Bi kîjanê ji wan bipeyive, Vaultara dişopîne û bi heman zimanî bersiv dide. Heta {count} hilbijêre.",
   "assistantForgetWords": "Peyvên hînbûyî ji bîr bike",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

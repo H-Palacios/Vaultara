@@ -3164,6 +3164,8 @@
   },
   "weeklyRecapTitle": "Isonto lakho",
   "weeklyRecapNothing": "Akukho okuphelelwa yisikhathi kuleli sonto.",
+  "weeklyRecapExpired": "{count, plural, =1{Irekhodi elingu-{count} selidlulelwe yisikhathi.} other{Amarekhodi angu-{count} asedlulelwe yisikhathi.}}",
+  "weeklyRecapNothingNew": "Akukho okusha okuphelelwa yisikhathi kuleli sonto.",
   "weeklyRecapExpiring": "{count, plural, =1{Irekhodi elingu-{count} liphelelwa yisikhathi kuleli sonto.} other{Amarekhodi angu-{count} aphelelwa yisikhathi kuleli sonto.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3839,6 +3841,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Ukhuluma izilimi ezingaphezu kolulodwa? Engeza ezakho",
+  "voiceOtherLanguagesList": "Ilalela futhi {languages}",
+  "voiceOtherLanguagesTitle": "Ezinye izilimi ozikhulumayo",
+  "voiceOtherLanguagesHint": "Khuluma noma yiluphi kulezi, i-Vaultara izolandela bese iphendula ngolimi olufanayo. Khetha kuze kufike ku-{count}.",
   "assistantForgetWords": "Khohlwa amagama afundiwe",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

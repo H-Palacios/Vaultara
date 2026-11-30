@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "本周概览",
   "weeklyRecapNothing": "本周没有到期的记录。",
+  "weeklyRecapExpired": "{count, plural, =1{已有 {count} 条记录过期。} other{已有 {count} 条记录过期。}}",
+  "weeklyRecapNothingNew": "本周没有新的到期项目。",
   "weeklyRecapExpiring": "{count, plural, =1{本周有 {count} 条记录到期。} other{本周有 {count} 条记录到期。}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "会说多种语言？添加你的语言",
+  "voiceOtherLanguagesList": "也在听{languages}",
+  "voiceOtherLanguagesTitle": "你会说的其他语言",
+  "voiceOtherLanguagesHint": "用其中任何一种语言说话，Vaultara 都能跟上，并用同一种语言回答。最多选择 {count} 种。",
   "assistantForgetWords": "忘记学到的词语",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

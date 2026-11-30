@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "هەفتەکەت",
   "weeklyRecapNothing": "ئەم هەفتەیە هیچ بەسەرناچێت.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} تۆمار پێشتر بەسەرچووە.} other{{count} تۆمار پێشتر بەسەرچوون.}}",
+  "weeklyRecapNothingNew": "ئەم هەفتەیە هیچی نوێ بەسەرناچێت.",
   "weeklyRecapExpiring": "{count, plural, =1{ئەم هەفتەیە {count} تۆمار بەسەردەچێت.} other{ئەم هەفتەیە {count} تۆمار بەسەردەچن.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "زیاتر لە زمانێک قسە دەکەیت؟ زمانەکانت زیاد بکە",
+  "voiceOtherLanguagesList": "هەروەها گوێ لە {languages} دەگرێت",
+  "voiceOtherLanguagesTitle": "زمانەکانی تر کە قسەیان پێدەکەیت",
+  "voiceOtherLanguagesHint": "بە هەر یەکێک لەمانە قسە بکە، Vaultara بەدواتدا دێت و بە هەمان زمان وەڵام دەداتەوە. تا {count} هەڵبژێرە.",
   "assistantForgetWords": "وشە فێربووەکان لەبیر بکە",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Wiki yako",
   "weeklyRecapNothing": "Hakuna kinachoisha wiki hii.",
+  "weeklyRecapExpired": "{count, plural, =1{Rekodi {count} imeshaisha muda.} other{Rekodi {count} zimeshaisha muda.}}",
+  "weeklyRecapNothingNew": "Hakuna jipya linaloisha wiki hii.",
   "weeklyRecapExpiring": "{count, plural, =1{Rekodi {count} inaisha wiki hii.} other{Rekodi {count} zinaisha wiki hii.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Unazungumza lugha zaidi ya moja? Ongeza zako",
+  "voiceOtherLanguagesList": "Pia inasikiliza {languages}",
+  "voiceOtherLanguagesTitle": "Lugha nyingine unazozungumza",
+  "voiceOtherLanguagesHint": "Zungumza yoyote kati ya hizi na Vaultara itafuata, kisha ijibu kwa lugha hiyo hiyo. Chagua hadi {count}.",
   "assistantForgetWords": "Sahau maneno yaliyojifunzwa",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3165,6 +3165,8 @@
   },
   "weeklyRecapTitle": "Din vecka",
   "weeklyRecapNothing": "Inget går ut den här veckan.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} post har redan gått ut.} other{{count} poster har redan gått ut.}}",
+  "weeklyRecapNothingNew": "Inget nytt går ut den här veckan.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} post går ut den här veckan.} other{{count} poster går ut den här veckan.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3840,6 +3842,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Talar du flera språk? Lägg till dina",
+  "voiceOtherLanguagesList": "Lyssnar även efter {languages}",
+  "voiceOtherLanguagesTitle": "Andra språk du talar",
+  "voiceOtherLanguagesHint": "Tala något av dem så följer Vaultara med och svarar på samma språk. Välj upp till {count}.",
   "assistantForgetWords": "Glöm inlärda ord",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

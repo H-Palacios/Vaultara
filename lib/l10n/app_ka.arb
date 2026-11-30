@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "თქვენი კვირა",
   "weeklyRecapNothing": "ამ კვირაში არაფერი იწურება.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} ჩანაწერს ვადა უკვე გაუვიდა.} other{{count} ჩანაწერს ვადა უკვე გაუვიდა.}}",
+  "weeklyRecapNothingNew": "ამ კვირაში ახალს ვადა არ გასდის.",
   "weeklyRecapExpiring": "{count, plural, =1{ამ კვირაში იწურება {count} ჩანაწერი.} other{ამ კვირაში იწურება {count} ჩანაწერი.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "ერთზე მეტ ენაზე ლაპარაკობთ? დაამატეთ თქვენი",
+  "voiceOtherLanguagesList": "ასევე უსმენს: {languages}",
+  "voiceOtherLanguagesTitle": "სხვა ენები, რომლებზეც ლაპარაკობთ",
+  "voiceOtherLanguagesHint": "ილაპარაკეთ რომელიმეზე და Vaultara გაგყვებათ და იმავე ენაზე გიპასუხებთ. აირჩიეთ {count}-მდე.",
   "assistantForgetWords": "ნასწავლი სიტყვების დავიწყება",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

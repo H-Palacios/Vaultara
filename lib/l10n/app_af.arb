@@ -3210,6 +3210,8 @@
   },
   "weeklyRecapTitle": "Jou week",
   "weeklyRecapNothing": "Niks verval hierdie week nie.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} rekord het reeds verval.} other{{count} rekords het reeds verval.}}",
+  "weeklyRecapNothingNew": "Niks nuuts verval hierdie week nie.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} inskrywing verval hierdie week.} other{{count} inskrywings verval hierdie week.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3885,6 +3887,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Praat jy meer as een taal? Voeg joune by",
+  "voiceOtherLanguagesList": "Luister ook vir {languages}",
+  "voiceOtherLanguagesTitle": "Ander tale wat jy praat",
+  "voiceOtherLanguagesHint": "Praat enige van hierdie en Vaultara volg, en antwoord dan in dieselfde taal. Kies tot {count}.",
   "assistantForgetWords": "Vergeet geleerde woorde",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

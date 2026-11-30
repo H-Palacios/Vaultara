@@ -3184,6 +3184,8 @@
   },
   "weeklyRecapTitle": "Makonka",
   "weeklyRecapNothing": "Babu abin da zai ƙare a wannan makon.",
+  "weeklyRecapExpired": "{count, plural, =1{Rikodi {count} ya riga ya ƙare.} other{Rikodi {count} sun riga sun ƙare.}}",
+  "weeklyRecapNothingNew": "Babu sabon abin da zai ƙare a wannan makon.",
   "weeklyRecapExpiring": "{count, plural, =1{Bayani {count} zai ƙare a wannan makon.} other{Bayanai {count} za su ƙare a wannan makon.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3859,6 +3861,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Kuna magana da harshe fiye da ɗaya? Ƙara naku",
+  "voiceOtherLanguagesList": "Yana kuma sauraron {languages}",
+  "voiceOtherLanguagesTitle": "Wasu harsunan da kuke magana",
+  "voiceOtherLanguagesHint": "Yi magana da kowanne daga cikinsu, Vaultara zai bi ka sannan ya amsa da harshen. Zaɓi har zuwa {count}.",
   "assistantForgetWords": "Manta kalmomin da aka koya",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3179,6 +3179,8 @@
   },
   "weeklyRecapTitle": "Tu semana",
   "weeklyRecapNothing": "Esta semana no vence nada.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} registro ya ha vencido.} other{{count} registros ya han vencido.}}",
+  "weeklyRecapNothingNew": "Esta semana no vence nada nuevo.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} registro vence esta semana.} other{{count} registros vencen esta semana.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3854,6 +3856,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "¿Hablas más de un idioma? Añade los tuyos",
+  "voiceOtherLanguagesList": "También escucha en {languages}",
+  "voiceOtherLanguagesTitle": "Otros idiomas que hablas",
+  "voiceOtherLanguagesHint": "Habla en cualquiera de ellos y Vaultara te sigue y responde en el mismo idioma. Elige hasta {count}.",
   "assistantForgetWords": "Olvidar palabras aprendidas",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

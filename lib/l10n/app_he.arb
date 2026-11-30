@@ -3177,6 +3177,8 @@
   },
   "weeklyRecapTitle": "השבוע שלך",
   "weeklyRecapNothing": "שום דבר לא פג השבוע.",
+  "weeklyRecapExpired": "{count, plural, =1{רשומה אחת כבר פגה.} other{{count} רשומות כבר פגו.}}",
+  "weeklyRecapNothingNew": "השבוע לא פג שום דבר חדש.",
   "weeklyRecapExpiring": "{count, plural, =1{רשומות שפגות השבוע: {count}.} other{רשומות שפגות השבוע: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3852,6 +3854,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "מדברים יותר משפה אחת? הוסיפו את השפות שלכם",
+  "voiceOtherLanguagesList": "מאזין גם ל{languages}",
+  "voiceOtherLanguagesTitle": "שפות נוספות שאתם מדברים",
+  "voiceOtherLanguagesHint": "דברו באחת מהן ו-Vaultara יעקוב ויענה באותה שפה. בחרו עד {count}.",
   "assistantForgetWords": "שכח מילים שנלמדו",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

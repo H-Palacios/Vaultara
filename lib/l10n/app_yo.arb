@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Ọ̀sẹ̀ rẹ",
   "weeklyRecapNothing": "Kò sí ohun tó ń parí ní ọ̀sẹ̀ yìí.",
+  "weeklyRecapExpired": "{count, plural, =1{Àkọsílẹ̀ {count} ti parí tẹ́lẹ̀.} other{Àwọn àkọsílẹ̀ {count} ti parí tẹ́lẹ̀.}}",
+  "weeklyRecapNothingNew": "Kò sí ohun tuntun tí yóò parí ní ọ̀sẹ̀ yìí.",
   "weeklyRecapExpiring": "{count, plural, =1{Àkọsílẹ̀ {count} ń parí ní ọ̀sẹ̀ yìí.} other{Àkọsílẹ̀ {count} ń parí ní ọ̀sẹ̀ yìí.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Ṣé o ń sọ ju èdè kan lọ? Fi tìrẹ kún un",
+  "voiceOtherLanguagesList": "Ó tún ń gbọ́ {languages}",
+  "voiceOtherLanguagesTitle": "Àwọn èdè mìíràn tí o ń sọ",
+  "voiceOtherLanguagesHint": "Sọ èyíkéyìí nínú wọn, Vaultara yóò tẹ̀lé ọ, yóò sì dáhùn ní èdè kan náà. Yan títí dé {count}.",
   "assistantForgetWords": "Gbàgbé àwọn ọ̀rọ̀ tí a kọ́",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

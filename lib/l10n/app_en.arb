@@ -12068,6 +12068,19 @@
   "@weeklyRecapNothing": {
     "description": "Monday recap when nothing expires this week."
   },
+  "weeklyRecapExpired": "{count, plural, =1{{count} record has already expired.} other{{count} records have already expired.}}",
+  "@weeklyRecapExpired": {
+    "description": "Monday recap: records whose date has already passed",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "weeklyRecapNothingNew": "Nothing new expires this week.",
+  "@weeklyRecapNothingNew": {
+    "description": "Monday recap when records have expired but none expire this week"
+  },
   "weeklyRecapExpiring": "{count, plural, =1{{count} record expires this week.} other{{count} records expire this week.}}",
   "@weeklyRecapExpiring": {
     "description": "Monday recap line.",
@@ -13220,6 +13233,32 @@
   "voiceLanguageChange": "Change",
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
+  },
+  "voiceOtherLanguagesAdd": "Speak more than one language? Add yours",
+  "@voiceOtherLanguagesAdd": {
+    "description": "Voice panel, phones that follow several languages: invite to add more languages"
+  },
+  "voiceOtherLanguagesList": "Also listening for {languages}",
+  "@voiceOtherLanguagesList": {
+    "description": "Voice panel: the other languages being listened for",
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceOtherLanguagesTitle": "Other languages you speak",
+  "@voiceOtherLanguagesTitle": {
+    "description": "Title of the choice of other languages the user speaks"
+  },
+  "voiceOtherLanguagesHint": "Speak any of these and Vaultara follows, then answers in the same language. Choose up to {count}.",
+  "@voiceOtherLanguagesHint": {
+    "description": "Under that title: what choosing languages does",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "assistantForgetWords": "Forget learned words",
   "@assistantForgetWords": {

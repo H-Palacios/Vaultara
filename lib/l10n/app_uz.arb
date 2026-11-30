@@ -2922,6 +2922,8 @@
   },
   "weeklyRecapTitle": "Haftangiz",
   "weeklyRecapNothing": "Bu hafta hech narsaning muddati tugamaydi.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} ta yozuvning muddati allaqachon tugagan.} other{{count} ta yozuvning muddati allaqachon tugagan.}}",
+  "weeklyRecapNothingNew": "Bu hafta yangi muddati tugaydigan narsa yoʻq.",
   "weeklyRecapExpiring": "{count, plural, =1{Bu hafta {count} ta yozuv muddati tugaydi.} other{Bu hafta {count} ta yozuv muddati tugaydi.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3597,6 +3599,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Bir nechta tilda gaplashasizmi? Tillaringizni qoʻshing",
+  "voiceOtherLanguagesList": "Shuningdek tinglaydi: {languages}",
+  "voiceOtherLanguagesTitle": "Siz gaplashadigan boshqa tillar",
+  "voiceOtherLanguagesHint": "Ularning istalganida gapiring, Vaultara ergashadi va shu tilda javob beradi. {count} tagacha tanlang.",
   "assistantForgetWords": "O‘rganilgan so‘zlarni unutish",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Váš týždeň",
   "weeklyRecapNothing": "Tento týždeň nič nevyprší.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} záznam už vypršal.} other{{count} záznamov už vypršalo.}}",
+  "weeklyRecapNothingNew": "Tento týždeň nevyprší nič nové.",
   "weeklyRecapExpiring": "{count, plural, =1{Tento týždeň vyprší záznamov: {count}.} other{Tento týždeň vyprší záznamov: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Hovoríte viacerými jazykmi? Pridajte svoje",
+  "voiceOtherLanguagesList": "Počúva aj {languages}",
+  "voiceOtherLanguagesTitle": "Ďalšie jazyky, ktorými hovoríte",
+  "voiceOtherLanguagesHint": "Hovorte ktorýmkoľvek z nich, Vaultara vás bude sledovať a odpovie rovnakým jazykom. Vyberte až {count}.",
   "assistantForgetWords": "Zabudnúť naučené slová",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

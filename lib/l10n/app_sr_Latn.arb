@@ -3146,6 +3146,8 @@
   },
   "weeklyRecapTitle": "Vaša nedelja",
   "weeklyRecapNothing": "Ove nedelje ništa ne ističe.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} zapis je već istekao.} other{{count} zapisa je već isteklo.}}",
+  "weeklyRecapNothingNew": "Ove nedelje ne ističe ništa novo.",
   "weeklyRecapExpiring": "{count, plural, =1{Ove nedelje ističe zapisa: {count}.} other{Ove nedelje ističe zapisa: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3821,6 +3823,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Govorite više jezika? Dodajte svoje",
+  "voiceOtherLanguagesList": "Sluša i {languages}",
+  "voiceOtherLanguagesTitle": "Drugi jezici koje govorite",
+  "voiceOtherLanguagesHint": "Govorite bilo koji od njih i Vaultara prati, pa odgovara na istom jeziku. Izaberite do {count}.",
   "assistantForgetWords": "Zaboravi naučene reči",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

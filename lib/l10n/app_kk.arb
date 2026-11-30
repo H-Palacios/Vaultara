@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "Сіздің аптаңыз",
   "weeklyRecapNothing": "Осы аптада ештеңенің мерзімі бітпейді.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} жазбаның мерзімі өтіп кеткен.} other{{count} жазбаның мерзімі өтіп кеткен.}}",
+  "weeklyRecapNothingNew": "Осы аптада жаңадан мерзімі бітетін ештеңе жоқ.",
   "weeklyRecapExpiring": "{count, plural, =1{Осы аптада {count} жазбаның мерзімі бітеді.} other{Осы аптада {count} жазбаның мерзімі бітеді.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Бірнеше тілде сөйлейсіз бе? Тілдеріңізді қосыңыз",
+  "voiceOtherLanguagesList": "Сондай-ақ тыңдайды: {languages}",
+  "voiceOtherLanguagesTitle": "Сөйлейтін басқа тілдеріңіз",
+  "voiceOtherLanguagesHint": "Солардың кез келгенінде сөйлеңіз, Vaultara ілесіп, сол тілде жауап береді. {count} тілге дейін таңдаңыз.",
   "assistantForgetWords": "Үйренген сөздерді ұмыту",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3337,6 +3337,8 @@
   },
   "weeklyRecapTitle": "Sinu nädal",
   "weeklyRecapNothing": "Sel nädalal ei aegu midagi.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} kirje on juba aegunud.} other{{count} kirjet on juba aegunud.}}",
+  "weeklyRecapNothingNew": "Sel nädalal ei aegu midagi uut.",
   "weeklyRecapExpiring": "{count, plural, =1{Sel nädalal aegub {count} kirje.} other{Sel nädalal aegub {count} kirjet.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -4012,6 +4014,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Räägid mitut keelt? Lisa enda omad",
+  "voiceOtherLanguagesList": "Kuulab ka keeli: {languages}",
+  "voiceOtherLanguagesTitle": "Muud keeled, mida räägid",
+  "voiceOtherLanguagesHint": "Räägi ükskõik millist neist ja Vaultara jälgib ning vastab samas keeles. Vali kuni {count}.",
   "assistantForgetWords": "Unusta õpitud sõnad",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

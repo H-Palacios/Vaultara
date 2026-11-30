@@ -3179,6 +3179,8 @@
   },
   "weeklyRecapTitle": "Η εβδομάδα σας",
   "weeklyRecapNothing": "Τίποτα δεν λήγει αυτή την εβδομάδα.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} εγγραφή έχει ήδη λήξει.} other{{count} εγγραφές έχουν ήδη λήξει.}}",
+  "weeklyRecapNothingNew": "Τίποτα νέο δεν λήγει αυτή την εβδομάδα.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} εγγραφή λήγει αυτή την εβδομάδα.} other{{count} εγγραφές λήγουν αυτή την εβδομάδα.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3854,6 +3856,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Μιλάτε πάνω από μία γλώσσα; Προσθέστε τις δικές σας",
+  "voiceOtherLanguagesList": "Ακούει επίσης {languages}",
+  "voiceOtherLanguagesTitle": "Άλλες γλώσσες που μιλάτε",
+  "voiceOtherLanguagesHint": "Μιλήστε οποιαδήποτε από αυτές και το Vaultara ακολουθεί και απαντά στην ίδια γλώσσα. Επιλέξτε έως {count}.",
   "assistantForgetWords": "Ξέχασε τις λέξεις που έμαθε",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

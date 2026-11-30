@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Minggu anda",
   "weeklyRecapNothing": "Tiada yang tamat tempoh minggu ini.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} rekod sudah tamat tempoh.} other{{count} rekod sudah tamat tempoh.}}",
+  "weeklyRecapNothingNew": "Tiada yang baharu tamat minggu ini.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} rekod tamat tempoh minggu ini.} other{{count} rekod tamat tempoh minggu ini.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Bercakap lebih daripada satu bahasa? Tambah bahasa anda",
+  "voiceOtherLanguagesList": "Turut mendengar {languages}",
+  "voiceOtherLanguagesTitle": "Bahasa lain yang anda tuturkan",
+  "voiceOtherLanguagesHint": "Bercakap dalam mana-mana bahasa ini dan Vaultara akan mengikut, kemudian menjawab dalam bahasa yang sama. Pilih sehingga {count}.",
   "assistantForgetWords": "Lupakan perkataan yang dipelajari",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

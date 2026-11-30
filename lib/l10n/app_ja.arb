@@ -3184,6 +3184,8 @@
   },
   "weeklyRecapTitle": "今週のまとめ",
   "weeklyRecapNothing": "今週期限切れになるものはありません。",
+  "weeklyRecapExpired": "{count, plural, =1{{count}件の記録はすでに期限切れです。} other{{count}件の記録はすでに期限切れです。}}",
+  "weeklyRecapNothingNew": "今週新たに期限が切れるものはありません。",
   "weeklyRecapExpiring": "{count, plural, =1{今週{count}件の期限が切れます。} other{今週{count}件の期限が切れます。}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3859,6 +3861,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "複数の言語を話しますか？追加しましょう",
+  "voiceOtherLanguagesList": "{languages}も聞き取ります",
+  "voiceOtherLanguagesTitle": "ほかに話す言語",
+  "voiceOtherLanguagesHint": "どれで話しても Vaultara が合わせ、同じ言語で答えます。{count}つまで選べます。",
   "assistantForgetWords": "覚えた言葉を忘れる",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

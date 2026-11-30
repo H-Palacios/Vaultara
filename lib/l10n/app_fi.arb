@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "Viikkosi",
   "weeklyRecapNothing": "Tällä viikolla ei vanhene mitään.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} merkintä on jo vanhentunut.} other{{count} merkintää on jo vanhentunut.}}",
+  "weeklyRecapNothingNew": "Tällä viikolla ei vanhene mitään uutta.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} tietue vanhenee tällä viikolla.} other{{count} tietuetta vanhenee tällä viikolla.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Puhutko useampaa kieltä? Lisää omasi",
+  "voiceOtherLanguagesList": "Kuuntelee myös kieliä: {languages}",
+  "voiceOtherLanguagesTitle": "Muut puhumasi kielet",
+  "voiceOtherLanguagesHint": "Puhu mitä tahansa niistä, niin Vaultara seuraa ja vastaa samalla kielellä. Valitse enintään {count}.",
   "assistantForgetWords": "Unohda opitut sanat",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

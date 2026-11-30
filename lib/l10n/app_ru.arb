@@ -3147,6 +3147,8 @@
   },
   "weeklyRecapTitle": "Ваша неделя",
   "weeklyRecapNothing": "На этой неделе ничего не истекает.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} запись уже истекла.} other{Уже истекло записей: {count}.}}",
+  "weeklyRecapNothingNew": "На этой неделе ничего нового не истекает.",
   "weeklyRecapExpiring": "{count, plural, =1{На этой неделе истекает записей: {count}.} other{На этой неделе истекает записей: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3822,6 +3824,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Говорите на нескольких языках? Добавьте свои",
+  "voiceOtherLanguagesList": "Слушает также: {languages}",
+  "voiceOtherLanguagesTitle": "Другие языки, на которых вы говорите",
+  "voiceOtherLanguagesHint": "Говорите на любом из них — Vaultara поймёт и ответит на том же языке. Выберите до {count}.",
   "assistantForgetWords": "Забыть выученные слова",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

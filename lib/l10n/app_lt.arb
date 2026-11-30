@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "Jūsų savaitė",
   "weeklyRecapNothing": "Šią savaitę niekas nebaigia galioti.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} įrašo galiojimas jau baigėsi.} other{{count} įrašų galiojimas jau baigėsi.}}",
+  "weeklyRecapNothingNew": "Šią savaitę nieko naujo nesibaigia.",
   "weeklyRecapExpiring": "{count, plural, =1{Šią savaitę baigia galioti įrašų: {count}.} other{Šią savaitę baigia galioti įrašų: {count}.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Kalbate keliomis kalbomis? Pridėkite savo",
+  "voiceOtherLanguagesList": "Taip pat klausosi: {languages}",
+  "voiceOtherLanguagesTitle": "Kitos kalbos, kuriomis kalbate",
+  "voiceOtherLanguagesHint": "Kalbėkite bet kuria iš jų, ir Vaultara seks bei atsakys ta pačia kalba. Pasirinkite iki {count}.",
   "assistantForgetWords": "Pamiršti išmoktus žodžius",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3190,6 +3190,8 @@
   },
   "weeklyRecapTitle": "A heted",
   "weeklyRecapNothing": "Ezen a héten semmi sem jár le.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} bejegyzés már lejárt.} other{{count} bejegyzés már lejárt.}}",
+  "weeklyRecapNothingNew": "Ezen a héten semmi új nem jár le.",
   "weeklyRecapExpiring": "{count, plural, =1{Ezen a héten {count} tétel jár le.} other{Ezen a héten {count} tétel jár le.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3865,6 +3867,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Több nyelven beszél? Adja hozzá a sajátjait",
+  "voiceOtherLanguagesList": "Ezeket is figyeli: {languages}",
+  "voiceOtherLanguagesTitle": "További nyelvek, amelyeken beszél",
+  "voiceOtherLanguagesHint": "Beszéljen bármelyiken, a Vaultara követi, és ugyanazon a nyelven válaszol. Legfeljebb {count} választható.",
   "assistantForgetWords": "Tanult szavak elfelejtése",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "Tuần của bạn",
   "weeklyRecapNothing": "Tuần này không có gì hết hạn.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} mục đã hết hạn.} other{{count} mục đã hết hạn.}}",
+  "weeklyRecapNothingNew": "Tuần này không có gì mới hết hạn.",
   "weeklyRecapExpiring": "{count, plural, =1{{count} hồ sơ hết hạn trong tuần này.} other{{count} hồ sơ hết hạn trong tuần này.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "Bạn nói nhiều ngôn ngữ? Thêm ngôn ngữ của bạn",
+  "voiceOtherLanguagesList": "Cũng nghe {languages}",
+  "voiceOtherLanguagesTitle": "Các ngôn ngữ khác bạn nói",
+  "voiceOtherLanguagesHint": "Nói bằng bất kỳ ngôn ngữ nào trong số này, Vaultara sẽ theo và trả lời bằng cùng ngôn ngữ. Chọn tối đa {count}.",
   "assistantForgetWords": "Quên từ đã học",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

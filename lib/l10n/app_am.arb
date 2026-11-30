@@ -3210,6 +3210,8 @@
   },
   "weeklyRecapTitle": "የእርስዎ ሳምንት",
   "weeklyRecapNothing": "በዚህ ሳምንት ምንም አያበቃም።",
+  "weeklyRecapExpired": "{count, plural, =1{{count} መዝገብ ጊዜው አልፎበታል።} other{{count} መዝገቦች ጊዜያቸው አልፎባቸዋል።}}",
+  "weeklyRecapNothingNew": "በዚህ ሳምንት አዲስ የሚያበቃ የለም።",
   "weeklyRecapExpiring": "{count, plural, =1{በዚህ ሳምንት {count} መዝገብ ያበቃል።} other{በዚህ ሳምንት {count} መዝገቦች ያበቃሉ።}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3885,6 +3887,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "ከአንድ በላይ ቋንቋ ይናገራሉ? የእርስዎን ያክሉ",
+  "voiceOtherLanguagesList": "እንዲሁም {languages} ያዳምጣል",
+  "voiceOtherLanguagesTitle": "የሚናገሯቸው ሌሎች ቋንቋዎች",
+  "voiceOtherLanguagesHint": "ከእነዚህ ማንኛውንም ይናገሩ፣ Vaultara ይከተላል እና በዚያው ቋንቋ ይመልሳል። እስከ {count} ይምረጡ።",
   "assistantForgetWords": "የተማሩ ቃላትን እርሳ",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

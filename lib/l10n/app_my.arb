@@ -2922,6 +2922,8 @@
   },
   "weeklyRecapTitle": "သင့်အပတ်",
   "weeklyRecapNothing": "ဤအပတ်တွင် သက်တမ်းကုန်မည့်အရာ မရှိပါ။",
+  "weeklyRecapExpired": "{count, plural, =1{မှတ်တမ်း {count} ခု သက်တမ်းကုန်ပြီးပါပြီ။} other{မှတ်တမ်း {count} ခု သက်တမ်းကုန်ပြီးပါပြီ။}}",
+  "weeklyRecapNothingNew": "ဤအပတ်တွင် အသစ်သက်တမ်းကုန်မည့်အရာ မရှိပါ။",
   "weeklyRecapExpiring": "{count, plural, =1{ဤအပတ်တွင် မှတ်တမ်း {count} ခု သက်တမ်းကုန်မည်။} other{ဤအပတ်တွင် မှတ်တမ်း {count} ခု သက်တမ်းကုန်မည်။}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3597,6 +3599,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "ဘာသာစကား တစ်ခုထက်ပို ပြောပါသလား။ သင့်ဘာသာစကားများ ထည့်ပါ",
+  "voiceOtherLanguagesList": "{languages} ကိုလည်း နားထောင်နေသည်",
+  "voiceOtherLanguagesTitle": "သင်ပြောသော အခြားဘာသာစကားများ",
+  "voiceOtherLanguagesHint": "ဤထဲမှ မည်သည့်ဘာသာဖြင့်ပြောပြော Vaultara လိုက်နာပြီး ထိုဘာသာဖြင့်ပင် ဖြေပါမည်။ {count} ခုအထိ ရွေးပါ။",
   "assistantForgetWords": "သင်ယူထားသော စကားလုံးများကို မေ့ရန်",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."

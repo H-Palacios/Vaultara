@@ -3172,6 +3172,8 @@
   },
   "weeklyRecapTitle": "ستاسو اونۍ",
   "weeklyRecapNothing": "پدې اونۍ کې هیڅ نه پای ته رسېږي.",
+  "weeklyRecapExpired": "{count, plural, =1{{count} ثبت دمخه پای ته رسېدلی.} other{{count} ثبتونه دمخه پای ته رسېدلي.}}",
+  "weeklyRecapNothingNew": "پدې اونۍ کې نوی څه نه پای ته رسېږي.",
   "weeklyRecapExpiring": "{count, plural, =1{پدې اونۍ کې {count} ریکارډ پای ته رسېږي.} other{پدې اونۍ کې {count} ریکارډونه پای ته رسېږي.}}",
   "@weeklyRecapExpiring": {
     "placeholders": {
@@ -3847,6 +3849,10 @@
   "@voiceLanguageChange": {
     "description": "Button next to the voice language note."
   },
+  "voiceOtherLanguagesAdd": "له یوې ډېرې ژبې خبرې کوئ؟ خپلې زیاتې کړئ",
+  "voiceOtherLanguagesList": "{languages} هم اوري",
+  "voiceOtherLanguagesTitle": "نورې ژبې چې خبرې پرې کوئ",
+  "voiceOtherLanguagesHint": "په دې کې په هره یوه خبرې وکړئ، Vaultara پسې ځي او په همغه ژبه ځواب ورکوي. تر {count} پورې وټاکئ.",
   "assistantForgetWords": "زده شوې کلمې هېرې کړئ",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
