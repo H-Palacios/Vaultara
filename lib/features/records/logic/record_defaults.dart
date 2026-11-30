@@ -30,16 +30,18 @@ class RecordDefaults {
   };
 
   static const Map<String, int> _repeatByGroup = <String, int>{
-    // A licence disc does not renew by itself, and travel cover is usually
-    // bought per trip, so neither repeats by default.
+    // A licence disc does not renew by itself, travel cover is usually
+    // bought per trip, and a lease needs a new agreement signed, so none of
+    // them repeats by default.
     'vehicle_insurances': 12,
     'property_insurances': 12,
     'life_insurances': 12,
     'health_insurances': 12,
-    'lease_agreements': 12,
     'pet_insurances': 12,
     // Flea, tick and worm treatments are usually every three months, and a
-    // check-up once a year.
+    // check-up once a year. These never move by themselves (see
+    // RepeatDates.movedWhenDone): the repeat only suggests the next date
+    // when the treatment is renewed.
     'pet_treatments': 3,
     'pet_checkups': 12,
   };

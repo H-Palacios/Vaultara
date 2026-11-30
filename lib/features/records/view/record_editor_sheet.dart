@@ -1834,6 +1834,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
               RecordDetails.renewsByItself(selectedSubcategory))) ...[
         EditorRepeatField(
           value: repeatMonths,
+          group: selectedSubcategory,
           enabled: !isSaving,
           onChanged: (value) => setState(() {
             _repeatTouched = true;

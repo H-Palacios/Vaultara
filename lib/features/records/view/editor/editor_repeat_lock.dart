@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
@@ -12,17 +13,24 @@ class EditorRepeatField extends StatelessWidget {
   final bool enabled;
   final ValueChanged<int?> onChanged;
 
+  /// The record's group. Care routines such as a flea treatment are not
+  /// moved by themselves, so the field says "Repeats" and explains that the
+  /// next date is suggested when the record is renewed.
+  final String? group;
+
   const EditorRepeatField({
     super.key,
     required this.value,
     required this.enabled,
     required this.onChanged,
+    this.group,
   });
 
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final look = _PickerLook.of(context);
+    final careRoutine = RepeatDates.movesWhenDone(group);
 
     final items = <DropdownMenuItem<int>>[
       DropdownMenuItem<int>(value: 0, child: look.item(loc.repeatNever)),
@@ -43,12 +51,16 @@ class EditorRepeatField extends StatelessWidget {
       onChanged: enabled
           ? (picked) => onChanged(picked == null || picked == 0 ? null : picked)
           : null,
-      decoration: AppInputDecorations.field(
-        context,
-        labelText: loc.renewsLabel,
-        showLabel: true,
-        prefixIcon: const Icon(Icons.repeat_rounded),
-      ).copyWith(helperText: loc.renewsHelper, helperMaxLines: 3),
+      decoration:
+          AppInputDecorations.field(
+            context,
+            labelText: careRoutine ? loc.repeatsLabel : loc.renewsLabel,
+            showLabel: true,
+            prefixIcon: const Icon(Icons.repeat_rounded),
+          ).copyWith(
+            helperText: careRoutine ? loc.repeatsHelper : loc.renewsHelper,
+            helperMaxLines: 3,
+          ),
     );
   }
 }

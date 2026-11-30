@@ -4,6 +4,7 @@ import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
@@ -191,6 +192,7 @@ class RecordCard extends StatelessWidget {
                 _ExpiryDateLine(
                   date: record.expiryDate,
                   repeatMonths: record.repeatMonths,
+                  rollsByItself: RepeatDates.rollsByItself(record),
                 ),
                 _RecentChangeLine(record: record),
                 if (_startBy(record) != null) ...[
@@ -316,7 +318,15 @@ class _ExpiryDateLine extends StatelessWidget {
   final DateTime date;
   final int? repeatMonths;
 
-  const _ExpiryDateLine({required this.date, this.repeatMonths});
+  /// True when the date moves forward by itself, so the card says
+  /// "Renews by itself every year" rather than only "Every year".
+  final bool rollsByItself;
+
+  const _ExpiryDateLine({
+    required this.date,
+    this.repeatMonths,
+    this.rollsByItself = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -327,6 +337,8 @@ class _ExpiryDateLine extends StatelessWidget {
     ).format(date);
     final text = repeatMonths == null
         ? dateText
+        : rollsByItself
+        ? '$dateText · ${loc.renewsEvery(repeatMonths!)}'
         : '$dateText · ${loc.repeatEvery(repeatMonths!)}';
 
     return Row(
@@ -336,7 +348,9 @@ class _ExpiryDateLine extends StatelessWidget {
         Flexible(
           child: Text(
             text,
-            maxLines: 1,
+            // Two lines, so "Renews by itself every year" is never cut off
+            // on a narrow card or with large text.
+            maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(
               fontSize: 12.5,
