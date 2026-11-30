@@ -99,7 +99,7 @@ class PetsScreen extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
       children: [
-        ScreenHeader(title: loc.petsTitle, subtitle: loc.petsNotMembers),
+        ScreenHeader(title: loc.petsTitle),
         const SizedBox(height: 14),
         // Where there is room, such as on a phone held sideways, this sits
         // in two columns, so far less of the page is below the screen.
@@ -125,7 +125,9 @@ class PetsScreen extends StatelessWidget {
                     onPressed: PetRepository.canAdd || tour
                         ? () => _add(context, premium)
                         : null,
-                    icon: Icon(premium ? Icons.add_rounded : Icons.lock_rounded),
+                    icon: Icon(
+                      premium ? Icons.add_rounded : Icons.lock_rounded,
+                    ),
                     label: Text(loc.petsAdd),
                   ),
                 ),
@@ -135,7 +137,19 @@ class PetsScreen extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 loc.petsPremium,
-                style: TextStyle(fontSize: 12.5, color: scheme.onSurfaceVariant),
+                style: TextStyle(
+                  fontSize: 12.5,
+                  color: scheme.onSurfaceVariant,
+                ),
+              ),
+            ],
+            // Plan small print, kept out of the header so the screen opens
+            // on the pets themselves.
+            if (pets.isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Text(
+                loc.petsNotMembers,
+                style: TextStyle(fontSize: 12, color: scheme.onSurfaceVariant),
               ),
             ],
           ],
@@ -148,7 +162,8 @@ class PetsScreen extends StatelessWidget {
                 today: DateTime.now(),
                 onOpen: tour ? null : (pet) => _open(context, pet),
                 onAdd: premium && !tour
-                    ? (pet, group) => PetDocumentActions.add(context, pet, group)
+                    ? (pet, group) =>
+                          PetDocumentActions.add(context, pet, group)
                     : null,
               ),
             ],

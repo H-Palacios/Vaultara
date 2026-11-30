@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
+import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/logic/pet_document_groups.dart';
@@ -9,9 +11,15 @@ import 'package:vaultara/features/pets/logic/pets_attention.dart';
 import 'package:vaultara/features/pets/view/pet_avatar.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Under the pets on the Pets screen: the documents that have expired or
-/// expire within 30 days, for every pet at once, then what each pet still
-/// needs with a button to add it. When there is nothing to do it says so.
+/// Under the pets on the Pets screen: Coming up, the documents and care
+/// that have expired or are due within 30 days, for every pet at once, then
+/// what each pet still needs with a button to add it. When there is nothing
+/// to do it says so.
+///
+/// Each row shows what kind of care it is (a vaccine, a flea treatment, a
+/// check-up) and its date next to the days left. The pet's name is only
+/// added when there is more than one pet, and the most urgent row is
+/// tinted when it is due within a week.
 class PetsAttentionCard extends StatelessWidget {
   final List<Pet> pets;
   final List<TrackedItem> records;
@@ -22,6 +30,9 @@ class PetsAttentionCard extends StatelessWidget {
 
   /// Adds a document of a kind to a pet; null when the user cannot add.
   final void Function(Pet pet, String group)? onAdd;
+
+  /// The first row is tinted when it is due within this many days.
+  static const int urgentDays = 7;
 
   const PetsAttentionCard({
     super.key,
@@ -66,14 +77,16 @@ class PetsAttentionCard extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (due.isNotEmpty) ...[
-          _Heading(text: loc.petsNeedsAttention),
+          _Heading(text: loc.petsComingUp),
           const SizedBox(height: 8),
           _Panel(
             children: [
-              for (final item in due)
+              for (var i = 0; i < due.length; i++)
                 _DueRow(
-                  item: item,
-                  onTap: onOpen == null ? null : () => onOpen!(item.pet),
+                  item: due[i],
+                  showPet: pets.length > 1,
+                  urgent: i == 0 && due[i].daysLeft <= urgentDays,
+                  onTap: onOpen == null ? null : () => onOpen!(due[i].pet),
                 ),
             ],
           ),
@@ -145,9 +158,23 @@ class _Panel extends StatelessWidget {
 
 class _DueRow extends StatelessWidget {
   final PetDueItem item;
+  final bool showPet;
+  final bool urgent;
   final VoidCallback? onTap;
 
-  const _DueRow({required this.item, this.onTap});
+  const _DueRow({
+    required this.item,
+    required this.showPet,
+    required this.urgent,
+    this.onTap,
+  });
+
+  /// Flea, tick and worm treatments in orange, so they stand apart from the
+  /// vaccines and check-ups in blue.
+  static Color _tint(String group, ColorScheme scheme) =>
+      group == PetDocumentGroups.treatments
+      ? const Color(0xFFF08A0C)
+      : scheme.primary;
 
   @override
   Widget build(BuildContext context) {
@@ -157,39 +184,66 @@ class _DueRow extends StatelessWidget {
     final status = days < 0
         ? loc.calendarDaysAgo(-days)
         : (days == 0 ? loc.statusExpiresToday : loc.calendarDaysLeft(days));
-    return InkWell(
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
-        child: Row(
-          children: [
-            PetAvatar(pet: item.pet, size: 34),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    '${item.pet.name}  ·  ${item.record.name}',
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      fontSize: 14,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  StatusDotLabel(
-                    text: status,
-                    colour: RecordStatusColours.fromDaysLeft(days),
-                    wrap: true,
-                  ),
-                ],
+    final tag = Localizations.localeOf(context).toString();
+    final date = DateFormat.MMMd(
+      SafeLocale.date(tag),
+    ).format(item.record.expiryDate);
+    final group = item.record.subcategoryName;
+    final tint = _tint(group, scheme);
+    return Material(
+      color: urgent ? const Color(0xFFF59E0B).withValues(alpha: 0.12) : null,
+      type: urgent ? MaterialType.canvas : MaterialType.transparency,
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
+          child: Row(
+            children: [
+              Container(
+                width: 38,
+                height: 38,
+                decoration: BoxDecoration(
+                  color: tint.withValues(alpha: 0.14),
+                  borderRadius: BorderRadius.circular(11),
+                ),
+                child: Icon(
+                  PetDocumentGroups.icon(group),
+                  size: 20,
+                  color: tint,
+                ),
               ),
-            ),
-            if (onTap != null)
-              Icon(Icons.chevron_right_rounded, color: scheme.onSurfaceVariant),
-          ],
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      showPet
+                          ? '${item.pet.name}  ·  ${item.record.name}'
+                          : item.record.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    StatusDotLabel(
+                      text: '$status  ·  $date',
+                      colour: RecordStatusColours.fromDaysLeft(days),
+                      wrap: true,
+                    ),
+                  ],
+                ),
+              ),
+              if (onTap != null)
+                Icon(
+                  Icons.chevron_right_rounded,
+                  color: scheme.onSurfaceVariant,
+                ),
+            ],
+          ),
         ),
       ),
     );

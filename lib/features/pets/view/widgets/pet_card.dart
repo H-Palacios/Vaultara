@@ -11,7 +11,8 @@ import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// A pet in the list: its animal, type and age, the next date coming up
-/// (amber within 30 days) and a badge for each kind of document saved.
+/// (amber within 30 days) and a labelled badge for each kind of document,
+/// filled when one is saved.
 class PetCard extends StatelessWidget {
   final Pet pet;
   final List<TrackedItem> records;
@@ -23,6 +24,23 @@ class PetCard extends StatelessWidget {
     required this.records,
     required this.onTap,
   });
+
+  /// The short name under each document badge.
+  static String badgeLabel(AppLocalizations loc, String group) {
+    switch (group) {
+      case PetDocumentGroups.vaccinations:
+        return loc.petBadgeVaccines;
+      case PetDocumentGroups.microchips:
+        return loc.petBadgeChip;
+      case PetDocumentGroups.licences:
+        return loc.petBadgeLicence;
+      case PetDocumentGroups.insurances:
+        return loc.petBadgeInsurance;
+      case PetDocumentGroups.passports:
+        return loc.petBadgePassport;
+    }
+    return '';
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -103,12 +121,13 @@ class PetCard extends StatelessWidget {
                     ],
                     const SizedBox(height: 8),
                     Wrap(
-                      spacing: 6,
+                      spacing: 2,
                       runSpacing: 6,
                       children: [
                         for (final group in PetDocumentGroups.all)
                           PetSavedBadge(
                             icon: PetDocumentGroups.icon(group),
+                            label: badgeLabel(loc, group),
                             saved:
                                 mine.any((r) => r.subcategoryName == group) ||
                                 (group == PetDocumentGroups.microchips &&

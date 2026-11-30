@@ -28,7 +28,12 @@ TrackedItem _doc(Pet pet, String group, String name, DateTime expiry) {
   );
 }
 
-const rex = Pet(id: 'p1', name: 'Rex', typeId: 'dog', microchip: '985112345678903');
+const rex = Pet(
+  id: 'p1',
+  name: 'Rex',
+  typeId: 'dog',
+  microchip: '985112345678903',
+);
 const bun = Pet(id: 'p2', name: 'Bun', typeId: 'rabbit');
 const nemo = Pet(id: 'p3', name: 'Nemo', typeId: 'fish');
 
@@ -51,10 +56,30 @@ void main() {
   group('What needs doing for the pets', () {
     test('expired and due within 30 days, soonest first; later ones wait', () {
       final records = [
-        _doc(rex, PetDocumentGroups.insurances, 'Pet insurance', DateTime(2026, 12, 20)),
-        _doc(bun, PetDocumentGroups.vaccinations, 'Myxomatosis vaccine', DateTime(2026, 11, 1)),
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies vaccine', DateTime(2026, 11, 30)),
-        _doc(rex, PetDocumentGroups.licences, 'Dog licence', DateTime(2027, 6, 1)),
+        _doc(
+          rex,
+          PetDocumentGroups.insurances,
+          'Pet insurance',
+          DateTime(2026, 12, 20),
+        ),
+        _doc(
+          bun,
+          PetDocumentGroups.vaccinations,
+          'Myxomatosis vaccine',
+          DateTime(2026, 11, 1),
+        ),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies vaccine',
+          DateTime(2026, 11, 30),
+        ),
+        _doc(
+          rex,
+          PetDocumentGroups.licences,
+          'Dog licence',
+          DateTime(2027, 6, 1),
+        ),
       ];
       final due = PetsAttention.due([rex, bun], records, today);
       expect(due.map((d) => d.record.name), [
@@ -68,9 +93,24 @@ void main() {
 
     test('an expired document replaced by a newer one is not listed', () {
       final records = [
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies 2024', DateTime(2026, 3, 1)),
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies 2026', DateTime(2029, 3, 1)),
-        _doc(bun, PetDocumentGroups.vaccinations, 'Old vaccine', DateTime(2026, 3, 1)),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies 2024',
+          DateTime(2026, 3, 1),
+        ),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies 2026',
+          DateTime(2029, 3, 1),
+        ),
+        _doc(
+          bun,
+          PetDocumentGroups.vaccinations,
+          'Old vaccine',
+          DateTime(2026, 3, 1),
+        ),
       ];
       final due = PetsAttention.due([rex, bun], records, today);
       expect(due.map((d) => d.record.name), ['Old vaccine']);
@@ -103,14 +143,27 @@ void main() {
     test('at most 5 are listed', () {
       final records = [
         for (var i = 0; i < 8; i++)
-          _doc(rex, PetDocumentGroups.vaccinations, 'Vaccine $i', today.add(Duration(days: i))),
+          _doc(
+            rex,
+            PetDocumentGroups.vaccinations,
+            'Vaccine $i',
+            today.add(Duration(days: i)),
+          ),
       ];
-      expect(PetsAttention.due([rex], records, today), hasLength(PetsAttention.maxDue));
+      expect(
+        PetsAttention.due([rex], records, today),
+        hasLength(PetsAttention.maxDue),
+      );
     });
 
     test('still to add: per pet, in order, nothing for a fish', () {
       final records = [
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies', DateTime(2028, 1, 1)),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies',
+          DateTime(2028, 1, 1),
+        ),
       ];
       final missing = PetsAttention.missing([rex, bun, nemo], records);
       expect(missing.map((m) => m.pet.name), ['Rex', 'Bun']);
@@ -131,8 +184,18 @@ void main() {
       final opened = <String>[];
       final added = <String>[];
       final records = [
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies vaccine', DateTime(2026, 11, 20)),
-        _doc(rex, PetDocumentGroups.insurances, 'Pet insurance', DateTime(2026, 12, 4)),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies vaccine',
+          DateTime(2026, 11, 20),
+        ),
+        _doc(
+          rex,
+          PetDocumentGroups.insurances,
+          'Pet insurance',
+          DateTime(2026, 12, 4),
+        ),
       ];
       await _pump(
         tester,
@@ -145,11 +208,14 @@ void main() {
         ),
       );
 
-      expect(find.text(loc.petsNeedsAttention), findsOneWidget);
+      expect(find.text(loc.petsComingUp), findsOneWidget);
       expect(find.text('Rex  ·  Rabies vaccine'), findsOneWidget);
-      expect(find.text(loc.calendarDaysAgo(4)), findsOneWidget);
-      expect(find.text(loc.calendarDaysLeft(10)), findsOneWidget);
-      final dots = tester.widgetList<StatusDotLabel>(find.byType(StatusDotLabel));
+      // The days left come with the date: "4 days ago  ·  20 Nov".
+      expect(find.textContaining(loc.calendarDaysAgo(4)), findsOneWidget);
+      expect(find.textContaining(loc.calendarDaysLeft(10)), findsOneWidget);
+      final dots = tester.widgetList<StatusDotLabel>(
+        find.byType(StatusDotLabel),
+      );
       expect(dots.map((d) => d.colour), [
         RecordStatusColours.expired,
         RecordStatusColours.expiringSoon,
@@ -170,16 +236,50 @@ void main() {
       tester,
     ) async {
       final records = [
-        _doc(rex, PetDocumentGroups.vaccinations, 'Rabies', DateTime(2028, 1, 1)),
-        _doc(rex, PetDocumentGroups.insurances, 'Insurance', DateTime(2028, 1, 1)),
+        _doc(
+          rex,
+          PetDocumentGroups.vaccinations,
+          'Rabies',
+          DateTime(2028, 1, 1),
+        ),
+        _doc(
+          rex,
+          PetDocumentGroups.insurances,
+          'Insurance',
+          DateTime(2028, 1, 1),
+        ),
       ];
       await _pump(
         tester,
-        PetsAttentionCard(pets: const [rex, nemo], records: records, today: today),
+        PetsAttentionCard(
+          pets: const [rex, nemo],
+          records: records,
+          today: today,
+        ),
       );
       expect(find.text(loc.allUpToDate), findsOneWidget);
-      expect(find.text(loc.petsNeedsAttention), findsNothing);
+      expect(find.text(loc.petsComingUp), findsNothing);
       expect(find.text(loc.petStillToAdd), findsNothing);
+    });
+
+    testWidgets('with one pet the rows leave out its name', (tester) async {
+      await _pump(
+        tester,
+        PetsAttentionCard(
+          pets: const [rex],
+          records: [
+            _doc(
+              rex,
+              PetDocumentGroups.treatments,
+              'Flea and Tick Treatment',
+              DateTime(2026, 11, 26),
+            ),
+          ],
+          today: today,
+        ),
+      );
+      expect(find.text('Flea and Tick Treatment'), findsOneWidget);
+      expect(find.textContaining('Rex  ·'), findsNothing);
     });
 
     testWidgets('without a way to add, the kinds show but cannot be tapped', (
