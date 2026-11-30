@@ -15,6 +15,8 @@ import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/features/reminders/services/push_router.dart';
 import 'package:vaultara/shell/shell_state.dart';
 import 'package:vaultara/features/platform/background_notification_actions.dart';
+import 'package:vaultara/features/reminders/logic/rolled_notice.dart';
+import 'package:vaultara/features/reminders/view/rolled_check_sheet.dart';
 
 class NotificationActionRouter {
   const NotificationActionRouter._();
@@ -27,6 +29,7 @@ class NotificationActionRouter {
   static const Duration _retryDelay = Duration(milliseconds: 500);
 
   static NotificationResponse? _pending;
+  static RolledNotice? _pendingRolled;
   static bool _draining = false;
 
   static String? _actionOf(NotificationResponse response) {
@@ -41,6 +44,13 @@ class NotificationActionRouter {
   }
 
   static void handle(NotificationResponse response) {
+    // A "renewed by itself" notice: ask whether it really renewed.
+    final rolled = RolledNotice.decode(response.payload);
+    if (rolled != null) {
+      _pendingRolled = rolled;
+      unawaited(drain());
+      return;
+    }
     if (PushRouter.handleLocalTap(response)) return;
     final action = _actionOf(response);
     if (action != renewAction &&
@@ -58,13 +68,28 @@ class NotificationActionRouter {
     _draining = true;
     try {
       for (var attempt = 0; attempt < _maxAttempts; attempt++) {
+        final rolled = _pendingRolled;
+        if (rolled != null) {
+          final shell = ShellState.current;
+          if (shell != null &&
+              shell.mounted &&
+              shell.isReady &&
+              RecordRepository.findById(rolled.recordId) != null) {
+            _pendingRolled = null;
+            await RolledCheckSheet.open(shell.context, rolled);
+            continue;
+          }
+          await Future<void>.delayed(_retryDelay);
+          continue;
+        }
         final response = _pending;
         if (response == null) return;
 
         final shell = ShellState.current;
         final recordId = notificationRecordId(response.payload);
-        final record =
-            recordId == null ? null : RecordRepository.findById(recordId);
+        final record = recordId == null
+            ? null
+            : RecordRepository.findById(recordId);
         if (shell != null && shell.mounted && shell.isReady && record != null) {
           _pending = null;
           final action = _actionOf(response);

@@ -16,6 +16,8 @@ import 'package:vaultara/features/reminders/logic/reminder_copy.dart';
 import 'package:vaultara/features/reminders/logic/reminder_offsets.dart';
 import 'package:vaultara/features/reminders/services/reminder_time_service.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
+import 'package:vaultara/features/reminders/logic/rolled_notice.dart';
 import 'package:vaultara/features/reminders/services/notification_action_router.dart';
 import 'package:vaultara/features/reminders/services/daily_digest_service.dart';
 import 'package:vaultara/features/family/logic/record_display_name.dart';
@@ -315,7 +317,9 @@ class ReminderScheduler {
     }
     final offsets = ReminderSeries.forRecord(item);
     if (offsets.isEmpty) return const <PlannedReminder>[];
-    final repeats = (item.repeatMonths ?? 0) > 0;
+    // Care routines that move on only when renewed still get reminders
+    // after their date, as nothing moves them forward.
+    final repeats = RepeatDates.rollsByItself(item);
     return ReminderPlan.build(
       expiryDate: item.expiryDate,
       offsets: offsets,
@@ -489,10 +493,10 @@ class ReminderScheduler {
   /// Tells the person that a record which renews by itself has moved to its
   /// next date, and asks them to check that it really renewed: a policy
   /// that lapsed would otherwise never show as expired. Locked records are
-  /// not named. Follows the after-expiry setting.
-  static Future<void> notifyRolledForward(List<TrackedItem> rolled) async {
+  /// not named. Always sent, so a date never moves without the person
+  /// knowing; tapping it asks whether the record really renewed.
+  static Future<void> notifyRolledForward(List<RolledRecord> rolled) async {
     if (rolled.isEmpty) return;
-    if (!NotificationPrefs.get(NotificationKind.afterExpiry)) return;
     AppLocalizations loc;
     try {
       loc = lookupAppLocalizations(PlatformDispatcher.instance.locale);
@@ -504,7 +508,8 @@ class ReminderScheduler {
       await localiseChannel(loc);
       final format = DateFormat.yMMMd(loc.localeName);
       var slot = 0;
-      for (final item in rolled.take(_rolledMax)) {
+      for (final entry in rolled.take(_rolledMax)) {
+        final item = entry.record;
         final title = item.locked
             ? loc.rolledTitleLocked
             : loc.rolledTitle(item.name);
@@ -517,6 +522,13 @@ class ReminderScheduler {
             withActions: false,
             sound: ReminderSoundPrefs.reminder,
           ),
+          payload: item.id == null
+              ? null
+              : RolledNotice(
+                  recordId: item.id!,
+                  from: entry.from,
+                  to: item.expiryDate,
+                ).encode(),
         );
         slot++;
       }

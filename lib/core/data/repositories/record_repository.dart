@@ -11,6 +11,7 @@ import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/core/data/models/renewal_entry.dart';
 import 'package:flutter/material.dart' show DateUtils, ValueNotifier;
 import 'package:vaultara/features/security/logic/reference_cipher.dart';
@@ -772,8 +773,9 @@ class RecordRepository {
   }
 
   static DateTime? _nextRepeat(TrackedItem record, DateTime today) {
-    final months = record.repeatMonths;
-    if (months == null || months <= 0 || record.isDeleted) return null;
+    // Care routines such as a flea treatment move on only when renewed.
+    if (!RepeatDates.rollsByItself(record)) return null;
+    final months = record.repeatMonths!;
     final start = DateUtils.dateOnly(record.expiryDate);
     if (!start.isBefore(today)) return null;
 
@@ -798,21 +800,58 @@ class RecordRepository {
   /// Told about records whose date has just moved forward by itself, so
   /// the person can be asked to check that they really renewed. Set when
   /// the app starts.
-  static void Function(List<TrackedItem> rolled)? onRolledForward;
+  static void Function(List<RolledRecord> rolled)? onRolledForward;
 
   static List<TrackedItem> _rollDue() {
     final today = DateUtils.dateOnly(DateTime.now());
-    final rolled = <TrackedItem>[];
+    final rolled = <RolledRecord>[];
     for (final record in _allRecords().toList()) {
       if (!canEdit(record)) continue;
       final next = _nextRepeat(record, today);
       if (next == null) continue;
-      rolled.add(_rollOne(record, next));
+      rolled.add(RolledRecord(_rollOne(record, next), record.expiryDate));
     }
     if (rolled.isNotEmpty) {
-      onRolledForward?.call(List<TrackedItem>.unmodifiable(rolled));
+      onRolledForward?.call(List<RolledRecord>.unmodifiable(rolled));
     }
-    return rolled;
+    return [for (final r in rolled) r.record];
+  }
+
+  /// Puts back the date a record had before it moved forward by itself,
+  /// and stops it moving by itself, because the person says it did not
+  /// renew. It then shows as expired and gets the usual reminders. Does
+  /// nothing unless the record still has the date it moved [to], so a date
+  /// the person set by hand is never overwritten. True when it was put back.
+  static Future<bool> undoRoll(
+    String recordId, {
+    required DateTime from,
+    required DateTime to,
+  }) async {
+    final record = findById(recordId);
+    if (record == null || !canEdit(record) || record.isDeleted) return false;
+    if (!RepeatDates.rollsByItself(record)) return false;
+    if (DateUtils.dateOnly(record.expiryDate) != DateUtils.dateOnly(to)) {
+      return false;
+    }
+    final previous = DateUtils.dateOnly(from);
+
+    final restored = record.copyWith(expiryDate: previous, clearRepeat: true);
+    _remove(record);
+    _add(restored);
+    _docFor(restored)
+        ?.update(
+          _stamped(restored, <String, dynamic>{
+            'expiryDate': Timestamp.fromDate(previous),
+            'repeatMonths': null,
+          }),
+        )
+        .ignore();
+    if (restored.isShared && restored.id != null) {
+      _sharedSignatures[restored.id!] = _signature(restored);
+    }
+    await _applyReminderForRecord(restored);
+    _refreshWidget();
+    return true;
   }
 
   static Future<void> rollRepeatingRecords() async {

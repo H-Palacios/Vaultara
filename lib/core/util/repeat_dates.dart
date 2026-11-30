@@ -13,6 +13,25 @@ class RepeatDates {
   /// can never produce a huge list.
   static const int maxOccurrences = 60;
 
+  /// Groups whose repeat is a care routine rather than a payment: a flea
+  /// treatment or a vet check-up only comes round again once it has been
+  /// done. Their date never moves by itself; the repeat only decides the
+  /// next date suggested when the person renews it.
+  static const Set<String> movedWhenDone = <String>{
+    'pet_treatments',
+    'pet_checkups',
+  };
+
+  /// Whether records in [group] move forward only when renewed by hand.
+  static bool movesWhenDone(String? group) => movedWhenDone.contains(group);
+
+  /// Whether [record]'s date moves forward by itself once it has passed:
+  /// it repeats and it is not a care routine.
+  static bool rollsByItself(TrackedItem record) =>
+      (record.repeatMonths ?? 0) > 0 &&
+      !record.isDeleted &&
+      !movesWhenDone(record.subcategoryName);
+
   /// [date] moved on by [months] calendar months. The day is kept, or the
   /// last day of a shorter month is used (31 January + 1 month is
   /// 28 or 29 February).
@@ -46,4 +65,13 @@ class RepeatDates {
     }
     return out;
   }
+}
+
+/// A record whose date has just moved forward by itself, with the date it
+/// had before, so the person can put it back if it did not really renew.
+class RolledRecord {
+  final TrackedItem record;
+  final DateTime from;
+
+  const RolledRecord(this.record, this.from);
 }
