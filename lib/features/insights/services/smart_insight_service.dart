@@ -150,6 +150,10 @@ class SmartInsightService {
 
   /// What the speaker button reads: every insight the card can show, in
   /// order, not only the first.
+  /// What is read aloud for one insight card.
+  static String speechOf(SmartInsight insight) =>
+      '${insight.heading}. ${insight.body}';
+
   static String toSpeech(List<SmartInsight> insights) {
     if (insights.isEmpty) return '';
     return insights

@@ -2,17 +2,15 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_tts/flutter_tts.dart';
+import 'package:vaultara/features/insights/logic/insight_reader.dart';
 
-class TtsService {
+class TtsService implements InsightSpeaker {
   FlutterTts? _tts;
   bool available = false;
   bool speaking = false;
   bool paused = false;
 
-  Future<void> init(
-    BuildContext context,
-    VoidCallback onStateChanged,
-  ) async {
+  Future<void> init(BuildContext context, VoidCallback onStateChanged) async {
     try {
       final FlutterTts tts = FlutterTts();
 
@@ -79,6 +77,18 @@ class TtsService {
     if (!available || text.trim().isEmpty) return;
     await _tts?.stop();
     await _tts?.speak(text);
+  }
+
+  /// Says [text] and finishes when it has been said or [silence]d.
+  @override
+  Future<void> say(String text) async {
+    if (!available || text.trim().isEmpty) return;
+    await _tts?.speak(text);
+  }
+
+  @override
+  Future<void> silence() async {
+    await _tts?.stop();
   }
 
   Future<void> pause() async {

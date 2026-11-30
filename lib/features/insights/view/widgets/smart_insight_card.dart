@@ -15,7 +15,14 @@ class SmartInsightCard extends StatefulWidget {
   final List<SmartInsight> insights;
   final bool canSpeak;
   final bool isSpeaking;
-  final bool isPaused;
+
+  /// The insight being read aloud: the card moves to it, so what is heard
+  /// is what is on screen.
+  final int? readingIndex;
+
+  /// The card on screen changed by a swipe or a dot.
+  final ValueChanged<int>? onIndexChanged;
+
   final VoidCallback? onPlay;
   final VoidCallback? onPause;
   final Key? speakerKey;
@@ -28,7 +35,8 @@ class SmartInsightCard extends StatefulWidget {
     required this.insights,
     required this.canSpeak,
     this.isSpeaking = false,
-    this.isPaused = false,
+    this.readingIndex,
+    this.onIndexChanged,
     this.onPlay,
     this.onPause,
     this.speakerKey,
@@ -53,8 +61,15 @@ class _SmartInsightCardState extends State<SmartInsightCard> {
     super.didUpdateWidget(oldWidget);
     final count = _shown.length;
     if (_index >= count) _index = count == 0 ? 0 : count - 1;
+    final reading = widget.readingIndex;
+    if (reading != null && reading != _index && reading < count) {
+      _forward = reading > _index;
+      _index = reading;
+    }
   }
 
+  /// A swipe or a dot: shows that card and tells the reader, which jumps
+  /// to it when reading.
   void _go(int index) {
     final count = _shown.length;
     if (index < 0 || index >= count || index == _index) return;
@@ -63,6 +78,7 @@ class _SmartInsightCardState extends State<SmartInsightCard> {
       _forward = index > _index;
       _index = index;
     });
+    widget.onIndexChanged?.call(index);
   }
 
   @override

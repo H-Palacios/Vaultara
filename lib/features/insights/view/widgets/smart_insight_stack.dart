@@ -15,6 +15,13 @@ class SmartInsightStack extends StatelessWidget {
   final List<SmartInsight> insights;
   final bool canSpeak;
   final bool isSpeaking;
+
+  /// The row being read aloud, outlined so it is clear which one it is.
+  final int? readingIndex;
+
+  /// A row was tapped: reading jumps to it.
+  final ValueChanged<int>? onJump;
+
   final VoidCallback? onPlay;
   final VoidCallback? onPause;
   final Key? speakerKey;
@@ -27,6 +34,8 @@ class SmartInsightStack extends StatelessWidget {
     required this.insights,
     required this.canSpeak,
     this.isSpeaking = false,
+    this.readingIndex,
+    this.onJump,
     this.onPlay,
     this.onPause,
     this.speakerKey,
@@ -72,12 +81,17 @@ class SmartInsightStack extends StatelessWidget {
               )
             else
               const SizedBox(height: 12),
-            SmartInsightPage(
-              insight: top[i],
-              tone: InsightTones.of(top[i]),
-              onAction: onAction,
-              onSnooze: onSnooze,
-              onAsk: onAsk,
+            _ReadingRow(
+              reading: readingIndex == i,
+              colour: colour,
+              onTap: onJump == null ? null : () => onJump!(i),
+              child: SmartInsightPage(
+                insight: top[i],
+                tone: InsightTones.of(top[i]),
+                onAction: onAction,
+                onSnooze: onSnooze,
+                onAsk: onAsk,
+              ),
             ),
           ],
           if (hidden > 0)
@@ -95,6 +109,43 @@ class SmartInsightStack extends StatelessWidget {
               ),
             ),
         ],
+      ),
+    );
+  }
+}
+
+/// One listed insight; outlined while it is read aloud, and tapping it
+/// makes the reading jump there.
+class _ReadingRow extends StatelessWidget {
+  final bool reading;
+  final Color colour;
+  final VoidCallback? onTap;
+  final Widget child;
+
+  const _ReadingRow({
+    required this.reading,
+    required this.colour,
+    required this.onTap,
+    required this.child,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final animate = !MediaQuery.of(context).disableAnimations;
+    return GestureDetector(
+      behavior: HitTestBehavior.translucent,
+      onTap: onTap,
+      child: AnimatedContainer(
+        duration: animate ? const Duration(milliseconds: 200) : Duration.zero,
+        padding: const EdgeInsets.all(6),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(
+            color: reading ? colour.withValues(alpha: 0.7) : Colors.transparent,
+            width: 1.5,
+          ),
+        ),
+        child: child,
       ),
     );
   }

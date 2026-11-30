@@ -23,6 +23,7 @@ import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/records/view/record_opener.dart';
 import 'package:vaultara/features/records/view/widgets/person_filter_chips.dart';
 import 'package:vaultara/features/insights/services/smart_insight_service.dart';
+import 'package:vaultara/features/insights/logic/insight_reader.dart';
 import 'package:vaultara/features/insights/services/tts_service.dart';
 import 'package:vaultara/features/insights/view/widgets/expiry_timeline_card.dart';
 import 'package:vaultara/features/insights/view/widgets/smart_insight_card.dart';
@@ -64,11 +65,15 @@ class InsightsScreen extends StatefulWidget {
 }
 
 class _InsightsScreenState extends State<InsightsScreen>
-    with AutomaticKeepAliveClientMixin {
+    with AutomaticKeepAliveClientMixin, WidgetsBindingObserver {
   static const String _userFirstNameKey = 'userFirstName';
   static const String _recapDismissedKey = 'weeklyRecapDismissedOn';
 
   final TtsService _tts = TtsService();
+
+  /// Reads the insight cards one at a time; the cards follow what it reads.
+  late final InsightReader _reader = InsightReader(_tts)
+    ..addListener(_onReaderChanged);
   bool _ttsReady = false;
   bool _ttsInitialised = false;
 
@@ -98,6 +103,7 @@ class _InsightsScreenState extends State<InsightsScreen>
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
 
     if (widget.isTutorialMode) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -141,8 +147,33 @@ class _InsightsScreenState extends State<InsightsScreen>
       InsightSnoozes.until.removeListener(_onSourcesChanged);
     }
     _watcher?.dispose();
+    WidgetsBinding.instance.removeObserver(this);
+    _reader.stop();
+    _reader.dispose();
     _tts.stop();
     super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // Leaving the app or locking the phone pauses on the card being read.
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden) {
+      _reader.pause();
+    }
+  }
+
+  void _onReaderChanged() {
+    if (mounted) setState(() {});
+  }
+
+  /// The cards shown, as read aloud; set after the frame because a change
+  /// stops the reading, which redraws the screen.
+  void _readCards(List<SmartInsight> cards) {
+    final texts = cards.map(SmartInsightService.speechOf).toList();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _reader.setTexts(texts);
+    });
   }
 
   void _onSourcesChanged() {
@@ -358,14 +389,14 @@ class _InsightsScreenState extends State<InsightsScreen>
     setState(() => _ttsReady = _tts.available);
   }
 
-  void _handlePlay(String speechText) {
+  void _handlePlay() {
     if (widget.isTutorialMode) return;
-    _tts.speak(speechText);
+    _reader.play();
   }
 
   void _handlePause() {
     if (widget.isTutorialMode) return;
-    _tts.pause();
+    _reader.pause();
   }
 
   String _formatDateLong(DateTime date) => DateFormat(
@@ -421,7 +452,6 @@ class _InsightsScreenState extends State<InsightsScreen>
         ? _tutorialData.timeline
         : ExpiryTimelineService.build(records);
 
-    final speechText = SmartInsightService.toSpeech(insights);
     final now = DateTime.now();
     final showRecap =
         !widget.isTutorialMode &&
@@ -474,30 +504,49 @@ class _InsightsScreenState extends State<InsightsScreen>
     final smart = Container(
       key: _smartCardKey,
       child: Builder(
-        builder: (context) => AdaptiveColumns.twoColumnsOf(context)
-            ? SmartInsightStack(
-                insights: insights,
-                speakerKey: _speakerKey,
-                canSpeak: widget.isTutorialMode || _ttsReady,
-                isSpeaking: _tts.speaking,
-                onPlay: () => _handlePlay(speechText),
-                onPause: _handlePause,
-                onAction: widget.isTutorialMode ? null : _handleInsightAction,
-                onSnooze: widget.isTutorialMode ? null : _snooze,
-                onAsk: widget.isTutorialMode || !widget.isPremium ? null : _ask,
-              )
-            : SmartInsightCard(
-                insights: insights,
-                speakerKey: _speakerKey,
-                canSpeak: widget.isTutorialMode || _ttsReady,
-                isSpeaking: _tts.speaking,
-                isPaused: _tts.paused,
-                onPlay: () => _handlePlay(speechText),
-                onPause: _handlePause,
-                onAction: widget.isTutorialMode ? null : _handleInsightAction,
-                onSnooze: widget.isTutorialMode ? null : _snooze,
-                onAsk: widget.isTutorialMode || !widget.isPremium ? null : _ask,
-              ),
+        builder: (context) {
+          final wide = AdaptiveColumns.twoColumnsOf(context);
+          // Only the cards on screen are read: three listed on a wide
+          // tablet, the swiped set on a phone.
+          _readCards(
+            insights
+                .take(
+                  wide ? SmartInsightStack.shown : SmartInsightService.maxShown,
+                )
+                .toList(),
+          );
+          return wide
+              ? SmartInsightStack(
+                  insights: insights,
+                  speakerKey: _speakerKey,
+                  canSpeak: widget.isTutorialMode || _ttsReady,
+                  isSpeaking: _reader.playing,
+                  readingIndex: _reader.reading,
+                  onJump: _reader.jumpTo,
+                  onPlay: _handlePlay,
+                  onPause: _handlePause,
+                  onAction: widget.isTutorialMode ? null : _handleInsightAction,
+                  onSnooze: widget.isTutorialMode ? null : _snooze,
+                  onAsk: widget.isTutorialMode || !widget.isPremium
+                      ? null
+                      : _ask,
+                )
+              : SmartInsightCard(
+                  insights: insights,
+                  speakerKey: _speakerKey,
+                  canSpeak: widget.isTutorialMode || _ttsReady,
+                  isSpeaking: _reader.playing,
+                  readingIndex: _reader.reading,
+                  onIndexChanged: _reader.jumpTo,
+                  onPlay: _handlePlay,
+                  onPause: _handlePause,
+                  onAction: widget.isTutorialMode ? null : _handleInsightAction,
+                  onSnooze: widget.isTutorialMode ? null : _snooze,
+                  onAsk: widget.isTutorialMode || !widget.isPremium
+                      ? null
+                      : _ask,
+                );
+        },
       ),
     );
 
