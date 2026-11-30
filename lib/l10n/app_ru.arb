@@ -3103,6 +3103,7 @@
   "recordsEmptyBody": "Отсканируйте карту или документ либо добавьте вручную. Vaultara напомнит до окончания срока.",
   "recordsScan": "Сканировать",
   "insightsCardTitle": "Умные подсказки",
+  "insightsPause": "Пауза",
   "insightPosition": "Подсказка {index} из {total}",
   "@insightPosition": {
     "placeholders": {

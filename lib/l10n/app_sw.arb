@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Changanua kadi au hati, au iongeze mwenyewe. Vaultara itakukumbusha kabla muda wake haujaisha.",
   "recordsScan": "Changanua",
   "insightsCardTitle": "Maarifa mahiri",
+  "insightsPause": "Sitisha",
   "insightPosition": "Maarifa {index} kati ya {total}",
   "@insightPosition": {
     "placeholders": {

@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "I-scan ang card o dokumento, o idagdag nang mano-mano. Paaalalahanan ka ng Vaultara bago ito mag-expire.",
   "recordsScan": "I-scan",
   "insightsCardTitle": "Matatalinong insight",
+  "insightsPause": "I-pause",
   "insightPosition": "Insight {index} sa {total}",
   "@insightPosition": {
     "placeholders": {

@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "ಕಾರ್ಡ್ ಅಥವಾ ದಾಖಲೆಯನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ, ಅಥವಾ ಕೈಯಾರೆ ಸೇರಿಸಿ. ಅವಧಿ ಮುಗಿಯುವ ಮೊದಲು Vaultara ನೆನಪಿಸುತ್ತದೆ.",
   "recordsScan": "ಸ್ಕ್ಯಾನ್",
   "insightsCardTitle": "ಸ್ಮಾರ್ಟ್ ಸಲಹೆಗಳು",
+  "insightsPause": "ವಿರಾಮ",
   "insightPosition": "ಸಲಹೆ {index} / {total}",
   "@insightPosition": {
     "placeholders": {

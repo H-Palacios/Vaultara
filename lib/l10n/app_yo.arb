@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Ṣe àyẹ̀wò káàdì tàbí ìwé náà, tàbí fi kún un ní ọwọ́. Vaultara yóò rán ọ létí kí ó tó parí.",
   "recordsScan": "Ṣe àyẹ̀wò",
   "insightsCardTitle": "Àwọn ìmọ̀ràn ọlọ́gbọ́n",
+  "insightsPause": "Dánudúró",
   "insightPosition": "Ìmọ̀ràn {index} nínú {total}",
   "@insightPosition": {
     "placeholders": {

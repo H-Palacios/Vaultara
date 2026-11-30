@@ -3166,6 +3166,7 @@
   "recordsEmptyBody": "ካርዱን ወይም ሰነዱን ይቃኙ፣ ወይም በእጅ ያክሉ። ጊዜው ከማለፉ በፊት Vaultara ያስታውስዎታል።",
   "recordsScan": "ቃኝ",
   "insightsCardTitle": "ብልህ ምክሮች",
+  "insightsPause": "ለአፍታ አቁም",
   "insightPosition": "ምክር {index} ከ{total}",
   "@insightPosition": {
     "placeholders": {

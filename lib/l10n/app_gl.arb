@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "Escanea a tarxeta ou o documento, ou engádeo a man. Vaultara avísate antes de que caduque.",
   "recordsScan": "Escanear",
   "insightsCardTitle": "Consellos intelixentes",
+  "insightsPause": "Pausa",
   "insightPosition": "Consello {index} de {total}",
   "@insightPosition": {
     "placeholders": {

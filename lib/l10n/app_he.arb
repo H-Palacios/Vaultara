@@ -3133,6 +3133,7 @@
   "recordsEmptyBody": "סרוק את הכרטיס או המסמך, או הוסף ידנית. Vaultara יזכיר לך לפני שהתוקף יפוג.",
   "recordsScan": "סריקה",
   "insightsCardTitle": "תובנות חכמות",
+  "insightsPause": "השהיה",
   "insightPosition": "תובנה {index} מתוך {total}",
   "@insightPosition": {
     "placeholders": {

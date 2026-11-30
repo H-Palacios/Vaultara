@@ -3159,6 +3159,7 @@
   "recordsEmptyBody": "Escaneja la targeta o el document, o afegeix-lo a mà. Vaultara t'avisa abans que caduqui.",
   "recordsScan": "Escaneja",
   "insightsCardTitle": "Consells intel·ligents",
+  "insightsPause": "Pausa",
   "insightPosition": "Consell {index} de {total}",
   "@insightPosition": {
     "placeholders": {

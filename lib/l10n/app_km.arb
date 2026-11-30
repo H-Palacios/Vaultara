@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "ស្កេនកាត ឬឯកសារ ឬបន្ថែមដោយដៃ។ Vaultara នឹងរំលឹកអ្នកមុនពេលផុតកំណត់។",
   "recordsScan": "ស្កេន",
   "insightsCardTitle": "ការណែនាំឆ្លាតវៃ",
+  "insightsPause": "ផ្អាក",
   "insightPosition": "ការណែនាំ {index} ក្នុងចំណោម {total}",
   "@insightPosition": {
     "placeholders": {

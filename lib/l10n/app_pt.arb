@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Escaneie o cartão ou documento, ou adicione à mão. O Vaultara avisa antes de vencer.",
   "recordsScan": "Escanear",
   "insightsCardTitle": "Dicas inteligentes",
+  "insightsPause": "Pausar",
   "insightPosition": "Dica {index} de {total}",
   "@insightPosition": {
     "placeholders": {

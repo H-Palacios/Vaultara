@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Iska sawir kaarka ama dukumentiga, ama gacanta ku dar. Vaultara ayaa ku xasuusinaysa ka hor inta uusan dhicin.",
   "recordsScan": "Iska sawir",
   "insightsCardTitle": "Talooyin caqli leh",
+  "insightsPause": "Hakad",
   "insightPosition": "Talo {index} ee {total}",
   "@insightPosition": {
     "placeholders": {

@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "کارت یا سند را اسکن کنید یا دستی اضافه کنید. Vaultara پیش از انقضا به شما یادآوری می‌کند.",
   "recordsScan": "اسکن",
   "insightsCardTitle": "بینش‌های هوشمند",
+  "insightsPause": "توقف",
   "insightPosition": "بینش {index} از {total}",
   "@insightPosition": {
     "placeholders": {

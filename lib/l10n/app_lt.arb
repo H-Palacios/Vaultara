@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Nuskenuokite kortelę ar dokumentą arba pridėkite rankiniu būdu. Vaultara primins prieš baigiantis galiojimui.",
   "recordsScan": "Skenuoti",
   "insightsCardTitle": "Išmanūs patarimai",
+  "insightsPause": "Pristabdyti",
   "insightPosition": "Patarimas {index} iš {total}",
   "@insightPosition": {
     "placeholders": {

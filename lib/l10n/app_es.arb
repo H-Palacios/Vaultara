@@ -3135,6 +3135,7 @@
   "recordsEmptyBody": "Escanea la tarjeta o el documento, o agrégalo a mano. Vaultara te avisa antes de que venza.",
   "recordsScan": "Escanear",
   "insightsCardTitle": "Consejos inteligentes",
+  "insightsPause": "Pausa",
   "insightPosition": "Consejo {index} de {total}",
   "@insightPosition": {
     "placeholders": {

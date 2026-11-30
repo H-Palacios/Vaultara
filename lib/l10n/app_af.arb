@@ -3166,6 +3166,7 @@
   "recordsEmptyBody": "Skandeer die kaart of dokument, of voeg dit met die hand by. Vaultara herinner jou voordat dit verval.",
   "recordsScan": "Skandeer",
   "insightsCardTitle": "Slim insigte",
+  "insightsPause": "Pouseer",
   "insightPosition": "Insig {index} van {total}",
   "@insightPosition": {
     "placeholders": {

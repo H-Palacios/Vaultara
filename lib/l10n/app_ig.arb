@@ -3133,6 +3133,7 @@
   "recordsEmptyBody": "Nyochaa kaadị ma ọ bụ akwụkwọ, ma ọ bụ tinye ya n'aka. Vaultara ga-echetara gị tupu ọ gwụ.",
   "recordsScan": "Nyochaa",
   "insightsCardTitle": "Ndụmọdụ amamihe",
+  "insightsPause": "Kwụsịtụ",
   "insightPosition": "Ndụmọdụ {index} n'ime {total}",
   "@insightPosition": {
     "placeholders": {

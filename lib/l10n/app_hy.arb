@@ -3142,6 +3142,7 @@
   "recordsEmptyBody": "Սկանավորեք քարտը կամ փաստաթուղթը կամ ավելացրեք ձեռքով։ Vaultara-ն կհիշեցնի ժամկետը լրանալուց առաջ։",
   "recordsScan": "Սկանավորել",
   "insightsCardTitle": "Խելացի խորհուրդներ",
+  "insightsPause": "Դադար",
   "insightPosition": "Խորհուրդ {index}/{total}",
   "@insightPosition": {
     "placeholders": {

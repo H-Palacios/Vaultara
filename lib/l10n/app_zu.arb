@@ -3120,6 +3120,7 @@
   "recordsEmptyBody": "Skena ikhadi noma idokhumenti, noma ulengeze ngesandla. I-Vaultara izokukhumbuza ngaphambi kokuthi iphelelwe yisikhathi.",
   "recordsScan": "Skena",
   "insightsCardTitle": "Imininingwane ehlakaniphile",
+  "insightsPause": "Misa kancane",
   "insightPosition": "Imininingwane {index} kwengu-{total}",
   "@insightPosition": {
     "placeholders": {

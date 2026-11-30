@@ -11988,6 +11988,10 @@
   "@insightsCardTitle": {
     "description": "Title of the insights card on the Insights tab."
   },
+  "insightsPause": "Pause",
+  "@insightsPause": {
+    "description": "Insights read-aloud button while reading: pauses it"
+  },
   "insightPosition": "Insight {index} of {total}",
   "@insightPosition": {
     "description": "Read by screen readers for the page dots.",

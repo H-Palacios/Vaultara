@@ -3133,6 +3133,7 @@
   "recordsEmptyBody": "Skannaðu kortið eða skjalið, eða bættu því við handvirkt. Vaultara minnir þig á áður en það rennur út.",
   "recordsScan": "Skanna",
   "insightsCardTitle": "Snjallar ábendingar",
+  "insightsPause": "Hlé",
   "insightPosition": "Ábending {index} af {total}",
   "@insightPosition": {
     "placeholders": {

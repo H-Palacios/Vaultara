@@ -3159,6 +3159,7 @@
   "recordsEmptyBody": "কার্ড বা নথি স্ক্যান করুন, অথবা নিজে যোগ করুন। মেয়াদ শেষের আগে Vaultara আপনাকে মনে করিয়ে দেবে।",
   "recordsScan": "স্ক্যান",
   "insightsCardTitle": "স্মার্ট পরামর্শ",
+  "insightsPause": "বিরতি",
   "insightPosition": "পরামর্শ {index} / {total}",
   "@insightPosition": {
     "placeholders": {

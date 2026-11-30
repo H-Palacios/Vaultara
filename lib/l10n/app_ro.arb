@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Scanează cardul sau documentul ori adaugă-l manual. Vaultara îți amintește înainte să expire.",
   "recordsScan": "Scanează",
   "insightsCardTitle": "Informații inteligente",
+  "insightsPause": "Pauză",
   "insightPosition": "Informația {index} din {total}",
   "@insightPosition": {
     "placeholders": {

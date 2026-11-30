@@ -3133,6 +3133,7 @@
   "recordsEmptyBody": "Scansiona la tessera o il documento, oppure aggiungilo a mano. Vaultara ti avvisa prima della scadenza.",
   "recordsScan": "Scansiona",
   "insightsCardTitle": "Suggerimenti intelligenti",
+  "insightsPause": "Pausa",
   "insightPosition": "Suggerimento {index} di {total}",
   "@insightPosition": {
     "placeholders": {

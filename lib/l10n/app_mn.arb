@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Карт эсвэл баримтаа скан хийх эсвэл гараар нэмнэ үү. Хугацаа дуусахаас өмнө Vaultara сануулна.",
   "recordsScan": "Скан хийх",
   "insightsCardTitle": "Ухаалаг зөвлөмж",
+  "insightsPause": "Түр зогсоох",
   "insightPosition": "Зөвлөмж {index}/{total}",
   "@insightPosition": {
     "placeholders": {

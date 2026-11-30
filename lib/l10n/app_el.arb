@@ -3135,6 +3135,7 @@
   "recordsEmptyBody": "Σαρώστε την κάρτα ή το έγγραφο ή προσθέστε το χειροκίνητα. Το Vaultara θα σας υπενθυμίσει πριν λήξει.",
   "recordsScan": "Σάρωση",
   "insightsCardTitle": "Έξυπνες πληροφορίες",
+  "insightsPause": "Παύση",
   "insightPosition": "Πληροφορία {index} από {total}",
   "@insightPosition": {
     "placeholders": {

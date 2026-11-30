@@ -3121,6 +3121,7 @@
   "recordsEmptyBody": "掃描卡片或文件，或手動新增。Vaultara 會在到期前提醒你。",
   "recordsScan": "掃描",
   "insightsCardTitle": "智慧提示",
+  "insightsPause": "暫停",
   "insightPosition": "第 {index} 則，共 {total} 則",
   "@insightPosition": {
     "placeholders": {

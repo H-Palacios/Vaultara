@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Zeskanuj kartę lub dokument albo dodaj ręcznie. Vaultara przypomni przed upływem ważności.",
   "recordsScan": "Skanuj",
   "insightsCardTitle": "Inteligentne wskazówki",
+  "insightsPause": "Wstrzymaj",
   "insightPosition": "Wskazówka {index} z {total}",
   "@insightPosition": {
     "placeholders": {

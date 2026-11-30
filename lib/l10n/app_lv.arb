@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Noskenējiet karti vai dokumentu vai pievienojiet manuāli. Vaultara atgādinās, pirms beigsies derīgums.",
   "recordsScan": "Skenēt",
   "insightsCardTitle": "Gudri padomi",
+  "insightsPause": "Pauze",
   "insightPosition": "Padoms {index} no {total}",
   "@insightPosition": {
     "placeholders": {

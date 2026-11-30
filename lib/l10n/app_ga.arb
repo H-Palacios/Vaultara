@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "Scan an cárta nó an doiciméad, nó cuir leis de láimh é. Cuirfidh Vaultara i gcuimhne duit sula dtéann sé in éag.",
   "recordsScan": "Scan",
   "insightsCardTitle": "Léargais chliste",
+  "insightsPause": "Sos",
   "insightPosition": "Léargas {index} as {total}",
   "@insightPosition": {
     "placeholders": {

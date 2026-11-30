@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Картаны не құжатты сканерлеңіз немесе қолмен қосыңыз. Мерзімі біткенге дейін Vaultara еске салады.",
   "recordsScan": "Сканерлеу",
   "insightsCardTitle": "Ақылды кеңестер",
+  "insightsPause": "Кідірту",
   "insightPosition": "Кеңес {index}/{total}",
   "@insightPosition": {
     "placeholders": {

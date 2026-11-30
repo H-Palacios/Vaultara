@@ -3142,6 +3142,7 @@
   "recordsEmptyBody": "Eskaneatu txartela edo dokumentua, edo gehitu eskuz. Vaultarak gogoraraziko dizu iraungi aurretik.",
   "recordsScan": "Eskaneatu",
   "insightsCardTitle": "Aholku adimendunak",
+  "insightsPause": "Pausatu",
   "insightPosition": "{total} aholkuetatik {index}.a",
   "@insightPosition": {
     "placeholders": {

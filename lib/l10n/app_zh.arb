@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "扫描卡片或文件，或手动添加。Vaultara 会在到期前提醒你。",
   "recordsScan": "扫描",
   "insightsCardTitle": "智能提示",
+  "insightsPause": "暂停",
   "insightPosition": "第 {index} 条，共 {total} 条",
   "@insightPosition": {
     "placeholders": {

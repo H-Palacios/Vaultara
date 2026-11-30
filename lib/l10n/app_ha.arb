@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "Duba katin ko takardar da kyamara, ko ka ƙara da hannu. Vaultara za ta tunatar da kai kafin ya ƙare.",
   "recordsScan": "Duba",
   "insightsCardTitle": "Shawarwari masu wayo",
+  "insightsPause": "Dakata",
   "insightPosition": "Shawara {index} cikin {total}",
   "@insightPosition": {
     "placeholders": {

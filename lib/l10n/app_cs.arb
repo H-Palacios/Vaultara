@@ -3159,6 +3159,7 @@
   "recordsEmptyBody": "Naskenujte kartu nebo doklad, nebo ho přidejte ručně. Vaultara vám připomene konec platnosti.",
   "recordsScan": "Skenovat",
   "insightsCardTitle": "Chytré tipy",
+  "insightsPause": "Pozastavit",
   "insightPosition": "Tip {index} z {total}",
   "@insightPosition": {
     "placeholders": {

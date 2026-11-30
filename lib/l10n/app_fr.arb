@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "Scannez la carte ou le document, ou ajoutez-le à la main. Vaultara vous prévient avant l'expiration.",
   "recordsScan": "Scanner",
   "insightsCardTitle": "Conseils intelligents",
+  "insightsPause": "Pause",
   "insightPosition": "Conseil {index} sur {total}",
   "@insightPosition": {
     "placeholders": {

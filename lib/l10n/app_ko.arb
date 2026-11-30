@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "카드나 문서를 스캔하거나 직접 추가하세요. 만료되기 전에 Vaultara가 알려 드립니다.",
   "recordsScan": "스캔",
   "insightsCardTitle": "스마트 인사이트",
+  "insightsPause": "일시정지",
   "insightPosition": "인사이트 {index}/{total}",
   "@insightPosition": {
     "placeholders": {

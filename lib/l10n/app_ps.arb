@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "کارت یا سند سکن کړئ، یا یې په لاس ورزیات کړئ. Vaultara به تاسو ته د پای ته رسېدو مخکې یادونه وکړي.",
   "recordsScan": "سکن",
   "insightsCardTitle": "هوښیار مشورې",
+  "insightsPause": "ودرول",
   "insightPosition": "مشوره {index} له {total}",
   "@insightPosition": {
     "placeholders": {

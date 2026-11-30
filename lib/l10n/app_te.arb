@@ -3145,6 +3145,7 @@
   "recordsEmptyBody": "కార్డ్ లేదా పత్రాన్ని స్కాన్ చేయండి, లేదా మీరే జోడించండి. గడువు ముగిసేలోపు Vaultara గుర్తు చేస్తుంది.",
   "recordsScan": "స్కాన్",
   "insightsCardTitle": "స్మార్ట్ సూచనలు",
+  "insightsPause": "పాజ్",
   "insightPosition": "సూచన {index} / {total}",
   "@insightPosition": {
     "placeholders": {

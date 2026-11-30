@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "کارت یان بەڵگەنامەکە سکان بکە، یان بە دەست زیادی بکە. Vaultara پێش بەسەرچوون بیرت دەخاتەوە.",
   "recordsScan": "سکان",
   "insightsCardTitle": "ئامۆژگاریی زیرەک",
+  "insightsPause": "وەستان",
   "insightPosition": "ئامۆژگاری {index} لە {total}",
   "@insightPosition": {
     "placeholders": {

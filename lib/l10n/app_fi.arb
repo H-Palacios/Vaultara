@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Skannaa kortti tai asiakirja tai lisää se käsin. Vaultara muistuttaa ennen kuin se vanhenee.",
   "recordsScan": "Skannaa",
   "insightsCardTitle": "Älykkäät vinkit",
+  "insightsPause": "Tauko",
   "insightPosition": "Vinkki {index}/{total}",
   "@insightPosition": {
     "placeholders": {

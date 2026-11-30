@@ -3135,6 +3135,7 @@
   "recordsEmptyBody": "ਕਾਰਡ ਜਾਂ ਦਸਤਾਵੇਜ਼ ਸਕੈਨ ਕਰੋ, ਜਾਂ ਹੱਥੀਂ ਸ਼ਾਮਲ ਕਰੋ। ਮਿਆਦ ਖ਼ਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ Vaultara ਯਾਦ ਕਰਾਏਗਾ।",
   "recordsScan": "ਸਕੈਨ ਕਰੋ",
   "insightsCardTitle": "ਸਮਾਰਟ ਸੁਝਾਅ",
+  "insightsPause": "ਰੋਕੋ",
   "insightPosition": "ਸੁਝਾਅ {index} / {total}",
   "@insightPosition": {
     "placeholders": {

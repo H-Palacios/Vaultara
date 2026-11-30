@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "കാർഡോ രേഖയോ സ്കാൻ ചെയ്യുക, അല്ലെങ്കിൽ സ്വയം ചേർക്കുക. കാലാവധി കഴിയും മുമ്പ് Vaultara ഓർമ്മിപ്പിക്കും.",
   "recordsScan": "സ്കാൻ",
   "insightsCardTitle": "സ്മാർട്ട് നിർദ്ദേശങ്ങൾ",
+  "insightsPause": "താൽക്കാലികമായി നിർത്തുക",
   "insightPosition": "നിർദ്ദേശം {index} / {total}",
   "@insightPosition": {
     "placeholders": {

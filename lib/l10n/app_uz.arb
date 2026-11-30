@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "Karta yoki hujjatni skanerlang yoki qoʻlda qoʻshing. Muddati tugashidan oldin Vaultara eslatadi.",
   "recordsScan": "Skanerlash",
   "insightsCardTitle": "Aqlli maslahatlar",
+  "insightsPause": "Pauza",
   "insightPosition": "Maslahat {index}/{total}",
   "@insightPosition": {
     "placeholders": {

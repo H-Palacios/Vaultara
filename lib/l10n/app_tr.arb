@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Kartı veya belgeyi tarayın ya da elle ekleyin. Vaultara süresi dolmadan önce size hatırlatır.",
   "recordsScan": "Tara",
   "insightsCardTitle": "Akıllı içgörüler",
+  "insightsPause": "Duraklat",
   "insightPosition": "İçgörü {index}/{total}",
   "@insightPosition": {
     "placeholders": {

@@ -3145,6 +3145,7 @@
   "recordsEmptyBody": "Відскануйте картку чи документ або додайте вручну. Vaultara нагадає до закінчення терміну.",
   "recordsScan": "Сканувати",
   "insightsCardTitle": "Розумні підказки",
+  "insightsPause": "Пауза",
   "insightPosition": "Підказка {index} з {total}",
   "@insightPosition": {
     "placeholders": {

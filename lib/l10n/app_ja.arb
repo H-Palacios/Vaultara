@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "カードや書類をスキャンするか、手動で追加してください。期限が切れる前にVaultaraがお知らせします。",
   "recordsScan": "スキャン",
   "insightsCardTitle": "スマートインサイト",
+  "insightsPause": "一時停止",
   "insightPosition": "インサイト {index}/{total}",
   "@insightPosition": {
     "placeholders": {

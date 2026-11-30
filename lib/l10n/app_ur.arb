@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "کارڈ یا دستاویز اسکین کریں، یا ہاتھ سے شامل کریں۔ میعاد ختم ہونے سے پہلے Vaultara آپ کو یاد دلائے گا۔",
   "recordsScan": "اسکین",
   "insightsCardTitle": "سمارٹ بصیرتیں",
+  "insightsPause": "روکیں",
   "insightPosition": "بصیرت {index} از {total}",
   "@insightPosition": {
     "placeholders": {

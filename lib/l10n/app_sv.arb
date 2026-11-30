@@ -3121,6 +3121,7 @@
   "recordsEmptyBody": "Skanna kortet eller dokumentet, eller lägg till det för hand. Vaultara påminner dig innan det går ut.",
   "recordsScan": "Skanna",
   "insightsCardTitle": "Smarta tips",
+  "insightsPause": "Pausa",
   "insightPosition": "Tips {index} av {total}",
   "@insightPosition": {
     "placeholders": {

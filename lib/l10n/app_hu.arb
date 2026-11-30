@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Szkenneld be a kártyát vagy dokumentumot, vagy add hozzá kézzel. A Vaultara lejárat előtt emlékeztet.",
   "recordsScan": "Szkennelés",
   "insightsCardTitle": "Okos tippek",
+  "insightsPause": "Szünet",
   "insightPosition": "{index}. tipp / {total}",
   "@insightPosition": {
     "placeholders": {

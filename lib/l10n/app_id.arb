@@ -3133,6 +3133,7 @@
   "recordsEmptyBody": "Pindai kartu atau dokumen, atau tambahkan secara manual. Vaultara mengingatkan Anda sebelum kedaluwarsa.",
   "recordsScan": "Pindai",
   "insightsCardTitle": "Wawasan pintar",
+  "insightsPause": "Jeda",
   "insightPosition": "Wawasan {index} dari {total}",
   "@insightPosition": {
     "placeholders": {

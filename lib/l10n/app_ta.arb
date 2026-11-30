@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "அட்டை அல்லது ஆவணத்தை ஸ்கேன் செய்யுங்கள், அல்லது கைமுறையாகச் சேருங்கள். காலாவதியாகும் முன் Vaultara நினைவூட்டும்.",
   "recordsScan": "ஸ்கேன்",
   "insightsCardTitle": "ஸ்மார்ட் குறிப்புகள்",
+  "insightsPause": "இடைநிறுத்து",
   "insightPosition": "குறிப்பு {index} / {total}",
   "@insightPosition": {
     "placeholders": {

@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "Kartı və ya sənədi skan edin, ya da əl ilə əlavə edin. Vaultara müddəti bitməzdən əvvəl xatırladacaq.",
   "recordsScan": "Skan et",
   "insightsCardTitle": "Ağıllı tövsiyələr",
+  "insightsPause": "Fasilə",
   "insightPosition": "Tövsiyə {index}/{total}",
   "@insightPosition": {
     "placeholders": {

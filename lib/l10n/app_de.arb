@@ -3159,6 +3159,7 @@
   "recordsEmptyBody": "Scanne die Karte oder das Dokument oder füge es manuell hinzu. Vaultara erinnert dich, bevor es abläuft.",
   "recordsScan": "Scannen",
   "insightsCardTitle": "Smarte Hinweise",
+  "insightsPause": "Pause",
   "insightPosition": "Hinweis {index} von {total}",
   "@insightPosition": {
     "placeholders": {

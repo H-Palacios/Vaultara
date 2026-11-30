@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Kart an belgeyê bişopîne, an bi destan lê zêde bike. Vaultara berî qedandinê bîra te tîne.",
   "recordsScan": "Bişopîne",
   "insightsCardTitle": "Şîretên jîr",
+  "insightsPause": "Rawestîne",
   "insightPosition": "Şîret {index} ji {total}",
   "@insightPosition": {
     "placeholders": {

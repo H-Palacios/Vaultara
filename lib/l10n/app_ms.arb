@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Imbas kad atau dokumen, atau tambah secara manual. Vaultara akan mengingatkan anda sebelum tamat tempoh.",
   "recordsScan": "Imbas",
   "insightsCardTitle": "Pandangan pintar",
+  "insightsPause": "Jeda",
   "insightPosition": "Pandangan {index} daripada {total}",
   "@insightPosition": {
     "placeholders": {

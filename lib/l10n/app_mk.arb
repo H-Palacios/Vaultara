@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Скенирајте ја картичката или документот или додајте рачно. Vaultara ќе ве потсети пред да истече.",
   "recordsScan": "Скенирај",
   "insightsCardTitle": "Паметни совети",
+  "insightsPause": "Пауза",
   "insightPosition": "Совет {index} од {total}",
   "@insightPosition": {
     "placeholders": {

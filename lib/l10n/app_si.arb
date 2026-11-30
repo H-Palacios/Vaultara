@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "කාඩ්පත හෝ ලේඛනය ස්කෑන් කරන්න, නැතහොත් අතින් එක් කරන්න. කල් ඉකුත් වීමට පෙර Vaultara මතක් කරයි.",
   "recordsScan": "ස්කෑන් කරන්න",
   "insightsCardTitle": "ස්මාර්ට් ඉඟි",
+  "insightsPause": "විරාමය",
   "insightPosition": "ඉඟිය {index} / {total}",
   "@insightPosition": {
     "placeholders": {

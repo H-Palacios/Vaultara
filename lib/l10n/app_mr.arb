@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "कार्ड किंवा दस्तऐवज स्कॅन करा, किंवा स्वतः जोडा. मुदत संपण्यापूर्वी Vaultara आठवण करून देईल.",
   "recordsScan": "स्कॅन करा",
   "insightsCardTitle": "स्मार्ट सूचना",
+  "insightsPause": "थांबवा",
   "insightPosition": "सूचना {index} / {total}",
   "@insightPosition": {
     "placeholders": {

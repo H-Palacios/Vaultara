@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "ကတ် သို့မဟုတ် စာရွက်စာတမ်းကို စကင်ဖတ်ပါ၊ သို့မဟုတ် ကိုယ်တိုင်ထည့်ပါ။ သက်တမ်းမကုန်မီ Vaultara က သတိပေးပါမည်။",
   "recordsScan": "စကင်ဖတ်ရန်",
   "insightsCardTitle": "စမတ် အကြံပြုချက်များ",
+  "insightsPause": "ခဏရပ်",
   "insightPosition": "အကြံပြုချက် {index} / {total}",
   "@insightPosition": {
     "placeholders": {

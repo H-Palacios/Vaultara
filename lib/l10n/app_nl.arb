@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Scan de kaart of het document, of voeg het handmatig toe. Vaultara herinnert je voordat het verloopt.",
   "recordsScan": "Scannen",
   "insightsCardTitle": "Slimme inzichten",
+  "insightsPause": "Pauzeren",
   "insightPosition": "Inzicht {index} van {total}",
   "@insightPosition": {
     "placeholders": {

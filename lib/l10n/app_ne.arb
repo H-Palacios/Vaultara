@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "कार्ड वा कागजात स्क्यान गर्नुहोस्, वा आफैं थप्नुहोस्। म्याद सकिनुअघि Vaultara ले सम्झाउनेछ।",
   "recordsScan": "स्क्यान गर्नुहोस्",
   "insightsCardTitle": "स्मार्ट सुझाव",
+  "insightsPause": "रोक्नुहोस्",
   "insightPosition": "सुझाव {index} / {total}",
   "@insightPosition": {
     "placeholders": {

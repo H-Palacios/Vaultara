@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Skena ikhadi okanye uxwebhu, okanye uyongeze ngesandla. I-Vaultara iya kukukhumbuza phambi kokuba liphelelwe.",
   "recordsScan": "Skena",
   "insightsCardTitle": "Iingcebiso ezikrelekrele",
+  "insightsPause": "Misa okwexeshana",
   "insightPosition": "Ingcebiso {index} kwezi-{total}",
   "@insightPosition": {
     "placeholders": {

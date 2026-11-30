@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "કાર્ડ કે દસ્તાવેજ સ્કૅન કરો, અથવા જાતે ઉમેરો. મુદત પૂરી થાય તે પહેલાં Vaultara યાદ કરાવશે.",
   "recordsScan": "સ્કૅન કરો",
   "insightsCardTitle": "સ્માર્ટ સૂચનો",
+  "insightsPause": "થોભાવો",
   "insightPosition": "સૂચન {index} / {total}",
   "@insightPosition": {
     "placeholders": {

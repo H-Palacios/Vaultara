@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "Картаны же документти сканерлеңиз же кол менен кошуңуз. Мөөнөтү бүтөрдөн мурун Vaultara эскертет.",
   "recordsScan": "Сканерлөө",
   "insightsCardTitle": "Акылдуу кеңештер",
+  "insightsPause": "Тыным",
   "insightPosition": "Кеңеш {index}/{total}",
   "@insightPosition": {
     "placeholders": {

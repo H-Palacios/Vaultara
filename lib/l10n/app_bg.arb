@@ -2878,6 +2878,7 @@
   "recordsEmptyBody": "Сканирайте картата или документа или го добавете ръчно. Vaultara ще ви напомни преди да изтече.",
   "recordsScan": "Сканиране",
   "insightsCardTitle": "Умни съвети",
+  "insightsPause": "Пауза",
   "insightPosition": "Съвет {index} от {total}",
   "@insightPosition": {
     "placeholders": {

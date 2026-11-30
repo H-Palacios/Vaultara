@@ -3293,6 +3293,7 @@
   "recordsEmptyBody": "Skanni kaart või dokument või lisa see käsitsi. Vaultara tuletab meelde enne aegumist.",
   "recordsScan": "Skanni",
   "insightsCardTitle": "Nutikad vihjed",
+  "insightsPause": "Paus",
   "insightPosition": "Vihje {index}/{total}",
   "@insightPosition": {
     "placeholders": {

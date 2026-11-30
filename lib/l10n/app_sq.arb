@@ -3142,6 +3142,7 @@
   "recordsEmptyBody": "Skanoni kartën ose dokumentin, ose shtojeni me dorë. Vaultara ju kujton para se të skadojë.",
   "recordsScan": "Skano",
   "insightsCardTitle": "Këshilla të zgjuara",
+  "insightsPause": "Pauzë",
   "insightPosition": "Këshilla {index} nga {total}",
   "@insightPosition": {
     "placeholders": {

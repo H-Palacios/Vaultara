@@ -3128,6 +3128,7 @@
   "recordsEmptyBody": "Quét thẻ hoặc giấy tờ, hoặc thêm thủ công. Vaultara sẽ nhắc bạn trước khi hết hạn.",
   "recordsScan": "Quét",
   "insightsCardTitle": "Gợi ý thông minh",
+  "insightsPause": "Tạm dừng",
   "insightPosition": "Gợi ý {index}/{total}",
   "@insightPosition": {
     "placeholders": {

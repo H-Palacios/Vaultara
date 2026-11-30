@@ -3145,6 +3145,7 @@
   "recordsEmptyBody": "สแกนบัตรหรือเอกสาร หรือเพิ่มเอง Vaultara จะเตือนคุณก่อนหมดอายุ",
   "recordsScan": "สแกน",
   "insightsCardTitle": "ข้อมูลเชิงลึกอัจฉริยะ",
+  "insightsPause": "หยุดชั่วคราว",
   "insightPosition": "ข้อมูล {index} จาก {total}",
   "@insightPosition": {
     "placeholders": {

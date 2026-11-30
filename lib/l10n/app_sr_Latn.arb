@@ -3102,6 +3102,7 @@
   "recordsEmptyBody": "Skenirajte karticu ili dokument ili ga dodajte ručno. Vaultara vas podseća pre isteka.",
   "recordsScan": "Skeniraj",
   "insightsCardTitle": "Pametni saveti",
+  "insightsPause": "Pauza",
   "insightPosition": "Savet {index} od {total}",
   "@insightPosition": {
     "placeholders": {

@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "დაასკანერეთ ბარათი ან დოკუმენტი, ან დაამატეთ ხელით. Vaultara შეგახსენებთ ვადის ამოწურვამდე.",
   "recordsScan": "სკანირება",
   "insightsCardTitle": "ჭკვიანი რჩევები",
+  "insightsPause": "პაუზა",
   "insightPosition": "რჩევა {index}/{total}",
   "@insightPosition": {
     "placeholders": {

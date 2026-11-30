@@ -3140,6 +3140,7 @@
   "recordsEmptyBody": "कार्ड या दस्तावेज़ स्कैन करें, या हाथ से जोड़ें। समाप्ति से पहले Vaultara आपको याद दिलाएगा।",
   "recordsScan": "स्कैन करें",
   "insightsCardTitle": "स्मार्ट सुझाव",
+  "insightsPause": "रोकें",
   "insightPosition": "सुझाव {index} / {total}",
   "@insightPosition": {
     "placeholders": {

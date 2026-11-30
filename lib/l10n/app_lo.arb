@@ -3146,6 +3146,7 @@
   "recordsEmptyBody": "ສະແກນບັດ ຫຼື ເອກະສານ ຫຼື ເພີ່ມເອງ. Vaultara ຈະເຕືອນທ່ານກ່ອນໝົດອາຍຸ.",
   "recordsScan": "ສະແກນ",
   "insightsCardTitle": "ຄຳແນະນຳອັດສະລິຍະ",
+  "insightsPause": "ຢຸດຊົ່ວຄາວ",
   "insightPosition": "ຄຳແນະນຳ {index} ຈາກ {total}",
   "@insightPosition": {
     "placeholders": {
