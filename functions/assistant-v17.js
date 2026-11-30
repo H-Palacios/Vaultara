@@ -113,7 +113,7 @@ module.exports = function build(h) {
   // trips, and the Pets screen lists what needs doing. The protocol 15
   // guide still describes the older app, so its lines are adjusted here.
   const PET_SCREEN =
-    " The Pets screen lists the pets, then Needs attention (documents of all pets that expired or expire within 30 days) and Still to add (what each pet still needs, with a button to add each).";
+    " The Pets screen lists the pets (each with labelled badges: Vaccines, Chip, Licence, Insurance, Passport), then Coming up (documents and care of all pets that expired or are due within 30 days, with the date; the pet's name shows only when there is more than one pet) and Still to add (what each pet still needs, with a button to add each).";
   function petGuide(lines) {
     return lines.map((line) => {
       if (line.startsWith("Pets: Profile > Pets")) return line + PET_SCREEN;

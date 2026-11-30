@@ -69,7 +69,7 @@ const t = require(path.join(__dirname, "..", "assistant"))._test;
   // Version 17 knows pet travel moved into trips and what the Pets screen
   // shows; older apps keep the guide for the screens they have.
   assert.match(t.STATIC_PROMPT_V17, /The Pets screen and a pet's page have no pet travel button/);
-  assert.match(t.STATIC_PROMPT_V17, /Needs attention \(documents of all pets that expired or expire within 30 days\)/);
+  assert.match(t.STATIC_PROMPT_V17, /Coming up \(documents and care of all pets that expired or are due within 30 days/);
   assert.doesNotMatch(t.STATIC_PROMPT_V17, /Pets > Pet travel rules, or a pet's Pet travel button/);
   assert.doesNotMatch(t.STATIC_PROMPT_V17, /adding a pet and the travel rules/);
   assert.match(t.STATIC_PROMPT_V16, /Pets > Pet travel rules, or a pet's Pet travel button/);
