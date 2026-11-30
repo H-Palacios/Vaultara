@@ -11,10 +11,11 @@ import 'package:vaultara/features/travel/data/trip_repository.dart';
 /// Reads what Home shows first, from the copies kept on the phone, as soon
 /// as the app knows who is signed in.
 ///
-/// Home used to start these reads only once it was on screen, so it opened
-/// with the defaults (no pinned categories, the trip invitation or a
-/// loading card, no records) and then filled in. Started here, they run
-/// while the logo still shows, and Home opens with the real ones.
+/// Started the moment the account is known, before Home is built, so the
+/// phone's copies are already on their way when Home opens. Home no longer
+/// waits for them behind the logo: it opens at once and each part shows as
+/// soon as its data arrives. HomeWarmGate can still hold a screen back for
+/// them where that is wanted.
 class HomeWarmUp {
   const HomeWarmUp._();
 

@@ -7,7 +7,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:vaultara/features/auth/services/google_account_picker.dart';
 import 'package:vaultara/features/home/data/home_warm_up.dart';
-import 'package:vaultara/features/home/view/widgets/home_warm_gate.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'core/analytics/analytics_service.dart';
@@ -158,7 +157,6 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     if (_gatewayShown) {
       _gatewayShown = false;
       _unlocked = true;
-      _waitForHome = false;
     }
 
     // Started before the lock screen and the shell, so Home's first parts
@@ -287,14 +285,10 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     } catch (_) {}
 
     if (!mounted) return;
-    setState(() {
-      _unlocked = true;
-      _waitForHome = false;
-    });
+    setState(() => _unlocked = true);
   }
 
   void _onSignedInManually() {
-    _waitForHome = false;
     _settle();
     _gatewayShown = false;
     if (mounted) setState(() => _unlocked = true);
@@ -311,19 +305,11 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     });
   }
 
-  /// The app for [uid]. Home's first parts are read while the logo shows
-  /// (see HomeWarmUp), so Home opens with them instead of filling in.
-  Widget _shell(String uid) => HomeWarmGate(
-    key: ValueKey(uid),
-    uid: uid,
-    wait: _waitForHome,
-    waiting: _splash(),
-    child: Shell(key: ValueKey(uid)),
-  );
-
-  /// True only while the app is opening with the logo showing. Signing in
-  /// or unlocking clears it, so the logo never comes back after either.
-  bool _waitForHome = true;
+  /// The app for [uid]. Home opens straight away and fills in live as its
+  /// parts arrive, from the phone's copy first. HomeWarmUp has already
+  /// started those reads, so the logo never waits for them, on opening or
+  /// after signing in.
+  Widget _shell(String uid) => Shell(key: ValueKey(uid));
 
   Widget _splash() => Scaffold(
     backgroundColor: AppBrand.navy,

@@ -9,6 +9,7 @@ import 'package:vaultara/features/assistant/services/voice_question_link.dart';
 import 'package:vaultara/features/backup/logic/backup_runner.dart';
 import 'package:quick_actions/quick_actions.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vaultara/core/data/app_prefs.dart';
 import 'package:vaultara/features/referrals/services/referral_link_service.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -218,19 +219,37 @@ class ShellState extends State<Shell> {
   }
 
   Future<void> _preload() async {
+    // The settings are normally open already (AppPrefs), so Home is ready
+    // in its first frame instead of showing the logo for a moment.
+    final primed = AppPrefs.instance;
+    if (primed != null) {
+      _readPrefs(primed);
+      isPremium = PlanStore.isPaid;
+      isReady = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _afterReady();
+      });
+      return;
+    }
+
     final prefs = await SharedPreferences.getInstance();
+    _readPrefs(prefs);
+    isPremium = PlanStore.isPaid;
+    if (!mounted) return;
+    setState(() => isReady = true);
+    _afterReady();
+  }
+
+  void _readPrefs(SharedPreferences prefs) {
     isNewUser = prefs.getBool(kIsNewUserKey) ?? false;
     _userFirstName = (prefs.getString(kUserFirstNameKey) ?? '').trim();
+  }
 
-    // Home opens with the right plan: straight away when this phone has
-    // seen the account before, otherwise after a short wait for it.
-    await PlanStore.whenKnown();
-    isPremium = PlanStore.isPaid;
-
-    if (!mounted) return;
-
+  /// Home never waits for the plan: it opens with the plan this phone last
+  /// saw for the account (free for a new one), and _onPlan switches it the
+  /// moment the account's plan arrives.
+  void _afterReady() {
     TutorialController.instance.end();
-    setState(() => isReady = true);
     NotificationActionRouter.drain();
     unawaited(_setUpShortcuts());
 
