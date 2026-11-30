@@ -8129,6 +8129,133 @@
   },
   "loadErrorBody": "We could not load this. Check your connection and try again.",
   "tryAgain": "Try again",
+  "forwardTileTitle": "Forward emails",
+  "@forwardTileTitle": {
+    "description": "Profile tile and screen title: forward emails to Vaultara"
+  },
+  "forwardTileSubtitle": "Turn a policy or renewal email into a record",
+  "@forwardTileSubtitle": {
+    "description": "Profile tile subtitle"
+  },
+  "forwardIntro": "Forward policy, renewal and booking emails to your own Vaultara address. Vaultara finds the name and the date and gets a record ready for you to check.",
+  "@forwardIntro": {
+    "description": "Forward emails screen"
+  },
+  "forwardAddressLabel": "Your Vaultara address",
+  "@forwardAddressLabel": {
+    "description": "Label above the private forwarding address"
+  },
+  "forwardCopy": "Copy address",
+  "@forwardCopy": {
+    "description": "Forward emails screen"
+  },
+  "forwardCopied": "Address copied",
+  "@forwardCopied": {
+    "description": "Forward emails screen"
+  },
+  "forwardNewAddress": "Get a new address",
+  "@forwardNewAddress": {
+    "description": "Forward emails screen"
+  },
+  "forwardNewAddressBody": "Your current address stops working straight away. Use this if someone else knows it.",
+  "@forwardNewAddressBody": {
+    "description": "Forward emails screen"
+  },
+  "forwardStep1": "Forward the email from {email}. Emails from other addresses are ignored.",
+  "@forwardStep1": {
+    "description": "Forward emails: the first step. email is the account's sign-in address.",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "forwardStep2": "Vaultara reads the email and any PDF in it to find the name and the date.",
+  "@forwardStep2": {
+    "description": "Forward emails screen"
+  },
+  "forwardStep3": "Check the details and save. Nothing is added until you do.",
+  "@forwardStep3": {
+    "description": "Forward emails screen"
+  },
+  "forwardWaitingTitle": "Waiting for you",
+  "@forwardWaitingTitle": {
+    "description": "Forward emails screen"
+  },
+  "forwardEmpty": "Nothing here yet. A forwarded email shows up here within a minute or two.",
+  "@forwardEmpty": {
+    "description": "Forward emails screen"
+  },
+  "forwardReview": "Check and save",
+  "@forwardReview": {
+    "description": "Forward emails screen"
+  },
+  "forwardNothingFound": "No name or date found in this email",
+  "@forwardNothingFound": {
+    "description": "Forward emails screen"
+  },
+  "forwardFailed": "This email could not be read",
+  "@forwardFailed": {
+    "description": "Forward emails screen"
+  },
+  "forwardLimit": "Too many emails today. Forward it again tomorrow.",
+  "@forwardLimit": {
+    "description": "Forward emails screen"
+  },
+  "forwardFromFile": "Date read from {file}, please check it",
+  "@forwardFromFile": {
+    "description": "Forward emails: the date came from a PDF attachment. file is its file name.",
+    "placeholders": {
+      "file": {
+        "type": "String"
+      }
+    }
+  },
+  "forwardExpires": "Expires {date}",
+  "@forwardExpires": {
+    "description": "Forward emails: expiry found in the email. date is a formatted date.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "forwardPrivacy": "Emails are read only to find these details and are not kept. What is shown here is removed after 30 days.",
+  "@forwardPrivacy": {
+    "description": "Forward emails screen"
+  },
+  "forwardAddressError": "Your address could not be loaded. Check your connection and try again.",
+  "@forwardAddressError": {
+    "description": "Forward emails screen"
+  },
+  "forwardSampleSubject": "Your car insurance renewal",
+  "@forwardSampleSubject": {
+    "description": "Sample email subject shown in the tutorial"
+  },
+  "tourForward1Title": "Your own address",
+  "@tourForward1Title": {
+    "description": "Tutorial step title"
+  },
+  "tourForward1Body": "This address is only yours. Save it as a contact so forwarding takes two taps.",
+  "@tourForward1Body": {
+    "description": "Forward emails screen"
+  },
+  "tourForward2Title": "Forward from your email",
+  "@tourForward2Title": {
+    "description": "Forward emails screen"
+  },
+  "tourForward2Body": "Forward from the email you sign in with. Emails from anyone else are ignored, so nobody can add records for you.",
+  "@tourForward2Body": {
+    "description": "Forward emails screen"
+  },
+  "tourForward3Title": "Check and save",
+  "@tourForward3Title": {
+    "description": "Forward emails screen"
+  },
+  "tourForward3Body": "Each email waits here. Tap Check and save, fix anything that is wrong, and the record is added.",
+  "@tourForward3Body": {
+    "description": "Forward emails screen"
+  },
   "discardChangesTitle": "Discard your changes?",
   "discardChangesBody": "You have unsaved changes. If you leave now, they will be lost.",
   "discardChangesKeep": "Keep editing",
