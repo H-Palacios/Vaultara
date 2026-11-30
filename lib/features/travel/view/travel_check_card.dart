@@ -139,8 +139,6 @@ class TravelCheckCard extends StatelessWidget {
                     const SizedBox(height: 3),
                     Text(
                       loc.travelCardBody,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         fontSize: 13,
                         height: 1.3,
@@ -198,11 +196,7 @@ class _TripLoading extends StatelessWidget {
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    bar(150),
-                    const SizedBox(height: 9),
-                    bar(110),
-                  ],
+                  children: [bar(150), const SizedBox(height: 9), bar(110)],
                 ),
               ),
             ],
@@ -286,8 +280,6 @@ class _TripNow extends StatelessWidget {
                     const SizedBox(height: 3),
                     Text(
                       '$when  ·  $status',
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
                       style: TextStyle(
                         fontSize: 13,
                         height: 1.3,

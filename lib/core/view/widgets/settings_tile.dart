@@ -30,7 +30,8 @@ class SettingsTile extends StatelessWidget {
 
     // Explicit trailing wins. Otherwise a chevron, but only when the tile
     // actually goes somewhere.
-    final Widget? end = trailing ??
+    final Widget? end =
+        trailing ??
         (onTap == null
             ? null
             : Icon(
@@ -45,9 +46,7 @@ class SettingsTile extends StatelessWidget {
       child: ListTile(
         dense: !isTablet,
         visualDensity: VisualDensity.standard,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(18),
-        ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
         contentPadding: EdgeInsets.symmetric(
           horizontal: 16,
           vertical: isTablet ? 12 : 8,
@@ -61,10 +60,10 @@ class SettingsTile extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
+            // Full title and description, however long the translation:
+            // a cut-off line hid what the setting does.
             Text(
               title,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(
                 fontSize: 14.5,
                 fontWeight: FontWeight.w800,
@@ -75,10 +74,6 @@ class SettingsTile extends StatelessWidget {
             const SizedBox(height: 4),
             Text(
               subtitle,
-              // Always 2. ProfileTile had `isTablet ? 1 : 2`, which gave the
-              // wider screen fewer lines.
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
               style: (text.bodySmall ?? const TextStyle()).copyWith(
                 color: destructive
                     ? scheme.error.withValues(alpha: 0.85)
