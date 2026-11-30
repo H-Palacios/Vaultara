@@ -25,6 +25,7 @@ import 'package:vaultara/features/records/view/widgets/person_filter_chips.dart'
 import 'package:vaultara/features/insights/services/smart_insight_service.dart';
 import 'package:vaultara/features/insights/logic/insight_reader.dart';
 import 'package:vaultara/features/insights/services/tts_service.dart';
+import 'package:vaultara/shell/shell_tab_visibility.dart';
 import 'package:vaultara/features/insights/view/widgets/expiry_timeline_card.dart';
 import 'package:vaultara/features/insights/view/widgets/smart_insight_card.dart';
 import 'package:vaultara/features/insights/view/widgets/smart_insight_stack.dart';
@@ -128,9 +129,18 @@ class _InsightsScreenState extends State<InsightsScreen>
     _refresh(initial: true);
   }
 
+  /// Whether this tab was on screen at the last check.
+  bool _tabVisible = true;
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+
+    // Moving to another tab pauses the reading, as leaving the app does;
+    // Read aloud then carries on from the same card.
+    final visible = ShellTabVisibility.of(context);
+    if (_tabVisible && !visible) _reader.pause();
+    _tabVisible = visible;
 
     if (!_ttsInitialised) {
       _ttsInitialised = true;

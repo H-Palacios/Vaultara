@@ -1,5 +1,6 @@
 import 'package:vaultara/core/view/splash_gate.dart';
 import 'package:vaultara/core/view/widgets/brand_splash.dart';
+import 'package:vaultara/shell/shell_tab_visibility.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
@@ -314,10 +315,15 @@ class ShellState extends State<Shell> {
     SplashGate.releaseAfterFrame();
 
     final primaryColour = Theme.of(context).colorScheme.primary;
+    // Every tab stays alive; each is told whether it is the one on screen.
+    final tabs = buildShellPages(this);
     final pages = IndexedStack(
       key: _pagesKey,
       index: index,
-      children: buildShellPages(this),
+      children: [
+        for (var i = 0; i < tabs.length; i++)
+          ShellTabVisibility(visible: i == index, child: tabs[i]),
+      ],
     );
 
     // A phone or tablet held sideways gets the side bar, with the + at its
