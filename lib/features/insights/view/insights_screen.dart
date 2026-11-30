@@ -490,6 +490,10 @@ class _InsightsScreenState extends State<InsightsScreen>
         if (recap != null) ...[
           WeeklyRecapCard(
             recap: recap,
+            onOpenExpired: () => _openList(
+              AppLocalizations.of(context)!.statusExpired,
+              recap.expired,
+            ),
             costText:
                 widget.isPremium && recapCost != null && recapCurrency != null
                 ? _formatMoney(recapCost, recapCurrency)

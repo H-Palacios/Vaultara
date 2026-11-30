@@ -205,6 +205,23 @@ void main() {
       expect(recap.costLastWeek, 250);
       expect(recap.currency, 'ZAR');
     });
+
+    test(
+      'the recap lists records that already expired, even in a quiet week',
+      () {
+        final monday = DateTime(2026, 11, 9);
+        final recap = WeeklyRecap.of([
+          _record('Old passport', DateTime(2026, 11, 2)),
+          _record('Older permit', DateTime(2026, 10, 1)),
+          _record('Later', DateTime(2027, 3, 1)),
+        ], now: monday);
+        expect(recap.expiringThisWeek, isEmpty);
+        expect(recap.expired.map((r) => r.name), [
+          'Older permit',
+          'Old passport',
+        ]);
+      },
+    );
   });
 
   group('insights', () {

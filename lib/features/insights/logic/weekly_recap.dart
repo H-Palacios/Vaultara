@@ -1,8 +1,13 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/dates.dart';
 
-/// The Monday recap: what expires this week and what was renewed last week.
+/// The Monday recap: what has already expired, what expires this week and
+/// what was renewed last week.
 class WeeklyRecap {
+  /// Records whose date has already passed, oldest first. Shown first, so
+  /// a quiet week never reads as if everything were fine.
+  final List<TrackedItem> expired;
+
   /// Records that expire from today to Sunday, soonest first.
   final List<TrackedItem> expiringThisWeek;
 
@@ -14,6 +19,7 @@ class WeeklyRecap {
   final String? currency;
 
   const WeeklyRecap({
+    this.expired = const <TrackedItem>[],
     required this.expiringThisWeek,
     required this.renewedLastWeek,
     this.costLastWeek,
@@ -38,6 +44,14 @@ class WeeklyRecap {
     final start = weekStart(today);
     final end = DateTime(start.year, start.month, start.day + 6);
     final lastStart = DateTime(start.year, start.month, start.day - 7);
+
+    final expired =
+        records
+            .where(
+              (r) => !r.isDeleted && Dates.only(r.expiryDate).isBefore(today),
+            )
+            .toList()
+          ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
 
     final expiring = records.where((r) {
       if (r.isDeleted) return false;
@@ -67,6 +81,7 @@ class WeeklyRecap {
     }
     final costed = renewed > 0 && allCosted && currencies.length == 1;
     return WeeklyRecap(
+      expired: expired,
       expiringThisWeek: expiring,
       renewedLastWeek: renewed,
       costLastWeek: costed ? total : null,
