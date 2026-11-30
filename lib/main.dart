@@ -19,6 +19,7 @@ import 'core/util/temp_files.dart';
 import 'features/travel/data/home_trip_hint.dart';
 import 'core/data/app_prefs.dart';
 import 'core/view/splash_gate.dart';
+import 'core/theme/theme_preference.dart';
 
 Future<void> _initAppServices() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
@@ -78,6 +79,8 @@ Future<void> main() async {
   try {
     await _initAppServices();
   } catch (_) {}
+
+  ThemePreference.applySaved();
 
   runApp(const MainApp());
 

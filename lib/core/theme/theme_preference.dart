@@ -1,12 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vaultara/core/data/app_prefs.dart';
+
 class ThemePreference {
   const ThemePreference._();
 
   static const String _key = 'themeMode';
 
-  static final ValueNotifier<ThemeMode> mode =
-      ValueNotifier<ThemeMode>(ThemeMode.system);
+  static final ValueNotifier<ThemeMode> mode = ValueNotifier<ThemeMode>(
+    ThemeMode.system,
+  );
+
+  /// Applies the saved choice from the settings opened before the first
+  /// screen, so the first frame is already in the right theme instead of
+  /// following the phone for a moment and then switching.
+  static void applySaved() {
+    final saved = AppPrefs.instance?.getString(_key);
+    if (saved != null) mode.value = _fromName(saved);
+  }
 
   static Future<void> load() async {
     final prefs = await SharedPreferences.getInstance();
