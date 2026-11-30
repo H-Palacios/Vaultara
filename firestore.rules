@@ -668,6 +668,14 @@ service cloud.firestore {
 
       allow delete: if false;
 
+      // Forwarded emails, read by the server (functions/forward-inbox.js).
+      // The app shows them and removes them; only the server writes them.
+      match /inbox/{itemId} {
+        allow read: if isOwner(uid);
+        allow delete: if isVerifiedOwner(uid);
+        allow create, update: if false;
+      }
+
       match /records/{recordId} {
         allow read: if isOwner(uid);
         allow create: if isVerifiedOwner(uid)
