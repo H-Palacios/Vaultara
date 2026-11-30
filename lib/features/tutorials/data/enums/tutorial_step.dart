@@ -85,4 +85,7 @@ enum TutorialStep {
   petsList,
   petsDocuments,
   petsAdd,
+  forwardAddress,
+  forwardFrom,
+  forwardReview,
 }

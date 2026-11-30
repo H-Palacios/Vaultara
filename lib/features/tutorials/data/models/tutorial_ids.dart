@@ -23,6 +23,7 @@ class TutorialIds {
   static const String calendarCosts = 'calendar_costs';
   static const String business = 'business';
   static const String pets = 'pets';
+  static const String forwardEmails = 'forward_emails';
 
   /// Every tutorial, for Ask Vaultara and the tests. Keep in step with
   /// TUTORIALS in functions/assistant.js.
@@ -45,5 +46,6 @@ class TutorialIds {
     askVaultara,
     business,
     pets,
+    forwardEmails,
   ];
 }

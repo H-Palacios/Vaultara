@@ -43,6 +43,7 @@ void main() {
         TutorialIds.calendarCosts,
         TutorialIds.business,
         TutorialIds.pets,
+        TutorialIds.forwardEmails,
       });
     });
 

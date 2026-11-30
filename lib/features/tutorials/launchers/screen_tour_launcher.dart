@@ -1,4 +1,5 @@
 import 'package:vaultara/features/pets/view/pets_screen.dart';
+import 'package:vaultara/features/forward_inbox/view/forward_inbox_screen.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -143,6 +144,13 @@ class ScreenTourLauncher {
           group,
           premium,
           (_) => PetsScreen(isPremium: premium, tour: true),
+        );
+      case TutorialIds.forwardEmails:
+        await _sample(
+          navigator,
+          group,
+          premium,
+          (_) => const ForwardInboxScreen(tour: true),
         );
       case TutorialIds.importScan:
         await _push(

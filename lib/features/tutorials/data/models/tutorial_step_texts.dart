@@ -115,6 +115,12 @@ class TutorialStepTexts {
         return loc.petDocuments;
       case TutorialStep.petsAdd:
         return loc.petsAdd;
+      case TutorialStep.forwardAddress:
+        return loc.tourForward1Title;
+      case TutorialStep.forwardFrom:
+        return loc.tourForward2Title;
+      case TutorialStep.forwardReview:
+        return loc.tourForward3Title;
       default:
         return null;
     }
@@ -226,6 +232,12 @@ class TutorialStepTexts {
         return Icons.folder_rounded;
       case TutorialStep.petsAdd:
         return Icons.add_rounded;
+      case TutorialStep.forwardAddress:
+        return Icons.alternate_email_rounded;
+      case TutorialStep.forwardFrom:
+        return Icons.forward_to_inbox_rounded;
+      case TutorialStep.forwardReview:
+        return Icons.fact_check_rounded;
       default:
         return null;
     }
@@ -407,6 +419,12 @@ class TutorialStepTexts {
         return loc.tourPetsDocsBody;
       case TutorialStep.petsAdd:
         return loc.tourPetsAddBody;
+      case TutorialStep.forwardAddress:
+        return loc.tourForward1Body;
+      case TutorialStep.forwardFrom:
+        return loc.tourForward2Body;
+      case TutorialStep.forwardReview:
+        return loc.tourForward3Body;
     }
   }
 }

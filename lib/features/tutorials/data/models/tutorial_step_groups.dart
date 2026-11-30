@@ -153,6 +153,12 @@ class TutorialStepGroups {
     TutorialStep.petsAdd,
   ];
 
+  static const List<TutorialStep> forwardEmails = [
+    TutorialStep.forwardAddress,
+    TutorialStep.forwardFrom,
+    TutorialStep.forwardReview,
+  ];
+
   /// The tours that each walk through one screen, by tutorial id.
   static const Map<String, List<TutorialStep>> screenTours = {
     TutorialIds.home: home,
@@ -167,6 +173,7 @@ class TutorialStepGroups {
     TutorialIds.calendarCosts: calendarCosts,
     TutorialIds.business: business,
     TutorialIds.pets: pets,
+    TutorialIds.forwardEmails: forwardEmails,
   };
 
   /// Steps with nothing on screen to point at. They show in the middle,
@@ -211,6 +218,7 @@ class TutorialStepGroups {
     ...calendarCosts,
     ...business,
     ...pets,
+    ...forwardEmails,
   };
 
   static const Set<TutorialStep> travelDetailSteps = {

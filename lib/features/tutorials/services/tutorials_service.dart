@@ -117,6 +117,14 @@ class TutorialsService {
         steps: TutorialStepGroups.importScan.length,
       ),
       Tutorial(
+        id: TutorialIds.forwardEmails,
+        icon: Icons.forward_to_inbox_rounded,
+        title: t.forwardTileTitle,
+        subtitle: t.forwardTileSubtitle,
+        group: TutorialGroup.onTop,
+        steps: TutorialStepGroups.forwardEmails.length,
+      ),
+      Tutorial(
         id: idTravel,
         icon: Icons.luggage_rounded,
         title: t.tutorialsTravelTitle,
