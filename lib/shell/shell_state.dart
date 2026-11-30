@@ -1,3 +1,5 @@
+import 'package:vaultara/core/view/splash_gate.dart';
+import 'package:vaultara/core/view/widgets/brand_splash.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
@@ -23,7 +25,6 @@ import 'package:vaultara/core/layout/wide_layout.dart';
 
 import 'package:vaultara/features/home/view/home_screen.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
-import 'package:vaultara/core/theme/app_brand.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 
 import 'package:vaultara/core/data/repositories/record_repository.dart';
@@ -308,11 +309,9 @@ class ShellState extends State<Shell> {
     if (!isReady) {
       // Same as the launch screen, so opening the app is one smooth step
       // instead of navy, then white, then Home.
-      return Scaffold(
-        backgroundColor: AppBrand.navy,
-        body: Center(child: Image.asset(AppBrand.logoAsset, width: 140)),
-      );
+      return const BrandSplash();
     }
+    SplashGate.releaseAfterFrame();
 
     final primaryColour = Theme.of(context).colorScheme.primary;
     final pages = IndexedStack(

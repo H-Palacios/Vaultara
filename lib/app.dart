@@ -1,3 +1,5 @@
+import 'package:vaultara/core/view/splash_gate.dart';
+import 'package:vaultara/core/view/widgets/brand_splash.dart';
 import 'dart:async';
 import 'dart:ui' show ImageFilter;
 
@@ -311,10 +313,13 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
   /// after signing in.
   Widget _shell(String uid) => Shell(key: ValueKey(uid));
 
-  Widget _splash() => Scaffold(
-    backgroundColor: AppBrand.navy,
-    body: Center(child: Image.asset(AppBrand.logoAsset, width: 140)),
-  );
+  Widget _splash() => const BrandSplash();
+
+  /// A real screen: the launch screen can go once it has drawn.
+  Widget _ready(Widget screen) {
+    SplashGate.releaseAfterFrame();
+    return screen;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -329,6 +334,10 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
               _logoPrecached = true;
               WidgetsBinding.instance.addPostFrameCallback((_) {
                 if (context.mounted) {
+                  precacheImage(
+                    const AssetImage(AppBrand.splashLogoAsset),
+                    context,
+                  );
                   precacheImage(AssetImage(AppBrand.logoAsset), context);
                 }
               });
@@ -382,8 +391,9 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
               stream: _authChanges,
               initialData: FirebaseAuth.instance.currentUser,
               builder: (context, snap) {
-                if (signingOut && snap.data != null) return _gateway();
+                if (signingOut && snap.data != null) return _ready(_gateway());
                 if (snap.hasError) {
+                  SplashGate.releaseAfterFrame();
                   return Scaffold(
                     body: Center(
                       child: Text(
@@ -410,7 +420,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
                       (_) => AuthRoot.endSignOut(),
                     );
                   }
-                  return _gateway();
+                  return _ready(_gateway());
                 }
 
                 _kickReload(user);
@@ -420,10 +430,10 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
                 if (!refreshedUser.emailVerified) {
                   _settle();
 
-                  if (_gatewayShown) return _gateway();
+                  if (_gatewayShown) return _ready(_gateway());
 
-                  return VerifyEmailScreen(
-                    onAuthenticated: _onSignedInManually,
+                  return _ready(
+                    VerifyEmailScreen(onAuthenticated: _onSignedInManually),
                   );
                 }
 
@@ -439,8 +449,8 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
                     }
 
                     if (bioSnap.data == true) {
-                      return ReauthenticateScreen(
-                        onConfirmed: _onReauthConfirmed,
+                      return _ready(
+                        ReauthenticateScreen(onConfirmed: _onReauthConfirmed),
                       );
                     }
 

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 class AppBrand {
   const AppBrand._();
 
@@ -17,4 +18,7 @@ class AppBrand {
   );
 
   static const String logoAsset = 'assets/images/app_logo.png';
+
+  /// The picture the phone's launch screen shows.
+  static const String splashLogoAsset = 'assets/images/app_logo_padded.png';
 }

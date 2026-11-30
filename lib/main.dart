@@ -18,6 +18,7 @@ import 'features/billing/data/repositories/plan_repository.dart';
 import 'core/util/temp_files.dart';
 import 'features/travel/data/home_trip_hint.dart';
 import 'core/data/app_prefs.dart';
+import 'core/view/splash_gate.dart';
 
 Future<void> _initAppServices() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
@@ -72,7 +73,7 @@ Future<void> _initAppServices() async {
 }
 
 Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
+  SplashGate.hold(WidgetsFlutterBinding.ensureInitialized());
 
   try {
     await _initAppServices();
