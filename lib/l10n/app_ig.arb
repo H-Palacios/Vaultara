@@ -359,6 +359,8 @@
   "profile_account_management_title": "Njikwa akaụntụ",
   "profile_account_management_subtitle": "Gbanwee email, paswọọdụ ma ọ bụ hichapụ akaụntụ.",
   "profile_premium_active_title": "Premium na-arụ ọrụ",
+  "profileFamilyActiveTitle": "Atụmatụ Ezinụlọ na-arụ ọrụ",
+  "profileBusinessActiveTitle": "Atụmatụ Azụmahịa na-arụ ọrụ",
   "profile_premium_upgrade_title": "Gaa Premium",
   "profile_premium_active_subtitle": "E meghere ncheta dị elu.",
   "profile_premium_upgrade_subtitle": "Jụọ Vaultara, atụmatụ njem, ndekọ na foto na-enweghị oke.",
@@ -2987,6 +2989,7 @@
   "homeAllClearNext": "Ọzọ: {name} ga-agwụ na {date}",
   "homePinHint": "Pịnụ ụdị ndị ị na-ejikarị. Pịa ⋮ n’otu ụdị.",
   "pinnedToHome": "Ejikọtara na Ụlọ",
+  "unpinnedFromHome": "Ewepụrụ na Ụlọ",
   "@expiredBadge": {
     "placeholders": {
       "count": {

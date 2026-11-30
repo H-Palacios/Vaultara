@@ -359,6 +359,8 @@
   "profile_account_management_title": "Hesap yönetimi",
   "profile_account_management_subtitle": "E-posta, şifre değiştirin veya hesabı silin.",
   "profile_premium_active_title": "Premium aktif",
+  "profileFamilyActiveTitle": "Family planı aktif",
+  "profileBusinessActiveTitle": "Business planı aktif",
   "profile_premium_upgrade_title": "Premium’a yükselt",
   "profile_premium_active_subtitle": "Gelişmiş hatırlatıcılar açıldı.",
   "profile_premium_upgrade_subtitle": "Vaultara'ya Sor, seyahat planları, sınırsız kayıt ve fotoğraf.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Sıradaki: {name} {date} tarihinde sona eriyor",
   "homePinHint": "En çok kullandığınız kategorileri sabitleyin. Bir kategoride ⋮ simgesine dokunun.",
   "pinnedToHome": "Ana sayfaya sabitlendi",
+  "unpinnedFromHome": "Ana sayfadan kaldırıldı",
   "@expiredBadge": {
     "placeholders": {
       "count": {

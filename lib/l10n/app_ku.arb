@@ -359,6 +359,8 @@
   "profile_account_management_title": "Rêvebirina hesabê",
   "profile_account_management_subtitle": "E-nameyê an şîfreyê biguherîne an hesabê jê bibe.",
   "profile_premium_active_title": "Premium çalak e",
+  "profileFamilyActiveTitle": "Plana Malbatê çalak e",
+  "profileBusinessActiveTitle": "Plana Karsaziyê çalak e",
   "profile_premium_upgrade_title": "Derbasî Premium bibe",
   "profile_premium_active_subtitle": "Bîrxistinên pêşketî vebûne.",
   "profile_premium_upgrade_subtitle": "Ji Vaultara bipirse, planên rêwîtiyê, tomar û wêneyên bêsînor.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Paşê: {name} di {date} de diqede",
   "homePinHint": "Kategoriyên ku herî zêde bi kar tînî bi derzî bike. Li ser kategoriyekê ⋮ bitikîne.",
   "pinnedToHome": "Li Malê bi derzî ye",
+  "unpinnedFromHome": "Ji Malê hat rakirin",
   "@expiredBadge": {
     "placeholders": {
       "count": {

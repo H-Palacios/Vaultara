@@ -359,6 +359,8 @@
   "profile_account_management_title": "கணக்கு மேலாண்மை",
   "profile_account_management_subtitle": "மின்னஞ்சல், கடவுச்சொல்லை மாற்றவும் அல்லது கணக்கை நீக்கவும்.",
   "profile_premium_active_title": "ப்ரீமியம் செயலில் உள்ளது",
+  "profileFamilyActiveTitle": "குடும்பத் திட்டம் செயலில் உள்ளது",
+  "profileBusinessActiveTitle": "வணிகத் திட்டம் செயலில் உள்ளது",
   "profile_premium_upgrade_title": "ப்ரீமியத்திற்கு மேம்படுத்தவும்",
   "profile_premium_active_subtitle": "மேம்பட்ட நினைவூட்டல்கள் திறக்கப்பட்டுள்ளன.",
   "profile_premium_upgrade_subtitle": "Vaultara-விடம் கேளுங்கள், பயணத் திட்டங்கள், வரம்பற்ற பதிவுகள் மற்றும் புகைப்படங்கள்.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "அடுத்தது: {name} {date} அன்று காலாவதியாகும்",
   "homePinHint": "அதிகம் பயன்படுத்தும் வகைகளைப் பின் செய்யவும். ஒரு வகையில் ⋮ தட்டவும்.",
   "pinnedToHome": "முகப்பில் பின் செய்யப்பட்டது",
+  "unpinnedFromHome": "முகப்பிலிருந்து நீக்கப்பட்டது",
   "@expiredBadge": {
     "placeholders": {
       "count": {

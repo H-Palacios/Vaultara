@@ -351,6 +351,8 @@
   "profile_account_management_title": "Ukuphathwa kwe-akhawunti",
   "profile_account_management_subtitle": "Shintsha i-imeyili, iphasiwedi noma ususe i-akhawunti.",
   "profile_premium_active_title": "Premium iyasebenza",
+  "profileFamilyActiveTitle": "Uhlelo lwe-Family luyasebenza",
+  "profileBusinessActiveTitle": "Uhlelo lwe-Business luyasebenza",
   "profile_premium_upgrade_title": "Thuthukela ku-Premium",
   "profile_premium_active_subtitle": "Izikhumbuzo ezithuthukisiwe zivuliwe.",
   "profile_premium_upgrade_subtitle": "Buza i-Vaultara, izinhlelo zohambo, amarekhodi nezithombe ezingenamkhawulo.",
@@ -2974,6 +2976,7 @@
   "homeAllClearNext": "Okulandelayo: {name} iphelelwa ngo-{date}",
   "homePinHint": "Phina izigaba ozisebenzisa kakhulu. Thepha ⋮ esigabeni.",
   "pinnedToHome": "Kuphiniwe eKhaya",
+  "unpinnedFromHome": "Kususiwe eKhaya",
   "@expiredBadge": {
     "placeholders": {
       "count": {

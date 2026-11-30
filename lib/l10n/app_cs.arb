@@ -366,6 +366,8 @@
   "profile_account_management_title": "Správa účtu",
   "profile_account_management_subtitle": "Změňte e-mail, heslo nebo smažte svůj účet.",
   "profile_premium_active_title": "Premium je aktivní",
+  "profileFamilyActiveTitle": "Rodinný tarif je aktivní",
+  "profileBusinessActiveTitle": "Tarif Business je aktivní",
   "profile_premium_upgrade_title": "Přejít na Premium",
   "profile_premium_active_subtitle": "Pokročilé připomínky jsou odemčeny.",
   "profile_premium_upgrade_subtitle": "Zeptat se aplikace Vaultara, plány cest, neomezené záznamy a fotky.",
@@ -3013,6 +3015,7 @@
   "homeAllClearNext": "Další: {name} vyprší {date}",
   "homePinHint": "Připněte kategorie, které používáte nejčastěji. Klepněte na ⋮ u kategorie.",
   "pinnedToHome": "Připnuto na Domů",
+  "unpinnedFromHome": "Odepnuto z Domů",
   "@expiredBadge": {
     "placeholders": {
       "count": {

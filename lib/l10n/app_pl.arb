@@ -359,6 +359,8 @@
   "profile_account_management_title": "Zarządzanie kontem",
   "profile_account_management_subtitle": "Zmień e-mail, hasło lub usuń konto.",
   "profile_premium_active_title": "Premium aktywne",
+  "profileFamilyActiveTitle": "Plan Rodzinny aktywny",
+  "profileBusinessActiveTitle": "Plan Firmowy aktywny",
   "profile_premium_upgrade_title": "Przejdź na Premium",
   "profile_premium_active_subtitle": "Zaawansowane przypomnienia odblokowane.",
   "profile_premium_upgrade_subtitle": "Zapytaj Vaultara, plany podróży, nielimitowane wpisy i zdjęcia.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Następne: {name} wygasa {date}",
   "homePinHint": "Przypnij kategorie, których używasz najczęściej. Stuknij ⋮ przy kategorii.",
   "pinnedToHome": "Przypięte do Startu",
+  "unpinnedFromHome": "Odpięte od Startu",
   "@expiredBadge": {
     "placeholders": {
       "count": {

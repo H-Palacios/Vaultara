@@ -359,6 +359,8 @@
   "profile_account_management_title": "Reikningsstjórnun",
   "profile_account_management_subtitle": "Breyttu netfangi, lykilorði eða eyddu reikningnum.",
   "profile_premium_active_title": "Premium er virkt",
+  "profileFamilyActiveTitle": "Fjölskylduáskrift er virk",
+  "profileBusinessActiveTitle": "Fyrirtækjaáskrift er virk",
   "profile_premium_upgrade_title": "Uppfæra í Premium",
   "profile_premium_active_subtitle": "Ítarlegar áminningar eru opnaðar.",
   "profile_premium_upgrade_subtitle": "Spyrðu Vaultara, ferðaáætlanir, ótakmarkaðar færslur og myndir.",
@@ -2987,6 +2989,7 @@
   "homeAllClearNext": "Næst: {name} rennur út {date}",
   "homePinHint": "Festu flokkana sem þú notar mest. Ýttu á ⋮ við flokk.",
   "pinnedToHome": "Fest á Heim",
+  "unpinnedFromHome": "Fjarlægt af Heim",
   "@expiredBadge": {
     "placeholders": {
       "count": {

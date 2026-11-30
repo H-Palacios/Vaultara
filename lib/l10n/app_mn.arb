@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Биометр түгжээг унтраахын тулд өөрийгөө баталгаажуулна уу.",
   "profile_account_management_title": "Бүртгэлийн удирдлага",
   "profile_premium_active_title": "Premium идэвхтэй",
+  "profileFamilyActiveTitle": "Гэр бүлийн багц идэвхтэй",
+  "profileBusinessActiveTitle": "Бизнес багц идэвхтэй",
   "profile_premium_upgrade_title": "Premium руу шинэчлэх",
   "profile_premium_active_subtitle": "Дэвшилтэт сануулгууд нээгдсэн.",
   "profile_premium_upgrade_subtitle": "Vaultara-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Дараагийнх: {name} {date}-нд дуусна",
   "homePinHint": "Хамгийн их ашигладаг ангиллаа бэхлээрэй. Ангилал дээрх ⋮-г дарна уу.",
   "pinnedToHome": "Нүүрэнд бэхэлсэн",
+  "unpinnedFromHome": "Нүүрнээс авсан",
   "@expiredBadge": {
     "placeholders": {
       "count": {

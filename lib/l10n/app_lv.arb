@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Apstipriniet identitāti, lai izslēgtu biometrisko bloķēšanu.",
   "profile_account_management_title": "Konta pārvaldība",
   "profile_premium_active_title": "Premium ir aktīvs",
+  "profileFamilyActiveTitle": "Ģimenes plāns ir aktīvs",
+  "profileBusinessActiveTitle": "Uzņēmumu plāns ir aktīvs",
   "profile_premium_upgrade_title": "Jaunināt uz Premium",
   "profile_premium_active_subtitle": "Paplašinātie atgādinājumi ir aktivizēti.",
   "profile_premium_upgrade_subtitle": "Jautāt Vaultara, ceļojumu plāni, neierobežoti ieraksti un foto.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Nākamais: {name} beidzas {date}",
   "homePinHint": "Piespraudiet visbiežāk lietotās kategorijas. Pieskarieties ⋮ pie kategorijas.",
   "pinnedToHome": "Piesprausts Sākumam",
+  "unpinnedFromHome": "Noņemts no Sākuma",
   "@expiredBadge": {
     "placeholders": {
       "count": {

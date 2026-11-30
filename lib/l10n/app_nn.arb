@@ -359,6 +359,8 @@
   "profile_account_management_title": "Kontohandtering",
   "profile_account_management_subtitle": "Endre e-post, passord eller slett kontoen.",
   "profile_premium_active_title": "Premium er aktiv",
+  "profileFamilyActiveTitle": "Familieabonnementet er aktivt",
+  "profileBusinessActiveTitle": "Business-abonnementet er aktivt",
   "profile_premium_upgrade_title": "Oppgrader til Premium",
   "profile_premium_active_subtitle": "Avanserte påminningar er opna.",
   "profile_premium_upgrade_subtitle": "Spør Vaultara, reiseplanar, uavgrensa oppføringar og bilete.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Neste: {name} går ut {date}",
   "homePinHint": "Fest kategoriane du brukar mest. Trykk på ⋮ ved ein kategori.",
   "pinnedToHome": "Festa til Heim",
+  "unpinnedFromHome": "Fjerna frå Heim",
   "@expiredBadge": {
     "placeholders": {
       "count": {

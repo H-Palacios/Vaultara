@@ -359,6 +359,8 @@
   "profile_account_management_title": "Správa účtu",
   "profile_account_management_subtitle": "Zmeňte e-mail, heslo alebo odstráňte účet.",
   "profile_premium_active_title": "Premium je aktívne",
+  "profileFamilyActiveTitle": "Rodinný plán je aktívny",
+  "profileBusinessActiveTitle": "Firemný plán je aktívny",
   "profile_premium_upgrade_title": "Prejsť na Premium",
   "profile_premium_active_subtitle": "Pokročilé pripomienky sú odomknuté.",
   "profile_premium_upgrade_subtitle": "Opýtajte sa Vaultary, plány ciest, neobmedzené záznamy a fotky.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Ďalšie: {name} vyprší {date}",
   "homePinHint": "Pripnite kategórie, ktoré používate najčastejšie. Ťuknite na ⋮ pri kategórii.",
   "pinnedToHome": "Pripnuté na Domov",
+  "unpinnedFromHome": "Odopnuté z Domova",
   "@expiredBadge": {
     "placeholders": {
       "count": {

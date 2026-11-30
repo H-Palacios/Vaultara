@@ -366,6 +366,8 @@
   "profile_account_management_title": "Pamamahala ng account",
   "profile_account_management_subtitle": "Baguhin ang email, password, o tanggalin ang account.",
   "profile_premium_active_title": "Aktibo ang Premium",
+  "profileFamilyActiveTitle": "Aktibo ang Family plan",
+  "profileBusinessActiveTitle": "Aktibo ang Business plan",
   "profile_premium_upgrade_title": "Mag-upgrade sa Premium",
   "profile_premium_active_subtitle": "Naka-unlock ang mga advanced na paalala.",
   "profile_premium_upgrade_subtitle": "Magtanong sa Vaultara, mga travel plan, walang limitasyong record at larawan.",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "Susunod: mag-e-expire ang {name} sa {date}",
   "homePinHint": "I-pin ang mga kategoryang madalas mong gamitin. I-tap ang ⋮ sa isang kategorya.",
   "pinnedToHome": "Naka-pin sa Home",
+  "unpinnedFromHome": "Inalis sa Home",
   "@expiredBadge": {
     "placeholders": {
       "count": {

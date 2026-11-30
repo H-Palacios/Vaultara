@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "დაადასტურეთ პირადობა ბიომეტრიული დაბლოკვის გამოსართავად.",
   "profile_account_management_title": "ანგარიშის მართვა",
   "profile_premium_active_title": "პრემიუმი აქტიურია",
+  "profileFamilyActiveTitle": "საოჯახო გეგმა აქტიურია",
+  "profileBusinessActiveTitle": "ბიზნეს გეგმა აქტიურია",
   "profile_premium_upgrade_title": "განახლება პრემიუმზე",
   "profile_premium_active_subtitle": "გაუმჯობესებული შეხსენებები ჩართულია.",
   "profile_premium_upgrade_subtitle": "ჰკითხეთ Vaultara-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "შემდეგი: {name}-ს ვადა გასდის {date}",
   "homePinHint": "მიამაგრეთ ყველაზე ხშირად გამოყენებული კატეგორიები. შეეხეთ კატეგორიის ⋮-ს.",
   "pinnedToHome": "მიმაგრებულია მთავარზე",
+  "unpinnedFromHome": "მოხსნილია მთავარიდან",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -359,6 +359,8 @@
   "profile_account_management_title": "Maareynta akoonka",
   "profile_account_management_subtitle": "Beddel iimaylka, erayga sirta ama tirtir akoonka.",
   "profile_premium_active_title": "Premium wuu shaqaynayaa",
+  "profileFamilyActiveTitle": "Qorshaha Family wuu shaqaynayaa",
+  "profileBusinessActiveTitle": "Qorshaha Business wuu shaqaynayaa",
   "profile_premium_upgrade_title": "U cusboonaysii Premium",
   "profile_premium_active_subtitle": "Xusuusiyeyaasha horumarsan waa la furay.",
   "profile_premium_upgrade_subtitle": "Weydii Vaultara, qorshayaasha safarka, diiwaanno iyo sawirro aan xad lahayn.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Xiga: {name} wuxuu dhacayaa {date}",
   "homePinHint": "Ku dheji qaybaha aad inta badan isticmaasho. Taabo ⋮ qayb kasta.",
   "pinnedToHome": "Lagu dhejiyay Hoyga",
+  "unpinnedFromHome": "Laga saaray Hoyga",
   "@expiredBadge": {
     "placeholders": {
       "count": {

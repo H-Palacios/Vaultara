@@ -333,6 +333,8 @@
   "profile_biometric_disable_reason": "Подтвердите личность, чтобы выключить биометрическую блокировку.",
   "profile_account_management_title": "Управление аккаунтом",
   "profile_premium_active_title": "Premium активен",
+  "profileFamilyActiveTitle": "Семейный план активен",
+  "profileBusinessActiveTitle": "Бизнес-план активен",
   "profile_premium_upgrade_title": "Обновить до Premium",
   "profile_premium_active_subtitle": "Расширенные напоминания разблокированы.",
   "profile_premium_upgrade_subtitle": "Спросите Vaultara, планы поездок, неограниченные записи и фото.",
@@ -2957,6 +2959,7 @@
   "homeAllClearNext": "Далее: {name} истекает {date}",
   "homePinHint": "Закрепите категории, которыми пользуетесь чаще всего. Нажмите ⋮ у категории.",
   "pinnedToHome": "Закреплено на главной",
+  "unpinnedFromHome": "Откреплено от главной",
   "@expiredBadge": {
     "placeholders": {
       "count": {

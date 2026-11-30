@@ -359,6 +359,8 @@
   "profile_account_management_title": "Gestionarea contului",
   "profile_account_management_subtitle": "Schimbă e-mailul, parola sau șterge contul.",
   "profile_premium_active_title": "Premium activ",
+  "profileFamilyActiveTitle": "Planul Familie activ",
+  "profileBusinessActiveTitle": "Planul Business activ",
   "profile_premium_upgrade_title": "Treci la Premium",
   "profile_premium_active_subtitle": "Memento-uri avansate deblocate.",
   "profile_premium_upgrade_subtitle": "Întreabă Vaultara, planuri de călătorie, înregistrări și fotografii nelimitate.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Următorul: {name} expiră pe {date}",
   "homePinHint": "Fixează categoriile pe care le folosești cel mai des. Atinge ⋮ la o categorie.",
   "pinnedToHome": "Fixată pe Acasă",
+  "unpinnedFromHome": "Eliminată de pe Acasă",
   "@expiredBadge": {
     "placeholders": {
       "count": {

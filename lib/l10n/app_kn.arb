@@ -199,6 +199,8 @@
   "profile_account_management_title": "ಖಾತೆ ನಿರ್ವಹಣೆ",
   "profile_account_management_subtitle": "ಇಮೇಲ್, ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಯಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಳಿಸಿ.",
   "profile_premium_active_title": "Premium ಸಕ್ರಿಯವಾಗಿದೆ",
+  "profileFamilyActiveTitle": "Family ಯೋಜನೆ ಸಕ್ರಿಯವಾಗಿದೆ",
+  "profileBusinessActiveTitle": "Business ಯೋಜನೆ ಸಕ್ರಿಯವಾಗಿದೆ",
   "profile_premium_upgrade_title": "Premium ಗೆ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ",
   "profile_premium_active_subtitle": "ಸುಧಾರಿತ ರಿಮೈಂಡರ್‌ಗಳನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ.",
   "profile_premium_upgrade_subtitle": "Vaultara ಅನ್ನು ಕೇಳಿ, ಪ್ರಯಾಣ ಯೋಜನೆಗಳು, ಅನಿಯಮಿತ ದಾಖಲೆಗಳು ಮತ್ತು ಫೋಟೋಗಳು.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "ಮುಂದಿನದು: {name} {date} ರಂದು ಮುಕ್ತಾಯ",
   "homePinHint": "ಹೆಚ್ಚು ಬಳಸುವ ವರ್ಗಗಳನ್ನು ಪಿನ್ ಮಾಡಿ. ವರ್ಗದಲ್ಲಿ ⋮ ಟ್ಯಾಪ್ ಮಾಡಿ.",
   "pinnedToHome": "ಮುಖಪುಟಕ್ಕೆ ಪಿನ್ ಮಾಡಲಾಗಿದೆ",
+  "unpinnedFromHome": "ಮುಖಪುಟದಿಂದ ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
   "@expiredBadge": {
     "placeholders": {
       "count": {

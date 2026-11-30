@@ -366,6 +366,8 @@
   "profile_account_management_title": "Gestion du compte",
   "profile_account_management_subtitle": "Modifier l’e-mail, le mot de passe ou supprimer le compte.",
   "profile_premium_active_title": "Premium actif",
+  "profileFamilyActiveTitle": "Forfait Famille actif",
+  "profileBusinessActiveTitle": "Forfait Entreprise actif",
   "profile_premium_upgrade_title": "Passer à Premium",
   "profile_premium_active_subtitle": "Rappels avancés débloqués.",
   "profile_premium_upgrade_subtitle": "Demander à Vaultara, plans de voyage, fiches et photos illimitées.",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "Prochain : {name} expire le {date}",
   "homePinHint": "Épinglez les catégories que vous utilisez le plus. Touchez ⋮ sur une catégorie.",
   "pinnedToHome": "Épinglée à l’accueil",
+  "unpinnedFromHome": "Retirée de l’accueil",
   "@expiredBadge": {
     "placeholders": {
       "count": {

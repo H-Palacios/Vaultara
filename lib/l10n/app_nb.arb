@@ -359,6 +359,8 @@
   "profile_account_management_title": "Kontoadministrasjon",
   "profile_account_management_subtitle": "Endre e-post, passord eller slett kontoen.",
   "profile_premium_active_title": "Premium er aktiv",
+  "profileFamilyActiveTitle": "Familieabonnementet er aktivt",
+  "profileBusinessActiveTitle": "Bedriftsabonnementet er aktivt",
   "profile_premium_upgrade_title": "Oppgrader til Premium",
   "profile_premium_active_subtitle": "Avanserte påminnelser er låst opp.",
   "profile_premium_upgrade_subtitle": "Spør Vaultara, reiseplaner, ubegrensede oppføringer og bilder.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Neste: {name} utløper {date}",
   "homePinHint": "Fest kategoriene du bruker mest. Trykk på ⋮ ved en kategori.",
   "pinnedToHome": "Festet til Hjem",
+  "unpinnedFromHome": "Fjernet fra Hjem",
   "@expiredBadge": {
     "placeholders": {
       "count": {

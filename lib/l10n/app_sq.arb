@@ -364,6 +364,8 @@
   "profile_account_management_title": "Menaxhimi i llogarisë",
   "profile_account_management_subtitle": "Ndryshoni emailin, fjalëkalimin ose fshini llogarinë tuaj.",
   "profile_premium_active_title": "Premium është aktiv",
+  "profileFamilyActiveTitle": "Plani Familja është aktiv",
+  "profileBusinessActiveTitle": "Plani Biznes është aktiv",
   "profile_premium_upgrade_title": "Kalo në Premium",
   "profile_premium_active_subtitle": "Kujtesat e avancuara janë zhbllokuar.",
   "profile_premium_upgrade_subtitle": "Pyet Vaultara, plane udhëtimi, regjistrime dhe foto pa kufi.",
@@ -2996,6 +2998,7 @@
   "homeAllClearNext": "Tjetra: {name} skadon më {date}",
   "homePinHint": "Fikso kategoritë që përdor më shumë. Prek ⋮ te një kategori.",
   "pinnedToHome": "Fiksuar në Kreu",
+  "unpinnedFromHome": "Hequr nga Kreu",
   "@expiredBadge": {
     "placeholders": {
       "count": {

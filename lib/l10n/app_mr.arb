@@ -199,6 +199,8 @@
   "profile_account_management_title": "खाते व्यवस्थापन",
   "profile_account_management_subtitle": "ईमेल, पासवर्ड बदला किंवा तुमचे खाते हटवा.",
   "profile_premium_active_title": "Premium सक्रिय आहे",
+  "profileFamilyActiveTitle": "Family प्लॅन सक्रिय आहे",
+  "profileBusinessActiveTitle": "Business प्लॅन सक्रिय आहे",
   "profile_premium_upgrade_title": "Premium वर अपग्रेड करा",
   "profile_premium_active_subtitle": "प्रगत रिमाइंडर अनलॉक झाले.",
   "profile_premium_upgrade_subtitle": "Vaultara ला विचारा, प्रवास योजना, अमर्याद नोंदी आणि फोटो.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "पुढील: {name} {date} रोजी संपते",
   "homePinHint": "सर्वाधिक वापरत असलेल्या श्रेणी पिन करा. श्रेणीवर ⋮ टॅप करा.",
   "pinnedToHome": "होमवर पिन केले",
+  "unpinnedFromHome": "होमवरून काढले",
   "@expiredBadge": {
     "placeholders": {
       "count": {

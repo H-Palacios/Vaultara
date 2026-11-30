@@ -366,6 +366,14 @@
   "profile_account_management_title": "Account management",
   "profile_account_management_subtitle": "Change email, password, or delete your account.",
   "profile_premium_active_title": "Premium is active",
+  "profileFamilyActiveTitle": "Family plan is active",
+  "@profileFamilyActiveTitle": {
+    "description": "Profile plan card title when the Family plan is active"
+  },
+  "profileBusinessActiveTitle": "Business plan is active",
+  "@profileBusinessActiveTitle": {
+    "description": "Profile plan card title when the Business plan is active"
+  },
   "profile_premium_upgrade_title": "Upgrade to Premium",
   "profile_premium_active_subtitle": "Advanced reminders unlocked.",
   "profile_premium_upgrade_subtitle": "Ask Vaultara, travel plans, unlimited records and photos.",
@@ -11593,6 +11601,10 @@
   "pinnedToHome": "Pinned to Home",
   "@pinnedToHome": {
     "description": "Tooltip on the pin shown on a pinned category card."
+  },
+  "unpinnedFromHome": "Removed from Home",
+  "@unpinnedFromHome": {
+    "description": "Snackbar after a category is unpinned from Home"
   },
   "changeIcon": "Change icon",
   "@changeIcon": {

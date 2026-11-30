@@ -364,6 +364,8 @@
   "profile_account_management_title": "إدارة الحساب",
   "profile_account_management_subtitle": "تغيير البريد الإلكتروني، كلمة المرور، أو حذف حسابك.",
   "profile_premium_active_title": "Premium مفعّل",
+  "profileFamilyActiveTitle": "خطة العائلة مفعّلة",
+  "profileBusinessActiveTitle": "خطة الأعمال مفعّلة",
   "profile_premium_upgrade_title": "الترقية إلى Premium",
   "profile_premium_active_subtitle": "تم فتح التذكيرات المتقدمة.",
   "profile_premium_upgrade_subtitle": "اسأل Vaultara، خطط السفر، سجلات وصور بلا حدود.",
@@ -3020,6 +3022,7 @@
   "homeAllClearNext": "التالي: {name} ينتهي في {date}",
   "homePinHint": "ثبّت الفئات التي تستخدمها كثيرًا. اضغط ⋮ على أي فئة.",
   "pinnedToHome": "مثبّتة في الرئيسية",
+  "unpinnedFromHome": "أزيلت من الرئيسية",
   "@expiredBadge": {
     "placeholders": {
       "count": {

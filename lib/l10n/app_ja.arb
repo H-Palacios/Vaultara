@@ -366,6 +366,8 @@
   "profile_account_management_title": "アカウント管理",
   "profile_account_management_subtitle": "メール、パスワードの変更、またはアカウント削除。",
   "profile_premium_active_title": "プレミアム有効",
+  "profileFamilyActiveTitle": "ファミリープラン有効",
+  "profileBusinessActiveTitle": "ビジネスプラン有効",
   "profile_premium_upgrade_title": "プレミアムにアップグレード",
   "profile_premium_active_subtitle": "高度なリマインダーが利用可能です。",
   "profile_premium_upgrade_subtitle": "Vaultaraに聞く、旅行プラン、無制限の記録と写真。",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "次：{name}は{date}に期限切れ",
   "homePinHint": "よく使うカテゴリを固定しましょう。カテゴリの⋮をタップします。",
   "pinnedToHome": "ホームに固定中",
+  "unpinnedFromHome": "ホームから外しました",
   "@expiredBadge": {
     "placeholders": {
       "count": {

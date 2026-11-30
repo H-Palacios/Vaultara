@@ -366,6 +366,8 @@
   "profile_account_management_title": "खाता प्रबंधन",
   "profile_account_management_subtitle": "ईमेल बदलें, पासवर्ड बदलें या खाता हटाएँ।",
   "profile_premium_active_title": "प्रीमियम सक्रिय है",
+  "profileFamilyActiveTitle": "परिवार प्लान सक्रिय है",
+  "profileBusinessActiveTitle": "बिज़नेस प्लान सक्रिय है",
   "profile_premium_upgrade_title": "प्रीमियम में अपग्रेड करें",
   "profile_premium_active_subtitle": "उन्नत रिमाइंडर अनलॉक हो गए हैं।",
   "profile_premium_upgrade_subtitle": "Vaultara से पूछें, यात्रा योजनाएँ, असीमित रिकॉर्ड और फ़ोटो।",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "अगला: {name} {date} को समाप्त होगा",
   "homePinHint": "सबसे ज़्यादा इस्तेमाल होने वाली श्रेणियाँ पिन करें। किसी श्रेणी पर ⋮ टैप करें।",
   "pinnedToHome": "होम पर पिन है",
+  "unpinnedFromHome": "होम से हटाया गया",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -359,6 +359,8 @@
   "profile_account_management_title": "Accountbeheer",
   "profile_account_management_subtitle": "E-mail, wachtwoord wijzigen of account verwijderen.",
   "profile_premium_active_title": "Premium actief",
+  "profileFamilyActiveTitle": "Gezinsabonnement actief",
+  "profileBusinessActiveTitle": "Zakelijk abonnement actief",
   "profile_premium_upgrade_title": "Upgrade naar Premium",
   "profile_premium_active_subtitle": "Geavanceerde herinneringen ontgrendeld.",
   "profile_premium_upgrade_subtitle": "Vraag Vaultara, reisplannen, onbeperkt items en foto's.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Volgende: {name} verloopt op {date}",
   "homePinHint": "Maak de categorieën vast die je het meest gebruikt. Tik op ⋮ bij een categorie.",
   "pinnedToHome": "Vastgezet op Start",
+  "unpinnedFromHome": "Losgemaakt van Start",
   "@expiredBadge": {
     "placeholders": {
       "count": {

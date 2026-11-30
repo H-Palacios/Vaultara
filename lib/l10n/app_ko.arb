@@ -359,6 +359,8 @@
   "profile_account_management_title": "계정 관리",
   "profile_account_management_subtitle": "이메일, 비밀번호 변경 또는 계정 삭제.",
   "profile_premium_active_title": "프리미엄 활성화됨",
+  "profileFamilyActiveTitle": "가족 요금제 활성화됨",
+  "profileBusinessActiveTitle": "비즈니스 요금제 활성화됨",
   "profile_premium_upgrade_title": "프리미엄으로 업그레이드",
   "profile_premium_active_subtitle": "고급 알림이 활성화되었습니다.",
   "profile_premium_upgrade_subtitle": "Vaultara에 물어보기, 여행 계획, 무제한 기록과 사진.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "다음: {name} {date} 만료",
   "homePinHint": "자주 쓰는 카테고리를 고정하세요. 카테고리의 ⋮을 탭하세요.",
   "pinnedToHome": "홈에 고정됨",
+  "unpinnedFromHome": "홈에서 고정 해제됨",
   "@expiredBadge": {
     "placeholders": {
       "count": {

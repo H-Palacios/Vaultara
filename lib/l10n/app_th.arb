@@ -375,6 +375,8 @@
   "profile_biometric_disable_reason": "ยืนยันตัวตนเพื่อปิดการล็อกด้วยไบโอเมตริก",
   "profile_account_management_title": "การจัดการบัญชี",
   "profile_premium_active_title": "Premium เปิดใช้งานแล้ว",
+  "profileFamilyActiveTitle": "แผนครอบครัวเปิดใช้งานแล้ว",
+  "profileBusinessActiveTitle": "แผนธุรกิจเปิดใช้งานแล้ว",
   "profile_premium_upgrade_title": "อัปเกรดเป็น Premium",
   "profile_premium_active_subtitle": "ปลดล็อกการแจ้งเตือนขั้นสูงแล้ว",
   "profile_premium_upgrade_subtitle": "ถาม Vaultara แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
@@ -2999,6 +3001,7 @@
   "homeAllClearNext": "ถัดไป: {name} หมดอายุวันที่ {date}",
   "homePinHint": "ปักหมุดหมวดที่คุณใช้บ่อยที่สุด แตะ ⋮ ที่หมวดหมู่",
   "pinnedToHome": "ปักหมุดไว้ที่หน้าแรก",
+  "unpinnedFromHome": "นำออกจากหน้าแรกแล้ว",
   "@expiredBadge": {
     "placeholders": {
       "count": {

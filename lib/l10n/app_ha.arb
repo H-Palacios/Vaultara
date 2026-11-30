@@ -366,6 +366,8 @@
   "profile_account_management_title": "Gudanar da asusu",
   "profile_account_management_subtitle": "Canza imel, kalmar sirri ko goge asusu.",
   "profile_premium_active_title": "Premium yana aiki",
+  "profileFamilyActiveTitle": "Tsarin Iyali yana aiki",
+  "profileBusinessActiveTitle": "Tsarin Kasuwanci yana aiki",
   "profile_premium_upgrade_title": "Haɓaka zuwa Premium",
   "profile_premium_active_subtitle": "An buɗe tunatarwa masu ci gaba.",
   "profile_premium_upgrade_subtitle": "Tambayi Vaultara, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "Na gaba: {name} zai ƙare a {date}",
   "homePinHint": "Maƙala nau’ukan da kake amfani da su sosai. Taɓa ⋮ a kan nau’i.",
   "pinnedToHome": "An maƙala a Gida",
+  "unpinnedFromHome": "An cire daga Gida",
   "@expiredBadge": {
     "placeholders": {
       "count": {

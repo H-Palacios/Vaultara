@@ -359,6 +359,8 @@
   "profile_account_management_title": "ניהול חשבון",
   "profile_account_management_subtitle": "שנה אימייל, סיסמה או מחק את החשבון.",
   "profile_premium_active_title": "פרימיום פעיל",
+  "profileFamilyActiveTitle": "התוכנית המשפחתית פעילה",
+  "profileBusinessActiveTitle": "התוכנית העסקית פעילה",
   "profile_premium_upgrade_title": "שדרג לפרימיום",
   "profile_premium_active_subtitle": "תזכורות מתקדמות הופעלו.",
   "profile_premium_upgrade_subtitle": "שאל את Vaultara, תוכניות נסיעה, רשומות ותמונות ללא הגבלה.",
@@ -2987,6 +2989,7 @@
   "homeAllClearNext": "הבא: {name} פג ב־{date}",
   "homePinHint": "הצמידו את הקטגוריות שבהן אתם משתמשים הכי הרבה. הקישו ⋮ בקטגוריה.",
   "pinnedToHome": "מוצמד לבית",
+  "unpinnedFromHome": "הוסר מהבית",
   "@expiredBadge": {
     "placeholders": {
       "count": {

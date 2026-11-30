@@ -375,6 +375,8 @@
   "profile_biometric_disable_reason": "Підтвердьте свою особу, щоб вимкнути біометричне блокування.",
   "profile_account_management_title": "Керування обліковим записом",
   "profile_premium_active_title": "Premium активний",
+  "profileFamilyActiveTitle": "Сімейний план активний",
+  "profileBusinessActiveTitle": "Бізнес-план активний",
   "profile_premium_upgrade_title": "Оновити до Premium",
   "profile_premium_active_subtitle": "Розширені нагадування розблоковано.",
   "profile_premium_upgrade_subtitle": "Запитати Vaultara, плани подорожей, необмежені записи й фото.",
@@ -2999,6 +3001,7 @@
   "homeAllClearNext": "Далі: {name} спливає {date}",
   "homePinHint": "Закріпіть категорії, якими користуєтеся найчастіше. Торкніться ⋮ біля категорії.",
   "pinnedToHome": "Закріплено на головній",
+  "unpinnedFromHome": "Відкріплено з головної",
   "@expiredBadge": {
     "placeholders": {
       "count": {

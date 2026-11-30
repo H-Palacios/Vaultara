@@ -359,6 +359,8 @@
   "profile_account_management_title": "Isakoso akọọlẹ",
   "profile_account_management_subtitle": "Yi imeeli, ọrọ aṣínà tabi pa akọọlẹ rẹ.",
   "profile_premium_active_title": "Premium n ṣiṣẹ",
+  "profileFamilyActiveTitle": "Ètò Ẹbí n ṣiṣẹ",
+  "profileBusinessActiveTitle": "Ètò Iṣòwò n ṣiṣẹ",
   "profile_premium_upgrade_title": "Ṣe igbesoke si Premium",
   "profile_premium_active_subtitle": "Awọn iranti ilọsiwaju ti ṣii.",
   "profile_premium_upgrade_subtitle": "Béèrè Vaultara, ètò ìrìn-àjò, àwọn àkọsílẹ̀ àti fọ́tò láìní òpin.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Èyí tó kàn: {name} máa parí ní {date}",
   "homePinHint": "So àwọn ẹ̀ka tí o máa ń lò jùlọ mọ́. Tẹ ⋮ lórí ẹ̀ka kan.",
   "pinnedToHome": "A so mọ́ Ilé",
+  "unpinnedFromHome": "A ti yọ kúrò ní Ilé",
   "@expiredBadge": {
     "placeholders": {
       "count": {

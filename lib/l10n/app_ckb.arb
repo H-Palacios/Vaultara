@@ -359,6 +359,8 @@
   "profile_account_management_title": "بەڕێوەبردنی هەژمار",
   "profile_account_management_subtitle": "ئیمەیڵ، وشەی نهێنی بگۆڕە یان هەژمار بسڕەوە.",
   "profile_premium_active_title": "پرێمیۆم چالاکە",
+  "profileFamilyActiveTitle": "پلانی خێزان چالاکە",
+  "profileBusinessActiveTitle": "پلانی بازرگانی چالاکە",
   "profile_premium_upgrade_title": "بەرزکردنەوە بۆ پرێمیۆم",
   "profile_premium_active_subtitle": "بیرخستنەوە پێشکەوتووەکان کراوەن.",
   "profile_premium_upgrade_subtitle": "لە Vaultara بپرسە، پلانی گەشت، تۆماری بێسنوور و وێنە.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "دواتر: {name} لە {date} بەسەردەچێت",
   "homePinHint": "ئەو پۆلانەی زۆرتر بەکاریان دەهێنیت جێگیر بکە. دەست لە ⋮ ی پۆلێک بدە.",
   "pinnedToHome": "لە سەرەکی جێگیرکراوە",
+  "unpinnedFromHome": "لە سەرەکی لابرا",
   "@expiredBadge": {
     "placeholders": {
       "count": {

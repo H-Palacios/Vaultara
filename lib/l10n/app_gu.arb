@@ -199,6 +199,8 @@
   "profile_account_management_title": "એકાઉન્ટ મેનેજમેન્ટ",
   "profile_account_management_subtitle": "ઇમેઇલ કે પાસવર્ડ બદલો અથવા તમારું એકાઉન્ટ ડિલીટ કરો.",
   "profile_premium_active_title": "Premium સક્રિય છે",
+  "profileFamilyActiveTitle": "પરિવાર પ્લાન સક્રિય છે",
+  "profileBusinessActiveTitle": "બિઝનેસ પ્લાન સક્રિય છે",
   "profile_premium_upgrade_title": "Premium પર અપગ્રેડ કરો",
   "profile_premium_active_subtitle": "ઍડવાન્સ રિમાઇન્ડર અનલૉક થયા.",
   "profile_premium_upgrade_subtitle": "Vaultara ને પૂછો, પ્રવાસ યોજનાઓ, અમર્યાદિત રેકોર્ડ અને ફોટા.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "આગળ: {name} {date}એ સમાપ્ત થાય છે",
   "homePinHint": "તમે સૌથી વધુ વાપરો છો તે શ્રેણીઓ પિન કરો. શ્રેણી પર ⋮ ટૅપ કરો.",
   "pinnedToHome": "હોમ પર પિન કરેલું",
+  "unpinnedFromHome": "હોમ પરથી દૂર કર્યું",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -364,6 +364,8 @@
   "profile_account_management_title": "Հաշվի կառավարում",
   "profile_account_management_subtitle": "Փոխեք էլ. հասցեն, գաղտնաբառը կամ ջնջեք ձեր հաշիվը։",
   "profile_premium_active_title": "Premium-ն ակտիվ է",
+  "profileFamilyActiveTitle": "Ընտանեկան պլանն ակտիվ է",
+  "profileBusinessActiveTitle": "Բիզնես պլանն ակտիվ է",
   "profile_premium_upgrade_title": "Անցնել Premium-ի",
   "profile_premium_active_subtitle": "Ընդլայնված հիշեցումները բացված են։",
   "profile_premium_upgrade_subtitle": "Հարցրեք Vaultara-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
@@ -2996,6 +2998,7 @@
   "homeAllClearNext": "Հաջորդը՝ {name}-ի ժամկետը լրանում է {date}",
   "homePinHint": "Ամրացրեք ամենաշատ օգտագործվող կատեգորիաները։ Հպեք կատեգորիայի ⋮-ին։",
   "pinnedToHome": "Ամրացված է Գլխավորում",
+  "unpinnedFromHome": "Հեռացված է Գլխավորից",
   "@expiredBadge": {
     "placeholders": {
       "count": {

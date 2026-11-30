@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Биометрикалык кулпуну өчүрүү үчүн өздүгүңүздү тастыктаңыз.",
   "profile_account_management_title": "Каттоо эсебин башкаруу",
   "profile_premium_active_title": "Premium активдүү",
+  "profileFamilyActiveTitle": "Үй-бүлө планы активдүү",
+  "profileBusinessActiveTitle": "Бизнес планы активдүү",
   "profile_premium_upgrade_title": "Premiumга жаңыртуу",
   "profile_premium_active_subtitle": "Өркүндөтүлгөн эскертүүлөр ачылды.",
   "profile_premium_upgrade_subtitle": "Vaultara'дан сураңыз, саякат пландары, чексиз жазуулар жана сүрөттөр.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Кийинки: {name} {date} бүтөт",
   "homePinHint": "Көп колдонгон категорияларды бекитиңиз. Категориядагы ⋮ басыңыз.",
   "pinnedToHome": "Башкы бетке бекитилген",
+  "unpinnedFromHome": "Башкы беттен алынды",
   "@expiredBadge": {
     "placeholders": {
       "count": {

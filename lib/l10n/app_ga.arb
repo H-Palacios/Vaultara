@@ -366,6 +366,8 @@
   "profile_account_management_title": "Bainistíocht cuntais",
   "profile_account_management_subtitle": "Athraigh ríomhphost, pasfhocal nó scrios an cuntas.",
   "profile_premium_active_title": "Premium gníomhach",
+  "profileFamilyActiveTitle": "Plean Teaghlaigh gníomhach",
+  "profileBusinessActiveTitle": "Plean Gnó gníomhach",
   "profile_premium_upgrade_title": "Uasghrádaigh go Premium",
   "profile_premium_active_subtitle": "Meabhrúcháin ardleibhéil díghlasáilte.",
   "profile_premium_upgrade_subtitle": "Fiafraigh de Vaultara, pleananna taistil, taifid agus grianghraif gan teorainn.",
@@ -2994,6 +2996,7 @@
   "homeAllClearNext": "Ar aghaidh: rachaidh {name} in éag ar {date}",
   "homePinHint": "Pionnáil na catagóirí is mó a úsáideann tú. Tapáil ⋮ ar chatagóir.",
   "pinnedToHome": "Pionnáilte ar an mBaile",
+  "unpinnedFromHome": "Bainte den Bhaile",
   "@expiredBadge": {
     "placeholders": {
       "count": {

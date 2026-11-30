@@ -199,6 +199,8 @@
   "profile_account_management_title": "Управление на акаунта",
   "profile_account_management_subtitle": "Променете имейла или паролата си или изтрийте акаунта си.",
   "profile_premium_active_title": "Premium е активен",
+  "profileFamilyActiveTitle": "Планът Family е активен",
+  "profileBusinessActiveTitle": "Планът Business е активен",
   "profile_premium_upgrade_title": "Надградете до Premium",
   "profile_premium_active_subtitle": "Разширените напомняния са отключени.",
   "profile_premium_upgrade_subtitle": "Питайте Vaultara, планове за пътуване, неограничени записи и снимки.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "Следващо: {name} изтича на {date}",
   "homePinHint": "Закачете категориите, които ползвате най-често. Докоснете ⋮ на категория.",
   "pinnedToHome": "Закачено в Начало",
+  "unpinnedFromHome": "Премахнато от Начало",
   "@expiredBadge": {
     "placeholders": {
       "count": {

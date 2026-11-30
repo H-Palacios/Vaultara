@@ -359,6 +359,8 @@
   "profile_account_management_title": "Pengurusan akaun",
   "profile_account_management_subtitle": "Tukar emel, kata laluan atau padam akaun.",
   "profile_premium_active_title": "Premium aktif",
+  "profileFamilyActiveTitle": "Pelan Keluarga aktif",
+  "profileBusinessActiveTitle": "Pelan Perniagaan aktif",
   "profile_premium_upgrade_title": "Naik taraf ke Premium",
   "profile_premium_active_subtitle": "Peringatan lanjutan dibuka.",
   "profile_premium_upgrade_subtitle": "Tanya Vaultara, pelan perjalanan, rekod dan foto tanpa had.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Seterusnya: {name} tamat pada {date}",
   "homePinHint": "Semat kategori yang paling kerap anda gunakan. Ketik ⋮ pada kategori.",
   "pinnedToHome": "Disemat ke Utama",
+  "unpinnedFromHome": "Dialih keluar dari Utama",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Vahvista henkilöllisyytesi poistaaksesi biometrisen lukituksen.",
   "profile_account_management_title": "Tilinhallinta",
   "profile_premium_active_title": "Premium on aktiivinen",
+  "profileFamilyActiveTitle": "Family-tilaus on aktiivinen",
+  "profileBusinessActiveTitle": "Business-tilaus on aktiivinen",
   "profile_premium_upgrade_title": "Päivitä Premiumiin",
   "profile_premium_active_subtitle": "Edistyneet muistutukset käytössä.",
   "profile_premium_upgrade_subtitle": "Kysy Vaultaralta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Seuraavaksi: {name} vanhenee {date}",
   "homePinHint": "Kiinnitä eniten käyttämäsi luokat. Napauta luokan kohdalla ⋮.",
   "pinnedToHome": "Kiinnitetty Kotiin",
+  "unpinnedFromHome": "Poistettu Kodista",
   "@expiredBadge": {
     "placeholders": {
       "count": {

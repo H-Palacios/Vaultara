@@ -366,6 +366,8 @@
   "profile_account_management_title": "Konto haldamine",
   "profile_account_management_subtitle": "Muuda e-posti, parooli või kustuta konto.",
   "profile_premium_active_title": "Premium on aktiivne",
+  "profileFamilyActiveTitle": "Family pakett on aktiivne",
+  "profileBusinessActiveTitle": "Business pakett on aktiivne",
   "profile_premium_upgrade_title": "Uuenda Premiumile",
   "profile_premium_active_subtitle": "Täiustatud meeldetuletused on avatud.",
   "profile_premium_upgrade_subtitle": "Küsi Vaultaralt, reisiplaanid, piiramatult kirjeid ja fotosid.",
@@ -3147,6 +3149,7 @@
   "homeAllClearNext": "Järgmine: {name} aegub {date}",
   "homePinHint": "Kinnita kategooriad, mida kõige rohkem kasutad. Puuduta kategooria juures ⋮.",
   "pinnedToHome": "Avalehele kinnitatud",
+  "unpinnedFromHome": "Avalehelt eemaldatud",
   "@expiredBadge": {
     "placeholders": {
       "count": {

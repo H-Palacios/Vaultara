@@ -366,6 +366,8 @@
   "profile_account_management_title": "ਖਾਤਾ ਪ੍ਰਬੰਧਨ",
   "profile_account_management_subtitle": "ਈਮੇਲ/ਪਾਸਵਰਡ ਬਦਲੋ ਜਾਂ ਖਾਤਾ ਮਿਟਾਓ।",
   "profile_premium_active_title": "ਪ੍ਰੀਮੀਅਮ ਚਾਲੂ ਹੈ",
+  "profileFamilyActiveTitle": "ਪਰਿਵਾਰ ਪਲਾਨ ਚਾਲੂ ਹੈ",
+  "profileBusinessActiveTitle": "ਬਿਜ਼ਨਸ ਪਲਾਨ ਚਾਲੂ ਹੈ",
   "profile_premium_upgrade_title": "ਪ੍ਰੀਮੀਅਮ ‘ਚ ਅੱਪਗ੍ਰੇਡ ਕਰੋ",
   "profile_premium_active_subtitle": "ਐਡਵਾਂਸਡ ਰਿਮਾਈਂਡਰ ਚਾਲੂ ਹੋ ਚੁੱਕੇ ਹਨ।",
   "profile_premium_upgrade_subtitle": "Vaultara ਨੂੰ ਪੁੱਛੋ, ਯਾਤਰਾ ਯੋਜਨਾਵਾਂ, ਅਸੀਮਤ ਰਿਕਾਰਡ ਅਤੇ ਫ਼ੋਟੋਆਂ।",
@@ -2989,6 +2991,7 @@
   "homeAllClearNext": "ਅਗਲਾ: {name} ਦੀ ਮਿਆਦ {date} ਨੂੰ ਪੁੱਗਦੀ ਹੈ",
   "homePinHint": "ਸਭ ਤੋਂ ਵੱਧ ਵਰਤੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਪਿੰਨ ਕਰੋ। ਕਿਸੇ ਸ਼੍ਰੇਣੀ ’ਤੇ ⋮ ਟੈਪ ਕਰੋ।",
   "pinnedToHome": "ਹੋਮ ’ਤੇ ਪਿੰਨ ਕੀਤਾ",
+  "unpinnedFromHome": "ਹੋਮ ਤੋਂ ਹਟਾਇਆ",
   "@expiredBadge": {
     "placeholders": {
       "count": {

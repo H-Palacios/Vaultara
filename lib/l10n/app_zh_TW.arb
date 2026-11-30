@@ -352,6 +352,8 @@
   "profile_account_management_title": "帳戶管理",
   "profile_account_management_subtitle": "變更電子郵件、密碼或刪除帳戶。",
   "profile_premium_active_title": "進階版已啟用",
+  "profileFamilyActiveTitle": "家庭版已啟用",
+  "profileBusinessActiveTitle": "商務版已啟用",
   "profile_premium_upgrade_title": "升級至進階版",
   "profile_premium_active_subtitle": "進階提醒已解鎖。",
   "profile_premium_upgrade_subtitle": "詢問 Vaultara、旅行計畫、無限紀錄與照片。",
@@ -2975,6 +2977,7 @@
   "homeAllClearNext": "下一個：{name} 將於 {date} 到期",
   "homePinHint": "把最常用的類別釘選到首頁。點一下類別上的 ⋮。",
   "pinnedToHome": "已釘選到首頁",
+  "unpinnedFromHome": "已從首頁移除",
   "@expiredBadge": {
     "placeholders": {
       "count": {

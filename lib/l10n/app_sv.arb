@@ -352,6 +352,8 @@
   "profile_account_management_title": "Kontohantering",
   "profile_account_management_subtitle": "Ändra e-post, lösenord eller ta bort kontot.",
   "profile_premium_active_title": "Premium aktiv",
+  "profileFamilyActiveTitle": "Familjeabonnemang aktivt",
+  "profileBusinessActiveTitle": "Företagsabonnemang aktivt",
   "profile_premium_upgrade_title": "Uppgradera till Premium",
   "profile_premium_active_subtitle": "Avancerade påminnelser är upplåsta.",
   "profile_premium_upgrade_subtitle": "Fråga Vaultara, reseplaner, obegränsat med poster och bilder.",
@@ -2975,6 +2977,7 @@
   "homeAllClearNext": "Nästa: {name} går ut {date}",
   "homePinHint": "Fäst de kategorier du använder mest. Tryck på ⋮ vid en kategori.",
   "pinnedToHome": "Fäst på Hem",
+  "unpinnedFromHome": "Borttagen från Hem",
   "@expiredBadge": {
     "placeholders": {
       "count": {

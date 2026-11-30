@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Patvirtinkite tapatybę, kad išjungtumėte biometrinį užraktą.",
   "profile_account_management_title": "Paskyros valdymas",
   "profile_premium_active_title": "Premium aktyvus",
+  "profileFamilyActiveTitle": "Šeimos planas aktyvus",
+  "profileBusinessActiveTitle": "Verslo planas aktyvus",
   "profile_premium_upgrade_title": "Atnaujinti į Premium",
   "profile_premium_active_subtitle": "Išplėstiniai priminimai atrakinti.",
   "profile_premium_upgrade_subtitle": "Klauskite Vaultara, kelionių planai, neriboti įrašai ir nuotraukos.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Kitas: {name} baigiasi {date}",
   "homePinHint": "Prisekite dažniausiai naudojamas kategorijas. Bakstelėkite kategorijos ⋮.",
   "pinnedToHome": "Prisegta prie Pradžios",
+  "unpinnedFromHome": "Atsegta nuo Pradžios",
   "@expiredBadge": {
     "placeholders": {
       "count": {

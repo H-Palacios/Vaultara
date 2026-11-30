@@ -366,6 +366,8 @@
   "profile_account_management_title": "Διαχείριση λογαριασμού",
   "profile_account_management_subtitle": "Αλλάξτε email, κωδικό ή διαγράψτε τον λογαριασμό σας.",
   "profile_premium_active_title": "Το Premium είναι ενεργό",
+  "profileFamilyActiveTitle": "Το Οικογενειακό πρόγραμμα είναι ενεργό",
+  "profileBusinessActiveTitle": "Το Επαγγελματικό πρόγραμμα είναι ενεργό",
   "profile_premium_upgrade_title": "Αναβάθμιση σε Premium",
   "profile_premium_active_subtitle": "Οι προηγμένες υπενθυμίσεις είναι διαθέσιμες.",
   "profile_premium_upgrade_subtitle": "Ρωτήστε το Vaultara, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
@@ -2989,6 +2991,7 @@
   "homeAllClearNext": "Επόμενο: {name} λήγει στις {date}",
   "homePinHint": "Καρφιτσώστε τις κατηγορίες που χρησιμοποιείτε περισσότερο. Πατήστε ⋮ σε μια κατηγορία.",
   "pinnedToHome": "Καρφιτσωμένο στην Αρχική",
+  "unpinnedFromHome": "Αφαιρέθηκε από την Αρχική",
   "@expiredBadge": {
     "placeholders": {
       "count": {

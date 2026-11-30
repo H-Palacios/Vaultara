@@ -364,6 +364,8 @@
   "profile_account_management_title": "Rekeningbestuur",
   "profile_account_management_subtitle": "Verander e-pos, wagwoord, of vee jou rekening uit.",
   "profile_premium_active_title": "Premium is aktief",
+  "profileFamilyActiveTitle": "Gesinsplan is aktief",
+  "profileBusinessActiveTitle": "Besigheidsplan is aktief",
   "profile_premium_upgrade_title": "Gradeer op na Premium",
   "profile_premium_active_subtitle": "Gevorderde herinneringe ontsluit.",
   "profile_premium_upgrade_subtitle": "Vra Vaultara, reisplanne, onbeperkte rekords en foto's.",
@@ -3020,6 +3022,7 @@
   "homeAllClearNext": "Volgende: {name} verval op {date}",
   "homePinHint": "Speld die kategorieë vas wat jy die meeste gebruik. Tik op ⋮ by ’n kategorie.",
   "pinnedToHome": "Op Tuis vasgespeld",
+  "unpinnedFromHome": "Van Tuis verwyder",
   "@expiredBadge": {
     "placeholders": {
       "count": {

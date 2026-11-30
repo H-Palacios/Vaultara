@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Erősítse meg személyazonosságát a biometrikus zárolás letiltásához.",
   "profile_account_management_title": "Fiókkezelés",
   "profile_premium_active_title": "A Premium aktív",
+  "profileFamilyActiveTitle": "A Family csomag aktív",
+  "profileBusinessActiveTitle": "Az Üzleti csomag aktív",
   "profile_premium_upgrade_title": "Frissítés Premiumra",
   "profile_premium_active_subtitle": "Speciális emlékeztetők feloldva.",
   "profile_premium_upgrade_subtitle": "Kérdezze a Vaultarát, utazási tervek, korlátlan bejegyzés és fotó.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Következő: {name} lejár: {date}",
   "homePinHint": "Rögzítsd a legtöbbet használt kategóriákat. Koppints a ⋮ ikonra egy kategóriánál.",
   "pinnedToHome": "Rögzítve a Kezdőlapon",
+  "unpinnedFromHome": "Eltávolítva a Kezdőlapról",
   "@expiredBadge": {
     "placeholders": {
       "count": {

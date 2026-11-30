@@ -359,6 +359,8 @@
   "profile_account_management_title": "ගිණුම් කළමනාකරණය",
   "profile_account_management_subtitle": "ඊමේල්, මුරපදය වෙනස් කරන්න හෝ ගිණුම මකන්න.",
   "profile_premium_active_title": "Premium සක්‍රීයයි",
+  "profileFamilyActiveTitle": "පවුල් සැලැස්ම සක්‍රීයයි",
+  "profileBusinessActiveTitle": "ව්‍යාපාර සැලැස්ම සක්‍රීයයි",
   "profile_premium_upgrade_title": "Premium වෙත උත්ශ්‍රේණි කරන්න",
   "profile_premium_active_subtitle": "උසස් මතක් කිරීම් සක්‍රීයයි.",
   "profile_premium_upgrade_subtitle": "Vaultara ගෙන් අසන්න, සංචාර සැලසුම්, අසීමිත වාර්තා සහ ඡායාරූප.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "ඊළඟ: {name} {date} දින ඉකුත් වේ",
   "homePinHint": "වැඩිපුරම භාවිත කරන කාණ්ඩ අමුණන්න. කාණ්ඩයක ⋮ තට්ටු කරන්න.",
   "pinnedToHome": "මුල් පිටුවට අමුණා ඇත",
+  "unpinnedFromHome": "මුල් පිටුවෙන් ඉවත් කළා",
   "@expiredBadge": {
     "placeholders": {
       "count": {

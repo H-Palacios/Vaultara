@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Потврдете го идентитетот за да го исклучите биометриското заклучување.",
   "profile_account_management_title": "Управување со сметка",
   "profile_premium_active_title": "Премиум е активен",
+  "profileFamilyActiveTitle": "Семејниот план е активен",
+  "profileBusinessActiveTitle": "Бизнис планот е активен",
   "profile_premium_upgrade_title": "Надгради на Премиум",
   "profile_premium_active_subtitle": "Напредните потсетници се отклучени.",
   "profile_premium_upgrade_subtitle": "Прашајте го Vaultara, планови за патување, неограничени записи и фотографии.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Следно: {name} истекува на {date}",
   "homePinHint": "Закачете ги категориите што најчесто ги користите. Допрете ⋮ на категорија.",
   "pinnedToHome": "Закачено на Почетна",
+  "unpinnedFromHome": "Отстрането од Почетна",
   "@expiredBadge": {
     "placeholders": {
       "count": {

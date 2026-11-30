@@ -199,6 +199,8 @@
   "profile_account_management_title": "Hisobni boshqarish",
   "profile_account_management_subtitle": "E-pochta yoki parolni oʻzgartiring yoxud hisobingizni oʻchiring.",
   "profile_premium_active_title": "Premium faol",
+  "profileFamilyActiveTitle": "Family tarifi faol",
+  "profileBusinessActiveTitle": "Business tarifi faol",
   "profile_premium_upgrade_title": "Premiumga oʻtish",
   "profile_premium_active_subtitle": "Kengaytirilgan eslatmalar ochildi.",
   "profile_premium_upgrade_subtitle": "Vaultaradan soʻrang, sayohat rejalari, cheksiz yozuvlar va rasmlar.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "Keyingisi: {name} {date} kuni tugaydi",
   "homePinHint": "Eng ko‘p ishlatadigan turkumlarni qadang. Turkumdagi ⋮ belgisiga bosing.",
   "pinnedToHome": "Bosh sahifaga qadalgan",
+  "unpinnedFromHome": "Bosh sahifadan olindi",
   "@expiredBadge": {
     "placeholders": {
       "count": {

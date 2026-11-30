@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "ຢືນຢັນຕົວຕົນເພື່ອປິດຊີວະມິຕິ",
   "profile_account_management_title": "ການຈັດການບັນຊີ",
   "profile_premium_active_title": "Premium ເປີດໃຊ້ງານແລ້ວ",
+  "profileFamilyActiveTitle": "ແຜນຄອບຄົວເປີດໃຊ້ງານແລ້ວ",
+  "profileBusinessActiveTitle": "ແຜນທຸລະກິດເປີດໃຊ້ງານແລ້ວ",
   "profile_premium_upgrade_title": "ອັບເກຣດເປັນ Premium",
   "profile_premium_active_subtitle": "ເປີດໃຊ້ການເຕືອນຂັ້ນສູງແລ້ວ",
   "profile_premium_upgrade_subtitle": "ຖາມ Vaultara, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "ຕໍ່ໄປ: {name} ໝົດອາຍຸວັນທີ {date}",
   "homePinHint": "ປັກໝຸດໝວດທີ່ທ່ານໃຊ້ຫຼາຍທີ່ສຸດ. ແຕະ ⋮ ຢູ່ໝວດໃດໜຶ່ງ.",
   "pinnedToHome": "ປັກໝຸດໄວ້ໜ້າຫຼັກ",
+  "unpinnedFromHome": "ເອົາອອກຈາກໜ້າຫຼັກແລ້ວ",
   "@expiredBadge": {
     "placeholders": {
       "count": {

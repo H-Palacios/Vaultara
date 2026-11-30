@@ -366,6 +366,8 @@
   "profile_account_management_title": "Kontoverwaltung",
   "profile_account_management_subtitle": "E-Mail, Passwort ändern oder Konto löschen.",
   "profile_premium_active_title": "Premium ist aktiv",
+  "profileFamilyActiveTitle": "Familienplan ist aktiv",
+  "profileBusinessActiveTitle": "Business-Plan ist aktiv",
   "profile_premium_upgrade_title": "Auf Premium upgraden",
   "profile_premium_active_subtitle": "Erweiterte Erinnerungen freigeschaltet.",
   "profile_premium_upgrade_subtitle": "Vaultara fragen, Reisepläne, unbegrenzt Einträge und Fotos.",
@@ -3013,6 +3015,7 @@
   "homeAllClearNext": "Als Nächstes: {name} läuft am {date} ab",
   "homePinHint": "Hefte die Kategorien an, die du am meisten nutzt. Tippe bei einer Kategorie auf ⋮.",
   "pinnedToHome": "An Start angeheftet",
+  "unpinnedFromHome": "Von Start entfernt",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -199,6 +199,8 @@
   "profile_account_management_title": "Hesabın idarə edilməsi",
   "profile_account_management_subtitle": "E-poçtu, şifrəni dəyişin və ya hesabınızı silin.",
   "profile_premium_active_title": "Premium aktivdir",
+  "profileFamilyActiveTitle": "Ailə planı aktivdir",
+  "profileBusinessActiveTitle": "Biznes planı aktivdir",
   "profile_premium_upgrade_title": "Premium-a keç",
   "profile_premium_active_subtitle": "Təkmil xatırlatmalar açıqdır.",
   "profile_premium_upgrade_subtitle": "Vaultara-dan soruş, səyahət planları, limitsiz qeydlər və fotolar.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "Növbəti: {name} {date} tarixində bitir",
   "homePinHint": "Ən çox istifadə etdiyiniz kateqoriyaları bərkidin. Kateqoriyada ⋮ işarəsinə toxunun.",
   "pinnedToHome": "Ana səhifəyə bərkidilib",
+  "unpinnedFromHome": "Ana səhifədən çıxarıldı",
   "@expiredBadge": {
     "placeholders": {
       "count": {

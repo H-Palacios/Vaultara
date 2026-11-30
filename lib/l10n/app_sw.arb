@@ -359,6 +359,8 @@
   "profile_account_management_title": "Usimamizi wa akaunti",
   "profile_account_management_subtitle": "Badilisha barua pepe, nenosiri au futa akaunti.",
   "profile_premium_active_title": "Premium imewashwa",
+  "profileFamilyActiveTitle": "Mpango wa Familia umewashwa",
+  "profileBusinessActiveTitle": "Mpango wa Biashara umewashwa",
   "profile_premium_upgrade_title": "Boresha hadi Premium",
   "profile_premium_active_subtitle": "Vikumbusho vya hali ya juu vimefunguliwa.",
   "profile_premium_upgrade_subtitle": "Uliza Vaultara, mipango ya safari, rekodi na picha bila kikomo.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Inayofuata: {name} itaisha tarehe {date}",
   "homePinHint": "Bandika aina unazotumia zaidi. Gusa ⋮ kwenye aina.",
   "pinnedToHome": "Imebandikwa Nyumbani",
+  "unpinnedFromHome": "Imeondolewa Nyumbani",
   "@expiredBadge": {
     "placeholders": {
       "count": {

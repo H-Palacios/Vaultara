@@ -366,6 +366,8 @@
   "profile_account_management_title": "অ্যাকাউন্ট ব্যবস্থাপনা",
   "profile_account_management_subtitle": "ইমেইল, পাসওয়ার্ড পরিবর্তন বা অ্যাকাউন্ট মুছুন।",
   "profile_premium_active_title": "প্রিমিয়াম সক্রিয়",
+  "profileFamilyActiveTitle": "পরিবার প্ল্যান সক্রিয়",
+  "profileBusinessActiveTitle": "বিজনেস প্ল্যান সক্রিয়",
   "profile_premium_upgrade_title": "প্রিমিয়ামে আপগ্রেড করুন",
   "profile_premium_active_subtitle": "উন্নত রিমাইন্ডার সক্রিয়।",
   "profile_premium_upgrade_subtitle": "Vaultara-কে জিজ্ঞাসা করুন, ভ্রমণ পরিকল্পনা, সীমাহীন রেকর্ড ও ছবি।",
@@ -3013,6 +3015,7 @@
   "homeAllClearNext": "পরবর্তী: {name}-এর মেয়াদ শেষ {date}",
   "homePinHint": "যে বিভাগগুলো বেশি ব্যবহার করেন সেগুলো পিন করুন। কোনো বিভাগে ⋮ ট্যাপ করুন।",
   "pinnedToHome": "হোমে পিন করা",
+  "unpinnedFromHome": "হোম থেকে সরানো হয়েছে",
   "@expiredBadge": {
     "placeholders": {
       "count": {

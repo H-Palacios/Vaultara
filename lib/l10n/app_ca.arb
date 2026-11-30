@@ -366,6 +366,8 @@
   "profile_account_management_title": "Gestió del compte",
   "profile_account_management_subtitle": "Canvia el correu, la contrasenya o suprimeix el compte.",
   "profile_premium_active_title": "Premium actiu",
+  "profileFamilyActiveTitle": "Pla Family actiu",
+  "profileBusinessActiveTitle": "Pla Business actiu",
   "profile_premium_upgrade_title": "Actualitza a Premium",
   "profile_premium_active_subtitle": "Recordatoris avançats activats.",
   "profile_premium_upgrade_subtitle": "Pregunta a Vaultara, plans de viatge, registres i fotos il·limitats.",
@@ -3013,6 +3015,7 @@
   "homeAllClearNext": "Següent: {name} venç el {date}",
   "homePinHint": "Fixa les categories que més fas servir. Toca ⋮ en una categoria.",
   "pinnedToHome": "Fixada a l’Inici",
+  "unpinnedFromHome": "Treta de l’Inici",
   "@expiredBadge": {
     "placeholders": {
       "count": {

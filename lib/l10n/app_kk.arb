@@ -376,6 +376,8 @@
   "profile_biometric_disable_reason": "Биометриялық құлыпты өшіру үшін жеке басыңызды растаңыз.",
   "profile_account_management_title": "Тіркелгіні басқару",
   "profile_premium_active_title": "Premium белсенді",
+  "profileFamilyActiveTitle": "Отбасы жоспары белсенді",
+  "profileBusinessActiveTitle": "Бизнес жоспары белсенді",
   "profile_premium_upgrade_title": "Premium-ға жаңарту",
   "profile_premium_active_subtitle": "Кеңейтілген еске салғыштар ашылды.",
   "profile_premium_upgrade_subtitle": "Vaultara-дан сұрау, сапар жоспарлары, шексіз жазбалар мен фотолар.",
@@ -3000,6 +3002,7 @@
   "homeAllClearNext": "Келесі: {name} {date} күні бітеді",
   "homePinHint": "Жиі қолданатын санаттарды бекітіңіз. Санаттағы ⋮ белгісін түртіңіз.",
   "pinnedToHome": "Басты бетке бекітілген",
+  "unpinnedFromHome": "Басты беттен алынды",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -199,6 +199,8 @@
   "profile_account_management_title": "അക്കൗണ്ട് മാനേജ്‌മെന്റ്",
   "profile_account_management_subtitle": "ഇമെയിൽ, പാസ്‌വേഡ് എന്നിവ മാറ്റുക അല്ലെങ്കിൽ അക്കൗണ്ട് ഇല്ലാതാക്കുക.",
   "profile_premium_active_title": "Premium സജീവമാണ്",
+  "profileFamilyActiveTitle": "Family പ്ലാൻ സജീവമാണ്",
+  "profileBusinessActiveTitle": "ബിസിനസ് പ്ലാൻ സജീവമാണ്",
   "profile_premium_upgrade_title": "Premium-ലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യുക",
   "profile_premium_active_subtitle": "വിപുലമായ റിമൈൻഡറുകൾ അൺലോക്ക് ചെയ്‌തു.",
   "profile_premium_upgrade_subtitle": "Vaultara-യോട് ചോദിക്കുക, യാത്രാ പ്ലാനുകൾ, പരിധിയില്ലാത്ത റെക്കോർഡുകളും ഫോട്ടോകളും.",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "അടുത്തത്: {name} {date}-ന് കാലഹരണപ്പെടും",
   "homePinHint": "കൂടുതൽ ഉപയോഗിക്കുന്ന വിഭാഗങ്ങൾ പിൻ ചെയ്യുക. ഒരു വിഭാഗത്തിൽ ⋮ ടാപ്പ് ചെയ്യുക.",
   "pinnedToHome": "ഹോമിൽ പിൻ ചെയ്തു",
+  "unpinnedFromHome": "ഹോമിൽ നിന്ന് നീക്കി",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -359,6 +359,8 @@
   "profile_account_management_title": "Quản lý tài khoản",
   "profile_account_management_subtitle": "Thay đổi email, mật khẩu hoặc xóa tài khoản.",
   "profile_premium_active_title": "Premium đang hoạt động",
+  "profileFamilyActiveTitle": "Gói Gia đình đang hoạt động",
+  "profileBusinessActiveTitle": "Gói Doanh nghiệp đang hoạt động",
   "profile_premium_upgrade_title": "Nâng cấp lên Premium",
   "profile_premium_active_subtitle": "Nhắc nhở nâng cao đã được mở khóa.",
   "profile_premium_upgrade_subtitle": "Hỏi Vaultara, kế hoạch chuyến đi, hồ sơ và ảnh không giới hạn.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "Tiếp theo: {name} hết hạn vào {date}",
   "homePinHint": "Ghim các danh mục bạn dùng nhiều nhất. Chạm ⋮ trên một danh mục.",
   "pinnedToHome": "Đã ghim vào Trang chủ",
+  "unpinnedFromHome": "Đã bỏ ghim khỏi Trang chủ",
   "@expiredBadge": {
     "placeholders": {
       "count": {

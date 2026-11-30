@@ -359,6 +359,8 @@
   "profile_account_management_title": "账户管理",
   "profile_account_management_subtitle": "更改邮箱、密码或删除账户。",
   "profile_premium_active_title": "高级版已激活",
+  "profileFamilyActiveTitle": "家庭版已激活",
+  "profileBusinessActiveTitle": "企业版已激活",
   "profile_premium_upgrade_title": "升级到高级版",
   "profile_premium_active_subtitle": "高级提醒已解锁。",
   "profile_premium_upgrade_subtitle": "询问 Vaultara、旅行计划、无限记录和照片。",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "下一个：{name} 将于 {date} 到期",
   "homePinHint": "把最常用的类别固定到首页。点按类别上的 ⋮。",
   "pinnedToHome": "已固定到首页",
+  "unpinnedFromHome": "已从首页移除",
   "@expiredBadge": {
     "placeholders": {
       "count": {

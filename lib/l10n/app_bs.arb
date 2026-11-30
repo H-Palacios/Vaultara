@@ -366,6 +366,8 @@
   "profile_account_management_title": "Upravljanje računom",
   "profile_account_management_subtitle": "Promijenite e-mail, lozinku ili izbrišite račun.",
   "profile_premium_active_title": "Premium je aktivan",
+  "profileFamilyActiveTitle": "Porodični plan je aktivan",
+  "profileBusinessActiveTitle": "Poslovni plan je aktivan",
   "profile_premium_upgrade_title": "Nadogradite na Premium",
   "profile_premium_active_subtitle": "Napredni podsjetnici su otključani.",
   "profile_premium_upgrade_subtitle": "Pitajte Vaultara, planovi putovanja, neograničeni zapisi i fotografije.",
@@ -3013,6 +3015,7 @@
   "homeAllClearNext": "Sljedeće: {name} ističe {date}",
   "homePinHint": "Prikačite kategorije koje najčešće koristite. Dodirnite ⋮ na kategoriji.",
   "pinnedToHome": "Prikačeno na Početnu",
+  "unpinnedFromHome": "Uklonjeno s Početne",
   "@expiredBadge": {
     "placeholders": {
       "count": {

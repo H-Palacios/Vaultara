@@ -359,6 +359,8 @@
   "profile_account_management_title": "Pengelolaan akun",
   "profile_account_management_subtitle": "Ubah email, kata sandi, atau hapus akun.",
   "profile_premium_active_title": "Premium aktif",
+  "profileFamilyActiveTitle": "Paket Keluarga aktif",
+  "profileBusinessActiveTitle": "Paket Bisnis aktif",
   "profile_premium_upgrade_title": "Tingkatkan ke Premium",
   "profile_premium_active_subtitle": "Pengingat lanjutan telah dibuka.",
   "profile_premium_upgrade_subtitle": "Tanya Vaultara, rencana perjalanan, catatan dan foto tanpa batas.",
@@ -2987,6 +2989,7 @@
   "homeAllClearNext": "Berikutnya: {name} kedaluwarsa pada {date}",
   "homePinHint": "Sematkan kategori yang paling sering Anda gunakan. Ketuk ⋮ pada kategori.",
   "pinnedToHome": "Disematkan ke Beranda",
+  "unpinnedFromHome": "Dihapus dari Beranda",
   "@expiredBadge": {
     "placeholders": {
       "count": {

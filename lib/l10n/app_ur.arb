@@ -359,6 +359,8 @@
   "profile_account_management_title": "اکاؤنٹ مینجمنٹ",
   "profile_account_management_subtitle": "ای میل، پاس ورڈ تبدیل کریں یا اکاؤنٹ حذف کریں۔",
   "profile_premium_active_title": "پریمیم فعال ہے",
+  "profileFamilyActiveTitle": "خاندانی پلان فعال ہے",
+  "profileBusinessActiveTitle": "کاروباری پلان فعال ہے",
   "profile_premium_upgrade_title": "پریمیم پر اپ گریڈ کریں",
   "profile_premium_active_subtitle": "جدید یاد دہانیاں فعال ہو گئی ہیں۔",
   "profile_premium_upgrade_subtitle": "Vaultara سے پوچھیں، سفری منصوبے، لامحدود ریکارڈ اور تصاویر۔",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "اگلا: {name} کی میعاد {date} کو ختم ہوگی",
   "homePinHint": "سب سے زیادہ استعمال ہونے والی زمرے پن کریں۔ کسی زمرے پر ⋮ ٹیپ کریں۔",
   "pinnedToHome": "ہوم پر پن ہے",
+  "unpinnedFromHome": "ہوم سے ہٹا دیا گیا",
   "@expiredBadge": {
     "placeholders": {
       "count": {

@@ -375,6 +375,8 @@
   "profile_biometric_disable_reason": "బయోమెట్రిక్ లాక్‌ను ఆపడానికి మీ గుర్తింపును నిర్ధారించండి.",
   "profile_account_management_title": "ఖాతా నిర్వహణ",
   "profile_premium_active_title": "Premium సక్రియంగా ఉంది",
+  "profileFamilyActiveTitle": "కుటుంబ ప్లాన్ సక్రియంగా ఉంది",
+  "profileBusinessActiveTitle": "వ్యాపార ప్లాన్ సక్రియంగా ఉంది",
   "profile_premium_upgrade_title": "Premiumకి అప్‌గ్రేడ్ చేయండి",
   "profile_premium_active_subtitle": "అధునాతన రిమైండర్లు ప్రారంభించబడ్డాయి.",
   "profile_premium_upgrade_subtitle": "Vaultaraను అడగండి, ప్రయాణ ప్రణాళికలు, అపరిమిత రికార్డులు మరియు ఫోటోలు.",
@@ -2999,6 +3001,7 @@
   "homeAllClearNext": "తదుపరి: {name} గడువు {date}న ముగుస్తుంది",
   "homePinHint": "ఎక్కువగా వాడే వర్గాలను పిన్ చేయండి. వర్గంపై ⋮ ట్యాప్ చేయండి.",
   "pinnedToHome": "హోమ్‌కు పిన్ చేశారు",
+  "unpinnedFromHome": "హోమ్ నుండి తీసివేశారు",
   "@expiredBadge": {
     "placeholders": {
       "count": {

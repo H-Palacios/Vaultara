@@ -199,6 +199,8 @@
   "profile_account_management_title": "ការគ្រប់គ្រងគណនី",
   "profile_account_management_subtitle": "ប្ដូរអ៊ីមែល ពាក្យសម្ងាត់ ឬលុបគណនីរបស់អ្នក។",
   "profile_premium_active_title": "Premium កំពុងដំណើរការ",
+  "profileFamilyActiveTitle": "គម្រោងគ្រួសារកំពុងដំណើរការ",
+  "profileBusinessActiveTitle": "គម្រោងអាជីវកម្មកំពុងដំណើរការ",
   "profile_premium_upgrade_title": "ដំឡើងកម្រិតទៅ Premium",
   "profile_premium_active_subtitle": "បានដោះសោការរំលឹកកម្រិតខ្ពស់។",
   "profile_premium_upgrade_subtitle": "សួរ Vaultara ផែនការធ្វើដំណើរ កំណត់ត្រា និងរូបថតគ្មានដែនកំណត់។",
@@ -2732,6 +2734,7 @@
   "homeAllClearNext": "បន្ទាប់៖ {name} ផុតកំណត់នៅ {date}",
   "homePinHint": "ខ្ទាស់ប្រភេទដែលអ្នកប្រើច្រើនបំផុត។ ចុច ⋮ លើប្រភេទមួយ។",
   "pinnedToHome": "បានខ្ទាស់នៅទំព័រដើម",
+  "unpinnedFromHome": "បានដកចេញពីទំព័រដើម",
   "@expiredBadge": {
     "placeholders": {
       "count": {

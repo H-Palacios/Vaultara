@@ -364,6 +364,8 @@
   "profile_account_management_title": "Kontuaren kudeaketa",
   "profile_account_management_subtitle": "Aldatu helbide elektronikoa edo pasahitza, edo ezabatu zure kontua.",
   "profile_premium_active_title": "Premium aktibo dago",
+  "profileFamilyActiveTitle": "Familia plana aktibo dago",
+  "profileBusinessActiveTitle": "Enpresa plana aktibo dago",
   "profile_premium_upgrade_title": "Eguneratu Premium-era",
   "profile_premium_active_subtitle": "Gogorarazle aurreratuak desblokeatuta.",
   "profile_premium_upgrade_subtitle": "Galdetu Vaultarari, bidaia-planak, erregistro eta argazki mugagabeak.",
@@ -2996,6 +2998,7 @@
   "homeAllClearNext": "Hurrengoa: {name} {date}(e)an iraungitzen da",
   "homePinHint": "Ainguratu gehien erabiltzen dituzun kategoriak. Sakatu ⋮ kategoria batean.",
   "pinnedToHome": "Hasieran ainguratuta",
+  "unpinnedFromHome": "Hasieratik kenduta",
   "@expiredBadge": {
     "placeholders": {
       "count": {

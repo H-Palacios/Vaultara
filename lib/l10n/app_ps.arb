@@ -359,6 +359,8 @@
   "profile_account_management_title": "د حساب مدیریت",
   "profile_account_management_subtitle": "برېښنالیک، پټنوم بدل کړئ یا حساب حذف کړئ.",
   "profile_premium_active_title": "پریمیم فعال دی",
+  "profileFamilyActiveTitle": "د کورنۍ پلان فعال دی",
+  "profileBusinessActiveTitle": "د سوداګرۍ پلان فعال دی",
   "profile_premium_upgrade_title": "پریمیم ته لوړ کړئ",
   "profile_premium_active_subtitle": "پرمختللي یادونې فعالې شوې.",
   "profile_premium_upgrade_subtitle": "له Vaultara وپوښتئ، د سفر پلانونه، بې حده ریکارډونه او عکسونه.",
@@ -2982,6 +2984,7 @@
   "homeAllClearNext": "بل: {name} په {date} پای ته رسیږي",
   "homePinHint": "هغه کټګورۍ چې ډېرې یې کاروئ پن کړئ. په کټګورۍ ⋮ ټک کړئ.",
   "pinnedToHome": "کور ته پن شوی",
+  "unpinnedFromHome": "له کور څخه لرې شو",
   "@expiredBadge": {
     "placeholders": {
       "count": {
