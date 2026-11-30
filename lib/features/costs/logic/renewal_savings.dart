@@ -65,8 +65,9 @@ class RenewalSavings {
     for (final r in records) {
       for (final entry in r.renewals) {
         final cost = entry.cost;
-        if (cost == null || cost <= 0 || entry.renewedAt.year != now.year)
+        if (cost == null || cost <= 0 || entry.renewedAt.year != now.year) {
           continue;
+        }
         spent += convert(cost, entry.currency) ?? 0;
       }
     }

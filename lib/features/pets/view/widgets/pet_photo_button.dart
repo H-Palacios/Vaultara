@@ -111,8 +111,9 @@ class _PetPhotoButtonState extends State<PetPhotoButton> {
     var ok = false;
     try {
       final jpeg = await ImageSanitiser.avatarJpeg(file.path);
-      if (jpeg != null)
+      if (jpeg != null) {
         ok = await PetPhotoRepository.upload(widget.pet, jpeg) != null;
+      }
     } catch (_) {
       ok = false;
     } finally {

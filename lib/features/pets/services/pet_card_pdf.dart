@@ -78,8 +78,9 @@ class PetCardPdf {
           'vaultara-pet-${pet.name.replaceAll(RegExp(r'[^A-Za-z0-9]+'), '-').toLowerCase()}.pdf';
       await Printing.sharePdf(bytes: bytes, filename: file);
     } catch (_) {
-      if (context.mounted)
+      if (context.mounted) {
         SharingSupport.showError(context, loc.pdfExportError);
+      }
     }
   }
 }

@@ -50,6 +50,9 @@ class PasskeyService {
   static Future<bool> supported() async {
     bool ok;
     try {
+      // Its replacement needs a newer passkeys package than the app uses;
+      // this stays until that upgrade.
+      // ignore: deprecated_member_use
       ok = await _authenticator.canAuthenticate();
     } catch (_) {
       ok = false;

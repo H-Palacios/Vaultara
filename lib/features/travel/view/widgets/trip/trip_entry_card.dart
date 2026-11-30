@@ -47,8 +47,9 @@ class TripEntryCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (trip.countries.isNotEmpty)
+    if (trip.countries.isNotEmpty) {
       OfficialRulesRepository.loadAll(trip.countries);
+    }
     return ValueListenableBuilder<int>(
       valueListenable: OfficialRulesRepository.changes,
       builder: (context, _, __) {

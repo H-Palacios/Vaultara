@@ -62,8 +62,9 @@ class ChangeHistoryPdf {
         filename: 'vaultara-change-history.pdf',
       );
     } catch (_) {
-      if (context.mounted)
+      if (context.mounted) {
         SharingSupport.showError(context, loc.pdfExportError);
+      }
     }
   }
 }
