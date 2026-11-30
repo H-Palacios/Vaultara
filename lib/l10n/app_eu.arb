@@ -4324,6 +4324,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Hilero berritzen da berez",
+  "renewsEveryYear": "Urtero berritzen da berez",
+  "renewsEveryMonths": "{months, plural, other{{months} hilabetez behin berritzen da berez}}",
+  "repeatsLabel": "Errepikatzen da",
+  "repeatsHelper": "Berritzen duzunean, Vaultarak hurrengo data proposatzen du. Ez da inoiz berez mugitzen.",
   "scanHolderAdd": "Gehitu {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4352,6 +4357,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultarak {from} datatik {to} datara eraman du. Egiaztatu benetan berritu dela.",
+  "rolledCheckYes": "Berritu da",
+  "rolledCheckNo": "Ez da berritu",
+  "rolledUndone": "{date} itzuli da. Jada ez da berez berritzen.",
   "digestGroupedSubtitle": "Egun bereko oroigarriak jakinarazpen bakar gisa iristen dira zure oroigarri-orduan. Bihar edo gaur iraungitzen direnek edo iraungitakoek berea jasotzen dute.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

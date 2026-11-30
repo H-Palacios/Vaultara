@@ -4475,6 +4475,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Uueneb ise iga kuu",
+  "renewsEveryYear": "Uueneb ise igal aastal",
+  "renewsEveryMonths": "{months, plural, other{Uueneb ise iga {months} kuu järel}}",
+  "repeatsLabel": "Kordub",
+  "repeatsHelper": "Kui selle uuendad, pakub Vaultara järgmise kuupäeva. See ei liigu kunagi ise.",
   "scanHolderAdd": "Lisa {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4503,6 +4508,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara viis selle kuupäevalt {from} kuupäevale {to}. Kontrolli, et see tõesti uuenes.",
+  "rolledCheckYes": "See uuenes",
+  "rolledCheckNo": "See ei uuenenud",
+  "rolledUndone": "{date} on tagasi. See ei uuene enam ise.",
   "digestGroupedSubtitle": "Sama päeva meeldetuletused tulevad ühe teatena sinu meeldetuletuse ajal. Homme või täna aeguvad ja aegunud kirjed saavad ikka oma teate.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

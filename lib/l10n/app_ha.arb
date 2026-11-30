@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Yana sabunta kansa kowane wata",
+  "renewsEveryYear": "Yana sabunta kansa kowace shekara",
+  "renewsEveryMonths": "{months, plural, other{Yana sabunta kansa kowane wata {months}}}",
+  "repeatsLabel": "Yana maimaituwa",
+  "repeatsHelper": "Idan ka sabunta shi, Vaultara tana ba da shawarar kwanan wata na gaba. Ba ya motsawa da kansa.",
   "scanHolderAdd": "Ƙara {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ta matsar da shi daga {from} zuwa {to}. Duba ko an sabunta shi da gaske.",
+  "rolledCheckYes": "An sabunta shi",
+  "rolledCheckNo": "Ba a sabunta shi ba",
+  "rolledUndone": "{date} ya dawo. Ba ya sabunta kansa kuma.",
   "digestGroupedSubtitle": "Tunatarwa na rana ɗaya suna zuwa a matsayin sanarwa ɗaya a lokacin tunatarwarka. Rikodin da zai ƙare gobe, yau ko ya riga ya ƙare suna samun nasu.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

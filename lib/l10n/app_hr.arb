@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Obnavlja se samo svaki mjesec",
+  "renewsEveryYear": "Obnavlja se samo svake godine",
+  "renewsEveryMonths": "{months, plural, other{Obnavlja se samo svakih {months} mjeseci}}",
+  "repeatsLabel": "Ponavlja se",
+  "repeatsHelper": "Kad ga obnovite, Vaultara predlaže sljedeći datum. Nikad se ne pomiče samo.",
   "scanHolderAdd": "Dodaj {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ga je pomaknula s {from} na {to}. Provjerite je li stvarno obnovljeno.",
+  "rolledCheckYes": "Obnovljeno je",
+  "rolledCheckNo": "Nije obnovljeno",
+  "rolledUndone": "{date} je vraćen. Više se ne obnavlja samo.",
   "digestGroupedSubtitle": "Podsjetnici za isti dan stižu kao jedna obavijest u vrijeme podsjetnika. Zapisi koji istječu sutra, danas ili su istekli i dalje dobivaju svoju.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Her meh xwe nû dike",
+  "renewsEveryYear": "Her sal xwe nû dike",
+  "renewsEveryMonths": "{months, plural, other{Her {months} mehan carekê xwe nû dike}}",
+  "repeatsLabel": "Dubare dibe",
+  "repeatsHelper": "Dema tu wê nû bikî, Vaultara dîroka din pêşniyar dike. Ew qet bi xwe nalive.",
   "scanHolderAdd": "{name} zêde bike",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ew ji {from} bir {to}. Kontrol bike ku bi rastî nû bûye.",
+  "rolledCheckYes": "Nû bû",
+  "rolledCheckNo": "Nû nebû",
+  "rolledUndone": "{date} vegeriya. Êdî xwe nû nake.",
   "digestGroupedSubtitle": "Bîranînên heman rojê wekî yek agahdarî di dema bîranîna te de tên. Tomarên ku sibê, îro diqedin an qediyane hîn jî bi serê xwe tên.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

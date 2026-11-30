@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "מתחדש לבד כל חודש",
+  "renewsEveryYear": "מתחדש לבד כל שנה",
+  "renewsEveryMonths": "{months, plural, other{מתחדש לבד כל {months} חודשים}}",
+  "repeatsLabel": "חוזר",
+  "repeatsHelper": "כשתחדש אותו, Vaultara יציע את התאריך הבא. התאריך אף פעם לא זז לבד.",
   "scanHolderAdd": "הוסף את {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara העביר אותו מ-{from} ל-{to}. בדוק שהוא באמת חודש.",
+  "rolledCheckYes": "הוא חודש",
+  "rolledCheckNo": "הוא לא חודש",
+  "rolledUndone": "{date} חזר. הוא כבר לא מתחדש לבד.",
   "digestGroupedSubtitle": "תזכורות באותו יום מגיעות כהתראה אחת בשעת התזכורת שלך. רשומות שפגות מחר, היום או שכבר פגו עדיין מקבלות התראה משלהן.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

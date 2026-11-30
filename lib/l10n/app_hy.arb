@@ -4324,6 +4324,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Թարմացվում է ինքնուրույն ամեն ամիս",
+  "renewsEveryYear": "Թարմացվում է ինքնուրույն ամեն տարի",
+  "renewsEveryMonths": "{months, plural, other{Թարմացվում է ինքնուրույն {months} ամիսը մեկ}}",
+  "repeatsLabel": "Կրկնվում է",
+  "repeatsHelper": "Երբ թարմացնեք, Vaultara-ն կառաջարկի հաջորդ ամսաթիվը։ Այն երբեք ինքնուրույն չի տեղաշարժվում։",
   "scanHolderAdd": "Ավելացնել {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4352,6 +4357,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara-ն այն {from}-ից տեղափոխեց {to}։ Ստուգեք, որ իսկապես թարմացվել է։",
+  "rolledCheckYes": "Թարմացվել է",
+  "rolledCheckNo": "Չի թարմացվել",
+  "rolledUndone": "{date}-ը վերադարձվեց։ Այն այլևս ինքնուրույն չի թարմացվում։",
   "digestGroupedSubtitle": "Նույն օրվա հիշեցումները գալիս են որպես մեկ ծանուցում ձեր հիշեցման ժամին։ Վաղը, այսօր ավարտվող կամ ավարտված գրառումները դեռ առանձին են գալիս։",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

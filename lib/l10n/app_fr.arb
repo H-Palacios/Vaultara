@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Se renouvelle seul chaque mois",
+  "renewsEveryYear": "Se renouvelle seul chaque année",
+  "renewsEveryMonths": "{months, plural, other{Se renouvelle seul tous les {months} mois}}",
+  "repeatsLabel": "Se répète",
+  "repeatsHelper": "Quand vous le renouvelez, Vaultara propose la date suivante. Elle ne change jamais seule.",
   "scanHolderAdd": "Ajouter {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara l'a déplacé du {from} au {to}. Vérifiez qu'il a bien été renouvelé.",
+  "rolledCheckYes": "Il a été renouvelé",
+  "rolledCheckNo": "Il n'a pas été renouvelé",
+  "rolledUndone": "Le {date} est rétabli. Il ne se renouvelle plus seul.",
   "digestGroupedSubtitle": "Les rappels du même jour arrivent en une seule notification à votre heure de rappel. Ceux qui expirent demain, aujourd'hui ou ont expiré arrivent toujours seuls.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

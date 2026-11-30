@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Endurnýjast sjálft í hverjum mánuði",
+  "renewsEveryYear": "Endurnýjast sjálft á hverju ári",
+  "renewsEveryMonths": "{months, plural, other{Endurnýjast sjálft á {months} mánaða fresti}}",
+  "repeatsLabel": "Endurtekst",
+  "repeatsHelper": "Þegar þú endurnýjar það stingur Vaultara upp á næstu dagsetningu. Hún færist aldrei sjálf.",
   "scanHolderAdd": "Bæta við {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara færði það frá {from} til {to}. Athugaðu að það hafi örugglega endurnýjast.",
+  "rolledCheckYes": "Það endurnýjaðist",
+  "rolledCheckNo": "Það endurnýjaðist ekki",
+  "rolledUndone": "{date} er komin aftur. Það endurnýjast ekki lengur sjálft.",
   "digestGroupedSubtitle": "Áminningar sama dags koma sem ein tilkynning á áminningartíma þínum. Færslur sem renna út á morgun, í dag eða eru útrunnar fá samt sína eigin.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

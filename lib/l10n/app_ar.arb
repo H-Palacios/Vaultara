@@ -4348,6 +4348,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "يتجدد تلقائيًا كل شهر",
+  "renewsEveryYear": "يتجدد تلقائيًا كل سنة",
+  "renewsEveryMonths": "{months, plural, other{يتجدد تلقائيًا كل {months} أشهر}}",
+  "repeatsLabel": "يتكرر",
+  "repeatsHelper": "عند تجديده، يقترح Vaultara التاريخ التالي. لا ينتقل التاريخ تلقائيًا أبدًا.",
   "scanHolderAdd": "إضافة {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4376,6 +4381,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "نقله Vaultara من {from} إلى {to}. تأكد من أنه تجدد فعلًا.",
+  "rolledCheckYes": "تجدد",
+  "rolledCheckNo": "لم يتجدد",
+  "rolledUndone": "عاد تاريخ {date}. لم يعد يتجدد تلقائيًا.",
   "digestGroupedSubtitle": "تصل التذكيرات في اليوم نفسه كإشعار واحد في وقت التذكير. السجلات المستحقة غدًا أو اليوم أو المنتهية تحصل على إشعار خاص بها.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

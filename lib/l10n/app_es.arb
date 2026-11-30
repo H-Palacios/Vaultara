@@ -4317,6 +4317,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Se renueva solo cada mes",
+  "renewsEveryYear": "Se renueva solo cada año",
+  "renewsEveryMonths": "{months, plural, other{Se renueva solo cada {months} meses}}",
+  "repeatsLabel": "Se repite",
+  "repeatsHelper": "Cuando lo renuevas, Vaultara sugiere la siguiente fecha. Nunca se mueve sola.",
   "scanHolderAdd": "Añadir a {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4345,6 +4350,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara lo movió del {from} al {to}. Comprueba que se renovó de verdad.",
+  "rolledCheckYes": "Se renovó",
+  "rolledCheckNo": "No se renovó",
+  "rolledUndone": "Ha vuelto el {date}. Ya no se renueva solo.",
   "digestGroupedSubtitle": "Los recordatorios del mismo día llegan como una sola notificación a tu hora de recordatorio. Los que vencen mañana, hoy o ya vencieron siguen llegando por separado.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -4341,6 +4341,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Verlängert sich jeden Monat selbst",
+  "renewsEveryYear": "Verlängert sich jedes Jahr selbst",
+  "renewsEveryMonths": "{months, plural, other{Verlängert sich alle {months} Monate selbst}}",
+  "repeatsLabel": "Wiederholt sich",
+  "repeatsHelper": "Wenn du es erneuerst, schlägt Vaultara das nächste Datum vor. Es verschiebt sich nie von selbst.",
   "scanHolderAdd": "{name} hinzufügen",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4369,6 +4374,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara hat es vom {from} auf den {to} verschoben. Prüfe, ob es wirklich verlängert wurde.",
+  "rolledCheckYes": "Wurde verlängert",
+  "rolledCheckNo": "Wurde nicht verlängert",
+  "rolledUndone": "{date} ist zurück. Es verlängert sich nicht mehr selbst.",
   "digestGroupedSubtitle": "Erinnerungen am selben Tag kommen als eine Mitteilung zu deiner Erinnerungszeit. Einträge, die morgen oder heute ablaufen oder abgelaufen sind, kommen weiter einzeln.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

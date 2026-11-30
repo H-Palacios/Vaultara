@@ -4341,6 +4341,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Fornyes af sig selv hver måned",
+  "renewsEveryYear": "Fornyes af sig selv hvert år",
+  "renewsEveryMonths": "{months, plural, other{Fornyes af sig selv hver {months}. måned}}",
+  "repeatsLabel": "Gentages",
+  "repeatsHelper": "Når du fornyer den, foreslår Vaultara næste dato. Den flytter sig aldrig af sig selv.",
   "scanHolderAdd": "Tilføj {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4369,6 +4374,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara har flyttet den fra {from} til {to}. Tjek, at den virkelig er fornyet.",
+  "rolledCheckYes": "Den er fornyet",
+  "rolledCheckNo": "Den er ikke fornyet",
+  "rolledUndone": "{date} er tilbage. Den fornyes ikke længere af sig selv.",
   "digestGroupedSubtitle": "Påmindelser samme dag kommer som én notifikation på dit påmindelsestidspunkt. Poster, der udløber i morgen, i dag eller er udløbet, får stadig deres egen.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

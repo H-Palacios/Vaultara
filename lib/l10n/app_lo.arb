@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "ຕໍ່ອາຍຸເອງທຸກເດືອນ",
+  "renewsEveryYear": "ຕໍ່ອາຍຸເອງທຸກປີ",
+  "renewsEveryMonths": "{months, plural, other{ຕໍ່ອາຍຸເອງທຸກ {months} ເດືອນ}}",
+  "repeatsLabel": "ຊ້ຳຄືນ",
+  "repeatsHelper": "ເມື່ອທ່ານຕໍ່ອາຍຸ, Vaultara ຈະແນະນຳວັນທີຕໍ່ໄປ. ມັນບໍ່ເຄີຍເລື່ອນເອງ.",
   "scanHolderAdd": "ເພີ່ມ {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ໄດ້ເລື່ອນຈາກ {from} ໄປ {to}. ກວດເບິ່ງວ່າມັນຕໍ່ອາຍຸແທ້.",
+  "rolledCheckYes": "ຕໍ່ອາຍຸແລ້ວ",
+  "rolledCheckNo": "ບໍ່ໄດ້ຕໍ່ອາຍຸ",
+  "rolledUndone": "{date} ກັບຄືນມາແລ້ວ. ມັນບໍ່ຕໍ່ອາຍຸເອງອີກຕໍ່ໄປ.",
   "digestGroupedSubtitle": "ການແຈ້ງເຕືອນມື້ດຽວກັນຈະມາເປັນການແຈ້ງເຕືອນດຽວໃນເວລາເຕືອນຂອງທ່ານ. ລາຍການທີ່ໝົດອາຍຸມື້ອື່ນ, ມື້ນີ້ ຫຼື ໝົດແລ້ວ ຍັງມາແຍກ.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

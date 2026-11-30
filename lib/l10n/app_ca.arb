@@ -4341,6 +4341,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Es renova sol cada mes",
+  "renewsEveryYear": "Es renova sol cada any",
+  "renewsEveryMonths": "{months, plural, other{Es renova sol cada {months} mesos}}",
+  "repeatsLabel": "Es repeteix",
+  "repeatsHelper": "Quan el renoves, Vaultara suggereix la data següent. Mai es mou sola.",
   "scanHolderAdd": "Afegeix {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4369,6 +4374,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara l'ha mogut del {from} al {to}. Comprova que s'ha renovat de debò.",
+  "rolledCheckYes": "S'ha renovat",
+  "rolledCheckNo": "No s'ha renovat",
+  "rolledUndone": "Ha tornat el {date}. Ja no es renova sol.",
   "digestGroupedSubtitle": "Els recordatoris del mateix dia arriben com una sola notificació a l'hora de recordatori. Els que caduquen demà, avui o ja han caducat en reben una de pròpia.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

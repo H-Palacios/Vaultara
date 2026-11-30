@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "هر ماه خودش تمدید می‌شود",
+  "renewsEveryYear": "هر سال خودش تمدید می‌شود",
+  "renewsEveryMonths": "{months, plural, other{هر {months} ماه خودش تمدید می‌شود}}",
+  "repeatsLabel": "تکرار می‌شود",
+  "repeatsHelper": "وقتی آن را تمدید کنید، Vaultara تاریخ بعدی را پیشنهاد می‌دهد. هرگز خودش جابه‌جا نمی‌شود.",
   "scanHolderAdd": "افزودن {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara آن را از {from} به {to} منتقل کرد. مطمئن شوید واقعاً تمدید شده است.",
+  "rolledCheckYes": "تمدید شد",
+  "rolledCheckNo": "تمدید نشد",
+  "rolledUndone": "{date} برگشت. دیگر خودش تمدید نمی‌شود.",
   "digestGroupedSubtitle": "یادآوری‌های یک روز به‌صورت یک اعلان در زمان یادآوری شما می‌آیند. مواردی که فردا یا امروز منقضی می‌شوند یا منقضی شده‌اند جداگانه می‌آیند.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

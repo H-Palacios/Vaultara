@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Ай сайын өздігінен жаңартылады",
+  "renewsEveryYear": "Жыл сайын өздігінен жаңартылады",
+  "renewsEveryMonths": "{months, plural, other{Әр {months} ай сайын өздігінен жаңартылады}}",
+  "repeatsLabel": "Қайталанады",
+  "repeatsHelper": "Оны жаңартқанда Vaultara келесі күнді ұсынады. Ол ешқашан өздігінен жылжымайды.",
   "scanHolderAdd": "{name} қосу",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara оны {from} күнінен {to} күніне жылжытты. Шынымен жаңартылғанын тексеріңіз.",
+  "rolledCheckYes": "Жаңартылды",
+  "rolledCheckNo": "Жаңартылмады",
+  "rolledUndone": "{date} қайтарылды. Енді өздігінен жаңартылмайды.",
   "digestGroupedSubtitle": "Бір күндегі еске салғыштар еске салу уақытыңызда бір хабарлама болып келеді. Ертең, бүгін мерзімі бітетін немесе біткен жазбалар бөлек келеді.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -4060,6 +4060,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "បន្តដោយខ្លួនឯងរៀងរាល់ខែ",
+  "renewsEveryYear": "បន្តដោយខ្លួនឯងរៀងរាល់ឆ្នាំ",
+  "renewsEveryMonths": "{months, plural, other{បន្តដោយខ្លួនឯងរៀងរាល់ {months} ខែ}}",
+  "repeatsLabel": "កើតឡើងម្ដងទៀត",
+  "repeatsHelper": "នៅពេលអ្នកបន្តវា Vaultara ណែនាំកាលបរិច្ឆេទបន្ទាប់។ វាមិនដែលផ្លាស់ទីដោយខ្លួនឯងទេ។",
   "scanHolderAdd": "បន្ថែម {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4088,6 +4093,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara បានផ្លាស់វាពី {from} ទៅ {to}។ ពិនិត្យថាវាពិតជាបានបន្ត។",
+  "rolledCheckYes": "បានបន្តហើយ",
+  "rolledCheckNo": "មិនបានបន្តទេ",
+  "rolledUndone": "{date} បានត្រឡប់មកវិញ។ វាលែងបន្តដោយខ្លួនឯងទៀតហើយ។",
   "digestGroupedSubtitle": "ការរំលឹកនៅថ្ងៃតែមួយមកជាការជូនដំណឹងតែមួយនៅម៉ោងរំលឹករបស់អ្នក។ កំណត់ត្រាដែលផុតកំណត់ថ្ងៃស្អែក ថ្ងៃនេះ ឬផុតកំណត់ហើយ នៅតែមកដាច់ដោយឡែក។",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

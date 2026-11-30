@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Havonta magától megújul",
+  "renewsEveryYear": "Évente magától megújul",
+  "renewsEveryMonths": "{months, plural, other{{months} havonta magától megújul}}",
+  "repeatsLabel": "Ismétlődik",
+  "repeatsHelper": "Amikor megújítod, a Vaultara javasolja a következő dátumot. Soha nem mozdul magától.",
   "scanHolderAdd": "{name} hozzáadása",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "A Vaultara {from} napról {to} napra tette át. Ellenőrizd, hogy valóban megújult.",
+  "rolledCheckYes": "Megújult",
+  "rolledCheckNo": "Nem újult meg",
+  "rolledUndone": "{date} visszaállt. Már nem újul meg magától.",
   "digestGroupedSubtitle": "Az egy napra eső emlékeztetők egy értesítésként érkeznek az emlékeztetési időben. A holnap, ma lejáró vagy lejárt tételek továbbra is külön jönnek.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

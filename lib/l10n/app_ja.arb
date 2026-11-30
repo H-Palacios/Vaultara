@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "毎月自動で更新",
+  "renewsEveryYear": "毎年自動で更新",
+  "renewsEveryMonths": "{months, plural, other{{months}か月ごとに自動で更新}}",
+  "repeatsLabel": "繰り返し",
+  "repeatsHelper": "更新すると、Vaultara が次の日付を提案します。日付が自動で変わることはありません。",
   "scanHolderAdd": "{name}を追加",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara が {from} から {to} に更新しました。本当に更新されたか確認してください。",
+  "rolledCheckYes": "更新された",
+  "rolledCheckNo": "更新されなかった",
+  "rolledUndone": "{date} に戻しました。今後は自動で更新されません。",
   "digestGroupedSubtitle": "同じ日のリマインダーは、リマインダー時刻に1つの通知にまとめて届きます。明日や今日が期限のもの、期限切れのものは個別に届きます。",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

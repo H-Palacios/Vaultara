@@ -4348,6 +4348,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "በየወሩ በራሱ ይታደሳል",
+  "renewsEveryYear": "በየዓመቱ በራሱ ይታደሳል",
+  "renewsEveryMonths": "{months, plural, other{በየ{months} ወሩ በራሱ ይታደሳል}}",
+  "repeatsLabel": "ይደገማል",
+  "repeatsHelper": "ሲያድሱት Vaultara ቀጣዩን ቀን ይጠቁማል። በራሱ በፍጹም አይንቀሳቀስም።",
   "scanHolderAdd": "{name}ን አክል",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4376,6 +4381,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ከ{from} ወደ {to} አንቀሳቅሶታል። በእርግጥ መታደሱን ያረጋግጡ።",
+  "rolledCheckYes": "ታድሷል",
+  "rolledCheckNo": "አልታደሰም",
+  "rolledUndone": "{date} ተመልሷል። ከእንግዲህ በራሱ አይታደስም።",
   "digestGroupedSubtitle": "በአንድ ቀን የሚወድቁ ማስታወሻዎች በማስታወሻ ሰዓትዎ እንደ አንድ ማሳወቂያ ይመጣሉ። ነገ ወይም ዛሬ የሚያበቁ ወይም ያበቁ መዝገቦች አሁንም የራሳቸውን ያገኛሉ።",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

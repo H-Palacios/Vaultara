@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "매월 자동 갱신",
+  "renewsEveryYear": "매년 자동 갱신",
+  "renewsEveryMonths": "{months, plural, other{{months}개월마다 자동 갱신}}",
+  "repeatsLabel": "반복",
+  "repeatsHelper": "갱신하면 Vaultara가 다음 날짜를 제안합니다. 날짜가 저절로 바뀌지 않습니다.",
   "scanHolderAdd": "{name} 추가",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara가 {from}에서 {to}(으)로 옮겼습니다. 실제로 갱신되었는지 확인하세요.",
+  "rolledCheckYes": "갱신됨",
+  "rolledCheckNo": "갱신되지 않음",
+  "rolledUndone": "{date}(으)로 되돌렸습니다. 더 이상 자동 갱신되지 않습니다.",
   "digestGroupedSubtitle": "같은 날의 알림은 알림 시간에 하나로 묶여 도착합니다. 내일이나 오늘 만료되거나 이미 만료된 항목은 따로 알려 드립니다.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

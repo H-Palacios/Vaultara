@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Na-emeghari onwe ya kwa ọnwa",
+  "renewsEveryYear": "Na-emeghari onwe ya kwa afọ",
+  "renewsEveryMonths": "{months, plural, other{Na-emeghari onwe ya kwa ọnwa {months}}}",
+  "repeatsLabel": "Na-emegharị",
+  "repeatsHelper": "Mgbe ị megharịrị ya, Vaultara na-atụ aro ụbọchị ọzọ. Ọ dịghị mgbe ọ na-akpali onwe ya.",
   "scanHolderAdd": "Tinye {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara bugara ya site {from} gaa {to}. Lelee na e megharịrị ya n'ezie.",
+  "rolledCheckYes": "E megharịrị ya",
+  "rolledCheckNo": "E megharịghị ya",
+  "rolledUndone": "{date} alọghachila. Ọ naghịzi emeghari onwe ya.",
   "digestGroupedSubtitle": "Ihe ncheta n'otu ụbọchị na-abịa dịka otu ọkwa n'oge ncheta gị. Ndekọ ga-agwụ echi, taa ma ọ bụ nke gwụchara ka na-enweta nke ha.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

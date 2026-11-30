@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Atsinaujina pats kas mėnesį",
+  "renewsEveryYear": "Atsinaujina pats kasmet",
+  "renewsEveryMonths": "{months, plural, other{Atsinaujina pats kas {months} mėn.}}",
+  "repeatsLabel": "Kartojasi",
+  "repeatsHelper": "Kai jį atnaujinate, Vaultara pasiūlo kitą datą. Ji niekada nepasislenka pati.",
   "scanHolderAdd": "Pridėti {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara perkėlė iš {from} į {to}. Patikrinkite, ar tikrai atsinaujino.",
+  "rolledCheckYes": "Atsinaujino",
+  "rolledCheckNo": "Neatsinaujino",
+  "rolledUndone": "{date} grąžinta. Daugiau neatsinaujina pats.",
   "digestGroupedSubtitle": "Tos pačios dienos priminimai ateina vienu pranešimu jūsų priminimų laiku. Rytoj, šiandien besibaigiantys ar pasibaigę įrašai vis tiek gauna savo.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

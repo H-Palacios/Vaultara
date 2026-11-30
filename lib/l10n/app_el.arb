@@ -4317,6 +4317,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Ανανεώνεται μόνο του κάθε μήνα",
+  "renewsEveryYear": "Ανανεώνεται μόνο του κάθε χρόνο",
+  "renewsEveryMonths": "{months, plural, other{Ανανεώνεται μόνο του κάθε {months} μήνες}}",
+  "repeatsLabel": "Επαναλαμβάνεται",
+  "repeatsHelper": "Όταν το ανανεώνετε, το Vaultara προτείνει την επόμενη ημερομηνία. Δεν μετακινείται ποτέ μόνο του.",
   "scanHolderAdd": "Προσθήκη {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4345,6 +4350,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Το Vaultara το μετέφερε από {from} σε {to}. Βεβαιωθείτε ότι ανανεώθηκε πραγματικά.",
+  "rolledCheckYes": "Ανανεώθηκε",
+  "rolledCheckNo": "Δεν ανανεώθηκε",
+  "rolledUndone": "Η {date} επανήλθε. Δεν ανανεώνεται πλέον μόνο του.",
   "digestGroupedSubtitle": "Οι υπενθυμίσεις της ίδιας μέρας έρχονται ως μία ειδοποίηση στην ώρα υπενθύμισης. Όσες λήγουν αύριο, σήμερα ή έχουν λήξει έρχονται ξεχωριστά.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

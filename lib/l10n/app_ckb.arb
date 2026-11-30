@@ -4310,6 +4310,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "هەموو مانگێک خۆی نوێ دەبێتەوە",
+  "renewsEveryYear": "هەموو ساڵێک خۆی نوێ دەبێتەوە",
+  "renewsEveryMonths": "{months, plural, other{هەموو {months} مانگ جارێک خۆی نوێ دەبێتەوە}}",
+  "repeatsLabel": "دووبارە دەبێتەوە",
+  "repeatsHelper": "کاتێک نوێی دەکەیتەوە، Vaultara بەرواری داهاتوو پێشنیار دەکات. هەرگیز خۆی ناجووڵێت.",
   "scanHolderAdd": "زیادکردنی {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4338,6 +4343,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara لە {from}ەوە بردی بۆ {to}. دڵنیابە کە بەڕاستی نوێ بووەتەوە.",
+  "rolledCheckYes": "نوێ بووەوە",
+  "rolledCheckNo": "نوێ نەبووەوە",
+  "rolledUndone": "{date} گەڕایەوە. چیتر خۆی نوێ نابێتەوە.",
   "digestGroupedSubtitle": "بیرخەرەوەکانی هەمان ڕۆژ وەک یەک ئاگادارکردنەوە لە کاتی بیرخستنەوەکەت دێن. تۆمارەکانی سبەی، ئەمڕۆ یان بەسەرچوو هێشتا جیا دێن.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Si rinnova da solo ogni mese",
+  "renewsEveryYear": "Si rinnova da solo ogni anno",
+  "renewsEveryMonths": "{months, plural, other{Si rinnova da solo ogni {months} mesi}}",
+  "repeatsLabel": "Si ripete",
+  "repeatsHelper": "Quando lo rinnovi, Vaultara suggerisce la data successiva. Non si sposta mai da sola.",
   "scanHolderAdd": "Aggiungi {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara l'ha spostato dal {from} al {to}. Controlla che sia stato davvero rinnovato.",
+  "rolledCheckYes": "È stato rinnovato",
+  "rolledCheckNo": "Non è stato rinnovato",
+  "rolledUndone": "Il {date} è tornato. Non si rinnova più da solo.",
   "digestGroupedSubtitle": "I promemoria dello stesso giorno arrivano come un'unica notifica all'orario dei promemoria. Quelli in scadenza domani, oggi o già scaduti arrivano comunque da soli.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

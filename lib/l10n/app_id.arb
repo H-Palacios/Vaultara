@@ -4315,6 +4315,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Diperpanjang sendiri setiap bulan",
+  "renewsEveryYear": "Diperpanjang sendiri setiap tahun",
+  "renewsEveryMonths": "{months, plural, other{Diperpanjang sendiri setiap {months} bulan}}",
+  "repeatsLabel": "Berulang",
+  "repeatsHelper": "Saat Anda memperpanjangnya, Vaultara menyarankan tanggal berikutnya. Tanggal tidak pernah berpindah sendiri.",
   "scanHolderAdd": "Tambahkan {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4343,6 +4348,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara memindahkannya dari {from} ke {to}. Pastikan benar-benar sudah diperpanjang.",
+  "rolledCheckYes": "Sudah diperpanjang",
+  "rolledCheckNo": "Tidak diperpanjang",
+  "rolledUndone": "{date} dikembalikan. Tidak lagi diperpanjang sendiri.",
   "digestGroupedSubtitle": "Pengingat di hari yang sama datang sebagai satu notifikasi pada jam pengingat Anda. Yang jatuh tempo besok, hari ini, atau sudah kedaluwarsa tetap datang sendiri.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

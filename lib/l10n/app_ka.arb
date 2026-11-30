@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "თავად ახლდება ყოველთვე",
+  "renewsEveryYear": "თავად ახლდება ყოველწლიურად",
+  "renewsEveryMonths": "{months, plural, other{თავად ახლდება ყოველ {months} თვეში}}",
+  "repeatsLabel": "მეორდება",
+  "repeatsHelper": "განახლებისას Vaultara შემდეგ თარიღს შემოგთავაზებთ. თავად არასოდეს გადაინაცვლებს.",
   "scanHolderAdd": "{name}-ის დამატება",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara-მ ის {from}-დან {to}-ზე გადაიტანა. შეამოწმეთ, ნამდვილად განახლდა თუ არა.",
+  "rolledCheckYes": "განახლდა",
+  "rolledCheckNo": "არ განახლდა",
+  "rolledUndone": "{date} დაბრუნდა. აღარ ახლდება თავად.",
   "digestGroupedSubtitle": "ერთი დღის შეხსენებები ერთ შეტყობინებად მოდის შეხსენების დროს. ხვალ, დღეს ვადაგასული ან უკვე ვადაგასული ჩანაწერები კვლავ ცალკე მოდის.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

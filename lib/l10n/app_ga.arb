@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Athnuann sé féin gach mí",
+  "renewsEveryYear": "Athnuann sé féin gach bliain",
+  "renewsEveryMonths": "{months, plural, other{Athnuann sé féin gach {months} mhí}}",
+  "repeatsLabel": "Athdhéantar",
+  "repeatsHelper": "Nuair a athnuann tú é, molann Vaultara an chéad dáta eile. Ní bhogann sé féin riamh.",
   "scanHolderAdd": "Cuir {name} leis",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Bhog Vaultara é ó {from} go {to}. Seiceáil gur athnuadh é i ndáiríre.",
+  "rolledCheckYes": "Athnuadh é",
+  "rolledCheckNo": "Níor athnuadh é",
+  "rolledUndone": "Tá {date} ar ais. Ní athnuann sé féin a thuilleadh.",
   "digestGroupedSubtitle": "Tagann meabhrúcháin an lae chéanna mar fhógra amháin ag d'am meabhrúcháin. Faigheann taifid a théann in éag amárach, inniu nó atá imithe in éag a gcuid féin fós.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

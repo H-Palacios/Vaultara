@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Uusiutuu itsestään joka kuukausi",
+  "renewsEveryYear": "Uusiutuu itsestään joka vuosi",
+  "renewsEveryMonths": "{months, plural, other{Uusiutuu itsestään {months} kuukauden välein}}",
+  "repeatsLabel": "Toistuu",
+  "repeatsHelper": "Kun uusit sen, Vaultara ehdottaa seuraavaa päivää. Se ei koskaan siirry itsestään.",
   "scanHolderAdd": "Lisää {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara siirsi sen päivästä {from} päivään {to}. Tarkista, että se todella uusiutui.",
+  "rolledCheckYes": "Se uusiutui",
+  "rolledCheckNo": "Se ei uusiutunut",
+  "rolledUndone": "{date} on palautettu. Se ei enää uusiudu itsestään.",
   "digestGroupedSubtitle": "Saman päivän muistutukset tulevat yhtenä ilmoituksena muistutusaikaasi. Huomenna tai tänään vanhenevat ja vanhentuneet saavat silti omansa.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

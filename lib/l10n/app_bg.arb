@@ -4060,6 +4060,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Подновява се само всеки месец",
+  "renewsEveryYear": "Подновява се само всяка година",
+  "renewsEveryMonths": "{months, plural, other{Подновява се само на всеки {months} месеца}}",
+  "repeatsLabel": "Повтаря се",
+  "repeatsHelper": "Когато го подновите, Vaultara предлага следващата дата. Тя никога не се мести сама.",
   "scanHolderAdd": "Добави {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4088,6 +4093,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara го премести от {from} на {to}. Проверете дали наистина е подновено.",
+  "rolledCheckYes": "Подновено е",
+  "rolledCheckNo": "Не е подновено",
+  "rolledUndone": "{date} е върната. Вече не се подновява само.",
   "digestGroupedSubtitle": "Напомнянията за един и същи ден идват като едно известие в часа за напомняне. Записите, изтичащи утре, днес или вече изтекли, получават свое.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

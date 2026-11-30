@@ -13543,6 +13543,31 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Renews by itself every month",
+  "@renewsEveryMonth": {
+    "description": "Record card: the date moves forward by itself every month"
+  },
+  "renewsEveryYear": "Renews by itself every year",
+  "@renewsEveryYear": {
+    "description": "Record card: the date moves forward by itself every year"
+  },
+  "renewsEveryMonths": "{months, plural, other{Renews by itself every {months} months}}",
+  "@renewsEveryMonths": {
+    "description": "Record card: the date moves forward by itself every few months. months is 3 or 6",
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatsLabel": "Repeats",
+  "@repeatsLabel": {
+    "description": "Record form: label of the repeat field for pet treatments and check-ups, which never move by themselves"
+  },
+  "repeatsHelper": "When you renew it, Vaultara suggests the next date. It never moves by itself.",
+  "@repeatsHelper": {
+    "description": "Record form: help under the repeat field for pet treatments and check-ups"
+  },
   "scanHolderAdd": "Add {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -13570,6 +13595,35 @@
   "rolledTitleLocked": "A locked record renewed by itself",
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
+  },
+  "rolledCheckBody": "Vaultara moved it from {from} to {to}. Check that it really renewed.",
+  "@rolledCheckBody": {
+    "description": "Sheet opened from the renewed-by-itself notification. from and to are formatted dates.",
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "rolledCheckYes": "It renewed",
+  "@rolledCheckYes": {
+    "description": "Button: the record really renewed"
+  },
+  "rolledCheckNo": "It did not renew",
+  "@rolledCheckNo": {
+    "description": "Button: the record did not renew, so the old date comes back"
+  },
+  "rolledUndone": "{date} is back. It no longer renews by itself.",
+  "@rolledUndone": {
+    "description": "Message after the old date was put back. date is a formatted date.",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
   },
   "digestGroupedSubtitle": "Reminders on the same day come as one notification at your reminder time. Records due tomorrow, due today or expired still get their own.",
   "@digestGroupedSubtitle": {

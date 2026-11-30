@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "हर महीने अपने आप नवीनीकृत होता है",
+  "renewsEveryYear": "हर साल अपने आप नवीनीकृत होता है",
+  "renewsEveryMonths": "{months, plural, other{हर {months} महीने अपने आप नवीनीकृत होता है}}",
+  "repeatsLabel": "दोहराता है",
+  "repeatsHelper": "जब आप इसे नवीनीकृत करते हैं, Vaultara अगली तारीख सुझाता है। यह कभी अपने आप नहीं खिसकता।",
   "scanHolderAdd": "{name} जोड़ें",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara ने इसे {from} से {to} पर कर दिया। जाँच लें कि यह सच में नवीनीकृत हुआ।",
+  "rolledCheckYes": "नवीनीकृत हुआ",
+  "rolledCheckNo": "नवीनीकृत नहीं हुआ",
+  "rolledUndone": "{date} वापस आ गई। अब यह अपने आप नवीनीकृत नहीं होगा।",
   "digestGroupedSubtitle": "एक ही दिन के रिमाइंडर आपके रिमाइंडर समय पर एक सूचना के रूप में आते हैं। कल, आज समाप्त होने वाले या समाप्त हो चुके रिकॉर्ड को अब भी अलग सूचना मिलती है।",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

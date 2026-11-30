@@ -4348,6 +4348,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Hernu vanself elke maand",
+  "renewsEveryYear": "Hernu vanself elke jaar",
+  "renewsEveryMonths": "{months, plural, other{Hernu vanself elke {months} maande}}",
+  "repeatsLabel": "Herhaal",
+  "repeatsHelper": "Wanneer jy dit hernu, stel Vaultara die volgende datum voor. Dit skuif nooit vanself nie.",
   "scanHolderAdd": "Voeg {name} by",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4376,6 +4381,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara het dit van {from} na {to} geskuif. Maak seker dit is regtig hernu.",
+  "rolledCheckYes": "Dit is hernu",
+  "rolledCheckNo": "Dit is nie hernu nie",
+  "rolledUndone": "{date} is terug. Dit hernu nie meer vanself nie.",
   "digestGroupedSubtitle": "Herinneringe op dieselfde dag kom as een kennisgewing op jou herinneringstyd. Rekords wat môre of vandag verval, of reeds verval het, kry steeds hul eie.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

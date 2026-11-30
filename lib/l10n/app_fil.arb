@@ -4322,6 +4322,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Kusang nagre-renew bawat buwan",
+  "renewsEveryYear": "Kusang nagre-renew bawat taon",
+  "renewsEveryMonths": "{months, plural, other{Kusang nagre-renew bawat {months} buwan}}",
+  "repeatsLabel": "Umuulit",
+  "repeatsHelper": "Kapag ni-renew mo ito, magmumungkahi ang Vaultara ng susunod na petsa. Hindi ito kusang gumagalaw.",
   "scanHolderAdd": "Idagdag si {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4350,6 +4355,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Inilipat ito ng Vaultara mula {from} papuntang {to}. Tingnan kung talagang na-renew.",
+  "rolledCheckYes": "Na-renew ito",
+  "rolledCheckNo": "Hindi ito na-renew",
+  "rolledUndone": "Bumalik ang {date}. Hindi na ito kusang nagre-renew.",
   "digestGroupedSubtitle": "Ang mga paalala sa parehong araw ay dumarating bilang isang notification sa oras ng iyong paalala. Ang mga mag-e-expire bukas, ngayon o expired na ay may sariling notification pa rin.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"

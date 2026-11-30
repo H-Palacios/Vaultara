@@ -4328,6 +4328,11 @@
   "@renewsLabel": {
     "description": "renewsLabel"
   },
+  "renewsEveryMonth": "Atjaunojas pats katru mēnesi",
+  "renewsEveryYear": "Atjaunojas pats katru gadu",
+  "renewsEveryMonths": "{months, plural, other{Atjaunojas pats ik pēc {months} mēnešiem}}",
+  "repeatsLabel": "Atkārtojas",
+  "repeatsHelper": "Kad to atjaunojat, Vaultara iesaka nākamo datumu. Tas nekad nepārvietojas pats.",
   "scanHolderAdd": "Pievienot {name}",
   "@scanHolderAdd": {
     "description": "scanHolderAdd"
@@ -4356,6 +4361,10 @@
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
+  "rolledCheckBody": "Vaultara to pārcēla no {from} uz {to}. Pārbaudiet, vai tas tiešām atjaunojās.",
+  "rolledCheckYes": "Atjaunojās",
+  "rolledCheckNo": "Neatjaunojās",
+  "rolledUndone": "{date} ir atpakaļ. Tas vairs neatjaunojas pats.",
   "digestGroupedSubtitle": "Vienas dienas atgādinājumi pienāk kā viens paziņojums jūsu atgādinājumu laikā. Ieraksti, kam termiņš beidzas rīt, šodien vai jau beidzies, joprojām saņem savu.",
   "@digestGroupedSubtitle": {
     "description": "digestGroupedSubtitle"
