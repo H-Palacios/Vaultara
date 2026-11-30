@@ -39,6 +39,9 @@ void openAddRecord(
   bool autoScan = false,
   RecordPrefill? prefill,
   String? sharedFilePath,
+  // Called once the record has been saved, for screens that hand a record
+  // over, such as a forwarded email, and need to know it was added.
+  VoidCallback? onAdded,
 }) {
   final startedFromTutorial = shell.tutorialStep == TutorialStep.addRecordFab;
 
@@ -109,6 +112,7 @@ void openAddRecord(
         keep: draft.attachments,
         newPaths: draft.newAttachmentPaths,
       );
+      onAdded?.call();
 
       if (!context.mounted) return;
       shell.update(() => shell.index = 0);
