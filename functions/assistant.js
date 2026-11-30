@@ -197,6 +197,7 @@ const TUTORIALS = [
   "ask_vaultara",
   "business",
   "pets",
+  "forward_emails",
 ];
 const SCREENS_V8 = [...SCREENS_V7, "tutorial"];
 
