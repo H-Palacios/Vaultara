@@ -42,10 +42,19 @@ const VISA_STATUS = {
 const SYMBOLS = /[^\p{L}\p{M}\p{N}\s\-&'\u2019\u2018\u02bb.,/()+\u200c\u200d]/u;
 const LETTER_OR_NUMBER = /[\p{L}\p{N}]/u;
 
+// Short joining words stay in lower case inside a name, the same as the
+// app: "Flea and Tick Treatment", "Proof of Address". "a" is left out so
+// "Plan A" keeps its capital.
+const MINOR_WORDS = new Set(["an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to", "with"]);
+
 function titleCase(text) {
   return text
     .split(" ")
-    .map((w) => (w ? w[0].toLocaleUpperCase() + w.slice(1) : w))
+    .map((w, i) => {
+      if (!w) return w;
+      if (i > 0 && MINOR_WORDS.has(w.toLowerCase())) return w.toLowerCase();
+      return w[0].toLocaleUpperCase() + w.slice(1);
+    })
     .join(" ");
 }
 

@@ -74,6 +74,15 @@ void main() {
     test('short abbreviations stay in capitals', () {
       expect(normaliseTitleCase('UK visas'), startsWith('UK'));
     });
+
+    test('joining words stay small, except as the first word', () {
+      expect(
+        normaliseTitleCase('flea and tick treatment'),
+        'Flea and Tick Treatment',
+      );
+      expect(normaliseTitleCase('proof of address'), 'Proof of Address');
+      expect(normaliseTitleCase('the car licence'), 'The Car Licence');
+    });
   });
 
   group('search', () {

@@ -1,3 +1,23 @@
+/// Short joining words kept in lower case inside a name, as titles are
+/// usually written: "Flea and Tick Treatment", "Proof of Address". The
+/// first word is always capitalised. "a" is left out, so "Plan A" and
+/// "Vitamin A" keep their capital.
+const Set<String> _minorWords = <String>{
+  'an',
+  'and',
+  'as',
+  'at',
+  'by',
+  'for',
+  'in',
+  'of',
+  'on',
+  'or',
+  'the',
+  'to',
+  'with',
+};
+
 String normaliseTitleCase(String input) {
   final String trimmed = input.trim();
 
@@ -7,7 +27,9 @@ String normaliseTitleCase(String input) {
 
   final List<String> words = trimmed.split(RegExp(r'\s+'));
 
+  var index = -1;
   final List<String> formattedWords = words.map((String word) {
+    index++;
     if (word.isEmpty) return '';
     if (RegExp(r'^[A-Z0-9]+$').hasMatch(word) && RegExp(r'\d').hasMatch(word)) {
       return word;
@@ -21,6 +43,7 @@ String normaliseTitleCase(String input) {
     }
 
     String lower = word.toLowerCase();
+    if (index > 0 && _minorWords.contains(lower)) return lower;
 
     String core = lower;
     String suffix = '';
