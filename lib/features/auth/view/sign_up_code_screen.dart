@@ -9,6 +9,7 @@ import 'package:vaultara/features/auth/services/email_app_launcher.dart';
 import 'package:vaultara/features/auth/services/new_account_setup.dart';
 import 'package:vaultara/features/auth/services/sign_up_service.dart';
 import 'package:vaultara/features/auth/services/verification_code_clipboard.dart';
+import 'package:vaultara/features/auth/services/verification_link_service.dart';
 import 'package:vaultara/features/auth/view/widget/auth_page_layout.dart';
 import 'package:vaultara/features/auth/view/widget/auth_step_intro.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -54,6 +55,7 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
   int _cooldownRemaining = _resendCooldownSeconds;
   Timer? _cooldownTimer;
   String? _lastClipboardCode;
+  StreamSubscription<String>? _linkSub;
 
   @override
   void initState() {
@@ -61,6 +63,9 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
     WidgetsBinding.instance.addObserver(this);
     _startCooldown();
     _codeController.addListener(_onCodeChanged);
+    // The Open Vaultara button in the email opens the app on this screen
+    // with the code, so there is nothing to copy or type.
+    _linkSub = VerificationLinkService.codeStream().listen(_applyLinkCode);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) _codeFocus.requestFocus();
     });
@@ -70,6 +75,7 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _cooldownTimer?.cancel();
+    _linkSub?.cancel();
     _codeController.removeListener(_onCodeChanged);
     _codeController.dispose();
     _codeFocus.dispose();
@@ -87,6 +93,14 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
     if (_codeController.text.length == 6 && !_verifying) {
       unawaited(_submit());
     }
+  }
+
+  /// Fills in the code from the email's button. Each code is used once, and
+  /// a typed code is never replaced while it is being checked.
+  void _applyLinkCode(String code) {
+    if (!mounted || _verifying) return;
+    if (!VerificationLinkService.claim(code)) return;
+    if (_codeController.text != code) _codeController.text = code;
   }
 
   Future<void> _tryClipboard() async {
@@ -293,160 +307,147 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
       child: Scaffold(
         backgroundColor: AppBrand.navy,
         body: AuthPageLayout(
-            maxWidth: 520,
-            gap: 10,
-            aside: AuthStepIntro(
-              icon: Icons.mark_email_unread_rounded,
-              title: loc.signUpCheckEmailTitle,
-              intro: loc.verifyCodeIntro,
-              email: widget.email,
-            ),
-            body: Column(
-              children: [
-                Text(
-                  loc.signUpAlreadyHint,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 13,
-                    height: 1.4,
-                    color: Colors.white.withValues(alpha: 0.6),
-                  ),
+          maxWidth: 520,
+          gap: 10,
+          aside: AuthStepIntro(
+            icon: Icons.mark_email_unread_rounded,
+            title: loc.signUpCheckEmailTitle,
+            intro: loc.verifyCodeIntro,
+            email: widget.email,
+          ),
+          body: Column(
+            children: [
+              Text(
+                loc.signUpAlreadyHint,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 13,
+                  height: 1.4,
+                  color: Colors.white.withValues(alpha: 0.6),
                 ),
-                const SizedBox(height: 24),
-                TextField(
-                  controller: _codeController,
-                  focusNode: _codeFocus,
-                  enabled: !_verifying,
-                  keyboardType: TextInputType.number,
-                  autofillHints: const [AutofillHints.oneTimeCode],
-                  inputFormatters: [
-                    FilteringTextInputFormatter.digitsOnly,
-                    LengthLimitingTextInputFormatter(6),
-                  ],
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
+              ),
+              const SizedBox(height: 24),
+              TextField(
+                controller: _codeController,
+                focusNode: _codeFocus,
+                enabled: !_verifying,
+                keyboardType: TextInputType.number,
+                autofillHints: const [AutofillHints.oneTimeCode],
+                inputFormatters: [
+                  FilteringTextInputFormatter.digitsOnly,
+                  LengthLimitingTextInputFormatter(6),
+                ],
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 28,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 12,
+                  color: AuthLook.of(context).codeText,
+                ),
+                decoration: InputDecoration(
+                  counterText: '',
+                  hintText: '000000',
+                  hintStyle: TextStyle(
                     fontSize: 28,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 12,
-                    color: AuthLook.of(context).codeText,
+                    color: AuthLook.of(context).codeHint,
                   ),
-                  decoration: InputDecoration(
-                    counterText: '',
-                    hintText: '000000',
-                    hintStyle: TextStyle(
-                      fontSize: 28,
+                  errorText: _codeError,
+                  errorMaxLines: 3,
+                  errorStyle: const TextStyle(
+                    fontSize: 12.5,
+                    letterSpacing: 0,
+                    color: _errorOnNavy,
+                  ),
+                  filled: true,
+                  fillColor: AuthLook.of(context).codeFill,
+                  contentPadding: const EdgeInsets.symmetric(vertical: 18),
+                  suffixIcon: IconButton(
+                    tooltip: loc.twoStepPaste,
+                    icon: const Icon(Icons.content_paste_rounded),
+                    onPressed: _verifying ? null : _paste,
+                  ),
+                  enabledBorder: _border(AuthLook.of(context).codeEdge),
+                  disabledBorder: _border(AuthLook.of(context).codeEdge),
+                  focusedBorder: _border(AppBrand.blue, width: 2),
+                  errorBorder: _border(_errorOnNavy),
+                  focusedErrorBorder: _border(_errorOnNavy, width: 2),
+                ),
+              ),
+              const SizedBox(height: 20),
+              SizedBox(
+                width: double.infinity,
+                height: 52,
+                child: FilledButton(
+                  style: FilledButton.styleFrom(
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(999),
+                    ),
+                    textStyle: const TextStyle(
+                      fontSize: 16,
                       fontWeight: FontWeight.w700,
-                      letterSpacing: 12,
-                      color: AuthLook.of(context).codeHint,
                     ),
-                    errorText: _codeError,
-                    errorMaxLines: 3,
-                    errorStyle: const TextStyle(
-                      fontSize: 12.5,
-                      letterSpacing: 0,
-                      color: _errorOnNavy,
-                    ),
-                    filled: true,
-                    fillColor: AuthLook.of(context).codeFill,
-                    contentPadding: const EdgeInsets.symmetric(
-                      vertical: 18,
-                    ),
-                    suffixIcon: IconButton(
-                      tooltip: loc.twoStepPaste,
-                      icon: const Icon(Icons.content_paste_rounded),
-                      onPressed: _verifying ? null : _paste,
-                    ),
-                    enabledBorder: _border(
-                      AuthLook.of(context).codeEdge,
-                    ),
-                    disabledBorder: _border(
-                      AuthLook.of(context).codeEdge,
-                    ),
-                    focusedBorder: _border(AppBrand.blue, width: 2),
-                    errorBorder: _border(_errorOnNavy),
-                    focusedErrorBorder: _border(_errorOnNavy, width: 2),
                   ),
+                  onPressed: _verifying ? null : _submit,
+                  child: _verifying
+                      ? const SizedBox(
+                          width: 20,
+                          height: 20,
+                          child: CircularProgressIndicator(
+                            strokeWidth: 2.5,
+                            color: Colors.white,
+                          ),
+                        )
+                      : Text(loc.createAccount),
                 ),
-                const SizedBox(height: 20),
-                SizedBox(
-                  width: double.infinity,
-                  height: 52,
-                  child: FilledButton(
-                    style: FilledButton.styleFrom(
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(999),
-                      ),
-                      textStyle: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    onPressed: _verifying ? null : _submit,
-                    child: _verifying
-                        ? const SizedBox(
-                            width: 20,
-                            height: 20,
-                            child: CircularProgressIndicator(
-                              strokeWidth: 2.5,
-                              color: Colors.white,
-                            ),
-                          )
-                        : Text(loc.createAccount),
-                  ),
+              ),
+              const SizedBox(height: 10),
+              TextButton(
+                onPressed: _openEmailApp,
+                child: Text(
+                  loc.openEmailApp,
+                  style: const TextStyle(fontWeight: FontWeight.w700),
                 ),
-                const SizedBox(height: 10),
-                TextButton(
-                  onPressed: _openEmailApp,
-                  child: Text(
-                    loc.openEmailApp,
-                    style: const TextStyle(fontWeight: FontWeight.w700),
-                  ),
+              ),
+              const SizedBox(height: 12),
+              TextButton(
+                style: TextButton.styleFrom(
+                  disabledForegroundColor: Colors.white.withValues(alpha: 0.38),
                 ),
-                const SizedBox(height: 12),
-                TextButton(
-                  style: TextButton.styleFrom(
-                    disabledForegroundColor: Colors.white.withValues(
-                      alpha: 0.38,
-                    ),
-                  ),
-                  onPressed:
-                      (_cooldownRemaining <= 0 &&
-                          !_sending &&
-                          !_verifying)
-                      ? _resend
-                      : null,
-                  child: Text(
-                    _sending
-                        ? loc.verifyEmailSending
-                        : _cooldownRemaining > 0
-                        ? loc.verifyEmailResendIn(_cooldownRemaining)
-                        : loc.resendCode,
-                  ),
+                onPressed: (_cooldownRemaining <= 0 && !_sending && !_verifying)
+                    ? _resend
+                    : null,
+                child: Text(
+                  _sending
+                      ? loc.verifyEmailSending
+                      : _cooldownRemaining > 0
+                      ? loc.verifyEmailResendIn(_cooldownRemaining)
+                      : loc.resendCode,
                 ),
-                const SizedBox(height: 2),
-                Text(
-                  loc.verifyEmailSpamHint,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 12,
-                    color: Colors.white.withValues(alpha: 0.55),
-                  ),
+              ),
+              const SizedBox(height: 2),
+              Text(
+                loc.verifyEmailSpamHint,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 12,
+                  color: Colors.white.withValues(alpha: 0.55),
                 ),
-                const SizedBox(height: 20),
-                TextButton(
-                  style: TextButton.styleFrom(
-                    foregroundColor: Colors.white.withValues(
-                      alpha: 0.85,
-                    ),
-                  ),
-                  onPressed: _verifying
-                      ? null
-                      : () => Navigator.of(context).pop(),
-                  child: Text(loc.verifyEmailWrongAddress),
+              ),
+              const SizedBox(height: 20),
+              TextButton(
+                style: TextButton.styleFrom(
+                  foregroundColor: Colors.white.withValues(alpha: 0.85),
                 ),
-              ],
-            ),
+                onPressed: _verifying
+                    ? null
+                    : () => Navigator.of(context).pop(),
+                child: Text(loc.verifyEmailWrongAddress),
+              ),
+            ],
           ),
+        ),
       ),
     );
   }
