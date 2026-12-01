@@ -108,6 +108,7 @@ exports.onPersonCreated = require("./people-limit").onPersonCreated;
 exports.onPetCreated = require("./pets-limit").onPetCreated;
 exports.onPetDeleted = require("./pets-limit").onPetDeleted;
 exports.classifyPetType = require("./pet-type-ai").classifyPetType;
+exports.talkIntent = require("./talk-intent").talkIntent;
 exports.createClientLink = require("./client-link").createClientLink;
 exports.revokeClientLinks = require("./client-link").revokeClientLinks;
 exports.getClientLink = require("./client-link").getClientLink;

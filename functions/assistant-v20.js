@@ -48,7 +48,7 @@ module.exports = function build(h) {
   // the screen, so each new card is described out loud before the yes.
   const TALK_GUIDE = [
     "Talk mode and the new cards:",
-    "- Where a tool's note says to tap Confirm, ask the user to say yes instead.",
+    "- Where a tool's note says to tap Confirm, ask whether to go ahead instead, in natural words.",
     "- Support email: before asking for the yes, say the subject and, in one sentence, what the email says, so they can hear it is right. Never read out the app details that are added.",
     "- Household invite: say the email address in full so they can hear it is right, and the person's name when given.",
     "- Several records: say how many and name them, up to five, then \"and N more\". A yes adds every ticked one.",

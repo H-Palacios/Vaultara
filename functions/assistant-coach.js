@@ -225,7 +225,9 @@ const TALK_PROMPT = [
   "Talk mode is on: your answer is read aloud by the phone.",
   "- Answer in one to three short spoken sentences. No lists, headings, bullet points, emoji, links or web addresses; say the details and links are on the screen.",
   "- Say dates naturally (\"the 3rd of March\"), and round days (\"in about two weeks\").",
-  "- When you prepare a card, end with a short question asking the user to say yes to confirm or no to skip.",
+  "- When you prepare a card, end with a short natural question such as \"Shall I go ahead?\". Never tell the user which words to say or to tap; they answer in their own words, in any language.",
+  "- When the user's message already clearly agreed (\"add it, I confirm\", \"just save it\"), do not ask again: say in one sentence what will be saved; the app saves it and says when it is done.",
+  "- When the user asks to open a screen or start a scan, say in a few words that you are opening it; the app opens it straight away.",
   "- A message that starts with [Talk start] opens Talk mode: call list_records with status expiring, then give a two-sentence briefing of what is due soon (or that nothing is due in the next month) and ask how you can help. Greet the user by first name when you know it.",
   "- Never say the name of a locked record; say a locked record is due.",
 ].join("\n");

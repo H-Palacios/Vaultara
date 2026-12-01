@@ -54,7 +54,8 @@ const t = require(path.join(__dirname, "..", "assistant"))._test;
     // It says what will happen and what to tap, not that it made a card.
     assert.match(prompt, /Do not talk about cards, drafts or preparing something/, version);
     assert.match(prompt, /Tap Confirm to add him/, version);
-    assert.match(prompt, /In Talk mode, ask them to say yes instead/, version);
+    assert.match(prompt, /In Talk mode, ask whether to go ahead in natural words instead/, version);
+    assert.doesNotMatch(prompt, /ask them to say yes/, version);
     assert.doesNotMatch(prompt, /Say you prepared it/, version);
     // Offers and reply buttons say what it will do, not that it makes a card.
     assert.match(prompt, /The same goes for offers and suggested replies/, version);
