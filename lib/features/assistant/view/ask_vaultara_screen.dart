@@ -34,7 +34,12 @@ import 'package:vaultara/features/assistant/services/assistant_service.dart';
 import 'package:vaultara/features/assistant/services/talk_voice.dart';
 import 'package:vaultara/features/assistant/services/answer_language.dart';
 import 'package:vaultara/features/assistant/services/voice_input.dart';
-import 'package:vaultara/features/assistant/logic/talk_words.dart';
+import 'package:vaultara/features/assistant/logic/talk_intent.dart';
+import 'package:vaultara/features/assistant/services/audio_route.dart';
+import 'package:vaultara/features/assistant/services/talk_intent_service.dart';
+import 'package:vaultara/shell/shell_tab_visibility.dart';
+import 'package:permission_handler/permission_handler.dart'
+    show openAppSettings;
 import 'package:vaultara/features/assistant/view/widgets/assistant_question_chip.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_source_links.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_talk_panel.dart';
@@ -116,7 +121,8 @@ class AskVaultaraScreen extends StatefulWidget {
   State<AskVaultaraScreen> createState() => _AskVaultaraScreenState();
 }
 
-class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
+class _AskVaultaraScreenState extends State<AskVaultaraScreen>
+    with WidgetsBindingObserver {
   /// Paid features show: on a paid plan, or in the tutorial.
   bool get _unlocked => widget.isPremium || widget.tour;
 
@@ -167,6 +173,28 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
 
   bool _talkHandling = false;
 
+  /// Talk mode listens while it reads an answer (with headphones only), so
+  /// the user can cut in; true once they did.
+  bool _talkBargeOn = false;
+  bool _talkBargedIn = false;
+
+  /// The last answer said and its voice, to say again on request.
+  String? _talkLastSpeech;
+  String? _talkLastLanguage;
+
+  /// Whether "Shall I try again?" waits for an answer after an error.
+  bool _talkRetry = false;
+
+  /// Whether this session already said it is still there after a silence.
+  bool _talkIdleHintSaid = false;
+
+  /// Whether this tab is on screen; leaving it pauses Talk mode.
+  bool _tabVisible = true;
+
+  /// True while the camera is open for a Talk mode photo, which leaves the
+  /// app for a moment without pausing Talk mode.
+  bool _talkPhotoOpen = false;
+
   /// How long a pause ends what the user is saying.
   static const Duration _talkPause = Duration(milliseconds: 1600);
 
@@ -178,6 +206,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     super.initState();
     _focus.addListener(_onFocus);
     _voice.problem.addListener(_onVoiceProblem);
+    WidgetsBinding.instance.addObserver(this);
     if (widget.tour) return;
     AssistantOpenChat.claim(AssistantChatStore.userId);
     _registerHooks();
@@ -279,7 +308,33 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
   }
 
   @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Moving to another tab pauses Talk mode, as leaving the app does.
+    final visible = ShellTabVisibility.of(context);
+    if (_tabVisible && !visible) {
+      // After this frame: pausing updates the Talk panel, which must not
+      // happen while the tree is being built.
+      WidgetsBinding.instance.addPostFrameCallback((_) => _talkHold());
+    }
+    _tabVisible = visible;
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    // A call or another app: stop speaking and listening, and wait for a
+    // tap on return. Not for a moment's dialog (such as the microphone
+    // permission), nor while the camera is open for a Talk mode photo.
+    final away =
+        state == AppLifecycleState.paused ||
+        state == AppLifecycleState.hidden ||
+        state == AppLifecycleState.detached;
+    if (away && !_talkPhotoOpen) _talkHold();
+  }
+
+  @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _talkToken++;
     _talkSilence?.cancel();
     _talkIdle?.cancel();
@@ -989,12 +1044,32 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     _talkIdle?.cancel();
     _talkConfirming = false;
     _talkNext = null;
+    _talkRetry = false;
     _talkHandling = false;
+    _talkBargeOn = false;
+    _talkBargedIn = false;
     unawaited(_talkVoice.stop());
-    if (_voice.open.value) unawaited(_voice.cancel());
+    // The microphone closes with Talk mode, whatever it was doing.
+    unawaited(_voice.cancel());
     _talkPhase.value = TalkPhase.idle;
     _talkCaption.value = '';
     setState(() => _talk = false);
+  }
+
+  /// Pauses Talk mode without ending it: stops speaking and listening and
+  /// waits for a tap. What was waiting for a yes still waits.
+  void _talkHold([String? caption]) {
+    if (!_talk || !mounted) return;
+    _talkToken++;
+    _talkSilence?.cancel();
+    _talkIdle?.cancel();
+    _talkHandling = false;
+    _talkBargeOn = false;
+    _talkBargedIn = false;
+    unawaited(_talkVoice.stop());
+    unawaited(_voice.cancel());
+    _talkPhase.value = TalkPhase.idle;
+    _talkCaption.value = caption ?? AppLocalizations.of(context)!.talkPaused;
   }
 
   /// True while the Talk mode turn started with [token] should go on.
@@ -1002,11 +1077,23 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
 
   /// Says [text]. App phrases use the app's voice; answers pass the
   /// language the user is speaking, so they are read in that voice.
-  Future<void> _talkSay(String text, int token, {String? language}) async {
-    if (!_talkLive(token)) return;
+  /// Answers are [interruptible]: with headphones the user can cut in, and
+  /// they are kept to say again. True when it was said to the end (or
+  /// stopped with a tap), false when the user cut in or the turn ended.
+  Future<bool> _talkSay(
+    String text,
+    int token, {
+    String? language,
+    bool interruptible = false,
+  }) async {
+    if (!_talkLive(token)) return false;
     _talkPhase.value = TalkPhase.speaking;
+    if (interruptible) {
+      _talkLastSpeech = text;
+      _talkLastLanguage = language;
+    }
     final voiced = await _talkVoice.useLanguage(language);
-    if (!_talkLive(token)) return;
+    if (!_talkLive(token)) return false;
     if (!voiced && language != null && !_noVoiceShown) {
       // No voice for that language on this phone: say so once, and read it
       // with the voice there is.
@@ -1017,7 +1104,43 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
         icon: Icons.record_voice_over_rounded,
       );
     }
+    if (interruptible) await _talkListenWhileSpeaking(token);
+    if (!_talkLive(token)) return false;
     await _talkVoice.speak(text);
+    if (_talkBargedIn) return false;
+    if (_talkBargeOn) {
+      _talkBargeOn = false;
+      await _voice.cancel();
+    }
+    return _talkLive(token);
+  }
+
+  /// With headphones, listens while an answer is read: the first words
+  /// heard stop the voice and become the user's turn. Without them the
+  /// phone would hear its own speaker, so only a tap interrupts.
+  Future<void> _talkListenWhileSpeaking(int token) async {
+    _talkBargedIn = false;
+    _talkBargeOn = false;
+    if (!await AudioRoute.headphones() || !_talkLive(token) || !mounted) {
+      return;
+    }
+    final started = await _voice.start(
+      locale: Localizations.localeOf(context),
+      onWords: (words, isFinal) {
+        if (!_talkLive(token) || isFinal || words.trim().isEmpty) return;
+        if (!_talkBargedIn) {
+          _talkBargedIn = true;
+          _talkBargeOn = false;
+          unawaited(_talkVoice.stop());
+          _talkPhase.value = TalkPhase.listening;
+          HapticFeedback.selectionClick();
+        }
+        _talkCaption.value = words;
+        _talkSilence?.cancel();
+        _talkSilence = Timer(_talkPause, () => _talkHeard(token));
+      },
+    );
+    _talkBargeOn = started && _talkLive(token);
   }
 
   Future<void> _talkSend(
@@ -1046,12 +1169,50 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     final reply = await _send(text, prompt: prompt);
     if (!_talkLive(token)) return;
     if (reply == null) {
-      final last = _messages.isEmpty ? null : _messages.last;
-      if (last != null && last.isFailure) {
-        _talkCaption.value = last.text;
-        await _talkSay(AssistantPlainText.speech(last.text), token);
-      }
-      if (_talkLive(token)) _talkPhase.value = TalkPhase.idle;
+      await _talkFailed(token);
+      return;
+    }
+    // Only the user's own words can already say yes, not the briefing or a
+    // next step the app offered.
+    await _talkAnswer(reply, token, asked: prompt == null ? text : null);
+  }
+
+  /// Says what went wrong. A lost connection or a busy moment offers to
+  /// try again; no questions left, or no plan, ends Talk mode.
+  Future<void> _talkFailed(int token) async {
+    final loc = AppLocalizations.of(context)!;
+    final last = _messages.isEmpty ? null : _messages.last;
+    if (last == null || !last.isFailure) {
+      _talkPhase.value = TalkPhase.idle;
+      return;
+    }
+    _talkCaption.value = last.text;
+    if (!await _talkSay(AssistantPlainText.speech(last.text), token)) return;
+    switch (last.failure) {
+      case AssistantFailure.offline:
+      case AssistantFailure.busy:
+      case AssistantFailure.failed:
+        if (!await _talkSay(loc.talkTryAgainAsk, token)) return;
+        _talkRetry = true;
+        await _talkListen(token);
+      case AssistantFailure.limitReached:
+      case AssistantFailure.notPremium:
+        _exitTalk();
+      case AssistantFailure.stopped:
+      case null:
+        _talkPhase.value = TalkPhase.idle;
+    }
+  }
+
+  /// Asks the last question again after "Shall I try again?".
+  Future<void> _talkTryAgain(int token) async {
+    if (!_talkLive(token) || _busy) return;
+    setState(() => _messages.removeWhere((m) => m.isFailure));
+    _talkPhase.value = TalkPhase.thinking;
+    final reply = await _request();
+    if (!_talkLive(token)) return;
+    if (reply == null) {
+      await _talkFailed(token);
       return;
     }
     await _talkAnswer(reply, token);
@@ -1064,8 +1225,30 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
         i,
   ];
 
-  /// Says the answer, asks for a yes when it prepared a card, and listens.
-  Future<void> _talkAnswer(AssistantMessage message, int token) async {
+  /// Cards that open a screen or app, not yet opened.
+  List<int> _openCards(AssistantMessage message) => <int>[
+    for (var i = 0; i < message.actions.length; i++)
+      if (message.actions[i].isOpen &&
+          message.actionStates[i] == AssistantActionState.pending)
+        i,
+  ];
+
+  /// A short line for a card, so the server can tell which one the user
+  /// means ("only the passport").
+  String _cardTitle(AssistantMessage message, int index) {
+    final action = message.actions[index];
+    if (action.isOpen) return 'Opens the ${action.screen ?? 'screen'} screen';
+    return _storedFor(action, 'pending').summary;
+  }
+
+  /// Says the answer, then does what the request already agreed to (save
+  /// it, or open the screen asked for), or asks whether to go ahead, and
+  /// listens. [asked] is what the user said, when they said it.
+  Future<void> _talkAnswer(
+    AssistantMessage message,
+    int token, {
+    String? asked,
+  }) async {
     if (!_talkLive(token)) return;
     final loc = AppLocalizations.of(context)!;
     final speech = AssistantNumberMask.speech(
@@ -1073,11 +1256,23 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       AssistantPlainText.speech(message.text),
     ).trim();
     final pending = _pendingCards(message);
+    final opens = _openCards(message);
     final asks =
         speech.endsWith('?') || speech.endsWith('？') || speech.endsWith('؟');
     _talkCaption.value = AssistantNumberMask.hide(
       AssistantPlainText.clean(message.text),
     ).trim();
+    // Whether the request itself already said yes ("add it, I confirm") or
+    // asked to open the screen, checked while the answer is read.
+    final offered = <int>[...pending, ...opens];
+    final before = asked != null && offered.isNotEmpty
+        ? TalkIntentService.ask(
+            heard: asked,
+            context: TalkContext.before,
+            locale: loc.localeName,
+            cards: <String>[for (final i in offered) _cardTitle(message, i)],
+          )
+        : null;
     // The answer in the voice of its own language (a Spanish answer gets a
     // Spanish voice), then the app's own question in the app's voice.
     final language = AnswerLanguage.pickVoice(
@@ -1085,12 +1280,97 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       spoken: _voice.spokenLanguage,
     );
     if (!_talkLive(token)) return;
-    await _talkSay(speech, token, language: language);
-    if (pending.isNotEmpty && !asks) {
-      await _talkSay(loc.talkConfirmAsk, token);
-    }
-    if (!_talkLive(token)) return;
     _talkConfirming = pending.isNotEmpty;
+    final said = await _talkSay(
+      speech,
+      token,
+      language: language,
+      interruptible: true,
+    );
+    if (!said) return;
+    final agreed = before == null ? null : await before;
+    if (!_talkLive(token)) return;
+    if (agreed != null && agreed.kind == TalkIntentKind.confirm) {
+      final chosen = agreed.pick(offered);
+      final toApply = chosen.where(pending.contains).toList();
+      final toOpen = chosen.where(opens.contains).toList();
+      if (toApply.isNotEmpty) {
+        _talkConfirming = false;
+        await _talkApply(message, toApply, token);
+        return;
+      }
+      if (toOpen.isNotEmpty) {
+        await _talkOpen(message, toOpen.first, token);
+        return;
+      }
+    }
+    if (pending.isNotEmpty && !asks) {
+      if (!await _talkSay(loc.talkGoAhead, token)) return;
+    }
+    await _talkListen(token);
+  }
+
+  /// Opens the screen the user asked for and pauses Talk mode while they
+  /// are there.
+  Future<void> _talkOpen(AssistantMessage message, int index, int token) async {
+    final loc = AppLocalizations.of(context)!;
+    await _confirm(message, index);
+    if (!_talkLive(token)) return;
+    await _talkSay(loc.talkFinishOnScreen, token);
+    _talkHold(loc.talkFinishOnScreen);
+  }
+
+  /// Confirms [chosen] cards of [message] by voice, says how it went and
+  /// offers the next step, or asks about cards still waiting.
+  Future<void> _talkApply(
+    AssistantMessage message,
+    List<int> chosen,
+    int token,
+  ) async {
+    final loc = AppLocalizations.of(context)!;
+    _talkPhase.value = TalkPhase.thinking;
+    for (final i in chosen) {
+      await _confirm(message, i);
+      if (!_talkLive(token)) return;
+    }
+    final done = chosen.every(
+      (i) =>
+          message.actionStates[i] == AssistantActionState.applied ||
+          message.actionStates[i] == AssistantActionState.opened,
+    );
+    // A card that opened another screen or app is finished there, so
+    // Talk mode says so and waits for a tap instead of listening.
+    final handedOff = chosen.any(
+      (i) =>
+          message.actionStates[i] == AssistantActionState.opened &&
+          AssistantHandOff.handsOff(message.actions[i]),
+    );
+    if (handedOff) {
+      await _talkSay(loc.talkFinishOnScreen, token);
+      _talkHold(loc.talkFinishOnScreen);
+      return;
+    }
+    final waiting = _pendingCards(message);
+    if (waiting.isNotEmpty) {
+      // Some cards were not part of the yes: ask about them.
+      _talkConfirming = true;
+      await _talkSay(
+        done ? '${loc.talkDone} ${loc.talkGoAhead}' : loc.talkNotDone,
+        token,
+      );
+      await _talkListen(token);
+      return;
+    }
+    // After it is done, Talk mode offers the next step out loud, as the
+    // chat does with a reply button.
+    final next = done ? _talkNextFor(message, chosen) : null;
+    _talkNext = next;
+    await _talkSay(
+      next == null
+          ? (done ? loc.talkDone : loc.talkNotDone)
+          : '${loc.talkDone} ${loc.talkNextStep(next.label)}',
+      token,
+    );
     await _talkListen(token);
   }
 
@@ -1123,26 +1403,49 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       return;
     }
     if (!started) {
-      _talkPhase.value = TalkPhase.idle;
+      // Said out loud too, with a way to the setting, since the user may
+      // not be looking at the screen.
       _talkCaption.value = loc.assistantMicUnavailable;
+      ActionFeedbackSnackbar.showInfoWithAction(
+        context,
+        loc.assistantMicUnavailable,
+        actionLabel: loc.openSettings,
+        onAction: () => unawaited(openAppSettings()),
+        icon: Icons.mic_off_rounded,
+      );
+      await _talkSay(loc.assistantMicUnavailable, token);
+      if (_talkLive(token)) _talkPhase.value = TalkPhase.idle;
       return;
     }
-    _talkIdle = Timer(_talkWait, () {
+    _talkIdle = Timer(_talkWait, () async {
       if (!_talkLive(token) || _talkPhase.value != TalkPhase.listening) {
         return;
       }
       if (_voice.words.value.trim().isNotEmpty) return;
-      unawaited(_voice.cancel());
-      _talkPhase.value = TalkPhase.idle;
+      await _voice.cancel();
+      if (!_talkLive(token)) return;
       _talkCaption.value = '';
+      // Once a session it says it is still there; after that a light tap,
+      // so the stop does not look like it froze.
+      if (!_talkIdleHintSaid) {
+        _talkIdleHintSaid = true;
+        await _talkSay(loc.talkIdleHint, token);
+      } else {
+        HapticFeedback.lightImpact();
+      }
+      if (_talkLive(token)) _talkPhase.value = TalkPhase.idle;
     });
   }
 
-  /// The user stopped speaking: a yes or no to a card, stop, or a new
-  /// request.
+  /// The user stopped speaking. Plain words (yes, no, stop, again) are
+  /// understood on the phone; other short replies, or any reply while
+  /// something waits, are understood by the server in any language and
+  /// wording; the rest is a new request.
   Future<void> _talkHeard(int token) async {
     if (!_talkLive(token) || _talkHandling) return;
     _talkHandling = true;
+    _talkBargedIn = false;
+    _talkBargeOn = false;
     _talkSilence?.cancel();
     _talkIdle?.cancel();
     final loc = AppLocalizations.of(context)!;
@@ -1154,78 +1457,127 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       return;
     }
     _talkCaption.value = heard;
-    if (TalkWords.isStop(heard, loc.talkStopWords)) {
-      await _talkSay(loc.talkBye, token);
-      if (_talkLive(token)) _exitTalk();
-      return;
-    }
-    // A yes to the next step offered after a confirm carries it out.
+
     final next = _talkNext;
-    _talkNext = null;
-    if (next != null) {
-      if (TalkWords.isYes(heard, loc.talkYesWords)) {
-        await _talkSend(next.label, prompt: next.prompt, token: token);
-        return;
-      }
-      if (TalkWords.isNo(heard, loc.talkNoWords)) {
-        await _talkSay(loc.talkSkipped, token);
-        await _talkListen(token);
-        return;
-      }
-    }
+    final retry = _talkRetry;
     final confirming = _talkConfirming;
+    _talkNext = null;
+    _talkRetry = false;
     _talkConfirming = false;
     final last = _messages.isEmpty ? null : _messages.last;
-    if (confirming && last != null && !last.isUser && !last.isFailure) {
-      final pending = _pendingCards(last);
-      if (pending.isNotEmpty && TalkWords.isYes(heard, loc.talkYesWords)) {
-        _talkPhase.value = TalkPhase.thinking;
-        for (final i in pending) {
-          await _confirm(last, i);
-          if (!_talkLive(token)) return;
-        }
-        final done = pending.every(
-          (i) =>
-              last.actionStates[i] == AssistantActionState.applied ||
-              last.actionStates[i] == AssistantActionState.opened,
-        );
-        // A card that opened another screen or app is finished there, so
-        // Talk mode says so and waits for a tap instead of listening.
-        final handedOff = pending.any(
-          (i) =>
-              last.actionStates[i] == AssistantActionState.opened &&
-              AssistantHandOff.handsOff(last.actions[i]),
-        );
-        if (handedOff) {
-          await _talkSay(loc.talkFinishOnScreen, token);
-          if (_talkLive(token)) {
-            _talkPhase.value = TalkPhase.idle;
-            _talkCaption.value = loc.talkFinishOnScreen;
-          }
+    final card = last != null && !last.isUser && !last.isFailure ? last : null;
+    final pending = confirming && card != null ? _pendingCards(card) : <int>[];
+    final waiting = pending.isNotEmpty || next != null || retry;
+
+    var intent = TalkIntent.local(
+      heard,
+      yes: loc.talkYesWords,
+      no: loc.talkNoWords,
+      stop: loc.talkStopWords,
+      waiting: waiting,
+    );
+    if (intent == null && TalkIntent.worthAsking(heard, waiting: waiting)) {
+      _talkPhase.value = TalkPhase.thinking;
+      intent = await TalkIntentService.ask(
+        heard: heard,
+        context: pending.isNotEmpty
+            ? TalkContext.waiting
+            : waiting
+            ? TalkContext.next
+            : TalkContext.free,
+        locale: loc.localeName,
+        cards: pending.isNotEmpty
+            ? <String>[for (final i in pending) _cardTitle(card!, i)]
+            : next != null
+            ? <String>[next.label]
+            : retry
+            ? <String>[loc.talkTryAgainAsk]
+            : const <String>[],
+      );
+      if (!_talkLive(token)) return;
+    }
+    intent ??= TalkIntent.request;
+
+    // Requests about the voice leave whatever waits waiting.
+    void keepWaiting() {
+      _talkNext = next;
+      _talkRetry = retry;
+      _talkConfirming = confirming;
+    }
+
+    switch (intent.kind) {
+      case TalkIntentKind.stop:
+        await _talkSay(loc.talkBye, token);
+        if (_talkLive(token)) _exitTalk();
+        return;
+      case TalkIntentKind.repeat:
+        keepWaiting();
+        final again = _talkLastSpeech;
+        if (again != null &&
+            !await _talkSay(
+              again,
+              token,
+              language: _talkLastLanguage,
+              interruptible: true,
+            )) {
           return;
         }
-        // After it is done, Talk mode offers the next step out loud, as
-        // the chat does with a reply button.
-        final next = done ? _talkNextFor(last, pending) : null;
-        _talkNext = next;
-        await _talkSay(
-          next == null
-              ? (done ? loc.talkDone : loc.talkNotDone)
-              : '${loc.talkDone} ${loc.talkNextStep(next.label)}',
-          token,
-        );
         await _talkListen(token);
         return;
-      }
-      if (pending.isNotEmpty && TalkWords.isNo(heard, loc.talkNoWords)) {
-        for (final i in pending) {
-          _cancel(last, i);
+      case TalkIntentKind.slower:
+      case TalkIntentKind.faster:
+        keepWaiting();
+        final slower = intent.kind == TalkIntentKind.slower;
+        final changed = await _talkVoice.changeSpeed(slower ? -1 : 1);
+        final line = !changed
+            ? loc.talkSpeedLimit
+            : slower
+            ? loc.talkSlower
+            : loc.talkFaster;
+        if (!await _talkSay(line, token)) return;
+        await _talkListen(token);
+        return;
+      case TalkIntentKind.louder:
+        keepWaiting();
+        if (!await _talkSay(loc.talkLouderHint, token)) return;
+        await _talkListen(token);
+        return;
+      case TalkIntentKind.confirm:
+        if (retry) {
+          await _talkTryAgain(token);
+          return;
         }
-        await _talkSay(loc.talkSkipped, token);
-        await _talkListen(token);
-        return;
-      }
+        if (next != null) {
+          await _talkSend(next.label, prompt: next.prompt, token: token);
+          return;
+        }
+        if (pending.isNotEmpty && card != null) {
+          // "Only the passport one": the others are skipped.
+          final chosen = intent.pick(pending);
+          for (final i in pending) {
+            if (!chosen.contains(i)) _cancel(card, i);
+          }
+          await _talkApply(card, chosen, token);
+          return;
+        }
+      case TalkIntentKind.decline:
+        if (waiting) {
+          if (card != null) {
+            for (final i in pending) {
+              _cancel(card, i);
+            }
+          }
+          if (retry) setState(() => _messages.removeWhere((m) => m.isFailure));
+          await _talkSay(loc.talkSkipped, token);
+          await _talkListen(token);
+          return;
+        }
+      case TalkIntentKind.change:
+      case TalkIntentKind.request:
+        break;
     }
+    // A new request, or a change to what waits ("yes, but make it March"):
+    // Vaultara answers it, with a corrected card where there was one.
     await _talkSend(heard, token: token);
   }
 
@@ -1252,7 +1604,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       case TalkPhase.idle:
         unawaited(_talkListen(token));
       case TalkPhase.thinking:
-        break;
+        // Cancels the question being answered and listens again.
+        final fresh = ++_talkToken;
+        if (_busy) _stop();
+        HapticFeedback.mediumImpact();
+        unawaited(_talkListen(fresh));
     }
   }
 
@@ -1269,7 +1625,12 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     _talkPhase.value = TalkPhase.idle;
     _talkCaption.value = '';
     final before = _messages.length;
-    await _takePhoto();
+    _talkPhotoOpen = true;
+    try {
+      await _takePhoto();
+    } finally {
+      _talkPhotoOpen = false;
+    }
     if (!_talkLive(token)) return;
     final last = _messages.isEmpty ? null : _messages.last;
     if (_messages.length > before &&

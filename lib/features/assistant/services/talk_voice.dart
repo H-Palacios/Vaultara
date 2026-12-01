@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_tts/flutter_tts.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 /// The voice Talk mode answers with: the phone's own text to speech, free
 /// and private, using the most natural voice the phone has for the app's
@@ -24,6 +25,35 @@ class TalkVoice {
 
   /// The language the voice speaks now, such as "en-GB".
   String? _current;
+
+  /// How fast the voice speaks, changed by asking for slower or faster and
+  /// kept for next time.
+  static const String _rateKey = 'talkSpeechRate';
+  static const double minRate = 0.3;
+  static const double maxRate = 0.7;
+  static const double rateStep = 0.1;
+  double _rate = !kIsWeb && Platform.isIOS ? 0.52 : 0.5;
+
+  /// The speed one step slower ([step] -1) or faster (1), within the limits.
+  /// The same speed back means it is already as slow or fast as it goes.
+  static double nextRate(double current, int step) {
+    final next = current + step * rateStep;
+    final clamped = next.clamp(minRate, maxRate).toDouble();
+    return (clamped * 100).round() / 100;
+  }
+
+  /// One step slower or faster; false when it is already at the limit.
+  Future<bool> changeSpeed(int step) async {
+    final next = nextRate(_rate, step);
+    if (next == _rate) return false;
+    _rate = next;
+    try {
+      await _tts?.setSpeechRate(next);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setDouble(_rateKey, next);
+    } catch (_) {}
+    return true;
+  }
 
   Future<bool> init(Locale locale) async {
     if (_started) return available;
@@ -56,7 +86,14 @@ class TalkVoice {
       await tts.setLanguage(language);
       await _pickVoice(tts, locale);
       _current = language;
-      await tts.setSpeechRate(!kIsWeb && Platform.isIOS ? 0.52 : 0.5);
+      try {
+        final saved = (await SharedPreferences.getInstance()).getDouble(
+          _rateKey,
+        );
+        if (saved != null) _rate = saved.clamp(minRate, maxRate).toDouble();
+      } catch (_) {}
+      await tts.setSpeechRate(_rate);
+      await tts.setVolume(1.0);
       tts.setCompletionHandler(_finish);
       tts.setCancelHandler(_finish);
       tts.setErrorHandler((_) => _finish());

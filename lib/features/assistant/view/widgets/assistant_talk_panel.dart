@@ -75,7 +75,12 @@ class AssistantTalkPanel extends StatelessWidget {
                   onLanguages: multi ? onLanguages : null,
                 ),
               );
-        final status = _TalkStatus(text: label(loc, current));
+        // While it thinks, the button cancels the question.
+        final status = _TalkStatus(
+          text: current == TalkPhase.thinking
+              ? '${label(loc, current)}  ·  ${loc.talkTapToCancel}'
+              : label(loc, current),
+        );
         if (compact(context)) {
           return Row(
             children: [
