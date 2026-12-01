@@ -1614,7 +1614,7 @@
   "assistantMicUnavailable": "Glasovni unos nije dostupan. Proverite da li Vaultara sme da koristi mikrofon.",
   "assistantErrorOffline": "Niste na mreži. Povežite se na internet i pokušajte ponovo.",
   "assistantErrorLimit": "Postavili ste mnogo pitanja za sada. Pokušajte ponovo kasnije.",
-  "assistantErrorBusy": "Vaultara je trenutno zauzeta. Pokušajte ponovo za trenutak.",
+  "assistantErrorBusy": "Ivy je trenutno zauzeta. Pokušajte ponovo za trenutak.",
   "assistantErrorFailed": "Nešto je pošlo naopako. Pokušajte ponovo.",
   "assistantRetry": "Pokušaj ponovo",
   "assistantPremiumTitle": "Pitaj Vaultaru je deo Premiuma",
@@ -3826,12 +3826,12 @@
   "voiceOtherLanguagesAdd": "Govorite više jezika? Dodajte svoje",
   "voiceOtherLanguagesList": "Sluša i {languages}",
   "voiceOtherLanguagesTitle": "Drugi jezici koje govorite",
-  "voiceOtherLanguagesHint": "Govorite bilo koji od njih i Vaultara prati, pa odgovara na istom jeziku. Izaberite do {count}.",
+  "voiceOtherLanguagesHint": "Govorite bilo koji od njih i Ivy prati, pa odgovara na istom jeziku. Izaberite do {count}.",
   "assistantForgetWords": "Zaboravi naučene reči",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara će zaboraviti reči koje je naučio za vaše zapise. Vaša ćaskanja i zapisi ostaju.",
+  "assistantForgetWordsBody": "Ask Ivy će zaboraviti reči koje je naučio za vaše zapise. Vaša ćaskanja i zapisi ostaju.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3917,7 +3917,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Pitaj Vaultara za sledeći korak",
+  "coachAskNext": "Pitaj Ivy za sledeći korak",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3991,7 +3991,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara pronalazi prave korake za vašu državu na zvaničnim sajtovima, sa taksom, trajanjem i mestom zakazivanja.",
+  "coachPromoBody": "Ask Ivy pronalazi prave korake za vašu državu na zvaničnim sajtovima, sa taksom, trajanjem i mestom zakazivanja.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4071,6 +4071,24 @@
   "talkLouderHint": "Već sam na punoj jačini. Pojačajte telefon da me bolje čujete.",
   "talkIdleHint": "Još sam tu. Dodirnite kada budete spremni.",
   "talkPaused": "Pauzirano. Dodirnite za govor.",
+  "talkReminderAsk": "Šta da uradim sa ovim podsetnikom?",
+  "talkSummaryTitle": "Šta smo uradili u režimu razgovora",
+  "talkSummaryMore": "{count, plural, other{+{count} još}}",
+  "talkVoiceTitle": "Ivy glas",
+  "talkVoiceAutomatic": "Najbolji glas na ovom telefonu",
+  "talkVoiceAutomaticHint": "Ivy bira najprirodniji glas za svaki jezik",
+  "talkVoiceNone": "Ovaj telefon nema druge glasove za ovaj jezik. Možete ih dodati u podešavanjima pretvaranja teksta u govor.",
+  "talkVoiceNumber": "Glas {number}",
+  "talkVoiceNatural": "Prirodan",
+  "talkVoiceOffline": "Radi bez interneta",
+  "talkVoiceOnline": "Potreban internet",
+  "talkVoicePreview": "Poslušaj",
+  "talkVoiceSample": "Zdravo, ja sam Ivy. Ovako zvučim.",
+  "assistantOfflineUpcoming": "Od sačuvanog na telefonu, sledi: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "zaključan zapis",
+  "assistantOfflineNothing": "Ništa sačuvano na telefonu uskoro ne ističe.",
+  "assistantOfflineExpired": "{count, plural, other{Već isteklo: {count}.}}",
   "talkNotDone": "To nije uspelo. Proverite detalje na ekranu.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4079,7 +4097,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Razgovaraj sa Vaultara",
+  "talkShortcut": "Razgovaraj sa Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4157,7 +4175,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Da vas Ask Vaultara može uputiti na korake vaše banke.",
+  "detailsBankHelper": "Da vas Ask Ivy može uputiti na korake vaše banke.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4494,7 +4512,7 @@
   "chatNotSaved": "Ovaj razgovor se ne čuva. Ono što je bilo sačuvano je izbrisano.",
   "chatForgetTitle": "Zaboravi ovaj razgovor",
   "chatForgetNote": "Razgovor se briše sa vašeg naloga i uklanja sa ekrana.",
-  "secretPassword": "Lozinke nikad ne idu u razgovor, a Ask Vaultara nikad ne treba lozinku. Ova poruka nije poslata ni sačuvana.",
+  "secretPassword": "Lozinke nikad ne idu u razgovor, a Ask Ivy nikad ne treba lozinku. Ova poruka nije poslata ni sačuvana.",
   "secretCode": "Jednokratni kodovi nikad ne idu u razgovor. Vaultara ih nikad ne traži, pa ne dajte kod nikome ko ga traži. Ova poruka nije poslata ni sačuvana.",
   "secretCard": "Brojevi kartica nikad ne idu u razgovor. Da biste pratili karticu, dodajte je kao zapis sa datumom isteka. Ova poruka nije poslata ni sačuvana.",
   "numberEnding": "broj koji se završava na {last}",

@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Gezinsabonnement actief",
   "profileBusinessActiveTitle": "Zakelijk abonnement actief",
   "profileIndividualActiveTitle": "Individueel abonnement actief",
-  "profileIndividualActiveSubtitle": "Vraag Vaultara, reisplannen, onbeperkt items en foto's.",
+  "profileIndividualActiveSubtitle": "Vraag Ivy, reisplannen, onbeperkt items en foto's.",
   "profileFamilyActiveSubtitle": "Alles van Individueel, voor iedereen in je huishouden.",
   "profileBusinessActiveSubtitle": "Alles van Individueel, voor je team, met medewerkersgegevens en klantlinks.",
   "profile_premium_upgrade_title": "Upgrade naar Premium",
   "profile_premium_active_subtitle": "Geavanceerde herinneringen ontgrendeld.",
-  "profile_premium_upgrade_subtitle": "Vraag Vaultara, reisplannen, onbeperkt items en foto's.",
+  "profile_premium_upgrade_subtitle": "Vraag Ivy, reisplannen, onbeperkt items en foto's.",
   "profile_manage_cancel_hint": "Beheer of annuleer op elk moment via Google Play.",
   "profile_manage_subscription_button": "Abonnement beheren",
   "plansTitle": "Abonnementen",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Inbegrepen in het Zakelijk-abonnement van {owner}",
   "householdIncludedFamilyNoName": "Inbegrepen in het Gezin-abonnement van je huishouden",
   "householdIncludedBusinessNoName": "Inbegrepen in het Zakelijk-abonnement van je huishouden",
-  "assistantTitle": "Vraag Vaultara",
+  "assistantTitle": "Vraag Ivy",
   "assistantTileSubtitle": "Stel vragen over records, reizen en instellingen in gewone taal",
   "assistantIntro": "Vraag me iets over je records en verlengingen. Ik kan ook nieuwe records voorbereiden die jij controleert.",
   "assistantHint": "Stel vragen over records, reizen of de app",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Spraakinvoer is niet beschikbaar. Controleer of Vaultara de microfoon mag gebruiken.",
   "assistantErrorOffline": "Je bent offline. Maak verbinding met internet en probeer het opnieuw.",
   "assistantErrorLimit": "Je hebt voorlopig veel gevraagd. Probeer het later opnieuw.",
-  "assistantErrorBusy": "Vaultara is nu bezig. Probeer het zo meteen opnieuw.",
+  "assistantErrorBusy": "Ivy is nu bezig. Probeer het zo meteen opnieuw.",
   "assistantErrorFailed": "Er ging iets mis. Probeer het opnieuw.",
   "assistantRetry": "Opnieuw proberen",
-  "assistantPremiumTitle": "Vraag Vaultara hoort bij Premium",
+  "assistantPremiumTitle": "Vraag Ivy hoort bij Premium",
   "assistantPremiumBody": "Upgrade om vragen te stellen over je records, reizen en instellingen en wijzigingen te maken in gewone taal.",
   "assistantSeePlans": "Bekijk abonnementen",
   "assistantEmptyReply": "Ik kon geen antwoord vinden. Probeer het anders te vragen.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Dit kon niet worden opgeslagen. Controleer je verbinding en probeer het opnieuw.",
-  "assistantActionNotPossible": "Deze wijziging is niet meer mogelijk. Vraag Vaultara het opnieuw of breng de wijziging zelf aan.",
+  "assistantActionNotPossible": "Deze wijziging is niet meer mogelijk. Vraag Ivy het opnieuw of breng de wijziging zelf aan.",
   "assistantActionOpensForm": "Bevestigen opent het formulier om een record toe te voegen, zodat je het kunt afmaken.",
   "assistantCardCancelled": "Geannuleerd",
   "assistantCardDone": "Klaar",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Het gaat naar het Herstelcentrum, waar je het 30 dagen lang kunt terugzetten.",
   "assistantHistoryAllDeleted": "Alle chats verwijderd",
   "assistantHistoryDeleteAll": "Alle chats verwijderen",
-  "assistantHistoryDeleteAllBody": "Al je opgeslagen chats met Vraag Vaultara worden verwijderd. Dit kan niet ongedaan worden gemaakt. Je records blijven ongewijzigd.",
+  "assistantHistoryDeleteAllBody": "Al je opgeslagen chats met Vraag Ivy worden verwijderd. Dit kan niet ongedaan worden gemaakt. Je records blijven ongewijzigd.",
   "assistantHistoryDeleteAllTitle": "Alle chats verwijderen?",
   "assistantHistoryDeleteBody": "Deze chat wordt uit je account verwijderd. Je records blijven ongewijzigd.",
   "assistantHistoryDeleteChat": "Chat verwijderen",
   "assistantHistoryDeleteFailed": "De chat kon niet worden verwijderd. Controleer je verbinding en probeer het opnieuw.",
   "assistantHistoryDeleteTitle": "Deze chat verwijderen?",
   "assistantHistoryDeleted": "Chat verwijderd",
-  "assistantHistoryEmpty": "Nog geen opgeslagen chats. Je chats met Vraag Vaultara verschijnen hier.",
+  "assistantHistoryEmpty": "Nog geen opgeslagen chats. Je chats met Vraag Ivy verschijnen hier.",
   "assistantHistoryLoadError": "We konden je chats niet laden. Controleer je verbinding en probeer het opnieuw.",
   "assistantHistoryNote": "Chats worden in je account opgeslagen, zodat je er later naar terug kunt. Ze worden na 90 dagen automatisch verwijderd.",
   "assistantHistoryTitle": "Chatgeschiedenis",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Bereid je nu voor, handel snel als hij kwijt is",
   "tutorialsTitleLifeEvents": "Levensgebeurtenissen",
   "tutorialsSubLifeEvents": "Een plan voor verhuizen, een baby, een nieuwe baan en meer",
-  "tutorialsTitleAsk": "Vraag Vaultara",
+  "tutorialsTitleAsk": "Vraag Ivy",
   "tutorialsSubAsk": "Chat of praat met je items",
   "tutorialsTitleBusiness": "Zakelijke tools",
   "tutorialsSubBusiness": "Personeelsdocumenten, herinneringen en rapporten",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Reizen en plannen",
   "tourHome3Body": "Reizen die je plant en lopende plannen voor levensgebeurtenissen staan hier, met wat er nog moet.",
   "tourHome4Title": "Hulp met één tik",
-  "tourHome4Body": "De glinsterknop opent ‘Vraag Vaultara’. De profielknop ernaast opent je profiel, instellingen en tutorials.",
+  "tourHome4Body": "De glinsterknop opent ‘Vraag Ivy’. De profielknop ernaast opent je profiel, instellingen en tutorials.",
   "tourRenew1Title": "Er komt een herinnering",
   "tourRenew1Body": "Voordat een item verloopt, herinnert Vaultara je eraan. Je kunt op de herinnering tikken om het item te openen.",
   "tourRenew2Title": "De nieuwe datum opslaan",
   "tourRenew2Body": "Verlengd? Kies hier de nieuwe vervaldatum en sla op. Je herinneringen verhuizen naar de nieuwe datum.",
   "tourRenew3Title": "Niet zeker hoe?",
-  "tourRenew3Body": "Veel items hebben een checklist voor verlengen. Vraag Vaultara kan de stappen voor je land vinden, met officiële links.",
+  "tourRenew3Body": "Veel items hebben een checklist voor verlengen. Vraag Ivy kan de stappen voor je land vinden, met officiële links.",
   "tourRenew4Title": "Laat het herhalen",
   "tourRenew4Body": "Zet voor abonnementen en jaarlijkse betalingen Verlengt zichzelf aan, dan schuift de datum vanzelf op.",
   "tourAsk1Title": "Vraag het in je eigen woorden",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Handleidingen, Vraag Vaultara en e-mail naar support",
+  "helpTileSubtitle": "Handleidingen, Vraag Ivy en e-mail naar support",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Spreek je meer dan één taal? Voeg de jouwe toe",
   "voiceOtherLanguagesList": "Luistert ook naar {languages}",
   "voiceOtherLanguagesTitle": "Andere talen die je spreekt",
-  "voiceOtherLanguagesHint": "Spreek een van deze en Vaultara volgt je en antwoordt in dezelfde taal. Kies er tot {count}.",
+  "voiceOtherLanguagesHint": "Spreek een van deze en Ivy volgt je en antwoordt in dezelfde taal. Kies er tot {count}.",
   "assistantForgetWords": "Geleerde woorden vergeten",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara vergeet de woorden die het voor je items heeft geleerd. Je chats en items blijven.",
+  "assistantForgetWordsBody": "Ask Ivy vergeet de woorden die het voor je items heeft geleerd. Je chats en items blijven.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Vraag Vaultara om de volgende stap",
+  "coachAskNext": "Vraag Ivy om de volgende stap",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara vindt de echte stappen voor jouw land op officiële sites, met de kosten, de doorlooptijd en waar je boekt.",
+  "coachPromoBody": "Ask Ivy vindt de echte stappen voor jouw land op officiële sites, met de kosten, de doorlooptijd en waar je boekt.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Ik sta al op vol volume. Zet je telefoon harder om me beter te horen.",
   "talkIdleHint": "Ik ben er nog. Tik als je klaar bent.",
   "talkPaused": "Gepauzeerd. Tik om te praten.",
+  "talkReminderAsk": "Wat moet ik met deze herinnering doen?",
+  "talkSummaryTitle": "Wat we in gespreksmodus hebben gedaan",
+  "talkSummaryMore": "{count, plural, other{+{count} meer}}",
+  "talkVoiceTitle": "Ivy's stem",
+  "talkVoiceAutomatic": "De beste stem op deze telefoon",
+  "talkVoiceAutomaticHint": "Ivy kiest voor elke taal de meest natuurlijke stem",
+  "talkVoiceNone": "Deze telefoon heeft geen andere stemmen voor deze taal. Je kunt ze toevoegen in de tekst-naar-spraakinstellingen.",
+  "talkVoiceNumber": "Stem {number}",
+  "talkVoiceNatural": "Natuurlijk",
+  "talkVoiceOffline": "Werkt offline",
+  "talkVoiceOnline": "Heeft internet nodig",
+  "talkVoicePreview": "Luisteren",
+  "talkVoiceSample": "Hoi, ik ben Ivy. Zo klink ik.",
+  "assistantOfflineUpcoming": "Van wat er op je telefoon staat, komt hierna: {items}.",
+  "assistantOfflineItem": "{name} op {date}",
+  "assistantOfflineLocked": "een vergrendeld record",
+  "assistantOfflineNothing": "Niets op je telefoon verloopt binnenkort.",
+  "assistantOfflineExpired": "{count, plural, other{Al verlopen: {count}.}}",
   "talkNotDone": "Dat is niet gelukt. Controleer de gegevens op het scherm.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Praat met Vaultara",
+  "talkShortcut": "Praat met Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Zodat Ask Vaultara je naar de stappen van je eigen bank kan leiden.",
+  "detailsBankHelper": "Zodat Ask Ivy je naar de stappen van je eigen bank kan leiden.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Verborgen op het scherm en nooit naar Ask Vaultara gestuurd.",
+  "detailsReferenceHelper": "Verborgen op het scherm en nooit naar Ask Ivy gestuurd.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Je hebt de limiet van vandaag voor \"Vraag Vaultara\" bereikt. Die wordt om {time} gereset. Al het andere in Vaultara werkt gewoon.",
+  "assistantLimitToday": "Je hebt de limiet van vandaag voor \"Vraag Ivy\" bereikt. Die wordt om {time} gereset. Al het andere in Vaultara werkt gewoon.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Je hebt de limiet van vandaag voor \"Vraag Vaultara\" bereikt. Die wordt morgen om {time} gereset. Al het andere in Vaultara werkt gewoon.",
+  "assistantLimitTomorrow": "Je hebt de limiet van vandaag voor \"Vraag Ivy\" bereikt. Die wordt morgen om {time} gereset. Al het andere in Vaultara werkt gewoon.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Deze chat wordt niet bewaard. Wat ervan bewaard was, is verwijderd.",
   "chatForgetTitle": "Deze chat vergeten",
   "chatForgetNote": "De chat wordt uit je account verwijderd en van het scherm gehaald.",
-  "secretPassword": "Wachtwoorden horen nooit in de chat, en Ask Vaultara heeft er nooit een nodig. Dit bericht is niet verzonden of bewaard.",
+  "secretPassword": "Wachtwoorden horen nooit in de chat, en Ask Ivy heeft er nooit een nodig. Dit bericht is niet verzonden of bewaard.",
   "secretCode": "Eenmalige codes horen nooit in de chat. Vaultara vraagt er nooit om, dus geef er geen aan iemand die erom vraagt. Dit bericht is niet verzonden of bewaard.",
   "secretCard": "Kaartnummers horen nooit in de chat. Wil je een kaart bijhouden, voeg hem dan toe als gegeven met de vervaldatum. Dit bericht is niet verzonden of bewaard.",
   "numberEnding": "nummer eindigend op {last}",

@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Familieabonnement er aktivt",
   "profileBusinessActiveTitle": "Business-abonnement er aktivt",
   "profileIndividualActiveTitle": "Enkeltperson-abonnement er aktivt",
-  "profileIndividualActiveSubtitle": "Spørg Vaultara, rejseplaner, ubegrænsede poster og billeder.",
+  "profileIndividualActiveSubtitle": "Spørg Ivy, rejseplaner, ubegrænsede poster og billeder.",
   "profileFamilyActiveSubtitle": "Alt i Enkeltperson, til alle i din husstand.",
   "profileBusinessActiveSubtitle": "Alt i Enkeltperson, til dit team, med medarbejderposter og kundelinks.",
   "profile_premium_upgrade_title": "Opgrader til Premium",
   "profile_premium_active_subtitle": "Avancerede påmindelser er låst op.",
-  "profile_premium_upgrade_subtitle": "Spørg Vaultara, rejseplaner, ubegrænsede poster og billeder.",
+  "profile_premium_upgrade_subtitle": "Spørg Ivy, rejseplaner, ubegrænsede poster og billeder.",
   "profile_manage_cancel_hint": "Administrer eller annuller når som helst i Google Play.",
   "profile_manage_subscription_button": "Administrer abonnement",
   "plansTitle": "Abonnementer",
@@ -1657,7 +1657,7 @@
   "householdIncludedBusiness": "Inkluderet i {owner}s Business-plan",
   "householdIncludedFamilyNoName": "Inkluderet i din husstands Familie-plan",
   "householdIncludedBusinessNoName": "Inkluderet i din husstands Business-plan",
-  "assistantTitle": "Spørg Vaultara",
+  "assistantTitle": "Spørg Ivy",
   "assistantTileSubtitle": "Spørg om poster, rejser og indstillinger med almindelige ord",
   "assistantIntro": "Spørg mig om dine poster og fornyelser. Jeg kan også forberede nye poster, som du kan tjekke.",
   "assistantHint": "Spørg om poster, rejser eller appen",
@@ -1671,10 +1671,10 @@
   "assistantMicUnavailable": "Stemmeinput er ikke tilgængeligt. Tjek, at Vaultara må bruge mikrofonen.",
   "assistantErrorOffline": "Du er offline. Opret forbindelse til internettet, og prøv igen.",
   "assistantErrorLimit": "Du har spurgt om meget for nu. Prøv igen senere.",
-  "assistantErrorBusy": "Vaultara har travlt lige nu. Prøv igen om et øjeblik.",
+  "assistantErrorBusy": "Ivy har travlt lige nu. Prøv igen om et øjeblik.",
   "assistantErrorFailed": "Noget gik galt. Prøv igen.",
   "assistantRetry": "Prøv igen",
-  "assistantPremiumTitle": "Spørg Vaultara er en del af Premium",
+  "assistantPremiumTitle": "Spørg Ivy er en del af Premium",
   "assistantPremiumBody": "Opgrader for at spørge om dine poster, rejser og indstillinger og lave ændringer med almindelige ord.",
   "assistantSeePlans": "Se abonnementer",
   "assistantEmptyReply": "Jeg kunne ikke finde et svar. Prøv at spørge på en anden måde.",
@@ -1996,7 +1996,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Det kunne ikke gemmes. Tjek din forbindelse, og prøv igen.",
-  "assistantActionNotPossible": "Denne ændring er ikke længere mulig. Spørg Vaultara igen, eller lav ændringen selv.",
+  "assistantActionNotPossible": "Denne ændring er ikke længere mulig. Spørg Ivy igen, eller lav ændringen selv.",
   "assistantActionOpensForm": "Bekræft åbner formularen til at tilføje en post, så du kan gøre den færdig.",
   "assistantCardCancelled": "Annulleret",
   "assistantCardDone": "Udført",
@@ -2006,14 +2006,14 @@
   "assistantDeleteNote": "Den flyttes til Gendannelsescenter, hvor du kan gendanne den i 30 dage.",
   "assistantHistoryAllDeleted": "Alle samtaler er slettet",
   "assistantHistoryDeleteAll": "Slet alle samtaler",
-  "assistantHistoryDeleteAllBody": "Alle dine gemte samtaler med Spørg Vaultara bliver slettet. Det kan ikke fortrydes. Dine poster påvirkes ikke.",
+  "assistantHistoryDeleteAllBody": "Alle dine gemte samtaler med Spørg Ivy bliver slettet. Det kan ikke fortrydes. Dine poster påvirkes ikke.",
   "assistantHistoryDeleteAllTitle": "Slet alle samtaler?",
   "assistantHistoryDeleteBody": "Denne samtale bliver slettet fra din konto. Dine poster påvirkes ikke.",
   "assistantHistoryDeleteChat": "Slet samtale",
   "assistantHistoryDeleteFailed": "Samtalen kunne ikke slettes. Tjek din forbindelse, og prøv igen.",
   "assistantHistoryDeleteTitle": "Slet denne samtale?",
   "assistantHistoryDeleted": "Samtalen er slettet",
-  "assistantHistoryEmpty": "Ingen gemte samtaler endnu. Dine samtaler med Spørg Vaultara vises her.",
+  "assistantHistoryEmpty": "Ingen gemte samtaler endnu. Dine samtaler med Spørg Ivy vises her.",
   "assistantHistoryLoadError": "Vi kunne ikke indlæse dine samtaler. Tjek din forbindelse, og prøv igen.",
   "assistantHistoryNote": "Samtaler gemmes på din konto, så du kan vende tilbage til dem. De slettes automatisk efter 90 dage.",
   "assistantHistoryTitle": "Samtalehistorik",
@@ -2647,7 +2647,7 @@
   "tutorialsSubLostWallet": "Gør dig klar nu, og handl hurtigt, hvis den forsvinder",
   "tutorialsTitleLifeEvents": "Livsbegivenheder",
   "tutorialsSubLifeEvents": "En plan for flytning, en baby, et nyt job og mere",
-  "tutorialsTitleAsk": "Spørg Vaultara",
+  "tutorialsTitleAsk": "Spørg Ivy",
   "tutorialsSubAsk": "Skriv eller tal med dine poster",
   "tutorialsTitleBusiness": "Business-værktøjer",
   "tutorialsSubBusiness": "Medarbejderdokumenter, påmindelser og rapporter",
@@ -2703,13 +2703,13 @@
   "tourHome3Title": "Rejser og planer",
   "tourHome3Body": "Rejser, du planlægger, og igangværende planer for livsbegivenheder vises her med det, der mangler.",
   "tourHome4Title": "Hjælp med ét tryk",
-  "tourHome4Body": "Funkleknappen åbner \"Spørg Vaultara\". Profilknappen ved siden af åbner din profil, indstillinger og vejledninger.",
+  "tourHome4Body": "Funkleknappen åbner \"Spørg Ivy\". Profilknappen ved siden af åbner din profil, indstillinger og vejledninger.",
   "tourRenew1Title": "En påmindelse kommer",
   "tourRenew1Body": "Før en post udløber, minder Vaultara dig om det. Du kan trykke på påmindelsen for at åbne posten.",
   "tourRenew2Title": "Gem den nye dato",
   "tourRenew2Body": "Fornyet? Vælg den nye udløbsdato her, og gem. Dine påmindelser flytter til den nye dato.",
   "tourRenew3Title": "Usikker på hvordan?",
-  "tourRenew3Body": "Mange poster har en tjekliste til fornyelse. Spørg Vaultara kan finde trinene for dit land med officielle links.",
+  "tourRenew3Body": "Mange poster har en tjekliste til fornyelse. Spørg Ivy kan finde trinene for dit land med officielle links.",
   "tourRenew4Title": "Lad den gentage",
   "tourRenew4Body": "For abonnementer og årlige betalinger skal du slå Fornyes af sig selv til, så flytter datoen sig selv frem.",
   "tourAsk1Title": "Spørg med dine egne ord",
@@ -3777,7 +3777,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Vejledninger, Spørg Vaultara og mail til support",
+  "helpTileSubtitle": "Vejledninger, Spørg Ivy og mail til support",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3883,12 +3883,12 @@
   "voiceOtherLanguagesAdd": "Taler du flere sprog? Tilføj dine",
   "voiceOtherLanguagesList": "Lytter også efter {languages}",
   "voiceOtherLanguagesTitle": "Andre sprog, du taler",
-  "voiceOtherLanguagesHint": "Tal et af dem, så følger Vaultara med og svarer på samme sprog. Vælg op til {count}.",
+  "voiceOtherLanguagesHint": "Tal et af dem, så følger Ivy med og svarer på samme sprog. Vælg op til {count}.",
   "assistantForgetWords": "Glem lærte ord",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara glemmer de ord, den har lært til dine poster. Dine chats og poster bliver.",
+  "assistantForgetWordsBody": "Ask Ivy glemmer de ord, den har lært til dine poster. Dine chats og poster bliver.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3974,7 +3974,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Spørg Vaultara om næste trin",
+  "coachAskNext": "Spørg Ivy om næste trin",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4048,7 +4048,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara finder de rigtige trin for dit land på officielle sider, med gebyr, behandlingstid og hvor du booker.",
+  "coachPromoBody": "Ask Ivy finder de rigtige trin for dit land på officielle sider, med gebyr, behandlingstid og hvor du booker.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4128,6 +4128,24 @@
   "talkLouderHint": "Jeg er allerede på fuld lydstyrke. Skru op for telefonen for at høre mig bedre.",
   "talkIdleHint": "Jeg er her stadig. Tryk, når du er klar.",
   "talkPaused": "Sat på pause. Tryk for at tale.",
+  "talkReminderAsk": "Hvad skal jeg gøre ved denne påmindelse?",
+  "talkSummaryTitle": "Det, vi gjorde i samtaletilstand",
+  "talkSummaryMore": "{count, plural, other{+{count} mere}}",
+  "talkVoiceTitle": "Ivys stemme",
+  "talkVoiceAutomatic": "Den bedste stemme på denne telefon",
+  "talkVoiceAutomaticHint": "Ivy vælger den mest naturlige stemme til hvert sprog",
+  "talkVoiceNone": "Telefonen har ingen andre stemmer til dette sprog. Du kan tilføje nogle i indstillingerne for tekst til tale.",
+  "talkVoiceNumber": "Stemme {number}",
+  "talkVoiceNatural": "Naturlig",
+  "talkVoiceOffline": "Virker offline",
+  "talkVoiceOnline": "Kræver internet",
+  "talkVoicePreview": "Lyt",
+  "talkVoiceSample": "Hej, jeg er Ivy. Sådan lyder jeg.",
+  "assistantOfflineUpcoming": "Ud fra det, der er gemt på telefonen, kommer næste: {items}.",
+  "assistantOfflineItem": "{name} den {date}",
+  "assistantOfflineLocked": "en låst post",
+  "assistantOfflineNothing": "Intet gemt på telefonen udløber snart.",
+  "assistantOfflineExpired": "{count, plural, other{Allerede udløbet: {count}.}}",
   "talkNotDone": "Det gik ikke igennem. Tjek detaljerne på skærmen.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4136,7 +4154,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Tal med Vaultara",
+  "talkShortcut": "Tal med Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4214,7 +4232,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Så Ask Vaultara kan vise dig din banks egne trin.",
+  "detailsBankHelper": "Så Ask Ivy kan vise dig din banks egne trin.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4342,7 +4360,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Skjult på skærmen og sendes aldrig til Ask Vaultara.",
+  "detailsReferenceHelper": "Skjult på skærmen og sendes aldrig til Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4492,7 +4510,7 @@
       }
     }
   },
-  "assistantLimitToday": "Du har nået dagens grænse for »Spørg Vaultara«. Den nulstilles kl. {time}. Alt andet i Vaultara virker som normalt.",
+  "assistantLimitToday": "Du har nået dagens grænse for »Spørg Ivy«. Den nulstilles kl. {time}. Alt andet i Vaultara virker som normalt.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4502,7 +4520,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Du har nået dagens grænse for »Spørg Vaultara«. Den nulstilles i morgen kl. {time}. Alt andet i Vaultara virker som normalt.",
+  "assistantLimitTomorrow": "Du har nået dagens grænse for »Spørg Ivy«. Den nulstilles i morgen kl. {time}. Alt andet i Vaultara virker som normalt.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4551,7 +4569,7 @@
   "chatNotSaved": "Denne chat gemmes ikke. Det, der var gemt af den, er slettet.",
   "chatForgetTitle": "Glem denne chat",
   "chatForgetNote": "Chatten slettes fra din konto og fjernes fra skærmen.",
-  "secretPassword": "Adgangskoder hører aldrig til i chatten, og Ask Vaultara har aldrig brug for en. Beskeden blev hverken sendt eller gemt.",
+  "secretPassword": "Adgangskoder hører aldrig til i chatten, og Ask Ivy har aldrig brug for en. Beskeden blev hverken sendt eller gemt.",
   "secretCode": "Engangskoder hører aldrig til i chatten. Vaultara beder aldrig om dem, så giv ikke en til nogen, der beder om den. Beskeden blev hverken sendt eller gemt.",
   "secretCard": "Kortnumre hører aldrig til i chatten. Vil du holde øje med et kort, så tilføj det som en post med udløbsdato. Beskeden blev hverken sendt eller gemt.",
   "numberEnding": "nummer, der slutter på {last}",

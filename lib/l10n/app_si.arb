@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "පවුල් සැලැස්ම සක්‍රීයයි",
   "profileBusinessActiveTitle": "ව්‍යාපාර සැලැස්ම සක්‍රීයයි",
   "profileIndividualActiveTitle": "තනි පුද්ගල සැලැස්ම සක්‍රීයයි",
-  "profileIndividualActiveSubtitle": "Vaultara ගෙන් අසන්න, සංචාර සැලසුම්, අසීමිත වාර්තා සහ ඡායාරූප.",
+  "profileIndividualActiveSubtitle": "Ivy ගෙන් අසන්න, සංචාර සැලසුම්, අසීමිත වාර්තා සහ ඡායාරූප.",
   "profileFamilyActiveSubtitle": "තනි පුද්ගල හි ඇති සියල්ල, ඔබේ නිවසේ සැමට.",
   "profileBusinessActiveSubtitle": "තනි පුද්ගල හි ඇති සියල්ල, ඔබේ කණ්ඩායමට, කාර්ය මණ්ඩල වාර්තා සහ සේවාලාභී සබැඳි සමඟ.",
   "profile_premium_upgrade_title": "Premium වෙත උත්ශ්‍රේණි කරන්න",
   "profile_premium_active_subtitle": "උසස් මතක් කිරීම් සක්‍රීයයි.",
-  "profile_premium_upgrade_subtitle": "Vaultara ගෙන් අසන්න, සංචාර සැලසුම්, අසීමිත වාර්තා සහ ඡායාරූප.",
+  "profile_premium_upgrade_subtitle": "Ivy ගෙන් අසන්න, සංචාර සැලසුම්, අසීමිත වාර්තා සහ ඡායාරූප.",
   "profile_manage_cancel_hint": "Google Play තුළ ඕනෑම වේලාවක කළමනාකරණය හෝ අවලංගු කරන්න.",
   "profile_manage_subscription_button": "දායකත්වය කළමනාකරණය කරන්න",
   "plansTitle": "සැලසුම්",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "{owner}ගේ ව්‍යාපාර සැලසුමට ඇතුළත්",
   "householdIncludedFamilyNoName": "ඔබේ ගෘහයේ පවුල් සැලසුමට ඇතුළත්",
   "householdIncludedBusinessNoName": "ඔබේ ගෘහයේ ව්‍යාපාර සැලසුමට ඇතුළත්",
-  "assistantTitle": "Vaultara ගෙන් අසන්න",
+  "assistantTitle": "Ivy ගෙන් අසන්න",
   "assistantTileSubtitle": "වාර්තා, ගමන් සහ සැකසුම් ගැන සරල වචනවලින් අසන්න",
   "assistantIntro": "ඔබේ වාර්තා සහ අලුත් කිරීම් ගැන මගෙන් අසන්න. ඔබට පරීක්ෂා කිරීමට අලුත් වාර්තා සකස් කිරීමටත් මට හැක.",
   "assistantHint": "වාර්තා, ගමන් හෝ යෙදුම ගැන අසන්න",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "හඬ ආදානය නොමැත. Vaultara හට මයික්‍රොෆෝනය භාවිත කිරීමට අවසර ඇතිදැයි පරීක්ෂා කරන්න.",
   "assistantErrorOffline": "ඔබ අන්තර්ජාලයට සම්බන්ධ නැත. අන්තර්ජාලයට සම්බන්ධ වී නැවත උත්සාහ කරන්න.",
   "assistantErrorLimit": "ඔබ දැනට ප්‍රශ්න ගොඩක් ඇසුවා. කරුණාකර පසුව නැවත උත්සාහ කරන්න.",
-  "assistantErrorBusy": "Vaultara දැන් කාර්‍යබහුලයි. කරුණාකර මද වේලාවකින් නැවත උත්සාහ කරන්න.",
+  "assistantErrorBusy": "Ivy දැන් කාර්‍යබහුලයි. කරුණාකර මද වේලාවකින් නැවත උත්සාහ කරන්න.",
   "assistantErrorFailed": "යම් දෙයක් වැරදුණා. කරුණාකර නැවත උත්සාහ කරන්න.",
   "assistantRetry": "නැවත උත්සාහ කරන්න",
-  "assistantPremiumTitle": "Vaultara ගෙන් අසන්න යනු Premium හි කොටසකි",
+  "assistantPremiumTitle": "Ivy ගෙන් අසන්න යනු Premium හි කොටසකි",
   "assistantPremiumBody": "ඔබේ වාර්තා, ගමන් සහ සැකසුම් ගැන ඇසීමට සහ සරල වචනවලින් වෙනස් කිරීමට උසස් කරන්න.",
   "assistantSeePlans": "සැලසුම් බලන්න",
   "assistantEmptyReply": "මට පිළිතුරක් සොයාගත නොහැකි විය. වෙනත් ආකාරයකින් අසා බලන්න.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "මෙය සුරැකීමට නොහැකි විය. ඔබේ සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.",
-  "assistantActionNotPossible": "මෙම වෙනස තවදුරටත් කළ නොහැක. Vaultara ගෙන් නැවත අසන්න, නැතහොත් වෙනස ඔබම කරන්න.",
+  "assistantActionNotPossible": "මෙම වෙනස තවදුරටත් කළ නොහැක. Ivy ගෙන් නැවත අසන්න, නැතහොත් වෙනස ඔබම කරන්න.",
   "assistantActionOpensForm": "තහවුරු කරන්න එබූ විට වාර්තාවක් එක් කිරීමේ පෝරමය විවෘත වේ, එවිට ඔබට එය සම්පූර්ණ කළ හැක.",
   "assistantCardCancelled": "අවලංගු කළා",
   "assistantCardDone": "අවසන්",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "එය ප්‍රතිසාධන මධ්‍යස්ථානයට යයි, එහිදී ඔබට දින 30ක් ඇතුළත එය ප්‍රතිසාධනය කළ හැක.",
   "assistantHistoryAllDeleted": "සියලු සංවාද මකා දැමිණි",
   "assistantHistoryDeleteAll": "සියලු සංවාද මකන්න",
-  "assistantHistoryDeleteAllBody": "Vaultara ගෙන් අසන්න සමඟ ඔබ සුරැකූ සියලු සංවාද මකා දැමෙනු ඇත. මෙය අහෝසි කළ නොහැක. ඔබේ වාර්තාවලට බලපෑමක් නැත.",
+  "assistantHistoryDeleteAllBody": "Ivy ගෙන් අසන්න සමඟ ඔබ සුරැකූ සියලු සංවාද මකා දැමෙනු ඇත. මෙය අහෝසි කළ නොහැක. ඔබේ වාර්තාවලට බලපෑමක් නැත.",
   "assistantHistoryDeleteAllTitle": "සියලු සංවාද මකන්නද?",
   "assistantHistoryDeleteBody": "මෙම සංවාදය ඔබේ ගිණුමෙන් මකා දැමෙනු ඇත. ඔබේ වාර්තාවලට බලපෑමක් නැත.",
   "assistantHistoryDeleteChat": "සංවාදය මකන්න",
   "assistantHistoryDeleteFailed": "සංවාදය මැකීමට නොහැකි විය. ඔබේ සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.",
   "assistantHistoryDeleteTitle": "මෙම සංවාදය මකන්නද?",
   "assistantHistoryDeleted": "සංවාදය මකා දැමිණි",
-  "assistantHistoryEmpty": "තවම සුරැකූ සංවාද නැත. Vaultara ගෙන් අසන්න සමඟ ඔබේ සංවාද මෙහි පෙන්වනු ඇත.",
+  "assistantHistoryEmpty": "තවම සුරැකූ සංවාද නැත. Ivy ගෙන් අසන්න සමඟ ඔබේ සංවාද මෙහි පෙන්වනු ඇත.",
   "assistantHistoryLoadError": "අපට ඔබේ සංවාද පූරණය කළ නොහැකි විය. ඔබේ සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.",
   "assistantHistoryNote": "ඔබට නැවත ඒවා වෙත පැමිණිය හැකි වන පරිදි සංවාද ඔබේ ගිණුමේ සුරකිනු ලැබේ. දින 90කට පසු ඒවා ස්වයංක්‍රීයව මැකේ.",
   "assistantHistoryTitle": "සංවාද ඉතිහාසය",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "දැන්ම සූදානම් වන්න, නැති වුවහොත් ඉක්මනින් ක්‍රියා කරන්න",
   "tutorialsTitleLifeEvents": "ජීවිත සිදුවීම්",
   "tutorialsSubLifeEvents": "නිවස මාරුව, දරුවෙක්, නව රැකියාවක් සහ තවත් දේ සඳහා සැලසුමක්",
-  "tutorialsTitleAsk": "Vaultara ගෙන් අසන්න",
+  "tutorialsTitleAsk": "Ivy ගෙන් අසන්න",
   "tutorialsSubAsk": "ඔබේ වාර්තා සමඟ කතාබහ කරන්න හෝ කතා කරන්න",
   "tutorialsTitleBusiness": "Business මෙවලම්",
   "tutorialsSubBusiness": "කාර්ය මණ්ඩල ලේඛන, සිහිකැඳවීම් සහ වාර්තා",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "සංචාර සහ සැලසුම්",
   "tourHome3Body": "ඔබ සැලසුම් කරන සංචාර සහ පවතින ජීවිත සිදුවීම් සැලසුම්, ඉතිරි දේ සමඟ, මෙහි දිස්වේ.",
   "tourHome4Title": "එක් තට්ටුවකින් උදව්",
-  "tourHome4Body": "දීප්ති බොත්තම «Vaultara ගෙන් අසන්න» විවෘත කරයි. ඒ අසල ඇති පැතිකඩ බොත්තම පැතිකඩ, සැකසීම් සහ නිබන්ධන විවෘත කරයි.",
+  "tourHome4Body": "දීප්ති බොත්තම «Ivy ගෙන් අසන්න» විවෘත කරයි. ඒ අසල ඇති පැතිකඩ බොත්තම පැතිකඩ, සැකසීම් සහ නිබන්ධන විවෘත කරයි.",
   "tourRenew1Title": "සිහිකැඳවීමක් පැමිණේ",
   "tourRenew1Body": "වාර්තාවක් කල් ඉකුත් වීමට පෙර Vaultara ඔබට මතක් කරයි. වාර්තාව විවෘත කිරීමට ඔබට සිහිකැඳවීම තට්ටු කළ හැක.",
   "tourRenew2Title": "නව දිනය සුරකින්න",
   "tourRenew2Body": "අලුත් කළාද? නව කල් ඉකුත් දිනය මෙතැනින් තෝරා සුරකින්න. මතක් කිරීම් නව දිනයට මාරු වේ.",
   "tourRenew3Title": "කොහොමද කියා විශ්වාස නැද්ද?",
-  "tourRenew3Body": "බොහෝ වාර්තාවලට අලුත් කිරීමේ පිරික්සුම් ලැයිස්තුවක් ඇත. Vaultara ගෙන් අසන්න ඔබේ රටේ පියවර නිල සබැඳි සමඟ සොයා දිය හැක.",
+  "tourRenew3Body": "බොහෝ වාර්තාවලට අලුත් කිරීමේ පිරික්සුම් ලැයිස්තුවක් ඇත. Ivy ගෙන් අසන්න ඔබේ රටේ පියවර නිල සබැඳි සමඟ සොයා දිය හැක.",
   "tourRenew4Title": "පුනරාවර්තනය වීමට ඉඩ දෙන්න",
   "tourRenew4Body": "දායකත්ව සහ වාර්ෂික ගෙවීම් සඳහා තමන්ම අලුත් වේ සක්‍රිය කරන්න, දිනය තමන්ම ඉදිරියට යයි.",
   "tourAsk1Title": "ඔබේම වචනවලින් අසන්න",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "නිබන්ධන, Vaultara ගෙන් අසන්න සහ සහායට ඊමේල්",
+  "helpTileSubtitle": "නිබන්ධන, Ivy ගෙන් අසන්න සහ සහායට ඊමේල්",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "භාෂා එකකට වඩා කතා කරනවාද? ඔබේ භාෂා එක් කරන්න",
   "voiceOtherLanguagesList": "{languages} ද සවන් දෙයි",
   "voiceOtherLanguagesTitle": "ඔබ කතා කරන වෙනත් භාෂා",
-  "voiceOtherLanguagesHint": "මේවායින් ඕනෑම එකකින් කතා කරන්න, Vaultara අනුගමනය කර එම භාෂාවෙන්ම පිළිතුරු දෙයි. {count} දක්වා තෝරන්න.",
+  "voiceOtherLanguagesHint": "මේවායින් ඕනෑම එකකින් කතා කරන්න, Ivy අනුගමනය කර එම භාෂාවෙන්ම පිළිතුරු දෙයි. {count} දක්වා තෝරන්න.",
   "assistantForgetWords": "ඉගෙනගත් වචන අමතක කරන්න",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ඔබේ වාර්තා සඳහා ඉගෙනගත් වචන අමතක කරයි. ඔබේ කතාබස් සහ වාර්තා රැඳේ.",
+  "assistantForgetWordsBody": "Ask Ivy ඔබේ වාර්තා සඳහා ඉගෙනගත් වචන අමතක කරයි. ඔබේ කතාබස් සහ වාර්තා රැඳේ.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "ඊළඟ පියවර Vaultara ගෙන් අසන්න",
+  "coachAskNext": "ඊළඟ පියවර Ivy ගෙන් අසන්න",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara නිල අඩවිවලින් ඔබේ රටේ සැබෑ පියවර සොයයි, ගාස්තුව, කාලය සහ වෙන් කළ යුතු තැන සමඟ.",
+  "coachPromoBody": "Ask Ivy නිල අඩවිවලින් ඔබේ රටේ සැබෑ පියවර සොයයි, ගාස්තුව, කාලය සහ වෙන් කළ යුතු තැන සමඟ.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "ශබ්දය දැනටමත් උපරිමයි. හොඳින් ඇසීමට දුරකථනයේ ශබ්දය වැඩි කරන්න.",
   "talkIdleHint": "මම තවමත් මෙහි සිටිමි. සූදානම් වූ විට තට්ටු කරන්න.",
   "talkPaused": "විරාම කළා. කතා කිරීමට තට්ටු කරන්න.",
+  "talkReminderAsk": "මෙම සිහිකැඳවීම ගැන මම කුමක් කරන්නද?",
+  "talkSummaryTitle": "කතා ප්‍රකාරයේදී අපි කළ දේ",
+  "talkSummaryMore": "{count, plural, other{තවත් +{count}}}",
+  "talkVoiceTitle": "Ivy ගේ හඬ",
+  "talkVoiceAutomatic": "මෙම දුරකථනයේ හොඳම හඬ",
+  "talkVoiceAutomaticHint": "Ivy සෑම භාෂාවකටම වඩාත් ස්වාභාවික හඬ තෝරයි",
+  "talkVoiceNone": "මෙම දුරකථනයේ මෙම භාෂාවට වෙනත් හඬ නැත. පෙළ කථනයට සැකසීම් තුළ එක් කළ හැක.",
+  "talkVoiceNumber": "හඬ {number}",
+  "talkVoiceNatural": "ස්වාභාවික",
+  "talkVoiceOffline": "නොබැඳිව ක්‍රියා කරයි",
+  "talkVoiceOnline": "අන්තර්ජාලය අවශ්‍යයි",
+  "talkVoicePreview": "සවන් දෙන්න",
+  "talkVoiceSample": "ආයුබෝවන්, මම Ivy. මගේ හඬ මෙහෙමයි.",
+  "assistantOfflineUpcoming": "ඔබගේ දුරකථනයේ සුරකින ලද දෙයින්, ඊළඟට: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "අගුළු දැමූ වාර්තාවක්",
+  "assistantOfflineNothing": "ඔබගේ දුරකථනයේ සුරකින ලද කිසිවක් ඉක්මනින් කල් ඉකුත් නොවේ.",
+  "assistantOfflineExpired": "{count, plural, other{දැනටමත් කල් ඉකුත්: {count}.}}",
   "talkNotDone": "එය සාර්ථක නොවීය. තිරයේ ඇති විස්තර පරීක්ෂා කරන්න.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara සමඟ කතා කරන්න",
+  "talkShortcut": "Ivy සමඟ කතා කරන්න",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara ට ඔබේ බැංකුවේම පියවර පෙන්වීමට.",
+  "detailsBankHelper": "Ask Ivy ට ඔබේ බැංකුවේම පියවර පෙන්වීමට.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "තිරය මත සඟවා ඇති අතර කිසිදා Ask Vaultara වෙත යවනු නොලැබේ.",
+  "detailsReferenceHelper": "තිරය මත සඟවා ඇති අතර කිසිදා Ask Ivy වෙත යවනු නොලැබේ.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "ඔබ අද \"Vaultara ගෙන් අසන්න\" සීමාවට ළඟා වී ඇත. එය {time} ට යළි සකසයි. Vaultara හි අනෙක් සියල්ල සුපුරුදු ලෙස ක්‍රියා කරයි.",
+  "assistantLimitToday": "ඔබ අද \"Ivy ගෙන් අසන්න\" සීමාවට ළඟා වී ඇත. එය {time} ට යළි සකසයි. Vaultara හි අනෙක් සියල්ල සුපුරුදු ලෙස ක්‍රියා කරයි.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "ඔබ අද \"Vaultara ගෙන් අසන්න\" සීමාවට ළඟා වී ඇත. එය හෙට {time} ට යළි සකසයි. Vaultara හි අනෙක් සියල්ල සුපුරුදු ලෙස ක්‍රියා කරයි.",
+  "assistantLimitTomorrow": "ඔබ අද \"Ivy ගෙන් අසන්න\" සීමාවට ළඟා වී ඇත. එය හෙට {time} ට යළි සකසයි. Vaultara හි අනෙක් සියල්ල සුපුරුදු ලෙස ක්‍රියා කරයි.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "මෙම කතාබහ සුරැකෙන්නේ නැත. එයින් සුරැකී තිබූ දේ මකා දමා ඇත.",
   "chatForgetTitle": "මෙම කතාබහ අමතක කරන්න",
   "chatForgetNote": "කතාබහ ඔබේ ගිණුමෙන් මකා තිරයෙන් ඉවත් වේ.",
-  "secretPassword": "මුරපද කිසිදා කතාබහේ ලියන්නේ නැත, Ask Vaultara ට කිසිදා මුරපදයක් අවශ්‍ය නැත. මෙම පණිවිඩය යැවූයේවත් සුරැකූයේවත් නැත.",
+  "secretPassword": "මුරපද කිසිදා කතාබහේ ලියන්නේ නැත, Ask Ivy ට කිසිදා මුරපදයක් අවශ්‍ය නැත. මෙම පණිවිඩය යැවූයේවත් සුරැකූයේවත් නැත.",
   "secretCode": "එක් වරක කේත කිසිදා කතාබහේ ලියන්නේ නැත. Vaultara කිසිදා ඒවා ඉල්ලන්නේ නැත, එබැවින් ඉල්ලන කිසිවෙකුට කේතයක් දෙන්න එපා. මෙම පණිවිඩය යැවූයේවත් සුරැකූයේවත් නැත.",
   "secretCard": "කාඩ්පත් අංක කිසිදා කතාබහේ ලියන්නේ නැත. කාඩ්පතක් ගැන අවධානයෙන් සිටීමට එය කල් ඉකුත් වන දිනය සමඟ වාර්තාවක් ලෙස එක් කරන්න. මෙම පණිවිඩය යැවූයේවත් සුරැකූයේවත් නැත.",
   "numberEnding": "{last} න් අවසන් වන අංකය",

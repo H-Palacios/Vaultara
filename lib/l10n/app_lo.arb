@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "ແຜນຄອບຄົວເປີດໃຊ້ງານແລ້ວ",
   "profileBusinessActiveTitle": "ແຜນທຸລະກິດເປີດໃຊ້ງານແລ້ວ",
   "profileIndividualActiveTitle": "ແຜນບຸກຄົນເປີດໃຊ້ງານແລ້ວ",
-  "profileIndividualActiveSubtitle": "ຖາມ Vaultara, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
+  "profileIndividualActiveSubtitle": "ຖາມ Ivy, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
   "profileFamilyActiveSubtitle": "ທຸກຢ່າງໃນ ບຸກຄົນ ສຳລັບທຸກຄົນໃນຄົວເຮືອນຂອງທ່ານ.",
   "profileBusinessActiveSubtitle": "ທຸກຢ່າງໃນ ບຸກຄົນ ສຳລັບທີມຂອງທ່ານ ພ້ອມບັນທຶກພະນັກງານ ແລະ ລິ້ງລູກຄ້າ.",
   "profile_premium_upgrade_title": "ອັບເກຣດເປັນ Premium",
   "profile_premium_active_subtitle": "ເປີດໃຊ້ການເຕືອນຂັ້ນສູງແລ້ວ",
-  "profile_premium_upgrade_subtitle": "ຖາມ Vaultara, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
+  "profile_premium_upgrade_subtitle": "ຖາມ Ivy, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
   "profile_manage_cancel_hint": "ຈັດການ ຫຼື ຍົກເລີກໄດ້ທຸກເວລາໃນ Google Play",
   "profile_manage_subscription_button": "ຈັດການການສະໝັກ",
   "plansTitle": "ແພັກເກດ",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "ລວມຢູ່ໃນແພັກເກດທຸລະກິດຂອງ {owner}",
   "householdIncludedFamilyNoName": "ລວມຢູ່ໃນແພັກເກດຄອບຄົວຂອງຄົວເຮືອນຂອງທ່ານ",
   "householdIncludedBusinessNoName": "ລວມຢູ່ໃນແພັກເກດທຸລະກິດຂອງຄົວເຮືອນຂອງທ່ານ",
-  "assistantTitle": "ຖາມ Vaultara",
+  "assistantTitle": "ຖາມ Ivy",
   "assistantTileSubtitle": "ຖາມກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ແລະ ການຕັ້ງຄ່າດ້ວຍຄຳເວົ້າງ່າຍໆ",
   "assistantIntro": "ຖາມຂ້ອຍກ່ຽວກັບບັນທຶກ ແລະ ການຕໍ່ອາຍຸຂອງທ່ານໄດ້. ຂ້ອຍຍັງກຽມບັນທຶກໃໝ່ໃຫ້ທ່ານກວດເບິ່ງໄດ້ນຳ.",
   "assistantHint": "ຖາມກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ຫຼື ແອັບ",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "ບໍ່ສາມາດໃຊ້ການປ້ອນດ້ວຍສຽງໄດ້. ກວດເບິ່ງວ່າ Vaultara ໄດ້ຮັບອະນຸຍາດໃຫ້ໃຊ້ໄມໂຄຣໂຟນ.",
   "assistantErrorOffline": "ທ່ານອອບລາຍຢູ່. ເຊື່ອມຕໍ່ອິນເຕີເນັດແລ້ວລອງໃໝ່.",
   "assistantErrorLimit": "ຕອນນີ້ທ່ານຖາມຫຼາຍແລ້ວ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ.",
-  "assistantErrorBusy": "ຕອນນີ້ Vaultara ກຳລັງຍຸ່ງ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນອີກຈັກໜ້ອຍ.",
+  "assistantErrorBusy": "ຕອນນີ້ Ivy ກຳລັງຍຸ່ງ. ກະລຸນາລອງໃໝ່ອີກຄັ້ງໃນອີກຈັກໜ້ອຍ.",
   "assistantErrorFailed": "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່.",
   "assistantRetry": "ລອງໃໝ່",
-  "assistantPremiumTitle": "ຖາມ Vaultara ເປັນສ່ວນໜຶ່ງຂອງ Premium",
+  "assistantPremiumTitle": "ຖາມ Ivy ເປັນສ່ວນໜຶ່ງຂອງ Premium",
   "assistantPremiumBody": "ອັບເກຣດເພື່ອຖາມກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ແລະ ການຕັ້ງຄ່າຂອງທ່ານ ແລະ ປ່ຽນແປງດ້ວຍຄຳເວົ້າງ່າຍໆ.",
   "assistantSeePlans": "ເບິ່ງແພັກເກັດ",
   "assistantEmptyReply": "ຂ້ອຍຫາຄຳຕອບບໍ່ພົບ. ລອງຖາມດ້ວຍວິທີອື່ນ.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "ບໍ່ສາມາດບັນທຶກສິ່ງນີ້ໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.",
-  "assistantActionNotPossible": "ການປ່ຽນແປງນີ້ເຮັດບໍ່ໄດ້ແລ້ວ. ຖາມ Vaultara ອີກຄັ້ງ ຫຼື ປ່ຽນແປງດ້ວຍຕົນເອງ.",
+  "assistantActionNotPossible": "ການປ່ຽນແປງນີ້ເຮັດບໍ່ໄດ້ແລ້ວ. ຖາມ Ivy ອີກຄັ້ງ ຫຼື ປ່ຽນແປງດ້ວຍຕົນເອງ.",
   "assistantActionOpensForm": "ຢືນຢັນ ຈະເປີດແບບຟອມເພີ່ມບັນທຶກ ເພື່ອໃຫ້ທ່ານຕື່ມໃຫ້ສຳເລັດ.",
   "assistantCardCancelled": "ຍົກເລີກແລ້ວ",
   "assistantCardDone": "ສຳເລັດແລ້ວ",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "ມັນຈະຍ້າຍໄປທີ່ສູນກູ້ຄືນ, ເຊິ່ງທ່ານສາມາດກູ້ຄືນໄດ້ພາຍໃນ 30 ວັນ.",
   "assistantHistoryAllDeleted": "ລຶບແຊັດທັງໝົດແລ້ວ",
   "assistantHistoryDeleteAll": "ລຶບແຊັດທັງໝົດ",
-  "assistantHistoryDeleteAllBody": "ແຊັດທີ່ບັນທຶກໄວ້ທັງໝົດຂອງທ່ານກັບ ຖາມ Vaultara ຈະຖືກລຶບ. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້. ບັນທຶກຂອງທ່ານບໍ່ໄດ້ຮັບຜົນກະທົບ.",
+  "assistantHistoryDeleteAllBody": "ແຊັດທີ່ບັນທຶກໄວ້ທັງໝົດຂອງທ່ານກັບ ຖາມ Ivy ຈະຖືກລຶບ. ບໍ່ສາມາດຍົກເລີກການກະທຳນີ້ໄດ້. ບັນທຶກຂອງທ່ານບໍ່ໄດ້ຮັບຜົນກະທົບ.",
   "assistantHistoryDeleteAllTitle": "ລຶບແຊັດທັງໝົດບໍ?",
   "assistantHistoryDeleteBody": "ແຊັດນີ້ຈະຖືກລຶບອອກຈາກບັນຊີຂອງທ່ານ. ບັນທຶກຂອງທ່ານບໍ່ໄດ້ຮັບຜົນກະທົບ.",
   "assistantHistoryDeleteChat": "ລຶບແຊັດ",
   "assistantHistoryDeleteFailed": "ບໍ່ສາມາດລຶບແຊັດໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.",
   "assistantHistoryDeleteTitle": "ລຶບແຊັດນີ້ບໍ?",
   "assistantHistoryDeleted": "ລຶບແຊັດແລ້ວ",
-  "assistantHistoryEmpty": "ຍັງບໍ່ມີແຊັດທີ່ບັນທຶກໄວ້. ແຊັດຂອງທ່ານກັບ ຖາມ Vaultara ຈະສະແດງຢູ່ບ່ອນນີ້.",
+  "assistantHistoryEmpty": "ຍັງບໍ່ມີແຊັດທີ່ບັນທຶກໄວ້. ແຊັດຂອງທ່ານກັບ ຖາມ Ivy ຈະສະແດງຢູ່ບ່ອນນີ້.",
   "assistantHistoryLoadError": "ພວກເຮົາບໍ່ສາມາດໂຫຼດແຊັດຂອງທ່ານໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.",
   "assistantHistoryNote": "ແຊັດຖືກບັນທຶກໄວ້ໃນບັນຊີຂອງທ່ານ ເພື່ອໃຫ້ທ່ານກັບມາເບິ່ງໄດ້. ແຊັດຈະຖືກລຶບອັດຕະໂນມັດຫຼັງຈາກ 90 ວັນ.",
   "assistantHistoryTitle": "ປະຫວັດແຊັດ",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "ກຽມພ້ອມດຽວນີ້, ຖ້າເສຍໃຫ້ຮີບດຳເນີນການ",
   "tutorialsTitleLifeEvents": "ເຫດການໃນຊີວິດ",
   "tutorialsSubLifeEvents": "ແຜນສຳລັບການຍ້າຍເຮືອນ, ມີລູກ, ວຽກໃໝ່ ແລະ ອື່ນໆ",
-  "tutorialsTitleAsk": "ຖາມ Vaultara",
+  "tutorialsTitleAsk": "ຖາມ Ivy",
   "tutorialsSubAsk": "ແຊັດ ຫຼື ລົມກັບລາຍການຂອງທ່ານ",
   "tutorialsTitleBusiness": "ເຄື່ອງມື Business",
   "tutorialsSubBusiness": "ເອກະສານພະນັກງານ, ການແຈ້ງເຕືອນ ແລະ ລາຍງານ",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "ການເດີນທາງ ແລະ ແຜນ",
   "tourHome3Body": "ການເດີນທາງທີ່ທ່ານວາງແຜນ ແລະ ແຜນເຫດການຊີວິດທີ່ກຳລັງດຳເນີນ, ພ້ອມສິ່ງທີ່ຍັງເຫຼືອ, ຈະສະແດງຢູ່ນີ້.",
   "tourHome4Title": "ຊ່ວຍເຫຼືອໃນແຕະດຽວ",
-  "tourHome4Body": "ປຸ່ມປະກາຍເປີດ «ຖາມ Vaultara». ປຸ່ມໂປຣໄຟລ໌ທີ່ຢູ່ຂ້າງມັນເປີດໂປຣໄຟລ໌, ການຕັ້ງຄ່າ ແລະ ບົດແນະນຳ.",
+  "tourHome4Body": "ປຸ່ມປະກາຍເປີດ «ຖາມ Ivy». ປຸ່ມໂປຣໄຟລ໌ທີ່ຢູ່ຂ້າງມັນເປີດໂປຣໄຟລ໌, ການຕັ້ງຄ່າ ແລະ ບົດແນະນຳ.",
   "tourRenew1Title": "ມີການແຈ້ງເຕືອນ",
   "tourRenew1Body": "ກ່ອນລາຍການໝົດອາຍຸ, Vaultara ຈະເຕືອນທ່ານ. ທ່ານສາມາດແຕະການແຈ້ງເຕືອນເພື່ອເປີດລາຍການ.",
   "tourRenew2Title": "ບັນທຶກວັນທີໃໝ່",
   "tourRenew2Body": "ຕໍ່ອາຍຸແລ້ວບໍ? ເລືອກວັນໝົດອາຍຸໃໝ່ຢູ່ບ່ອນນີ້ ແລ້ວບັນທຶກ. ການເຕືອນຈະຍ້າຍໄປວັນໃໝ່.",
   "tourRenew3Title": "ບໍ່ແນ່ໃຈວ່າເຮັດແນວໃດ?",
-  "tourRenew3Body": "ບັນທຶກຫຼາຍອັນມີລາຍການກວດສອບການຕໍ່ອາຍຸ. ຖາມ Vaultara ສາມາດຊອກຫາຂັ້ນຕອນສຳລັບປະເທດຂອງທ່ານ ພ້ອມລິ້ງທາງການ.",
+  "tourRenew3Body": "ບັນທຶກຫຼາຍອັນມີລາຍການກວດສອບການຕໍ່ອາຍຸ. ຖາມ Ivy ສາມາດຊອກຫາຂັ້ນຕອນສຳລັບປະເທດຂອງທ່ານ ພ້ອມລິ້ງທາງການ.",
   "tourRenew4Title": "ໃຫ້ເຮັດຊ້ຳ",
   "tourRenew4Body": "ສຳລັບການສະໝັກສະມາຊິກ ແລະ ການຈ່າຍລາຍປີ ເປີດ ຕໍ່ອາຍຸເອງ ແລ້ວວັນທີຈະເລື່ອນໄປໜ້າເອງ.",
   "tourAsk1Title": "ຖາມດ້ວຍຄຳເວົ້າຂອງທ່ານ",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "ບົດສອນ, ຖາມ Vaultara ແລະ ອີເມວຫາຝ່າຍຊ່ວຍເຫຼືອ",
+  "helpTileSubtitle": "ບົດສອນ, ຖາມ Ivy ແລະ ອີເມວຫາຝ່າຍຊ່ວຍເຫຼືອ",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "ເວົ້າຫຼາຍກວ່າໜຶ່ງພາສາບໍ? ເພີ່ມພາສາຂອງທ່ານ",
   "voiceOtherLanguagesList": "ຟັງ {languages} ນຳ",
   "voiceOtherLanguagesTitle": "ພາສາອື່ນທີ່ທ່ານເວົ້າ",
-  "voiceOtherLanguagesHint": "ເວົ້າພາສາໃດກໍໄດ້ໃນນີ້ ແລ້ວ Vaultara ຈະຕາມ ແລະ ຕອບເປັນພາສາດຽວກັນ. ເລືອກໄດ້ເຖິງ {count}.",
+  "voiceOtherLanguagesHint": "ເວົ້າພາສາໃດກໍໄດ້ໃນນີ້ ແລ້ວ Ivy ຈະຕາມ ແລະ ຕອບເປັນພາສາດຽວກັນ. ເລືອກໄດ້ເຖິງ {count}.",
   "assistantForgetWords": "ລືມຄຳທີ່ຮຽນມາ",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ຈະລືມຄຳທີ່ມັນຮຽນສຳລັບບັນທຶກຂອງທ່ານ. ການສົນທະນາ ແລະ ບັນທຶກຂອງທ່ານຍັງຢູ່.",
+  "assistantForgetWordsBody": "Ask Ivy ຈະລືມຄຳທີ່ມັນຮຽນສຳລັບບັນທຶກຂອງທ່ານ. ການສົນທະນາ ແລະ ບັນທຶກຂອງທ່ານຍັງຢູ່.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "ຖາມ Vaultara ຂັ້ນຕອນຕໍ່ໄປ",
+  "coachAskNext": "ຖາມ Ivy ຂັ້ນຕອນຕໍ່ໄປ",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ຊອກຫາຂັ້ນຕອນແທ້ສຳລັບປະເທດຂອງທ່ານໃນເວັບໄຊທາງການ ພ້ອມຄ່າທຳນຽມ, ໄລຍະເວລາ ແລະບ່ອນຈອງ.",
+  "coachPromoBody": "Ask Ivy ຊອກຫາຂັ້ນຕອນແທ້ສຳລັບປະເທດຂອງທ່ານໃນເວັບໄຊທາງການ ພ້ອມຄ່າທຳນຽມ, ໄລຍະເວລາ ແລະບ່ອນຈອງ.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "ສຽງດັງສຸດແລ້ວ. ເພີ່ມສຽງໂທລະສັບເພື່ອໃຫ້ໄດ້ຍິນດີຂຶ້ນ.",
   "talkIdleHint": "ຂ້ອຍຍັງຢູ່ນີ້. ແຕະເມື່ອພ້ອມ.",
   "talkPaused": "ຢຸດຊົ່ວຄາວ. ແຕະເພື່ອເວົ້າ.",
+  "talkReminderAsk": "ຂ້ອຍຄວນເຮັດແນວໃດກັບການແຈ້ງເຕືອນນີ້?",
+  "talkSummaryTitle": "ສິ່ງທີ່ເຮົາເຮັດໃນໂໝດສົນທະນາ",
+  "talkSummaryMore": "{count, plural, other{+{count} ອີກ}}",
+  "talkVoiceTitle": "ສຽງຂອງ Ivy",
+  "talkVoiceAutomatic": "ສຽງທີ່ດີທີ່ສຸດໃນໂທລະສັບນີ້",
+  "talkVoiceAutomaticHint": "Ivy ເລືອກສຽງທີ່ເປັນທຳມະຊາດທີ່ສຸດສຳລັບແຕ່ລະພາສາ",
+  "talkVoiceNone": "ໂທລະສັບນີ້ບໍ່ມີສຽງອື່ນສຳລັບພາສານີ້. ທ່ານສາມາດເພີ່ມໄດ້ໃນການຕັ້ງຄ່າປ່ຽນຂໍ້ຄວາມເປັນສຽງ.",
+  "talkVoiceNumber": "ສຽງ {number}",
+  "talkVoiceNatural": "ທຳມະຊາດ",
+  "talkVoiceOffline": "ໃຊ້ໄດ້ອອບລາຍ",
+  "talkVoiceOnline": "ຕ້ອງໃຊ້ອິນເຕີເນັດ",
+  "talkVoicePreview": "ຟັງ",
+  "talkVoiceSample": "ສະບາຍດີ, ຂ້ອຍແມ່ນ Ivy. ສຽງຂອງຂ້ອຍເປັນແບບນີ້.",
+  "assistantOfflineUpcoming": "ຈາກສິ່ງທີ່ບັນທຶກໃນໂທລະສັບ, ຕໍ່ໄປແມ່ນ: {items}.",
+  "assistantOfflineItem": "{name} ວັນທີ {date}",
+  "assistantOfflineLocked": "ບັນທຶກທີ່ລັອກໄວ້",
+  "assistantOfflineNothing": "ບໍ່ມີສິ່ງທີ່ບັນທຶກໃນໂທລະສັບທີ່ຈະໝົດອາຍຸໄວໆນີ້.",
+  "assistantOfflineExpired": "{count, plural, other{ໝົດອາຍຸແລ້ວ: {count}.}}",
   "talkNotDone": "ບໍ່ສຳເລັດ. ກວດເບິ່ງລາຍລະອຽດຢູ່ໜ້າຈໍ.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "ລົມກັບ Vaultara",
+  "talkShortcut": "ລົມກັບ Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "ເພື່ອໃຫ້ Ask Vaultara ແນະນຳຂັ້ນຕອນຂອງທະນາຄານທ່ານ.",
+  "detailsBankHelper": "ເພື່ອໃຫ້ Ask Ivy ແນະນຳຂັ້ນຕອນຂອງທະນາຄານທ່ານ.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "ເຊື່ອງໄວ້ໃນໜ້າຈໍ ແລະ ບໍ່ເຄີຍສົ່ງໄປ Ask Vaultara.",
+  "detailsReferenceHelper": "ເຊື່ອງໄວ້ໃນໜ້າຈໍ ແລະ ບໍ່ເຄີຍສົ່ງໄປ Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "ທ່ານຮອດຂີດຈຳກັດ \"ຖາມ Vaultara\" ຂອງມື້ນີ້ແລ້ວ. ມັນຈະເລີ່ມໃໝ່ຕອນ {time}. ສ່ວນອື່ນທັງໝົດໃນ Vaultara ຍັງໃຊ້ງານໄດ້ຕາມປົກກະຕິ.",
+  "assistantLimitToday": "ທ່ານຮອດຂີດຈຳກັດ \"ຖາມ Ivy\" ຂອງມື້ນີ້ແລ້ວ. ມັນຈະເລີ່ມໃໝ່ຕອນ {time}. ສ່ວນອື່ນທັງໝົດໃນ Vaultara ຍັງໃຊ້ງານໄດ້ຕາມປົກກະຕິ.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "ທ່ານຮອດຂີດຈຳກັດ \"ຖາມ Vaultara\" ຂອງມື້ນີ້ແລ້ວ. ມັນຈະເລີ່ມໃໝ່ມື້ອື່ນຕອນ {time}. ສ່ວນອື່ນທັງໝົດໃນ Vaultara ຍັງໃຊ້ງານໄດ້ຕາມປົກກະຕິ.",
+  "assistantLimitTomorrow": "ທ່ານຮອດຂີດຈຳກັດ \"ຖາມ Ivy\" ຂອງມື້ນີ້ແລ້ວ. ມັນຈະເລີ່ມໃໝ່ມື້ອື່ນຕອນ {time}. ສ່ວນອື່ນທັງໝົດໃນ Vaultara ຍັງໃຊ້ງານໄດ້ຕາມປົກກະຕິ.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "ການສົນທະນານີ້ບໍ່ຖືກບັນທຶກ. ສ່ວນທີ່ເຄີຍບັນທຶກໄວ້ຖືກລຶບແລ້ວ.",
   "chatForgetTitle": "ລືມການສົນທະນານີ້",
   "chatForgetNote": "ການສົນທະນາຖືກລຶບອອກຈາກບັນຊີ ແລະ ໜ້າຈໍຂອງທ່ານ.",
-  "secretPassword": "ລະຫັດຜ່ານບໍ່ເຄີຍຂຽນໃນການສົນທະນາ, ແລະ Ask Vaultara ບໍ່ເຄີຍຕ້ອງການລະຫັດຜ່ານ. ຂໍ້ຄວາມນີ້ບໍ່ໄດ້ສົ່ງ ຫຼື ບັນທຶກ.",
+  "secretPassword": "ລະຫັດຜ່ານບໍ່ເຄີຍຂຽນໃນການສົນທະນາ, ແລະ Ask Ivy ບໍ່ເຄີຍຕ້ອງການລະຫັດຜ່ານ. ຂໍ້ຄວາມນີ້ບໍ່ໄດ້ສົ່ງ ຫຼື ບັນທຶກ.",
   "secretCode": "ລະຫັດໃຊ້ຄັ້ງດຽວບໍ່ເຄີຍຂຽນໃນການສົນທະນາ. Vaultara ບໍ່ເຄີຍຂໍມັນ, ສະນັ້ນຢ່າໃຫ້ລະຫັດແກ່ໃຜທີ່ຂໍ. ຂໍ້ຄວາມນີ້ບໍ່ໄດ້ສົ່ງ ຫຼື ບັນທຶກ.",
   "secretCard": "ເລກບັດບໍ່ເຄີຍຂຽນໃນການສົນທະນາ. ເພື່ອຕິດຕາມບັດ, ໃຫ້ເພີ່ມເປັນບັນທຶກພ້ອມວັນໝົດອາຍຸ. ຂໍ້ຄວາມນີ້ບໍ່ໄດ້ສົ່ງ ຫຼື ບັນທຶກ.",
   "numberEnding": "ເລກທີ່ລົງທ້າຍດ້ວຍ {last}",

@@ -380,12 +380,12 @@
   "profileFamilyActiveTitle": "แผนครอบครัวเปิดใช้งานแล้ว",
   "profileBusinessActiveTitle": "แผนธุรกิจเปิดใช้งานแล้ว",
   "profileIndividualActiveTitle": "แผนรายบุคคลเปิดใช้งานแล้ว",
-  "profileIndividualActiveSubtitle": "ถาม Vaultara แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
+  "profileIndividualActiveSubtitle": "ถาม Ivy แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
   "profileFamilyActiveSubtitle": "ทุกอย่างในแผนรายบุคคล สำหรับทุกคนในบ้านของคุณ",
   "profileBusinessActiveSubtitle": "ทุกอย่างในแผนรายบุคคล สำหรับทีมของคุณ พร้อมบันทึกพนักงานและลิงก์สำหรับลูกค้า",
   "profile_premium_upgrade_title": "อัปเกรดเป็น Premium",
   "profile_premium_active_subtitle": "ปลดล็อกการแจ้งเตือนขั้นสูงแล้ว",
-  "profile_premium_upgrade_subtitle": "ถาม Vaultara แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
+  "profile_premium_upgrade_subtitle": "ถาม Ivy แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
   "profile_manage_cancel_hint": "จัดการหรือยกเลิกได้ตลอดเวลาผ่าน Google Play",
   "profile_manage_subscription_button": "จัดการการสมัครสมาชิก",
   "plansTitle": "แผนบริการ",
@@ -1643,7 +1643,7 @@
   "householdIncludedBusiness": "รวมอยู่ในแผนธุรกิจของ {owner}",
   "householdIncludedFamilyNoName": "รวมอยู่ในแผนครอบครัวของครัวเรือนของคุณ",
   "householdIncludedBusinessNoName": "รวมอยู่ในแผนธุรกิจของครัวเรือนของคุณ",
-  "assistantTitle": "ถาม Vaultara",
+  "assistantTitle": "ถาม Ivy",
   "assistantTileSubtitle": "ถามเรื่องรายการ ทริป และการตั้งค่าด้วยภาษาง่าย ๆ",
   "assistantIntro": "ถามฉันเกี่ยวกับรายการและการต่ออายุของคุณได้เลย ฉันยังเตรียมรายการใหม่ไว้ให้คุณตรวจสอบได้ด้วย",
   "assistantHint": "ถามเรื่องรายการ ทริป หรือแอป",
@@ -1657,10 +1657,10 @@
   "assistantMicUnavailable": "ใช้การป้อนด้วยเสียงไม่ได้ โปรดตรวจสอบว่า Vaultara ได้รับอนุญาตให้ใช้ไมโครโฟน",
   "assistantErrorOffline": "คุณออฟไลน์อยู่ เชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง",
   "assistantErrorLimit": "ตอนนี้คุณถามไปหลายครั้งแล้ว กรุณาลองใหม่ภายหลัง",
-  "assistantErrorBusy": "ตอนนี้ Vaultara กำลังมีผู้ใช้งานมาก กรุณาลองใหม่อีกสักครู่",
+  "assistantErrorBusy": "ตอนนี้ Ivy กำลังมีผู้ใช้งานมาก กรุณาลองใหม่อีกสักครู่",
   "assistantErrorFailed": "เกิดข้อผิดพลาดบางอย่าง กรุณาลองใหม่",
   "assistantRetry": "ลองอีกครั้ง",
-  "assistantPremiumTitle": "ถาม Vaultara เป็นส่วนหนึ่งของ Premium",
+  "assistantPremiumTitle": "ถาม Ivy เป็นส่วนหนึ่งของ Premium",
   "assistantPremiumBody": "อัปเกรดเพื่อถามเรื่องรายการ ทริป และการตั้งค่าของคุณ และแก้ไขด้วยภาษาง่าย ๆ",
   "assistantSeePlans": "ดูแผน",
   "assistantEmptyReply": "ฉันหาคำตอบไม่พบ ลองถามด้วยวิธีอื่น",
@@ -1982,7 +1982,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "บันทึกไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
-  "assistantActionNotPossible": "ทำการเปลี่ยนแปลงนี้ไม่ได้แล้ว ถาม Vaultara อีกครั้งหรือเปลี่ยนแปลงด้วยตัวเอง",
+  "assistantActionNotPossible": "ทำการเปลี่ยนแปลงนี้ไม่ได้แล้ว ถาม Ivy อีกครั้งหรือเปลี่ยนแปลงด้วยตัวเอง",
   "assistantActionOpensForm": "ยืนยันจะเปิดแบบฟอร์มเพิ่มรายการเพื่อให้คุณกรอกให้เสร็จ",
   "assistantCardCancelled": "ยกเลิกแล้ว",
   "assistantCardDone": "เสร็จสิ้น",
@@ -1992,14 +1992,14 @@
   "assistantDeleteNote": "รายการจะย้ายไปที่ศูนย์กู้คืน ซึ่งคุณกู้คืนได้ภายใน 30 วัน",
   "assistantHistoryAllDeleted": "ลบแชตทั้งหมดแล้ว",
   "assistantHistoryDeleteAll": "ลบแชตทั้งหมด",
-  "assistantHistoryDeleteAllBody": "แชตทั้งหมดที่คุณบันทึกไว้กับถาม Vaultara จะถูกลบ ไม่สามารถย้อนกลับได้ รายการของคุณจะไม่ได้รับผลกระทบ",
+  "assistantHistoryDeleteAllBody": "แชตทั้งหมดที่คุณบันทึกไว้กับถาม Ivy จะถูกลบ ไม่สามารถย้อนกลับได้ รายการของคุณจะไม่ได้รับผลกระทบ",
   "assistantHistoryDeleteAllTitle": "ลบแชตทั้งหมดใช่ไหม",
   "assistantHistoryDeleteBody": "แชตนี้จะถูกลบออกจากบัญชีของคุณ รายการของคุณจะไม่ได้รับผลกระทบ",
   "assistantHistoryDeleteChat": "ลบแชต",
   "assistantHistoryDeleteFailed": "ลบแชตไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
   "assistantHistoryDeleteTitle": "ลบแชตนี้ใช่ไหม",
   "assistantHistoryDeleted": "ลบแชตแล้ว",
-  "assistantHistoryEmpty": "ยังไม่มีแชตที่บันทึกไว้ แชตของคุณกับถาม Vaultara จะแสดงที่นี่",
+  "assistantHistoryEmpty": "ยังไม่มีแชตที่บันทึกไว้ แชตของคุณกับถาม Ivy จะแสดงที่นี่",
   "assistantHistoryLoadError": "เราโหลดแชตของคุณไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
   "assistantHistoryNote": "แชตจะบันทึกไว้ในบัญชีของคุณเพื่อให้กลับมาดูได้ และจะถูกลบโดยอัตโนมัติหลังจาก 90 วัน",
   "assistantHistoryTitle": "ประวัติแชต",
@@ -2633,7 +2633,7 @@
   "tutorialsSubLostWallet": "เตรียมพร้อมตอนนี้ แล้วรีบจัดการถ้าหาย",
   "tutorialsTitleLifeEvents": "เหตุการณ์ในชีวิต",
   "tutorialsSubLifeEvents": "แผนสำหรับย้ายบ้าน มีลูก งานใหม่ และอื่น ๆ",
-  "tutorialsTitleAsk": "ถาม Vaultara",
+  "tutorialsTitleAsk": "ถาม Ivy",
   "tutorialsSubAsk": "แชทหรือพูดคุยกับรายการของคุณ",
   "tutorialsTitleBusiness": "เครื่องมือ Business",
   "tutorialsSubBusiness": "เอกสารพนักงาน การแจ้งเตือน และรายงาน",
@@ -2689,13 +2689,13 @@
   "tourHome3Title": "ทริปและแผน",
   "tourHome3Body": "ทริปที่คุณวางแผนและแผนเหตุการณ์ชีวิตที่กำลังดำเนินอยู่จะแสดงที่นี่ พร้อมสิ่งที่ยังเหลือ",
   "tourHome4Title": "ความช่วยเหลือในแตะเดียว",
-  "tourHome4Body": "ปุ่มประกายเปิด «ถาม Vaultara» ส่วนปุ่มโปรไฟล์ที่อยู่ข้างกันเปิดโปรไฟล์ การตั้งค่า และบทแนะนำ",
+  "tourHome4Body": "ปุ่มประกายเปิด «ถาม Ivy» ส่วนปุ่มโปรไฟล์ที่อยู่ข้างกันเปิดโปรไฟล์ การตั้งค่า และบทแนะนำ",
   "tourRenew1Title": "มีการแจ้งเตือน",
   "tourRenew1Body": "ก่อนรายการหมดอายุ Vaultara จะเตือนคุณ คุณแตะการแจ้งเตือนเพื่อเปิดรายการได้",
   "tourRenew2Title": "บันทึกวันที่ใหม่",
   "tourRenew2Body": "ต่ออายุแล้วใช่ไหม เลือกวันหมดอายุใหม่ที่นี่แล้วบันทึก การเตือนจะย้ายไปวันใหม่",
   "tourRenew3Title": "ไม่แน่ใจว่าต้องทำอย่างไร?",
-  "tourRenew3Body": "หลายรายการมีรายการตรวจสอบการต่ออายุ ถาม Vaultara ช่วยหาขั้นตอนสำหรับประเทศของคุณพร้อมลิงก์ทางการได้",
+  "tourRenew3Body": "หลายรายการมีรายการตรวจสอบการต่ออายุ ถาม Ivy ช่วยหาขั้นตอนสำหรับประเทศของคุณพร้อมลิงก์ทางการได้",
   "tourRenew4Title": "ให้ทำซ้ำ",
   "tourRenew4Body": "สำหรับการสมัครสมาชิกและการชำระรายปี ให้เปิด ต่ออายุเอง แล้ววันที่จะเลื่อนไปข้างหน้าเอง",
   "tourAsk1Title": "ถามด้วยคำพูดของคุณ",
@@ -3763,7 +3763,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "บทแนะนำ ถาม Vaultara และอีเมลถึงฝ่ายสนับสนุน",
+  "helpTileSubtitle": "บทแนะนำ ถาม Ivy และอีเมลถึงฝ่ายสนับสนุน",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3869,12 +3869,12 @@
   "voiceOtherLanguagesAdd": "พูดได้มากกว่าหนึ่งภาษาไหม เพิ่มภาษาของคุณ",
   "voiceOtherLanguagesList": "ฟัง {languages} ด้วย",
   "voiceOtherLanguagesTitle": "ภาษาอื่นที่คุณพูด",
-  "voiceOtherLanguagesHint": "พูดภาษาใดก็ได้ในนี้ แล้ว Vaultara จะตามและตอบเป็นภาษาเดียวกัน เลือกได้สูงสุด {count} ภาษา",
+  "voiceOtherLanguagesHint": "พูดภาษาใดก็ได้ในนี้ แล้ว Ivy จะตามและตอบเป็นภาษาเดียวกัน เลือกได้สูงสุด {count} ภาษา",
   "assistantForgetWords": "ลืมคำที่เรียนรู้",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara จะลืมคำที่เรียนรู้สำหรับรายการของคุณ แชทและรายการของคุณยังอยู่",
+  "assistantForgetWordsBody": "Ask Ivy จะลืมคำที่เรียนรู้สำหรับรายการของคุณ แชทและรายการของคุณยังอยู่",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3960,7 +3960,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "ถาม Vaultara ถึงขั้นตอนถัดไป",
+  "coachAskNext": "ถาม Ivy ถึงขั้นตอนถัดไป",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4034,7 +4034,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ค้นหาขั้นตอนจริงสำหรับประเทศของคุณจากเว็บไซต์ทางการ พร้อมค่าธรรมเนียม ระยะเวลา และที่จอง",
+  "coachPromoBody": "Ask Ivy ค้นหาขั้นตอนจริงสำหรับประเทศของคุณจากเว็บไซต์ทางการ พร้อมค่าธรรมเนียม ระยะเวลา และที่จอง",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4114,6 +4114,24 @@
   "talkLouderHint": "เสียงดังสุดแล้ว เพิ่มเสียงโทรศัพท์เพื่อให้ได้ยินชัดขึ้น",
   "talkIdleHint": "ยังอยู่ตรงนี้ แตะเมื่อพร้อม",
   "talkPaused": "หยุดชั่วคราว แตะเพื่อพูด",
+  "talkReminderAsk": "จะทำอย่างไรกับการแจ้งเตือนนี้ดี",
+  "talkSummaryTitle": "สิ่งที่เราทำในโหมดสนทนา",
+  "talkSummaryMore": "{count, plural, other{+อีก {count}}}",
+  "talkVoiceTitle": "เสียงของ Ivy",
+  "talkVoiceAutomatic": "เสียงที่ดีที่สุดในโทรศัพท์นี้",
+  "talkVoiceAutomaticHint": "Ivy เลือกเสียงที่เป็นธรรมชาติที่สุดสำหรับแต่ละภาษา",
+  "talkVoiceNone": "โทรศัพท์นี้ไม่มีเสียงอื่นสำหรับภาษานี้ คุณเพิ่มได้ในการตั้งค่าแปลงข้อความเป็นเสียงพูด",
+  "talkVoiceNumber": "เสียง {number}",
+  "talkVoiceNatural": "เป็นธรรมชาติ",
+  "talkVoiceOffline": "ใช้แบบออฟไลน์ได้",
+  "talkVoiceOnline": "ต้องใช้อินเทอร์เน็ต",
+  "talkVoicePreview": "ฟัง",
+  "talkVoiceSample": "สวัสดี ฉันคือ Ivy เสียงของฉันเป็นแบบนี้",
+  "assistantOfflineUpcoming": "จากที่บันทึกไว้ในโทรศัพท์ รายการถัดไป: {items}",
+  "assistantOfflineItem": "{name} วันที่ {date}",
+  "assistantOfflineLocked": "รายการที่ล็อกไว้",
+  "assistantOfflineNothing": "ไม่มีรายการที่บันทึกไว้ในโทรศัพท์ที่จะหมดอายุเร็วๆ นี้",
+  "assistantOfflineExpired": "{count, plural, other{หมดอายุแล้ว: {count}}}",
   "talkNotDone": "ไม่สำเร็จ ตรวจสอบรายละเอียดบนหน้าจอ",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4122,7 +4140,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "คุยกับ Vaultara",
+  "talkShortcut": "คุยกับ Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4200,7 +4218,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "เพื่อให้ Ask Vaultara แนะนำขั้นตอนของธนาคารของคุณ",
+  "detailsBankHelper": "เพื่อให้ Ask Ivy แนะนำขั้นตอนของธนาคารของคุณ",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4328,7 +4346,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "ซ่อนบนหน้าจอและไม่ส่งไปยัง Ask Vaultara",
+  "detailsReferenceHelper": "ซ่อนบนหน้าจอและไม่ส่งไปยัง Ask Ivy",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4478,7 +4496,7 @@
       }
     }
   },
-  "assistantLimitToday": "คุณใช้ \"ถาม Vaultara\" ครบขีดจำกัดของวันนี้แล้ว จะรีเซ็ตเวลา {time} ส่วนอื่นทั้งหมดใน Vaultara ยังใช้งานได้ตามปกติ",
+  "assistantLimitToday": "คุณใช้ \"ถาม Ivy\" ครบขีดจำกัดของวันนี้แล้ว จะรีเซ็ตเวลา {time} ส่วนอื่นทั้งหมดใน Vaultara ยังใช้งานได้ตามปกติ",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4488,7 +4506,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "คุณใช้ \"ถาม Vaultara\" ครบขีดจำกัดของวันนี้แล้ว จะรีเซ็ตพรุ่งนี้เวลา {time} ส่วนอื่นทั้งหมดใน Vaultara ยังใช้งานได้ตามปกติ",
+  "assistantLimitTomorrow": "คุณใช้ \"ถาม Ivy\" ครบขีดจำกัดของวันนี้แล้ว จะรีเซ็ตพรุ่งนี้เวลา {time} ส่วนอื่นทั้งหมดใน Vaultara ยังใช้งานได้ตามปกติ",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4537,7 +4555,7 @@
   "chatNotSaved": "แชทนี้ไม่ถูกบันทึก ส่วนที่เคยบันทึกไว้ถูกลบแล้ว",
   "chatForgetTitle": "ลืมแชทนี้",
   "chatForgetNote": "แชทจะถูกลบออกจากบัญชีและหน้าจอของคุณ",
-  "secretPassword": "ห้ามพิมพ์รหัสผ่านในแชท และ Ask Vaultara ไม่เคยต้องใช้รหัสผ่าน ข้อความนี้ไม่ได้ถูกส่งหรือบันทึก",
+  "secretPassword": "ห้ามพิมพ์รหัสผ่านในแชท และ Ask Ivy ไม่เคยต้องใช้รหัสผ่าน ข้อความนี้ไม่ได้ถูกส่งหรือบันทึก",
   "secretCode": "ห้ามพิมพ์รหัสแบบใช้ครั้งเดียวในแชท Vaultara ไม่เคยขอรหัสเหล่านี้ ดังนั้นอย่าให้รหัสกับใครที่ขอ ข้อความนี้ไม่ได้ถูกส่งหรือบันทึก",
   "secretCard": "ห้ามพิมพ์หมายเลขบัตรในแชท หากต้องการติดตามบัตร ให้เพิ่มเป็นบันทึกพร้อมวันหมดอายุ ข้อความนี้ไม่ได้ถูกส่งหรือบันทึก",
   "numberEnding": "หมายเลขลงท้ายด้วย {last}",

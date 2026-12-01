@@ -386,7 +386,7 @@
   "@profileIndividualActiveTitle": {
     "description": "Profile plan card title when the Individual plan is active"
   },
-  "profileIndividualActiveSubtitle": "Ask Vaultara, travel plans, unlimited records and photos.",
+  "profileIndividualActiveSubtitle": "Ivy, travel plans, unlimited records and photos.",
   "@profileIndividualActiveSubtitle": {
     "description": "Profile plan card: what the Individual plan includes"
   },
@@ -400,7 +400,7 @@
   },
   "profile_premium_upgrade_title": "Upgrade to Premium",
   "profile_premium_active_subtitle": "Advanced reminders unlocked.",
-  "profile_premium_upgrade_subtitle": "Ask Vaultara, travel plans, unlimited records and photos.",
+  "profile_premium_upgrade_subtitle": "Ivy, travel plans, unlimited records and photos.",
   "profile_manage_cancel_hint": "Manage or cancel anytime in Google Play.",
   "profile_manage_subscription_button": "Manage subscription",
   "plansTitle": "Plans",
@@ -5826,7 +5826,7 @@
   "@householdIncludedBusinessNoName": {
     "description": "Same as householdIncludedBusiness when the owner's name is unknown"
   },
-  "assistantTitle": "Ask Vaultara",
+  "assistantTitle": "Ask Ivy",
   "@assistantTitle": {
     "description": "Title of the AI assistant screen, its Home button tooltip and its Profile tile."
   },
@@ -5882,7 +5882,7 @@
   "@assistantErrorLimit": {
     "description": "Assistant error when the hourly or daily question limit is reached."
   },
-  "assistantErrorBusy": "Vaultara is busy right now. Please try again in a moment.",
+  "assistantErrorBusy": "Ivy is busy right now. Please try again in a moment.",
   "@assistantErrorBusy": {
     "description": "Assistant error when the AI service is busy or slow."
   },
@@ -5894,7 +5894,7 @@
   "@assistantRetry": {
     "description": "Button to resend the last question after an error."
   },
-  "assistantPremiumTitle": "Ask Vaultara is part of Premium",
+  "assistantPremiumTitle": "Ivy is part of Premium",
   "@assistantPremiumTitle": {
     "description": "Title shown to free users on the Ask Vaultara screen."
   },
@@ -7649,7 +7649,7 @@
   "@assistantActionFailed": {
     "description": "Message shown when a change prepared by the Ask Vaultara assistant could not be saved after the user tapped Confirm."
   },
-  "assistantActionNotPossible": "This change is no longer possible. Ask Vaultara again or make the change yourself.",
+  "assistantActionNotPossible": "This change is no longer possible. Ask Ivy again or make the change yourself.",
   "@assistantActionNotPossible": {
     "description": "Message shown when a change prepared by the assistant cannot be applied, for example because the data changed in the meantime."
   },
@@ -7694,7 +7694,7 @@
   "@assistantHistoryDeleteAll": {
     "description": "Menu item and dialog button that deletes every saved Ask Vaultara chat."
   },
-  "assistantHistoryDeleteAllBody": "All your saved chats with Ask Vaultara will be deleted. This cannot be undone. Your records are not affected.",
+  "assistantHistoryDeleteAllBody": "All your saved chats with Ivy will be deleted. This cannot be undone. Your records are not affected.",
   "@assistantHistoryDeleteAllBody": {
     "description": "Body of the dialog that confirms deleting all saved assistant chats."
   },
@@ -7722,7 +7722,7 @@
   "@assistantHistoryDeleted": {
     "description": "Confirmation shown after one saved assistant chat was deleted."
   },
-  "assistantHistoryEmpty": "No saved chats yet. Your chats with Ask Vaultara will appear here.",
+  "assistantHistoryEmpty": "No saved chats yet. Your chats with Ivy will appear here.",
   "@assistantHistoryEmpty": {
     "description": "Shown on the chat history screen when there are no saved chats."
   },
@@ -9970,7 +9970,7 @@
   "@tutorialsSubLifeEvents": {
     "description": "One line on what a tutorial covers."
   },
-  "tutorialsTitleAsk": "Ask Vaultara",
+  "tutorialsTitleAsk": "Ask Ivy",
   "@tutorialsTitleAsk": {
     "description": "Short title of a tutorial."
   },
@@ -10144,7 +10144,7 @@
   "@tourHome4Title": {
     "description": "Title of a tutorial step. Short."
   },
-  "tourHome4Body": "The sparkle button opens Ask Vaultara. The profile button next to it opens your profile, settings and tutorials.",
+  "tourHome4Body": "The sparkle button opens Ivy. The profile button next to it opens your profile, settings and tutorials.",
   "@tourHome4Body": {
     "description": "Text of a tutorial step."
   },
@@ -10168,7 +10168,7 @@
   "@tourRenew3Title": {
     "description": "Title of a tutorial step. Short."
   },
-  "tourRenew3Body": "Many records have a renewal checklist. Ask Vaultara can find the steps for your country, with official links.",
+  "tourRenew3Body": "Many records have a renewal checklist. Ivy can find the steps for your country, with official links.",
   "@tourRenew3Body": {
     "description": "Text of a tutorial step."
   },
@@ -13053,7 +13053,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorials, Ask Vaultara and email support",
+  "helpTileSubtitle": "Tutorials, Ivy and email support",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -13251,7 +13251,7 @@
   "@voiceOtherLanguagesTitle": {
     "description": "Title of the choice of other languages the user speaks"
   },
-  "voiceOtherLanguagesHint": "Speak any of these and Vaultara follows, then answers in the same language. Choose up to {count}.",
+  "voiceOtherLanguagesHint": "Speak any of these and Ivy follows, then answers in the same language. Choose up to {count}.",
   "@voiceOtherLanguagesHint": {
     "description": "Under that title: what choosing languages does",
     "placeholders": {
@@ -13264,7 +13264,7 @@
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara will forget the words it learned for your records. Your chats and records stay.",
+  "assistantForgetWordsBody": "Ivy will forget the words it learned for your records. Your chats and records stay.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -13350,7 +13350,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Ask Vaultara for the next step",
+  "coachAskNext": "Ask Ivy for the next step",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -13424,7 +13424,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara finds the real steps for your country on official sites, with the fee, how long it takes and where to book.",
+  "coachPromoBody": "Ivy finds the real steps for your country on official sites, with the fee, how long it takes and where to book.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -13534,6 +13534,106 @@
   "@talkPaused": {
     "description": "Talk mode: paused when the app or tab was left"
   },
+  "talkReminderAsk": "What should I do about this reminder?",
+  "@talkReminderAsk": {
+    "description": "Talk mode opened from a reminder: the first question shown"
+  },
+  "talkSummaryTitle": "What we did in Talk mode",
+  "@talkSummaryTitle": {
+    "description": "Card after Talk mode: what was saved or skipped"
+  },
+  "talkSummaryMore": "{count, plural, one{and 1 more} other{and {count} more}}",
+  "@talkSummaryMore": {
+    "description": "Summary card: more lines not shown",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "talkVoiceTitle": "Ivy's voice",
+  "@talkVoiceTitle": {
+    "description": "Talk mode: choose Ivy's voice"
+  },
+  "talkVoiceAutomatic": "Best voice on this phone",
+  "@talkVoiceAutomatic": {
+    "description": "Voice choice: let the app pick the best voice"
+  },
+  "talkVoiceAutomaticHint": "Ivy picks the most natural voice for each language",
+  "@talkVoiceAutomaticHint": {
+    "description": "Voice choice: under the automatic option"
+  },
+  "talkVoiceNone": "This phone has no other voices for this language. You can add some in the phone's text-to-speech settings.",
+  "@talkVoiceNone": {
+    "description": "Voice choice: the phone has no other voices"
+  },
+  "talkVoiceNumber": "Voice {number}",
+  "@talkVoiceNumber": {
+    "description": "Voice choice: a voice in the list",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "talkVoiceNatural": "Natural",
+  "@talkVoiceNatural": {
+    "description": "Voice choice: a premium or enhanced voice"
+  },
+  "talkVoiceOffline": "Works offline",
+  "@talkVoiceOffline": {
+    "description": "Voice choice: works without internet"
+  },
+  "talkVoiceOnline": "Needs internet",
+  "@talkVoiceOnline": {
+    "description": "Voice choice: needs internet"
+  },
+  "talkVoicePreview": "Listen",
+  "@talkVoicePreview": {
+    "description": "Voice choice: play a sample"
+  },
+  "talkVoiceSample": "Hi, I'm Ivy. This is how I sound.",
+  "@talkVoiceSample": {
+    "description": "Voice choice: the sample sentence read aloud"
+  },
+  "assistantOfflineUpcoming": "From what's saved on your phone, coming up next: {items}.",
+  "@assistantOfflineUpcoming": {
+    "description": "Offline: the next records from the phone",
+    "placeholders": {
+      "items": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantOfflineItem": "{name} on {date}",
+  "@assistantOfflineItem": {
+    "description": "Offline: one record and its date",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantOfflineLocked": "a locked record",
+  "@assistantOfflineLocked": {
+    "description": "Offline: a locked record, never named"
+  },
+  "assistantOfflineNothing": "Nothing saved on your phone is coming up.",
+  "@assistantOfflineNothing": {
+    "description": "Offline: nothing coming up"
+  },
+  "assistantOfflineExpired": "{count, plural, one{1 record has already expired.} other{{count} records have already expired.}}",
+  "@assistantOfflineExpired": {
+    "description": "Offline: how many have expired",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "talkNotDone": "That did not go through. Check the details on the screen.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -13542,7 +13642,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Talk to Vaultara",
+  "talkShortcut": "Talk to Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -13620,7 +13720,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "So Ask Vaultara can point you to your bank's own steps.",
+  "detailsBankHelper": "So Ivy can point you to your bank's own steps.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -13748,7 +13848,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Hidden on screen and never sent to Ask Vaultara.",
+  "detailsReferenceHelper": "Hidden on screen and never sent to Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -13943,7 +14043,7 @@
       }
     }
   },
-  "assistantLimitToday": "You've reached today's Ask Vaultara limit. It resets at {time}. Everything else in Vaultara works as usual.",
+  "assistantLimitToday": "You've reached today's limit for Ivy. It resets at {time}. Everything else in Vaultara works as usual.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -13953,7 +14053,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "You've reached today's Ask Vaultara limit. It resets tomorrow at {time}. Everything else in Vaultara works as usual.",
+  "assistantLimitTomorrow": "You've reached today's limit for Ivy. It resets tomorrow at {time}. Everything else in Vaultara works as usual.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -14161,7 +14261,7 @@
   "@chatForgetNote": {
     "description": "Ask Vaultara forget chat card: what Confirm does."
   },
-  "secretPassword": "Passwords never go in the chat, and Ask Vaultara never needs one. This message wasn't sent or saved.",
+  "secretPassword": "Passwords never go in the chat, and Ivy never needs one. This message wasn't sent or saved.",
   "@secretPassword": {
     "description": "Shown in Ask Vaultara instead of sending a message that has a password in it."
   },

@@ -1658,7 +1658,7 @@
   "assistantMicUnavailable": "A hangbevitel nem érhető el. Ellenőrizze, hogy a Vaultara használhatja-e a mikrofont.",
   "assistantErrorOffline": "Nincs internetkapcsolata. Csatlakozzon az internetre, és próbálja újra.",
   "assistantErrorLimit": "Most már sok kérdést tett fel. Kérjük, próbálja újra később.",
-  "assistantErrorBusy": "A Vaultara jelenleg elfoglalt. Kérjük, próbálja újra egy pillanat múlva.",
+  "assistantErrorBusy": "A Ivy jelenleg elfoglalt. Kérjük, próbálja újra egy pillanat múlva.",
   "assistantErrorFailed": "Valami hiba történt. Kérjük, próbálja újra.",
   "assistantRetry": "Próbálja újra",
   "assistantPremiumTitle": "A Premium része: Kérdezze a Vaultarát",
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Több nyelven beszél? Adja hozzá a sajátjait",
   "voiceOtherLanguagesList": "Ezeket is figyeli: {languages}",
   "voiceOtherLanguagesTitle": "További nyelvek, amelyeken beszél",
-  "voiceOtherLanguagesHint": "Beszéljen bármelyiken, a Vaultara követi, és ugyanazon a nyelven válaszol. Legfeljebb {count} választható.",
+  "voiceOtherLanguagesHint": "Beszéljen bármelyiken, a Ivy követi, és ugyanazon a nyelven válaszol. Legfeljebb {count} választható.",
   "assistantForgetWords": "Tanult szavak elfelejtése",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Az Ask Vaultara elfelejti a bejegyzéseidhez tanult szavakat. A csevegéseid és bejegyzéseid megmaradnak.",
+  "assistantForgetWordsBody": "Az Ask Ivy elfelejti a bejegyzéseidhez tanult szavakat. A csevegéseid és bejegyzéseid megmaradnak.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Az Ask Vaultara hivatalos oldalakon megkeresi az Ön országának valódi lépéseit, a díjjal, az időtartammal és a foglalás helyével.",
+  "coachPromoBody": "Az Ask Ivy hivatalos oldalakon megkeresi az Ön országának valódi lépéseit, a díjjal, az időtartammal és a foglalás helyével.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Már teljes hangerőn vagyok. Hangosítsa fel a telefont, hogy jobban halljon.",
   "talkIdleHint": "Még itt vagyok. Koppintson, ha készen áll.",
   "talkPaused": "Szüneteltetve. Koppintson a beszédhez.",
+  "talkReminderAsk": "Mit tegyek ezzel az emlékeztetővel?",
+  "talkSummaryTitle": "Amit beszélgetős módban elvégeztünk",
+  "talkSummaryMore": "{count, plural, other{+{count} további}}",
+  "talkVoiceTitle": "Ivy hangja",
+  "talkVoiceAutomatic": "A telefon legjobb hangja",
+  "talkVoiceAutomaticHint": "Ivy minden nyelvhez a legtermészetesebb hangot választja",
+  "talkVoiceNone": "A telefonon nincs más hang ehhez a nyelvhez. A szövegfelolvasási beállításokban adhat hozzá.",
+  "talkVoiceNumber": "{number}. hang",
+  "talkVoiceNatural": "Természetes",
+  "talkVoiceOffline": "Offline is működik",
+  "talkVoiceOnline": "Internet kell hozzá",
+  "talkVoicePreview": "Meghallgatás",
+  "talkVoiceSample": "Szia, Ivy vagyok. Így hangzom.",
+  "assistantOfflineUpcoming": "A telefonon mentettek alapján következik: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "egy zárolt tétel",
+  "assistantOfflineNothing": "A telefonon mentettek közül semmi sem jár le hamarosan.",
+  "assistantOfflineExpired": "{count, plural, other{Már lejárt: {count}.}}",
   "talkNotDone": "Ez nem sikerült. Nézd meg a részleteket a képernyőn.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Hogy az Ask Vaultara a bankod saját lépéseit mutathassa.",
+  "detailsBankHelper": "Hogy az Ask Ivy a bankod saját lépéseit mutathassa.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Elérted a „Kérdezze a Vaultarát” mai korlátját. {time}-kor újraindul. A Vaultara minden más része a megszokott módon működik.",
+  "assistantLimitToday": "Elérted a „Kérdezze a Vaultarát” mai korlátját. {time}-kor újraindul. A Ivy minden más része a megszokott módon működik.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Elérted a „Kérdezze a Vaultarát” mai korlátját. Holnap {time}-kor újraindul. A Vaultara minden más része a megszokott módon működik.",
+  "assistantLimitTomorrow": "Elérted a „Kérdezze a Vaultarát” mai korlátját. Holnap {time}-kor újraindul. A Ivy minden más része a megszokott módon működik.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {

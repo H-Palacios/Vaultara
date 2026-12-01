@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Isicwangciso soSapho siyasebenza",
   "profileBusinessActiveTitle": "Isicwangciso seShishini siyasebenza",
   "profileIndividualActiveTitle": "Isicwangciso soMntu ngamnye siyasebenza",
-  "profileIndividualActiveSubtitle": "Buza iVaultara, izicwangciso zohambo, iirekhodi neefoto ezingenamda.",
+  "profileIndividualActiveSubtitle": "Buza iIvy, izicwangciso zohambo, iirekhodi neefoto ezingenamda.",
   "profileFamilyActiveSubtitle": "Yonke into ekwi-Umntu ngamnye, kuye wonke umntu osekhaya lakho.",
   "profileBusinessActiveSubtitle": "Yonke into ekwi-Umntu ngamnye, kwiqela lakho, kunye neerekhodi zabasebenzi namakhonkco abathengi.",
   "profile_premium_upgrade_title": "Phucula uye kwiPremium",
   "profile_premium_active_subtitle": "Izikhumbuzo eziphambili zivuliwe.",
-  "profile_premium_upgrade_subtitle": "Buza iVaultara, izicwangciso zohambo, iirekhodi neefoto ezingenamda.",
+  "profile_premium_upgrade_subtitle": "Buza iIvy, izicwangciso zohambo, iirekhodi neefoto ezingenamda.",
   "profile_manage_cancel_hint": "Lawula okanye rhoxisa nanini na kuGoogle Play.",
   "profile_manage_subscription_button": "Lawula ubhaliso",
   "plansTitle": "Izicwangciso",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Kuquka kwisicwangciso seShishini sika-{owner}",
   "householdIncludedFamilyNoName": "Kuquka kwisicwangciso soSapho sekhaya lakho",
   "householdIncludedBusinessNoName": "Kuquka kwisicwangciso seShishini sekhaya lakho",
-  "assistantTitle": "Buza iVaultara",
+  "assistantTitle": "Buza iIvy",
   "assistantTileSubtitle": "Buza ngeerekhodi, uhambo neesetingi ngamazwi alula",
   "assistantIntro": "Ndibuze ngeerekhodi zakho nokuvuselelwa kwazo. Ndingakwazi nokulungiselela iirekhodi ezintsha ozijongayo.",
   "assistantHint": "Buza ngeerekhodi, uhambo okanye iapp",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Igalelo lezwi alifumaneki. Jonga ukuba iVaultara ivumelekile ukusebenzisa imakrofoni.",
   "assistantErrorOffline": "Awunayo i-intanethi. Qhagamshela kwi-intanethi uphinde uzame.",
   "assistantErrorLimit": "Ubuze imibuzo emininzi okwangoku. Nceda uzame kwakhona kamva.",
-  "assistantErrorBusy": "IVaultara ixakekile ngoku. Nceda uzame kwakhona kwakamsinya.",
+  "assistantErrorBusy": "IIvy ixakekile ngoku. Nceda uzame kwakhona kwakamsinya.",
   "assistantErrorFailed": "Kukho into engahambanga kakuhle. Nceda uzame kwakhona.",
   "assistantRetry": "Zama kwakhona",
-  "assistantPremiumTitle": "Buza iVaultara yinxalenye ye-Premium",
+  "assistantPremiumTitle": "Buza iIvy yinxalenye ye-Premium",
   "assistantPremiumBody": "Yiya kwi-Premium ukuze ubuze ngeerekhodi, uhambo neesetingi zakho kwaye wenze utshintsho ngamazwi alula.",
   "assistantSeePlans": "Jonga iiplani",
   "assistantEmptyReply": "Andifumananga mpendulo. Zama ukubuza ngenye indlela.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Oku akukwazanga ukugcinwa. Jonga uqhagamshelo lwakho uphinde uzame.",
-  "assistantActionNotPossible": "Olu tshintsho alusenakwenzeka. Buza iVaultara kwakhona okanye wenze utshintsho ngokwakho.",
+  "assistantActionNotPossible": "Olu tshintsho alusenakwenzeka. Buza iIvy kwakhona okanye wenze utshintsho ngokwakho.",
   "assistantActionOpensForm": "Qinisekisa ivula ifomu yokongeza irekhodi ukuze uyigqibe.",
   "assistantCardCancelled": "Kurhoxisiwe",
   "assistantCardDone": "Kwenziwe",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Iya kwiZiko lokuBuyisela, apho ungayibuyisela kwiintsuku ezingama-30.",
   "assistantHistoryAllDeleted": "Zonke iincoko zicinyiwe",
   "assistantHistoryDeleteAll": "Cima zonke iincoko",
-  "assistantHistoryDeleteAllBody": "Zonke iincoko zakho ezigciniweyo noBuza iVaultara ziya kucinywa. Oku akunakubuyiselwa umva. Iirekhodi zakho azichaphazeleki.",
+  "assistantHistoryDeleteAllBody": "Zonke iincoko zakho ezigciniweyo noBuza iIvy ziya kucinywa. Oku akunakubuyiselwa umva. Iirekhodi zakho azichaphazeleki.",
   "assistantHistoryDeleteAllTitle": "Cima zonke iincoko?",
   "assistantHistoryDeleteBody": "Le ncoko iya kucinywa kwiakhawunti yakho. Iirekhodi zakho azichaphazeleki.",
   "assistantHistoryDeleteChat": "Cima incoko",
   "assistantHistoryDeleteFailed": "Incoko ayikwazanga ukucinywa. Jonga uqhagamshelo lwakho uphinde uzame.",
   "assistantHistoryDeleteTitle": "Cima le ncoko?",
   "assistantHistoryDeleted": "Incoko icinyiwe",
-  "assistantHistoryEmpty": "Akukabikho ncoko igciniweyo. Iincoko zakho noBuza iVaultara ziya kuvela apha.",
+  "assistantHistoryEmpty": "Akukabikho ncoko igciniweyo. Iincoko zakho noBuza iIvy ziya kuvela apha.",
   "assistantHistoryLoadError": "Asikwazanga ukulayisha iincoko zakho. Jonga uqhagamshelo lwakho uphinde uzame.",
   "assistantHistoryNote": "Iincoko zigcinwa kwiakhawunti yakho ukuze ukwazi ukubuyela kuzo. Zicinywa ngokuzenzekelayo emva kweentsuku ezingama-90.",
   "assistantHistoryTitle": "Imbali yeencoko",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Zilungiselele ngoku, wenze ngokukhawuleza ukuba ilahlekile",
   "tutorialsTitleLifeEvents": "Iziganeko zobomi",
   "tutorialsSubLifeEvents": "Isicwangciso sokufuduka, umntwana, umsebenzi omtsha nokunye",
-  "tutorialsTitleAsk": "Buza iVaultara",
+  "tutorialsTitleAsk": "Buza iIvy",
   "tutorialsSubAsk": "Ncokola okanye uthethe neerekhodi zakho",
   "tutorialsTitleBusiness": "Izixhobo ze-Business",
   "tutorialsSubBusiness": "Amaxwebhu abasebenzi, izikhumbuzi neengxelo",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Uhambo nezicwangciso",
   "tourHome3Body": "Uhambo olucwangcisayo nezicwangciso zeziganeko zobomi eziqhubekayo zivela apha, kunye nokuseleyo.",
   "tourHome4Title": "Uncedo ngokuchukumisa kanye",
-  "tourHome4Body": "Iqhosha lentlantsi livula «Buza iVaultara». Iqhosha leprofayile elisecaleni kwalo livula iprofayile, iisetingi nezifundo.",
+  "tourHome4Body": "Iqhosha lentlantsi livula «Buza iIvy». Iqhosha leprofayile elisecaleni kwalo livula iprofayile, iisetingi nezifundo.",
   "tourRenew1Title": "Kufika isikhumbuzi",
   "tourRenew1Body": "Phambi kokuba irekhodi liphelelwe, i-Vaultara iyakukhumbuza. Ungacofa isikhumbuzi ukuze uvule irekhodi.",
   "tourRenew2Title": "Gcina umhla omtsha",
   "tourRenew2Body": "Uhlaziyile? Khetha umhla omtsha wokuphelelwa apha uze ugcine. Izikhumbuzi ziya kumhla omtsha.",
   "tourRenew3Title": "Akuqinisekanga ukuba njani?",
-  "tourRenew3Body": "Iirekhodi ezininzi zinoluhlu lokuvuselela. Buza iVaultara inokufumana amanyathelo elizwe lakho, ngamakhonkco asemthethweni.",
+  "tourRenew3Body": "Iirekhodi ezininzi zinoluhlu lokuvuselela. Buza iIvy inokufumana amanyathelo elizwe lakho, ngamakhonkco asemthethweni.",
   "tourRenew4Title": "Yiyeke iziphinde",
   "tourRenew4Body": "Kwimirhumo neentlawulo zonyaka, layita Iyazihlaziya kwaye umhla uya kuqhubela phambili ngokwawo.",
   "tourAsk1Title": "Buza ngamazwi akho",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Izifundo, Buza iVaultara ne-imeyile kwinkxaso",
+  "helpTileSubtitle": "Izifundo, Buza iIvy ne-imeyile kwinkxaso",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Uthetha ngaphezu kolwimi olunye? Yongeza ezakho",
   "voiceOtherLanguagesList": "Ikwamamela {languages}",
   "voiceOtherLanguagesTitle": "Ezinye iilwimi ozithethayo",
-  "voiceOtherLanguagesHint": "Thetha nayiphi na kwezi kwaye iVaultara iyalandela, iphendule ngolwimi olufanayo. Khetha ukuya kuthi ga ku-{count}.",
+  "voiceOtherLanguagesHint": "Thetha nayiphi na kwezi kwaye iIvy iyalandela, iphendule ngolwimi olufanayo. Khetha ukuya kuthi ga ku-{count}.",
   "assistantForgetWords": "Libala amagama afundiweyo",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "I-Ask Vaultara iza kulibala amagama eyawafundayo ngeerekhodi zakho. Iincoko neerekhodi zakho ziyahlala.",
+  "assistantForgetWordsBody": "I-Ask Ivy iza kulibala amagama eyawafundayo ngeerekhodi zakho. Iincoko neerekhodi zakho ziyahlala.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Buza uVaultara inyathelo elilandelayo",
+  "coachAskNext": "Buza uIvy inyathelo elilandelayo",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "I-Ask Vaultara ifumana amanyathelo okwenyani elizwe lakho kwiisayithi ezisemthethweni, kunye nentlawulo, ixesha nendawo yokubhukisha.",
+  "coachPromoBody": "I-Ask Ivy ifumana amanyathelo okwenyani elizwe lakho kwiisayithi ezisemthethweni, kunye nentlawulo, ixesha nendawo yokubhukisha.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Sele ndikwivolyum epheleleyo. Phakamisa ivolyum yefowuni ukuze undive kakuhle.",
   "talkIdleHint": "Ndisekhona. Cofa xa ulungile.",
   "talkPaused": "Kunqunyanyisiwe. Cofa ukuze uthethe.",
+  "talkReminderAsk": "Ndenze ntoni ngesi sikhumbuzi?",
+  "talkSummaryTitle": "Esikwenzileyo kwimo yokuthetha",
+  "talkSummaryMore": "{count, plural, other{+{count} ezingaphezulu}}",
+  "talkVoiceTitle": "Ilizwi lika-Ivy",
+  "talkVoiceAutomatic": "Elona lizwi lihle kule fowuni",
+  "talkVoiceAutomaticHint": "U-Ivy ukhetha elona lizwi lendalo kulwimi ngalunye",
+  "talkVoiceNone": "Le fowuni ayinawo amanye amazwi kolu lwimi. Ungawongeza kuseto lombhalo ukuya kwintetho.",
+  "talkVoiceNumber": "Ilizwi {number}",
+  "talkVoiceNatural": "Lendalo",
+  "talkVoiceOffline": "Lisebenza ngaphandle kwe-intanethi",
+  "talkVoiceOnline": "Lifuna i-intanethi",
+  "talkVoicePreview": "Mamela",
+  "talkVoiceSample": "Molo, ndingu-Ivy. Livakala kanje ilizwi lam.",
+  "assistantOfflineUpcoming": "Kokugcinwe kwifowuni yakho, okulandelayo: {items}.",
+  "assistantOfflineItem": "{name} ngo-{date}",
+  "assistantOfflineLocked": "irekhodi elitshixiweyo",
+  "assistantOfflineNothing": "Akukho nto igcinwe kwifowuni yakho ephelelwa kungekudala.",
+  "assistantOfflineExpired": "{count, plural, other{Sele ziphelelwe: {count}.}}",
   "talkNotDone": "Oko akuphumelelanga. Jonga iinkcukacha kwiskrini.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Thetha noVaultara",
+  "talkShortcut": "Thetha noIvy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ukuze u-Ask Vaultara akukhokele kumanyathelo ebhanki yakho.",
+  "detailsBankHelper": "Ukuze u-Ask Ivy akukhokele kumanyathelo ebhanki yakho.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ifihliwe kwiscreen kwaye ayize ithunyelwe ku-Ask Vaultara.",
+  "detailsReferenceHelper": "Ifihliwe kwiscreen kwaye ayize ithunyelwe ku-Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Ufikelele kumda wanamhlanje we-\"Buza iVaultara\". Uqala kwakhona ngo-{time}. Yonke enye into kwiVaultara isebenza njengesiqhelo.",
+  "assistantLimitToday": "Ufikelele kumda wanamhlanje we-\"Buza iIvy\". Uqala kwakhona ngo-{time}. Yonke enye into kwiVaultara isebenza njengesiqhelo.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Ufikelele kumda wanamhlanje we-\"Buza iVaultara\". Uqala kwakhona ngomso ngo-{time}. Yonke enye into kwiVaultara isebenza njengesiqhelo.",
+  "assistantLimitTomorrow": "Ufikelele kumda wanamhlanje we-\"Buza iIvy\". Uqala kwakhona ngomso ngo-{time}. Yonke enye into kwiVaultara isebenza njengesiqhelo.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Le ncoko ayigcinwa. Oko bekugciniwe kuyo kucinyiwe.",
   "chatForgetTitle": "Lilibale le ncoko",
   "chatForgetNote": "Incoko icinywa kwi-akhawunti yakho isuswe esikrinini.",
-  "secretPassword": "Iiphasiwedi azibhalwa encokweni, kwaye i-Ask Vaultara ayifuni phasiwedi. Lo myalezo awuthunyelwanga kwaye awugcinwanga.",
+  "secretPassword": "Iiphasiwedi azibhalwa encokweni, kwaye i-Ask Ivy ayifuni phasiwedi. Lo myalezo awuthunyelwanga kwaye awugcinwanga.",
   "secretCode": "Iikhowudi zesihlandlo esinye azibhalwa encokweni. I-Vaultara ayiziceli, ngoko musa ukunika nabani na ozicelayo. Lo myalezo awuthunyelwanga kwaye awugcinwanga.",
   "secretCard": "Iinombolo zekhadi azibhalwa encokweni. Ukulandela ikhadi, longeza njengerekhodi kunye nomhla wokuphelelwa kwalo. Lo myalezo awuthunyelwanga kwaye awugcinwanga.",
   "numberEnding": "inombolo ephela ngo-{last}",

@@ -357,12 +357,12 @@
   "profileFamilyActiveTitle": "家庭版已啟用",
   "profileBusinessActiveTitle": "商務版已啟用",
   "profileIndividualActiveTitle": "個人方案已啟用",
-  "profileIndividualActiveSubtitle": "詢問 Vaultara、旅行計畫、無限紀錄與照片。",
+  "profileIndividualActiveSubtitle": "詢問 Ivy、旅行計畫、無限紀錄與照片。",
   "profileFamilyActiveSubtitle": "包含個人方案所有功能，家中每個人都能使用。",
   "profileBusinessActiveSubtitle": "包含個人方案所有功能，供你的團隊使用，還有員工紀錄與客戶連結。",
   "profile_premium_upgrade_title": "升級至進階版",
   "profile_premium_active_subtitle": "進階提醒已解鎖。",
-  "profile_premium_upgrade_subtitle": "詢問 Vaultara、旅行計畫、無限紀錄與照片。",
+  "profile_premium_upgrade_subtitle": "詢問 Ivy、旅行計畫、無限紀錄與照片。",
   "profile_manage_cancel_hint": "可隨時在 Google Play 管理或取消。",
   "profile_manage_subscription_button": "管理訂閱",
   "plansTitle": "方案",
@@ -1619,7 +1619,7 @@
   "householdIncludedBusiness": "已包含在 {owner} 的商務版中",
   "householdIncludedFamilyNoName": "已包含在您家庭空間的家庭版中",
   "householdIncludedBusinessNoName": "已包含在您家庭空間的商務版中",
-  "assistantTitle": "詢問 Vaultara",
+  "assistantTitle": "詢問 Ivy",
   "assistantTileSubtitle": "用簡單的話詢問記錄、旅程和設定",
   "assistantIntro": "您可以向我詢問記錄和續期的事。我也能準備新的記錄，讓您確認。",
   "assistantHint": "詢問記錄、旅程或 App",
@@ -1633,10 +1633,10 @@
   "assistantMicUnavailable": "無法使用語音輸入。請確認 Vaultara 已獲准使用麥克風。",
   "assistantErrorOffline": "您目前處於離線狀態。請連上網路後再試一次。",
   "assistantErrorLimit": "您目前問得比較多了。請稍後再試。",
-  "assistantErrorBusy": "Vaultara 目前忙碌中。請稍等一下再試。",
+  "assistantErrorBusy": "Ivy 目前忙碌中。請稍等一下再試。",
   "assistantErrorFailed": "發生錯誤。請再試一次。",
   "assistantRetry": "再試一次",
-  "assistantPremiumTitle": "詢問 Vaultara 屬於 Premium",
+  "assistantPremiumTitle": "詢問 Ivy 屬於 Premium",
   "assistantPremiumBody": "升級後，即可詢問記錄、旅程和設定，並用簡單的話進行變更。",
   "assistantSeePlans": "查看方案",
   "assistantEmptyReply": "我找不到答案。請換個方式問問看。",
@@ -1958,7 +1958,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "無法儲存。請檢查網路連線後再試一次。",
-  "assistantActionNotPossible": "這項變更已無法進行。請再次詢問 Vaultara，或自行變更。",
+  "assistantActionNotPossible": "這項變更已無法進行。請再次詢問 Ivy，或自行變更。",
   "assistantActionOpensForm": "點選確認會開啟新增記錄表單，讓您完成填寫。",
   "assistantCardCancelled": "已取消",
   "assistantCardDone": "已完成",
@@ -1968,14 +1968,14 @@
   "assistantDeleteNote": "它會移至復原中心，您可在 30 天內復原。",
   "assistantHistoryAllDeleted": "已刪除所有對話",
   "assistantHistoryDeleteAll": "刪除所有對話",
-  "assistantHistoryDeleteAllBody": "您在詢問 Vaultara 中儲存的所有對話都會被刪除。此動作無法復原。您的記錄不受影響。",
+  "assistantHistoryDeleteAllBody": "您在詢問 Ivy 中儲存的所有對話都會被刪除。此動作無法復原。您的記錄不受影響。",
   "assistantHistoryDeleteAllTitle": "要刪除所有對話嗎？",
   "assistantHistoryDeleteBody": "這段對話會從您的帳戶中刪除。您的記錄不受影響。",
   "assistantHistoryDeleteChat": "刪除對話",
   "assistantHistoryDeleteFailed": "無法刪除對話。請檢查網路連線後再試一次。",
   "assistantHistoryDeleteTitle": "要刪除這段對話嗎？",
   "assistantHistoryDeleted": "對話已刪除",
-  "assistantHistoryEmpty": "目前沒有已儲存的對話。您在詢問 Vaultara 中的對話會顯示在這裡。",
+  "assistantHistoryEmpty": "目前沒有已儲存的對話。您在詢問 Ivy 中的對話會顯示在這裡。",
   "assistantHistoryLoadError": "無法載入您的對話。請檢查網路連線後再試一次。",
   "assistantHistoryNote": "對話會儲存到您的帳戶，方便您隨時回來查看。對話會在 90 天後自動刪除。",
   "assistantHistoryTitle": "對話記錄",
@@ -2609,7 +2609,7 @@
   "tutorialsSubLostWallet": "現在做好準備，遺失時迅速行動",
   "tutorialsTitleLifeEvents": "人生大事",
   "tutorialsSubLifeEvents": "搬家、迎接寶寶、新工作等的計畫",
-  "tutorialsTitleAsk": "詢問 Vaultara",
+  "tutorialsTitleAsk": "詢問 Ivy",
   "tutorialsSubAsk": "與你的記錄聊天或對話",
   "tutorialsTitleBusiness": "Business 工具",
   "tutorialsSubBusiness": "員工證件、提醒與報告",
@@ -2665,13 +2665,13 @@
   "tourHome3Title": "旅行與計畫",
   "tourHome3Body": "你正在規劃的旅行與進行中的人生大事計畫會顯示在這裡，並列出剩餘事項。",
   "tourHome4Title": "一鍵取得協助",
-  "tourHome4Body": "閃光按鈕會開啟「詢問 Vaultara」。旁邊的個人資料按鈕會開啟個人資料、設定與教學。",
+  "tourHome4Body": "閃光按鈕會開啟「詢問 Ivy」。旁邊的個人資料按鈕會開啟個人資料、設定與教學。",
   "tourRenew1Title": "收到提醒",
   "tourRenew1Body": "記錄到期前，Vaultara 會提醒你。你可以輕觸提醒開啟記錄。",
   "tourRenew2Title": "儲存新日期",
   "tourRenew2Body": "已續期？在這裡選新的到期日期並儲存，提醒會移到新日期。",
   "tourRenew3Title": "不確定怎麼做？",
-  "tourRenew3Body": "許多記錄都有續期清單。詢問 Vaultara 可以查找你所在國家的步驟，並附上官方連結。",
+  "tourRenew3Body": "許多記錄都有續期清單。詢問 Ivy 可以查找你所在國家的步驟，並附上官方連結。",
   "tourRenew4Title": "設為重複",
   "tourRenew4Body": "訂閱和年度付款請開啟「自動續期」，日期就會自動往後移。",
   "tourAsk1Title": "用自己的話提問",
@@ -3739,7 +3739,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "教學、詢問 Vaultara 和寄信給客服",
+  "helpTileSubtitle": "教學、詢問 Ivy 和寄信給客服",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3845,12 +3845,12 @@
   "voiceOtherLanguagesAdd": "會說多種語言？新增你的語言",
   "voiceOtherLanguagesList": "也在聽{languages}",
   "voiceOtherLanguagesTitle": "你會說的其他語言",
-  "voiceOtherLanguagesHint": "用其中任何一種語言說話，Vaultara 都能跟上，並用同一種語言回答。最多選擇 {count} 種。",
+  "voiceOtherLanguagesHint": "用其中任何一種語言說話，Ivy 都能跟上，並用同一種語言回答。最多選擇 {count} 種。",
   "assistantForgetWords": "忘記學到的字詞",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara 會忘記它為你的記錄學到的字詞。你的聊天和記錄會保留。",
+  "assistantForgetWordsBody": "Ask Ivy 會忘記它為你的記錄學到的字詞。你的聊天和記錄會保留。",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3936,7 +3936,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "向 Vaultara 詢問下一步",
+  "coachAskNext": "向 Ivy 詢問下一步",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4010,7 +4010,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara 會在官方網站上找到您所在國家的真實步驟，包括費用、所需時間和預約地點。",
+  "coachPromoBody": "Ask Ivy 會在官方網站上找到您所在國家的真實步驟，包括費用、所需時間和預約地點。",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4090,6 +4090,24 @@
   "talkLouderHint": "音量已經是最大了。調高手機音量能聽得更清楚。",
   "talkIdleHint": "我還在。準備好了就點按。",
   "talkPaused": "已暫停。點按說話。",
+  "talkReminderAsk": "這個提醒我該怎麼處理?",
+  "talkSummaryTitle": "我們在對話模式中做了什麼",
+  "talkSummaryMore": "{count, plural, other{另外 {count} 項}}",
+  "talkVoiceTitle": "Ivy 的聲音",
+  "talkVoiceAutomatic": "這支手機上最好的聲音",
+  "talkVoiceAutomaticHint": "Ivy 會為每種語言選擇最自然的聲音",
+  "talkVoiceNone": "這支手機沒有該語言的其他聲音。你可以在文字轉語音設定中新增。",
+  "talkVoiceNumber": "聲音 {number}",
+  "talkVoiceNatural": "自然",
+  "talkVoiceOffline": "可離線使用",
+  "talkVoiceOnline": "需要連網",
+  "talkVoicePreview": "試聽",
+  "talkVoiceSample": "你好,我是 Ivy。我的聲音是這樣的。",
+  "assistantOfflineUpcoming": "根據手機上儲存的內容,接下來是:{items}。",
+  "assistantOfflineItem": "{name}({date})",
+  "assistantOfflineLocked": "一筆已鎖定的記錄",
+  "assistantOfflineNothing": "手機上儲存的內容近期都不會到期。",
+  "assistantOfflineExpired": "{count, plural, other{已過期:{count} 項。}}",
   "talkNotDone": "未能完成。請查看螢幕上的詳情。",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4098,7 +4116,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "與 Vaultara 對話",
+  "talkShortcut": "與 Ivy 對話",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4176,7 +4194,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "讓 Ask Vaultara 為你指出你銀行的辦理步驟。",
+  "detailsBankHelper": "讓 Ask Ivy 為你指出你銀行的辦理步驟。",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4304,7 +4322,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "在螢幕上隱藏，且絕不會傳送給 Ask Vaultara。",
+  "detailsReferenceHelper": "在螢幕上隱藏，且絕不會傳送給 Ask Ivy。",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4454,7 +4472,7 @@
       }
     }
   },
-  "assistantLimitToday": "你已達到今天的 「詢問 Vaultara」 上限。將在 {time} 重設。Vaultara 的其他功能照常可用。",
+  "assistantLimitToday": "你已達到今天的 「詢問 Ivy」 上限。將在 {time} 重設。Vaultara 的其他功能照常可用。",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4464,7 +4482,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "你已達到今天的 「詢問 Vaultara」 上限。將在明天 {time} 重設。Vaultara 的其他功能照常可用。",
+  "assistantLimitTomorrow": "你已達到今天的 「詢問 Ivy」 上限。將在明天 {time} 重設。Vaultara 的其他功能照常可用。",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4513,7 +4531,7 @@
   "chatNotSaved": "這段對話不會儲存。已儲存的部分已刪除。",
   "chatForgetTitle": "忘記這段對話",
   "chatForgetNote": "對話將從你的帳戶和螢幕上刪除。",
-  "secretPassword": "請勿在對話中輸入密碼，Ask Vaultara 從不需要密碼。這則訊息未傳送也未儲存。",
+  "secretPassword": "請勿在對話中輸入密碼，Ask Ivy 從不需要密碼。這則訊息未傳送也未儲存。",
   "secretCode": "請勿在對話中輸入一次性驗證碼。Vaultara 從不索取驗證碼，所以不要告訴任何索取的人。這則訊息未傳送也未儲存。",
   "secretCard": "請勿在對話中輸入卡號。若要追蹤一張卡，請連同到期日新增為紀錄。這則訊息未傳送也未儲存。",
   "numberEnding": "末四碼為{last}的號碼",

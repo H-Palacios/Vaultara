@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Atụmatụ Ezinụlọ na-arụ ọrụ",
   "profileBusinessActiveTitle": "Atụmatụ Azụmahịa na-arụ ọrụ",
   "profileIndividualActiveTitle": "Atụmatụ Onye otu na-arụ ọrụ",
-  "profileIndividualActiveSubtitle": "Jụọ Vaultara, atụmatụ njem, ndekọ na foto na-enweghị oke.",
+  "profileIndividualActiveSubtitle": "Jụọ Ivy, atụmatụ njem, ndekọ na foto na-enweghị oke.",
   "profileFamilyActiveSubtitle": "Ihe niile dị na Onye otu, maka onye ọ bụla nọ n'ezinụlọ gị.",
   "profileBusinessActiveSubtitle": "Ihe niile dị na Onye otu, maka otu gị, ya na ndekọ ndị ọrụ na njikọ ndị ahịa.",
   "profile_premium_upgrade_title": "Gaa Premium",
   "profile_premium_active_subtitle": "E meghere ncheta dị elu.",
-  "profile_premium_upgrade_subtitle": "Jụọ Vaultara, atụmatụ njem, ndekọ na foto na-enweghị oke.",
+  "profile_premium_upgrade_subtitle": "Jụọ Ivy, atụmatụ njem, ndekọ na foto na-enweghị oke.",
   "profile_manage_cancel_hint": "Jikwaa ma ọ bụ kagbuo n’oge ọ bụla na Google Play.",
   "profile_manage_subscription_button": "Jikwaa ndebanye aha",
   "plansTitle": "Atụmatụ gasị",
@@ -1631,7 +1631,7 @@
   "householdIncludedBusiness": "Gụnyere na atụmatụ Azụmahịa {owner}",
   "householdIncludedFamilyNoName": "Gụnyere na atụmatụ Ezinụlọ nke ụlọ gị",
   "householdIncludedBusinessNoName": "Gụnyere na atụmatụ Azụmahịa nke ụlọ gị",
-  "assistantTitle": "Jụọ Vaultara",
+  "assistantTitle": "Jụọ Ivy",
   "assistantTileSubtitle": "Jụọ banyere ndekọ, njem na ntọala n’okwu dị mfe",
   "assistantIntro": "Jụọ m banyere ndekọ gị na mmeghari ha. Enwere m ike ịkwadebe ndekọ ọhụrụ ka ị lelee.",
   "assistantHint": "Jụọ banyere ndekọ, njem ma ọ bụ ngwa a",
@@ -1645,10 +1645,10 @@
   "assistantMicUnavailable": "Ntinye olu adịghị. Lelee na Vaultara nwere ikike iji mikrofon.",
   "assistantErrorOffline": "Ị anọghị na ịntanetị. Jikọọ na ịntanetị ma nwaa ọzọ.",
   "assistantErrorLimit": "Ị jụla ọtụtụ ajụjụ ugbu a. Biko nwaa ọzọ mgbe e mesịrị.",
-  "assistantErrorBusy": "Vaultara na-arụsi ọrụ ike ugbu a. Biko nwaa ọzọ n’oge na-adịghị anya.",
+  "assistantErrorBusy": "Ivy na-arụsi ọrụ ike ugbu a. Biko nwaa ọzọ n’oge na-adịghị anya.",
   "assistantErrorFailed": "Ihe ezighi ezi mere. Biko nwaa ọzọ.",
   "assistantRetry": "Nwaa ọzọ",
-  "assistantPremiumTitle": "Jụọ Vaultara bụ akụkụ nke Premium",
+  "assistantPremiumTitle": "Jụọ Ivy bụ akụkụ nke Premium",
   "assistantPremiumBody": "Bulie ọkwa ka ị jụọ banyere ndekọ gị, njem gị na ntọala gị, ma mee mgbanwe n’okwu dị mfe.",
   "assistantSeePlans": "Lee atụmatụ",
   "assistantEmptyReply": "Achọtaghị m azịza. Gbalịa ịjụ n’ụzọ ọzọ.",
@@ -1970,7 +1970,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Enweghị ike ịchekwa nke a. Lelee njikọ gị ma nwaa ọzọ.",
-  "assistantActionNotPossible": "Mgbanwe a agaghịzi ekwe omume. Jụọ Vaultara ọzọ ma ọ bụ mee mgbanwe ahụ n'onwe gị.",
+  "assistantActionNotPossible": "Mgbanwe a agaghịzi ekwe omume. Jụọ Ivy ọzọ ma ọ bụ mee mgbanwe ahụ n'onwe gị.",
   "assistantActionOpensForm": "Kwado ga-emepe fọm itinye ndekọ ka i wee mechaa ya.",
   "assistantCardCancelled": "Akagbuola",
   "assistantCardDone": "Emechaala",
@@ -1980,14 +1980,14 @@
   "assistantDeleteNote": "Ọ ga-aga na Ebe Nweghachi, ebe ị nwere ike iweghachi ya n'ime ụbọchị 30.",
   "assistantHistoryAllDeleted": "Ehichapụla mkparịta ụka niile",
   "assistantHistoryDeleteAll": "Hichapụ mkparịta ụka niile",
-  "assistantHistoryDeleteAllBody": "A ga-ehichapụ mkparịta ụka niile i chekwara na Jụọ Vaultara. Enweghị ike ịtụgharị nke a. Ọ nweghị ihe ga-eme ndekọ gị.",
+  "assistantHistoryDeleteAllBody": "A ga-ehichapụ mkparịta ụka niile i chekwara na Jụọ Ivy. Enweghị ike ịtụgharị nke a. Ọ nweghị ihe ga-eme ndekọ gị.",
   "assistantHistoryDeleteAllTitle": "Ịhichapụ mkparịta ụka niile?",
   "assistantHistoryDeleteBody": "A ga-ehichapụ mkparịta ụka a na akaụntụ gị. Ọ nweghị ihe ga-eme ndekọ gị.",
   "assistantHistoryDeleteChat": "Hichapụ mkparịta ụka",
   "assistantHistoryDeleteFailed": "Enweghị ike ihichapụ mkparịta ụka ahụ. Lelee njikọ gị ma nwaa ọzọ.",
   "assistantHistoryDeleteTitle": "Ịhichapụ mkparịta ụka a?",
   "assistantHistoryDeleted": "Ehichapụla mkparịta ụka",
-  "assistantHistoryEmpty": "Enweghị mkparịta ụka echekwara ugbu a. Mkparịta ụka gị na Jụọ Vaultara ga-apụta ebe a.",
+  "assistantHistoryEmpty": "Enweghị mkparịta ụka echekwara ugbu a. Mkparịta ụka gị na Jụọ Ivy ga-apụta ebe a.",
   "assistantHistoryLoadError": "Anyị enweghị ike ibunye mkparịta ụka gị. Lelee njikọ gị ma nwaa ọzọ.",
   "assistantHistoryNote": "A na-echekwa mkparịta ụka na akaụntụ gị ka i nwee ike ịlaghachi na ha. A na-ehichapụ ha na-akpaghị aka mgbe ụbọchị 90 gachara.",
   "assistantHistoryTitle": "Akụkọ mkparịta ụka",
@@ -2621,7 +2621,7 @@
   "tutorialsSubLostWallet": "Kwadebe ugbu a, mee ngwa ngwa ma ọ furu efu",
   "tutorialsTitleLifeEvents": "Ihe mere n'ọnụ ndụ",
   "tutorialsSubLifeEvents": "Atụmatụ maka ịkwaga, nwa, ọrụ ọhụrụ na ndị ọzọ",
-  "tutorialsTitleAsk": "Jụọ Vaultara",
+  "tutorialsTitleAsk": "Jụọ Ivy",
   "tutorialsSubAsk": "Kparịta ụka ma ọ bụ kwuo okwu na ndekọ gị",
   "tutorialsTitleBusiness": "Ngwaọrụ Business",
   "tutorialsSubBusiness": "Akwụkwọ ndị ọrụ, ncheta na akụkọ",
@@ -2677,13 +2677,13 @@
   "tourHome3Title": "Njem na atụmatụ",
   "tourHome3Body": "Njem ị na-eme atụmatụ na atụmatụ ihe omume ndụ na-aga n'ihu na-apụta ebe a, ya na ihe fọdụrụ.",
   "tourHome4Title": "Enyemaka n'otu mmetụ",
-  "tourHome4Body": "Bọtịnụ ọkụ na-emepe «Jụọ Vaultara». Bọtịnụ profaịlụ dị n'akụkụ ya na-emepe profaịlụ, ntọala na nkuzi gị.",
+  "tourHome4Body": "Bọtịnụ ọkụ na-emepe «Jụọ Ivy». Bọtịnụ profaịlụ dị n'akụkụ ya na-emepe profaịlụ, ntọala na nkuzi gị.",
   "tourRenew1Title": "Ncheta bịara",
   "tourRenew1Body": "Tupu ndekọ agwụ, Vaultara na-echetara gị. Ị nwere ike ịpị ncheta ahụ ka imepe ndekọ ahụ.",
   "tourRenew2Title": "Chekwaa ụbọchị ọhụrụ",
   "tourRenew2Body": "Emegharịala? Họrọ ụbọchị ngwụcha ọhụrụ ebe a ma chekwaa. Ncheta gị na-akwaga n'ụbọchị ọhụrụ.",
   "tourRenew3Title": "Ejighị n'aka otu esi eme ya?",
-  "tourRenew3Body": "Ọtụtụ ndekọ nwere ndepụta imegharị. Jụọ Vaultara nwere ike ịchọta usoro maka obodo gị, ya na njikọ gọọmentị.",
+  "tourRenew3Body": "Ọtụtụ ndekọ nwere ndepụta imegharị. Jụọ Ivy nwere ike ịchọta usoro maka obodo gị, ya na njikọ gọọmentị.",
   "tourRenew4Title": "Hapụ ya ka ọ kwughachi",
   "tourRenew4Body": "Maka ndenye aha na ịkwụ ụgwọ kwa afọ, gbanye Na-emeghari onwe ya ma ụbọchị ga-aga n'ihu n'onwe ya.",
   "tourAsk1Title": "Jụọ n'okwu nke gị",
@@ -3751,7 +3751,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Nkuzi, Jụọ Vaultara na email nye nkwado",
+  "helpTileSubtitle": "Nkuzi, Jụọ Ivy na email nye nkwado",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3857,12 +3857,12 @@
   "voiceOtherLanguagesAdd": "Ị na-asụ karịa otu asụsụ? Tinye nke gị",
   "voiceOtherLanguagesList": "Na-egekwa {languages}",
   "voiceOtherLanguagesTitle": "Asụsụ ndị ọzọ ị na-asụ",
-  "voiceOtherLanguagesHint": "Sụọ nke ọ bụla n'ime ha, Vaultara ga-eso gị ma zaa n'otu asụsụ ahụ. Họrọ ruo {count}.",
+  "voiceOtherLanguagesHint": "Sụọ nke ọ bụla n'ime ha, Ivy ga-eso gị ma zaa n'otu asụsụ ahụ. Họrọ ruo {count}.",
   "assistantForgetWords": "Chefuo okwu ndị a mụtara",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ga-echefu okwu ọ mụtara maka ndekọ gị. Mkparịta ụka na ndekọ gị ga-anọgide.",
+  "assistantForgetWordsBody": "Ask Ivy ga-echefu okwu ọ mụtara maka ndekọ gị. Mkparịta ụka na ndekọ gị ga-anọgide.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3948,7 +3948,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Jụọ Vaultara nzọụkwụ na-esote",
+  "coachAskNext": "Jụọ Ivy nzọụkwụ na-esote",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4022,7 +4022,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara na-achọta ezigbo nzọụkwụ maka obodo gị na saịtị gọọmentị, ya na ego, ogologo oge na ebe a na-ahazi.",
+  "coachPromoBody": "Ask Ivy na-achọta ezigbo nzọụkwụ maka obodo gị na saịtị gọọmentị, ya na ego, ogologo oge na ebe a na-ahazi.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4102,6 +4102,24 @@
   "talkLouderHint": "Olu m adịlarị n'ọkwa kachasị elu. Bulie olu ekwentị gị ka ị nụ m nke ọma.",
   "talkIdleHint": "M ka nọ ebe a. Pịa mgbe ị dị njikere.",
   "talkPaused": "Kwụsịtụrụ. Pịa ka ị kwuo okwu.",
+  "talkReminderAsk": "Gịnị ka m ga-eme maka ncheta a?",
+  "talkSummaryTitle": "Ihe anyị mere n'ọnọdụ okwu",
+  "talkSummaryMore": "{count, plural, other{+{count} ọzọ}}",
+  "talkVoiceTitle": "Olu Ivy",
+  "talkVoiceAutomatic": "Olu kacha mma na ekwentị a",
+  "talkVoiceAutomaticHint": "Ivy na-ahọrọ olu kacha dị ka nke mmadụ maka asụsụ ọ bụla",
+  "talkVoiceNone": "Ekwentị a enweghị olu ndị ọzọ maka asụsụ a. Ị nwere ike ịgbakwunye ha na ntọala ederede gaa n'okwu.",
+  "talkVoiceNumber": "Olu {number}",
+  "talkVoiceNatural": "Nke mmadụ",
+  "talkVoiceOffline": "Na-arụ ọrụ na-enweghị ịntanetị",
+  "talkVoiceOnline": "Chọrọ ịntanetị",
+  "talkVoicePreview": "Gee ntị",
+  "talkVoiceSample": "Ndewo, abụ m Ivy. Otu a ka olu m dị.",
+  "assistantOfflineUpcoming": "Site n'ihe echekwara na ekwentị gị, nke na-esote: {items}.",
+  "assistantOfflineItem": "{name} na {date}",
+  "assistantOfflineLocked": "ndekọ akpọchiri akpọchi",
+  "assistantOfflineNothing": "Ọ dịghị ihe echekwara na ekwentị gị na-agwụ n'oge na-adịghị anya.",
+  "assistantOfflineExpired": "{count, plural, other{Agwụla: {count}.}}",
   "talkNotDone": "Nke ahụ agaghị. Lelee nkọwa dị na ihuenyo.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4110,7 +4128,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Kparịta ụka na Vaultara",
+  "talkShortcut": "Kparịta ụka na Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4188,7 +4206,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ka Ask Vaultara wee duzie gị na nzọụkwụ ụlọ akụ gị.",
+  "detailsBankHelper": "Ka Ask Ivy wee duzie gị na nzọụkwụ ụlọ akụ gị.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4316,7 +4334,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ezoro ezo na ihuenyo ma anaghị eziga ya na Ask Vaultara.",
+  "detailsReferenceHelper": "Ezoro ezo na ihuenyo ma anaghị eziga ya na Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4466,7 +4484,7 @@
       }
     }
   },
-  "assistantLimitToday": "I ruola oke \"Jụọ Vaultara\" nke taa. Ọ ga-amalite ọzọ n'elekere {time}. Ihe ndị ọzọ niile na Vaultara na-arụ ọrụ dịka ọ na-adị.",
+  "assistantLimitToday": "I ruola oke \"Jụọ Ivy\" nke taa. Ọ ga-amalite ọzọ n'elekere {time}. Ihe ndị ọzọ niile na Vaultara na-arụ ọrụ dịka ọ na-adị.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4476,7 +4494,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "I ruola oke \"Jụọ Vaultara\" nke taa. Ọ ga-amalite ọzọ echi n'elekere {time}. Ihe ndị ọzọ niile na Vaultara na-arụ ọrụ dịka ọ na-adị.",
+  "assistantLimitTomorrow": "I ruola oke \"Jụọ Ivy\" nke taa. Ọ ga-amalite ọzọ echi n'elekere {time}. Ihe ndị ọzọ niile na Vaultara na-arụ ọrụ dịka ọ na-adị.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4525,7 +4543,7 @@
   "chatNotSaved": "A naghị echekwa mkparịta ụka a. E hichapụrụ ihe e chekwara na ya.",
   "chatForgetTitle": "Chefuo mkparịta ụka a",
   "chatForgetNote": "A na-ehichapụ mkparịta ụka ahụ n'akaụntụ gị ma wepụ ya na ihuenyo.",
-  "secretPassword": "A naghị ede okwuntughe na mkparịta ụka, Ask Vaultara anaghịkwa achọ ya. E zighị ma ọ bụ chekwaa ozi a.",
+  "secretPassword": "A naghị ede okwuntughe na mkparịta ụka, Ask Ivy anaghịkwa achọ ya. E zighị ma ọ bụ chekwaa ozi a.",
   "secretCode": "A naghị ede koodu otu oge na mkparịta ụka. Vaultara anaghị arịọ ha, ya mere enyela onye ọ bụla rịọrọ ya koodu. E zighị ma ọ bụ chekwaa ozi a.",
   "secretCard": "A naghị ede nọmba kaadị na mkparịta ụka. Iji soro kaadị, tinye ya dị ka ndekọ na ụbọchị ọ ga-agwụ. E zighị ma ọ bụ chekwaa ozi a.",
   "numberEnding": "nọmba na-akwụsị na {last}",

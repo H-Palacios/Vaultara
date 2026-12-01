@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Семејниот план е активен",
   "profileBusinessActiveTitle": "Бизнис планот е активен",
   "profileIndividualActiveTitle": "Поединечниот план е активен",
-  "profileIndividualActiveSubtitle": "Прашајте го Vaultara, планови за патување, неограничени записи и фотографии.",
+  "profileIndividualActiveSubtitle": "Прашајте го Ivy, планови за патување, неограничени записи и фотографии.",
   "profileFamilyActiveSubtitle": "Сè од Поединечен, за сите во вашето домаќинство.",
   "profileBusinessActiveSubtitle": "Сè од Поединечен, за вашиот тим, со записи за вработени и врски за клиенти.",
   "profile_premium_upgrade_title": "Надгради на Премиум",
   "profile_premium_active_subtitle": "Напредните потсетници се отклучени.",
-  "profile_premium_upgrade_subtitle": "Прашајте го Vaultara, планови за патување, неограничени записи и фотографии.",
+  "profile_premium_upgrade_subtitle": "Прашајте го Ivy, планови за патување, неограничени записи и фотографии.",
   "profile_manage_cancel_hint": "Управувајте или откажете во секое време преку Google Play.",
   "profile_manage_subscription_button": "Управување со претплата",
   "plansTitle": "Планови",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "Вклучено во Бизнис планот на {owner}",
   "householdIncludedFamilyNoName": "Вклучено во Семејниот план на вашето домаќинство",
   "householdIncludedBusinessNoName": "Вклучено во Бизнис планот на вашето домаќинство",
-  "assistantTitle": "Прашајте го Vaultara",
+  "assistantTitle": "Прашајте го Ivy",
   "assistantTileSubtitle": "Прашувајте за записи, патувања и поставки со едноставни зборови",
   "assistantIntro": "Прашајте ме за вашите записи и обновувања. Можам да подготвам и нови записи за вас да ги проверите.",
   "assistantHint": "Прашувајте за записи, патувања или апликацијата",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Гласовното внесување не е достапно. Проверете дали Vaultara има дозвола да го користи микрофонот.",
   "assistantErrorOffline": "Немате врска со интернет. Поврзете се и обидете се повторно.",
   "assistantErrorLimit": "Поставивте многу прашања засега. Обидете се повторно подоцна.",
-  "assistantErrorBusy": "Vaultara е зафатена во моментов. Обидете се повторно за момент.",
+  "assistantErrorBusy": "Ivy е зафатена во моментов. Обидете се повторно за момент.",
   "assistantErrorFailed": "Нешто тргна наопаку. Обидете се повторно.",
   "assistantRetry": "Обидете се повторно",
-  "assistantPremiumTitle": "„Прашајте го Vaultara“ е дел од Премиум",
+  "assistantPremiumTitle": "„Прашајте го Ivy“ е дел од Премиум",
   "assistantPremiumBody": "Надградете на Премиум за да прашувате за вашите записи, патувања и поставки и да правите промени со едноставни зборови.",
   "assistantSeePlans": "Види ги плановите",
   "assistantEmptyReply": "Не најдов одговор. Обидете се да прашате на поинаков начин.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ова не можеше да се зачува. Проверете ја врската и обидете се повторно.",
-  "assistantActionNotPossible": "Оваа промена веќе не е можна. Прашајте го Vaultara повторно или направете ја промената сами.",
+  "assistantActionNotPossible": "Оваа промена веќе не е можна. Прашајте го Ivy повторно или направете ја промената сами.",
   "assistantActionOpensForm": "Потврди го отвора формуларот за додавање запис за да можете да го довршите.",
   "assistantCardCancelled": "Откажано",
   "assistantCardDone": "Готово",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Се преместува во Центарот за обновување, каде што можете да го вратите во рок од 30 дена.",
   "assistantHistoryAllDeleted": "Сите разговори се избришани",
   "assistantHistoryDeleteAll": "Избриши ги сите разговори",
-  "assistantHistoryDeleteAllBody": "Сите ваши зачувани разговори со Прашајте го Vaultara ќе бидат избришани. Ова не може да се врати. Вашите записи не се засегнати.",
+  "assistantHistoryDeleteAllBody": "Сите ваши зачувани разговори со Прашајте го Ivy ќе бидат избришани. Ова не може да се врати. Вашите записи не се засегнати.",
   "assistantHistoryDeleteAllTitle": "Да се избришат сите разговори?",
   "assistantHistoryDeleteBody": "Овој разговор ќе биде избришан од вашата сметка. Вашите записи не се засегнати.",
   "assistantHistoryDeleteChat": "Избриши разговор",
   "assistantHistoryDeleteFailed": "Разговорот не можеше да се избрише. Проверете ја врската и обидете се повторно.",
   "assistantHistoryDeleteTitle": "Да се избрише овој разговор?",
   "assistantHistoryDeleted": "Разговорот е избришан",
-  "assistantHistoryEmpty": "Сè уште нема зачувани разговори. Вашите разговори со Прашајте го Vaultara ќе се појават тука.",
+  "assistantHistoryEmpty": "Сè уште нема зачувани разговори. Вашите разговори со Прашајте го Ivy ќе се појават тука.",
   "assistantHistoryLoadError": "Не можевме да ги вчитаме вашите разговори. Проверете ја врската и обидете се повторно.",
   "assistantHistoryNote": "Разговорите се зачувуваат во вашата сметка за да можете да се вратите на нив. Автоматски се бришат по 90 дена.",
   "assistantHistoryTitle": "Историја на разговори",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Подгответе се сега и дејствувајте брзо ако се изгуби",
   "tutorialsTitleLifeEvents": "Животни настани",
   "tutorialsSubLifeEvents": "План за селење, бебе, нова работа и друго",
-  "tutorialsTitleAsk": "Прашајте го Vaultara",
+  "tutorialsTitleAsk": "Прашајте го Ivy",
   "tutorialsSubAsk": "Разговарајте или зборувајте со своите записи",
   "tutorialsTitleBusiness": "Алатки Business",
   "tutorialsSubBusiness": "Документи на вработени, потсетници и извештаи",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Патувања и планови",
   "tourHome3Body": "Тука се прикажуваат патувањата што ги планирате и тековните планови за животни настани, со она што останува.",
   "tourHome4Title": "Помош со еден допир",
-  "tourHome4Body": "Копчето со искра отвора „Прашајте го Vaultara“. Копчето за профил до него отвора профил, поставки и упатства.",
+  "tourHome4Body": "Копчето со искра отвора „Прашајте го Ivy“. Копчето за профил до него отвора профил, поставки и упатства.",
   "tourRenew1Title": "Пристигнува потсетник",
   "tourRenew1Body": "Пред записот да истече, Vaultara ве потсетува. Можете да го допрете потсетникот за да го отворите записот.",
   "tourRenew2Title": "Зачувајте го новиот датум",
   "tourRenew2Body": "Обновено? Изберете го новиот датум на истек тука и зачувајте. Потсетниците се преместуваат на новиот датум.",
   "tourRenew3Title": "Не знаете како?",
-  "tourRenew3Body": "Многу записи имаат листа за обновување. Прашајте го Vaultara може да ги најде чекорите за вашата земја, со официјални врски.",
+  "tourRenew3Body": "Многу записи имаат листа за обновување. Прашајте го Ivy може да ги најде чекорите за вашата земја, со официјални врски.",
   "tourRenew4Title": "Нека се повторува",
   "tourRenew4Body": "За претплати и годишни плаќања вклучете Се обновува само и датумот сам ќе се поместува напред.",
   "tourAsk1Title": "Прашајте со свои зборови",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Упатства, Прашај ја Vaultara и е-пошта до поддршка",
+  "helpTileSubtitle": "Упатства, Прашај ја Ivy и е-пошта до поддршка",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Зборувате повеќе јазици? Додајте ги вашите",
   "voiceOtherLanguagesList": "Слуша и {languages}",
   "voiceOtherLanguagesTitle": "Други јазици што ги зборувате",
-  "voiceOtherLanguagesHint": "Зборувајте на кој било од нив и Vaultara следи и одговара на истиот јазик. Изберете до {count}.",
+  "voiceOtherLanguagesHint": "Зборувајте на кој било од нив и Ivy следи и одговара на истиот јазик. Изберете до {count}.",
   "assistantForgetWords": "Заборави научени зборови",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ќе ги заборави зборовите што ги научи за вашите записи. Разговорите и записите остануваат.",
+  "assistantForgetWordsBody": "Ask Ivy ќе ги заборави зборовите што ги научи за вашите записи. Разговорите и записите остануваат.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Прашај ја Vaultara за следниот чекор",
+  "coachAskNext": "Прашај ја Ivy за следниот чекор",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ги наоѓа вистинските чекори за вашата држава на официјални страници, со таксата, времетраењето и местото за закажување.",
+  "coachPromoBody": "Ask Ivy ги наоѓа вистинските чекори за вашата држава на официјални страници, со таксата, времетраењето и местото за закажување.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Веќе сум на полна јачина. Засилете го телефонот за подобро да ме слушате.",
   "talkIdleHint": "Сè уште сум тука. Допрете кога ќе бидете подготвени.",
   "talkPaused": "Паузирано. Допрете за да зборувате.",
+  "talkReminderAsk": "Што да направам со овој потсетник?",
+  "talkSummaryTitle": "Што направивме во режимот на разговор",
+  "talkSummaryMore": "{count, plural, other{+{count} уште}}",
+  "talkVoiceTitle": "Гласот на Ivy",
+  "talkVoiceAutomatic": "Најдобриот глас на овој телефон",
+  "talkVoiceAutomaticHint": "Ivy го избира најприродниот глас за секој јазик",
+  "talkVoiceNone": "Телефонот нема други гласови за овој јазик. Може да додадете во поставките за текст во говор.",
+  "talkVoiceNumber": "Глас {number}",
+  "talkVoiceNatural": "Природен",
+  "talkVoiceOffline": "Работи без интернет",
+  "talkVoiceOnline": "Бара интернет",
+  "talkVoicePreview": "Слушни",
+  "talkVoiceSample": "Здраво, јас сум Ivy. Вака звучам.",
+  "assistantOfflineUpcoming": "Од зачуваното на телефонот, следува: {items}.",
+  "assistantOfflineItem": "{name} на {date}",
+  "assistantOfflineLocked": "заклучен запис",
+  "assistantOfflineNothing": "Ништо зачувано на телефонот не истекува наскоро.",
+  "assistantOfflineExpired": "{count, plural, other{Веќе истечени: {count}.}}",
   "talkNotDone": "Тоа не успеа. Проверете ги деталите на екранот.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Зборувај со Vaultara",
+  "talkShortcut": "Зборувај со Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "За Ask Vaultara да ве упати на чекорите на вашата банка.",
+  "detailsBankHelper": "За Ask Ivy да ве упати на чекорите на вашата банка.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Скриен на екранот и никогаш не се праќа до Ask Vaultara.",
+  "detailsReferenceHelper": "Скриен на екранот и никогаш не се праќа до Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Го достигнавте денешниот лимит за „Прашајте го Vaultara“. Се обновува во {time}. Сè друго во Vaultara работи како и обично.",
+  "assistantLimitToday": "Го достигнавте денешниот лимит за „Прашајте го Ivy“. Се обновува во {time}. Сè друго во Vaultara работи како и обично.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Го достигнавте денешниот лимит за „Прашајте го Vaultara“. Се обновува утре во {time}. Сè друго во Vaultara работи како и обично.",
+  "assistantLimitTomorrow": "Го достигнавте денешниот лимит за „Прашајте го Ivy“. Се обновува утре во {time}. Сè друго во Vaultara работи како и обично.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Овој разговор не се зачувува. Она што беше зачувано е избришано.",
   "chatForgetTitle": "Заборави го овој разговор",
   "chatForgetNote": "Разговорот се брише од вашата сметка и од екранот.",
-  "secretPassword": "Лозинки никогаш не се пишуваат во разговорот, а на Ask Vaultara никогаш не му треба лозинка. Пораката не е испратена ниту зачувана.",
+  "secretPassword": "Лозинки никогаш не се пишуваат во разговорот, а на Ask Ivy никогаш не му треба лозинка. Пораката не е испратена ниту зачувана.",
   "secretCode": "Еднократни кодови никогаш не се пишуваат во разговорот. Vaultara никогаш не ги бара, затоа не давајте код никому што го бара. Пораката не е испратена ниту зачувана.",
   "secretCard": "Броеви на картички никогаш не се пишуваат во разговорот. За да следите картичка, додајте ја како запис со датумот на истекување. Пораката не е испратена ниту зачувана.",
   "numberEnding": "број што завршува на {last}",

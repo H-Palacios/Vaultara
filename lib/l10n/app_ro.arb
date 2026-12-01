@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Planul Familie activ",
   "profileBusinessActiveTitle": "Planul Business activ",
   "profileIndividualActiveTitle": "Planul Personal activ",
-  "profileIndividualActiveSubtitle": "Întreabă Vaultara, planuri de călătorie, înregistrări și fotografii nelimitate.",
+  "profileIndividualActiveSubtitle": "Întreabă Ivy, planuri de călătorie, înregistrări și fotografii nelimitate.",
   "profileFamilyActiveSubtitle": "Tot ce include Personal, pentru toți cei din gospodăria ta.",
   "profileBusinessActiveSubtitle": "Tot ce include Personal, pentru echipa ta, cu fișe ale angajaților și linkuri pentru clienți.",
   "profile_premium_upgrade_title": "Treci la Premium",
   "profile_premium_active_subtitle": "Memento-uri avansate deblocate.",
-  "profile_premium_upgrade_subtitle": "Întreabă Vaultara, planuri de călătorie, înregistrări și fotografii nelimitate.",
+  "profile_premium_upgrade_subtitle": "Întreabă Ivy, planuri de călătorie, înregistrări și fotografii nelimitate.",
   "profile_manage_cancel_hint": "Gestionează sau anulează oricând în Google Play.",
   "profile_manage_subscription_button": "Gestionează abonamentul",
   "plansTitle": "Abonamente",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Inclus în planul Business al lui {owner}",
   "householdIncludedFamilyNoName": "Inclus în planul Familie al gospodăriei tale",
   "householdIncludedBusinessNoName": "Inclus în planul Business al gospodăriei tale",
-  "assistantTitle": "Întreabă Vaultara",
+  "assistantTitle": "Întreabă Ivy",
   "assistantTileSubtitle": "Întreabă despre înregistrări, călătorii și setări pe înțelesul tuturor",
   "assistantIntro": "Întreabă-mă despre înregistrările și reînnoirile tale. Pot pregăti și înregistrări noi pe care să le verifici.",
   "assistantHint": "Întreabă despre înregistrări, călătorii sau aplicație",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Introducerea vocală nu este disponibilă. Verifică dacă Vaultara are voie să folosească microfonul.",
   "assistantErrorOffline": "Ești offline. Conectează-te la internet și încearcă din nou.",
   "assistantErrorLimit": "Ai pus multe întrebări pentru moment. Încearcă din nou mai târziu.",
-  "assistantErrorBusy": "Vaultara este ocupată acum. Încearcă din nou peste puțin timp.",
+  "assistantErrorBusy": "Ivy este ocupată acum. Încearcă din nou peste puțin timp.",
   "assistantErrorFailed": "Ceva nu a mers bine. Încearcă din nou.",
   "assistantRetry": "Încearcă din nou",
-  "assistantPremiumTitle": "Întreabă Vaultara face parte din Premium",
+  "assistantPremiumTitle": "Întreabă Ivy face parte din Premium",
   "assistantPremiumBody": "Treci la Premium ca să întrebi despre înregistrările, călătoriile și setările tale și să faci modificări pe înțelesul tuturor.",
   "assistantSeePlans": "Vezi planurile",
   "assistantEmptyReply": "Nu am găsit un răspuns. Încearcă să întrebi în alt fel.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Nu s-a putut salva. Verifică-ți conexiunea și încearcă din nou.",
-  "assistantActionNotPossible": "Această modificare nu mai este posibilă. Întreabă Vaultara din nou sau fă modificarea singur.",
+  "assistantActionNotPossible": "Această modificare nu mai este posibilă. Întreabă Ivy din nou sau fă modificarea singur.",
   "assistantActionOpensForm": "Confirmă deschide formularul de adăugare a unei înregistrări, ca să o poți completa.",
   "assistantCardCancelled": "Anulat",
   "assistantCardDone": "Gata",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Se mută în Centrul de recuperare, de unde o poți restaura timp de 30 de zile.",
   "assistantHistoryAllDeleted": "Toate conversațiile au fost șterse",
   "assistantHistoryDeleteAll": "Șterge toate conversațiile",
-  "assistantHistoryDeleteAllBody": "Toate conversațiile tale salvate cu Întreabă Vaultara vor fi șterse. Acțiunea nu poate fi anulată. Înregistrările tale nu sunt afectate.",
+  "assistantHistoryDeleteAllBody": "Toate conversațiile tale salvate cu Întreabă Ivy vor fi șterse. Acțiunea nu poate fi anulată. Înregistrările tale nu sunt afectate.",
   "assistantHistoryDeleteAllTitle": "Ștergi toate conversațiile?",
   "assistantHistoryDeleteBody": "Această conversație va fi ștearsă din contul tău. Înregistrările tale nu sunt afectate.",
   "assistantHistoryDeleteChat": "Șterge conversația",
   "assistantHistoryDeleteFailed": "Conversația nu a putut fi ștearsă. Verifică-ți conexiunea și încearcă din nou.",
   "assistantHistoryDeleteTitle": "Ștergi această conversație?",
   "assistantHistoryDeleted": "Conversație ștearsă",
-  "assistantHistoryEmpty": "Nu ai încă nicio conversație salvată. Conversațiile tale cu Întreabă Vaultara vor apărea aici.",
+  "assistantHistoryEmpty": "Nu ai încă nicio conversație salvată. Conversațiile tale cu Întreabă Ivy vor apărea aici.",
   "assistantHistoryLoadError": "Nu am putut încărca conversațiile tale. Verifică-ți conexiunea și încearcă din nou.",
   "assistantHistoryNote": "Conversațiile sunt salvate în contul tău, ca să poți reveni la ele. Sunt șterse automat după 90 de zile.",
   "assistantHistoryTitle": "Istoricul conversațiilor",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Pregătește-te acum și acționează rapid dacă se pierde",
   "tutorialsTitleLifeEvents": "Evenimente din viață",
   "tutorialsSubLifeEvents": "Un plan pentru mutare, un copil, un job nou și altele",
-  "tutorialsTitleAsk": "Întreabă Vaultara",
+  "tutorialsTitleAsk": "Întreabă Ivy",
   "tutorialsSubAsk": "Scrie sau vorbește cu înregistrările tale",
   "tutorialsTitleBusiness": "Instrumente Business",
   "tutorialsSubBusiness": "Documente ale angajaților, mementouri și rapoarte",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Călătorii și planuri",
   "tourHome3Body": "Aici apar călătoriile pe care le planifici și planurile de evenimente de viață în curs, cu ce a mai rămas.",
   "tourHome4Title": "Ajutor dintr-o atingere",
-  "tourHome4Body": "Butonul cu scânteie deschide „Întreabă Vaultara”. Butonul de profil de lângă el deschide profilul, setările și tutorialele.",
+  "tourHome4Body": "Butonul cu scânteie deschide „Întreabă Ivy”. Butonul de profil de lângă el deschide profilul, setările și tutorialele.",
   "tourRenew1Title": "Sosește un memento",
   "tourRenew1Body": "Înainte să expire o înregistrare, Vaultara îți amintește. Poți atinge mementoul ca să deschizi înregistrarea.",
   "tourRenew2Title": "Salvează data nouă",
   "tourRenew2Body": "Ai reînnoit? Alege aici noua dată de expirare și salvează. Mementourile trec la noua dată.",
   "tourRenew3Title": "Nu știi cum?",
-  "tourRenew3Body": "Multe înregistrări au o listă de reînnoire. Întreabă Vaultara poate găsi pașii pentru țara ta, cu linkuri oficiale.",
+  "tourRenew3Body": "Multe înregistrări au o listă de reînnoire. Întreabă Ivy poate găsi pașii pentru țara ta, cu linkuri oficiale.",
   "tourRenew4Title": "Las-o să se repete",
   "tourRenew4Body": "Pentru abonamente și plăți anuale, activează Se reînnoiește singur și data va avansa de la sine.",
   "tourAsk1Title": "Întreabă cu cuvintele tale",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutoriale, Întreabă Vaultara și e-mail către asistență",
+  "helpTileSubtitle": "Tutoriale, Întreabă Ivy și e-mail către asistență",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Vorbești mai multe limbi? Adaugă-le pe ale tale",
   "voiceOtherLanguagesList": "Ascultă și în {languages}",
   "voiceOtherLanguagesTitle": "Alte limbi pe care le vorbești",
-  "voiceOtherLanguagesHint": "Vorbește în oricare dintre ele și Vaultara te urmează, apoi răspunde în aceeași limbă. Alege până la {count}.",
+  "voiceOtherLanguagesHint": "Vorbește în oricare dintre ele și Ivy te urmează, apoi răspunde în aceeași limbă. Alege până la {count}.",
   "assistantForgetWords": "Uită cuvintele învățate",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara va uita cuvintele învățate pentru înregistrările tale. Conversațiile și înregistrările rămân.",
+  "assistantForgetWordsBody": "Ask Ivy va uita cuvintele învățate pentru înregistrările tale. Conversațiile și înregistrările rămân.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Întreabă Vaultara următorul pas",
+  "coachAskNext": "Întreabă Ivy următorul pas",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara găsește pașii reali pentru țara ta pe site-uri oficiale, cu taxa, durata și unde te programezi.",
+  "coachPromoBody": "Ask Ivy găsește pașii reali pentru țara ta pe site-uri oficiale, cu taxa, durata și unde te programezi.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Sunt deja la volum maxim. Dă volumul telefonului mai tare ca să mă auzi mai bine.",
   "talkIdleHint": "Sunt încă aici. Atinge când ești gata.",
   "talkPaused": "Pe pauză. Atinge pentru a vorbi.",
+  "talkReminderAsk": "Ce să fac cu acest memento?",
+  "talkSummaryTitle": "Ce am făcut în modul conversație",
+  "talkSummaryMore": "{count, plural, other{+{count} în plus}}",
+  "talkVoiceTitle": "Vocea lui Ivy",
+  "talkVoiceAutomatic": "Cea mai bună voce de pe acest telefon",
+  "talkVoiceAutomaticHint": "Ivy alege cea mai naturală voce pentru fiecare limbă",
+  "talkVoiceNone": "Acest telefon nu are alte voci pentru această limbă. Le poți adăuga din setările text în vorbire.",
+  "talkVoiceNumber": "Vocea {number}",
+  "talkVoiceNatural": "Naturală",
+  "talkVoiceOffline": "Funcționează offline",
+  "talkVoiceOnline": "Necesită internet",
+  "talkVoicePreview": "Ascultă",
+  "talkVoiceSample": "Bună, sunt Ivy. Așa sun eu.",
+  "assistantOfflineUpcoming": "Din ce e salvat pe telefon, urmează: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "o înregistrare blocată",
+  "assistantOfflineNothing": "Nimic salvat pe telefon nu expiră curând.",
+  "assistantOfflineExpired": "{count, plural, other{Deja expirate: {count}.}}",
   "talkNotDone": "Nu a mers. Verifică detaliile de pe ecran.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vorbește cu Vaultara",
+  "talkShortcut": "Vorbește cu Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ca Ask Vaultara să te îndrume spre pașii băncii tale.",
+  "detailsBankHelper": "Ca Ask Ivy să te îndrume spre pașii băncii tale.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ascuns pe ecran și niciodată trimis către Ask Vaultara.",
+  "detailsReferenceHelper": "Ascuns pe ecran și niciodată trimis către Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Ai atins limita de azi pentru „Întreabă Vaultara”. Se resetează la {time}. Tot restul din Vaultara funcționează ca de obicei.",
+  "assistantLimitToday": "Ai atins limita de azi pentru „Întreabă Ivy”. Se resetează la {time}. Tot restul din Vaultara funcționează ca de obicei.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Ai atins limita de azi pentru „Întreabă Vaultara”. Se resetează mâine la {time}. Tot restul din Vaultara funcționează ca de obicei.",
+  "assistantLimitTomorrow": "Ai atins limita de azi pentru „Întreabă Ivy”. Se resetează mâine la {time}. Tot restul din Vaultara funcționează ca de obicei.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Această conversație nu se salvează. Ce se salvase din ea a fost șters.",
   "chatForgetTitle": "Uită această conversație",
   "chatForgetNote": "Conversația se șterge din contul tău și de pe ecran.",
-  "secretPassword": "Parolele nu se scriu niciodată în conversație, iar Ask Vaultara nu are nevoie niciodată de una. Mesajul nu a fost trimis și nici salvat.",
+  "secretPassword": "Parolele nu se scriu niciodată în conversație, iar Ask Ivy nu are nevoie niciodată de una. Mesajul nu a fost trimis și nici salvat.",
   "secretCode": "Codurile unice nu se scriu niciodată în conversație. Vaultara nu le cere niciodată, deci nu da un cod nimănui care ți-l cere. Mesajul nu a fost trimis și nici salvat.",
   "secretCard": "Numerele de card nu se scriu niciodată în conversație. Ca să urmărești un card, adaugă-l ca înregistrare cu data de expirare. Mesajul nu a fost trimis și nici salvat.",
   "numberEnding": "număr care se termină în {last}",

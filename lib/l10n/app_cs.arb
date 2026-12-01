@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Rodinný tarif je aktivní",
   "profileBusinessActiveTitle": "Tarif Business je aktivní",
   "profileIndividualActiveTitle": "Tarif Jednotlivec je aktivní",
-  "profileIndividualActiveSubtitle": "Zeptat se aplikace Vaultara, plány cest, neomezené záznamy a fotky.",
+  "profileIndividualActiveSubtitle": "Zeptat se aplikace Ivy, plány cest, neomezené záznamy a fotky.",
   "profileFamilyActiveSubtitle": "Vše z tarifu Jednotlivec pro celou vaši domácnost.",
   "profileBusinessActiveSubtitle": "Vše z tarifu Jednotlivec pro váš tým, se záznamy zaměstnanců a odkazy pro klienty.",
   "profile_premium_upgrade_title": "Přejít na Premium",
   "profile_premium_active_subtitle": "Pokročilé připomínky jsou odemčeny.",
-  "profile_premium_upgrade_subtitle": "Zeptat se aplikace Vaultara, plány cest, neomezené záznamy a fotky.",
+  "profile_premium_upgrade_subtitle": "Zeptat se aplikace Ivy, plány cest, neomezené záznamy a fotky.",
   "profile_manage_cancel_hint": "Spravujte nebo zrušte kdykoli na Google Play.",
   "profile_manage_subscription_button": "Spravovat předplatné",
   "plansTitle": "Tarify",
@@ -1657,7 +1657,7 @@
   "householdIncludedBusiness": "Součástí tarifu Business osoby {owner}",
   "householdIncludedFamilyNoName": "Součástí tarifu Rodina vaší domácnosti",
   "householdIncludedBusinessNoName": "Součástí tarifu Business vaší domácnosti",
-  "assistantTitle": "Zeptat se aplikace Vaultara",
+  "assistantTitle": "Zeptat se aplikace Ivy",
   "assistantTileSubtitle": "Ptejte se na záznamy, cesty a nastavení jednoduchými slovy",
   "assistantIntro": "Zeptejte se mě na své záznamy a obnovy. Mohu také připravit nové záznamy, které si zkontrolujete.",
   "assistantHint": "Ptejte se na záznamy, cesty nebo aplikaci",
@@ -1671,10 +1671,10 @@
   "assistantMicUnavailable": "Hlasový vstup není k dispozici. Zkontrolujte, zda Vaultara smí používat mikrofon.",
   "assistantErrorOffline": "Jste offline. Připojte se k internetu a zkuste to znovu.",
   "assistantErrorLimit": "Zatím jste se zeptali na hodně věcí. Zkuste to prosím později.",
-  "assistantErrorBusy": "Vaultara má právě hodně práce. Zkuste to prosím za chvíli.",
+  "assistantErrorBusy": "Ivy má právě hodně práce. Zkuste to prosím za chvíli.",
   "assistantErrorFailed": "Něco se pokazilo. Zkuste to prosím znovu.",
   "assistantRetry": "Zkusit znovu",
-  "assistantPremiumTitle": "Zeptat se aplikace Vaultara je součástí Premium",
+  "assistantPremiumTitle": "Zeptat se aplikace Ivy je součástí Premium",
   "assistantPremiumBody": "Přejděte na Premium, abyste se mohli ptát na své záznamy, cesty a nastavení a provádět změny jednoduchými slovy.",
   "assistantSeePlans": "Zobrazit plány",
   "assistantEmptyReply": "Odpověď se nepodařilo najít. Zkuste se zeptat jinak.",
@@ -1996,7 +1996,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Nepodařilo se to uložit. Zkontrolujte připojení a zkuste to znovu.",
-  "assistantActionNotPossible": "Tato změna už není možná. Zeptejte se aplikace Vaultara znovu nebo změnu proveďte sami.",
+  "assistantActionNotPossible": "Tato změna už není možná. Zeptejte se aplikace Ivy znovu nebo změnu proveďte sami.",
   "assistantActionOpensForm": "Potvrdit otevře formulář pro přidání záznamu, abyste ho mohli dokončit.",
   "assistantCardCancelled": "Zrušeno",
   "assistantCardDone": "Hotovo",
@@ -2006,14 +2006,14 @@
   "assistantDeleteNote": "Přesune se do Centra obnovy, kde ho můžete 30 dní obnovit.",
   "assistantHistoryAllDeleted": "Všechny chaty byly smazány",
   "assistantHistoryDeleteAll": "Smazat všechny chaty",
-  "assistantHistoryDeleteAllBody": "Všechny vaše uložené chaty se Zeptat se aplikace Vaultara budou smazány. Tuto akci nelze vrátit. Vaše záznamy to neovlivní.",
+  "assistantHistoryDeleteAllBody": "Všechny vaše uložené chaty se Zeptat se aplikace Ivy budou smazány. Tuto akci nelze vrátit. Vaše záznamy to neovlivní.",
   "assistantHistoryDeleteAllTitle": "Smazat všechny chaty?",
   "assistantHistoryDeleteBody": "Tento chat bude smazán z vašeho účtu. Vaše záznamy to neovlivní.",
   "assistantHistoryDeleteChat": "Smazat chat",
   "assistantHistoryDeleteFailed": "Chat se nepodařilo smazat. Zkontrolujte připojení a zkuste to znovu.",
   "assistantHistoryDeleteTitle": "Smazat tento chat?",
   "assistantHistoryDeleted": "Chat byl smazán",
-  "assistantHistoryEmpty": "Zatím nemáte žádné uložené chaty. Vaše chaty se Zeptat se aplikace Vaultara se zobrazí tady.",
+  "assistantHistoryEmpty": "Zatím nemáte žádné uložené chaty. Vaše chaty se Zeptat se aplikace Ivy se zobrazí tady.",
   "assistantHistoryLoadError": "Vaše chaty se nám nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.",
   "assistantHistoryNote": "Chaty se ukládají do vašeho účtu, abyste se k nim mohli vrátit. Po 90 dnech se automaticky smažou.",
   "assistantHistoryTitle": "Historie chatů",
@@ -2647,7 +2647,7 @@
   "tutorialsSubLostWallet": "Připravte se teď a jednejte rychle, když se ztratí",
   "tutorialsTitleLifeEvents": "Životní události",
   "tutorialsSubLifeEvents": "Plán na stěhování, miminko, novou práci a další",
-  "tutorialsTitleAsk": "Zeptat se aplikace Vaultara",
+  "tutorialsTitleAsk": "Zeptat se aplikace Ivy",
   "tutorialsSubAsk": "Pište nebo mluvte se svými záznamy",
   "tutorialsTitleBusiness": "Nástroje Business",
   "tutorialsSubBusiness": "Dokumenty zaměstnanců, připomínky a přehledy",
@@ -2703,13 +2703,13 @@
   "tourHome3Title": "Cesty a plány",
   "tourHome3Body": "Zde se zobrazují plánované cesty a probíhající plány životních událostí se zbývajícími úkoly.",
   "tourHome4Title": "Pomoc jedním klepnutím",
-  "tourHome4Body": "Tlačítko s jiskrou otevře „Zeptat se aplikace Vaultara“. Tlačítko profilu vedle něj otevře profil, nastavení a návody.",
+  "tourHome4Body": "Tlačítko s jiskrou otevře „Zeptat se aplikace Ivy“. Tlačítko profilu vedle něj otevře profil, nastavení a návody.",
   "tourRenew1Title": "Přijde připomínka",
   "tourRenew1Body": "Než záznam vyprší, Vaultara vám to připomene. Klepnutím na připomínku můžete záznam otevřít.",
   "tourRenew2Title": "Uložte nové datum",
   "tourRenew2Body": "Obnoveno? Zde vyberte nové datum platnosti a uložte. Připomínky se přesunou na nové datum.",
   "tourRenew3Title": "Nevíte jak?",
-  "tourRenew3Body": "Mnoho záznamů má kontrolní seznam obnovy. Zeptat se aplikace Vaultara umí najít kroky pro vaši zemi s oficiálními odkazy.",
+  "tourRenew3Body": "Mnoho záznamů má kontrolní seznam obnovy. Zeptat se aplikace Ivy umí najít kroky pro vaši zemi s oficiálními odkazy.",
   "tourRenew4Title": "Ať se opakuje",
   "tourRenew4Body": "U předplatných a ročních plateb zapněte Obnovuje se samo a datum se posune samo.",
   "tourAsk1Title": "Ptejte se vlastními slovy",
@@ -3883,12 +3883,12 @@
   "voiceOtherLanguagesAdd": "Mluvíte více jazyky? Přidejte své",
   "voiceOtherLanguagesList": "Poslouchá také {languages}",
   "voiceOtherLanguagesTitle": "Další jazyky, kterými mluvíte",
-  "voiceOtherLanguagesHint": "Mluvte kterýmkoli z nich, Vaultara vás bude sledovat a odpoví stejným jazykem. Vyberte až {count}.",
+  "voiceOtherLanguagesHint": "Mluvte kterýmkoli z nich, Ivy vás bude sledovat a odpoví stejným jazykem. Vyberte až {count}.",
   "assistantForgetWords": "Zapomenout naučená slova",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara zapomene slova, která se naučil pro vaše záznamy. Chaty a záznamy zůstanou.",
+  "assistantForgetWordsBody": "Ask Ivy zapomene slova, která se naučil pro vaše záznamy. Chaty a záznamy zůstanou.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4048,7 +4048,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara najde skutečné kroky pro vaši zemi na oficiálních webech, s poplatkem, dobou vyřízení a místem rezervace.",
+  "coachPromoBody": "Ask Ivy najde skutečné kroky pro vaši zemi na oficiálních webech, s poplatkem, dobou vyřízení a místem rezervace.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4128,6 +4128,24 @@
   "talkLouderHint": "Hlasitost je už na maximu. Zesilte telefon, abyste mě lépe slyšeli.",
   "talkIdleHint": "Pořád jsem tu. Klepněte, až budete připraveni.",
   "talkPaused": "Pozastaveno. Klepnutím promluvíte.",
+  "talkReminderAsk": "Co mám s touto připomínkou udělat?",
+  "talkSummaryTitle": "Co jsme udělali v režimu konverzace",
+  "talkSummaryMore": "{count, plural, other{+{count} další}}",
+  "talkVoiceTitle": "Hlas Ivy",
+  "talkVoiceAutomatic": "Nejlepší hlas v tomto telefonu",
+  "talkVoiceAutomaticHint": "Ivy vybírá nejpřirozenější hlas pro každý jazyk",
+  "talkVoiceNone": "Tento telefon nemá pro tento jazyk jiné hlasy. Můžete je přidat v nastavení převodu textu na řeč.",
+  "talkVoiceNumber": "Hlas {number}",
+  "talkVoiceNatural": "Přirozený",
+  "talkVoiceOffline": "Funguje offline",
+  "talkVoiceOnline": "Potřebuje internet",
+  "talkVoicePreview": "Poslechnout",
+  "talkVoiceSample": "Ahoj, jsem Ivy. Takhle zním.",
+  "assistantOfflineUpcoming": "Z toho, co je uloženo v telefonu, je na řadě: {items}.",
+  "assistantOfflineItem": "{name} – {date}",
+  "assistantOfflineLocked": "zamčený záznam",
+  "assistantOfflineNothing": "Nic uloženého v telefonu brzy nevyprší.",
+  "assistantOfflineExpired": "{count, plural, other{Už vypršelo: {count}.}}",
   "talkNotDone": "To se nepovedlo. Zkontrolujte podrobnosti na obrazovce.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4214,7 +4232,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Aby vás Ask Vaultara mohl navést na postup vaší banky.",
+  "detailsBankHelper": "Aby vás Ask Ivy mohl navést na postup vaší banky.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4342,7 +4360,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Skryté na obrazovce a nikdy se neposílá do Ask Vaultara.",
+  "detailsReferenceHelper": "Skryté na obrazovce a nikdy se neposílá do Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4492,7 +4510,7 @@
       }
     }
   },
-  "assistantLimitToday": "Dosáhli jste dnešního limitu „Zeptat se aplikace Vaultara“. Obnoví se v {time}. Vše ostatní ve Vaultaře funguje jako obvykle.",
+  "assistantLimitToday": "Dosáhli jste dnešního limitu „Zeptat se aplikace Ivy“. Obnoví se v {time}. Vše ostatní ve Vaultaře funguje jako obvykle.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4502,7 +4520,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Dosáhli jste dnešního limitu „Zeptat se aplikace Vaultara“. Obnoví se zítra v {time}. Vše ostatní ve Vaultaře funguje jako obvykle.",
+  "assistantLimitTomorrow": "Dosáhli jste dnešního limitu „Zeptat se aplikace Ivy“. Obnoví se zítra v {time}. Vše ostatní ve Vaultaře funguje jako obvykle.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4551,7 +4569,7 @@
   "chatNotSaved": "Tento chat se neukládá. Co z něj bylo uloženo, je smazané.",
   "chatForgetTitle": "Zapomenout tento chat",
   "chatForgetNote": "Chat se smaže z vašeho účtu a zmizí z obrazovky.",
-  "secretPassword": "Hesla do chatu nikdy nepatří a Ask Vaultara heslo nikdy nepotřebuje. Tato zpráva nebyla odeslána ani uložena.",
+  "secretPassword": "Hesla do chatu nikdy nepatří a Ask Ivy heslo nikdy nepotřebuje. Tato zpráva nebyla odeslána ani uložena.",
   "secretCode": "Jednorázové kódy do chatu nikdy nepatří. Vaultara o ně nikdy nežádá, takže je nedávejte nikomu, kdo o ně žádá. Tato zpráva nebyla odeslána ani uložena.",
   "secretCard": "Čísla karet do chatu nikdy nepatří. Chcete-li kartu sledovat, přidejte ji jako záznam s datem platnosti. Tato zpráva nebyla odeslána ani uložena.",
   "numberEnding": "číslo končící na {last}",

@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Ģimenes plāns ir aktīvs",
   "profileBusinessActiveTitle": "Uzņēmumu plāns ir aktīvs",
   "profileIndividualActiveTitle": "Individuālais plāns ir aktīvs",
-  "profileIndividualActiveSubtitle": "Jautāt Vaultara, ceļojumu plāni, neierobežoti ieraksti un foto.",
+  "profileIndividualActiveSubtitle": "Jautāt Ivy, ceļojumu plāni, neierobežoti ieraksti un foto.",
   "profileFamilyActiveSubtitle": "Viss, kas ir Individuālajā, visiem jūsu mājsaimniecībā.",
   "profileBusinessActiveSubtitle": "Viss, kas ir Individuālajā, jūsu komandai, ar darbinieku ierakstiem un klientu saitēm.",
   "profile_premium_upgrade_title": "Jaunināt uz Premium",
   "profile_premium_active_subtitle": "Paplašinātie atgādinājumi ir aktivizēti.",
-  "profile_premium_upgrade_subtitle": "Jautāt Vaultara, ceļojumu plāni, neierobežoti ieraksti un foto.",
+  "profile_premium_upgrade_subtitle": "Jautāt Ivy, ceļojumu plāni, neierobežoti ieraksti un foto.",
   "profile_manage_cancel_hint": "Pārvaldiet vai atceliet jebkurā laikā Google Play.",
   "profile_manage_subscription_button": "Pārvaldīt abonementu",
   "plansTitle": "Plāni",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "Iekļauts personas {owner} plānā Uzņēmumiem",
   "householdIncludedFamilyNoName": "Iekļauts jūsu mājsaimniecības plānā Ģimene",
   "householdIncludedBusinessNoName": "Iekļauts jūsu mājsaimniecības plānā Uzņēmumiem",
-  "assistantTitle": "Jautāt Vaultara",
+  "assistantTitle": "Jautāt Ivy",
   "assistantTileSubtitle": "Jautājiet par ierakstiem, ceļojumiem un iestatījumiem vienkāršiem vārdiem",
   "assistantIntro": "Jautājiet man par saviem ierakstiem un atjaunošanu. Varu arī sagatavot jaunus ierakstus, lai jūs tos pārbaudītu.",
   "assistantHint": "Jautājiet par ierakstiem, ceļojumiem vai lietotni",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Balss ievade nav pieejama. Pārbaudiet, vai Vaultara drīkst izmantot mikrofonu.",
   "assistantErrorOffline": "Jums nav savienojuma. Izveidojiet savienojumu ar internetu un mēģiniet vēlreiz.",
   "assistantErrorLimit": "Pagaidām esat uzdevis daudz jautājumu. Lūdzu, mēģiniet vēlāk.",
-  "assistantErrorBusy": "Vaultara šobrīd ir aizņemta. Lūdzu, mēģiniet pēc brīža.",
+  "assistantErrorBusy": "Ivy šobrīd ir aizņemta. Lūdzu, mēģiniet pēc brīža.",
   "assistantErrorFailed": "Kaut kas nogāja greizi. Lūdzu, mēģiniet vēlreiz.",
   "assistantRetry": "Mēģināt vēlreiz",
-  "assistantPremiumTitle": "Jautāt Vaultara ir Premium daļa",
+  "assistantPremiumTitle": "Jautāt Ivy ir Premium daļa",
   "assistantPremiumBody": "Jauniniet plānu, lai jautātu par saviem ierakstiem, ceļojumiem un iestatījumiem un veiktu izmaiņas vienkāršiem vārdiem.",
   "assistantSeePlans": "Skatīt plānus",
   "assistantEmptyReply": "Neizdevās atrast atbildi. Pamēģiniet jautāt citādi.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "To neizdevās saglabāt. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
-  "assistantActionNotPossible": "Šīs izmaiņas vairs nav iespējamas. Jautājiet Vaultara vēlreiz vai veiciet izmaiņas paši.",
+  "assistantActionNotPossible": "Šīs izmaiņas vairs nav iespējamas. Jautājiet Ivy vēlreiz vai veiciet izmaiņas paši.",
   "assistantActionOpensForm": "Poga Apstiprināt atver ieraksta pievienošanas formu, lai jūs to varētu pabeigt.",
   "assistantCardCancelled": "Atcelts",
   "assistantCardDone": "Gatavs",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Tas tiks pārvietots uz Atkopšanas centru, kur to varēsiet atjaunot 30 dienas.",
   "assistantHistoryAllDeleted": "Visas sarunas izdzēstas",
   "assistantHistoryDeleteAll": "Dzēst visas sarunas",
-  "assistantHistoryDeleteAllBody": "Visas jūsu saglabātās sarunas ar Jautāt Vaultara tiks izdzēstas. To nevar atsaukt. Jūsu ieraksti netiek ietekmēti.",
+  "assistantHistoryDeleteAllBody": "Visas jūsu saglabātās sarunas ar Jautāt Ivy tiks izdzēstas. To nevar atsaukt. Jūsu ieraksti netiek ietekmēti.",
   "assistantHistoryDeleteAllTitle": "Dzēst visas sarunas?",
   "assistantHistoryDeleteBody": "Šī saruna tiks izdzēsta no jūsu konta. Jūsu ieraksti netiek ietekmēti.",
   "assistantHistoryDeleteChat": "Dzēst sarunu",
   "assistantHistoryDeleteFailed": "Sarunu neizdevās izdzēst. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
   "assistantHistoryDeleteTitle": "Dzēst šo sarunu?",
   "assistantHistoryDeleted": "Saruna izdzēsta",
-  "assistantHistoryEmpty": "Saglabātu sarunu vēl nav. Šeit būs redzamas jūsu sarunas ar Jautāt Vaultara.",
+  "assistantHistoryEmpty": "Saglabātu sarunu vēl nav. Šeit būs redzamas jūsu sarunas ar Jautāt Ivy.",
   "assistantHistoryLoadError": "Mēs nevarējām ielādēt jūsu sarunas. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
   "assistantHistoryNote": "Sarunas tiek saglabātas jūsu kontā, lai jūs pie tām varētu atgriezties. Pēc 90 dienām tās tiek automātiski izdzēstas.",
   "assistantHistoryTitle": "Sarunu vēsture",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Sagatavojies tagad un rīkojies ātri, ja tas pazūd",
   "tutorialsTitleLifeEvents": "Dzīves notikumi",
   "tutorialsSubLifeEvents": "Plāns pārcelšanās, bērna, jauna darba un citām reizēm",
-  "tutorialsTitleAsk": "Jautāt Vaultara",
+  "tutorialsTitleAsk": "Jautāt Ivy",
   "tutorialsSubAsk": "Raksti vai runā ar saviem ierakstiem",
   "tutorialsTitleBusiness": "Business rīki",
   "tutorialsSubBusiness": "Darbinieku dokumenti, atgādinājumi un pārskati",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Ceļojumi un plāni",
   "tourHome3Body": "Šeit redzami plānotie ceļojumi un notiekošie dzīves notikumu plāni ar to, kas vēl jāizdara.",
   "tourHome4Title": "Palīdzība ar vienu pieskārienu",
-  "tourHome4Body": "Dzirksteles poga atver “Jautāt Vaultara”. Blakus esošā profila poga atver profilu, iestatījumus un pamācības.",
+  "tourHome4Body": "Dzirksteles poga atver “Jautāt Ivy”. Blakus esošā profila poga atver profilu, iestatījumus un pamācības.",
   "tourRenew1Title": "Pienāk atgādinājums",
   "tourRenew1Body": "Pirms ieraksta termiņš beidzas, Vaultara tev atgādina. Vari pieskarties atgādinājumam, lai atvērtu ierakstu.",
   "tourRenew2Title": "Saglabā jauno datumu",
   "tourRenew2Body": "Atjaunoji? Šeit izvēlies jauno derīguma termiņu un saglabā. Atgādinājumi pārceļas uz jauno datumu.",
   "tourRenew3Title": "Nezini, kā?",
-  "tourRenew3Body": "Daudziem ierakstiem ir atjaunošanas kontrolsaraksts. Jautāt Vaultara var atrast jūsu valsts soļus ar oficiālām saitēm.",
+  "tourRenew3Body": "Daudziem ierakstiem ir atjaunošanas kontrolsaraksts. Jautāt Ivy var atrast jūsu valsts soļus ar oficiālām saitēm.",
   "tourRenew4Title": "Lai atkārtojas",
   "tourRenew4Body": "Abonementiem un ikgadējiem maksājumiem ieslēdziet Atjaunojas pats, un datums pats pārvietosies uz priekšu.",
   "tourAsk1Title": "Jautā saviem vārdiem",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Pamācības, Jautājiet Vaultarai un e-pasts atbalstam",
+  "helpTileSubtitle": "Pamācības, Jautājiet Ivyi un e-pasts atbalstam",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Runājat vairākās valodās? Pievienojiet savas",
   "voiceOtherLanguagesList": "Klausās arī {languages}",
   "voiceOtherLanguagesTitle": "Citas valodas, kurās runājat",
-  "voiceOtherLanguagesHint": "Runājiet kādā no tām, un Vaultara sekos un atbildēs tajā pašā valodā. Izvēlieties līdz {count}.",
+  "voiceOtherLanguagesHint": "Runājiet kādā no tām, un Ivy sekos un atbildēs tajā pašā valodā. Izvēlieties līdz {count}.",
   "assistantForgetWords": "Aizmirst apgūtos vārdus",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara aizmirsīs vārdus, ko apguva jūsu ierakstiem. Tērzēšanas un ieraksti paliek.",
+  "assistantForgetWordsBody": "Ask Ivy aizmirsīs vārdus, ko apguva jūsu ierakstiem. Tērzēšanas un ieraksti paliek.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Jautāt Vaultara nākamo soli",
+  "coachAskNext": "Jautāt Ivy nākamo soli",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara oficiālās vietnēs atrod īstos soļus jūsu valstij, ar maksu, ilgumu un pieteikšanās vietu.",
+  "coachPromoBody": "Ask Ivy oficiālās vietnēs atrod īstos soļus jūsu valstij, ar maksu, ilgumu un pieteikšanās vietu.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Skaļums jau ir maksimālais. Palieliniet tālruņa skaļumu, lai mani labāk dzirdētu.",
   "talkIdleHint": "Es joprojām esmu šeit. Pieskarieties, kad esat gatavs.",
   "talkPaused": "Pauzēts. Pieskarieties, lai runātu.",
+  "talkReminderAsk": "Ko darīt ar šo atgādinājumu?",
+  "talkSummaryTitle": "Ko izdarījām sarunas režīmā",
+  "talkSummaryMore": "{count, plural, other{+{count} vēl}}",
+  "talkVoiceTitle": "Ivy balss",
+  "talkVoiceAutomatic": "Labākā balss šajā tālrunī",
+  "talkVoiceAutomaticHint": "Ivy katrai valodai izvēlas visdabiskāko balsi",
+  "talkVoiceNone": "Šajā tālrunī nav citu balsu šai valodai. Tās var pievienot teksta pārvēršanas runā iestatījumos.",
+  "talkVoiceNumber": "Balss {number}",
+  "talkVoiceNatural": "Dabiska",
+  "talkVoiceOffline": "Darbojas bezsaistē",
+  "talkVoiceOnline": "Vajag internetu",
+  "talkVoicePreview": "Klausīties",
+  "talkVoiceSample": "Sveiki, es esmu Ivy. Lūk, kā es skanu.",
+  "assistantOfflineUpcoming": "No tālrunī saglabātā nākamais: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "bloķēts ieraksts",
+  "assistantOfflineNothing": "Nekas tālrunī saglabātais drīz nebeidzas.",
+  "assistantOfflineExpired": "{count, plural, other{Jau beidzies: {count}.}}",
   "talkNotDone": "Tas neizdevās. Pārbaudiet informāciju ekrānā.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Runāt ar Vaultara",
+  "talkShortcut": "Runāt ar Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Lai Ask Vaultara varētu norādīt jūsu bankas soļus.",
+  "detailsBankHelper": "Lai Ask Ivy varētu norādīt jūsu bankas soļus.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Paslēpts ekrānā un nekad netiek sūtīts Ask Vaultara.",
+  "detailsReferenceHelper": "Paslēpts ekrānā un nekad netiek sūtīts Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Esat sasniedzis šodienas “Jautāt Vaultara” limitu. Tas atjaunojas plkst. {time}. Viss pārējais Vaultara darbojas kā parasti.",
+  "assistantLimitToday": "Esat sasniedzis šodienas “Jautāt Ivy” limitu. Tas atjaunojas plkst. {time}. Viss pārējais Vaultara darbojas kā parasti.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Esat sasniedzis šodienas “Jautāt Vaultara” limitu. Tas atjaunojas rīt plkst. {time}. Viss pārējais Vaultara darbojas kā parasti.",
+  "assistantLimitTomorrow": "Esat sasniedzis šodienas “Jautāt Ivy” limitu. Tas atjaunojas rīt plkst. {time}. Viss pārējais Vaultara darbojas kā parasti.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Šī tērzēšana netiek saglabāta. Tas, kas no tās bija saglabāts, ir izdzēsts.",
   "chatForgetTitle": "Aizmirst šo tērzēšanu",
   "chatForgetNote": "Tērzēšana tiek izdzēsta no tava konta un notīrīta no ekrāna.",
-  "secretPassword": "Paroles nekad nav jāraksta tērzēšanā, un Ask Vaultara parole nekad nav vajadzīga. Šī ziņa netika nosūtīta un saglabāta.",
+  "secretPassword": "Paroles nekad nav jāraksta tērzēšanā, un Ask Ivy parole nekad nav vajadzīga. Šī ziņa netika nosūtīta un saglabāta.",
   "secretCode": "Vienreizējie kodi nekad nav jāraksta tērzēšanā. Vaultara tos nekad neprasa, tāpēc nedod kodu nevienam, kas to prasa. Šī ziņa netika nosūtīta un saglabāta.",
   "secretCard": "Kartes numuri nekad nav jāraksta tērzēšanā. Lai sekotu kartei, pievieno to kā ierakstu ar derīguma termiņu. Šī ziņa netika nosūtīta un saglabāta.",
   "numberEnding": "numurs, kas beidzas ar {last}",

@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Paket Keluarga aktif",
   "profileBusinessActiveTitle": "Paket Bisnis aktif",
   "profileIndividualActiveTitle": "Paket Perorangan aktif",
-  "profileIndividualActiveSubtitle": "Tanya Vaultara, rencana perjalanan, catatan dan foto tanpa batas.",
+  "profileIndividualActiveSubtitle": "Tanya Ivy, rencana perjalanan, catatan dan foto tanpa batas.",
   "profileFamilyActiveSubtitle": "Semua fitur Perorangan, untuk semua orang di rumah tangga Anda.",
   "profileBusinessActiveSubtitle": "Semua fitur Perorangan, untuk tim Anda, dengan catatan staf dan tautan klien.",
   "profile_premium_upgrade_title": "Tingkatkan ke Premium",
   "profile_premium_active_subtitle": "Pengingat lanjutan telah dibuka.",
-  "profile_premium_upgrade_subtitle": "Tanya Vaultara, rencana perjalanan, catatan dan foto tanpa batas.",
+  "profile_premium_upgrade_subtitle": "Tanya Ivy, rencana perjalanan, catatan dan foto tanpa batas.",
   "profile_manage_cancel_hint": "Kelola atau batalkan kapan saja di Google Play.",
   "profile_manage_subscription_button": "Kelola langganan",
   "plansTitle": "Paket",
@@ -1631,7 +1631,7 @@
   "householdIncludedBusiness": "Termasuk dalam paket Bisnis {owner}",
   "householdIncludedFamilyNoName": "Termasuk dalam paket Keluarga rumah tangga Anda",
   "householdIncludedBusinessNoName": "Termasuk dalam paket Bisnis rumah tangga Anda",
-  "assistantTitle": "Tanya Vaultara",
+  "assistantTitle": "Tanya Ivy",
   "assistantTileSubtitle": "Tanya tentang catatan, perjalanan, dan pengaturan dengan kata-kata biasa",
   "assistantIntro": "Tanyakan kepada saya tentang catatan dan perpanjangan Anda. Saya juga bisa menyiapkan catatan baru untuk Anda periksa.",
   "assistantHint": "Tanya tentang catatan, perjalanan, atau aplikasi",
@@ -1645,10 +1645,10 @@
   "assistantMicUnavailable": "Input suara tidak tersedia. Periksa apakah Vaultara diizinkan memakai mikrofon.",
   "assistantErrorOffline": "Anda sedang offline. Sambungkan ke internet lalu coba lagi.",
   "assistantErrorLimit": "Anda sudah banyak bertanya untuk saat ini. Silakan coba lagi nanti.",
-  "assistantErrorBusy": "Vaultara sedang sibuk. Silakan coba lagi sebentar lagi.",
+  "assistantErrorBusy": "Ivy sedang sibuk. Silakan coba lagi sebentar lagi.",
   "assistantErrorFailed": "Terjadi kesalahan. Silakan coba lagi.",
   "assistantRetry": "Coba lagi",
-  "assistantPremiumTitle": "Tanya Vaultara adalah bagian dari Premium",
+  "assistantPremiumTitle": "Tanya Ivy adalah bagian dari Premium",
   "assistantPremiumBody": "Tingkatkan ke Premium untuk bertanya tentang catatan, perjalanan, dan pengaturan Anda, serta membuat perubahan dengan kata-kata biasa.",
   "assistantSeePlans": "Lihat paket",
   "assistantEmptyReply": "Saya tidak menemukan jawaban. Coba bertanya dengan cara lain.",
@@ -1970,7 +1970,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ini tidak dapat disimpan. Periksa koneksi Anda lalu coba lagi.",
-  "assistantActionNotPossible": "Perubahan ini sudah tidak bisa dilakukan. Tanya Vaultara lagi atau buat perubahannya sendiri.",
+  "assistantActionNotPossible": "Perubahan ini sudah tidak bisa dilakukan. Tanya Ivy lagi atau buat perubahannya sendiri.",
   "assistantActionOpensForm": "Konfirmasi akan membuka formulir tambah catatan agar Anda bisa melengkapinya.",
   "assistantCardCancelled": "Dibatalkan",
   "assistantCardDone": "Selesai",
@@ -1980,14 +1980,14 @@
   "assistantDeleteNote": "Catatan akan dipindahkan ke Pusat Pemulihan, tempat Anda bisa memulihkannya selama 30 hari.",
   "assistantHistoryAllDeleted": "Semua obrolan dihapus",
   "assistantHistoryDeleteAll": "Hapus semua obrolan",
-  "assistantHistoryDeleteAllBody": "Semua obrolan tersimpan Anda dengan Tanya Vaultara akan dihapus. Tindakan ini tidak dapat dibatalkan. Catatan Anda tidak terpengaruh.",
+  "assistantHistoryDeleteAllBody": "Semua obrolan tersimpan Anda dengan Tanya Ivy akan dihapus. Tindakan ini tidak dapat dibatalkan. Catatan Anda tidak terpengaruh.",
   "assistantHistoryDeleteAllTitle": "Hapus semua obrolan?",
   "assistantHistoryDeleteBody": "Obrolan ini akan dihapus dari akun Anda. Catatan Anda tidak terpengaruh.",
   "assistantHistoryDeleteChat": "Hapus obrolan",
   "assistantHistoryDeleteFailed": "Obrolan tidak dapat dihapus. Periksa koneksi Anda lalu coba lagi.",
   "assistantHistoryDeleteTitle": "Hapus obrolan ini?",
   "assistantHistoryDeleted": "Obrolan dihapus",
-  "assistantHistoryEmpty": "Belum ada obrolan tersimpan. Obrolan Anda dengan Tanya Vaultara akan muncul di sini.",
+  "assistantHistoryEmpty": "Belum ada obrolan tersimpan. Obrolan Anda dengan Tanya Ivy akan muncul di sini.",
   "assistantHistoryLoadError": "Kami tidak dapat memuat obrolan Anda. Periksa koneksi Anda lalu coba lagi.",
   "assistantHistoryNote": "Obrolan disimpan di akun Anda agar Anda bisa kembali ke obrolan tersebut. Obrolan dihapus otomatis setelah 90 hari.",
   "assistantHistoryTitle": "Riwayat obrolan",
@@ -2621,7 +2621,7 @@
   "tutorialsSubLostWallet": "Bersiap sekarang, bertindak cepat jika hilang",
   "tutorialsTitleLifeEvents": "Peristiwa hidup",
   "tutorialsSubLifeEvents": "Rencana untuk pindahan, bayi, pekerjaan baru, dan lainnya",
-  "tutorialsTitleAsk": "Tanya Vaultara",
+  "tutorialsTitleAsk": "Tanya Ivy",
   "tutorialsSubAsk": "Mengobrol atau berbicara dengan catatan Anda",
   "tutorialsTitleBusiness": "Alat Business",
   "tutorialsSubBusiness": "Dokumen staf, pengingat, dan laporan",
@@ -2677,13 +2677,13 @@
   "tourHome3Title": "Perjalanan dan rencana",
   "tourHome3Body": "Perjalanan yang Anda rencanakan dan rencana peristiwa hidup yang sedang berjalan, beserta sisanya, muncul di sini.",
   "tourHome4Title": "Bantuan dengan satu ketukan",
-  "tourHome4Body": "Tombol kilau membuka «Tanya Vaultara». Tombol profil di sebelahnya membuka profil, pengaturan, dan tutorial.",
+  "tourHome4Body": "Tombol kilau membuka «Tanya Ivy». Tombol profil di sebelahnya membuka profil, pengaturan, dan tutorial.",
   "tourRenew1Title": "Pengingat datang",
   "tourRenew1Body": "Sebelum catatan kedaluwarsa, Vaultara mengingatkan Anda. Anda bisa mengetuk pengingat untuk membuka catatan.",
   "tourRenew2Title": "Simpan tanggal baru",
   "tourRenew2Body": "Sudah diperpanjang? Pilih tanggal kedaluwarsa baru di sini lalu simpan. Pengingat pindah ke tanggal baru.",
   "tourRenew3Title": "Tidak yakin caranya?",
-  "tourRenew3Body": "Banyak catatan memiliki daftar periksa perpanjangan. Tanya Vaultara dapat menemukan langkah untuk negara Anda, dengan tautan resmi.",
+  "tourRenew3Body": "Banyak catatan memiliki daftar periksa perpanjangan. Tanya Ivy dapat menemukan langkah untuk negara Anda, dengan tautan resmi.",
   "tourRenew4Title": "Biarkan berulang",
   "tourRenew4Body": "Untuk langganan dan pembayaran tahunan, aktifkan Diperpanjang sendiri dan tanggal akan maju dengan sendirinya.",
   "tourAsk1Title": "Tanya dengan kata-kata Anda",
@@ -3751,7 +3751,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorial, Tanya Vaultara, dan email ke dukungan",
+  "helpTileSubtitle": "Tutorial, Tanya Ivy, dan email ke dukungan",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3857,12 +3857,12 @@
   "voiceOtherLanguagesAdd": "Bicara lebih dari satu bahasa? Tambahkan bahasa Anda",
   "voiceOtherLanguagesList": "Juga mendengarkan {languages}",
   "voiceOtherLanguagesTitle": "Bahasa lain yang Anda gunakan",
-  "voiceOtherLanguagesHint": "Bicaralah dalam salah satunya dan Vaultara mengikuti, lalu menjawab dalam bahasa yang sama. Pilih hingga {count}.",
+  "voiceOtherLanguagesHint": "Bicaralah dalam salah satunya dan Ivy mengikuti, lalu menjawab dalam bahasa yang sama. Pilih hingga {count}.",
   "assistantForgetWords": "Lupakan kata yang dipelajari",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara akan melupakan kata yang dipelajarinya untuk catatan Anda. Obrolan dan catatan Anda tetap ada.",
+  "assistantForgetWordsBody": "Ask Ivy akan melupakan kata yang dipelajarinya untuk catatan Anda. Obrolan dan catatan Anda tetap ada.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3948,7 +3948,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Tanya Vaultara langkah berikutnya",
+  "coachAskNext": "Tanya Ivy langkah berikutnya",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4022,7 +4022,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara menemukan langkah sebenarnya untuk negara Anda di situs resmi, dengan biaya, lama proses, dan tempat memesan.",
+  "coachPromoBody": "Ask Ivy menemukan langkah sebenarnya untuk negara Anda di situs resmi, dengan biaya, lama proses, dan tempat memesan.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4102,6 +4102,24 @@
   "talkLouderHint": "Volume saya sudah maksimal. Naikkan volume ponsel agar lebih jelas.",
   "talkIdleHint": "Saya masih di sini. Ketuk saat Anda siap.",
   "talkPaused": "Dijeda. Ketuk untuk bicara.",
+  "talkReminderAsk": "Apa yang harus saya lakukan dengan pengingat ini?",
+  "talkSummaryTitle": "Yang kita lakukan di mode bicara",
+  "talkSummaryMore": "{count, plural, other{+{count} lagi}}",
+  "talkVoiceTitle": "Suara Ivy",
+  "talkVoiceAutomatic": "Suara terbaik di ponsel ini",
+  "talkVoiceAutomaticHint": "Ivy memilih suara paling alami untuk setiap bahasa",
+  "talkVoiceNone": "Ponsel ini tidak punya suara lain untuk bahasa ini. Anda bisa menambahkannya di pengaturan teks ke ucapan.",
+  "talkVoiceNumber": "Suara {number}",
+  "talkVoiceNatural": "Alami",
+  "talkVoiceOffline": "Bisa offline",
+  "talkVoiceOnline": "Butuh internet",
+  "talkVoicePreview": "Dengarkan",
+  "talkVoiceSample": "Hai, saya Ivy. Seperti inilah suara saya.",
+  "assistantOfflineUpcoming": "Dari yang tersimpan di ponsel Anda, berikutnya: {items}.",
+  "assistantOfflineItem": "{name} pada {date}",
+  "assistantOfflineLocked": "catatan terkunci",
+  "assistantOfflineNothing": "Tidak ada yang tersimpan di ponsel Anda yang segera kedaluwarsa.",
+  "assistantOfflineExpired": "{count, plural, other{Sudah kedaluwarsa: {count}.}}",
   "talkNotDone": "Itu tidak berhasil. Periksa detail di layar.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4110,7 +4128,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Bicara dengan Vaultara",
+  "talkShortcut": "Bicara dengan Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4188,7 +4206,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Agar Ask Vaultara bisa mengarahkan Anda ke langkah bank Anda sendiri.",
+  "detailsBankHelper": "Agar Ask Ivy bisa mengarahkan Anda ke langkah bank Anda sendiri.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4316,7 +4334,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Tersembunyi di layar dan tidak pernah dikirim ke Ask Vaultara.",
+  "detailsReferenceHelper": "Tersembunyi di layar dan tidak pernah dikirim ke Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4466,7 +4484,7 @@
       }
     }
   },
-  "assistantLimitToday": "Anda telah mencapai batas \"Tanya Vaultara\" hari ini. Batas ini diatur ulang pukul {time}. Semua fitur lain di Vaultara tetap berjalan seperti biasa.",
+  "assistantLimitToday": "Anda telah mencapai batas \"Tanya Ivy\" hari ini. Batas ini diatur ulang pukul {time}. Semua fitur lain di Vaultara tetap berjalan seperti biasa.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4476,7 +4494,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Anda telah mencapai batas \"Tanya Vaultara\" hari ini. Batas ini diatur ulang besok pukul {time}. Semua fitur lain di Vaultara tetap berjalan seperti biasa.",
+  "assistantLimitTomorrow": "Anda telah mencapai batas \"Tanya Ivy\" hari ini. Batas ini diatur ulang besok pukul {time}. Semua fitur lain di Vaultara tetap berjalan seperti biasa.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4525,7 +4543,7 @@
   "chatNotSaved": "Obrolan ini tidak disimpan. Bagian yang sudah tersimpan telah dihapus.",
   "chatForgetTitle": "Lupakan obrolan ini",
   "chatForgetNote": "Obrolan dihapus dari akun Anda dan dari layar.",
-  "secretPassword": "Kata sandi tidak pernah ditulis di obrolan, dan Ask Vaultara tidak pernah memerlukannya. Pesan ini tidak dikirim dan tidak disimpan.",
+  "secretPassword": "Kata sandi tidak pernah ditulis di obrolan, dan Ask Ivy tidak pernah memerlukannya. Pesan ini tidak dikirim dan tidak disimpan.",
   "secretCode": "Kode sekali pakai tidak pernah ditulis di obrolan. Vaultara tidak pernah memintanya, jadi jangan berikan kepada siapa pun yang meminta. Pesan ini tidak dikirim dan tidak disimpan.",
   "secretCard": "Nomor kartu tidak pernah ditulis di obrolan. Untuk memantau kartu, tambahkan sebagai catatan dengan tanggal kedaluwarsanya. Pesan ini tidak dikirim dan tidak disimpan.",
   "numberEnding": "nomor berakhiran {last}",

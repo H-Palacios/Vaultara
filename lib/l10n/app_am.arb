@@ -369,12 +369,12 @@
   "profileFamilyActiveTitle": "የቤተሰብ ዕቅድ ንቁ ነው",
   "profileBusinessActiveTitle": "የንግድ ዕቅድ ንቁ ነው",
   "profileIndividualActiveTitle": "የግለሰብ ዕቅድ ንቁ ነው",
-  "profileIndividualActiveSubtitle": "Vaultaraን ይጠይቁ፣ የጉዞ ዕቅዶች፣ ያልተገደቡ መዝገቦች እና ፎቶዎች።",
+  "profileIndividualActiveSubtitle": "Ivyን ይጠይቁ፣ የጉዞ ዕቅዶች፣ ያልተገደቡ መዝገቦች እና ፎቶዎች።",
   "profileFamilyActiveSubtitle": "በግለሰብ ያለው ሁሉ፣ በቤተሰብዎ ውስጥ ላሉ ሁሉ።",
   "profileBusinessActiveSubtitle": "በግለሰብ ያለው ሁሉ፣ ለቡድንዎ፣ ከሠራተኛ መዝገቦች እና ከደንበኛ አገናኞች ጋር።",
   "profile_premium_upgrade_title": "ወደ ፕሪሚየም ያሻሽሉ",
   "profile_premium_active_subtitle": "የላቁ አስታዋሾች ተከፍተዋል.",
-  "profile_premium_upgrade_subtitle": "Vaultaraን ይጠይቁ፣ የጉዞ ዕቅዶች፣ ያልተገደቡ መዝገቦች እና ፎቶዎች።",
+  "profile_premium_upgrade_subtitle": "Ivyን ይጠይቁ፣ የጉዞ ዕቅዶች፣ ያልተገደቡ መዝገቦች እና ፎቶዎች።",
   "profile_manage_cancel_hint": "በGoogle Play በማንኛውም ጊዜ ያስተዳድሩ ወይም ይሰርዙ.",
   "profile_manage_subscription_button": "የደንበኝነት ምዝገባ አስተዳድር",
   "plansTitle": "ዕቅዶች",
@@ -1664,7 +1664,7 @@
   "householdIncludedBusiness": "በ{owner} የንግድ ዕቅድ ውስጥ ተካቷል",
   "householdIncludedFamilyNoName": "በየቤት ቡድንዎ የቤተሰብ ዕቅድ ውስጥ ተካቷል",
   "householdIncludedBusinessNoName": "በየቤት ቡድንዎ የንግድ ዕቅድ ውስጥ ተካቷል",
-  "assistantTitle": "Vaultaraን ይጠይቁ",
+  "assistantTitle": "Ivyን ይጠይቁ",
   "assistantTileSubtitle": "ስለ መዝገቦች፣ ጉዞዎች እና ቅንብሮች በቀላል ቃላት ይጠይቁ",
   "assistantIntro": "ስለ መዝገቦችዎ እና እድሳቶችዎ ይጠይቁኝ። እርስዎ እንዲያረጋግጡ አዲስ መዝገቦችንም ማዘጋጀት እችላለሁ።",
   "assistantHint": "ስለ መዝገቦች፣ ጉዞዎች ወይም መተግበሪያው ይጠይቁ",
@@ -1678,10 +1678,10 @@
   "assistantMicUnavailable": "የድምፅ ግብዓት አይገኝም። Vaultara ማይክሮፎኑን እንዲጠቀም መፈቀዱን ያረጋግጡ።",
   "assistantErrorOffline": "ከመስመር ውጭ ነዎት። ከበይነመረብ ጋር ተገናኝተው እንደገና ይሞክሩ።",
   "assistantErrorLimit": "ለጊዜው ብዙ ጠይቀዋል። እባክዎ ቆይተው እንደገና ይሞክሩ።",
-  "assistantErrorBusy": "Vaultara አሁን ተጨናንቋል። እባክዎ ከጥቂት ጊዜ በኋላ እንደገና ይሞክሩ።",
+  "assistantErrorBusy": "Ivy አሁን ተጨናንቋል። እባክዎ ከጥቂት ጊዜ በኋላ እንደገና ይሞክሩ።",
   "assistantErrorFailed": "የሆነ ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ።",
   "assistantRetry": "እንደገና ሞክር",
-  "assistantPremiumTitle": "Vaultaraን ይጠይቁ የPremium አካል ነው",
+  "assistantPremiumTitle": "Ivyን ይጠይቁ የPremium አካል ነው",
   "assistantPremiumBody": "ስለ መዝገቦችዎ፣ ጉዞዎችዎ እና ቅንብሮችዎ ለመጠየቅ እና በቀላል ቃላት ለውጦችን ለማድረግ ያሻሽሉ።",
   "assistantSeePlans": "እቅዶችን ይመልከቱ",
   "assistantEmptyReply": "መልስ ማግኘት አልቻልኩም። በሌላ መንገድ ለመጠየቅ ይሞክሩ።",
@@ -2003,7 +2003,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "ይህ ሊቀመጥ አልቻለም። ግንኙነትዎን ያረጋግጡ እና እንደገና ይሞክሩ።",
-  "assistantActionNotPossible": "ይህ ለውጥ ከእንግዲህ አይቻልም። Vaultaraን እንደገና ይጠይቁ ወይም ለውጡን ራስዎ ያድርጉ።",
+  "assistantActionNotPossible": "ይህ ለውጥ ከእንግዲህ አይቻልም። Ivyን እንደገና ይጠይቁ ወይም ለውጡን ራስዎ ያድርጉ።",
   "assistantActionOpensForm": "አረጋግጥ መዝገብ ማከያ ቅጹን ይከፍታል፣ ስለዚህ እርስዎ ሊጨርሱት ይችላሉ።",
   "assistantCardCancelled": "ተሰርዟል",
   "assistantCardDone": "ተጠናቋል",
@@ -2013,14 +2013,14 @@
   "assistantDeleteNote": "ወደ የመልሶ ማግኛ ማዕከል ይዛወራል፤ እዚያ ለ30 ቀናት መልሰው ማግኘት ይችላሉ።",
   "assistantHistoryAllDeleted": "ሁሉም ውይይቶች ተሰርዘዋል",
   "assistantHistoryDeleteAll": "ሁሉንም ውይይቶች ሰርዝ",
-  "assistantHistoryDeleteAllBody": "ከVaultara ጋር ያደረጓቸው የተቀመጡ ውይይቶች በሙሉ ይሰረዛሉ። ይህ ሊቀለበስ አይችልም። መዝገቦችዎ አይነኩም።",
+  "assistantHistoryDeleteAllBody": "ከIvy ጋር ያደረጓቸው የተቀመጡ ውይይቶች በሙሉ ይሰረዛሉ። ይህ ሊቀለበስ አይችልም። መዝገቦችዎ አይነኩም።",
   "assistantHistoryDeleteAllTitle": "ሁሉንም ውይይቶች ይሰረዙ?",
   "assistantHistoryDeleteBody": "ይህ ውይይት ከመለያዎ ይሰረዛል። መዝገቦችዎ አይነኩም።",
   "assistantHistoryDeleteChat": "ውይይት ሰርዝ",
   "assistantHistoryDeleteFailed": "ውይይቱ ሊሰረዝ አልቻለም። ግንኙነትዎን ያረጋግጡ እና እንደገና ይሞክሩ።",
   "assistantHistoryDeleteTitle": "ይህ ውይይት ይሰረዝ?",
   "assistantHistoryDeleted": "ውይይት ተሰርዟል",
-  "assistantHistoryEmpty": "እስካሁን የተቀመጡ ውይይቶች የሉም። ከVaultara ጋር የሚያደርጓቸው ውይይቶች እዚህ ይታያሉ።",
+  "assistantHistoryEmpty": "እስካሁን የተቀመጡ ውይይቶች የሉም። ከIvy ጋር የሚያደርጓቸው ውይይቶች እዚህ ይታያሉ።",
   "assistantHistoryLoadError": "ውይይቶችዎን መጫን አልቻልንም። ግንኙነትዎን ያረጋግጡ እና እንደገና ይሞክሩ።",
   "assistantHistoryNote": "ውይይቶች ተመልሰው እንዲያገኟቸው በመለያዎ ውስጥ ይቀመጣሉ። ከ90 ቀናት በኋላ በራስ-ሰር ይሰረዛሉ።",
   "assistantHistoryTitle": "የውይይት ታሪክ",
@@ -2654,7 +2654,7 @@
   "tutorialsSubLostWallet": "አሁን ይዘጋጁ፣ ከጠፋ በፍጥነት ይንቀሳቀሱ",
   "tutorialsTitleLifeEvents": "የሕይወት ክስተቶች",
   "tutorialsSubLifeEvents": "ለቤት ለውጥ፣ ለልጅ፣ ለአዲስ ሥራ እና ለሌሎችም ዕቅድ",
-  "tutorialsTitleAsk": "Vaultaraን ይጠይቁ",
+  "tutorialsTitleAsk": "Ivyን ይጠይቁ",
   "tutorialsSubAsk": "ከመዝገቦችዎ ጋር ይወያዩ ወይም ይናገሩ",
   "tutorialsTitleBusiness": "የBusiness መሣሪያዎች",
   "tutorialsSubBusiness": "የሠራተኞች ሰነዶች፣ አስታዋሾች እና ሪፖርቶች",
@@ -2710,13 +2710,13 @@
   "tourHome3Title": "ጉዞዎች እና ዕቅዶች",
   "tourHome3Body": "የሚያቅዷቸው ጉዞዎች እና በሂደት ላይ ያሉ የሕይወት ክስተት ዕቅዶች ከቀረው ጋር እዚህ ይታያሉ።",
   "tourHome4Title": "እርዳታ በአንድ መታ",
-  "tourHome4Body": "የብልጭታ አዝራሩ «Vaultaraን ይጠይቁ»ን ይከፍታል። ከጎኑ ያለው የመገለጫ አዝራር መገለጫዎን፣ ቅንብሮችን እና መማሪያዎችን ይከፍታል።",
+  "tourHome4Body": "የብልጭታ አዝራሩ «Ivyን ይጠይቁ»ን ይከፍታል። ከጎኑ ያለው የመገለጫ አዝራር መገለጫዎን፣ ቅንብሮችን እና መማሪያዎችን ይከፍታል።",
   "tourRenew1Title": "አስታዋሽ ይመጣል",
   "tourRenew1Body": "መዝገብ ከማብቃቱ በፊት Vaultara ያስታውስዎታል። መዝገቡን ለመክፈት አስታዋሹን መታ ማድረግ ይችላሉ።",
   "tourRenew2Title": "አዲሱን ቀን ያስቀምጡ",
   "tourRenew2Body": "አድሰዋል? አዲሱን የማብቂያ ቀን እዚህ ይምረጡ እና ያስቀምጡ። አስታዋሾችዎ ወደ አዲሱ ቀን ይዛወራሉ።",
   "tourRenew3Title": "እንዴት እንደሆነ እርግጠኛ አይደሉም?",
-  "tourRenew3Body": "ብዙ መዝገቦች የእድሳት ማረጋገጫ ዝርዝር አላቸው። Vaultaraን ይጠይቁ ለአገርዎ ደረጃዎቹን ከይፋዊ አገናኞች ጋር ማግኘት ይችላል።",
+  "tourRenew3Body": "ብዙ መዝገቦች የእድሳት ማረጋገጫ ዝርዝር አላቸው። Ivyን ይጠይቁ ለአገርዎ ደረጃዎቹን ከይፋዊ አገናኞች ጋር ማግኘት ይችላል።",
   "tourRenew4Title": "ይደጋገም",
   "tourRenew4Body": "ለደንበኝነት ምዝገባዎች እና ዓመታዊ ክፍያዎች በራሱ ይታደሳል የሚለውን ያብሩ፣ ቀኑም በራሱ ወደፊት ይሄዳል።",
   "tourAsk1Title": "በራስዎ ቃላት ይጠይቁ",
@@ -3784,7 +3784,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "መማሪያዎች፣ Vaultaraን ይጠይቁ እና ለድጋፍ ኢሜይል",
+  "helpTileSubtitle": "መማሪያዎች፣ Ivyን ይጠይቁ እና ለድጋፍ ኢሜይል",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3890,12 +3890,12 @@
   "voiceOtherLanguagesAdd": "ከአንድ በላይ ቋንቋ ይናገራሉ? የእርስዎን ያክሉ",
   "voiceOtherLanguagesList": "እንዲሁም {languages} ያዳምጣል",
   "voiceOtherLanguagesTitle": "የሚናገሯቸው ሌሎች ቋንቋዎች",
-  "voiceOtherLanguagesHint": "ከእነዚህ ማንኛውንም ይናገሩ፣ Vaultara ይከተላል እና በዚያው ቋንቋ ይመልሳል። እስከ {count} ይምረጡ።",
+  "voiceOtherLanguagesHint": "ከእነዚህ ማንኛውንም ይናገሩ፣ Ivy ይከተላል እና በዚያው ቋንቋ ይመልሳል። እስከ {count} ይምረጡ።",
   "assistantForgetWords": "የተማሩ ቃላትን እርሳ",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Vaultaraን ይጠይቁ ለመዝገቦችዎ የተማራቸውን ቃላት ይረሳል። ውይይቶችዎ እና መዝገቦችዎ ይቆያሉ።",
+  "assistantForgetWordsBody": "Ivyን ይጠይቁ ለመዝገቦችዎ የተማራቸውን ቃላት ይረሳል። ውይይቶችዎ እና መዝገቦችዎ ይቆያሉ።",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3981,7 +3981,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "ቀጣዩን ደረጃ Vaultaraን ይጠይቁ",
+  "coachAskNext": "ቀጣዩን ደረጃ Ivyን ይጠይቁ",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4055,7 +4055,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Vaultaraን ይጠይቁ ለአገርዎ ትክክለኛ ደረጃዎችን በኦፊሴላዊ ድረ-ገጾች ላይ ያገኛል፣ ከክፍያው፣ ከሚወስደው ጊዜ እና የት እንደሚያዙ ጋር።",
+  "coachPromoBody": "Ivyን ይጠይቁ ለአገርዎ ትክክለኛ ደረጃዎችን በኦፊሴላዊ ድረ-ገጾች ላይ ያገኛል፣ ከክፍያው፣ ከሚወስደው ጊዜ እና የት እንደሚያዙ ጋር።",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4135,6 +4135,24 @@
   "talkLouderHint": "ድምጹ አሁን ሙሉ ነው። በተሻለ ለመስማት የስልክዎን ድምጽ ይጨምሩ።",
   "talkIdleHint": "አሁንም እዚህ ነኝ። ሲዘጋጁ መታ ያድርጉ።",
   "talkPaused": "ቆሟል። ለመናገር መታ ያድርጉ።",
+  "talkReminderAsk": "በዚህ ማስታወሻ ምን ላድርግ?",
+  "talkSummaryTitle": "በንግግር ሁነታ ያደረግነው",
+  "talkSummaryMore": "{count, plural, other{+{count} ተጨማሪ}}",
+  "talkVoiceTitle": "የIvy ድምጽ",
+  "talkVoiceAutomatic": "በዚህ ስልክ ላይ ምርጡ ድምጽ",
+  "talkVoiceAutomaticHint": "Ivy ለእያንዳንዱ ቋንቋ በጣም ተፈጥሯዊውን ድምጽ ትመርጣለች",
+  "talkVoiceNone": "ይህ ስልክ ለዚህ ቋንቋ ሌላ ድምጽ የለውም። በስልኩ የጽሑፍ ወደ ንግግር ቅንብሮች ውስጥ ማከል ይችላሉ።",
+  "talkVoiceNumber": "ድምጽ {number}",
+  "talkVoiceNatural": "ተፈጥሯዊ",
+  "talkVoiceOffline": "ያለ በይነመረብ ይሰራል",
+  "talkVoiceOnline": "በይነመረብ ያስፈልገዋል",
+  "talkVoicePreview": "ያዳምጡ",
+  "talkVoiceSample": "ሰላም፣ እኔ Ivy ነኝ። ድምጼ እንዲህ ነው።",
+  "assistantOfflineUpcoming": "በስልክዎ ላይ ከተቀመጠው፣ ቀጥሎ የሚመጡት፦ {items}።",
+  "assistantOfflineItem": "{name} በ{date}",
+  "assistantOfflineLocked": "የተቆለፈ መዝገብ",
+  "assistantOfflineNothing": "በስልክዎ ላይ የተቀመጠ በቅርቡ የሚያልቅ ነገር የለም።",
+  "assistantOfflineExpired": "{count, plural, other{አስቀድሞ ያለፉ፦ {count}።}}",
   "talkNotDone": "አልተሳካም። በማያ ገጹ ላይ ያለውን ዝርዝር ይመልከቱ።",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4143,7 +4161,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "ከVaultara ጋር ይነጋገሩ",
+  "talkShortcut": "ከIvy ጋር ይነጋገሩ",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4221,7 +4239,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Vaultaraን ይጠይቁ ወደ ባንክዎ የራሱ ደረጃዎች እንዲመራዎት።",
+  "detailsBankHelper": "Ivyን ይጠይቁ ወደ ባንክዎ የራሱ ደረጃዎች እንዲመራዎት።",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4349,7 +4367,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "በማያ ገጹ ላይ ተደብቋል እና ወደ Ask Vaultara አይላክም።",
+  "detailsReferenceHelper": "በማያ ገጹ ላይ ተደብቋል እና ወደ Ask Ivy አይላክም።",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4499,7 +4517,7 @@
       }
     }
   },
-  "assistantLimitToday": "የዛሬውን የ\"Vaultaraን ይጠይቁ\" ገደብ ደርሰዋል። በ{time} እንደገና ይጀምራል። በVaultara ውስጥ ያለው ሌላው ሁሉ እንደተለመደው ይሰራል።",
+  "assistantLimitToday": "የዛሬውን የ\"Ivyን ይጠይቁ\" ገደብ ደርሰዋል። በ{time} እንደገና ይጀምራል። በVaultara ውስጥ ያለው ሌላው ሁሉ እንደተለመደው ይሰራል።",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4509,7 +4527,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "የዛሬውን የ\"Vaultaraን ይጠይቁ\" ገደብ ደርሰዋል። ነገ በ{time} እንደገና ይጀምራል። በVaultara ውስጥ ያለው ሌላው ሁሉ እንደተለመደው ይሰራል።",
+  "assistantLimitTomorrow": "የዛሬውን የ\"Ivyን ይጠይቁ\" ገደብ ደርሰዋል። ነገ በ{time} እንደገና ይጀምራል። በVaultara ውስጥ ያለው ሌላው ሁሉ እንደተለመደው ይሰራል።",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4558,7 +4576,7 @@
   "chatNotSaved": "ይህ ውይይት እየተቀመጠ አይደለም። ከሱ የተቀመጠው ተሰርዟል።",
   "chatForgetTitle": "ይህን ውይይት እርሳ",
   "chatForgetNote": "ውይይቱ ከመለያዎ ይሰረዛል እና ከማያ ገጹ ይጠፋል።",
-  "secretPassword": "የይለፍ ቃሎች ፈጽሞ በውይይቱ ውስጥ አይጻፉም፣ Ask Vaultara ደግሞ ፈጽሞ የይለፍ ቃል አያስፈልገውም። ይህ መልዕክት አልተላከም አልተቀመጠምም።",
+  "secretPassword": "የይለፍ ቃሎች ፈጽሞ በውይይቱ ውስጥ አይጻፉም፣ Ask Ivy ደግሞ ፈጽሞ የይለፍ ቃል አያስፈልገውም። ይህ መልዕክት አልተላከም አልተቀመጠምም።",
   "secretCode": "የአንድ ጊዜ ኮዶች ፈጽሞ በውይይቱ ውስጥ አይጻፉም። Vaultara ፈጽሞ አይጠይቃቸውም፣ ስለዚህ ለሚጠይቅ ማንም ኮድ አይስጡ። ይህ መልዕክት አልተላከም አልተቀመጠምም።",
   "secretCard": "የካርድ ቁጥሮች ፈጽሞ በውይይቱ ውስጥ አይጻፉም። ካርድን ለመከታተል ከማብቂያ ቀኑ ጋር እንደ መዝገብ ያክሉት። ይህ መልዕክት አልተላከም አልተቀመጠምም።",
   "numberEnding": "በ{last} የሚያልቅ ቁጥር",

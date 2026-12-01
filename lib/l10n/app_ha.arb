@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Tsarin Iyali yana aiki",
   "profileBusinessActiveTitle": "Tsarin Kasuwanci yana aiki",
   "profileIndividualActiveTitle": "Tsarin Na mutum ɗaya yana aiki",
-  "profileIndividualActiveSubtitle": "Tambayi Vaultara, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
+  "profileIndividualActiveSubtitle": "Tambayi Ivy, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
   "profileFamilyActiveSubtitle": "Duk abin da ke cikin Na mutum ɗaya, ga kowa a gidanka.",
   "profileBusinessActiveSubtitle": "Duk abin da ke cikin Na mutum ɗaya, ga ƙungiyarka, tare da bayanan ma'aikata da hanyoyin abokan ciniki.",
   "profile_premium_upgrade_title": "Haɓaka zuwa Premium",
   "profile_premium_active_subtitle": "An buɗe tunatarwa masu ci gaba.",
-  "profile_premium_upgrade_subtitle": "Tambayi Vaultara, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
+  "profile_premium_upgrade_subtitle": "Tambayi Ivy, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
   "profile_manage_cancel_hint": "Gudanar ko soke a kowane lokaci ta Google Play.",
   "profile_manage_subscription_button": "Gudanar da biyan kuɗi",
   "plansTitle": "Tsare-tsare",
@@ -1638,7 +1638,7 @@
   "householdIncludedBusiness": "Yana cikin tsarin Kasuwanci na {owner}",
   "householdIncludedFamilyNoName": "Yana cikin tsarin Iyali na gidanka",
   "householdIncludedBusinessNoName": "Yana cikin tsarin Kasuwanci na gidanka",
-  "assistantTitle": "Tambayi Vaultara",
+  "assistantTitle": "Tambayi Ivy",
   "assistantTileSubtitle": "Ka tambaya game da rikodi, tafiye-tafiye da saituna da kalmomi masu sauƙi",
   "assistantIntro": "Ka tambaye ni game da rikodinka da sabuntawa. Zan iya kuma shirya sababbin rikodi don ka duba.",
   "assistantHint": "Ka tambaya game da rikodi, tafiye-tafiye ko manhajar",
@@ -1652,10 +1652,10 @@
   "assistantMicUnavailable": "Shigar da murya ba ya samuwa. Ka tabbatar Vaultara na da izinin amfani da makirufo.",
   "assistantErrorOffline": "Ba ka kan intanet. Haɗa da intanet ka sake gwadawa.",
   "assistantErrorLimit": "Ka yi tambayoyi da yawa a yanzu. Da fatan za a sake gwadawa daga baya.",
-  "assistantErrorBusy": "Vaultara tana cikin aiki a yanzu. Da fatan za a sake gwadawa nan da ɗan lokaci.",
+  "assistantErrorBusy": "Ivy tana cikin aiki a yanzu. Da fatan za a sake gwadawa nan da ɗan lokaci.",
   "assistantErrorFailed": "Wani abu ya faru ba daidai ba. Da fatan za a sake gwadawa.",
   "assistantRetry": "Sake gwadawa",
-  "assistantPremiumTitle": "Tambayi Vaultara na cikin Premium",
+  "assistantPremiumTitle": "Tambayi Ivy na cikin Premium",
   "assistantPremiumBody": "Haɓaka tsarinka don yin tambaya game da rikodinka, tafiye-tafiyenka da saitunanka, da yin canje-canje da kalmomi masu sauƙi.",
   "assistantSeePlans": "Duba tsare-tsare",
   "assistantEmptyReply": "Ban sami amsa ba. Gwada yin tambayar ta wata hanya dabam.",
@@ -1977,7 +1977,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ba a iya adana wannan ba. Duba haɗin intanet ɗinka ka sake gwadawa.",
-  "assistantActionNotPossible": "Wannan canji ba zai yiwu ba kuma. Sake tambayar Vaultara ko ka yi canjin da kanka.",
+  "assistantActionNotPossible": "Wannan canji ba zai yiwu ba kuma. Sake tambayar Ivy ko ka yi canjin da kanka.",
   "assistantActionOpensForm": "Tabbatar zai buɗe fom ɗin ƙara rikodi domin ka kammala shi.",
   "assistantCardCancelled": "An soke",
   "assistantCardDone": "An gama",
@@ -1987,14 +1987,14 @@
   "assistantDeleteNote": "Zai koma Cibiyar Mayarwa, inda za ka iya mayar da shi cikin kwanaki 30.",
   "assistantHistoryAllDeleted": "An share duk hirarraki",
   "assistantHistoryDeleteAll": "Share duk hirarraki",
-  "assistantHistoryDeleteAllBody": "Za a share duk hirarrakinka da aka adana tare da Tambayi Vaultara. Ba za a iya mayar da wannan ba. Rikodinka ba za su shafu ba.",
+  "assistantHistoryDeleteAllBody": "Za a share duk hirarrakinka da aka adana tare da Tambayi Ivy. Ba za a iya mayar da wannan ba. Rikodinka ba za su shafu ba.",
   "assistantHistoryDeleteAllTitle": "A share duk hirarraki?",
   "assistantHistoryDeleteBody": "Za a share wannan hira daga asusunka. Rikodinka ba za su shafu ba.",
   "assistantHistoryDeleteChat": "Share hira",
   "assistantHistoryDeleteFailed": "Ba a iya share hirar ba. Duba haɗin intanet ɗinka ka sake gwadawa.",
   "assistantHistoryDeleteTitle": "A share wannan hira?",
   "assistantHistoryDeleted": "An share hira",
-  "assistantHistoryEmpty": "Babu hirarraki da aka adana tukuna. Hirarrakinka da Tambayi Vaultara za su bayyana a nan.",
+  "assistantHistoryEmpty": "Babu hirarraki da aka adana tukuna. Hirarrakinka da Tambayi Ivy za su bayyana a nan.",
   "assistantHistoryLoadError": "Ba mu iya loda hirarrakinka ba. Duba haɗin intanet ɗinka ka sake gwadawa.",
   "assistantHistoryNote": "Ana adana hirarraki a asusunka domin ka iya komawa gare su. Ana share su kai tsaye bayan kwanaki 90.",
   "assistantHistoryTitle": "Tarihin hira",
@@ -2628,7 +2628,7 @@
   "tutorialsSubLostWallet": "Shirya yanzu, ka yi sauri idan ya ɓace",
   "tutorialsTitleLifeEvents": "Abubuwan rayuwa",
   "tutorialsSubLifeEvents": "Shiri don ƙaura, jariri, sabon aiki da ƙari",
-  "tutorialsTitleAsk": "Tambayi Vaultara",
+  "tutorialsTitleAsk": "Tambayi Ivy",
   "tutorialsSubAsk": "Yi hira ko magana da bayananka",
   "tutorialsTitleBusiness": "Kayan aikin Business",
   "tutorialsSubBusiness": "Takardun ma'aikata, tunatarwa da rahotanni",
@@ -2684,13 +2684,13 @@
   "tourHome3Title": "Tafiye-tafiye da tsare-tsare",
   "tourHome3Body": "Tafiye-tafiyen da kake shiryawa da tsare-tsaren al'amuran rayuwa da ke gudana suna bayyana a nan, tare da abin da ya rage.",
   "tourHome4Title": "Taimako da taɓawa ɗaya",
-  "tourHome4Body": "Maɓallin walƙiya yana buɗe «Tambayi Vaultara». Maɓallin bayanan martaba da ke kusa da shi yana buɗe bayananka, saitunan da koyarwa.",
+  "tourHome4Body": "Maɓallin walƙiya yana buɗe «Tambayi Ivy». Maɓallin bayanan martaba da ke kusa da shi yana buɗe bayananka, saitunan da koyarwa.",
   "tourRenew1Title": "Tunatarwa ta zo",
   "tourRenew1Body": "Kafin bayani ya ƙare, Vaultara tana tunatar da kai. Kana iya taɓa tunatarwar don buɗe bayanin.",
   "tourRenew2Title": "Ajiye sabuwar kwanan wata",
   "tourRenew2Body": "Ka sabunta? Zaɓi sabuwar ranar ƙarewa a nan ka adana. Tunatarwarka za su koma sabuwar ranar.",
   "tourRenew3Title": "Ba ka da tabbacin yadda?",
-  "tourRenew3Body": "Rikodi da yawa suna da jerin sabuntawa. Tambayi Vaultara na iya nemo matakan ƙasarka, tare da hanyoyin hukuma.",
+  "tourRenew3Body": "Rikodi da yawa suna da jerin sabuntawa. Tambayi Ivy na iya nemo matakan ƙasarka, tare da hanyoyin hukuma.",
   "tourRenew4Title": "Bari ya maimaita",
   "tourRenew4Body": "Don rajista da biyan kuɗi na shekara, kunna Yana sabunta kansa kuma ranar za ta ci gaba da kanta.",
   "tourAsk1Title": "Tambaya da kalmominka",
@@ -3758,7 +3758,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Koyarwa, Tambayi Vaultara da imel zuwa tallafi",
+  "helpTileSubtitle": "Koyarwa, Tambayi Ivy da imel zuwa tallafi",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3864,12 +3864,12 @@
   "voiceOtherLanguagesAdd": "Kuna magana da harshe fiye da ɗaya? Ƙara naku",
   "voiceOtherLanguagesList": "Yana kuma sauraron {languages}",
   "voiceOtherLanguagesTitle": "Wasu harsunan da kuke magana",
-  "voiceOtherLanguagesHint": "Yi magana da kowanne daga cikinsu, Vaultara zai bi ka sannan ya amsa da harshen. Zaɓi har zuwa {count}.",
+  "voiceOtherLanguagesHint": "Yi magana da kowanne daga cikinsu, Ivy zai bi ka sannan ya amsa da harshen. Zaɓi har zuwa {count}.",
   "assistantForgetWords": "Manta kalmomin da aka koya",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara zai manta kalmomin da ya koya don bayananka. Hirarraki da bayananka za su kasance.",
+  "assistantForgetWordsBody": "Ask Ivy zai manta kalmomin da ya koya don bayananka. Hirarraki da bayananka za su kasance.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3955,7 +3955,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Tambayi Vaultara mataki na gaba",
+  "coachAskNext": "Tambayi Ivy mataki na gaba",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4029,7 +4029,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara yana nemo ainihin matakan ƙasarka a shafukan hukuma, tare da kuɗi, tsawon lokaci da inda za a yi rajista.",
+  "coachPromoBody": "Ask Ivy yana nemo ainihin matakan ƙasarka a shafukan hukuma, tare da kuɗi, tsawon lokaci da inda za a yi rajista.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4109,6 +4109,24 @@
   "talkLouderHint": "Ina kan cikakken ƙara tuni. Ƙara ƙarar wayarka don ka ji ni da kyau.",
   "talkIdleHint": "Har yanzu ina nan. Matsa idan ka shirya.",
   "talkPaused": "An dakata. Matsa don yin magana.",
+  "talkReminderAsk": "Me zan yi game da wannan tunatarwa?",
+  "talkSummaryTitle": "Abin da muka yi a yanayin magana",
+  "talkSummaryMore": "{count, plural, other{+{count} ƙari}}",
+  "talkVoiceTitle": "Muryar Ivy",
+  "talkVoiceAutomatic": "Muryar da ta fi kyau a wannan wayar",
+  "talkVoiceAutomaticHint": "Ivy tana zaɓar muryar da ta fi dabi'a ga kowane harshe",
+  "talkVoiceNone": "Wannan wayar ba ta da wasu muryoyi don wannan harshe. Kuna iya ƙarawa a saitunan rubutu-zuwa-magana.",
+  "talkVoiceNumber": "Murya {number}",
+  "talkVoiceNatural": "Na dabi'a",
+  "talkVoiceOffline": "Tana aiki ba tare da intanet ba",
+  "talkVoiceOnline": "Tana buƙatar intanet",
+  "talkVoicePreview": "Saurara",
+  "talkVoiceSample": "Sannu, ni ce Ivy. Haka muryata take.",
+  "assistantOfflineUpcoming": "Daga abin da aka ajiye a wayarka, na gaba: {items}.",
+  "assistantOfflineItem": "{name} a {date}",
+  "assistantOfflineLocked": "rikodin da aka kulle",
+  "assistantOfflineNothing": "Babu abin da aka ajiye a wayarka da zai ƙare nan ba da daɗewa ba.",
+  "assistantOfflineExpired": "{count, plural, other{Sun riga sun ƙare: {count}.}}",
   "talkNotDone": "Hakan bai yi nasara ba. Duba bayanan da ke kan allo.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4117,7 +4135,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Yi magana da Vaultara",
+  "talkShortcut": "Yi magana da Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4195,7 +4213,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Don Ask Vaultara ya nuna maka matakan bankinka.",
+  "detailsBankHelper": "Don Ask Ivy ya nuna maka matakan bankinka.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4323,7 +4341,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "An ɓoye a allo kuma ba a taɓa aikawa zuwa Ask Vaultara.",
+  "detailsReferenceHelper": "An ɓoye a allo kuma ba a taɓa aikawa zuwa Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4473,7 +4491,7 @@
       }
     }
   },
-  "assistantLimitToday": "Ka kai iyakar \"Tambayi Vaultara\" ta yau. Za ta sake farawa da ƙarfe {time}. Komai a cikin Vaultara yana aiki kamar yadda aka saba.",
+  "assistantLimitToday": "Ka kai iyakar \"Tambayi Ivy\" ta yau. Za ta sake farawa da ƙarfe {time}. Komai a cikin Vaultara yana aiki kamar yadda aka saba.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4483,7 +4501,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Ka kai iyakar \"Tambayi Vaultara\" ta yau. Za ta sake farawa gobe da ƙarfe {time}. Komai a cikin Vaultara yana aiki kamar yadda aka saba.",
+  "assistantLimitTomorrow": "Ka kai iyakar \"Tambayi Ivy\" ta yau. Za ta sake farawa gobe da ƙarfe {time}. Komai a cikin Vaultara yana aiki kamar yadda aka saba.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4532,7 +4550,7 @@
   "chatNotSaved": "Ba a ajiye wannan hira. An goge abin da aka ajiye daga cikinta.",
   "chatForgetTitle": "Manta da wannan hira",
   "chatForgetNote": "Ana goge hirar daga asusunka kuma a cire ta daga allo.",
-  "secretPassword": "Ba a taɓa rubuta kalmar sirri a cikin hira ba, kuma Ask Vaultara ba ta taɓa buƙatar ta. Ba a aika ko ajiye wannan saƙo ba.",
+  "secretPassword": "Ba a taɓa rubuta kalmar sirri a cikin hira ba, kuma Ask Ivy ba ta taɓa buƙatar ta. Ba a aika ko ajiye wannan saƙo ba.",
   "secretCode": "Ba a taɓa rubuta lambobin amfani sau ɗaya a cikin hira ba. Vaultara ba ta taɓa neman su ba, don haka kada ka ba kowa da ya nemi lamba. Ba a aika ko ajiye wannan saƙo ba.",
   "secretCard": "Ba a taɓa rubuta lambobin kati a cikin hira ba. Don bin diddigin kati, ƙara shi a matsayin bayani tare da ranar ƙarewarsa. Ba a aika ko ajiye wannan saƙo ba.",
   "numberEnding": "lambar da ta ƙare da {last}",

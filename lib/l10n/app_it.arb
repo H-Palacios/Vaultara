@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Piano Famiglia attivo",
   "profileBusinessActiveTitle": "Piano Business attivo",
   "profileIndividualActiveTitle": "Piano Individuale attivo",
-  "profileIndividualActiveSubtitle": "Chiedi a Vaultara, piani di viaggio, record e foto illimitati.",
+  "profileIndividualActiveSubtitle": "Chiedi a Ivy, piani di viaggio, record e foto illimitati.",
   "profileFamilyActiveSubtitle": "Tutto ciò che include Individuale, per tutta la tua famiglia.",
   "profileBusinessActiveSubtitle": "Tutto ciò che include Individuale, per il tuo team, con schede del personale e link per i clienti.",
   "profile_premium_upgrade_title": "Passa a Premium",
   "profile_premium_active_subtitle": "Promemoria avanzati sbloccati.",
-  "profile_premium_upgrade_subtitle": "Chiedi a Vaultara, piani di viaggio, record e foto illimitati.",
+  "profile_premium_upgrade_subtitle": "Chiedi a Ivy, piani di viaggio, record e foto illimitati.",
   "profile_manage_cancel_hint": "Gestisci o annulla in qualsiasi momento su Google Play.",
   "profile_manage_subscription_button": "Gestisci abbonamento",
   "plansTitle": "Piani",
@@ -1631,7 +1631,7 @@
   "householdIncludedBusiness": "Incluso nel piano Business di {owner}",
   "householdIncludedFamilyNoName": "Incluso nel piano Famiglia del tuo nucleo familiare",
   "householdIncludedBusinessNoName": "Incluso nel piano Business del tuo nucleo familiare",
-  "assistantTitle": "Chiedi a Vaultara",
+  "assistantTitle": "Chiedi a Ivy",
   "assistantTileSubtitle": "Fai domande su record, viaggi e impostazioni con parole semplici",
   "assistantIntro": "Chiedimi dei tuoi record e dei rinnovi. Posso anche preparare nuovi record da controllare.",
   "assistantHint": "Chiedi di record, viaggi o dell’app",
@@ -1645,10 +1645,10 @@
   "assistantMicUnavailable": "L'input vocale non è disponibile. Controlla che Vaultara possa usare il microfono.",
   "assistantErrorOffline": "Sei offline. Connettiti a internet e riprova.",
   "assistantErrorLimit": "Hai fatto molte domande per ora. Riprova più tardi.",
-  "assistantErrorBusy": "Vaultara è occupata in questo momento. Riprova tra un attimo.",
+  "assistantErrorBusy": "Ivy è occupata in questo momento. Riprova tra un attimo.",
   "assistantErrorFailed": "Qualcosa è andato storto. Riprova.",
   "assistantRetry": "Riprova",
-  "assistantPremiumTitle": "Chiedi a Vaultara è incluso in Premium",
+  "assistantPremiumTitle": "Chiedi a Ivy è incluso in Premium",
   "assistantPremiumBody": "Passa a Premium per fare domande sui tuoi record, viaggi e impostazioni e apportare modifiche con parole semplici.",
   "assistantSeePlans": "Vedi i piani",
   "assistantEmptyReply": "Non ho trovato una risposta. Prova a chiedere in un altro modo.",
@@ -1970,7 +1970,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Non è stato possibile salvare. Controlla la connessione e riprova.",
-  "assistantActionNotPossible": "Questa modifica non è più possibile. Chiedi di nuovo a Vaultara o fai tu la modifica.",
+  "assistantActionNotPossible": "Questa modifica non è più possibile. Chiedi di nuovo a Ivy o fai tu la modifica.",
   "assistantActionOpensForm": "Conferma apre il modulo per aggiungere un record, così puoi completarlo.",
   "assistantCardCancelled": "Annullato",
   "assistantCardDone": "Fatto",
@@ -1980,14 +1980,14 @@
   "assistantDeleteNote": "Viene spostato nel Centro di recupero, dove puoi ripristinarlo per 30 giorni.",
   "assistantHistoryAllDeleted": "Tutte le chat eliminate",
   "assistantHistoryDeleteAll": "Elimina tutte le chat",
-  "assistantHistoryDeleteAllBody": "Tutte le tue chat salvate con Chiedi a Vaultara verranno eliminate. Questa azione non può essere annullata. I tuoi record non vengono toccati.",
+  "assistantHistoryDeleteAllBody": "Tutte le tue chat salvate con Chiedi a Ivy verranno eliminate. Questa azione non può essere annullata. I tuoi record non vengono toccati.",
   "assistantHistoryDeleteAllTitle": "Eliminare tutte le chat?",
   "assistantHistoryDeleteBody": "Questa chat verrà eliminata dal tuo account. I tuoi record non vengono toccati.",
   "assistantHistoryDeleteChat": "Elimina chat",
   "assistantHistoryDeleteFailed": "Non è stato possibile eliminare la chat. Controlla la connessione e riprova.",
   "assistantHistoryDeleteTitle": "Eliminare questa chat?",
   "assistantHistoryDeleted": "Chat eliminata",
-  "assistantHistoryEmpty": "Ancora nessuna chat salvata. Le tue chat con Chiedi a Vaultara appariranno qui.",
+  "assistantHistoryEmpty": "Ancora nessuna chat salvata. Le tue chat con Chiedi a Ivy appariranno qui.",
   "assistantHistoryLoadError": "Non è stato possibile caricare le tue chat. Controlla la connessione e riprova.",
   "assistantHistoryNote": "Le chat vengono salvate nel tuo account così puoi riprenderle. Vengono eliminate automaticamente dopo 90 giorni.",
   "assistantHistoryTitle": "Cronologia chat",
@@ -2621,7 +2621,7 @@
   "tutorialsSubLostWallet": "Preparati ora, agisci in fretta se sparisce",
   "tutorialsTitleLifeEvents": "Eventi della vita",
   "tutorialsSubLifeEvents": "Un piano per trasloco, un bebè, un nuovo lavoro e altro",
-  "tutorialsTitleAsk": "Chiedi a Vaultara",
+  "tutorialsTitleAsk": "Chiedi a Ivy",
   "tutorialsSubAsk": "Scrivi o parla con i tuoi elementi",
   "tutorialsTitleBusiness": "Strumenti Business",
   "tutorialsSubBusiness": "Documenti del personale, promemoria e report",
@@ -2677,13 +2677,13 @@
   "tourHome3Title": "Viaggi e piani",
   "tourHome3Body": "Qui compaiono i viaggi che stai pianificando e i piani in corso per gli eventi della vita, con ciò che resta da fare.",
   "tourHome4Title": "Aiuto a portata di tocco",
-  "tourHome4Body": "Il pulsante scintilla apre «Chiedi a Vaultara». Il pulsante del profilo accanto apre profilo, impostazioni e tutorial.",
+  "tourHome4Body": "Il pulsante scintilla apre «Chiedi a Ivy». Il pulsante del profilo accanto apre profilo, impostazioni e tutorial.",
   "tourRenew1Title": "Arriva un promemoria",
   "tourRenew1Body": "Prima che un elemento scada, Vaultara te lo ricorda. Puoi toccare il promemoria per aprire l'elemento.",
   "tourRenew2Title": "Salva la nuova data",
   "tourRenew2Body": "Rinnovato? Scegli qui la nuova data di scadenza e salva. I promemoria passano alla nuova data.",
   "tourRenew3Title": "Non sai come fare?",
-  "tourRenew3Body": "Molti elementi hanno una lista di controllo per il rinnovo. Chiedi a Vaultara può trovare i passaggi per il tuo paese, con link ufficiali.",
+  "tourRenew3Body": "Molti elementi hanno una lista di controllo per il rinnovo. Chiedi a Ivy può trovare i passaggi per il tuo paese, con link ufficiali.",
   "tourRenew4Title": "Lascia che si ripeta",
   "tourRenew4Body": "Per abbonamenti e pagamenti annuali, attiva Si rinnova da solo e la data avanzerà da sola.",
   "tourAsk1Title": "Chiedi con parole tue",
@@ -3751,7 +3751,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorial, Chiedi a Vaultara ed email all'assistenza",
+  "helpTileSubtitle": "Tutorial, Chiedi a Ivy ed email all'assistenza",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3857,12 +3857,12 @@
   "voiceOtherLanguagesAdd": "Parli più di una lingua? Aggiungi le tue",
   "voiceOtherLanguagesList": "Ascolta anche in {languages}",
   "voiceOtherLanguagesTitle": "Altre lingue che parli",
-  "voiceOtherLanguagesHint": "Parla in una di queste e Vaultara ti segue e risponde nella stessa lingua. Scegline fino a {count}.",
+  "voiceOtherLanguagesHint": "Parla in una di queste e Ivy ti segue e risponde nella stessa lingua. Scegline fino a {count}.",
   "assistantForgetWords": "Dimentica le parole imparate",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara dimenticherà le parole che ha imparato per i tuoi record. Chat e record restano.",
+  "assistantForgetWordsBody": "Ask Ivy dimenticherà le parole che ha imparato per i tuoi record. Chat e record restano.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3948,7 +3948,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Chiedi a Vaultara il prossimo passo",
+  "coachAskNext": "Chiedi a Ivy il prossimo passo",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4022,7 +4022,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara trova i passaggi reali per il tuo paese sui siti ufficiali, con costo, tempi e dove prenotare.",
+  "coachPromoBody": "Ask Ivy trova i passaggi reali per il tuo paese sui siti ufficiali, con costo, tempi e dove prenotare.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4102,6 +4102,24 @@
   "talkLouderHint": "Sono già al volume massimo. Alza il volume del telefono per sentirmi meglio.",
   "talkIdleHint": "Sono ancora qui. Tocca quando sei pronto.",
   "talkPaused": "In pausa. Tocca per parlare.",
+  "talkReminderAsk": "Cosa devo fare per questo promemoria?",
+  "talkSummaryTitle": "Cosa abbiamo fatto in modalità conversazione",
+  "talkSummaryMore": "{count, plural, other{+{count} altri}}",
+  "talkVoiceTitle": "La voce di Ivy",
+  "talkVoiceAutomatic": "La voce migliore di questo telefono",
+  "talkVoiceAutomaticHint": "Ivy sceglie la voce più naturale per ogni lingua",
+  "talkVoiceNone": "Questo telefono non ha altre voci per questa lingua. Puoi aggiungerle nelle impostazioni di sintesi vocale.",
+  "talkVoiceNumber": "Voce {number}",
+  "talkVoiceNatural": "Naturale",
+  "talkVoiceOffline": "Funziona offline",
+  "talkVoiceOnline": "Serve internet",
+  "talkVoicePreview": "Ascolta",
+  "talkVoiceSample": "Ciao, sono Ivy. Ecco la mia voce.",
+  "assistantOfflineUpcoming": "Da quanto salvato sul telefono, i prossimi: {items}.",
+  "assistantOfflineItem": "{name} il {date}",
+  "assistantOfflineLocked": "un record bloccato",
+  "assistantOfflineNothing": "Niente di salvato sul telefono scade a breve.",
+  "assistantOfflineExpired": "{count, plural, other{Già scaduti: {count}.}}",
   "talkNotDone": "Non è andato a buon fine. Controlla i dettagli sullo schermo.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4110,7 +4128,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Parla con Vaultara",
+  "talkShortcut": "Parla con Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4188,7 +4206,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Così Ask Vaultara può indicarti i passaggi della tua banca.",
+  "detailsBankHelper": "Così Ask Ivy può indicarti i passaggi della tua banca.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4316,7 +4334,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Nascosto sullo schermo e mai inviato ad Ask Vaultara.",
+  "detailsReferenceHelper": "Nascosto sullo schermo e mai inviato ad Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4466,7 +4484,7 @@
       }
     }
   },
-  "assistantLimitToday": "Hai raggiunto il limite di oggi di \"Chiedi a Vaultara\". Si azzera alle {time}. Tutto il resto di Vaultara funziona come sempre.",
+  "assistantLimitToday": "Hai raggiunto il limite di oggi di \"Chiedi a Ivy\". Si azzera alle {time}. Tutto il resto di Vaultara funziona come sempre.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4476,7 +4494,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Hai raggiunto il limite di oggi di \"Chiedi a Vaultara\". Si azzera domani alle {time}. Tutto il resto di Vaultara funziona come sempre.",
+  "assistantLimitTomorrow": "Hai raggiunto il limite di oggi di \"Chiedi a Ivy\". Si azzera domani alle {time}. Tutto il resto di Vaultara funziona come sempre.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4525,7 +4543,7 @@
   "chatNotSaved": "Questa chat non viene salvata. Quello che era stato salvato è stato eliminato.",
   "chatForgetTitle": "Dimentica questa chat",
   "chatForgetNote": "La chat viene eliminata dal tuo account e tolta dallo schermo.",
-  "secretPassword": "Le password non vanno mai nella chat, e Ask Vaultara non ne ha mai bisogno. Questo messaggio non è stato inviato né salvato.",
+  "secretPassword": "Le password non vanno mai nella chat, e Ask Ivy non ne ha mai bisogno. Questo messaggio non è stato inviato né salvato.",
   "secretCode": "I codici monouso non vanno mai nella chat. Vaultara non li chiede mai, quindi non darli a nessuno che li chieda. Questo messaggio non è stato inviato né salvato.",
   "secretCard": "I numeri di carta non vanno mai nella chat. Per seguire una carta, aggiungila come documento con la data di scadenza. Questo messaggio non è stato inviato né salvato.",
   "numberEnding": "numero che termina con {last}",

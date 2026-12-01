@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Отбасы жоспары белсенді",
   "profileBusinessActiveTitle": "Бизнес жоспары белсенді",
   "profileIndividualActiveTitle": "Жеке жоспар белсенді",
-  "profileIndividualActiveSubtitle": "Vaultara-дан сұрау, сапар жоспарлары, шексіз жазбалар мен фотолар.",
+  "profileIndividualActiveSubtitle": "Ivy-дан сұрау, сапар жоспарлары, шексіз жазбалар мен фотолар.",
   "profileFamilyActiveSubtitle": "Жеке жоспардағы барлық мүмкіндік, үйіңіздегі барлық адамға.",
   "profileBusinessActiveSubtitle": "Жеке жоспардағы барлық мүмкіндік, командаңызға, қызметкер жазбалары мен клиент сілтемелерімен.",
   "profile_premium_upgrade_title": "Premium-ға жаңарту",
   "profile_premium_active_subtitle": "Кеңейтілген еске салғыштар ашылды.",
-  "profile_premium_upgrade_subtitle": "Vaultara-дан сұрау, сапар жоспарлары, шексіз жазбалар мен фотолар.",
+  "profile_premium_upgrade_subtitle": "Ivy-дан сұрау, сапар жоспарлары, шексіз жазбалар мен фотолар.",
   "profile_manage_cancel_hint": "Google Play арқылы кез келген уақытта басқаруға немесе бас тартуға болады.",
   "profile_manage_subscription_button": "Жазылымды басқару",
   "plansTitle": "Тарифтер",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "{owner} Бизнес тарифіне кіреді",
   "householdIncludedFamilyNoName": "Үй-іңіздің Отбасы тарифіне кіреді",
   "householdIncludedBusinessNoName": "Үй-іңіздің Бизнес тарифіне кіреді",
-  "assistantTitle": "Vaultara-дан сұрау",
+  "assistantTitle": "Ivy-дан сұрау",
   "assistantTileSubtitle": "Жазбалар, сапарлар мен баптаулар туралы қарапайым сөзбен сұраңыз",
   "assistantIntro": "Жазбаларыңыз бен жаңартулар туралы менен сұраңыз. Сондай-ақ тексеруіңіз үшін жаңа жазбаларды дайындай аламын.",
   "assistantHint": "Жазбалар, сапарлар не қолданба туралы сұраңыз",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Дауыспен енгізу қолжетімсіз. Vaultara-ға микрофонды пайдалануға рұқсат берілгенін тексеріңіз.",
   "assistantErrorOffline": "Сіз офлайнсыз. Интернетке қосылып, қайталап көріңіз.",
   "assistantErrorLimit": "Сіз әзірге көп сұрақ қойдыңыз. Кейінірек қайталап көріңіз.",
-  "assistantErrorBusy": "Vaultara қазір бос емес. Біраздан кейін қайталап көріңіз.",
+  "assistantErrorBusy": "Ivy қазір бос емес. Біраздан кейін қайталап көріңіз.",
   "assistantErrorFailed": "Бірдеңе дұрыс болмады. Қайталап көріңіз.",
   "assistantRetry": "Қайталау",
-  "assistantPremiumTitle": "Vaultara-дан сұрау Premium құрамына кіреді",
+  "assistantPremiumTitle": "Ivy-дан сұрау Premium құрамына кіреді",
   "assistantPremiumBody": "Жазбаларыңыз, сапарларыңыз бен баптауларыңыз туралы сұрап, қарапайым сөзбен өзгеріс енгізу үшін тарифті жаңартыңыз.",
   "assistantSeePlans": "Тарифтерді көру",
   "assistantEmptyReply": "Жауап таба алмадым. Басқаша сұрап көріңіз.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Мұны сақтау мүмкін болмады. Байланысты тексеріп, қайталап көріңіз.",
-  "assistantActionNotPossible": "Бұл өзгеріс енді мүмкін емес. Vaultara-дан қайта сұраңыз немесе өзгерісті өзіңіз енгізіңіз.",
+  "assistantActionNotPossible": "Бұл өзгеріс енді мүмкін емес. Ivy-дан қайта сұраңыз немесе өзгерісті өзіңіз енгізіңіз.",
   "assistantActionOpensForm": "Растау жазба қосу пішінін ашады, сонда оны өзіңіз аяқтай аласыз.",
   "assistantCardCancelled": "Бас тартылды",
   "assistantCardDone": "Дайын",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Ол Қалпына келтіру орталығына ауысады, онда оны 30 күн ішінде қалпына келтіре аласыз.",
   "assistantHistoryAllDeleted": "Барлық чат жойылды",
   "assistantHistoryDeleteAll": "Барлық чатты жою",
-  "assistantHistoryDeleteAllBody": "Vaultara-дан сұрау бөліміндегі барлық сақталған чаттарыңыз жойылады. Мұны қайтару мүмкін емес. Жазбаларыңызға әсер етпейді.",
+  "assistantHistoryDeleteAllBody": "Ivy-дан сұрау бөліміндегі барлық сақталған чаттарыңыз жойылады. Мұны қайтару мүмкін емес. Жазбаларыңызға әсер етпейді.",
   "assistantHistoryDeleteAllTitle": "Барлық чатты жою керек пе?",
   "assistantHistoryDeleteBody": "Бұл чат аккаунтыңыздан жойылады. Жазбаларыңызға әсер етпейді.",
   "assistantHistoryDeleteChat": "Чатты жою",
   "assistantHistoryDeleteFailed": "Чатты жою мүмкін болмады. Байланысты тексеріп, қайталап көріңіз.",
   "assistantHistoryDeleteTitle": "Бұл чатты жою керек пе?",
   "assistantHistoryDeleted": "Чат жойылды",
-  "assistantHistoryEmpty": "Әзірге сақталған чат жоқ. Vaultara-дан сұрау бөліміндегі чаттарыңыз осында көрсетіледі.",
+  "assistantHistoryEmpty": "Әзірге сақталған чат жоқ. Ivy-дан сұрау бөліміндегі чаттарыңыз осында көрсетіледі.",
   "assistantHistoryLoadError": "Чаттарыңызды жүктей алмадық. Байланысты тексеріп, қайталап көріңіз.",
   "assistantHistoryNote": "Чаттар кейін оларға қайта орала алуыңыз үшін аккаунтыңызда сақталады. Олар 90 күннен кейін автоматты түрде жойылады.",
   "assistantHistoryTitle": "Чат тарихы",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Қазір дайындалыңыз, жоғалса тез әрекет етіңіз",
   "tutorialsTitleLifeEvents": "Өмірлік оқиғалар",
   "tutorialsSubLifeEvents": "Көшу, бала, жаңа жұмыс және т.б. үшін жоспар",
-  "tutorialsTitleAsk": "Vaultara-дан сұрау",
+  "tutorialsTitleAsk": "Ivy-дан сұрау",
   "tutorialsSubAsk": "Жазбаларыңызбен чат жасаңыз немесе сөйлесіңіз",
   "tutorialsTitleBusiness": "Business құралдары",
   "tutorialsSubBusiness": "Қызметкер құжаттары, еске салғыштар және есептер",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Сапарлар және жоспарлар",
   "tourHome3Body": "Жоспарлап жатқан сапарларыңыз бен жүріп жатқан өмірлік оқиға жоспарлары қалған істерімен бірге осында көрінеді.",
   "tourHome4Title": "Бір түртумен көмек",
-  "tourHome4Body": "Ұшқын түймесі «Vaultara-дан сұрау» ашады. Жанындағы профиль түймесі профильді, параметрлерді және оқулықтарды ашады.",
+  "tourHome4Body": "Ұшқын түймесі «Ivy-дан сұрау» ашады. Жанындағы профиль түймесі профильді, параметрлерді және оқулықтарды ашады.",
   "tourRenew1Title": "Еске салғыш келеді",
   "tourRenew1Body": "Жазба мерзімі біткенге дейін Vaultara еске салады. Жазбаны ашу үшін еске салғышты түрте аласыз.",
   "tourRenew2Title": "Жаңа күнді сақтаңыз",
   "tourRenew2Body": "Жаңарттыңыз ба? Жаңа мерзімді осы жерден таңдап, сақтаңыз. Еске салғыштар жаңа күнге көшеді.",
   "tourRenew3Title": "Қалай екенін білмейсіз бе?",
-  "tourRenew3Body": "Көп жазбада жаңарту тізімі бар. Vaultara-дан сұрау еліңіздің қадамдарын ресми сілтемелермен таба алады.",
+  "tourRenew3Body": "Көп жазбада жаңарту тізімі бар. Ivy-дан сұрау еліңіздің қадамдарын ресми сілтемелермен таба алады.",
   "tourRenew4Title": "Қайталансын",
   "tourRenew4Body": "Жазылымдар мен жылдық төлемдер үшін Өздігінен жаңартылады параметрін қосыңыз, сонда күн өзі алға жылжиды.",
   "tourAsk1Title": "Өз сөзіңізбен сұраңыз",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Нұсқаулықтар, Vaultara-дан сұраңыз және қолдауға хат",
+  "helpTileSubtitle": "Нұсқаулықтар, Ivy-дан сұраңыз және қолдауға хат",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Бірнеше тілде сөйлейсіз бе? Тілдеріңізді қосыңыз",
   "voiceOtherLanguagesList": "Сондай-ақ тыңдайды: {languages}",
   "voiceOtherLanguagesTitle": "Сөйлейтін басқа тілдеріңіз",
-  "voiceOtherLanguagesHint": "Солардың кез келгенінде сөйлеңіз, Vaultara ілесіп, сол тілде жауап береді. {count} тілге дейін таңдаңыз.",
+  "voiceOtherLanguagesHint": "Солардың кез келгенінде сөйлеңіз, Ivy ілесіп, сол тілде жауап береді. {count} тілге дейін таңдаңыз.",
   "assistantForgetWords": "Үйренген сөздерді ұмыту",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara жазбаларыңыз үшін үйренген сөздерді ұмытады. Чаттар мен жазбалар сақталады.",
+  "assistantForgetWordsBody": "Ask Ivy жазбаларыңыз үшін үйренген сөздерді ұмытады. Чаттар мен жазбалар сақталады.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Келесі қадамды Vaultara-дан сұрау",
+  "coachAskNext": "Келесі қадамды Ivy-дан сұрау",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ресми сайттардан еліңіздің нақты қадамдарын табады: алым, мерзім және қайда жазылу керегі.",
+  "coachPromoBody": "Ask Ivy ресми сайттардан еліңіздің нақты қадамдарын табады: алым, мерзім және қайда жазылу керегі.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Дыбыс қазірдің өзінде ең жоғары. Мені жақсы есту үшін телефонның дыбысын көтеріңіз.",
   "talkIdleHint": "Мен әлі осындамын. Дайын болғанда түртіңіз.",
   "talkPaused": "Кідіртілді. Сөйлеу үшін түртіңіз.",
+  "talkReminderAsk": "Бұл еске салғышпен не істейін?",
+  "talkSummaryTitle": "Сөйлесу режимінде не істедік",
+  "talkSummaryMore": "{count, plural, other{+{count} тағы}}",
+  "talkVoiceTitle": "Ivy дауысы",
+  "talkVoiceAutomatic": "Осы телефондағы ең жақсы дауыс",
+  "talkVoiceAutomaticHint": "Ivy әр тілге ең табиғи дауысты таңдайды",
+  "talkVoiceNone": "Бұл телефонда осы тілге басқа дауыс жоқ. Мәтінді сөйлеуге айналдыру параметрлерінде қоса аласыз.",
+  "talkVoiceNumber": "Дауыс {number}",
+  "talkVoiceNatural": "Табиғи",
+  "talkVoiceOffline": "Офлайн жұмыс істейді",
+  "talkVoiceOnline": "Интернет керек",
+  "talkVoicePreview": "Тыңдау",
+  "talkVoiceSample": "Сәлем, мен Ivy. Дауысым осындай.",
+  "assistantOfflineUpcoming": "Телефоныңызда сақталғаннан келесісі: {items}.",
+  "assistantOfflineItem": "{name} — {date}",
+  "assistantOfflineLocked": "құлыпталған жазба",
+  "assistantOfflineNothing": "Телефоныңызда сақталғаннан жақында ештеңе бітпейді.",
+  "assistantOfflineExpired": "{count, plural, other{Мерзімі өткен: {count}.}}",
   "talkNotDone": "Бұл орындалмады. Экрандағы мәліметтерді тексеріңіз.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara-мен сөйлесу",
+  "talkShortcut": "Ivy-мен сөйлесу",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara сізді банкіңіздің қадамдарына бағыттай алуы үшін.",
+  "detailsBankHelper": "Ask Ivy сізді банкіңіздің қадамдарына бағыттай алуы үшін.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Экранда жасырылады және Ask Vaultara-ға ешқашан жіберілмейді.",
+  "detailsReferenceHelper": "Экранда жасырылады және Ask Ivy-ға ешқашан жіберілмейді.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "\"Vaultara-дан сұрау\"-ның бүгінгі шегіне жеттіңіз. Ол сағат {time}-да жаңарады. Vaultara-ның қалған бөлігі әдеттегідей жұмыс істейді.",
+  "assistantLimitToday": "\"Ivy-дан сұрау\"-ның бүгінгі шегіне жеттіңіз. Ол сағат {time}-да жаңарады. Vaultara-ның қалған бөлігі әдеттегідей жұмыс істейді.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "\"Vaultara-дан сұрау\"-ның бүгінгі шегіне жеттіңіз. Ол ертең сағат {time}-да жаңарады. Vaultara-ның қалған бөлігі әдеттегідей жұмыс істейді.",
+  "assistantLimitTomorrow": "\"Ivy-дан сұрау\"-ның бүгінгі шегіне жеттіңіз. Ол ертең сағат {time}-да жаңарады. Vaultara-ның қалған бөлігі әдеттегідей жұмыс істейді.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Бұл чат сақталмайды. Одан сақталғаны жойылды.",
   "chatForgetTitle": "Бұл чатты ұмыту",
   "chatForgetNote": "Чат аккаунтыңыздан және экраннан жойылады.",
-  "secretPassword": "Құпиясөздер ешқашан чатқа жазылмайды, ал Ask Vaultara-ға ешқашан құпиясөз керек емес. Бұл хабар жіберілмеді және сақталмады.",
+  "secretPassword": "Құпиясөздер ешқашан чатқа жазылмайды, ал Ask Ivy-ға ешқашан құпиясөз керек емес. Бұл хабар жіберілмеді және сақталмады.",
   "secretCode": "Бір реттік кодтар ешқашан чатқа жазылмайды. Vaultara оларды ешқашан сұрамайды, сондықтан сұраған ешкімге код бермеңіз. Бұл хабар жіберілмеді және сақталмады.",
   "secretCard": "Карта нөмірлері ешқашан чатқа жазылмайды. Картаны қадағалау үшін оны мерзімі бітетін күнімен жазба ретінде қосыңыз. Бұл хабар жіберілмеді және сақталмады.",
   "numberEnding": "{last} деп аяқталатын нөмір",

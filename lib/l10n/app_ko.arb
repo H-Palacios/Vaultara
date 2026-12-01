@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "가족 요금제 활성화됨",
   "profileBusinessActiveTitle": "비즈니스 요금제 활성화됨",
   "profileIndividualActiveTitle": "개인 요금제 활성화됨",
-  "profileIndividualActiveSubtitle": "Vaultara에 물어보기, 여행 계획, 무제한 기록과 사진.",
+  "profileIndividualActiveSubtitle": "Ivy에게 물어보기, 여행 계획, 무제한 기록과 사진.",
   "profileFamilyActiveSubtitle": "개인 요금제의 모든 기능을 가족 모두에게.",
   "profileBusinessActiveSubtitle": "개인 요금제의 모든 기능을 팀에게, 직원 기록과 고객 링크까지.",
   "profile_premium_upgrade_title": "프리미엄으로 업그레이드",
   "profile_premium_active_subtitle": "고급 알림이 활성화되었습니다.",
-  "profile_premium_upgrade_subtitle": "Vaultara에 물어보기, 여행 계획, 무제한 기록과 사진.",
+  "profile_premium_upgrade_subtitle": "Ivy에게 물어보기, 여행 계획, 무제한 기록과 사진.",
   "profile_manage_cancel_hint": "Google Play에서 언제든지 관리하거나 취소할 수 있습니다.",
   "profile_manage_subscription_button": "구독 관리",
   "plansTitle": "요금제",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "{owner}님의 비즈니스 플랜에 포함됨",
   "householdIncludedFamilyNoName": "가구의 가족 플랜에 포함됨",
   "householdIncludedBusinessNoName": "가구의 비즈니스 플랜에 포함됨",
-  "assistantTitle": "Vaultara에 물어보기",
+  "assistantTitle": "Ivy에게 물어보기",
   "assistantTileSubtitle": "기록, 여행, 설정에 대해 쉬운 말로 물어보세요",
   "assistantIntro": "기록과 갱신에 대해 물어보세요. 확인할 수 있도록 새 기록을 준비해 드리기도 합니다.",
   "assistantHint": "기록, 여행 또는 앱에 대해 물어보세요",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "음성 입력을 사용할 수 없습니다. Vaultara가 마이크를 사용할 수 있는지 확인하세요.",
   "assistantErrorOffline": "오프라인 상태입니다. 인터넷에 연결한 후 다시 시도하세요.",
   "assistantErrorLimit": "지금은 질문을 너무 많이 하셨습니다. 나중에 다시 시도해 주세요.",
-  "assistantErrorBusy": "Vaultara가 지금 바쁩니다. 잠시 후 다시 시도해 주세요.",
+  "assistantErrorBusy": "Ivy가 지금 바쁩니다. 잠시 후 다시 시도해 주세요.",
   "assistantErrorFailed": "문제가 발생했습니다. 다시 시도해 주세요.",
   "assistantRetry": "다시 시도",
-  "assistantPremiumTitle": "Vaultara에 물어보기는 프리미엄에 포함되어 있습니다",
+  "assistantPremiumTitle": "Ivy에게 물어보기는 프리미엄에 포함되어 있습니다",
   "assistantPremiumBody": "업그레이드하면 기록, 여행, 설정에 대해 묻고 쉬운 말로 변경할 수 있습니다.",
   "assistantSeePlans": "요금제 보기",
   "assistantEmptyReply": "답을 찾지 못했습니다. 다른 방법으로 질문해 보세요.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "저장하지 못했습니다. 연결을 확인하고 다시 시도하세요.",
-  "assistantActionNotPossible": "이 변경은 더 이상 할 수 없습니다. Vaultara에 다시 물어보거나 직접 변경하세요.",
+  "assistantActionNotPossible": "이 변경은 더 이상 할 수 없습니다. Ivy에게 다시 물어보거나 직접 변경하세요.",
   "assistantActionOpensForm": "확인을 누르면 기록 추가 양식이 열립니다. 나머지를 입력해 완료하세요.",
   "assistantCardCancelled": "취소됨",
   "assistantCardDone": "완료",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "복구 센터로 이동하며, 30일 동안 복원할 수 있습니다.",
   "assistantHistoryAllDeleted": "모든 대화를 삭제했습니다",
   "assistantHistoryDeleteAll": "모든 대화 삭제",
-  "assistantHistoryDeleteAllBody": "Vaultara에 물어보기에서 저장된 모든 대화가 삭제됩니다. 이 작업은 되돌릴 수 없습니다. 기록에는 영향이 없습니다.",
+  "assistantHistoryDeleteAllBody": "Ivy에게 물어보기에서 저장된 모든 대화가 삭제됩니다. 이 작업은 되돌릴 수 없습니다. 기록에는 영향이 없습니다.",
   "assistantHistoryDeleteAllTitle": "모든 대화를 삭제할까요?",
   "assistantHistoryDeleteBody": "이 대화가 계정에서 삭제됩니다. 기록에는 영향이 없습니다.",
   "assistantHistoryDeleteChat": "대화 삭제",
   "assistantHistoryDeleteFailed": "대화를 삭제하지 못했습니다. 연결을 확인하고 다시 시도하세요.",
   "assistantHistoryDeleteTitle": "이 대화를 삭제할까요?",
   "assistantHistoryDeleted": "대화를 삭제했습니다",
-  "assistantHistoryEmpty": "아직 저장된 대화가 없습니다. Vaultara에 물어보기에서 나눈 대화가 여기에 표시됩니다.",
+  "assistantHistoryEmpty": "아직 저장된 대화가 없습니다. Ivy에게 물어보기에서 나눈 대화가 여기에 표시됩니다.",
   "assistantHistoryLoadError": "대화를 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.",
   "assistantHistoryNote": "대화는 나중에 다시 볼 수 있도록 계정에 저장됩니다. 90일이 지나면 자동으로 삭제됩니다.",
   "assistantHistoryTitle": "대화 기록",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "지금 준비하고, 잃어버리면 빠르게 대처",
   "tutorialsTitleLifeEvents": "생활 변화",
   "tutorialsSubLifeEvents": "이사, 출산, 이직 등을 위한 계획",
-  "tutorialsTitleAsk": "Vaultara에 물어보기",
+  "tutorialsTitleAsk": "Ivy에게 물어보기",
   "tutorialsSubAsk": "기록과 채팅하거나 대화하기",
   "tutorialsTitleBusiness": "Business 도구",
   "tutorialsSubBusiness": "직원 서류, 알림, 보고서",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "여행과 계획",
   "tourHome3Body": "계획 중인 여행과 진행 중인 인생 이벤트 계획이 남은 일과 함께 여기 표시돼요.",
   "tourHome4Title": "탭 한 번으로 도움",
-  "tourHome4Body": "반짝이 버튼으로 'Vaultara에 물어보기'이(가) 열려요. 옆에 있는 프로필 버튼을 누르면 프로필, 설정, 튜토리얼이 열려요.",
+  "tourHome4Body": "반짝이 버튼으로 'Ivy에게 물어보기'이(가) 열려요. 옆에 있는 프로필 버튼을 누르면 프로필, 설정, 튜토리얼이 열려요.",
   "tourRenew1Title": "알림이 와요",
   "tourRenew1Body": "기록이 만료되기 전에 Vaultara가 알려 드려요. 알림을 탭하면 기록을 열 수 있어요.",
   "tourRenew2Title": "새 날짜 저장",
   "tourRenew2Body": "갱신했나요? 여기에서 새 만료일을 고르고 저장하세요. 알림도 새 날짜로 옮겨져요.",
   "tourRenew3Title": "방법을 모르겠나요?",
-  "tourRenew3Body": "많은 기록에 갱신 체크리스트가 있습니다. Vaultara에 물어보기로 거주 국가의 절차를 공식 링크와 함께 찾을 수 있습니다.",
+  "tourRenew3Body": "많은 기록에 갱신 체크리스트가 있습니다. Ivy에게 물어보기로 거주 국가의 절차를 공식 링크와 함께 찾을 수 있습니다.",
   "tourRenew4Title": "반복되게 하기",
   "tourRenew4Body": "구독과 연간 결제는 자동 갱신을 켜면 날짜가 저절로 앞으로 넘어갑니다.",
   "tourAsk1Title": "내 말로 물어보기",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "튜토리얼, Vaultara에게 묻기, 지원팀에 이메일",
+  "helpTileSubtitle": "튜토리얼, Ivy에게 묻기, 지원팀에 이메일",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "여러 언어를 쓰시나요? 추가해 보세요",
   "voiceOtherLanguagesList": "{languages}도 듣고 있습니다",
   "voiceOtherLanguagesTitle": "사용하는 다른 언어",
-  "voiceOtherLanguagesHint": "이 중 어떤 언어로 말해도 Vaultara가 따라가고 같은 언어로 답합니다. 최대 {count}개까지 고를 수 있습니다.",
+  "voiceOtherLanguagesHint": "이 중 어떤 언어로 말해도 Ivy가 따라가고 같은 언어로 답합니다. 최대 {count}개까지 고를 수 있습니다.",
   "assistantForgetWords": "학습한 단어 지우기",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara가 기록에 대해 학습한 단어를 잊습니다. 채팅과 기록은 그대로 남습니다.",
+  "assistantForgetWordsBody": "Ask Ivy가 기록에 대해 학습한 단어를 잊습니다. 채팅과 기록은 그대로 남습니다.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Vaultara에 다음 단계 묻기",
+  "coachAskNext": "Ivy에게 다음 단계 묻기",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara가 공식 사이트에서 내 나라의 실제 절차를 찾아 수수료, 기간, 예약 장소까지 알려 줍니다.",
+  "coachPromoBody": "Ask Ivy가 공식 사이트에서 내 나라의 실제 절차를 찾아 수수료, 기간, 예약 장소까지 알려 줍니다.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "이미 최대 음량이에요. 더 잘 들리도록 휴대전화 음량을 높여 주세요.",
   "talkIdleHint": "아직 여기 있어요. 준비되면 탭하세요.",
   "talkPaused": "일시정지됨. 탭하여 말하기.",
+  "talkReminderAsk": "이 알림은 어떻게 할까요?",
+  "talkSummaryTitle": "대화 모드에서 한 일",
+  "talkSummaryMore": "{count, plural, other{외 {count}개}}",
+  "talkVoiceTitle": "Ivy의 목소리",
+  "talkVoiceAutomatic": "이 휴대전화의 가장 좋은 목소리",
+  "talkVoiceAutomaticHint": "Ivy가 언어마다 가장 자연스러운 목소리를 골라요",
+  "talkVoiceNone": "이 휴대전화에는 이 언어의 다른 목소리가 없어요. 텍스트 음성 변환 설정에서 추가할 수 있어요.",
+  "talkVoiceNumber": "목소리 {number}",
+  "talkVoiceNatural": "자연스러움",
+  "talkVoiceOffline": "오프라인 사용 가능",
+  "talkVoiceOnline": "인터넷 필요",
+  "talkVoicePreview": "듣기",
+  "talkVoiceSample": "안녕하세요, Ivy예요. 제 목소리는 이래요.",
+  "assistantOfflineUpcoming": "휴대전화에 저장된 내용 기준, 다음 항목: {items}.",
+  "assistantOfflineItem": "{name}({date})",
+  "assistantOfflineLocked": "잠긴 기록",
+  "assistantOfflineNothing": "휴대전화에 저장된 것 중 곧 만료되는 항목은 없어요.",
+  "assistantOfflineExpired": "{count, plural, other{이미 만료됨: {count}개.}}",
   "talkNotDone": "처리되지 않았습니다. 화면의 세부 정보를 확인하세요.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara와 대화",
+  "talkShortcut": "Ivy와 대화",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara가 해당 은행의 절차를 안내할 수 있도록요.",
+  "detailsBankHelper": "Ask Ivy가 해당 은행의 절차를 안내할 수 있도록요.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "화면에서 가려지며 Ask Vaultara로 전송되지 않습니다.",
+  "detailsReferenceHelper": "화면에서 가려지며 Ask Ivy로 전송되지 않습니다.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "오늘의 \"Vaultara에 물어보기\" 한도에 도달했어요. {time}에 초기화돼요. Vaultara의 다른 기능은 평소처럼 사용할 수 있어요.",
+  "assistantLimitToday": "오늘의 \"Ivy에게 물어보기\" 한도에 도달했어요. {time}에 초기화돼요. Vaultara의 다른 기능은 평소처럼 사용할 수 있어요.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "오늘의 \"Vaultara에 물어보기\" 한도에 도달했어요. 내일 {time}에 초기화돼요. Vaultara의 다른 기능은 평소처럼 사용할 수 있어요.",
+  "assistantLimitTomorrow": "오늘의 \"Ivy에게 물어보기\" 한도에 도달했어요. 내일 {time}에 초기화돼요. Vaultara의 다른 기능은 평소처럼 사용할 수 있어요.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "이 채팅은 저장되지 않습니다. 저장되어 있던 내용은 삭제되었습니다.",
   "chatForgetTitle": "이 채팅 잊기",
   "chatForgetNote": "채팅이 계정과 화면에서 삭제됩니다.",
-  "secretPassword": "비밀번호는 절대 채팅에 쓰지 마세요. Ask Vaultara는 비밀번호가 필요하지 않습니다. 이 메시지는 전송되거나 저장되지 않았습니다.",
+  "secretPassword": "비밀번호는 절대 채팅에 쓰지 마세요. Ask Ivy는 비밀번호가 필요하지 않습니다. 이 메시지는 전송되거나 저장되지 않았습니다.",
   "secretCode": "일회용 코드는 절대 채팅에 쓰지 마세요. Vaultara는 코드를 요청하지 않으니 요청하는 사람에게 주지 마세요. 이 메시지는 전송되거나 저장되지 않았습니다.",
   "secretCard": "카드 번호는 절대 채팅에 쓰지 마세요. 카드를 관리하려면 만료일과 함께 기록으로 추가하세요. 이 메시지는 전송되거나 저장되지 않았습니다.",
   "numberEnding": "{last}(으)로 끝나는 번호",

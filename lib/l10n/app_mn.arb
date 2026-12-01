@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Гэр бүлийн багц идэвхтэй",
   "profileBusinessActiveTitle": "Бизнес багц идэвхтэй",
   "profileIndividualActiveTitle": "Хувь хүн багц идэвхтэй",
-  "profileIndividualActiveSubtitle": "Vaultara-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
+  "profileIndividualActiveSubtitle": "Ivy-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
   "profileFamilyActiveSubtitle": "Хувь хүн багцын бүх боломж, гэр бүлийн бүх гишүүнд.",
   "profileBusinessActiveSubtitle": "Хувь хүн багцын бүх боломж, танай багт, ажилтны бүртгэл ба үйлчлүүлэгчийн холбоостой.",
   "profile_premium_upgrade_title": "Premium руу шинэчлэх",
   "profile_premium_active_subtitle": "Дэвшилтэт сануулгууд нээгдсэн.",
-  "profile_premium_upgrade_subtitle": "Vaultara-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
+  "profile_premium_upgrade_subtitle": "Ivy-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
   "profile_manage_cancel_hint": "Google Play-ээр дамжуулан хүссэн үедээ удирдах эсвэл цуцлах боломжтой.",
   "profile_manage_subscription_button": "Захиалгыг удирдах",
   "plansTitle": "Багцууд",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "{owner}-ийн Бизнес багцад багтсан",
   "householdIncludedFamilyNoName": "Таны өрхийн Гэр бүл багцад багтсан",
   "householdIncludedBusinessNoName": "Таны өрхийн Бизнес багцад багтсан",
-  "assistantTitle": "Vaultara-аас асуух",
+  "assistantTitle": "Ivy-аас асуух",
   "assistantTileSubtitle": "Бичлэг, аялал, тохиргооны талаар энгийн үгээр асуугаарай",
   "assistantIntro": "Бичлэг болон сунгалтынхаа талаар надаас асуугаарай. Мөн таны шалгахаар шинэ бичлэг бэлдэж өгч чадна.",
   "assistantHint": "Бичлэг, аялал эсвэл аппын талаар асуугаарай",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Дуут оруулга боломжгүй байна. Vaultara микрофоныг ашиглах эрхтэй эсэхийг шалгана уу.",
   "assistantErrorOffline": "Та офлайн байна. Интернэтэд холбогдоод дахин оролдоно уу.",
   "assistantErrorLimit": "Та одоохондоо маш олон асуулт асуусан байна. Дараа дахин оролдоно уу.",
-  "assistantErrorBusy": "Vaultara одоо завгүй байна. Түр хүлээгээд дахин оролдоно уу.",
+  "assistantErrorBusy": "Ivy одоо завгүй байна. Түр хүлээгээд дахин оролдоно уу.",
   "assistantErrorFailed": "Алдаа гарлаа. Дахин оролдоно уу.",
   "assistantRetry": "Дахин оролдох",
-  "assistantPremiumTitle": "Vaultara-аас асуух нь Premium-ийн хэсэг",
+  "assistantPremiumTitle": "Ivy-аас асуух нь Premium-ийн хэсэг",
   "assistantPremiumBody": "Бичлэг, аялал, тохиргоогоо асууж, энгийн үгээр өөрчлөлт хийхийн тулд шинэчилнэ үү.",
   "assistantSeePlans": "Багцуудыг харах",
   "assistantEmptyReply": "Хариулт олдсонгүй. Өөрөөр асуугаад үзээрэй.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Үүнийг хадгалж чадсангүй. Холболтоо шалгаад дахин оролдоно уу.",
-  "assistantActionNotPossible": "Энэ өөрчлөлтийг хийх боломжгүй болсон. Vaultara-аас дахин асуух эсвэл өөрчлөлтийг өөрөө хийнэ үү.",
+  "assistantActionNotPossible": "Энэ өөрчлөлтийг хийх боломжгүй болсон. Ivy-аас дахин асуух эсвэл өөрчлөлтийг өөрөө хийнэ үү.",
   "assistantActionOpensForm": "Баталгаажуулах товч бичлэг нэмэх маягтыг нээх тул та үүнийг дуусгах боломжтой.",
   "assistantCardCancelled": "Цуцалсан",
   "assistantCardDone": "Болсон",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Энэ нь Сэргээх төв рүү шилжих бөгөөд та үүнийг 30 хоногийн дотор сэргээх боломжтой.",
   "assistantHistoryAllDeleted": "Бүх чатыг устгалаа",
   "assistantHistoryDeleteAll": "Бүх чатыг устгах",
-  "assistantHistoryDeleteAllBody": "Vaultara-аас асуух дээрх таны хадгалсан бүх чат устгагдана. Үүнийг буцаах боломжгүй. Таны бичлэгүүдэд нөлөөлөхгүй.",
+  "assistantHistoryDeleteAllBody": "Ivy-аас асуух дээрх таны хадгалсан бүх чат устгагдана. Үүнийг буцаах боломжгүй. Таны бичлэгүүдэд нөлөөлөхгүй.",
   "assistantHistoryDeleteAllTitle": "Бүх чатыг устгах уу?",
   "assistantHistoryDeleteBody": "Энэ чат таны бүртгэлээс устгагдана. Таны бичлэгүүдэд нөлөөлөхгүй.",
   "assistantHistoryDeleteChat": "Чат устгах",
   "assistantHistoryDeleteFailed": "Чатыг устгаж чадсангүй. Холболтоо шалгаад дахин оролдоно уу.",
   "assistantHistoryDeleteTitle": "Энэ чатыг устгах уу?",
   "assistantHistoryDeleted": "Чатыг устгалаа",
-  "assistantHistoryEmpty": "Хадгалсан чат одоогоор алга. Vaultara-аас асуух дээрх таны чатууд энд харагдана.",
+  "assistantHistoryEmpty": "Хадгалсан чат одоогоор алга. Ivy-аас асуух дээрх таны чатууд энд харагдана.",
   "assistantHistoryLoadError": "Бид таны чатуудыг ачаалж чадсангүй. Холболтоо шалгаад дахин оролдоно уу.",
   "assistantHistoryNote": "Чатууд таны бүртгэлд хадгалагддаг тул та тэдгээр рүү буцаж орох боломжтой. 90 хоногийн дараа автоматаар устгагдана.",
   "assistantHistoryTitle": "Чатын түүх",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Одоо бэлдээрэй, алга болвол шуурхай арга хэмжээ аваарай",
   "tutorialsTitleLifeEvents": "Амьдралын үйл явдлууд",
   "tutorialsSubLifeEvents": "Нүүх, хүүхэдтэй болох, шинэ ажил гэх мэтэд зориулсан төлөвлөгөө",
-  "tutorialsTitleAsk": "Vaultara-аас асуух",
+  "tutorialsTitleAsk": "Ivy-аас асуух",
   "tutorialsSubAsk": "Бүртгэлүүдтэйгээ чатлах эсвэл ярих",
   "tutorialsTitleBusiness": "Business хэрэгслүүд",
   "tutorialsSubBusiness": "Ажилтны баримт бичиг, сануулга, тайлан",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Аялал ба төлөвлөгөө",
   "tourHome3Body": "Таны төлөвлөж буй аялал болон явагдаж буй амьдралын үйл явдлын төлөвлөгөө үлдсэн ажлын хамт энд харагдана.",
   "tourHome4Title": "Нэг товшилтоор тусламж",
-  "tourHome4Body": "Гялбааны товч «Vaultara-аас асуух»-г нээнэ. Хажууд нь байгаа профайлын товч профайл, тохиргоо, зааварчилгааг нээнэ.",
+  "tourHome4Body": "Гялбааны товч «Ivy-аас асуух»-г нээнэ. Хажууд нь байгаа профайлын товч профайл, тохиргоо, зааварчилгааг нээнэ.",
   "tourRenew1Title": "Сануулга ирнэ",
   "tourRenew1Body": "Бүртгэлийн хугацаа дуусахаас өмнө Vaultara сануулна. Бүртгэлийг нээхийн тулд сануулгыг товшиж болно.",
   "tourRenew2Title": "Шинэ огноог хадгалах",
   "tourRenew2Body": "Сунгасан уу? Шинэ дуусах огноог энд сонгоод хадгална уу. Сануулгууд шинэ огноо руу шилжинэ.",
   "tourRenew3Title": "Яаж хийхээ мэдэхгүй байна уу?",
-  "tourRenew3Body": "Олон бичлэгт сунгалтын шалгах жагсаалт бий. Vaultara-аас асуух таны улсын алхмуудыг албан ёсны холбоостой олж чадна.",
+  "tourRenew3Body": "Олон бичлэгт сунгалтын шалгах жагсаалт бий. Ivy-аас асуух таны улсын алхмуудыг албан ёсны холбоостой олж чадна.",
   "tourRenew4Title": "Давтагдаг болгох",
   "tourRenew4Body": "Захиалга болон жилийн төлбөрт Өөрөө сунгагдана-г асаавал огноо өөрөө урагшилна.",
   "tourAsk1Title": "Өөрийн үгээр асуу",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Заавар, Vaultara-аас асуух ба тусламж руу имэйл",
+  "helpTileSubtitle": "Заавар, Ivy-аас асуух ба тусламж руу имэйл",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Нэгээс олон хэлээр ярьдаг уу? Өөрийнхөө хэлийг нэмээрэй",
   "voiceOtherLanguagesList": "Мөн сонсож байна: {languages}",
   "voiceOtherLanguagesTitle": "Таны ярьдаг бусад хэл",
-  "voiceOtherLanguagesHint": "Эдгээрийн алинаар нь ч ярь, Vaultara дагаж, ижил хэлээр хариулна. {count} хүртэл сонгоно уу.",
+  "voiceOtherLanguagesHint": "Эдгээрийн алинаар нь ч ярь, Ivy дагаж, ижил хэлээр хариулна. {count} хүртэл сонгоно уу.",
   "assistantForgetWords": "Сурсан үгсийг мартах",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara таны бүртгэлд зориулж сурсан үгсийг мартна. Чат болон бүртгэлүүд хэвээр үлдэнэ.",
+  "assistantForgetWordsBody": "Ask Ivy таны бүртгэлд зориулж сурсан үгсийг мартна. Чат болон бүртгэлүүд хэвээр үлдэнэ.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Дараагийн алхмыг Vaultara-аас асуух",
+  "coachAskNext": "Дараагийн алхмыг Ivy-аас асуух",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara албан ёсны сайтуудаас таны улсын жинхэнэ алхмуудыг хураамж, хугацаа, захиалах газрын хамт олно.",
+  "coachPromoBody": "Ask Ivy албан ёсны сайтуудаас таны улсын жинхэнэ алхмуудыг хураамж, хугацаа, захиалах газрын хамт олно.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Дуу аль хэдийн хамгийн чанга байна. Намайг сайн сонсохын тулд утасныхаа дууг нэмнэ үү.",
   "talkIdleHint": "Би одоо ч энд байна. Бэлэн болсон үедээ товшино уу.",
   "talkPaused": "Түр зогсоосон. Ярихын тулд товшино уу.",
+  "talkReminderAsk": "Энэ сануулгыг яах вэ?",
+  "talkSummaryTitle": "Ярианы горимд хийсэн зүйлс",
+  "talkSummaryMore": "{count, plural, other{+{count} бусад}}",
+  "talkVoiceTitle": "Ivy-ийн дуу хоолой",
+  "talkVoiceAutomatic": "Энэ утасны хамгийн сайн дуу хоолой",
+  "talkVoiceAutomaticHint": "Ivy хэл бүрт хамгийн байгалийн дууг сонгоно",
+  "talkVoiceNone": "Энэ утсанд энэ хэлний өөр дуу хоолой алга. Текстийг яриа болгох тохиргооноос нэмж болно.",
+  "talkVoiceNumber": "Дуу хоолой {number}",
+  "talkVoiceNatural": "Байгалийн",
+  "talkVoiceOffline": "Офлайн ажиллана",
+  "talkVoiceOnline": "Интернэт хэрэгтэй",
+  "talkVoicePreview": "Сонсох",
+  "talkVoiceSample": "Сайн байна уу, би Ivy. Миний дуу ийм байна.",
+  "assistantOfflineUpcoming": "Утсанд хадгалснаас дараагийнх нь: {items}.",
+  "assistantOfflineItem": "{name} — {date}",
+  "assistantOfflineLocked": "түгжигдсэн бичлэг",
+  "assistantOfflineNothing": "Утсанд хадгалснаас удахгүй дуусах зүйл алга.",
+  "assistantOfflineExpired": "{count, plural, other{Аль хэдийн дууссан: {count}.}}",
   "talkNotDone": "Амжилтгүй боллоо. Дэлгэц дээрх мэдээллийг шалгана уу.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara-тай ярих",
+  "talkShortcut": "Ivy-тай ярих",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara таныг банкныхаа алхмууд руу чиглүүлэхийн тулд.",
+  "detailsBankHelper": "Ask Ivy таныг банкныхаа алхмууд руу чиглүүлэхийн тулд.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Дэлгэц дээр нуугдсан бөгөөд Ask Vaultara руу хэзээ ч илгээгдэхгүй.",
+  "detailsReferenceHelper": "Дэлгэц дээр нуугдсан бөгөөд Ask Ivy руу хэзээ ч илгээгдэхгүй.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Та \"Vaultara-аас асуух\"-гийн өнөөдрийн хязгаарт хүрлээ. Энэ нь {time}-д шинэчлэгдэнэ. Vaultara-гийн бусад бүх зүйл хэвийн ажиллана.",
+  "assistantLimitToday": "Та \"Ivy-аас асуух\"-гийн өнөөдрийн хязгаарт хүрлээ. Энэ нь {time}-д шинэчлэгдэнэ. Vaultara-гийн бусад бүх зүйл хэвийн ажиллана.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Та \"Vaultara-аас асуух\"-гийн өнөөдрийн хязгаарт хүрлээ. Энэ нь маргааш {time}-д шинэчлэгдэнэ. Vaultara-гийн бусад бүх зүйл хэвийн ажиллана.",
+  "assistantLimitTomorrow": "Та \"Ivy-аас асуух\"-гийн өнөөдрийн хязгаарт хүрлээ. Энэ нь маргааш {time}-д шинэчлэгдэнэ. Vaultara-гийн бусад бүх зүйл хэвийн ажиллана.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Энэ чат хадгалагдахгүй. Үүнээс хадгалагдсан хэсгийг устгасан.",
   "chatForgetTitle": "Энэ чатыг мартах",
   "chatForgetNote": "Чат таны бүртгэлээс болон дэлгэцээс устгагдана.",
-  "secretPassword": "Нууц үгийг хэзээ ч чатад бичдэггүй, Ask Vaultara-д хэзээ ч нууц үг хэрэггүй. Энэ мессежийг илгээгээгүй, хадгалаагүй.",
+  "secretPassword": "Нууц үгийг хэзээ ч чатад бичдэггүй, Ask Ivy-д хэзээ ч нууц үг хэрэггүй. Энэ мессежийг илгээгээгүй, хадгалаагүй.",
   "secretCode": "Нэг удаагийн кодыг хэзээ ч чатад бичдэггүй. Vaultara хэзээ ч тэднийг асуудаггүй тул асуусан хэнд ч код бүү өг. Энэ мессежийг илгээгээгүй, хадгалаагүй.",
   "secretCard": "Картын дугаарыг хэзээ ч чатад бичдэггүй. Картыг хянахын тулд дуусах огноотой нь бүртгэл болгон нэмнэ үү. Энэ мессежийг илгээгээгүй, хадгалаагүй.",
   "numberEnding": "{last}-аар төгсдөг дугаар",

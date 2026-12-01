@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "ファミリープラン有効",
   "profileBusinessActiveTitle": "ビジネスプラン有効",
   "profileIndividualActiveTitle": "個人プラン有効",
-  "profileIndividualActiveSubtitle": "Vaultaraに聞く、旅行プラン、無制限の記録と写真。",
+  "profileIndividualActiveSubtitle": "Ivyに聞く、旅行プラン、無制限の記録と写真。",
   "profileFamilyActiveSubtitle": "個人プランのすべての機能を、ご家族全員で。",
   "profileBusinessActiveSubtitle": "個人プランのすべての機能を、チームで。スタッフの記録と顧客用リンク付き。",
   "profile_premium_upgrade_title": "プレミアムにアップグレード",
   "profile_premium_active_subtitle": "高度なリマインダーが利用可能です。",
-  "profile_premium_upgrade_subtitle": "Vaultaraに聞く、旅行プラン、無制限の記録と写真。",
+  "profile_premium_upgrade_subtitle": "Ivyに聞く、旅行プラン、無制限の記録と写真。",
   "profile_manage_cancel_hint": "Google Playでいつでも管理または解約できます。",
   "profile_manage_subscription_button": "定期購入を管理",
   "plansTitle": "プラン",
@@ -1638,7 +1638,7 @@
   "householdIncludedBusiness": "{owner}さんのビジネスプランに含まれています",
   "householdIncludedFamilyNoName": "世帯のファミリープランに含まれています",
   "householdIncludedBusinessNoName": "世帯のビジネスプランに含まれています",
-  "assistantTitle": "Vaultaraに聞く",
+  "assistantTitle": "Ivyに聞く",
   "assistantTileSubtitle": "記録、旅行、設定について、ふだんの言葉で質問できます",
   "assistantIntro": "記録や更新について聞いてください。確認用に新しい記録を準備することもできます。",
   "assistantHint": "記録、旅行、アプリについて質問",
@@ -1652,10 +1652,10 @@
   "assistantMicUnavailable": "音声入力は利用できません。Vaultaraにマイクの使用が許可されているか確認してください。",
   "assistantErrorOffline": "オフラインです。インターネットに接続して、もう一度お試しください。",
   "assistantErrorLimit": "しばらくの間の質問回数が上限に達しました。時間をおいて、もう一度お試しください。",
-  "assistantErrorBusy": "Vaultaraは現在混み合っています。しばらくしてから、もう一度お試しください。",
+  "assistantErrorBusy": "Ivyは現在混み合っています。しばらくしてから、もう一度お試しください。",
   "assistantErrorFailed": "問題が発生しました。もう一度お試しください。",
   "assistantRetry": "もう一度試す",
-  "assistantPremiumTitle": "Vaultaraに聞くはPremiumの機能です",
+  "assistantPremiumTitle": "Ivyに聞くはPremiumの機能です",
   "assistantPremiumBody": "アップグレードすると、記録、旅行、設定について質問したり、ふだんの言葉で変更したりできます。",
   "assistantSeePlans": "プランを見る",
   "assistantEmptyReply": "答えが見つかりませんでした。別の言い方で聞いてみてください。",
@@ -1977,7 +1977,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "保存できませんでした。接続を確認して、もう一度お試しください。",
-  "assistantActionNotPossible": "この変更はできなくなりました。もう一度Vaultaraに聞くか、ご自分で変更してください。",
+  "assistantActionNotPossible": "この変更はできなくなりました。もう一度Ivyに聞くか、ご自分で変更してください。",
   "assistantActionOpensForm": "確認をタップすると記録の追加フォームが開くので、残りを入力してください。",
   "assistantCardCancelled": "キャンセル済み",
   "assistantCardDone": "完了",
@@ -1987,14 +1987,14 @@
   "assistantDeleteNote": "復元センターに移動し、30日間は復元できます。",
   "assistantHistoryAllDeleted": "すべてのチャットを削除しました",
   "assistantHistoryDeleteAll": "すべてのチャットを削除",
-  "assistantHistoryDeleteAllBody": "Vaultaraに聞くで保存したすべてのチャットが削除されます。この操作は元に戻せません。記録には影響しません。",
+  "assistantHistoryDeleteAllBody": "Ivyに聞くで保存したすべてのチャットが削除されます。この操作は元に戻せません。記録には影響しません。",
   "assistantHistoryDeleteAllTitle": "すべてのチャットを削除しますか？",
   "assistantHistoryDeleteBody": "このチャットはアカウントから削除されます。記録には影響しません。",
   "assistantHistoryDeleteChat": "チャットを削除",
   "assistantHistoryDeleteFailed": "チャットを削除できませんでした。接続を確認して、もう一度お試しください。",
   "assistantHistoryDeleteTitle": "このチャットを削除しますか？",
   "assistantHistoryDeleted": "チャットを削除しました",
-  "assistantHistoryEmpty": "保存されたチャットはまだありません。Vaultaraに聞くでのチャットがここに表示されます。",
+  "assistantHistoryEmpty": "保存されたチャットはまだありません。Ivyに聞くでのチャットがここに表示されます。",
   "assistantHistoryLoadError": "チャットを読み込めませんでした。接続を確認して、もう一度お試しください。",
   "assistantHistoryNote": "チャットはアカウントに保存されるので、あとで見返せます。90日後に自動で削除されます。",
   "assistantHistoryTitle": "チャット履歴",
@@ -2628,7 +2628,7 @@
   "tutorialsSubLostWallet": "今のうちに準備し、なくしたらすぐ行動",
   "tutorialsTitleLifeEvents": "ライフイベント",
   "tutorialsSubLifeEvents": "引っ越し、出産、転職などのプラン",
-  "tutorialsTitleAsk": "Vaultaraに聞く",
+  "tutorialsTitleAsk": "Ivyに聞く",
   "tutorialsSubAsk": "記録とチャットまたは会話",
   "tutorialsTitleBusiness": "Business ツール",
   "tutorialsSubBusiness": "スタッフの書類、リマインダー、レポート",
@@ -2684,13 +2684,13 @@
   "tourHome3Title": "旅行とプラン",
   "tourHome3Body": "計画中の旅行や進行中のライフイベントのプランが、残りの作業とともにここに表示されます。",
   "tourHome4Title": "ワンタップでヘルプ",
-  "tourHome4Body": "きらきらボタンで「Vaultaraに聞く」が開きます。その隣のプロフィールボタンからはプロフィール、設定、チュートリアルを開けます。",
+  "tourHome4Body": "きらきらボタンで「Ivyに聞く」が開きます。その隣のプロフィールボタンからはプロフィール、設定、チュートリアルを開けます。",
   "tourRenew1Title": "リマインダーが届く",
   "tourRenew1Body": "期限切れの前に Vaultara がお知らせします。リマインダーをタップすると記録を開けます。",
   "tourRenew2Title": "新しい日付を保存",
   "tourRenew2Body": "更新しましたか？ここで新しい有効期限を選んで保存すると、リマインダーも新しい日付に移ります。",
   "tourRenew3Title": "やり方がわからない？",
-  "tourRenew3Body": "多くの記録には更新チェックリストがあります。Vaultaraに聞くで、お住まいの国の手順を公式リンク付きで探せます。",
+  "tourRenew3Body": "多くの記録には更新チェックリストがあります。Ivyに聞くで、お住まいの国の手順を公式リンク付きで探せます。",
   "tourRenew4Title": "繰り返しにする",
   "tourRenew4Body": "サブスクリプションや年払いは「自動で更新」をオンにすると、日付が自動で進みます。",
   "tourAsk1Title": "自分の言葉で質問",
@@ -3758,7 +3758,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "チュートリアル、Vaultaraに質問、サポートへのメール",
+  "helpTileSubtitle": "チュートリアル、Ivyに質問、サポートへのメール",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3864,12 +3864,12 @@
   "voiceOtherLanguagesAdd": "複数の言語を話しますか？追加しましょう",
   "voiceOtherLanguagesList": "{languages}も聞き取ります",
   "voiceOtherLanguagesTitle": "ほかに話す言語",
-  "voiceOtherLanguagesHint": "どれで話しても Vaultara が合わせ、同じ言語で答えます。{count}つまで選べます。",
+  "voiceOtherLanguagesHint": "どれで話しても Ivy が合わせ、同じ言語で答えます。{count}つまで選べます。",
   "assistantForgetWords": "覚えた言葉を忘れる",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultaraが記録のために覚えた言葉を忘れます。チャットと記録は残ります。",
+  "assistantForgetWordsBody": "Ask Ivyが記録のために覚えた言葉を忘れます。チャットと記録は残ります。",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3955,7 +3955,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "次のステップをVaultaraに聞く",
+  "coachAskNext": "次のステップをIvyに聞く",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4029,7 +4029,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultaraが公式サイトからあなたの国の実際の手順を探し、手数料、期間、予約先も示します。",
+  "coachPromoBody": "Ask Ivyが公式サイトからあなたの国の実際の手順を探し、手数料、期間、予約先も示します。",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4109,6 +4109,24 @@
   "talkLouderHint": "音量はすでに最大です。よく聞こえるよう電話の音量を上げてください。",
   "talkIdleHint": "まだここにいます。準備ができたらタップしてください。",
   "talkPaused": "一時停止中です。タップして話してください。",
+  "talkReminderAsk": "このリマインダーについてどうすればいい?",
+  "talkSummaryTitle": "会話モードで行ったこと",
+  "talkSummaryMore": "{count, plural, other{ほか{count}件}}",
+  "talkVoiceTitle": "Ivyの声",
+  "talkVoiceAutomatic": "この電話で最適な声",
+  "talkVoiceAutomaticHint": "Ivyが言語ごとに最も自然な声を選びます",
+  "talkVoiceNone": "この電話にはこの言語のほかの声がありません。電話の音声読み上げ設定で追加できます。",
+  "talkVoiceNumber": "声 {number}",
+  "talkVoiceNatural": "自然",
+  "talkVoiceOffline": "オフラインで使える",
+  "talkVoiceOnline": "インターネットが必要",
+  "talkVoicePreview": "聞く",
+  "talkVoiceSample": "こんにちは、Ivyです。こんな声です。",
+  "assistantOfflineUpcoming": "電話に保存されている内容では、次は{items}です。",
+  "assistantOfflineItem": "{name}({date})",
+  "assistantOfflineLocked": "ロックされた記録",
+  "assistantOfflineNothing": "電話に保存されているもので、まもなく期限が切れるものはありません。",
+  "assistantOfflineExpired": "{count, plural, other{期限切れ:{count}件。}}",
   "talkNotDone": "うまくいきませんでした。画面の詳細を確認してください。",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4117,7 +4135,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultaraと話す",
+  "talkShortcut": "Ivyと話す",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4195,7 +4213,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultaraがその銀行の手順を案内できるように。",
+  "detailsBankHelper": "Ask Ivyがその銀行の手順を案内できるように。",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4323,7 +4341,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "画面では隠され、Ask Vaultaraには送信されません。",
+  "detailsReferenceHelper": "画面では隠され、Ask Ivyには送信されません。",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4473,7 +4491,7 @@
       }
     }
   },
-  "assistantLimitToday": "今日の「Vaultaraに聞く」の上限に達しました。{time} にリセットされます。Vaultara のほかの機能はいつも通り使えます。",
+  "assistantLimitToday": "今日の「Ivyに聞く」の上限に達しました。{time} にリセットされます。Vaultara のほかの機能はいつも通り使えます。",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4483,7 +4501,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "今日の「Vaultaraに聞く」の上限に達しました。明日の {time} にリセットされます。Vaultara のほかの機能はいつも通り使えます。",
+  "assistantLimitTomorrow": "今日の「Ivyに聞く」の上限に達しました。明日の {time} にリセットされます。Vaultara のほかの機能はいつも通り使えます。",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4532,7 +4550,7 @@
   "chatNotSaved": "このチャットは保存されません。保存済みの部分は削除されました。",
   "chatForgetTitle": "このチャットを忘れる",
   "chatForgetNote": "チャットはアカウントから削除され、画面からも消えます。",
-  "secretPassword": "パスワードはチャットに書かないでください。Ask Vaultaraがパスワードを必要とすることはありません。このメッセージは送信も保存もされていません。",
+  "secretPassword": "パスワードはチャットに書かないでください。Ask Ivyがパスワードを必要とすることはありません。このメッセージは送信も保存もされていません。",
   "secretCode": "ワンタイムコードはチャットに書かないでください。Vaultaraがコードを求めることはないので、求めてくる相手には教えないでください。このメッセージは送信も保存もされていません。",
   "secretCard": "カード番号はチャットに書かないでください。カードを管理するには、有効期限付きの記録として追加してください。このメッセージは送信も保存もされていません。",
   "numberEnding": "末尾が{last}の番号",

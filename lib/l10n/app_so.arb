@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Qorshaha Family wuu shaqaynayaa",
   "profileBusinessActiveTitle": "Qorshaha Business wuu shaqaynayaa",
   "profileIndividualActiveTitle": "Qorshaha Shakhsi wuu shaqaynayaa",
-  "profileIndividualActiveSubtitle": "Weydii Vaultara, qorshayaasha safarka, diiwaanno iyo sawirro aan xad lahayn.",
+  "profileIndividualActiveSubtitle": "Weydii Ivy, qorshayaasha safarka, diiwaanno iyo sawirro aan xad lahayn.",
   "profileFamilyActiveSubtitle": "Wax kasta oo Shakhsi ku jira, qof kasta oo gurigaaga ku jira.",
   "profileBusinessActiveSubtitle": "Wax kasta oo Shakhsi ku jira, kooxdaada, oo leh diiwaanka shaqaalaha iyo xiriirinta macaamiisha.",
   "profile_premium_upgrade_title": "U cusboonaysii Premium",
   "profile_premium_active_subtitle": "Xusuusiyeyaasha horumarsan waa la furay.",
-  "profile_premium_upgrade_subtitle": "Weydii Vaultara, qorshayaasha safarka, diiwaanno iyo sawirro aan xad lahayn.",
+  "profile_premium_upgrade_subtitle": "Weydii Ivy, qorshayaasha safarka, diiwaanno iyo sawirro aan xad lahayn.",
   "profile_manage_cancel_hint": "Maamul ama jooji wakhti kasta Google Play.",
   "profile_manage_subscription_button": "Maamul isdiiwaangelinta",
   "plansTitle": "Qorshayaasha",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Ku jira qorshaha Business ee {owner}",
   "householdIncludedFamilyNoName": "Ku jira qorshaha Family ee gurigaaga",
   "householdIncludedBusinessNoName": "Ku jira qorshaha Business ee gurigaaga",
-  "assistantTitle": "Weydii Vaultara",
+  "assistantTitle": "Weydii Ivy",
   "assistantTileSubtitle": "Weydii diiwaanno, safarro iyo dejinno erayo fudud",
   "assistantIntro": "Weydii ila diiwaannadaada iyo cusboonaysiinta. Waxaan kaloo diyaarin karaa diiwaanno cusub si aad u hubiso.",
   "assistantHint": "Weydii diiwaanno, safarro ama abka",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Codka lagama geli karo hadda. Hubi in Vaultara loo ogolaaday makarafoonka.",
   "assistantErrorOffline": "Internet kuma xirna. Ku xir internetka oo isku day mar kale.",
   "assistantErrorLimit": "Su'aalo badan ayaad weydiisay hadda. Fadlan isku day mar dambe.",
-  "assistantErrorBusy": "Vaultara way mashquulsan tahay hadda. Isku day mar kale daqiiqad kadib.",
+  "assistantErrorBusy": "Ivy way mashquulsan tahay hadda. Isku day mar kale daqiiqad kadib.",
   "assistantErrorFailed": "Waxbaa khaldamay. Isku day mar kale.",
   "assistantRetry": "Isku day mar kale",
-  "assistantPremiumTitle": "Weydii Vaultara waa qayb ka mid ah Premium",
+  "assistantPremiumTitle": "Weydii Ivy waa qayb ka mid ah Premium",
   "assistantPremiumBody": "U beddel Premium si aad u weydiiso diiwaannadaada, safarradaada iyo dejintaada oo aad isbeddel ugu sameyso erayo fudud.",
   "assistantSeePlans": "Eeg qorshayaasha",
   "assistantEmptyReply": "Jawaab ma helin. Isku day inaad si kale u weydiiso.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Tan lama keydin karin. Hubi xiriirkaaga oo isku day mar kale.",
-  "assistantActionNotPossible": "Isbeddelkan hadda suurtagal ma aha. Mar kale weydii Vaultara ama adigu samee isbeddelka.",
+  "assistantActionNotPossible": "Isbeddelkan hadda suurtagal ma aha. Mar kale weydii Ivy ama adigu samee isbeddelka.",
   "assistantActionOpensForm": "Xaqiiji wuxuu furayaa foomka lagu daro diiwaanka si aad u dhammaystirto.",
   "assistantCardCancelled": "Waa la joojiyay",
   "assistantCardDone": "Dhammaad",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Wuxuu u guurayaa Xarunta Soo Celinta, halkaas oo aad ka soo celin karto muddo 30 maalmood ah.",
   "assistantHistoryAllDeleted": "Dhammaan wada hadallada waa la tirtiray",
   "assistantHistoryDeleteAll": "Tirtir dhammaan wada hadallada",
-  "assistantHistoryDeleteAllBody": "Dhammaan wada hadalladaada la keydiyay ee Weydii Vaultara waa la tirtiri doonaa. Tan dib looma celin karo. Diiwaannadaada waxba kuma dhacayaan.",
+  "assistantHistoryDeleteAllBody": "Dhammaan wada hadalladaada la keydiyay ee Weydii Ivy waa la tirtiri doonaa. Tan dib looma celin karo. Diiwaannadaada waxba kuma dhacayaan.",
   "assistantHistoryDeleteAllTitle": "Ma tirtirtaa dhammaan wada hadallada?",
   "assistantHistoryDeleteBody": "Wada hadalkan waa laga tirtiri doonaa akoonkaaga. Diiwaannadaada waxba kuma dhacayaan.",
   "assistantHistoryDeleteChat": "Tirtir wada hadalka",
   "assistantHistoryDeleteFailed": "Wada hadalka lama tirtiri karin. Hubi xiriirkaaga oo isku day mar kale.",
   "assistantHistoryDeleteTitle": "Ma tirtirtaa wada hadalkan?",
   "assistantHistoryDeleted": "Wada hadalka waa la tirtiray",
-  "assistantHistoryEmpty": "Weli ma jiraan wada hadallo la keydiyay. Wada hadalladaada Weydii Vaultara halkan ayay ka muuqan doonaan.",
+  "assistantHistoryEmpty": "Weli ma jiraan wada hadallo la keydiyay. Wada hadalladaada Weydii Ivy halkan ayay ka muuqan doonaan.",
   "assistantHistoryLoadError": "Ma aanan soo shubi karin wada hadalladaada. Hubi xiriirkaaga oo isku day mar kale.",
   "assistantHistoryNote": "Wada hadallada waxaa lagu keydiyaa akoonkaaga si aad ugu soo laabato. Si toos ah ayaa loo tirtiraa 90 maalmood kadib.",
   "assistantHistoryTitle": "Taariikhda wada hadallada",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Hadda isu diyaari, si degdeg ah u dhaqaaq haddii uu lumo",
   "tutorialsTitleLifeEvents": "Dhacdooyinka nolosha",
   "tutorialsSubLifeEvents": "Qorshe guuritaan, ilmo, shaqo cusub iyo wax kale",
-  "tutorialsTitleAsk": "Weydii Vaultara",
+  "tutorialsTitleAsk": "Weydii Ivy",
   "tutorialsSubAsk": "La sheekayso ama la hadal diiwaannadaada",
   "tutorialsTitleBusiness": "Qalabka Business",
   "tutorialsSubBusiness": "Dukumentiyada shaqaalaha, xusuusin iyo warbixinno",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Safarro iyo qorshayaal",
   "tourHome3Body": "Safarrada aad qorshaynayso iyo qorshayaasha dhacdooyinka nolosha ee socda halkan ayay ka muuqdaan, iyo waxa haray.",
   "tourHome4Title": "Caawimo hal taabasho",
-  "tourHome4Body": "Badhanka dhimbiisha wuxuu furaa «Weydii Vaultara». Badhanka astaanta ee ku xiga wuxuu furaa astaantaada, dejimaha iyo casharrada.",
+  "tourHome4Body": "Badhanka dhimbiisha wuxuu furaa «Weydii Ivy». Badhanka astaanta ee ku xiga wuxuu furaa astaantaada, dejimaha iyo casharrada.",
   "tourRenew1Title": "Xusuusin ayaa timid",
   "tourRenew1Body": "Ka hor inta uusan diiwaan dhicin, Vaultara ayaa ku xusuusinaysa. Waxaad taaban kartaa xusuusinta si aad u furto diiwaanka.",
   "tourRenew2Title": "Kaydi taariikhda cusub",
   "tourRenew2Body": "Ma cusboonaysiisay? Halkan ka dooro taariikhda dhicitaanka cusub oo kaydi. Xusuusinadu waxay u guurayaan taariikhda cusub.",
   "tourRenew3Title": "Ma hubtid sida?",
-  "tourRenew3Body": "Diiwaanno badan waxay leeyihiin liis cusboonaysiin. Weydii Vaultara waxay heli kartaa tallaabooyinka waddankaaga, iyadoo leh xiriiriyeyaal rasmi ah.",
+  "tourRenew3Body": "Diiwaanno badan waxay leeyihiin liis cusboonaysiin. Weydii Ivy waxay heli kartaa tallaabooyinka waddankaaga, iyadoo leh xiriiriyeyaal rasmi ah.",
   "tourRenew4Title": "Ha ku celiyo",
   "tourRenew4Body": "Rukummada iyo lacag bixinta sanadlaha ah, daar Iskiis ayuu u cusboonaadaa, taariikhduna iskeed ayay hore ugu socon doontaa.",
   "tourAsk1Title": "Ku weydii ereyadaada",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Casharro, Weydii Vaultara iyo iimayl taageerada",
+  "helpTileSubtitle": "Casharro, Weydii Ivy iyo iimayl taageerada",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Ma ku hadashaa luqad ka badan? Ku dar kuwaaga",
   "voiceOtherLanguagesList": "Sidoo kale wuxuu dhegaystaa {languages}",
   "voiceOtherLanguagesTitle": "Luqadaha kale ee aad ku hadasho",
-  "voiceOtherLanguagesHint": "Ku hadal mid kasta oo ka mid ah, Vaultara wuu ku raacayaa oo isla luqaddaas ku jawaabaa. Dooro ilaa {count}.",
+  "voiceOtherLanguagesHint": "Ku hadal mid kasta oo ka mid ah, Ivy wuu ku raacayaa oo isla luqaddaas ku jawaabaa. Dooro ilaa {count}.",
   "assistantForgetWords": "Iska illow erayada la bartay",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara wuxuu iloobi doonaa erayada uu u bartay diiwaannadaada. Wada-hadalladaada iyo diiwaannadaadu way sii jiraan.",
+  "assistantForgetWordsBody": "Ask Ivy wuxuu iloobi doonaa erayada uu u bartay diiwaannadaada. Wada-hadalladaada iyo diiwaannadaadu way sii jiraan.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Weydii Vaultara tallaabada xigta",
+  "coachAskNext": "Weydii Ivy tallaabada xigta",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara wuxuu ka helaa tallaabooyinka dhabta ah ee waddankaaga bogagga rasmiga ah, oo leh khidmadda, muddada iyo halka lagu qabsado.",
+  "coachPromoBody": "Ask Ivy wuxuu ka helaa tallaabooyinka dhabta ah ee waddankaaga bogagga rasmiga ah, oo leh khidmadda, muddada iyo halka lagu qabsado.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Codku horeba wuu ugu dhan yahay. Kor u qaad codka taleefankaaga si aad iigu maqasho si fiican.",
   "talkIdleHint": "Weli halkan ayaan joogaa. Taabo markaad diyaar tahay.",
   "talkPaused": "Waa la hakiyay. Taabo si aad u hadasho.",
+  "talkReminderAsk": "Maxaan ka sameeyaa xusuusintan?",
+  "talkSummaryTitle": "Waxa aan ku samaynay habka hadalka",
+  "talkSummaryMore": "{count, plural, other{+{count} kale}}",
+  "talkVoiceTitle": "Codka Ivy",
+  "talkVoiceAutomatic": "Codka ugu fiican taleefankan",
+  "talkVoiceAutomaticHint": "Ivy waxay dooranaysaa codka ugu dabiicsan luqad kasta",
+  "talkVoiceNone": "Taleefankan ma laha codad kale oo luqaddan ah. Waxaad ku dari kartaa dejinta qoraal-ilaa-hadal.",
+  "talkVoiceNumber": "Cod {number}",
+  "talkVoiceNatural": "Dabiici",
+  "talkVoiceOffline": "Wuxuu shaqeeyaa internet la'aan",
+  "talkVoiceOnline": "Wuxuu u baahan yahay internet",
+  "talkVoicePreview": "Dhageyso",
+  "talkVoiceSample": "Salaan, waxaan ahay Ivy. Codkaygu waa sidan.",
+  "assistantOfflineUpcoming": "Waxa ku kaydsan taleefankaaga, kan xiga: {items}.",
+  "assistantOfflineItem": "{name} {date}",
+  "assistantOfflineLocked": "diiwaan quful",
+  "assistantOfflineNothing": "Wax ku kaydsan taleefankaaga oo dhawaan dhacaya ma jiro.",
+  "assistantOfflineExpired": "{count, plural, other{Horey u dhacay: {count}.}}",
   "talkNotDone": "Taasi ma dhicin. Hubi faahfaahinta shaashadda.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "La hadal Vaultara",
+  "talkShortcut": "La hadal Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Si Ask Vaultara kuugu tilmaamo tallaabooyinka bangigaaga.",
+  "detailsBankHelper": "Si Ask Ivy kuugu tilmaamo tallaabooyinka bangigaaga.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Shaashadda waa ku qarsoon yahay mana loo diro Ask Vaultara weligiis.",
+  "detailsReferenceHelper": "Shaashadda waa ku qarsoon yahay mana loo diro Ask Ivy weligiis.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Waxaad gaartay xadka maanta ee \"Weydii Vaultara\". Wuxuu dib u bilaabanayaa {time}. Wax kasta oo kale oo Vaultara ah si caadi ah ayay u shaqeeyaan.",
+  "assistantLimitToday": "Waxaad gaartay xadka maanta ee \"Weydii Ivy\". Wuxuu dib u bilaabanayaa {time}. Wax kasta oo kale oo Vaultara ah si caadi ah ayay u shaqeeyaan.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Waxaad gaartay xadka maanta ee \"Weydii Vaultara\". Wuxuu dib u bilaabanayaa berri {time}. Wax kasta oo kale oo Vaultara ah si caadi ah ayay u shaqeeyaan.",
+  "assistantLimitTomorrow": "Waxaad gaartay xadka maanta ee \"Weydii Ivy\". Wuxuu dib u bilaabanayaa berri {time}. Wax kasta oo kale oo Vaultara ah si caadi ah ayay u shaqeeyaan.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Sheekadan lama kaydinayo. Wixii laga kaydiyay waa la tirtiray.",
   "chatForgetTitle": "Illow sheekadan",
   "chatForgetNote": "Sheekada waa laga tirtiraa akoonkaaga waana laga nadiifiyaa shaashadda.",
-  "secretPassword": "Furaha sirta weligiis laguma qoro sheekada, Ask Vaultara-na weligeed uma baahna. Fariintan lama dirin lamana kaydin.",
+  "secretPassword": "Furaha sirta weligiis laguma qoro sheekada, Ask Ivy-na weligeed uma baahna. Fariintan lama dirin lamana kaydin.",
   "secretCode": "Koodhadhka hal mar weligood laguma qoro sheekada. Vaultara weligeed ma weydiiso, ee qofna ha siin kood haddii uu weydiisto. Fariintan lama dirin lamana kaydin.",
   "secretCard": "Lambarrada kaarka weligood laguma qoro sheekada. Si aad kaar ula socoto, ku dar diiwaan ahaan taariikhda uu dhacayo. Fariintan lama dirin lamana kaydin.",
   "numberEnding": "lambar ku dhammaanaya {last}",

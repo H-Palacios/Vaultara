@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "საოჯახო გეგმა აქტიურია",
   "profileBusinessActiveTitle": "ბიზნეს გეგმა აქტიურია",
   "profileIndividualActiveTitle": "ინდივიდუალური გეგმა აქტიურია",
-  "profileIndividualActiveSubtitle": "ჰკითხეთ Vaultara-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
+  "profileIndividualActiveSubtitle": "ჰკითხეთ Ivy-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
   "profileFamilyActiveSubtitle": "ყველაფერი, რაც ინდივიდუალურშია, თქვენი ოჯახის ყველა წევრისთვის.",
   "profileBusinessActiveSubtitle": "ყველაფერი, რაც ინდივიდუალურშია, თქვენი გუნდისთვის, თანამშრომლების ჩანაწერებითა და კლიენტის ბმულებით.",
   "profile_premium_upgrade_title": "განახლება პრემიუმზე",
   "profile_premium_active_subtitle": "გაუმჯობესებული შეხსენებები ჩართულია.",
-  "profile_premium_upgrade_subtitle": "ჰკითხეთ Vaultara-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
+  "profile_premium_upgrade_subtitle": "ჰკითხეთ Ivy-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
   "profile_manage_cancel_hint": "მართეთ ან გააუქმეთ ნებისმიერ დროს Google Play-ში.",
   "profile_manage_subscription_button": "გამოწერის მართვა",
   "plansTitle": "გეგმები",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "შედის {owner}-ის ბიზნესის გეგმაში",
   "householdIncludedFamilyNoName": "შედის თქვენი შინამეურნეობის საოჯახო გეგმაში",
   "householdIncludedBusinessNoName": "შედის თქვენი შინამეურნეობის ბიზნესის გეგმაში",
-  "assistantTitle": "ჰკითხეთ Vaultara-ს",
+  "assistantTitle": "ჰკითხეთ Ivy-ს",
   "assistantTileSubtitle": "ჰკითხეთ ჩანაწერებზე, მოგზაურობებზე და პარამეტრებზე მარტივი სიტყვებით",
   "assistantIntro": "ჰკითხეთ ჩემთან თქვენი ჩანაწერებისა და განახლებების შესახებ. ასევე შემიძლია ახალი ჩანაწერები მოვამზადო, რომ თქვენ შეამოწმოთ.",
   "assistantHint": "ჰკითხეთ ჩანაწერებზე, მოგზაურობებზე ან აპზე",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "ხმოვანი შეყვანა მიუწვდომელია. შეამოწმეთ, აქვს თუ არა Vaultara-ს მიკროფონის გამოყენების უფლება.",
   "assistantErrorOffline": "ინტერნეტთან კავშირი არ გაქვთ. დაუკავშირდით ინტერნეტს და სცადეთ ხელახლა.",
   "assistantErrorLimit": "ამჯერად ბევრი შეკითხვა დასვით. სცადეთ მოგვიანებით.",
-  "assistantErrorBusy": "Vaultara ახლა დაკავებულია. სცადეთ ცოტა ხანში.",
+  "assistantErrorBusy": "Ivy ახლა დაკავებულია. სცადეთ ცოტა ხანში.",
   "assistantErrorFailed": "რაღაც არასწორად წავიდა. სცადეთ ხელახლა.",
   "assistantRetry": "სცადეთ ხელახლა",
-  "assistantPremiumTitle": "„ჰკითხეთ Vaultara-ს“ პრემიუმის ნაწილია",
+  "assistantPremiumTitle": "„ჰკითხეთ Ivy-ს“ პრემიუმის ნაწილია",
   "assistantPremiumBody": "გადადით პრემიუმზე, რომ ჰკითხოთ თქვენს ჩანაწერებზე, მოგზაურობებსა და პარამეტრებზე და ცვლილებები მარტივი სიტყვებით შეიტანოთ.",
   "assistantSeePlans": "გეგმების ნახვა",
   "assistantEmptyReply": "პასუხი ვერ ვიპოვე. სცადეთ სხვანაირად ჰკითხოთ.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "შენახვა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
-  "assistantActionNotPossible": "ეს ცვლილება აღარ არის შესაძლებელი. ხელახლა ჰკითხეთ Vaultara-ს ან ცვლილება თავად შეიტანეთ.",
+  "assistantActionNotPossible": "ეს ცვლილება აღარ არის შესაძლებელი. ხელახლა ჰკითხეთ Ivy-ს ან ცვლილება თავად შეიტანეთ.",
   "assistantActionOpensForm": "დადასტურება გახსნის ჩანაწერის დამატების ფორმას, რომ დაასრულოთ.",
   "assistantCardCancelled": "გაუქმდა",
   "assistantCardDone": "შესრულდა",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "ის გადავა აღდგენის ცენტრში, სადაც 30 დღის განმავლობაში შეგიძლიათ მისი აღდგენა.",
   "assistantHistoryAllDeleted": "ყველა ჩატი წაიშალა",
   "assistantHistoryDeleteAll": "ყველა ჩატის წაშლა",
-  "assistantHistoryDeleteAllBody": "Vaultara-სთან ყველა შენახული ჩატი წაიშლება. ამის გაუქმება შეუძლებელია. თქვენს ჩანაწერებზე ეს არ იმოქმედებს.",
+  "assistantHistoryDeleteAllBody": "Ivy-სთან ყველა შენახული ჩატი წაიშლება. ამის გაუქმება შეუძლებელია. თქვენს ჩანაწერებზე ეს არ იმოქმედებს.",
   "assistantHistoryDeleteAllTitle": "წაიშალოს ყველა ჩატი?",
   "assistantHistoryDeleteBody": "ეს ჩატი წაიშლება თქვენი ანგარიშიდან. თქვენს ჩანაწერებზე ეს არ იმოქმედებს.",
   "assistantHistoryDeleteChat": "ჩატის წაშლა",
   "assistantHistoryDeleteFailed": "ჩატის წაშლა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
   "assistantHistoryDeleteTitle": "წაიშალოს ეს ჩატი?",
   "assistantHistoryDeleted": "ჩატი წაიშალა",
-  "assistantHistoryEmpty": "შენახული ჩატები ჯერ არ არის. Vaultara-სთან თქვენი ჩატები აქ გამოჩნდება.",
+  "assistantHistoryEmpty": "შენახული ჩატები ჯერ არ არის. Ivy-სთან თქვენი ჩატები აქ გამოჩნდება.",
   "assistantHistoryLoadError": "ჩატების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
   "assistantHistoryNote": "ჩატები ინახება თქვენს ანგარიშში, რომ მათ დაუბრუნდეთ. ისინი ავტომატურად იშლება 90 დღის შემდეგ.",
   "assistantHistoryTitle": "ჩატების ისტორია",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "მოემზადეთ ახლავე და იმოქმედეთ სწრაფად, თუ დაიკარგება",
   "tutorialsTitleLifeEvents": "ცხოვრებისეული მოვლენები",
   "tutorialsSubLifeEvents": "გეგმა გადასვლისთვის, ბავშვისთვის, ახალი სამსახურისთვის და სხვა",
-  "tutorialsTitleAsk": "ჰკითხეთ Vaultara-ს",
+  "tutorialsTitleAsk": "ჰკითხეთ Ivy-ს",
   "tutorialsSubAsk": "ესაუბრეთ ან ელაპარაკეთ თქვენს ჩანაწერებს",
   "tutorialsTitleBusiness": "Business ხელსაწყოები",
   "tutorialsSubBusiness": "თანამშრომლების დოკუმენტები, შეხსენებები და ანგარიშები",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "მოგზაურობები და გეგმები",
   "tourHome3Body": "თქვენ მიერ დაგეგმილი მოგზაურობები და მიმდინარე ცხოვრებისეული მოვლენების გეგმები, დარჩენილ საქმეებთან ერთად, აქ ჩანს.",
   "tourHome4Title": "დახმარება ერთი შეხებით",
-  "tourHome4Body": "ნაპერწკლის ღილაკი ხსნის «ჰკითხეთ Vaultara-ს»-ს. გვერდით მდებარე პროფილის ღილაკი ხსნის პროფილს, პარამეტრებს და გაკვეთილებს.",
+  "tourHome4Body": "ნაპერწკლის ღილაკი ხსნის «ჰკითხეთ Ivy-ს»-ს. გვერდით მდებარე პროფილის ღილაკი ხსნის პროფილს, პარამეტრებს და გაკვეთილებს.",
   "tourRenew1Title": "შეხსენება მოდის",
   "tourRenew1Body": "ჩანაწერის ვადის გასვლამდე Vaultara შეგახსენებთ. შეგიძლიათ შეეხოთ შეხსენებას ჩანაწერის გასახსნელად.",
   "tourRenew2Title": "შეინახეთ ახალი თარიღი",
   "tourRenew2Body": "განაახლეთ? აირჩიეთ ახალი ვადა აქ და შეინახეთ. შეხსენებები ახალ თარიღზე გადავა.",
   "tourRenew3Title": "არ იცით როგორ?",
-  "tourRenew3Body": "ბევრ ჩანაწერს აქვს განახლების სია. ჰკითხეთ Vaultara-ს თქვენი ქვეყნის ნაბიჯებს ოფიციალური ბმულებით იპოვის.",
+  "tourRenew3Body": "ბევრ ჩანაწერს აქვს განახლების სია. ჰკითხეთ Ivy-ს თქვენი ქვეყნის ნაბიჯებს ოფიციალური ბმულებით იპოვის.",
   "tourRenew4Title": "დაე, განმეორდეს",
   "tourRenew4Body": "გამოწერებისა და წლიური გადახდებისთვის ჩართეთ თავად ახლდება და თარიღი თავად გადაიწევს წინ.",
   "tourAsk1Title": "იკითხეთ თქვენი სიტყვებით",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "სახელმძღვანელოები, ჰკითხეთ Vaultara-ს და წერილი მხარდაჭერას",
+  "helpTileSubtitle": "სახელმძღვანელოები, ჰკითხეთ Ivy-ს და წერილი მხარდაჭერას",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "ერთზე მეტ ენაზე ლაპარაკობთ? დაამატეთ თქვენი",
   "voiceOtherLanguagesList": "ასევე უსმენს: {languages}",
   "voiceOtherLanguagesTitle": "სხვა ენები, რომლებზეც ლაპარაკობთ",
-  "voiceOtherLanguagesHint": "ილაპარაკეთ რომელიმეზე და Vaultara გაგყვებათ და იმავე ენაზე გიპასუხებთ. აირჩიეთ {count}-მდე.",
+  "voiceOtherLanguagesHint": "ილაპარაკეთ რომელიმეზე და Ivy გაგყვებათ და იმავე ენაზე გიპასუხებთ. აირჩიეთ {count}-მდე.",
   "assistantForgetWords": "ნასწავლი სიტყვების დავიწყება",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara დაივიწყებს სიტყვებს, რომლებიც თქვენი ჩანაწერებისთვის ისწავლა. ჩატები და ჩანაწერები რჩება.",
+  "assistantForgetWordsBody": "Ask Ivy დაივიწყებს სიტყვებს, რომლებიც თქვენი ჩანაწერებისთვის ისწავლა. ჩატები და ჩანაწერები რჩება.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "ჰკითხეთ Vaultara-ს შემდეგი ნაბიჯი",
+  "coachAskNext": "ჰკითხეთ Ivy-ს შემდეგი ნაბიჯი",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara პოულობს თქვენი ქვეყნის რეალურ ნაბიჯებს ოფიციალურ საიტებზე, საფასურით, ვადით და ჯავშნის ადგილით.",
+  "coachPromoBody": "Ask Ivy პოულობს თქვენი ქვეყნის რეალურ ნაბიჯებს ოფიციალურ საიტებზე, საფასურით, ვადით და ჯავშნის ადგილით.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "ხმა უკვე მაქსიმუმზეა. აუწიეთ ტელეფონის ხმას, რომ უკეთ გამიგოთ.",
   "talkIdleHint": "ისევ აქ ვარ. შეეხეთ, როცა მზად იქნებით.",
   "talkPaused": "დაპაუზებულია. შეეხეთ სალაპარაკოდ.",
+  "talkReminderAsk": "რა ვქნა ამ შეხსენებასთან დაკავშირებით?",
+  "talkSummaryTitle": "რაც საუბრის რეჟიმში გავაკეთეთ",
+  "talkSummaryMore": "{count, plural, other{+{count} კიდევ}}",
+  "talkVoiceTitle": "Ivy-ის ხმა",
+  "talkVoiceAutomatic": "ამ ტელეფონის საუკეთესო ხმა",
+  "talkVoiceAutomaticHint": "Ivy ყველა ენისთვის ყველაზე ბუნებრივ ხმას ირჩევს",
+  "talkVoiceNone": "ამ ტელეფონს ამ ენისთვის სხვა ხმები არ აქვს. შეგიძლიათ დაამატოთ ტექსტის მეტყველებად გარდაქმნის პარამეტრებში.",
+  "talkVoiceNumber": "ხმა {number}",
+  "talkVoiceNatural": "ბუნებრივი",
+  "talkVoiceOffline": "მუშაობს ინტერნეტის გარეშე",
+  "talkVoiceOnline": "სჭირდება ინტერნეტი",
+  "talkVoicePreview": "მოსმენა",
+  "talkVoiceSample": "გამარჯობა, მე Ivy ვარ. ასე ჟღერს ჩემი ხმა.",
+  "assistantOfflineUpcoming": "ტელეფონში შენახულიდან შემდეგია: {items}.",
+  "assistantOfflineItem": "{name} — {date}",
+  "assistantOfflineLocked": "ჩაკეტილი ჩანაწერი",
+  "assistantOfflineNothing": "ტელეფონში შენახულიდან მალე არაფერი იწურება.",
+  "assistantOfflineExpired": "{count, plural, other{უკვე ვადაგასული: {count}.}}",
   "talkNotDone": "ვერ შესრულდა. შეამოწმეთ დეტალები ეკრანზე.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "ესაუბრეთ Vaultara-ს",
+  "talkShortcut": "ესაუბრეთ Ivy-ს",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "რომ Ask Vaultara-მ თქვენი ბანკის ნაბიჯებზე მიგითითოთ.",
+  "detailsBankHelper": "რომ Ask Ivy-მ თქვენი ბანკის ნაბიჯებზე მიგითითოთ.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "ეკრანზე დამალულია და არასოდეს ეგზავნება Ask Vaultara-ს.",
+  "detailsReferenceHelper": "ეკრანზე დამალულია და არასოდეს ეგზავნება Ask Ivy-ს.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "მიაღწიეთ \"ჰკითხეთ Vaultara-ს\"-ს დღევანდელ ლიმიტს. ის განახლდება {time}-ზე. Vaultara-ში დანარჩენი ყველაფერი ჩვეულებრივ მუშაობს.",
+  "assistantLimitToday": "მიაღწიეთ \"ჰკითხეთ Ivy-ს\"-ს დღევანდელ ლიმიტს. ის განახლდება {time}-ზე. Vaultara-ში დანარჩენი ყველაფერი ჩვეულებრივ მუშაობს.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "მიაღწიეთ \"ჰკითხეთ Vaultara-ს\"-ს დღევანდელ ლიმიტს. ის განახლდება ხვალ {time}-ზე. Vaultara-ში დანარჩენი ყველაფერი ჩვეულებრივ მუშაობს.",
+  "assistantLimitTomorrow": "მიაღწიეთ \"ჰკითხეთ Ivy-ს\"-ს დღევანდელ ლიმიტს. ის განახლდება ხვალ {time}-ზე. Vaultara-ში დანარჩენი ყველაფერი ჩვეულებრივ მუშაობს.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "ეს ჩატი არ ინახება. რაც მისგან შენახული იყო, წაიშალა.",
   "chatForgetTitle": "ამ ჩატის დავიწყება",
   "chatForgetNote": "ჩატი იშლება თქვენი ანგარიშიდან და ეკრანიდან.",
-  "secretPassword": "პაროლები ჩატში არასოდეს იწერება და Ask Vaultara-ს პაროლი არასოდეს სჭირდება. ეს შეტყობინება არ გაიგზავნა და არ შეინახა.",
+  "secretPassword": "პაროლები ჩატში არასოდეს იწერება და Ask Ivy-ს პაროლი არასოდეს სჭირდება. ეს შეტყობინება არ გაიგზავნა და არ შეინახა.",
   "secretCode": "ერთჯერადი კოდები ჩატში არასოდეს იწერება. Vaultara მათ არასოდეს ითხოვს, ამიტომ კოდი არავის მისცეთ, ვინც მას ითხოვს. ეს შეტყობინება არ გაიგზავნა და არ შეინახა.",
   "secretCard": "ბარათის ნომრები ჩატში არასოდეს იწერება. ბარათის თვალყურის სადევნებლად დაამატეთ ის ჩანაწერად ვადის გასვლის თარიღით. ეს შეტყობინება არ გაიგზავნა და არ შეინახა.",
   "numberEnding": "ნომერი, რომელიც მთავრდება {last}-ით",

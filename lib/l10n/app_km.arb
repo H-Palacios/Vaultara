@@ -204,12 +204,12 @@
   "profileFamilyActiveTitle": "គម្រោងគ្រួសារកំពុងដំណើរការ",
   "profileBusinessActiveTitle": "គម្រោងអាជីវកម្មកំពុងដំណើរការ",
   "profileIndividualActiveTitle": "គម្រោងបុគ្គលកំពុងដំណើរការ",
-  "profileIndividualActiveSubtitle": "សួរ Vaultara ផែនការធ្វើដំណើរ កំណត់ត្រា និងរូបថតគ្មានដែនកំណត់។",
+  "profileIndividualActiveSubtitle": "សួរ Ivy ផែនការធ្វើដំណើរ កំណត់ត្រា និងរូបថតគ្មានដែនកំណត់។",
   "profileFamilyActiveSubtitle": "អ្វីៗទាំងអស់ក្នុង បុគ្គល សម្រាប់អ្នកទាំងអស់គ្នាក្នុងគ្រួសាររបស់អ្នក។",
   "profileBusinessActiveSubtitle": "អ្វីៗទាំងអស់ក្នុង បុគ្គល សម្រាប់ក្រុមរបស់អ្នក ជាមួយកំណត់ត្រាបុគ្គលិក និងតំណភ្ជាប់អតិថិជន។",
   "profile_premium_upgrade_title": "ដំឡើងកម្រិតទៅ Premium",
   "profile_premium_active_subtitle": "បានដោះសោការរំលឹកកម្រិតខ្ពស់។",
-  "profile_premium_upgrade_subtitle": "សួរ Vaultara ផែនការធ្វើដំណើរ កំណត់ត្រា និងរូបថតគ្មានដែនកំណត់។",
+  "profile_premium_upgrade_subtitle": "សួរ Ivy ផែនការធ្វើដំណើរ កំណត់ត្រា និងរូបថតគ្មានដែនកំណត់។",
   "profile_manage_cancel_hint": "គ្រប់គ្រង ឬបោះបង់បានគ្រប់ពេលនៅក្នុង Google Play។",
   "profile_manage_subscription_button": "គ្រប់គ្រងការជាវ",
   "plansTitle": "គម្រោង",
@@ -1376,7 +1376,7 @@
   "householdIncludedBusiness": "រួមបញ្ចូលក្នុងគម្រោងអាជីវកម្មរបស់ {owner}",
   "householdIncludedFamilyNoName": "រួមបញ្ចូលក្នុងគម្រោងគ្រួសារនៃក្រុមគ្រួសាររបស់អ្នក",
   "householdIncludedBusinessNoName": "រួមបញ្ចូលក្នុងគម្រោងអាជីវកម្មនៃក្រុមគ្រួសាររបស់អ្នក",
-  "assistantTitle": "សួរ Vaultara",
+  "assistantTitle": "សួរ Ivy",
   "assistantTileSubtitle": "សួរអំពីកំណត់ត្រា ដំណើរ និងការកំណត់ដោយប្រើពាក្យសាមញ្ញ",
   "assistantIntro": "សួរខ្ញុំអំពីកំណត់ត្រា និងការបន្តសុពលភាពរបស់អ្នក។ ខ្ញុំក៏អាចរៀបចំកំណត់ត្រាថ្មីឱ្យអ្នកពិនិត្យបានដែរ។",
   "assistantHint": "សួរអំពីកំណត់ត្រា ដំណើរ ឬកម្មវិធី",
@@ -1390,10 +1390,10 @@
   "assistantMicUnavailable": "ការបញ្ចូលដោយសំឡេងមិនអាចប្រើបានទេ។ សូមពិនិត្យថា Vaultara អាចប្រើមីក្រូហ្វូនបាន។",
   "assistantErrorOffline": "អ្នកគ្មានអ៊ីនធឺណិត។ សូមភ្ជាប់អ៊ីនធឺណិត រួចព្យាយាមម្ដងទៀត។",
   "assistantErrorLimit": "អ្នកបានសួរច្រើនហើយសម្រាប់ពេលនេះ។ សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ។",
-  "assistantErrorBusy": "Vaultara កំពុងរវល់ឥឡូវនេះ។ សូមព្យាយាមម្ដងទៀតបន្តិចក្រោយ។",
+  "assistantErrorBusy": "Ivy កំពុងរវល់ឥឡូវនេះ។ សូមព្យាយាមម្ដងទៀតបន្តិចក្រោយ។",
   "assistantErrorFailed": "មានអ្វីមួយមិនប្រក្រតី។ សូមព្យាយាមម្ដងទៀត។",
   "assistantRetry": "ព្យាយាមម្ដងទៀត",
-  "assistantPremiumTitle": "សួរ Vaultara ជាផ្នែកមួយនៃ Premium",
+  "assistantPremiumTitle": "សួរ Ivy ជាផ្នែកមួយនៃ Premium",
   "assistantPremiumBody": "ដំឡើងកម្រិតដើម្បីសួរអំពីកំណត់ត្រា ដំណើរ និងការកំណត់របស់អ្នក ហើយធ្វើការផ្លាស់ប្តូរដោយប្រើពាក្យសាមញ្ញ។",
   "assistantSeePlans": "មើលគម្រោង",
   "assistantEmptyReply": "រកមិនឃើញចម្លើយទេ។ សូមសាកសួរតាមរបៀបផ្សេង។",
@@ -1715,7 +1715,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "មិនអាចរក្សាទុកវាបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក រួចព្យាយាមម្ដងទៀត។",
-  "assistantActionNotPossible": "ការផ្លាស់ប្ដូរនេះលែងអាចធ្វើបានទៀតហើយ។ សូមសួរ Vaultara ម្ដងទៀត ឬធ្វើការផ្លាស់ប្ដូរដោយខ្លួនឯង។",
+  "assistantActionNotPossible": "ការផ្លាស់ប្ដូរនេះលែងអាចធ្វើបានទៀតហើយ។ សូមសួរ Ivy ម្ដងទៀត ឬធ្វើការផ្លាស់ប្ដូរដោយខ្លួនឯង។",
   "assistantActionOpensForm": "បញ្ជាក់ នឹងបើកទម្រង់បន្ថែមកំណត់ត្រា ដើម្បីឱ្យអ្នកបំពេញវាឱ្យចប់។",
   "assistantCardCancelled": "បានបោះបង់",
   "assistantCardDone": "រួចរាល់",
@@ -1725,14 +1725,14 @@
   "assistantDeleteNote": "វានឹងផ្លាស់ទៅមជ្ឈមណ្ឌលស្ដារ ដែលអ្នកអាចស្ដារវាវិញបានក្នុងរយៈពេល 30 ថ្ងៃ។",
   "assistantHistoryAllDeleted": "បានលុបការជជែកទាំងអស់",
   "assistantHistoryDeleteAll": "លុបការជជែកទាំងអស់",
-  "assistantHistoryDeleteAllBody": "ការជជែកដែលបានរក្សាទុកទាំងអស់របស់អ្នកជាមួយ សួរ Vaultara នឹងត្រូវលុប។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។ កំណត់ត្រារបស់អ្នកមិនរងផលប៉ះពាល់ទេ។",
+  "assistantHistoryDeleteAllBody": "ការជជែកដែលបានរក្សាទុកទាំងអស់របស់អ្នកជាមួយ សួរ Ivy នឹងត្រូវលុប។ សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។ កំណត់ត្រារបស់អ្នកមិនរងផលប៉ះពាល់ទេ។",
   "assistantHistoryDeleteAllTitle": "លុបការជជែកទាំងអស់ឬ?",
   "assistantHistoryDeleteBody": "ការជជែកនេះនឹងត្រូវលុបចេញពីគណនីរបស់អ្នក។ កំណត់ត្រារបស់អ្នកមិនរងផលប៉ះពាល់ទេ។",
   "assistantHistoryDeleteChat": "លុបការជជែក",
   "assistantHistoryDeleteFailed": "មិនអាចលុបការជជែកបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក រួចព្យាយាមម្ដងទៀត។",
   "assistantHistoryDeleteTitle": "លុបការជជែកនេះឬ?",
   "assistantHistoryDeleted": "បានលុបការជជែក",
-  "assistantHistoryEmpty": "មិនទាន់មានការជជែកដែលបានរក្សាទុកនៅឡើយទេ។ ការជជែករបស់អ្នកជាមួយ សួរ Vaultara នឹងបង្ហាញនៅទីនេះ។",
+  "assistantHistoryEmpty": "មិនទាន់មានការជជែកដែលបានរក្សាទុកនៅឡើយទេ។ ការជជែករបស់អ្នកជាមួយ សួរ Ivy នឹងបង្ហាញនៅទីនេះ។",
   "assistantHistoryLoadError": "យើងមិនអាចផ្ទុកការជជែករបស់អ្នកបានទេ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក រួចព្យាយាមម្ដងទៀត។",
   "assistantHistoryNote": "ការជជែកត្រូវបានរក្សាទុកក្នុងគណនីរបស់អ្នក ដើម្បីឱ្យអ្នកអាចត្រឡប់មកមើលវាវិញបាន។ វានឹងត្រូវលុបដោយស្វ័យប្រវត្តិបន្ទាប់ពី 90 ថ្ងៃ។",
   "assistantHistoryTitle": "ប្រវត្តិជជែក",
@@ -2366,7 +2366,7 @@
   "tutorialsSubLostWallet": "ត្រៀមខ្លួនឥឡូវ ហើយធ្វើសកម្មភាពភ្លាមបើបាត់",
   "tutorialsTitleLifeEvents": "ព្រឹត្តិការណ៍ក្នុងជីវិត",
   "tutorialsSubLifeEvents": "ផែនការសម្រាប់ការផ្លាស់ទីលំនៅ កូន ការងារថ្មី និងច្រើនទៀត",
-  "tutorialsTitleAsk": "សួរ Vaultara",
+  "tutorialsTitleAsk": "សួរ Ivy",
   "tutorialsSubAsk": "ជជែក ឬនិយាយជាមួយកំណត់ត្រារបស់អ្នក",
   "tutorialsTitleBusiness": "ឧបករណ៍ Business",
   "tutorialsSubBusiness": "ឯកសារបុគ្គលិក ការរំលឹក និងរបាយការណ៍",
@@ -2422,13 +2422,13 @@
   "tourHome3Title": "ដំណើរ និងផែនការ",
   "tourHome3Body": "ដំណើរដែលអ្នកកំពុងគ្រោង និងផែនការព្រឹត្តិការណ៍ជីវិតដែលកំពុងដំណើរការ រួមទាំងអ្វីដែលនៅសល់ បង្ហាញនៅទីនេះ។",
   "tourHome4Title": "ជំនួយដោយចុចតែម្ដង",
-  "tourHome4Body": "ប៊ូតុងផ្កាភ្លើងបើក «សួរ Vaultara»។ ប៊ូតុងប្រវត្តិរូបនៅក្បែរវាបើកប្រវត្តិរូប ការកំណត់ និងមេរៀន។",
+  "tourHome4Body": "ប៊ូតុងផ្កាភ្លើងបើក «សួរ Ivy»។ ប៊ូតុងប្រវត្តិរូបនៅក្បែរវាបើកប្រវត្តិរូប ការកំណត់ និងមេរៀន។",
   "tourRenew1Title": "មានការរំលឹក",
   "tourRenew1Body": "មុនពេលកំណត់ត្រាផុតកំណត់ Vaultara រំលឹកអ្នក។ អ្នកអាចចុចការរំលឹកដើម្បីបើកកំណត់ត្រា។",
   "tourRenew2Title": "រក្សាទុកកាលបរិច្ឆេទថ្មី",
   "tourRenew2Body": "បានបន្តហើយ? ជ្រើសកាលបរិច្ឆេទផុតកំណត់ថ្មីនៅទីនេះ ហើយរក្សាទុក។ ការរំលឹកនឹងប្ដូរទៅកាលបរិច្ឆេទថ្មី។",
   "tourRenew3Title": "មិនប្រាកដថាធ្វើយ៉ាងម៉េច?",
-  "tourRenew3Body": "កំណត់ត្រាជាច្រើនមានបញ្ជីត្រួតពិនិត្យការបន្ត។ សួរ Vaultara អាចស្វែងរកជំហានសម្រាប់ប្រទេសរបស់អ្នក ជាមួយតំណផ្លូវការ។",
+  "tourRenew3Body": "កំណត់ត្រាជាច្រើនមានបញ្ជីត្រួតពិនិត្យការបន្ត។ សួរ Ivy អាចស្វែងរកជំហានសម្រាប់ប្រទេសរបស់អ្នក ជាមួយតំណផ្លូវការ។",
   "tourRenew4Title": "ឱ្យវាធ្វើឡើងវិញ",
   "tourRenew4Body": "សម្រាប់ការជាវ និងការបង់ប្រាក់ប្រចាំឆ្នាំ បើក បន្តដោយខ្លួនឯង ហើយកាលបរិច្ឆេទនឹងរំកិលទៅមុខដោយខ្លួនឯង។",
   "tourAsk1Title": "សួរជាពាក្យរបស់អ្នក",
@@ -3496,7 +3496,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "មេរៀន សួរ Vaultara និងអ៊ីមែលទៅផ្នែកជំនួយ",
+  "helpTileSubtitle": "មេរៀន សួរ Ivy និងអ៊ីមែលទៅផ្នែកជំនួយ",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3602,12 +3602,12 @@
   "voiceOtherLanguagesAdd": "និយាយច្រើនជាងមួយភាសា? បន្ថែមភាសារបស់អ្នក",
   "voiceOtherLanguagesList": "ស្ដាប់ {languages} ផងដែរ",
   "voiceOtherLanguagesTitle": "ភាសាផ្សេងទៀតដែលអ្នកនិយាយ",
-  "voiceOtherLanguagesHint": "និយាយភាសាណាមួយក្នុងចំណោមនេះ Vaultara នឹងតាម ហើយឆ្លើយជាភាសាដដែល។ ជ្រើសបានដល់ {count}។",
+  "voiceOtherLanguagesHint": "និយាយភាសាណាមួយក្នុងចំណោមនេះ Ivy នឹងតាម ហើយឆ្លើយជាភាសាដដែល។ ជ្រើសបានដល់ {count}។",
   "assistantForgetWords": "បំភ្លេចពាក្យដែលបានរៀន",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara នឹងបំភ្លេចពាក្យដែលវាបានរៀនសម្រាប់កំណត់ត្រារបស់អ្នក។ ការជជែក និងកំណត់ត្រារបស់អ្នកនៅដដែល។",
+  "assistantForgetWordsBody": "Ask Ivy នឹងបំភ្លេចពាក្យដែលវាបានរៀនសម្រាប់កំណត់ត្រារបស់អ្នក។ ការជជែក និងកំណត់ត្រារបស់អ្នកនៅដដែល។",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3693,7 +3693,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "សួរ Vaultara អំពីជំហានបន្ទាប់",
+  "coachAskNext": "សួរ Ivy អំពីជំហានបន្ទាប់",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3767,7 +3767,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara រកជំហានពិតសម្រាប់ប្រទេសរបស់អ្នកនៅលើគេហទំព័រផ្លូវការ ជាមួយថ្លៃ រយៈពេល និងកន្លែងកក់។",
+  "coachPromoBody": "Ask Ivy រកជំហានពិតសម្រាប់ប្រទេសរបស់អ្នកនៅលើគេហទំព័រផ្លូវការ ជាមួយថ្លៃ រយៈពេល និងកន្លែងកក់។",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -3847,6 +3847,24 @@
   "talkLouderHint": "សំឡេងខ្ញុំខ្លាំងបំផុតហើយ។ សូមដំឡើងសំឡេងទូរសព្ទដើម្បីឮច្បាស់។",
   "talkIdleHint": "ខ្ញុំនៅទីនេះនៅឡើយ។ ចុចពេលអ្នករួចរាល់។",
   "talkPaused": "បានផ្អាក។ ចុចដើម្បីនិយាយ។",
+  "talkReminderAsk": "តើខ្ញុំគួរធ្វើអ្វីអំពីការរំលឹកនេះ?",
+  "talkSummaryTitle": "អ្វីដែលយើងបានធ្វើក្នុងរបៀបនិយាយ",
+  "talkSummaryMore": "{count, plural, other{+{count} ទៀត}}",
+  "talkVoiceTitle": "សំឡេងរបស់ Ivy",
+  "talkVoiceAutomatic": "សំឡេងល្អបំផុតលើទូរសព្ទនេះ",
+  "talkVoiceAutomaticHint": "Ivy ជ្រើសសំឡេងធម្មជាតិបំផុតសម្រាប់ភាសានីមួយៗ",
+  "talkVoiceNone": "ទូរសព្ទនេះគ្មានសំឡេងផ្សេងសម្រាប់ភាសានេះទេ។ អ្នកអាចបន្ថែមក្នុងការកំណត់អត្ថបទទៅជាការនិយាយ។",
+  "talkVoiceNumber": "សំឡេង {number}",
+  "talkVoiceNatural": "ធម្មជាតិ",
+  "talkVoiceOffline": "ដំណើរការក្រៅបណ្ដាញ",
+  "talkVoiceOnline": "ត្រូវការអ៊ីនធឺណិត",
+  "talkVoicePreview": "ស្ដាប់",
+  "talkVoiceSample": "សួស្ដី ខ្ញុំគឺ Ivy។ សំឡេងខ្ញុំបែបនេះ។",
+  "assistantOfflineUpcoming": "ពីអ្វីដែលរក្សាទុកលើទូរសព្ទ បន្ទាប់គឺ៖ {items}។",
+  "assistantOfflineItem": "{name} នៅ {date}",
+  "assistantOfflineLocked": "កំណត់ត្រាដែលបានចាក់សោ",
+  "assistantOfflineNothing": "គ្មានអ្វីដែលរក្សាទុកលើទូរសព្ទផុតកំណត់ឆាប់ៗនេះទេ។",
+  "assistantOfflineExpired": "{count, plural, other{ផុតកំណត់រួចហើយ៖ {count}។}}",
   "talkNotDone": "វាមិនបានសម្រេចទេ។ សូមពិនិត្យព័ត៌មានលម្អិតនៅលើអេក្រង់។",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -3855,7 +3873,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "និយាយជាមួយ Vaultara",
+  "talkShortcut": "និយាយជាមួយ Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -3933,7 +3951,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "ដើម្បីឱ្យ Ask Vaultara ណែនាំអ្នកទៅកាន់ជំហានរបស់ធនាគារអ្នក។",
+  "detailsBankHelper": "ដើម្បីឱ្យ Ask Ivy ណែនាំអ្នកទៅកាន់ជំហានរបស់ធនាគារអ្នក។",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4061,7 +4079,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "លាក់នៅលើអេក្រង់ ហើយមិនដែលផ្ញើទៅ Ask Vaultara ទេ។",
+  "detailsReferenceHelper": "លាក់នៅលើអេក្រង់ ហើយមិនដែលផ្ញើទៅ Ask Ivy ទេ។",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4211,7 +4229,7 @@
       }
     }
   },
-  "assistantLimitToday": "អ្នកបានដល់ដែនកំណត់ \"សួរ Vaultara\" សម្រាប់ថ្ងៃនេះហើយ។ វានឹងកំណត់ឡើងវិញនៅម៉ោង {time}។ អ្វីៗផ្សេងទៀតក្នុង Vaultara ដំណើរការធម្មតា។",
+  "assistantLimitToday": "អ្នកបានដល់ដែនកំណត់ \"សួរ Ivy\" សម្រាប់ថ្ងៃនេះហើយ។ វានឹងកំណត់ឡើងវិញនៅម៉ោង {time}។ អ្វីៗផ្សេងទៀតក្នុង Vaultara ដំណើរការធម្មតា។",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4221,7 +4239,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "អ្នកបានដល់ដែនកំណត់ \"សួរ Vaultara\" សម្រាប់ថ្ងៃនេះហើយ។ វានឹងកំណត់ឡើងវិញថ្ងៃស្អែកនៅម៉ោង {time}។ អ្វីៗផ្សេងទៀតក្នុង Vaultara ដំណើរការធម្មតា។",
+  "assistantLimitTomorrow": "អ្នកបានដល់ដែនកំណត់ \"សួរ Ivy\" សម្រាប់ថ្ងៃនេះហើយ។ វានឹងកំណត់ឡើងវិញថ្ងៃស្អែកនៅម៉ោង {time}។ អ្វីៗផ្សេងទៀតក្នុង Vaultara ដំណើរការធម្មតា។",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4270,7 +4288,7 @@
   "chatNotSaved": "ការជជែកនេះមិនត្រូវបានរក្សាទុកទេ។ អ្វីដែលបានរក្សាទុកពីវាត្រូវបានលុបហើយ។",
   "chatForgetTitle": "បំភ្លេចការជជែកនេះ",
   "chatForgetNote": "ការជជែកត្រូវបានលុបចេញពីគណនីរបស់អ្នក និងពីអេក្រង់។",
-  "secretPassword": "ពាក្យសម្ងាត់មិនត្រូវសរសេរក្នុងការជជែកទេ ហើយ Ask Vaultara មិនដែលត្រូវការពាក្យសម្ងាត់ទេ។ សារនេះមិនត្រូវបានផ្ញើ ឬរក្សាទុកទេ។",
+  "secretPassword": "ពាក្យសម្ងាត់មិនត្រូវសរសេរក្នុងការជជែកទេ ហើយ Ask Ivy មិនដែលត្រូវការពាក្យសម្ងាត់ទេ។ សារនេះមិនត្រូវបានផ្ញើ ឬរក្សាទុកទេ។",
   "secretCode": "លេខកូដប្រើម្ដងមិនត្រូវសរសេរក្នុងការជជែកទេ។ Vaultara មិនដែលសុំវាទេ ដូច្នេះកុំឱ្យលេខកូដដល់នរណាដែលសុំ។ សារនេះមិនត្រូវបានផ្ញើ ឬរក្សាទុកទេ។",
   "secretCard": "លេខកាតមិនត្រូវសរសេរក្នុងការជជែកទេ។ ដើម្បីតាមដានកាត សូមបន្ថែមវាជាកំណត់ត្រាជាមួយកាលបរិច្ឆេទផុតកំណត់។ សារនេះមិនត្រូវបានផ្ញើ ឬរក្សាទុកទេ។",
   "numberEnding": "លេខដែលបញ្ចប់ដោយ {last}",

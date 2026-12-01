@@ -337,12 +337,12 @@
   "profileFamilyActiveTitle": "Породични план је активан",
   "profileBusinessActiveTitle": "Пословни план је активан",
   "profileIndividualActiveTitle": "Појединачни план је активан",
-  "profileIndividualActiveSubtitle": "Питајте Vaultara, планови путовања, неограничени записи и фотографије.",
+  "profileIndividualActiveSubtitle": "Питајте Ivy, планови путовања, неограничени записи и фотографије.",
   "profileFamilyActiveSubtitle": "Све што нуди Појединачни, за све у вашем домаћинству.",
   "profileBusinessActiveSubtitle": "Све што нуди Појединачни, за ваш тим, са записима запослених и линковима за клијенте.",
   "profile_premium_upgrade_title": "Надогради на Premium",
   "profile_premium_active_subtitle": "Напредни подсетници су откључани.",
-  "profile_premium_upgrade_subtitle": "Питајте Vaultara, планови путовања, неограничени записи и фотографије.",
+  "profile_premium_upgrade_subtitle": "Питајте Ivy, планови путовања, неограничени записи и фотографије.",
   "profile_manage_cancel_hint": "Управљајте или откажите у било ком тренутку преко Google Play-а.",
   "profile_manage_subscription_button": "Управљање претплатом",
   "plansTitle": "Планови",
@@ -1600,7 +1600,7 @@
   "householdIncludedBusiness": "Укључено у план Business особе {owner}",
   "householdIncludedFamilyNoName": "Укључено у план Family вашег домаћинства",
   "householdIncludedBusinessNoName": "Укључено у план Business вашег домаћинства",
-  "assistantTitle": "Питајте Vaultara",
+  "assistantTitle": "Питајте Ivy",
   "assistantTileSubtitle": "Питајте о записима, путовањима и подешавањима обичним речима",
   "assistantIntro": "Питајте ме о својим записима и обновама. Могу и да припремим нове записе да их проверите.",
   "assistantHint": "Питајте о записима, путовањима или апликацији",
@@ -1614,10 +1614,10 @@
   "assistantMicUnavailable": "Гласовни унос није доступан. Проверите да ли Vaultara сме да користи микрофон.",
   "assistantErrorOffline": "Нисте на мрежи. Повежите се на интернет и покушајте поново.",
   "assistantErrorLimit": "Поставили сте много питања за сада. Покушајте поново касније.",
-  "assistantErrorBusy": "Vaultara је тренутно заузета. Покушајте поново за тренутак.",
+  "assistantErrorBusy": "Ivy је тренутно заузета. Покушајте поново за тренутак.",
   "assistantErrorFailed": "Нешто је пошло наопако. Покушајте поново.",
   "assistantRetry": "Покушај поново",
-  "assistantPremiumTitle": "Питајте Vaultara је део пакета Premium",
+  "assistantPremiumTitle": "Питајте Ivy је део пакета Premium",
   "assistantPremiumBody": "Надоградите да бисте питали о својим записима, путовањима и подешавањима и правили измене обичним речима.",
   "assistantSeePlans": "Погледај планове",
   "assistantEmptyReply": "Одговор није пронађен. Покушајте да питате на други начин.",
@@ -1939,7 +1939,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ово није могло да се сачува. Проверите везу и покушајте поново.",
-  "assistantActionNotPossible": "Ова промена више није могућа. Поново питајте Vaultara или сами направите промену.",
+  "assistantActionNotPossible": "Ова промена више није могућа. Поново питајте Ivy или сами направите промену.",
   "assistantActionOpensForm": "Потврдите отвара образац за додавање записа да бисте га довршили.",
   "assistantCardCancelled": "Отказано",
   "assistantCardDone": "Готово",
@@ -1949,14 +1949,14 @@
   "assistantDeleteNote": "Премешта се у Центар за опоравак, где можете да га вратите у року од 30 дана.",
   "assistantHistoryAllDeleted": "Сви разговори су обрисани",
   "assistantHistoryDeleteAll": "Обриши све разговоре",
-  "assistantHistoryDeleteAllBody": "Сви ваши сачувани разговори у Питајте Vaultara биће обрисани. Ово не може да се опозове. Ваши записи остају нетакнути.",
+  "assistantHistoryDeleteAllBody": "Сви ваши сачувани разговори у Питајте Ivy биће обрисани. Ово не може да се опозове. Ваши записи остају нетакнути.",
   "assistantHistoryDeleteAllTitle": "Обрисати све разговоре?",
   "assistantHistoryDeleteBody": "Овај разговор ће бити обрисан са вашег налога. Ваши записи остају нетакнути.",
   "assistantHistoryDeleteChat": "Обриши разговор",
   "assistantHistoryDeleteFailed": "Разговор није могао да се обрише. Проверите везу и покушајте поново.",
   "assistantHistoryDeleteTitle": "Обрисати овај разговор?",
   "assistantHistoryDeleted": "Разговор је обрисан",
-  "assistantHistoryEmpty": "Још нема сачуваних разговора. Ваши разговори у Питајте Vaultara појавиће се овде.",
+  "assistantHistoryEmpty": "Још нема сачуваних разговора. Ваши разговори у Питајте Ivy појавиће се овде.",
   "assistantHistoryLoadError": "Нисмо могли да учитамо ваше разговоре. Проверите везу и покушајте поново.",
   "assistantHistoryNote": "Разговори се чувају на вашем налогу да бисте могли да им се вратите. Аутоматски се бришу после 90 дана.",
   "assistantHistoryTitle": "Историја разговора",
@@ -2590,7 +2590,7 @@
   "tutorialsSubLostWallet": "Припремите се сада и брзо реагујте ако се изгуби",
   "tutorialsTitleLifeEvents": "Животни догађаји",
   "tutorialsSubLifeEvents": "План за селидбу, бебу, нови посао и више",
-  "tutorialsTitleAsk": "Питајте Vaultara",
+  "tutorialsTitleAsk": "Питајте Ivy",
   "tutorialsSubAsk": "Дописујте се или разговарајте са својим записима",
   "tutorialsTitleBusiness": "Алати Business",
   "tutorialsSubBusiness": "Документи запослених, подсетници и извештаји",
@@ -2646,13 +2646,13 @@
   "tourHome3Title": "Путовања и планови",
   "tourHome3Body": "Овде се приказују путовања која планирате и текући планови животних догађаја са оним што је преостало.",
   "tourHome4Title": "Помоћ једним додиром",
-  "tourHome4Body": "Дугме са искром отвара „Питајте Vaultara”. Дугме профила поред њега отвара профил, подешавања и водиче.",
+  "tourHome4Body": "Дугме са искром отвара „Питајте Ivy”. Дугме профила поред њега отвара профил, подешавања и водиче.",
   "tourRenew1Title": "Стиже подсетник",
   "tourRenew1Body": "Пре него што запис истекне, Vaultara вас подсети. Можете да додирнете подсетник да отворите запис.",
   "tourRenew2Title": "Сачувајте нови датум",
   "tourRenew2Body": "Обновљено? Овде одаберите нови датум истека и сачувајте. Подсетници се премештају на нови датум.",
   "tourRenew3Title": "Не знате како?",
-  "tourRenew3Body": "Многи записи имају листу за обнову. Питајте Vaultara може да пронађе кораке за вашу земљу, уз званичне везе.",
+  "tourRenew3Body": "Многи записи имају листу за обнову. Питајте Ivy може да пронађе кораке за вашу земљу, уз званичне везе.",
   "tourRenew4Title": "Нека се понавља",
   "tourRenew4Body": "За претплате и годишња плаћања укључите Обнавља се само и датум ће се сам померати напред.",
   "tourAsk1Title": "Питајте својим речима",
@@ -3826,12 +3826,12 @@
   "voiceOtherLanguagesAdd": "Говорите више језика? Додајте своје",
   "voiceOtherLanguagesList": "Слуша и {languages}",
   "voiceOtherLanguagesTitle": "Други језици које говорите",
-  "voiceOtherLanguagesHint": "Говорите било који од њих и Vaultara прати, па одговара на истом језику. Изаберите до {count}.",
+  "voiceOtherLanguagesHint": "Говорите било који од њих и Ivy прати, па одговара на истом језику. Изаберите до {count}.",
   "assistantForgetWords": "Заборави научене речи",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ће заборавити речи које је научио за ваше записе. Ваша ћаскања и записи остају.",
+  "assistantForgetWordsBody": "Ask Ivy ће заборавити речи које је научио за ваше записе. Ваша ћаскања и записи остају.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3917,7 +3917,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Питај Vaultara за следећи корак",
+  "coachAskNext": "Питај Ivy за следећи корак",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3991,7 +3991,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara проналази праве кораке за вашу државу на званичним сајтовима, са таксом, трајањем и местом заказивања.",
+  "coachPromoBody": "Ask Ivy проналази праве кораке за вашу државу на званичним сајтовима, са таксом, трајањем и местом заказивања.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4071,6 +4071,24 @@
   "talkLouderHint": "Већ сам на пуној јачини. Појачајте телефон да ме боље чујете.",
   "talkIdleHint": "Још сам ту. Додирните када будете спремни.",
   "talkPaused": "Паузирано. Додирните за говор.",
+  "talkReminderAsk": "Шта да урадим са овим подсетником?",
+  "talkSummaryTitle": "Шта смо урадили у режиму разговора",
+  "talkSummaryMore": "{count, plural, other{+{count} још}}",
+  "talkVoiceTitle": "Ivy глас",
+  "talkVoiceAutomatic": "Најбољи глас на овом телефону",
+  "talkVoiceAutomaticHint": "Ivy бира најприроднији глас за сваки језик",
+  "talkVoiceNone": "Овај телефон нема друге гласове за овај језик. Можете их додати у подешавањима претварања текста у говор.",
+  "talkVoiceNumber": "Глас {number}",
+  "talkVoiceNatural": "Природан",
+  "talkVoiceOffline": "Ради без интернета",
+  "talkVoiceOnline": "Потребан интернет",
+  "talkVoicePreview": "Послушај",
+  "talkVoiceSample": "Здраво, ја сам Ivy. Овако звучим.",
+  "assistantOfflineUpcoming": "Од сачуваног на телефону, следи: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "закључан запис",
+  "assistantOfflineNothing": "Ништа сачувано на телефону ускоро не истиче.",
+  "assistantOfflineExpired": "{count, plural, other{Већ истекло: {count}.}}",
   "talkNotDone": "То није успело. Проверите детаље на екрану.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4079,7 +4097,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Разговарај са Vaultara",
+  "talkShortcut": "Разговарај са Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4157,7 +4175,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Да вас Ask Vaultara може упутити на кораке ваше банке.",
+  "detailsBankHelper": "Да вас Ask Ivy може упутити на кораке ваше банке.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4435,7 +4453,7 @@
       }
     }
   },
-  "assistantLimitToday": "Достигли сте данашње ограничење за „Питајте Vaultara“. Обнавља се у {time}. Све остало у Vaultari ради као и обично.",
+  "assistantLimitToday": "Достигли сте данашње ограничење за „Питајте Ivy“. Обнавља се у {time}. Све остало у Vaultari ради као и обично.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4445,7 +4463,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Достигли сте данашње ограничење за „Питајте Vaultara“. Обнавља се сутра у {time}. Све остало у Vaultari ради као и обично.",
+  "assistantLimitTomorrow": "Достигли сте данашње ограничење за „Питајте Ivy“. Обнавља се сутра у {time}. Све остало у Vaultari ради као и обично.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4494,7 +4512,7 @@
   "chatNotSaved": "Овај разговор се не чува. Оно што је било сачувано је избрисано.",
   "chatForgetTitle": "Заборави овај разговор",
   "chatForgetNote": "Разговор се брише са вашег налога и уклања са екрана.",
-  "secretPassword": "Лозинке никад не иду у разговор, а Аск Vaultara никад не треба лозинку. Ова порука није послата ни сачувана.",
+  "secretPassword": "Лозинке никад не иду у разговор, а Аск Ivy никад не треба лозинку. Ова порука није послата ни сачувана.",
   "secretCode": "Једнократни кодови никад не иду у разговор. Vaultara их никад не тражи, па не дајте код никоме ко га тражи. Ова порука није послата ни сачувана.",
   "secretCard": "Бројеви картица никад не иду у разговор. Да бисте пратили картицу, додајте је као запис са датумом истека. Ова порука није послата ни сачувана.",
   "numberEnding": "број који се завршава на {last}",

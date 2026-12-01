@@ -369,12 +369,12 @@
   "profileFamilyActiveTitle": "Familia plana aktibo dago",
   "profileBusinessActiveTitle": "Enpresa plana aktibo dago",
   "profileIndividualActiveTitle": "Banakakoa plana aktibo dago",
-  "profileIndividualActiveSubtitle": "Galdetu Vaultarari, bidaia-planak, erregistro eta argazki mugagabeak.",
+  "profileIndividualActiveSubtitle": "Galdetu Ivyri, bidaia-planak, erregistro eta argazki mugagabeak.",
   "profileFamilyActiveSubtitle": "Banakakoa planeko guztia, zure etxeko guztientzat.",
   "profileBusinessActiveSubtitle": "Banakakoa planeko guztia, zure taldearentzat, langileen erregistroekin eta bezeroentzako estekekin.",
   "profile_premium_upgrade_title": "Eguneratu Premium-era",
   "profile_premium_active_subtitle": "Gogorarazle aurreratuak desblokeatuta.",
-  "profile_premium_upgrade_subtitle": "Galdetu Vaultarari, bidaia-planak, erregistro eta argazki mugagabeak.",
+  "profile_premium_upgrade_subtitle": "Galdetu Ivyri, bidaia-planak, erregistro eta argazki mugagabeak.",
   "profile_manage_cancel_hint": "Kudeatu edo utzi noiznahi Google Play-n.",
   "profile_manage_subscription_button": "Kudeatu harpidetza",
   "plansTitle": "Planak",
@@ -1640,7 +1640,7 @@
   "householdIncludedBusiness": "{owner} pertsonaren Enpresa planean sartuta",
   "householdIncludedFamilyNoName": "Zure etxeko taldearen Familia planean sartuta",
   "householdIncludedBusinessNoName": "Zure etxeko taldearen Enpresa planean sartuta",
-  "assistantTitle": "Galdetu Vaultarari",
+  "assistantTitle": "Galdetu Ivyri",
   "assistantTileSubtitle": "Galdetu erregistroei, bidaiei eta ezarpenei buruz hitz xumeetan",
   "assistantIntro": "Galdetu niri zure erregistroei eta berritzeei buruz. Erregistro berriak ere prestatu ditzaket, zuk egiazta ditzazun.",
   "assistantHint": "Galdetu erregistroei, bidaiei edo aplikazioari buruz",
@@ -1654,10 +1654,10 @@
   "assistantMicUnavailable": "Ahots bidezko sarrera ez dago erabilgarri. Egiaztatu Vaultarak mikrofonoa erabiltzeko baimena duela.",
   "assistantErrorOffline": "Konexiorik gabe zaude. Konektatu internetera eta saiatu berriro.",
   "assistantErrorLimit": "Galdera asko egin dituzu oraingoz. Saiatu berriro geroago.",
-  "assistantErrorBusy": "Vaultara lanpetuta dago une honetan. Saiatu berriro une batean.",
+  "assistantErrorBusy": "Ivy lanpetuta dago une honetan. Saiatu berriro une batean.",
   "assistantErrorFailed": "Zerbait gaizki atera da. Saiatu berriro.",
   "assistantRetry": "Saiatu berriro",
-  "assistantPremiumTitle": "Galdetu Vaultarari Premium planaren parte da",
+  "assistantPremiumTitle": "Galdetu Ivyri Premium planaren parte da",
   "assistantPremiumBody": "Eguneratu plana zure erregistroei, bidaiei eta ezarpenei buruz galdetzeko eta aldaketak hitz xumeetan egiteko.",
   "assistantSeePlans": "Ikusi planak",
   "assistantEmptyReply": "Ez dut erantzunik aurkitu. Saiatu beste modu batean galdetzen.",
@@ -1979,7 +1979,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ezin izan da gorde. Egiaztatu konexioa eta saiatu berriro.",
-  "assistantActionNotPossible": "Aldaketa hau jada ez da posible. Galdetu berriro Vaultarari edo egin aldaketa zuk zeuk.",
+  "assistantActionNotPossible": "Aldaketa hau jada ez da posible. Galdetu berriro Ivyri edo egin aldaketa zuk zeuk.",
   "assistantActionOpensForm": "Berretsi sakatuta, erregistroa gehitzeko inprimakia irekiko da, zuk amaitu dezazun.",
   "assistantCardCancelled": "Utzita",
   "assistantCardDone": "Eginda",
@@ -1989,14 +1989,14 @@
   "assistantDeleteNote": "Berreskuratze-zentrora eramango da, eta han 30 egunez leheneratu ahal izango duzu.",
   "assistantHistoryAllDeleted": "Txat guztiak ezabatu dira",
   "assistantHistoryDeleteAll": "Ezabatu txat guztiak",
-  "assistantHistoryDeleteAllBody": "Galdetu Vaultarari tresnarekin gordetako txat guztiak ezabatuko dira. Ezin da desegin. Zure erregistroei ez die eragingo.",
+  "assistantHistoryDeleteAllBody": "Galdetu Ivyri tresnarekin gordetako txat guztiak ezabatuko dira. Ezin da desegin. Zure erregistroei ez die eragingo.",
   "assistantHistoryDeleteAllTitle": "Txat guztiak ezabatu?",
   "assistantHistoryDeleteBody": "Txat hau zure kontutik ezabatuko da. Zure erregistroei ez die eragingo.",
   "assistantHistoryDeleteChat": "Ezabatu txata",
   "assistantHistoryDeleteFailed": "Ezin izan da txata ezabatu. Egiaztatu konexioa eta saiatu berriro.",
   "assistantHistoryDeleteTitle": "Txat hau ezabatu?",
   "assistantHistoryDeleted": "Txata ezabatu da",
-  "assistantHistoryEmpty": "Oraindik ez dago gordetako txatik. Galdetu Vaultarari tresnarekin dituzun txatak hemen agertuko dira.",
+  "assistantHistoryEmpty": "Oraindik ez dago gordetako txatik. Galdetu Ivyri tresnarekin dituzun txatak hemen agertuko dira.",
   "assistantHistoryLoadError": "Ezin izan ditugu zure txatak kargatu. Egiaztatu konexioa eta saiatu berriro.",
   "assistantHistoryNote": "Txatak zure kontuan gordetzen dira, haietara itzuli ahal izateko. 90 egunen ondoren automatikoki ezabatzen dira.",
   "assistantHistoryTitle": "Txaten historia",
@@ -2630,7 +2630,7 @@
   "tutorialsSubLostWallet": "Prestatu orain, jardun azkar galtzen bada",
   "tutorialsTitleLifeEvents": "Bizitzako gertaerak",
   "tutorialsSubLifeEvents": "Plan bat etxez aldatzeko, haurra izateko, lan berrirako eta gehiagorako",
-  "tutorialsTitleAsk": "Galdetu Vaultarari",
+  "tutorialsTitleAsk": "Galdetu Ivyri",
   "tutorialsSubAsk": "Txateatu edo hitz egin zure erregistroekin",
   "tutorialsTitleBusiness": "Business tresnak",
   "tutorialsSubBusiness": "Langileen dokumentuak, oroigarriak eta txostenak",
@@ -2686,13 +2686,13 @@
   "tourHome3Title": "Bidaiak eta planak",
   "tourHome3Body": "Planifikatzen ari zaren bidaiak eta bizitzako gertaeren planak hemen agertzen dira, egiteko dagoenarekin.",
   "tourHome4Title": "Laguntza ukitu batera",
-  "tourHome4Body": "Distira-botoiak «Galdetu Vaultarari» irekitzen du. Ondoko profil-botoiak profila, ezarpenak eta tutorialak irekitzen ditu.",
+  "tourHome4Body": "Distira-botoiak «Galdetu Ivyri» irekitzen du. Ondoko profil-botoiak profila, ezarpenak eta tutorialak irekitzen ditu.",
   "tourRenew1Title": "Oroigarri bat iristen da",
   "tourRenew1Body": "Erregistro bat iraungi aurretik, Vaultarak gogorarazten dizu. Oroigarria ukitu dezakezu erregistroa irekitzeko.",
   "tourRenew2Title": "Gorde data berria",
   "tourRenew2Body": "Berritu duzu? Aukeratu hemen iraungitze-data berria eta gorde. Gogorarazleak data berrira pasatzen dira.",
   "tourRenew3Title": "Ez dakizu nola?",
-  "tourRenew3Body": "Erregistro askok berritze-zerrenda dute. Galdetu Vaultarari aukerak zure herrialdeko urratsak aurki ditzake, esteka ofizialekin.",
+  "tourRenew3Body": "Erregistro askok berritze-zerrenda dute. Galdetu Ivyri aukerak zure herrialdeko urratsak aurki ditzake, esteka ofizialekin.",
   "tourRenew4Title": "Errepika dadila",
   "tourRenew4Body": "Harpidetza eta urteko ordainketetarako, aktibatu Berez berritzen da eta data bere kabuz aurreratuko da.",
   "tourAsk1Title": "Galdetu zure hitzekin",
@@ -3760,7 +3760,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorialak, Galdetu Vaultarari eta laguntzarako posta",
+  "helpTileSubtitle": "Tutorialak, Galdetu Ivyri eta laguntzarako posta",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3866,12 +3866,12 @@
   "voiceOtherLanguagesAdd": "Hizkuntza bat baino gehiago hitz egiten duzu? Gehitu zureak",
   "voiceOtherLanguagesList": "{languages} ere entzuten ditu",
   "voiceOtherLanguagesTitle": "Hitz egiten dituzun beste hizkuntzak",
-  "voiceOtherLanguagesHint": "Hitz egin horietako edozeinetan eta Vaultarak jarraituko dizu, eta hizkuntza berean erantzungo du. Aukeratu {count} arte.",
+  "voiceOtherLanguagesHint": "Hitz egin horietako edozeinetan eta Ivyk jarraituko dizu, eta hizkuntza berean erantzungo du. Aukeratu {count} arte.",
   "assistantForgetWords": "Ahaztu ikasitako hitzak",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultarak zure erregistroetarako ikasitako hitzak ahaztuko ditu. Txatak eta erregistroak geratzen dira.",
+  "assistantForgetWordsBody": "Ask Ivyk zure erregistroetarako ikasitako hitzak ahaztuko ditu. Txatak eta erregistroak geratzen dira.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3957,7 +3957,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Galdetu Vaultarari hurrengo urratsa",
+  "coachAskNext": "Galdetu Ivyri hurrengo urratsa",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4031,7 +4031,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultarak zure herrialdeko benetako urratsak aurkitzen ditu webgune ofizialetan, tasarekin, epearekin eta non hartu hitzordua.",
+  "coachPromoBody": "Ask Ivyk zure herrialdeko benetako urratsak aurkitzen ditu webgune ofizialetan, tasarekin, epearekin eta non hartu hitzordua.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4111,6 +4111,24 @@
   "talkLouderHint": "Bolumen osoan nago jada. Igo telefonoaren bolumena hobeto entzuteko.",
   "talkIdleHint": "Hemen nago oraindik. Sakatu prest zaudenean.",
   "talkPaused": "Pausan. Sakatu hitz egiteko.",
+  "talkReminderAsk": "Zer egin oroigarri honekin?",
+  "talkSummaryTitle": "Elkarrizketa moduan egin duguna",
+  "talkSummaryMore": "{count, plural, other{+{count} gehiago}}",
+  "talkVoiceTitle": "Ivyren ahotsa",
+  "talkVoiceAutomatic": "Telefono honetako ahotsik onena",
+  "talkVoiceAutomaticHint": "Ivyk hizkuntza bakoitzerako ahotsik naturalena aukeratzen du",
+  "talkVoiceNone": "Telefono honek ez du beste ahotsik hizkuntza honetarako. Testutik ahotserako ezarpenetan gehi ditzakezu.",
+  "talkVoiceNumber": "{number}. ahotsa",
+  "talkVoiceNatural": "Naturala",
+  "talkVoiceOffline": "Konexiorik gabe dabil",
+  "talkVoiceOnline": "Internet behar du",
+  "talkVoicePreview": "Entzun",
+  "talkVoiceSample": "Kaixo, Ivy naiz. Horrela entzuten naiz.",
+  "assistantOfflineUpcoming": "Telefonoan gordeta duzunetik, hurrengoa: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "erregistro blokeatu bat",
+  "assistantOfflineNothing": "Telefonoan gordetako ezer ez da laster iraungiko.",
+  "assistantOfflineExpired": "{count, plural, other{Dagoeneko iraungita: {count}.}}",
   "talkNotDone": "Ez da egin. Begiratu pantailako xehetasunak.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4119,7 +4137,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Hitz egin Vaultararekin",
+  "talkShortcut": "Hitz egin Ivyrekin",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4197,7 +4215,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultarak zure bankuaren urratsetara bidera zaitzan.",
+  "detailsBankHelper": "Ask Ivyk zure bankuaren urratsetara bidera zaitzan.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4325,7 +4343,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Pantailan ezkutatuta eta ez zaio inoiz Ask Vaultarari bidaltzen.",
+  "detailsReferenceHelper": "Pantailan ezkutatuta eta ez zaio inoiz Ask Ivyri bidaltzen.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4475,7 +4493,7 @@
       }
     }
   },
-  "assistantLimitToday": "Gaurko \"Galdetu Vaultarari\" muga gainditu duzu. {time}etan berrezartzen da. Vaultarako gainerako guztiak ohi bezala funtzionatzen du.",
+  "assistantLimitToday": "Gaurko \"Galdetu Ivyri\" muga gainditu duzu. {time}etan berrezartzen da. Vaultarako gainerako guztiak ohi bezala funtzionatzen du.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4485,7 +4503,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Gaurko \"Galdetu Vaultarari\" muga gainditu duzu. Bihar {time}etan berrezartzen da. Vaultarako gainerako guztiak ohi bezala funtzionatzen du.",
+  "assistantLimitTomorrow": "Gaurko \"Galdetu Ivyri\" muga gainditu duzu. Bihar {time}etan berrezartzen da. Vaultarako gainerako guztiak ohi bezala funtzionatzen du.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4534,7 +4552,7 @@
   "chatNotSaved": "Txat hau ez da gordetzen. Gordeta zegoena ezabatu da.",
   "chatForgetTitle": "Ahaztu txat hau",
   "chatForgetNote": "Txata zure kontutik ezabatu eta pantailatik kentzen da.",
-  "secretPassword": "Pasahitzak ez dira inoiz txatean idazten, eta Ask Vaultarak ez du inoiz pasahitzik behar. Mezu hau ez da bidali ez gorde.",
+  "secretPassword": "Pasahitzak ez dira inoiz txatean idazten, eta Ask Ivyk ez du inoiz pasahitzik behar. Mezu hau ez da bidali ez gorde.",
   "secretCode": "Erabilera bakarreko kodeak ez dira inoiz txatean idazten. Vaultarak ez ditu inoiz eskatzen, beraz ez eman koderik eskatzen dizunari. Mezu hau ez da bidali ez gorde.",
   "secretCard": "Txartel-zenbakiak ez dira inoiz txatean idazten. Txartel bat jarraitzeko, gehitu erregistro gisa iraungitze-datarekin. Mezu hau ez da bidali ez gorde.",
   "numberEnding": "{last} amaiera duen zenbakia",

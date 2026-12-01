@@ -1640,7 +1640,7 @@
   "assistantMicUnavailable": "Hlasový vstup nie je k dispozícii. Skontrolujte, či Vaultara smie používať mikrofón.",
   "assistantErrorOffline": "Ste offline. Pripojte sa na internet a skúste to znova.",
   "assistantErrorLimit": "Zatiaľ ste sa opýtali veľa. Skúste to neskôr.",
-  "assistantErrorBusy": "Vaultara je teraz zaneprázdnená. Skúste to o chvíľu znova.",
+  "assistantErrorBusy": "Ivy je teraz zaneprázdnená. Skúste to o chvíľu znova.",
   "assistantErrorFailed": "Niečo sa pokazilo. Skúste to znova.",
   "assistantRetry": "Skúsiť znova",
   "assistantPremiumTitle": "Opýtajte sa Vaultary je súčasťou Premium",
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Hovoríte viacerými jazykmi? Pridajte svoje",
   "voiceOtherLanguagesList": "Počúva aj {languages}",
   "voiceOtherLanguagesTitle": "Ďalšie jazyky, ktorými hovoríte",
-  "voiceOtherLanguagesHint": "Hovorte ktorýmkoľvek z nich, Vaultara vás bude sledovať a odpovie rovnakým jazykom. Vyberte až {count}.",
+  "voiceOtherLanguagesHint": "Hovorte ktorýmkoľvek z nich, Ivy vás bude sledovať a odpovie rovnakým jazykom. Vyberte až {count}.",
   "assistantForgetWords": "Zabudnúť naučené slová",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara zabudne slová, ktoré sa naučil pre vaše záznamy. Chaty a záznamy zostanú.",
+  "assistantForgetWordsBody": "Ask Ivy zabudne slová, ktoré sa naučil pre vaše záznamy. Chaty a záznamy zostanú.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara nájde skutočné kroky pre vašu krajinu na oficiálnych stránkach, s poplatkom, dobou vybavenia a miestom rezervácie.",
+  "coachPromoBody": "Ask Ivy nájde skutočné kroky pre vašu krajinu na oficiálnych stránkach, s poplatkom, dobou vybavenia a miestom rezervácie.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Hlasitosť je už na maxime. Zosilnite telefón, aby ste ma lepšie počuli.",
   "talkIdleHint": "Stále som tu. Ťuknite, keď budete pripravení.",
   "talkPaused": "Pozastavené. Ťuknutím prehovoríte.",
+  "talkReminderAsk": "Čo mám s touto pripomienkou urobiť?",
+  "talkSummaryTitle": "Čo sme urobili v režime konverzácie",
+  "talkSummaryMore": "{count, plural, other{+{count} ďalšie}}",
+  "talkVoiceTitle": "Hlas Ivy",
+  "talkVoiceAutomatic": "Najlepší hlas v tomto telefóne",
+  "talkVoiceAutomaticHint": "Ivy vyberá najprirodzenejší hlas pre každý jazyk",
+  "talkVoiceNone": "Tento telefón nemá pre tento jazyk iné hlasy. Môžete ich pridať v nastaveniach prevodu textu na reč.",
+  "talkVoiceNumber": "Hlas {number}",
+  "talkVoiceNatural": "Prirodzený",
+  "talkVoiceOffline": "Funguje offline",
+  "talkVoiceOnline": "Potrebuje internet",
+  "talkVoicePreview": "Vypočuť",
+  "talkVoiceSample": "Ahoj, som Ivy. Takto znie môj hlas.",
+  "assistantOfflineUpcoming": "Z toho, čo je uložené v telefóne, nasleduje: {items}.",
+  "assistantOfflineItem": "{name} – {date}",
+  "assistantOfflineLocked": "zamknutý záznam",
+  "assistantOfflineNothing": "Nič uložené v telefóne čoskoro nevyprší.",
+  "assistantOfflineExpired": "{count, plural, other{Už vypršalo: {count}.}}",
   "talkNotDone": "To sa nepodarilo. Skontrolujte podrobnosti na obrazovke.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Aby vás Ask Vaultara mohol nasmerovať na postup vašej banky.",
+  "detailsBankHelper": "Aby vás Ask Ivy mohol nasmerovať na postup vašej banky.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Skryté na obrazovke a nikdy sa neposiela do Ask Vaultara.",
+  "detailsReferenceHelper": "Skryté na obrazovke a nikdy sa neposiela do Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Tento chat sa neukladá. Čo z neho bolo uložené, je vymazané.",
   "chatForgetTitle": "Zabudnúť tento chat",
   "chatForgetNote": "Chat sa vymaže z vášho účtu a zmizne z obrazovky.",
-  "secretPassword": "Heslá do chatu nikdy nepatria a Ask Vaultara heslo nikdy nepotrebuje. Táto správa nebola odoslaná ani uložená.",
+  "secretPassword": "Heslá do chatu nikdy nepatria a Ask Ivy heslo nikdy nepotrebuje. Táto správa nebola odoslaná ani uložená.",
   "secretCode": "Jednorazové kódy do chatu nikdy nepatria. Vaultara o ne nikdy nežiada, preto ich nedávajte nikomu, kto o ne žiada. Táto správa nebola odoslaná ani uložená.",
   "secretCard": "Čísla kariet do chatu nikdy nepatria. Ak chcete kartu sledovať, pridajte ju ako záznam s dátumom platnosti. Táto správa nebola odoslaná ani uložená.",
   "numberEnding": "číslo končiace na {last}",

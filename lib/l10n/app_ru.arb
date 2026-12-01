@@ -338,12 +338,12 @@
   "profileFamilyActiveTitle": "Семейный план активен",
   "profileBusinessActiveTitle": "Бизнес-план активен",
   "profileIndividualActiveTitle": "Индивидуальный план активен",
-  "profileIndividualActiveSubtitle": "Спросите Vaultara, планы поездок, неограниченные записи и фото.",
+  "profileIndividualActiveSubtitle": "Спросите Ivy, планы поездок, неограниченные записи и фото.",
   "profileFamilyActiveSubtitle": "Всё, что есть в Индивидуальном, для всех в вашей семье.",
   "profileBusinessActiveSubtitle": "Всё, что есть в Индивидуальном, для вашей команды, с записями сотрудников и ссылками для клиентов.",
   "profile_premium_upgrade_title": "Обновить до Premium",
   "profile_premium_active_subtitle": "Расширенные напоминания разблокированы.",
-  "profile_premium_upgrade_subtitle": "Спросите Vaultara, планы поездок, неограниченные записи и фото.",
+  "profile_premium_upgrade_subtitle": "Спросите Ivy, планы поездок, неограниченные записи и фото.",
   "profile_manage_cancel_hint": "Управляйте или отменяйте в любое время через Google Play.",
   "profile_manage_subscription_button": "Управление подпиской",
   "plansTitle": "Тарифы",
@@ -1601,7 +1601,7 @@
   "householdIncludedBusiness": "Входит в тариф «Бизнес» пользователя {owner}",
   "householdIncludedFamilyNoName": "Входит в тариф «Семейный» вашего домохозяйства",
   "householdIncludedBusinessNoName": "Входит в тариф «Бизнес» вашего домохозяйства",
-  "assistantTitle": "Спросите Vaultara",
+  "assistantTitle": "Спросите Ivy",
   "assistantTileSubtitle": "Задавайте вопросы о записях, поездках и настройках простыми словами",
   "assistantIntro": "Спрашивайте меня о ваших записях и продлениях. Я также могу подготовить новые записи, а вы их проверите.",
   "assistantHint": "Спросите о записях, поездках или приложении",
@@ -1615,10 +1615,10 @@
   "assistantMicUnavailable": "Голосовой ввод недоступен. Проверьте, что Vaultara разрешено использовать микрофон.",
   "assistantErrorOffline": "Нет подключения к интернету. Подключитесь и повторите попытку.",
   "assistantErrorLimit": "Вы задали много вопросов. Повторите попытку позже.",
-  "assistantErrorBusy": "Vaultara сейчас занят. Повторите попытку через минуту.",
+  "assistantErrorBusy": "Ivy сейчас занят. Повторите попытку через минуту.",
   "assistantErrorFailed": "Что-то пошло не так. Повторите попытку.",
   "assistantRetry": "Повторить",
-  "assistantPremiumTitle": "Спросите Vaultara входит в Premium",
+  "assistantPremiumTitle": "Спросите Ivy входит в Premium",
   "assistantPremiumBody": "Перейдите на платный план, чтобы спрашивать о своих записях, поездках и настройках и вносить изменения простыми словами.",
   "assistantSeePlans": "Посмотреть планы",
   "assistantEmptyReply": "Я не нашёл ответ. Попробуйте спросить по-другому.",
@@ -1940,7 +1940,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Не удалось сохранить. Проверьте подключение и повторите попытку.",
-  "assistantActionNotPossible": "Это изменение больше невозможно. Спросите Vaultara ещё раз или внесите изменение сами.",
+  "assistantActionNotPossible": "Это изменение больше невозможно. Спросите Ivy ещё раз или внесите изменение сами.",
   "assistantActionOpensForm": "Кнопка «Подтвердить» откроет форму добавления записи, чтобы вы могли её заполнить.",
   "assistantCardCancelled": "Отменено",
   "assistantCardDone": "Готово",
@@ -1950,14 +1950,14 @@
   "assistantDeleteNote": "Запись переместится в Центр восстановления, где её можно восстановить в течение 30 дней.",
   "assistantHistoryAllDeleted": "Все чаты удалены",
   "assistantHistoryDeleteAll": "Удалить все чаты",
-  "assistantHistoryDeleteAllBody": "Все ваши сохранённые чаты в «Спросите Vaultara» будут удалены. Это действие нельзя отменить. Ваши записи не изменятся.",
+  "assistantHistoryDeleteAllBody": "Все ваши сохранённые чаты в «Спросите Ivy» будут удалены. Это действие нельзя отменить. Ваши записи не изменятся.",
   "assistantHistoryDeleteAllTitle": "Удалить все чаты?",
   "assistantHistoryDeleteBody": "Этот чат будет удалён из вашего аккаунта. Ваши записи не изменятся.",
   "assistantHistoryDeleteChat": "Удалить чат",
   "assistantHistoryDeleteFailed": "Не удалось удалить чат. Проверьте подключение и повторите попытку.",
   "assistantHistoryDeleteTitle": "Удалить этот чат?",
   "assistantHistoryDeleted": "Чат удалён",
-  "assistantHistoryEmpty": "Сохранённых чатов пока нет. Здесь появятся ваши чаты в «Спросите Vaultara».",
+  "assistantHistoryEmpty": "Сохранённых чатов пока нет. Здесь появятся ваши чаты в «Спросите Ivy».",
   "assistantHistoryLoadError": "Не удалось загрузить ваши чаты. Проверьте подключение и повторите попытку.",
   "assistantHistoryNote": "Чаты сохраняются в вашем аккаунте, чтобы вы могли к ним вернуться. Через 90 дней они удаляются автоматически.",
   "assistantHistoryTitle": "История чатов",
@@ -2591,7 +2591,7 @@
   "tutorialsSubLostWallet": "Подготовьтесь заранее и действуйте быстро при потере",
   "tutorialsTitleLifeEvents": "События в жизни",
   "tutorialsSubLifeEvents": "План на переезд, рождение ребёнка, новую работу и другое",
-  "tutorialsTitleAsk": "Спросите Vaultara",
+  "tutorialsTitleAsk": "Спросите Ivy",
   "tutorialsSubAsk": "Пишите или говорите со своими записями",
   "tutorialsTitleBusiness": "Инструменты Business",
   "tutorialsSubBusiness": "Документы сотрудников, напоминания и отчёты",
@@ -2647,13 +2647,13 @@
   "tourHome3Title": "Поездки и планы",
   "tourHome3Body": "Здесь появляются планируемые поездки и текущие планы жизненных событий с оставшимися делами.",
   "tourHome4Title": "Помощь в одно касание",
-  "tourHome4Body": "Кнопка с искрой открывает «Спросите Vaultara». Кнопка профиля рядом открывает профиль, настройки и обучение.",
+  "tourHome4Body": "Кнопка с искрой открывает «Спросите Ivy». Кнопка профиля рядом открывает профиль, настройки и обучение.",
   "tourRenew1Title": "Приходит напоминание",
   "tourRenew1Body": "Перед окончанием срока записи Vaultara напомнит вам. Можно нажать на напоминание, чтобы открыть запись.",
   "tourRenew2Title": "Сохраните новую дату",
   "tourRenew2Body": "Продлили? Выберите здесь новый срок и сохраните. Напоминания перейдут на новую дату.",
   "tourRenew3Title": "Не знаете как?",
-  "tourRenew3Body": "У многих записей есть список для продления. Спросите Vaultara найдёт шаги для вашей страны с официальными ссылками.",
+  "tourRenew3Body": "У многих записей есть список для продления. Спросите Ivy найдёт шаги для вашей страны с официальными ссылками.",
   "tourRenew4Title": "Пусть повторяется",
   "tourRenew4Body": "Для подписок и ежегодных платежей включите Продлевается само, и дата будет сдвигаться сама.",
   "tourAsk1Title": "Спрашивайте своими словами",
@@ -3721,7 +3721,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Руководства, Спросить Vaultara и письмо в поддержку",
+  "helpTileSubtitle": "Руководства, Спросить Ivy и письмо в поддержку",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3827,12 +3827,12 @@
   "voiceOtherLanguagesAdd": "Говорите на нескольких языках? Добавьте свои",
   "voiceOtherLanguagesList": "Слушает также: {languages}",
   "voiceOtherLanguagesTitle": "Другие языки, на которых вы говорите",
-  "voiceOtherLanguagesHint": "Говорите на любом из них — Vaultara поймёт и ответит на том же языке. Выберите до {count}.",
+  "voiceOtherLanguagesHint": "Говорите на любом из них — Ivy поймёт и ответит на том же языке. Выберите до {count}.",
   "assistantForgetWords": "Забыть выученные слова",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara забудет слова, которые выучил для ваших записей. Чаты и записи останутся.",
+  "assistantForgetWordsBody": "Ask Ivy забудет слова, которые выучил для ваших записей. Чаты и записи останутся.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3918,7 +3918,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Спросить Vaultara о следующем шаге",
+  "coachAskNext": "Спросить Ivy о следующем шаге",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3992,7 +3992,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara находит настоящие шаги для вашей страны на официальных сайтах: пошлину, сроки и где записаться.",
+  "coachPromoBody": "Ask Ivy находит настоящие шаги для вашей страны на официальных сайтах: пошлину, сроки и где записаться.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4072,6 +4072,24 @@
   "talkLouderHint": "Громкость уже на максимуме. Прибавьте громкость телефона, чтобы лучше меня слышать.",
   "talkIdleHint": "Я всё ещё здесь. Нажмите, когда будете готовы.",
   "talkPaused": "Пауза. Нажмите, чтобы говорить.",
+  "talkReminderAsk": "Что сделать с этим напоминанием?",
+  "talkSummaryTitle": "Что мы сделали в режиме разговора",
+  "talkSummaryMore": "{count, plural, other{+{count} ещё}}",
+  "talkVoiceTitle": "Голос Ivy",
+  "talkVoiceAutomatic": "Лучший голос на этом телефоне",
+  "talkVoiceAutomaticHint": "Ivy выбирает самый естественный голос для каждого языка",
+  "talkVoiceNone": "На этом телефоне нет других голосов для этого языка. Их можно добавить в настройках синтеза речи.",
+  "talkVoiceNumber": "Голос {number}",
+  "talkVoiceNatural": "Естественный",
+  "talkVoiceOffline": "Работает офлайн",
+  "talkVoiceOnline": "Нужен интернет",
+  "talkVoicePreview": "Прослушать",
+  "talkVoiceSample": "Привет, я Ivy. Вот так я звучу.",
+  "assistantOfflineUpcoming": "Из сохранённого на телефоне дальше: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "заблокированная запись",
+  "assistantOfflineNothing": "Ничего из сохранённого на телефоне скоро не истекает.",
+  "assistantOfflineExpired": "{count, plural, other{Уже истекло: {count}.}}",
   "talkNotDone": "Не получилось. Проверьте данные на экране.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4080,7 +4098,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Поговорить с Vaultara",
+  "talkShortcut": "Поговорить с Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4158,7 +4176,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Чтобы Ask Vaultara мог подсказать шаги вашего банка.",
+  "detailsBankHelper": "Чтобы Ask Ivy мог подсказать шаги вашего банка.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4286,7 +4304,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Скрыт на экране и никогда не отправляется в Ask Vaultara.",
+  "detailsReferenceHelper": "Скрыт на экране и никогда не отправляется в Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4436,7 +4454,7 @@
       }
     }
   },
-  "assistantLimitToday": "Вы достигли сегодняшнего лимита «Спросите Vaultara». Он обновится в {time}. Всё остальное в Vaultara работает как обычно.",
+  "assistantLimitToday": "Вы достигли сегодняшнего лимита «Спросите Ivy». Он обновится в {time}. Всё остальное в Vaultara работает как обычно.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4446,7 +4464,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Вы достигли сегодняшнего лимита «Спросите Vaultara». Он обновится завтра в {time}. Всё остальное в Vaultara работает как обычно.",
+  "assistantLimitTomorrow": "Вы достигли сегодняшнего лимита «Спросите Ivy». Он обновится завтра в {time}. Всё остальное в Vaultara работает как обычно.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4495,7 +4513,7 @@
   "chatNotSaved": "Этот чат не сохраняется. То, что было сохранено, удалено.",
   "chatForgetTitle": "Забыть этот чат",
   "chatForgetNote": "Чат удаляется из вашего аккаунта и с экрана.",
-  "secretPassword": "Пароли никогда не пишут в чат, и Ask Vaultara пароль никогда не нужен. Это сообщение не отправлено и не сохранено.",
+  "secretPassword": "Пароли никогда не пишут в чат, и Ask Ivy пароль никогда не нужен. Это сообщение не отправлено и не сохранено.",
   "secretCode": "Одноразовые коды никогда не пишут в чат. Vaultara никогда их не просит, поэтому не сообщайте код тому, кто его просит. Это сообщение не отправлено и не сохранено.",
   "secretCard": "Номера карт никогда не пишут в чат. Чтобы следить за картой, добавьте её как запись со сроком действия. Это сообщение не отправлено и не сохранено.",
   "numberEnding": "номер, оканчивающийся на {last}",

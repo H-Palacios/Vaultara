@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Family planı aktif",
   "profileBusinessActiveTitle": "Business planı aktif",
   "profileIndividualActiveTitle": "Bireysel plan aktif",
-  "profileIndividualActiveSubtitle": "Vaultara'ya Sor, seyahat planları, sınırsız kayıt ve fotoğraf.",
+  "profileIndividualActiveSubtitle": "Ivy'ya Sor, seyahat planları, sınırsız kayıt ve fotoğraf.",
   "profileFamilyActiveSubtitle": "Bireysel'deki her şey, evinizdeki herkes için.",
   "profileBusinessActiveSubtitle": "Bireysel'deki her şey, ekibiniz için, personel kayıtları ve müşteri bağlantılarıyla.",
   "profile_premium_upgrade_title": "Premium’a yükselt",
   "profile_premium_active_subtitle": "Gelişmiş hatırlatıcılar açıldı.",
-  "profile_premium_upgrade_subtitle": "Vaultara'ya Sor, seyahat planları, sınırsız kayıt ve fotoğraf.",
+  "profile_premium_upgrade_subtitle": "Ivy'ya Sor, seyahat planları, sınırsız kayıt ve fotoğraf.",
   "profile_manage_cancel_hint": "Google Play üzerinden istediğiniz zaman yönetin veya iptal edin.",
   "profile_manage_subscription_button": "Aboneliği yönet",
   "plansTitle": "Planlar",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "{owner} adlı kişinin Business planına dahildir",
   "householdIncludedFamilyNoName": "Hanenizin Family planına dahildir",
   "householdIncludedBusinessNoName": "Hanenizin Business planına dahildir",
-  "assistantTitle": "Vaultara'ya Sor",
+  "assistantTitle": "Ivy'ya Sor",
   "assistantTileSubtitle": "Kayıtlar, seyahatler ve ayarlar hakkında basit sözcüklerle sorun",
   "assistantIntro": "Kayıtlarınız ve yenilemeleriniz hakkında bana sorun. Kontrol etmeniz için yeni kayıtlar da hazırlayabilirim.",
   "assistantHint": "Kayıtlar, seyahatler veya uygulama hakkında sorun",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Sesli giriş kullanılamıyor. Vaultara'nın mikrofonu kullanmasına izin verildiğinden emin olun.",
   "assistantErrorOffline": "Çevrimdışısınız. İnternete bağlanın ve tekrar deneyin.",
   "assistantErrorLimit": "Şu an için çok fazla soru sordunuz. Lütfen daha sonra tekrar deneyin.",
-  "assistantErrorBusy": "Vaultara şu anda yoğun. Lütfen birazdan tekrar deneyin.",
+  "assistantErrorBusy": "Ivy şu anda yoğun. Lütfen birazdan tekrar deneyin.",
   "assistantErrorFailed": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
   "assistantRetry": "Tekrar dene",
-  "assistantPremiumTitle": "Vaultara'ya Sor, Premium'a dahildir",
+  "assistantPremiumTitle": "Ivy'ya Sor, Premium'a dahildir",
   "assistantPremiumBody": "Kayıtlarınız, seyahatleriniz ve ayarlarınız hakkında sormak ve basit sözcüklerle değişiklik yapmak için Premium'a geçin.",
   "assistantSeePlans": "Planları gör",
   "assistantEmptyReply": "Bir yanıt bulamadım. Farklı bir şekilde sormayı deneyin.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Bu kaydedilemedi. Bağlantınızı kontrol edip tekrar deneyin.",
-  "assistantActionNotPossible": "Bu değişiklik artık yapılamıyor. Vaultara'ya tekrar sorun veya değişikliği kendiniz yapın.",
+  "assistantActionNotPossible": "Bu değişiklik artık yapılamıyor. Ivy'ya tekrar sorun veya değişikliği kendiniz yapın.",
   "assistantActionOpensForm": "Doğrula, tamamlayabilmeniz için kayıt ekleme formunu açar.",
   "assistantCardCancelled": "İptal edildi",
   "assistantCardDone": "Bitti",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Kurtarma Merkezi'ne taşınır ve orada 30 gün boyunca geri yükleyebilirsiniz.",
   "assistantHistoryAllDeleted": "Tüm sohbetler silindi",
   "assistantHistoryDeleteAll": "Tüm sohbetleri sil",
-  "assistantHistoryDeleteAllBody": "Vaultara'ya Sor ile kaydedilmiş tüm sohbetleriniz silinecek. Bu işlem geri alınamaz. Kayıtlarınız etkilenmez.",
+  "assistantHistoryDeleteAllBody": "Ivy'ya Sor ile kaydedilmiş tüm sohbetleriniz silinecek. Bu işlem geri alınamaz. Kayıtlarınız etkilenmez.",
   "assistantHistoryDeleteAllTitle": "Tüm sohbetler silinsin mi?",
   "assistantHistoryDeleteBody": "Bu sohbet hesabınızdan silinecek. Kayıtlarınız etkilenmez.",
   "assistantHistoryDeleteChat": "Sohbeti sil",
   "assistantHistoryDeleteFailed": "Sohbet silinemedi. Bağlantınızı kontrol edip tekrar deneyin.",
   "assistantHistoryDeleteTitle": "Bu sohbet silinsin mi?",
   "assistantHistoryDeleted": "Sohbet silindi",
-  "assistantHistoryEmpty": "Henüz kaydedilmiş sohbet yok. Vaultara'ya Sor ile sohbetleriniz burada görünecek.",
+  "assistantHistoryEmpty": "Henüz kaydedilmiş sohbet yok. Ivy'ya Sor ile sohbetleriniz burada görünecek.",
   "assistantHistoryLoadError": "Sohbetlerinizi yükleyemedik. Bağlantınızı kontrol edip tekrar deneyin.",
   "assistantHistoryNote": "Sohbetler, onlara geri dönebilmeniz için hesabınıza kaydedilir. 90 gün sonra otomatik olarak silinir.",
   "assistantHistoryTitle": "Sohbet geçmişi",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Şimdi hazırlan, kaybolursa hızlı davran",
   "tutorialsTitleLifeEvents": "Hayat olayları",
   "tutorialsSubLifeEvents": "Taşınma, bebek, yeni iş ve daha fazlası için plan",
-  "tutorialsTitleAsk": "Vaultara'ya Sor",
+  "tutorialsTitleAsk": "Ivy'ya Sor",
   "tutorialsSubAsk": "Kayıtlarınla yazış ya da konuş",
   "tutorialsTitleBusiness": "Business araçları",
   "tutorialsSubBusiness": "Personel belgeleri, hatırlatıcılar ve raporlar",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Geziler ve planlar",
   "tourHome3Body": "Planladığın geziler ve süren hayat olayı planları, kalan işlerle birlikte burada görünür.",
   "tourHome4Title": "Tek dokunuşla yardım",
-  "tourHome4Body": "Kıvılcım düğmesi “Vaultara'ya Sor” ekranını açar. Yanındaki profil düğmesi profilini, ayarları ve eğitimleri açar.",
+  "tourHome4Body": "Kıvılcım düğmesi “Ivy'ya Sor” ekranını açar. Yanındaki profil düğmesi profilini, ayarları ve eğitimleri açar.",
   "tourRenew1Title": "Hatırlatıcı gelir",
   "tourRenew1Body": "Bir kayıt sona ermeden önce Vaultara sana hatırlatır. Kaydı açmak için hatırlatıcıya dokunabilirsin.",
   "tourRenew2Title": "Yeni tarihi kaydet",
   "tourRenew2Body": "Yenilediniz mi? Yeni son kullanma tarihini burada seçip kaydedin. Hatırlatıcılar yeni tarihe geçer.",
   "tourRenew3Title": "Nasıl yapılacağından emin değil misin?",
-  "tourRenew3Body": "Birçok kaydın yenileme kontrol listesi vardır. Vaultara'ya Sor, ülkenin adımlarını resmi bağlantılarla bulabilir.",
+  "tourRenew3Body": "Birçok kaydın yenileme kontrol listesi vardır. Ivy'ya Sor, ülkenin adımlarını resmi bağlantılarla bulabilir.",
   "tourRenew4Title": "Tekrarlansın",
   "tourRenew4Body": "Abonelikler ve yıllık ödemeler için Kendiliğinden yenilenir seçeneğini aç, tarih kendiliğinden ileri gider.",
   "tourAsk1Title": "Kendi kelimelerinle sor",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Eğitimler, Vaultara'ya sorun ve desteğe e-posta",
+  "helpTileSubtitle": "Eğitimler, Ivy'ya sorun ve desteğe e-posta",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Birden fazla dil mi konuşuyorsunuz? Dillerinizi ekleyin",
   "voiceOtherLanguagesList": "Şunları da dinliyor: {languages}",
   "voiceOtherLanguagesTitle": "Konuştuğunuz diğer diller",
-  "voiceOtherLanguagesHint": "Bunlardan herhangi birinde konuşun, Vaultara takip eder ve aynı dilde yanıt verir. En fazla {count} seçin.",
+  "voiceOtherLanguagesHint": "Bunlardan herhangi birinde konuşun, Ivy takip eder ve aynı dilde yanıt verir. En fazla {count} seçin.",
   "assistantForgetWords": "Öğrenilen kelimeleri unut",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara kayıtlarınız için öğrendiği kelimeleri unutacak. Sohbetleriniz ve kayıtlarınız kalır.",
+  "assistantForgetWordsBody": "Ask Ivy kayıtlarınız için öğrendiği kelimeleri unutacak. Sohbetleriniz ve kayıtlarınız kalır.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Sonraki adımı Vaultara'ya sor",
+  "coachAskNext": "Sonraki adımı Ivy'ya sor",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ülkenizin gerçek adımlarını resmi sitelerde bulur; ücret, süre ve randevu yeriyle birlikte.",
+  "coachPromoBody": "Ask Ivy ülkenizin gerçek adımlarını resmi sitelerde bulur; ücret, süre ve randevu yeriyle birlikte.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Ses zaten en yüksekte. Beni daha iyi duymak için telefonun sesini açın.",
   "talkIdleHint": "Hâlâ buradayım. Hazır olduğunuzda dokunun.",
   "talkPaused": "Duraklatıldı. Konuşmak için dokunun.",
+  "talkReminderAsk": "Bu hatırlatıcıyla ilgili ne yapayım?",
+  "talkSummaryTitle": "Konuşma modunda yaptıklarımız",
+  "talkSummaryMore": "{count, plural, other{+{count} tane daha}}",
+  "talkVoiceTitle": "Ivy'nin sesi",
+  "talkVoiceAutomatic": "Bu telefondaki en iyi ses",
+  "talkVoiceAutomaticHint": "Ivy her dil için en doğal sesi seçer",
+  "talkVoiceNone": "Bu telefonda bu dil için başka ses yok. Metin okuma ayarlarından ekleyebilirsiniz.",
+  "talkVoiceNumber": "Ses {number}",
+  "talkVoiceNatural": "Doğal",
+  "talkVoiceOffline": "Çevrimdışı çalışır",
+  "talkVoiceOnline": "İnternet gerekir",
+  "talkVoicePreview": "Dinle",
+  "talkVoiceSample": "Merhaba, ben Ivy. Sesim böyle.",
+  "assistantOfflineUpcoming": "Telefonunuzda kayıtlı olanlardan sıradakiler: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "kilitli bir kayıt",
+  "assistantOfflineNothing": "Telefonunuzda kayıtlı hiçbir şeyin süresi yakında dolmuyor.",
+  "assistantOfflineExpired": "{count, plural, other{Süresi dolmuş: {count}.}}",
   "talkNotDone": "Bu gerçekleşmedi. Ekrandaki ayrıntıları kontrol edin.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara ile konuş",
+  "talkShortcut": "Ivy ile konuş",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara sizi bankanızın kendi adımlarına yönlendirebilsin diye.",
+  "detailsBankHelper": "Ask Ivy sizi bankanızın kendi adımlarına yönlendirebilsin diye.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ekranda gizlenir ve Ask Vaultara'ya asla gönderilmez.",
+  "detailsReferenceHelper": "Ekranda gizlenir ve Ask Ivy'ya asla gönderilmez.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Bugünkü \"Vaultara'ya Sor\" sınırına ulaştınız. Saat {time} itibarıyla sıfırlanır. Vaultara'daki diğer her şey her zamanki gibi çalışır.",
+  "assistantLimitToday": "Bugünkü \"Ivy'ya Sor\" sınırına ulaştınız. Saat {time} itibarıyla sıfırlanır. Vaultara'daki diğer her şey her zamanki gibi çalışır.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Bugünkü \"Vaultara'ya Sor\" sınırına ulaştınız. Yarın saat {time} itibarıyla sıfırlanır. Vaultara'daki diğer her şey her zamanki gibi çalışır.",
+  "assistantLimitTomorrow": "Bugünkü \"Ivy'ya Sor\" sınırına ulaştınız. Yarın saat {time} itibarıyla sıfırlanır. Vaultara'daki diğer her şey her zamanki gibi çalışır.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Bu sohbet kaydedilmiyor. Daha önce kaydedilen kısmı silindi.",
   "chatForgetTitle": "Bu sohbeti unut",
   "chatForgetNote": "Sohbet hesabınızdan silinir ve ekrandan kaldırılır.",
-  "secretPassword": "Şifreler asla sohbete yazılmaz ve Ask Vaultara'nın hiçbir zaman şifreye ihtiyacı olmaz. Bu mesaj gönderilmedi ve kaydedilmedi.",
+  "secretPassword": "Şifreler asla sohbete yazılmaz ve Ask Ivy'nın hiçbir zaman şifreye ihtiyacı olmaz. Bu mesaj gönderilmedi ve kaydedilmedi.",
   "secretCode": "Tek kullanımlık kodlar asla sohbete yazılmaz. Vaultara bunları asla istemez, bu yüzden isteyen kimseye kod vermeyin. Bu mesaj gönderilmedi ve kaydedilmedi.",
   "secretCard": "Kart numaraları asla sohbete yazılmaz. Bir kartı takip etmek için son kullanma tarihiyle kayıt olarak ekleyin. Bu mesaj gönderilmedi ve kaydedilmedi.",
   "numberEnding": "{last} ile biten numara",

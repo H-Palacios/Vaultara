@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "پلانی خێزان چالاکە",
   "profileBusinessActiveTitle": "پلانی بازرگانی چالاکە",
   "profileIndividualActiveTitle": "پلانی تاکەکەسی چالاکە",
-  "profileIndividualActiveSubtitle": "لە Vaultara بپرسە، پلانی گەشت، تۆماری بێسنوور و وێنە.",
+  "profileIndividualActiveSubtitle": "لە Ivy بپرسە، پلانی گەشت، تۆماری بێسنوور و وێنە.",
   "profileFamilyActiveSubtitle": "هەموو تایبەتمەندییەکانی تاکەکەسی، بۆ هەموو کەسێکی ماڵەکەت.",
   "profileBusinessActiveSubtitle": "هەموو تایبەتمەندییەکانی تاکەکەسی، بۆ تیمەکەت، لەگەڵ تۆماری کارمەندان و بەستەری کڕیاران.",
   "profile_premium_upgrade_title": "بەرزکردنەوە بۆ پرێمیۆم",
   "profile_premium_active_subtitle": "بیرخستنەوە پێشکەوتووەکان کراوەن.",
-  "profile_premium_upgrade_subtitle": "لە Vaultara بپرسە، پلانی گەشت، تۆماری بێسنوور و وێنە.",
+  "profile_premium_upgrade_subtitle": "لە Ivy بپرسە، پلانی گەشت، تۆماری بێسنوور و وێنە.",
   "profile_manage_cancel_hint": "لە Google Play هەرکات بەڕێوەی ببە یان هەڵیبوەشێنەوە.",
   "profile_manage_subscription_button": "بەڕێوەبردنی ئەندامێتی",
   "plansTitle": "پلانەکان",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "لەگەڵ پلانی بازرگانی {owner} دێت",
   "householdIncludedFamilyNoName": "لەگەڵ پلانی خێزانی ماڵەکەت دێت",
   "householdIncludedBusinessNoName": "لەگەڵ پلانی بازرگانی ماڵەکەت دێت",
-  "assistantTitle": "لە Vaultara بپرسە",
+  "assistantTitle": "لە Ivy بپرسە",
   "assistantTileSubtitle": "بە وشەی ئاسایی لەبارەی تۆمار، گەشت و ڕێکخستنەکانەوە بپرسە",
   "assistantIntro": "لەبارەی تۆمارەکان و نوێکردنەوەکانتەوە لێم بپرسە. دەتوانم تۆماری نوێش ئامادە بکەم بۆ ئەوەی بیپشکنیت.",
   "assistantHint": "لەبارەی تۆمار، گەشت یان ئەپەکەوە بپرسە",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "دەنگ نووسین بەردەست نییە. بپشکنە کە Vaultara ڕێگەی پێدراوە مایکرۆفۆن بەکاربهێنێت.",
   "assistantErrorOffline": "تۆ ئۆفلاینیت. بە ئینتەرنێت ببەستەوە و دیسان هەوڵ بدەرەوە.",
   "assistantErrorLimit": "ئێستا زۆر پرسیارت کردووە. تکایە دواتر دیسان هەوڵ بدەرەوە.",
-  "assistantErrorBusy": "Vaultara ئێستا سەرقاڵە. تکایە دوای ساتێک دیسان هەوڵ بدەرەوە.",
+  "assistantErrorBusy": "Ivy ئێستا سەرقاڵە. تکایە دوای ساتێک دیسان هەوڵ بدەرەوە.",
   "assistantErrorFailed": "هەڵەیەک ڕوویدا. تکایە دیسان هەوڵ بدەرەوە.",
   "assistantRetry": "دیسان هەوڵ بدەرەوە",
-  "assistantPremiumTitle": "پرسین لە Vaultara بەشێکە لە پرێمیۆم",
+  "assistantPremiumTitle": "پرسین لە Ivy بەشێکە لە پرێمیۆم",
   "assistantPremiumBody": "بەرزی بکەرەوە بۆ ئەوەی لەبارەی تۆمار، گەشت و ڕێکخستنەکانتەوە بپرسیت و بە وشەی ئاسایی گۆڕانکاری بکەیت.",
   "assistantSeePlans": "بینینی پلانەکان",
   "assistantEmptyReply": "نەمتوانی وەڵامێک بدۆزمەوە. بە شێوازێکی تر بپرسە.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "ئەمە پاشەکەوت نەکرا. پەیوەندییەکەت بپشکنە و دیسان هەوڵ بدەرەوە.",
-  "assistantActionNotPossible": "ئەم گۆڕانکارییە چیتر ناکرێت. دیسان لە Vaultara بپرسە یان خۆت گۆڕانکارییەکە بکە.",
+  "assistantActionNotPossible": "ئەم گۆڕانکارییە چیتر ناکرێت. دیسان لە Ivy بپرسە یان خۆت گۆڕانکارییەکە بکە.",
   "assistantActionOpensForm": "پشتڕاستکردنەوە فۆرمی زیادکردنی تۆمار دەکاتەوە بۆ ئەوەی تەواوی بکەیت.",
   "assistantCardCancelled": "هەڵوەشێنرایەوە",
   "assistantCardDone": "تەواو",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "دەگوازرێتەوە بۆ ناوەندی گەڕاندنەوە، لەوێ دەتوانیت تا ٣٠ ڕۆژ بیگەڕێنیتەوە.",
   "assistantHistoryAllDeleted": "هەموو گفتوگۆکان سڕانەوە",
   "assistantHistoryDeleteAll": "سڕینەوەی هەموو گفتوگۆکان",
-  "assistantHistoryDeleteAllBody": "هەموو گفتوگۆ پاشەکەوتکراوەکانت لەگەڵ لە Vaultara بپرسە دەسڕدرێنەوە. ئەمە ناگەڕێتەوە. تۆمارەکانت کاریگەرییان لەسەر نابێت.",
+  "assistantHistoryDeleteAllBody": "هەموو گفتوگۆ پاشەکەوتکراوەکانت لەگەڵ لە Ivy بپرسە دەسڕدرێنەوە. ئەمە ناگەڕێتەوە. تۆمارەکانت کاریگەرییان لەسەر نابێت.",
   "assistantHistoryDeleteAllTitle": "هەموو گفتوگۆکان بسڕدرێنەوە؟",
   "assistantHistoryDeleteBody": "ئەم گفتوگۆیە لە هەژمارەکەت دەسڕدرێتەوە. تۆمارەکانت کاریگەرییان لەسەر نابێت.",
   "assistantHistoryDeleteChat": "سڕینەوەی گفتوگۆ",
   "assistantHistoryDeleteFailed": "گفتوگۆکە نەسڕایەوە. پەیوەندییەکەت بپشکنە و دیسان هەوڵ بدەرەوە.",
   "assistantHistoryDeleteTitle": "ئەم گفتوگۆیە بسڕدرێتەوە؟",
   "assistantHistoryDeleted": "گفتوگۆکە سڕایەوە",
-  "assistantHistoryEmpty": "هێشتا هیچ گفتوگۆیەکی پاشەکەوتکراو نییە. گفتوگۆکانت لەگەڵ لە Vaultara بپرسە لێرە دەردەکەون.",
+  "assistantHistoryEmpty": "هێشتا هیچ گفتوگۆیەکی پاشەکەوتکراو نییە. گفتوگۆکانت لەگەڵ لە Ivy بپرسە لێرە دەردەکەون.",
   "assistantHistoryLoadError": "نەمانتوانی گفتوگۆکانت باربکەین. پەیوەندییەکەت بپشکنە و دیسان هەوڵ بدەرەوە.",
   "assistantHistoryNote": "گفتوگۆکان لە هەژمارەکەتدا پاشەکەوت دەکرێن بۆ ئەوەی بتوانیت بگەڕێیتەوە سەریان. پاش ٩٠ ڕۆژ خۆکارانە دەسڕدرێنەوە.",
   "assistantHistoryTitle": "مێژووی گفتوگۆ",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "ئێستا ئامادە بە، ئەگەر ون بوو خێرا هەنگاو بنێ",
   "tutorialsTitleLifeEvents": "ڕووداوەکانی ژیان",
   "tutorialsSubLifeEvents": "پلانێک بۆ گواستنەوە، منداڵ، کاری نوێ و زیاتر",
-  "tutorialsTitleAsk": "لە Vaultara بپرسە",
+  "tutorialsTitleAsk": "لە Ivy بپرسە",
   "tutorialsSubAsk": "لەگەڵ تۆمارەکانت چات بکە یان قسە بکە",
   "tutorialsTitleBusiness": "ئامرازەکانی Business",
   "tutorialsSubBusiness": "بەڵگەنامەی کارمەندان، بیرخەرەوە و ڕاپۆرتەکان",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "گەشت و پلانەکان",
   "tourHome3Body": "ئەو گەشتانەی پلانیان بۆ دادەنێیت و پلانە بەردەوامەکانی ڕووداوەکانی ژیان لێرە دەردەکەون، لەگەڵ ئەوەی ماوەتەوە.",
   "tourHome4Title": "یارمەتی بە یەک دەستلێدان",
-  "tourHome4Body": "دوگمەی پریشک «لە Vaultara بپرسە» دەکاتەوە. دوگمەی پرۆفایلی تەنیشتی پرۆفایل، ڕێکخستنەکان و فێرکارییەکان دەکاتەوە.",
+  "tourHome4Body": "دوگمەی پریشک «لە Ivy بپرسە» دەکاتەوە. دوگمەی پرۆفایلی تەنیشتی پرۆفایل، ڕێکخستنەکان و فێرکارییەکان دەکاتەوە.",
   "tourRenew1Title": "بیرخەرەوەیەک دێت",
   "tourRenew1Body": "پێش ئەوەی تۆمارێک بەسەربچێت، Vaultara بیرت دەخاتەوە. دەتوانیت دەست لە بیرخەرەوەکە بدەیت بۆ کردنەوەی تۆمارەکە.",
   "tourRenew2Title": "بەروارە نوێیەکە پاشەکەوت بکە",
   "tourRenew2Body": "نوێت کردەوە؟ بەرواری بەسەرچوونی نوێ لێرە هەڵبژێرە و پاشەکەوتی بکە. بیرخەرەوەکانت دەچنە سەر بەروارە نوێیەکە.",
   "tourRenew3Title": "دڵنیا نیت چۆن؟",
-  "tourRenew3Body": "زۆر تۆمار لیستی پشکنینی نوێکردنەوەیان هەیە. لە Vaultara بپرسە دەتوانێت هەنگاوەکان بۆ وڵاتەکەت لەگەڵ بەستەری فەرمی بدۆزێتەوە.",
+  "tourRenew3Body": "زۆر تۆمار لیستی پشکنینی نوێکردنەوەیان هەیە. لە Ivy بپرسە دەتوانێت هەنگاوەکان بۆ وڵاتەکەت لەگەڵ بەستەری فەرمی بدۆزێتەوە.",
   "tourRenew4Title": "با دووبارە ببێتەوە",
   "tourRenew4Body": "بۆ بەشداریکردن و پارەدانی ساڵانە، خۆی نوێ دەبێتەوە چالاک بکە و ڕۆژەکە خۆی دەچێتە پێشەوە.",
   "tourAsk1Title": "بە وشەی خۆت بپرسە",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "فێرکارییەکان، پرسیار لە Vaultara و ئیمەیڵ بۆ پشتیوانی",
+  "helpTileSubtitle": "فێرکارییەکان، پرسیار لە Ivy و ئیمەیڵ بۆ پشتیوانی",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "زیاتر لە زمانێک قسە دەکەیت؟ زمانەکانت زیاد بکە",
   "voiceOtherLanguagesList": "هەروەها گوێ لە {languages} دەگرێت",
   "voiceOtherLanguagesTitle": "زمانەکانی تر کە قسەیان پێدەکەیت",
-  "voiceOtherLanguagesHint": "بە هەر یەکێک لەمانە قسە بکە، Vaultara بەدواتدا دێت و بە هەمان زمان وەڵام دەداتەوە. تا {count} هەڵبژێرە.",
+  "voiceOtherLanguagesHint": "بە هەر یەکێک لەمانە قسە بکە، Ivy بەدواتدا دێت و بە هەمان زمان وەڵام دەداتەوە. تا {count} هەڵبژێرە.",
   "assistantForgetWords": "وشە فێربووەکان لەبیر بکە",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara ئەو وشانە لەبیر دەکات کە بۆ تۆمارەکانت فێری بووە. گفتوگۆ و تۆمارەکانت دەمێننەوە.",
+  "assistantForgetWordsBody": "Ask Ivy ئەو وشانە لەبیر دەکات کە بۆ تۆمارەکانت فێری بووە. گفتوگۆ و تۆمارەکانت دەمێننەوە.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "هەنگاوی داهاتوو لە Vaultara بپرسە",
+  "coachAskNext": "هەنگاوی داهاتوو لە Ivy بپرسە",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara هەنگاوە ڕاستەقینەکان بۆ وڵاتەکەت لە ماڵپەڕە فەرمییەکان دەدۆزێتەوە، لەگەڵ باج، ماوە و شوێنی کاتگرتن.",
+  "coachPromoBody": "Ask Ivy هەنگاوە ڕاستەقینەکان بۆ وڵاتەکەت لە ماڵپەڕە فەرمییەکان دەدۆزێتەوە، لەگەڵ باج، ماوە و شوێنی کاتگرتن.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "دەنگ لە بەرزترین ئاستدایە. دەنگی تەلەفۆنەکەت بەرز بکەرەوە بۆ ئەوەی باشتر گوێم لێ بێت.",
   "talkIdleHint": "هێشتا لێرەم. کاتێک ئامادە بوویت دەست لێبدە.",
   "talkPaused": "وەستێنرا. بۆ قسەکردن دەست لێبدە.",
+  "talkReminderAsk": "چی بکەم دەربارەی ئەم بیرخستنەوەیە؟",
+  "talkSummaryTitle": "ئەوەی لە دۆخی قسەکردن کردمان",
+  "talkSummaryMore": "{count, plural, other{+{count} زیاتر}}",
+  "talkVoiceTitle": "دەنگی Ivy",
+  "talkVoiceAutomatic": "باشترین دەنگ لەم تەلەفۆنەدا",
+  "talkVoiceAutomaticHint": "Ivy سروشتیترین دەنگ بۆ هەر زمانێک هەڵدەبژێرێت",
+  "talkVoiceNone": "ئەم تەلەفۆنە دەنگی تری بۆ ئەم زمانە نییە. دەتوانیت لە ڕێکخستنەکانی دەق بۆ قسە زیادی بکەیت.",
+  "talkVoiceNumber": "دەنگی {number}",
+  "talkVoiceNatural": "سروشتی",
+  "talkVoiceOffline": "بێ ئینتەرنێت کار دەکات",
+  "talkVoiceOnline": "ئینتەرنێتی پێویستە",
+  "talkVoicePreview": "گوێ بگرە",
+  "talkVoiceSample": "سڵاو، من Ivy-م. دەنگم ئاوایە.",
+  "assistantOfflineUpcoming": "لەوەی لە تەلەفۆنەکەت پاشەکەوت کراوە، داهاتوو: {items}.",
+  "assistantOfflineItem": "{name} لە {date}",
+  "assistantOfflineLocked": "تۆمارێکی قفڵکراو",
+  "assistantOfflineNothing": "هیچ شتێکی پاشەکەوتکراو لە تەلەفۆنەکەت بەم زووانە بەسەر ناچێت.",
+  "assistantOfflineExpired": "{count, plural, other{پێشتر بەسەرچوو: {count}.}}",
   "talkNotDone": "سەرکەوتوو نەبوو. وردەکارییەکانی سەر شاشەکە بپشکنە.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "لەگەڵ Vaultara قسە بکە",
+  "talkShortcut": "لەگەڵ Ivy قسە بکە",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "بۆ ئەوەی Ask Vaultara ڕێنمایی بکات بۆ هەنگاوەکانی بانکەکەت.",
+  "detailsBankHelper": "بۆ ئەوەی Ask Ivy ڕێنمایی بکات بۆ هەنگاوەکانی بانکەکەت.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "لەسەر شاشە شاراوەیە و هەرگیز بۆ Ask Vaultara نانێردرێت.",
+  "detailsReferenceHelper": "لەسەر شاشە شاراوەیە و هەرگیز بۆ Ask Ivy نانێردرێت.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "گەیشتیتە سنووری ئەمڕۆی «لە Vaultara بپرسە». لە {time} نوێ دەبێتەوە. هەموو شتێکی تری Vaultara وەک هەمیشە کار دەکات.",
+  "assistantLimitToday": "گەیشتیتە سنووری ئەمڕۆی «لە Ivy بپرسە». لە {time} نوێ دەبێتەوە. هەموو شتێکی تری Vaultara وەک هەمیشە کار دەکات.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "گەیشتیتە سنووری ئەمڕۆی «لە Vaultara بپرسە». سبەی لە {time} نوێ دەبێتەوە. هەموو شتێکی تری Vaultara وەک هەمیشە کار دەکات.",
+  "assistantLimitTomorrow": "گەیشتیتە سنووری ئەمڕۆی «لە Ivy بپرسە». سبەی لە {time} نوێ دەبێتەوە. هەموو شتێکی تری Vaultara وەک هەمیشە کار دەکات.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "ئەم گفتوگۆیە پاشەکەوت ناکرێت. ئەوەی لێی پاشەکەوت کرابوو سڕایەوە.",
   "chatForgetTitle": "ئەم گفتوگۆیە لەبیر بکە",
   "chatForgetNote": "گفتوگۆکە لە هەژمارەکەت و لە شاشەکە دەسڕدرێتەوە.",
-  "secretPassword": "وشەی نهێنی هەرگیز لە گفتوگۆدا نانووسرێت، و Ask Vaultara هەرگیز پێویستی پێی نییە. ئەم نامەیە نەنێردرا و پاشەکەوت نەکرا.",
+  "secretPassword": "وشەی نهێنی هەرگیز لە گفتوگۆدا نانووسرێت، و Ask Ivy هەرگیز پێویستی پێی نییە. ئەم نامەیە نەنێردرا و پاشەکەوت نەکرا.",
   "secretCode": "کۆدی یەکجاری هەرگیز لە گفتوگۆدا نانووسرێت. Vaultara هەرگیز داوایان ناکات، بۆیە کۆد مەدە بە کەسێک کە داوای دەکات. ئەم نامەیە نەنێردرا و پاشەکەوت نەکرا.",
   "secretCard": "ژمارەی کارت هەرگیز لە گفتوگۆدا نانووسرێت. بۆ بەدواداچوونی کارتێک، وەک تۆمارێک لەگەڵ ڕێکەوتی بەسەرچوونی زیادی بکە. ئەم نامەیە نەنێردرا و پاشەکەوت نەکرا.",
   "numberEnding": "ژمارەیەک کە بە {last} کۆتایی دێت",

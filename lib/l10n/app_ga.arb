@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Plean Teaghlaigh gníomhach",
   "profileBusinessActiveTitle": "Plean Gnó gníomhach",
   "profileIndividualActiveTitle": "Plean Aonair gníomhach",
-  "profileIndividualActiveSubtitle": "Fiafraigh de Vaultara, pleananna taistil, taifid agus grianghraif gan teorainn.",
+  "profileIndividualActiveSubtitle": "Fiafraigh de Ivy, pleananna taistil, taifid agus grianghraif gan teorainn.",
   "profileFamilyActiveSubtitle": "Gach rud atá in Aonair, do gach duine i do theaghlach.",
   "profileBusinessActiveSubtitle": "Gach rud atá in Aonair, do d'fhoireann, le taifid foirne agus naisc do chliaint.",
   "profile_premium_upgrade_title": "Uasghrádaigh go Premium",
   "profile_premium_active_subtitle": "Meabhrúcháin ardleibhéil díghlasáilte.",
-  "profile_premium_upgrade_subtitle": "Fiafraigh de Vaultara, pleananna taistil, taifid agus grianghraif gan teorainn.",
+  "profile_premium_upgrade_subtitle": "Fiafraigh de Ivy, pleananna taistil, taifid agus grianghraif gan teorainn.",
   "profile_manage_cancel_hint": "Bainistigh nó cealaigh am ar bith ar Google Play.",
   "profile_manage_subscription_button": "Bainistigh an síntiús",
   "plansTitle": "Pleananna",
@@ -1638,7 +1638,7 @@
   "householdIncludedBusiness": "San áireamh i bplean Gnó {owner}",
   "householdIncludedFamilyNoName": "San áireamh i bplean Teaghlach do líon tí",
   "householdIncludedBusinessNoName": "San áireamh i bplean Gnó do líon tí",
-  "assistantTitle": "Fiafraigh de Vaultara",
+  "assistantTitle": "Fiafraigh de Ivy",
   "assistantTileSubtitle": "Cuir ceist faoi thaifid, turais agus socruithe i bhfocail shimplí",
   "assistantIntro": "Cuir ceist orm faoi do thaifid agus d’athnuachana. Is féidir liom taifid nua a ullmhú duit freisin le seiceáil.",
   "assistantHint": "Cuir ceist faoi thaifid, turais nó an aip",
@@ -1652,10 +1652,10 @@
   "assistantMicUnavailable": "Níl ionchur gutha ar fáil. Seiceáil go bhfuil cead ag Vaultara an micreafón a úsáid.",
   "assistantErrorOffline": "Níl tú ar líne. Ceangail leis an idirlíon agus bain triail eile as.",
   "assistantErrorLimit": "Tá a lán ceisteanna curtha agat anois. Bain triail eile as níos déanaí.",
-  "assistantErrorBusy": "Tá Vaultara gnóthach faoi láthair. Bain triail eile as i gceann nóiméid.",
+  "assistantErrorBusy": "Tá Ivy gnóthach faoi láthair. Bain triail eile as i gceann nóiméid.",
   "assistantErrorFailed": "Chuaigh rud éigin cearr. Bain triail eile as.",
   "assistantRetry": "Bain triail eile as",
-  "assistantPremiumTitle": "Tá Fiafraigh de Vaultara mar chuid de Premium",
+  "assistantPremiumTitle": "Tá Fiafraigh de Ivy mar chuid de Premium",
   "assistantPremiumBody": "Uasghrádaigh chun ceisteanna a chur faoi do thaifid, do thurais agus do shocruithe agus athruithe a dhéanamh i bhfocail shimplí.",
   "assistantSeePlans": "Féach ar na pleananna",
   "assistantEmptyReply": "Níor aimsigh mé freagra. Bain triail as ceist a chur ar bhealach eile.",
@@ -1977,7 +1977,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Níorbh fhéidir é seo a shábháil. Seiceáil do cheangal agus bain triail eile as.",
-  "assistantActionNotPossible": "Ní féidir an t-athrú seo a dhéanamh a thuilleadh. Fiafraigh de Vaultara arís nó déan an t-athrú tú féin.",
+  "assistantActionNotPossible": "Ní féidir an t-athrú seo a dhéanamh a thuilleadh. Fiafraigh de Ivy arís nó déan an t-athrú tú féin.",
   "assistantActionOpensForm": "Osclaíonn Deimhnigh an fhoirm chun taifead a chur leis, ionas gur féidir leat é a chríochnú.",
   "assistantCardCancelled": "Cealaithe",
   "assistantCardDone": "Déanta",
@@ -1987,14 +1987,14 @@
   "assistantDeleteNote": "Bogtar é chuig an Ionad Aisghabhála, áit ar féidir leat é a athchóiriú ar feadh 30 lá.",
   "assistantHistoryAllDeleted": "Scriosadh gach comhrá",
   "assistantHistoryDeleteAll": "Scrios gach comhrá",
-  "assistantHistoryDeleteAllBody": "Scriosfar gach comhrá sábháilte atá agat le Fiafraigh de Vaultara. Ní féidir é seo a chealú. Ní dhéantar aon difear do do thaifid.",
+  "assistantHistoryDeleteAllBody": "Scriosfar gach comhrá sábháilte atá agat le Fiafraigh de Ivy. Ní féidir é seo a chealú. Ní dhéantar aon difear do do thaifid.",
   "assistantHistoryDeleteAllTitle": "Scrios gach comhrá?",
   "assistantHistoryDeleteBody": "Scriosfar an comhrá seo as do chuntas. Ní dhéantar aon difear do do thaifid.",
   "assistantHistoryDeleteChat": "Scrios an comhrá",
   "assistantHistoryDeleteFailed": "Níorbh fhéidir an comhrá a scriosadh. Seiceáil do cheangal agus bain triail eile as.",
   "assistantHistoryDeleteTitle": "Scrios an comhrá seo?",
   "assistantHistoryDeleted": "Scriosadh an comhrá",
-  "assistantHistoryEmpty": "Níl aon chomhrá sábháilte fós. Taispeánfar do chomhráite le Fiafraigh de Vaultara anseo.",
+  "assistantHistoryEmpty": "Níl aon chomhrá sábháilte fós. Taispeánfar do chomhráite le Fiafraigh de Ivy anseo.",
   "assistantHistoryLoadError": "Níorbh fhéidir linn do chomhráite a lódáil. Seiceáil do cheangal agus bain triail eile as.",
   "assistantHistoryNote": "Sábháiltear comhráite i do chuntas ionas gur féidir leat filleadh orthu. Scriostar go huathoibríoch iad tar éis 90 lá.",
   "assistantHistoryTitle": "Stair comhráite",
@@ -2628,7 +2628,7 @@
   "tutorialsSubLostWallet": "Ullmhaigh anois, agus gníomhaigh go tapa má chailltear é",
   "tutorialsTitleLifeEvents": "Imeachtaí saoil",
   "tutorialsSubLifeEvents": "Plean d'aistriú tí, leanbh, post nua agus níos mó",
-  "tutorialsTitleAsk": "Fiafraigh de Vaultara",
+  "tutorialsTitleAsk": "Fiafraigh de Ivy",
   "tutorialsSubAsk": "Déan comhrá nó labhair le do thaifid",
   "tutorialsTitleBusiness": "Uirlisí Business",
   "tutorialsSubBusiness": "Doiciméid foirne, meabhrúcháin agus tuarascálacha",
@@ -2684,13 +2684,13 @@
   "tourHome3Title": "Turais agus pleananna",
   "tourHome3Body": "Taispeántar anseo turais atá á bpleanáil agat agus pleananna imeachtaí saoil ar siúl, leis an méid atá fágtha.",
   "tourHome4Title": "Cabhair le haon tapáil",
-  "tourHome4Body": "Osclaíonn an cnaipe spréiche «Fiafraigh de Vaultara». Osclaíonn an cnaipe próifíle in aice leis do phróifíl, socruithe agus ranganna teagaisc.",
+  "tourHome4Body": "Osclaíonn an cnaipe spréiche «Fiafraigh de Ivy». Osclaíonn an cnaipe próifíle in aice leis do phróifíl, socruithe agus ranganna teagaisc.",
   "tourRenew1Title": "Tagann meabhrúchán",
   "tourRenew1Body": "Sula rachaidh taifead in éag, cuireann Vaultara i gcuimhne duit é. Is féidir leat an meabhrúchán a thapáil chun an taifead a oscailt.",
   "tourRenew2Title": "Sábháil an dáta nua",
   "tourRenew2Body": "Athnuaite? Roghnaigh an dáta éaga nua anseo agus sábháil. Bogann do mheabhrúcháin go dtí an dáta nua.",
   "tourRenew3Title": "Níl tú cinnte conas?",
-  "tourRenew3Body": "Tá seicliosta athnuachana ag go leor taifead. Is féidir le Fiafraigh de Vaultara na céimeanna do do thír a aimsiú, le naisc oifigiúla.",
+  "tourRenew3Body": "Tá seicliosta athnuachana ag go leor taifead. Is féidir le Fiafraigh de Ivy na céimeanna do do thír a aimsiú, le naisc oifigiúla.",
   "tourRenew4Title": "Lig dó athdhéanamh",
   "tourRenew4Body": "Le haghaidh síntiús agus íocaíochtaí bliantúla, cas air Athnuann sé féin agus bogfaidh an dáta ar aghaidh leis féin.",
   "tourAsk1Title": "Fiafraigh i d'fhocail féin",
@@ -3758,7 +3758,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Ranganna teagaisc, Fiafraigh de Vaultara agus ríomhphost chuig tacaíocht",
+  "helpTileSubtitle": "Ranganna teagaisc, Fiafraigh de Ivy agus ríomhphost chuig tacaíocht",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3864,12 +3864,12 @@
   "voiceOtherLanguagesAdd": "An labhraíonn tú níos mó ná teanga amháin? Cuir do chuid leis",
   "voiceOtherLanguagesList": "Ag éisteacht freisin le {languages}",
   "voiceOtherLanguagesTitle": "Teangacha eile a labhraíonn tú",
-  "voiceOtherLanguagesHint": "Labhair aon cheann acu agus leanfaidh Vaultara thú, agus freagróidh sé sa teanga chéanna. Roghnaigh suas le {count}.",
+  "voiceOtherLanguagesHint": "Labhair aon cheann acu agus leanfaidh Ivy thú, agus freagróidh sé sa teanga chéanna. Roghnaigh suas le {count}.",
   "assistantForgetWords": "Déan dearmad ar fhocail foghlamtha",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Déanfaidh Ask Vaultara dearmad ar na focail a d'fhoghlaim sé do do thaifid. Fanann do chomhráite agus do thaifid.",
+  "assistantForgetWordsBody": "Déanfaidh Ask Ivy dearmad ar na focail a d'fhoghlaim sé do do thaifid. Fanann do chomhráite agus do thaifid.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3955,7 +3955,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Fiafraigh de Vaultara an chéad chéim eile",
+  "coachAskNext": "Fiafraigh de Ivy an chéad chéim eile",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4029,7 +4029,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Aimsíonn Ask Vaultara na fíorchéimeanna do do thír ar shuímh oifigiúla, leis an táille, an fad ama agus cá háit le háirithint.",
+  "coachPromoBody": "Aimsíonn Ask Ivy na fíorchéimeanna do do thír ar shuímh oifigiúla, leis an táille, an fad ama agus cá háit le háirithint.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4109,6 +4109,24 @@
   "talkLouderHint": "Táim ar an airde iomlán cheana. Ardaigh airde an fhóin chun mé a chloisteáil níos fearr.",
   "talkIdleHint": "Táim fós anseo. Tapáil nuair a bheidh tú réidh.",
   "talkPaused": "Curtha ar sos. Tapáil chun labhairt.",
+  "talkReminderAsk": "Cad ba cheart dom a dhéanamh faoin meabhrúchán seo?",
+  "talkSummaryTitle": "An méid a rinneamar sa mhód cainte",
+  "talkSummaryMore": "{count, plural, other{+{count} eile}}",
+  "talkVoiceTitle": "Guth Ivy",
+  "talkVoiceAutomatic": "An guth is fearr ar an bhfón seo",
+  "talkVoiceAutomaticHint": "Roghnaíonn Ivy an guth is nádúrtha do gach teanga",
+  "talkVoiceNone": "Níl guthanna eile ag an bhfón seo don teanga seo. Is féidir iad a chur leis i socruithe téacs go caint.",
+  "talkVoiceNumber": "Guth {number}",
+  "talkVoiceNatural": "Nádúrtha",
+  "talkVoiceOffline": "Oibríonn as líne",
+  "talkVoiceOnline": "Teastaíonn idirlíon",
+  "talkVoicePreview": "Éist",
+  "talkVoiceSample": "Dia duit, is mise Ivy. Seo mar a fhuaimním.",
+  "assistantOfflineUpcoming": "As a bhfuil sábháilte ar do ghuthán, ag teacht: {items}.",
+  "assistantOfflineItem": "{name} ar {date}",
+  "assistantOfflineLocked": "taifead faoi ghlas",
+  "assistantOfflineNothing": "Níl aon rud sábháilte ar do ghuthán ag dul as feidhm go luath.",
+  "assistantOfflineExpired": "{count, plural, other{As feidhm cheana: {count}.}}",
   "talkNotDone": "Níor éirigh leis sin. Seiceáil na sonraí ar an scáileán.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4117,7 +4135,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Labhair le Vaultara",
+  "talkShortcut": "Labhair le Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4195,7 +4213,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ionas gur féidir le Ask Vaultara céimeanna do bhainc a thaispeáint duit.",
+  "detailsBankHelper": "Ionas gur féidir le Ask Ivy céimeanna do bhainc a thaispeáint duit.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4323,7 +4341,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "I bhfolach ar an scáileán agus ní sheoltar chuig Ask Vaultara riamh é.",
+  "detailsReferenceHelper": "I bhfolach ar an scáileán agus ní sheoltar chuig Ask Ivy riamh é.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4473,7 +4491,7 @@
       }
     }
   },
-  "assistantLimitToday": "Shroich tú teorainn an lae inniu de \"Fiafraigh de Vaultara\". Athshocraítear í ag {time}. Oibríonn gach rud eile in Vaultara mar is gnáth.",
+  "assistantLimitToday": "Shroich tú teorainn an lae inniu de \"Fiafraigh de Ivy\". Athshocraítear í ag {time}. Oibríonn gach rud eile in Vaultara mar is gnáth.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4483,7 +4501,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Shroich tú teorainn an lae inniu de \"Fiafraigh de Vaultara\". Athshocraítear í amárach ag {time}. Oibríonn gach rud eile in Vaultara mar is gnáth.",
+  "assistantLimitTomorrow": "Shroich tú teorainn an lae inniu de \"Fiafraigh de Ivy\". Athshocraítear í amárach ag {time}. Oibríonn gach rud eile in Vaultara mar is gnáth.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4532,7 +4550,7 @@
   "chatNotSaved": "Níl an comhrá seo á shábháil. Scriosadh a raibh sábháilte de.",
   "chatForgetTitle": "Déan dearmad ar an gcomhrá seo",
   "chatForgetNote": "Scriostar an comhrá as do chuntas agus glantar den scáileán é.",
-  "secretPassword": "Ní théann pasfhocail isteach sa chomhrá riamh, agus ní bhíonn ceann de dhíth ar Ask Vaultara riamh. Níor seoladh ná níor sábháladh an teachtaireacht seo.",
+  "secretPassword": "Ní théann pasfhocail isteach sa chomhrá riamh, agus ní bhíonn ceann de dhíth ar Ask Ivy riamh. Níor seoladh ná níor sábháladh an teachtaireacht seo.",
   "secretCode": "Ní théann cóid aonuaire isteach sa chomhrá riamh. Ní iarrann Vaultara iad riamh, mar sin ná tabhair ceann d'aon duine a iarrann é. Níor seoladh ná níor sábháladh an teachtaireacht seo.",
   "secretCard": "Ní théann uimhreacha cártaí isteach sa chomhrá riamh. Chun cárta a leanúint, cuir leis é mar thaifead lena dháta éaga. Níor seoladh ná níor sábháladh an teachtaireacht seo.",
   "numberEnding": "uimhir dar críoch {last}",

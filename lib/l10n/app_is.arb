@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Fjölskylduáskrift er virk",
   "profileBusinessActiveTitle": "Fyrirtækjaáskrift er virk",
   "profileIndividualActiveTitle": "Einstaklingsáskrift er virk",
-  "profileIndividualActiveSubtitle": "Spyrðu Vaultara, ferðaáætlanir, ótakmarkaðar færslur og myndir.",
+  "profileIndividualActiveSubtitle": "Spyrðu Ivy, ferðaáætlanir, ótakmarkaðar færslur og myndir.",
   "profileFamilyActiveSubtitle": "Allt sem fylgir Einstaklingur, fyrir alla á heimilinu.",
   "profileBusinessActiveSubtitle": "Allt sem fylgir Einstaklingur, fyrir teymið þitt, með starfsmannafærslum og tenglum fyrir viðskiptavini.",
   "profile_premium_upgrade_title": "Uppfæra í Premium",
   "profile_premium_active_subtitle": "Ítarlegar áminningar eru opnaðar.",
-  "profile_premium_upgrade_subtitle": "Spyrðu Vaultara, ferðaáætlanir, ótakmarkaðar færslur og myndir.",
+  "profile_premium_upgrade_subtitle": "Spyrðu Ivy, ferðaáætlanir, ótakmarkaðar færslur og myndir.",
   "profile_manage_cancel_hint": "Stjórnaðu eða segðu upp hvenær sem er á Google Play.",
   "profile_manage_subscription_button": "Stjórna áskrift",
   "plansTitle": "Áskriftarleiðir",
@@ -1631,7 +1631,7 @@
   "householdIncludedBusiness": "Innifalið í Fyrirtækjaáskrift hjá {owner}",
   "householdIncludedFamilyNoName": "Innifalið í Fjölskylduáskrift heimilisins þíns",
   "householdIncludedBusinessNoName": "Innifalið í Fyrirtækjaáskrift heimilisins þíns",
-  "assistantTitle": "Spyrðu Vaultara",
+  "assistantTitle": "Spyrðu Ivy",
   "assistantTileSubtitle": "Spyrðu um færslur, ferðir og stillingar með einföldum orðum",
   "assistantIntro": "Spyrðu mig um færslurnar þínar og endurnýjanir. Ég get líka útbúið nýjar færslur sem þú yfirfer.",
   "assistantHint": "Spyrðu um færslur, ferðir eða appið",
@@ -1645,10 +1645,10 @@
   "assistantMicUnavailable": "Raddinnsláttur er ekki í boði. Athugaðu hvort Vaultara hefur leyfi til að nota hljóðnemann.",
   "assistantErrorOffline": "Ekkert netsamband. Tengstu netinu og reyndu aftur.",
   "assistantErrorLimit": "Þú hefur spurt mikið í bili. Reyndu aftur síðar.",
-  "assistantErrorBusy": "Vaultara er upptekin núna. Reyndu aftur eftir smástund.",
+  "assistantErrorBusy": "Ivy er upptekin núna. Reyndu aftur eftir smástund.",
   "assistantErrorFailed": "Eitthvað fór úrskeiðis. Reyndu aftur.",
   "assistantRetry": "Reyna aftur",
-  "assistantPremiumTitle": "Spyrðu Vaultara er hluti af Premium",
+  "assistantPremiumTitle": "Spyrðu Ivy er hluti af Premium",
   "assistantPremiumBody": "Uppfærðu til að spyrja um færslurnar þínar, ferðir og stillingar og gera breytingar með einföldum orðum.",
   "assistantSeePlans": "Skoða áskriftir",
   "assistantEmptyReply": "Ég fann ekkert svar. Prófaðu að spyrja á annan hátt.",
@@ -1970,7 +1970,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ekki tókst að vista þetta. Athugaðu tenginguna og reyndu aftur.",
-  "assistantActionNotPossible": "Þessi breyting er ekki lengur möguleg. Spyrðu Vaultara aftur eða gerðu breytinguna handvirkt.",
+  "assistantActionNotPossible": "Þessi breyting er ekki lengur möguleg. Spyrðu Ivy aftur eða gerðu breytinguna handvirkt.",
   "assistantActionOpensForm": "Staðfesta opnar eyðublaðið til að bæta við færslu svo þú getir klárað hana.",
   "assistantCardCancelled": "Hætt við",
   "assistantCardDone": "Lokið",
@@ -1980,14 +1980,14 @@
   "assistantDeleteNote": "Hún fer í Endurheimtarmiðstöð, þar sem þú getur endurheimt hana í 30 daga.",
   "assistantHistoryAllDeleted": "Öllum spjöllum eytt",
   "assistantHistoryDeleteAll": "Eyða öllum spjöllum",
-  "assistantHistoryDeleteAllBody": "Öllum vistuðum spjöllum þínum við Spyrðu Vaultara verður eytt. Ekki er hægt að afturkalla þetta. Færslurnar þínar breytast ekki.",
+  "assistantHistoryDeleteAllBody": "Öllum vistuðum spjöllum þínum við Spyrðu Ivy verður eytt. Ekki er hægt að afturkalla þetta. Færslurnar þínar breytast ekki.",
   "assistantHistoryDeleteAllTitle": "Eyða öllum spjöllum?",
   "assistantHistoryDeleteBody": "Þessu spjalli verður eytt af reikningnum þínum. Færslurnar þínar breytast ekki.",
   "assistantHistoryDeleteChat": "Eyða spjalli",
   "assistantHistoryDeleteFailed": "Ekki tókst að eyða spjallinu. Athugaðu tenginguna og reyndu aftur.",
   "assistantHistoryDeleteTitle": "Eyða þessu spjalli?",
   "assistantHistoryDeleted": "Spjalli eytt",
-  "assistantHistoryEmpty": "Engin vistuð spjöll enn. Spjöllin þín við Spyrðu Vaultara birtast hér.",
+  "assistantHistoryEmpty": "Engin vistuð spjöll enn. Spjöllin þín við Spyrðu Ivy birtast hér.",
   "assistantHistoryLoadError": "Við gátum ekki hlaðið spjöllunum þínum. Athugaðu tenginguna og reyndu aftur.",
   "assistantHistoryNote": "Spjöll eru vistuð á reikningnum þínum svo þú getir komið aftur að þeim. Þeim er sjálfkrafa eytt eftir 90 daga.",
   "assistantHistoryTitle": "Spjallsaga",
@@ -2621,7 +2621,7 @@
   "tutorialsSubLostWallet": "Undirbúðu þig núna og bregstu hratt við ef hann týnist",
   "tutorialsTitleLifeEvents": "Lífsviðburðir",
   "tutorialsSubLifeEvents": "Áætlun fyrir flutninga, barn, nýtt starf og fleira",
-  "tutorialsTitleAsk": "Spyrðu Vaultara",
+  "tutorialsTitleAsk": "Spyrðu Ivy",
   "tutorialsSubAsk": "Spjallaðu eða talaðu við færslurnar þínar",
   "tutorialsTitleBusiness": "Business-verkfæri",
   "tutorialsSubBusiness": "Skjöl starfsfólks, áminningar og skýrslur",
@@ -2677,13 +2677,13 @@
   "tourHome3Title": "Ferðir og áætlanir",
   "tourHome3Body": "Ferðir sem þú skipuleggur og yfirstandandi áætlanir um lífsviðburði birtast hér, með því sem er eftir.",
   "tourHome4Title": "Hjálp með einni snertingu",
-  "tourHome4Body": "Neistahnappurinn opnar „Spyrðu Vaultara“. Prófílhnappurinn við hliðina opnar prófílinn, stillingar og leiðbeiningar.",
+  "tourHome4Body": "Neistahnappurinn opnar „Spyrðu Ivy“. Prófílhnappurinn við hliðina opnar prófílinn, stillingar og leiðbeiningar.",
   "tourRenew1Title": "Áminning berst",
   "tourRenew1Body": "Áður en færsla rennur út minnir Vaultara þig á. Þú getur ýtt á áminninguna til að opna færsluna.",
   "tourRenew2Title": "Vistaðu nýju dagsetninguna",
   "tourRenew2Body": "Endurnýjað? Veldu nýja fyrningardaginn hér og vistaðu. Áminningarnar færast á nýja daginn.",
   "tourRenew3Title": "Ekki viss um hvernig?",
-  "tourRenew3Body": "Margar færslur eru með gátlista fyrir endurnýjun. Spyrðu Vaultara getur fundið skrefin fyrir landið þitt, með opinberum tenglum.",
+  "tourRenew3Body": "Margar færslur eru með gátlista fyrir endurnýjun. Spyrðu Ivy getur fundið skrefin fyrir landið þitt, með opinberum tenglum.",
   "tourRenew4Title": "Láttu hana endurtaka sig",
   "tourRenew4Body": "Fyrir áskriftir og árlegar greiðslur skaltu kveikja á Endurnýjast sjálft og dagsetningin færist sjálf áfram.",
   "tourAsk1Title": "Spurðu með þínum orðum",
@@ -3751,7 +3751,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Leiðbeiningar, Spyrðu Vaultara og tölvupóstur til þjónustu",
+  "helpTileSubtitle": "Leiðbeiningar, Spyrðu Ivy og tölvupóstur til þjónustu",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3857,12 +3857,12 @@
   "voiceOtherLanguagesAdd": "Talarðu fleiri en eitt tungumál? Bættu þínum við",
   "voiceOtherLanguagesList": "Hlustar líka eftir {languages}",
   "voiceOtherLanguagesTitle": "Önnur tungumál sem þú talar",
-  "voiceOtherLanguagesHint": "Talaðu eitthvert þeirra og Vaultara fylgir og svarar á sama tungumáli. Veldu allt að {count}.",
+  "voiceOtherLanguagesHint": "Talaðu eitthvert þeirra og Ivy fylgir og svarar á sama tungumáli. Veldu allt að {count}.",
   "assistantForgetWords": "Gleyma lærðum orðum",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara gleymir orðunum sem það lærði fyrir færslurnar þínar. Spjöll og færslur haldast.",
+  "assistantForgetWordsBody": "Ask Ivy gleymir orðunum sem það lærði fyrir færslurnar þínar. Spjöll og færslur haldast.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3948,7 +3948,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Spyrja Vaultara um næsta skref",
+  "coachAskNext": "Spyrja Ivy um næsta skref",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4022,7 +4022,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara finnur raunveruleg skref fyrir þitt land á opinberum vefjum, með gjaldi, afgreiðslutíma og hvar á að bóka.",
+  "coachPromoBody": "Ask Ivy finnur raunveruleg skref fyrir þitt land á opinberum vefjum, með gjaldi, afgreiðslutíma og hvar á að bóka.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4102,6 +4102,24 @@
   "talkLouderHint": "Ég er nú þegar á fullum styrk. Hækkaðu í símanum til að heyra betur í mér.",
   "talkIdleHint": "Ég er hér enn. Ýttu þegar þú ert tilbúin(n).",
   "talkPaused": "Í bið. Ýttu til að tala.",
+  "talkReminderAsk": "Hvað á ég að gera við þessa áminningu?",
+  "talkSummaryTitle": "Það sem við gerðum í talham",
+  "talkSummaryMore": "{count, plural, other{+{count} í viðbót}}",
+  "talkVoiceTitle": "Rödd Ivy",
+  "talkVoiceAutomatic": "Besta röddin í þessum síma",
+  "talkVoiceAutomaticHint": "Ivy velur eðlilegustu röddina fyrir hvert tungumál",
+  "talkVoiceNone": "Síminn er ekki með aðrar raddir fyrir þetta tungumál. Þú getur bætt þeim við í talgervilsstillingum.",
+  "talkVoiceNumber": "Rödd {number}",
+  "talkVoiceNatural": "Eðlileg",
+  "talkVoiceOffline": "Virkar án nettengingar",
+  "talkVoiceOnline": "Þarf internet",
+  "talkVoicePreview": "Hlusta",
+  "talkVoiceSample": "Hæ, ég er Ivy. Svona hljóma ég.",
+  "assistantOfflineUpcoming": "Úr því sem er vistað í símanum, næst: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "læst færsla",
+  "assistantOfflineNothing": "Ekkert sem er vistað í símanum rennur út á næstunni.",
+  "assistantOfflineExpired": "{count, plural, other{Þegar útrunnið: {count}.}}",
   "talkNotDone": "Þetta tókst ekki. Skoðaðu upplýsingarnar á skjánum.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4110,7 +4128,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Tala við Vaultara",
+  "talkShortcut": "Tala við Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4188,7 +4206,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Svo Ask Vaultara geti vísað þér á skref bankans þíns.",
+  "detailsBankHelper": "Svo Ask Ivy geti vísað þér á skref bankans þíns.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4316,7 +4334,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Falið á skjánum og aldrei sent til Ask Vaultara.",
+  "detailsReferenceHelper": "Falið á skjánum og aldrei sent til Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4466,7 +4484,7 @@
       }
     }
   },
-  "assistantLimitToday": "Þú hefur náð hámarki dagsins í „Spyrðu Vaultara“. Það endurstillist kl. {time}. Allt annað í Vaultara virkar eins og venjulega.",
+  "assistantLimitToday": "Þú hefur náð hámarki dagsins í „Spyrðu Ivy“. Það endurstillist kl. {time}. Allt annað í Vaultara virkar eins og venjulega.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4476,7 +4494,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Þú hefur náð hámarki dagsins í „Spyrðu Vaultara“. Það endurstillist á morgun kl. {time}. Allt annað í Vaultara virkar eins og venjulega.",
+  "assistantLimitTomorrow": "Þú hefur náð hámarki dagsins í „Spyrðu Ivy“. Það endurstillist á morgun kl. {time}. Allt annað í Vaultara virkar eins og venjulega.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4525,7 +4543,7 @@
   "chatNotSaved": "Þetta spjall er ekki vistað. Því sem hafði verið vistað af því hefur verið eytt.",
   "chatForgetTitle": "Gleyma þessu spjalli",
   "chatForgetNote": "Spjallinu er eytt af reikningnum þínum og það hreinsað af skjánum.",
-  "secretPassword": "Lykilorð eiga aldrei heima í spjallinu og Ask Vaultara þarf aldrei á þeim að halda. Þessi skilaboð voru hvorki send né vistuð.",
+  "secretPassword": "Lykilorð eiga aldrei heima í spjallinu og Ask Ivy þarf aldrei á þeim að halda. Þessi skilaboð voru hvorki send né vistuð.",
   "secretCode": "Einnota kóðar eiga aldrei heima í spjallinu. Vaultara biður aldrei um þá, svo ekki gefa neinum kóða sem biður um hann. Þessi skilaboð voru hvorki send né vistuð.",
   "secretCard": "Kortanúmer eiga aldrei heima í spjallinu. Til að fylgjast með korti skaltu bæta því við sem færslu með gildistíma. Þessi skilaboð voru hvorki send né vistuð.",
   "numberEnding": "númer sem endar á {last}",

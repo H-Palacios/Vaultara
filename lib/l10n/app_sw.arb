@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Mpango wa Familia umewashwa",
   "profileBusinessActiveTitle": "Mpango wa Biashara umewashwa",
   "profileIndividualActiveTitle": "Mpango wa Binafsi umewashwa",
-  "profileIndividualActiveSubtitle": "Uliza Vaultara, mipango ya safari, rekodi na picha bila kikomo.",
+  "profileIndividualActiveSubtitle": "Uliza Ivy, mipango ya safari, rekodi na picha bila kikomo.",
   "profileFamilyActiveSubtitle": "Kila kitu kilicho kwenye Binafsi, kwa kila mtu nyumbani kwako.",
   "profileBusinessActiveSubtitle": "Kila kitu kilicho kwenye Binafsi, kwa timu yako, pamoja na rekodi za wafanyakazi na viungo vya wateja.",
   "profile_premium_upgrade_title": "Boresha hadi Premium",
   "profile_premium_active_subtitle": "Vikumbusho vya hali ya juu vimefunguliwa.",
-  "profile_premium_upgrade_subtitle": "Uliza Vaultara, mipango ya safari, rekodi na picha bila kikomo.",
+  "profile_premium_upgrade_subtitle": "Uliza Ivy, mipango ya safari, rekodi na picha bila kikomo.",
   "profile_manage_cancel_hint": "Dhibiti au ghairi wakati wowote kupitia Google Play.",
   "profile_manage_subscription_button": "Dhibiti usajili",
   "plansTitle": "Vifurushi",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Imejumuishwa kwenye mpango wa Biashara wa {owner}",
   "householdIncludedFamilyNoName": "Imejumuishwa kwenye mpango wa Familia wa kaya yako",
   "householdIncludedBusinessNoName": "Imejumuishwa kwenye mpango wa Biashara wa kaya yako",
-  "assistantTitle": "Uliza Vaultara",
+  "assistantTitle": "Uliza Ivy",
   "assistantTileSubtitle": "Uliza kuhusu rekodi, safari na mipangilio kwa maneno rahisi",
   "assistantIntro": "Niulize kuhusu rekodi zako na usasishaji. Pia naweza kuandaa rekodi mpya ili uzikague.",
   "assistantHint": "Uliza kuhusu rekodi, safari au programu",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Kuingiza sauti hakupatikani. Hakikisha Vaultara inaruhusiwa kutumia maikrofoni.",
   "assistantErrorOffline": "Hujaunganishwa na intaneti. Unganisha kisha ujaribu tena.",
   "assistantErrorLimit": "Umeuliza maswali mengi kwa sasa. Tafadhali jaribu tena baadaye.",
-  "assistantErrorBusy": "Vaultara ina shughuli nyingi sasa hivi. Tafadhali jaribu tena baada ya muda mfupi.",
+  "assistantErrorBusy": "Ivy ina shughuli nyingi sasa hivi. Tafadhali jaribu tena baada ya muda mfupi.",
   "assistantErrorFailed": "Kuna hitilafu imetokea. Tafadhali jaribu tena.",
   "assistantRetry": "Jaribu tena",
-  "assistantPremiumTitle": "Uliza Vaultara ni sehemu ya Premium",
+  "assistantPremiumTitle": "Uliza Ivy ni sehemu ya Premium",
   "assistantPremiumBody": "Pandisha daraja ili uulize kuhusu rekodi, safari na mipangilio yako na ufanye mabadiliko kwa maneno rahisi.",
   "assistantSeePlans": "Angalia mipango",
   "assistantEmptyReply": "Sikupata jibu. Jaribu kuuliza kwa njia nyingine.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Hili halikuweza kuhifadhiwa. Angalia muunganisho wako kisha ujaribu tena.",
-  "assistantActionNotPossible": "Mabadiliko haya hayawezekani tena. Uliza Vaultara tena au fanya mabadiliko mwenyewe.",
+  "assistantActionNotPossible": "Mabadiliko haya hayawezekani tena. Uliza Ivy tena au fanya mabadiliko mwenyewe.",
   "assistantActionOpensForm": "Thibitisha hufungua fomu ya kuongeza rekodi ili uikamilishe.",
   "assistantCardCancelled": "Imeghairiwa",
   "assistantCardDone": "Imekamilika",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Itahamia Kituo cha kurejesha, ambapo unaweza kuirejesha ndani ya siku 30.",
   "assistantHistoryAllDeleted": "Mazungumzo yote yamefutwa",
   "assistantHistoryDeleteAll": "Futa mazungumzo yote",
-  "assistantHistoryDeleteAllBody": "Mazungumzo yako yote yaliyohifadhiwa na Uliza Vaultara yatafutwa. Hili haliwezi kutenduliwa. Rekodi zako haziathiriwi.",
+  "assistantHistoryDeleteAllBody": "Mazungumzo yako yote yaliyohifadhiwa na Uliza Ivy yatafutwa. Hili haliwezi kutenduliwa. Rekodi zako haziathiriwi.",
   "assistantHistoryDeleteAllTitle": "Ufute mazungumzo yote?",
   "assistantHistoryDeleteBody": "Mazungumzo haya yatafutwa kwenye akaunti yako. Rekodi zako haziathiriwi.",
   "assistantHistoryDeleteChat": "Futa mazungumzo",
   "assistantHistoryDeleteFailed": "Mazungumzo hayakuweza kufutwa. Angalia muunganisho wako kisha ujaribu tena.",
   "assistantHistoryDeleteTitle": "Ufute mazungumzo haya?",
   "assistantHistoryDeleted": "Mazungumzo yamefutwa",
-  "assistantHistoryEmpty": "Bado hakuna mazungumzo yaliyohifadhiwa. Mazungumzo yako na Uliza Vaultara yataonekana hapa.",
+  "assistantHistoryEmpty": "Bado hakuna mazungumzo yaliyohifadhiwa. Mazungumzo yako na Uliza Ivy yataonekana hapa.",
   "assistantHistoryLoadError": "Hatukuweza kupakia mazungumzo yako. Angalia muunganisho wako kisha ujaribu tena.",
   "assistantHistoryNote": "Mazungumzo huhifadhiwa kwenye akaunti yako ili uweze kurudi kwayo. Hufutwa kiotomatiki baada ya siku 90.",
   "assistantHistoryTitle": "Historia ya mazungumzo",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Jiandae sasa, chukua hatua haraka ukiipoteza",
   "tutorialsTitleLifeEvents": "Matukio ya maisha",
   "tutorialsSubLifeEvents": "Mpango wa kuhama, mtoto, kazi mpya na zaidi",
-  "tutorialsTitleAsk": "Uliza Vaultara",
+  "tutorialsTitleAsk": "Uliza Ivy",
   "tutorialsSubAsk": "Piga gumzo au zungumza na rekodi zako",
   "tutorialsTitleBusiness": "Zana za Business",
   "tutorialsSubBusiness": "Hati za wafanyakazi, vikumbusho na ripoti",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Safari na mipango",
   "tourHome3Body": "Safari unazopanga na mipango ya matukio ya maisha inayoendelea huonekana hapa, pamoja na kilichobaki.",
   "tourHome4Title": "Msaada kwa mguso mmoja",
-  "tourHome4Body": "Kitufe cha cheche hufungua «Uliza Vaultara». Kitufe cha wasifu kilicho kando yake hufungua wasifu, mipangilio na mafunzo.",
+  "tourHome4Body": "Kitufe cha cheche hufungua «Uliza Ivy». Kitufe cha wasifu kilicho kando yake hufungua wasifu, mipangilio na mafunzo.",
   "tourRenew1Title": "Kikumbusho kinafika",
   "tourRenew1Body": "Kabla rekodi haijaisha, Vaultara inakukumbusha. Unaweza kugusa kikumbusho kufungua rekodi.",
   "tourRenew2Title": "Hifadhi tarehe mpya",
   "tourRenew2Body": "Umehuisha? Chagua tarehe mpya ya kuisha hapa na uhifadhi. Vikumbusho vinahamia tarehe mpya.",
   "tourRenew3Title": "Huna uhakika vipi?",
-  "tourRenew3Body": "Rekodi nyingi zina orodha ya kuhuisha. Uliza Vaultara inaweza kupata hatua za nchi yako, pamoja na viungo rasmi.",
+  "tourRenew3Body": "Rekodi nyingi zina orodha ya kuhuisha. Uliza Ivy inaweza kupata hatua za nchi yako, pamoja na viungo rasmi.",
   "tourRenew4Title": "Iache ijirudie",
   "tourRenew4Body": "Kwa usajili na malipo ya kila mwaka, washa Hujihuisha yenyewe na tarehe itasogea mbele yenyewe.",
   "tourAsk1Title": "Uliza kwa maneno yako",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Mafunzo, Uliza Vaultara na barua pepe kwa usaidizi",
+  "helpTileSubtitle": "Mafunzo, Uliza Ivy na barua pepe kwa usaidizi",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Unazungumza lugha zaidi ya moja? Ongeza zako",
   "voiceOtherLanguagesList": "Pia inasikiliza {languages}",
   "voiceOtherLanguagesTitle": "Lugha nyingine unazozungumza",
-  "voiceOtherLanguagesHint": "Zungumza yoyote kati ya hizi na Vaultara itafuata, kisha ijibu kwa lugha hiyo hiyo. Chagua hadi {count}.",
+  "voiceOtherLanguagesHint": "Zungumza yoyote kati ya hizi na Ivy itafuata, kisha ijibu kwa lugha hiyo hiyo. Chagua hadi {count}.",
   "assistantForgetWords": "Sahau maneno yaliyojifunzwa",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara itasahau maneno iliyojifunza kwa rekodi zako. Mazungumzo na rekodi zako zinabaki.",
+  "assistantForgetWordsBody": "Ask Ivy itasahau maneno iliyojifunza kwa rekodi zako. Mazungumzo na rekodi zako zinabaki.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Uliza Vaultara hatua inayofuata",
+  "coachAskNext": "Uliza Ivy hatua inayofuata",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara inapata hatua halisi za nchi yako kwenye tovuti rasmi, pamoja na ada, muda na mahali pa kuweka miadi.",
+  "coachPromoBody": "Ask Ivy inapata hatua halisi za nchi yako kwenye tovuti rasmi, pamoja na ada, muda na mahali pa kuweka miadi.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Tayari niko kwa sauti ya juu kabisa. Ongeza sauti ya simu ili unisikie vizuri zaidi.",
   "talkIdleHint": "Bado nipo hapa. Gusa ukiwa tayari.",
   "talkPaused": "Imesitishwa. Gusa ili kuzungumza.",
+  "talkReminderAsk": "Nifanye nini kuhusu kikumbusho hiki?",
+  "talkSummaryTitle": "Tulichofanya katika hali ya mazungumzo",
+  "talkSummaryMore": "{count, plural, other{+{count} zaidi}}",
+  "talkVoiceTitle": "Sauti ya Ivy",
+  "talkVoiceAutomatic": "Sauti bora zaidi kwenye simu hii",
+  "talkVoiceAutomaticHint": "Ivy huchagua sauti ya asili zaidi kwa kila lugha",
+  "talkVoiceNone": "Simu hii haina sauti nyingine za lugha hii. Unaweza kuziongeza katika mipangilio ya maandishi kuwa sauti.",
+  "talkVoiceNumber": "Sauti {number}",
+  "talkVoiceNatural": "Ya asili",
+  "talkVoiceOffline": "Hufanya kazi nje ya mtandao",
+  "talkVoiceOnline": "Inahitaji intaneti",
+  "talkVoicePreview": "Sikiliza",
+  "talkVoiceSample": "Habari, mimi ni Ivy. Hivi ndivyo ninavyosikika.",
+  "assistantOfflineUpcoming": "Kutoka kwa vilivyohifadhiwa kwenye simu yako, kinachofuata: {items}.",
+  "assistantOfflineItem": "{name} tarehe {date}",
+  "assistantOfflineLocked": "rekodi iliyofungwa",
+  "assistantOfflineNothing": "Hakuna kilichohifadhiwa kwenye simu yako kinachoisha muda hivi karibuni.",
+  "assistantOfflineExpired": "{count, plural, other{Tayari zimeisha: {count}.}}",
   "talkNotDone": "Hilo halikufanikiwa. Angalia maelezo kwenye skrini.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Ongea na Vaultara",
+  "talkShortcut": "Ongea na Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ili Ask Vaultara ikuonyeshe hatua za benki yako.",
+  "detailsBankHelper": "Ili Ask Ivy ikuonyeshe hatua za benki yako.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Imefichwa kwenye skrini na haitumwi kamwe kwa Ask Vaultara.",
+  "detailsReferenceHelper": "Imefichwa kwenye skrini na haitumwi kamwe kwa Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Umefikia kikomo cha leo cha \"Uliza Vaultara\". Kitaanza upya saa {time}. Kila kitu kingine katika Vaultara kinafanya kazi kama kawaida.",
+  "assistantLimitToday": "Umefikia kikomo cha leo cha \"Uliza Ivy\". Kitaanza upya saa {time}. Kila kitu kingine katika Vaultara kinafanya kazi kama kawaida.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Umefikia kikomo cha leo cha \"Uliza Vaultara\". Kitaanza upya kesho saa {time}. Kila kitu kingine katika Vaultara kinafanya kazi kama kawaida.",
+  "assistantLimitTomorrow": "Umefikia kikomo cha leo cha \"Uliza Ivy\". Kitaanza upya kesho saa {time}. Kila kitu kingine katika Vaultara kinafanya kazi kama kawaida.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Gumzo hili halihifadhiwi. Kilichokuwa kimehifadhiwa kimefutwa.",
   "chatForgetTitle": "Sahau gumzo hili",
   "chatForgetNote": "Gumzo linafutwa kwenye akaunti yako na kuondolewa kwenye skrini.",
-  "secretPassword": "Manenosiri kamwe hayaandikwi kwenye gumzo, na Ask Vaultara kamwe haihitaji moja. Ujumbe huu haukutumwa wala kuhifadhiwa.",
+  "secretPassword": "Manenosiri kamwe hayaandikwi kwenye gumzo, na Ask Ivy kamwe haihitaji moja. Ujumbe huu haukutumwa wala kuhifadhiwa.",
   "secretCode": "Misimbo ya mara moja kamwe haiandikwi kwenye gumzo. Vaultara kamwe haiiombi, kwa hivyo usimpe mtu yeyote anayeiomba. Ujumbe huu haukutumwa wala kuhifadhiwa.",
   "secretCard": "Namba za kadi kamwe haziandikwi kwenye gumzo. Ili kufuatilia kadi, iongeze kama rekodi pamoja na tarehe yake ya kuisha. Ujumbe huu haukutumwa wala kuhifadhiwa.",
   "numberEnding": "namba inayoishia na {last}",

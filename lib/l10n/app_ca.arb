@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Pla Family actiu",
   "profileBusinessActiveTitle": "Pla Business actiu",
   "profileIndividualActiveTitle": "Pla Particular actiu",
-  "profileIndividualActiveSubtitle": "Pregunta a Vaultara, plans de viatge, registres i fotos il·limitats.",
+  "profileIndividualActiveSubtitle": "Pregunta a Ivy, plans de viatge, registres i fotos il·limitats.",
   "profileFamilyActiveSubtitle": "Tot el que inclou Particular, per a tothom de la teva llar.",
   "profileBusinessActiveSubtitle": "Tot el que inclou Particular, per al teu equip, amb fitxes del personal i enllaços per a clients.",
   "profile_premium_upgrade_title": "Actualitza a Premium",
   "profile_premium_active_subtitle": "Recordatoris avançats activats.",
-  "profile_premium_upgrade_subtitle": "Pregunta a Vaultara, plans de viatge, registres i fotos il·limitats.",
+  "profile_premium_upgrade_subtitle": "Pregunta a Ivy, plans de viatge, registres i fotos il·limitats.",
   "profile_manage_cancel_hint": "Gestiona o cancel·la en qualsevol moment a Google Play.",
   "profile_manage_subscription_button": "Gestionar subscripció",
   "plansTitle": "Plans",
@@ -1657,7 +1657,7 @@
   "householdIncludedBusiness": "Inclòs al pla Business de {owner}",
   "householdIncludedFamilyNoName": "Inclòs al pla Family de la teva llar",
   "householdIncludedBusinessNoName": "Inclòs al pla Business de la teva llar",
-  "assistantTitle": "Pregunta a Vaultara",
+  "assistantTitle": "Pregunta a Ivy",
   "assistantTileSubtitle": "Pregunta sobre registres, viatges i configuració amb paraules senzilles",
   "assistantIntro": "Pregunta’m sobre els teus registres i renovacions. També puc preparar registres nous perquè els revisis.",
   "assistantHint": "Pregunta sobre registres, viatges o l'app",
@@ -1671,10 +1671,10 @@
   "assistantMicUnavailable": "L’entrada de veu no està disponible. Comprova que Vaultara pugui utilitzar el micròfon.",
   "assistantErrorOffline": "No tens connexió. Connecta’t a internet i torna-ho a provar.",
   "assistantErrorLimit": "Has fet moltes preguntes per ara. Torna-ho a provar més tard.",
-  "assistantErrorBusy": "Vaultara està ocupat ara mateix. Torna-ho a provar d’aquí a una estona.",
+  "assistantErrorBusy": "Ivy està ocupat ara mateix. Torna-ho a provar d’aquí a una estona.",
   "assistantErrorFailed": "Alguna cosa ha anat malament. Torna-ho a provar.",
   "assistantRetry": "Torna-ho a provar",
-  "assistantPremiumTitle": "Pregunta a Vaultara forma part de Premium",
+  "assistantPremiumTitle": "Pregunta a Ivy forma part de Premium",
   "assistantPremiumBody": "Passa a Premium per preguntar sobre els teus registres, viatges i configuració, i fer canvis amb paraules senzilles.",
   "assistantSeePlans": "Veure els plans",
   "assistantEmptyReply": "No he trobat cap resposta. Prova de preguntar-ho d’una altra manera.",
@@ -1996,7 +1996,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "No s’ha pogut desar. Comprova la connexió i torna-ho a provar.",
-  "assistantActionNotPossible": "Aquest canvi ja no és possible. Torna a preguntar a Vaultara o fes tu el canvi.",
+  "assistantActionNotPossible": "Aquest canvi ja no és possible. Torna a preguntar a Ivy o fes tu el canvi.",
   "assistantActionOpensForm": "Confirma obre el formulari per afegir un registre perquè el puguis acabar.",
   "assistantCardCancelled": "Cancel·lat",
   "assistantCardDone": "Fet",
@@ -2006,14 +2006,14 @@
   "assistantDeleteNote": "Passa al Centre de recuperació, on el pots restaurar durant 30 dies.",
   "assistantHistoryAllDeleted": "S’han suprimit tots els xats",
   "assistantHistoryDeleteAll": "Suprimeix tots els xats",
-  "assistantHistoryDeleteAllBody": "Se suprimiran tots els xats que has desat amb Pregunta a Vaultara. No es pot desfer. Els teus registres no es veuen afectats.",
+  "assistantHistoryDeleteAllBody": "Se suprimiran tots els xats que has desat amb Pregunta a Ivy. No es pot desfer. Els teus registres no es veuen afectats.",
   "assistantHistoryDeleteAllTitle": "Vols suprimir tots els xats?",
   "assistantHistoryDeleteBody": "Aquest xat se suprimirà del teu compte. Els teus registres no es veuen afectats.",
   "assistantHistoryDeleteChat": "Suprimeix el xat",
   "assistantHistoryDeleteFailed": "No s’ha pogut suprimir el xat. Comprova la connexió i torna-ho a provar.",
   "assistantHistoryDeleteTitle": "Vols suprimir aquest xat?",
   "assistantHistoryDeleted": "S’ha suprimit el xat",
-  "assistantHistoryEmpty": "Encara no hi ha cap xat desat. Els teus xats amb Pregunta a Vaultara apareixeran aquí.",
+  "assistantHistoryEmpty": "Encara no hi ha cap xat desat. Els teus xats amb Pregunta a Ivy apareixeran aquí.",
   "assistantHistoryLoadError": "No hem pogut carregar els teus xats. Comprova la connexió i torna-ho a provar.",
   "assistantHistoryNote": "Els xats es desen al teu compte perquè hi puguis tornar. S’esborren automàticament al cap de 90 dies.",
   "assistantHistoryTitle": "Historial de xats",
@@ -2647,7 +2647,7 @@
   "tutorialsSubLostWallet": "Prepara't ara i actua de pressa si es perd",
   "tutorialsTitleLifeEvents": "Esdeveniments vitals",
   "tutorialsSubLifeEvents": "Un pla per a una mudança, un nadó, una feina nova i més",
-  "tutorialsTitleAsk": "Pregunta a Vaultara",
+  "tutorialsTitleAsk": "Pregunta a Ivy",
   "tutorialsSubAsk": "Xateja o parla amb els teus registres",
   "tutorialsTitleBusiness": "Eines Business",
   "tutorialsSubBusiness": "Documents del personal, recordatoris i informes",
@@ -2703,13 +2703,13 @@
   "tourHome3Title": "Viatges i plans",
   "tourHome3Body": "Aquí apareixen els viatges que planifiques i els plans d'esdeveniments vitals en curs, amb el que queda per fer.",
   "tourHome4Title": "Ajuda a un toc",
-  "tourHome4Body": "El botó d'espurna obre «Pregunta a Vaultara». El botó de perfil del costat obre el perfil, la configuració i els tutorials.",
+  "tourHome4Body": "El botó d'espurna obre «Pregunta a Ivy». El botó de perfil del costat obre el perfil, la configuració i els tutorials.",
   "tourRenew1Title": "Arriba un recordatori",
   "tourRenew1Body": "Abans que un registre caduqui, Vaultara t'avisa. Pots tocar el recordatori per obrir el registre.",
   "tourRenew2Title": "Desa la data nova",
   "tourRenew2Body": "L'has renovat? Tria aquí la nova data de caducitat i desa. Els recordatoris passen a la nova data.",
   "tourRenew3Title": "No saps com?",
-  "tourRenew3Body": "Molts registres tenen una llista de renovació. Pregunta a Vaultara pot trobar els passos per al teu país, amb enllaços oficials.",
+  "tourRenew3Body": "Molts registres tenen una llista de renovació. Pregunta a Ivy pot trobar els passos per al teu país, amb enllaços oficials.",
   "tourRenew4Title": "Que es repeteixi",
   "tourRenew4Body": "Per a subscripcions i pagaments anuals, activa Es renova sol i la data avançarà per si sola.",
   "tourAsk1Title": "Pregunta amb les teves paraules",
@@ -3777,7 +3777,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorials, Pregunta a Vaultara i correu al suport",
+  "helpTileSubtitle": "Tutorials, Pregunta a Ivy i correu al suport",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3883,12 +3883,12 @@
   "voiceOtherLanguagesAdd": "Parles més d'una llengua? Afegeix les teves",
   "voiceOtherLanguagesList": "També escolta en {languages}",
   "voiceOtherLanguagesTitle": "Altres llengües que parles",
-  "voiceOtherLanguagesHint": "Parla en qualsevol d'aquestes i Vaultara et segueix i respon en la mateixa llengua. Tria'n fins a {count}.",
+  "voiceOtherLanguagesHint": "Parla en qualsevol d'aquestes i Ivy et segueix i respon en la mateixa llengua. Tria'n fins a {count}.",
   "assistantForgetWords": "Oblida les paraules apreses",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara oblidarà les paraules que ha après per als teus registres. Els xats i els registres es mantenen.",
+  "assistantForgetWordsBody": "Ask Ivy oblidarà les paraules que ha après per als teus registres. Els xats i els registres es mantenen.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3974,7 +3974,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Demana a Vaultara el pas següent",
+  "coachAskNext": "Demana a Ivy el pas següent",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4048,7 +4048,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara troba els passos reals per al teu país en llocs oficials, amb la taxa, quant tarda i on reservar.",
+  "coachPromoBody": "Ask Ivy troba els passos reals per al teu país en llocs oficials, amb la taxa, quant tarda i on reservar.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4128,6 +4128,24 @@
   "talkLouderHint": "Ja soc al volum màxim. Apuja el volum del telèfon per sentir-me millor.",
   "talkIdleHint": "Encara soc aquí. Toca quan estiguis a punt.",
   "talkPaused": "En pausa. Toca per parlar.",
+  "talkReminderAsk": "Què faig amb aquest recordatori?",
+  "talkSummaryTitle": "El que hem fet en el mode conversa",
+  "talkSummaryMore": "{count, plural, other{+{count} més}}",
+  "talkVoiceTitle": "La veu de la Ivy",
+  "talkVoiceAutomatic": "La millor veu d'aquest telèfon",
+  "talkVoiceAutomaticHint": "La Ivy tria la veu més natural per a cada llengua",
+  "talkVoiceNone": "Aquest telèfon no té altres veus per a aquesta llengua. Pots afegir-ne a la configuració de text a veu.",
+  "talkVoiceNumber": "Veu {number}",
+  "talkVoiceNatural": "Natural",
+  "talkVoiceOffline": "Funciona sense connexió",
+  "talkVoiceOnline": "Necessita internet",
+  "talkVoicePreview": "Escolta",
+  "talkVoiceSample": "Hola, sóc la Ivy. Així sono.",
+  "assistantOfflineUpcoming": "Del que tens desat al telèfon, el següent: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "un registre bloquejat",
+  "assistantOfflineNothing": "Res desat al telèfon caduca aviat.",
+  "assistantOfflineExpired": "{count, plural, other{Ja caducats: {count}.}}",
   "talkNotDone": "No s'ha pogut fer. Revisa els detalls a la pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4136,7 +4154,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Parla amb Vaultara",
+  "talkShortcut": "Parla amb Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4214,7 +4232,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Perquè Ask Vaultara et pugui indicar els passos del teu banc.",
+  "detailsBankHelper": "Perquè Ask Ivy et pugui indicar els passos del teu banc.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4342,7 +4360,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Amagat a la pantalla i mai enviat a Ask Vaultara.",
+  "detailsReferenceHelper": "Amagat a la pantalla i mai enviat a Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4492,7 +4510,7 @@
       }
     }
   },
-  "assistantLimitToday": "Has arribat al límit d'avui de \"Pregunta a Vaultara\". Es renova a les {time}. La resta de Vaultara funciona com sempre.",
+  "assistantLimitToday": "Has arribat al límit d'avui de \"Pregunta a Ivy\". Es renova a les {time}. La resta de Vaultara funciona com sempre.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4502,7 +4520,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Has arribat al límit d'avui de \"Pregunta a Vaultara\". Es renova demà a les {time}. La resta de Vaultara funciona com sempre.",
+  "assistantLimitTomorrow": "Has arribat al límit d'avui de \"Pregunta a Ivy\". Es renova demà a les {time}. La resta de Vaultara funciona com sempre.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4551,7 +4569,7 @@
   "chatNotSaved": "Aquest xat no es desa. El que s'havia desat s'ha esborrat.",
   "chatForgetTitle": "Oblida aquest xat",
   "chatForgetNote": "El xat s'esborra del teu compte i desapareix de la pantalla.",
-  "secretPassword": "Les contrasenyes no van mai al xat, i Ask Vaultara no en necessita mai cap. Aquest missatge no s'ha enviat ni desat.",
+  "secretPassword": "Les contrasenyes no van mai al xat, i Ask Ivy no en necessita mai cap. Aquest missatge no s'ha enviat ni desat.",
   "secretCode": "Els codis d'un sol ús no van mai al xat. Vaultara no te'ls demana mai, així que no en donis cap a qui te'l demani. Aquest missatge no s'ha enviat ni desat.",
   "secretCard": "Els números de targeta no van mai al xat. Per seguir una targeta, afegeix-la com a registre amb la data de caducitat. Aquest missatge no s'ha enviat ni desat.",
   "numberEnding": "número acabat en {last}",

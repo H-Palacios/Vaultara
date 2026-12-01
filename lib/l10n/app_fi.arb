@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Family-tilaus on aktiivinen",
   "profileBusinessActiveTitle": "Business-tilaus on aktiivinen",
   "profileIndividualActiveTitle": "Yksittäinen-tilaus on aktiivinen",
-  "profileIndividualActiveSubtitle": "Kysy Vaultaralta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
+  "profileIndividualActiveSubtitle": "Kysy Ivylta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
   "profileFamilyActiveSubtitle": "Kaikki Yksittäinen-tilauksen ominaisuudet koko taloudellesi.",
   "profileBusinessActiveSubtitle": "Kaikki Yksittäinen-tilauksen ominaisuudet tiimillesi, työntekijätietueineen ja asiakaslinkkeineen.",
   "profile_premium_upgrade_title": "Päivitä Premiumiin",
   "profile_premium_active_subtitle": "Edistyneet muistutukset käytössä.",
-  "profile_premium_upgrade_subtitle": "Kysy Vaultaralta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
+  "profile_premium_upgrade_subtitle": "Kysy Ivylta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
   "profile_manage_cancel_hint": "Hallitse tai peru milloin tahansa Google Playssa.",
   "profile_manage_subscription_button": "Hallitse tilausta",
   "plansTitle": "Tilaukset",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "Sisältyy henkilön {owner} Business-tilaukseen",
   "householdIncludedFamilyNoName": "Sisältyy kotitaloutesi Family-tilaukseen",
   "householdIncludedBusinessNoName": "Sisältyy kotitaloutesi Business-tilaukseen",
-  "assistantTitle": "Kysy Vaultaralta",
+  "assistantTitle": "Kysy Ivylta",
   "assistantTileSubtitle": "Kysy tietueista, matkoista ja asetuksista tavallisin sanoin",
   "assistantIntro": "Kysy minulta tietueistasi ja uusimisista. Voin myös valmistella uusia tietueita tarkistettavaksesi.",
   "assistantHint": "Kysy tietueista, matkoista tai sovelluksesta",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Puhesyöte ei ole käytettävissä. Tarkista, että Vaultara saa käyttää mikrofonia.",
   "assistantErrorOffline": "Olet offline-tilassa. Muodosta internetyhteys ja yritä uudelleen.",
   "assistantErrorLimit": "Olet kysynyt paljon tällä erää. Yritä myöhemmin uudelleen.",
-  "assistantErrorBusy": "Vaultara on juuri nyt kiireinen. Yritä hetken kuluttua uudelleen.",
+  "assistantErrorBusy": "Ivy on juuri nyt kiireinen. Yritä hetken kuluttua uudelleen.",
   "assistantErrorFailed": "Jokin meni pieleen. Yritä uudelleen.",
   "assistantRetry": "Yritä uudelleen",
-  "assistantPremiumTitle": "Kysy Vaultaralta kuuluu Premiumiin",
+  "assistantPremiumTitle": "Kysy Ivylta kuuluu Premiumiin",
   "assistantPremiumBody": "Päivitä Premiumiin, niin voit kysyä tietueistasi, matkoistasi ja asetuksistasi ja tehdä muutoksia tavallisin sanoin.",
   "assistantSeePlans": "Näytä tilaukset",
   "assistantEmptyReply": "En löytänyt vastausta. Yritä kysyä toisella tavalla.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Tallennus ei onnistunut. Tarkista yhteys ja yritä uudelleen.",
-  "assistantActionNotPossible": "Tämä muutos ei ole enää mahdollinen. Kysy Vaultaralta uudelleen tai tee muutos itse.",
+  "assistantActionNotPossible": "Tämä muutos ei ole enää mahdollinen. Kysy Ivylta uudelleen tai tee muutos itse.",
   "assistantActionOpensForm": "Vahvista avaa tietueen lisäyslomakkeen, jotta voit viimeistellä sen.",
   "assistantCardCancelled": "Peruttu",
   "assistantCardDone": "Valmis",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Se siirtyy palautuskeskukseen, josta voit palauttaa sen 30 päivän ajan.",
   "assistantHistoryAllDeleted": "Kaikki keskustelut poistettu",
   "assistantHistoryDeleteAll": "Poista kaikki keskustelut",
-  "assistantHistoryDeleteAllBody": "Kaikki Kysy Vaultaralta -keskustelusi poistetaan. Tätä ei voi kumota. Tietueisiisi tämä ei vaikuta.",
+  "assistantHistoryDeleteAllBody": "Kaikki Kysy Ivylta -keskustelusi poistetaan. Tätä ei voi kumota. Tietueisiisi tämä ei vaikuta.",
   "assistantHistoryDeleteAllTitle": "Poistetaanko kaikki keskustelut?",
   "assistantHistoryDeleteBody": "Tämä keskustelu poistetaan tililtäsi. Tietueisiisi tämä ei vaikuta.",
   "assistantHistoryDeleteChat": "Poista keskustelu",
   "assistantHistoryDeleteFailed": "Keskustelua ei voitu poistaa. Tarkista yhteys ja yritä uudelleen.",
   "assistantHistoryDeleteTitle": "Poistetaanko tämä keskustelu?",
   "assistantHistoryDeleted": "Keskustelu poistettu",
-  "assistantHistoryEmpty": "Ei vielä tallennettuja keskusteluja. Kysy Vaultaralta -keskustelusi näkyvät täällä.",
+  "assistantHistoryEmpty": "Ei vielä tallennettuja keskusteluja. Kysy Ivylta -keskustelusi näkyvät täällä.",
   "assistantHistoryLoadError": "Emme voineet ladata keskustelujasi. Tarkista yhteys ja yritä uudelleen.",
   "assistantHistoryNote": "Keskustelut tallennetaan tilillesi, jotta voit palata niihin. Ne poistetaan automaattisesti 90 päivän kuluttua.",
   "assistantHistoryTitle": "Keskusteluhistoria",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Valmistaudu nyt ja toimi nopeasti, jos se katoaa",
   "tutorialsTitleLifeEvents": "Elämäntapahtumat",
   "tutorialsSubLifeEvents": "Suunnitelma muuttoon, vauvaan, uuteen työhön ja muuhun",
-  "tutorialsTitleAsk": "Kysy Vaultaralta",
+  "tutorialsTitleAsk": "Kysy Ivylta",
   "tutorialsSubAsk": "Keskustele tai puhu tietueidesi kanssa",
   "tutorialsTitleBusiness": "Business-työkalut",
   "tutorialsSubBusiness": "Henkilöstön asiakirjat, muistutukset ja raportit",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Matkat ja suunnitelmat",
   "tourHome3Body": "Suunnittelemasi matkat ja käynnissä olevat elämäntapahtumien suunnitelmat näkyvät tässä jäljellä olevine tehtävineen.",
   "tourHome4Title": "Apua yhdellä napautuksella",
-  "tourHome4Body": "Kipinäpainike avaa kohdan ”Kysy Vaultaralta”. Sen vieressä oleva profiilipainike avaa profiilin, asetukset ja opetusohjelmat.",
+  "tourHome4Body": "Kipinäpainike avaa kohdan ”Kysy Ivylta”. Sen vieressä oleva profiilipainike avaa profiilin, asetukset ja opetusohjelmat.",
   "tourRenew1Title": "Muistutus tulee",
   "tourRenew1Body": "Ennen kuin tietue päättyy, Vaultara muistuttaa sinua. Voit avata tietueen napauttamalla muistutusta.",
   "tourRenew2Title": "Tallenna uusi päivä",
   "tourRenew2Body": "Uusittu? Valitse tästä uusi vanhentumispäivä ja tallenna. Muistutukset siirtyvät uuteen päivään.",
   "tourRenew3Title": "Etkö tiedä miten?",
-  "tourRenew3Body": "Monella tietueella on uusimisen tarkistuslista. Kysy Vaultaralta löytää maasi vaiheet virallisine linkkeineen.",
+  "tourRenew3Body": "Monella tietueella on uusimisen tarkistuslista. Kysy Ivylta löytää maasi vaiheet virallisine linkkeineen.",
   "tourRenew4Title": "Anna sen toistua",
   "tourRenew4Body": "Tilauksissa ja vuosimaksuissa ota käyttöön Uusiutuu itsestään, niin päivä siirtyy itse eteenpäin.",
   "tourAsk1Title": "Kysy omin sanoin",
@@ -3764,7 +3764,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Opetusohjelmat, Kysy Vaultaralta ja sähköposti tukeen",
+  "helpTileSubtitle": "Opetusohjelmat, Kysy Ivylta ja sähköposti tukeen",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Puhutko useampaa kieltä? Lisää omasi",
   "voiceOtherLanguagesList": "Kuuntelee myös kieliä: {languages}",
   "voiceOtherLanguagesTitle": "Muut puhumasi kielet",
-  "voiceOtherLanguagesHint": "Puhu mitä tahansa niistä, niin Vaultara seuraa ja vastaa samalla kielellä. Valitse enintään {count}.",
+  "voiceOtherLanguagesHint": "Puhu mitä tahansa niistä, niin Ivy seuraa ja vastaa samalla kielellä. Valitse enintään {count}.",
   "assistantForgetWords": "Unohda opitut sanat",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara unohtaa sanat, jotka se oppi tietueitasi varten. Keskustelut ja tietueet säilyvät.",
+  "assistantForgetWordsBody": "Ask Ivy unohtaa sanat, jotka se oppi tietueitasi varten. Keskustelut ja tietueet säilyvät.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3961,7 +3961,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Kysy Vaultaralta seuraava vaihe",
+  "coachAskNext": "Kysy Ivylta seuraava vaihe",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara löytää maasi todelliset vaiheet virallisilta sivuilta, maksuineen, kestoineen ja varauspaikkoineen.",
+  "coachPromoBody": "Ask Ivy löytää maasi todelliset vaiheet virallisilta sivuilta, maksuineen, kestoineen ja varauspaikkoineen.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Olen jo täysillä. Lisää puhelimen äänenvoimakkuutta, niin kuulet paremmin.",
   "talkIdleHint": "Olen yhä täällä. Napauta, kun olet valmis.",
   "talkPaused": "Tauolla. Puhu napauttamalla.",
+  "talkReminderAsk": "Mitä teen tälle muistutukselle?",
+  "talkSummaryTitle": "Mitä teimme puhetilassa",
+  "talkSummaryMore": "{count, plural, other{+{count} lisää}}",
+  "talkVoiceTitle": "Ivyn ääni",
+  "talkVoiceAutomatic": "Tämän puhelimen paras ääni",
+  "talkVoiceAutomaticHint": "Ivy valitsee jokaiselle kielelle luonnollisimman äänen",
+  "talkVoiceNone": "Puhelimessa ei ole muita ääniä tälle kielelle. Voit lisätä niitä tekstistä puheeksi -asetuksista.",
+  "talkVoiceNumber": "Ääni {number}",
+  "talkVoiceNatural": "Luonnollinen",
+  "talkVoiceOffline": "Toimii ilman yhteyttä",
+  "talkVoiceOnline": "Vaatii internetin",
+  "talkVoicePreview": "Kuuntele",
+  "talkVoiceSample": "Hei, olen Ivy. Kuulostan tältä.",
+  "assistantOfflineUpcoming": "Puhelimeen tallennetuista seuraavaksi: {items}.",
+  "assistantOfflineItem": "{name} {date}",
+  "assistantOfflineLocked": "lukittu tietue",
+  "assistantOfflineNothing": "Mikään puhelimeen tallennettu ei vanhene pian.",
+  "assistantOfflineExpired": "{count, plural, other{Jo vanhentunut: {count}.}}",
   "talkNotDone": "Se ei onnistunut. Tarkista tiedot näytöltä.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Puhu Vaultaralle",
+  "talkShortcut": "Puhu Ivylle",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Jotta Ask Vaultara voi ohjata sinut pankkisi omiin vaiheisiin.",
+  "detailsBankHelper": "Jotta Ask Ivy voi ohjata sinut pankkisi omiin vaiheisiin.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Piilotettu näytöllä eikä koskaan lähetetä Ask Vaultaralle.",
+  "detailsReferenceHelper": "Piilotettu näytöllä eikä koskaan lähetetä Ask Ivylle.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Tämän päivän palvelun ”Kysy Vaultaralta” raja on täynnä. Se nollautuu klo {time}. Kaikki muu Vaultarassa toimii tavalliseen tapaan.",
+  "assistantLimitToday": "Tämän päivän palvelun ”Kysy Ivylta” raja on täynnä. Se nollautuu klo {time}. Kaikki muu Vaultarassa toimii tavalliseen tapaan.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Tämän päivän palvelun ”Kysy Vaultaralta” raja on täynnä. Se nollautuu huomenna klo {time}. Kaikki muu Vaultarassa toimii tavalliseen tapaan.",
+  "assistantLimitTomorrow": "Tämän päivän palvelun ”Kysy Ivylta” raja on täynnä. Se nollautuu huomenna klo {time}. Kaikki muu Vaultarassa toimii tavalliseen tapaan.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Tätä keskustelua ei tallenneta. Siitä jo tallennettu on poistettu.",
   "chatForgetTitle": "Unohda tämä keskustelu",
   "chatForgetNote": "Keskustelu poistetaan tililtäsi ja näytöltä.",
-  "secretPassword": "Salasanat eivät koskaan kuulu keskusteluun, eikä Ask Vaultara tarvitse sellaista koskaan. Viestiä ei lähetetty eikä tallennettu.",
+  "secretPassword": "Salasanat eivät koskaan kuulu keskusteluun, eikä Ask Ivy tarvitse sellaista koskaan. Viestiä ei lähetetty eikä tallennettu.",
   "secretCode": "Kertakäyttökoodit eivät koskaan kuulu keskusteluun. Vaultara ei koskaan pyydä niitä, joten älä anna koodia kenellekään, joka sitä pyytää. Viestiä ei lähetetty eikä tallennettu.",
   "secretCard": "Korttinumerot eivät koskaan kuulu keskusteluun. Jos haluat seurata korttia, lisää se tietona viimeisen voimassaolopäivän kanssa. Viestiä ei lähetetty eikä tallennettu.",
   "numberEnding": "numero, jonka lopussa on {last}",

@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Ètò Ẹbí n ṣiṣẹ",
   "profileBusinessActiveTitle": "Ètò Iṣòwò n ṣiṣẹ",
   "profileIndividualActiveTitle": "Ètò Ẹnìkọ̀ọ̀kan n ṣiṣẹ",
-  "profileIndividualActiveSubtitle": "Béèrè Vaultara, ètò ìrìn-àjò, àwọn àkọsílẹ̀ àti fọ́tò láìní òpin.",
+  "profileIndividualActiveSubtitle": "Béèrè Ivy, ètò ìrìn-àjò, àwọn àkọsílẹ̀ àti fọ́tò láìní òpin.",
   "profileFamilyActiveSubtitle": "Gbogbo nǹkan tó wà nínú Ẹnìkọ̀ọ̀kan, fún gbogbo ènìyàn nínú ilé rẹ.",
   "profileBusinessActiveSubtitle": "Gbogbo nǹkan tó wà nínú Ẹnìkọ̀ọ̀kan, fún ẹgbẹ́ rẹ, pẹ̀lú àkọsílẹ̀ òṣìṣẹ́ àti àwọn ìjápọ̀ oníbàárà.",
   "profile_premium_upgrade_title": "Ṣe igbesoke si Premium",
   "profile_premium_active_subtitle": "Awọn iranti ilọsiwaju ti ṣii.",
-  "profile_premium_upgrade_subtitle": "Béèrè Vaultara, ètò ìrìn-àjò, àwọn àkọsílẹ̀ àti fọ́tò láìní òpin.",
+  "profile_premium_upgrade_subtitle": "Béèrè Ivy, ètò ìrìn-àjò, àwọn àkọsílẹ̀ àti fọ́tò láìní òpin.",
   "profile_manage_cancel_hint": "Ṣakoso tabi fagilee nigbakugba lori Google Play.",
   "profile_manage_subscription_button": "Ṣakoso alabapin",
   "plansTitle": "Àwọn Ètò",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Wà nínú ètò Iṣòwò {owner}",
   "householdIncludedFamilyNoName": "Wà nínú ètò Ẹbí ilé rẹ",
   "householdIncludedBusinessNoName": "Wà nínú ètò Iṣòwò ilé rẹ",
-  "assistantTitle": "Béèrè Vaultara",
+  "assistantTitle": "Béèrè Ivy",
   "assistantTileSubtitle": "Béèrè nípa àwọn igbasilẹ, ìrìn àjò àti ètò ní èdè tó rọrùn",
   "assistantIntro": "Béèrè lọ́wọ́ mi nípa àwọn igbasilẹ àti àtúnṣe rẹ. Mo tún lè ṣètò àwọn igbasilẹ tuntun fún ọ láti yẹ̀ wò.",
   "assistantHint": "Béèrè nípa àwọn igbasilẹ, ìrìn àjò tàbí ohun èlò náà",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Ìfọhùn kò sí. Ṣàyẹ̀wò pé Vaultara ní àṣẹ láti lo gbohungbohun.",
   "assistantErrorOffline": "O kò sí lórí íńtánẹ́ẹ̀tì. So pọ̀ mọ́ íńtánẹ́ẹ̀tì kí o sì gbìyànjú lẹ́ẹ̀kan sí i.",
   "assistantErrorLimit": "O ti béèrè púpọ̀ fún ìsinsìnyí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i lẹ́yìn náà.",
-  "assistantErrorBusy": "Vaultara ń ṣiṣẹ́ lọ́wọ́ báyìí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i láìpẹ́.",
+  "assistantErrorBusy": "Ivy ń ṣiṣẹ́ lọ́wọ́ báyìí. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i láìpẹ́.",
   "assistantErrorFailed": "Nǹkan kan ṣẹlẹ̀ tí kò tọ́. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.",
   "assistantRetry": "Gbìyànjú lẹ́ẹ̀kan sí i",
-  "assistantPremiumTitle": "Béèrè Vaultara jẹ́ ara Premium",
+  "assistantPremiumTitle": "Béèrè Ivy jẹ́ ara Premium",
   "assistantPremiumBody": "Gòkè sí ètò tó ga jù láti béèrè nípa àwọn igbasilẹ, ìrìn àjò àti ètò rẹ, kí o sì ṣe àyípadà ní èdè tó rọrùn.",
   "assistantSeePlans": "Wo àwọn ètò",
   "assistantEmptyReply": "Mi ò rí ìdáhùn. Gbìyànjú láti béèrè ní ọ̀nà mìíràn.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "A kò lè fi èyí pamọ́. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i.",
-  "assistantActionNotPossible": "Ìyípadà yìí kò ṣeé ṣe mọ́. Béèrè lọ́wọ́ Vaultara lẹ́ẹ̀kan sí i tàbí ṣe ìyípadà náà fúnra rẹ.",
+  "assistantActionNotPossible": "Ìyípadà yìí kò ṣeé ṣe mọ́. Béèrè lọ́wọ́ Ivy lẹ́ẹ̀kan sí i tàbí ṣe ìyípadà náà fúnra rẹ.",
   "assistantActionOpensForm": "Jẹ́risi yóò ṣí fọ́ọ̀mù ìṣafikun igbasilẹ kí o lè parí rẹ̀.",
   "assistantCardCancelled": "A ti fagilee",
   "assistantCardDone": "Ti parí",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Yóò lọ sí Ile-iṣẹ imupadabọ, níbi tí o ti lè dá a padà láàrín ọjọ́ 30.",
   "assistantHistoryAllDeleted": "A ti pa gbogbo ìbánisọ̀rọ̀ rẹ́",
   "assistantHistoryDeleteAll": "Pa gbogbo ìbánisọ̀rọ̀ rẹ́",
-  "assistantHistoryDeleteAllBody": "Gbogbo ìbánisọ̀rọ̀ tí o fi pamọ́ pẹ̀lú Béèrè Vaultara ni a óò pa rẹ́. A kò lè yí èyí padà. Kò kan àwọn igbasilẹ rẹ.",
+  "assistantHistoryDeleteAllBody": "Gbogbo ìbánisọ̀rọ̀ tí o fi pamọ́ pẹ̀lú Béèrè Ivy ni a óò pa rẹ́. A kò lè yí èyí padà. Kò kan àwọn igbasilẹ rẹ.",
   "assistantHistoryDeleteAllTitle": "Pa gbogbo ìbánisọ̀rọ̀ rẹ́?",
   "assistantHistoryDeleteBody": "A óò pa ìbánisọ̀rọ̀ yìí rẹ́ kúrò nínú àkáǹtì rẹ. Kò kan àwọn igbasilẹ rẹ.",
   "assistantHistoryDeleteChat": "Pa ìbánisọ̀rọ̀ rẹ́",
   "assistantHistoryDeleteFailed": "A kò lè pa ìbánisọ̀rọ̀ náà rẹ́. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i.",
   "assistantHistoryDeleteTitle": "Pa ìbánisọ̀rọ̀ yìí rẹ́?",
   "assistantHistoryDeleted": "A ti pa ìbánisọ̀rọ̀ rẹ́",
-  "assistantHistoryEmpty": "Kò sí ìbánisọ̀rọ̀ tí a fi pamọ́ síbẹ̀. Àwọn ìbánisọ̀rọ̀ rẹ pẹ̀lú Béèrè Vaultara yóò hàn níbí.",
+  "assistantHistoryEmpty": "Kò sí ìbánisọ̀rọ̀ tí a fi pamọ́ síbẹ̀. Àwọn ìbánisọ̀rọ̀ rẹ pẹ̀lú Béèrè Ivy yóò hàn níbí.",
   "assistantHistoryLoadError": "A kò lè gbé àwọn ìbánisọ̀rọ̀ rẹ wá. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i.",
   "assistantHistoryNote": "A ń fi àwọn ìbánisọ̀rọ̀ pamọ́ sínú àkáǹtì rẹ kí o lè padà sí wọn. A ń pa wọ́n rẹ́ fúnra wọn lẹ́yìn ọjọ́ 90.",
   "assistantHistoryTitle": "Ìtàn ìbánisọ̀rọ̀",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Mura silẹ bayi, ṣe ni kiakia ti o ba sọnu",
   "tutorialsTitleLifeEvents": "Àwọn ìṣẹ̀lẹ̀ ayé",
   "tutorialsSubLifeEvents": "Eto fun gbigbe ile, ọmọ, iṣẹ tuntun ati diẹ sii",
-  "tutorialsTitleAsk": "Béèrè Vaultara",
+  "tutorialsTitleAsk": "Béèrè Ivy",
   "tutorialsSubAsk": "Iwiregbe tabi sọrọ pẹlu awọn igbasilẹ rẹ",
   "tutorialsTitleBusiness": "Awọn irinṣẹ Business",
   "tutorialsSubBusiness": "Awọn iwe oṣiṣẹ, awọn iranti ati awọn ijabọ",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Awọn irin-ajo ati awọn eto",
   "tourHome3Body": "Awọn irin-ajo ti o n gbero ati awọn eto iṣẹlẹ igbesi aye ti n lọ lọwọ han nibi, pẹlu ohun ti o ku.",
   "tourHome4Title": "Iranlọwọ ni fifọwọkan kan",
-  "tourHome4Body": "Bọtini itanna ṣi «Béèrè Vaultara». Bọtini profaili tó wà lẹ́gbẹ̀ẹ́ rẹ̀ ṣi profaili, awọn eto ati awọn ikẹkọ rẹ.",
+  "tourHome4Body": "Bọtini itanna ṣi «Béèrè Ivy». Bọtini profaili tó wà lẹ́gbẹ̀ẹ́ rẹ̀ ṣi profaili, awọn eto ati awọn ikẹkọ rẹ.",
   "tourRenew1Title": "Iranti kan de",
   "tourRenew1Body": "Ṣaaju ki igbasilẹ kan to pari, Vaultara leti rẹ. O lè tẹ iranti naa lati ṣi igbasilẹ naa.",
   "tourRenew2Title": "Fi ọjọ tuntun pamọ",
   "tourRenew2Body": "Ti sọ di tuntun? Yan ọjọ́ ìparí tuntun níbí kí o sì fi pamọ́. Àwọn ìrántí yóò lọ sí ọjọ́ tuntun náà.",
   "tourRenew3Title": "Ko daju bawo?",
-  "tourRenew3Body": "Ọ̀pọ̀ àkọsílẹ̀ ní àtòjọ isọdọtun. Béèrè Vaultara lè wá àwọn ìgbésẹ̀ fún orílẹ̀-èdè rẹ, pẹ̀lú àwọn ìjápọ̀ ìjọba.",
+  "tourRenew3Body": "Ọ̀pọ̀ àkọsílẹ̀ ní àtòjọ isọdọtun. Béèrè Ivy lè wá àwọn ìgbésẹ̀ fún orílẹ̀-èdè rẹ, pẹ̀lú àwọn ìjápọ̀ ìjọba.",
   "tourRenew4Title": "Jẹ ki o tun ṣe",
   "tourRenew4Body": "Fún àwọn ìforúkọsílẹ̀ àti ìsanwó ọdọọdún, tan Ó ń sọ ara rẹ̀ di tuntun, ọjọ́ náà yóò sì lọ síwájú fúnra rẹ̀.",
   "tourAsk1Title": "Beere ni awọn ọrọ tirẹ",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Àwọn ìkẹ́kọ̀ọ́, Béèrè lọ́wọ́ Vaultara àti ímeèlì sí ìrànlọ́wọ́",
+  "helpTileSubtitle": "Àwọn ìkẹ́kọ̀ọ́, Béèrè lọ́wọ́ Ivy àti ímeèlì sí ìrànlọ́wọ́",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Ṣé o ń sọ ju èdè kan lọ? Fi tìrẹ kún un",
   "voiceOtherLanguagesList": "Ó tún ń gbọ́ {languages}",
   "voiceOtherLanguagesTitle": "Àwọn èdè mìíràn tí o ń sọ",
-  "voiceOtherLanguagesHint": "Sọ èyíkéyìí nínú wọn, Vaultara yóò tẹ̀lé ọ, yóò sì dáhùn ní èdè kan náà. Yan títí dé {count}.",
+  "voiceOtherLanguagesHint": "Sọ èyíkéyìí nínú wọn, Ivy yóò tẹ̀lé ọ, yóò sì dáhùn ní èdè kan náà. Yan títí dé {count}.",
   "assistantForgetWords": "Gbàgbé àwọn ọ̀rọ̀ tí a kọ́",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara yóò gbàgbé àwọn ọ̀rọ̀ tí ó kọ́ fún àwọn àkọsílẹ̀ rẹ. Àwọn ìjíròrò àti àkọsílẹ̀ rẹ yóò wà.",
+  "assistantForgetWordsBody": "Ask Ivy yóò gbàgbé àwọn ọ̀rọ̀ tí ó kọ́ fún àwọn àkọsílẹ̀ rẹ. Àwọn ìjíròrò àti àkọsílẹ̀ rẹ yóò wà.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Béèrè ìgbésẹ̀ tó kàn lọ́wọ́ Vaultara",
+  "coachAskNext": "Béèrè ìgbésẹ̀ tó kàn lọ́wọ́ Ivy",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ń rí àwọn ìgbésẹ̀ gidi fún orílẹ̀-èdè rẹ lórí àwọn ojú-òpó ìjọba, pẹ̀lú owó, àkókò àti ibi tí o ti lè fi orúkọ sílẹ̀.",
+  "coachPromoBody": "Ask Ivy ń rí àwọn ìgbésẹ̀ gidi fún orílẹ̀-èdè rẹ lórí àwọn ojú-òpó ìjọba, pẹ̀lú owó, àkókò àti ibi tí o ti lè fi orúkọ sílẹ̀.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Ohùn mi ti ga jùlọ tẹ́lẹ̀. Gbé ohùn fóònù rẹ sókè kí o lè gbọ́ mi dáadáa.",
   "talkIdleHint": "Mo ṣì wà níbí. Tẹ̀ nígbà tí o bá ṣetán.",
   "talkPaused": "Ó ti dánudúró. Tẹ̀ láti sọ̀rọ̀.",
+  "talkReminderAsk": "Kí ni kí n ṣe nípa ìránnilétí yìí?",
+  "talkSummaryTitle": "Ohun tí a ṣe ní ipò ọ̀rọ̀",
+  "talkSummaryMore": "{count, plural, other{+{count} míràn}}",
+  "talkVoiceTitle": "Ohùn Ivy",
+  "talkVoiceAutomatic": "Ohùn tó dára jùlọ lórí fóònù yìí",
+  "talkVoiceAutomaticHint": "Ivy máa ń yan ohùn tó jọ ti ẹ̀dá jùlọ fún èdè kọ̀ọ̀kan",
+  "talkVoiceNone": "Fóònù yìí kò ní ohùn míràn fún èdè yìí. O lè fi kún un nínú ètò ọ̀rọ̀-sí-ohùn.",
+  "talkVoiceNumber": "Ohùn {number}",
+  "talkVoiceNatural": "Àdánidá",
+  "talkVoiceOffline": "Ó ń ṣiṣẹ́ láìsí íńtánẹ́ẹ̀tì",
+  "talkVoiceOnline": "Ó nílò íńtánẹ́ẹ̀tì",
+  "talkVoicePreview": "Gbọ́",
+  "talkVoiceSample": "Báwo, èmi ni Ivy. Báyìí ni ohùn mi ṣe rí.",
+  "assistantOfflineUpcoming": "Láti inú ohun tí a fi pamọ́ sórí fóònù rẹ, èyí tó kàn: {items}.",
+  "assistantOfflineItem": "{name} ní {date}",
+  "assistantOfflineLocked": "àkọsílẹ̀ tí a tì pa",
+  "assistantOfflineNothing": "Kò sí ohun tí a fi pamọ́ sórí fóònù rẹ tí yóò parí láìpẹ́.",
+  "assistantOfflineExpired": "{count, plural, other{Ti parí tẹ́lẹ̀: {count}.}}",
   "talkNotDone": "Ìyẹn kò ṣe é ṣe. Ṣàyẹ̀wò àwọn àlàyé lórí ìbòjú.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Bá Vaultara sọ̀rọ̀",
+  "talkShortcut": "Bá Ivy sọ̀rọ̀",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Kí Ask Vaultara lè fi àwọn ìgbésẹ̀ báńkì rẹ hàn ọ́.",
+  "detailsBankHelper": "Kí Ask Ivy lè fi àwọn ìgbésẹ̀ báńkì rẹ hàn ọ́.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ó farapamọ́ lórí ìbòjú, a kò sì ní fi ránṣẹ́ sí Ask Vaultara.",
+  "detailsReferenceHelper": "Ó farapamọ́ lórí ìbòjú, a kò sì ní fi ránṣẹ́ sí Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "O ti dé òpin \"Béèrè Vaultara\" ti òní. Yóò tún bẹ̀rẹ̀ ní {time}. Gbogbo nǹkan mìíràn nínú Vaultara ń ṣiṣẹ́ bí ó ti máa ń ṣe.",
+  "assistantLimitToday": "O ti dé òpin \"Béèrè Ivy\" ti òní. Yóò tún bẹ̀rẹ̀ ní {time}. Gbogbo nǹkan mìíràn nínú Vaultara ń ṣiṣẹ́ bí ó ti máa ń ṣe.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "O ti dé òpin \"Béèrè Vaultara\" ti òní. Yóò tún bẹ̀rẹ̀ ní ọ̀la ní {time}. Gbogbo nǹkan mìíràn nínú Vaultara ń ṣiṣẹ́ bí ó ti máa ń ṣe.",
+  "assistantLimitTomorrow": "O ti dé òpin \"Béèrè Ivy\" ti òní. Yóò tún bẹ̀rẹ̀ ní ọ̀la ní {time}. Gbogbo nǹkan mìíràn nínú Vaultara ń ṣiṣẹ́ bí ó ti máa ń ṣe.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "A kò fi ìjíròrò yìí pamọ́. A ti pa ohun tí a fi pamọ́ nínú rẹ̀ rẹ́.",
   "chatForgetTitle": "Gbàgbé ìjíròrò yìí",
   "chatForgetNote": "A ó pa ìjíròrò náà rẹ́ kúrò nínú àkáǹtì rẹ àti lójú ìbòjú.",
-  "secretPassword": "A kì í kọ ọ̀rọ̀ aṣínà sínú ìjíròrò, Ask Vaultara kò sì nílò ọ̀kan rí. A kò fi ìfiránṣẹ́ yìí ránṣẹ́ tàbí pamọ́.",
+  "secretPassword": "A kì í kọ ọ̀rọ̀ aṣínà sínú ìjíròrò, Ask Ivy kò sì nílò ọ̀kan rí. A kò fi ìfiránṣẹ́ yìí ránṣẹ́ tàbí pamọ́.",
   "secretCode": "A kì í kọ kóòdù ẹ̀ẹ̀kan sínú ìjíròrò. Vaultara kò béèrè fún wọn rí, nítorí náà má ṣe fún ẹnikẹ́ni tó bá béèrè. A kò fi ìfiránṣẹ́ yìí ránṣẹ́ tàbí pamọ́.",
   "secretCard": "A kì í kọ nọ́ńbà káàdì sínú ìjíròrò. Láti tọpinpin káàdì, fi kún un gẹ́gẹ́ bí àkọsílẹ̀ pẹ̀lú ọjọ́ ìparí rẹ̀. A kò fi ìfiránṣẹ́ yìí ránṣẹ́ tàbí pamọ́.",
   "numberEnding": "nọ́ńbà tó parí pẹ̀lú {last}",

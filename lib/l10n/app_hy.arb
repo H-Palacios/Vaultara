@@ -369,12 +369,12 @@
   "profileFamilyActiveTitle": "Ընտանեկան պլանն ակտիվ է",
   "profileBusinessActiveTitle": "Բիզնես պլանն ակտիվ է",
   "profileIndividualActiveTitle": "Անհատական պլանն ակտիվ է",
-  "profileIndividualActiveSubtitle": "Հարցրեք Vaultara-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
+  "profileIndividualActiveSubtitle": "Հարցրեք Ivy-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
   "profileFamilyActiveSubtitle": "Ամբողջը, ինչ կա Անհատականում, ձեր տնային տնտեսության բոլորի համար։",
   "profileBusinessActiveSubtitle": "Ամբողջը, ինչ կա Անհատականում, ձեր թիմի համար՝ աշխատակիցների գրառումներով և հաճախորդների հղումներով։",
   "profile_premium_upgrade_title": "Անցնել Premium-ի",
   "profile_premium_active_subtitle": "Ընդլայնված հիշեցումները բացված են։",
-  "profile_premium_upgrade_subtitle": "Հարցրեք Vaultara-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
+  "profile_premium_upgrade_subtitle": "Հարցրեք Ivy-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
   "profile_manage_cancel_hint": "Կառավարեք կամ չեղարկեք ցանկացած պահի Google Play-ում։",
   "profile_manage_subscription_button": "Կառավարել բաժանորդագրությունը",
   "plansTitle": "Փաթեթներ",
@@ -1640,7 +1640,7 @@
   "householdIncludedBusiness": "Ներառված է {owner}-ի Բիզնես պլանում",
   "householdIncludedFamilyNoName": "Ներառված է ձեր տնային տնտեսության Ընտանեկան պլանում",
   "householdIncludedBusinessNoName": "Ներառված է ձեր տնային տնտեսության Բիզնես պլանում",
-  "assistantTitle": "Հարցրեք Vaultara-ին",
+  "assistantTitle": "Հարցրեք Ivy-ին",
   "assistantTileSubtitle": "Հարցրեք գրառումների, ճամփորդությունների և կարգավորումների մասին պարզ խոսքերով",
   "assistantIntro": "Հարցրեք ինձ ձեր գրառումների և նորացումների մասին։ Ես կարող եմ նաև պատրաստել նոր գրառումներ, որ դուք ստուգեք։",
   "assistantHint": "Հարցրեք գրառումների, ճամփորդությունների կամ հավելվածի մասին",
@@ -1654,10 +1654,10 @@
   "assistantMicUnavailable": "Ձայնային մուտքը հասանելի չէ։ Ստուգեք, արդյոք Vaultara-ին թույլատրված է օգտագործել խոսափողը։",
   "assistantErrorOffline": "Դուք անցանց եք։ Միացեք ինտերնետին և կրկին փորձեք։",
   "assistantErrorLimit": "Դուք առայժմ շատ հարցեր եք տվել։ Խնդրում ենք կրկին փորձել ավելի ուշ։",
-  "assistantErrorBusy": "Vaultara-ն այս պահին զբաղված է։ Խնդրում ենք փորձել մի փոքր հետո։",
+  "assistantErrorBusy": "Ivy-ն այս պահին զբաղված է։ Խնդրում ենք փորձել մի փոքր հետո։",
   "assistantErrorFailed": "Ինչ-որ բան սխալ ստացվեց։ Խնդրում ենք կրկին փորձել։",
   "assistantRetry": "Կրկին փորձել",
-  "assistantPremiumTitle": "Հարցրեք Vaultara-ին գործառույթը Premium-ի մաս է",
+  "assistantPremiumTitle": "Հարցրեք Ivy-ին գործառույթը Premium-ի մաս է",
   "assistantPremiumBody": "Անցեք Premium՝ ձեր գրառումների, ճամփորդությունների և կարգավորումների մասին հարցնելու և պարզ խոսքերով փոփոխություններ անելու համար։",
   "assistantSeePlans": "Տեսնել փաթեթները",
   "assistantEmptyReply": "Չկարողացա պատասխան գտնել։ Փորձեք հարցնել այլ կերպ։",
@@ -1979,7 +1979,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Չհաջողվեց պահպանել։ Ստուգեք կապը և կրկին փորձեք։",
-  "assistantActionNotPossible": "Այս փոփոխությունն այլևս հնարավոր չէ։ Կրկին հարցրեք Vaultara-ին կամ փոփոխությունն ինքներդ կատարեք։",
+  "assistantActionNotPossible": "Այս փոփոխությունն այլևս հնարավոր չէ։ Կրկին հարցրեք Ivy-ին կամ փոփոխությունն ինքներդ կատարեք։",
   "assistantActionOpensForm": "Հաստատել կոճակը կբացի գրառման ավելացման ձևը, որպեսզի այն ավարտեք։",
   "assistantCardCancelled": "Չեղարկված է",
   "assistantCardDone": "Պատրաստ է",
@@ -1989,14 +1989,14 @@
   "assistantDeleteNote": "Այն կտեղափոխվի Վերականգնման կենտրոն, որտեղ կարող եք այն վերականգնել 30 օրվա ընթացքում։",
   "assistantHistoryAllDeleted": "Բոլոր զրույցները ջնջված են",
   "assistantHistoryDeleteAll": "Ջնջել բոլոր զրույցները",
-  "assistantHistoryDeleteAllBody": "Vaultara-ի հետ ձեր բոլոր պահված զրույցները կջնջվեն։ Սա հնարավոր չէ հետարկել։ Ձեր գրառումների վրա դա չի ազդում։",
+  "assistantHistoryDeleteAllBody": "Ivy-ի հետ ձեր բոլոր պահված զրույցները կջնջվեն։ Սա հնարավոր չէ հետարկել։ Ձեր գրառումների վրա դա չի ազդում։",
   "assistantHistoryDeleteAllTitle": "Ջնջե՞լ բոլոր զրույցները",
   "assistantHistoryDeleteBody": "Այս զրույցը կջնջվի ձեր հաշվից։ Ձեր գրառումների վրա դա չի ազդում։",
   "assistantHistoryDeleteChat": "Ջնջել զրույցը",
   "assistantHistoryDeleteFailed": "Չհաջողվեց ջնջել զրույցը։ Ստուգեք կապը և կրկին փորձեք։",
   "assistantHistoryDeleteTitle": "Ջնջե՞լ այս զրույցը",
   "assistantHistoryDeleted": "Զրույցը ջնջված է",
-  "assistantHistoryEmpty": "Պահված զրույցներ դեռ չկան։ Vaultara-ի հետ ձեր զրույցները կհայտնվեն այստեղ։",
+  "assistantHistoryEmpty": "Պահված զրույցներ դեռ չկան։ Ivy-ի հետ ձեր զրույցները կհայտնվեն այստեղ։",
   "assistantHistoryLoadError": "Չհաջողվեց բեռնել ձեր զրույցները։ Ստուգեք կապը և կրկին փորձեք։",
   "assistantHistoryNote": "Զրույցները պահվում են ձեր հաշվում, որպեսզի կարողանաք վերադառնալ դրանց։ Դրանք ավտոմատ ջնջվում են 90 օր հետո։",
   "assistantHistoryTitle": "Զրույցների պատմություն",
@@ -2630,7 +2630,7 @@
   "tutorialsSubLostWallet": "Պատրաստվեք հիմա, կորելու դեպքում գործեք արագ",
   "tutorialsTitleLifeEvents": "Կյանքի իրադարձություններ",
   "tutorialsSubLifeEvents": "Պլան տեղափոխության, երեխայի, նոր աշխատանքի և այլնի համար",
-  "tutorialsTitleAsk": "Հարցրեք Vaultara-ին",
+  "tutorialsTitleAsk": "Հարցրեք Ivy-ին",
   "tutorialsSubAsk": "Զրուցեք կամ խոսեք ձեր գրառումների հետ",
   "tutorialsTitleBusiness": "Business գործիքներ",
   "tutorialsSubBusiness": "Աշխատակիցների փաստաթղթեր, հիշեցումներ և հաշվետվություններ",
@@ -2686,13 +2686,13 @@
   "tourHome3Title": "Ճամփորդություններ և պլաններ",
   "tourHome3Body": "Ձեր պլանավորած ճամփորդությունները և ընթացիկ կյանքի իրադարձությունների պլանները՝ մնացած գործերով հանդերձ, երևում են այստեղ։",
   "tourHome4Title": "Օգնություն մեկ հպումով",
-  "tourHome4Body": "Կայծի կոճակը բացում է «Հարցրեք Vaultara-ին»-ը։ Կողքի պրոֆիլի կոճակը բացում է պրոֆիլը, կարգավորումները և ուղեցույցները։",
+  "tourHome4Body": "Կայծի կոճակը բացում է «Հարցրեք Ivy-ին»-ը։ Կողքի պրոֆիլի կոճակը բացում է պրոֆիլը, կարգավորումները և ուղեցույցները։",
   "tourRenew1Title": "Հիշեցում է գալիս",
   "tourRenew1Body": "Մինչև գրառման ժամկետի լրանալը Vaultara-ն հիշեցնում է ձեզ։ Կարող եք հպել հիշեցմանը՝ գրառումը բացելու համար։",
   "tourRenew2Title": "Պահպանեք նոր ամսաթիվը",
   "tourRenew2Body": "Նորացրե՞լ եք։ Ընտրեք նոր ժամկետը այստեղ և պահեք։ Հիշեցումները կտեղափոխվեն նոր ամսաթվին։",
   "tourRenew3Title": "Չգիտե՞ք ինչպես",
-  "tourRenew3Body": "Շատ գրառումներ ունեն նորացման ստուգաթերթ։ Հարցրեք Vaultara-ին կարող է գտնել ձեր երկրի քայլերը՝ պաշտոնական հղումներով։",
+  "tourRenew3Body": "Շատ գրառումներ ունեն նորացման ստուգաթերթ։ Հարցրեք Ivy-ին կարող է գտնել ձեր երկրի քայլերը՝ պաշտոնական հղումներով։",
   "tourRenew4Title": "Թող կրկնվի",
   "tourRenew4Body": "Բաժանորդագրությունների և տարեկան վճարումների համար միացրեք Թարմացվում է ինքնուրույն, և ամսաթիվն ինքը առաջ կշարժվի։",
   "tourAsk1Title": "Հարցրեք ձեր բառերով",
@@ -3760,7 +3760,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Ուղեցույցներ, Հարցրեք Vaultara-ին և նամակ աջակցությանը",
+  "helpTileSubtitle": "Ուղեցույցներ, Հարցրեք Ivy-ին և նամակ աջակցությանը",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3866,12 +3866,12 @@
   "voiceOtherLanguagesAdd": "Խոսո՞ւմ եք մեկից ավելի լեզվով։ Ավելացրեք ձերը",
   "voiceOtherLanguagesList": "Լսում է նաև {languages}",
   "voiceOtherLanguagesTitle": "Այլ լեզուներ, որոնցով խոսում եք",
-  "voiceOtherLanguagesHint": "Խոսեք դրանցից որևէ մեկով, և Vaultara-ն կհետևի ու կպատասխանի նույն լեզվով։ Ընտրեք մինչև {count}։",
+  "voiceOtherLanguagesHint": "Խոսեք դրանցից որևէ մեկով, և Ivy-ն կհետևի ու կպատասխանի նույն լեզվով։ Ընտրեք մինչև {count}։",
   "assistantForgetWords": "Մոռանալ սովորած բառերը",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara-ն կմոռանա ձեր գրառումների համար սովորած բառերը։ Ձեր զրույցներն ու գրառումները մնում են։",
+  "assistantForgetWordsBody": "Ask Ivy-ն կմոռանա ձեր գրառումների համար սովորած բառերը։ Ձեր զրույցներն ու գրառումները մնում են։",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3957,7 +3957,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Հարցրեք Vaultara-ին հաջորդ քայլը",
+  "coachAskNext": "Հարցրեք Ivy-ին հաջորդ քայլը",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4031,7 +4031,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara-ն պաշտոնական կայքերում գտնում է ձեր երկրի իրական քայլերը՝ վճարով, ժամկետով և գրանցման վայրով։",
+  "coachPromoBody": "Ask Ivy-ն պաշտոնական կայքերում գտնում է ձեր երկրի իրական քայլերը՝ վճարով, ժամկետով և գրանցման վայրով։",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4111,6 +4111,24 @@
   "talkLouderHint": "Արդեն առավելագույն ձայնի վրա եմ։ Բարձրացրեք հեռախոսի ձայնը՝ ինձ ավելի լավ լսելու համար։",
   "talkIdleHint": "Դեռ այստեղ եմ։ Հպեք, երբ պատրաստ լինեք։",
   "talkPaused": "Դադարեցված է։ Հպեք՝ խոսելու համար։",
+  "talkReminderAsk": "Ի՞նչ անեմ այս հիշեցման հետ։",
+  "talkSummaryTitle": "Ինչ արեցինք խոսակցական ռեժիմում",
+  "talkSummaryMore": "{count, plural, other{+{count} ևս}}",
+  "talkVoiceTitle": "Ivy-ի ձայնը",
+  "talkVoiceAutomatic": "Այս հեռախոսի լավագույն ձայնը",
+  "talkVoiceAutomaticHint": "Ivy-ն ընտրում է ամենաբնական ձայնը յուրաքանչյուր լեզվի համար",
+  "talkVoiceNone": "Այս հեռախոսում այս լեզվի համար այլ ձայներ չկան։ Կարող եք ավելացնել տեքստից խոսք կարգավորումներում։",
+  "talkVoiceNumber": "Ձայն {number}",
+  "talkVoiceNatural": "Բնական",
+  "talkVoiceOffline": "Աշխատում է առանց ինտերնետի",
+  "talkVoiceOnline": "Պահանջում է ինտերնետ",
+  "talkVoicePreview": "Լսել",
+  "talkVoiceSample": "Բարև, ես Ivy-ն եմ։ Ահա իմ ձայնը։",
+  "assistantOfflineUpcoming": "Հեռախոսում պահվածից հաջորդը՝ {items}։",
+  "assistantOfflineItem": "{name}՝ {date}",
+  "assistantOfflineLocked": "կողպված գրառում",
+  "assistantOfflineNothing": "Հեռախոսում պահվածից ոչինչ շուտով չի լրանում։",
+  "assistantOfflineExpired": "{count, plural, other{Արդեն լրացել է՝ {count}։}}",
   "talkNotDone": "Չստացվեց։ Ստուգեք մանրամասները էկրանին։",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4119,7 +4137,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Խոսել Vaultara-ի հետ",
+  "talkShortcut": "Խոսել Ivy-ի հետ",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4197,7 +4215,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Որպեսզի Ask Vaultara-ն ձեզ ուղղորդի ձեր բանկի քայլերին։",
+  "detailsBankHelper": "Որպեսզի Ask Ivy-ն ձեզ ուղղորդի ձեր բանկի քայլերին։",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4325,7 +4343,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Թաքցված է էկրանին և երբեք չի ուղարկվում Ask Vaultara-ին։",
+  "detailsReferenceHelper": "Թաքցված է էկրանին և երբեք չի ուղարկվում Ask Ivy-ին։",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4475,7 +4493,7 @@
       }
     }
   },
-  "assistantLimitToday": "Հասել եք \"Հարցրեք Vaultara-ին\"-ի այսօրվա սահմանին։ Այն թարմացվում է ժամը {time}-ին։ Vaultara-ի մնացած ամեն ինչ աշխատում է սովորականի պես։",
+  "assistantLimitToday": "Հասել եք \"Հարցրեք Ivy-ին\"-ի այսօրվա սահմանին։ Այն թարմացվում է ժամը {time}-ին։ Vaultara-ի մնացած ամեն ինչ աշխատում է սովորականի պես։",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4485,7 +4503,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Հասել եք \"Հարցրեք Vaultara-ին\"-ի այսօրվա սահմանին։ Այն թարմացվում է վաղը ժամը {time}-ին։ Vaultara-ի մնացած ամեն ինչ աշխատում է սովորականի պես։",
+  "assistantLimitTomorrow": "Հասել եք \"Հարցրեք Ivy-ին\"-ի այսօրվա սահմանին։ Այն թարմացվում է վաղը ժամը {time}-ին։ Vaultara-ի մնացած ամեն ինչ աշխատում է սովորականի պես։",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4534,7 +4552,7 @@
   "chatNotSaved": "Այս զրույցը չի պահվում։ Պահված մասը ջնջված է։",
   "chatForgetTitle": "Մոռանալ այս զրույցը",
   "chatForgetNote": "Զրույցը ջնջվում է ձեր հաշվից և էկրանից։",
-  "secretPassword": "Գաղտնաբառերը երբեք չեն գրվում զրույցում, և Ask Vaultara-ին երբեք գաղտնաբառ պետք չէ։ Այս հաղորդագրությունը չի ուղարկվել և չի պահվել։",
+  "secretPassword": "Գաղտնաբառերը երբեք չեն գրվում զրույցում, և Ask Ivy-ին երբեք գաղտնաբառ պետք չէ։ Այս հաղորդագրությունը չի ուղարկվել և չի պահվել։",
   "secretCode": "Մեկանգամյա կոդերը երբեք չեն գրվում զրույցում։ Vaultara-ն երբեք դրանք չի խնդրում, ուստի կոդ մի տվեք ոչ մեկին, ով այն խնդրում է։ Այս հաղորդագրությունը չի ուղարկվել և չի պահվել։",
   "secretCard": "Քարտերի համարները երբեք չեն գրվում զրույցում։ Քարտին հետևելու համար ավելացրեք այն որպես գրառում՝ ժամկետի ավարտի ամսաթվով։ Այս հաղորդագրությունը չի ուղարկվել և չի պահվել։",
   "numberEnding": "{last}-ով ավարտվող համար",

@@ -1640,7 +1640,7 @@
   "assistantMicUnavailable": "Glasovni vnos ni na voljo. Preverite, ali ima Vaultara dovoljenje za uporabo mikrofona.",
   "assistantErrorOffline": "Nimate povezave. Povežite se z internetom in poskusite znova.",
   "assistantErrorLimit": "Za zdaj ste postavili veliko vprašanj. Poskusite znova pozneje.",
-  "assistantErrorBusy": "Vaultara je trenutno zasedena. Poskusite znova čez trenutek.",
+  "assistantErrorBusy": "Ivy je trenutno zasedena. Poskusite znova čez trenutek.",
   "assistantErrorFailed": "Nekaj je šlo narobe. Poskusite znova.",
   "assistantRetry": "Poskusi znova",
   "assistantPremiumTitle": "Vprašaj Vaultaro je del paketa Premium",
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Govorite več jezikov? Dodajte svoje",
   "voiceOtherLanguagesList": "Posluša tudi {languages}",
   "voiceOtherLanguagesTitle": "Drugi jeziki, ki jih govorite",
-  "voiceOtherLanguagesHint": "Govorite katerega koli od njih in Vaultara vam sledi ter odgovori v istem jeziku. Izberite do {count}.",
+  "voiceOtherLanguagesHint": "Govorite katerega koli od njih in Ivy vam sledi ter odgovori v istem jeziku. Izberite do {count}.",
   "assistantForgetWords": "Pozabi naučene besede",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara bo pozabil besede, ki se jih je naučil za vaše zapise. Klepeti in zapisi ostanejo.",
+  "assistantForgetWordsBody": "Ask Ivy bo pozabil besede, ki se jih je naučil za vaše zapise. Klepeti in zapisi ostanejo.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara poišče prave korake za vašo državo na uradnih straneh, s pristojbino, trajanjem in mestom rezervacije.",
+  "coachPromoBody": "Ask Ivy poišče prave korake za vašo državo na uradnih straneh, s pristojbino, trajanjem in mestom rezervacije.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Sem že na polni glasnosti. Povečajte glasnost telefona, da me boste bolje slišali.",
   "talkIdleHint": "Še vedno sem tu. Tapnite, ko boste pripravljeni.",
   "talkPaused": "Začasno ustavljeno. Tapnite za govor.",
+  "talkReminderAsk": "Kaj naj naredim s tem opomnikom?",
+  "talkSummaryTitle": "Kaj sva naredila v načinu pogovora",
+  "talkSummaryMore": "{count, plural, other{+{count} več}}",
+  "talkVoiceTitle": "Glas Ivy",
+  "talkVoiceAutomatic": "Najboljši glas na tem telefonu",
+  "talkVoiceAutomaticHint": "Ivy za vsak jezik izbere najbolj naraven glas",
+  "talkVoiceNone": "Ta telefon nima drugih glasov za ta jezik. Dodate jih lahko v nastavitvah pretvorbe besedila v govor.",
+  "talkVoiceNumber": "Glas {number}",
+  "talkVoiceNatural": "Naraven",
+  "talkVoiceOffline": "Deluje brez povezave",
+  "talkVoiceOnline": "Potrebuje internet",
+  "talkVoicePreview": "Poslušaj",
+  "talkVoiceSample": "Živijo, sem Ivy. Tako zvenim.",
+  "assistantOfflineUpcoming": "Od shranjenega v telefonu sledi: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "zaklenjen zapis",
+  "assistantOfflineNothing": "Nič shranjenega v telefonu ne poteče kmalu.",
+  "assistantOfflineExpired": "{count, plural, other{Že poteklo: {count}.}}",
   "talkNotDone": "To ni uspelo. Preverite podrobnosti na zaslonu.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Da vas Ask Vaultara lahko usmeri na korake vaše banke.",
+  "detailsBankHelper": "Da vas Ask Ivy lahko usmeri na korake vaše banke.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Skrito na zaslonu in nikoli poslano v Ask Vaultara.",
+  "detailsReferenceHelper": "Skrito na zaslonu in nikoli poslano v Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Ta klepet se ne shranjuje. Kar je bilo shranjeno, je izbrisano.",
   "chatForgetTitle": "Pozabi ta klepet",
   "chatForgetNote": "Klepet se izbriše iz vašega računa in počisti z zaslona.",
-  "secretPassword": "Gesla nikoli ne sodijo v klepet in Ask Vaultara gesla nikoli ne potrebuje. To sporočilo ni bilo poslano ali shranjeno.",
+  "secretPassword": "Gesla nikoli ne sodijo v klepet in Ask Ivy gesla nikoli ne potrebuje. To sporočilo ni bilo poslano ali shranjeno.",
   "secretCode": "Enkratne kode nikoli ne sodijo v klepet. Vaultara jih nikoli ne zahteva, zato kode ne dajte nikomur, ki jo zahteva. To sporočilo ni bilo poslano ali shranjeno.",
   "secretCard": "Številke kartic nikoli ne sodijo v klepet. Če želite slediti kartici, jo dodajte kot zapis z datumom veljavnosti. To sporočilo ni bilo poslano ali shranjeno.",
   "numberEnding": "številka, ki se konča s {last}",

@@ -204,12 +204,12 @@
   "profileFamilyActiveTitle": "Family tarifi faol",
   "profileBusinessActiveTitle": "Business tarifi faol",
   "profileIndividualActiveTitle": "Yakka tarif faol",
-  "profileIndividualActiveSubtitle": "Vaultaradan soʻrang, sayohat rejalari, cheksiz yozuvlar va rasmlar.",
+  "profileIndividualActiveSubtitle": "Ivydan soʻrang, sayohat rejalari, cheksiz yozuvlar va rasmlar.",
   "profileFamilyActiveSubtitle": "Yakka tarifdagi hamma narsa, uyingizdagi hammaga.",
   "profileBusinessActiveSubtitle": "Yakka tarifdagi hamma narsa, jamoangiz uchun, xodimlar yozuvlari va mijoz havolalari bilan.",
   "profile_premium_upgrade_title": "Premiumga oʻtish",
   "profile_premium_active_subtitle": "Kengaytirilgan eslatmalar ochildi.",
-  "profile_premium_upgrade_subtitle": "Vaultaradan soʻrang, sayohat rejalari, cheksiz yozuvlar va rasmlar.",
+  "profile_premium_upgrade_subtitle": "Ivydan soʻrang, sayohat rejalari, cheksiz yozuvlar va rasmlar.",
   "profile_manage_cancel_hint": "Google Play orqali istalgan vaqtda boshqaring yoki bekor qiling.",
   "profile_manage_subscription_button": "Obunani boshqarish",
   "plansTitle": "Tariflar",
@@ -1376,7 +1376,7 @@
   "householdIncludedBusiness": "{owner}ning Business tarifiga kiritilgan",
   "householdIncludedFamilyNoName": "Xonadoningizning Family tarifiga kiritilgan",
   "householdIncludedBusinessNoName": "Xonadoningizning Business tarifiga kiritilgan",
-  "assistantTitle": "Vaultaradan soʻrang",
+  "assistantTitle": "Ivydan soʻrang",
   "assistantTileSubtitle": "Yozuvlar, sayohatlar va sozlamalar haqida oddiy soʻzlar bilan soʻrang",
   "assistantIntro": "Yozuvlaringiz va uzaytirishlar haqida mendan soʻrang. Shuningdek, tekshirishingiz uchun yangi yozuvlar tayyorlay olaman.",
   "assistantHint": "Yozuvlar, sayohatlar yoki ilova haqida soʻrang",
@@ -1390,10 +1390,10 @@
   "assistantMicUnavailable": "Ovozli kiritish mavjud emas. Vaultara mikrofondan foydalana olishini tekshiring.",
   "assistantErrorOffline": "Internetga ulanmagansiz. Internetga ulanib, qaytadan urinib koʻring.",
   "assistantErrorLimit": "Hozircha juda koʻp savol berdingiz. Keyinroq qaytadan urinib koʻring.",
-  "assistantErrorBusy": "Vaultara hozir band. Birozdan keyin qaytadan urinib koʻring.",
+  "assistantErrorBusy": "Ivy hozir band. Birozdan keyin qaytadan urinib koʻring.",
   "assistantErrorFailed": "Nimadir xato ketdi. Qaytadan urinib koʻring.",
   "assistantRetry": "Qaytadan urinish",
-  "assistantPremiumTitle": "Vaultaradan soʻrang funksiyasi Premium tarkibiga kiradi",
+  "assistantPremiumTitle": "Ivydan soʻrang funksiyasi Premium tarkibiga kiradi",
   "assistantPremiumBody": "Yozuvlaringiz, sayohatlaringiz va sozlamalaringiz haqida soʻrash hamda oddiy soʻzlar bilan oʻzgartirish uchun Premiumga oʻting.",
   "assistantSeePlans": "Tariflarni koʻrish",
   "assistantEmptyReply": "Javob topa olmadim. Boshqacha qilib soʻrab koʻring.",
@@ -1715,7 +1715,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Buni saqlab boʻlmadi. Ulanishni tekshirib, qaytadan urinib koʻring.",
-  "assistantActionNotPossible": "Bu oʻzgarishni endi kiritib boʻlmaydi. Vaultaradan qayta soʻrang yoki oʻzgarishni oʻzingiz kiriting.",
+  "assistantActionNotPossible": "Bu oʻzgarishni endi kiritib boʻlmaydi. Ivydan qayta soʻrang yoki oʻzgarishni oʻzingiz kiriting.",
   "assistantActionOpensForm": "Tasdiqlash tugmasi yozuv qoʻshish shaklini ochadi, shunda uni oxiriga yetkazasiz.",
   "assistantCardCancelled": "Bekor qilindi",
   "assistantCardDone": "Tayyor",
@@ -1725,14 +1725,14 @@
   "assistantDeleteNote": "U Tiklash markaziga oʻtadi, u yerda uni 30 kun ichida tiklashingiz mumkin.",
   "assistantHistoryAllDeleted": "Barcha suhbatlar oʻchirildi",
   "assistantHistoryDeleteAll": "Barcha suhbatlarni oʻchirish",
-  "assistantHistoryDeleteAllBody": "Vaultaradan soʻrang bilan saqlangan barcha suhbatlaringiz oʻchiriladi. Buni ortga qaytarib boʻlmaydi. Yozuvlaringizga taʼsir qilmaydi.",
+  "assistantHistoryDeleteAllBody": "Ivydan soʻrang bilan saqlangan barcha suhbatlaringiz oʻchiriladi. Buni ortga qaytarib boʻlmaydi. Yozuvlaringizga taʼsir qilmaydi.",
   "assistantHistoryDeleteAllTitle": "Barcha suhbatlar oʻchirilsinmi?",
   "assistantHistoryDeleteBody": "Bu suhbat hisobingizdan oʻchiriladi. Yozuvlaringizga taʼsir qilmaydi.",
   "assistantHistoryDeleteChat": "Suhbatni oʻchirish",
   "assistantHistoryDeleteFailed": "Suhbatni oʻchirib boʻlmadi. Ulanishni tekshirib, qaytadan urinib koʻring.",
   "assistantHistoryDeleteTitle": "Bu suhbat oʻchirilsinmi?",
   "assistantHistoryDeleted": "Suhbat oʻchirildi",
-  "assistantHistoryEmpty": "Hozircha saqlangan suhbatlar yoʻq. Vaultaradan soʻrang bilan suhbatlaringiz shu yerda chiqadi.",
+  "assistantHistoryEmpty": "Hozircha saqlangan suhbatlar yoʻq. Ivydan soʻrang bilan suhbatlaringiz shu yerda chiqadi.",
   "assistantHistoryLoadError": "Suhbatlaringizni yuklab boʻlmadi. Ulanishni tekshirib, qaytadan urinib koʻring.",
   "assistantHistoryNote": "Suhbatlar ularga qaytishingiz uchun hisobingizda saqlanadi. Ular 90 kundan keyin avtomatik oʻchiriladi.",
   "assistantHistoryTitle": "Suhbatlar tarixi",
@@ -2366,7 +2366,7 @@
   "tutorialsSubLostWallet": "Hozir tayyorlaning, yoʻqolsa tez harakat qiling",
   "tutorialsTitleLifeEvents": "Hayotiy voqealar",
   "tutorialsSubLifeEvents": "Koʻchish, farzand, yangi ish va boshqalar uchun reja",
-  "tutorialsTitleAsk": "Vaultaradan soʻrang",
+  "tutorialsTitleAsk": "Ivydan soʻrang",
   "tutorialsSubAsk": "Yozuvlaringiz bilan suhbatlashing yoki gaplashing",
   "tutorialsTitleBusiness": "Business vositalari",
   "tutorialsSubBusiness": "Xodim hujjatlari, eslatmalar va hisobotlar",
@@ -2422,13 +2422,13 @@
   "tourHome3Title": "Safarlar va rejalar",
   "tourHome3Body": "Rejalashtirayotgan safarlaringiz va davom etayotgan hayotiy voqea rejalari qolgan ishlar bilan birga shu yerda koʻrinadi.",
   "tourHome4Title": "Bir bosishda yordam",
-  "tourHome4Body": "Uchqun tugmasi «Vaultaradan soʻrang» ni ochadi. Uning yonidagi profil tugmasi profil, sozlamalar va darsliklarni ochadi.",
+  "tourHome4Body": "Uchqun tugmasi «Ivydan soʻrang» ni ochadi. Uning yonidagi profil tugmasi profil, sozlamalar va darsliklarni ochadi.",
   "tourRenew1Title": "Eslatma keladi",
   "tourRenew1Body": "Yozuv muddati tugashidan oldin Vaultara eslatadi. Yozuvni ochish uchun eslatmani bosishingiz mumkin.",
   "tourRenew2Title": "Yangi sanani saqlang",
   "tourRenew2Body": "Yangiladingizmi? Yangi tugash sanasini shu yerda tanlab, saqlang. Eslatmalar yangi sanaga koʻchadi.",
   "tourRenew3Title": "Qanday qilishni bilmaysizmi?",
-  "tourRenew3Body": "Koʻp yozuvlarda yangilash roʻyxati bor. Vaultaradan soʻrang mamlakatingiz bosqichlarini rasmiy havolalar bilan topa oladi.",
+  "tourRenew3Body": "Koʻp yozuvlarda yangilash roʻyxati bor. Ivydan soʻrang mamlakatingiz bosqichlarini rasmiy havolalar bilan topa oladi.",
   "tourRenew4Title": "Takrorlansin",
   "tourRenew4Body": "Obunalar va yillik toʻlovlar uchun O'zi yangilanadi ni yoqing, sana oʻzi oldinga siljiydi.",
   "tourAsk1Title": "Oʻz soʻzlaringiz bilan soʻrang",
@@ -3496,7 +3496,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Qo‘llanmalar, Vaultara’dan so‘rang va yordamga e-pochta",
+  "helpTileSubtitle": "Qo‘llanmalar, Ivy’dan so‘rang va yordamga e-pochta",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3602,12 +3602,12 @@
   "voiceOtherLanguagesAdd": "Bir nechta tilda gaplashasizmi? Tillaringizni qoʻshing",
   "voiceOtherLanguagesList": "Shuningdek tinglaydi: {languages}",
   "voiceOtherLanguagesTitle": "Siz gaplashadigan boshqa tillar",
-  "voiceOtherLanguagesHint": "Ularning istalganida gapiring, Vaultara ergashadi va shu tilda javob beradi. {count} tagacha tanlang.",
+  "voiceOtherLanguagesHint": "Ularning istalganida gapiring, Ivy ergashadi va shu tilda javob beradi. {count} tagacha tanlang.",
   "assistantForgetWords": "O‘rganilgan so‘zlarni unutish",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara yozuvlaringiz uchun o‘rgangan so‘zlarni unutadi. Suhbatlar va yozuvlaringiz qoladi.",
+  "assistantForgetWordsBody": "Ask Ivy yozuvlaringiz uchun o‘rgangan so‘zlarni unutadi. Suhbatlar va yozuvlaringiz qoladi.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3693,7 +3693,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Keyingi qadamni Vaultara’dan so‘rash",
+  "coachAskNext": "Keyingi qadamni Ivy’dan so‘rash",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3767,7 +3767,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara rasmiy saytlardan mamlakatingiz uchun haqiqiy qadamlarni topadi: to‘lov, muddat va navbat olish joyi bilan.",
+  "coachPromoBody": "Ask Ivy rasmiy saytlardan mamlakatingiz uchun haqiqiy qadamlarni topadi: to‘lov, muddat va navbat olish joyi bilan.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -3847,6 +3847,24 @@
   "talkLouderHint": "Ovoz allaqachon eng baland. Meni yaxshiroq eshitish uchun telefon ovozini oshiring.",
   "talkIdleHint": "Hali shu yerdaman. Tayyor boʻlsangiz bosing.",
   "talkPaused": "Pauza. Gapirish uchun bosing.",
+  "talkReminderAsk": "Bu eslatma bilan nima qilay?",
+  "talkSummaryTitle": "Suhbat rejimida nima qildik",
+  "talkSummaryMore": "{count, plural, other{+{count} yana}}",
+  "talkVoiceTitle": "Ivy ovozi",
+  "talkVoiceAutomatic": "Bu telefondagi eng yaxshi ovoz",
+  "talkVoiceAutomaticHint": "Ivy har bir til uchun eng tabiiy ovozni tanlaydi",
+  "talkVoiceNone": "Bu telefonda bu til uchun boshqa ovozlar yoʻq. Matnni nutqqa aylantirish sozlamalarida qoʻshishingiz mumkin.",
+  "talkVoiceNumber": "Ovoz {number}",
+  "talkVoiceNatural": "Tabiiy",
+  "talkVoiceOffline": "Oflayn ishlaydi",
+  "talkVoiceOnline": "Internet kerak",
+  "talkVoicePreview": "Tinglash",
+  "talkVoiceSample": "Salom, men Ivy. Ovozim shunday.",
+  "assistantOfflineUpcoming": "Telefoningizda saqlanganlardan keyingisi: {items}.",
+  "assistantOfflineItem": "{name} — {date}",
+  "assistantOfflineLocked": "qulflangan yozuv",
+  "assistantOfflineNothing": "Telefoningizda saqlanganlardan hech biri tez orada tugamaydi.",
+  "assistantOfflineExpired": "{count, plural, other{Muddati oʻtgan: {count}.}}",
   "talkNotDone": "Bu amalga oshmadi. Ekrandagi tafsilotlarni tekshiring.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -3855,7 +3873,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara bilan gaplashish",
+  "talkShortcut": "Ivy bilan gaplashish",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -3933,7 +3951,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara sizni bankingizning o'z qadamlariga yo'naltira olishi uchun.",
+  "detailsBankHelper": "Ask Ivy sizni bankingizning o'z qadamlariga yo'naltira olishi uchun.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4061,7 +4079,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ekranda yashiriladi va hech qachon Ask Vaultara'ga yuborilmaydi.",
+  "detailsReferenceHelper": "Ekranda yashiriladi va hech qachon Ask Ivy'ga yuborilmaydi.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4211,7 +4229,7 @@
       }
     }
   },
-  "assistantLimitToday": "Bugungi \"Vaultaradan soʻrang\" chegarasiga yetdingiz. U soat {time} da yangilanadi. Vaultara’dagi qolgan hamma narsa odatdagidek ishlaydi.",
+  "assistantLimitToday": "Bugungi \"Ivydan soʻrang\" chegarasiga yetdingiz. U soat {time} da yangilanadi. Vaultara’dagi qolgan hamma narsa odatdagidek ishlaydi.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4221,7 +4239,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Bugungi \"Vaultaradan soʻrang\" chegarasiga yetdingiz. U ertaga soat {time} da yangilanadi. Vaultara’dagi qolgan hamma narsa odatdagidek ishlaydi.",
+  "assistantLimitTomorrow": "Bugungi \"Ivydan soʻrang\" chegarasiga yetdingiz. U ertaga soat {time} da yangilanadi. Vaultara’dagi qolgan hamma narsa odatdagidek ishlaydi.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4270,7 +4288,7 @@
   "chatNotSaved": "Bu suhbat saqlanmayapti. Undan saqlangan qism oʻchirildi.",
   "chatForgetTitle": "Bu suhbatni unutish",
   "chatForgetNote": "Suhbat hisobingizdan va ekrandan oʻchiriladi.",
-  "secretPassword": "Parollar hech qachon suhbatga yozilmaydi, Ask Vaultara esa hech qachon parolga muhtoj emas. Bu xabar yuborilmadi va saqlanmadi.",
+  "secretPassword": "Parollar hech qachon suhbatga yozilmaydi, Ask Ivy esa hech qachon parolga muhtoj emas. Bu xabar yuborilmadi va saqlanmadi.",
   "secretCode": "Bir martalik kodlar hech qachon suhbatga yozilmaydi. Vaultara ularni hech qachon soʻramaydi, shuning uchun soʻragan hech kimga kod bermang. Bu xabar yuborilmadi va saqlanmadi.",
   "secretCard": "Karta raqamlari hech qachon suhbatga yozilmaydi. Kartani kuzatish uchun uni amal qilish muddati bilan yozuv sifatida qoʻshing. Bu xabar yuborilmadi va saqlanmadi.",
   "numberEnding": "{last} bilan tugaydigan raqam",

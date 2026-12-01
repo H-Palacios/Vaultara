@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Family pakett on aktiivne",
   "profileBusinessActiveTitle": "Business pakett on aktiivne",
   "profileIndividualActiveTitle": "Üksikisiku pakett on aktiivne",
-  "profileIndividualActiveSubtitle": "Küsi Vaultaralt, reisiplaanid, piiramatult kirjeid ja fotosid.",
+  "profileIndividualActiveSubtitle": "Küsi Ivylt, reisiplaanid, piiramatult kirjeid ja fotosid.",
   "profileFamilyActiveSubtitle": "Kõik, mis on Üksikisiku paketis, kogu sinu leibkonnale.",
   "profileBusinessActiveSubtitle": "Kõik, mis on Üksikisiku paketis, sinu meeskonnale, koos töötajate kirjete ja kliendilinkidega.",
   "profile_premium_upgrade_title": "Uuenda Premiumile",
   "profile_premium_active_subtitle": "Täiustatud meeldetuletused on avatud.",
-  "profile_premium_upgrade_subtitle": "Küsi Vaultaralt, reisiplaanid, piiramatult kirjeid ja fotosid.",
+  "profile_premium_upgrade_subtitle": "Küsi Ivylt, reisiplaanid, piiramatult kirjeid ja fotosid.",
   "profile_manage_cancel_hint": "Halda või tühista igal ajal Google Play’s.",
   "profile_manage_subscription_button": "Halda tellimust",
   "plansTitle": "Paketid",
@@ -1791,7 +1791,7 @@
   "householdIncludedBusiness": "Sisaldub {owner} Business paketis",
   "householdIncludedFamilyNoName": "Sisaldub sinu leibkonna Family paketis",
   "householdIncludedBusinessNoName": "Sisaldub sinu leibkonna Business paketis",
-  "assistantTitle": "Küsi Vaultaralt",
+  "assistantTitle": "Küsi Ivylt",
   "assistantTileSubtitle": "Küsi kirjete, reiside ja seadete kohta lihtsate sõnadega",
   "assistantIntro": "Küsi minult oma kirjete ja uuendamiste kohta. Võin ka uusi kirjeid ette valmistada, et sa need üle vaataksid.",
   "assistantHint": "Küsi kirjete, reiside või rakenduse kohta",
@@ -1805,10 +1805,10 @@
   "assistantMicUnavailable": "Häälsisend ei ole saadaval. Kontrolli, kas Vaultaral on luba mikrofoni kasutada.",
   "assistantErrorOffline": "Sa oled võrguühenduseta. Ühendu internetiga ja proovi uuesti.",
   "assistantErrorLimit": "Oled praegu küsinud palju. Proovi hiljem uuesti.",
-  "assistantErrorBusy": "Vaultara on praegu hõivatud. Proovi hetke pärast uuesti.",
+  "assistantErrorBusy": "Ivy on praegu hõivatud. Proovi hetke pärast uuesti.",
   "assistantErrorFailed": "Midagi läks valesti. Proovi uuesti.",
   "assistantRetry": "Proovi uuesti",
-  "assistantPremiumTitle": "Küsi Vaultaralt on osa Premiumist",
+  "assistantPremiumTitle": "Küsi Ivylt on osa Premiumist",
   "assistantPremiumBody": "Uuenda Premiumile, et küsida oma kirjete, reiside ja seadete kohta ning teha muudatusi lihtsate sõnadega.",
   "assistantSeePlans": "Vaata pakette",
   "assistantEmptyReply": "Ma ei leidnud vastust. Proovi küsida teisiti.",
@@ -2130,7 +2130,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Seda ei õnnestunud salvestada. Kontrolli ühendust ja proovi uuesti.",
-  "assistantActionNotPossible": "See muudatus pole enam võimalik. Küsi Vaultaralt uuesti või tee muudatus ise.",
+  "assistantActionNotPossible": "See muudatus pole enam võimalik. Küsi Ivylt uuesti või tee muudatus ise.",
   "assistantActionOpensForm": "Kinnita avab kirje lisamise vormi, et saaksid selle lõpetada.",
   "assistantCardCancelled": "Tühistatud",
   "assistantCardDone": "Valmis",
@@ -2140,14 +2140,14 @@
   "assistantDeleteNote": "See liigub taastekeskusesse, kus saad selle 30 päeva jooksul taastada.",
   "assistantHistoryAllDeleted": "Kõik vestlused on kustutatud",
   "assistantHistoryDeleteAll": "Kustuta kõik vestlused",
-  "assistantHistoryDeleteAllBody": "Kõik sinu salvestatud vestlused funktsiooniga Küsi Vaultaralt kustutatakse. Seda ei saa tagasi võtta. Sinu kirjeid see ei mõjuta.",
+  "assistantHistoryDeleteAllBody": "Kõik sinu salvestatud vestlused funktsiooniga Küsi Ivylt kustutatakse. Seda ei saa tagasi võtta. Sinu kirjeid see ei mõjuta.",
   "assistantHistoryDeleteAllTitle": "Kas kustutada kõik vestlused?",
   "assistantHistoryDeleteBody": "See vestlus kustutatakse sinu kontolt. Sinu kirjeid see ei mõjuta.",
   "assistantHistoryDeleteChat": "Kustuta vestlus",
   "assistantHistoryDeleteFailed": "Vestlust ei õnnestunud kustutada. Kontrolli ühendust ja proovi uuesti.",
   "assistantHistoryDeleteTitle": "Kas kustutada see vestlus?",
   "assistantHistoryDeleted": "Vestlus on kustutatud",
-  "assistantHistoryEmpty": "Salvestatud vestlusi veel pole. Sinu vestlused funktsiooniga Küsi Vaultaralt ilmuvad siia.",
+  "assistantHistoryEmpty": "Salvestatud vestlusi veel pole. Sinu vestlused funktsiooniga Küsi Ivylt ilmuvad siia.",
   "assistantHistoryLoadError": "Me ei saanud sinu vestlusi laadida. Kontrolli ühendust ja proovi uuesti.",
   "assistantHistoryNote": "Vestlused salvestatakse sinu kontole, et saaksid nende juurde tagasi tulla. Need kustutatakse automaatselt 90 päeva pärast.",
   "assistantHistoryTitle": "Vestluste ajalugu",
@@ -2781,7 +2781,7 @@
   "tutorialsSubLostWallet": "Valmistu kohe ja tegutse kiiresti, kui see kaob",
   "tutorialsTitleLifeEvents": "Elusündmused",
   "tutorialsSubLifeEvents": "Plaan kolimiseks, lapse sünniks, uueks tööks ja muuks",
-  "tutorialsTitleAsk": "Küsi Vaultaralt",
+  "tutorialsTitleAsk": "Küsi Ivylt",
   "tutorialsSubAsk": "Vestle või räägi oma kirjetega",
   "tutorialsTitleBusiness": "Business-tööriistad",
   "tutorialsSubBusiness": "Töötajate dokumendid, meeldetuletused ja aruanded",
@@ -2837,13 +2837,13 @@
   "tourHome3Title": "Reisid ja plaanid",
   "tourHome3Body": "Siin on sinu planeeritavad reisid ja käimasolevad elusündmuste plaanid koos järelejäänud tegevustega.",
   "tourHome4Title": "Abi ühe puudutusega",
-  "tourHome4Body": "Sädemenupp avab „Küsi Vaultaralt“. Selle kõrval olev profiilinupp avab profiili, seaded ja õpetused.",
+  "tourHome4Body": "Sädemenupp avab „Küsi Ivylt“. Selle kõrval olev profiilinupp avab profiili, seaded ja õpetused.",
   "tourRenew1Title": "Saabub meeldetuletus",
   "tourRenew1Body": "Enne kui kirje aegub, tuletab Vaultara sulle meelde. Saad puudutada meeldetuletust, et kirje avada.",
   "tourRenew2Title": "Salvesta uus kuupäev",
   "tourRenew2Body": "Uuendatud? Vali siin uus aegumiskuupäev ja salvesta. Meeldetuletused liiguvad uuele kuupäevale.",
   "tourRenew3Title": "Ei tea, kuidas?",
-  "tourRenew3Body": "Paljudel kirjetel on uuendamise kontrollnimekiri. Küsi Vaultaralt oskab leida sinu riigi sammud koos ametlike linkidega.",
+  "tourRenew3Body": "Paljudel kirjetel on uuendamise kontrollnimekiri. Küsi Ivylt oskab leida sinu riigi sammud koos ametlike linkidega.",
   "tourRenew4Title": "Las see kordub",
   "tourRenew4Body": "Tellimuste ja aastamaksete puhul lülita sisse Uueneb ise ja kuupäev liigub ise edasi.",
   "tourAsk1Title": "Küsi oma sõnadega",
@@ -3911,7 +3911,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Õpetused, Küsi Vaultaralt ja e-kiri toele",
+  "helpTileSubtitle": "Õpetused, Küsi Ivylt ja e-kiri toele",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -4017,12 +4017,12 @@
   "voiceOtherLanguagesAdd": "Räägid mitut keelt? Lisa enda omad",
   "voiceOtherLanguagesList": "Kuulab ka keeli: {languages}",
   "voiceOtherLanguagesTitle": "Muud keeled, mida räägid",
-  "voiceOtherLanguagesHint": "Räägi ükskõik millist neist ja Vaultara jälgib ning vastab samas keeles. Vali kuni {count}.",
+  "voiceOtherLanguagesHint": "Räägi ükskõik millist neist ja Ivy jälgib ning vastab samas keeles. Vali kuni {count}.",
   "assistantForgetWords": "Unusta õpitud sõnad",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara unustab sõnad, mille ta sinu kirjete jaoks õppis. Vestlused ja kirjed jäävad alles.",
+  "assistantForgetWordsBody": "Ask Ivy unustab sõnad, mille ta sinu kirjete jaoks õppis. Vestlused ja kirjed jäävad alles.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4108,7 +4108,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Küsi Vaultaralt järgmist sammu",
+  "coachAskNext": "Küsi Ivylt järgmist sammu",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4182,7 +4182,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara leiab ametlikelt saitidelt sinu riigi tegelikud sammud koos tasu, kestuse ja broneerimiskohaga.",
+  "coachPromoBody": "Ask Ivy leiab ametlikelt saitidelt sinu riigi tegelikud sammud koos tasu, kestuse ja broneerimiskohaga.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4262,6 +4262,24 @@
   "talkLouderHint": "Helitugevus on juba täis. Keera telefoni helitugevust juurde, et mind paremini kuulda.",
   "talkIdleHint": "Olen ikka siin. Puuduta, kui oled valmis.",
   "talkPaused": "Peatatud. Rääkimiseks puuduta.",
+  "talkReminderAsk": "Mida selle meeldetuletusega teha?",
+  "talkSummaryTitle": "Mida tegime vestlusrežiimis",
+  "talkSummaryMore": "{count, plural, other{+{count} veel}}",
+  "talkVoiceTitle": "Ivy hääl",
+  "talkVoiceAutomatic": "Selle telefoni parim hääl",
+  "talkVoiceAutomaticHint": "Ivy valib iga keele jaoks kõige loomulikuma hääle",
+  "talkVoiceNone": "Selles telefonis pole selle keele jaoks teisi hääli. Saad neid lisada tekstist kõneks seadetes.",
+  "talkVoiceNumber": "Hääl {number}",
+  "talkVoiceNatural": "Loomulik",
+  "talkVoiceOffline": "Töötab võrguühenduseta",
+  "talkVoiceOnline": "Vajab internetti",
+  "talkVoicePreview": "Kuula",
+  "talkVoiceSample": "Tere, mina olen Ivy. Nii ma kõlan.",
+  "assistantOfflineUpcoming": "Telefoni salvestatu põhjal on järgmisena: {items}.",
+  "assistantOfflineItem": "{name} – {date}",
+  "assistantOfflineLocked": "lukustatud kirje",
+  "assistantOfflineNothing": "Miski telefoni salvestatust ei aegu peagi.",
+  "assistantOfflineExpired": "{count, plural, other{Juba aegunud: {count}.}}",
   "talkNotDone": "See ei õnnestunud. Vaata ekraanil olevaid üksikasju.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4270,7 +4288,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Räägi Vaultaraga",
+  "talkShortcut": "Räägi Ivyga",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4348,7 +4366,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Et Ask Vaultara saaks juhatada sinu panga sammudeni.",
+  "detailsBankHelper": "Et Ask Ivy saaks juhatada sinu panga sammudeni.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4476,7 +4494,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ekraanil peidetud ja seda ei saadeta kunagi Ask Vaultarale.",
+  "detailsReferenceHelper": "Ekraanil peidetud ja seda ei saadeta kunagi Ask Ivyle.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4626,7 +4644,7 @@
       }
     }
   },
-  "assistantLimitToday": "Jõudsid tänase „Küsi Vaultaralt“ piirini. See uueneb kell {time}. Kõik muu Vaultaras töötab tavapäraselt.",
+  "assistantLimitToday": "Jõudsid tänase „Küsi Ivylt“ piirini. See uueneb kell {time}. Kõik muu Vaultaras töötab tavapäraselt.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4636,7 +4654,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Jõudsid tänase „Küsi Vaultaralt“ piirini. See uueneb homme kell {time}. Kõik muu Vaultaras töötab tavapäraselt.",
+  "assistantLimitTomorrow": "Jõudsid tänase „Küsi Ivylt“ piirini. See uueneb homme kell {time}. Kõik muu Vaultaras töötab tavapäraselt.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4685,7 +4703,7 @@
   "chatNotSaved": "Seda vestlust ei salvestata. Mis sellest oli salvestatud, on kustutatud.",
   "chatForgetTitle": "Unusta see vestlus",
   "chatForgetNote": "Vestlus kustutatakse sinu kontolt ja eemaldatakse ekraanilt.",
-  "secretPassword": "Paroolid ei kuulu kunagi vestlusesse ja Ask Vaultara ei vaja kunagi parooli. Seda sõnumit ei saadetud ega salvestatud.",
+  "secretPassword": "Paroolid ei kuulu kunagi vestlusesse ja Ask Ivy ei vaja kunagi parooli. Seda sõnumit ei saadetud ega salvestatud.",
   "secretCode": "Ühekordsed koodid ei kuulu kunagi vestlusesse. Vaultara ei küsi neid kunagi, nii et ära anna koodi kellelegi, kes seda küsib. Seda sõnumit ei saadetud ega salvestatud.",
   "secretCard": "Kaardinumbrid ei kuulu kunagi vestlusesse. Kaardi jälgimiseks lisa see kirjena koos aegumiskuupäevaga. Seda sõnumit ei saadetud ega salvestatud.",
   "numberEnding": "number, mis lõpeb {last}",

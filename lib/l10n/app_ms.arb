@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Pelan Keluarga aktif",
   "profileBusinessActiveTitle": "Pelan Perniagaan aktif",
   "profileIndividualActiveTitle": "Pelan Individu aktif",
-  "profileIndividualActiveSubtitle": "Tanya Vaultara, pelan perjalanan, rekod dan foto tanpa had.",
+  "profileIndividualActiveSubtitle": "Tanya Ivy, pelan perjalanan, rekod dan foto tanpa had.",
   "profileFamilyActiveSubtitle": "Semua yang ada dalam Individu, untuk semua orang dalam isi rumah anda.",
   "profileBusinessActiveSubtitle": "Semua yang ada dalam Individu, untuk pasukan anda, dengan rekod kakitangan dan pautan pelanggan.",
   "profile_premium_upgrade_title": "Naik taraf ke Premium",
   "profile_premium_active_subtitle": "Peringatan lanjutan dibuka.",
-  "profile_premium_upgrade_subtitle": "Tanya Vaultara, pelan perjalanan, rekod dan foto tanpa had.",
+  "profile_premium_upgrade_subtitle": "Tanya Ivy, pelan perjalanan, rekod dan foto tanpa had.",
   "profile_manage_cancel_hint": "Urus atau batalkan pada bila-bila masa di Google Play.",
   "profile_manage_subscription_button": "Urus langganan",
   "plansTitle": "Pelan",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Disertakan dalam pelan Perniagaan {owner}",
   "householdIncludedFamilyNoName": "Disertakan dalam pelan Keluarga isi rumah anda",
   "householdIncludedBusinessNoName": "Disertakan dalam pelan Perniagaan isi rumah anda",
-  "assistantTitle": "Tanya Vaultara",
+  "assistantTitle": "Tanya Ivy",
   "assistantTileSubtitle": "Tanya tentang rekod, perjalanan dan tetapan dengan kata-kata biasa",
   "assistantIntro": "Tanya saya tentang rekod dan pembaharuan anda. Saya juga boleh menyediakan rekod baharu untuk anda semak.",
   "assistantHint": "Tanya tentang rekod, perjalanan atau aplikasi",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Input suara tidak tersedia. Semak sama ada Vaultara dibenarkan menggunakan mikrofon.",
   "assistantErrorOffline": "Anda di luar talian. Sambung ke internet dan cuba lagi.",
   "assistantErrorLimit": "Anda telah bertanya terlalu banyak buat masa ini. Sila cuba lagi nanti.",
-  "assistantErrorBusy": "Vaultara sibuk sekarang. Sila cuba lagi sebentar lagi.",
+  "assistantErrorBusy": "Ivy sibuk sekarang. Sila cuba lagi sebentar lagi.",
   "assistantErrorFailed": "Sesuatu tidak kena. Sila cuba lagi.",
   "assistantRetry": "Cuba lagi",
-  "assistantPremiumTitle": "Tanya Vaultara ialah sebahagian daripada Premium",
+  "assistantPremiumTitle": "Tanya Ivy ialah sebahagian daripada Premium",
   "assistantPremiumBody": "Naik taraf untuk bertanya tentang rekod, perjalanan dan tetapan anda serta membuat perubahan dengan kata-kata biasa.",
   "assistantSeePlans": "Lihat pelan",
   "assistantEmptyReply": "Saya tidak dapat mencari jawapan. Cuba tanya dengan cara lain.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ini tidak dapat disimpan. Semak sambungan anda dan cuba lagi.",
-  "assistantActionNotPossible": "Perubahan ini tidak lagi boleh dibuat. Tanya Vaultara sekali lagi atau buat perubahan itu sendiri.",
+  "assistantActionNotPossible": "Perubahan ini tidak lagi boleh dibuat. Tanya Ivy sekali lagi atau buat perubahan itu sendiri.",
   "assistantActionOpensForm": "Sahkan akan membuka borang tambah rekod supaya anda boleh melengkapkannya.",
   "assistantCardCancelled": "Dibatalkan",
   "assistantCardDone": "Selesai",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Rekod ini akan dipindahkan ke Pusat Pemulihan, tempat anda boleh memulihkannya dalam tempoh 30 hari.",
   "assistantHistoryAllDeleted": "Semua sembang dipadam",
   "assistantHistoryDeleteAll": "Padam semua sembang",
-  "assistantHistoryDeleteAllBody": "Semua sembang anda yang disimpan dengan Tanya Vaultara akan dipadam. Tindakan ini tidak boleh dibuat asal. Rekod anda tidak terjejas.",
+  "assistantHistoryDeleteAllBody": "Semua sembang anda yang disimpan dengan Tanya Ivy akan dipadam. Tindakan ini tidak boleh dibuat asal. Rekod anda tidak terjejas.",
   "assistantHistoryDeleteAllTitle": "Padam semua sembang?",
   "assistantHistoryDeleteBody": "Sembang ini akan dipadam daripada akaun anda. Rekod anda tidak terjejas.",
   "assistantHistoryDeleteChat": "Padam sembang",
   "assistantHistoryDeleteFailed": "Sembang tidak dapat dipadam. Semak sambungan anda dan cuba lagi.",
   "assistantHistoryDeleteTitle": "Padam sembang ini?",
   "assistantHistoryDeleted": "Sembang dipadam",
-  "assistantHistoryEmpty": "Belum ada sembang yang disimpan. Sembang anda dengan Tanya Vaultara akan dipaparkan di sini.",
+  "assistantHistoryEmpty": "Belum ada sembang yang disimpan. Sembang anda dengan Tanya Ivy akan dipaparkan di sini.",
   "assistantHistoryLoadError": "Kami tidak dapat memuatkan sembang anda. Semak sambungan anda dan cuba lagi.",
   "assistantHistoryNote": "Sembang disimpan dalam akaun anda supaya anda boleh kembali kepadanya. Sembang dipadam secara automatik selepas 90 hari.",
   "assistantHistoryTitle": "Sejarah sembang",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Bersedia sekarang, bertindak pantas jika hilang",
   "tutorialsTitleLifeEvents": "Peristiwa hidup",
   "tutorialsSubLifeEvents": "Pelan untuk berpindah, bayi, kerja baharu dan banyak lagi",
-  "tutorialsTitleAsk": "Tanya Vaultara",
+  "tutorialsTitleAsk": "Tanya Ivy",
   "tutorialsSubAsk": "Bersembang atau bercakap dengan rekod anda",
   "tutorialsTitleBusiness": "Alat Business",
   "tutorialsSubBusiness": "Dokumen kakitangan, peringatan dan laporan",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Perjalanan dan pelan",
   "tourHome3Body": "Perjalanan yang anda rancang dan pelan peristiwa hidup yang sedang berjalan, bersama baki tugasan, dipaparkan di sini.",
   "tourHome4Title": "Bantuan dengan satu ketikan",
-  "tourHome4Body": "Butang kilauan membuka «Tanya Vaultara». Butang profil di sebelahnya membuka profil, tetapan dan tutorial.",
+  "tourHome4Body": "Butang kilauan membuka «Tanya Ivy». Butang profil di sebelahnya membuka profil, tetapan dan tutorial.",
   "tourRenew1Title": "Peringatan tiba",
   "tourRenew1Body": "Sebelum rekod tamat tempoh, Vaultara mengingatkan anda. Anda boleh mengetik peringatan untuk membuka rekod.",
   "tourRenew2Title": "Simpan tarikh baharu",
   "tourRenew2Body": "Sudah diperbaharui? Pilih tarikh tamat tempoh baharu di sini dan simpan. Peringatan berpindah ke tarikh baharu.",
   "tourRenew3Title": "Tidak pasti caranya?",
-  "tourRenew3Body": "Banyak rekod mempunyai senarai semak pembaharuan. Tanya Vaultara boleh mencari langkah untuk negara anda, dengan pautan rasmi.",
+  "tourRenew3Body": "Banyak rekod mempunyai senarai semak pembaharuan. Tanya Ivy boleh mencari langkah untuk negara anda, dengan pautan rasmi.",
   "tourRenew4Title": "Biarkan ia berulang",
   "tourRenew4Body": "Untuk langganan dan bayaran tahunan, hidupkan Diperbaharui sendiri dan tarikh akan bergerak ke hadapan dengan sendirinya.",
   "tourAsk1Title": "Tanya dengan kata-kata anda",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutorial, Tanya Vaultara dan e-mel kepada sokongan",
+  "helpTileSubtitle": "Tutorial, Tanya Ivy dan e-mel kepada sokongan",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Bercakap lebih daripada satu bahasa? Tambah bahasa anda",
   "voiceOtherLanguagesList": "Turut mendengar {languages}",
   "voiceOtherLanguagesTitle": "Bahasa lain yang anda tuturkan",
-  "voiceOtherLanguagesHint": "Bercakap dalam mana-mana bahasa ini dan Vaultara akan mengikut, kemudian menjawab dalam bahasa yang sama. Pilih sehingga {count}.",
+  "voiceOtherLanguagesHint": "Bercakap dalam mana-mana bahasa ini dan Ivy akan mengikut, kemudian menjawab dalam bahasa yang sama. Pilih sehingga {count}.",
   "assistantForgetWords": "Lupakan perkataan yang dipelajari",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara akan melupakan perkataan yang dipelajarinya untuk rekod anda. Sembang dan rekod anda kekal.",
+  "assistantForgetWordsBody": "Ask Ivy akan melupakan perkataan yang dipelajarinya untuk rekod anda. Sembang dan rekod anda kekal.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Tanya Vaultara langkah seterusnya",
+  "coachAskNext": "Tanya Ivy langkah seterusnya",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara mencari langkah sebenar untuk negara anda di laman rasmi, dengan yuran, tempoh dan tempat menempah.",
+  "coachPromoBody": "Ask Ivy mencari langkah sebenar untuk negara anda di laman rasmi, dengan yuran, tempoh dan tempat menempah.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Kelantangan saya sudah maksimum. Kuatkan kelantangan telefon untuk dengar lebih jelas.",
   "talkIdleHint": "Saya masih di sini. Ketik apabila anda bersedia.",
   "talkPaused": "Dijeda. Ketik untuk bercakap.",
+  "talkReminderAsk": "Apa yang perlu saya buat tentang peringatan ini?",
+  "talkSummaryTitle": "Apa yang kita buat dalam mod bercakap",
+  "talkSummaryMore": "{count, plural, other{+{count} lagi}}",
+  "talkVoiceTitle": "Suara Ivy",
+  "talkVoiceAutomatic": "Suara terbaik di telefon ini",
+  "talkVoiceAutomaticHint": "Ivy memilih suara paling semula jadi untuk setiap bahasa",
+  "talkVoiceNone": "Telefon ini tiada suara lain untuk bahasa ini. Anda boleh menambahnya dalam tetapan teks ke pertuturan.",
+  "talkVoiceNumber": "Suara {number}",
+  "talkVoiceNatural": "Semula jadi",
+  "talkVoiceOffline": "Berfungsi luar talian",
+  "talkVoiceOnline": "Perlukan internet",
+  "talkVoicePreview": "Dengar",
+  "talkVoiceSample": "Hai, saya Ivy. Beginilah suara saya.",
+  "assistantOfflineUpcoming": "Daripada yang disimpan di telefon anda, seterusnya: {items}.",
+  "assistantOfflineItem": "{name} pada {date}",
+  "assistantOfflineLocked": "rekod berkunci",
+  "assistantOfflineNothing": "Tiada yang disimpan di telefon anda akan tamat tempoh tidak lama lagi.",
+  "assistantOfflineExpired": "{count, plural, other{Sudah tamat tempoh: {count}.}}",
   "talkNotDone": "Itu tidak berjaya. Semak butiran pada skrin.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Bercakap dengan Vaultara",
+  "talkShortcut": "Bercakap dengan Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Supaya Ask Vaultara boleh menunjukkan langkah bank anda sendiri.",
+  "detailsBankHelper": "Supaya Ask Ivy boleh menunjukkan langkah bank anda sendiri.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Disembunyikan pada skrin dan tidak pernah dihantar ke Ask Vaultara.",
+  "detailsReferenceHelper": "Disembunyikan pada skrin dan tidak pernah dihantar ke Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Anda telah mencapai had \"Tanya Vaultara\" hari ini. Ia ditetapkan semula pada {time}. Semua yang lain dalam Vaultara berfungsi seperti biasa.",
+  "assistantLimitToday": "Anda telah mencapai had \"Tanya Ivy\" hari ini. Ia ditetapkan semula pada {time}. Semua yang lain dalam Vaultara berfungsi seperti biasa.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Anda telah mencapai had \"Tanya Vaultara\" hari ini. Ia ditetapkan semula esok pada {time}. Semua yang lain dalam Vaultara berfungsi seperti biasa.",
+  "assistantLimitTomorrow": "Anda telah mencapai had \"Tanya Ivy\" hari ini. Ia ditetapkan semula esok pada {time}. Semua yang lain dalam Vaultara berfungsi seperti biasa.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Sembang ini tidak disimpan. Bahagian yang telah disimpan sudah dipadam.",
   "chatForgetTitle": "Lupakan sembang ini",
   "chatForgetNote": "Sembang dipadam daripada akaun anda dan dikosongkan daripada skrin.",
-  "secretPassword": "Kata laluan tidak pernah ditulis dalam sembang, dan Ask Vaultara tidak pernah memerlukannya. Mesej ini tidak dihantar atau disimpan.",
+  "secretPassword": "Kata laluan tidak pernah ditulis dalam sembang, dan Ask Ivy tidak pernah memerlukannya. Mesej ini tidak dihantar atau disimpan.",
   "secretCode": "Kod sekali guna tidak pernah ditulis dalam sembang. Vaultara tidak pernah memintanya, jadi jangan berikan kepada sesiapa yang meminta. Mesej ini tidak dihantar atau disimpan.",
   "secretCard": "Nombor kad tidak pernah ditulis dalam sembang. Untuk menjejak kad, tambahkannya sebagai rekod dengan tarikh tamat tempohnya. Mesej ini tidak dihantar atau disimpan.",
   "numberEnding": "nombor berakhir dengan {last}",

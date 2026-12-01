@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Plana Malbatê çalak e",
   "profileBusinessActiveTitle": "Plana Karsaziyê çalak e",
   "profileIndividualActiveTitle": "Plana Kesane çalak e",
-  "profileIndividualActiveSubtitle": "Ji Vaultara bipirse, planên rêwîtiyê, tomar û wêneyên bêsînor.",
+  "profileIndividualActiveSubtitle": "Ji Ivy bipirse, planên rêwîtiyê, tomar û wêneyên bêsînor.",
   "profileFamilyActiveSubtitle": "Her tiştê di Kesane de, ji bo her kesê li mala te.",
   "profileBusinessActiveSubtitle": "Her tiştê di Kesane de, ji bo tîma te, bi tomarên karmendan û girêdanên xerîdaran.",
   "profile_premium_upgrade_title": "Derbasî Premium bibe",
   "profile_premium_active_subtitle": "Bîrxistinên pêşketî vebûne.",
-  "profile_premium_upgrade_subtitle": "Ji Vaultara bipirse, planên rêwîtiyê, tomar û wêneyên bêsînor.",
+  "profile_premium_upgrade_subtitle": "Ji Ivy bipirse, planên rêwîtiyê, tomar û wêneyên bêsînor.",
   "profile_manage_cancel_hint": "Li Google Play her dem rêve bibe an betal bike.",
   "profile_manage_subscription_button": "Rêvebirina abonetiyê",
   "plansTitle": "Plân",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Di plana Karsazî ya {owner} de heye",
   "householdIncludedFamilyNoName": "Di plana Malbat a mala te de heye",
   "householdIncludedBusinessNoName": "Di plana Karsazî ya mala te de heye",
-  "assistantTitle": "Ji Vaultara bipirse",
+  "assistantTitle": "Ji Ivy bipirse",
   "assistantTileSubtitle": "Bi gotinên sade li ser tomar, rêwîtî û mîhengan bipirse",
   "assistantIntro": "Li ser tomar û nûkirinên xwe ji min bipirse. Ez dikarim tomarên nû jî amade bikim da ku tu kontrol bikî.",
   "assistantHint": "Li ser tomar, rêwîtî an sepanê bipirse",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Têketina dengî ne berdest e. Kontrol bike ka Vaultara dikare mîkrofonê bikar bîne.",
   "assistantErrorOffline": "Tu ne serhêl î. Bi înternetê ve girêbide û dîsa biceribîne.",
   "assistantErrorLimit": "Te niha gelek pirs kirin. Ji kerema xwe paşê dîsa biceribîne.",
-  "assistantErrorBusy": "Vaultara niha mijûl e. Ji kerema xwe piştî demekê dîsa biceribîne.",
+  "assistantErrorBusy": "Ivy niha mijûl e. Ji kerema xwe piştî demekê dîsa biceribîne.",
   "assistantErrorFailed": "Tiştek şaş çû. Ji kerema xwe dîsa biceribîne.",
   "assistantRetry": "Dîsa biceribîne",
-  "assistantPremiumTitle": "Ji Vaultara bipirse beşek ji Premium e",
+  "assistantPremiumTitle": "Ji Ivy bipirse beşek ji Premium e",
   "assistantPremiumBody": "Biçe Premium da ku li ser tomar, rêwîtî û mîhengên xwe bipirsî û bi gotinên sade guhertinan bikî.",
   "assistantSeePlans": "Planan bibîne",
   "assistantEmptyReply": "Min bersiv nedît. Bi awayekî din bipirse.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ev nehat tomarkirin. Girêdana xwe kontrol bike û dîsa biceribîne.",
-  "assistantActionNotPossible": "Ev guhertin êdî ne gengaz e. Dîsa ji Vaultara bipirse an guhertinê bi xwe bike.",
+  "assistantActionNotPossible": "Ev guhertin êdî ne gengaz e. Dîsa ji Ivy bipirse an guhertinê bi xwe bike.",
   "assistantActionOpensForm": "Piştrast bike forma zêdekirina tomarê vedike da ku tu wê temam bikî.",
   "assistantCardCancelled": "Betal bû",
   "assistantCardDone": "Qediya",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Ew diçe Navenda Vegerandinê, ku tu dikarî heta 30 rojan wê vegerînî.",
   "assistantHistoryAllDeleted": "Hemû sohbet hatin jêbirin",
   "assistantHistoryDeleteAll": "Hemû sohbetan jê bibe",
-  "assistantHistoryDeleteAllBody": "Hemû sohbetên te yên tomarkirî bi Ji Vaultara bipirse re dê bên jêbirin. Ev nayê vegerandin. Tomarên te bandor nabin.",
+  "assistantHistoryDeleteAllBody": "Hemû sohbetên te yên tomarkirî bi Ji Ivy bipirse re dê bên jêbirin. Ev nayê vegerandin. Tomarên te bandor nabin.",
   "assistantHistoryDeleteAllTitle": "Hemû sohbetan jê bibe?",
   "assistantHistoryDeleteBody": "Ev sohbet dê ji hesabê te bê jêbirin. Tomarên te bandor nabin.",
   "assistantHistoryDeleteChat": "Sohbetê jê bibe",
   "assistantHistoryDeleteFailed": "Sohbet nehat jêbirin. Girêdana xwe kontrol bike û dîsa biceribîne.",
   "assistantHistoryDeleteTitle": "Vê sohbetê jê bibe?",
   "assistantHistoryDeleted": "Sohbet hat jêbirin",
-  "assistantHistoryEmpty": "Hêj sohbetên tomarkirî tune ne. Sohbetên te bi Ji Vaultara bipirse re dê li vir xuya bibin.",
+  "assistantHistoryEmpty": "Hêj sohbetên tomarkirî tune ne. Sohbetên te bi Ji Ivy bipirse re dê li vir xuya bibin.",
   "assistantHistoryLoadError": "Me nikarî sohbetên te bar bikin. Girêdana xwe kontrol bike û dîsa biceribîne.",
   "assistantHistoryNote": "Sohbet di hesabê te de têne tomarkirin da ku tu bikarî vegerî ser wan. Piştî 90 rojan ew bixweber têne jêbirin.",
   "assistantHistoryTitle": "Dîroka sohbetan",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Niha amade be, eger winda bibe zû tevbigere",
   "tutorialsTitleLifeEvents": "Bûyerên jiyanê",
   "tutorialsSubLifeEvents": "Planek ji bo barkirinê, zarokekî, karekî nû û bêtir",
-  "tutorialsTitleAsk": "Ji Vaultara bipirse",
+  "tutorialsTitleAsk": "Ji Ivy bipirse",
   "tutorialsSubAsk": "Bi tomarên xwe re biaxive an sohbet bike",
   "tutorialsTitleBusiness": "Amûrên Business",
   "tutorialsSubBusiness": "Belgeyên karmendan, bîrxistin û rapor",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Rêwîtî û plan",
   "tourHome3Body": "Rêwîtiyên ku tu plan dikî û planên bûyerên jiyanê yên berdewam li vir xuya dibin, bi tiştên mayî re.",
   "tourHome4Title": "Alîkarî bi yek destlêdanê",
-  "tourHome4Body": "Bişkoka çirûskê «Ji Vaultara bipirse» vedike. Bişkoka profîlê ya li kêleka wê profîl, mîheng û fêrkariyan vedike.",
+  "tourHome4Body": "Bişkoka çirûskê «Ji Ivy bipirse» vedike. Bişkoka profîlê ya li kêleka wê profîl, mîheng û fêrkariyan vedike.",
   "tourRenew1Title": "Bîrxistinek tê",
   "tourRenew1Body": "Berî ku tomarek biqede, Vaultara bîra te dixe. Tu dikarî bîrxistinê bitikînî da ku tomar vebe.",
   "tourRenew2Title": "Dîroka nû tomar bike",
   "tourRenew2Body": "Te nû kir? Dîroka bidawîbûnê ya nû li vir hilbijêre û tomar bike. Bîrxistin diçin ser dîroka nû.",
   "tourRenew3Title": "Ne bawer î çawa?",
-  "tourRenew3Body": "Gelek tomar lîsteya kontrola nûkirinê hene. Ji Vaultara bipirse dikare gavên welatê te bi girêdanên fermî bibîne.",
+  "tourRenew3Body": "Gelek tomar lîsteya kontrola nûkirinê hene. Ji Ivy bipirse dikare gavên welatê te bi girêdanên fermî bibîne.",
   "tourRenew4Title": "Bila dubare bibe",
   "tourRenew4Body": "Ji bo abonetî û dayînên salane Xwe nû dike veke û dîrok bi xwe pêş ve diçe.",
   "tourAsk1Title": "Bi gotinên xwe bipirse",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Rêber, Ji Vaultara bipirse û e-name ji piştgiriyê re",
+  "helpTileSubtitle": "Rêber, Ji Ivy bipirse û e-name ji piştgiriyê re",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Bi zêdetirî zimanekî dipeyivî? Yên xwe zêde bike",
   "voiceOtherLanguagesList": "Her wiha guh dide {languages}",
   "voiceOtherLanguagesTitle": "Zimanên din ên ku tu pê dipeyivî",
-  "voiceOtherLanguagesHint": "Bi kîjanê ji wan bipeyive, Vaultara dişopîne û bi heman zimanî bersiv dide. Heta {count} hilbijêre.",
+  "voiceOtherLanguagesHint": "Bi kîjanê ji wan bipeyive, Ivy dişopîne û bi heman zimanî bersiv dide. Heta {count} hilbijêre.",
   "assistantForgetWords": "Peyvên hînbûyî ji bîr bike",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara dê peyvên ku ji bo tomarên te hîn bûye ji bîr bike. Sohbet û tomarên te dimînin.",
+  "assistantForgetWordsBody": "Ask Ivy dê peyvên ku ji bo tomarên te hîn bûye ji bîr bike. Sohbet û tomarên te dimînin.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Gava din ji Vaultara bipirse",
+  "coachAskNext": "Gava din ji Ivy bipirse",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara gavên rastîn ji bo welatê te li ser malperên fermî dibîne, bi xerc, dem û cihê randevûyê.",
+  "coachPromoBody": "Ask Ivy gavên rastîn ji bo welatê te li ser malperên fermî dibîne, bi xerc, dem û cihê randevûyê.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Deng jixwe di asta herî bilind de ye. Dengê telefonê bilind bike da ku min baştir bibihîzî.",
   "talkIdleHint": "Ez hîn li vir im. Dema amade bî bitikîne.",
   "talkPaused": "Rawestandî. Ji bo axaftinê bitikîne.",
+  "talkReminderAsk": "Ez çi bikim derbarê vê bîranînê de?",
+  "talkSummaryTitle": "Tiştên ku me di moda axaftinê de kirin",
+  "talkSummaryMore": "{count, plural, other{+{count} din}}",
+  "talkVoiceTitle": "Dengê Ivy",
+  "talkVoiceAutomatic": "Dengê herî baş li ser vê telefonê",
+  "talkVoiceAutomaticHint": "Ivy ji bo her zimanî dengê herî xwezayî hildibijêre",
+  "talkVoiceNone": "Li ser vê telefonê ji bo vî zimanî dengên din tune ne. Tu dikarî di mîhengên nivîs-bo-axaftinê de zêde bikî.",
+  "talkVoiceNumber": "Deng {number}",
+  "talkVoiceNatural": "Xwezayî",
+  "talkVoiceOffline": "Bê înternet dixebite",
+  "talkVoiceOnline": "Înternet pêwîst e",
+  "talkVoicePreview": "Guhdarî bike",
+  "talkVoiceSample": "Silav, ez Ivy me. Dengê min wiha ye.",
+  "assistantOfflineUpcoming": "Ji tiştên li ser telefona te tomarkirî, yên din: {items}.",
+  "assistantOfflineItem": "{name} di {date} de",
+  "assistantOfflineLocked": "tomareke girtî",
+  "assistantOfflineNothing": "Tiştekî li ser telefona te tomarkirî zû naqede.",
+  "assistantOfflineExpired": "{count, plural, other{Berê qediyane: {count}.}}",
   "talkNotDone": "Ev pêk nehat. Hûrguliyên li ser ekranê kontrol bike.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Bi Vaultara re biaxive",
+  "talkShortcut": "Bi Ivy re biaxive",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Da ku Ask Vaultara te ber bi gavên banka te ve bibe.",
+  "detailsBankHelper": "Da ku Ask Ivy te ber bi gavên banka te ve bibe.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Li ser ekranê veşartî ye û qet ji Ask Vaultara re nayê şandin.",
+  "detailsReferenceHelper": "Li ser ekranê veşartî ye û qet ji Ask Ivy re nayê şandin.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Te gihîşt sînorê îro yê \"Ji Vaultara bipirse\". Ew di {time} de nû dibe. Her tiştê din di Vaultara de wekî her car dixebite.",
+  "assistantLimitToday": "Te gihîşt sînorê îro yê \"Ji Ivy bipirse\". Ew di {time} de nû dibe. Her tiştê din di Vaultara de wekî her car dixebite.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Te gihîşt sînorê îro yê \"Ji Vaultara bipirse\". Ew sibê di {time} de nû dibe. Her tiştê din di Vaultara de wekî her car dixebite.",
+  "assistantLimitTomorrow": "Te gihîşt sînorê îro yê \"Ji Ivy bipirse\". Ew sibê di {time} de nû dibe. Her tiştê din di Vaultara de wekî her car dixebite.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Ev sohbet nayê tomarkirin. Ya ku jê hatibû tomarkirin hat jêbirin.",
   "chatForgetTitle": "Vê sohbetê ji bîr bike",
   "chatForgetNote": "Sohbet ji hesabê te tê jêbirin û ji ekranê tê paqijkirin.",
-  "secretPassword": "Şîfre qet di sohbetê de nayên nivîsandin, û Ask Vaultara qet pêdiviya wê nîne. Ev peyam nehat şandin û nehat tomarkirin.",
+  "secretPassword": "Şîfre qet di sohbetê de nayên nivîsandin, û Ask Ivy qet pêdiviya wê nîne. Ev peyam nehat şandin û nehat tomarkirin.",
   "secretCode": "Kodên yekcarî qet di sohbetê de nayên nivîsandin. Vaultara qet wan naxwaze, ji ber vê yekê kodê nede kesê ku wê dixwaze. Ev peyam nehat şandin û nehat tomarkirin.",
   "secretCard": "Hejmarên kartê qet di sohbetê de nayên nivîsandin. Ji bo şopandina kartekê, wê wekî tomarek bi dîroka qedandinê lê zêde bike. Ev peyam nehat şandin û nehat tomarkirin.",
   "numberEnding": "hejmara ku bi {last} diqede",

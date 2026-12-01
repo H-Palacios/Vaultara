@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "خاندانی پلان فعال ہے",
   "profileBusinessActiveTitle": "کاروباری پلان فعال ہے",
   "profileIndividualActiveTitle": "انفرادی پلان فعال ہے",
-  "profileIndividualActiveSubtitle": "Vaultara سے پوچھیں، سفری منصوبے، لامحدود ریکارڈ اور تصاویر۔",
+  "profileIndividualActiveSubtitle": "Ivy سے پوچھیں، سفری منصوبے، لامحدود ریکارڈ اور تصاویر۔",
   "profileFamilyActiveSubtitle": "انفرادی کی ہر سہولت، آپ کے گھر کے ہر فرد کے لیے۔",
   "profileBusinessActiveSubtitle": "انفرادی کی ہر سہولت، آپ کی ٹیم کے لیے، عملے کے ریکارڈ اور کلائنٹ لنکس کے ساتھ۔",
   "profile_premium_upgrade_title": "پریمیم پر اپ گریڈ کریں",
   "profile_premium_active_subtitle": "جدید یاد دہانیاں فعال ہو گئی ہیں۔",
-  "profile_premium_upgrade_subtitle": "Vaultara سے پوچھیں، سفری منصوبے، لامحدود ریکارڈ اور تصاویر۔",
+  "profile_premium_upgrade_subtitle": "Ivy سے پوچھیں، سفری منصوبے، لامحدود ریکارڈ اور تصاویر۔",
   "profile_manage_cancel_hint": "Google Play پر کسی بھی وقت منظم یا منسوخ کریں۔",
   "profile_manage_subscription_button": "سبسکرپشن منظم کریں",
   "plansTitle": "پلانز",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "{owner} کے کاروبار پلان میں شامل",
   "householdIncludedFamilyNoName": "آپ کے گھرانے کے خاندان پلان میں شامل",
   "householdIncludedBusinessNoName": "آپ کے گھرانے کے کاروبار پلان میں شامل",
-  "assistantTitle": "Vaultara سے پوچھیں",
+  "assistantTitle": "Ivy سے پوچھیں",
   "assistantTileSubtitle": "آسان الفاظ میں ریکارڈز، سفر اور سیٹنگز کے بارے میں پوچھیں",
   "assistantIntro": "مجھ سے اپنے ریکارڈز اور تجدید کے بارے میں پوچھیں۔ میں آپ کی جانچ کے لیے نئے ریکارڈز بھی تیار کر سکتا ہوں۔",
   "assistantHint": "ریکارڈز، سفر یا ایپ کے بارے میں پوچھیں",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "آواز سے اندراج دستیاب نہیں۔ دیکھیں کہ Vaultara کو مائیکروفون استعمال کرنے کی اجازت ہے۔",
   "assistantErrorOffline": "آپ آف لائن ہیں۔ انٹرنیٹ سے جڑیں اور دوبارہ کوشش کریں۔",
   "assistantErrorLimit": "آپ نے فی الحال بہت سوالات پوچھ لیے ہیں۔ براہ کرم بعد میں دوبارہ کوشش کریں۔",
-  "assistantErrorBusy": "Vaultara ابھی مصروف ہے۔ براہ کرم کچھ دیر بعد دوبارہ کوشش کریں۔",
+  "assistantErrorBusy": "Ivy ابھی مصروف ہے۔ براہ کرم کچھ دیر بعد دوبارہ کوشش کریں۔",
   "assistantErrorFailed": "کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
   "assistantRetry": "دوبارہ کوشش کریں",
-  "assistantPremiumTitle": "Vaultara سے پوچھیں پریمیم کا حصہ ہے",
+  "assistantPremiumTitle": "Ivy سے پوچھیں پریمیم کا حصہ ہے",
   "assistantPremiumBody": "اپنے ریکارڈز، سفر اور سیٹنگز کے بارے میں پوچھنے اور آسان الفاظ میں تبدیلیاں کرنے کے لیے اپ گریڈ کریں۔",
   "assistantSeePlans": "پلانز دیکھیں",
   "assistantEmptyReply": "کوئی جواب نہیں ملا۔ کسی اور طریقے سے پوچھ کر دیکھیں۔",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "یہ محفوظ نہیں ہو سکا۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
-  "assistantActionNotPossible": "یہ تبدیلی اب ممکن نہیں۔ Vaultara سے دوبارہ پوچھیں یا تبدیلی خود کریں۔",
+  "assistantActionNotPossible": "یہ تبدیلی اب ممکن نہیں۔ Ivy سے دوبارہ پوچھیں یا تبدیلی خود کریں۔",
   "assistantActionOpensForm": "تصدیق کریں دبانے سے ریکارڈ شامل کرنے کا فارم کھلے گا تاکہ آپ اسے مکمل کر سکیں۔",
   "assistantCardCancelled": "منسوخ کر دیا گیا",
   "assistantCardDone": "ہو گیا",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "یہ بحالی مرکز میں چلا جاتا ہے، جہاں آپ اسے 30 دن تک بحال کر سکتے ہیں۔",
   "assistantHistoryAllDeleted": "تمام گفتگوئیں حذف ہو گئیں",
   "assistantHistoryDeleteAll": "تمام گفتگوئیں حذف کریں",
-  "assistantHistoryDeleteAllBody": "Vaultara سے پوچھیں کے ساتھ آپ کی تمام محفوظ گفتگوئیں حذف ہو جائیں گی۔ اسے واپس نہیں کیا جا سکتا۔ آپ کے ریکارڈز متاثر نہیں ہوں گے۔",
+  "assistantHistoryDeleteAllBody": "Ivy سے پوچھیں کے ساتھ آپ کی تمام محفوظ گفتگوئیں حذف ہو جائیں گی۔ اسے واپس نہیں کیا جا سکتا۔ آپ کے ریکارڈز متاثر نہیں ہوں گے۔",
   "assistantHistoryDeleteAllTitle": "تمام گفتگوئیں حذف کریں؟",
   "assistantHistoryDeleteBody": "یہ گفتگو آپ کے اکاؤنٹ سے حذف ہو جائے گی۔ آپ کے ریکارڈز متاثر نہیں ہوں گے۔",
   "assistantHistoryDeleteChat": "گفتگو حذف کریں",
   "assistantHistoryDeleteFailed": "گفتگو حذف نہیں ہو سکی۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
   "assistantHistoryDeleteTitle": "یہ گفتگو حذف کریں؟",
   "assistantHistoryDeleted": "گفتگو حذف ہو گئی",
-  "assistantHistoryEmpty": "ابھی کوئی محفوظ گفتگو نہیں۔ Vaultara سے پوچھیں کے ساتھ آپ کی گفتگوئیں یہاں نظر آئیں گی۔",
+  "assistantHistoryEmpty": "ابھی کوئی محفوظ گفتگو نہیں۔ Ivy سے پوچھیں کے ساتھ آپ کی گفتگوئیں یہاں نظر آئیں گی۔",
   "assistantHistoryLoadError": "ہم آپ کی گفتگوئیں لوڈ نہیں کر سکے۔ اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
   "assistantHistoryNote": "گفتگوئیں آپ کے اکاؤنٹ میں محفوظ ہوتی ہیں تاکہ آپ ان پر واپس آ سکیں۔ یہ 90 دن بعد خود بخود حذف ہو جاتی ہیں۔",
   "assistantHistoryTitle": "گفتگو کی تاریخ",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "ابھی تیاری کریں، گم ہو جائے تو فوراً قدم اٹھائیں",
   "tutorialsTitleLifeEvents": "زندگی کے واقعات",
   "tutorialsSubLifeEvents": "گھر بدلنے، بچے، نئی نوکری اور مزید کے لیے منصوبہ",
-  "tutorialsTitleAsk": "Vaultara سے پوچھیں",
+  "tutorialsTitleAsk": "Ivy سے پوچھیں",
   "tutorialsSubAsk": "اپنے ریکارڈز سے چیٹ کریں یا بات کریں",
   "tutorialsTitleBusiness": "Business ٹولز",
   "tutorialsSubBusiness": "عملے کی دستاویزات، یاددہانیاں اور رپورٹس",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "سفر اور منصوبے",
   "tourHome3Body": "آپ کے منصوبہ بند سفر اور جاری زندگی کے واقعات کے منصوبے یہاں نظر آتے ہیں، باقی کاموں کے ساتھ۔",
   "tourHome4Title": "ایک ٹیپ میں مدد",
-  "tourHome4Body": "چمک والا بٹن «Vaultara سے پوچھیں» کھولتا ہے۔ اس کے ساتھ والا پروفائل بٹن پروفائل، ترتیبات اور سبق کھولتا ہے۔",
+  "tourHome4Body": "چمک والا بٹن «Ivy سے پوچھیں» کھولتا ہے۔ اس کے ساتھ والا پروفائل بٹن پروفائل، ترتیبات اور سبق کھولتا ہے۔",
   "tourRenew1Title": "یاددہانی آتی ہے",
   "tourRenew1Body": "ریکارڈ ختم ہونے سے پہلے Vaultara آپ کو یاد دلاتا ہے۔ ریکارڈ کھولنے کے لیے آپ یاددہانی پر ٹیپ کر سکتے ہیں۔",
   "tourRenew2Title": "نئی تاریخ محفوظ کریں",
   "tourRenew2Body": "تجدید کر لی؟ میعاد ختم ہونے کی نئی تاریخ یہاں چنیں اور محفوظ کریں۔ یاد دہانیاں نئی تاریخ پر منتقل ہو جاتی ہیں۔",
   "tourRenew3Title": "یقین نہیں کیسے؟",
-  "tourRenew3Body": "کئی ریکارڈز کی تجدید کی چیک لسٹ ہوتی ہے۔ Vaultara سے پوچھیں آپ کے ملک کے مراحل سرکاری لنکس کے ساتھ تلاش کر سکتا ہے۔",
+  "tourRenew3Body": "کئی ریکارڈز کی تجدید کی چیک لسٹ ہوتی ہے۔ Ivy سے پوچھیں آپ کے ملک کے مراحل سرکاری لنکس کے ساتھ تلاش کر سکتا ہے۔",
   "tourRenew4Title": "اسے دہرانے دیں",
   "tourRenew4Body": "سبسکرپشنز اور سالانہ ادائیگیوں کے لیے خود بخود تجدید آن کریں، تاریخ خود آگے بڑھ جائے گی۔",
   "tourAsk1Title": "اپنے الفاظ میں پوچھیں",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "ٹیوٹوریلز، Vaultara سے پوچھیں اور سپورٹ کو ای میل",
+  "helpTileSubtitle": "ٹیوٹوریلز، Ivy سے پوچھیں اور سپورٹ کو ای میل",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "ایک سے زیادہ زبانیں بولتے ہیں؟ اپنی زبانیں شامل کریں",
   "voiceOtherLanguagesList": "{languages} بھی سن رہا ہے",
   "voiceOtherLanguagesTitle": "آپ کی بولی جانے والی دوسری زبانیں",
-  "voiceOtherLanguagesHint": "ان میں سے کوئی بھی بولیں، Vaultara سمجھ کر اسی زبان میں جواب دے گا۔ {count} تک منتخب کریں۔",
+  "voiceOtherLanguagesHint": "ان میں سے کوئی بھی بولیں، Ivy سمجھ کر اسی زبان میں جواب دے گا۔ {count} تک منتخب کریں۔",
   "assistantForgetWords": "سیکھے گئے الفاظ بھول جائیں",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara آپ کے ریکارڈز کے لیے سیکھے گئے الفاظ بھول جائے گا۔ آپ کی چیٹس اور ریکارڈز باقی رہیں گے۔",
+  "assistantForgetWordsBody": "Ask Ivy آپ کے ریکارڈز کے لیے سیکھے گئے الفاظ بھول جائے گا۔ آپ کی چیٹس اور ریکارڈز باقی رہیں گے۔",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "اگلا قدم Vaultara سے پوچھیں",
+  "coachAskNext": "اگلا قدم Ivy سے پوچھیں",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara سرکاری سائٹوں پر آپ کے ملک کے اصل اقدامات ڈھونڈتا ہے، فیس، وقت اور بکنگ کی جگہ کے ساتھ۔",
+  "coachPromoBody": "Ask Ivy سرکاری سائٹوں پر آپ کے ملک کے اصل اقدامات ڈھونڈتا ہے، فیس، وقت اور بکنگ کی جگہ کے ساتھ۔",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "آواز پہلے ہی پوری ہے۔ بہتر سننے کے لیے فون کی آواز بڑھائیں۔",
   "talkIdleHint": "میں ابھی یہیں ہوں۔ تیار ہوں تو ٹیپ کریں۔",
   "talkPaused": "روکا گیا۔ بولنے کے لیے ٹیپ کریں۔",
+  "talkReminderAsk": "اس یاددہانی کے بارے میں میں کیا کروں؟",
+  "talkSummaryTitle": "بات موڈ میں ہم نے کیا کیا",
+  "talkSummaryMore": "{count, plural, other{+{count} مزید}}",
+  "talkVoiceTitle": "Ivy کی آواز",
+  "talkVoiceAutomatic": "اس فون کی بہترین آواز",
+  "talkVoiceAutomaticHint": "Ivy ہر زبان کے لیے سب سے فطری آواز چنتی ہے",
+  "talkVoiceNone": "اس فون میں اس زبان کی اور آوازیں نہیں ہیں۔ ٹیکسٹ ٹو اسپیچ ترتیبات میں شامل کر سکتے ہیں۔",
+  "talkVoiceNumber": "آواز {number}",
+  "talkVoiceNatural": "فطری",
+  "talkVoiceOffline": "آف لائن چلتی ہے",
+  "talkVoiceOnline": "انٹرنیٹ درکار ہے",
+  "talkVoicePreview": "سنیں",
+  "talkVoiceSample": "ہیلو، میں Ivy ہوں۔ میری آواز ایسی ہے۔",
+  "assistantOfflineUpcoming": "آپ کے فون میں محفوظ چیزوں میں سے، اگلی: {items}۔",
+  "assistantOfflineItem": "{name}، {date}",
+  "assistantOfflineLocked": "ایک مقفل ریکارڈ",
+  "assistantOfflineNothing": "آپ کے فون میں محفوظ کوئی چیز جلد ختم نہیں ہو رہی۔",
+  "assistantOfflineExpired": "{count, plural, other{پہلے ہی ختم: {count}۔}}",
   "talkNotDone": "یہ نہیں ہو سکا۔ اسکرین پر تفصیلات دیکھیں۔",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara سے بات کریں",
+  "talkShortcut": "Ivy سے بات کریں",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "تاکہ Ask Vaultara آپ کو آپ کے بینک کے اپنے مراحل بتا سکے۔",
+  "detailsBankHelper": "تاکہ Ask Ivy آپ کو آپ کے بینک کے اپنے مراحل بتا سکے۔",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "اسکرین پر چھپا رہتا ہے اور کبھی Ask Vaultara کو نہیں بھیجا جاتا۔",
+  "detailsReferenceHelper": "اسکرین پر چھپا رہتا ہے اور کبھی Ask Ivy کو نہیں بھیجا جاتا۔",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "آپ آج کی \"Vaultara سے پوچھیں\" حد تک پہنچ گئے ہیں۔ یہ {time} پر دوبارہ شروع ہوگی۔ Vaultara میں باقی سب کچھ معمول کے مطابق چلتا ہے۔",
+  "assistantLimitToday": "آپ آج کی \"Ivy سے پوچھیں\" حد تک پہنچ گئے ہیں۔ یہ {time} پر دوبارہ شروع ہوگی۔ Vaultara میں باقی سب کچھ معمول کے مطابق چلتا ہے۔",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "آپ آج کی \"Vaultara سے پوچھیں\" حد تک پہنچ گئے ہیں۔ یہ کل {time} پر دوبارہ شروع ہوگی۔ Vaultara میں باقی سب کچھ معمول کے مطابق چلتا ہے۔",
+  "assistantLimitTomorrow": "آپ آج کی \"Ivy سے پوچھیں\" حد تک پہنچ گئے ہیں۔ یہ کل {time} پر دوبارہ شروع ہوگی۔ Vaultara میں باقی سب کچھ معمول کے مطابق چلتا ہے۔",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "یہ چیٹ محفوظ نہیں ہو رہی۔ اس کا جو حصہ محفوظ تھا وہ حذف ہو گیا۔",
   "chatForgetTitle": "یہ چیٹ بھول جائیں",
   "chatForgetNote": "چیٹ آپ کے اکاؤنٹ سے حذف ہو جاتی ہے اور اسکرین سے ہٹ جاتی ہے۔",
-  "secretPassword": "پاس ورڈ کبھی چیٹ میں نہیں لکھے جاتے، اور Ask Vaultara کو کبھی پاس ورڈ کی ضرورت نہیں ہوتی۔ یہ پیغام نہ بھیجا گیا نہ محفوظ ہوا۔",
+  "secretPassword": "پاس ورڈ کبھی چیٹ میں نہیں لکھے جاتے، اور Ask Ivy کو کبھی پاس ورڈ کی ضرورت نہیں ہوتی۔ یہ پیغام نہ بھیجا گیا نہ محفوظ ہوا۔",
   "secretCode": "ایک بار کے کوڈ کبھی چیٹ میں نہیں لکھے جاتے۔ Vaultara کبھی ان کا مطالبہ نہیں کرتا، اس لیے جو بھی مانگے اسے کوڈ نہ دیں۔ یہ پیغام نہ بھیجا گیا نہ محفوظ ہوا۔",
   "secretCard": "کارڈ نمبر کبھی چیٹ میں نہیں لکھے جاتے۔ کسی کارڈ پر نظر رکھنے کے لیے اسے میعاد ختم ہونے کی تاریخ کے ساتھ ریکارڈ کے طور پر شامل کریں۔ یہ پیغام نہ بھیجا گیا نہ محفوظ ہوا۔",
   "numberEnding": "نمبر جس کے آخر میں {last} ہے",

@@ -204,12 +204,12 @@
   "profileFamilyActiveTitle": "Family പ്ലാൻ സജീവമാണ്",
   "profileBusinessActiveTitle": "ബിസിനസ് പ്ലാൻ സജീവമാണ്",
   "profileIndividualActiveTitle": "വ്യക്തിഗത പ്ലാൻ സജീവമാണ്",
-  "profileIndividualActiveSubtitle": "Vaultara-യോട് ചോദിക്കുക, യാത്രാ പ്ലാനുകൾ, പരിധിയില്ലാത്ത റെക്കോർഡുകളും ഫോട്ടോകളും.",
+  "profileIndividualActiveSubtitle": "Ivy-യോട് ചോദിക്കുക, യാത്രാ പ്ലാനുകൾ, പരിധിയില്ലാത്ത റെക്കോർഡുകളും ഫോട്ടോകളും.",
   "profileFamilyActiveSubtitle": "വ്യക്തിഗതത്തിലെ എല്ലാം, നിങ്ങളുടെ വീട്ടിലെ എല്ലാവർക്കും.",
   "profileBusinessActiveSubtitle": "വ്യക്തിഗതത്തിലെ എല്ലാം, നിങ്ങളുടെ ടീമിന്, സ്റ്റാഫ് റെക്കോർഡുകളും ക്ലയന്റ് ലിങ്കുകളും സഹിതം.",
   "profile_premium_upgrade_title": "Premium-ലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യുക",
   "profile_premium_active_subtitle": "വിപുലമായ റിമൈൻഡറുകൾ അൺലോക്ക് ചെയ്‌തു.",
-  "profile_premium_upgrade_subtitle": "Vaultara-യോട് ചോദിക്കുക, യാത്രാ പ്ലാനുകൾ, പരിധിയില്ലാത്ത റെക്കോർഡുകളും ഫോട്ടോകളും.",
+  "profile_premium_upgrade_subtitle": "Ivy-യോട് ചോദിക്കുക, യാത്രാ പ്ലാനുകൾ, പരിധിയില്ലാത്ത റെക്കോർഡുകളും ഫോട്ടോകളും.",
   "profile_manage_cancel_hint": "Google Play-യിൽ എപ്പോൾ വേണമെങ്കിലും മാനേജ് ചെയ്യുകയോ റദ്ദാക്കുകയോ ചെയ്യാം.",
   "profile_manage_subscription_button": "സബ്‌സ്‌ക്രിപ്‌ഷൻ മാനേജ് ചെയ്യുക",
   "plansTitle": "പ്ലാനുകൾ",
@@ -1376,7 +1376,7 @@
   "householdIncludedBusiness": "{owner}-ന്റെ ബിസിനസ് പ്ലാനിൽ ഉൾപ്പെടുന്നു",
   "householdIncludedFamilyNoName": "നിങ്ങളുടെ ഹൗസ്ഹോൾഡിന്റെ Family പ്ലാനിൽ ഉൾപ്പെടുന്നു",
   "householdIncludedBusinessNoName": "നിങ്ങളുടെ ഹൗസ്ഹോൾഡിന്റെ ബിസിനസ് പ്ലാനിൽ ഉൾപ്പെടുന്നു",
-  "assistantTitle": "Vaultara-യോട് ചോദിക്കുക",
+  "assistantTitle": "Ivy-യോട് ചോദിക്കുക",
   "assistantTileSubtitle": "റെക്കോർഡുകൾ, യാത്രകൾ, ക്രമീകരണങ്ങൾ എന്നിവയെക്കുറിച്ച് ലളിതമായ വാക്കുകളിൽ ചോദിക്കുക",
   "assistantIntro": "നിങ്ങളുടെ റെക്കോർഡുകളെയും പുതുക്കലുകളെയും കുറിച്ച് എന്നോട് ചോദിക്കുക. നിങ്ങൾക്ക് പരിശോധിക്കാൻ പുതിയ റെക്കോർഡുകളും ഞാൻ തയ്യാറാക്കി തരാം.",
   "assistantHint": "റെക്കോർഡുകൾ, യാത്രകൾ അല്ലെങ്കിൽ ആപ്പിനെക്കുറിച്ച് ചോദിക്കുക",
@@ -1390,10 +1390,10 @@
   "assistantMicUnavailable": "ശബ്ദ ഇൻപുട്ട് ലഭ്യമല്ല. Vaultara-യ്ക്ക് മൈക്രോഫോൺ ഉപയോഗിക്കാൻ അനുമതിയുണ്ടോ എന്ന് പരിശോധിക്കുക.",
   "assistantErrorOffline": "നിങ്ങൾ ഓഫ്‌ലൈനിലാണ്. ഇന്റർനെറ്റുമായി ബന്ധിപ്പിച്ച് വീണ്ടും ശ്രമിക്കുക.",
   "assistantErrorLimit": "നിങ്ങൾ തൽക്കാലത്തേക്ക് ധാരാളം ചോദ്യങ്ങൾ ചോദിച്ചു. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.",
-  "assistantErrorBusy": "Vaultara ഇപ്പോൾ തിരക്കിലാണ്. ദയവായി അൽപ്പം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.",
+  "assistantErrorBusy": "Ivy ഇപ്പോൾ തിരക്കിലാണ്. ദയവായി അൽപ്പം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക.",
   "assistantErrorFailed": "എന്തോ കുഴപ്പം സംഭവിച്ചു. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
   "assistantRetry": "വീണ്ടും ശ്രമിക്കുക",
-  "assistantPremiumTitle": "Vaultara-യോട് ചോദിക്കുക എന്നത് Premium-ന്റെ ഭാഗമാണ്",
+  "assistantPremiumTitle": "Ivy-യോട് ചോദിക്കുക എന്നത് Premium-ന്റെ ഭാഗമാണ്",
   "assistantPremiumBody": "നിങ്ങളുടെ റെക്കോർഡുകൾ, യാത്രകൾ, ക്രമീകരണങ്ങൾ എന്നിവയെക്കുറിച്ച് ചോദിക്കാനും ലളിതമായ വാക്കുകളിൽ മാറ്റങ്ങൾ വരുത്താനും അപ്‌ഗ്രേഡ് ചെയ്യുക.",
   "assistantSeePlans": "പ്ലാനുകൾ കാണുക",
   "assistantEmptyReply": "എനിക്ക് ഉത്തരം കണ്ടെത്താനായില്ല. മറ്റൊരു രീതിയിൽ ചോദിച്ചു നോക്കുക.",
@@ -1715,7 +1715,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "ഇത് സംരക്ഷിക്കാൻ കഴിഞ്ഞില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
-  "assistantActionNotPossible": "ഈ മാറ്റം ഇനി സാധ്യമല്ല. Vaultara-യോട് വീണ്ടും ചോദിക്കുക, അല്ലെങ്കിൽ മാറ്റം നിങ്ങൾ തന്നെ വരുത്തുക.",
+  "assistantActionNotPossible": "ഈ മാറ്റം ഇനി സാധ്യമല്ല. Ivy-യോട് വീണ്ടും ചോദിക്കുക, അല്ലെങ്കിൽ മാറ്റം നിങ്ങൾ തന്നെ വരുത്തുക.",
   "assistantActionOpensForm": "സ്ഥിരീകരിക്കുക അമർത്തിയാൽ റെക്കോർഡ് ചേർക്കാനുള്ള ഫോം തുറക്കും, അവിടെ നിങ്ങൾക്ക് അത് പൂർത്തിയാക്കാം.",
   "assistantCardCancelled": "റദ്ദാക്കി",
   "assistantCardDone": "പൂർത്തിയായി",
@@ -1725,14 +1725,14 @@
   "assistantDeleteNote": "ഇത് വീണ്ടെടുക്കൽ കേന്ദ്രത്തിലേക്ക് മാറും, അവിടെ നിന്ന് 30 ദിവസത്തിനുള്ളിൽ നിങ്ങൾക്ക് ഇത് പുനഃസ്ഥാപിക്കാം.",
   "assistantHistoryAllDeleted": "എല്ലാ ചാറ്റുകളും ഇല്ലാതാക്കി",
   "assistantHistoryDeleteAll": "എല്ലാ ചാറ്റുകളും ഇല്ലാതാക്കുക",
-  "assistantHistoryDeleteAllBody": "Vaultara-യോട് ചോദിക്കുക എന്നതിലെ നിങ്ങളുടെ എല്ലാ സംരക്ഷിച്ച ചാറ്റുകളും ഇല്ലാതാക്കും. ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല. നിങ്ങളുടെ റെക്കോർഡുകളെ ഇത് ബാധിക്കില്ല.",
+  "assistantHistoryDeleteAllBody": "Ivy-യോട് ചോദിക്കുക എന്നതിലെ നിങ്ങളുടെ എല്ലാ സംരക്ഷിച്ച ചാറ്റുകളും ഇല്ലാതാക്കും. ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല. നിങ്ങളുടെ റെക്കോർഡുകളെ ഇത് ബാധിക്കില്ല.",
   "assistantHistoryDeleteAllTitle": "എല്ലാ ചാറ്റുകളും ഇല്ലാതാക്കണോ?",
   "assistantHistoryDeleteBody": "ഈ ചാറ്റ് നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് ഇല്ലാതാക്കും. നിങ്ങളുടെ റെക്കോർഡുകളെ ഇത് ബാധിക്കില്ല.",
   "assistantHistoryDeleteChat": "ചാറ്റ് ഇല്ലാതാക്കുക",
   "assistantHistoryDeleteFailed": "ചാറ്റ് ഇല്ലാതാക്കാൻ കഴിഞ്ഞില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
   "assistantHistoryDeleteTitle": "ഈ ചാറ്റ് ഇല്ലാതാക്കണോ?",
   "assistantHistoryDeleted": "ചാറ്റ് ഇല്ലാതാക്കി",
-  "assistantHistoryEmpty": "ഇതുവരെ സംരക്ഷിച്ച ചാറ്റുകളൊന്നുമില്ല. Vaultara-യോട് ചോദിക്കുക എന്നതിലെ നിങ്ങളുടെ ചാറ്റുകൾ ഇവിടെ കാണാം.",
+  "assistantHistoryEmpty": "ഇതുവരെ സംരക്ഷിച്ച ചാറ്റുകളൊന്നുമില്ല. Ivy-യോട് ചോദിക്കുക എന്നതിലെ നിങ്ങളുടെ ചാറ്റുകൾ ഇവിടെ കാണാം.",
   "assistantHistoryLoadError": "നിങ്ങളുടെ ചാറ്റുകൾ ലോഡ് ചെയ്യാൻ ഞങ്ങൾക്ക് കഴിഞ്ഞില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.",
   "assistantHistoryNote": "പിന്നീട് തിരികെ വരാൻ കഴിയുന്നതിനായി ചാറ്റുകൾ നിങ്ങളുടെ അക്കൗണ്ടിൽ സംരക്ഷിക്കുന്നു. 90 ദിവസത്തിന് ശേഷം അവ സ്വയമേവ ഇല്ലാതാക്കും.",
   "assistantHistoryTitle": "ചാറ്റ് ചരിത്രം",
@@ -2366,7 +2366,7 @@
   "tutorialsSubLostWallet": "ഇപ്പോൾ തയ്യാറാകൂ, നഷ്ടപ്പെട്ടാൽ വേഗം പ്രവർത്തിക്കൂ",
   "tutorialsTitleLifeEvents": "ജീവിത സംഭവങ്ങൾ",
   "tutorialsSubLifeEvents": "വീട് മാറ്റം, കുഞ്ഞ്, പുതിയ ജോലി എന്നിവയ്ക്കും മറ്റും ഒരു പദ്ധതി",
-  "tutorialsTitleAsk": "Vaultara-യോട് ചോദിക്കുക",
+  "tutorialsTitleAsk": "Ivy-യോട് ചോദിക്കുക",
   "tutorialsSubAsk": "നിങ്ങളുടെ റെക്കോർഡുകളോട് ചാറ്റ് ചെയ്യുക അല്ലെങ്കിൽ സംസാരിക്കുക",
   "tutorialsTitleBusiness": "Business ടൂളുകൾ",
   "tutorialsSubBusiness": "ജീവനക്കാരുടെ രേഖകൾ, ഓർമ്മപ്പെടുത്തലുകൾ, റിപ്പോർട്ടുകൾ",
@@ -2422,13 +2422,13 @@
   "tourHome3Title": "യാത്രകളും പദ്ധതികളും",
   "tourHome3Body": "നിങ്ങൾ ആസൂത്രണം ചെയ്യുന്ന യാത്രകളും നടന്നുകൊണ്ടിരിക്കുന്ന ജീവിത സംഭവ പദ്ധതികളും, ബാക്കിയുള്ളവയോടൊപ്പം, ഇവിടെ കാണാം.",
   "tourHome4Title": "ഒറ്റ ടാപ്പിൽ സഹായം",
-  "tourHome4Body": "സ്പാർക്കിൾ ബട്ടൺ «Vaultara-യോട് ചോദിക്കുക» തുറക്കുന്നു. അതിനടുത്തുള്ള പ്രൊഫൈൽ ബട്ടൺ പ്രൊഫൈൽ, ക്രമീകരണങ്ങൾ, ട്യൂട്ടോറിയലുകൾ തുറക്കുന്നു.",
+  "tourHome4Body": "സ്പാർക്കിൾ ബട്ടൺ «Ivy-യോട് ചോദിക്കുക» തുറക്കുന്നു. അതിനടുത്തുള്ള പ്രൊഫൈൽ ബട്ടൺ പ്രൊഫൈൽ, ക്രമീകരണങ്ങൾ, ട്യൂട്ടോറിയലുകൾ തുറക്കുന്നു.",
   "tourRenew1Title": "ഓർമ്മപ്പെടുത്തൽ വരുന്നു",
   "tourRenew1Body": "റെക്കോർഡ് കാലഹരണപ്പെടുന്നതിന് മുമ്പ് Vaultara ഓർമ്മിപ്പിക്കുന്നു. റെക്കോർഡ് തുറക്കാൻ നിങ്ങൾക്ക് ഓർമ്മപ്പെടുത്തൽ ടാപ്പ് ചെയ്യാം.",
   "tourRenew2Title": "പുതിയ തീയതി സേവ് ചെയ്യുക",
   "tourRenew2Body": "പുതുക്കിയോ? പുതിയ കാലഹരണ തീയതി ഇവിടെ തിരഞ്ഞെടുത്ത് സേവ് ചെയ്യുക. റിമൈൻഡറുകൾ പുതിയ തീയതിയിലേക്ക് മാറും.",
   "tourRenew3Title": "എങ്ങനെയെന്ന് അറിയില്ലേ?",
-  "tourRenew3Body": "പല റെക്കോർഡുകൾക്കും പുതുക്കൽ ചെക്ക്‌ലിസ്റ്റ് ഉണ്ട്. Vaultara-യോട് ചോദിക്കുക നിങ്ങളുടെ രാജ്യത്തെ ഘട്ടങ്ങൾ ഔദ്യോഗിക ലിങ്കുകളോടെ കണ്ടെത്തും.",
+  "tourRenew3Body": "പല റെക്കോർഡുകൾക്കും പുതുക്കൽ ചെക്ക്‌ലിസ്റ്റ് ഉണ്ട്. Ivy-യോട് ചോദിക്കുക നിങ്ങളുടെ രാജ്യത്തെ ഘട്ടങ്ങൾ ഔദ്യോഗിക ലിങ്കുകളോടെ കണ്ടെത്തും.",
   "tourRenew4Title": "ആവർത്തിക്കട്ടെ",
   "tourRenew4Body": "സബ്‌സ്‌ക്രിപ്‌ഷനുകൾക്കും വാർഷിക പേയ്‌മെന്റുകൾക്കും തനിയെ പുതുക്കുന്നു ഓണാക്കുക, തീയതി തനിയെ മുന്നോട്ട് നീങ്ങും.",
   "tourAsk1Title": "നിങ്ങളുടെ വാക്കുകളിൽ ചോദിക്കുക",
@@ -3496,7 +3496,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "ട്യൂട്ടോറിയലുകൾ, Vaultara-യോട് ചോദിക്കുക, പിന്തുണയ്ക്ക് ഇമെയിൽ",
+  "helpTileSubtitle": "ട്യൂട്ടോറിയലുകൾ, Ivy-യോട് ചോദിക്കുക, പിന്തുണയ്ക്ക് ഇമെയിൽ",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3602,12 +3602,12 @@
   "voiceOtherLanguagesAdd": "ഒന്നിലധികം ഭാഷ സംസാരിക്കാറുണ്ടോ? നിങ്ങളുടേത് ചേർക്കുക",
   "voiceOtherLanguagesList": "{languages} കൂടി കേൾക്കുന്നു",
   "voiceOtherLanguagesTitle": "നിങ്ങൾ സംസാരിക്കുന്ന മറ്റ് ഭാഷകൾ",
-  "voiceOtherLanguagesHint": "ഇവയിൽ ഏതിലെങ്കിലും സംസാരിക്കുക, Vaultara പിന്തുടർന്ന് അതേ ഭാഷയിൽ മറുപടി നൽകും. {count} വരെ തിരഞ്ഞെടുക്കാം.",
+  "voiceOtherLanguagesHint": "ഇവയിൽ ഏതിലെങ്കിലും സംസാരിക്കുക, Ivy പിന്തുടർന്ന് അതേ ഭാഷയിൽ മറുപടി നൽകും. {count} വരെ തിരഞ്ഞെടുക്കാം.",
   "assistantForgetWords": "പഠിച്ച വാക്കുകൾ മറക്കുക",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "നിങ്ങളുടെ രേഖകൾക്കായി പഠിച്ച വാക്കുകൾ Ask Vaultara മറക്കും. ചാറ്റുകളും രേഖകളും നിലനിൽക്കും.",
+  "assistantForgetWordsBody": "നിങ്ങളുടെ രേഖകൾക്കായി പഠിച്ച വാക്കുകൾ Ask Ivy മറക്കും. ചാറ്റുകളും രേഖകളും നിലനിൽക്കും.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3693,7 +3693,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "അടുത്ത ഘട്ടം Vaultara-യോട് ചോദിക്കുക",
+  "coachAskNext": "അടുത്ത ഘട്ടം Ivy-യോട് ചോദിക്കുക",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3767,7 +3767,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara ഔദ്യോഗിക സൈറ്റുകളിൽ നിന്ന് നിങ്ങളുടെ രാജ്യത്തെ യഥാർത്ഥ ഘട്ടങ്ങൾ കണ്ടെത്തുന്നു, ഫീസ്, സമയം, ബുക്ക് ചെയ്യേണ്ട ഇടം എന്നിവയോടെ.",
+  "coachPromoBody": "Ask Ivy ഔദ്യോഗിക സൈറ്റുകളിൽ നിന്ന് നിങ്ങളുടെ രാജ്യത്തെ യഥാർത്ഥ ഘട്ടങ്ങൾ കണ്ടെത്തുന്നു, ഫീസ്, സമയം, ബുക്ക് ചെയ്യേണ്ട ഇടം എന്നിവയോടെ.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -3847,6 +3847,24 @@
   "talkLouderHint": "ഞാൻ ഇതിനകം പൂർണ്ണ ശബ്ദത്തിലാണ്. നന്നായി കേൾക്കാൻ ഫോണിന്റെ ശബ്ദം കൂട്ടുക.",
   "talkIdleHint": "ഞാൻ ഇപ്പോഴും ഇവിടെയുണ്ട്. തയ്യാറാകുമ്പോൾ ടാപ്പ് ചെയ്യുക.",
   "talkPaused": "താൽക്കാലികമായി നിർത്തി. സംസാരിക്കാൻ ടാപ്പ് ചെയ്യുക.",
+  "talkReminderAsk": "ഈ ഓർമ്മപ്പെടുത്തലിനെക്കുറിച്ച് ഞാൻ എന്ത് ചെയ്യണം?",
+  "talkSummaryTitle": "സംസാര മോഡിൽ നമ്മൾ ചെയ്തത്",
+  "talkSummaryMore": "{count, plural, other{+{count} കൂടി}}",
+  "talkVoiceTitle": "Ivy-യുടെ ശബ്ദം",
+  "talkVoiceAutomatic": "ഈ ഫോണിലെ മികച്ച ശബ്ദം",
+  "talkVoiceAutomaticHint": "ഓരോ ഭാഷയ്ക്കും ഏറ്റവും സ്വാഭാവികമായ ശബ്ദം Ivy തിരഞ്ഞെടുക്കുന്നു",
+  "talkVoiceNone": "ഈ ഫോണിൽ ഈ ഭാഷയ്ക്ക് മറ്റ് ശബ്ദങ്ങളില്ല. ടെക്സ്റ്റ്-ടു-സ്പീച്ച് ക്രമീകരണങ്ങളിൽ ചേർക്കാം.",
+  "talkVoiceNumber": "ശബ്ദം {number}",
+  "talkVoiceNatural": "സ്വാഭാവികം",
+  "talkVoiceOffline": "ഓഫ്‌ലൈനിൽ പ്രവർത്തിക്കും",
+  "talkVoiceOnline": "ഇന്റർനെറ്റ് വേണം",
+  "talkVoicePreview": "കേൾക്കുക",
+  "talkVoiceSample": "ഹായ്, ഞാൻ Ivy ആണ്. എന്റെ ശബ്ദം ഇങ്ങനെയാണ്.",
+  "assistantOfflineUpcoming": "നിങ്ങളുടെ ഫോണിൽ സേവ് ചെയ്തതിൽ, അടുത്തത്: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "ലോക്ക് ചെയ്ത റെക്കോർഡ്",
+  "assistantOfflineNothing": "നിങ്ങളുടെ ഫോണിൽ സേവ് ചെയ്തതിൽ ഉടൻ കാലഹരണപ്പെടുന്നതൊന്നുമില്ല.",
+  "assistantOfflineExpired": "{count, plural, other{ഇതിനകം കാലഹരണപ്പെട്ടത്: {count}.}}",
   "talkNotDone": "അത് നടന്നില്ല. സ്ക്രീനിലെ വിശദാംശങ്ങൾ പരിശോധിക്കുക.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -3855,7 +3873,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara-യോട് സംസാരിക്കുക",
+  "talkShortcut": "Ivy-യോട് സംസാരിക്കുക",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -3933,7 +3951,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara-ക്ക് നിങ്ങളുടെ ബാങ്കിന്റെ സ്വന്തം ഘട്ടങ്ങൾ കാണിക്കാൻ.",
+  "detailsBankHelper": "Ask Ivy-ക്ക് നിങ്ങളുടെ ബാങ്കിന്റെ സ്വന്തം ഘട്ടങ്ങൾ കാണിക്കാൻ.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4061,7 +4079,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "സ്ക്രീനിൽ മറച്ചിരിക്കുന്നു, ഒരിക്കലും Ask Vaultara-ക്ക് അയയ്ക്കില്ല.",
+  "detailsReferenceHelper": "സ്ക്രീനിൽ മറച്ചിരിക്കുന്നു, ഒരിക്കലും Ask Ivy-ക്ക് അയയ്ക്കില്ല.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4211,7 +4229,7 @@
       }
     }
   },
-  "assistantLimitToday": "ഇന്നത്തെ \"Vaultara-യോട് ചോദിക്കുക\" പരിധിയിൽ എത്തി. അത് {time}-ന് പുനഃസജ്ജമാകും. Vaultara-യിലെ മറ്റെല്ലാം പതിവുപോലെ പ്രവർത്തിക്കും.",
+  "assistantLimitToday": "ഇന്നത്തെ \"Ivy-യോട് ചോദിക്കുക\" പരിധിയിൽ എത്തി. അത് {time}-ന് പുനഃസജ്ജമാകും. Vaultara-യിലെ മറ്റെല്ലാം പതിവുപോലെ പ്രവർത്തിക്കും.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4221,7 +4239,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "ഇന്നത്തെ \"Vaultara-യോട് ചോദിക്കുക\" പരിധിയിൽ എത്തി. അത് നാളെ {time}-ന് പുനഃസജ്ജമാകും. Vaultara-യിലെ മറ്റെല്ലാം പതിവുപോലെ പ്രവർത്തിക്കും.",
+  "assistantLimitTomorrow": "ഇന്നത്തെ \"Ivy-യോട് ചോദിക്കുക\" പരിധിയിൽ എത്തി. അത് നാളെ {time}-ന് പുനഃസജ്ജമാകും. Vaultara-യിലെ മറ്റെല്ലാം പതിവുപോലെ പ്രവർത്തിക്കും.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4270,7 +4288,7 @@
   "chatNotSaved": "ഈ ചാറ്റ് സൂക്ഷിക്കുന്നില്ല. ഇതിൽ സൂക്ഷിച്ചിരുന്നത് ഇല്ലാതാക്കി.",
   "chatForgetTitle": "ഈ ചാറ്റ് മറക്കുക",
   "chatForgetNote": "ചാറ്റ് നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്നും സ്ക്രീനിൽ നിന്നും ഇല്ലാതാകുന്നു.",
-  "secretPassword": "പാസ്‌വേഡുകൾ ഒരിക്കലും ചാറ്റിൽ എഴുതരുത്, Ask Vaultara-യ്ക്ക് ഒരിക്കലും പാസ്‌വേഡ് ആവശ്യമില്ല. ഈ സന്ദേശം അയച്ചിട്ടില്ല, സൂക്ഷിച്ചിട്ടുമില്ല.",
+  "secretPassword": "പാസ്‌വേഡുകൾ ഒരിക്കലും ചാറ്റിൽ എഴുതരുത്, Ask Ivy-യ്ക്ക് ഒരിക്കലും പാസ്‌വേഡ് ആവശ്യമില്ല. ഈ സന്ദേശം അയച്ചിട്ടില്ല, സൂക്ഷിച്ചിട്ടുമില്ല.",
   "secretCode": "ഒറ്റത്തവണ കോഡുകൾ ഒരിക്കലും ചാറ്റിൽ എഴുതരുത്. Vaultara ഒരിക്കലും അവ ചോദിക്കില്ല, അതിനാൽ ചോദിക്കുന്ന ആർക്കും കോഡ് നൽകരുത്. ഈ സന്ദേശം അയച്ചിട്ടില്ല, സൂക്ഷിച്ചിട്ടുമില്ല.",
   "secretCard": "കാർഡ് നമ്പറുകൾ ഒരിക്കലും ചാറ്റിൽ എഴുതരുത്. ഒരു കാർഡ് ശ്രദ്ധിക്കാൻ കാലാവധി തീയതിയോടെ അത് രേഖയായി ചേർക്കുക. ഈ സന്ദേശം അയച്ചിട്ടില്ല, സൂക്ഷിച്ചിട്ടുമില്ല.",
   "numberEnding": "{last} ൽ അവസാനിക്കുന്ന നമ്പർ",

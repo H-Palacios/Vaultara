@@ -204,12 +204,12 @@
   "profileFamilyActiveTitle": "မိသားစု အစီအစဉ် အသက်ဝင်နေသည်",
   "profileBusinessActiveTitle": "စီးပွားရေး အစီအစဉ် အသက်ဝင်နေသည်",
   "profileIndividualActiveTitle": "တစ်ဦးချင်း အစီအစဉ် အသက်ဝင်နေသည်",
-  "profileIndividualActiveSubtitle": "Vaultara ကို မေးရန်၊ ခရီးစဉ်အစီအစဉ်များ၊ အကန့်အသတ်မရှိ မှတ်တမ်းနှင့် ဓာတ်ပုံများ။",
+  "profileIndividualActiveSubtitle": "Ivy ကို မေးရန်၊ ခရီးစဉ်အစီအစဉ်များ၊ အကန့်အသတ်မရှိ မှတ်တမ်းနှင့် ဓာတ်ပုံများ။",
   "profileFamilyActiveSubtitle": "တစ်ဦးချင်း ပါ အရာအားလုံး၊ သင့်အိမ်ထောင်စုရှိ လူတိုင်းအတွက်။",
   "profileBusinessActiveSubtitle": "တစ်ဦးချင်း ပါ အရာအားလုံး၊ သင့်အဖွဲ့အတွက်၊ ဝန်ထမ်းမှတ်တမ်းများနှင့် ဖောက်သည်လင့်ခ်များနှင့်အတူ။",
   "profile_premium_upgrade_title": "Premium သို့ အဆင့်မြှင့်ရန်",
   "profile_premium_active_subtitle": "အဆင့်မြင့် သတိပေးချက်များ ရရှိပြီ။",
-  "profile_premium_upgrade_subtitle": "Vaultara ကို မေးရန်၊ ခရီးစဉ်အစီအစဉ်များ၊ အကန့်အသတ်မရှိ မှတ်တမ်းနှင့် ဓာတ်ပုံများ။",
+  "profile_premium_upgrade_subtitle": "Ivy ကို မေးရန်၊ ခရီးစဉ်အစီအစဉ်များ၊ အကန့်အသတ်မရှိ မှတ်တမ်းနှင့် ဓာတ်ပုံများ။",
   "profile_manage_cancel_hint": "Google Play တွင် အချိန်မရွေး စီမံနိုင် သို့မဟုတ် ပယ်ဖျက်နိုင်သည်။",
   "profile_manage_subscription_button": "စာရင်းသွင်းမှု စီမံရန်",
   "plansTitle": "အစီအစဉ်များ",
@@ -1376,7 +1376,7 @@
   "householdIncludedBusiness": "{owner} ၏ စီးပွားရေး အစီအစဉ်တွင် ပါဝင်သည်",
   "householdIncludedFamilyNoName": "သင့်အိမ်ထောင်စု၏ မိသားစု အစီအစဉ်တွင် ပါဝင်သည်",
   "householdIncludedBusinessNoName": "သင့်အိမ်ထောင်စု၏ စီးပွားရေး အစီအစဉ်တွင် ပါဝင်သည်",
-  "assistantTitle": "Vaultara ကို မေးရန်",
+  "assistantTitle": "Ivy ကို မေးရန်",
   "assistantTileSubtitle": "မှတ်တမ်းများ၊ ခရီးများနှင့် ဆက်တင်များအကြောင်း ရိုးရိုးစကားဖြင့် မေးပါ",
   "assistantIntro": "သင့်မှတ်တမ်းများနှင့် သက်တမ်းတိုးခြင်းများအကြောင်း ကျွန်ုပ်ကို မေးပါ။ သင်စစ်ဆေးရန် မှတ်တမ်းအသစ်များကိုလည်း ကျွန်ုပ် ပြင်ဆင်ပေးနိုင်ပါသည်။",
   "assistantHint": "မှတ်တမ်းများ၊ ခရီးများ သို့မဟုတ် အက်ပ်အကြောင်း မေးပါ",
@@ -1390,10 +1390,10 @@
   "assistantMicUnavailable": "အသံဖြင့် ထည့်သွင်းခြင်း မရနိုင်ပါ။ Vaultara အား မိုက်ခရိုဖုန်း သုံးခွင့်ရှိမရှိ စစ်ဆေးပါ။",
   "assistantErrorOffline": "သင်သည် အော့ဖ်လိုင်း ဖြစ်နေသည်။ အင်တာနက်နှင့် ချိတ်ဆက်ပြီး ထပ်စမ်းပါ။",
   "assistantErrorLimit": "သင် ယခုအချိန်အတွက် မေးခွန်းများစွာ မေးပြီးပါပြီ။ ကျေးဇူးပြု၍ နောက်မှ ထပ်စမ်းပါ။",
-  "assistantErrorBusy": "Vaultara သည် ယခု အလုပ်များနေသည်။ ကျေးဇူးပြု၍ ခဏနေပြီး ထပ်စမ်းပါ။",
+  "assistantErrorBusy": "Ivy သည် ယခု အလုပ်များနေသည်။ ကျေးဇူးပြု၍ ခဏနေပြီး ထပ်စမ်းပါ။",
   "assistantErrorFailed": "တစ်ခုခု မှားယွင်းသွားသည်။ ကျေးဇူးပြု၍ ထပ်စမ်းပါ။",
   "assistantRetry": "ထပ်စမ်းရန်",
-  "assistantPremiumTitle": "Vaultara ကို မေးရန် သည် Premium ၏ အစိတ်အပိုင်း ဖြစ်သည်",
+  "assistantPremiumTitle": "Ivy ကို မေးရန် သည် Premium ၏ အစိတ်အပိုင်း ဖြစ်သည်",
   "assistantPremiumBody": "သင့်မှတ်တမ်းများ၊ ခရီးများနှင့် ဆက်တင်များအကြောင်း မေးရန်နှင့် ရိုးရိုးစကားဖြင့် ပြောင်းလဲရန် Premium သို့ အဆင့်မြှင့်ပါ။",
   "assistantSeePlans": "အစီအစဉ်များ ကြည့်ရန်",
   "assistantEmptyReply": "အဖြေ မတွေ့ပါ။ တစ်မျိုးပြောင်း၍ မေးကြည့်ပါ။",
@@ -1715,7 +1715,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "ဤအရာကို သိမ်း၍ မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းပါ။",
-  "assistantActionNotPossible": "ဤပြောင်းလဲမှုကို မလုပ်နိုင်တော့ပါ။ Vaultara ကို ထပ်မေးပါ သို့မဟုတ် ပြောင်းလဲမှုကို ကိုယ်တိုင် လုပ်ပါ။",
+  "assistantActionNotPossible": "ဤပြောင်းလဲမှုကို မလုပ်နိုင်တော့ပါ။ Ivy ကို ထပ်မေးပါ သို့မဟုတ် ပြောင်းလဲမှုကို ကိုယ်တိုင် လုပ်ပါ။",
   "assistantActionOpensForm": "အတည်ပြုရန် ကိုနှိပ်လျှင် မှတ်တမ်းထည့်သည့် ဖောင်ကို ဖွင့်ပေးမည်ဖြစ်၍ သင် ဆက်ဖြည့်နိုင်ပါသည်။",
   "assistantCardCancelled": "ပယ်ဖျက်ပြီး",
   "assistantCardDone": "ပြီးပါပြီ",
@@ -1725,14 +1725,14 @@
   "assistantDeleteNote": "၎င်းကို ပြန်လည်ရယူရေး စင်တာသို့ ရွှေ့မည်ဖြစ်ပြီး ရက် 30 အတွင်း ပြန်ယူနိုင်ပါသည်။",
   "assistantHistoryAllDeleted": "စကားပြောခန်းအားလုံး ဖျက်ပြီးပါပြီ",
   "assistantHistoryDeleteAll": "စကားပြောခန်းအားလုံး ဖျက်ရန်",
-  "assistantHistoryDeleteAllBody": "Vaultara ကို မေးရန် တွင် သိမ်းထားသော သင့်စကားပြောခန်းအားလုံးကို ဖျက်ပါမည်။ ၎င်းကို ပြန်ပြင်၍ မရပါ။ သင့်မှတ်တမ်းများကို မထိခိုက်ပါ။",
+  "assistantHistoryDeleteAllBody": "Ivy ကို မေးရန် တွင် သိမ်းထားသော သင့်စကားပြောခန်းအားလုံးကို ဖျက်ပါမည်။ ၎င်းကို ပြန်ပြင်၍ မရပါ။ သင့်မှတ်တမ်းများကို မထိခိုက်ပါ။",
   "assistantHistoryDeleteAllTitle": "စကားပြောခန်းအားလုံး ဖျက်မလား။",
   "assistantHistoryDeleteBody": "ဤစကားပြောခန်းကို သင့်အကောင့်မှ ဖျက်ပါမည်။ သင့်မှတ်တမ်းများကို မထိခိုက်ပါ။",
   "assistantHistoryDeleteChat": "စကားပြောခန်း ဖျက်ရန်",
   "assistantHistoryDeleteFailed": "စကားပြောခန်းကို ဖျက်၍ မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းပါ။",
   "assistantHistoryDeleteTitle": "ဤစကားပြောခန်းကို ဖျက်မလား။",
   "assistantHistoryDeleted": "စကားပြောခန်း ဖျက်ပြီးပါပြီ",
-  "assistantHistoryEmpty": "သိမ်းထားသော စကားပြောခန်း မရှိသေးပါ။ Vaultara ကို မေးရန် နှင့် သင်ပြောသော စကားများ ဤနေရာတွင် ပေါ်လာပါမည်။",
+  "assistantHistoryEmpty": "သိမ်းထားသော စကားပြောခန်း မရှိသေးပါ။ Ivy ကို မေးရန် နှင့် သင်ပြောသော စကားများ ဤနေရာတွင် ပေါ်လာပါမည်။",
   "assistantHistoryLoadError": "သင့်စကားပြောခန်းများကို ဖွင့်၍ မရပါ။ သင့်ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ထပ်စမ်းပါ။",
   "assistantHistoryNote": "စကားပြောခန်းများကို နောက်မှ ပြန်ကြည့်နိုင်ရန် သင့်အကောင့်တွင် သိမ်းထားပါသည်။ ရက် 90 ကြာလျှင် အလိုအလျောက် ဖျက်ပါမည်။",
   "assistantHistoryTitle": "စကားပြောမှတ်တမ်း",
@@ -2366,7 +2366,7 @@
   "tutorialsSubLostWallet": "ယခုပြင်ဆင်ပါ၊ ပျောက်လျှင် မြန်မြန်ဆောင်ရွက်ပါ",
   "tutorialsTitleLifeEvents": "ဘဝ အဖြစ်အပျက်များ",
   "tutorialsSubLifeEvents": "အိမ်ပြောင်း၊ ကလေး၊ အလုပ်သစ်နှင့် အခြားအတွက် အစီအစဉ်",
-  "tutorialsTitleAsk": "Vaultara ကို မေးရန်",
+  "tutorialsTitleAsk": "Ivy ကို မေးရန်",
   "tutorialsSubAsk": "သင့်မှတ်တမ်းများနှင့် ချက်တင် သို့မဟုတ် စကားပြောပါ",
   "tutorialsTitleBusiness": "Business ကိရိယာများ",
   "tutorialsSubBusiness": "ဝန်ထမ်းစာရွက်စာတမ်း၊ သတိပေးချက်နှင့် အစီရင်ခံစာ",
@@ -2422,13 +2422,13 @@
   "tourHome3Title": "ခရီးစဉ်နှင့် အစီအစဉ်များ",
   "tourHome3Body": "သင်စီစဉ်နေသော ခရီးစဉ်များနှင့် လက်ရှိ ဘဝဖြစ်ရပ်အစီအစဉ်များ၊ ကျန်ရှိသည်များနှင့်အတူ ဤနေရာတွင် ပေါ်သည်။",
   "tourHome4Title": "တစ်ချက်နှိပ်ဖြင့် အကူအညီ",
-  "tourHome4Body": "မီးပွားခလုတ်က «Vaultara ကို မေးရန်» ကို ဖွင့်သည်။ ၎င်းဘေးရှိ ပရိုဖိုင်ခလုတ်က ပရိုဖိုင်၊ ဆက်တင်နှင့် သင်ခန်းစာများကို ဖွင့်သည်။",
+  "tourHome4Body": "မီးပွားခလုတ်က «Ivy ကို မေးရန်» ကို ဖွင့်သည်။ ၎င်းဘေးရှိ ပရိုဖိုင်ခလုတ်က ပရိုဖိုင်၊ ဆက်တင်နှင့် သင်ခန်းစာများကို ဖွင့်သည်။",
   "tourRenew1Title": "သတိပေးချက် ရောက်လာသည်",
   "tourRenew1Body": "မှတ်တမ်း သက်တမ်းမကုန်မီ Vaultara က သတိပေးသည်။ မှတ်တမ်းဖွင့်ရန် သတိပေးချက်ကို နှိပ်နိုင်သည်။",
   "tourRenew2Title": "ရက်စွဲအသစ် သိမ်းပါ",
   "tourRenew2Body": "သက်တမ်းတိုးပြီးလား? သက်တမ်းကုန်ရက်အသစ်ကို ဤနေရာတွင် ရွေးပြီး သိမ်းပါ။ သတိပေးချက်များ ရက်အသစ်သို့ ရွှေ့သွားပါမည်။",
   "tourRenew3Title": "ဘယ်လိုလုပ်ရမလဲ မသေချာဘူးလား?",
-  "tourRenew3Body": "မှတ်တမ်းအများအပြားတွင် သက်တမ်းတိုးစစ်ဆေးစာရင်း ရှိသည်။ Vaultara ကို မေးရန် က သင့်နိုင်ငံအတွက် အဆင့်များကို တရားဝင်လင့်ခ်များနှင့် ရှာပေးနိုင်သည်။",
+  "tourRenew3Body": "မှတ်တမ်းအများအပြားတွင် သက်တမ်းတိုးစစ်ဆေးစာရင်း ရှိသည်။ Ivy ကို မေးရန် က သင့်နိုင်ငံအတွက် အဆင့်များကို တရားဝင်လင့်ခ်များနှင့် ရှာပေးနိုင်သည်။",
   "tourRenew4Title": "ထပ်ခါဖြစ်ပါစေ",
   "tourRenew4Body": "စာရင်းသွင်းမှုနှင့် နှစ်စဉ်ပေးချေမှုများအတွက် အလိုအလျောက် သက်တမ်းတိုး ကို ဖွင့်ပါ၊ ရက်စွဲသည် အလိုလို ရှေ့သို့ ရွေ့ပါမည်။",
   "tourAsk1Title": "သင့်စကားဖြင့် မေးပါ",
@@ -3496,7 +3496,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "သင်ခန်းစာများ၊ Vaultara ကိုမေးရန်နှင့် ပံ့ပိုးမှုသို့ အီးမေးလ်",
+  "helpTileSubtitle": "သင်ခန်းစာများ၊ Ivy ကိုမေးရန်နှင့် ပံ့ပိုးမှုသို့ အီးမေးလ်",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3602,12 +3602,12 @@
   "voiceOtherLanguagesAdd": "ဘာသာစကား တစ်ခုထက်ပို ပြောပါသလား။ သင့်ဘာသာစကားများ ထည့်ပါ",
   "voiceOtherLanguagesList": "{languages} ကိုလည်း နားထောင်နေသည်",
   "voiceOtherLanguagesTitle": "သင်ပြောသော အခြားဘာသာစကားများ",
-  "voiceOtherLanguagesHint": "ဤထဲမှ မည်သည့်ဘာသာဖြင့်ပြောပြော Vaultara လိုက်နာပြီး ထိုဘာသာဖြင့်ပင် ဖြေပါမည်။ {count} ခုအထိ ရွေးပါ။",
+  "voiceOtherLanguagesHint": "ဤထဲမှ မည်သည့်ဘာသာဖြင့်ပြောပြော Ivy လိုက်နာပြီး ထိုဘာသာဖြင့်ပင် ဖြေပါမည်။ {count} ခုအထိ ရွေးပါ။",
   "assistantForgetWords": "သင်ယူထားသော စကားလုံးများကို မေ့ရန်",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara သည် သင့်မှတ်တမ်းများအတွက် သင်ယူထားသော စကားလုံးများကို မေ့ပါမည်။ သင့်ချတ်များနှင့် မှတ်တမ်းများ ကျန်ရှိမည်။",
+  "assistantForgetWordsBody": "Ask Ivy သည် သင့်မှတ်တမ်းများအတွက် သင်ယူထားသော စကားလုံးများကို မေ့ပါမည်။ သင့်ချတ်များနှင့် မှတ်တမ်းများ ကျန်ရှိမည်။",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3693,7 +3693,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "နောက်တစ်ဆင့်ကို Vaultara ကိုမေးရန်",
+  "coachAskNext": "နောက်တစ်ဆင့်ကို Ivy ကိုမေးရန်",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -3767,7 +3767,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara သည် တရားဝင်ဆိုက်များမှ သင့်နိုင်ငံ၏ အမှန်တကယ်အဆင့်များကို ကြေး၊ ကြာချိန်နှင့် စာရင်းသွင်းရမည့်နေရာနှင့်အတူ ရှာပေးသည်။",
+  "coachPromoBody": "Ask Ivy သည် တရားဝင်ဆိုက်များမှ သင့်နိုင်ငံ၏ အမှန်တကယ်အဆင့်များကို ကြေး၊ ကြာချိန်နှင့် စာရင်းသွင်းရမည့်နေရာနှင့်အတူ ရှာပေးသည်။",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -3847,6 +3847,24 @@
   "talkLouderHint": "အသံ အကျယ်ဆုံး ရှိနေပါပြီ။ ပိုကြားရအောင် ဖုန်းအသံကို မြှင့်ပါ။",
   "talkIdleHint": "ဒီမှာ ရှိနေဆဲပါ။ အသင့်ဖြစ်ရင် နှိပ်ပါ။",
   "talkPaused": "ခဏရပ်ထားသည်။ စကားပြောရန် နှိပ်ပါ။",
+  "talkReminderAsk": "ဤသတိပေးချက်အတွက် ဘာလုပ်ရမလဲ။",
+  "talkSummaryTitle": "စကားပြောမုဒ်တွင် ကျွန်ုပ်တို့လုပ်ခဲ့သည်များ",
+  "talkSummaryMore": "{count, plural, other{နောက်ထပ် +{count}}}",
+  "talkVoiceTitle": "Ivy ၏အသံ",
+  "talkVoiceAutomatic": "ဤဖုန်းရှိ အကောင်းဆုံးအသံ",
+  "talkVoiceAutomaticHint": "Ivy သည် ဘာသာစကားတိုင်းအတွက် အသဘာဝအကျဆုံးအသံကို ရွေးပါသည်",
+  "talkVoiceNone": "ဤဖုန်းတွင် ဤဘာသာစကားအတွက် အခြားအသံမရှိပါ။ စာသားမှ စကားပြောင်း ဆက်တင်တွင် ထည့်နိုင်ပါသည်။",
+  "talkVoiceNumber": "အသံ {number}",
+  "talkVoiceNatural": "သဘာဝ",
+  "talkVoiceOffline": "အော့ဖ်လိုင်းသုံးနိုင်",
+  "talkVoiceOnline": "အင်တာနက်လိုအပ်",
+  "talkVoicePreview": "နားထောင်ရန်",
+  "talkVoiceSample": "မင်္ဂလာပါ၊ ကျွန်မ Ivy ပါ။ ကျွန်မအသံက ဒီလိုပါ။",
+  "assistantOfflineUpcoming": "ဖုန်းတွင် သိမ်းထားသည်များမှ နောက်တစ်ခု: {items}။",
+  "assistantOfflineItem": "{name}၊ {date}",
+  "assistantOfflineLocked": "သော့ခတ်ထားသော မှတ်တမ်း",
+  "assistantOfflineNothing": "ဖုန်းတွင် သိမ်းထားသည်များထဲ မကြာမီ သက်တမ်းကုန်မည့်အရာ မရှိပါ။",
+  "assistantOfflineExpired": "{count, plural, other{သက်တမ်းကုန်ပြီး: {count}။}}",
   "talkNotDone": "မအောင်မြင်ပါ။ မျက်နှာပြင်ပေါ်ရှိ အသေးစိတ်ကို စစ်ဆေးပါ။",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -3855,7 +3873,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara နှင့် စကားပြောရန်",
+  "talkShortcut": "Ivy နှင့် စကားပြောရန်",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -3933,7 +3951,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara က သင့်ဘဏ်ရဲ့ အဆင့်တွေကို ပြပေးနိုင်ဖို့။",
+  "detailsBankHelper": "Ask Ivy က သင့်ဘဏ်ရဲ့ အဆင့်တွေကို ပြပေးနိုင်ဖို့။",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4061,7 +4079,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "မျက်နှာပြင်တွင် ဝှက်ထားပြီး Ask Vaultara သို့ ဘယ်တော့မှ မပို့ပါ။",
+  "detailsReferenceHelper": "မျက်နှာပြင်တွင် ဝှက်ထားပြီး Ask Ivy သို့ ဘယ်တော့မှ မပို့ပါ။",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4211,7 +4229,7 @@
       }
     }
   },
-  "assistantLimitToday": "ယနေ့အတွက် \"Vaultara ကို မေးရန်\" ကန့်သတ်ချက်သို့ ရောက်ပါပြီ။ {time} တွင် ပြန်စပါမည်။ Vaultara ရှိ အခြားအရာအားလုံး ပုံမှန်အတိုင်း အလုပ်လုပ်ပါသည်။",
+  "assistantLimitToday": "ယနေ့အတွက် \"Ivy ကို မေးရန်\" ကန့်သတ်ချက်သို့ ရောက်ပါပြီ။ {time} တွင် ပြန်စပါမည်။ Vaultara ရှိ အခြားအရာအားလုံး ပုံမှန်အတိုင်း အလုပ်လုပ်ပါသည်။",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4221,7 +4239,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "ယနေ့အတွက် \"Vaultara ကို မေးရန်\" ကန့်သတ်ချက်သို့ ရောက်ပါပြီ။ မနက်ဖြန် {time} တွင် ပြန်စပါမည်။ Vaultara ရှိ အခြားအရာအားလုံး ပုံမှန်အတိုင်း အလုပ်လုပ်ပါသည်။",
+  "assistantLimitTomorrow": "ယနေ့အတွက် \"Ivy ကို မေးရန်\" ကန့်သတ်ချက်သို့ ရောက်ပါပြီ။ မနက်ဖြန် {time} တွင် ပြန်စပါမည်။ Vaultara ရှိ အခြားအရာအားလုံး ပုံမှန်အတိုင်း အလုပ်လုပ်ပါသည်။",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4270,7 +4288,7 @@
   "chatNotSaved": "ဤချက်ကို မသိမ်းပါ။ ယခင်သိမ်းထားသည်များကို ဖျက်ပြီးပါပြီ။",
   "chatForgetTitle": "ဤချက်ကို မေ့ပစ်ရန်",
   "chatForgetNote": "ချက်ကို သင့်အကောင့်မှ ဖျက်ပြီး မျက်နှာပြင်မှ ရှင်းပါသည်။",
-  "secretPassword": "စကားဝှက်များကို ချက်တွင် ဘယ်တော့မှ မရေးပါ၊ Ask Vaultara သည် စကားဝှက် ဘယ်တော့မှ မလိုပါ။ ဤမက်ဆေ့ချ်ကို မပို့ မသိမ်းခဲ့ပါ။",
+  "secretPassword": "စကားဝှက်များကို ချက်တွင် ဘယ်တော့မှ မရေးပါ၊ Ask Ivy သည် စကားဝှက် ဘယ်တော့မှ မလိုပါ။ ဤမက်ဆေ့ချ်ကို မပို့ မသိမ်းခဲ့ပါ။",
   "secretCode": "တစ်ကြိမ်သုံးကုဒ်များကို ချက်တွင် ဘယ်တော့မှ မရေးပါ။ Vaultara က ဘယ်တော့မှ မတောင်းပါ၊ ထို့ကြောင့် တောင်းသူ မည်သူ့ကိုမျှ ကုဒ် မပေးပါနှင့်။ ဤမက်ဆေ့ချ်ကို မပို့ မသိမ်းခဲ့ပါ။",
   "secretCard": "ကတ်နံပါတ်များကို ချက်တွင် ဘယ်တော့မှ မရေးပါ။ ကတ်တစ်ခုကို စောင့်ကြည့်ရန် သက်တမ်းကုန်ရက်နှင့်အတူ မှတ်တမ်းအဖြစ် ထည့်ပါ။ ဤမက်ဆေ့ချ်ကို မပို့ မသိမ်းခဲ့ပါ။",
   "numberEnding": "{last} ဖြင့် အဆုံးသတ်သော နံပါတ်",

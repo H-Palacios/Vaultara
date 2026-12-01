@@ -369,12 +369,12 @@
   "profileFamilyActiveTitle": "Gesinsplan is aktief",
   "profileBusinessActiveTitle": "Besigheidsplan is aktief",
   "profileIndividualActiveTitle": "Individuele plan is aktief",
-  "profileIndividualActiveSubtitle": "Vra Vaultara, reisplanne, onbeperkte rekords en foto's.",
+  "profileIndividualActiveSubtitle": "Vra Ivy, reisplanne, onbeperkte rekords en foto's.",
   "profileFamilyActiveSubtitle": "Alles in Individueel, vir almal in jou huishouding.",
   "profileBusinessActiveSubtitle": "Alles in Individueel, vir jou span, met personeelrekords en kliëntskakels.",
   "profile_premium_upgrade_title": "Gradeer op na Premium",
   "profile_premium_active_subtitle": "Gevorderde herinneringe ontsluit.",
-  "profile_premium_upgrade_subtitle": "Vra Vaultara, reisplanne, onbeperkte rekords en foto's.",
+  "profile_premium_upgrade_subtitle": "Vra Ivy, reisplanne, onbeperkte rekords en foto's.",
   "profile_manage_cancel_hint": "Bestuur of kanselleer enige tyd in Google Play.",
   "profile_manage_subscription_button": "Bestuur intekening",
   "plansTitle": "Planne",
@@ -1664,7 +1664,7 @@
   "householdIncludedBusiness": "Ingesluit in {owner} se Besigheid-plan",
   "householdIncludedFamilyNoName": "Ingesluit in jou huishouding se Gesin-plan",
   "householdIncludedBusinessNoName": "Ingesluit in jou huishouding se Besigheid-plan",
-  "assistantTitle": "Vra Vaultara",
+  "assistantTitle": "Vra Ivy",
   "assistantTileSubtitle": "Vra oor rekords, reise en instellings in gewone woorde",
   "assistantIntro": "Vra my oor jou rekords en hernuwings. Ek kan ook nuwe rekords voorberei vir jou om na te gaan.",
   "assistantHint": "Vra oor rekords, reise of die app",
@@ -1678,10 +1678,10 @@
   "assistantMicUnavailable": "Stemlesing is nie beskikbaar nie. Maak seker dat Vaultara die mikrofoon mag gebruik.",
   "assistantErrorOffline": "Jy is aflyn. Koppel aan die internet en probeer weer.",
   "assistantErrorLimit": "Jy het nou baie gevra. Probeer asseblief later weer.",
-  "assistantErrorBusy": "Vaultara is nou besig. Probeer asseblief oor 'n oomblik weer.",
+  "assistantErrorBusy": "Ivy is nou besig. Probeer asseblief oor 'n oomblik weer.",
   "assistantErrorFailed": "Iets het skeefgeloop. Probeer asseblief weer.",
   "assistantRetry": "Probeer weer",
-  "assistantPremiumTitle": "Vra Vaultara is deel van Premium",
+  "assistantPremiumTitle": "Vra Ivy is deel van Premium",
   "assistantPremiumBody": "Gradeer op om oor jou rekords, reise en instellings te vra en veranderinge in gewone woorde te maak.",
   "assistantSeePlans": "Sien planne",
   "assistantEmptyReply": "Ek kon nie 'n antwoord vind nie. Probeer op 'n ander manier vra.",
@@ -2003,7 +2003,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Dit kon nie gestoor word nie. Gaan jou verbinding na en probeer weer.",
-  "assistantActionNotPossible": "Hierdie verandering is nie meer moontlik nie. Vra Vaultara weer of maak die verandering self.",
+  "assistantActionNotPossible": "Hierdie verandering is nie meer moontlik nie. Vra Ivy weer of maak die verandering self.",
   "assistantActionOpensForm": "Bevestig maak die vorm vir 'n nuwe rekord oop sodat jy dit kan voltooi.",
   "assistantCardCancelled": "Gekanselleer",
   "assistantCardDone": "Klaar",
@@ -2013,14 +2013,14 @@
   "assistantDeleteNote": "Dit skuif na die Herstelsentrum, waar jy dit vir 30 dae kan herstel.",
   "assistantHistoryAllDeleted": "Alle gesprekke uitgevee",
   "assistantHistoryDeleteAll": "Vee alle gesprekke uit",
-  "assistantHistoryDeleteAllBody": "Al jou gestoorde gesprekke met Vra Vaultara sal uitgevee word. Dit kan nie ongedaan gemaak word nie. Jou rekords word nie geraak nie.",
+  "assistantHistoryDeleteAllBody": "Al jou gestoorde gesprekke met Vra Ivy sal uitgevee word. Dit kan nie ongedaan gemaak word nie. Jou rekords word nie geraak nie.",
   "assistantHistoryDeleteAllTitle": "Vee alle gesprekke uit?",
   "assistantHistoryDeleteBody": "Hierdie gesprek sal uit jou rekening uitgevee word. Jou rekords word nie geraak nie.",
   "assistantHistoryDeleteChat": "Vee gesprek uit",
   "assistantHistoryDeleteFailed": "Die gesprek kon nie uitgevee word nie. Gaan jou verbinding na en probeer weer.",
   "assistantHistoryDeleteTitle": "Vee hierdie gesprek uit?",
   "assistantHistoryDeleted": "Gesprek uitgevee",
-  "assistantHistoryEmpty": "Nog geen gestoorde gesprekke nie. Jou gesprekke met Vra Vaultara sal hier verskyn.",
+  "assistantHistoryEmpty": "Nog geen gestoorde gesprekke nie. Jou gesprekke met Vra Ivy sal hier verskyn.",
   "assistantHistoryLoadError": "Ons kon nie jou gesprekke laai nie. Gaan jou verbinding na en probeer weer.",
   "assistantHistoryNote": "Gesprekke word in jou rekening gestoor sodat jy later daarna kan terugkeer. Hulle word na 90 dae outomaties uitgevee.",
   "assistantHistoryTitle": "Gespreksgeskiedenis",
@@ -2654,7 +2654,7 @@
   "tutorialsSubLostWallet": "Berei nou voor, tree vinnig op as dit wegraak",
   "tutorialsTitleLifeEvents": "Lewensgebeure",
   "tutorialsSubLifeEvents": "'n Plan vir trek, 'n baba, 'n nuwe werk en meer",
-  "tutorialsTitleAsk": "Vra Vaultara",
+  "tutorialsTitleAsk": "Vra Ivy",
   "tutorialsSubAsk": "Klets of praat met jou inskrywings",
   "tutorialsTitleBusiness": "Business-gereedskap",
   "tutorialsSubBusiness": "Personeeldokumente, herinnerings en verslae",
@@ -2710,13 +2710,13 @@
   "tourHome3Title": "Reise en planne",
   "tourHome3Body": "Reise wat jy beplan en lopende lewensgebeurtenisplanne verskyn hier, met wat oorbly.",
   "tourHome4Title": "Hulp met een tik",
-  "tourHome4Body": "Die vonkknoppie maak \"Vra Vaultara\" oop. Die profielknoppie langsaan maak jou profiel, instellings en tutoriale oop.",
+  "tourHome4Body": "Die vonkknoppie maak \"Vra Ivy\" oop. Die profielknoppie langsaan maak jou profiel, instellings en tutoriale oop.",
   "tourRenew1Title": "'n Herinnering kom",
   "tourRenew1Body": "Voordat 'n inskrywing verval, herinner Vaultara jou. Jy kan op die herinnering tik om die inskrywing oop te maak.",
   "tourRenew2Title": "Stoor die nuwe datum",
   "tourRenew2Body": "Hernu? Kies die nuwe vervaldatum hier en stoor. Jou herinnerings skuif na die nuwe datum.",
   "tourRenew3Title": "Onseker hoe?",
-  "tourRenew3Body": "Baie inskrywings het 'n hernuwingskontrolelys. Vra Vaultara kan die stappe vir jou land vind, met amptelike skakels.",
+  "tourRenew3Body": "Baie inskrywings het 'n hernuwingskontrolelys. Vra Ivy kan die stappe vir jou land vind, met amptelike skakels.",
   "tourRenew4Title": "Laat dit herhaal",
   "tourRenew4Body": "Vir intekeninge en jaarlikse betalings, skakel Hernu vanself aan en die datum skuif self vorentoe.",
   "tourAsk1Title": "Vra in jou eie woorde",
@@ -3784,7 +3784,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Tutoriale, Vra Vaultara en e-pos aan ondersteuning",
+  "helpTileSubtitle": "Tutoriale, Vra Ivy en e-pos aan ondersteuning",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3890,12 +3890,12 @@
   "voiceOtherLanguagesAdd": "Praat jy meer as een taal? Voeg joune by",
   "voiceOtherLanguagesList": "Luister ook vir {languages}",
   "voiceOtherLanguagesTitle": "Ander tale wat jy praat",
-  "voiceOtherLanguagesHint": "Praat enige van hierdie en Vaultara volg, en antwoord dan in dieselfde taal. Kies tot {count}.",
+  "voiceOtherLanguagesHint": "Praat enige van hierdie en Ivy volg, en antwoord dan in dieselfde taal. Kies tot {count}.",
   "assistantForgetWords": "Vergeet geleerde woorde",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Vra Vaultara sal die woorde vergeet wat dit vir jou rekords geleer het. Jou geselsies en rekords bly.",
+  "assistantForgetWordsBody": "Vra Ivy sal die woorde vergeet wat dit vir jou rekords geleer het. Jou geselsies en rekords bly.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3981,7 +3981,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Vra Vaultara vir die volgende stap",
+  "coachAskNext": "Vra Ivy vir die volgende stap",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4055,7 +4055,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Vra Vaultara vind die regte stappe vir jou land op amptelike webwerwe, met die fooi, hoe lank dit neem en waar om te bespreek.",
+  "coachPromoBody": "Vra Ivy vind die regte stappe vir jou land op amptelike webwerwe, met die fooi, hoe lank dit neem en waar om te bespreek.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4135,6 +4135,24 @@
   "talkLouderHint": "Ek is reeds op volle volume. Draai jou foon se volume op om my beter te hoor.",
   "talkIdleHint": "Ek is nog hier. Tik wanneer jy gereed is.",
   "talkPaused": "Gepouseer. Tik om te praat.",
+  "talkReminderAsk": "Wat moet ek aan hierdie herinnering doen?",
+  "talkSummaryTitle": "Wat ons in Praatmodus gedoen het",
+  "talkSummaryMore": "{count, plural, other{+{count} meer}}",
+  "talkVoiceTitle": "Ivy se stem",
+  "talkVoiceAutomatic": "Beste stem op hierdie foon",
+  "talkVoiceAutomaticHint": "Ivy kies die natuurlikste stem vir elke taal",
+  "talkVoiceNone": "Hierdie foon het geen ander stemme vir hierdie taal nie. Jy kan dit in die foon se teks-na-spraak-instellings byvoeg.",
+  "talkVoiceNumber": "Stem {number}",
+  "talkVoiceNatural": "Natuurlik",
+  "talkVoiceOffline": "Werk vanlyn",
+  "talkVoiceOnline": "Benodig internet",
+  "talkVoicePreview": "Luister",
+  "talkVoiceSample": "Hallo, ek is Ivy. Só klink ek.",
+  "assistantOfflineUpcoming": "Van wat op jou foon gestoor is, kom volgende: {items}.",
+  "assistantOfflineItem": "{name} op {date}",
+  "assistantOfflineLocked": "'n gesluite rekord",
+  "assistantOfflineNothing": "Niks wat op jou foon gestoor is, kom binnekort nie.",
+  "assistantOfflineExpired": "{count, plural, other{Reeds verval: {count}.}}",
   "talkNotDone": "Dit het nie deurgegaan nie. Kyk na die besonderhede op die skerm.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4143,7 +4161,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Praat met Vaultara",
+  "talkShortcut": "Praat met Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4221,7 +4239,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Sodat Vra Vaultara jou na jou bank se eie stappe kan wys.",
+  "detailsBankHelper": "Sodat Vra Ivy jou na jou bank se eie stappe kan wys.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4349,7 +4367,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Versteek op die skerm en nooit na Vra Vaultara gestuur nie.",
+  "detailsReferenceHelper": "Versteek op die skerm en nooit na Vra Ivy gestuur nie.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4499,7 +4517,7 @@
       }
     }
   },
-  "assistantLimitToday": "Jy het vandag se limiet vir \"Vra Vaultara\" bereik. Dit begin weer om {time}. Alles anders in Vaultara werk soos gewoonlik.",
+  "assistantLimitToday": "Jy het vandag se limiet vir \"Vra Ivy\" bereik. Dit begin weer om {time}. Alles anders in Vaultara werk soos gewoonlik.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4509,7 +4527,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Jy het vandag se limiet vir \"Vra Vaultara\" bereik. Dit begin môre om {time} weer. Alles anders in Vaultara werk soos gewoonlik.",
+  "assistantLimitTomorrow": "Jy het vandag se limiet vir \"Vra Ivy\" bereik. Dit begin môre om {time} weer. Alles anders in Vaultara werk soos gewoonlik.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4558,7 +4576,7 @@
   "chatNotSaved": "Hierdie klets word nie gestoor nie. Wat daarvan gestoor is, is uitgevee.",
   "chatForgetTitle": "Vergeet hierdie klets",
   "chatForgetNote": "Die klets word uit jou rekening uitgevee en van die skerm verwyder.",
-  "secretPassword": "Wagwoorde gaan nooit in die klets nie, en Ask Vaultara het nooit een nodig nie. Hierdie boodskap is nie gestuur of gestoor nie.",
+  "secretPassword": "Wagwoorde gaan nooit in die klets nie, en Ask Ivy het nooit een nodig nie. Hierdie boodskap is nie gestuur of gestoor nie.",
   "secretCode": "Eenmalige kodes gaan nooit in die klets nie. Vaultara vra nooit daarvoor nie, so moet dit vir niemand gee wat daarvoor vra nie. Hierdie boodskap is nie gestuur of gestoor nie.",
   "secretCard": "Kaartnommers gaan nooit in die klets nie. Om 'n kaart dop te hou, voeg dit by as 'n rekord met sy vervaldatum. Hierdie boodskap is nie gestuur of gestoor nie.",
   "numberEnding": "nommer wat eindig op {last}",

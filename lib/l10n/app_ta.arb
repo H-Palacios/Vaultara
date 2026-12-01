@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "குடும்பத் திட்டம் செயலில் உள்ளது",
   "profileBusinessActiveTitle": "வணிகத் திட்டம் செயலில் உள்ளது",
   "profileIndividualActiveTitle": "தனிப்பட்ட திட்டம் செயலில் உள்ளது",
-  "profileIndividualActiveSubtitle": "Vaultara-விடம் கேளுங்கள், பயணத் திட்டங்கள், வரம்பற்ற பதிவுகள் மற்றும் புகைப்படங்கள்.",
+  "profileIndividualActiveSubtitle": "Ivy-விடம் கேளுங்கள், பயணத் திட்டங்கள், வரம்பற்ற பதிவுகள் மற்றும் புகைப்படங்கள்.",
   "profileFamilyActiveSubtitle": "தனிப்பட்ட திட்டத்தில் உள்ள அனைத்தும், உங்கள் வீட்டில் உள்ள அனைவருக்கும்.",
   "profileBusinessActiveSubtitle": "தனிப்பட்ட திட்டத்தில் உள்ள அனைத்தும், உங்கள் குழுவிற்கு, பணியாளர் பதிவுகள் மற்றும் வாடிக்கையாளர் இணைப்புகளுடன்.",
   "profile_premium_upgrade_title": "ப்ரீமியத்திற்கு மேம்படுத்தவும்",
   "profile_premium_active_subtitle": "மேம்பட்ட நினைவூட்டல்கள் திறக்கப்பட்டுள்ளன.",
-  "profile_premium_upgrade_subtitle": "Vaultara-விடம் கேளுங்கள், பயணத் திட்டங்கள், வரம்பற்ற பதிவுகள் மற்றும் புகைப்படங்கள்.",
+  "profile_premium_upgrade_subtitle": "Ivy-விடம் கேளுங்கள், பயணத் திட்டங்கள், வரம்பற்ற பதிவுகள் மற்றும் புகைப்படங்கள்.",
   "profile_manage_cancel_hint": "Google Play இல் எப்போது வேண்டுமானாலும் நிர்வகிக்க அல்லது ரத்து செய்யலாம்.",
   "profile_manage_subscription_button": "சந்தாவை நிர்வகிக்கவும்",
   "plansTitle": "திட்டங்கள்",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "{owner} இன் வணிகத் திட்டத்தில் சேர்க்கப்பட்டுள்ளது",
   "householdIncludedFamilyNoName": "உங்கள் இல்லத்தின் குடும்பத் திட்டத்தில் சேர்க்கப்பட்டுள்ளது",
   "householdIncludedBusinessNoName": "உங்கள் இல்லத்தின் வணிகத் திட்டத்தில் சேர்க்கப்பட்டுள்ளது",
-  "assistantTitle": "Vaultara-விடம் கேளுங்கள்",
+  "assistantTitle": "Ivy-விடம் கேளுங்கள்",
   "assistantTileSubtitle": "பதிவுகள், பயணங்கள், அமைப்புகள் பற்றி எளிய சொற்களில் கேளுங்கள்",
   "assistantIntro": "உங்கள் பதிவுகள் மற்றும் புதுப்பித்தல்கள் பற்றி என்னிடம் கேளுங்கள். நீங்கள் சரிபார்க்க புதிய பதிவுகளையும் என்னால் தயார் செய்ய முடியும்.",
   "assistantHint": "பதிவுகள், பயணங்கள் அல்லது ஆப் பற்றிக் கேளுங்கள்",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "குரல் உள்ளீடு கிடைக்கவில்லை. Vaultara மைக்ரோஃபோனைப் பயன்படுத்த அனுமதி உள்ளதா எனச் சரிபார்க்கவும்.",
   "assistantErrorOffline": "நீங்கள் ஆஃப்லைனில் இருக்கிறீர்கள். இணையத்துடன் இணைத்து மீண்டும் முயலவும்.",
   "assistantErrorLimit": "இப்போதைக்கு நீங்கள் நிறைய கேள்விகள் கேட்டுவிட்டீர்கள். பிறகு மீண்டும் முயலவும்.",
-  "assistantErrorBusy": "Vaultara இப்போது பிஸியாக உள்ளது. சிறிது நேரத்தில் மீண்டும் முயலவும்.",
+  "assistantErrorBusy": "Ivy இப்போது பிஸியாக உள்ளது. சிறிது நேரத்தில் மீண்டும் முயலவும்.",
   "assistantErrorFailed": "ஏதோ தவறு நடந்தது. மீண்டும் முயலவும்.",
   "assistantRetry": "மீண்டும் முயல்",
-  "assistantPremiumTitle": "Vaultara-விடம் கேளுங்கள் என்பது Premium-இன் பகுதி",
+  "assistantPremiumTitle": "Ivy-விடம் கேளுங்கள் என்பது Premium-இன் பகுதி",
   "assistantPremiumBody": "உங்கள் பதிவுகள், பயணங்கள், அமைப்புகள் பற்றிக் கேட்கவும் எளிய சொற்களில் மாற்றங்கள் செய்யவும் மேம்படுத்துங்கள்.",
   "assistantSeePlans": "திட்டங்களைப் பார்",
   "assistantEmptyReply": "என்னால் பதிலைக் கண்டுபிடிக்க முடியவில்லை. வேறு விதமாகக் கேட்டுப் பாருங்கள்.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "இதைச் சேமிக்க முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
-  "assistantActionNotPossible": "இந்த மாற்றத்தை இனி செய்ய முடியாது. Vaultara-விடம் மீண்டும் கேளுங்கள் அல்லது நீங்களே மாற்றம் செய்யுங்கள்.",
+  "assistantActionNotPossible": "இந்த மாற்றத்தை இனி செய்ய முடியாது. Ivy-விடம் மீண்டும் கேளுங்கள் அல்லது நீங்களே மாற்றம் செய்யுங்கள்.",
   "assistantActionOpensForm": "உறுதிப்படுத்து என்பது பதிவைச் சேர்க்கும் படிவத்தைத் திறக்கும், அதை நீங்கள் முடிக்கலாம்.",
   "assistantCardCancelled": "ரத்து செய்யப்பட்டது",
   "assistantCardDone": "முடிந்தது",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "இது மீட்பு மையத்துக்கு நகரும், அங்கு 30 நாட்கள் வரை இதை மீட்டெடுக்கலாம்.",
   "assistantHistoryAllDeleted": "எல்லா அரட்டைகளும் நீக்கப்பட்டன",
   "assistantHistoryDeleteAll": "எல்லா அரட்டைகளையும் நீக்கு",
-  "assistantHistoryDeleteAllBody": "Vaultara-விடம் கேளுங்கள் உடனான நீங்கள் சேமித்த எல்லா அரட்டைகளும் நீக்கப்படும். இதைச் செயல்தவிர்க்க முடியாது. உங்கள் பதிவுகள் பாதிக்கப்படாது.",
+  "assistantHistoryDeleteAllBody": "Ivy-விடம் கேளுங்கள் உடனான நீங்கள் சேமித்த எல்லா அரட்டைகளும் நீக்கப்படும். இதைச் செயல்தவிர்க்க முடியாது. உங்கள் பதிவுகள் பாதிக்கப்படாது.",
   "assistantHistoryDeleteAllTitle": "எல்லா அரட்டைகளையும் நீக்கவா?",
   "assistantHistoryDeleteBody": "இந்த அரட்டை உங்கள் கணக்கிலிருந்து நீக்கப்படும். உங்கள் பதிவுகள் பாதிக்கப்படாது.",
   "assistantHistoryDeleteChat": "அரட்டையை நீக்கு",
   "assistantHistoryDeleteFailed": "அரட்டையை நீக்க முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
   "assistantHistoryDeleteTitle": "இந்த அரட்டையை நீக்கவா?",
   "assistantHistoryDeleted": "அரட்டை நீக்கப்பட்டது",
-  "assistantHistoryEmpty": "இன்னும் சேமித்த அரட்டைகள் இல்லை. Vaultara-விடம் கேளுங்கள் உடனான உங்கள் அரட்டைகள் இங்கே தோன்றும்.",
+  "assistantHistoryEmpty": "இன்னும் சேமித்த அரட்டைகள் இல்லை. Ivy-விடம் கேளுங்கள் உடனான உங்கள் அரட்டைகள் இங்கே தோன்றும்.",
   "assistantHistoryLoadError": "உங்கள் அரட்டைகளை ஏற்ற முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.",
   "assistantHistoryNote": "நீங்கள் மீண்டும் வந்து பார்க்க அரட்டைகள் உங்கள் கணக்கில் சேமிக்கப்படும். 90 நாட்களுக்குப் பிறகு அவை தானாக நீக்கப்படும்.",
   "assistantHistoryTitle": "அரட்டை வரலாறு",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "இப்போதே தயாராகுங்கள், தொலைந்தால் விரைவாகச் செயல்படுங்கள்",
   "tutorialsTitleLifeEvents": "வாழ்க்கை நிகழ்வுகள்",
   "tutorialsSubLifeEvents": "வீடு மாற்றம், குழந்தை, புதிய வேலை மற்றும் பலவற்றுக்கான திட்டம்",
-  "tutorialsTitleAsk": "Vaultara-விடம் கேளுங்கள்",
+  "tutorialsTitleAsk": "Ivy-விடம் கேளுங்கள்",
   "tutorialsSubAsk": "உங்கள் பதிவுகளுடன் அரட்டையடியுங்கள் அல்லது பேசுங்கள்",
   "tutorialsTitleBusiness": "Business கருவிகள்",
   "tutorialsSubBusiness": "பணியாளர் ஆவணங்கள், நினைவூட்டல்கள் மற்றும் அறிக்கைகள்",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "பயணங்கள் மற்றும் திட்டங்கள்",
   "tourHome3Body": "நீங்கள் திட்டமிடும் பயணங்களும் நடைபெறும் வாழ்க்கை நிகழ்வுத் திட்டங்களும், மீதமுள்ளவற்றுடன், இங்கே தோன்றும்.",
   "tourHome4Title": "ஒரே தட்டலில் உதவி",
-  "tourHome4Body": "மின்னல் பொத்தான் «Vaultara-விடம் கேளுங்கள்» ஐத் திறக்கிறது. அதன் அருகிலுள்ள சுயவிவரப் பொத்தான் சுயவிவரம், அமைப்புகள் மற்றும் பயிற்சிகளைத் திறக்கிறது.",
+  "tourHome4Body": "மின்னல் பொத்தான் «Ivy-விடம் கேளுங்கள்» ஐத் திறக்கிறது. அதன் அருகிலுள்ள சுயவிவரப் பொத்தான் சுயவிவரம், அமைப்புகள் மற்றும் பயிற்சிகளைத் திறக்கிறது.",
   "tourRenew1Title": "நினைவூட்டல் வருகிறது",
   "tourRenew1Body": "பதிவு காலாவதியாகும் முன் Vaultara நினைவூட்டுகிறது. பதிவைத் திறக்க நினைவூட்டலைத் தட்டலாம்.",
   "tourRenew2Title": "புதிய தேதியைச் சேமியுங்கள்",
   "tourRenew2Body": "புதுப்பித்தீர்களா? புதிய காலாவதி தேதியை இங்கே தேர்ந்தெடுத்துச் சேமிக்கவும். நினைவூட்டல்கள் புதிய தேதிக்கு நகரும்.",
   "tourRenew3Title": "எப்படி என்று தெரியவில்லையா?",
-  "tourRenew3Body": "பல பதிவுகளுக்குப் புதுப்பிப்பு சரிபார்ப்புப் பட்டியல் உள்ளது. Vaultara-விடம் கேளுங்கள் உங்கள் நாட்டிற்கான படிகளை அதிகாரப்பூர்வ இணைப்புகளுடன் கண்டறியும்.",
+  "tourRenew3Body": "பல பதிவுகளுக்குப் புதுப்பிப்பு சரிபார்ப்புப் பட்டியல் உள்ளது. Ivy-விடம் கேளுங்கள் உங்கள் நாட்டிற்கான படிகளை அதிகாரப்பூர்வ இணைப்புகளுடன் கண்டறியும்.",
   "tourRenew4Title": "மீண்டும் நிகழட்டும்",
   "tourRenew4Body": "சந்தாக்கள் மற்றும் ஆண்டுக் கட்டணங்களுக்கு தானாக புதுப்பிக்கும் என்பதை இயக்குங்கள், தேதி தானாக முன்னேறும்.",
   "tourAsk1Title": "உங்கள் சொற்களில் கேளுங்கள்",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "பயிற்சிகள், Vaultara-விடம் கேளுங்கள் மற்றும் ஆதரவுக்கு மின்னஞ்சல்",
+  "helpTileSubtitle": "பயிற்சிகள், Ivy-விடம் கேளுங்கள் மற்றும் ஆதரவுக்கு மின்னஞ்சல்",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "ஒன்றுக்கு மேற்பட்ட மொழி பேசுவீர்களா? உங்கள் மொழிகளைச் சேர்க்கவும்",
   "voiceOtherLanguagesList": "{languages} மொழியையும் கேட்கிறது",
   "voiceOtherLanguagesTitle": "நீங்கள் பேசும் பிற மொழிகள்",
-  "voiceOtherLanguagesHint": "இவற்றில் எதிலும் பேசுங்கள், Vaultara பின்தொடர்ந்து அதே மொழியில் பதிலளிக்கும். {count} வரை தேர்ந்தெடுக்கவும்.",
+  "voiceOtherLanguagesHint": "இவற்றில் எதிலும் பேசுங்கள், Ivy பின்தொடர்ந்து அதே மொழியில் பதிலளிக்கும். {count} வரை தேர்ந்தெடுக்கவும்.",
   "assistantForgetWords": "கற்ற சொற்களை மறக்கவும்",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "உங்கள் பதிவுகளுக்காக கற்ற சொற்களை Ask Vaultara மறந்துவிடும். உங்கள் உரையாடல்களும் பதிவுகளும் இருக்கும்.",
+  "assistantForgetWordsBody": "உங்கள் பதிவுகளுக்காக கற்ற சொற்களை Ask Ivy மறந்துவிடும். உங்கள் உரையாடல்களும் பதிவுகளும் இருக்கும்.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "அடுத்த படியை Vaultara-விடம் கேளுங்கள்",
+  "coachAskNext": "அடுத்த படியை Ivy-விடம் கேளுங்கள்",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara அதிகாரப்பூர்வ தளங்களில் உங்கள் நாட்டின் உண்மையான படிகளைக் கண்டறிகிறது, கட்டணம், நேரம், முன்பதிவு இடத்துடன்.",
+  "coachPromoBody": "Ask Ivy அதிகாரப்பூர்வ தளங்களில் உங்கள் நாட்டின் உண்மையான படிகளைக் கண்டறிகிறது, கட்டணம், நேரம், முன்பதிவு இடத்துடன்.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "ஒலி ஏற்கனவே முழு அளவில் உள்ளது. நன்றாகக் கேட்க தொலைபேசியின் ஒலியைக் கூட்டவும்.",
   "talkIdleHint": "நான் இன்னும் இங்கே இருக்கிறேன். தயாரானதும் தட்டவும்.",
   "talkPaused": "இடைநிறுத்தப்பட்டது. பேச தட்டவும்.",
+  "talkReminderAsk": "இந்த நினைவூட்டலுக்கு நான் என்ன செய்வது?",
+  "talkSummaryTitle": "பேச்சு பயன்முறையில் நாம் செய்தவை",
+  "talkSummaryMore": "{count, plural, other{+{count} மேலும்}}",
+  "talkVoiceTitle": "Ivy குரல்",
+  "talkVoiceAutomatic": "இந்தத் தொலைபேசியின் சிறந்த குரல்",
+  "talkVoiceAutomaticHint": "ஒவ்வொரு மொழிக்கும் மிக இயல்பான குரலை Ivy தேர்ந்தெடுக்கிறார்",
+  "talkVoiceNone": "இந்தத் தொலைபேசியில் இந்த மொழிக்கு வேறு குரல்கள் இல்லை. உரையிலிருந்து பேச்சு அமைப்புகளில் சேர்க்கலாம்.",
+  "talkVoiceNumber": "குரல் {number}",
+  "talkVoiceNatural": "இயல்பானது",
+  "talkVoiceOffline": "ஆஃப்லைனில் இயங்கும்",
+  "talkVoiceOnline": "இணையம் தேவை",
+  "talkVoicePreview": "கேளுங்கள்",
+  "talkVoiceSample": "வணக்கம், நான் Ivy. என் குரல் இப்படித்தான் இருக்கும்.",
+  "assistantOfflineUpcoming": "உங்கள் தொலைபேசியில் சேமித்தவற்றில், அடுத்து: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "பூட்டப்பட்ட பதிவு",
+  "assistantOfflineNothing": "உங்கள் தொலைபேசியில் சேமித்த எதுவும் விரைவில் காலாவதியாகவில்லை.",
+  "assistantOfflineExpired": "{count, plural, other{ஏற்கனவே காலாவதியானவை: {count}.}}",
   "talkNotDone": "அது நடக்கவில்லை. திரையில் உள்ள விவரங்களைப் பார்க்கவும்.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultara-வுடன் பேசுங்கள்",
+  "talkShortcut": "Ivy-வுடன் பேசுங்கள்",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara உங்கள் வங்கியின் சொந்த படிகளைக் காட்ட.",
+  "detailsBankHelper": "Ask Ivy உங்கள் வங்கியின் சொந்த படிகளைக் காட்ட.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "திரையில் மறைக்கப்படும், Ask Vaultara-க்கு ஒருபோதும் அனுப்பப்படாது.",
+  "detailsReferenceHelper": "திரையில் மறைக்கப்படும், Ask Ivy-க்கு ஒருபோதும் அனுப்பப்படாது.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "இன்றைய \"Vaultara-விடம் கேளுங்கள்\" வரம்பை அடைந்துவிட்டீர்கள். அது {time}க்கு மீட்டமைக்கப்படும். Vaultara-வில் மற்ற அனைத்தும் வழக்கம்போல் இயங்கும்.",
+  "assistantLimitToday": "இன்றைய \"Ivy-விடம் கேளுங்கள்\" வரம்பை அடைந்துவிட்டீர்கள். அது {time}க்கு மீட்டமைக்கப்படும். Vaultara-வில் மற்ற அனைத்தும் வழக்கம்போல் இயங்கும்.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "இன்றைய \"Vaultara-விடம் கேளுங்கள்\" வரம்பை அடைந்துவிட்டீர்கள். அது நாளை {time}க்கு மீட்டமைக்கப்படும். Vaultara-வில் மற்ற அனைத்தும் வழக்கம்போல் இயங்கும்.",
+  "assistantLimitTomorrow": "இன்றைய \"Ivy-விடம் கேளுங்கள்\" வரம்பை அடைந்துவிட்டீர்கள். அது நாளை {time}க்கு மீட்டமைக்கப்படும். Vaultara-வில் மற்ற அனைத்தும் வழக்கம்போல் இயங்கும்.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "இந்த அரட்டை சேமிக்கப்படவில்லை. இதில் சேமிக்கப்பட்டது நீக்கப்பட்டது.",
   "chatForgetTitle": "இந்த அரட்டையை மறந்துவிடு",
   "chatForgetNote": "அரட்டை உங்கள் கணக்கிலிருந்தும் திரையிலிருந்தும் நீக்கப்படும்.",
-  "secretPassword": "கடவுச்சொற்கள் ஒருபோதும் அரட்டையில் எழுதப்படாது, Ask Vaultara-க்கு ஒருபோதும் கடவுச்சொல் தேவையில்லை. இந்தச் செய்தி அனுப்பப்படவோ சேமிக்கப்படவோ இல்லை.",
+  "secretPassword": "கடவுச்சொற்கள் ஒருபோதும் அரட்டையில் எழுதப்படாது, Ask Ivy-க்கு ஒருபோதும் கடவுச்சொல் தேவையில்லை. இந்தச் செய்தி அனுப்பப்படவோ சேமிக்கப்படவோ இல்லை.",
   "secretCode": "ஒருமுறை குறியீடுகள் ஒருபோதும் அரட்டையில் எழுதப்படாது. Vaultara ஒருபோதும் அவற்றைக் கேட்காது, எனவே கேட்கும் யாருக்கும் குறியீட்டைக் கொடுக்காதீர்கள். இந்தச் செய்தி அனுப்பப்படவோ சேமிக்கப்படவோ இல்லை.",
   "secretCard": "அட்டை எண்கள் ஒருபோதும் அரட்டையில் எழுதப்படாது. ஒரு அட்டையைக் கவனிக்க, காலாவதி தேதியுடன் அதைப் பதிவாகச் சேர்க்கவும். இந்தச் செய்தி அனுப்பப்படவோ சேமிக்கப்படவோ இல்லை.",
   "numberEnding": "{last} இல் முடியும் எண்",

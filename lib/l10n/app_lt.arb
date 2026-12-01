@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "Šeimos planas aktyvus",
   "profileBusinessActiveTitle": "Verslo planas aktyvus",
   "profileIndividualActiveTitle": "Asmeninis planas aktyvus",
-  "profileIndividualActiveSubtitle": "Klauskite Vaultara, kelionių planai, neriboti įrašai ir nuotraukos.",
+  "profileIndividualActiveSubtitle": "Klauskite Ivy, kelionių planai, neriboti įrašai ir nuotraukos.",
   "profileFamilyActiveSubtitle": "Viskas, kas yra Asmeninis, visiems jūsų namų ūkio nariams.",
   "profileBusinessActiveSubtitle": "Viskas, kas yra Asmeninis, jūsų komandai, su darbuotojų įrašais ir nuorodomis klientams.",
   "profile_premium_upgrade_title": "Atnaujinti į Premium",
   "profile_premium_active_subtitle": "Išplėstiniai priminimai atrakinti.",
-  "profile_premium_upgrade_subtitle": "Klauskite Vaultara, kelionių planai, neriboti įrašai ir nuotraukos.",
+  "profile_premium_upgrade_subtitle": "Klauskite Ivy, kelionių planai, neriboti įrašai ir nuotraukos.",
   "profile_manage_cancel_hint": "Valdykite arba atšaukite bet kada per Google Play.",
   "profile_manage_subscription_button": "Tvarkyti prenumeratą",
   "plansTitle": "Planai",
@@ -1644,7 +1644,7 @@
   "householdIncludedBusiness": "Įtraukta į asmens {owner} Verslo planą",
   "householdIncludedFamilyNoName": "Įtraukta į jūsų namų ūkio Šeimos planą",
   "householdIncludedBusinessNoName": "Įtraukta į jūsų namų ūkio Verslo planą",
-  "assistantTitle": "Klauskite Vaultara",
+  "assistantTitle": "Klauskite Ivy",
   "assistantTileSubtitle": "Klauskite apie įrašus, keliones ir nustatymus paprastais žodžiais",
   "assistantIntro": "Klauskite manęs apie savo įrašus ir atnaujinimus. Taip pat galiu paruošti naujus įrašus, kad juos patikrintumėte.",
   "assistantHint": "Klauskite apie įrašus, keliones ar programėlę",
@@ -1658,10 +1658,10 @@
   "assistantMicUnavailable": "Balso įvestis nepasiekiama. Patikrinkite, ar Vaultara leidžiama naudoti mikrofoną.",
   "assistantErrorOffline": "Esate neprisijungę. Prisijunkite prie interneto ir bandykite dar kartą.",
   "assistantErrorLimit": "Kol kas uždavėte daug klausimų. Bandykite vėliau.",
-  "assistantErrorBusy": "Vaultara dabar užimta. Bandykite dar kartą po akimirkos.",
+  "assistantErrorBusy": "Ivy dabar užimta. Bandykite dar kartą po akimirkos.",
   "assistantErrorFailed": "Kažkas nepavyko. Bandykite dar kartą.",
   "assistantRetry": "Bandyti dar kartą",
-  "assistantPremiumTitle": "Klauskite Vaultara įeina į Premium",
+  "assistantPremiumTitle": "Klauskite Ivy įeina į Premium",
   "assistantPremiumBody": "Pereikite prie Premium, kad galėtumėte klausti apie savo įrašus, keliones ir nustatymus bei keisti juos paprastais žodžiais.",
   "assistantSeePlans": "Peržiūrėti planus",
   "assistantEmptyReply": "Neradau atsakymo. Pabandykite paklausti kitaip.",
@@ -1983,7 +1983,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Nepavyko išsaugoti. Patikrinkite ryšį ir bandykite dar kartą.",
-  "assistantActionNotPossible": "Šis pakeitimas nebegalimas. Dar kartą paklauskite Vaultara arba atlikite pakeitimą patys.",
+  "assistantActionNotPossible": "Šis pakeitimas nebegalimas. Dar kartą paklauskite Ivy arba atlikite pakeitimą patys.",
   "assistantActionOpensForm": "Patvirtinti atidaro įrašo pridėjimo formą, kad galėtumėte jį užbaigti.",
   "assistantCardCancelled": "Atšaukta",
   "assistantCardDone": "Atlikta",
@@ -1993,14 +1993,14 @@
   "assistantDeleteNote": "Jis perkeliamas į Atkūrimo centrą, kur galėsite jį atkurti per 30 dienų.",
   "assistantHistoryAllDeleted": "Visi pokalbiai ištrinti",
   "assistantHistoryDeleteAll": "Ištrinti visus pokalbius",
-  "assistantHistoryDeleteAllBody": "Visi jūsų išsaugoti pokalbiai su Klauskite Vaultara bus ištrinti. To negalima atšaukti. Jūsų įrašams tai neturi įtakos.",
+  "assistantHistoryDeleteAllBody": "Visi jūsų išsaugoti pokalbiai su Klauskite Ivy bus ištrinti. To negalima atšaukti. Jūsų įrašams tai neturi įtakos.",
   "assistantHistoryDeleteAllTitle": "Ištrinti visus pokalbius?",
   "assistantHistoryDeleteBody": "Šis pokalbis bus ištrintas iš jūsų paskyros. Jūsų įrašams tai neturi įtakos.",
   "assistantHistoryDeleteChat": "Ištrinti pokalbį",
   "assistantHistoryDeleteFailed": "Pokalbio ištrinti nepavyko. Patikrinkite ryšį ir bandykite dar kartą.",
   "assistantHistoryDeleteTitle": "Ištrinti šį pokalbį?",
   "assistantHistoryDeleted": "Pokalbis ištrintas",
-  "assistantHistoryEmpty": "Išsaugotų pokalbių dar nėra. Čia bus rodomi jūsų pokalbiai su Klauskite Vaultara.",
+  "assistantHistoryEmpty": "Išsaugotų pokalbių dar nėra. Čia bus rodomi jūsų pokalbiai su Klauskite Ivy.",
   "assistantHistoryLoadError": "Nepavyko įkelti jūsų pokalbių. Patikrinkite ryšį ir bandykite dar kartą.",
   "assistantHistoryNote": "Pokalbiai išsaugomi jūsų paskyroje, kad galėtumėte prie jų grįžti. Po 90 dienų jie ištrinami automatiškai.",
   "assistantHistoryTitle": "Pokalbių istorija",
@@ -2634,7 +2634,7 @@
   "tutorialsSubLostWallet": "Pasiruoškite dabar ir greitai veikite, jei jis dings",
   "tutorialsTitleLifeEvents": "Gyvenimo įvykiai",
   "tutorialsSubLifeEvents": "Planas persikraustymui, kūdikiui, naujam darbui ir kt.",
-  "tutorialsTitleAsk": "Klauskite Vaultara",
+  "tutorialsTitleAsk": "Klauskite Ivy",
   "tutorialsSubAsk": "Rašykite ar kalbėkite su savo įrašais",
   "tutorialsTitleBusiness": "Business įrankiai",
   "tutorialsSubBusiness": "Darbuotojų dokumentai, priminimai ir ataskaitos",
@@ -2690,13 +2690,13 @@
   "tourHome3Title": "Kelionės ir planai",
   "tourHome3Body": "Čia rodomos planuojamos kelionės ir vykdomi gyvenimo įvykių planai su tuo, kas liko.",
   "tourHome4Title": "Pagalba vienu palietimu",
-  "tourHome4Body": "Kibirkšties mygtukas atidaro „Klauskite Vaultara“. Šalia esantis profilio mygtukas atidaro profilį, nustatymus ir mokymus.",
+  "tourHome4Body": "Kibirkšties mygtukas atidaro „Klauskite Ivy“. Šalia esantis profilio mygtukas atidaro profilį, nustatymus ir mokymus.",
   "tourRenew1Title": "Gaunate priminimą",
   "tourRenew1Body": "Prieš baigiantis įrašui Vaultara jums primena. Galite paliesti priminimą, kad atidarytumėte įrašą.",
   "tourRenew2Title": "Išsaugokite naują datą",
   "tourRenew2Body": "Atnaujinote? Čia pasirinkite naują galiojimo datą ir išsaugokite. Priminimai persikelia į naują datą.",
   "tourRenew3Title": "Nežinote, kaip?",
-  "tourRenew3Body": "Daug įrašų turi atnaujinimo kontrolinį sąrašą. Klauskite Vaultara gali rasti jūsų šalies žingsnius su oficialiomis nuorodomis.",
+  "tourRenew3Body": "Daug įrašų turi atnaujinimo kontrolinį sąrašą. Klauskite Ivy gali rasti jūsų šalies žingsnius su oficialiomis nuorodomis.",
   "tourRenew4Title": "Tegul kartojasi",
   "tourRenew4Body": "Prenumeratoms ir metiniams mokėjimams įjunkite Atsinaujina pats ir data pati pasislinks į priekį.",
   "tourAsk1Title": "Klauskite savais žodžiais",
@@ -3870,12 +3870,12 @@
   "voiceOtherLanguagesAdd": "Kalbate keliomis kalbomis? Pridėkite savo",
   "voiceOtherLanguagesList": "Taip pat klausosi: {languages}",
   "voiceOtherLanguagesTitle": "Kitos kalbos, kuriomis kalbate",
-  "voiceOtherLanguagesHint": "Kalbėkite bet kuria iš jų, ir Vaultara seks bei atsakys ta pačia kalba. Pasirinkite iki {count}.",
+  "voiceOtherLanguagesHint": "Kalbėkite bet kuria iš jų, ir Ivy seks bei atsakys ta pačia kalba. Pasirinkite iki {count}.",
   "assistantForgetWords": "Pamiršti išmoktus žodžius",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara pamirš žodžius, kuriuos išmoko jūsų įrašams. Pokalbiai ir įrašai lieka.",
+  "assistantForgetWordsBody": "Ask Ivy pamirš žodžius, kuriuos išmoko jūsų įrašams. Pokalbiai ir įrašai lieka.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -4035,7 +4035,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara oficialiose svetainėse randa tikrus jūsų šalies žingsnius, su mokesčiu, trukme ir registracijos vieta.",
+  "coachPromoBody": "Ask Ivy oficialiose svetainėse randa tikrus jūsų šalies žingsnius, su mokesčiu, trukme ir registracijos vieta.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4115,6 +4115,24 @@
   "talkLouderHint": "Jau esu didžiausio garsumo. Padidinkite telefono garsą, kad geriau girdėtumėte.",
   "talkIdleHint": "Vis dar esu čia. Bakstelėkite, kai būsite pasiruošę.",
   "talkPaused": "Pristabdyta. Bakstelėkite, kad kalbėtumėte.",
+  "talkReminderAsk": "Ką daryti su šiuo priminimu?",
+  "talkSummaryTitle": "Ką padarėme pokalbio režimu",
+  "talkSummaryMore": "{count, plural, other{+{count} daugiau}}",
+  "talkVoiceTitle": "Ivy balsas",
+  "talkVoiceAutomatic": "Geriausias šio telefono balsas",
+  "talkVoiceAutomaticHint": "Ivy kiekvienai kalbai parenka natūraliausią balsą",
+  "talkVoiceNone": "Šiame telefone nėra kitų balsų šiai kalbai. Juos galite pridėti teksto į kalbą nustatymuose.",
+  "talkVoiceNumber": "Balsas {number}",
+  "talkVoiceNatural": "Natūralus",
+  "talkVoiceOffline": "Veikia be interneto",
+  "talkVoiceOnline": "Reikia interneto",
+  "talkVoicePreview": "Klausyti",
+  "talkVoiceSample": "Labas, aš Ivy. Štai kaip skamba mano balsas.",
+  "assistantOfflineUpcoming": "Pagal telefone išsaugotus duomenis, toliau: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "užrakintas įrašas",
+  "assistantOfflineNothing": "Niekas, išsaugota telefone, greitai nebaigia galioti.",
+  "assistantOfflineExpired": "{count, plural, other{Jau nebegalioja: {count}.}}",
   "talkNotDone": "Nepavyko. Patikrinkite informaciją ekrane.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4123,7 +4141,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Kalbėti su Vaultara",
+  "talkShortcut": "Kalbėti su Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4201,7 +4219,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Kad Ask Vaultara galėtų nurodyti jūsų banko žingsnius.",
+  "detailsBankHelper": "Kad Ask Ivy galėtų nurodyti jūsų banko žingsnius.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4329,7 +4347,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Paslėptas ekrane ir niekada nesiunčiamas Ask Vaultara.",
+  "detailsReferenceHelper": "Paslėptas ekrane ir niekada nesiunčiamas Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4479,7 +4497,7 @@
       }
     }
   },
-  "assistantLimitToday": "Pasiekėte šiandienos „Klauskite Vaultara“ ribą. Ji atsinaujina {time}. Visa kita Vaultara veikia kaip įprastai.",
+  "assistantLimitToday": "Pasiekėte šiandienos „Klauskite Ivy“ ribą. Ji atsinaujina {time}. Visa kita Vaultara veikia kaip įprastai.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4489,7 +4507,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Pasiekėte šiandienos „Klauskite Vaultara“ ribą. Ji atsinaujina rytoj {time}. Visa kita Vaultara veikia kaip įprastai.",
+  "assistantLimitTomorrow": "Pasiekėte šiandienos „Klauskite Ivy“ ribą. Ji atsinaujina rytoj {time}. Visa kita Vaultara veikia kaip įprastai.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4538,7 +4556,7 @@
   "chatNotSaved": "Šis pokalbis neišsaugomas. Tai, kas iš jo buvo išsaugota, ištrinta.",
   "chatForgetTitle": "Pamiršti šį pokalbį",
   "chatForgetNote": "Pokalbis ištrinamas iš tavo paskyros ir pašalinamas iš ekrano.",
-  "secretPassword": "Slaptažodžiai niekada nerašomi pokalbyje, o Ask Vaultara jo niekada neprireikia. Ši žinutė nebuvo išsiųsta ir išsaugota.",
+  "secretPassword": "Slaptažodžiai niekada nerašomi pokalbyje, o Ask Ivy jo niekada neprireikia. Ši žinutė nebuvo išsiųsta ir išsaugota.",
   "secretCode": "Vienkartiniai kodai niekada nerašomi pokalbyje. Vaultara jų niekada neprašo, todėl neduok kodo niekam, kas jo prašo. Ši žinutė nebuvo išsiųsta ir išsaugota.",
   "secretCard": "Kortelių numeriai niekada nerašomi pokalbyje. Norėdamas sekti kortelę, pridėk ją kaip įrašą su galiojimo data. Ši žinutė nebuvo išsiųsta ir išsaugota.",
   "numberEnding": "numeris, kuris baigiasi {last}",

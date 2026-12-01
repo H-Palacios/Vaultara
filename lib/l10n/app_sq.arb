@@ -369,12 +369,12 @@
   "profileFamilyActiveTitle": "Plani Familja është aktiv",
   "profileBusinessActiveTitle": "Plani Biznes është aktiv",
   "profileIndividualActiveTitle": "Plani Personal është aktiv",
-  "profileIndividualActiveSubtitle": "Pyet Vaultara, plane udhëtimi, regjistrime dhe foto pa kufi.",
+  "profileIndividualActiveSubtitle": "Pyet Ivy, plane udhëtimi, regjistrime dhe foto pa kufi.",
   "profileFamilyActiveSubtitle": "Gjithçka që ka Personal, për të gjithë në shtëpinë tënde.",
   "profileBusinessActiveSubtitle": "Gjithçka që ka Personal, për ekipin tënd, me regjistrime të stafit dhe lidhje për klientët.",
   "profile_premium_upgrade_title": "Kalo në Premium",
   "profile_premium_active_subtitle": "Kujtesat e avancuara janë zhbllokuar.",
-  "profile_premium_upgrade_subtitle": "Pyet Vaultara, plane udhëtimi, regjistrime dhe foto pa kufi.",
+  "profile_premium_upgrade_subtitle": "Pyet Ivy, plane udhëtimi, regjistrime dhe foto pa kufi.",
   "profile_manage_cancel_hint": "Menaxhoni ose anuloni në çdo kohë në Google Play.",
   "profile_manage_subscription_button": "Menaxho abonimin",
   "plansTitle": "Planet",
@@ -1640,7 +1640,7 @@
   "householdIncludedBusiness": "I përfshirë në planin Biznes të {owner}",
   "householdIncludedFamilyNoName": "I përfshirë në planin Familja të grupit tuaj të shtëpisë",
   "householdIncludedBusinessNoName": "I përfshirë në planin Biznes të grupit tuaj të shtëpisë",
-  "assistantTitle": "Pyet Vaultara",
+  "assistantTitle": "Pyet Ivy",
   "assistantTileSubtitle": "Pyet për regjistrime, udhëtime dhe cilësime me fjalë të thjeshta",
   "assistantIntro": "Më pyesni për regjistrimet dhe rinovimet tuaja. Mund të përgatis edhe regjistrime të reja që t'i kontrolloni ju.",
   "assistantHint": "Pyet për regjistrime, udhëtime ose aplikacionin",
@@ -1654,10 +1654,10 @@
   "assistantMicUnavailable": "Futja me zë nuk është e disponueshme. Kontrolloni që Vaultara ka leje të përdorë mikrofonin.",
   "assistantErrorOffline": "Jeni jashtë linje. Lidhuni me internetin dhe provoni përsëri.",
   "assistantErrorLimit": "Keni bërë shumë pyetje për tani. Ju lutemi provoni përsëri më vonë.",
-  "assistantErrorBusy": "Vaultara është e zënë tani. Ju lutemi provoni përsëri pas pak.",
+  "assistantErrorBusy": "Ivy është e zënë tani. Ju lutemi provoni përsëri pas pak.",
   "assistantErrorFailed": "Diçka shkoi keq. Ju lutemi provoni përsëri.",
   "assistantRetry": "Provo përsëri",
-  "assistantPremiumTitle": "Pyet Vaultara është pjesë e Premium",
+  "assistantPremiumTitle": "Pyet Ivy është pjesë e Premium",
   "assistantPremiumBody": "Kaloni në një plan më të lartë për të pyetur për regjistrimet, udhëtimet dhe cilësimet tuaja dhe për të bërë ndryshime me fjalë të thjeshta.",
   "assistantSeePlans": "Shiko planet",
   "assistantEmptyReply": "Nuk gjeta dot një përgjigje. Provoni ta pyesni ndryshe.",
@@ -1979,7 +1979,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Kjo nuk mund të ruhej. Kontrolloni lidhjen dhe provoni përsëri.",
-  "assistantActionNotPossible": "Ky ndryshim nuk është më i mundur. Pyetni përsëri Vaultara ose bëjeni ndryshimin vetë.",
+  "assistantActionNotPossible": "Ky ndryshim nuk është më i mundur. Pyetni përsëri Ivy ose bëjeni ndryshimin vetë.",
   "assistantActionOpensForm": "Konfirmo hap formularin e shtimit të regjistrimit që ta përfundoni.",
   "assistantCardCancelled": "Anuluar",
   "assistantCardDone": "U krye",
@@ -1989,14 +1989,14 @@
   "assistantDeleteNote": "Kalon në Qendrën e Rikthimit, ku mund ta riktheni brenda 30 ditëve.",
   "assistantHistoryAllDeleted": "Të gjitha bisedat u fshinë",
   "assistantHistoryDeleteAll": "Fshi të gjitha bisedat",
-  "assistantHistoryDeleteAllBody": "Të gjitha bisedat tuaja të ruajtura me Pyet Vaultara do të fshihen. Kjo nuk mund të zhbëhet. Regjistrimet tuaja nuk preken.",
+  "assistantHistoryDeleteAllBody": "Të gjitha bisedat tuaja të ruajtura me Pyet Ivy do të fshihen. Kjo nuk mund të zhbëhet. Regjistrimet tuaja nuk preken.",
   "assistantHistoryDeleteAllTitle": "Të fshihen të gjitha bisedat?",
   "assistantHistoryDeleteBody": "Kjo bisedë do të fshihet nga llogaria juaj. Regjistrimet tuaja nuk preken.",
   "assistantHistoryDeleteChat": "Fshi bisedën",
   "assistantHistoryDeleteFailed": "Biseda nuk mund të fshihej. Kontrolloni lidhjen dhe provoni përsëri.",
   "assistantHistoryDeleteTitle": "Të fshihet kjo bisedë?",
   "assistantHistoryDeleted": "Biseda u fshi",
-  "assistantHistoryEmpty": "Ende nuk ka biseda të ruajtura. Bisedat tuaja me Pyet Vaultara do të shfaqen këtu.",
+  "assistantHistoryEmpty": "Ende nuk ka biseda të ruajtura. Bisedat tuaja me Pyet Ivy do të shfaqen këtu.",
   "assistantHistoryLoadError": "Nuk mundëm të ngarkonim bisedat tuaja. Kontrolloni lidhjen dhe provoni përsëri.",
   "assistantHistoryNote": "Bisedat ruhen në llogarinë tuaj që t'u ktheheni më vonë. Ato fshihen automatikisht pas 90 ditësh.",
   "assistantHistoryTitle": "Historiku i bisedave",
@@ -2630,7 +2630,7 @@
   "tutorialsSubLostWallet": "Përgatitu tani, vepro shpejt nëse humbet",
   "tutorialsTitleLifeEvents": "Ngjarjet e jetës",
   "tutorialsSubLifeEvents": "Një plan për shpërngulje, bebe, punë të re e më shumë",
-  "tutorialsTitleAsk": "Pyet Vaultara",
+  "tutorialsTitleAsk": "Pyet Ivy",
   "tutorialsSubAsk": "Shkruaj ose fol me regjistrimet e tua",
   "tutorialsTitleBusiness": "Mjetet Business",
   "tutorialsSubBusiness": "Dokumente stafi, kujtesa dhe raporte",
@@ -2686,13 +2686,13 @@
   "tourHome3Title": "Udhëtime dhe plane",
   "tourHome3Body": "Udhëtimet që planifikon dhe planet e ngjarjeve të jetës në vazhdim shfaqen këtu, me atë që mbetet.",
   "tourHome4Title": "Ndihmë me një prekje",
-  "tourHome4Body": "Butoni me shkëndijë hap «Pyet Vaultara». Butoni i profilit pranë tij hap profilin, cilësimet dhe udhëzuesit.",
+  "tourHome4Body": "Butoni me shkëndijë hap «Pyet Ivy». Butoni i profilit pranë tij hap profilin, cilësimet dhe udhëzuesit.",
   "tourRenew1Title": "Vjen një kujtesë",
   "tourRenew1Body": "Para se të skadojë një regjistrim, Vaultara të kujton. Mund të prekësh kujtesën për të hapur regjistrimin.",
   "tourRenew2Title": "Ruaj datën e re",
   "tourRenew2Body": "E rinovove? Zgjidh këtu datën e re të skadimit dhe ruaje. Kujtesat kalojnë në datën e re.",
   "tourRenew3Title": "Nuk e di si?",
-  "tourRenew3Body": "Shumë regjistrime kanë një listë rinovimi. Pyet Vaultara mund të gjejë hapat për vendin tuaj, me lidhje zyrtare.",
+  "tourRenew3Body": "Shumë regjistrime kanë një listë rinovimi. Pyet Ivy mund të gjejë hapat për vendin tuaj, me lidhje zyrtare.",
   "tourRenew4Title": "Le të përsëritet",
   "tourRenew4Body": "Për abonime dhe pagesa vjetore, aktivizoni Rinovohet vetë dhe data do të shkojë përpara vetë.",
   "tourAsk1Title": "Pyet me fjalët e tua",
@@ -3760,7 +3760,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Udhëzues, Pyet Vaultara dhe email te mbështetja",
+  "helpTileSubtitle": "Udhëzues, Pyet Ivy dhe email te mbështetja",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3866,12 +3866,12 @@
   "voiceOtherLanguagesAdd": "Flet më shumë se një gjuhë? Shto tëndet",
   "voiceOtherLanguagesList": "Dëgjon edhe {languages}",
   "voiceOtherLanguagesTitle": "Gjuhë të tjera që flet",
-  "voiceOtherLanguagesHint": "Fol në cilëndo prej tyre dhe Vaultara të ndjek, pastaj përgjigjet në të njëjtën gjuhë. Zgjidh deri në {count}.",
+  "voiceOtherLanguagesHint": "Fol në cilëndo prej tyre dhe Ivy të ndjek, pastaj përgjigjet në të njëjtën gjuhë. Zgjidh deri në {count}.",
   "assistantForgetWords": "Harro fjalët e mësuara",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara do të harrojë fjalët që mësoi për regjistrimet e tua. Bisedat dhe regjistrimet mbeten.",
+  "assistantForgetWordsBody": "Ask Ivy do të harrojë fjalët që mësoi për regjistrimet e tua. Bisedat dhe regjistrimet mbeten.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3957,7 +3957,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Pyet Vaultara për hapin e radhës",
+  "coachAskNext": "Pyet Ivy për hapin e radhës",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4031,7 +4031,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara gjen hapat e vërtetë për shtetin tuaj në faqe zyrtare, me tarifën, kohëzgjatjen dhe ku të rezervoni.",
+  "coachPromoBody": "Ask Ivy gjen hapat e vërtetë për shtetin tuaj në faqe zyrtare, me tarifën, kohëzgjatjen dhe ku të rezervoni.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4111,6 +4111,24 @@
   "talkLouderHint": "Jam tashmë në volum të plotë. Ngrije volumin e telefonit për të më dëgjuar më mirë.",
   "talkIdleHint": "Jam ende këtu. Prek kur të jesh gati.",
   "talkPaused": "Në pauzë. Prek për të folur.",
+  "talkReminderAsk": "Çfarë të bëj me këtë kujtesë?",
+  "talkSummaryTitle": "Çfarë bëmë në modalitetin e bisedës",
+  "talkSummaryMore": "{count, plural, other{+{count} të tjera}}",
+  "talkVoiceTitle": "Zëri i Ivy-t",
+  "talkVoiceAutomatic": "Zëri më i mirë në këtë telefon",
+  "talkVoiceAutomaticHint": "Ivy zgjedh zërin më të natyrshëm për çdo gjuhë",
+  "talkVoiceNone": "Ky telefon nuk ka zëra të tjerë për këtë gjuhë. Mund t'i shtosh te cilësimet e tekstit në të folur.",
+  "talkVoiceNumber": "Zëri {number}",
+  "talkVoiceNatural": "I natyrshëm",
+  "talkVoiceOffline": "Punon pa internet",
+  "talkVoiceOnline": "Kërkon internet",
+  "talkVoicePreview": "Dëgjo",
+  "talkVoiceSample": "Përshëndetje, jam Ivy. Kështu tingëlloj.",
+  "assistantOfflineUpcoming": "Nga ato që janë ruajtur në telefon, vijojnë: {items}.",
+  "assistantOfflineItem": "{name} më {date}",
+  "assistantOfflineLocked": "një regjistrim i kyçur",
+  "assistantOfflineNothing": "Asgjë e ruajtur në telefon nuk skadon së shpejti.",
+  "assistantOfflineExpired": "{count, plural, other{Të skaduara tashmë: {count}.}}",
   "talkNotDone": "Kjo nuk funksionoi. Kontrollo detajet në ekran.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4119,7 +4137,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Fol me Vaultara",
+  "talkShortcut": "Fol me Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4197,7 +4215,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Që Ask Vaultara t'ju drejtojë te hapat e bankës suaj.",
+  "detailsBankHelper": "Që Ask Ivy t'ju drejtojë te hapat e bankës suaj.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4325,7 +4343,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "I fshehur në ekran dhe nuk dërgohet kurrë te Ask Vaultara.",
+  "detailsReferenceHelper": "I fshehur në ekran dhe nuk dërgohet kurrë te Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4475,7 +4493,7 @@
       }
     }
   },
-  "assistantLimitToday": "E ke arritur kufirin e sotëm të \"Pyet Vaultara\". Rivendoset në {time}. Gjithçka tjetër në Vaultara punon si zakonisht.",
+  "assistantLimitToday": "E ke arritur kufirin e sotëm të \"Pyet Ivy\". Rivendoset në {time}. Gjithçka tjetër në Vaultara punon si zakonisht.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4485,7 +4503,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "E ke arritur kufirin e sotëm të \"Pyet Vaultara\". Rivendoset nesër në {time}. Gjithçka tjetër në Vaultara punon si zakonisht.",
+  "assistantLimitTomorrow": "E ke arritur kufirin e sotëm të \"Pyet Ivy\". Rivendoset nesër në {time}. Gjithçka tjetër në Vaultara punon si zakonisht.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4534,7 +4552,7 @@
   "chatNotSaved": "Kjo bisedë nuk ruhet. Ajo që ishte ruajtur prej saj u fshi.",
   "chatForgetTitle": "Harroje këtë bisedë",
   "chatForgetNote": "Biseda fshihet nga llogaria jote dhe pastrohet nga ekrani.",
-  "secretPassword": "Fjalëkalimet nuk shkruhen kurrë në bisedë, dhe Ask Vaultara nuk ka nevojë kurrë për to. Ky mesazh nuk u dërgua dhe nuk u ruajt.",
+  "secretPassword": "Fjalëkalimet nuk shkruhen kurrë në bisedë, dhe Ask Ivy nuk ka nevojë kurrë për to. Ky mesazh nuk u dërgua dhe nuk u ruajt.",
   "secretCode": "Kodet njëpërdorimshe nuk shkruhen kurrë në bisedë. Vaultara nuk i kërkon kurrë, ndaj mos ia jep askujt që i kërkon. Ky mesazh nuk u dërgua dhe nuk u ruajt.",
   "secretCard": "Numrat e kartave nuk shkruhen kurrë në bisedë. Për të ndjekur një kartë, shtoje si të dhënë me datën e skadimit. Ky mesazh nuk u dërgua dhe nuk u ruajt.",
   "numberEnding": "numër që mbaron me {last}",

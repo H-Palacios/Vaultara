@@ -380,12 +380,12 @@
   "profileFamilyActiveTitle": "కుటుంబ ప్లాన్ సక్రియంగా ఉంది",
   "profileBusinessActiveTitle": "వ్యాపార ప్లాన్ సక్రియంగా ఉంది",
   "profileIndividualActiveTitle": "వ్యక్తిగత ప్లాన్ సక్రియంగా ఉంది",
-  "profileIndividualActiveSubtitle": "Vaultaraను అడగండి, ప్రయాణ ప్రణాళికలు, అపరిమిత రికార్డులు మరియు ఫోటోలు.",
+  "profileIndividualActiveSubtitle": "Ivyను అడగండి, ప్రయాణ ప్రణాళికలు, అపరిమిత రికార్డులు మరియు ఫోటోలు.",
   "profileFamilyActiveSubtitle": "వ్యక్తిగత ప్లాన్‌లోని అన్నీ, మీ ఇంట్లోని అందరికీ.",
   "profileBusinessActiveSubtitle": "వ్యక్తిగత ప్లాన్‌లోని అన్నీ, మీ బృందానికి, సిబ్బంది రికార్డులు మరియు క్లయింట్ లింక్‌లతో.",
   "profile_premium_upgrade_title": "Premiumకి అప్‌గ్రేడ్ చేయండి",
   "profile_premium_active_subtitle": "అధునాతన రిమైండర్లు ప్రారంభించబడ్డాయి.",
-  "profile_premium_upgrade_subtitle": "Vaultaraను అడగండి, ప్రయాణ ప్రణాళికలు, అపరిమిత రికార్డులు మరియు ఫోటోలు.",
+  "profile_premium_upgrade_subtitle": "Ivyను అడగండి, ప్రయాణ ప్రణాళికలు, అపరిమిత రికార్డులు మరియు ఫోటోలు.",
   "profile_manage_cancel_hint": "Google Play ద్వారా ఎప్పుడైనా నిర్వహించండి లేదా రద్దు చేయండి.",
   "profile_manage_subscription_button": "సబ్‌స్క్రిప్షన్ నిర్వహించండి",
   "plansTitle": "ప్లాన్‌లు",
@@ -1643,7 +1643,7 @@
   "householdIncludedBusiness": "{owner} యొక్క వ్యాపార ప్లాన్‌లో చేర్చబడింది",
   "householdIncludedFamilyNoName": "మీ హౌస్‌హోల్డ్ యొక్క కుటుంబ ప్లాన్‌లో చేర్చబడింది",
   "householdIncludedBusinessNoName": "మీ హౌస్‌హోల్డ్ యొక్క వ్యాపార ప్లాన్‌లో చేర్చబడింది",
-  "assistantTitle": "Vaultaraను అడగండి",
+  "assistantTitle": "Ivyను అడగండి",
   "assistantTileSubtitle": "రికార్డులు, ట్రిప్‌లు మరియు సెట్టింగ్‌ల గురించి సులభమైన మాటల్లో అడగండి",
   "assistantIntro": "మీ రికార్డులు మరియు పునరుద్ధరణల గురించి నన్ను అడగండి. మీరు తనిఖీ చేయడానికి కొత్త రికార్డులను కూడా సిద్ధం చేయగలను.",
   "assistantHint": "రికార్డులు, ట్రిప్‌లు లేదా యాప్ గురించి అడగండి",
@@ -1657,10 +1657,10 @@
   "assistantMicUnavailable": "వాయిస్ ఇన్‌పుట్ అందుబాటులో లేదు. Vaultaraకు మైక్రోఫోన్ ఉపయోగించే అనుమతి ఉందో లేదో తనిఖీ చేయండి.",
   "assistantErrorOffline": "మీరు ఆఫ్‌లైన్‌లో ఉన్నారు. ఇంటర్నెట్‌కు కనెక్ట్ అయి మళ్లీ ప్రయత్నించండి.",
   "assistantErrorLimit": "మీరు ప్రస్తుతానికి చాలా ప్రశ్నలు అడిగారు. దయచేసి కొంతసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.",
-  "assistantErrorBusy": "Vaultara ఇప్పుడు బిజీగా ఉంది. కొంతసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.",
+  "assistantErrorBusy": "Ivy ఇప్పుడు బిజీగా ఉంది. కొంతసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.",
   "assistantErrorFailed": "ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి.",
   "assistantRetry": "మళ్లీ ప్రయత్నించండి",
-  "assistantPremiumTitle": "Vaultaraను అడగండి అనేది Premiumలో భాగం",
+  "assistantPremiumTitle": "Ivyను అడగండి అనేది Premiumలో భాగం",
   "assistantPremiumBody": "మీ రికార్డులు, ట్రిప్‌లు మరియు సెట్టింగ్‌ల గురించి అడగడానికి మరియు సులభమైన మాటల్లో మార్పులు చేయడానికి అప్‌గ్రేడ్ చేయండి.",
   "assistantSeePlans": "ప్లాన్‌లు చూడండి",
   "assistantEmptyReply": "నాకు సమాధానం దొరకలేదు. వేరే విధంగా అడిగి చూడండి.",
@@ -1982,7 +1982,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "దీన్ని సేవ్ చేయడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.",
-  "assistantActionNotPossible": "ఈ మార్పు ఇకపై సాధ్యం కాదు. Vaultaraను మళ్లీ అడగండి లేదా మీరే మార్పు చేయండి.",
+  "assistantActionNotPossible": "ఈ మార్పు ఇకపై సాధ్యం కాదు. Ivyను మళ్లీ అడగండి లేదా మీరే మార్పు చేయండి.",
   "assistantActionOpensForm": "నిర్ధారించండి నొక్కితే రికార్డును జోడించే ఫారమ్ తెరుచుకుంటుంది, దాన్ని మీరు పూర్తి చేయవచ్చు.",
   "assistantCardCancelled": "రద్దు చేయబడింది",
   "assistantCardDone": "పూర్తయింది",
@@ -1992,14 +1992,14 @@
   "assistantDeleteNote": "ఇది రికవరీ సెంటర్‌కు వెళ్తుంది, అక్కడ 30 రోజుల వరకు మీరు దీన్ని పునరుద్ధరించవచ్చు.",
   "assistantHistoryAllDeleted": "అన్ని చాట్‌లు తొలగించబడ్డాయి",
   "assistantHistoryDeleteAll": "అన్ని చాట్‌లను తొలగించండి",
-  "assistantHistoryDeleteAllBody": "Vaultaraను అడగండిలో మీరు సేవ్ చేసిన అన్ని చాట్‌లు తొలగించబడతాయి. దీన్ని రద్దు చేయలేరు. మీ రికార్డులపై ప్రభావం ఉండదు.",
+  "assistantHistoryDeleteAllBody": "Ivyను అడగండిలో మీరు సేవ్ చేసిన అన్ని చాట్‌లు తొలగించబడతాయి. దీన్ని రద్దు చేయలేరు. మీ రికార్డులపై ప్రభావం ఉండదు.",
   "assistantHistoryDeleteAllTitle": "అన్ని చాట్‌లను తొలగించాలా?",
   "assistantHistoryDeleteBody": "ఈ చాట్ మీ ఖాతా నుండి తొలగించబడుతుంది. మీ రికార్డులపై ప్రభావం ఉండదు.",
   "assistantHistoryDeleteChat": "చాట్‌ను తొలగించండి",
   "assistantHistoryDeleteFailed": "చాట్‌ను తొలగించడం సాధ్యం కాలేదు. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.",
   "assistantHistoryDeleteTitle": "ఈ చాట్‌ను తొలగించాలా?",
   "assistantHistoryDeleted": "చాట్ తొలగించబడింది",
-  "assistantHistoryEmpty": "ఇంకా సేవ్ చేసిన చాట్‌లు లేవు. Vaultaraను అడగండిలో మీ చాట్‌లు ఇక్కడ కనిపిస్తాయి.",
+  "assistantHistoryEmpty": "ఇంకా సేవ్ చేసిన చాట్‌లు లేవు. Ivyను అడగండిలో మీ చాట్‌లు ఇక్కడ కనిపిస్తాయి.",
   "assistantHistoryLoadError": "మీ చాట్‌లను లోడ్ చేయలేకపోయాము. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.",
   "assistantHistoryNote": "మీరు మళ్లీ చూసుకోవడానికి చాట్‌లు మీ ఖాతాలో సేవ్ చేయబడతాయి. 90 రోజుల తర్వాత అవి ఆటోమేటిక్‌గా తొలగించబడతాయి.",
   "assistantHistoryTitle": "చాట్ చరిత్ర",
@@ -2633,7 +2633,7 @@
   "tutorialsSubLostWallet": "ఇప్పుడే సిద్ధం కండి, పోతే వెంటనే చర్య తీసుకోండి",
   "tutorialsTitleLifeEvents": "జీవిత సంఘటనలు",
   "tutorialsSubLifeEvents": "ఇల్లు మారడం, బిడ్డ, కొత్త ఉద్యోగం మరియు మరిన్నింటికి ప్రణాళిక",
-  "tutorialsTitleAsk": "Vaultaraను అడగండి",
+  "tutorialsTitleAsk": "Ivyను అడగండి",
   "tutorialsSubAsk": "మీ రికార్డులతో చాట్ చేయండి లేదా మాట్లాడండి",
   "tutorialsTitleBusiness": "Business సాధనాలు",
   "tutorialsSubBusiness": "సిబ్బంది పత్రాలు, రిమైండర్‌లు మరియు నివేదికలు",
@@ -2689,13 +2689,13 @@
   "tourHome3Title": "ప్రయాణాలు మరియు ప్రణాళికలు",
   "tourHome3Body": "మీరు ప్లాన్ చేస్తున్న ప్రయాణాలు మరియు కొనసాగుతున్న జీవిత సంఘటన ప్రణాళికలు, మిగిలిన పనులతో, ఇక్కడ కనిపిస్తాయి.",
   "tourHome4Title": "ఒక్క ట్యాప్‌లో సహాయం",
-  "tourHome4Body": "స్పార్కిల్ బటన్ «Vaultaraను అడగండి» తెరుస్తుంది. దాని పక్కన ఉన్న ప్రొఫైల్ బటన్ ప్రొఫైల్, సెట్టింగ్‌లు మరియు ట్యుటోరియల్‌లను తెరుస్తుంది.",
+  "tourHome4Body": "స్పార్కిల్ బటన్ «Ivyను అడగండి» తెరుస్తుంది. దాని పక్కన ఉన్న ప్రొఫైల్ బటన్ ప్రొఫైల్, సెట్టింగ్‌లు మరియు ట్యుటోరియల్‌లను తెరుస్తుంది.",
   "tourRenew1Title": "రిమైండర్ వస్తుంది",
   "tourRenew1Body": "రికార్డ్ గడువు ముగిసే ముందు Vaultara మీకు గుర్తుచేస్తుంది. రికార్డ్ తెరవడానికి మీరు రిమైండర్‌ను ట్యాప్ చేయవచ్చు.",
   "tourRenew2Title": "కొత్త తేదీని సేవ్ చేయండి",
   "tourRenew2Body": "పునరుద్ధరించారా? కొత్త గడువు తేదీని ఇక్కడ ఎంచుకుని సేవ్ చేయండి. రిమైండర్‌లు కొత్త తేదీకి మారతాయి.",
   "tourRenew3Title": "ఎలాగో తెలియదా?",
-  "tourRenew3Body": "చాలా రికార్డ్‌లకు పునరుద్ధరణ చెక్‌లిస్ట్ ఉంటుంది. Vaultaraను అడగండి మీ దేశ దశలను అధికారిక లింక్‌లతో కనుగొనగలదు.",
+  "tourRenew3Body": "చాలా రికార్డ్‌లకు పునరుద్ధరణ చెక్‌లిస్ట్ ఉంటుంది. Ivyను అడగండి మీ దేశ దశలను అధికారిక లింక్‌లతో కనుగొనగలదు.",
   "tourRenew4Title": "పునరావృతం కానివ్వండి",
   "tourRenew4Body": "సబ్‌స్క్రిప్షన్లు మరియు వార్షిక చెల్లింపుల కోసం తనంతట తానే పునరుద్ధరిస్తుంది ఆన్ చేయండి, తేదీ తనంతట తానే ముందుకు జరుగుతుంది.",
   "tourAsk1Title": "మీ మాటల్లో అడగండి",
@@ -3763,7 +3763,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "ట్యుటోరియల్స్, Vaultaraని అడగండి మరియు సహాయానికి ఇమెయిల్",
+  "helpTileSubtitle": "ట్యుటోరియల్స్, Ivyని అడగండి మరియు సహాయానికి ఇమెయిల్",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3869,12 +3869,12 @@
   "voiceOtherLanguagesAdd": "ఒకటి కంటే ఎక్కువ భాషలు మాట్లాడతారా? మీవి జోడించండి",
   "voiceOtherLanguagesList": "{languages} కూడా వింటోంది",
   "voiceOtherLanguagesTitle": "మీరు మాట్లాడే ఇతర భాషలు",
-  "voiceOtherLanguagesHint": "వీటిలో ఏదైనా మాట్లాడండి, Vaultara అనుసరించి అదే భాషలో సమాధానం ఇస్తుంది. {count} వరకు ఎంచుకోండి.",
+  "voiceOtherLanguagesHint": "వీటిలో ఏదైనా మాట్లాడండి, Ivy అనుసరించి అదే భాషలో సమాధానం ఇస్తుంది. {count} వరకు ఎంచుకోండి.",
   "assistantForgetWords": "నేర్చుకున్న పదాలను మరచిపో",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "మీ రికార్డుల కోసం నేర్చుకున్న పదాలను Ask Vaultara మరచిపోతుంది. మీ చాట్‌లు మరియు రికార్డులు ఉంటాయి.",
+  "assistantForgetWordsBody": "మీ రికార్డుల కోసం నేర్చుకున్న పదాలను Ask Ivy మరచిపోతుంది. మీ చాట్‌లు మరియు రికార్డులు ఉంటాయి.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3960,7 +3960,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "తదుపరి దశను Vaultaraని అడగండి",
+  "coachAskNext": "తదుపరి దశను Ivyని అడగండి",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4034,7 +4034,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara అధికారిక సైట్లలో మీ దేశపు నిజమైన దశలను కనుగొంటుంది, రుసుము, సమయం, బుక్ చేయాల్సిన చోటుతో సహా.",
+  "coachPromoBody": "Ask Ivy అధికారిక సైట్లలో మీ దేశపు నిజమైన దశలను కనుగొంటుంది, రుసుము, సమయం, బుక్ చేయాల్సిన చోటుతో సహా.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4114,6 +4114,24 @@
   "talkLouderHint": "నేను ఇప్పటికే పూర్తి వాల్యూమ్‌లో ఉన్నాను. బాగా వినడానికి ఫోన్ వాల్యూమ్ పెంచండి.",
   "talkIdleHint": "నేను ఇంకా ఇక్కడే ఉన్నాను. సిద్ధమైనప్పుడు నొక్కండి.",
   "talkPaused": "పాజ్ చేయబడింది. మాట్లాడటానికి నొక్కండి.",
+  "talkReminderAsk": "ఈ రిమైండర్ గురించి నేను ఏమి చేయాలి?",
+  "talkSummaryTitle": "మాట్లాడే మోడ్‌లో మనం చేసినవి",
+  "talkSummaryMore": "{count, plural, other{+{count} మరిన్ని}}",
+  "talkVoiceTitle": "Ivy స్వరం",
+  "talkVoiceAutomatic": "ఈ ఫోన్‌లో ఉత్తమ స్వరం",
+  "talkVoiceAutomaticHint": "Ivy ప్రతి భాషకు అత్యంత సహజమైన స్వరాన్ని ఎంచుకుంటుంది",
+  "talkVoiceNone": "ఈ ఫోన్‌లో ఈ భాషకు ఇతర స్వరాలు లేవు. టెక్స్ట్-టు-స్పీచ్ సెట్టింగ్‌లలో జోడించవచ్చు.",
+  "talkVoiceNumber": "స్వరం {number}",
+  "talkVoiceNatural": "సహజం",
+  "talkVoiceOffline": "ఆఫ్‌లైన్‌లో పనిచేస్తుంది",
+  "talkVoiceOnline": "ఇంటర్నెట్ అవసరం",
+  "talkVoicePreview": "వినండి",
+  "talkVoiceSample": "హాయ్, నేను Ivy. నా స్వరం ఇలా ఉంటుంది.",
+  "assistantOfflineUpcoming": "మీ ఫోన్‌లో సేవ్ చేసినవాటిలో, తదుపరి: {items}.",
+  "assistantOfflineItem": "{name}, {date}",
+  "assistantOfflineLocked": "లాక్ చేసిన రికార్డ్",
+  "assistantOfflineNothing": "మీ ఫోన్‌లో సేవ్ చేసినవేవీ త్వరలో గడువు ముగియవు.",
+  "assistantOfflineExpired": "{count, plural, other{ఇప్పటికే గడువు ముగిసినవి: {count}.}}",
   "talkNotDone": "అది జరగలేదు. స్క్రీన్‌పై వివరాలు చూడండి.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4122,7 +4140,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Vaultaraతో మాట్లాడండి",
+  "talkShortcut": "Ivyతో మాట్లాడండి",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4200,7 +4218,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ask Vaultara మీ బ్యాంక్ సొంత దశలను చూపించేందుకు.",
+  "detailsBankHelper": "Ask Ivy మీ బ్యాంక్ సొంత దశలను చూపించేందుకు.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4328,7 +4346,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "స్క్రీన్‌పై దాచబడుతుంది, ఎప్పుడూ Ask Vaultaraకి పంపబడదు.",
+  "detailsReferenceHelper": "స్క్రీన్‌పై దాచబడుతుంది, ఎప్పుడూ Ask Ivyకి పంపబడదు.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4478,7 +4496,7 @@
       }
     }
   },
-  "assistantLimitToday": "మీరు ఈ రోజు \"Vaultaraను అడగండి\" పరిమితిని చేరుకున్నారు. ఇది {time}కు రీసెట్ అవుతుంది. Vaultaraలో మిగతావన్నీ ఎప్పటిలాగే పని చేస్తాయి.",
+  "assistantLimitToday": "మీరు ఈ రోజు \"Ivyను అడగండి\" పరిమితిని చేరుకున్నారు. ఇది {time}కు రీసెట్ అవుతుంది. Vaultaraలో మిగతావన్నీ ఎప్పటిలాగే పని చేస్తాయి.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4488,7 +4506,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "మీరు ఈ రోజు \"Vaultaraను అడగండి\" పరిమితిని చేరుకున్నారు. ఇది రేపు {time}కు రీసెట్ అవుతుంది. Vaultaraలో మిగతావన్నీ ఎప్పటిలాగే పని చేస్తాయి.",
+  "assistantLimitTomorrow": "మీరు ఈ రోజు \"Ivyను అడగండి\" పరిమితిని చేరుకున్నారు. ఇది రేపు {time}కు రీసెట్ అవుతుంది. Vaultaraలో మిగతావన్నీ ఎప్పటిలాగే పని చేస్తాయి.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4537,7 +4555,7 @@
   "chatNotSaved": "ఈ చాట్ సేవ్ కావడం లేదు. దీనిలో సేవ్ అయినది తొలగించబడింది.",
   "chatForgetTitle": "ఈ చాట్‌ను మర్చిపోండి",
   "chatForgetNote": "చాట్ మీ ఖాతా నుండి మరియు స్క్రీన్ నుండి తొలగించబడుతుంది.",
-  "secretPassword": "పాస్‌వర్డ్‌లు ఎప్పుడూ చాట్‌లో రాయబడవు, Ask Vaultara కి ఎప్పుడూ పాస్‌వర్డ్ అవసరం లేదు. ఈ సందేశం పంపబడలేదు, సేవ్ కాలేదు.",
+  "secretPassword": "పాస్‌వర్డ్‌లు ఎప్పుడూ చాట్‌లో రాయబడవు, Ask Ivy కి ఎప్పుడూ పాస్‌వర్డ్ అవసరం లేదు. ఈ సందేశం పంపబడలేదు, సేవ్ కాలేదు.",
   "secretCode": "ఒకసారి కోడ్‌లు ఎప్పుడూ చాట్‌లో రాయబడవు. Vaultara వాటిని ఎప్పుడూ అడగదు, కాబట్టి అడిగే ఎవరికీ కోడ్ ఇవ్వకండి. ఈ సందేశం పంపబడలేదు, సేవ్ కాలేదు.",
   "secretCard": "కార్డ్ నంబర్‌లు ఎప్పుడూ చాట్‌లో రాయబడవు. ఒక కార్డ్‌ను గమనించడానికి దాన్ని గడువు తేదీతో రికార్డ్‌గా జోడించండి. ఈ సందేశం పంపబడలేదు, సేవ్ కాలేదు.",
   "numberEnding": "{last} తో ముగిసే నంబర్",

@@ -364,12 +364,12 @@
   "profileFamilyActiveTitle": "Gói Gia đình đang hoạt động",
   "profileBusinessActiveTitle": "Gói Doanh nghiệp đang hoạt động",
   "profileIndividualActiveTitle": "Gói Cá nhân đang hoạt động",
-  "profileIndividualActiveSubtitle": "Hỏi Vaultara, kế hoạch chuyến đi, hồ sơ và ảnh không giới hạn.",
+  "profileIndividualActiveSubtitle": "Hỏi Ivy, kế hoạch chuyến đi, hồ sơ và ảnh không giới hạn.",
   "profileFamilyActiveSubtitle": "Mọi tính năng của gói Cá nhân, cho mọi người trong gia đình bạn.",
   "profileBusinessActiveSubtitle": "Mọi tính năng của gói Cá nhân, cho nhóm của bạn, kèm hồ sơ nhân viên và liên kết cho khách hàng.",
   "profile_premium_upgrade_title": "Nâng cấp lên Premium",
   "profile_premium_active_subtitle": "Nhắc nhở nâng cao đã được mở khóa.",
-  "profile_premium_upgrade_subtitle": "Hỏi Vaultara, kế hoạch chuyến đi, hồ sơ và ảnh không giới hạn.",
+  "profile_premium_upgrade_subtitle": "Hỏi Ivy, kế hoạch chuyến đi, hồ sơ và ảnh không giới hạn.",
   "profile_manage_cancel_hint": "Quản lý hoặc hủy bất kỳ lúc nào trên Google Play.",
   "profile_manage_subscription_button": "Quản lý đăng ký",
   "plansTitle": "Gói dịch vụ",
@@ -1626,7 +1626,7 @@
   "householdIncludedBusiness": "Đã bao gồm trong gói Doanh nghiệp của {owner}",
   "householdIncludedFamilyNoName": "Đã bao gồm trong gói Gia đình của hộ gia đình bạn",
   "householdIncludedBusinessNoName": "Đã bao gồm trong gói Doanh nghiệp của hộ gia đình bạn",
-  "assistantTitle": "Hỏi Vaultara",
+  "assistantTitle": "Hỏi Ivy",
   "assistantTileSubtitle": "Hỏi về bản ghi, chuyến đi và cài đặt bằng lời thường",
   "assistantIntro": "Hãy hỏi tôi về bản ghi và các lần gia hạn của bạn. Tôi cũng có thể soạn sẵn bản ghi mới để bạn kiểm tra.",
   "assistantHint": "Hỏi về bản ghi, chuyến đi hoặc ứng dụng",
@@ -1640,10 +1640,10 @@
   "assistantMicUnavailable": "Không thể nhập bằng giọng nói. Hãy kiểm tra xem Vaultara có được phép dùng micro không.",
   "assistantErrorOffline": "Bạn đang ngoại tuyến. Hãy kết nối internet và thử lại.",
   "assistantErrorLimit": "Bạn đã hỏi khá nhiều lần. Vui lòng thử lại sau.",
-  "assistantErrorBusy": "Vaultara đang bận. Vui lòng thử lại sau giây lát.",
+  "assistantErrorBusy": "Ivy đang bận. Vui lòng thử lại sau giây lát.",
   "assistantErrorFailed": "Đã xảy ra lỗi. Vui lòng thử lại.",
   "assistantRetry": "Thử lại",
-  "assistantPremiumTitle": "Hỏi Vaultara nằm trong gói Premium",
+  "assistantPremiumTitle": "Hỏi Ivy nằm trong gói Premium",
   "assistantPremiumBody": "Nâng cấp để hỏi về bản ghi, chuyến đi và cài đặt của bạn, và thay đổi bằng lời thường.",
   "assistantSeePlans": "Xem các gói",
   "assistantEmptyReply": "Tôi không tìm được câu trả lời. Hãy thử hỏi theo cách khác.",
@@ -1965,7 +1965,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Không thể lưu. Hãy kiểm tra kết nối và thử lại.",
-  "assistantActionNotPossible": "Không thể thực hiện thay đổi này nữa. Hãy hỏi lại Vaultara hoặc tự thay đổi.",
+  "assistantActionNotPossible": "Không thể thực hiện thay đổi này nữa. Hãy hỏi lại Ivy hoặc tự thay đổi.",
   "assistantActionOpensForm": "Xác nhận sẽ mở biểu mẫu thêm bản ghi để bạn hoàn tất.",
   "assistantCardCancelled": "Đã hủy",
   "assistantCardDone": "Xong",
@@ -1975,14 +1975,14 @@
   "assistantDeleteNote": "Bản ghi sẽ chuyển vào Trung tâm khôi phục, nơi bạn có thể khôi phục trong 30 ngày.",
   "assistantHistoryAllDeleted": "Đã xóa tất cả cuộc trò chuyện",
   "assistantHistoryDeleteAll": "Xóa tất cả cuộc trò chuyện",
-  "assistantHistoryDeleteAllBody": "Tất cả cuộc trò chuyện đã lưu của bạn với Hỏi Vaultara sẽ bị xóa. Không thể hoàn tác. Bản ghi của bạn không bị ảnh hưởng.",
+  "assistantHistoryDeleteAllBody": "Tất cả cuộc trò chuyện đã lưu của bạn với Hỏi Ivy sẽ bị xóa. Không thể hoàn tác. Bản ghi của bạn không bị ảnh hưởng.",
   "assistantHistoryDeleteAllTitle": "Xóa tất cả cuộc trò chuyện?",
   "assistantHistoryDeleteBody": "Cuộc trò chuyện này sẽ bị xóa khỏi tài khoản của bạn. Bản ghi của bạn không bị ảnh hưởng.",
   "assistantHistoryDeleteChat": "Xóa cuộc trò chuyện",
   "assistantHistoryDeleteFailed": "Không thể xóa cuộc trò chuyện. Hãy kiểm tra kết nối và thử lại.",
   "assistantHistoryDeleteTitle": "Xóa cuộc trò chuyện này?",
   "assistantHistoryDeleted": "Đã xóa cuộc trò chuyện",
-  "assistantHistoryEmpty": "Chưa có cuộc trò chuyện nào được lưu. Các cuộc trò chuyện của bạn với Hỏi Vaultara sẽ hiện ở đây.",
+  "assistantHistoryEmpty": "Chưa có cuộc trò chuyện nào được lưu. Các cuộc trò chuyện của bạn với Hỏi Ivy sẽ hiện ở đây.",
   "assistantHistoryLoadError": "Chúng tôi không thể tải các cuộc trò chuyện của bạn. Hãy kiểm tra kết nối và thử lại.",
   "assistantHistoryNote": "Các cuộc trò chuyện được lưu vào tài khoản để bạn có thể quay lại xem. Chúng tự động bị xóa sau 90 ngày.",
   "assistantHistoryTitle": "Lịch sử trò chuyện",
@@ -2616,7 +2616,7 @@
   "tutorialsSubLostWallet": "Chuẩn bị ngay bây giờ, hành động nhanh nếu bị mất",
   "tutorialsTitleLifeEvents": "Sự kiện trong đời",
   "tutorialsSubLifeEvents": "Kế hoạch cho chuyển nhà, sinh con, việc mới và hơn thế nữa",
-  "tutorialsTitleAsk": "Hỏi Vaultara",
+  "tutorialsTitleAsk": "Hỏi Ivy",
   "tutorialsSubAsk": "Trò chuyện hoặc nói với các mục của bạn",
   "tutorialsTitleBusiness": "Công cụ Business",
   "tutorialsSubBusiness": "Giấy tờ nhân viên, lời nhắc và báo cáo",
@@ -2672,13 +2672,13 @@
   "tourHome3Title": "Chuyến đi và kế hoạch",
   "tourHome3Body": "Chuyến đi bạn đang lên kế hoạch và các kế hoạch sự kiện cuộc sống đang diễn ra, cùng việc còn lại, hiện ở đây.",
   "tourHome4Title": "Trợ giúp chỉ một chạm",
-  "tourHome4Body": "Nút lấp lánh mở «Hỏi Vaultara». Nút hồ sơ bên cạnh mở hồ sơ, cài đặt và hướng dẫn.",
+  "tourHome4Body": "Nút lấp lánh mở «Hỏi Ivy». Nút hồ sơ bên cạnh mở hồ sơ, cài đặt và hướng dẫn.",
   "tourRenew1Title": "Có lời nhắc",
   "tourRenew1Body": "Trước khi một mục hết hạn, Vaultara nhắc bạn. Bạn có thể chạm vào lời nhắc để mở mục.",
   "tourRenew2Title": "Lưu ngày mới",
   "tourRenew2Body": "Đã gia hạn? Chọn ngày hết hạn mới ở đây rồi lưu. Lời nhắc sẽ chuyển sang ngày mới.",
   "tourRenew3Title": "Chưa rõ cách làm?",
-  "tourRenew3Body": "Nhiều mục có danh sách kiểm tra gia hạn. Hỏi Vaultara có thể tìm các bước cho quốc gia của bạn, kèm liên kết chính thức.",
+  "tourRenew3Body": "Nhiều mục có danh sách kiểm tra gia hạn. Hỏi Ivy có thể tìm các bước cho quốc gia của bạn, kèm liên kết chính thức.",
   "tourRenew4Title": "Để nó lặp lại",
   "tourRenew4Body": "Với gói đăng ký và khoản thanh toán hằng năm, hãy bật Tự gia hạn và ngày sẽ tự chuyển tiếp.",
   "tourAsk1Title": "Hỏi bằng lời của bạn",
@@ -3746,7 +3746,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Hướng dẫn, Hỏi Vaultara và email cho bộ phận hỗ trợ",
+  "helpTileSubtitle": "Hướng dẫn, Hỏi Ivy và email cho bộ phận hỗ trợ",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3852,12 +3852,12 @@
   "voiceOtherLanguagesAdd": "Bạn nói nhiều ngôn ngữ? Thêm ngôn ngữ của bạn",
   "voiceOtherLanguagesList": "Cũng nghe {languages}",
   "voiceOtherLanguagesTitle": "Các ngôn ngữ khác bạn nói",
-  "voiceOtherLanguagesHint": "Nói bằng bất kỳ ngôn ngữ nào trong số này, Vaultara sẽ theo và trả lời bằng cùng ngôn ngữ. Chọn tối đa {count}.",
+  "voiceOtherLanguagesHint": "Nói bằng bất kỳ ngôn ngữ nào trong số này, Ivy sẽ theo và trả lời bằng cùng ngôn ngữ. Chọn tối đa {count}.",
   "assistantForgetWords": "Quên từ đã học",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Ask Vaultara sẽ quên các từ đã học cho hồ sơ của bạn. Các cuộc trò chuyện và hồ sơ vẫn còn.",
+  "assistantForgetWordsBody": "Ask Ivy sẽ quên các từ đã học cho hồ sơ của bạn. Các cuộc trò chuyện và hồ sơ vẫn còn.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3943,7 +3943,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Hỏi Vaultara bước tiếp theo",
+  "coachAskNext": "Hỏi Ivy bước tiếp theo",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4017,7 +4017,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Ask Vaultara tìm các bước thực tế cho quốc gia của bạn trên trang chính thức, kèm lệ phí, thời gian và nơi đặt lịch.",
+  "coachPromoBody": "Ask Ivy tìm các bước thực tế cho quốc gia của bạn trên trang chính thức, kèm lệ phí, thời gian và nơi đặt lịch.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4097,6 +4097,24 @@
   "talkLouderHint": "Âm lượng đã ở mức tối đa. Hãy tăng âm lượng điện thoại để nghe rõ hơn.",
   "talkIdleHint": "Tôi vẫn ở đây. Chạm khi bạn sẵn sàng.",
   "talkPaused": "Đã tạm dừng. Chạm để nói.",
+  "talkReminderAsk": "Tôi nên làm gì với lời nhắc này?",
+  "talkSummaryTitle": "Những gì chúng ta đã làm ở chế độ trò chuyện",
+  "talkSummaryMore": "{count, plural, other{+{count} mục nữa}}",
+  "talkVoiceTitle": "Giọng của Ivy",
+  "talkVoiceAutomatic": "Giọng tốt nhất trên điện thoại này",
+  "talkVoiceAutomaticHint": "Ivy chọn giọng tự nhiên nhất cho mỗi ngôn ngữ",
+  "talkVoiceNone": "Điện thoại này không có giọng khác cho ngôn ngữ này. Bạn có thể thêm trong cài đặt chuyển văn bản thành giọng nói.",
+  "talkVoiceNumber": "Giọng {number}",
+  "talkVoiceNatural": "Tự nhiên",
+  "talkVoiceOffline": "Dùng được ngoại tuyến",
+  "talkVoiceOnline": "Cần internet",
+  "talkVoicePreview": "Nghe thử",
+  "talkVoiceSample": "Xin chào, tôi là Ivy. Giọng tôi như thế này.",
+  "assistantOfflineUpcoming": "Theo dữ liệu lưu trên điện thoại, sắp tới: {items}.",
+  "assistantOfflineItem": "{name} vào {date}",
+  "assistantOfflineLocked": "một hồ sơ đã khóa",
+  "assistantOfflineNothing": "Không có gì lưu trên điện thoại sắp hết hạn.",
+  "assistantOfflineExpired": "{count, plural, other{Đã hết hạn: {count}.}}",
   "talkNotDone": "Việc đó chưa thực hiện được. Hãy kiểm tra thông tin trên màn hình.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4105,7 +4123,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Nói chuyện với Vaultara",
+  "talkShortcut": "Nói chuyện với Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4183,7 +4201,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Để Ask Vaultara chỉ bạn các bước của chính ngân hàng bạn.",
+  "detailsBankHelper": "Để Ask Ivy chỉ bạn các bước của chính ngân hàng bạn.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4311,7 +4329,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Ẩn trên màn hình và không bao giờ gửi tới Ask Vaultara.",
+  "detailsReferenceHelper": "Ẩn trên màn hình và không bao giờ gửi tới Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4461,7 +4479,7 @@
       }
     }
   },
-  "assistantLimitToday": "Bạn đã đạt giới hạn \"Hỏi Vaultara\" hôm nay. Giới hạn đặt lại lúc {time}. Mọi thứ khác trong Vaultara vẫn hoạt động bình thường.",
+  "assistantLimitToday": "Bạn đã đạt giới hạn \"Hỏi Ivy\" hôm nay. Giới hạn đặt lại lúc {time}. Mọi thứ khác trong Vaultara vẫn hoạt động bình thường.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4471,7 +4489,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Bạn đã đạt giới hạn \"Hỏi Vaultara\" hôm nay. Giới hạn đặt lại vào ngày mai lúc {time}. Mọi thứ khác trong Vaultara vẫn hoạt động bình thường.",
+  "assistantLimitTomorrow": "Bạn đã đạt giới hạn \"Hỏi Ivy\" hôm nay. Giới hạn đặt lại vào ngày mai lúc {time}. Mọi thứ khác trong Vaultara vẫn hoạt động bình thường.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4520,7 +4538,7 @@
   "chatNotSaved": "Cuộc trò chuyện này không được lưu. Phần đã lưu trước đó đã bị xóa.",
   "chatForgetTitle": "Quên cuộc trò chuyện này",
   "chatForgetNote": "Cuộc trò chuyện bị xóa khỏi tài khoản và khỏi màn hình.",
-  "secretPassword": "Mật khẩu không bao giờ được ghi vào cuộc trò chuyện, và Ask Vaultara không bao giờ cần mật khẩu. Tin nhắn này không được gửi hay lưu.",
+  "secretPassword": "Mật khẩu không bao giờ được ghi vào cuộc trò chuyện, và Ask Ivy không bao giờ cần mật khẩu. Tin nhắn này không được gửi hay lưu.",
   "secretCode": "Mã dùng một lần không bao giờ được ghi vào cuộc trò chuyện. Vaultara không bao giờ hỏi mã, vì vậy đừng đưa mã cho bất kỳ ai hỏi. Tin nhắn này không được gửi hay lưu.",
   "secretCard": "Số thẻ không bao giờ được ghi vào cuộc trò chuyện. Để theo dõi thẻ, hãy thêm thẻ làm hồ sơ cùng ngày hết hạn. Tin nhắn này không được gửi hay lưu.",
   "numberEnding": "số kết thúc bằng {last}",

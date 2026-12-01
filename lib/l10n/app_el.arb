@@ -371,12 +371,12 @@
   "profileFamilyActiveTitle": "Το Οικογενειακό πρόγραμμα είναι ενεργό",
   "profileBusinessActiveTitle": "Το Επαγγελματικό πρόγραμμα είναι ενεργό",
   "profileIndividualActiveTitle": "Το Ατομικό πρόγραμμα είναι ενεργό",
-  "profileIndividualActiveSubtitle": "Ρωτήστε το Vaultara, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
+  "profileIndividualActiveSubtitle": "Ρωτήστε το Ivy, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
   "profileFamilyActiveSubtitle": "Όλα όσα περιλαμβάνει το Ατομικό, για όλους στο νοικοκυριό σας.",
   "profileBusinessActiveSubtitle": "Όλα όσα περιλαμβάνει το Ατομικό, για την ομάδα σας, με εγγραφές προσωπικού και συνδέσμους πελατών.",
   "profile_premium_upgrade_title": "Αναβάθμιση σε Premium",
   "profile_premium_active_subtitle": "Οι προηγμένες υπενθυμίσεις είναι διαθέσιμες.",
-  "profile_premium_upgrade_subtitle": "Ρωτήστε το Vaultara, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
+  "profile_premium_upgrade_subtitle": "Ρωτήστε το Ivy, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
   "profile_manage_cancel_hint": "Διαχείριση ή ακύρωση οποιαδήποτε στιγμή στο Google Play.",
   "profile_manage_subscription_button": "Διαχείριση συνδρομής",
   "plansTitle": "Προγράμματα",
@@ -1633,7 +1633,7 @@
   "householdIncludedBusiness": "Περιλαμβάνεται στο Επαγγελματικό πρόγραμμα του ατόμου {owner}",
   "householdIncludedFamilyNoName": "Περιλαμβάνεται στο Οικογενειακό πρόγραμμα του νοικοκυριού σας",
   "householdIncludedBusinessNoName": "Περιλαμβάνεται στο Επαγγελματικό πρόγραμμα του νοικοκυριού σας",
-  "assistantTitle": "Ρωτήστε το Vaultara",
+  "assistantTitle": "Ρωτήστε το Ivy",
   "assistantTileSubtitle": "Ρωτήστε για εγγραφές, ταξίδια και ρυθμίσεις με απλά λόγια",
   "assistantIntro": "Ρωτήστε με για τις εγγραφές και τις ανανεώσεις σας. Μπορώ επίσης να ετοιμάσω νέες εγγραφές για να τις ελέγξετε.",
   "assistantHint": "Ρωτήστε για εγγραφές, ταξίδια ή την εφαρμογή",
@@ -1647,10 +1647,10 @@
   "assistantMicUnavailable": "Η φωνητική εισαγωγή δεν είναι διαθέσιμη. Ελέγξτε ότι το Vaultara έχει άδεια χρήσης του μικροφώνου.",
   "assistantErrorOffline": "Είστε εκτός σύνδεσης. Συνδεθείτε στο διαδίκτυο και δοκιμάστε ξανά.",
   "assistantErrorLimit": "Έχετε κάνει πολλές ερωτήσεις προς το παρόν. Δοκιμάστε ξανά αργότερα.",
-  "assistantErrorBusy": "Το Vaultara είναι απασχολημένο αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο.",
+  "assistantErrorBusy": "Το Ivy είναι απασχολημένο αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο.",
   "assistantErrorFailed": "Κάτι πήγε στραβά. Δοκιμάστε ξανά.",
   "assistantRetry": "Δοκιμάστε ξανά",
-  "assistantPremiumTitle": "Το Ρωτήστε το Vaultara περιλαμβάνεται στο Premium",
+  "assistantPremiumTitle": "Το Ρωτήστε το Ivy περιλαμβάνεται στο Premium",
   "assistantPremiumBody": "Αναβαθμίστε για να ρωτάτε για τις εγγραφές, τα ταξίδια και τις ρυθμίσεις σας και να κάνετε αλλαγές με απλά λόγια.",
   "assistantSeePlans": "Δείτε τα προγράμματα",
   "assistantEmptyReply": "Δεν βρήκα απάντηση. Δοκιμάστε να ρωτήσετε με άλλον τρόπο.",
@@ -1972,7 +1972,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Δεν ήταν δυνατή η αποθήκευση. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
-  "assistantActionNotPossible": "Αυτή η αλλαγή δεν είναι πλέον δυνατή. Ρωτήστε ξανά το Vaultara ή κάντε την αλλαγή μόνοι σας.",
+  "assistantActionNotPossible": "Αυτή η αλλαγή δεν είναι πλέον δυνατή. Ρωτήστε ξανά το Ivy ή κάντε την αλλαγή μόνοι σας.",
   "assistantActionOpensForm": "Η Επιβεβαίωση ανοίγει τη φόρμα προσθήκης εγγραφής για να την ολοκληρώσετε.",
   "assistantCardCancelled": "Ακυρώθηκε",
   "assistantCardDone": "Ολοκληρώθηκε",
@@ -1982,14 +1982,14 @@
   "assistantDeleteNote": "Μεταφέρεται στο Κέντρο ανάκτησης, όπου μπορείτε να την επαναφέρετε για 30 ημέρες.",
   "assistantHistoryAllDeleted": "Όλες οι συνομιλίες διαγράφηκαν",
   "assistantHistoryDeleteAll": "Διαγραφή όλων των συνομιλιών",
-  "assistantHistoryDeleteAllBody": "Όλες οι αποθηκευμένες συνομιλίες σας με το Ρωτήστε το Vaultara θα διαγραφούν. Αυτό δεν μπορεί να αναιρεθεί. Οι εγγραφές σας δεν επηρεάζονται.",
+  "assistantHistoryDeleteAllBody": "Όλες οι αποθηκευμένες συνομιλίες σας με το Ρωτήστε το Ivy θα διαγραφούν. Αυτό δεν μπορεί να αναιρεθεί. Οι εγγραφές σας δεν επηρεάζονται.",
   "assistantHistoryDeleteAllTitle": "Διαγραφή όλων των συνομιλιών;",
   "assistantHistoryDeleteBody": "Αυτή η συνομιλία θα διαγραφεί από τον λογαριασμό σας. Οι εγγραφές σας δεν επηρεάζονται.",
   "assistantHistoryDeleteChat": "Διαγραφή συνομιλίας",
   "assistantHistoryDeleteFailed": "Δεν ήταν δυνατή η διαγραφή της συνομιλίας. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
   "assistantHistoryDeleteTitle": "Διαγραφή αυτής της συνομιλίας;",
   "assistantHistoryDeleted": "Η συνομιλία διαγράφηκε",
-  "assistantHistoryEmpty": "Δεν υπάρχουν ακόμα αποθηκευμένες συνομιλίες. Οι συνομιλίες σας με το Ρωτήστε το Vaultara θα εμφανίζονται εδώ.",
+  "assistantHistoryEmpty": "Δεν υπάρχουν ακόμα αποθηκευμένες συνομιλίες. Οι συνομιλίες σας με το Ρωτήστε το Ivy θα εμφανίζονται εδώ.",
   "assistantHistoryLoadError": "Δεν μπορέσαμε να φορτώσουμε τις συνομιλίες σας. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
   "assistantHistoryNote": "Οι συνομιλίες αποθηκεύονται στον λογαριασμό σας για να μπορείτε να επιστρέψετε σε αυτές. Διαγράφονται αυτόματα μετά από 90 ημέρες.",
   "assistantHistoryTitle": "Ιστορικό συνομιλιών",
@@ -2623,7 +2623,7 @@
   "tutorialsSubLostWallet": "Προετοιμαστείτε τώρα, δράστε γρήγορα αν χαθεί",
   "tutorialsTitleLifeEvents": "Γεγονότα ζωής",
   "tutorialsSubLifeEvents": "Ένα σχέδιο για μετακόμιση, μωρό, νέα δουλειά και άλλα",
-  "tutorialsTitleAsk": "Ρωτήστε το Vaultara",
+  "tutorialsTitleAsk": "Ρωτήστε το Ivy",
   "tutorialsSubAsk": "Γράψτε ή μιλήστε με τις εγγραφές σας",
   "tutorialsTitleBusiness": "Εργαλεία Business",
   "tutorialsSubBusiness": "Έγγραφα προσωπικού, υπενθυμίσεις και αναφορές",
@@ -2679,13 +2679,13 @@
   "tourHome3Title": "Ταξίδια και σχέδια",
   "tourHome3Body": "Εδώ εμφανίζονται τα ταξίδια που σχεδιάζετε και τα τρέχοντα σχέδια γεγονότων ζωής, με ό,τι απομένει.",
   "tourHome4Title": "Βοήθεια με ένα πάτημα",
-  "tourHome4Body": "Το κουμπί με τη σπίθα ανοίγει το «Ρωτήστε το Vaultara». Το κουμπί προφίλ δίπλα του ανοίγει το προφίλ, τις ρυθμίσεις και τους οδηγούς.",
+  "tourHome4Body": "Το κουμπί με τη σπίθα ανοίγει το «Ρωτήστε το Ivy». Το κουμπί προφίλ δίπλα του ανοίγει το προφίλ, τις ρυθμίσεις και τους οδηγούς.",
   "tourRenew1Title": "Έρχεται υπενθύμιση",
   "tourRenew1Body": "Πριν λήξει μια εγγραφή, το Vaultara σάς το υπενθυμίζει. Μπορείτε να πατήσετε την υπενθύμιση για να ανοίξει η εγγραφή.",
   "tourRenew2Title": "Αποθηκεύστε τη νέα ημερομηνία",
   "tourRenew2Body": "Ανανεώθηκε; Επιλέξτε εδώ τη νέα ημερομηνία λήξης και αποθηκεύστε. Οι υπενθυμίσεις μεταφέρονται στη νέα ημερομηνία.",
   "tourRenew3Title": "Δεν ξέρετε πώς;",
-  "tourRenew3Body": "Πολλές εγγραφές έχουν λίστα ελέγχου ανανέωσης. Το Ρωτήστε το Vaultara μπορεί να βρει τα βήματα για τη χώρα σας, με επίσημους συνδέσμους.",
+  "tourRenew3Body": "Πολλές εγγραφές έχουν λίστα ελέγχου ανανέωσης. Το Ρωτήστε το Ivy μπορεί να βρει τα βήματα για τη χώρα σας, με επίσημους συνδέσμους.",
   "tourRenew4Title": "Αφήστε τη να επαναλαμβάνεται",
   "tourRenew4Body": "Για συνδρομές και ετήσιες πληρωμές, ενεργοποιήστε το Ανανεώνεται μόνο του και η ημερομηνία θα προχωρά μόνη της.",
   "tourAsk1Title": "Ρωτήστε με δικά σας λόγια",
@@ -3753,7 +3753,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Οδηγοί, Ρωτήστε τη Vaultara και email στην υποστήριξη",
+  "helpTileSubtitle": "Οδηγοί, Ρωτήστε τη Ivy και email στην υποστήριξη",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3859,12 +3859,12 @@
   "voiceOtherLanguagesAdd": "Μιλάτε πάνω από μία γλώσσα; Προσθέστε τις δικές σας",
   "voiceOtherLanguagesList": "Ακούει επίσης {languages}",
   "voiceOtherLanguagesTitle": "Άλλες γλώσσες που μιλάτε",
-  "voiceOtherLanguagesHint": "Μιλήστε οποιαδήποτε από αυτές και το Vaultara ακολουθεί και απαντά στην ίδια γλώσσα. Επιλέξτε έως {count}.",
+  "voiceOtherLanguagesHint": "Μιλήστε οποιαδήποτε από αυτές και το Ivy ακολουθεί και απαντά στην ίδια γλώσσα. Επιλέξτε έως {count}.",
   "assistantForgetWords": "Ξέχασε τις λέξεις που έμαθε",
   "@assistantForgetWords": {
     "description": "Chat history menu item and dialog title: clears the words Ask Vaultara learned."
   },
-  "assistantForgetWordsBody": "Το Ask Vaultara θα ξεχάσει τις λέξεις που έμαθε για τις εγγραφές σας. Οι συνομιλίες και οι εγγραφές σας μένουν.",
+  "assistantForgetWordsBody": "Το Ask Ivy θα ξεχάσει τις λέξεις που έμαθε για τις εγγραφές σας. Οι συνομιλίες και οι εγγραφές σας μένουν.",
   "@assistantForgetWordsBody": {
     "description": "Dialog text before clearing learned words."
   },
@@ -3950,7 +3950,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Ρωτήστε το Vaultara για το επόμενο βήμα",
+  "coachAskNext": "Ρωτήστε το Ivy για το επόμενο βήμα",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4024,7 +4024,7 @@
   "@coachProcessingLabel": {
     "description": "coachProcessingLabel"
   },
-  "coachPromoBody": "Το Ask Vaultara βρίσκει τα πραγματικά βήματα για τη χώρα σας σε επίσημους ιστότοπους, με το τέλος, τη διάρκεια και πού κλείνετε ραντεβού.",
+  "coachPromoBody": "Το Ask Ivy βρίσκει τα πραγματικά βήματα για τη χώρα σας σε επίσημους ιστότοπους, με το τέλος, τη διάρκεια και πού κλείνετε ραντεβού.",
   "@coachPromoBody": {
     "description": "coachPromoBody"
   },
@@ -4104,6 +4104,24 @@
   "talkLouderHint": "Είμαι ήδη στη μέγιστη ένταση. Δυναμώστε την ένταση του τηλεφώνου για να με ακούτε καλύτερα.",
   "talkIdleHint": "Είμαι ακόμα εδώ. Πατήστε όταν είστε έτοιμοι.",
   "talkPaused": "Σε παύση. Πατήστε για να μιλήσετε.",
+  "talkReminderAsk": "Τι να κάνω για αυτή την υπενθύμιση;",
+  "talkSummaryTitle": "Τι κάναμε στη λειτουργία ομιλίας",
+  "talkSummaryMore": "{count, plural, other{+{count} ακόμα}}",
+  "talkVoiceTitle": "Η φωνή της Ivy",
+  "talkVoiceAutomatic": "Η καλύτερη φωνή σε αυτό το τηλέφωνο",
+  "talkVoiceAutomaticHint": "Η Ivy επιλέγει την πιο φυσική φωνή για κάθε γλώσσα",
+  "talkVoiceNone": "Αυτό το τηλέφωνο δεν έχει άλλες φωνές για αυτή τη γλώσσα. Μπορείτε να προσθέσετε από τις ρυθμίσεις μετατροπής κειμένου σε ομιλία.",
+  "talkVoiceNumber": "Φωνή {number}",
+  "talkVoiceNatural": "Φυσική",
+  "talkVoiceOffline": "Λειτουργεί χωρίς σύνδεση",
+  "talkVoiceOnline": "Χρειάζεται internet",
+  "talkVoicePreview": "Ακούστε",
+  "talkVoiceSample": "Γεια, είμαι η Ivy. Έτσι ακούγομαι.",
+  "assistantOfflineUpcoming": "Από όσα είναι αποθηκευμένα στο τηλέφωνο, ακολουθούν: {items}.",
+  "assistantOfflineItem": "{name} στις {date}",
+  "assistantOfflineLocked": "ένα κλειδωμένο αρχείο",
+  "assistantOfflineNothing": "Τίποτα αποθηκευμένο στο τηλέφωνο δεν λήγει σύντομα.",
+  "assistantOfflineExpired": "{count, plural, other{Έχουν ήδη λήξει: {count}.}}",
   "talkNotDone": "Δεν ολοκληρώθηκε. Ελέγξτε τα στοιχεία στην οθόνη.",
   "@talkNotDone": {
     "description": "talkNotDone"
@@ -4112,7 +4130,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Μίλα με το Vaultara",
+  "talkShortcut": "Μίλα με το Ivy",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4190,7 +4208,7 @@
   "@detailsBank": {
     "description": "detailsBank"
   },
-  "detailsBankHelper": "Ώστε το Ask Vaultara να σας δείξει τα βήματα της τράπεζάς σας.",
+  "detailsBankHelper": "Ώστε το Ask Ivy να σας δείξει τα βήματα της τράπεζάς σας.",
   "@detailsBankHelper": {
     "description": "detailsBankHelper"
   },
@@ -4318,7 +4336,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "Κρυφό στην οθόνη και δεν στέλνεται ποτέ στο Ask Vaultara.",
+  "detailsReferenceHelper": "Κρυφό στην οθόνη και δεν στέλνεται ποτέ στο Ask Ivy.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4468,7 +4486,7 @@
       }
     }
   },
-  "assistantLimitToday": "Φτάσατε το σημερινό όριο του \"Ρωτήστε το Vaultara\". Ανανεώνεται στις {time}. Όλα τα άλλα στο Vaultara λειτουργούν κανονικά.",
+  "assistantLimitToday": "Φτάσατε το σημερινό όριο του \"Ρωτήστε το Ivy\". Ανανεώνεται στις {time}. Όλα τα άλλα στο Vaultara λειτουργούν κανονικά.",
   "@assistantLimitToday": {
     "description": "Ask Vaultara: the daily limit was reached and ends later today. The placeholder is the local time, e.g. 21:40.",
     "placeholders": {
@@ -4478,7 +4496,7 @@
       }
     }
   },
-  "assistantLimitTomorrow": "Φτάσατε το σημερινό όριο του \"Ρωτήστε το Vaultara\". Ανανεώνεται αύριο στις {time}. Όλα τα άλλα στο Vaultara λειτουργούν κανονικά.",
+  "assistantLimitTomorrow": "Φτάσατε το σημερινό όριο του \"Ρωτήστε το Ivy\". Ανανεώνεται αύριο στις {time}. Όλα τα άλλα στο Vaultara λειτουργούν κανονικά.",
   "@assistantLimitTomorrow": {
     "description": "Ask Vaultara: the daily limit was reached and ends tomorrow. The placeholder is the local time, e.g. 09:15.",
     "placeholders": {
@@ -4527,7 +4545,7 @@
   "chatNotSaved": "Αυτή η συνομιλία δεν αποθηκεύεται. Ό,τι είχε αποθηκευτεί διαγράφηκε.",
   "chatForgetTitle": "Διαγραφή αυτής της συνομιλίας",
   "chatForgetNote": "Η συνομιλία διαγράφεται από τον λογαριασμό σας και από την οθόνη.",
-  "secretPassword": "Οι κωδικοί πρόσβασης δεν μπαίνουν ποτέ στη συνομιλία και το Ask Vaultara δεν χρειάζεται ποτέ κανέναν. Το μήνυμα δεν στάλθηκε ούτε αποθηκεύτηκε.",
+  "secretPassword": "Οι κωδικοί πρόσβασης δεν μπαίνουν ποτέ στη συνομιλία και το Ask Ivy δεν χρειάζεται ποτέ κανέναν. Το μήνυμα δεν στάλθηκε ούτε αποθηκεύτηκε.",
   "secretCode": "Οι κωδικοί μίας χρήσης δεν μπαίνουν ποτέ στη συνομιλία. Το Vaultara δεν τους ζητά ποτέ, οπότε μην τους δίνετε σε κανέναν που τους ζητά. Το μήνυμα δεν στάλθηκε ούτε αποθηκεύτηκε.",
   "secretCard": "Οι αριθμοί καρτών δεν μπαίνουν ποτέ στη συνομιλία. Για να παρακολουθείτε μια κάρτα, προσθέστε τη ως εγγραφή με την ημερομηνία λήξης. Το μήνυμα δεν στάλθηκε ούτε αποθηκεύτηκε.",
   "numberEnding": "αριθμός που λήγει σε {last}",
