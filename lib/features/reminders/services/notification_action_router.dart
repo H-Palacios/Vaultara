@@ -14,6 +14,8 @@ import 'package:vaultara/features/guides/view/renewal_guide_sheet.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/features/reminders/services/push_router.dart';
 import 'package:vaultara/shell/shell_state.dart';
+import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/platform/background_notification_actions.dart';
 import 'package:vaultara/features/reminders/logic/rolled_notice.dart';
 import 'package:vaultara/features/reminders/view/rolled_check_sheet.dart';
@@ -24,6 +26,9 @@ class NotificationActionRouter {
   static const String renewAction = 'renew';
   static const String snoozeAction = 'snooze';
   static const String openAction = 'open';
+
+  /// Talk to Ivy: opens Talk mode about the reminder's record.
+  static const String talkAction = kNotificationTalkActionId;
 
   static const int _maxAttempts = 60;
   static const Duration _retryDelay = Duration(milliseconds: 500);
@@ -55,7 +60,8 @@ class NotificationActionRouter {
     final action = _actionOf(response);
     if (action != renewAction &&
         action != snoozeAction &&
-        action != openAction) {
+        action != openAction &&
+        action != talkAction) {
       return;
     }
     if (notificationRecordId(response.payload) == null) return;
@@ -134,6 +140,17 @@ class NotificationActionRouter {
         groupKey: record.subcategoryName,
         recordName: record.name,
         record: record,
+      );
+      return;
+    }
+    if (action == talkAction) {
+      // Ivy looks the record up by its id, so a locked record's name is
+      // never typed into the chat; she says it is due without naming it.
+      await openAskVaultara(
+        context,
+        isPremium: PlanStore.isPaid,
+        startTalk: true,
+        talkAboutRecord: record.id,
       );
       return;
     }

@@ -24,6 +24,9 @@ class AssistantTalkPanel extends StatelessWidget {
   /// Opens the choice of other languages the user speaks.
   final VoidCallback? onLanguages;
 
+  /// Opens the choice of Ivy's voice.
+  final VoidCallback? onVoice;
+
   const AssistantTalkPanel({
     super.key,
     required this.phase,
@@ -34,6 +37,7 @@ class AssistantTalkPanel extends StatelessWidget {
     this.onPhoto,
     this.multiLanguage,
     this.onLanguages,
+    this.onVoice,
   });
 
   static String label(AppLocalizations loc, TalkPhase phase) {
@@ -65,7 +69,12 @@ class AssistantTalkPanel extends StatelessWidget {
       builder: (context, current, _) {
         final languages = multiLanguage;
         final header = languages == null || onLanguages == null
-            ? _TalkHeader(phase: current, onPhoto: onPhoto, onEnd: onEnd)
+            ? _TalkHeader(
+                phase: current,
+                onPhoto: onPhoto,
+                onEnd: onEnd,
+                onVoice: onVoice,
+              )
             : ValueListenableBuilder<bool>(
                 valueListenable: languages,
                 builder: (context, multi, _) => _TalkHeader(
@@ -73,6 +82,7 @@ class AssistantTalkPanel extends StatelessWidget {
                   onPhoto: onPhoto,
                   onEnd: onEnd,
                   onLanguages: multi ? onLanguages : null,
+                  onVoice: onVoice,
                 ),
               );
         // While it thinks, the button cancels the question.
@@ -139,12 +149,14 @@ class _TalkHeader extends StatelessWidget {
   final VoidCallback? onPhoto;
   final VoidCallback onEnd;
   final VoidCallback? onLanguages;
+  final VoidCallback? onVoice;
 
   const _TalkHeader({
     required this.phase,
     required this.onPhoto,
     required this.onEnd,
     this.onLanguages,
+    this.onVoice,
   });
 
   @override
@@ -159,9 +171,17 @@ class _TalkHeader extends StatelessWidget {
         Expanded(
           child: Text(
             loc.talkTitle,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
           ),
         ),
+        if (onVoice != null)
+          IconButton(
+            tooltip: loc.talkVoiceTitle,
+            onPressed: phase == TalkPhase.thinking ? null : onVoice,
+            icon: const Icon(Icons.graphic_eq_rounded),
+          ),
         if (onLanguages != null)
           IconButton(
             tooltip: loc.voiceOtherLanguagesTitle,

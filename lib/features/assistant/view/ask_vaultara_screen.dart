@@ -35,6 +35,12 @@ import 'package:vaultara/features/assistant/services/talk_voice.dart';
 import 'package:vaultara/features/assistant/services/answer_language.dart';
 import 'package:vaultara/features/assistant/services/voice_input.dart';
 import 'package:vaultara/features/assistant/logic/talk_intent.dart';
+import 'package:vaultara/features/assistant/logic/offline_answer.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
+import 'package:vaultara/features/assistant/logic/talk_summary.dart';
+import 'package:vaultara/features/assistant/services/talk_sounds.dart';
+import 'package:vaultara/features/assistant/view/widgets/talk_summary_card.dart';
+import 'package:vaultara/features/assistant/view/widgets/talk_voice_sheet.dart';
 import 'package:vaultara/features/assistant/services/audio_route.dart';
 import 'package:vaultara/features/assistant/services/talk_intent_service.dart';
 import 'package:vaultara/shell/shell_tab_visibility.dart';
@@ -76,6 +82,7 @@ Future<void> openAskVaultara(
   String? sharedText,
   bool sendShared = false,
   bool startTalk = false,
+  String? talkAboutRecord,
 }) {
   return Navigator.of(context, rootNavigator: true).push(
     MaterialPageRoute(
@@ -86,6 +93,7 @@ Future<void> openAskVaultara(
           sharedText: sharedText,
           sendShared: sendShared,
           startTalk: startTalk,
+          talkAboutRecord: talkAboutRecord,
         ),
       ),
     ),
@@ -103,6 +111,10 @@ class AskVaultaraScreen extends StatefulWidget {
   /// Opens straight into Talk mode, as from the app icon shortcut.
   final bool startTalk;
 
+  /// With [startTalk], from Talk to Ivy on a reminder: the record's id, so
+  /// the first thing Ivy talks about is that record instead of the week.
+  final String? talkAboutRecord;
+
   /// The tutorial: the screen as it works on a paid plan, with no chat of
   /// the user's loaded, for everyone. The tutorial blocks touches, so
   /// nothing can be sent.
@@ -114,6 +126,7 @@ class AskVaultaraScreen extends StatefulWidget {
     this.sharedText,
     this.sendShared = false,
     this.startTalk = false,
+    this.talkAboutRecord,
     this.tour = false,
   });
 
@@ -187,6 +200,14 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
 
   /// Whether this session already said it is still there after a silence.
   bool _talkIdleHintSaid = false;
+
+  /// What was saved or skipped by voice this session, shown as a card in
+  /// the chat when Talk mode ends.
+  final TalkSummary _talkSummary = TalkSummary();
+  bool _showTalkSummary = false;
+
+  /// Whether the reminder this screen was opened from was talked about.
+  bool _talkAboutDone = false;
 
   /// Whether this tab is on screen; leaving it pauses Talk mode.
   bool _tabVisible = true;
@@ -556,6 +577,8 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     if (trimmed.isEmpty || _busy || _loadingChat) return null;
     if (_voice.open.value) await _voice.finish();
     if (!mounted) return null;
+    // A new question after Talk mode: the summary card has done its job.
+    if (_showTalkSummary && !_talk) _closeTalkSummary();
 
     final warning = _secretWarning(trimmed);
     if (warning != null) {
@@ -721,7 +744,9 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
   String _failureText(AppLocalizations loc, AssistantFailure failure) {
     switch (failure) {
       case AssistantFailure.offline:
-        return loc.assistantErrorOffline;
+        // With no connection Ivy still says what expires next, from the
+        // records saved on the phone.
+        return '${loc.assistantErrorOffline}\n\n${OfflineAnswer.build(loc, RecordRepository.allActive(), today: DateTime.now())}';
       case AssistantFailure.limitReached:
         return AssistantLimit.message(loc, AssistantService.lastLimit) ??
             loc.assistantErrorLimit;
@@ -1006,9 +1031,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     if (_voice.open.value) await _voice.cancel();
     if (!mounted) return;
     final token = ++_talkToken;
+    _talkSummary.clear();
     setState(() {
       _talk = true;
       _speakingMessage = null;
+      _showTalkSummary = false;
     });
     _talkCaption.value = '';
     _talkPhase.value = TalkPhase.thinking;
@@ -1025,7 +1052,17 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       _talkPhase.value = TalkPhase.idle;
       return;
     }
-    if (!_messages.any((m) => m.isUser)) {
+    final about = widget.talkAboutRecord;
+    if (about != null && !_talkAboutDone) {
+      // From a reminder: Ivy looks the record up by its id and says what
+      // is due and the next step.
+      _talkAboutDone = true;
+      await _talkSend(
+        loc.talkReminderAsk,
+        prompt: '[Talk reminder $about] ${loc.talkReminderAsk}',
+        token: token,
+      );
+    } else if (!_messages.any((m) => m.isUser)) {
       await _talkSend(
         loc.talkBriefingAsk,
         prompt: '[Talk start] ${loc.talkBriefingAsk}',
@@ -1051,9 +1088,51 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     unawaited(_talkVoice.stop());
     // The microphone closes with Talk mode, whatever it was doing.
     unawaited(_voice.cancel());
+    unawaited(TalkSounds.stopped());
     _talkPhase.value = TalkPhase.idle;
     _talkCaption.value = '';
-    setState(() => _talk = false);
+    setState(() {
+      _talk = false;
+      _showTalkSummary = !_talkSummary.isEmpty;
+    });
+    if (_showTalkSummary) _jumpToEnd();
+  }
+
+  /// Lets the user hear and pick Ivy's voice for the app's language. Talk
+  /// mode pauses meanwhile and waits for a tap.
+  Future<void> _chooseTalkVoice() async {
+    final loc = AppLocalizations.of(context)!;
+    final locale = Localizations.localeOf(context);
+    _talkHold();
+    final voices = await _talkVoice.voicesFor(locale);
+    final selected = await TalkVoice.chosen(locale.languageCode);
+    if (!mounted) return;
+    final choice = await TalkVoiceSheet.show(
+      context,
+      voices: voices,
+      selected: selected,
+      onPreview: (option) =>
+          unawaited(_talkVoice.preview(option, loc.talkVoiceSample)),
+    );
+    await _talkVoice.stop();
+    // Closed without a choice: the voice it had stays.
+    await _talkVoice.choose(locale, choice == null ? selected : choice.option);
+  }
+
+  void _closeTalkSummary() {
+    _talkSummary.clear();
+    if (mounted) setState(() => _showTalkSummary = false);
+  }
+
+  /// Undo on the Talk mode summary: the last change, as "undo that" does.
+  VoidCallback? get _summaryUndo {
+    if (AssistantChatSafety.latestUndo(_messages) == null) return null;
+    return () async {
+      final spot = AssistantChatSafety.latestUndo(_messages);
+      if (spot == null) return;
+      await _runUndo(spot.message, spot.index);
+      _closeTalkSummary();
+    };
   }
 
   /// Pauses Talk mode without ending it: stops speaking and listening and
@@ -1330,7 +1409,18 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final loc = AppLocalizations.of(context)!;
     _talkPhase.value = TalkPhase.thinking;
     for (final i in chosen) {
+      final title = message.actions[i].isOpen ? null : _cardTitle(message, i);
       await _confirm(message, i);
+      if (title != null) {
+        final state = message.actionStates[i];
+        _talkSummary.add(
+          title,
+          state == AssistantActionState.applied ||
+                  state == AssistantActionState.opened
+              ? TalkOutcome.done
+              : TalkOutcome.failed,
+        );
+      }
       if (!_talkLive(token)) return;
     }
     final done = chosen.every(
@@ -1384,6 +1474,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     _talkPhase.value = TalkPhase.listening;
     _talkCaption.value = '';
     HapticFeedback.selectionClick();
+    // A soft rising tone says Ivy is listening; the microphone opens after
+    // it so it does not hear the tone.
+    await TalkSounds.listening();
+    if (!_talkLive(token)) return;
     final started = await _voice.start(
       locale: locale,
       onWords: (words, isFinal) {
@@ -1450,6 +1544,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     _talkIdle?.cancel();
     final loc = AppLocalizations.of(context)!;
     final heard = (await _voice.finish()).trim();
+    unawaited(TalkSounds.stopped());
     if (!_talkLive(token)) return;
     if (heard.isEmpty) {
       _talkPhase.value = TalkPhase.idle;
@@ -1555,7 +1650,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
           // "Only the passport one": the others are skipped.
           final chosen = intent.pick(pending);
           for (final i in pending) {
-            if (!chosen.contains(i)) _cancel(card, i);
+            if (!chosen.contains(i)) {
+              _talkSummary.add(_cardTitle(card, i), TalkOutcome.skipped);
+              _cancel(card, i);
+            }
           }
           await _talkApply(card, chosen, token);
           return;
@@ -1564,6 +1662,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
         if (waiting) {
           if (card != null) {
             for (final i in pending) {
+              _talkSummary.add(_cardTitle(card, i), TalkOutcome.skipped);
               _cancel(card, i);
             }
           }
@@ -2097,9 +2196,19 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
                     : ListView.builder(
                         controller: _scroll,
                         padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-                        itemCount: _messages.length + (_busy ? 1 : 0),
+                        itemCount:
+                            _messages.length +
+                            (_showTalkSummary ? 1 : 0) +
+                            (_busy ? 1 : 0),
                         itemBuilder: (context, i) {
                           if (i >= _messages.length) {
+                            if (_showTalkSummary && i == _messages.length) {
+                              return TalkSummaryCard(
+                                items: _talkSummary.items,
+                                onUndo: _summaryUndo,
+                                onClose: _closeTalkSummary,
+                              );
+                            }
                             return _LiveThinking(run: _run);
                           }
                           return _buildMessage(
@@ -2131,6 +2240,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
                             onPhoto: _talkPhoto,
                             multiLanguage: _voice.multiLanguage,
                             onLanguages: _chooseOtherLanguages,
+                            onVoice: _chooseTalkVoice,
                           )
                         : ValueListenableBuilder<bool>(
                             valueListenable: _voice.open,

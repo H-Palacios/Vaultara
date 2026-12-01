@@ -11,6 +11,9 @@ import 'package:vaultara/features/reminders/services/reminder_sound_details.dart
 
 const String kNotificationRenewActionId = 'renew';
 const String kNotificationSnoozeActionId = 'snooze';
+
+/// Opens Ivy in Talk mode about the reminder's record (paid plans).
+const String kNotificationTalkActionId = 'talk';
 const String kNotificationChannelId = 'expiry_reminders';
 const String kNotificationChannelName = 'Expiry reminders';
 const String kNotificationChannelDescription =
@@ -18,6 +21,9 @@ const String kNotificationChannelDescription =
 const String kNotificationIcon = 'app_logo_padded';
 const int kSnoozeSlot = 6;
 const String kIosActionsCategory = 'vaultara_expiry_actions';
+
+/// The same with Talk to Ivy, for paid plans.
+const String kIosTalkActionsCategory = 'vaultara_expiry_actions_talk';
 
 int notificationSlotId(int base, int slot) => (base + slot) % 2147483647;
 
@@ -29,6 +35,7 @@ class NotificationPayload {
     required this.body,
     required this.renewLabel,
     required this.snoozeLabel,
+    this.talkLabel = '',
     this.hour = 9,
     this.minute = 0,
     this.sound = 'default',
@@ -40,21 +47,25 @@ class NotificationPayload {
   final String body;
   final String renewLabel;
   final String snoozeLabel;
+
+  /// The Talk to Ivy button, empty when the plan has no Ivy.
+  final String talkLabel;
   final int hour;
   final int minute;
   final String sound;
 
   String encode() => encodeNotificationPayload(
-        id: id,
-        baseId: baseId,
-        title: title,
-        body: body,
-        renewLabel: renewLabel,
-        snoozeLabel: snoozeLabel,
-        hour: hour,
-        minute: minute,
-        sound: sound,
-      );
+    id: id,
+    baseId: baseId,
+    title: title,
+    body: body,
+    renewLabel: renewLabel,
+    snoozeLabel: snoozeLabel,
+    talkLabel: talkLabel,
+    hour: hour,
+    minute: minute,
+    sound: sound,
+  );
 }
 
 String encodeNotificationPayload({
@@ -64,6 +75,7 @@ String encodeNotificationPayload({
   required String body,
   required String renewLabel,
   required String snoozeLabel,
+  String talkLabel = '',
   int hour = 9,
   int minute = 0,
   String sound = 'default',
@@ -75,6 +87,7 @@ String encodeNotificationPayload({
     'body': body,
     'renewLabel': renewLabel,
     'snoozeLabel': snoozeLabel,
+    if (talkLabel.isNotEmpty) 'talkLabel': talkLabel,
     'hour': hour,
     'minute': minute,
     'sound': sound,
@@ -103,6 +116,7 @@ NotificationPayload? decodeNotificationPayload(String? raw) {
       body: _asString(data['body']),
       renewLabel: _asString(data['renewLabel']),
       snoozeLabel: _asString(data['snoozeLabel']),
+      talkLabel: _asString(data['talkLabel']),
       hour: _bounded(_asInt(data['hour'], 9), 0, 23),
       minute: _bounded(_asInt(data['minute'], 0), 0, 59),
       sound: _soundOf(data['sound']),
@@ -201,10 +215,19 @@ Future<void> _snoozeInBackground(NotificationPayload payload) async {
               showsUserInterface: false,
               cancelNotification: true,
             ),
+            if (payload.talkLabel.isNotEmpty)
+              AndroidNotificationAction(
+                kNotificationTalkActionId,
+                payload.talkLabel,
+                showsUserInterface: true,
+                cancelNotification: true,
+              ),
           ],
         ),
         iOS: DarwinNotificationDetails(
-          categoryIdentifier: kIosActionsCategory,
+          categoryIdentifier: payload.talkLabel.isNotEmpty
+              ? kIosTalkActionsCategory
+              : kIosActionsCategory,
           sound: ReminderSoundDetails.ios(payload.sound),
         ),
       ),

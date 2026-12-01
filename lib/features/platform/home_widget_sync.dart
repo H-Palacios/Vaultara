@@ -18,6 +18,9 @@ class HomeWidgetSync {
 
   static const String titleKey = 'vw_title';
   static const String emptyKey = 'vw_empty';
+
+  /// The label of the Talk to Ivy button.
+  static const String talkKey = 'vw_talk';
   static String nameKey(int slot) => 'vw_name_$slot';
   static String statusKey(int slot) => 'vw_status_$slot';
   static String expiredKey(int slot) => 'vw_expired_$slot';
@@ -65,6 +68,7 @@ class HomeWidgetSync {
       final today = DateTime.now();
 
       await HomeWidget.saveWidgetData<String>(titleKey, loc.homeWidgetTitle);
+      await HomeWidget.saveWidgetData<String>(talkKey, loc.talkShortcut);
       await HomeWidget.saveWidgetData<String>(
         emptyKey,
         next.isEmpty ? loc.homeWidgetEmpty : '',
@@ -148,10 +152,11 @@ class HomeWidgetSync {
   }
 
   static List<TrackedItem> upcoming() {
-    final records = RecordRepository.allActive()
-        .where((r) => !r.isDeleted && !r.locked)
-        .toList()
-      ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
+    final records =
+        RecordRepository.allActive()
+            .where((r) => !r.isDeleted && !r.locked)
+            .toList()
+          ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
     return records.take(slotCount).toList();
   }
 }

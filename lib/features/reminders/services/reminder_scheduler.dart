@@ -31,6 +31,7 @@ import 'package:vaultara/features/reminders/logic/reminder_series.dart';
 import 'package:vaultara/features/reminders/logic/reminder_timing.dart';
 import 'package:vaultara/features/reminders/services/notification_prefs.dart';
 import 'package:vaultara/features/reminders/logic/reminder_sounds.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_sound_channels.dart';
 import 'package:vaultara/features/reminders/services/reminder_sound_details.dart';
 import 'package:vaultara/features/reminders/services/reminder_sound_prefs.dart';
@@ -52,6 +53,7 @@ class ReminderScheduler {
     required bool withActions,
     String sound = ReminderSounds.phoneDefault,
   }) {
+    final withTalk = withActions && _withTalk;
     final custom = ReminderSoundDetails.isCustom(sound);
     return NotificationDetails(
       android: AndroidNotificationDetails(
@@ -78,27 +80,46 @@ class ReminderScheduler {
                   showsUserInterface: false,
                   cancelNotification: true,
                 ),
+                if (withTalk)
+                  AndroidNotificationAction(
+                    NotificationActionRouter.talkAction,
+                    loc.talkShortcut,
+                    showsUserInterface: true,
+                    cancelNotification: true,
+                  ),
               ]
             : null,
       ),
       iOS: DarwinNotificationDetails(
-        categoryIdentifier: withActions ? _kIosActionsCategory : null,
+        categoryIdentifier: !withActions
+            ? null
+            : withTalk
+            ? kIosTalkActionsCategory
+            : _kIosActionsCategory,
         sound: ReminderSoundDetails.ios(sound),
       ),
     );
   }
 
+  /// Paid plans get Talk to Ivy on reminders; it opens Talk mode about the
+  /// record.
+  static bool get _withTalk => PlanStore.isPaid;
+
   static const String _kNotificationIcon = 'app_logo_padded';
   static const String _kIosActionsCategory = kIosActionsCategory;
 
-  static (String, String) _actionLabels() {
+  static (String, String, String) _actionLabels() {
     AppLocalizations loc;
     try {
       loc = lookupAppLocalizations(PlatformDispatcher.instance.locale);
     } catch (_) {
       loc = lookupAppLocalizations(const Locale('en'));
     }
-    return (loc.notificationActionRenewed, loc.notificationActionTomorrow);
+    return (
+      loc.notificationActionRenewed,
+      loc.notificationActionTomorrow,
+      loc.talkShortcut,
+    );
   }
 
   /// The app's language when a screen is open, otherwise the phone's.
@@ -179,6 +200,29 @@ class ReminderScheduler {
               DarwinNotificationAction.plain(
                 NotificationActionRouter.snoozeAction,
                 labels.$2,
+              ),
+            ],
+          ),
+          DarwinNotificationCategory(
+            kIosTalkActionsCategory,
+            actions: <DarwinNotificationAction>[
+              DarwinNotificationAction.plain(
+                NotificationActionRouter.renewAction,
+                labels.$1,
+                options: <DarwinNotificationActionOption>{
+                  DarwinNotificationActionOption.foreground,
+                },
+              ),
+              DarwinNotificationAction.plain(
+                NotificationActionRouter.snoozeAction,
+                labels.$2,
+              ),
+              DarwinNotificationAction.plain(
+                NotificationActionRouter.talkAction,
+                labels.$3,
+                options: <DarwinNotificationActionOption>{
+                  DarwinNotificationActionOption.foreground,
+                },
               ),
             ],
           ),
@@ -420,6 +464,7 @@ class ReminderScheduler {
                 body: text.body,
                 renewLabel: loc.notificationActionRenewed,
                 snoozeLabel: loc.notificationActionTomorrow,
+                talkLabel: _withTalk ? loc.talkShortcut : '',
                 hour: at.hour,
                 minute: at.minute,
                 sound: ReminderSoundPrefs.effectiveUrgent,
@@ -576,6 +621,7 @@ class ReminderScheduler {
               body: body,
               renewLabel: loc.notificationActionRenewed,
               snoozeLabel: loc.notificationActionTomorrow,
+              talkLabel: _withTalk ? loc.talkShortcut : '',
               hour: at.hour,
               minute: at.minute,
               sound: ReminderSoundPrefs.effectiveUrgent,
