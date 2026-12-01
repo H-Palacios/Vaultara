@@ -17,6 +17,13 @@ class AssistantTalkPanel extends StatelessWidget {
   final VoidCallback onEnd;
   final VoidCallback? onPhoto;
 
+  /// Whether the phone can follow several languages while listening; the
+  /// languages button shows only then.
+  final ValueListenable<bool>? multiLanguage;
+
+  /// Opens the choice of other languages the user speaks.
+  final VoidCallback? onLanguages;
+
   const AssistantTalkPanel({
     super.key,
     required this.phase,
@@ -25,6 +32,8 @@ class AssistantTalkPanel extends StatelessWidget {
     required this.onOrb,
     required this.onEnd,
     this.onPhoto,
+    this.multiLanguage,
+    this.onLanguages,
   });
 
   static String label(AppLocalizations loc, TalkPhase phase) {
@@ -54,11 +63,18 @@ class AssistantTalkPanel extends StatelessWidget {
     return ValueListenableBuilder<TalkPhase>(
       valueListenable: phase,
       builder: (context, current, _) {
-        final header = _TalkHeader(
-          phase: current,
-          onPhoto: onPhoto,
-          onEnd: onEnd,
-        );
+        final languages = multiLanguage;
+        final header = languages == null || onLanguages == null
+            ? _TalkHeader(phase: current, onPhoto: onPhoto, onEnd: onEnd)
+            : ValueListenableBuilder<bool>(
+                valueListenable: languages,
+                builder: (context, multi, _) => _TalkHeader(
+                  phase: current,
+                  onPhoto: onPhoto,
+                  onEnd: onEnd,
+                  onLanguages: multi ? onLanguages : null,
+                ),
+              );
         final status = _TalkStatus(text: label(loc, current));
         if (compact(context)) {
           return Row(
@@ -117,11 +133,13 @@ class _TalkHeader extends StatelessWidget {
   final TalkPhase phase;
   final VoidCallback? onPhoto;
   final VoidCallback onEnd;
+  final VoidCallback? onLanguages;
 
   const _TalkHeader({
     required this.phase,
     required this.onPhoto,
     required this.onEnd,
+    this.onLanguages,
   });
 
   @override
@@ -139,6 +157,12 @@ class _TalkHeader extends StatelessWidget {
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
           ),
         ),
+        if (onLanguages != null)
+          IconButton(
+            tooltip: loc.voiceOtherLanguagesTitle,
+            onPressed: phase == TalkPhase.thinking ? null : onLanguages,
+            icon: const Icon(Icons.translate_rounded),
+          ),
         if (photo != null)
           IconButton(
             tooltip: loc.assistantPhotoButton,

@@ -10,6 +10,10 @@ class TtsService implements InsightSpeaker {
   bool speaking = false;
   bool paused = false;
 
+  /// The app's own voice language, and the one in use now.
+  String? _base;
+  String? _current;
+
   Future<void> init(BuildContext context, VoidCallback onStateChanged) async {
     try {
       final FlutterTts tts = FlutterTts();
@@ -27,6 +31,8 @@ class TtsService implements InsightSpeaker {
       }
 
       await tts.setLanguage(ttsLanguage);
+      _base = ttsLanguage;
+      _current = ttsLanguage;
       await tts.setSpeechRate(0.45);
       await tts.awaitSpeakCompletion(true);
 
@@ -70,6 +76,24 @@ class TtsService implements InsightSpeaker {
     } catch (e) {
       available = false;
       onStateChanged();
+    }
+  }
+
+  /// Reads in the voice for [tag] (such as "es"), or the app's own voice
+  /// when [tag] is null. False when the phone has no voice for it; the
+  /// voice in use then stays.
+  Future<bool> useLanguage(String? tag) async {
+    final tts = _tts;
+    final wanted = tag ?? _base;
+    if (tts == null || wanted == null) return false;
+    if (wanted == _current) return true;
+    try {
+      if (await tts.isLanguageAvailable(wanted) == false) return false;
+      await tts.setLanguage(wanted);
+      _current = wanted;
+      return true;
+    } catch (_) {
+      return false;
     }
   }
 

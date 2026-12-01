@@ -32,6 +32,7 @@ import 'package:vaultara/features/assistant/services/assistant_open_chat.dart';
 import 'package:vaultara/features/assistant/services/assistant_report_store.dart';
 import 'package:vaultara/features/assistant/services/assistant_service.dart';
 import 'package:vaultara/features/assistant/services/talk_voice.dart';
+import 'package:vaultara/features/assistant/services/answer_language.dart';
 import 'package:vaultara/features/assistant/services/voice_input.dart';
 import 'package:vaultara/features/assistant/logic/talk_words.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_question_chip.dart';
@@ -147,6 +148,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
   // turn still running from before.
   bool _talk = false;
   int _talkToken = 0;
+
+  /// Whether this screen already said the phone has no voice for the
+  /// language of an answer (said once, in Talk mode or reading aloud).
+  bool _noVoiceShown = false;
   final TalkVoice _talkVoice = TalkVoice();
   final ValueNotifier<TalkPhase> _talkPhase = ValueNotifier<TalkPhase>(
     TalkPhase.idle,
@@ -351,12 +356,25 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     }
     _pendingSpeech = message;
     setState(() => _speakingMessage = message);
-    await _tts.speak(
-      AssistantNumberMask.speech(
-        AppLocalizations.of(context)!,
-        AssistantPlainText.speech(message.text),
-      ),
+    final loc = AppLocalizations.of(context)!;
+    final speech = AssistantNumberMask.speech(
+      loc,
+      AssistantPlainText.speech(message.text),
     );
+    // Read it in the voice of its own language, typed or spoken.
+    final language = await AnswerLanguage.of(speech);
+    if (!mounted || !identical(_pendingSpeech, message)) return;
+    final voiced = await _tts.useLanguage(language);
+    if (!mounted || !identical(_pendingSpeech, message)) return;
+    if (!voiced && language != null && !_noVoiceShown) {
+      _noVoiceShown = true;
+      ActionFeedbackSnackbar.showInfo(
+        context,
+        loc.talkNoVoiceForLanguage,
+        icon: Icons.record_voice_over_rounded,
+      );
+    }
+    await _tts.speak(speech);
   }
 
   void _prefillSharedText() {
@@ -892,6 +910,18 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
       },
     );
     if (picked == null || !mounted) return;
+    if (_talk) {
+      await _voice.setOtherLanguages(picked);
+      if (!mounted) return;
+      setState(() {});
+      // Listen again with the new languages.
+      final token = _talkToken;
+      if (_talkPhase.value == TalkPhase.listening) {
+        await _voice.cancel();
+        if (_talkLive(token)) await _talkListen(token);
+      }
+      return;
+    }
     await _cancelVoice();
     await _voice.setOtherLanguages(picked);
     if (!mounted) return;
@@ -975,8 +1005,18 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
   Future<void> _talkSay(String text, int token, {String? language}) async {
     if (!_talkLive(token)) return;
     _talkPhase.value = TalkPhase.speaking;
-    await _talkVoice.useLanguage(language);
+    final voiced = await _talkVoice.useLanguage(language);
     if (!_talkLive(token)) return;
+    if (!voiced && language != null && !_noVoiceShown) {
+      // No voice for that language on this phone: say so once, and read it
+      // with the voice there is.
+      _noVoiceShown = true;
+      ActionFeedbackSnackbar.showInfo(
+        context,
+        AppLocalizations.of(context)!.talkNoVoiceForLanguage,
+        icon: Icons.record_voice_over_rounded,
+      );
+    }
     await _talkVoice.speak(text);
   }
 
@@ -1038,9 +1078,14 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
     _talkCaption.value = AssistantNumberMask.hide(
       AssistantPlainText.clean(message.text),
     ).trim();
-    // The answer in the voice of the language the user spoke, then the
-    // app's own question in the app's voice.
-    await _talkSay(speech, token, language: _voice.spokenLanguage);
+    // The answer in the voice of its own language (a Spanish answer gets a
+    // Spanish voice), then the app's own question in the app's voice.
+    final language = AnswerLanguage.pickVoice(
+      answer: await AnswerLanguage.of(speech),
+      spoken: _voice.spokenLanguage,
+    );
+    if (!_talkLive(token)) return;
+    await _talkSay(speech, token, language: language);
     if (pending.isNotEmpty && !asks) {
       await _talkSay(loc.talkConfirmAsk, token);
     }
@@ -1723,6 +1768,8 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen> {
                             onOrb: _talkOrb,
                             onEnd: _exitTalk,
                             onPhoto: _talkPhoto,
+                            multiLanguage: _voice.multiLanguage,
+                            onLanguages: _chooseOtherLanguages,
                           )
                         : ValueListenableBuilder<bool>(
                             valueListenable: _voice.open,
