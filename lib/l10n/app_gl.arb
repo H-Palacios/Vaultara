@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Este teléfono aínda non ten voz para ese idioma, así que o le a voz habitual. Podes engadir unha nos axustes de texto a voz do teléfono.",
+  "talkGoAhead": "Sigo adiante?",
+  "talkTapToCancel": "Toca para cancelar",
+  "talkTryAgainAsk": "Téntoo de novo?",
+  "talkSlower": "Vale, falarei máis amodo.",
+  "talkFaster": "Vale, falarei máis rápido.",
+  "talkSpeedLimit": "A velocidade non dá para máis.",
+  "talkLouderHint": "Xa estou ao volume máximo. Sobe o volume do teléfono para oírme mellor.",
+  "talkIdleHint": "Sigo aquí. Toca cando esteas listo.",
+  "talkPaused": "En pausa. Toca para falar.",
   "talkNotDone": "Non se puido facer. Revisa os detalles na pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"

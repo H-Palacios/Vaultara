@@ -4106,6 +4106,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Šiame telefone dar nėra tos kalbos balso, todėl skaito įprastas balsas. Jį galite pridėti telefono teksto į kalbą nustatymuose.",
+  "talkGoAhead": "Ar tęsti?",
+  "talkTapToCancel": "Bakstelėkite, kad atšauktumėte",
+  "talkTryAgainAsk": "Ar bandyti dar kartą?",
+  "talkSlower": "Gerai, kalbėsiu lėčiau.",
+  "talkFaster": "Gerai, kalbėsiu greičiau.",
+  "talkSpeedLimit": "Greitis daugiau nesikeičia.",
+  "talkLouderHint": "Jau esu didžiausio garsumo. Padidinkite telefono garsą, kad geriau girdėtumėte.",
+  "talkIdleHint": "Vis dar esu čia. Bakstelėkite, kai būsite pasiruošę.",
+  "talkPaused": "Pristabdyta. Bakstelėkite, kad kalbėtumėte.",
   "talkNotDone": "Nepavyko. Patikrinkite informaciją ekrane.",
   "@talkNotDone": {
     "description": "talkNotDone"

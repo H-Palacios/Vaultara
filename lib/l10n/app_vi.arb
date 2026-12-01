@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Điện thoại này chưa có giọng cho ngôn ngữ đó nên giọng thường sẽ đọc. Bạn có thể thêm giọng trong cài đặt chuyển văn bản thành giọng nói của điện thoại.",
+  "talkGoAhead": "Tôi tiếp tục nhé?",
+  "talkTapToCancel": "Chạm để hủy",
+  "talkTryAgainAsk": "Thử lại nhé?",
+  "talkSlower": "Được, tôi sẽ nói chậm hơn.",
+  "talkFaster": "Được, tôi sẽ nói nhanh hơn.",
+  "talkSpeedLimit": "Tốc độ chỉ đến mức này thôi.",
+  "talkLouderHint": "Âm lượng đã ở mức tối đa. Hãy tăng âm lượng điện thoại để nghe rõ hơn.",
+  "talkIdleHint": "Tôi vẫn ở đây. Chạm khi bạn sẵn sàng.",
+  "talkPaused": "Đã tạm dừng. Chạm để nói.",
   "talkNotDone": "Việc đó chưa thực hiện được. Hãy kiểm tra thông tin trên màn hình.",
   "@talkNotDone": {
     "description": "talkNotDone"

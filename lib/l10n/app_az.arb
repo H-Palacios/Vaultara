@@ -3838,6 +3838,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Bu telefonda hələ o dil üçün səs yoxdur, ona görə adi səs oxuyur. Telefonunuzun mətndən nitqə ayarlarında əlavə edə bilərsiniz.",
+  "talkGoAhead": "Davam edim?",
+  "talkTapToCancel": "Ləğv etmək üçün toxunun",
+  "talkTryAgainAsk": "Yenidən cəhd edim?",
+  "talkSlower": "Yaxşı, daha yavaş danışacağam.",
+  "talkFaster": "Yaxşı, daha sürətli danışacağam.",
+  "talkSpeedLimit": "Sürət bundan artıq dəyişmir.",
+  "talkLouderHint": "Səs artıq ən yüksəkdədir. Məni yaxşı eşitmək üçün telefonun səsini artırın.",
+  "talkIdleHint": "Hələ buradayam. Hazır olanda toxunun.",
+  "talkPaused": "Dayandırıldı. Danışmaq üçün toxunun.",
   "talkNotDone": "Alınmadı. Ekrandakı təfərrüatları yoxlayın.",
   "@talkNotDone": {
     "description": "talkNotDone"

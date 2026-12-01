@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ta telefon še nima glasu za ta jezik, zato bere običajni glas. Dodate ga lahko v nastavitvah pretvorbe besedila v govor na telefonu.",
+  "talkGoAhead": "Naj nadaljujem?",
+  "talkTapToCancel": "Tapnite za preklic",
+  "talkTryAgainAsk": "Naj poskusim znova?",
+  "talkSlower": "V redu, govoril bom počasneje.",
+  "talkFaster": "V redu, govoril bom hitreje.",
+  "talkSpeedLimit": "Hitrost ne gre dlje od tega.",
+  "talkLouderHint": "Sem že na polni glasnosti. Povečajte glasnost telefona, da me boste bolje slišali.",
+  "talkIdleHint": "Še vedno sem tu. Tapnite, ko boste pripravljeni.",
+  "talkPaused": "Začasno ustavljeno. Tapnite za govor.",
   "talkNotDone": "To ni uspelo. Preverite podrobnosti na zaslonu.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -3838,6 +3838,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Bu telefonda hali u til uchun ovoz yoʻq, shuning uchun odatdagi ovoz oʻqiydi. Telefonning matnni nutqqa aylantirish sozlamalarida qoʻshishingiz mumkin.",
+  "talkGoAhead": "Davom etaymi?",
+  "talkTapToCancel": "Bekor qilish uchun bosing",
+  "talkTryAgainAsk": "Qayta urinib koʻraymi?",
+  "talkSlower": "Mayli, sekinroq gapiraman.",
+  "talkFaster": "Mayli, tezroq gapiraman.",
+  "talkSpeedLimit": "Tezlik bundan ortiq oʻzgarmaydi.",
+  "talkLouderHint": "Ovoz allaqachon eng baland. Meni yaxshiroq eshitish uchun telefon ovozini oshiring.",
+  "talkIdleHint": "Hali shu yerdaman. Tayyor boʻlsangiz bosing.",
+  "talkPaused": "Pauza. Gapirish uchun bosing.",
   "talkNotDone": "Bu amalga oshmadi. Ekrandagi tafsilotlarni tekshiring.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Wala pang boses ang phone na ito para sa wikang iyon, kaya ang karaniwang boses ang babasa. Puwede kang magdagdag sa text-to-speech settings ng phone.",
+  "talkGoAhead": "Itutuloy ko ba?",
+  "talkTapToCancel": "I-tap para kanselahin",
+  "talkTryAgainAsk": "Susubukan ko ba ulit?",
+  "talkSlower": "Sige, magsasalita ako nang mas mabagal.",
+  "talkFaster": "Sige, magsasalita ako nang mas mabilis.",
+  "talkSpeedLimit": "Hanggang dito lang ang bilis.",
+  "talkLouderHint": "Nasa pinakamalakas na ako. Lakasan ang volume ng phone para mas marinig mo ako.",
+  "talkIdleHint": "Nandito pa rin ako. I-tap kapag handa ka na.",
+  "talkPaused": "Naka-pause. I-tap para magsalita.",
   "talkNotDone": "Hindi ito natuloy. Tingnan ang mga detalye sa screen.",
   "@talkNotDone": {
     "description": "talkNotDone"

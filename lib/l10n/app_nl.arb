@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Deze telefoon heeft nog geen stem voor die taal, dus de gewone stem leest het voor. Je kunt er een toevoegen in de tekst-naar-spraakinstellingen van je telefoon.",
+  "talkGoAhead": "Zal ik doorgaan?",
+  "talkTapToCancel": "Tik om te annuleren",
+  "talkTryAgainAsk": "Zal ik het opnieuw proberen?",
+  "talkSlower": "Oké, ik praat langzamer.",
+  "talkFaster": "Oké, ik praat sneller.",
+  "talkSpeedLimit": "Verder gaat de snelheid niet.",
+  "talkLouderHint": "Ik sta al op vol volume. Zet je telefoon harder om me beter te horen.",
+  "talkIdleHint": "Ik ben er nog. Tik als je klaar bent.",
+  "talkPaused": "Gepauzeerd. Tik om te praten.",
   "talkNotDone": "Dat is niet gelukt. Controleer de gegevens op het scherm.",
   "@talkNotDone": {
     "description": "talkNotDone"

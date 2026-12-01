@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "בטלפון הזה עדיין אין קול לשפה הזו, אז הקול הרגיל מקריא. אפשר להוסיף קול בהגדרות המרת טקסט לדיבור בטלפון.",
+  "talkGoAhead": "להמשיך?",
+  "talkTapToCancel": "הקש לביטול",
+  "talkTryAgainAsk": "לנסות שוב?",
+  "talkSlower": "בסדר, אדבר לאט יותר.",
+  "talkFaster": "בסדר, אדבר מהר יותר.",
+  "talkSpeedLimit": "המהירות לא משתנה יותר מזה.",
+  "talkLouderHint": "אני כבר בעוצמה מלאה. הגבר את עוצמת הטלפון כדי לשמוע אותי טוב יותר.",
+  "talkIdleHint": "אני עדיין כאן. הקש כשתהיה מוכן.",
+  "talkPaused": "מושהה. הקש כדי לדבר.",
   "talkNotDone": "זה לא הצליח. בדקו את הפרטים במסך.",
   "@talkNotDone": {
     "description": "talkNotDone"

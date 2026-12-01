@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Bu telefonda henüz o dil için ses yok, bu yüzden normal ses okuyor. Telefonun metin okuma ayarlarından bir ses ekleyebilirsiniz.",
+  "talkGoAhead": "Devam edeyim mi?",
+  "talkTapToCancel": "İptal etmek için dokunun",
+  "talkTryAgainAsk": "Tekrar deneyeyim mi?",
+  "talkSlower": "Tamam, daha yavaş konuşacağım.",
+  "talkFaster": "Tamam, daha hızlı konuşacağım.",
+  "talkSpeedLimit": "Hız bundan öteye gitmiyor.",
+  "talkLouderHint": "Ses zaten en yüksekte. Beni daha iyi duymak için telefonun sesini açın.",
+  "talkIdleHint": "Hâlâ buradayım. Hazır olduğunuzda dokunun.",
+  "talkPaused": "Duraklatıldı. Konuşmak için dokunun.",
   "talkNotDone": "Bu gerçekleşmedi. Ekrandaki ayrıntıları kontrol edin.",
   "@talkNotDone": {
     "description": "talkNotDone"

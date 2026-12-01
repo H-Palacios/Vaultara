@@ -4106,6 +4106,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Šajā tālrunī vēl nav balss šai valodai, tāpēc lasa ierastā balss. To var pievienot tālruņa teksta pārvēršanas runā iestatījumos.",
+  "talkGoAhead": "Vai turpināt?",
+  "talkTapToCancel": "Pieskarieties, lai atceltu",
+  "talkTryAgainAsk": "Vai mēģināt vēlreiz?",
+  "talkSlower": "Labi, runāšu lēnāk.",
+  "talkFaster": "Labi, runāšu ātrāk.",
+  "talkSpeedLimit": "Ātrums vairāk nemainās.",
+  "talkLouderHint": "Skaļums jau ir maksimālais. Palieliniet tālruņa skaļumu, lai mani labāk dzirdētu.",
+  "talkIdleHint": "Es joprojām esmu šeit. Pieskarieties, kad esat gatavs.",
+  "talkPaused": "Pauzēts. Pieskarieties, lai runātu.",
   "talkNotDone": "Tas neizdevās. Pārbaudiet informāciju ekrānā.",
   "@talkNotDone": {
     "description": "talkNotDone"

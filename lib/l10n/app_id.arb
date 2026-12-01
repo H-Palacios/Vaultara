@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ponsel ini belum punya suara untuk bahasa itu, jadi suara biasa yang membacakan. Anda bisa menambahkannya di pengaturan teks ke ucapan ponsel.",
+  "talkGoAhead": "Lanjutkan?",
+  "talkTapToCancel": "Ketuk untuk membatalkan",
+  "talkTryAgainAsk": "Coba lagi?",
+  "talkSlower": "Oke, saya akan bicara lebih lambat.",
+  "talkFaster": "Oke, saya akan bicara lebih cepat.",
+  "talkSpeedLimit": "Kecepatannya tidak bisa lebih dari itu.",
+  "talkLouderHint": "Volume saya sudah maksimal. Naikkan volume ponsel agar lebih jelas.",
+  "talkIdleHint": "Saya masih di sini. Ketuk saat Anda siap.",
+  "talkPaused": "Dijeda. Ketuk untuk bicara.",
   "talkNotDone": "Itu tidak berhasil. Periksa detail di layar.",
   "@talkNotDone": {
     "description": "talkNotDone"

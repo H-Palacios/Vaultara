@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Fóònù yìí kò tíì ní ohùn fún èdè yẹn, nítorí náà ohùn àtijọ́ ló ń kà á. O lè fi ọ̀kan kún un nínú ètò ọ̀rọ̀-sí-ohùn fóònù rẹ.",
+  "talkGoAhead": "Ṣé kí n tẹ̀síwájú?",
+  "talkTapToCancel": "Tẹ̀ láti fagilé",
+  "talkTryAgainAsk": "Ṣé kí n tún gbìyànjú?",
+  "talkSlower": "Ó dáa, màá sọ̀rọ̀ díẹ̀díẹ̀.",
+  "talkFaster": "Ó dáa, màá sọ̀rọ̀ kíákíá.",
+  "talkSpeedLimit": "Iyára kò ju báyìí lọ.",
+  "talkLouderHint": "Ohùn mi ti ga jùlọ tẹ́lẹ̀. Gbé ohùn fóònù rẹ sókè kí o lè gbọ́ mi dáadáa.",
+  "talkIdleHint": "Mo ṣì wà níbí. Tẹ̀ nígbà tí o bá ṣetán.",
+  "talkPaused": "Ó ti dánudúró. Tẹ̀ láti sọ̀rọ̀.",
   "talkNotDone": "Ìyẹn kò ṣe é ṣe. Ṣàyẹ̀wò àwọn àlàyé lórí ìbòjú.",
   "@talkNotDone": {
     "description": "talkNotDone"

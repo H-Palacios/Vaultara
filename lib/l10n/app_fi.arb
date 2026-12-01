@@ -4106,6 +4106,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Puhelimessa ei vielä ole ääntä sille kielelle, joten tavallinen ääni lukee sen. Voit lisätä äänen puhelimen tekstistä puheeksi -asetuksista.",
+  "talkGoAhead": "Jatkanko?",
+  "talkTapToCancel": "Peruuta napauttamalla",
+  "talkTryAgainAsk": "Yritänkö uudelleen?",
+  "talkSlower": "Selvä, puhun hitaammin.",
+  "talkFaster": "Selvä, puhun nopeammin.",
+  "talkSpeedLimit": "Nopeus ei muutu tästä enempää.",
+  "talkLouderHint": "Olen jo täysillä. Lisää puhelimen äänenvoimakkuutta, niin kuulet paremmin.",
+  "talkIdleHint": "Olen yhä täällä. Napauta, kun olet valmis.",
+  "talkPaused": "Tauolla. Puhu napauttamalla.",
   "talkNotDone": "Se ei onnistunut. Tarkista tiedot näytöltä.",
   "@talkNotDone": {
     "description": "talkNotDone"

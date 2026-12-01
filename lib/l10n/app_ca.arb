@@ -4119,6 +4119,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Aquest telèfon encara no té cap veu per a aquesta llengua, així que la llegeix la veu habitual. En pots afegir una a la configuració de text a veu del telèfon.",
+  "talkGoAhead": "Continuo?",
+  "talkTapToCancel": "Toca per cancel·lar",
+  "talkTryAgainAsk": "Ho torno a provar?",
+  "talkSlower": "D'acord, parlaré més a poc a poc.",
+  "talkFaster": "D'acord, parlaré més de pressa.",
+  "talkSpeedLimit": "La velocitat no va més enllà.",
+  "talkLouderHint": "Ja soc al volum màxim. Apuja el volum del telèfon per sentir-me millor.",
+  "talkIdleHint": "Encara soc aquí. Toca quan estiguis a punt.",
+  "talkPaused": "En pausa. Toca per parlar.",
   "talkNotDone": "No s'ha pogut fer. Revisa els detalls a la pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"

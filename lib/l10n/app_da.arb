@@ -4119,6 +4119,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefonen har endnu ingen stemme til det sprog, så den sædvanlige stemme læser op. Du kan tilføje en i telefonens indstillinger for tekst til tale.",
+  "talkGoAhead": "Skal jeg fortsætte?",
+  "talkTapToCancel": "Tryk for at annullere",
+  "talkTryAgainAsk": "Skal jeg prøve igen?",
+  "talkSlower": "Okay, jeg taler langsommere.",
+  "talkFaster": "Okay, jeg taler hurtigere.",
+  "talkSpeedLimit": "Længere kan hastigheden ikke gå.",
+  "talkLouderHint": "Jeg er allerede på fuld lydstyrke. Skru op for telefonen for at høre mig bedre.",
+  "talkIdleHint": "Jeg er her stadig. Tryk, når du er klar.",
+  "talkPaused": "Sat på pause. Tryk for at tale.",
   "talkNotDone": "Det gik ikke igennem. Tjek detaljerne på skærmen.",
   "@talkNotDone": {
     "description": "talkNotDone"

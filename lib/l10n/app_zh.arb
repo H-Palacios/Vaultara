@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "这部手机还没有该语言的语音，所以用平常的语音朗读。你可以在手机的文字转语音设置中添加。",
+  "talkGoAhead": "要继续吗？",
+  "talkTapToCancel": "点按取消",
+  "talkTryAgainAsk": "要再试一次吗？",
+  "talkSlower": "好的，我会说慢一点。",
+  "talkFaster": "好的，我会说快一点。",
+  "talkSpeedLimit": "语速已经到头了。",
+  "talkLouderHint": "音量已经是最大了。调高手机音量能听得更清楚。",
+  "talkIdleHint": "我还在。准备好了就点按。",
+  "talkPaused": "已暂停。点按说话。",
   "talkNotDone": "未能完成。请查看屏幕上的详情。",
   "@talkNotDone": {
     "description": "talkNotDone"

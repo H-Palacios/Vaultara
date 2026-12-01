@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Questo telefono non ha ancora una voce per quella lingua, quindi legge la voce abituale. Puoi aggiungerne una nelle impostazioni di sintesi vocale del telefono.",
+  "talkGoAhead": "Procedo?",
+  "talkTapToCancel": "Tocca per annullare",
+  "talkTryAgainAsk": "Riprovo?",
+  "talkSlower": "Va bene, parlerò più lentamente.",
+  "talkFaster": "Va bene, parlerò più velocemente.",
+  "talkSpeedLimit": "La velocità non va oltre.",
+  "talkLouderHint": "Sono già al volume massimo. Alza il volume del telefono per sentirmi meglio.",
+  "talkIdleHint": "Sono ancora qui. Tocca quando sei pronto.",
+  "talkPaused": "In pausa. Tocca per parlare.",
   "talkNotDone": "Non è andato a buon fine. Controlla i dettagli sullo schermo.",
   "@talkNotDone": {
     "description": "talkNotDone"

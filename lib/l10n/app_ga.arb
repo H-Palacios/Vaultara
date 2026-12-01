@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Níl guth don teanga sin ar an bhfón seo fós, mar sin léann an gnáthghuth é. Is féidir ceann a chur leis i socruithe téacs go caint an fhóin.",
+  "talkGoAhead": "An leanfaidh mé ar aghaidh?",
+  "talkTapToCancel": "Tapáil chun cealú",
+  "talkTryAgainAsk": "An mbainfidh mé triail eile as?",
+  "talkSlower": "Ceart go leor, labhróidh mé níos moille.",
+  "talkFaster": "Ceart go leor, labhróidh mé níos tapúla.",
+  "talkSpeedLimit": "Ní théann an luas níos faide ná sin.",
+  "talkLouderHint": "Táim ar an airde iomlán cheana. Ardaigh airde an fhóin chun mé a chloisteáil níos fearr.",
+  "talkIdleHint": "Táim fós anseo. Tapáil nuair a bheidh tú réidh.",
+  "talkPaused": "Curtha ar sos. Tapáil chun labhairt.",
   "talkNotDone": "Níor éirigh leis sin. Seiceáil na sonraí ar an scáileán.",
   "@talkNotDone": {
     "description": "talkNotDone"

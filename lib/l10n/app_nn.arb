@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefonen har enno inga stemme for det språket, så den vanlege stemma les. Du kan leggje til ei i innstillingane for tekst til tale på telefonen.",
+  "talkGoAhead": "Skal eg halde fram?",
+  "talkTapToCancel": "Trykk for å avbryte",
+  "talkTryAgainAsk": "Skal eg prøve igjen?",
+  "talkSlower": "Greitt, eg snakkar saktare.",
+  "talkFaster": "Greitt, eg snakkar raskare.",
+  "talkSpeedLimit": "Lenger går ikkje farten.",
+  "talkLouderHint": "Eg er alt på full lydstyrke. Skru opp volumet på telefonen for å høyre meg betre.",
+  "talkIdleHint": "Eg er her framleis. Trykk når du er klar.",
+  "talkPaused": "Sett på pause. Trykk for å snakke.",
   "talkNotDone": "Det gjekk ikkje gjennom. Sjekk detaljane på skjermen.",
   "@talkNotDone": {
     "description": "talkNotDone"

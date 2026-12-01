@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Síminn er ekki enn með rödd fyrir þetta tungumál, svo venjulega röddin les. Þú getur bætt við rödd í talgervilsstillingum símans.",
+  "talkGoAhead": "Á ég að halda áfram?",
+  "talkTapToCancel": "Ýttu til að hætta við",
+  "talkTryAgainAsk": "Á ég að reyna aftur?",
+  "talkSlower": "Allt í lagi, ég tala hægar.",
+  "talkFaster": "Allt í lagi, ég tala hraðar.",
+  "talkSpeedLimit": "Hraðinn nær ekki lengra.",
+  "talkLouderHint": "Ég er nú þegar á fullum styrk. Hækkaðu í símanum til að heyra betur í mér.",
+  "talkIdleHint": "Ég er hér enn. Ýttu þegar þú ert tilbúin(n).",
+  "talkPaused": "Í bið. Ýttu til að tala.",
   "talkNotDone": "Þetta tókst ekki. Skoðaðu upplýsingarnar á skjánum.",
   "@talkNotDone": {
     "description": "talkNotDone"

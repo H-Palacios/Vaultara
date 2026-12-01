@@ -4106,6 +4106,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ezen a telefonon még nincs hang ehhez a nyelvhez, ezért a szokásos hang olvassa fel. A telefon szövegfelolvasási beállításaiban hozzáadhat egyet.",
+  "talkGoAhead": "Folytassam?",
+  "talkTapToCancel": "Koppintson a megszakításhoz",
+  "talkTryAgainAsk": "Próbáljam újra?",
+  "talkSlower": "Rendben, lassabban beszélek.",
+  "talkFaster": "Rendben, gyorsabban beszélek.",
+  "talkSpeedLimit": "Ennél jobban nem változik a sebesség.",
+  "talkLouderHint": "Már teljes hangerőn vagyok. Hangosítsa fel a telefont, hogy jobban halljon.",
+  "talkIdleHint": "Még itt vagyok. Koppintson, ha készen áll.",
+  "talkPaused": "Szüneteltetve. Koppintson a beszédhez.",
   "talkNotDone": "Ez nem sikerült. Nézd meg a részleteket a képernyőn.",
   "@talkNotDone": {
     "description": "talkNotDone"

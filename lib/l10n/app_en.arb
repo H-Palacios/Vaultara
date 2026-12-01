@@ -13498,6 +13498,42 @@
   "@talkNoVoiceForLanguage": {
     "description": "Talk mode: the answer is in a language the phone has no voice for"
   },
+  "talkGoAhead": "Shall I go ahead?",
+  "@talkGoAhead": {
+    "description": "Talk mode: asks whether to save the cards just prepared, in any wording"
+  },
+  "talkTapToCancel": "Tap to cancel",
+  "@talkTapToCancel": {
+    "description": "Talk mode: shown while thinking; the button cancels the question"
+  },
+  "talkTryAgainAsk": "Shall I try again?",
+  "@talkTryAgainAsk": {
+    "description": "Talk mode: asked after a connection error"
+  },
+  "talkSlower": "Okay, I'll speak slower.",
+  "@talkSlower": {
+    "description": "Talk mode: the user asked for slower speech"
+  },
+  "talkFaster": "Okay, I'll speak faster.",
+  "@talkFaster": {
+    "description": "Talk mode: the user asked for faster speech"
+  },
+  "talkSpeedLimit": "That's as far as the speed goes.",
+  "@talkSpeedLimit": {
+    "description": "Talk mode: speech is already as slow or fast as it goes"
+  },
+  "talkLouderHint": "I'm already at full volume. Turn up your phone's volume to hear me better.",
+  "@talkLouderHint": {
+    "description": "Talk mode: the user asked for a louder voice"
+  },
+  "talkIdleHint": "I'm still here. Tap when you're ready.",
+  "@talkIdleHint": {
+    "description": "Talk mode: said once after the user stayed silent"
+  },
+  "talkPaused": "Paused. Tap to speak.",
+  "@talkPaused": {
+    "description": "Talk mode: paused when the app or tab was left"
+  },
   "talkNotDone": "That did not go through. Check the details on the screen.",
   "@talkNotDone": {
     "description": "talkNotDone"

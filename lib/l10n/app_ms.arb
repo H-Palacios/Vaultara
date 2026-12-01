@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefon ini belum ada suara untuk bahasa itu, jadi suara biasa yang membaca. Anda boleh menambahnya dalam tetapan teks ke pertuturan telefon.",
+  "talkGoAhead": "Teruskan?",
+  "talkTapToCancel": "Ketik untuk membatalkan",
+  "talkTryAgainAsk": "Cuba lagi?",
+  "talkSlower": "Baik, saya akan bercakap lebih perlahan.",
+  "talkFaster": "Baik, saya akan bercakap lebih laju.",
+  "talkSpeedLimit": "Kelajuan tidak boleh lebih dari itu.",
+  "talkLouderHint": "Kelantangan saya sudah maksimum. Kuatkan kelantangan telefon untuk dengar lebih jelas.",
+  "talkIdleHint": "Saya masih di sini. Ketik apabila anda bersedia.",
+  "talkPaused": "Dijeda. Ketik untuk bercakap.",
   "talkNotDone": "Itu tidak berjaya. Semak butiran pada skrin.",
   "@talkNotDone": {
     "description": "talkNotDone"

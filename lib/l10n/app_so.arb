@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Taleefankan wali ma laha cod luqaddaas, sidaa darteed codka caadiga ah ayaa akhrinaya. Waxaad ku dari kartaa dejinta qoraal-ilaa-hadal ee taleefankaaga.",
+  "talkGoAhead": "Ma sii wadaa?",
+  "talkTapToCancel": "Taabo si aad u joojiso",
+  "talkTryAgainAsk": "Mar kale ma isku dayaa?",
+  "talkSlower": "Hagaag, si tartiib ah ayaan u hadli doonaa.",
+  "talkFaster": "Hagaag, si dhakhso ah ayaan u hadli doonaa.",
+  "talkSpeedLimit": "Xawaaruhu intaas kama sii badna.",
+  "talkLouderHint": "Codku horeba wuu ugu dhan yahay. Kor u qaad codka taleefankaaga si aad iigu maqasho si fiican.",
+  "talkIdleHint": "Weli halkan ayaan joogaa. Taabo markaad diyaar tahay.",
+  "talkPaused": "Waa la hakiyay. Taabo si aad u hadasho.",
   "talkNotDone": "Taasi ma dhicin. Hubi faahfaahinta shaashadda.",
   "@talkNotDone": {
     "description": "talkNotDone"

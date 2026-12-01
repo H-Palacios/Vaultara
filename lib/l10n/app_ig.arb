@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ekwentị a enweghị olu maka asụsụ ahụ ugbu a, ya mere olu a na-ejikarị na-agụ ya. Ị nwere ike ịgbakwunye otu na ntọala ederede gaa n'okwu nke ekwentị gị.",
+  "talkGoAhead": "Ka m gaa n'ihu?",
+  "talkTapToCancel": "Pịa ka ịkagbu",
+  "talkTryAgainAsk": "Ka m nwaa ọzọ?",
+  "talkSlower": "Ọ dị mma, m ga-ekwu nwayọọ.",
+  "talkFaster": "Ọ dị mma, m ga-ekwu ngwa ngwa.",
+  "talkSpeedLimit": "Ọsọ anaghị agafe nke a.",
+  "talkLouderHint": "Olu m adịlarị n'ọkwa kachasị elu. Bulie olu ekwentị gị ka ị nụ m nke ọma.",
+  "talkIdleHint": "M ka nọ ebe a. Pịa mgbe ị dị njikere.",
+  "talkPaused": "Kwụsịtụrụ. Pịa ka ị kwuo okwu.",
   "talkNotDone": "Nke ahụ agaghị. Lelee nkọwa dị na ihuenyo.",
   "@talkNotDone": {
     "description": "talkNotDone"

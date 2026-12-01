@@ -4119,6 +4119,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "এই ফোনে এখনও সেই ভাষার কোনো ভয়েস নেই, তাই সাধারণ ভয়েস পড়ছে। ফোনের টেক্সট-টু-স্পিচ সেটিংসে একটি যোগ করতে পারেন।",
+  "talkGoAhead": "আমি কি এগোব?",
+  "talkTapToCancel": "বাতিল করতে ট্যাপ করুন",
+  "talkTryAgainAsk": "আবার চেষ্টা করব?",
+  "talkSlower": "ঠিক আছে, আমি আরও ধীরে বলব।",
+  "talkFaster": "ঠিক আছে, আমি আরও দ্রুত বলব।",
+  "talkSpeedLimit": "গতি এর বেশি বদলায় না।",
+  "talkLouderHint": "আমি ইতিমধ্যে পূর্ণ ভলিউমে আছি। ভালো শুনতে ফোনের ভলিউম বাড়ান।",
+  "talkIdleHint": "আমি এখনও আছি। প্রস্তুত হলে ট্যাপ করুন।",
+  "talkPaused": "বিরতি। কথা বলতে ট্যাপ করুন।",
   "talkNotDone": "এটি হয়নি। স্ক্রিনে বিস্তারিত দেখে নিন।",
   "@talkNotDone": {
     "description": "talkNotDone"

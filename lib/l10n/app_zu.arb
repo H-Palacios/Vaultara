@@ -4080,6 +4080,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Le foni ayikabi nalo izwi lalolo limi, ngakho izwi elivamile liyafunda. Ungengeza elilodwa kuzilungiselelo zombhalo-kuya-enkulumweni zefoni yakho.",
+  "talkGoAhead": "Ngiqhubeke?",
+  "talkTapToCancel": "Thepha ukuze ukhansele",
+  "talkTryAgainAsk": "Ngizame futhi?",
+  "talkSlower": "Kulungile, ngizokhuluma kancane.",
+  "talkFaster": "Kulungile, ngizokhuluma ngokushesha.",
+  "talkSpeedLimit": "Ijubane alidluli lapha.",
+  "talkLouderHint": "Sengivele ngisezingeni eliphezulu lomsindo. Khulisa umsindo wefoni ukuze ungizwe kangcono.",
+  "talkIdleHint": "Ngisekhona. Thepha uma usukulungile.",
+  "talkPaused": "Kumisiwe. Thepha ukuze ukhulume.",
   "talkNotDone": "Lokho akuphumelelanga. Hlola imininingwane esikrinini.",
   "@talkNotDone": {
     "description": "talkNotDone"

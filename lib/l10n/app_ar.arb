@@ -4126,6 +4126,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "لا يوجد في هذا الهاتف صوت لتلك اللغة بعد، لذا يقرؤها الصوت المعتاد. يمكنك إضافة صوت من إعدادات تحويل النص إلى كلام في هاتفك.",
+  "talkGoAhead": "هل أتابع؟",
+  "talkTapToCancel": "انقر للإلغاء",
+  "talkTryAgainAsk": "هل أحاول مرة أخرى؟",
+  "talkSlower": "حسنًا، سأتحدث ببطء أكثر.",
+  "talkFaster": "حسنًا، سأتحدث بسرعة أكبر.",
+  "talkSpeedLimit": "هذا أقصى ما تصل إليه السرعة.",
+  "talkLouderHint": "الصوت في أعلى مستوى بالفعل. ارفع صوت هاتفك لتسمعني بشكل أفضل.",
+  "talkIdleHint": "ما زلت هنا. انقر عندما تكون مستعدًا.",
+  "talkPaused": "متوقف مؤقتًا. انقر للتحدث.",
   "talkNotDone": "لم يتم ذلك. تحقق من التفاصيل على الشاشة.",
   "@talkNotDone": {
     "description": "talkNotDone"

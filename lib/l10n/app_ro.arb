@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Acest telefon nu are încă o voce pentru limba respectivă, așa că citește vocea obișnuită. Poți adăuga una din setările text în vorbire ale telefonului.",
+  "talkGoAhead": "Să continui?",
+  "talkTapToCancel": "Atinge pentru a anula",
+  "talkTryAgainAsk": "Să încerc din nou?",
+  "talkSlower": "Bine, voi vorbi mai rar.",
+  "talkFaster": "Bine, voi vorbi mai repede.",
+  "talkSpeedLimit": "Viteza nu merge mai departe.",
+  "talkLouderHint": "Sunt deja la volum maxim. Dă volumul telefonului mai tare ca să mă auzi mai bine.",
+  "talkIdleHint": "Sunt încă aici. Atinge când ești gata.",
+  "talkPaused": "Pe pauză. Atinge pentru a vorbi.",
   "talkNotDone": "Nu a mers. Verifică detaliile de pe ecran.",
   "@talkNotDone": {
     "description": "talkNotDone"

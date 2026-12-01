@@ -4093,6 +4093,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ovaj telefon još nema glas za taj jezik, pa ga čita uobičajeni glas. Možete ga dodati u postavkama pretvaranja teksta u govor na telefonu.",
+  "talkGoAhead": "Da nastavim?",
+  "talkTapToCancel": "Dodirnite za odustajanje",
+  "talkTryAgainAsk": "Da pokušam ponovno?",
+  "talkSlower": "U redu, govorit ću sporije.",
+  "talkFaster": "U redu, govorit ću brže.",
+  "talkSpeedLimit": "Brzina ne ide dalje od ovoga.",
+  "talkLouderHint": "Već sam na punoj glasnoći. Pojačajte telefon da me bolje čujete.",
+  "talkIdleHint": "Još sam tu. Dodirnite kad budete spremni.",
+  "talkPaused": "Pauzirano. Dodirnite za govor.",
   "talkNotDone": "To nije uspjelo. Provjerite pojedinosti na zaslonu.",
   "@talkNotDone": {
     "description": "talkNotDone"

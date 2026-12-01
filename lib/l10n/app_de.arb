@@ -4119,6 +4119,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Dieses Telefon hat noch keine Stimme für diese Sprache, deshalb liest die übliche Stimme vor. Du kannst eine in den Sprachausgabe-Einstellungen des Telefons hinzufügen.",
+  "talkGoAhead": "Soll ich fortfahren?",
+  "talkTapToCancel": "Zum Abbrechen tippen",
+  "talkTryAgainAsk": "Soll ich es noch einmal versuchen?",
+  "talkSlower": "Okay, ich spreche langsamer.",
+  "talkFaster": "Okay, ich spreche schneller.",
+  "talkSpeedLimit": "Weiter geht die Geschwindigkeit nicht.",
+  "talkLouderHint": "Ich bin schon auf voller Lautstärke. Stell dein Telefon lauter, um mich besser zu hören.",
+  "talkIdleHint": "Ich bin noch da. Tippe, wenn du bereit bist.",
+  "talkPaused": "Pausiert. Zum Sprechen tippen.",
   "talkNotDone": "Das hat nicht geklappt. Prüfe die Angaben auf dem Bildschirm.",
   "@talkNotDone": {
     "description": "talkNotDone"

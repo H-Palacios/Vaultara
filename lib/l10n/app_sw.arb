@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Simu hii bado haina sauti ya lugha hiyo, kwa hivyo sauti ya kawaida inasoma. Unaweza kuongeza moja katika mipangilio ya maandishi kuwa sauti ya simu yako.",
+  "talkGoAhead": "Niendelee?",
+  "talkTapToCancel": "Gusa ili kughairi",
+  "talkTryAgainAsk": "Nijaribu tena?",
+  "talkSlower": "Sawa, nitaongea polepole zaidi.",
+  "talkFaster": "Sawa, nitaongea haraka zaidi.",
+  "talkSpeedLimit": "Kasi haiwezi kwenda zaidi ya hapo.",
+  "talkLouderHint": "Tayari niko kwa sauti ya juu kabisa. Ongeza sauti ya simu ili unisikie vizuri zaidi.",
+  "talkIdleHint": "Bado nipo hapa. Gusa ukiwa tayari.",
+  "talkPaused": "Imesitishwa. Gusa ili kuzungumza.",
   "talkNotDone": "Hilo halikufanikiwa. Angalia maelezo kwenye skrini.",
   "@talkNotDone": {
     "description": "talkNotDone"

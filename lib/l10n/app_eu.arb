@@ -4102,6 +4102,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefono honek ez du oraindik hizkuntza horretarako ahotsik, beraz ohiko ahotsak irakurtzen du. Telefonoaren testutik ahotserako ezarpenetan gehi dezakezu.",
+  "talkGoAhead": "Jarraituko dut?",
+  "talkTapToCancel": "Sakatu bertan behera uzteko",
+  "talkTryAgainAsk": "Berriro saiatuko naiz?",
+  "talkSlower": "Ados, polikiago hitz egingo dut.",
+  "talkFaster": "Ados, azkarrago hitz egingo dut.",
+  "talkSpeedLimit": "Abiadura ez da hortik aurrera joaten.",
+  "talkLouderHint": "Bolumen osoan nago jada. Igo telefonoaren bolumena hobeto entzuteko.",
+  "talkIdleHint": "Hemen nago oraindik. Sakatu prest zaudenean.",
+  "talkPaused": "Pausan. Sakatu hitz egiteko.",
   "talkNotDone": "Ez da egin. Begiratu pantailako xehetasunak.",
   "@talkNotDone": {
     "description": "talkNotDone"

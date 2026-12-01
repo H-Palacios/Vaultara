@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ten telefon nie ma jeszcze głosu dla tego języka, więc czyta zwykły głos. Możesz dodać głos w ustawieniach zamiany tekstu na mowę w telefonie.",
+  "talkGoAhead": "Czy mam kontynuować?",
+  "talkTapToCancel": "Stuknij, aby anulować",
+  "talkTryAgainAsk": "Czy mam spróbować ponownie?",
+  "talkSlower": "Dobrze, będę mówić wolniej.",
+  "talkFaster": "Dobrze, będę mówić szybciej.",
+  "talkSpeedLimit": "Szybciej ani wolniej już się nie da.",
+  "talkLouderHint": "Głośność jest już maksymalna. Podgłośnij telefon, żeby lepiej mnie słyszeć.",
+  "talkIdleHint": "Wciąż tu jestem. Stuknij, gdy będziesz gotowy.",
+  "talkPaused": "Wstrzymano. Stuknij, aby mówić.",
   "talkNotDone": "To się nie udało. Sprawdź szczegóły na ekranie.",
   "@talkNotDone": {
     "description": "talkNotDone"

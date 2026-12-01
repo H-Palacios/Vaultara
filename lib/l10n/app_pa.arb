@@ -4095,6 +4095,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਅਜੇ ਉਸ ਭਾਸ਼ਾ ਦੀ ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਆਮ ਆਵਾਜ਼ ਪੜ੍ਹਦੀ ਹੈ। ਫ਼ੋਨ ਦੀਆਂ ਟੈਕਸਟ-ਟੂ-ਸਪੀਚ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜੋੜ ਸਕਦੇ ਹੋ।",
+  "talkGoAhead": "ਕੀ ਮੈਂ ਅੱਗੇ ਵਧਾਂ?",
+  "talkTapToCancel": "ਰੱਦ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ",
+  "talkTryAgainAsk": "ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਾਂ?",
+  "talkSlower": "ਠੀਕ ਹੈ, ਮੈਂ ਹੌਲੀ ਬੋਲਾਂਗਾ।",
+  "talkFaster": "ਠੀਕ ਹੈ, ਮੈਂ ਤੇਜ਼ ਬੋਲਾਂਗਾ।",
+  "talkSpeedLimit": "ਗਤੀ ਇਸ ਤੋਂ ਵੱਧ ਨਹੀਂ ਬਦਲਦੀ।",
+  "talkLouderHint": "ਆਵਾਜ਼ ਪਹਿਲਾਂ ਹੀ ਪੂਰੀ ਹੈ। ਵਧੀਆ ਸੁਣਨ ਲਈ ਫ਼ੋਨ ਦੀ ਆਵਾਜ਼ ਵਧਾਓ।",
+  "talkIdleHint": "ਮੈਂ ਹਾਲੇ ਵੀ ਇੱਥੇ ਹਾਂ। ਤਿਆਰ ਹੋਣ 'ਤੇ ਟੈਪ ਕਰੋ।",
+  "talkPaused": "ਰੋਕਿਆ ਗਿਆ। ਬੋਲਣ ਲਈ ਟੈਪ ਕਰੋ।",
   "talkNotDone": "ਇਹ ਨਹੀਂ ਹੋਇਆ। ਸਕ੍ਰੀਨ 'ਤੇ ਵੇਰਵੇ ਦੇਖੋ।",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4062,6 +4062,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ovaj telefon još nema glas za taj jezik, pa čita uobičajeni glas. Možete ga dodati u podešavanjima pretvaranja teksta u govor na telefonu.",
+  "talkGoAhead": "Da nastavim?",
+  "talkTapToCancel": "Dodirnite za otkazivanje",
+  "talkTryAgainAsk": "Da pokušam ponovo?",
+  "talkSlower": "U redu, govoriću sporije.",
+  "talkFaster": "U redu, govoriću brže.",
+  "talkSpeedLimit": "Brzina ne ide dalje od ovoga.",
+  "talkLouderHint": "Već sam na punoj jačini. Pojačajte telefon da me bolje čujete.",
+  "talkIdleHint": "Još sam tu. Dodirnite kada budete spremni.",
+  "talkPaused": "Pauzirano. Dodirnite za govor.",
   "talkNotDone": "To nije uspelo. Proverite detalje na ekranu.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4095,6 +4095,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Este teléfono aún no tiene voz para ese idioma, así que lo lee la voz habitual. Puedes añadir una en los ajustes de texto a voz del teléfono.",
+  "talkGoAhead": "¿Sigo adelante?",
+  "talkTapToCancel": "Toca para cancelar",
+  "talkTryAgainAsk": "¿Lo intento de nuevo?",
+  "talkSlower": "Vale, hablaré más despacio.",
+  "talkFaster": "Vale, hablaré más rápido.",
+  "talkSpeedLimit": "La velocidad no da para más.",
+  "talkLouderHint": "Ya estoy al volumen máximo. Sube el volumen del teléfono para oírme mejor.",
+  "talkIdleHint": "Sigo aquí. Toca cuando estés listo.",
+  "talkPaused": "En pausa. Toca para hablar.",
   "talkNotDone": "No se pudo hacer. Revisa los detalles en la pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"

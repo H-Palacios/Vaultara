@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "この電話にはまだその言語の音声がないため、いつもの音声で読み上げます。電話の音声読み上げ設定で追加できます。",
+  "talkGoAhead": "進めてもいいですか？",
+  "talkTapToCancel": "タップでキャンセル",
+  "talkTryAgainAsk": "もう一度試しますか？",
+  "talkSlower": "わかりました、ゆっくり話します。",
+  "talkFaster": "わかりました、速く話します。",
+  "talkSpeedLimit": "速さはこれ以上変えられません。",
+  "talkLouderHint": "音量はすでに最大です。よく聞こえるよう電話の音量を上げてください。",
+  "talkIdleHint": "まだここにいます。準備ができたらタップしてください。",
+  "talkPaused": "一時停止中です。タップして話してください。",
   "talkNotDone": "うまくいきませんでした。画面の詳細を確認してください。",
   "@talkNotDone": {
     "description": "talkNotDone"

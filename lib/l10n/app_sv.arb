@@ -4081,6 +4081,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefonen har ännu ingen röst för det språket, så den vanliga rösten läser upp. Du kan lägga till en i telefonens inställningar för text till tal.",
+  "talkGoAhead": "Ska jag fortsätta?",
+  "talkTapToCancel": "Tryck för att avbryta",
+  "talkTryAgainAsk": "Ska jag försöka igen?",
+  "talkSlower": "Okej, jag pratar långsammare.",
+  "talkFaster": "Okej, jag pratar snabbare.",
+  "talkSpeedLimit": "Längre än så går inte hastigheten.",
+  "talkLouderHint": "Jag är redan på full volym. Höj volymen på telefonen för att höra mig bättre.",
+  "talkIdleHint": "Jag är kvar här. Tryck när du är redo.",
+  "talkPaused": "Pausad. Tryck för att prata.",
   "talkNotDone": "Det gick inte igenom. Kontrollera uppgifterna på skärmen.",
   "@talkNotDone": {
     "description": "talkNotDone"

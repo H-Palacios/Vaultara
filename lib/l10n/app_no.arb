@@ -4095,6 +4095,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Telefonen har ennå ingen stemme for det språket, så den vanlige stemmen leser. Du kan legge til en i telefonens innstillinger for tekst til tale.",
+  "talkGoAhead": "Skal jeg fortsette?",
+  "talkTapToCancel": "Trykk for å avbryte",
+  "talkTryAgainAsk": "Skal jeg prøve igjen?",
+  "talkSlower": "Greit, jeg snakker saktere.",
+  "talkFaster": "Greit, jeg snakker raskere.",
+  "talkSpeedLimit": "Lenger går ikke hastigheten.",
+  "talkLouderHint": "Jeg er allerede på full lydstyrke. Skru opp volumet på telefonen for å høre meg bedre.",
+  "talkIdleHint": "Jeg er her fortsatt. Trykk når du er klar.",
+  "talkPaused": "Satt på pause. Trykk for å snakke.",
   "talkNotDone": "Det gikk ikke gjennom. Sjekk detaljene på skjermen.",
   "@talkNotDone": {
     "description": "talkNotDone"

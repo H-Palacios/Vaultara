@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "دا تلیفون لا د هغې ژبې غږ نه لري، نو عادي غږ یې لولي. د تلیفون د متن څخه وینا ترتیباتو کې یې زیاتولی شئ.",
+  "talkGoAhead": "دوام ورکړم؟",
+  "talkTapToCancel": "د لغوه کولو لپاره ټک ووهئ",
+  "talkTryAgainAsk": "بیا هڅه وکړم؟",
+  "talkSlower": "ښه، ورو به خبرې وکړم.",
+  "talkFaster": "ښه، ګړندي به خبرې وکړم.",
+  "talkSpeedLimit": "سرعت له دې ډېره نه بدلېږي.",
+  "talkLouderHint": "غږ دمخه په بشپړه کچه دی. د ښه اورېدو لپاره د تلیفون غږ پورته کړئ.",
+  "talkIdleHint": "لا هم دلته یم. کله چې چمتو یاست ټک ووهئ.",
+  "talkPaused": "ودرول شو. د خبرو لپاره ټک ووهئ.",
   "talkNotDone": "دا ونه شو. په پرده کې جزئیات وګورئ.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4119,6 +4119,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Tento telefon zatím nemá hlas pro tento jazyk, takže ho čte obvyklý hlas. Můžete ho přidat v nastavení převodu textu na řeč v telefonu.",
+  "talkGoAhead": "Mám pokračovat?",
+  "talkTapToCancel": "Klepnutím zrušíte",
+  "talkTryAgainAsk": "Mám to zkusit znovu?",
+  "talkSlower": "Dobře, budu mluvit pomaleji.",
+  "talkFaster": "Dobře, budu mluvit rychleji.",
+  "talkSpeedLimit": "Rychlost už dál nejde.",
+  "talkLouderHint": "Hlasitost je už na maximu. Zesilte telefon, abyste mě lépe slyšeli.",
+  "talkIdleHint": "Pořád jsem tu. Klepněte, až budete připraveni.",
+  "talkPaused": "Pozastaveno. Klepnutím promluvíte.",
   "talkNotDone": "To se nepovedlo. Zkontrolujte podrobnosti na obrazovce.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -3838,6 +3838,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "આ ફોનમાં હજી એ ભાષાનો અવાજ નથી, તેથી સામાન્ય અવાજ વાંચે છે. ફોનના ટેક્સ્ટ-ટુ-સ્પીચ સેટિંગ્સમાં તમે ઉમેરી શકો છો.",
+  "talkGoAhead": "શું હું આગળ વધું?",
+  "talkTapToCancel": "રદ કરવા ટેપ કરો",
+  "talkTryAgainAsk": "ફરી પ્રયાસ કરું?",
+  "talkSlower": "ઠીક છે, હું ધીમે બોલીશ.",
+  "talkFaster": "ઠીક છે, હું ઝડપથી બોલીશ.",
+  "talkSpeedLimit": "ઝડપ આનાથી વધુ બદલાતી નથી.",
+  "talkLouderHint": "હું પહેલેથી પૂર્ણ વોલ્યુમ પર છું. સારી રીતે સાંભળવા ફોનનો વોલ્યુમ વધારો.",
+  "talkIdleHint": "હું હજી અહીં છું. તૈયાર હો ત્યારે ટેપ કરો.",
+  "talkPaused": "થોભાવ્યું. બોલવા ટેપ કરો.",
   "talkNotDone": "તે થયું નહીં. સ્ક્રીન પરની વિગતો તપાસો.",
   "@talkNotDone": {
     "description": "talkNotDone"

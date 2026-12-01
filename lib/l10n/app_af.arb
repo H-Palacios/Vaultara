@@ -4126,6 +4126,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Hierdie foon het nog nie 'n stem vir daardie taal nie, so die gewone stem lees dit. Jy kan een byvoeg in jou foon se teks-na-spraak-instellings.",
+  "talkGoAhead": "Sal ek voortgaan?",
+  "talkTapToCancel": "Tik om te kanselleer",
+  "talkTryAgainAsk": "Sal ek weer probeer?",
+  "talkSlower": "Goed, ek sal stadiger praat.",
+  "talkFaster": "Goed, ek sal vinniger praat.",
+  "talkSpeedLimit": "Dis so ver as wat die spoed gaan.",
+  "talkLouderHint": "Ek is reeds op volle volume. Draai jou foon se volume op om my beter te hoor.",
+  "talkIdleHint": "Ek is nog hier. Tik wanneer jy gereed is.",
+  "talkPaused": "Gepouseer. Tik om te praat.",
   "talkNotDone": "Dit het nie deurgegaan nie. Kyk na die besonderhede op die skerm.",
   "@talkNotDone": {
     "description": "talkNotDone"

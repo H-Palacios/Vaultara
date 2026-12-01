@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ce téléphone n'a pas encore de voix pour cette langue, la voix habituelle la lit donc. Vous pouvez en ajouter une dans les réglages de synthèse vocale du téléphone.",
+  "talkGoAhead": "Je continue ?",
+  "talkTapToCancel": "Touchez pour annuler",
+  "talkTryAgainAsk": "Je réessaie ?",
+  "talkSlower": "D'accord, je vais parler plus lentement.",
+  "talkFaster": "D'accord, je vais parler plus vite.",
+  "talkSpeedLimit": "La vitesse ne va pas plus loin.",
+  "talkLouderHint": "Je suis déjà au volume maximum. Montez le volume du téléphone pour mieux m'entendre.",
+  "talkIdleHint": "Je suis toujours là. Touchez quand vous êtes prêt.",
+  "talkPaused": "En pause. Touchez pour parler.",
   "talkNotDone": "Cela n'a pas fonctionné. Vérifiez les détails à l'écran.",
   "@talkNotDone": {
     "description": "talkNotDone"

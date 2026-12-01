@@ -4102,6 +4102,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Ky telefon nuk ka ende zë për atë gjuhë, ndaj e lexon zëri i zakonshëm. Mund të shtosh një te cilësimet e tekstit në të folur të telefonit.",
+  "talkGoAhead": "Të vazhdoj?",
+  "talkTapToCancel": "Prek për ta anuluar",
+  "talkTryAgainAsk": "Të provoj sërish?",
+  "talkSlower": "Mirë, do të flas më ngadalë.",
+  "talkFaster": "Mirë, do të flas më shpejt.",
+  "talkSpeedLimit": "Shpejtësia nuk shkon më tej.",
+  "talkLouderHint": "Jam tashmë në volum të plotë. Ngrije volumin e telefonit për të më dëgjuar më mirë.",
+  "talkIdleHint": "Jam ende këtu. Prek kur të jesh gati.",
+  "talkPaused": "Në pauzë. Prek për të folur.",
   "talkNotDone": "Kjo nuk funksionoi. Kontrollo detajet në ekran.",
   "@talkNotDone": {
     "description": "talkNotDone"

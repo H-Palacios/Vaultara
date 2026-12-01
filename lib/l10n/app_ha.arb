@@ -4100,6 +4100,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Wannan wayar ba ta da murya ga wannan harshe tukuna, don haka muryar da aka saba ce ke karantawa. Kuna iya ƙara ɗaya a saitunan rubutu-zuwa-magana na wayarku.",
+  "talkGoAhead": "In ci gaba?",
+  "talkTapToCancel": "Matsa don soke",
+  "talkTryAgainAsk": "In sake gwadawa?",
+  "talkSlower": "To, zan yi magana a hankali.",
+  "talkFaster": "To, zan yi magana da sauri.",
+  "talkSpeedLimit": "Gudun ba ya wuce haka.",
+  "talkLouderHint": "Ina kan cikakken ƙara tuni. Ƙara ƙarar wayarka don ka ji ni da kyau.",
+  "talkIdleHint": "Har yanzu ina nan. Matsa idan ka shirya.",
+  "talkPaused": "An dakata. Matsa don yin magana.",
   "talkNotDone": "Hakan bai yi nasara ba. Duba bayanan da ke kan allo.",
   "@talkNotDone": {
     "description": "talkNotDone"

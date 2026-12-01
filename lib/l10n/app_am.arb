@@ -4126,6 +4126,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "ይህ ስልክ ለዚያ ቋንቋ ገና ድምጽ የለውም፣ ስለዚህ የተለመደው ድምጽ ያነበዋል። በስልክዎ የጽሑፍ ወደ ንግግር ቅንብሮች ውስጥ ማከል ይችላሉ።",
+  "talkGoAhead": "ልቀጥል?",
+  "talkTapToCancel": "ለመሰረዝ መታ ያድርጉ",
+  "talkTryAgainAsk": "እንደገና ልሞክር?",
+  "talkSlower": "እሺ፣ በዝግታ እናገራለሁ።",
+  "talkFaster": "እሺ፣ በፍጥነት እናገራለሁ።",
+  "talkSpeedLimit": "ፍጥነቱ ከዚህ በላይ አይሄድም።",
+  "talkLouderHint": "ድምጹ አሁን ሙሉ ነው። በተሻለ ለመስማት የስልክዎን ድምጽ ይጨምሩ።",
+  "talkIdleHint": "አሁንም እዚህ ነኝ። ሲዘጋጁ መታ ያድርጉ።",
+  "talkPaused": "ቆሟል። ለመናገር መታ ያድርጉ።",
   "talkNotDone": "አልተሳካም። በማያ ገጹ ላይ ያለውን ዝርዝር ይመልከቱ።",
   "@talkNotDone": {
     "description": "talkNotDone"

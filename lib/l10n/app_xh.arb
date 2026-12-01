@@ -4088,6 +4088,15 @@
     "description": "talkNoVoice"
   },
   "talkNoVoiceForLanguage": "Le fowuni ayikabinalo ilizwi lolo lwimi, ngoko ilizwi eliqhelekileyo liyafunda. Ungongeza elinye kuseto lombhalo ukuya kwintetho kwifowuni yakho.",
+  "talkGoAhead": "Ndiqhubeke?",
+  "talkTapToCancel": "Cofa ukuze urhoxise",
+  "talkTryAgainAsk": "Ndizame kwakhona?",
+  "talkSlower": "Kulungile, ndiza kuthetha kancinci.",
+  "talkFaster": "Kulungile, ndiza kuthetha ngokukhawuleza.",
+  "talkSpeedLimit": "Isantya asidluli apha.",
+  "talkLouderHint": "Sele ndikwivolyum epheleleyo. Phakamisa ivolyum yefowuni ukuze undive kakuhle.",
+  "talkIdleHint": "Ndisekhona. Cofa xa ulungile.",
+  "talkPaused": "Kunqunyanyisiwe. Cofa ukuze uthethe.",
   "talkNotDone": "Oko akuphumelelanga. Jonga iinkcukacha kwiskrini.",
   "@talkNotDone": {
     "description": "talkNotDone"
