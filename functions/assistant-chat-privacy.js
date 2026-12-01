@@ -13,7 +13,7 @@ module.exports = function build(h) {
   const PROPOSE_CHAT_PRIVACY = {
     name: "propose_chat_privacy",
     description:
-      "Prepare a change to how Ask Vaultara chats are kept. keep_week, keep_month or keep_three_months: chats delete themselves after that long (three months is the default), and older chats are deleted now. " +
+      "Prepare a change to how Ivy chats are kept. keep_week, keep_month or keep_three_months: chats delete themselves after that long (three months is the default), and older chats are deleted now. " +
       "dont_save_this_chat: this chat is not saved from now on, and what was saved of it is removed. forget_this_chat: this chat is deleted from the account and cleared from the screen.",
     input_schema: {
       type: "object",

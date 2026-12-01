@@ -610,7 +610,7 @@ module.exports = function makeV10(h) {
   }
 
   const GUIDE = [
-    "- Ask Vaultara can also: list categories and groups, make a new category or group, rename the ones the user made, move records to any group (including the user's own), add up upcoming renewal costs, show a record's renewal history, list Recently deleted and bring a record back, and give general visa guidance for a passport and country. Each change is a card the user confirms.",
+    "- You can also: list categories and groups, make a new category or group, rename the ones the user made, move records to any group (including the user's own), add up upcoming renewal costs, show a record's renewal history, list Recently deleted and bring a record back, and give general visa guidance for a passport and country. Each change is a card the user confirms.",
     "- When the user makes a category, offer to add a group to it; when they make a group, offer to add a record to it. In the app, Add record has quick-start buttons for common documents, quick +1, +2, +5 and +10 year buttons and a Type date option under the expiry date, and Save and add another. Records that already expired or expire today can be added too.",
     "- Searching understands other spellings and languages: licence and license, Reisepass, permis de conduire and similar all find the same group.",
   ];

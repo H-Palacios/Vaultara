@@ -56,7 +56,7 @@ function buildSupportEmail({ uid, email, subject, message, details, recordName, 
     screenshot ? "Screenshot: attached" : null,
     `Reply to: ${email}`,
     `User ID: ${uid}`,
-    "Sent from Ask Vaultara after the user confirmed it.",
+    "Sent from Ivy, the Vaultara assistant, after the user confirmed it.",
   ].filter((line) => line !== null);
   const mail = {
     from: SMTP_FROM,

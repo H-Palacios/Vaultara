@@ -28,7 +28,7 @@ exports.onAssistantReportCreated = onDocumentCreated(
     const reason = REASONS[data.reason] || "Unknown";
 
     const text = [
-      "An Ask Vaultara answer was reported in the app.",
+      "An answer from Ivy was reported in the app.",
       "",
       `Reason: ${reason}`,
       `User ID: ${uid}`,
@@ -50,7 +50,7 @@ exports.onAssistantReportCreated = onDocumentCreated(
       await createTransport().sendMail({
         from: SMTP_FROM,
         to: REPORT_TO,
-        subject: `Ask Vaultara report: ${reason}`,
+        subject: `Ivy report: ${reason}`,
         text,
       });
       logger.info("assistant report emailed", { uid, reason: data.reason });
