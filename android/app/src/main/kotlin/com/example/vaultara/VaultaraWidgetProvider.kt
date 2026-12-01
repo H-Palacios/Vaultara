@@ -1,7 +1,10 @@
 package com.vaultara.app
 
+import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.content.SharedPreferences
 import android.graphics.Color
 import android.view.View
@@ -56,6 +59,22 @@ class VaultaraWidgetProvider : HomeWidgetProvider() {
             val launch = HomeWidgetLaunchIntent.getActivity(context, MainActivity::class.java)
             views.setOnClickPendingIntent(R.id.vaultara_widget_root, launch)
 
+            // Talk to Ivy opens Talk mode straight away (vaultara://ask
+            // with no question), the same link as the app shortcut.
+            views.setTextViewText(
+                R.id.vaultara_widget_talk,
+                widgetData.getString(KEY_TALK, null) ?: "Talk to Ivy"
+            )
+            val talk = Intent(Intent.ACTION_VIEW, Uri.parse(TALK_LINK), context, MainActivity::class.java)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            val talkIntent = PendingIntent.getActivity(
+                context,
+                TALK_REQUEST,
+                talk,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+            views.setOnClickPendingIntent(R.id.vaultara_widget_talk, talkIntent)
+
             appWidgetManager.updateAppWidget(appWidgetId, views)
         }
     }
@@ -64,6 +83,9 @@ class VaultaraWidgetProvider : HomeWidgetProvider() {
         private const val SLOT_COUNT = 3
         private const val KEY_TITLE = "vw_title"
         private const val KEY_EMPTY = "vw_empty"
+        private const val KEY_TALK = "vw_talk"
+        private const val TALK_LINK = "vaultara://ask"
+        private const val TALK_REQUEST = 4107
         private val COLOR_SECONDARY = Color.parseColor("#B8C0D4")
         private val COLOR_EXPIRED = Color.parseColor("#FF8A80")
         private val ROW_IDS = intArrayOf(
