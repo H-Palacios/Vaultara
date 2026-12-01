@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Simu hii bado haina sauti ya lugha hiyo, kwa hivyo sauti ya kawaida inasoma. Unaweza kuongeza moja katika mipangilio ya maandishi kuwa sauti ya simu yako.",
   "talkNotDone": "Hilo halikufanikiwa. Angalia maelezo kwenye skrini.",
   "@talkNotDone": {
     "description": "talkNotDone"

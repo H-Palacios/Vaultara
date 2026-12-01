@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Šajā tālrunī vēl nav balss šai valodai, tāpēc lasa ierastā balss. To var pievienot tālruņa teksta pārvēršanas runā iestatījumos.",
   "talkNotDone": "Tas neizdevās. Pārbaudiet informāciju ekrānā.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Telefonen har endnu ingen stemme til det sprog, så den sædvanlige stemme læser op. Du kan tilføje en i telefonens indstillinger for tekst til tale.",
   "talkNotDone": "Det gik ikke igennem. Tjek detaljerne på skærmen.",
   "@talkNotDone": {
     "description": "talkNotDone"

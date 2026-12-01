@@ -4125,6 +4125,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Hierdie foon het nog nie 'n stem vir daardie taal nie, so die gewone stem lees dit. Jy kan een byvoeg in jou foon se teks-na-spraak-instellings.",
   "talkNotDone": "Dit het nie deurgegaan nie. Kyk na die besonderhede op die skerm.",
   "@talkNotDone": {
     "description": "talkNotDone"

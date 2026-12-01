@@ -4252,6 +4252,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Selles telefonis pole veel selle keele häält, seega loeb tavaline hääl. Saad selle lisada telefoni tekstist kõneks seadetes.",
   "talkNotDone": "See ei õnnestunud. Vaata ekraanil olevaid üksikasju.",
   "@talkNotDone": {
     "description": "talkNotDone"

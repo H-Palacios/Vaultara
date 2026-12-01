@@ -4079,6 +4079,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Le foni ayikabi nalo izwi lalolo limi, ngakho izwi elivamile liyafunda. Ungengeza elilodwa kuzilungiselelo zombhalo-kuya-enkulumweni zefoni yakho.",
   "talkNotDone": "Lokho akuphumelelanga. Hlola imininingwane esikrinini.",
   "@talkNotDone": {
     "description": "talkNotDone"

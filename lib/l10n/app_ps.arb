@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "دا تلیفون لا د هغې ژبې غږ نه لري، نو عادي غږ یې لولي. د تلیفون د متن څخه وینا ترتیباتو کې یې زیاتولی شئ.",
   "talkNotDone": "دا ونه شو. په پرده کې جزئیات وګورئ.",
   "@talkNotDone": {
     "description": "talkNotDone"

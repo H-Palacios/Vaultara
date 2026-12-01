@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Este telefone ainda não tem voz para essa língua, por isso lê a voz habitual. Pode adicionar uma nas definições de texto para voz do telefone.",
   "talkNotDone": "Não deu certo. Confira os detalhes na tela.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4094,6 +4094,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਅਜੇ ਉਸ ਭਾਸ਼ਾ ਦੀ ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਆਮ ਆਵਾਜ਼ ਪੜ੍ਹਦੀ ਹੈ। ਫ਼ੋਨ ਦੀਆਂ ਟੈਕਸਟ-ਟੂ-ਸਪੀਚ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਜੋੜ ਸਕਦੇ ਹੋ।",
   "talkNotDone": "ਇਹ ਨਹੀਂ ਹੋਇਆ। ਸਕ੍ਰੀਨ 'ਤੇ ਵੇਰਵੇ ਦੇਖੋ।",
   "@talkNotDone": {
     "description": "talkNotDone"

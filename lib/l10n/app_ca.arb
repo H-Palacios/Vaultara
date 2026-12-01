@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Aquest telèfon encara no té cap veu per a aquesta llengua, així que la llegeix la veu habitual. En pots afegir una a la configuració de text a veu del telèfon.",
   "talkNotDone": "No s'ha pogut fer. Revisa els detalls a la pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"

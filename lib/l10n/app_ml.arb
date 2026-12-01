@@ -3837,6 +3837,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ഈ ഫോണിൽ ഇതുവരെ ആ ഭാഷയുടെ ശബ്ദമില്ല, അതിനാൽ സാധാരണ ശബ്ദം വായിക്കുന്നു. ഫോണിന്റെ ടെക്സ്റ്റ്-ടു-സ്പീച്ച് ക്രമീകരണങ്ങളിൽ ചേർക്കാം.",
   "talkNotDone": "അത് നടന്നില്ല. സ്ക്രീനിലെ വിശദാംശങ്ങൾ പരിശോധിക്കുക.",
   "@talkNotDone": {
     "description": "talkNotDone"

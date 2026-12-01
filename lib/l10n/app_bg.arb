@@ -3837,6 +3837,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Този телефон още няма глас за този език, затова го чете обичайният глас. Можете да добавите от настройките за синтез на реч на телефона.",
   "talkNotDone": "Това не мина. Проверете подробностите на екрана.",
   "@talkNotDone": {
     "description": "talkNotDone"

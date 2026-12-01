@@ -4092,6 +4092,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Síminn er ekki enn með rödd fyrir þetta tungumál, svo venjulega röddin les. Þú getur bætt við rödd í talgervilsstillingum símans.",
   "talkNotDone": "Þetta tókst ekki. Skoðaðu upplýsingarnar á skjánum.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Энэ утсанд тэр хэлний дуу хоолой хараахан алга тул ердийн дуу уншина. Утасныхаа текстийг яриа болгох тохиргооноос нэмж болно.",
   "talkNotDone": "Амжилтгүй боллоо. Дэлгэц дээрх мэдээллийг шалгана уу.",
   "@talkNotDone": {
     "description": "talkNotDone"

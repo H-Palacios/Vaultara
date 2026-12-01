@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Tento telefon zatím nemá hlas pro tento jazyk, takže ho čte obvyklý hlas. Můžete ho přidat v nastavení převodu textu na řeč v telefonu.",
   "talkNotDone": "To se nepovedlo. Zkontrolujte podrobnosti na obrazovce.",
   "@talkNotDone": {
     "description": "talkNotDone"

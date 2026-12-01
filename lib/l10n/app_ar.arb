@@ -4125,6 +4125,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "لا يوجد في هذا الهاتف صوت لتلك اللغة بعد، لذا يقرؤها الصوت المعتاد. يمكنك إضافة صوت من إعدادات تحويل النص إلى كلام في هاتفك.",
   "talkNotDone": "لم يتم ذلك. تحقق من التفاصيل على الشاشة.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "इस फ़ोन में अभी उस भाषा की आवाज़ नहीं है, इसलिए सामान्य आवाज़ पढ़ रही है। आप फ़ोन की टेक्स्ट-टू-स्पीच सेटिंग में एक जोड़ सकते हैं।",
   "talkNotDone": "यह नहीं हो पाया। स्क्रीन पर विवरण देखें।",
   "@talkNotDone": {
     "description": "talkNotDone"

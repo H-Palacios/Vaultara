@@ -3837,6 +3837,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Bu telefonda hələ o dil üçün səs yoxdur, ona görə adi səs oxuyur. Telefonunuzun mətndən nitqə ayarlarında əlavə edə bilərsiniz.",
   "talkNotDone": "Alınmadı. Ekrandakı təfərrüatları yoxlayın.",
   "@talkNotDone": {
     "description": "talkNotDone"

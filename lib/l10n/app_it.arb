@@ -4092,6 +4092,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Questo telefono non ha ancora una voce per quella lingua, quindi legge la voce abituale. Puoi aggiungerne una nelle impostazioni di sintesi vocale del telefono.",
   "talkNotDone": "Non è andato a buon fine. Controlla i dettagli sullo schermo.",
   "@talkNotDone": {
     "description": "talkNotDone"

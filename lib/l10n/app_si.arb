@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "මෙම දුරකථනයේ තවම එම භාෂාවට හඬක් නැති නිසා සාමාන්‍ය හඬ කියවයි. දුරකථනයේ පෙළ කථනයට සැකසීම් තුළ එකක් එක් කළ හැක.",
   "talkNotDone": "එය සාර්ථක නොවීය. තිරයේ ඇති විස්තර පරීක්ෂා කරන්න.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -3837,6 +3837,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ဤဖုန်းတွင် ထိုဘာသာစကားအတွက် အသံ မရှိသေးသဖြင့် ပုံမှန်အသံဖြင့် ဖတ်ပါမည်။ ဖုန်း၏ စာသားမှ စကားပြောင်း ဆက်တင်တွင် ထည့်နိုင်ပါသည်။",
   "talkNotDone": "မအောင်မြင်ပါ။ မျက်နှာပြင်ပေါ်ရှိ အသေးစိတ်ကို စစ်ဆေးပါ။",
   "@talkNotDone": {
     "description": "talkNotDone"

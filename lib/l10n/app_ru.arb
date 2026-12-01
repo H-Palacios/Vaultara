@@ -4062,6 +4062,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "На этом телефоне пока нет голоса для этого языка, поэтому читает обычный голос. Его можно добавить в настройках синтеза речи телефона.",
   "talkNotDone": "Не получилось. Проверьте данные на экране.",
   "@talkNotDone": {
     "description": "talkNotDone"

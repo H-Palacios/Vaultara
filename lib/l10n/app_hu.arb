@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ezen a telefonon még nincs hang ehhez a nyelvhez, ezért a szokásos hang olvassa fel. A telefon szövegfelolvasási beállításaiban hozzáadhat egyet.",
   "talkNotDone": "Ez nem sikerült. Nézd meg a részleteket a képernyőn.",
   "@talkNotDone": {
     "description": "talkNotDone"

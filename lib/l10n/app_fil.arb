@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Wala pang boses ang phone na ito para sa wikang iyon, kaya ang karaniwang boses ang babasa. Puwede kang magdagdag sa text-to-speech settings ng phone.",
   "talkNotDone": "Hindi ito natuloy. Tingnan ang mga detalye sa screen.",
   "@talkNotDone": {
     "description": "talkNotDone"

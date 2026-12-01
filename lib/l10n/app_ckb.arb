@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ئەم تەلەفۆنە هێشتا دەنگی بۆ ئەو زمانە نییە، بۆیە دەنگە ئاساییەکە دەیخوێنێتەوە. دەتوانیت لە ڕێکخستنەکانی دەق بۆ قسەی تەلەفۆنەکەت زیادی بکەیت.",
   "talkNotDone": "سەرکەوتوو نەبوو. وردەکارییەکانی سەر شاشەکە بپشکنە.",
   "@talkNotDone": {
     "description": "talkNotDone"

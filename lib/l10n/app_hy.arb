@@ -4101,6 +4101,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Այս հեռախոսում դեռ այդ լեզվի ձայն չկա, ուստի կարդում է սովորական ձայնը։ Կարող եք ավելացնել հեռախոսի տեքստից խոսք կարգավորումներում։",
   "talkNotDone": "Չստացվեց։ Ստուգեք մանրամասները էկրանին։",
   "@talkNotDone": {
     "description": "talkNotDone"

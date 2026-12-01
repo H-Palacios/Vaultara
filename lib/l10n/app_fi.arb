@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Puhelimessa ei vielä ole ääntä sille kielelle, joten tavallinen ääni lukee sen. Voit lisätä äänen puhelimen tekstistä puheeksi -asetuksista.",
   "talkNotDone": "Se ei onnistunut. Tarkista tiedot näytöltä.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "این گوشی هنوز صدایی برای آن زبان ندارد، پس صدای معمول آن را می‌خواند. می‌توانید از تنظیمات تبدیل متن به گفتار گوشی یکی اضافه کنید.",
   "talkNotDone": "انجام نشد. جزئیات روی صفحه را بررسی کنید.",
   "@talkNotDone": {
     "description": "talkNotDone"

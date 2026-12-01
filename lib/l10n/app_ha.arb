@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Wannan wayar ba ta da murya ga wannan harshe tukuna, don haka muryar da aka saba ce ke karantawa. Kuna iya ƙara ɗaya a saitunan rubutu-zuwa-magana na wayarku.",
   "talkNotDone": "Hakan bai yi nasara ba. Duba bayanan da ke kan allo.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Telefon ini belum ada suara untuk bahasa itu, jadi suara biasa yang membaca. Anda boleh menambahnya dalam tetapan teks ke pertuturan telefon.",
   "talkNotDone": "Itu tidak berjaya. Semak butiran pada skrin.",
   "@talkNotDone": {
     "description": "talkNotDone"

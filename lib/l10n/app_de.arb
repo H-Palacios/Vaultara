@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Dieses Telefon hat noch keine Stimme für diese Sprache, deshalb liest die übliche Stimme vor. Du kannst eine in den Sprachausgabe-Einstellungen des Telefons hinzufügen.",
   "talkNotDone": "Das hat nicht geklappt. Prüfe die Angaben auf dem Bildschirm.",
   "@talkNotDone": {
     "description": "talkNotDone"

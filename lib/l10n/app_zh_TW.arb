@@ -4080,6 +4080,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "這支手機還沒有該語言的語音，所以用平常的語音朗讀。你可以在手機的文字轉語音設定中新增。",
   "talkNotDone": "未能完成。請查看螢幕上的詳情。",
   "@talkNotDone": {
     "description": "talkNotDone"

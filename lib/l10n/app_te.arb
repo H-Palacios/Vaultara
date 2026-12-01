@@ -4104,6 +4104,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ఈ ఫోన్‌లో ఇంకా ఆ భాష వాయిస్ లేదు, కాబట్టి సాధారణ వాయిస్ చదువుతుంది. ఫోన్ టెక్స్ట్-టు-స్పీచ్ సెట్టింగ్‌లలో జోడించవచ్చు.",
   "talkNotDone": "అది జరగలేదు. స్క్రీన్‌పై వివరాలు చూడండి.",
   "@talkNotDone": {
     "description": "talkNotDone"

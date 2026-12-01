@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "এই ফোনে এখনও সেই ভাষার কোনো ভয়েস নেই, তাই সাধারণ ভয়েস পড়ছে। ফোনের টেক্সট-টু-স্পিচ সেটিংসে একটি যোগ করতে পারেন।",
   "talkNotDone": "এটি হয়নি। স্ক্রিনে বিস্তারিত দেখে নিন।",
   "@talkNotDone": {
     "description": "talkNotDone"

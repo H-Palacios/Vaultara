@@ -4061,6 +4061,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ovaj telefon još nema glas za taj jezik, pa čita uobičajeni glas. Možete ga dodati u podešavanjima pretvaranja teksta u govor na telefonu.",
   "talkNotDone": "To nije uspelo. Proverite detalje na ekranu.",
   "@talkNotDone": {
     "description": "talkNotDone"

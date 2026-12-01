@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Taleefankan wali ma laha cod luqaddaas, sidaa darteed codka caadiga ah ayaa akhrinaya. Waxaad ku dari kartaa dejinta qoraal-ilaa-hadal ee taleefankaaga.",
   "talkNotDone": "Taasi ma dhicin. Hubi faahfaahinta shaashadda.",
   "@talkNotDone": {
     "description": "talkNotDone"

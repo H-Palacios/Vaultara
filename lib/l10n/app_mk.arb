@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Овој телефон сè уште нема глас за тој јазик, па го чита вообичаениот глас. Може да додадете во поставките за текст во говор на телефонот.",
   "talkNotDone": "Тоа не успеа. Проверете ги деталите на екранот.",
   "@talkNotDone": {
     "description": "talkNotDone"

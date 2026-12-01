@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Tento telefón zatiaľ nemá hlas pre tento jazyk, takže číta obvyklý hlas. Môžete ho pridať v nastaveniach prevodu textu na reč v telefóne.",
   "talkNotDone": "To sa nepodarilo. Skontrolujte podrobnosti na obrazovke.",
   "@talkNotDone": {
     "description": "talkNotDone"

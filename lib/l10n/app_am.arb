@@ -4125,6 +4125,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ይህ ስልክ ለዚያ ቋንቋ ገና ድምጽ የለውም፣ ስለዚህ የተለመደው ድምጽ ያነበዋል። በስልክዎ የጽሑፍ ወደ ንግግር ቅንብሮች ውስጥ ማከል ይችላሉ።",
   "talkNotDone": "አልተሳካም። በማያ ገጹ ላይ ያለውን ዝርዝር ይመልከቱ።",
   "@talkNotDone": {
     "description": "talkNotDone"

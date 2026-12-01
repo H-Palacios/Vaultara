@@ -4118,6 +4118,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ovaj telefon još nema glas za taj jezik, pa ga čita uobičajeni glas. Možete ga dodati u postavkama pretvaranja teksta u govor na telefonu.",
   "talkNotDone": "To nije uspjelo. Provjerite detalje na ekranu.",
   "@talkNotDone": {
     "description": "talkNotDone"

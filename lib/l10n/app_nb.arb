@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Telefonen har ennå ingen stemme for det språket, så den vanlige stemmen leser. Du kan legge til en i telefonens innstillinger for tekst til tale.",
   "talkNotDone": "Det gikk ikke gjennom. Sjekk detaljene på skjermen.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4104,6 +4104,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "На цьому телефоні ще немає голосу для цієї мови, тому читає звичайний голос. Його можна додати в налаштуваннях синтезу мовлення телефона.",
   "talkNotDone": "Не вдалося. Перевірте дані на екрані.",
   "@talkNotDone": {
     "description": "talkNotDone"

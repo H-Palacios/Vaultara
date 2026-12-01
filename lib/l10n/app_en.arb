@@ -13494,6 +13494,10 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "This phone has no voice for that language yet, so the usual voice reads it. You can add one in your phone's text-to-speech settings.",
+  "@talkNoVoiceForLanguage": {
+    "description": "Talk mode: the answer is in a language the phone has no voice for"
+  },
   "talkNotDone": "That did not go through. Check the details on the screen.",
   "@talkNotDone": {
     "description": "talkNotDone"

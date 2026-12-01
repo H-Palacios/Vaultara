@@ -4104,6 +4104,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "โทรศัพท์นี้ยังไม่มีเสียงสำหรับภาษานั้น จึงใช้เสียงปกติอ่าน คุณเพิ่มเสียงได้ในการตั้งค่าแปลงข้อความเป็นเสียงพูดของโทรศัพท์",
   "talkNotDone": "ไม่สำเร็จ ตรวจสอบรายละเอียดบนหน้าจอ",
   "@talkNotDone": {
     "description": "talkNotDone"

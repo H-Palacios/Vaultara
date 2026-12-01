@@ -3837,6 +3837,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ទូរសព្ទនេះមិនទាន់មានសំឡេងសម្រាប់ភាសានោះទេ ដូច្នេះសំឡេងធម្មតានឹងអាន។ អ្នកអាចបន្ថែមក្នុងការកំណត់អត្ថបទទៅជាការនិយាយនៃទូរសព្ទ។",
   "talkNotDone": "វាមិនបានសម្រេចទេ។ សូមពិនិត្យព័ត៌មានលម្អិតនៅលើអេក្រង់។",
   "@talkNotDone": {
     "description": "talkNotDone"

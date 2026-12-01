@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "اس فون میں ابھی اس زبان کی آواز نہیں ہے، اس لیے عام آواز پڑھتی ہے۔ آپ فون کی ٹیکسٹ ٹو اسپیچ ترتیبات میں ایک شامل کر سکتے ہیں۔",
   "talkNotDone": "یہ نہیں ہو سکا۔ اسکرین پر تفصیلات دیکھیں۔",
   "@talkNotDone": {
     "description": "talkNotDone"

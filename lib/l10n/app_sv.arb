@@ -4080,6 +4080,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Telefonen har ännu ingen röst för det språket, så den vanliga rösten läser upp. Du kan lägga till en i telefonens inställningar för text till tal.",
   "talkNotDone": "Det gick inte igenom. Kontrollera uppgifterna på skärmen.",
   "@talkNotDone": {
     "description": "talkNotDone"

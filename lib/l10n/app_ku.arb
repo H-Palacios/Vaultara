@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ev telefon hîn dengek ji bo wî zimanî tune, ji ber vê dengê asayî dixwîne. Tu dikarî di mîhengên nivîs-bo-axaftinê yên telefonê de zêde bikî.",
   "talkNotDone": "Ev pêk nehat. Hûrguliyên li ser ekranê kontrol bike.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Níl guth don teanga sin ar an bhfón seo fós, mar sin léann an gnáthghuth é. Is féidir ceann a chur leis i socruithe téacs go caint an fhóin.",
   "talkNotDone": "Níor éirigh leis sin. Seiceáil na sonraí ar an scáileán.",
   "@talkNotDone": {
     "description": "talkNotDone"

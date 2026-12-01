@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Điện thoại này chưa có giọng cho ngôn ngữ đó nên giọng thường sẽ đọc. Bạn có thể thêm giọng trong cài đặt chuyển văn bản thành giọng nói của điện thoại.",
   "talkNotDone": "Việc đó chưa thực hiện được. Hãy kiểm tra thông tin trên màn hình.",
   "@talkNotDone": {
     "description": "talkNotDone"

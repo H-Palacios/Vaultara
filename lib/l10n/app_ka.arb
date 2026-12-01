@@ -4105,6 +4105,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "ამ ტელეფონს ჯერ არ აქვს ამ ენის ხმა, ამიტომ ჩვეული ხმა კითხულობს. შეგიძლიათ დაამატოთ ტელეფონის ტექსტის მეტყველებად გარდაქმნის პარამეტრებში.",
   "talkNotDone": "ვერ შესრულდა. შეამოწმეთ დეტალები ეკრანზე.",
   "@talkNotDone": {
     "description": "talkNotDone"

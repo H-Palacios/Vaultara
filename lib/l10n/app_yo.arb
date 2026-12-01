@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Fóònù yìí kò tíì ní ohùn fún èdè yẹn, nítorí náà ohùn àtijọ́ ló ń kà á. O lè fi ọ̀kan kún un nínú ètò ọ̀rọ̀-sí-ohùn fóònù rẹ.",
   "talkNotDone": "Ìyẹn kò ṣe é ṣe. Ṣàyẹ̀wò àwọn àlàyé lórí ìbòjú.",
   "@talkNotDone": {
     "description": "talkNotDone"

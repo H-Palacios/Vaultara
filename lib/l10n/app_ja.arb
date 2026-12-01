@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "この電話にはまだその言語の音声がないため、いつもの音声で読み上げます。電話の音声読み上げ設定で追加できます。",
   "talkNotDone": "うまくいきませんでした。画面の詳細を確認してください。",
   "@talkNotDone": {
     "description": "talkNotDone"

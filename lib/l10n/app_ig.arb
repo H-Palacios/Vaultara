@@ -4092,6 +4092,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ekwentị a enweghị olu maka asụsụ ahụ ugbu a, ya mere olu a na-ejikarị na-agụ ya. Ị nwere ike ịgbakwunye otu na ntọala ederede gaa n'okwu nke ekwentị gị.",
   "talkNotDone": "Nke ahụ agaghị. Lelee nkọwa dị na ihuenyo.",
   "@talkNotDone": {
     "description": "talkNotDone"

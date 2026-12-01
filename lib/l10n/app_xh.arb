@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Le fowuni ayikabinalo ilizwi lolo lwimi, ngoko ilizwi eliqhelekileyo liyafunda. Ungongeza elinye kuseto lombhalo ukuya kwintetho kwifowuni yakho.",
   "talkNotDone": "Oko akuphumelelanga. Jonga iinkcukacha kwiskrini.",
   "@talkNotDone": {
     "description": "talkNotDone"

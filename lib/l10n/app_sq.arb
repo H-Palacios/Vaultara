@@ -4101,6 +4101,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Ky telefon nuk ka ende zë për atë gjuhë, ndaj e lexon zëri i zakonshëm. Mund të shtosh një te cilësimet e tekstit në të folur të telefonit.",
   "talkNotDone": "Kjo nuk funksionoi. Kontrollo detajet në ekran.",
   "@talkNotDone": {
     "description": "talkNotDone"

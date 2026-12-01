@@ -4087,6 +4087,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Bu telefonda henüz o dil için ses yok, bu yüzden normal ses okuyor. Telefonun metin okuma ayarlarından bir ses ekleyebilirsiniz.",
   "talkNotDone": "Bu gerçekleşmedi. Ekrandaki ayrıntıları kontrol edin.",
   "@talkNotDone": {
     "description": "talkNotDone"

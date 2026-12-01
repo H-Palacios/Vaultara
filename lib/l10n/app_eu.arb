@@ -4101,6 +4101,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Telefono honek ez du oraindik hizkuntza horretarako ahotsik, beraz ohiko ahotsak irakurtzen du. Telefonoaren testutik ahotserako ezarpenetan gehi dezakezu.",
   "talkNotDone": "Ez da egin. Begiratu pantailako xehetasunak.",
   "@talkNotDone": {
     "description": "talkNotDone"

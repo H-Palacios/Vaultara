@@ -4099,6 +4099,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Este teléfono aínda non ten voz para ese idioma, así que o le a voz habitual. Podes engadir unha nos axustes de texto a voz do teléfono.",
   "talkNotDone": "Non se puido facer. Revisa os detalles na pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"

@@ -4094,6 +4094,7 @@
   "@talkNoVoice": {
     "description": "talkNoVoice"
   },
+  "talkNoVoiceForLanguage": "Este teléfono aún no tiene voz para ese idioma, así que lo lee la voz habitual. Puedes añadir una en los ajustes de texto a voz del teléfono.",
   "talkNotDone": "No se pudo hacer. Revisa los detalles en la pantalla.",
   "@talkNotDone": {
     "description": "talkNotDone"
