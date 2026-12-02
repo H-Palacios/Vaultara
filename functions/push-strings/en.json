@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "To renew this month: {count}, about {cost}. Trips in the next 6 weeks: {trips}. Tap to see what to do.",
   "monthAheadBodyTrips": "Nothing to renew this month. Trips in the next 6 weeks: {trips}. Tap to see what to do.",
   "securityTwoStepOffTitle": "Two-step sign-in was turned off",
-  "securityTwoStepOffBody": "If this wasn't you, open Vaultara now to secure your account."
+  "securityTwoStepOffBody": "If this wasn't you, open Vaultara now to secure your account.",
+  "familyEndedTitle": "Family plan ended",
+  "familyEndedBody": "Shared records went back to the person who added them. Nothing was deleted."
 }

@@ -18,6 +18,7 @@ const {
   grantedPlan,
 } = require("./plans");
 const apple = require("./apple");
+const householdPlan = require("./household-plan");
 
 const PACKAGE_NAME = "com.vaultara.app";
 const BILLING_TOPIC = "play-billing";
@@ -237,6 +238,10 @@ async function syncOwnedHouseholds(uid, plan) {
   const owned = await db.collection("households").where("ownerUid", "==", uid).limit(5).get();
   for (const doc of owned.docs) {
     const h = doc.data();
+    if (householdPlan.shouldEndHousehold(plan)) {
+      await endHouseholdForPlan(doc.id, h, uid);
+      continue;
+    }
     if (h.tier === plan) continue;
     await doc.ref.update({ tier: plan, tierUpdatedAt: admin.firestore.FieldValue.serverTimestamp() });
     const members = Array.isArray(h.memberUids) ? h.memberUids : [];
@@ -247,6 +252,30 @@ async function syncOwnedHouseholds(uid, plan) {
       } catch (err) {
         logger.error("member recompute failed", { message: err?.message });
       }
+    }
+  }
+}
+
+// The owner's plan no longer includes sharing: the household ends the same
+// way as when the owner leaves it. Every shared record goes back to the
+// person who added it (nothing is deleted), members drop to their own plan,
+// and everyone is told. Required here, not at the top, because household.js
+// requires this file.
+async function endHouseholdForPlan(hid, house, ownerUid) {
+  const members = Array.isArray(house.memberUids) ? house.memberUids : [];
+  try {
+    await require("./household").dissolveHousehold(hid);
+    logger.info("household ended with the owner's plan", { members: members.length });
+  } catch (err) {
+    logger.error("household end failed", { message: err?.message });
+    return;
+  }
+  const { sendToUser } = require("./push");
+  for (const member of new Set([ownerUid, ...members])) {
+    try {
+      await sendToUser(member, householdPlan.endedPush());
+    } catch (err) {
+      logger.warn("household ended push failed", { message: err?.message });
     }
   }
 }

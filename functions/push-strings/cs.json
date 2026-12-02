@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "K obnovení tento měsíc: {count}, asi {cost}. Cesty v příštích 6 týdnech: {trips}. Klepněte a podívejte se, co udělat.",
   "monthAheadBodyTrips": "Tento měsíc není co obnovovat. Cesty v příštích 6 týdnech: {trips}. Klepněte a podívejte se, co udělat.",
   "securityTwoStepOffTitle": "Dvoufázové přihlášení bylo vypnuto",
-  "securityTwoStepOffBody": "Pokud jste to nebyli vy, otevřete hned Vaultara a zabezpečte účet."
+  "securityTwoStepOffBody": "Pokud jste to nebyli vy, otevřete hned Vaultara a zabezpečte účet.",
+  "familyEndedTitle": "Rodinný plán skončil",
+  "familyEndedBody": "Sdílené záznamy se vrátily tomu, kdo je přidal. Nic nebylo smazáno."
 }

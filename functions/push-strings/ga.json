@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Le hathnuachan an mhí seo: {count}, thart ar {cost}. Turais sna 6 seachtaine atá romhainn: {trips}. Tapáil chun a fheiceáil cad atá le déanamh.",
   "monthAheadBodyTrips": "Níl aon rud le hathnuachan an mhí seo. Turais sna 6 seachtaine atá romhainn: {trips}. Tapáil chun a fheiceáil cad atá le déanamh.",
   "securityTwoStepOffTitle": "Múchadh síniú isteach dhá chéim",
-  "securityTwoStepOffBody": "Murarbh tusa a bhí ann, oscail Vaultara anois chun do chuntas a dhaingniú."
+  "securityTwoStepOffBody": "Murarbh tusa a bhí ann, oscail Vaultara anois chun do chuntas a dhaingniú.",
+  "familyEndedTitle": "Tá an plean teaghlaigh thart",
+  "familyEndedBody": "Chuaigh na taifid roinnte ar ais chuig an duine a chuir leo iad. Níor scriosadh aon rud."
 }

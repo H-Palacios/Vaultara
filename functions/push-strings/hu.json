@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Megújítandó ebben a hónapban: {count}, kb. {cost}. Utazások a következő 6 hétben: {trips}. Koppintson, és nézze meg, mi a teendő.",
   "monthAheadBodyTrips": "Ebben a hónapban nincs mit megújítani. Utazások a következő 6 hétben: {trips}. Koppintson, és nézze meg, mi a teendő.",
   "securityTwoStepOffTitle": "A kétlépcsős bejelentkezés ki lett kapcsolva",
-  "securityTwoStepOffBody": "Ha nem te voltál, nyisd meg most a Vaultarát, és védd meg a fiókodat."
+  "securityTwoStepOffBody": "Ha nem te voltál, nyisd meg most a Vaultarát, és védd meg a fiókodat.",
+  "familyEndedTitle": "A családi csomag véget ért",
+  "familyEndedBody": "A megosztott tételek visszakerültek ahhoz, aki hozzáadta őket. Semmi sem törlődött."
 }

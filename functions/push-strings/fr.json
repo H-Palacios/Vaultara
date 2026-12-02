@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "À renouveler ce mois-ci : {count}, environ {cost}. Voyages dans les 6 prochaines semaines : {trips}. Touchez pour voir quoi faire.",
   "monthAheadBodyTrips": "Rien à renouveler ce mois-ci. Voyages dans les 6 prochaines semaines : {trips}. Touchez pour voir quoi faire.",
   "securityTwoStepOffTitle": "La connexion en deux étapes a été désactivée",
-  "securityTwoStepOffBody": "Si ce n'était pas vous, ouvrez Vaultara maintenant pour sécuriser votre compte."
+  "securityTwoStepOffBody": "Si ce n'était pas vous, ouvrez Vaultara maintenant pour sécuriser votre compte.",
+  "familyEndedTitle": "Le forfait Famille a pris fin",
+  "familyEndedBody": "Les dossiers partagés sont revenus à la personne qui les a ajoutés. Rien n'a été supprimé."
 }

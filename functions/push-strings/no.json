@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Skal fornyes denne måneden: {count}, omtrent {cost}. Reiser de neste 6 ukene: {trips}. Trykk for å se hva du må gjøre.",
   "monthAheadBodyTrips": "Ingenting skal fornyes denne måneden. Reiser de neste 6 ukene: {trips}. Trykk for å se hva du må gjøre.",
   "securityTwoStepOffTitle": "Pålogging i to trinn ble slått av",
-  "securityTwoStepOffBody": "Hvis dette ikke var deg, åpne Vaultara nå for å sikre kontoen din."
+  "securityTwoStepOffBody": "Hvis dette ikke var deg, åpne Vaultara nå for å sikre kontoen din.",
+  "familyEndedTitle": "Familieplanen er avsluttet",
+  "familyEndedBody": "Delte oppføringer har gått tilbake til den som la dem til. Ingenting ble slettet."
 }

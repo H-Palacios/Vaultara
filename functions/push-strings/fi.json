@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Uusittavaa tässä kuussa: {count}, noin {cost}. Matkoja seuraavan 6 viikon aikana: {trips}. Napauta ja katso, mitä tehdä.",
   "monthAheadBodyTrips": "Ei uusittavaa tässä kuussa. Matkoja seuraavan 6 viikon aikana: {trips}. Napauta ja katso, mitä tehdä.",
   "securityTwoStepOffTitle": "Kaksivaiheinen kirjautuminen poistettiin käytöstä",
-  "securityTwoStepOffBody": "Jos se et ollut sinä, avaa Vaultara nyt ja suojaa tilisi."
+  "securityTwoStepOffBody": "Jos se et ollut sinä, avaa Vaultara nyt ja suojaa tilisi.",
+  "familyEndedTitle": "Perhetilaus päättyi",
+  "familyEndedBody": "Jaetut tietueet palasivat niiden lisääjälle. Mitään ei poistettu."
 }

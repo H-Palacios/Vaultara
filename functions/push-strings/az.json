@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Bu ay yenilənəcək: {count}, təxminən {cost}. Növbəti 6 həftədə səfərlər: {trips}. Nə etməli olduğunuzu görmək üçün toxunun.",
   "monthAheadBodyTrips": "Bu ay yenilənəcək heç nə yoxdur. Növbəti 6 həftədə səfərlər: {trips}. Nə etməli olduğunuzu görmək üçün toxunun.",
   "securityTwoStepOffTitle": "İki addımlı giriş söndürüldü",
-  "securityTwoStepOffBody": "Bu siz deyildinizsə, hesabınızı qorumaq üçün indi Vaultara-nı açın."
+  "securityTwoStepOffBody": "Bu siz deyildinizsə, hesabınızı qorumaq üçün indi Vaultara-nı açın.",
+  "familyEndedTitle": "Ailə planı bitdi",
+  "familyEndedBody": "Paylaşılan qeydlər onları əlavə edən şəxsə qaytarıldı. Heç nə silinmədi."
 }

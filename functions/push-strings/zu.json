@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Okuzovuselelwa kule nyanga: {count}, cishe {cost}. Uhambo emavikini angu-6 ezayo: {trips}. Thepha ukuze ubone okufanele ukwenze.",
   "monthAheadBodyTrips": "Akukho okuzovuselelwa kule nyanga. Uhambo emavikini angu-6 ezayo: {trips}. Thepha ukuze ubone okufanele ukwenze.",
   "securityTwoStepOffTitle": "Ukungena ngezinyathelo ezimbili kuvaliwe",
-  "securityTwoStepOffBody": "Uma kungewena, vula i-Vaultara manje ukuze uvikele i-akhawunti yakho."
+  "securityTwoStepOffBody": "Uma kungewena, vula i-Vaultara manje ukuze uvikele i-akhawunti yakho.",
+  "familyEndedTitle": "Uhlelo lomndeni luphelile",
+  "familyEndedBody": "Amarekhodi abelwanayo abuyele kumuntu owawengezile. Akukho okususiwe."
 }

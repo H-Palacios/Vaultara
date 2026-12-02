@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Perlu diperbaharui bulan ini: {count}, kira-kira {cost}. Perjalanan dalam 6 minggu akan datang: {trips}. Ketik untuk melihat apa yang perlu dibuat.",
   "monthAheadBodyTrips": "Tiada apa perlu diperbaharui bulan ini. Perjalanan dalam 6 minggu akan datang: {trips}. Ketik untuk melihat apa yang perlu dibuat.",
   "securityTwoStepOffTitle": "Log masuk dua langkah telah dimatikan",
-  "securityTwoStepOffBody": "Jika ini bukan anda, buka Vaultara sekarang untuk melindungi akaun anda."
+  "securityTwoStepOffBody": "Jika ini bukan anda, buka Vaultara sekarang untuk melindungi akaun anda.",
+  "familyEndedTitle": "Pelan Keluarga telah tamat",
+  "familyEndedBody": "Rekod yang dikongsi telah kembali kepada orang yang menambahnya. Tiada apa-apa dipadam."
 }

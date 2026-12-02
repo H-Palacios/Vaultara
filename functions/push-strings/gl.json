@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Para renovar este mes: {count}, uns {cost}. Viaxes nas próximas 6 semanas: {trips}. Toca para ver que facer.",
   "monthAheadBodyTrips": "Nada que renovar este mes. Viaxes nas próximas 6 semanas: {trips}. Toca para ver que facer.",
   "securityTwoStepOffTitle": "Desactivouse o inicio de sesión en dous pasos",
-  "securityTwoStepOffBody": "Se non fuches ti, abre Vaultara agora para protexer a túa conta."
+  "securityTwoStepOffBody": "Se non fuches ti, abre Vaultara agora para protexer a túa conta.",
+  "familyEndedTitle": "O plan familiar rematou",
+  "familyEndedBody": "Os rexistros compartidos volveron a quen os engadiu. Non se borrou nada."
 }

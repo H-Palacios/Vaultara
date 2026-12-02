@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "በዚህ ወር የሚታደሱ፦ {count}፣ በግምት {cost}። በሚቀጥሉት 6 ሳምንታት ጉዞዎች፦ {trips}። ምን ማድረግ እንዳለብዎት ለማየት ይንኩ።",
   "monthAheadBodyTrips": "በዚህ ወር የሚታደስ ነገር የለም። በሚቀጥሉት 6 ሳምንታት ጉዞዎች፦ {trips}። ምን ማድረግ እንዳለብዎት ለማየት ይንኩ።",
   "securityTwoStepOffTitle": "ባለሁለት ደረጃ መግቢያ ጠፍቷል",
-  "securityTwoStepOffBody": "ይህ እርስዎ ካልነበሩ መለያዎን ለመጠበቅ አሁኑኑ Vaultaraን ይክፈቱ።"
+  "securityTwoStepOffBody": "ይህ እርስዎ ካልነበሩ መለያዎን ለመጠበቅ አሁኑኑ Vaultaraን ይክፈቱ።",
+  "familyEndedTitle": "የቤተሰብ እቅድ አብቅቷል",
+  "familyEndedBody": "የተጋሩ መዝገቦች ወደ ጨመራቸው ሰው ተመልሰዋል። ምንም አልተሰረዘም።"
 }

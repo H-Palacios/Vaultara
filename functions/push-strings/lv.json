@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Šomēnes jāatjauno: {count}, aptuveni {cost}. Braucieni nākamajās 6 nedēļās: {trips}. Pieskarieties, lai redzētu, kas jādara.",
   "monthAheadBodyTrips": "Šomēnes nekas nav jāatjauno. Braucieni nākamajās 6 nedēļās: {trips}. Pieskarieties, lai redzētu, kas jādara.",
   "securityTwoStepOffTitle": "Divpakāpju pierakstīšanās tika izslēgta",
-  "securityTwoStepOffBody": "Ja tas nebiji tu, atver Vaultara tagad, lai aizsargātu savu kontu."
+  "securityTwoStepOffBody": "Ja tas nebiji tu, atver Vaultara tagad, lai aizsargātu savu kontu.",
+  "familyEndedTitle": "Ģimenes plāns ir beidzies",
+  "familyEndedBody": "Kopīgotie ieraksti ir atgriezti to pievienotājam. Nekas netika dzēsts."
 }

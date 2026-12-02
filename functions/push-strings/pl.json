@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Do odnowienia w tym miesiącu: {count}, około {cost}. Podróże w ciągu 6 tygodni: {trips}. Dotknij, aby zobaczyć, co zrobić.",
   "monthAheadBodyTrips": "W tym miesiącu nie ma nic do odnowienia. Podróże w ciągu 6 tygodni: {trips}. Dotknij, aby zobaczyć, co zrobić.",
   "securityTwoStepOffTitle": "Logowanie dwuetapowe zostało wyłączone",
-  "securityTwoStepOffBody": "Jeśli to nie Ty, otwórz teraz Vaultara i zabezpiecz konto."
+  "securityTwoStepOffBody": "Jeśli to nie Ty, otwórz teraz Vaultara i zabezpiecz konto.",
+  "familyEndedTitle": "Plan rodzinny się zakończył",
+  "familyEndedBody": "Udostępnione wpisy wróciły do osoby, która je dodała. Nic nie zostało usunięte."
 }

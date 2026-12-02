@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Atnaujinti šį mėnesį: {count}, apie {cost}. Kelionės per ateinančias 6 savaites: {trips}. Palieskite ir pažiūrėkite, ką daryti.",
   "monthAheadBodyTrips": "Šį mėnesį nieko nereikia atnaujinti. Kelionės per ateinančias 6 savaites: {trips}. Palieskite ir pažiūrėkite, ką daryti.",
   "securityTwoStepOffTitle": "Dviejų veiksmų prisijungimas išjungtas",
-  "securityTwoStepOffBody": "Jei tai buvai ne tu, atidaryk Vaultara dabar ir apsaugok paskyrą."
+  "securityTwoStepOffBody": "Jei tai buvai ne tu, atidaryk Vaultara dabar ir apsaugok paskyrą.",
+  "familyEndedTitle": "Šeimos planas baigėsi",
+  "familyEndedBody": "Bendrinami įrašai grąžinti juos pridėjusiam asmeniui. Niekas neištrinta."
 }

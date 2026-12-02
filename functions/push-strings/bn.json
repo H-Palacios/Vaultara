@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "এই মাসে নবায়ন: {count}, প্রায় {cost}। পরের ৬ সপ্তাহে ভ্রমণ: {trips}। কী করতে হবে দেখতে ট্যাপ করুন।",
   "monthAheadBodyTrips": "এই মাসে নবায়নের কিছু নেই। পরের ৬ সপ্তাহে ভ্রমণ: {trips}। কী করতে হবে দেখতে ট্যাপ করুন।",
   "securityTwoStepOffTitle": "দুই-ধাপের সাইন-ইন বন্ধ করা হয়েছে",
-  "securityTwoStepOffBody": "এটা আপনি না হলে, অ্যাকাউন্ট সুরক্ষিত করতে এখনই Vaultara খুলুন।"
+  "securityTwoStepOffBody": "এটা আপনি না হলে, অ্যাকাউন্ট সুরক্ষিত করতে এখনই Vaultara খুলুন।",
+  "familyEndedTitle": "পরিবার প্ল্যান শেষ হয়েছে",
+  "familyEndedBody": "শেয়ার করা রেকর্ডগুলো যিনি যোগ করেছিলেন তাঁর কাছে ফিরে গেছে। কিছুই মুছে ফেলা হয়নি।"
 }

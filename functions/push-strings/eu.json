@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Hilabete honetan berritzeko: {count}, {cost} inguru. Hurrengo 6 asteetako bidaiak: {trips}. Sakatu zer egin ikusteko.",
   "monthAheadBodyTrips": "Ez dago ezer berritzeko hilabete honetan. Hurrengo 6 asteetako bidaiak: {trips}. Sakatu zer egin ikusteko.",
   "securityTwoStepOffTitle": "Bi urratseko saio-hasiera desaktibatu da",
-  "securityTwoStepOffBody": "Zu izan ez bazara, ireki Vaultara orain zure kontua babesteko."
+  "securityTwoStepOffBody": "Zu izan ez bazara, ireki Vaultara orain zure kontua babesteko.",
+  "familyEndedTitle": "Familia-plana amaitu da",
+  "familyEndedBody": "Partekatutako erregistroak gehitu zituenarengana itzuli dira. Ez da ezer ezabatu."
 }

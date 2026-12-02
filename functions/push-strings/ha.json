@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "Abin sabuntawa a wannan watan: {count}, kusan {cost}. Tafiye-tafiye a makonni 6 masu zuwa: {trips}. Taɓa don ganin abin da za a yi.",
   "monthAheadBodyTrips": "Babu abin sabuntawa a wannan watan. Tafiye-tafiye a makonni 6 masu zuwa: {trips}. Taɓa don ganin abin da za a yi.",
   "securityTwoStepOffTitle": "An kashe shiga mai matakai biyu",
-  "securityTwoStepOffBody": "Idan ba kai ba ne, buɗe Vaultara yanzu don kare asusunka."
+  "securityTwoStepOffBody": "Idan ba kai ba ne, buɗe Vaultara yanzu don kare asusunka.",
+  "familyEndedTitle": "Tsarin iyali ya ƙare",
+  "familyEndedBody": "Rikodin da aka raba sun koma ga wanda ya ƙara su. Ba a goge komai ba."
 }

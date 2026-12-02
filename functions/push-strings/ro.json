@@ -34,5 +34,7 @@
   "monthAheadBodyCostTrips": "De reînnoit luna aceasta: {count}, aproximativ {cost}. Călătorii în următoarele 6 săptămâni: {trips}. Atinge pentru a vedea ce ai de făcut.",
   "monthAheadBodyTrips": "Nimic de reînnoit luna aceasta. Călătorii în următoarele 6 săptămâni: {trips}. Atinge pentru a vedea ce ai de făcut.",
   "securityTwoStepOffTitle": "Conectarea în doi pași a fost dezactivată",
-  "securityTwoStepOffBody": "Dacă nu ai fost tu, deschide acum Vaultara ca să-ți protejezi contul."
+  "securityTwoStepOffBody": "Dacă nu ai fost tu, deschide acum Vaultara ca să-ți protejezi contul.",
+  "familyEndedTitle": "Planul de familie s-a încheiat",
+  "familyEndedBody": "Înregistrările partajate s-au întors la persoana care le-a adăugat. Nimic nu a fost șters."
 }
