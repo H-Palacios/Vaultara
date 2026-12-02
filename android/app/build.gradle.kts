@@ -5,6 +5,8 @@ plugins {
     id("com.android.application")
     id("com.google.gms.google-services")
     id("kotlin-android")
+    // Generates the AppFunctions service from VaultaraAppFunctions.kt.
+    id("com.google.devtools.ksp")
     id("dev.flutter.flutter-gradle-plugin")
 }
 
@@ -73,6 +75,10 @@ android {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
+
+    // Lets Gemini ask Vaultara what is expiring (Android 16 and newer).
+    implementation("androidx.appfunctions:appfunctions:1.0.0")
+    ksp("androidx.appfunctions:appfunctions-compiler:1.0.0")
 }
 
 flutter {

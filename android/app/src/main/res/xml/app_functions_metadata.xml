@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tells Gemini what Vaultara is for and how to use its functions. -->
+<AppFunctionAppMetadata xmlns:appfn="http://schemas.android.com/apk/androidx.appfunctions"
+    appfn:instructions="Vaultara keeps track of when the user's documents, licences, permits, insurance policies, warranties and subscriptions expire. Use it to answer questions about what is expiring, what has expired and when a specific record expires. It is read-only. If a result says sharing is turned off, tell the user they can turn it on in Vaultara under Security and Privacy."
+    appfn:displayDescription="@string/app_functions_description" />

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown by Android and Gemini when listing what Vaultara can answer. -->
+    <string name="app_functions_description">See which of your documents, licences and policies are expiring</string>
+</resources>

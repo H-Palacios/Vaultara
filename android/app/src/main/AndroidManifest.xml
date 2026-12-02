@@ -15,6 +15,11 @@
          country the user is in for trips. Opt in, never in the background. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 
+    <!-- The AppFunctions library may declare a newer minimum Android version
+         than the app; its service only runs on Android 16 and newer, where the
+         system binds it, so older phones are unaffected. -->
+    <uses-sdk tools:overrideLibrary="androidx.appfunctions" />
+
     <application
         android:label="Vaultara"
         android:name="${applicationName}"
@@ -158,6 +163,29 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        <!-- Lets Gemini ask Vaultara what is expiring, on Android 16 and newer
+             (AppFunctions). Read-only, and it answers only when the user turned
+             on sharing under Security & Privacy. The service class is generated
+             from VaultaraAppFunctions.kt. -->
+        <service
+            android:name="com.vaultara.app.VaultaraAppFunctionService"
+            android:permission="android.permission.BIND_APP_FUNCTION_SERVICE"
+            android:exported="true"
+            tools:targetApi="36">
+            <property
+                android:name="android.app.appfunctions.schema"
+                android:value="app_functions_schema.xsd" />
+            <property
+                android:name="android.app.appfunctions.v2"
+                android:value="vaultara_app_functions.xml" />
+            <intent-filter>
+                <action android:name="android.app.appfunctions.AppFunctionService" />
+            </intent-filter>
+        </service>
+        <property
+            android:name="android.app.appfunctions.app_metadata"
+            android:resource="@xml/app_functions_metadata" />
+
     </application>
 
     <queries>
