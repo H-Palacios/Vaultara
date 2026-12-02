@@ -467,6 +467,8 @@
   "familyBenefitRenewer": "Изберете кой подновява всеки споделен запис и му напомнете с едно докосване",
   "familyBenefitOneSubscription": "Един абонамент за цялото домакинство",
   "familySeePlan": "Вижте плана Family",
+  "familyPeopleKept": "Запазени хора: {count}. Преминете към Семеен план, за да филтрирате по човек и да ги управлявате отново.",
+  "householdRemovedNotice": "Вече не сте в споделено домакинство. Споделените записи се върнаха при човека, който ги е добавил.",
   "familyPickerLabel": "Чий е този запис?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Вземете Family",

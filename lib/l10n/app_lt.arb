@@ -735,6 +735,8 @@
   "familyBenefitRenewer": "Pasirinkite, kas atnaujina kiekvieną bendrą įrašą, ir priminkite vienu palietimu",
   "familyBenefitOneSubscription": "Viena prenumerata visiems namų nariams",
   "familySeePlan": "Peržiūrėti Šeimos planą",
+  "familyPeopleKept": "Išsaugoti žmonės: {count}. Pereikite prie Šeimos plano, kad vėl galėtumėte filtruoti pagal asmenį ir juos tvarkyti.",
+  "householdRemovedNotice": "Jūs nebepriklausote bendram namų ūkiui. Bendrinami įrašai grąžinti juos pridėjusiam asmeniui.",
   "familyPickerLabel": "Kieno tai įrašas?",
   "familyPlanName": "Šeima",
   "familyPlanBuy": "Įsigyti Šeimos planą",

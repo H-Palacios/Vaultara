@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Vel kven som fornyar kvar delte oppføring, og minn dei på det med eitt trykk",
   "familyBenefitOneSubscription": "Eitt abonnement for heile husstanden",
   "familySeePlan": "Sjå Familie-abonnementet",
+  "familyPeopleKept": "Personar du har lagra: {count}. Oppgrader til Familie for å filtrere etter person og administrere dei igjen.",
+  "householdRemovedNotice": "Du er ikkje lenger i ein delt husstand. Delte oppføringar har gått tilbake til den som la dei til.",
   "familyPickerLabel": "Kven si oppføring er dette?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Skaff Familie",

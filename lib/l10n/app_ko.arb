@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "공유 기록마다 갱신 담당자를 정하고 한 번에 알림을 보내세요",
   "familyBenefitOneSubscription": "가족 모두를 위한 하나의 구독",
   "familySeePlan": "가족 요금제 보기",
+  "familyPeopleKept": "저장한 사람: {count}명. 사람별로 다시 필터링하고 관리하려면 가족 요금제로 업그레이드하세요.",
+  "householdRemovedNotice": "더 이상 공유 가구에 속해 있지 않아요. 공유 기록은 추가한 사람에게 돌아갔어요.",
   "familyPickerLabel": "누구의 기록인가요?",
   "familyPlanName": "가족",
   "familyPlanBuy": "가족 요금제 시작",

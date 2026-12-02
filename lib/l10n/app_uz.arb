@@ -467,6 +467,8 @@
   "familyBenefitRenewer": "Har bir umumiy yozuvni kim yangilashini tanlang va bir bosishda eslating",
   "familyBenefitOneSubscription": "Butun xonadon uchun bitta obuna",
   "familySeePlan": "Family tarifini koʻrish",
+  "familyPeopleKept": "Saqlangan odamlar: {count}. Odam boʻyicha qayta saralash va ularni boshqarish uchun Oila tarifiga oʻting.",
+  "householdRemovedNotice": "Siz endi umumiy xonadonda emassiz. Ulashilgan yozuvlar ularni qo‘shgan kishiga qaytdi.",
   "familyPickerLabel": "Bu yozuv kimniki?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Familyga oʻtish",

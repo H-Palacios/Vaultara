@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "为每条共享记录指定续期负责人，一键提醒",
   "familyBenefitOneSubscription": "全家共用一个订阅",
   "familySeePlan": "查看家庭版",
+  "familyPeopleKept": "已保存的人：{count} 位。升级到家庭方案即可再次按人筛选和管理他们。",
+  "householdRemovedNotice": "你已不在共享家庭中。共享的记录已归还给添加它们的人。",
   "familyPickerLabel": "这是谁的记录？",
   "familyPlanName": "家庭版",
   "familyPlanBuy": "购买家庭版",

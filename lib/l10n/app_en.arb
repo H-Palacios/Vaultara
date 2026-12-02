@@ -1370,6 +1370,19 @@
   "@familySeePlan": {
     "description": "Button on the upsell card that opens the plans screen"
   },
+  "familyPeopleKept": "People you saved: {count}. Upgrade to Family to filter by person and manage them again.",
+  "@familyPeopleKept": {
+    "description": "Family screen on Individual or Free: people saved earlier are kept",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "householdRemovedNotice": "You're no longer in a shared household. Shared records went back to the person who added them.",
+  "@householdRemovedNotice": {
+    "description": "Message when the household ended or the owner removed this person"
+  },
   "familyPickerLabel": "Whose record is this?",
   "@familyPickerLabel": {
     "description": "Label above the person chips in the record editor"

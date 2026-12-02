@@ -882,6 +882,8 @@
   "familyBenefitRenewer": "Vali, kes iga jagatud kirje uuendab, ja tuleta talle ühe puudutusega meelde",
   "familyBenefitOneSubscription": "Üks tellimus kogu leibkonnale",
   "familySeePlan": "Vaata Family paketti",
+  "familyPeopleKept": "Salvestatud inimesed: {count}. Inimese järgi filtreerimiseks ja nende uuesti haldamiseks vali pereplaan.",
+  "householdRemovedNotice": "Sa ei ole enam jagatud majapidamises. Jagatud kirjed läksid tagasi nende lisajale.",
   "familyPickerLabel": "Kelle kirje see on?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Hangi Family",

@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "وټاکئ چې هر شریک شوی ریکارډ څوک نوی کوي، او په یوه کلیک یې ور یاد کړئ",
   "familyBenefitOneSubscription": "د ټولې کورنۍ لپاره یو ګډون",
   "familySeePlan": "د کورنۍ پلان وګورئ",
+  "familyPeopleKept": "هغه کسان چې تاسو خوندي کړي: {count}. د کس له مخې د بیا فلټر او اداره کولو لپاره د کورنۍ پلان ته لوړ شئ.",
+  "householdRemovedNotice": "تاسو نور په ګډه کورنۍ کې نه یاست. شریک شوي ریکارډونه هغه کس ته بېرته ورغلل چې زیات کړي یې وو.",
   "familyPickerLabel": "دا ریکارډ د چا دی؟",
   "familyPlanName": "کورنۍ",
   "familyPlanBuy": "د کورنۍ پلان واخلئ",

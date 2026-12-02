@@ -710,6 +710,8 @@
   "familyBenefitRenewer": "Välj vem som förnyar varje delad post och påminn dem med ett tryck",
   "familyBenefitOneSubscription": "En prenumeration för hela hushållet",
   "familySeePlan": "Visa Familj-abonnemanget",
+  "familyPeopleKept": "Sparade personer: {count}. Uppgradera till Familj för att filtrera per person och hantera dem igen.",
+  "householdRemovedNotice": "Du är inte längre med i ett delat hushåll. Delade poster har gått tillbaka till den som lade till dem.",
   "familyPickerLabel": "Vems post är det här?",
   "familyPlanName": "Familj",
   "familyPlanBuy": "Skaffa Familj",

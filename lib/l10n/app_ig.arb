@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "Họrọ onye ga-emeghari ndekọ ọ bụla e kesara, ma chetara ya n'otu mpịachi",
   "familyBenefitOneSubscription": "Ndebanye aha otu maka ezinụlọ dum",
   "familySeePlan": "Lelee atụmatụ Ezinụlọ",
+  "familyPeopleKept": "Ndị ị chekwara: {count}. Kwalite gaa na Ezinụlọ iji hazie ọzọ site n'onye ọ bụla ma jikwaa ha.",
+  "householdRemovedNotice": "Ị nọghịzi n'ezinụlọ a na-ekerịta. Ndekọ ndị a kesara alaghachila n'aka onye tinyere ha.",
   "familyPickerLabel": "Onye nwe ndekọ a?",
   "familyPlanName": "Ezinụlọ",
   "familyPlanBuy": "Nweta Ezinụlọ",

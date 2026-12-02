@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "Pilih siapa yang memperpanjang setiap catatan bersama, dan ingatkan dengan satu ketukan",
   "familyBenefitOneSubscription": "Satu langganan untuk seluruh rumah tangga",
   "familySeePlan": "Lihat paket Keluarga",
+  "familyPeopleKept": "Orang yang Anda simpan: {count}. Tingkatkan ke Keluarga untuk memfilter per orang dan mengelola mereka lagi.",
+  "householdRemovedNotice": "Anda tidak lagi berada dalam rumah tangga bersama. Catatan bersama telah kembali ke orang yang menambahkannya.",
   "familyPickerLabel": "Catatan ini milik siapa?",
   "familyPlanName": "Keluarga",
   "familyPlanBuy": "Dapatkan Keluarga",

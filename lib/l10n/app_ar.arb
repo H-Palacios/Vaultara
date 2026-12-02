@@ -755,6 +755,8 @@
   "familyBenefitRenewer": "اختر من يجدد كل سجل مشترك، وذكّره بنقرة واحدة",
   "familyBenefitOneSubscription": "اشتراك واحد للأسرة كلها",
   "familySeePlan": "عرض خطة العائلة",
+  "familyPeopleKept": "الأشخاص الذين حفظتهم: {count}. رقِّ إلى خطة العائلة لتصفية السجلات حسب الشخص وإدارتهم من جديد.",
+  "householdRemovedNotice": "لم تعد ضمن أسرة مشتركة. عادت السجلات المشتركة إلى من أضافها.",
   "familyPickerLabel": "لمن هذا السجل؟",
   "familyPlanName": "العائلة",
   "familyPlanBuy": "احصل على خطة العائلة",

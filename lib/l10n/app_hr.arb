@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "Odaberite tko obnavlja svaki dijeljeni zapis i podsjetite ga jednim dodirom",
   "familyBenefitOneSubscription": "Jedna pretplata za cijelo kućanstvo",
   "familySeePlan": "Pogledaj plan Obiteljski",
+  "familyPeopleKept": "Spremljene osobe: {count}. Prijeđite na Obiteljski plan da ponovno filtrirate po osobi i upravljate njima.",
+  "householdRemovedNotice": "Više niste u dijeljenom kućanstvu. Dijeljeni zapisi vraćeni su osobi koja ih je dodala.",
   "familyPickerLabel": "Čiji je ovo zapis?",
   "familyPlanName": "Obiteljski",
   "familyPlanBuy": "Odaberi Obiteljski",

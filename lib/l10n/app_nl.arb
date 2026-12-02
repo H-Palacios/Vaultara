@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Kies wie elk gedeeld item verlengt en herinner diegene met één tik",
   "familyBenefitOneSubscription": "Eén abonnement voor het hele huishouden",
   "familySeePlan": "Bekijk Gezinsabonnement",
+  "familyPeopleKept": "Opgeslagen personen: {count}. Stap over op het gezinsabonnement om weer per persoon te filteren en ze te beheren.",
+  "householdRemovedNotice": "Je maakt geen deel meer uit van een gedeeld huishouden. Gedeelde records zijn teruggegaan naar degene die ze heeft toegevoegd.",
   "familyPickerLabel": "Van wie is dit record?",
   "familyPlanName": "Gezin",
   "familyPlanBuy": "Kies Gezin",

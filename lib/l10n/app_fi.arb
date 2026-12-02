@@ -735,6 +735,8 @@
   "familyBenefitRenewer": "Valitse, kuka uusii kunkin jaetun tietueen, ja muistuta yhdellä napautuksella",
   "familyBenefitOneSubscription": "Yksi tilaus koko taloudelle",
   "familySeePlan": "Katso Family-tilaus",
+  "familyPeopleKept": "Tallennetut henkilöt: {count}. Siirry perhetilaukseen, niin voit taas suodattaa henkilön mukaan ja hallita heitä.",
+  "householdRemovedNotice": "Et ole enää jaetussa taloudessa. Jaetut tietueet palasivat niiden lisääjälle.",
   "familyPickerLabel": "Kenen tietue tämä on?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Hanki Family",

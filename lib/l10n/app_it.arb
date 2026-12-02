@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "Scegli chi rinnova ogni record condiviso e ricordaglielo con un tocco",
   "familyBenefitOneSubscription": "Un solo abbonamento per tutta la famiglia",
   "familySeePlan": "Scopri il piano Famiglia",
+  "familyPeopleKept": "Persone salvate: {count}. Passa al piano Famiglia per filtrare di nuovo per persona e gestirle.",
+  "householdRemovedNotice": "Non fai più parte di un nucleo condiviso. I record condivisi sono tornati a chi li aveva aggiunti.",
   "familyPickerLabel": "Di chi è questo record?",
   "familyPlanName": "Famiglia",
   "familyPlanBuy": "Scegli Famiglia",

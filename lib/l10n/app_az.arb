@@ -467,6 +467,8 @@
   "familyBenefitRenewer": "Hər paylaşılan qeydi kimin yeniləyəcəyini seçin və bir toxunuşla xatırladın",
   "familyBenefitOneSubscription": "Bütün ailə üçün bir abunə",
   "familySeePlan": "Ailə planına bax",
+  "familyPeopleKept": "Saxladığınız şəxslər: {count}. Şəxsə görə süzmək və onları yenidən idarə etmək üçün Ailə planına keçin.",
+  "householdRemovedNotice": "Artıq paylaşılan ailədə deyilsiniz. Paylaşılan qeydlər onları əlavə edən şəxsə qaytarıldı.",
   "familyPickerLabel": "Bu sənəd kimindir?",
   "familyPlanName": "Ailə",
   "familyPlanBuy": "Ailə planını al",

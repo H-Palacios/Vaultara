@@ -729,6 +729,8 @@
   "familyBenefitRenewer": "Piliin kung sino ang magre-renew ng bawat shared na record, at paalalahanan sila sa isang tap",
   "familyBenefitOneSubscription": "Isang subscription para sa buong sambahayan",
   "familySeePlan": "Tingnan ang Pamilya plan",
+  "familyPeopleKept": "Mga taong na-save mo: {count}. Mag-upgrade sa Family para muling mag-filter ayon sa tao at pamahalaan sila.",
+  "householdRemovedNotice": "Hindi ka na kasama sa isang shared household. Bumalik ang mga ibinahaging record sa taong nagdagdag ng mga ito.",
   "familyPickerLabel": "Kanino ang rekord na ito?",
   "familyPlanName": "Pamilya",
   "familyPlanBuy": "Kunin ang Pamilya",

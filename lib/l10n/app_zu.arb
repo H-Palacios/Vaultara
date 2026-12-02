@@ -709,6 +709,8 @@
   "familyBenefitRenewer": "Khetha ukuthi ubani ovuselela irekhodi ngalinye okwabelwana ngalo, bese umkhumbuza ngokuthepha kanye",
   "familyBenefitOneSubscription": "Okubhaliselwe okukodwa komndeni wonke",
   "familySeePlan": "Bona uhlelo lwe-Family",
+  "familyPeopleKept": "Abantu obagcinile: {count}. Thuthukela kuhlelo lomndeni ukuze uphinde uhlunge ngomuntu futhi ubaphathe.",
+  "householdRemovedNotice": "Awusekho ekhaya elabelwanayo. Amarekhodi abelwanayo abuyele kumuntu owawengezile.",
   "familyPickerLabel": "Leli rekhodi ngelikabani?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Thola i-Family",

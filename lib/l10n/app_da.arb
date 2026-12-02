@@ -748,6 +748,8 @@
   "familyBenefitRenewer": "Vælg, hvem der fornyer hver delt post, og mind dem om det med ét tryk",
   "familyBenefitOneSubscription": "Ét abonnement til hele husstanden",
   "familySeePlan": "Se Familie-abonnement",
+  "familyPeopleKept": "Personer du har gemt: {count}. Opgrader til Familie for igen at filtrere efter person og administrere dem.",
+  "householdRemovedNotice": "Du er ikke længere i en delt husstand. Delte poster er gået tilbage til den, der tilføjede dem.",
   "familyPickerLabel": "Hvis post er det?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Få Familie",

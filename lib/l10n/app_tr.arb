@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Her paylaşılan kaydı kimin yenileyeceğini seç ve tek dokunuşla hatırlat",
   "familyBenefitOneSubscription": "Tüm hane için tek abonelik",
   "familySeePlan": "Family planını görün",
+  "familyPeopleKept": "Kaydettiğin kişiler: {count}. Kişiye göre yeniden filtrelemek ve onları yönetmek için Aile planına geç.",
+  "householdRemovedNotice": "Artık paylaşılan bir hanede değilsin. Paylaşılan kayıtlar onları ekleyen kişiye geri döndü.",
   "familyPickerLabel": "Bu kayıt kime ait?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family'yi edinin",

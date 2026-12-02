@@ -731,6 +731,8 @@
   "familyBenefitRenewer": "Aukeratu nork berritzen duen partekatutako erregistro bakoitza, eta gogorarazi ukitu batekin",
   "familyBenefitOneSubscription": "Harpidetza bakarra etxe osoarentzat",
   "familySeePlan": "Ikusi Familia plana",
+  "familyPeopleKept": "Gordetako pertsonak: {count}. Igo familia-planera pertsonaka berriro iragazteko eta kudeatzeko.",
+  "householdRemovedNotice": "Jada ez zaude partekatutako etxe batean. Partekatutako erregistroak gehitu zituenarengana itzuli dira.",
   "familyPickerLabel": "Norena da erregistro hau?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Lortu Familia",

@@ -724,6 +724,8 @@
   "familyBenefitRenewer": "Elige quién renueva cada registro compartido y recuérdaselo con un toque",
   "familyBenefitOneSubscription": "Una sola suscripción para todo el hogar",
   "familySeePlan": "Ver plan Familia",
+  "familyPeopleKept": "Personas guardadas: {count}. Mejora al plan familiar para volver a filtrar por persona y gestionarlas.",
+  "householdRemovedNotice": "Ya no formas parte de un hogar compartido. Los registros compartidos volvieron a quien los añadió.",
   "familyPickerLabel": "¿De quién es este registro?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Obtener Familia",

@@ -755,6 +755,8 @@
   "familyBenefitRenewer": "Kies wie elke gedeelde rekord hernu, en herinner hulle met een tik",
   "familyBenefitOneSubscription": "Een intekening vir die huishouding",
   "familySeePlan": "Bekyk Gesin-plan",
+  "familyPeopleKept": "Mense wat jy gestoor het: {count}. Gradeer op na Gesin om weer per persoon te filtreer en hulle te bestuur.",
+  "householdRemovedNotice": "Jy is nie meer in 'n gedeelde huishouding nie. Gedeelde rekords is terug na die persoon wat dit bygevoeg het.",
   "familyPickerLabel": "Wie se rekord is dit?",
   "familyPlanName": "Gesin",
   "familyPlanBuy": "Kry Gesin",

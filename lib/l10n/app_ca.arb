@@ -748,6 +748,8 @@
   "familyBenefitRenewer": "Tria qui renova cada registre compartit i recorda-li-ho amb un toc",
   "familyBenefitOneSubscription": "Una sola subscripció per a tota la llar",
   "familySeePlan": "Mira el pla Family",
+  "familyPeopleKept": "Persones que has desat: {count}. Passa al pla familiar per tornar a filtrar per persona i gestionar-les.",
+  "householdRemovedNotice": "Ja no formes part d'una llar compartida. Els registres compartits han tornat a qui els va afegir.",
   "familyPickerLabel": "De qui és aquest registre?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Obtén Family",

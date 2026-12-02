@@ -748,6 +748,8 @@
   "familyBenefitRenewer": "Wähle, wer jeden geteilten Eintrag verlängert, und erinnere mit einem Tippen",
   "familyBenefitOneSubscription": "Ein Abo für den ganzen Haushalt",
   "familySeePlan": "Familien-Abo ansehen",
+  "familyPeopleKept": "Gespeicherte Personen: {count}. Wechsle zum Familienplan, um wieder nach Person zu filtern und sie zu verwalten.",
+  "householdRemovedNotice": "Du bist nicht mehr in einem geteilten Haushalt. Geteilte Einträge sind zu der Person zurückgekehrt, die sie hinzugefügt hat.",
   "familyPickerLabel": "Wessen Eintrag ist das?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Familie holen",

@@ -731,6 +731,8 @@
   "familyBenefitRenewer": "Zgjidh kush e rinovon çdo regjistrim të ndarë dhe kujtoja me një prekje",
   "familyBenefitOneSubscription": "Një abonim për gjithë familjen",
   "familySeePlan": "Shihni planin Familja",
+  "familyPeopleKept": "Personat e ruajtur: {count}. Kalo te plani familjar për të filtruar përsëri sipas personit dhe për t'i menaxhuar.",
+  "householdRemovedNotice": "Nuk je më në një familje të përbashkët. Regjistrimet e ndara u kthyen te personi që i shtoi.",
   "familyPickerLabel": "I kujt është ky regjistrim?",
   "familyPlanName": "Familja",
   "familyPlanBuy": "Merrni Familja",

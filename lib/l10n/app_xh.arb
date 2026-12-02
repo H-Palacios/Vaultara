@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Khetha ukuba ngubani ohlaziya irekhodi ngalinye ekwabelwana ngalo, umkhumbuze ngokucofa kanye",
   "familyBenefitOneSubscription": "Ubhaliso olunye lwekhaya lonke",
   "familySeePlan": "Jonga isicwangciso sika-Usapho",
+  "familyPeopleKept": "Abantu obagcinileyo: {count}. Phucula uye kwiSicwangciso sentsapho ukuze uphinde uhluze ngomntu kwaye ubalawule.",
+  "householdRemovedNotice": "Awusekho kwikhaya ekwabelwana ngalo. Iirekhodi ekwabelwana ngazo zibuyele kumntu ozongezileyo.",
   "familyPickerLabel": "Le rekhodi ingekabani?",
   "familyPlanName": "Usapho",
   "familyPlanBuy": "Fumana u-Usapho",

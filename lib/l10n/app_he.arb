@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "בחרו מי מחדש כל רשומה משותפת, והזכירו לו בהקשה אחת",
   "familyBenefitOneSubscription": "מינוי אחד לכל משק הבית",
   "familySeePlan": "לתוכנית המשפחתית",
+  "familyPeopleKept": "אנשים ששמרת: {count}. שדרגו לתוכנית המשפחה כדי לסנן שוב לפי אדם ולנהל אותם.",
+  "householdRemovedNotice": "אינך עוד חלק ממשק בית משותף. הרשומות המשותפות חזרו למי שהוסיף אותן.",
   "familyPickerLabel": "של מי הרשומה הזו?",
   "familyPlanName": "משפחתי",
   "familyPlanBuy": "שדרג למשפחתי",

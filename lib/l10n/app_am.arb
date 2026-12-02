@@ -755,6 +755,8 @@
   "familyBenefitRenewer": "እያንዳንዱን የተጋራ መዝገብ ማን እንደሚያድሰው ይምረጡ፣ በአንድ ንክኪም ያስታውሷቸው",
   "familyBenefitOneSubscription": "ለመላው ቤተሰብ አንድ ምዝገባ",
   "familySeePlan": "የቤተሰብ ዕቅድን ይመልከቱ",
+  "familyPeopleKept": "ያስቀመጧቸው ሰዎች፦ {count}። በሰው ለማጣራት እና እንደገና ለማስተዳደር ወደ ቤተሰብ ያሻሽሉ።",
+  "householdRemovedNotice": "ከአሁን በኋላ በተጋራ ቤተሰብ ውስጥ አይደሉም። የተጋሩ መዝገቦች ወደ ጨመራቸው ሰው ተመልሰዋል።",
   "familyPickerLabel": "ይህ የማን መዝገብ ነው?",
   "familyPlanName": "ቤተሰብ",
   "familyPlanBuy": "ቤተሰብ ያግኙ",

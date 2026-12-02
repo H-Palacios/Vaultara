@@ -735,6 +735,8 @@
   "familyBenefitRenewer": "Izvēlies, kas atjauno katru kopīgo ierakstu, un atgādini ar vienu pieskārienu",
   "familyBenefitOneSubscription": "Viens abonements visai mājsaimniecībai",
   "familySeePlan": "Skatīt plānu Ģimene",
+  "familyPeopleKept": "Saglabātās personas: {count}. Pārejiet uz Ģimenes plānu, lai atkal filtrētu pēc personas un tās pārvaldītu.",
+  "householdRemovedNotice": "Jūs vairs neesat kopīgā mājsaimniecībā. Kopīgotie ieraksti ir atgriezti to pievienotājam.",
   "familyPickerLabel": "Kura ieraksts tas ir?",
   "familyPlanName": "Ģimene",
   "familyPlanBuy": "Iegūt Ģimene",

@@ -729,6 +729,8 @@
   "familyBenefitRenewer": "Zaɓi wanda zai sabunta kowane bayanin da aka raba, ka tunatar da shi da taɓawa ɗaya",
   "familyBenefitOneSubscription": "Biyan kuɗi ɗaya ga dukan gida",
   "familySeePlan": "Duba tsarin Iyali",
+  "familyPeopleKept": "Mutanen da ka adana: {count}. Haɓaka zuwa tsarin Iyali don sake tacewa bisa mutum da sarrafa su.",
+  "householdRemovedNotice": "Ba ka cikin gidan da ake rabawa yanzu. Rikodin da aka raba sun koma ga wanda ya ƙara su.",
   "familyPickerLabel": "Rikodin wane ne wannan?",
   "familyPlanName": "Iyali",
   "familyPlanBuy": "Samu Iyali",

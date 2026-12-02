@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Vyberte, kto obnovuje každý zdieľaný záznam, a pripomeňte mu to jedným ťuknutím",
   "familyBenefitOneSubscription": "Jedno predplatné pre celú domácnosť",
   "familySeePlan": "Zobraziť tarifu Rodina",
+  "familyPeopleKept": "Uložené osoby: {count}. Prejdite na Rodinný plán, aby ste mohli znova filtrovať podľa osoby a spravovať ich.",
+  "householdRemovedNotice": "Už nie ste v zdieľanej domácnosti. Zdieľané záznamy sa vrátili tomu, kto ich pridal.",
   "familyPickerLabel": "Čí je tento záznam?",
   "familyPlanName": "Rodina",
   "familyPlanBuy": "Získať Rodinu",

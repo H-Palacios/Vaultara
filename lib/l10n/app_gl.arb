@@ -729,6 +729,8 @@
   "familyBenefitRenewer": "Escolle quen renova cada rexistro compartido e lémbrallo cun toque",
   "familyBenefitOneSubscription": "Unha soa subscrición para todo o fogar",
   "familySeePlan": "Ver plan Familia",
+  "familyPeopleKept": "Persoas gardadas: {count}. Pasa ao plan familiar para volver filtrar por persoa e xestionalas.",
+  "householdRemovedNotice": "Xa non formas parte dun fogar compartido. Os rexistros compartidos volveron a quen os engadiu.",
   "familyPickerLabel": "De quen é este rexistro?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Obter Familia",

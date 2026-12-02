@@ -691,6 +691,8 @@
   "familyBenefitRenewer": "Izaberite ko obnavlja svaki deljeni zapis i podsetite ga jednim dodirom",
   "familyBenefitOneSubscription": "Jedna pretplata za celo domaćinstvo",
   "familySeePlan": "Pogledaj Porodični plan",
+  "familyPeopleKept": "Sačuvane osobe: {count}. Pređite na Porodični plan da ponovo filtrirate po osobi i upravljate njima.",
+  "householdRemovedNotice": "Više niste u deljenom domaćinstvu. Deljeni zapisi su vraćeni osobi koja ih je dodala.",
   "familyPickerLabel": "Čiji je ovo zapis?",
   "familyPlanName": "Porodični",
   "familyPlanBuy": "Uzmi Porodični",

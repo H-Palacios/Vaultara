@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Wybierz, kto odnawia każdy wspólny wpis, i przypomnij mu jednym dotknięciem",
   "familyBenefitOneSubscription": "Jedna subskrypcja dla całego gospodarstwa domowego",
   "familySeePlan": "Zobacz plan Rodzinny",
+  "familyPeopleKept": "Zapisane osoby: {count}. Przejdź na plan rodzinny, aby znów filtrować według osoby i zarządzać nimi.",
+  "householdRemovedNotice": "Nie należysz już do wspólnego gospodarstwa. Udostępnione wpisy wróciły do osoby, która je dodała.",
   "familyPickerLabel": "Czyj to rekord?",
   "familyPlanName": "Rodzinny",
   "familyPlanBuy": "Wybierz Rodzinny",

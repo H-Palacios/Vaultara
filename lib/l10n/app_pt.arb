@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Escolha quem renova cada registo partilhado e lembre-o com um toque",
   "familyBenefitOneSubscription": "Uma única subscrição para toda a casa",
   "familySeePlan": "Ver plano Família",
+  "familyPeopleKept": "Pessoas guardadas: {count}. Mude para o plano Família para voltar a filtrar por pessoa e geri-las.",
+  "householdRemovedNotice": "Já não faz parte de um agregado partilhado. Os registos partilhados voltaram para quem os adicionou.",
   "familyPickerLabel": "De quem é este registo?",
   "familyPlanName": "Família",
   "familyPlanBuy": "Obter Família",

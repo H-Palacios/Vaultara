@@ -729,6 +729,8 @@
   "familyBenefitRenewer": "Choisissez qui renouvelle chaque fiche partagée et faites-lui un rappel d'un geste",
   "familyBenefitOneSubscription": "Un seul abonnement pour tout le foyer",
   "familySeePlan": "Voir l'offre Famille",
+  "familyPeopleKept": "Personnes enregistrées : {count}. Passez au forfait Famille pour filtrer à nouveau par personne et les gérer.",
+  "householdRemovedNotice": "Vous ne faites plus partie d'un foyer partagé. Les dossiers partagés sont revenus à la personne qui les a ajoutés.",
   "familyPickerLabel": "À qui appartient cet enregistrement ?",
   "familyPlanName": "Famille",
   "familyPlanBuy": "Passer à Famille",

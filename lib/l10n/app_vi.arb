@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Chọn ai gia hạn từng hồ sơ dùng chung và nhắc họ chỉ với một chạm",
   "familyBenefitOneSubscription": "Một gói đăng ký cho cả nhà",
   "familySeePlan": "Xem gói Gia đình",
+  "familyPeopleKept": "Người bạn đã lưu: {count}. Nâng cấp lên gói Gia đình để lọc theo người và quản lý họ lại.",
+  "householdRemovedNotice": "Bạn không còn ở trong hộ gia đình chung nữa. Các hồ sơ được chia sẻ đã trở về người đã thêm chúng.",
   "familyPickerLabel": "Bản ghi này của ai?",
   "familyPlanName": "Gia đình",
   "familyPlanBuy": "Mua gói Gia đình",

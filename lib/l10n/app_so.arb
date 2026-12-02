@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Dooro cidda cusboonaysiinaysa diiwaan kasta oo la wadaago, oo ku xusuusi hal taabasho",
   "familyBenefitOneSubscription": "Hal rukummo oo loogu talagalay qoyska oo dhan",
   "familySeePlan": "Eeg qorshaha Family",
+  "familyPeopleKept": "Dadka aad kaydisay: {count}. U gudub qorshaha Qoyska si aad mar kale qof-qof ugu shaandhayso oo u maamusho.",
+  "householdRemovedNotice": "Hadda kuma jirtid qoys la wadaago. Diiwaannada la wadaagay waxay ku noqdeen qofkii ku daray.",
   "familyPickerLabel": "Diiwaankan yaa leh?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Hel Family",

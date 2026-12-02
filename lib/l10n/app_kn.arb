@@ -467,6 +467,8 @@
   "familyBenefitRenewer": "ಪ್ರತಿ ಹಂಚಿದ ದಾಖಲೆಯನ್ನು ಯಾರು ನವೀಕರಿಸುತ್ತಾರೆ ಎಂದು ಆರಿಸಿ, ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ನೆನಪಿಸಿ",
   "familyBenefitOneSubscription": "ಇಡೀ ಮನೆಗೆ ಒಂದೇ ಚಂದಾದಾರಿಕೆ",
   "familySeePlan": "Family ಪ್ಲಾನ್ ನೋಡಿ",
+  "familyPeopleKept": "ನೀವು ಉಳಿಸಿದ ಜನರು: {count}. ಮತ್ತೆ ವ್ಯಕ್ತಿಯ ಪ್ರಕಾರ ಫಿಲ್ಟರ್ ಮಾಡಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಕುಟುಂಬ ಯೋಜನೆಗೆ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ.",
+  "householdRemovedNotice": "ನೀವು ಇನ್ನು ಹಂಚಿದ ಮನೆಯಲ್ಲಿ ಇಲ್ಲ. ಹಂಚಿದ ದಾಖಲೆಗಳು ಅವುಗಳನ್ನು ಸೇರಿಸಿದವರಿಗೆ ಹಿಂತಿರುಗಿವೆ.",
   "familyPickerLabel": "ಈ ದಾಖಲೆ ಯಾರದು?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family ಪಡೆಯಿರಿ",

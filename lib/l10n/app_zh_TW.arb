@@ -710,6 +710,8 @@
   "familyBenefitRenewer": "為每筆共用紀錄指定續約負責人，一鍵提醒",
   "familyBenefitOneSubscription": "全家共用一個訂閱",
   "familySeePlan": "查看家庭版方案",
+  "familyPeopleKept": "已儲存的人：{count} 位。升級到家庭方案即可再次依人篩選和管理他們。",
+  "householdRemovedNotice": "你已不在共享家庭中。共享的記錄已歸還給新增它們的人。",
   "familyPickerLabel": "這是誰的記錄？",
   "familyPlanName": "家庭版",
   "familyPlanBuy": "取得家庭版",

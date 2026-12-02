@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Pilih siapa yang memperbaharui setiap rekod dikongsi, dan ingatkan mereka dengan satu ketikan",
   "familyBenefitOneSubscription": "Satu langganan untuk seisi rumah",
   "familySeePlan": "Lihat pelan Keluarga",
+  "familyPeopleKept": "Orang yang anda simpan: {count}. Naik taraf ke Keluarga untuk menapis mengikut orang dan mengurus mereka semula.",
+  "householdRemovedNotice": "Anda tidak lagi berada dalam isi rumah kongsi. Rekod yang dikongsi telah kembali kepada orang yang menambahnya.",
   "familyPickerLabel": "Rekod siapa ini?",
   "familyPlanName": "Keluarga",
   "familyPlanBuy": "Dapatkan Keluarga",

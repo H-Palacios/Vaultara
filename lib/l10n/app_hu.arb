@@ -735,6 +735,8 @@
   "familyBenefitRenewer": "Válaszd ki, ki újítja meg az egyes megosztott bejegyzéseket, és emlékeztesd egy koppintással",
   "familyBenefitOneSubscription": "Egy előfizetés az egész háztartásnak",
   "familySeePlan": "Family csomag megtekintése",
+  "familyPeopleKept": "Mentett személyek: {count}. Válts családi csomagra, hogy újra személy szerint szűrhess és kezelhesd őket.",
+  "householdRemovedNotice": "Már nem vagy közös háztartás tagja. A megosztott tételek visszakerültek ahhoz, aki hozzáadta őket.",
   "familyPickerLabel": "Kié ez a bejegyzés?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family előfizetése",

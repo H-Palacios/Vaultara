@@ -467,6 +467,8 @@
   "familyBenefitRenewer": "प्रत्येक शेअर केलेल्या नोंदीचे नूतनीकरण कोण करेल ते निवडा, आणि एका टॅपमध्ये आठवण करून द्या",
   "familyBenefitOneSubscription": "संपूर्ण घरासाठी एकच सबस्क्रिप्शन",
   "familySeePlan": "Family प्लॅन पाहा",
+  "familyPeopleKept": "तुम्ही जतन केलेले लोक: {count}. पुन्हा व्यक्तीनुसार फिल्टर आणि व्यवस्थापन करण्यासाठी फॅमिली प्लॅनवर अपग्रेड करा.",
+  "householdRemovedNotice": "तुम्ही आता शेअर केलेल्या कुटुंबात नाही. शेअर केलेले रेकॉर्ड ते जोडणाऱ्या व्यक्तीकडे परत गेले.",
   "familyPickerLabel": "ही नोंद कोणाची आहे?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family घ्या",

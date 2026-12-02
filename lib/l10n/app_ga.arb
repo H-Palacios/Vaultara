@@ -729,6 +729,8 @@
   "familyBenefitRenewer": "Roghnaigh cé a athnuann gach taifead roinnte, agus meabhraigh dóibh le tapáil amháin",
   "familyBenefitOneSubscription": "Síntiús amháin don teaghlach ar fad",
   "familySeePlan": "Féach an plean Teaghlaigh",
+  "familyPeopleKept": "Daoine a shábháil tú: {count}. Uasghrádaigh go Teaghlach chun scagadh de réir duine agus iad a bhainistiú arís.",
+  "householdRemovedNotice": "Níl tú i dteaghlach roinnte a thuilleadh. Chuaigh na taifid roinnte ar ais chuig an duine a chuir leo iad.",
   "familyPickerLabel": "Cé leis an taifead seo?",
   "familyPlanName": "Teaghlach",
   "familyPlanBuy": "Faigh Teaghlach",

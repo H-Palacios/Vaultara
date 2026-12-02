@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Chagua nani anasasisha kila rekodi inayoshirikiwa, na umkumbushe kwa mguso mmoja",
   "familyBenefitOneSubscription": "Usajili mmoja kwa kaya nzima",
   "familySeePlan": "Tazama kifurushi cha Familia",
+  "familyPeopleKept": "Watu uliohifadhi: {count}. Pandisha hadi Familia ili kuchuja kwa mtu na kuwasimamia tena.",
+  "householdRemovedNotice": "Hauko tena katika kaya inayoshirikiwa. Rekodi zilizoshirikiwa zimerudi kwa aliyeziongeza.",
   "familyPickerLabel": "Hii ni rekodi ya nani?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Pata Familia",

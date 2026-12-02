@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Yan ẹni tí yóò sọ àkọsílẹ̀ àjọpín kọ̀ọ̀kan dọ̀tun, kí o sì rán an létí pẹ̀lú ìfọwọ́kàn kan",
   "familyBenefitOneSubscription": "Ìforúkọsílẹ̀ kan fún gbogbo ilé",
   "familySeePlan": "Wo ètò Ẹbí",
+  "familyPeopleKept": "Àwọn ènìyàn tí o fi pamọ́: {count}. Gbéga sí Ìdílé láti tún ṣàyẹ̀wò gẹ́gẹ́ bí ènìyàn kí o sì ṣàkóso wọn.",
+  "householdRemovedNotice": "O kò sí nínú ilé àjọpín mọ́. Àwọn àkọsílẹ̀ tí a pín ti padà sọ́dọ̀ ẹni tó fi wọ́n kún.",
   "familyPickerLabel": "Ti ta ni igbasilẹ yìí?",
   "familyPlanName": "Ẹbí",
   "familyPlanBuy": "Gba Ẹbí",

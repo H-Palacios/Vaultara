@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Izberite, kdo obnovi vsak deljeni zapis, in ga opomnite z enim dotikom",
   "familyBenefitOneSubscription": "Ena naročnina za vse gospodinjstvo",
   "familySeePlan": "Ogled paketa Družina",
+  "familyPeopleKept": "Shranjene osebe: {count}. Nadgradite na družinski paket, da boste spet lahko filtrirali po osebi in jih upravljali.",
+  "householdRemovedNotice": "Niste več v skupnem gospodinjstvu. Deljeni zapisi so se vrnili osebi, ki jih je dodala.",
   "familyPickerLabel": "Čigav je ta zapis?",
   "familyPlanName": "Družina",
   "familyPlanBuy": "Pridobi Družina",

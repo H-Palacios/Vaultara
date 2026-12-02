@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Hilbijêre kî her tomareke parvekirî nû dike, û bi yek tikandinê bîra wî bîne",
   "familyBenefitOneSubscription": "Abonetiyek ji bo tevahiya malê",
   "familySeePlan": "Plana Malbat bibîne",
+  "familyPeopleKept": "Kesên ku te tomar kirine: {count}. Ji bo dîsa li gorî kesan parzûn û birêvebirinê, derbasî plana Malbatê bibe.",
+  "householdRemovedNotice": "Tu êdî di malbateke parvekirî de nînî. Tomarên parvekirî vegeriyan ba kesê ku ew zêde kiribûn.",
   "familyPickerLabel": "Ev tomar a kê ye?",
   "familyPlanName": "Malbat",
   "familyPlanBuy": "Malbat bistîne",

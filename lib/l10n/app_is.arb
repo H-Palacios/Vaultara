@@ -722,6 +722,8 @@
   "familyBenefitRenewer": "Veldu hver endurnýjar hverja sameiginlega færslu og minntu á með einu ýti",
   "familyBenefitOneSubscription": "Ein áskrift fyrir heimilið",
   "familySeePlan": "Skoða Fjölskylduleið",
+  "familyPeopleKept": "Fólk sem þú vistaðir: {count}. Uppfærðu í Fjölskyldu til að sía eftir einstaklingi og stjórna þeim aftur.",
+  "householdRemovedNotice": "Þú ert ekki lengur í sameiginlegu heimili. Samnýttar færslur fóru aftur til þess sem bætti þeim við.",
   "familyPickerLabel": "Hver á þessa færslu?",
   "familyPlanName": "Fjölskylda",
   "familyPlanBuy": "Fá Fjölskyldu",

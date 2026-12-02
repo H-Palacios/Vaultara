@@ -717,6 +717,8 @@
   "familyBenefitRenewer": "Alege cine reînnoiește fiecare înregistrare partajată și amintește-i cu o atingere",
   "familyBenefitOneSubscription": "Un singur abonament pentru toată familia",
   "familySeePlan": "Vezi planul Familie",
+  "familyPeopleKept": "Persoane salvate: {count}. Treci la planul de familie ca să filtrezi din nou după persoană și să le gestionezi.",
+  "householdRemovedNotice": "Nu mai faci parte dintr-o gospodărie comună. Înregistrările partajate s-au întors la persoana care le-a adăugat.",
   "familyPickerLabel": "A cui este această înregistrare?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Treci la Familie",
