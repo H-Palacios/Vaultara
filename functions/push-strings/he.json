@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "הכניסה בשני שלבים כובתה",
   "securityTwoStepOffBody": "אם זה לא היית אתה, פתח את Vaultara עכשיו כדי לאבטח את החשבון.",
   "familyEndedTitle": "תוכנית המשפחה הסתיימה",
-  "familyEndedBody": "הרשומות המשותפות חזרו למי שהוסיף אותן. שום דבר לא נמחק."
+  "familyEndedBody": "הרשומות המשותפות חזרו למי שהוסיף אותן. שום דבר לא נמחק.",
+  "householdOverLimitTitle": "משק הבית שלך משתנה",
+  "householdOverLimitBody": "התוכנית של הבעלים מאפשרת עכשיו פחות חברים. יש לו {days} ימים לבחור מי נשאר.",
+  "householdRemovedTitle": "אינך עוד במשק הבית",
+  "householdRemovedBody": "התוכנית של הבעלים מאפשרת פחות חברים. הרשומות שהוספת חזרו אליך. שום דבר לא נמחק.",
+  "householdTrimmedTitle": "משק הבית עודכן",
+  "householdTrimmedBody": "התוכנית שלך מאפשרת {limit} חברים, לכן {count} הוצאו. הרשומות שלהם חזרו אליהם."
 }

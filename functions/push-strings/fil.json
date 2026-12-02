@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Na-off ang two-step sign-in",
   "securityTwoStepOffBody": "Kung hindi ikaw ito, buksan ang Vaultara ngayon para protektahan ang iyong account.",
   "familyEndedTitle": "Natapos na ang Family plan",
-  "familyEndedBody": "Bumalik ang mga ibinahaging record sa taong nagdagdag ng mga ito. Walang nabura."
+  "familyEndedBody": "Bumalik ang mga ibinahaging record sa taong nagdagdag ng mga ito. Walang nabura.",
+  "householdOverLimitTitle": "Nagbabago ang iyong household",
+  "householdOverLimitBody": "Mas kaunting miyembro na lang ang pinapayagan ng plan ng may-ari. May {days} araw sila para piliin kung sino ang mananatili.",
+  "householdRemovedTitle": "Hindi ka na kasama sa household",
+  "householdRemovedBody": "Mas kaunting miyembro ang pinapayagan ng plan ng may-ari. Bumalik sa iyo ang mga record na idinagdag mo. Walang nabura.",
+  "householdTrimmedTitle": "Na-update ang household",
+  "householdTrimmedBody": "Pinapayagan ng plan mo ang {limit} miyembro, kaya {count} ang inalis. Bumalik sa kanila ang kanilang mga record."
 }

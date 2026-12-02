@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Prijava u dva koraka je isključena",
   "securityTwoStepOffBody": "Ako to niste bili vi, odmah otvorite Vaultara i zaštitite račun.",
   "familyEndedTitle": "Obiteljski plan je završio",
-  "familyEndedBody": "Dijeljeni zapisi vraćeni su osobi koja ih je dodala. Ništa nije izbrisano."
+  "familyEndedBody": "Dijeljeni zapisi vraćeni su osobi koja ih je dodala. Ništa nije izbrisano.",
+  "householdOverLimitTitle": "Vaše kućanstvo se mijenja",
+  "householdOverLimitBody": "Vlasnikov plan sada dopušta manje članova. Ima {days} dana da odabere tko ostaje.",
+  "householdRemovedTitle": "Više niste u kućanstvu",
+  "householdRemovedBody": "Vlasnikov plan dopušta manje članova. Zapisi koje ste dodali vraćeni su vama. Ništa nije izbrisano.",
+  "householdTrimmedTitle": "Kućanstvo je ažurirano",
+  "householdTrimmedBody": "Vaš plan dopušta {limit} članova, pa je uklonjeno {count}. Njihovi zapisi vraćeni su njima."
 }

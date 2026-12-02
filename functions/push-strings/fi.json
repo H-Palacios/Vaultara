@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Kaksivaiheinen kirjautuminen poistettiin käytöstä",
   "securityTwoStepOffBody": "Jos se et ollut sinä, avaa Vaultara nyt ja suojaa tilisi.",
   "familyEndedTitle": "Perhetilaus päättyi",
-  "familyEndedBody": "Jaetut tietueet palasivat niiden lisääjälle. Mitään ei poistettu."
+  "familyEndedBody": "Jaetut tietueet palasivat niiden lisääjälle. Mitään ei poistettu.",
+  "householdOverLimitTitle": "Taloutesi muuttuu",
+  "householdOverLimitBody": "Omistajan tilaus sallii nyt vähemmän jäseniä. Hänellä on {days} päivää aikaa valita, kuka jää.",
+  "householdRemovedTitle": "Et ole enää taloudessa",
+  "householdRemovedBody": "Omistajan tilaus sallii vähemmän jäseniä. Lisäämäsi tietueet palasivat sinulle. Mitään ei poistettu.",
+  "householdTrimmedTitle": "Talous päivitetty",
+  "householdTrimmedBody": "Tilauksesi sallii {limit} jäsentä, joten {count} poistettiin. Heidän tietueensa palasivat heille."
 }

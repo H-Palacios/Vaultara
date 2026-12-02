@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Ukungena ngezinyathelo ezimbili kuvaliwe",
   "securityTwoStepOffBody": "Uma kungewena, vula i-Vaultara manje ukuze uvikele i-akhawunti yakho.",
   "familyEndedTitle": "Uhlelo lomndeni luphelile",
-  "familyEndedBody": "Amarekhodi abelwanayo abuyele kumuntu owawengezile. Akukho okususiwe."
+  "familyEndedBody": "Amarekhodi abelwanayo abuyele kumuntu owawengezile. Akukho okususiwe.",
+  "householdOverLimitTitle": "Ikhaya lakho liyashintsha",
+  "householdOverLimitBody": "Uhlelo lomnikazi manje luvumela amalungu ambalwa. Unezinsuku ezingu-{days} zokukhetha ukuthi ubani osalayo.",
+  "householdRemovedTitle": "Awusekho ekhaya",
+  "householdRemovedBody": "Uhlelo lomnikazi luvumela amalungu ambalwa. Amarekhodi owengezile abuyele kuwe. Akukho okususiwe.",
+  "householdTrimmedTitle": "Ikhaya libuyekeziwe",
+  "householdTrimmedBody": "Uhlelo lwakho luvumela amalungu angu-{limit}, ngakho angu-{count} akhishiwe. Amarekhodi awo abuyele kuwo."
 }

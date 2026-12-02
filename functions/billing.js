@@ -242,6 +242,13 @@ async function syncOwnedHouseholds(uid, plan) {
       await endHouseholdForPlan(doc.id, h, uid);
       continue;
     }
+    // Over the new plan's member limit (Business to Family): a countdown
+    // for the owner to choose who stays, not an instant removal.
+    try {
+      await require("./household-limits").applyGrace(doc.ref, h, plan);
+    } catch (err) {
+      logger.error("household grace failed", { message: err?.message });
+    }
     if (h.tier === plan) continue;
     await doc.ref.update({ tier: plan, tierUpdatedAt: admin.firestore.FieldValue.serverTimestamp() });
     const members = Array.isArray(h.memberUids) ? h.memberUids : [];

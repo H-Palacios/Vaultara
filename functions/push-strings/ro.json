@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Conectarea în doi pași a fost dezactivată",
   "securityTwoStepOffBody": "Dacă nu ai fost tu, deschide acum Vaultara ca să-ți protejezi contul.",
   "familyEndedTitle": "Planul de familie s-a încheiat",
-  "familyEndedBody": "Înregistrările partajate s-au întors la persoana care le-a adăugat. Nimic nu a fost șters."
+  "familyEndedBody": "Înregistrările partajate s-au întors la persoana care le-a adăugat. Nimic nu a fost șters.",
+  "householdOverLimitTitle": "Gospodăria ta se schimbă",
+  "householdOverLimitBody": "Planul proprietarului permite acum mai puțini membri. Are {days} zile să aleagă cine rămâne.",
+  "householdRemovedTitle": "Nu mai faci parte din gospodărie",
+  "householdRemovedBody": "Planul proprietarului permite mai puțini membri. Înregistrările adăugate de tine s-au întors la tine. Nimic nu a fost șters.",
+  "householdTrimmedTitle": "Gospodărie actualizată",
+  "householdTrimmedBody": "Planul tău permite {limit} membri, așa că {count} au fost scoși. Înregistrările lor s-au întors la ei."
 }

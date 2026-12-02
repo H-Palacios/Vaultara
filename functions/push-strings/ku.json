@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Têketina du-gavî hat girtin",
   "securityTwoStepOffBody": "Heke ne tu bûyî, niha Vaultara veke da ku hesabê xwe biparêzî.",
   "familyEndedTitle": "Plana malbatê bi dawî bû",
-  "familyEndedBody": "Tomarên parvekirî vegeriyan ba kesê ku ew zêde kiribûn. Tiştek nehat jêbirin."
+  "familyEndedBody": "Tomarên parvekirî vegeriyan ba kesê ku ew zêde kiribûn. Tiştek nehat jêbirin.",
+  "householdOverLimitTitle": "Malbata te diguhere",
+  "householdOverLimitBody": "Plana xwedî niha destûrê dide endamên kêmtir. {days} rojên wî hene ku hilbijêre kî bimîne.",
+  "householdRemovedTitle": "Tu êdî di malbatê de nînî",
+  "householdRemovedBody": "Plana xwedî destûrê dide endamên kêmtir. Tomarên ku te zêde kiribûn vegeriyan ba te. Tiştek nehat jêbirin.",
+  "householdTrimmedTitle": "Malbat hate nûkirin",
+  "householdTrimmedBody": "Plana te destûrê dide {limit} endaman, ji ber vê {count} hatin derxistin. Tomarên wan vegeriyan ba wan."
 }

@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Dvojstupňové prihlásenie bolo vypnuté",
   "securityTwoStepOffBody": "Ak ste to neboli vy, otvorte hneď Vaultara a zabezpečte účet.",
   "familyEndedTitle": "Rodinný plán sa skončil",
-  "familyEndedBody": "Zdieľané záznamy sa vrátili tomu, kto ich pridal. Nič nebolo vymazané."
+  "familyEndedBody": "Zdieľané záznamy sa vrátili tomu, kto ich pridal. Nič nebolo vymazané.",
+  "householdOverLimitTitle": "Vaša domácnosť sa mení",
+  "householdOverLimitBody": "Plán vlastníka teraz povoľuje menej členov. Má {days} dní na to, aby vybral, kto zostane.",
+  "householdRemovedTitle": "Už nie ste v domácnosti",
+  "householdRemovedBody": "Plán vlastníka povoľuje menej členov. Záznamy, ktoré ste pridali, sa vám vrátili. Nič nebolo vymazané.",
+  "householdTrimmedTitle": "Domácnosť aktualizovaná",
+  "householdTrimmedBody": "Váš plán povoľuje {limit} členov, preto bolo odobratých {count}. Ich záznamy sa im vrátili."
 }

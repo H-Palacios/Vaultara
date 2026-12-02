@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Ikki bosqichli kirish oʻchirildi",
   "securityTwoStepOffBody": "Agar bu siz boʻlmasangiz, hisobingizni himoya qilish uchun hozir Vaultara'ni oching.",
   "familyEndedTitle": "Oila tarifi tugadi",
-  "familyEndedBody": "Ulashilgan yozuvlar ularni qo‘shgan kishiga qaytdi. Hech narsa o‘chirilmadi."
+  "familyEndedBody": "Ulashilgan yozuvlar ularni qo‘shgan kishiga qaytdi. Hech narsa o‘chirilmadi.",
+  "householdOverLimitTitle": "Xonadoningiz o‘zgarmoqda",
+  "householdOverLimitBody": "Egasining tarifi endi kamroq a’zoga ruxsat beradi. Kim qolishini tanlash uchun uning {days} kuni bor.",
+  "householdRemovedTitle": "Siz endi xonadonda emassiz",
+  "householdRemovedBody": "Egasining tarifi kamroq a’zoga ruxsat beradi. Siz qo‘shgan yozuvlar sizga qaytdi. Hech narsa o‘chirilmadi.",
+  "householdTrimmedTitle": "Xonadon yangilandi",
+  "householdTrimmedBody": "Tarifingiz {limit} a’zoga ruxsat beradi, shuning uchun {count} kishi chiqarildi. Ularning yozuvlari o‘zlariga qaytdi."
 }

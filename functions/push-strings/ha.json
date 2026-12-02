@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "An kashe shiga mai matakai biyu",
   "securityTwoStepOffBody": "Idan ba kai ba ne, buɗe Vaultara yanzu don kare asusunka.",
   "familyEndedTitle": "Tsarin iyali ya ƙare",
-  "familyEndedBody": "Rikodin da aka raba sun koma ga wanda ya ƙara su. Ba a goge komai ba."
+  "familyEndedBody": "Rikodin da aka raba sun koma ga wanda ya ƙara su. Ba a goge komai ba.",
+  "householdOverLimitTitle": "Gidanka yana canzawa",
+  "householdOverLimitBody": "Tsarin mai gida yanzu yana ba da izinin ƙananan mambobi. Yana da kwanaki {days} don zaɓar wanda zai zauna.",
+  "householdRemovedTitle": "Ba ka cikin gidan yanzu",
+  "householdRemovedBody": "Tsarin mai gida yana ba da izinin ƙananan mambobi. Rikodin da ka ƙara sun dawo gare ka. Ba a goge komai ba.",
+  "householdTrimmedTitle": "An sabunta gida",
+  "householdTrimmedBody": "Tsarinka yana ba da izinin mambobi {limit}, don haka an cire {count}. Rikodin su sun koma gare su."
 }

@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Bi urratseko saio-hasiera desaktibatu da",
   "securityTwoStepOffBody": "Zu izan ez bazara, ireki Vaultara orain zure kontua babesteko.",
   "familyEndedTitle": "Familia-plana amaitu da",
-  "familyEndedBody": "Partekatutako erregistroak gehitu zituenarengana itzuli dira. Ez da ezer ezabatu."
+  "familyEndedBody": "Partekatutako erregistroak gehitu zituenarengana itzuli dira. Ez da ezer ezabatu.",
+  "householdOverLimitTitle": "Zure etxea aldatzen ari da",
+  "householdOverLimitBody": "Jabearen planak kide gutxiago onartzen ditu orain. {days} egun ditu nor geratzen den aukeratzeko.",
+  "householdRemovedTitle": "Jada ez zaude etxean",
+  "householdRemovedBody": "Jabearen planak kide gutxiago onartzen ditu. Gehitu zenituen erregistroak zuregana itzuli dira. Ez da ezer ezabatu.",
+  "householdTrimmedTitle": "Etxea eguneratu da",
+  "householdTrimmedBody": "Zure planak {limit} kide onartzen ditu, beraz {count} kendu dira. Haien erregistroak haiengana itzuli dira."
 }

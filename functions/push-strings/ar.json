@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "تم إيقاف تسجيل الدخول بخطوتين",
   "securityTwoStepOffBody": "إذا لم تكن أنت، فافتح Vaultara الآن لتأمين حسابك.",
   "familyEndedTitle": "انتهت خطة العائلة",
-  "familyEndedBody": "عادت السجلات المشتركة إلى من أضافها. لم يُحذف أي شيء."
+  "familyEndedBody": "عادت السجلات المشتركة إلى من أضافها. لم يُحذف أي شيء.",
+  "householdOverLimitTitle": "أسرتك تتغير",
+  "householdOverLimitBody": "تسمح خطة المالك الآن بعدد أقل من الأعضاء. لديه {days} يومًا لاختيار من يبقى.",
+  "householdRemovedTitle": "لم تعد ضمن الأسرة",
+  "householdRemovedBody": "تسمح خطة المالك بعدد أقل من الأعضاء. عادت إليك السجلات التي أضفتها. لم يُحذف أي شيء.",
+  "householdTrimmedTitle": "تم تحديث الأسرة",
+  "householdTrimmedBody": "تسمح خطتك بـ {limit} أعضاء، لذا أُخرج {count}. عادت سجلاتهم إليهم."
 }

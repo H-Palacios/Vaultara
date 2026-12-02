@@ -103,6 +103,7 @@ exports.summaryUnsubscribe = require("./summary").summaryUnsubscribe;
 exports.householdEscalationJob = require("./push").householdEscalationJob;
 exports.onSharedRecordChanged = require("./household-changes").onSharedRecordChanged;
 exports.remindMember = require("./household-remind").remindMember;
+exports.householdLimitJob = require("./household-limits").householdLimitJob;
 exports.staffOverdueJob = require("./staff-overdue").staffOverdueJob;
 exports.onPersonCreated = require("./people-limit").onPersonCreated;
 exports.onPetCreated = require("./pets-limit").onPetCreated;

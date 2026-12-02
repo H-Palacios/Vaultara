@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "兩步驟登入已關閉",
   "securityTwoStepOffBody": "如果不是你本人，請立即開啟 Vaultara 保護你的帳戶。",
   "familyEndedTitle": "家庭方案已結束",
-  "familyEndedBody": "共享的記錄已歸還給新增它們的人。沒有刪除任何內容。"
+  "familyEndedBody": "共享的記錄已歸還給新增它們的人。沒有刪除任何內容。",
+  "householdOverLimitTitle": "你的家庭即將變更",
+  "householdOverLimitBody": "擁有者的方案現在允許的成員較少。擁有者有 {days} 天時間選擇誰留下。",
+  "householdRemovedTitle": "你已不在這個家庭中",
+  "householdRemovedBody": "擁有者的方案允許的成員較少。你新增的記錄已歸還給你。沒有刪除任何內容。",
+  "householdTrimmedTitle": "家庭已更新",
+  "householdTrimmedBody": "你的方案最多允許 {limit} 位成員，因此已移出 {count} 位。他們的記錄已歸還給他們。"
 }

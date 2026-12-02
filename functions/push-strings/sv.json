@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Inloggning i två steg har stängts av",
   "securityTwoStepOffBody": "Om det inte var du, öppna Vaultara nu och skydda ditt konto.",
   "familyEndedTitle": "Familjeplanen har upphört",
-  "familyEndedBody": "Delade poster har gått tillbaka till den som lade till dem. Inget har raderats."
+  "familyEndedBody": "Delade poster har gått tillbaka till den som lade till dem. Inget har raderats.",
+  "householdOverLimitTitle": "Ditt hushåll ändras",
+  "householdOverLimitBody": "Ägarens plan tillåter nu färre medlemmar. De har {days} dagar på sig att välja vem som stannar.",
+  "householdRemovedTitle": "Du är inte längre med i hushållet",
+  "householdRemovedBody": "Ägarens plan tillåter färre medlemmar. Poster du lade till är tillbaka hos dig. Inget har raderats.",
+  "householdTrimmedTitle": "Hushållet uppdaterat",
+  "householdTrimmedBody": "Din plan tillåter {limit} medlemmar, så {count} togs bort. Deras poster gick tillbaka till dem."
 }

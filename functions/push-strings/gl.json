@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Desactivouse o inicio de sesión en dous pasos",
   "securityTwoStepOffBody": "Se non fuches ti, abre Vaultara agora para protexer a túa conta.",
   "familyEndedTitle": "O plan familiar rematou",
-  "familyEndedBody": "Os rexistros compartidos volveron a quen os engadiu. Non se borrou nada."
+  "familyEndedBody": "Os rexistros compartidos volveron a quen os engadiu. Non se borrou nada.",
+  "householdOverLimitTitle": "O teu fogar vai cambiar",
+  "householdOverLimitBody": "O plan do propietario agora permite menos membros. Ten {days} días para escoller quen queda.",
+  "householdRemovedTitle": "Xa non estás no fogar",
+  "householdRemovedBody": "O plan do propietario permite menos membros. Os rexistros que engadiches volveron a ti. Non se borrou nada.",
+  "householdTrimmedTitle": "Fogar actualizado",
+  "householdTrimmedBody": "O teu plan permite {limit} membros, así que se retiraron {count}. Os seus rexistros volveron a eles."
 }

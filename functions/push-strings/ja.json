@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "2段階ログインがオフになりました",
   "securityTwoStepOffBody": "心当たりがない場合は、今すぐVaultaraを開いてアカウントを保護してください。",
   "familyEndedTitle": "ファミリープランが終了しました",
-  "familyEndedBody": "共有の記録は追加した人に戻りました。削除されたものはありません。"
+  "familyEndedBody": "共有の記録は追加した人に戻りました。削除されたものはありません。",
+  "householdOverLimitTitle": "世帯が変わります",
+  "householdOverLimitBody": "オーナーのプランで参加できる人数が減りました。残る人を選ぶ期間は{days}日です。",
+  "householdRemovedTitle": "世帯から外れました",
+  "householdRemovedBody": "オーナーのプランで参加できる人数が減りました。追加した記録はあなたに戻りました。削除されたものはありません。",
+  "householdTrimmedTitle": "世帯を更新しました",
+  "householdTrimmedBody": "プランの上限は{limit}人のため、{count}人が外れました。その人たちの記録は本人に戻りました。"
 }

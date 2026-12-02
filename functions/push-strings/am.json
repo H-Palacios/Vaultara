@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "ባለሁለት ደረጃ መግቢያ ጠፍቷል",
   "securityTwoStepOffBody": "ይህ እርስዎ ካልነበሩ መለያዎን ለመጠበቅ አሁኑኑ Vaultaraን ይክፈቱ።",
   "familyEndedTitle": "የቤተሰብ እቅድ አብቅቷል",
-  "familyEndedBody": "የተጋሩ መዝገቦች ወደ ጨመራቸው ሰው ተመልሰዋል። ምንም አልተሰረዘም።"
+  "familyEndedBody": "የተጋሩ መዝገቦች ወደ ጨመራቸው ሰው ተመልሰዋል። ምንም አልተሰረዘም።",
+  "householdOverLimitTitle": "ቤተሰብዎ እየተቀየረ ነው",
+  "householdOverLimitBody": "የባለቤቱ እቅድ አሁን ያነሱ አባላትን ይፈቅዳል። ማን እንደሚቆይ ለመምረጥ {days} ቀናት አላቸው።",
+  "householdRemovedTitle": "ከአሁን በኋላ በቤተሰቡ ውስጥ አይደሉም",
+  "householdRemovedBody": "የባለቤቱ እቅድ ያነሱ አባላትን ይፈቅዳል። ያከሏቸው መዝገቦች ወደ እርስዎ ተመልሰዋል። ምንም አልተሰረዘም።",
+  "householdTrimmedTitle": "ቤተሰብ ተዘምኗል",
+  "householdTrimmedBody": "እቅድዎ {limit} አባላትን ይፈቅዳል፣ ስለዚህ {count} ተወግደዋል። መዝገቦቻቸው ወደ እነርሱ ተመልሰዋል።"
 }

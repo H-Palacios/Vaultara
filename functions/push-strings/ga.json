@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Múchadh síniú isteach dhá chéim",
   "securityTwoStepOffBody": "Murarbh tusa a bhí ann, oscail Vaultara anois chun do chuntas a dhaingniú.",
   "familyEndedTitle": "Tá an plean teaghlaigh thart",
-  "familyEndedBody": "Chuaigh na taifid roinnte ar ais chuig an duine a chuir leo iad. Níor scriosadh aon rud."
+  "familyEndedBody": "Chuaigh na taifid roinnte ar ais chuig an duine a chuir leo iad. Níor scriosadh aon rud.",
+  "householdOverLimitTitle": "Tá do theaghlach ag athrú",
+  "householdOverLimitBody": "Ceadaíonn plean an úinéara níos lú ball anois. Tá {days} lá acu le roghnú cé a fhanfaidh.",
+  "householdRemovedTitle": "Níl tú sa teaghlach a thuilleadh",
+  "householdRemovedBody": "Ceadaíonn plean an úinéara níos lú ball. Tá na taifid a chuir tú leis ar ais agat. Níor scriosadh aon rud.",
+  "householdTrimmedTitle": "Teaghlach nuashonraithe",
+  "householdTrimmedBody": "Ceadaíonn do phlean {limit} ball, mar sin baineadh {count}. Chuaigh a dtaifid ar ais chucu."
 }

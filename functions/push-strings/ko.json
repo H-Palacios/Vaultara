@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "2단계 로그인이 꺼졌습니다",
   "securityTwoStepOffBody": "본인이 아니라면 지금 Vaultara를 열어 계정을 보호하세요.",
   "familyEndedTitle": "가족 요금제가 종료되었어요",
-  "familyEndedBody": "공유 기록은 추가한 사람에게 돌아갔어요. 삭제된 것은 없어요."
+  "familyEndedBody": "공유 기록은 추가한 사람에게 돌아갔어요. 삭제된 것은 없어요.",
+  "householdOverLimitTitle": "가구가 바뀌어요",
+  "householdOverLimitBody": "소유자의 요금제에서 허용하는 구성원 수가 줄었어요. 남을 사람을 정할 시간이 {days}일 있어요.",
+  "householdRemovedTitle": "더 이상 가구에 속해 있지 않아요",
+  "householdRemovedBody": "소유자의 요금제에서 허용하는 구성원 수가 줄었어요. 추가한 기록은 내게 돌아왔어요. 삭제된 것은 없어요.",
+  "householdTrimmedTitle": "가구가 업데이트되었어요",
+  "householdTrimmedBody": "요금제에서 {limit}명까지 허용하므로 {count}명이 나갔어요. 그분들의 기록은 본인에게 돌아갔어요."
 }

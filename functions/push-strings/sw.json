@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Kuingia kwa hatua mbili kumezimwa",
   "securityTwoStepOffBody": "Ikiwa si wewe, fungua Vaultara sasa ili kulinda akaunti yako.",
   "familyEndedTitle": "Mpango wa familia umeisha",
-  "familyEndedBody": "Rekodi zilizoshirikiwa zimerudi kwa aliyeziongeza. Hakuna kilichofutwa."
+  "familyEndedBody": "Rekodi zilizoshirikiwa zimerudi kwa aliyeziongeza. Hakuna kilichofutwa.",
+  "householdOverLimitTitle": "Kaya yako inabadilika",
+  "householdOverLimitBody": "Mpango wa mmiliki sasa unaruhusu wanachama wachache. Ana siku {days} kuchagua nani abaki.",
+  "householdRemovedTitle": "Hauko tena katika kaya",
+  "householdRemovedBody": "Mpango wa mmiliki unaruhusu wanachama wachache. Rekodi ulizoongeza zimerudi kwako. Hakuna kilichofutwa.",
+  "householdTrimmedTitle": "Kaya imesasishwa",
+  "householdTrimmedBody": "Mpango wako unaruhusu wanachama {limit}, kwa hiyo {count} wameondolewa. Rekodi zao zimerudi kwao."
 }

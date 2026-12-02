@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Masuk dua langkah dimatikan",
   "securityTwoStepOffBody": "Jika ini bukan Anda, buka Vaultara sekarang untuk mengamankan akun Anda.",
   "familyEndedTitle": "Paket Keluarga berakhir",
-  "familyEndedBody": "Catatan bersama telah kembali ke orang yang menambahkannya. Tidak ada yang dihapus."
+  "familyEndedBody": "Catatan bersama telah kembali ke orang yang menambahkannya. Tidak ada yang dihapus.",
+  "householdOverLimitTitle": "Rumah tangga Anda akan berubah",
+  "householdOverLimitBody": "Paket pemilik kini mengizinkan lebih sedikit anggota. Pemilik punya {days} hari untuk memilih siapa yang tetap.",
+  "householdRemovedTitle": "Anda tidak lagi berada di rumah tangga",
+  "householdRemovedBody": "Paket pemilik mengizinkan lebih sedikit anggota. Catatan yang Anda tambahkan kembali ke Anda. Tidak ada yang dihapus.",
+  "householdTrimmedTitle": "Rumah tangga diperbarui",
+  "householdTrimmedBody": "Paket Anda mengizinkan {limit} anggota, jadi {count} dikeluarkan. Catatan mereka kembali ke mereka."
 }

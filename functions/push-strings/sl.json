@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Prijava v dveh korakih je bila izklopljena",
   "securityTwoStepOffBody": "Če to niste bili vi, takoj odprite Vaultara in zavarujte račun.",
   "familyEndedTitle": "Družinski paket se je končal",
-  "familyEndedBody": "Deljeni zapisi so se vrnili osebi, ki jih je dodala. Nič ni bilo izbrisano."
+  "familyEndedBody": "Deljeni zapisi so se vrnili osebi, ki jih je dodala. Nič ni bilo izbrisano.",
+  "householdOverLimitTitle": "Vaše gospodinjstvo se spreminja",
+  "householdOverLimitBody": "Lastnikov paket zdaj dovoljuje manj članov. Ima {days} dni, da izbere, kdo ostane.",
+  "householdRemovedTitle": "Niste več v gospodinjstvu",
+  "householdRemovedBody": "Lastnikov paket dovoljuje manj članov. Zapisi, ki ste jih dodali, so se vrnili k vam. Nič ni bilo izbrisano.",
+  "householdTrimmedTitle": "Gospodinjstvo posodobljeno",
+  "householdTrimmedBody": "Vaš paket dovoljuje {limit} članov, zato je bilo odstranjenih {count}. Njihovi zapisi so se vrnili k njim."
 }

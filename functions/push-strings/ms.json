@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Log masuk dua langkah telah dimatikan",
   "securityTwoStepOffBody": "Jika ini bukan anda, buka Vaultara sekarang untuk melindungi akaun anda.",
   "familyEndedTitle": "Pelan Keluarga telah tamat",
-  "familyEndedBody": "Rekod yang dikongsi telah kembali kepada orang yang menambahnya. Tiada apa-apa dipadam."
+  "familyEndedBody": "Rekod yang dikongsi telah kembali kepada orang yang menambahnya. Tiada apa-apa dipadam.",
+  "householdOverLimitTitle": "Isi rumah anda sedang berubah",
+  "householdOverLimitBody": "Pelan pemilik kini membenarkan lebih sedikit ahli. Mereka ada {days} hari untuk memilih siapa yang kekal.",
+  "householdRemovedTitle": "Anda tidak lagi dalam isi rumah",
+  "householdRemovedBody": "Pelan pemilik membenarkan lebih sedikit ahli. Rekod yang anda tambah telah kembali kepada anda. Tiada apa-apa dipadam.",
+  "householdTrimmedTitle": "Isi rumah dikemas kini",
+  "householdTrimmedBody": "Pelan anda membenarkan {limit} ahli, jadi {count} dikeluarkan. Rekod mereka telah kembali kepada mereka."
 }

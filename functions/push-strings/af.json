@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Tweestap-aanmelding is afgeskakel",
   "securityTwoStepOffBody": "As dit nie jy was nie, maak Vaultara nou oop om jou rekening te beveilig.",
   "familyEndedTitle": "Gesinsplan het geëindig",
-  "familyEndedBody": "Gedeelde rekords is terug na die persoon wat dit bygevoeg het. Niks is uitgevee nie."
+  "familyEndedBody": "Gedeelde rekords is terug na die persoon wat dit bygevoeg het. Niks is uitgevee nie.",
+  "householdOverLimitTitle": "Jou huishouding verander",
+  "householdOverLimitBody": "Die eienaar se plan laat nou minder lede toe. Hulle het {days} dae om te kies wie bly.",
+  "householdRemovedTitle": "Jy is nie meer in die huishouding nie",
+  "householdRemovedBody": "Die eienaar se plan laat minder lede toe. Rekords wat jy bygevoeg het, is terug by jou. Niks is uitgevee nie.",
+  "householdTrimmedTitle": "Huishouding bygewerk",
+  "householdTrimmedBody": "Jou plan laat {limit} lede toe, so {count} is uitgehaal. Hulle rekords is terug na hulle."
 }

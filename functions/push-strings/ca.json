@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "S'ha desactivat l'inici de sessió en dos passos",
   "securityTwoStepOffBody": "Si no has estat tu, obre Vaultara ara per protegir el teu compte.",
   "familyEndedTitle": "El pla familiar ha acabat",
-  "familyEndedBody": "Els registres compartits han tornat a qui els va afegir. No s'ha esborrat res."
+  "familyEndedBody": "Els registres compartits han tornat a qui els va afegir. No s'ha esborrat res.",
+  "householdOverLimitTitle": "La teva llar canvia",
+  "householdOverLimitBody": "El pla del propietari ara permet menys membres. Té {days} dies per triar qui es queda.",
+  "householdRemovedTitle": "Ja no formes part de la llar",
+  "householdRemovedBody": "El pla del propietari permet menys membres. Els registres que vas afegir han tornat a tu. No s'ha esborrat res.",
+  "householdTrimmedTitle": "Llar actualitzada",
+  "householdTrimmedBody": "El teu pla permet {limit} membres, així que se n'han tret {count}. Els seus registres han tornat a ells."
 }

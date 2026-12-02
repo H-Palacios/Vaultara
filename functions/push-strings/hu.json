@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "A kétlépcsős bejelentkezés ki lett kapcsolva",
   "securityTwoStepOffBody": "Ha nem te voltál, nyisd meg most a Vaultarát, és védd meg a fiókodat.",
   "familyEndedTitle": "A családi csomag véget ért",
-  "familyEndedBody": "A megosztott tételek visszakerültek ahhoz, aki hozzáadta őket. Semmi sem törlődött."
+  "familyEndedBody": "A megosztott tételek visszakerültek ahhoz, aki hozzáadta őket. Semmi sem törlődött.",
+  "householdOverLimitTitle": "A háztartásod változik",
+  "householdOverLimitBody": "A tulajdonos csomagja most kevesebb tagot enged. {days} napja van eldönteni, ki marad.",
+  "householdRemovedTitle": "Már nem vagy a háztartásban",
+  "householdRemovedBody": "A tulajdonos csomagja kevesebb tagot enged. Az általad hozzáadott tételek visszakerültek hozzád. Semmi sem törlődött.",
+  "householdTrimmedTitle": "Háztartás frissítve",
+  "householdTrimmedBody": "A csomagod {limit} tagot enged, ezért {count} tagot kivettünk. A tételeik visszakerültek hozzájuk."
 }

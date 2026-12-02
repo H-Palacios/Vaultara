@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Divpakāpju pierakstīšanās tika izslēgta",
   "securityTwoStepOffBody": "Ja tas nebiji tu, atver Vaultara tagad, lai aizsargātu savu kontu.",
   "familyEndedTitle": "Ģimenes plāns ir beidzies",
-  "familyEndedBody": "Kopīgotie ieraksti ir atgriezti to pievienotājam. Nekas netika dzēsts."
+  "familyEndedBody": "Kopīgotie ieraksti ir atgriezti to pievienotājam. Nekas netika dzēsts.",
+  "householdOverLimitTitle": "Jūsu mājsaimniecība mainās",
+  "householdOverLimitBody": "Īpašnieka plāns tagad atļauj mazāk dalībnieku. Viņam ir {days} dienas, lai izvēlētos, kas paliek.",
+  "householdRemovedTitle": "Jūs vairs neesat mājsaimniecībā",
+  "householdRemovedBody": "Īpašnieka plāns atļauj mazāk dalībnieku. Jūsu pievienotie ieraksti ir atgriezti jums. Nekas netika dzēsts.",
+  "householdTrimmedTitle": "Mājsaimniecība atjaunināta",
+  "householdTrimmedBody": "Jūsu plāns atļauj {limit} dalībniekus, tāpēc {count} tika izņemti. Viņu ieraksti ir atgriezti viņiem."
 }

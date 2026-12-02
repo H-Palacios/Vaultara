@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "La connexion en deux étapes a été désactivée",
   "securityTwoStepOffBody": "Si ce n'était pas vous, ouvrez Vaultara maintenant pour sécuriser votre compte.",
   "familyEndedTitle": "Le forfait Famille a pris fin",
-  "familyEndedBody": "Les dossiers partagés sont revenus à la personne qui les a ajoutés. Rien n'a été supprimé."
+  "familyEndedBody": "Les dossiers partagés sont revenus à la personne qui les a ajoutés. Rien n'a été supprimé.",
+  "householdOverLimitTitle": "Votre foyer va changer",
+  "householdOverLimitBody": "Le forfait du propriétaire autorise désormais moins de membres. Il a {days} jours pour choisir qui reste.",
+  "householdRemovedTitle": "Vous ne faites plus partie du foyer",
+  "householdRemovedBody": "Le forfait du propriétaire autorise moins de membres. Les dossiers que vous aviez ajoutés vous sont revenus. Rien n'a été supprimé.",
+  "householdTrimmedTitle": "Foyer mis à jour",
+  "householdTrimmedBody": "Votre forfait autorise {limit} membres, donc {count} ont été retirés. Leurs dossiers leur sont revenus."
 }

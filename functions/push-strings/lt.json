@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Dviejų veiksmų prisijungimas išjungtas",
   "securityTwoStepOffBody": "Jei tai buvai ne tu, atidaryk Vaultara dabar ir apsaugok paskyrą.",
   "familyEndedTitle": "Šeimos planas baigėsi",
-  "familyEndedBody": "Bendrinami įrašai grąžinti juos pridėjusiam asmeniui. Niekas neištrinta."
+  "familyEndedBody": "Bendrinami įrašai grąžinti juos pridėjusiam asmeniui. Niekas neištrinta.",
+  "householdOverLimitTitle": "Jūsų namų ūkis keičiasi",
+  "householdOverLimitBody": "Savininko planas dabar leidžia mažiau narių. Jis turi {days} d. pasirinkti, kas lieka.",
+  "householdRemovedTitle": "Jūs nebepriklausote namų ūkiui",
+  "householdRemovedBody": "Savininko planas leidžia mažiau narių. Jūsų pridėti įrašai grąžinti jums. Niekas neištrinta.",
+  "householdTrimmedTitle": "Namų ūkis atnaujintas",
+  "householdTrimmedBody": "Jūsų planas leidžia {limit} narių, todėl pašalinta {count}. Jų įrašai grąžinti jiems."
 }

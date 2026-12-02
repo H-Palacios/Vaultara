@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Hyrja me dy hapa u çaktivizua",
   "securityTwoStepOffBody": "Nëse nuk ishe ti, hape Vaultara tani për të mbrojtur llogarinë.",
   "familyEndedTitle": "Plani familjar përfundoi",
-  "familyEndedBody": "Regjistrimet e ndara u kthyen te personi që i shtoi. Asgjë nuk u fshi."
+  "familyEndedBody": "Regjistrimet e ndara u kthyen te personi që i shtoi. Asgjë nuk u fshi.",
+  "householdOverLimitTitle": "Familja jote po ndryshon",
+  "householdOverLimitBody": "Plani i pronarit tani lejon më pak anëtarë. Ka {days} ditë për të zgjedhur kush mbetet.",
+  "householdRemovedTitle": "Nuk je më në familje",
+  "householdRemovedBody": "Plani i pronarit lejon më pak anëtarë. Regjistrimet që shtove u kthyen te ti. Asgjë nuk u fshi.",
+  "householdTrimmedTitle": "Familja u përditësua",
+  "householdTrimmedBody": "Plani yt lejon {limit} anëtarë, prandaj {count} u hoqën. Regjistrimet e tyre u kthyen te ata."
 }

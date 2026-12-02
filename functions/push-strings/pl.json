@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Logowanie dwuetapowe zostało wyłączone",
   "securityTwoStepOffBody": "Jeśli to nie Ty, otwórz teraz Vaultara i zabezpiecz konto.",
   "familyEndedTitle": "Plan rodzinny się zakończył",
-  "familyEndedBody": "Udostępnione wpisy wróciły do osoby, która je dodała. Nic nie zostało usunięte."
+  "familyEndedBody": "Udostępnione wpisy wróciły do osoby, która je dodała. Nic nie zostało usunięte.",
+  "householdOverLimitTitle": "Twoje gospodarstwo się zmienia",
+  "householdOverLimitBody": "Plan właściciela pozwala teraz na mniej członków. Ma {days} dni, aby wybrać, kto zostaje.",
+  "householdRemovedTitle": "Nie należysz już do gospodarstwa",
+  "householdRemovedBody": "Plan właściciela pozwala na mniej członków. Dodane przez ciebie wpisy wróciły do ciebie. Nic nie zostało usunięte.",
+  "householdTrimmedTitle": "Gospodarstwo zaktualizowane",
+  "householdTrimmedBody": "Twój plan pozwala na {limit} członków, więc usunięto {count}. Ich wpisy wróciły do nich."
 }

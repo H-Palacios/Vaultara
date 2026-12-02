@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "O início de sessão em dois passos foi desativado",
   "securityTwoStepOffBody": "Se não foi você, abra o Vaultara agora para proteger a sua conta.",
   "familyEndedTitle": "O plano Família terminou",
-  "familyEndedBody": "Os registos partilhados voltaram para quem os adicionou. Nada foi apagado."
+  "familyEndedBody": "Os registos partilhados voltaram para quem os adicionou. Nada foi apagado.",
+  "householdOverLimitTitle": "O seu agregado vai mudar",
+  "householdOverLimitBody": "O plano do proprietário agora permite menos membros. Tem {days} dias para escolher quem fica.",
+  "householdRemovedTitle": "Já não faz parte do agregado",
+  "householdRemovedBody": "O plano do proprietário permite menos membros. Os registos que adicionou voltaram para si. Nada foi apagado.",
+  "householdTrimmedTitle": "Agregado atualizado",
+  "householdTrimmedBody": "O seu plano permite {limit} membros, por isso {count} foram retirados. Os registos deles voltaram para eles."
 }

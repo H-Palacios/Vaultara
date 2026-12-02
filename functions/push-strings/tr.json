@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "İki adımlı giriş kapatıldı",
   "securityTwoStepOffBody": "Bu siz değilseniz hesabınızı korumak için Vaultara'yı hemen açın.",
   "familyEndedTitle": "Aile planı sona erdi",
-  "familyEndedBody": "Paylaşılan kayıtlar onları ekleyen kişiye geri döndü. Hiçbir şey silinmedi."
+  "familyEndedBody": "Paylaşılan kayıtlar onları ekleyen kişiye geri döndü. Hiçbir şey silinmedi.",
+  "householdOverLimitTitle": "Haneniz değişiyor",
+  "householdOverLimitBody": "Sahibin planı artık daha az üyeye izin veriyor. Kimin kalacağını seçmek için {days} günü var.",
+  "householdRemovedTitle": "Artık hanede değilsin",
+  "householdRemovedBody": "Sahibin planı daha az üyeye izin veriyor. Eklediğin kayıtlar sana geri döndü. Hiçbir şey silinmedi.",
+  "householdTrimmedTitle": "Hane güncellendi",
+  "householdTrimmedBody": "Planın {limit} üyeye izin veriyor, bu yüzden {count} kişi çıkarıldı. Kayıtları kendilerine geri döndü."
 }

@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Gelitaanka laba-tallaabo waa la damiyay",
   "securityTwoStepOffBody": "Haddii aanad adigu ahayn, hadda fur Vaultara si aad u sugto akoonkaaga.",
   "familyEndedTitle": "Qorshaha qoyska wuu dhammaaday",
-  "familyEndedBody": "Diiwaannada la wadaagay waxay ku noqdeen qofkii ku daray. Waxba lama tirtirin."
+  "familyEndedBody": "Diiwaannada la wadaagay waxay ku noqdeen qofkii ku daray. Waxba lama tirtirin.",
+  "householdOverLimitTitle": "Qoyskaagu wuu isbeddelayaa",
+  "householdOverLimitBody": "Qorshaha milkiilaha hadda wuxuu oggol yahay xubno ka yar. Waxay haystaan {days} maalmood si ay u doortaan cidda hadhaysa.",
+  "householdRemovedTitle": "Hadda kuma jirtid qoyska",
+  "householdRemovedBody": "Qorshaha milkiilaha wuxuu oggol yahay xubno ka yar. Diiwaannadii aad ku dartay way kuu soo noqdeen. Waxba lama tirtirin.",
+  "householdTrimmedTitle": "Qoyska waa la cusbooneysiiyay",
+  "householdTrimmedBody": "Qorshahaagu wuxuu oggol yahay {limit} xubnood, sidaa darteed {count} ayaa laga saaray. Diiwaannadoodii way u noqdeen."
 }

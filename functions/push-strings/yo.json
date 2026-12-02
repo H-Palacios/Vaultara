@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "A ti pa ìwọlé onígbésẹ̀-méjì",
   "securityTwoStepOffBody": "Tí kì í bá ṣe ìwọ, ṣí Vaultara báyìí láti dáàbò bo àkáǹtì rẹ.",
   "familyEndedTitle": "Ètò ìdílé ti parí",
-  "familyEndedBody": "Àwọn àkọsílẹ̀ tí a pín ti padà sọ́dọ̀ ẹni tó fi wọ́n kún. Kò sí ohun tí a pa rẹ́."
+  "familyEndedBody": "Àwọn àkọsílẹ̀ tí a pín ti padà sọ́dọ̀ ẹni tó fi wọ́n kún. Kò sí ohun tí a pa rẹ́.",
+  "householdOverLimitTitle": "Ilé rẹ ń yí padà",
+  "householdOverLimitBody": "Ètò onílé báyìí gba àwọn ọmọ ẹgbẹ́ díẹ̀. Ó ní ọjọ́ {days} láti yan ẹni tí yóò dúró.",
+  "householdRemovedTitle": "O kò sí nínú ilé mọ́",
+  "householdRemovedBody": "Ètò onílé gba àwọn ọmọ ẹgbẹ́ díẹ̀. Àwọn àkọsílẹ̀ tí o fi kún ti padà sọ́dọ̀ rẹ. Kò sí ohun tí a pa rẹ́.",
+  "householdTrimmedTitle": "A ti ṣe àtúnṣe ilé",
+  "householdTrimmedBody": "Ètò rẹ gba àwọn ọmọ ẹgbẹ́ {limit}, nítorí náà a mú {count} kúrò. Àwọn àkọsílẹ̀ wọn ti padà sọ́dọ̀ wọn."
 }

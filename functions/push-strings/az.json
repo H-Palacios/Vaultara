@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "İki addımlı giriş söndürüldü",
   "securityTwoStepOffBody": "Bu siz deyildinizsə, hesabınızı qorumaq üçün indi Vaultara-nı açın.",
   "familyEndedTitle": "Ailə planı bitdi",
-  "familyEndedBody": "Paylaşılan qeydlər onları əlavə edən şəxsə qaytarıldı. Heç nə silinmədi."
+  "familyEndedBody": "Paylaşılan qeydlər onları əlavə edən şəxsə qaytarıldı. Heç nə silinmədi.",
+  "householdOverLimitTitle": "Ailəniz dəyişir",
+  "householdOverLimitBody": "Sahibin planı indi daha az üzvə icazə verir. Kimin qalacağını seçmək üçün {days} günü var.",
+  "householdRemovedTitle": "Artıq ailədə deyilsiniz",
+  "householdRemovedBody": "Sahibin planı daha az üzvə icazə verir. Əlavə etdiyiniz qeydlər sizə qaytarıldı. Heç nə silinmədi.",
+  "householdTrimmedTitle": "Ailə yeniləndi",
+  "householdTrimmedBody": "Planınız {limit} üzvə icazə verir, ona görə {count} nəfər çıxarıldı. Onların qeydləri özlərinə qaytarıldı."
 }

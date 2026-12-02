@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Agbanyụọla nbanye nzọụkwụ abụọ",
   "securityTwoStepOffBody": "Ọ bụrụ na ọ bụghị gị, mepee Vaultara ugbu a iji chekwaa akaụntụ gị.",
   "familyEndedTitle": "Atụmatụ ezinụlọ agwụla",
-  "familyEndedBody": "Ndekọ ndị a kesara alaghachila n'aka onye tinyere ha. Ọ dịghị ihe ehichapụrụ."
+  "familyEndedBody": "Ndekọ ndị a kesara alaghachila n'aka onye tinyere ha. Ọ dịghị ihe ehichapụrụ.",
+  "householdOverLimitTitle": "Ezinụlọ gị na-agbanwe",
+  "householdOverLimitBody": "Atụmatụ onye nwe ya na-ekwe ka ndị otu dị ole na ole ugbu a. O nwere ụbọchị {days} ịhọrọ onye ga-anọ.",
+  "householdRemovedTitle": "Ị nọghịzi n'ezinụlọ ahụ",
+  "householdRemovedBody": "Atụmatụ onye nwe ya na-ekwe ka ndị otu dị ole na ole. Ndekọ ị tinyere alọghachila gị. Ọ dịghị ihe ehichapụrụ.",
+  "householdTrimmedTitle": "Emelitere ezinụlọ",
+  "householdTrimmedBody": "Atụmatụ gị na-ekwe ka ndị otu {limit}, ya mere e wepụrụ {count}. Ndekọ ha alọghachila ha."
 }

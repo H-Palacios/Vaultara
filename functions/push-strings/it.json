@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "L'accesso in due passaggi è stato disattivato",
   "securityTwoStepOffBody": "Se non sei stato tu, apri subito Vaultara per proteggere il tuo account.",
   "familyEndedTitle": "Il piano Famiglia è terminato",
-  "familyEndedBody": "I record condivisi sono tornati a chi li aveva aggiunti. Non è stato eliminato nulla."
+  "familyEndedBody": "I record condivisi sono tornati a chi li aveva aggiunti. Non è stato eliminato nulla.",
+  "householdOverLimitTitle": "Il tuo nucleo sta cambiando",
+  "householdOverLimitBody": "Il piano del proprietario ora consente meno membri. Ha {days} giorni per scegliere chi resta.",
+  "householdRemovedTitle": "Non fai più parte del nucleo",
+  "householdRemovedBody": "Il piano del proprietario consente meno membri. I record che hai aggiunto sono tornati a te. Non è stato eliminato nulla.",
+  "householdTrimmedTitle": "Nucleo aggiornato",
+  "householdTrimmedBody": "Il tuo piano consente {limit} membri, quindi {count} sono stati rimossi. I loro record sono tornati a loro."
 }

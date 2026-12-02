@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Se desactivó el inicio de sesión en dos pasos",
   "securityTwoStepOffBody": "Si no fuiste tú, abre Vaultara ahora para proteger tu cuenta.",
   "familyEndedTitle": "El plan familiar terminó",
-  "familyEndedBody": "Los registros compartidos volvieron a quien los añadió. No se borró nada."
+  "familyEndedBody": "Los registros compartidos volvieron a quien los añadió. No se borró nada.",
+  "householdOverLimitTitle": "Tu hogar va a cambiar",
+  "householdOverLimitBody": "El plan del propietario ahora permite menos miembros. Tiene {days} días para elegir quién se queda.",
+  "householdRemovedTitle": "Ya no estás en el hogar",
+  "householdRemovedBody": "El plan del propietario permite menos miembros. Los registros que añadiste volvieron a ti. No se borró nada.",
+  "householdTrimmedTitle": "Hogar actualizado",
+  "householdTrimmedBody": "Tu plan permite {limit} miembros, así que se quitaron {count}. Sus registros volvieron a ellos."
 }

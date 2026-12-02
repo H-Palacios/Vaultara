@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Two-step sign-in was turned off",
   "securityTwoStepOffBody": "If this wasn't you, open Vaultara now to secure your account.",
   "familyEndedTitle": "Family plan ended",
-  "familyEndedBody": "Shared records went back to the person who added them. Nothing was deleted."
+  "familyEndedBody": "Shared records went back to the person who added them. Nothing was deleted.",
+  "householdOverLimitTitle": "Your household is changing",
+  "householdOverLimitBody": "The owner's plan now allows fewer members. They have {days} days to choose who stays.",
+  "householdRemovedTitle": "You're no longer in the household",
+  "householdRemovedBody": "The owner's plan allows fewer members. Records you added are back with you. Nothing was deleted.",
+  "householdTrimmedTitle": "Household updated",
+  "householdTrimmedBody": "Your plan allows {limit} members, so {count} were taken out. Their records went back to them."
 }

@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Inloggen in twee stappen is uitgezet",
   "securityTwoStepOffBody": "Was jij dit niet? Open Vaultara nu om je account te beveiligen.",
   "familyEndedTitle": "Gezinsabonnement beëindigd",
-  "familyEndedBody": "Gedeelde records zijn teruggegaan naar degene die ze heeft toegevoegd. Er is niets verwijderd."
+  "familyEndedBody": "Gedeelde records zijn teruggegaan naar degene die ze heeft toegevoegd. Er is niets verwijderd.",
+  "householdOverLimitTitle": "Je huishouden verandert",
+  "householdOverLimitBody": "Het abonnement van de eigenaar staat nu minder leden toe. Die heeft {days} dagen om te kiezen wie blijft.",
+  "householdRemovedTitle": "Je zit niet meer in het huishouden",
+  "householdRemovedBody": "Het abonnement van de eigenaar staat minder leden toe. Records die je hebt toegevoegd zijn terug bij jou. Er is niets verwijderd.",
+  "householdTrimmedTitle": "Huishouden bijgewerkt",
+  "householdTrimmedBody": "Je abonnement staat {limit} leden toe, dus {count} zijn eruit gehaald. Hun records zijn terug bij hen."
 }

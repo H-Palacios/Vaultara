@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Die Anmeldung in zwei Schritten wurde deaktiviert",
   "securityTwoStepOffBody": "Wenn du das nicht warst, öffne jetzt Vaultara, um dein Konto zu schützen.",
   "familyEndedTitle": "Familienplan beendet",
-  "familyEndedBody": "Geteilte Einträge sind zu der Person zurückgekehrt, die sie hinzugefügt hat. Nichts wurde gelöscht."
+  "familyEndedBody": "Geteilte Einträge sind zu der Person zurückgekehrt, die sie hinzugefügt hat. Nichts wurde gelöscht.",
+  "householdOverLimitTitle": "Dein Haushalt ändert sich",
+  "householdOverLimitBody": "Der Plan des Inhabers erlaubt jetzt weniger Mitglieder. Er hat {days} Tage Zeit zu entscheiden, wer bleibt.",
+  "householdRemovedTitle": "Du bist nicht mehr im Haushalt",
+  "householdRemovedBody": "Der Plan des Inhabers erlaubt weniger Mitglieder. Deine hinzugefügten Einträge sind wieder bei dir. Nichts wurde gelöscht.",
+  "householdTrimmedTitle": "Haushalt aktualisiert",
+  "householdTrimmedBody": "Dein Plan erlaubt {limit} Mitglieder, daher wurden {count} entfernt. Ihre Einträge sind wieder bei ihnen."
 }

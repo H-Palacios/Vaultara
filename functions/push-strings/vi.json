@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Đăng nhập hai bước đã bị tắt",
   "securityTwoStepOffBody": "Nếu không phải bạn, hãy mở Vaultara ngay để bảo vệ tài khoản.",
   "familyEndedTitle": "Gói Gia đình đã kết thúc",
-  "familyEndedBody": "Các hồ sơ được chia sẻ đã trở về người đã thêm chúng. Không có gì bị xóa."
+  "familyEndedBody": "Các hồ sơ được chia sẻ đã trở về người đã thêm chúng. Không có gì bị xóa.",
+  "householdOverLimitTitle": "Hộ gia đình của bạn sắp thay đổi",
+  "householdOverLimitBody": "Gói của chủ hộ giờ cho phép ít thành viên hơn. Chủ hộ có {days} ngày để chọn ai ở lại.",
+  "householdRemovedTitle": "Bạn không còn ở trong hộ gia đình",
+  "householdRemovedBody": "Gói của chủ hộ cho phép ít thành viên hơn. Các hồ sơ bạn đã thêm đã trở về với bạn. Không có gì bị xóa.",
+  "householdTrimmedTitle": "Đã cập nhật hộ gia đình",
+  "householdTrimmedBody": "Gói của bạn cho phép {limit} thành viên, nên {count} người đã được đưa ra. Hồ sơ của họ đã trở về với họ."
 }

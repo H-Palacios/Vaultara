@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Pålogging i to steg vart slått av",
   "securityTwoStepOffBody": "Viss dette ikkje var deg, opne Vaultara no for å sikre kontoen din.",
   "familyEndedTitle": "Familieplanen er avslutta",
-  "familyEndedBody": "Delte oppføringar har gått tilbake til den som la dei til. Ingenting vart sletta."
+  "familyEndedBody": "Delte oppføringar har gått tilbake til den som la dei til. Ingenting vart sletta.",
+  "householdOverLimitTitle": "Husstanden din endrar seg",
+  "householdOverLimitBody": "Planen til eigaren tillèt no færre medlemmer. Dei har {days} dagar på å velje kven som blir.",
+  "householdRemovedTitle": "Du er ikkje lenger i husstanden",
+  "householdRemovedBody": "Planen til eigaren tillèt færre medlemmer. Oppføringar du la til, er tilbake hos deg. Ingenting vart sletta.",
+  "householdTrimmedTitle": "Husstanden er oppdatert",
+  "householdTrimmedBody": "Planen din tillèt {limit} medlemmer, så {count} vart tekne ut. Oppføringane deira gjekk tilbake til dei."
 }

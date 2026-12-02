@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Slökkt var á tveggja þrepa innskráningu",
   "securityTwoStepOffBody": "Ef þetta varst ekki þú skaltu opna Vaultara núna og tryggja reikninginn þinn.",
   "familyEndedTitle": "Fjölskylduáskriftinni er lokið",
-  "familyEndedBody": "Samnýttar færslur fóru aftur til þess sem bætti þeim við. Engu var eytt."
+  "familyEndedBody": "Samnýttar færslur fóru aftur til þess sem bætti þeim við. Engu var eytt.",
+  "householdOverLimitTitle": "Heimilið þitt er að breytast",
+  "householdOverLimitBody": "Áskrift eigandans leyfir nú færri meðlimi. Hann hefur {days} daga til að velja hver verður áfram.",
+  "householdRemovedTitle": "Þú ert ekki lengur á heimilinu",
+  "householdRemovedBody": "Áskrift eigandans leyfir færri meðlimi. Færslur sem þú bættir við eru aftur hjá þér. Engu var eytt.",
+  "householdTrimmedTitle": "Heimilið uppfært",
+  "householdTrimmedBody": "Áskriftin þín leyfir {limit} meðlimi, svo {count} voru teknir út. Færslur þeirra fóru aftur til þeirra."
 }

@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "ورود دومرحله‌ای خاموش شد",
   "securityTwoStepOffBody": "اگر شما نبودید، همین حالا Vaultara را باز کنید تا حسابتان را ایمن کنید.",
   "familyEndedTitle": "طرح خانوادگی به پایان رسید",
-  "familyEndedBody": "موارد مشترک به کسی که آن‌ها را افزوده بود برگشتند. چیزی حذف نشد."
+  "familyEndedBody": "موارد مشترک به کسی که آن‌ها را افزوده بود برگشتند. چیزی حذف نشد.",
+  "householdOverLimitTitle": "خانوار شما در حال تغییر است",
+  "householdOverLimitBody": "طرح مالک اکنون اعضای کمتری را مجاز می‌داند. او {days} روز فرصت دارد تا انتخاب کند چه کسی بماند.",
+  "householdRemovedTitle": "دیگر عضو خانوار نیستید",
+  "householdRemovedBody": "طرح مالک اعضای کمتری را مجاز می‌داند. مواردی که افزوده بودید به شما برگشتند. چیزی حذف نشد.",
+  "householdTrimmedTitle": "خانوار به‌روز شد",
+  "householdTrimmedBody": "طرح شما {limit} عضو را مجاز می‌داند، پس {count} نفر خارج شدند. موارد آن‌ها به خودشان برگشت."
 }

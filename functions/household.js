@@ -5,6 +5,7 @@ const logger = require("firebase-functions/logger");
 
 const { admin, ENFORCE_APP_CHECK, consumeRateLimit } = require("./shared");
 const billing = require("./billing");
+const householdPlan = require("./household-plan");
 
 const CALLABLE = { enforceAppCheck: ENFORCE_APP_CHECK };
 const CALLABLE_CONSUME = { ...CALLABLE, consumeAppCheckToken: true };
@@ -17,7 +18,6 @@ const INVITE_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
 const DAY_MS = 24 * HOUR_MS;
 const ACTIVE_TIERS = new Set(["family", "business"]);
-const MEMBER_LIMITS = { family: 5, business: 25 };
 const ID_PATTERN = /^[A-Za-z0-9_-]{1,128}$/;
 const NAME_MAX = 60;
 
@@ -41,7 +41,7 @@ function requireUid(request) {
 }
 
 function memberLimit(tier) {
-  return MEMBER_LIMITS[tier] || 0;
+  return householdPlan.memberLimit(tier);
 }
 
 function isActive(house) {
@@ -331,6 +331,9 @@ async function removeFromHousehold(hid, uid) {
   await returnRecordsOf(hid, uid);
   await detachMember(hid, uid);
   await safeRecompute(uid);
+  // Back within the plan's limit: the owner's countdown stops.
+  await require("./household-limits").refreshGrace(hid).catch((err) =>
+    logger.warn("household grace refresh failed", { message: err?.message }));
 }
 
 async function cleanupForDeletedUser(uid) {
@@ -717,6 +720,7 @@ exports.unshareRecord = onCall(CALLABLE, async (request) => {
 });
 
 exports.cleanupForDeletedUser = cleanupForDeletedUser;
+exports.removeFromHousehold = removeFromHousehold;
 exports.displayNameFor = displayNameFor;
 exports.loadMembership = loadMembership;
 exports.isActive = isActive;

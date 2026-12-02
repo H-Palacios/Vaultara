@@ -36,5 +36,11 @@
   "securityTwoStepOffTitle": "Kaheastmeline sisselogimine lülitati välja",
   "securityTwoStepOffBody": "Kui see polnud sina, ava kohe Vaultara ja kaitse oma kontot.",
   "familyEndedTitle": "Pereplaan lõppes",
-  "familyEndedBody": "Jagatud kirjed läksid tagasi nende lisajale. Midagi ei kustutatud."
+  "familyEndedBody": "Jagatud kirjed läksid tagasi nende lisajale. Midagi ei kustutatud.",
+  "householdOverLimitTitle": "Sinu majapidamine muutub",
+  "householdOverLimitBody": "Omaniku plaan lubab nüüd vähem liikmeid. Tal on {days} päeva, et valida, kes jääb.",
+  "householdRemovedTitle": "Sa ei ole enam majapidamises",
+  "householdRemovedBody": "Omaniku plaan lubab vähem liikmeid. Sinu lisatud kirjed on tagasi sinu käes. Midagi ei kustutatud.",
+  "householdTrimmedTitle": "Majapidamine uuendatud",
+  "householdTrimmedBody": "Sinu plaan lubab {limit} liiget, seega eemaldati {count}. Nende kirjed läksid neile tagasi."
 }
