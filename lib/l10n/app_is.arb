@@ -1945,6 +1945,8 @@
   "secCopiedWillClear": "Afritað. Það verður hreinsað af klippiborðinu eftir 60 sekúndur.",
   "secAnalyticsTitle": "Deila notkunargögnum",
   "secAnalyticsSubtitle": "Nafnlaus gögn sem hjálpa okkur að bæta Vaultara",
+  "geminiShareTitle": "Leyfa Gemini að sjá hvað rennur út",
+  "geminiShareSubtitle": "Gemini getur sagt þér hvaða færslur renna út fljótlega. Aðeins nöfnum, tegundum og dagsetningum er deilt, aldrei númerum, skjölum eða læstum færslum.",
   "secAnalyticsSheetTitle": "Hjálpaðu okkur að bæta Vaultara",
   "secAnalyticsSheetBody": "Leyfðu Vaultara að safna nafnlausum notkunargögnum svo við sjáum hvaða eiginleikar gagnast og getum lagað vandamál. Við söfnum aldrei færslunum þínum, myndum eða skjölum. Þú getur breytt þessu hvenær sem er í Öryggi og persónuvernd.",
   "secAllow": "Leyfa",

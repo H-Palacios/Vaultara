@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Kopyalandı. 60 saniye içinde panodan temizlenecek.",
   "secAnalyticsTitle": "Kullanım verilerini paylaş",
   "secAnalyticsSubtitle": "Vaultara'yı geliştirmemize yardımcı olan anonim veriler",
+  "geminiShareTitle": "Gemini süresi dolanları görsün",
+  "geminiShareSubtitle": "Gemini hangi kayıtların yakında sona ereceğini söyleyebilir. Yalnızca adlar, türler ve tarihler paylaşılır; numaralar, belgeler veya kilitli kayıtlar asla paylaşılmaz.",
   "secAnalyticsSheetTitle": "Vaultara'yı geliştirmeye yardım edin",
   "secAnalyticsSheetBody": "Hangi özelliklerin işe yaradığını görebilmemiz ve sorunları düzeltebilmemiz için Vaultara'nın anonim kullanım verileri toplamasına izin verin. Kayıtlarınızı, fotoğraflarınızı veya belgelerinizi asla toplamayız. Bunu istediğiniz zaman Güvenlik ve gizlilik bölümünden değiştirebilirsiniz.",
   "secAllow": "İzin ver",

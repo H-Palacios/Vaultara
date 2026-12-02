@@ -1690,6 +1690,8 @@
   "secCopiedWillClear": "Kopyalandı. 60 saniyəyə mübadilə buferindən silinəcək.",
   "secAnalyticsTitle": "İstifadə məlumatlarını paylaş",
   "secAnalyticsSubtitle": "Vaultara-nı təkmilləşdirməyə kömək edən anonim məlumatlar",
+  "geminiShareTitle": "Gemini bitən qeydləri görsün",
+  "geminiShareSubtitle": "Gemini tezliklə bitən qeydləri sizə deyə bilər. Yalnız adlar, növlər və tarixlər paylaşılır; nömrələr, sənədlər və ya kilidli qeydlər heç vaxt paylaşılmır.",
   "secAnalyticsSheetTitle": "Vaultara-nı təkmilləşdirməyə kömək edin",
   "secAnalyticsSheetBody": "Vaultara-ya anonim istifadə məlumatları toplamağa icazə verin ki, hansı funksiyaların faydalı olduğunu görək və problemləri düzəldək. Sənədlərinizi, şəkillərinizi və ya fayllarınızı heç vaxt toplamırıq. Bunu istənilən vaxt Təhlükəsizlik və məxfilik bölməsində dəyişə bilərsiniz.",
   "secAllow": "İcazə ver",

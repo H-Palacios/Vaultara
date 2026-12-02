@@ -1971,6 +1971,8 @@
   "secCopiedWillClear": "Copiat. S'esborrarà del porta-retalls d'aquí a 60 segons.",
   "secAnalyticsTitle": "Comparteix dades d'ús",
   "secAnalyticsSubtitle": "Dades anònimes que ens ajuden a millorar Vaultara",
+  "geminiShareTitle": "Deixa que Gemini vegi què caduca",
+  "geminiShareSubtitle": "Gemini et pot dir quins registres caduquen aviat. Només es comparteixen noms, tipus i dates, mai números, documents ni registres bloquejats.",
   "secAnalyticsSheetTitle": "Ajuda'ns a millorar Vaultara",
   "secAnalyticsSheetBody": "Permet que Vaultara reculli dades d'ús anònimes perquè puguem veure quines funcions són útils i solucionar problemes. Mai no recollim els teus registres, fotos ni documents. Pots canviar-ho en qualsevol moment a Seguretat i privadesa.",
   "secAllow": "Permet",

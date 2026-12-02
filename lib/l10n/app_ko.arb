@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "복사했습니다. 60초 후 클립보드에서 지워집니다.",
   "secAnalyticsTitle": "사용 데이터 공유",
   "secAnalyticsSubtitle": "Vaultara 개선에 도움이 되는 익명 데이터",
+  "geminiShareTitle": "Gemini가 만료 예정 항목 보기 허용",
+  "geminiShareSubtitle": "Gemini가 곧 만료되는 기록을 알려 줄 수 있어요. 이름, 종류, 날짜만 공유되며 번호, 문서, 잠긴 기록은 절대 공유되지 않아요.",
   "secAnalyticsSheetTitle": "Vaultara 개선에 도움 주기",
   "secAnalyticsSheetBody": "Vaultara가 익명 사용 데이터를 수집하도록 허용하면 어떤 기능이 도움이 되는지 파악하고 문제를 해결할 수 있습니다. 기록, 사진, 문서는 절대 수집하지 않습니다. 이 설정은 보안 및 개인정보에서 언제든지 변경할 수 있습니다.",
   "secAllow": "허용",

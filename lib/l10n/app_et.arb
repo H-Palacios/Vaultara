@@ -2105,6 +2105,8 @@
   "secCopiedWillClear": "Kopeeritud. See kustutatakse lõikelaualt 60 sekundi pärast.",
   "secAnalyticsTitle": "Jaga kasutusandmeid",
   "secAnalyticsSubtitle": "Anonüümsed andmed, mis aitavad meil Vaultarat paremaks teha",
+  "geminiShareTitle": "Luba Geminil näha, mis aegub",
+  "geminiShareSubtitle": "Gemini saab öelda, millised kirjed peagi aeguvad. Jagatakse ainult nimesid, liike ja kuupäevi, mitte kunagi numbreid, dokumente ega lukustatud kirjeid.",
   "secAnalyticsSheetTitle": "Aita Vaultarat paremaks teha",
   "secAnalyticsSheetBody": "Luba Vaultaral koguda anonüümseid kasutusandmeid, et näeksime, millised funktsioonid aitavad, ja saaksime vigu parandada. Me ei kogu kunagi sinu kirjeid, fotosid ega dokumente. Saad seda igal ajal muuta jaotises Turvalisus ja privaatsus.",
   "secAllow": "Luba",

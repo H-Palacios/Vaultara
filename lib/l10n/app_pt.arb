@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Copiado. Será apagado da área de transferência dentro de 60 segundos.",
   "secAnalyticsTitle": "Partilhar dados de utilização",
   "secAnalyticsSubtitle": "Dados anónimos que nos ajudam a melhorar o Vaultara",
+  "geminiShareTitle": "Deixar o Gemini ver o que expira",
+  "geminiShareSubtitle": "O Gemini pode dizer-lhe que registos expiram em breve. Só são partilhados nomes, tipos e datas, nunca números, documentos ou registos bloqueados.",
   "secAnalyticsSheetTitle": "Ajude a melhorar o Vaultara",
   "secAnalyticsSheetBody": "Permita que o Vaultara recolha dados de utilização anónimos para vermos que funcionalidades ajudam e corrigirmos problemas. Nunca recolhemos os seus registos, fotos ou documentos. Pode alterar isto a qualquer momento em Segurança e privacidade.",
   "secAllow": "Permitir",

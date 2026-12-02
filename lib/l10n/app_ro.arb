@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Copiat. Va fi șters din clipboard în 60 de secunde.",
   "secAnalyticsTitle": "Trimite date de utilizare",
   "secAnalyticsSubtitle": "Date anonime care ne ajută să îmbunătățim Vaultara",
+  "geminiShareTitle": "Permite Gemini să vadă ce expiră",
+  "geminiShareSubtitle": "Gemini îți poate spune ce înregistrări expiră curând. Se partajează doar nume, tipuri și date, niciodată numere, documente sau înregistrări blocate.",
   "secAnalyticsSheetTitle": "Ajută-ne să îmbunătățim Vaultara",
   "secAnalyticsSheetBody": "Permite-i aplicației Vaultara să colecteze date de utilizare anonime, ca să vedem ce funcții sunt utile și să rezolvăm problemele. Nu colectăm niciodată înregistrările, fotografiile sau documentele tale. Poți schimba asta oricând din Securitate și confidențialitate.",
   "secAllow": "Permite",

@@ -7531,6 +7531,14 @@
   "@secAnalyticsSubtitle": {
     "description": "Subtitle of the analytics setting."
   },
+  "geminiShareTitle": "Let Gemini see what's expiring",
+  "@geminiShareTitle": {
+    "description": "Security & Privacy: switch that lets Gemini answer what is expiring"
+  },
+  "geminiShareSubtitle": "Gemini can tell you which records expire soon. Only names, types and dates are shared, never numbers, documents or locked records.",
+  "@geminiShareSubtitle": {
+    "description": "Security & Privacy: what the Gemini switch shares"
+  },
   "secAnalyticsSheetTitle": "Help improve Vaultara",
   "@secAnalyticsSheetTitle": {
     "description": "Title of the one-time sheet that asks for permission to collect usage data."

@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Đã sao chép. Nội dung sẽ bị xóa khỏi bảng nhớ tạm sau 60 giây.",
   "secAnalyticsTitle": "Chia sẻ dữ liệu sử dụng",
   "secAnalyticsSubtitle": "Dữ liệu ẩn danh giúp chúng tôi cải thiện Vaultara",
+  "geminiShareTitle": "Cho phép Gemini xem mục sắp hết hạn",
+  "geminiShareSubtitle": "Gemini có thể cho bạn biết hồ sơ nào sắp hết hạn. Chỉ chia sẻ tên, loại và ngày, không bao giờ chia sẻ số, tài liệu hoặc hồ sơ đã khóa.",
   "secAnalyticsSheetTitle": "Giúp cải thiện Vaultara",
   "secAnalyticsSheetBody": "Cho phép Vaultara thu thập dữ liệu sử dụng ẩn danh để chúng tôi biết tính năng nào hữu ích và khắc phục sự cố. Chúng tôi không bao giờ thu thập bản ghi, ảnh hoặc tài liệu của bạn. Bạn có thể thay đổi điều này bất cứ lúc nào trong Bảo mật và quyền riêng tư.",
   "secAllow": "Cho phép",

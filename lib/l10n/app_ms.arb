@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Disalin. Ia akan dikosongkan daripada papan keratan dalam 60 saat.",
   "secAnalyticsTitle": "Kongsi data penggunaan",
   "secAnalyticsSubtitle": "Data tanpa nama yang membantu kami menambah baik Vaultara",
+  "geminiShareTitle": "Benarkan Gemini melihat yang akan tamat tempoh",
+  "geminiShareSubtitle": "Gemini boleh memberitahu rekod mana yang akan tamat tempoh tidak lama lagi. Hanya nama, jenis dan tarikh dikongsi, tidak sekali-kali nombor, dokumen atau rekod berkunci.",
   "secAnalyticsSheetTitle": "Bantu tambah baik Vaultara",
   "secAnalyticsSheetBody": "Benarkan Vaultara mengumpul data penggunaan tanpa nama supaya kami dapat melihat ciri yang membantu dan membetulkan masalah. Kami tidak pernah mengumpul rekod, gambar atau dokumen anda. Anda boleh menukar tetapan ini pada bila-bila masa dalam Keselamatan dan privasi.",
   "secAllow": "Benarkan",

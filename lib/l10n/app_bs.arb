@@ -1971,6 +1971,8 @@
   "secCopiedWillClear": "Kopirano. Bit će obrisano iz međuspremnika za 60 sekundi.",
   "secAnalyticsTitle": "Dijeli podatke o korištenju",
   "secAnalyticsSubtitle": "Anonimni podaci koji nam pomažu da poboljšamo Vaultara aplikaciju",
+  "geminiShareTitle": "Dozvoli Geminiju da vidi šta ističe",
+  "geminiShareSubtitle": "Gemini vam može reći koji zapisi uskoro ističu. Dijele se samo nazivi, vrste i datumi, nikada brojevi, dokumenti ili zaključani zapisi.",
   "secAnalyticsSheetTitle": "Pomozite poboljšati Vaultara aplikaciju",
   "secAnalyticsSheetBody": "Dozvolite aplikaciji Vaultara da prikuplja anonimne podatke o korištenju kako bismo vidjeli koje funkcije pomažu i ispravili probleme. Nikada ne prikupljamo vaše zapise, fotografije ni dokumente. Ovo možete promijeniti u bilo kojem trenutku u odjeljku Sigurnost i privatnost.",
   "secAllow": "Dozvoli",

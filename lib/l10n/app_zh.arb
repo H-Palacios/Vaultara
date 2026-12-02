@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "已复制。将在 60 秒后从剪贴板中清除。",
   "secAnalyticsTitle": "分享使用数据",
   "secAnalyticsSubtitle": "帮助我们改进 Vaultara 的匿名数据",
+  "geminiShareTitle": "允许 Gemini 查看即将到期的内容",
+  "geminiShareSubtitle": "Gemini 可以告诉你哪些记录即将到期。只共享名称、类型和日期,绝不共享号码、文件或已锁定的记录。",
   "secAnalyticsSheetTitle": "帮助改进 Vaultara",
   "secAnalyticsSheetBody": "允许 Vaultara 收集匿名使用数据，以便我们了解哪些功能有用并修复问题。我们绝不会收集您的记录、照片或文件。您可以随时在“安全与隐私”中更改此设置。",
   "secAllow": "允许",

@@ -1971,6 +1971,8 @@
   "secCopiedWillClear": "Zkopírováno. Za 60 sekund to bude vymazáno ze schránky.",
   "secAnalyticsTitle": "Sdílet údaje o používání",
   "secAnalyticsSubtitle": "Anonymní údaje, které nám pomáhají zlepšovat aplikaci Vaultara",
+  "geminiShareTitle": "Nechat Gemini vidět, co vyprší",
+  "geminiShareSubtitle": "Gemini vám může říct, které záznamy brzy vyprší. Sdílejí se jen názvy, typy a data, nikdy čísla, dokumenty ani zamčené záznamy.",
   "secAnalyticsSheetTitle": "Pomozte zlepšit aplikaci Vaultara",
   "secAnalyticsSheetBody": "Povolte aplikaci Vaultara shromažďovat anonymní údaje o používání, abychom viděli, které funkce pomáhají, a mohli opravovat chyby. Nikdy neshromažďujeme vaše záznamy, fotky ani dokumenty. Kdykoli to můžete změnit v části Zabezpečení a soukromí.",
   "secAllow": "Povolit",

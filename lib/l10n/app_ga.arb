@@ -1952,6 +1952,8 @@
   "secCopiedWillClear": "Cóipeáilte. Glanfar ón ngearrthaisce é i gceann 60 soicind.",
   "secAnalyticsTitle": "Roinn sonraí úsáide",
   "secAnalyticsSubtitle": "Sonraí gan ainm a chabhraíonn linn Vaultara a fheabhsú",
+  "geminiShareTitle": "Lig do Gemini a fheiceáil cad atá ag dul as feidhm",
+  "geminiShareSubtitle": "Is féidir le Gemini a insint duit cé na taifid atá ag dul as feidhm go luath. Ní roinntear ach ainmneacha, cineálacha agus dátaí, riamh uimhreacha, doiciméid ná taifid faoi ghlas.",
   "secAnalyticsSheetTitle": "Cabhraigh le Vaultara a fheabhsú",
   "secAnalyticsSheetBody": "Lig do Vaultara sonraí úsáide gan ainm a bhailiú ionas go bhfeicfimid cé na gnéithe a chabhraíonn agus go réiteoimid fadhbanna. Ní bhailímid do thaifid, do ghrianghraif ná do dhoiciméid riamh. Is féidir leat é seo a athrú am ar bith in Slándáil agus príobháideacht.",
   "secAllow": "Ceadaigh",

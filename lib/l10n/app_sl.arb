@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Kopirano. Iz odložišča bo izbrisano čez 60 sekund.",
   "secAnalyticsTitle": "Deli podatke o uporabi",
   "secAnalyticsSubtitle": "Anonimni podatki, ki nam pomagajo izboljšati Vaultara",
+  "geminiShareTitle": "Dovoli Geminiju videti, kaj poteče",
+  "geminiShareSubtitle": "Gemini vam lahko pove, kateri zapisi kmalu potečejo. Delijo se le imena, vrste in datumi, nikoli številke, dokumenti ali zaklenjeni zapisi.",
   "secAnalyticsSheetTitle": "Pomagajte izboljšati Vaultara",
   "secAnalyticsSheetBody": "Dovolite, da Vaultara zbira anonimne podatke o uporabi, da vidimo, katere funkcije pomagajo, in odpravimo težave. Nikoli ne zbiramo vaših zapisov, fotografij ali dokumentov. To lahko kadar koli spremenite v razdelku Varnost in zasebnost.",
   "secAllow": "Dovoli",

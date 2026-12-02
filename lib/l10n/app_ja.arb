@@ -1952,6 +1952,8 @@
   "secCopiedWillClear": "コピーしました。60秒後にクリップボードから消去されます。",
   "secAnalyticsTitle": "使用状況データを共有",
   "secAnalyticsSubtitle": "Vaultara の改善に役立つ匿名データ",
+  "geminiShareTitle": "期限切れが近いものを Gemini に表示",
+  "geminiShareSubtitle": "まもなく期限が切れる記録を Gemini が教えてくれます。共有されるのは名前・種類・日付だけで、番号・書類・ロックされた記録は共有されません。",
   "secAnalyticsSheetTitle": "Vaultara の改善にご協力ください",
   "secAnalyticsSheetBody": "Vaultara が匿名の使用状況データを収集することを許可してください。どの機能が役立っているかを把握し、問題を修正するために使います。記録、写真、書類を収集することはありません。この設定は、セキュリティとプライバシーでいつでも変更できます。",
   "secAllow": "許可",

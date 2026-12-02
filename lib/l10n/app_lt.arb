@@ -1958,6 +1958,8 @@
   "secCopiedWillClear": "Nukopijuota. Iš iškarpinės bus išvalyta po 60 sekundžių.",
   "secAnalyticsTitle": "Bendrinti naudojimo duomenis",
   "secAnalyticsSubtitle": "Anoniminiai duomenys, padedantys tobulinti Vaultara",
+  "geminiShareTitle": "Leisti Gemini matyti, kas baigia galioti",
+  "geminiShareSubtitle": "Gemini gali pasakyti, kurie įrašai netrukus nebegalios. Bendrinami tik pavadinimai, tipai ir datos, niekada numeriai, dokumentai ar užrakinti įrašai.",
   "secAnalyticsSheetTitle": "Padėkite tobulinti Vaultara",
   "secAnalyticsSheetBody": "Leiskite Vaultara rinkti anoniminius naudojimo duomenis, kad matytume, kurios funkcijos padeda, ir taisytume problemas. Niekada nerenkame jūsų įrašų, nuotraukų ar dokumentų. Tai bet kada galite pakeisti skiltyje Sauga ir privatumas.",
   "secAllow": "Leisti",

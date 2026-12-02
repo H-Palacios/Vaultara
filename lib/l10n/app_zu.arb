@@ -1932,6 +1932,8 @@
   "secCopiedWillClear": "Kukopishiwe. Kuzosulwa ku-clipboard emizuzwini engu-60.",
   "secAnalyticsTitle": "Yabelana ngedatha yokusetshenziswa",
   "secAnalyticsSubtitle": "Idatha engaziwa esisiza ukuthuthukisa i-Vaultara",
+  "geminiShareTitle": "Vumela i-Gemini ibone okuphelelwa yisikhathi",
+  "geminiShareSubtitle": "I-Gemini ingakutshela ukuthi yimaphi amarekhodi aphelelwa yisikhathi maduze. Kwabiwa amagama, izinhlobo nezinsuku kuphela, hhayi izinombolo, amadokhumenti noma amarekhodi akhiyiwe.",
   "secAnalyticsSheetTitle": "Siza ukuthuthukisa i-Vaultara",
   "secAnalyticsSheetBody": "Vumela i-Vaultara iqoqe idatha yokusetshenziswa engaziwa ukuze sibone ukuthi yiziphi izici eziwusizo futhi silungise izinkinga. Asikaze siqoqe amarekhodi akho, izithombe noma imibhalo. Ungashintsha lokhu nganoma yisiphi isikhathi ku-Ukuphepha nobumfihlo.",
   "secAllow": "Vumela",

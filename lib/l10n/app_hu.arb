@@ -1958,6 +1958,8 @@
   "secCopiedWillClear": "Másolva. 60 másodperc múlva törlődik a vágólapról.",
   "secAnalyticsTitle": "Használati adatok megosztása",
   "secAnalyticsSubtitle": "Névtelen adatok, amelyek segítenek a Vaultara fejlesztésében",
+  "geminiShareTitle": "A Gemini láthatja, mi jár le",
+  "geminiShareSubtitle": "A Gemini megmondhatja, mely tételek járnak le hamarosan. Csak nevek, típusok és dátumok kerülnek megosztásra, soha számok, dokumentumok vagy zárolt tételek.",
   "secAnalyticsSheetTitle": "Segítsen jobbá tenni a Vaultarát",
   "secAnalyticsSheetBody": "Engedélyezze, hogy a Vaultara névtelen használati adatokat gyűjtsön, így láthatjuk, mely funkciók hasznosak, és kijavíthatjuk a hibákat. Soha nem gyűjtjük a bejegyzéseit, fotóit vagy dokumentumait. Ezt bármikor módosíthatja a Biztonság és adatvédelem részben.",
   "secAllow": "Engedélyezés",

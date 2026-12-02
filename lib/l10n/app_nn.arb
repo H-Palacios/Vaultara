@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Kopiert. Det blir fjerna frå utklippstavla om 60 sekund.",
   "secAnalyticsTitle": "Del bruksdata",
   "secAnalyticsSubtitle": "Anonyme data som hjelper oss å gjere Vaultara betre",
+  "geminiShareTitle": "La Gemini sjå kva som går ut",
+  "geminiShareSubtitle": "Gemini kan fortelje deg kva oppføringar som snart går ut. Berre namn, typar og datoar blir delte, aldri nummer, dokument eller låste oppføringar.",
   "secAnalyticsSheetTitle": "Hjelp oss å gjere Vaultara betre",
   "secAnalyticsSheetBody": "La Vaultara samle inn anonyme bruksdata, slik at vi kan sjå kva funksjonar som hjelper, og rette feil. Vi samlar aldri inn oppføringane, bileta eller dokumenta dine. Du kan endre dette når som helst under Tryggleik og personvern.",
   "secAllow": "Tillat",

@@ -1978,6 +1978,8 @@
   "secCopiedWillClear": "ተቀድቷል። በ60 ሰከንዶች ውስጥ ከቅንጥብ ሰሌዳው ይጸዳል።",
   "secAnalyticsTitle": "የአጠቃቀም ውሂብ አጋራ",
   "secAnalyticsSubtitle": "Vaultaraን ለማሻሻል የሚረዳን ስም-አልባ ውሂብ",
+  "geminiShareTitle": "Gemini የሚያልቀውን እንዲያይ ፍቀድ",
+  "geminiShareSubtitle": "Gemini በቅርቡ የሚያልቁ መዝገቦችን ሊነግርዎ ይችላል። የሚጋሩት ስሞች፣ አይነቶች እና ቀኖች ብቻ ናቸው፤ ቁጥሮች፣ ሰነዶች ወይም የተቆለፉ መዝገቦች በፍጹም አይጋሩም።",
   "secAnalyticsSheetTitle": "Vaultaraን ለማሻሻል ያግዙ",
   "secAnalyticsSheetBody": "የትኞቹ ባህሪያት እንደሚረዱ እንድናይ እና ችግሮችን እንድናስተካክል Vaultara ስም-አልባ የአጠቃቀም ውሂብ እንዲሰበስብ ይፍቀዱ። መዝገቦችዎን፣ ፎቶዎችዎን ወይም ሰነዶችዎን በፍጹም አንሰበስብም። ይህን በማንኛውም ጊዜ በደህንነት እና ግላዊነት ውስጥ መቀየር ይችላሉ።",
   "secAllow": "ፍቀድ",

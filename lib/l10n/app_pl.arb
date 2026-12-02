@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Skopiowano. Zostanie usunięte ze schowka za 60 sekund.",
   "secAnalyticsTitle": "Udostępniaj dane o użytkowaniu",
   "secAnalyticsSubtitle": "Anonimowe dane, które pomagają nam ulepszać aplikację Vaultara",
+  "geminiShareTitle": "Pozwól Gemini widzieć, co wygasa",
+  "geminiShareSubtitle": "Gemini może powiedzieć, które wpisy wkrótce wygasają. Udostępniane są tylko nazwy, typy i daty, nigdy numery, dokumenty ani zablokowane wpisy.",
   "secAnalyticsSheetTitle": "Pomóż ulepszyć aplikację Vaultara",
   "secAnalyticsSheetBody": "Pozwól aplikacji Vaultara zbierać anonimowe dane o użytkowaniu, abyśmy widzieli, które funkcje pomagają, i mogli naprawiać problemy. Nigdy nie zbieramy twoich rekordów, zdjęć ani dokumentów. Możesz to zmienić w każdej chwili w sekcji Bezpieczeństwo i prywatność.",
   "secAllow": "Zezwól",

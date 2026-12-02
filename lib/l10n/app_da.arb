@@ -1971,6 +1971,8 @@
   "secCopiedWillClear": "Kopieret. Det bliver ryddet fra udklipsholderen om 60 sekunder.",
   "secAnalyticsTitle": "Del brugsdata",
   "secAnalyticsSubtitle": "Anonyme data, der hjælper os med at forbedre Vaultara",
+  "geminiShareTitle": "Lad Gemini se, hvad der udløber",
+  "geminiShareSubtitle": "Gemini kan fortælle dig, hvilke poster der snart udløber. Kun navne, typer og datoer deles, aldrig numre, dokumenter eller låste poster.",
   "secAnalyticsSheetTitle": "Hjælp med at forbedre Vaultara",
   "secAnalyticsSheetBody": "Tillad Vaultara at indsamle anonyme brugsdata, så vi kan se, hvilke funktioner der hjælper, og rette fejl. Vi indsamler aldrig dine poster, billeder eller dokumenter. Du kan når som helst ændre dette under Sikkerhed og privatliv.",
   "secAllow": "Tillad",

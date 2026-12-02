@@ -1952,6 +1952,8 @@
   "secCopiedWillClear": "Nakopya. Buburahin ito sa clipboard pagkalipas ng 60 segundo.",
   "secAnalyticsTitle": "Ibahagi ang data ng paggamit",
   "secAnalyticsSubtitle": "Anonymous na data na tumutulong sa amin na pagandahin ang Vaultara",
+  "geminiShareTitle": "Hayaang makita ng Gemini ang mag-e-expire",
+  "geminiShareSubtitle": "Masasabi sa iyo ng Gemini kung aling mga record ang malapit nang mag-expire. Pangalan, uri at petsa lang ang ibinabahagi, hindi kailanman ang mga numero, dokumento o naka-lock na record.",
   "secAnalyticsSheetTitle": "Tumulong na pagandahin ang Vaultara",
   "secAnalyticsSheetBody": "Payagan ang Vaultara na mangolekta ng anonymous na data ng paggamit para makita namin kung aling mga feature ang nakakatulong at maayos ang mga problema. Hindi namin kailanman kinokolekta ang mga rekord, litrato o dokumento mo. Puwede mo itong baguhin anumang oras sa Seguridad at privacy.",
   "secAllow": "Payagan",

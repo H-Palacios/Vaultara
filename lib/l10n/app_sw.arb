@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Imenakiliwa. Itafutwa kwenye ubao wa kunakili baada ya sekunde 60.",
   "secAnalyticsTitle": "Shiriki data ya matumizi",
   "secAnalyticsSubtitle": "Data isiyokutambulisha inayotusaidia kuboresha Vaultara",
+  "geminiShareTitle": "Ruhusu Gemini ione kinachoisha muda",
+  "geminiShareSubtitle": "Gemini inaweza kukuambia rekodi zipi zinaisha muda hivi karibuni. Majina, aina na tarehe pekee ndizo hushirikiwa, kamwe si nambari, hati au rekodi zilizofungwa.",
   "secAnalyticsSheetTitle": "Saidia kuboresha Vaultara",
   "secAnalyticsSheetBody": "Ruhusu Vaultara ikusanye data ya matumizi isiyokutambulisha ili tuone ni vipengele vipi vinasaidia na turekebishe matatizo. Hatukusanyi kamwe rekodi, picha au hati zako. Unaweza kubadilisha hili wakati wowote kwenye Usalama na faragha.",
   "secAllow": "Ruhusu",

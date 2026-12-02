@@ -1940,6 +1940,8 @@
   "secCopiedWillClear": "Gekopieerd. Het wordt over 60 seconden van het klembord gewist.",
   "secAnalyticsTitle": "Gebruiksgegevens delen",
   "secAnalyticsSubtitle": "Anonieme gegevens waarmee we Vaultara verbeteren",
+  "geminiShareTitle": "Gemini laten zien wat er verloopt",
+  "geminiShareSubtitle": "Gemini kan je vertellen welke records binnenkort verlopen. Alleen namen, soorten en datums worden gedeeld, nooit nummers, documenten of vergrendelde records.",
   "secAnalyticsSheetTitle": "Help Vaultara te verbeteren",
   "secAnalyticsSheetBody": "Laat Vaultara anonieme gebruiksgegevens verzamelen, zodat we zien welke functies helpen en problemen kunnen oplossen. We verzamelen nooit je records, foto's of documenten. Je kunt dit altijd wijzigen in Beveiliging en privacy.",
   "secAllow": "Toestaan",

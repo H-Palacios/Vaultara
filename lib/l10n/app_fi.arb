@@ -1958,6 +1958,8 @@
   "secCopiedWillClear": "Kopioitu. Se poistetaan leikepöydältä 60 sekunnin kuluttua.",
   "secAnalyticsTitle": "Jaa käyttötietoja",
   "secAnalyticsSubtitle": "Nimettömiä tietoja, jotka auttavat meitä parantamaan Vaultaraa",
+  "geminiShareTitle": "Anna Geminin nähdä, mikä vanhenee",
+  "geminiShareSubtitle": "Gemini voi kertoa, mitkä tietueet vanhenevat pian. Vain nimet, tyypit ja päivämäärät jaetaan, ei koskaan numeroita, asiakirjoja tai lukittuja tietueita.",
   "secAnalyticsSheetTitle": "Auta parantamaan Vaultaraa",
   "secAnalyticsSheetBody": "Salli Vaultaran kerätä nimettömiä käyttötietoja, jotta näemme, mistä ominaisuuksista on hyötyä, ja voimme korjata ongelmia. Emme koskaan kerää tietueitasi, kuviasi tai asiakirjojasi. Voit muuttaa tätä milloin tahansa kohdassa Tietoturva ja yksityisyys.",
   "secAllow": "Salli",

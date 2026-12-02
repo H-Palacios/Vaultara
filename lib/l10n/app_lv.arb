@@ -1958,6 +1958,8 @@
   "secCopiedWillClear": "Nokopēts. Tas tiks notīrīts no starpliktuves pēc 60 sekundēm.",
   "secAnalyticsTitle": "Kopīgot lietošanas datus",
   "secAnalyticsSubtitle": "Anonīmi dati, kas palīdz mums uzlabot Vaultara",
+  "geminiShareTitle": "Ļaut Gemini redzēt, kam beidzas termiņš",
+  "geminiShareSubtitle": "Gemini var pateikt, kuriem ierakstiem drīz beigsies termiņš. Tiek kopīgoti tikai nosaukumi, veidi un datumi, nekad numuri, dokumenti vai bloķēti ieraksti.",
   "secAnalyticsSheetTitle": "Palīdziet uzlabot Vaultara",
   "secAnalyticsSheetBody": "Atļaujiet Vaultara vākt anonīmus lietošanas datus, lai mēs redzētu, kuras funkcijas palīdz, un labotu problēmas. Mēs nekad nevācam jūsu ierakstus, foto vai dokumentus. To jebkurā laikā varat mainīt sadaļā Drošība un privātums.",
   "secAllow": "Atļaut",

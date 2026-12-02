@@ -1945,6 +1945,8 @@
   "secCopiedWillClear": "Disalin. Akan dihapus dari papan klip dalam 60 detik.",
   "secAnalyticsTitle": "Bagikan data penggunaan",
   "secAnalyticsSubtitle": "Data anonim yang membantu kami meningkatkan Vaultara",
+  "geminiShareTitle": "Izinkan Gemini melihat yang akan kedaluwarsa",
+  "geminiShareSubtitle": "Gemini dapat memberi tahu catatan mana yang segera kedaluwarsa. Hanya nama, jenis, dan tanggal yang dibagikan, tidak pernah nomor, dokumen, atau catatan terkunci.",
   "secAnalyticsSheetTitle": "Bantu tingkatkan Vaultara",
   "secAnalyticsSheetBody": "Izinkan Vaultara mengumpulkan data penggunaan anonim agar kami bisa melihat fitur mana yang membantu dan memperbaiki masalah. Kami tidak pernah mengumpulkan catatan, foto, atau dokumen Anda. Anda dapat mengubah ini kapan saja di Keamanan dan privasi.",
   "secAllow": "Izinkan",

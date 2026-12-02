@@ -1952,6 +1952,8 @@
   "secCopiedWillClear": "Copié. Le presse-papiers sera effacé dans 60 secondes.",
   "secAnalyticsTitle": "Partager les données d'utilisation",
   "secAnalyticsSubtitle": "Des données anonymes qui nous aident à améliorer Vaultara",
+  "geminiShareTitle": "Laisser Gemini voir ce qui expire",
+  "geminiShareSubtitle": "Gemini peut vous dire quels dossiers expirent bientôt. Seuls les noms, types et dates sont partagés, jamais les numéros, documents ou dossiers verrouillés.",
   "secAnalyticsSheetTitle": "Aidez à améliorer Vaultara",
   "secAnalyticsSheetBody": "Autorisez Vaultara à collecter des données d'utilisation anonymes pour que nous puissions voir quelles fonctionnalités sont utiles et corriger les problèmes. Nous ne collectons jamais vos enregistrements, photos ou documents. Vous pouvez modifier ce choix à tout moment dans Sécurité et confidentialité.",
   "secAllow": "Autoriser",

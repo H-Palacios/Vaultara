@@ -1954,6 +1954,8 @@
   "secCopiedWillClear": "Kopiatu da. Arbeletik 60 segundotan garbituko da.",
   "secAnalyticsTitle": "Partekatu erabilera-datuak",
   "secAnalyticsSubtitle": "Vaultara hobetzen laguntzen diguten datu anonimoak",
+  "geminiShareTitle": "Utzi Geminiri zer iraungitzen den ikusten",
+  "geminiShareSubtitle": "Geminik esan diezazuke zein erregistro iraungiko diren laster. Izenak, motak eta datak bakarrik partekatzen dira, inoiz ez zenbakiak, dokumentuak edo erregistro blokeatuak.",
   "secAnalyticsSheetTitle": "Lagundu Vaultara hobetzen",
   "secAnalyticsSheetBody": "Baimendu Vaultarari erabilera-datu anonimoak biltzea, zer eginbidek laguntzen duten ikusi eta arazoak konpontzeko. Ez ditugu inoiz zure erregistroak, argazkiak edo dokumentuak biltzen. Edozein unetan alda dezakezu hau Segurtasuna eta pribatutasuna atalean.",
   "secAllow": "Baimendu",

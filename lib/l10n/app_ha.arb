@@ -1952,6 +1952,8 @@
   "secCopiedWillClear": "An kwafa. Za a share shi daga allon kwafi cikin daƙiƙa 60.",
   "secAnalyticsTitle": "Raba bayanan amfani",
   "secAnalyticsSubtitle": "Bayanai marasa suna da ke taimaka mana inganta Vaultara",
+  "geminiShareTitle": "Bari Gemini ya ga abin da ke ƙarewa",
+  "geminiShareSubtitle": "Gemini zai iya gaya maka waɗanne rikodin ne ke ƙarewa nan ba da daɗewa ba. Sunaye, nau'o'i da kwanakin wata kawai ake rabawa, ba lambobi, takardu ko rikodin da aka kulle ba.",
   "secAnalyticsSheetTitle": "Taimaka a inganta Vaultara",
   "secAnalyticsSheetBody": "Bari Vaultara ya tattara bayanan amfani marasa suna don mu ga waɗanne fasaloli ke taimakawa kuma mu gyara matsaloli. Ba mu taɓa tattara rikodinka, hotunanka ko takardunka ba. Za ka iya canza wannan a kowane lokaci a Tsaro da sirri.",
   "secAllow": "Bari",

@@ -1945,6 +1945,8 @@
   "secCopiedWillClear": "Copiato. Verrà cancellato dagli appunti tra 60 secondi.",
   "secAnalyticsTitle": "Condividi dati di utilizzo",
   "secAnalyticsSubtitle": "Dati anonimi che ci aiutano a migliorare Vaultara",
+  "geminiShareTitle": "Consenti a Gemini di vedere cosa scade",
+  "geminiShareSubtitle": "Gemini può dirti quali record scadono a breve. Vengono condivisi solo nomi, tipi e date, mai numeri, documenti o record bloccati.",
   "secAnalyticsSheetTitle": "Aiutaci a migliorare Vaultara",
   "secAnalyticsSheetBody": "Consenti a Vaultara di raccogliere dati di utilizzo anonimi, così possiamo vedere quali funzioni sono utili e risolvere i problemi. Non raccogliamo mai i tuoi record, le tue foto o i tuoi documenti. Puoi cambiare questa scelta in qualsiasi momento in Sicurezza e privacy.",
   "secAllow": "Consenti",

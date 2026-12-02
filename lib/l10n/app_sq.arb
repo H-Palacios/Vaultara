@@ -1954,6 +1954,8 @@
   "secCopiedWillClear": "U kopjua. Do të fshihet nga kujtesa e fragmenteve pas 60 sekondash.",
   "secAnalyticsTitle": "Ndaj të dhënat e përdorimit",
   "secAnalyticsSubtitle": "Të dhëna anonime që na ndihmojnë të përmirësojmë Vaultara",
+  "geminiShareTitle": "Lejo Gemini të shohë çfarë skadon",
+  "geminiShareSubtitle": "Gemini mund t'ju tregojë cilat regjistrime skadojnë së shpejti. Ndahen vetëm emrat, llojet dhe datat, kurrë numrat, dokumentet ose regjistrimet e kyçura.",
   "secAnalyticsSheetTitle": "Ndihmoni të përmirësohet Vaultara",
   "secAnalyticsSheetBody": "Lejojeni Vaultara të mbledhë të dhëna anonime përdorimi, që të shohim cilat veçori ndihmojnë dhe të rregullojmë problemet. Ne nuk mbledhim kurrë regjistrimet, fotot ose dokumentet tuaja. Mund ta ndryshoni këtë në çdo kohë te Siguria dhe privatësia.",
   "secAllow": "Lejo",

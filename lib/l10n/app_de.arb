@@ -1971,6 +1971,8 @@
   "secCopiedWillClear": "Kopiert. Wird in 60 Sekunden aus der Zwischenablage gelöscht.",
   "secAnalyticsTitle": "Nutzungsdaten teilen",
   "secAnalyticsSubtitle": "Anonyme Daten, die uns helfen, Vaultara zu verbessern",
+  "geminiShareTitle": "Gemini sehen lassen, was abläuft",
+  "geminiShareSubtitle": "Gemini kann dir sagen, welche Einträge bald ablaufen. Geteilt werden nur Namen, Arten und Daten, niemals Nummern, Dokumente oder gesperrte Einträge.",
   "secAnalyticsSheetTitle": "Hilf mit, Vaultara zu verbessern",
   "secAnalyticsSheetBody": "Erlaube Vaultara, anonyme Nutzungsdaten zu erfassen, damit wir sehen, welche Funktionen helfen, und Probleme beheben können. Wir erfassen niemals deine Einträge, Fotos oder Dokumente. Du kannst das jederzeit unter Sicherheit und Datenschutz ändern.",
   "secAllow": "Erlauben",

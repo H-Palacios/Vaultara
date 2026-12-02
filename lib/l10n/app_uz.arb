@@ -1690,6 +1690,8 @@
   "secCopiedWillClear": "Nusxa olindi. U 60 soniyadan keyin almashuv buferidan tozalanadi.",
   "secAnalyticsTitle": "Foydalanish maʼlumotlarini ulashish",
   "secAnalyticsSubtitle": "Vaultarani yaxshilashga yordam beradigan anonim maʼlumotlar",
+  "geminiShareTitle": "Gemini muddati tugaydiganlarni ko‘rsin",
+  "geminiShareSubtitle": "Gemini qaysi yozuvlarning muddati tez orada tugashini ayta oladi. Faqat nomlar, turlar va sanalar ulashiladi, raqamlar, hujjatlar yoki qulflangan yozuvlar hech qachon ulashilmaydi.",
   "secAnalyticsSheetTitle": "Vaultarani yaxshilashga yordam bering",
   "secAnalyticsSheetBody": "Qaysi funksiyalar foydali ekanini koʻrishimiz va muammolarni tuzatishimiz uchun Vaultaraga anonim foydalanish maʼlumotlarini yigʻishga ruxsat bering. Biz hech qachon yozuvlaringiz, suratlaringiz yoki hujjatlaringizni yigʻmaymiz. Buni istalgan vaqtda Xavfsizlik va maxfiylik boʻlimida oʻzgartirishingiz mumkin.",
   "secAllow": "Ruxsat berish",
