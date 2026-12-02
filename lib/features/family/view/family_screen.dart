@@ -329,7 +329,11 @@ class _FamilyScreenState extends State<FamilyScreen> {
                                       _renamePerson(person, tier);
                                       break;
                                     case PersonAction.role:
-                                      EditRoleAction.run(context, person, people);
+                                      EditRoleAction.run(
+                                        context,
+                                        person,
+                                        people,
+                                      );
                                       break;
                                     case PersonAction.nationality:
                                       VisaActions.pickNationality(
@@ -338,7 +342,10 @@ class _FamilyScreenState extends State<FamilyScreen> {
                                       );
                                       break;
                                     case PersonAction.residence:
-                                      VisaActions.pickResidence(context, person.id);
+                                      VisaActions.pickResidence(
+                                        context,
+                                        person.id,
+                                      );
                                       break;
                                     case PersonAction.remove:
                                       _removePerson(person);
@@ -356,7 +363,8 @@ class _FamilyScreenState extends State<FamilyScreen> {
                               key: _addKey,
                               limit: PeopleRepository.limitFor(tier),
                               canAdd:
-                                  people.length < PeopleRepository.limitFor(tier),
+                                  people.length <
+                                  PeopleRepository.limitFor(tier),
                               onAdd: tour ? () {} : () => _addPerson(tier),
                             ),
                             if (tier == PlanTier.business) ...[
@@ -405,6 +413,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
                           ] else if (tier != null && !tour)
                             _UpsellCard(
                               key: _addKey,
+                              savedPeople: people.length,
                               onSeePlan: () => openPlans(
                                 context,
                                 isPremium: tier.isPaid,
@@ -482,7 +491,11 @@ class _AddSection extends StatelessWidget {
 class _UpsellCard extends StatelessWidget {
   final VoidCallback onSeePlan;
 
-  const _UpsellCard({super.key, required this.onSeePlan});
+  /// People saved while on Family or Business; they stay, and this plan
+  /// says how to filter and manage them again.
+  final int savedPeople;
+
+  const _UpsellCard({super.key, required this.onSeePlan, this.savedPeople = 0});
 
   @override
   Widget build(BuildContext context) {
@@ -534,6 +547,17 @@ class _UpsellCard extends StatelessWidget {
               ),
             ],
           ),
+          if (savedPeople > 0) ...[
+            const SizedBox(height: 12),
+            Text(
+              loc.familyPeopleKept(savedPeople),
+              style: TextStyle(
+                fontSize: 13,
+                height: 1.35,
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+          ],
           const SizedBox(height: 14),
           for (final benefit in benefits)
             Padding(

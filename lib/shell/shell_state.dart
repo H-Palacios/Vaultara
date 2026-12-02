@@ -90,6 +90,7 @@ class ShellState extends State<Shell> {
     FamilyReminderSync.attach();
     ReferralLinkService.attach();
     HouseholdRepository.start();
+    HouseholdRepository.removed.addListener(_onHouseholdRemoved);
     HouseholdLinkService.start();
     HouseholdLinkService.pendingCode.addListener(_onJoinCode);
     ShareIntake.start();
@@ -109,12 +110,22 @@ class ShellState extends State<Shell> {
     if (current == this) current = null;
     ReferralLinkService.detach();
     HouseholdLinkService.pendingCode.removeListener(_onJoinCode);
+    HouseholdRepository.removed.removeListener(_onHouseholdRemoved);
     ShareIntake.pending.removeListener(_onShared);
     VoiceQuestionLink.pending.removeListener(_onVoiceQuestion);
     PlanStore.current.removeListener(_onPlan);
     TutorialController.instance.removeListener(_onTutorialChanged);
     TutorialController.instance.unregister(TutorialStep.addRecordFab);
     super.dispose();
+  }
+
+  void _onHouseholdRemoved() {
+    if (!mounted) return;
+    final loc = AppLocalizations.of(context);
+    if (loc == null) return;
+    ScaffoldMessenger.maybeOf(
+      context,
+    )?.showSnackBar(SnackBar(content: Text(loc.householdRemovedNotice)));
   }
 
   void _onTutorialChanged() {

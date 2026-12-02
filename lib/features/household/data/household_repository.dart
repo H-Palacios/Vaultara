@@ -175,6 +175,16 @@ class HouseholdRepository {
   static String? _uid;
   static String? _hid;
 
+  /// Goes up each time this person stops being in a household without
+  /// choosing to leave from this phone: the owner's plan ended, or the
+  /// owner removed them. Their shared records leave the screen at once,
+  /// and the app says why.
+  static final ValueNotifier<int> removed = ValueNotifier<int>(0);
+
+  /// Set while this phone asks to leave, so leaving is not reported as
+  /// being removed.
+  static bool _leaving = false;
+
   static FirebaseFunctions get _functions =>
       FirebaseFunctions.instanceFor(region: region);
 
@@ -257,6 +267,7 @@ class HouseholdRepository {
 
   static void _follow(String? hid) {
     if (hid == _hid) return;
+    final wasMember = _hid != null;
     _detachHousehold();
     _memberNames = null;
     _hid = hid;
@@ -265,6 +276,8 @@ class HouseholdRepository {
 
     if (hid == null) {
       _publish();
+      if (wasMember && !_leaving) removed.value++;
+      _leaving = false;
       return;
     }
 
@@ -472,7 +485,13 @@ class HouseholdRepository {
   }
 
   static Future<void> leave() async {
-    await _call('leaveHousehold');
+    _leaving = true;
+    try {
+      await _call('leaveHousehold');
+    } catch (_) {
+      _leaving = false;
+      rethrow;
+    }
   }
 
   static Future<void> removeMember(String uid) async {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/core/data/models/person.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/view/widgets/chip_choices.dart';
@@ -39,8 +39,14 @@ class PersonFilterChips extends StatelessWidget {
     this.padding = const EdgeInsets.only(bottom: 12),
   });
 
+  /// Filtering by person is part of Family and Business. After a switch
+  /// to Individual or Free the people and their records stay, but every
+  /// screen shows all records together, with no person chips.
+  static bool get available => PlanStore.current.value?.tier.hasPeople ?? false;
+
   /// The owners in [records]: [me] and person ids, mine first.
   static List<String> owners(List<TrackedItem> records) {
+    if (!available) return records.isEmpty ? const <String>[] : <String>[me];
     final ids = <String>{};
     var hasMine = false;
     for (final record in records) {
@@ -57,7 +63,8 @@ class PersonFilterChips extends StatelessWidget {
   }
 
   static bool matches(TrackedItem record, String? filter) {
-    if (filter == null) return true;
+    // A person chosen before the plan changed no longer hides records.
+    if (filter == null || !available) return true;
     final holder = record.holderId;
     final known =
         holder != null &&
@@ -69,9 +76,13 @@ class PersonFilterChips extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ValueListenableBuilder<List<Person>>(
-      valueListenable: PeopleRepository.people,
-      builder: (context, _, __) {
+    // Rebuilds when the people or the plan change.
+    return ListenableBuilder(
+      listenable: Listenable.merge([
+        PeopleRepository.people,
+        PlanStore.current,
+      ]),
+      builder: (context, _) {
         final list = owners(records);
         if (list.length < 2) return const SizedBox.shrink();
 
