@@ -301,6 +301,20 @@ class _FamilyScreenState extends State<FamilyScreen> {
                               },
                             ),
                           ),
+                          if (!tour && PeopleRepository.extraFor(tier) > 0) ...[
+                            const SizedBox(height: 12),
+                            Text(
+                              loc.peopleOverLimit(
+                                people.length,
+                                PeopleRepository.limitFor(tier!),
+                              ),
+                              style: TextStyle(
+                                fontSize: 13,
+                                height: 1.35,
+                                color: scheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ],
                           for (final person in people) ...[
                             const SizedBox(height: 10),
                             TutorialTarget(
@@ -314,6 +328,9 @@ class _FamilyScreenState extends State<FamilyScreen> {
                                 nationality: person.nationality,
                                 residence: person.residence,
                                 showRole: tier == PlanTier.business,
+                                locked:
+                                    !tour &&
+                                    PeopleRepository.isLocked(person.id, tier),
                                 missing: tier == PlanTier.business
                                     ? RequiredDocuments.missing(
                                         person,

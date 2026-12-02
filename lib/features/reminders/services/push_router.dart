@@ -29,6 +29,11 @@ class PushRouter {
   /// Vaultara and asks it what happened and what to do.
   static const String typeSecurity = 'security';
 
+  /// The household ended, a member was taken out, or it is over its plan's
+  /// member limit: each opens the Family screen, where it is explained.
+  static const String typeHouseholdEnded = 'householdEnded';
+  static const String typeHouseholdOverLimit = 'householdOverLimit';
+
   static const String _kind = 'vaultaraOpen';
   static const List<String> _keys = <String>['type', 'recordId', 'householdId'];
   static final RegExp _idPattern = RegExp(r'^[A-Za-z0-9_-]{1,128}$');
@@ -40,7 +45,8 @@ class PushRouter {
   static Map<String, String>? _pending;
   static bool _draining = false;
 
-  static String get homePayload => encode(const <String, String>{'type': typeHome});
+  static String get homePayload =>
+      encode(const <String, String>{'type': typeHome});
 
   static Map<String, String> _clean(Map<dynamic, dynamic> data) {
     final out = <String, String>{};
@@ -90,7 +96,9 @@ class PushRouter {
       type == typeHome ||
       type == typeUpdateRequest ||
       type == typeMonthAhead ||
-      type == typeSecurity;
+      type == typeSecurity ||
+      type == typeHouseholdEnded ||
+      type == typeHouseholdOverLimit;
 
   static Future<void> _drain() async {
     if (_draining) return;
@@ -111,7 +119,8 @@ class PushRouter {
         }
 
         final recordId = data['recordId'];
-        final waitForRecord = data['type'] == typeRecord &&
+        final waitForRecord =
+            data['type'] == typeRecord &&
             data['householdId'] == null &&
             recordId != null &&
             RecordRepository.findById(recordId) == null &&
@@ -139,9 +148,11 @@ class PushRouter {
   static void _openFamily(ShellState shell) {
     final navigator = Navigator.of(shell.context);
     navigator.popUntil((route) => route.isFirst);
-    unawaited(navigator.push(
-      MaterialPageRoute<void>(builder: (_) => const FamilyScreen()),
-    ));
+    unawaited(
+      navigator.push(
+        MaterialPageRoute<void>(builder: (_) => const FamilyScreen()),
+      ),
+    );
   }
 
   /// The question a push of this type asks Ask Vaultara, or null when it
@@ -157,15 +168,17 @@ class PushRouter {
     navigator.popUntil((route) => route.isFirst);
     final loc = AppLocalizations.of(shell.context);
     final question = loc == null ? null : askFor(loc, type);
-    unawaited(navigator.push(
-      MaterialPageRoute<void>(
-        builder: (_) => AskVaultaraScreen(
-          isPremium: shell.isPremium,
-          sharedText: question,
-          sendShared: question != null,
+    unawaited(
+      navigator.push(
+        MaterialPageRoute<void>(
+          builder: (_) => AskVaultaraScreen(
+            isPremium: shell.isPremium,
+            sharedText: question,
+            sendShared: question != null,
+          ),
         ),
       ),
-    ));
+    );
   }
 
   static void _perform(ShellState shell, Map<String, String> data) {
@@ -178,7 +191,9 @@ class PushRouter {
       return;
     }
 
-    if (type == typeUpdateRequest) {
+    if (type == typeUpdateRequest ||
+        type == typeHouseholdEnded ||
+        type == typeHouseholdOverLimit) {
       _openFamily(shell);
       return;
     }
@@ -189,14 +204,18 @@ class PushRouter {
     }
 
     if (data['householdId'] != null) {
-      unawaited(openHouseholdRecords(
-        context,
-        focusRecordId: type == typeRecord ? recordId : null,
-      ));
+      unawaited(
+        openHouseholdRecords(
+          context,
+          focusRecordId: type == typeRecord ? recordId : null,
+        ),
+      );
       return;
     }
 
-    final record = recordId == null ? null : RecordRepository.findById(recordId);
+    final record = recordId == null
+        ? null
+        : RecordRepository.findById(recordId);
     if (record == null) {
       _goHome(shell);
       return;
@@ -213,16 +232,18 @@ class PushRouter {
       return;
     }
 
-    unawaited(Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => RecordsScreen(
-          category: category,
-          groupKey: record.subcategoryName,
-          isPremium: shell.isPremium,
-          focusRecordId: record.id,
-          initialSearch: record.name,
+    unawaited(
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) => RecordsScreen(
+            category: category,
+            groupKey: record.subcategoryName,
+            isPremium: shell.isPremium,
+            focusRecordId: record.id,
+            initialSearch: record.name,
+          ),
         ),
       ),
-    ));
+    );
   }
 }

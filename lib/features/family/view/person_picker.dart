@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/models/person.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/family/view/person_avatar.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/view/pet_avatar.dart';
@@ -30,10 +31,26 @@ class PersonPicker extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ValueListenableBuilder<List<Person>>(
-      valueListenable: PeopleRepository.people,
-      builder: (context, saved, _) {
-        final people = samplePeople ?? saved;
+    return ListenableBuilder(
+      listenable: Listenable.merge([
+        PeopleRepository.people,
+        PlanStore.current,
+      ]),
+      builder: (context, _) {
+        // People locked after a move to a smaller plan are not offered,
+        // except the one this record already belongs to.
+        final people =
+            samplePeople ??
+            PeopleRepository.people.value
+                .where(
+                  (p) =>
+                      p.id == holderId ||
+                      !PeopleRepository.isLocked(
+                        p.id,
+                        PlanStore.current.value?.tier,
+                      ),
+                )
+                .toList();
         if (people.isEmpty && pets.isEmpty) return const SizedBox.shrink();
 
         final scheme = Theme.of(context).colorScheme;

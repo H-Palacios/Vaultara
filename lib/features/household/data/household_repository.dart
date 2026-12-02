@@ -7,6 +7,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 
 enum HouseholdError {
   invalidCode,
@@ -37,13 +38,23 @@ class HouseholdInfo {
   final List<String> memberUids;
   final String ownerName;
 
+  /// Set while the household has more members than the owner's plan
+  /// allows (after a move from Business to Family): the day the most
+  /// recent joiners above the limit are taken out, unless the owner
+  /// chooses first.
+  final DateTime? overLimitUntil;
+
   const HouseholdInfo({
     required this.id,
     required this.ownerUid,
     required this.tier,
     required this.memberUids,
     this.ownerName = '',
+    this.overLimitUntil,
   });
+
+  /// Members besides the owner.
+  int get otherMembers => memberUids.where((m) => m != ownerUid).length;
 
   bool get isActive => tier == 'family' || tier == 'business';
 
@@ -67,6 +78,7 @@ class HouseholdInfo {
       other.ownerUid == ownerUid &&
       other.tier == tier &&
       other.ownerName == ownerName &&
+      other.overLimitUntil == overLimitUntil &&
       listEquals(other.memberUids, memberUids);
 
   @override
@@ -158,6 +170,19 @@ class HouseholdRepository {
 
   static const int familyMemberLimit = 5;
   static const int businessMemberLimit = 25;
+
+  static int memberLimitFor(PlanTier tier) {
+    switch (tier) {
+      case PlanTier.business:
+        return businessMemberLimit;
+      case PlanTier.family:
+        return familyMemberLimit;
+      case PlanTier.premium:
+      case PlanTier.free:
+        return 0;
+    }
+  }
+
   static const String region = 'us-central1';
 
   static final ValueNotifier<HouseholdInfo?> household =
@@ -308,6 +333,9 @@ class HouseholdRepository {
           ownerName: data['ownerName'] is String
               ? (data['ownerName'] as String).trim()
               : '',
+          overLimitUntil: data['overLimitUntil'] is Timestamp
+              ? (data['overLimitUntil'] as Timestamp).toDate()
+              : null,
         );
         final changed = household.value != next;
         household.value = next;

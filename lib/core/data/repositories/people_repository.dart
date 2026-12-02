@@ -67,6 +67,29 @@ class PeopleRepository {
 
   static bool canAdd(PlanTier tier) => people.value.length < limitFor(tier);
 
+  /// The people that can be used on [tier]. After a move to a plan with
+  /// fewer places (Business to Family) the rest are kept but locked: they
+  /// stay on the People screen so they can be removed, and are left out of
+  /// person filters and of the "Whose record is this?" choices. The first
+  /// people in the saved order (by name) stay usable, so the same ones stay
+  /// usable each time. While the plan is not known yet, nobody is locked.
+  static List<Person> activeFor(PlanTier? tier) {
+    final list = people.value;
+    if (tier == null || !tier.hasPeople) return list;
+    final limit = limitFor(tier);
+    return list.length <= limit ? list : list.sublist(0, limit);
+  }
+
+  static bool isLocked(String id, PlanTier? tier) =>
+      byId(id) != null && !activeFor(tier).any((p) => p.id == id);
+
+  /// People saved beyond what [tier] allows; 0 when within the limit.
+  static int extraFor(PlanTier? tier) {
+    if (tier == null || !tier.hasPeople) return 0;
+    final extra = people.value.length - limitFor(tier);
+    return extra > 0 ? extra : 0;
+  }
+
   static Future<Person?> add(String name, {required PlanTier tier}) async {
     final collection = _collection();
     final trimmed = name.trim();

@@ -6,6 +6,7 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
+import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/household/data/household_repository.dart';
 import 'package:vaultara/features/household/view/household_records_screen.dart';
 import 'package:vaultara/features/household/view/join_household_sheet.dart';
@@ -349,6 +350,32 @@ class _HouseholdSectionState extends State<HouseholdSection> {
                   ? loc.householdInactiveOwner
                   : loc.householdReadOnly,
             ),
+          ],
+          if (active && info.overLimitUntil != null) ...[
+            const SizedBox(height: 12),
+            _Notice(
+              text: isOwner
+                  ? loc.householdOverLimitOwner(
+                      info.otherMembers,
+                      info.limit,
+                      dateFormat.format(info.overLimitUntil!),
+                    )
+                  : loc.householdOverLimitMember(
+                      dateFormat.format(info.overLimitUntil!),
+                    ),
+            ),
+            if (isOwner && !widget.tour)
+              Align(
+                alignment: AlignmentDirectional.centerEnd,
+                child: TextButton(
+                  onPressed: () => openPlans(
+                    context,
+                    isPremium: true,
+                    initialTier: PlanTier.business,
+                  ),
+                  child: Text(loc.businessSeePlan),
+                ),
+              ),
           ],
           const SizedBox(height: 14),
           for (final member in details.members)

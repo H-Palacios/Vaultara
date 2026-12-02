@@ -26,6 +26,10 @@ class PersonRow extends StatelessWidget {
   final bool showRole;
   final List<String> missing;
 
+  /// Saved beyond what the plan allows: shown as locked, and the only
+  /// action left is removing.
+  final bool locked;
+
   const PersonRow({
     super.key,
     required this.person,
@@ -36,6 +40,7 @@ class PersonRow extends StatelessWidget {
     this.onAction,
     this.showRole = false,
     this.missing = const <String>[],
+    this.locked = false,
   });
 
   @override
@@ -71,6 +76,7 @@ class PersonRow extends StatelessWidget {
                   const SizedBox(height: 4),
                   Text(
                     <String>[
+                      if (locked) loc.personLocked,
                       loc.familyRecordCount(recordCount),
                       if (nationality != null)
                         loc.familyCitizenOf(
@@ -116,7 +122,7 @@ class PersonRow extends StatelessWidget {
                 ),
                 onSelected: onAction,
                 itemBuilder: (_) => [
-                  if (person != null)
+                  if (person != null && !locked)
                     PopupMenuItem<PersonAction>(
                       value: PersonAction.rename,
                       child: Row(
@@ -131,7 +137,7 @@ class PersonRow extends StatelessWidget {
                         ],
                       ),
                     ),
-                  if (person != null && showRole)
+                  if (person != null && showRole && !locked)
                     PopupMenuItem<PersonAction>(
                       value: PersonAction.role,
                       child: Row(
@@ -146,34 +152,36 @@ class PersonRow extends StatelessWidget {
                         ],
                       ),
                     ),
-                  PopupMenuItem<PersonAction>(
-                    value: PersonAction.nationality,
-                    child: Row(
-                      children: [
-                        Icon(
-                          Icons.flag_rounded,
-                          size: 20,
-                          color: scheme.onSurface,
-                        ),
-                        const SizedBox(width: 12),
-                        Text(loc.visaPassportCountry),
-                      ],
+                  if (!locked) ...[
+                    PopupMenuItem<PersonAction>(
+                      value: PersonAction.nationality,
+                      child: Row(
+                        children: [
+                          Icon(
+                            Icons.flag_rounded,
+                            size: 20,
+                            color: scheme.onSurface,
+                          ),
+                          const SizedBox(width: 12),
+                          Text(loc.visaPassportCountry),
+                        ],
+                      ),
                     ),
-                  ),
-                  PopupMenuItem<PersonAction>(
-                    value: PersonAction.residence,
-                    child: Row(
-                      children: [
-                        Icon(
-                          Icons.home_work_rounded,
-                          size: 20,
-                          color: scheme.onSurface,
-                        ),
-                        const SizedBox(width: 12),
-                        Text(loc.visaResidenceTitle),
-                      ],
+                    PopupMenuItem<PersonAction>(
+                      value: PersonAction.residence,
+                      child: Row(
+                        children: [
+                          Icon(
+                            Icons.home_work_rounded,
+                            size: 20,
+                            color: scheme.onSurface,
+                          ),
+                          const SizedBox(width: 12),
+                          Text(loc.visaResidenceTitle),
+                        ],
+                      ),
                     ),
-                  ),
+                  ],
                   if (person != null)
                     PopupMenuItem<PersonAction>(
                       value: PersonAction.remove,

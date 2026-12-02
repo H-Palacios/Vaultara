@@ -42,7 +42,9 @@ class PersonFilterChips extends StatelessWidget {
   /// Filtering by person is part of Family and Business. After a switch
   /// to Individual or Free the people and their records stay, but every
   /// screen shows all records together, with no person chips.
-  static bool get available => PlanStore.current.value?.tier.hasPeople ?? false;
+  static bool get available => _tier?.hasPeople ?? false;
+
+  static PlanTier? get _tier => PlanStore.current.value?.tier;
 
   /// The owners in [records]: [me] and person ids, mine first.
   static List<String> owners(List<TrackedItem> records) {
@@ -53,10 +55,11 @@ class PersonFilterChips extends StatelessWidget {
       final holder = record.holderId;
       if (holder == null || holder.isEmpty) {
         hasMine = true;
-      } else if (PeopleRepository.byId(holder) != null) {
-        ids.add(holder);
-      } else {
+      } else if (PeopleRepository.byId(holder) == null) {
         hasMine = true;
+      } else if (!PeopleRepository.isLocked(holder, _tier)) {
+        // A locked person's records show under All only.
+        ids.add(holder);
       }
     }
     return <String>[if (hasMine) me, ...ids];

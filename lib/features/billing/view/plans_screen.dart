@@ -19,6 +19,9 @@ import 'package:vaultara/core/navigation/navigator_key.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/billing/data/trial_period.dart';
+import 'package:vaultara/features/billing/logic/downgrade_impact.dart';
+import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'widgets/downgrade_dialog.dart';
 import 'billing_history_screen.dart';
 import 'widgets/company_name_tile.dart';
 import 'widgets/plan_tile.dart';
@@ -115,9 +118,14 @@ class _PlansScreenState extends State<PlansScreen> {
 
   Future<void> _buy(ProductDetails product) async {
     if (_buying || !_planKnown) return;
+    final target = tierOfProduct(product.id);
+    if (_plan.paysInStore) {
+      if (!await confirmDowngrade(context, _impactOf(target))) return;
+      if (!mounted) return;
+    }
     // The plan being bought names the message after the purchase. The
     // store's answer for a plan change can still describe the old plan.
-    _boughtTier = tierOfProduct(product.id);
+    _boughtTier = target;
     setState(() => _buying = true);
     try {
       await _service.buySubscription(product, alreadyPaid: _plan.paysInStore);
@@ -131,6 +139,21 @@ class _PlansScreenState extends State<PlansScreen> {
     } finally {
       if (mounted) setState(() => _buying = false);
     }
+  }
+
+  /// What a move from the current plan to [target] changes for the
+  /// household and saved people.
+  DowngradeImpact _impactOf(PlanTier target) {
+    final house = HouseholdRepository.household.value;
+    final owns = HouseholdRepository.isOwner;
+    return DowngradeImpact.of(
+      from: _plan.tier,
+      to: target,
+      ownsHousehold: owns,
+      otherMembers: owns && house != null ? house.otherMembers : 0,
+      people: PeopleRepository.people.value.length,
+      memberLimitFor: HouseholdRepository.memberLimitFor,
+    );
   }
 
   Future<void> _manage() async {
