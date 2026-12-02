@@ -86,6 +86,14 @@ class TutorialStepGroups {
     TutorialStep.askMore,
   ];
 
+  /// The short tour the first time Ivy is opened: ask, talk, confirm.
+  /// The full Ivy tutorial stays in the Tutorials list.
+  static const List<TutorialStep> askIntro = [
+    TutorialStep.askType,
+    TutorialStep.askTalk,
+    TutorialStep.askConfirm,
+  ];
+
   static const List<TutorialStep> lostWallet = [
     TutorialStep.walletPrepare,
     TutorialStep.walletLostNumber,

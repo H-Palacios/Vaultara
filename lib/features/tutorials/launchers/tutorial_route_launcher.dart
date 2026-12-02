@@ -35,20 +35,29 @@ class TutorialRouteLauncher {
     required List<TutorialStep> group,
     bool isPremium = false,
     bool closeWhenDone = false,
+    bool keepStack = false,
+    bool intro = false,
   }) async {
     if (group.isEmpty || !navigator.mounted) return;
 
     final controller = TutorialController.instance;
     if (controller.isActive) controller.cancel();
 
-    navigator.popUntil((route) => route.isFirst);
+    // [keepStack] opens the sample over the current screen, so closing the
+    // tutorial goes back to where the person was.
+    if (!keepStack) navigator.popUntil((route) => route.isFirst);
     final route = MaterialPageRoute<void>(builder: builder);
     unawaited(navigator.push(route));
 
     await Future<void>.delayed(_routeSettle);
     if (!navigator.mounted) return;
 
-    controller.start(group.first, group: group, isPremium: isPremium);
+    controller.start(
+      group.first,
+      group: group,
+      isPremium: isPremium,
+      intro: intro,
+    );
     if (!closeWhenDone) return;
 
     // A screen opened only for the tutorial, such as a paid screen shown

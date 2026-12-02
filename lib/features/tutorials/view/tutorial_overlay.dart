@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:vaultara/features/tutorials/services/tutorial_controller.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_step_groups.dart';
@@ -465,7 +466,9 @@ class _TipContent extends StatelessWidget {
           TextButton(
             onPressed: onCancel,
             child: Text(
-              loc.tutorialCancel,
+              TutorialController.instance.isIntro
+                  ? loc.tourSkip
+                  : loc.tutorialCancel,
               style: const TextStyle(
                 color: Colors.white70,
                 decoration: TextDecoration.none,

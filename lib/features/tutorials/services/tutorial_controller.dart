@@ -55,13 +55,21 @@ class TutorialController extends ChangeNotifier {
     attach(context);
   }
 
+  /// A short tour that starts by itself the first time a screen is opened.
+  /// It shows Skip instead of Cancel, and finishing it does not mark the
+  /// full tutorial as done.
+  bool get isIntro => _intro;
+  bool _intro = false;
+
   void start(
     TutorialStep step, {
     bool isPremium = false,
     List<TutorialStep>? group,
+    bool intro = false,
   }) {
     _currentStep = step;
     _isPremium = isPremium;
+    _intro = intro;
     _activeGroup = group ?? TutorialStepGroups.stepsFor(step);
     _logStep();
     _show();
@@ -206,6 +214,7 @@ class TutorialController extends ChangeNotifier {
   void end() {
     final TutorialStep? step = _currentStep;
     if (!_cancelling &&
+        !_intro &&
         step != null &&
         _activeGroup.isNotEmpty &&
         _activeGroup.last == step) {
@@ -218,6 +227,7 @@ class TutorialController extends ChangeNotifier {
     _currentStep = null;
     _activeGroup = const [];
     _isPremium = false;
+    _intro = false;
     notifyListeners();
   }
 
