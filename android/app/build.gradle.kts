@@ -17,7 +17,9 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.vaultara.app"
-    compileSdk = 36
+    // 37 is needed by the AppFunctions library that lets Gemini use the
+    // app; the app still targets 36, so its behaviour on phones is unchanged.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
