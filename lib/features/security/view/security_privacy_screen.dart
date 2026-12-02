@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:vaultara/features/assistant/services/gemini_share.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/features/auth/view/two_step/backup_codes_screen.dart';
 import 'package:flutter/material.dart';
@@ -72,6 +73,9 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
   bool _loadingLock = true;
   int _loadToken = 0;
 
+  /// Whether this phone can let Gemini ask Vaultara (Android 16 and newer).
+  final Future<bool> _geminiSupported = GeminiShare.supported();
+
   @override
   void initState() {
     super.initState();
@@ -111,6 +115,7 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
 
   Future<void> _load() async {
     unawaited(LocationCountry.load());
+    unawaited(GeminiShare.load());
     final enabled = await BiometricPreference.isEnabled();
     if (!mounted) return;
     setState(() {
@@ -291,7 +296,10 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                 // in two columns, so far less of the page is below the screen.
                 AdaptiveColumns(
                   left: [
-                    SecurityCheckupCard(result: checkup, onAction: _onCheckupAction),
+                    SecurityCheckupCard(
+                      result: checkup,
+                      onAction: _onCheckupAction,
+                    ),
                     const SizedBox(height: 24),
                     _SectionHeader(text: loc.secSectionSignIn),
                     if (hasPassword) ...[
@@ -308,7 +316,9 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                           ? Icons.verified_user_rounded
                           : Icons.shield_outlined,
                       title: loc.twoStepTitle,
-                      subtitle: twoStepOn ? loc.twoStepTileOn : loc.twoStepTileOff,
+                      subtitle: twoStepOn
+                          ? loc.twoStepTileOn
+                          : loc.twoStepTileOff,
                       onTap: () => _push(const TwoStepScreen()),
                     ),
                     const SizedBox(height: 12),
@@ -335,8 +345,13 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                         subtitle: _appLock
                             ? loc.profile_biometric_on
                             : loc.profile_biometric_off,
-                        trailing: _switch(_appLock, _loadingLock ? null : _setAppLock),
-                        onTap: _loadingLock ? null : () => _setAppLock(!_appLock),
+                        trailing: _switch(
+                          _appLock,
+                          _loadingLock ? null : _setAppLock,
+                        ),
+                        onTap: _loadingLock
+                            ? null
+                            : () => _setAppLock(!_appLock),
                       ),
                     ),
                     const SizedBox(height: 12),
@@ -363,7 +378,10 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                         icon: Icons.visibility_off_outlined,
                         title: loc.secHideInRecentsTitle,
                         subtitle: loc.secHideInRecentsSubtitle,
-                        trailing: _switch(value, PrivacyScreen.setHideInRecents),
+                        trailing: _switch(
+                          value,
+                          PrivacyScreen.setHideInRecents,
+                        ),
                         onTap: () => PrivacyScreen.setHideInRecents(!value),
                       ),
                     ),
@@ -375,8 +393,12 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                           icon: Icons.screenshot_monitor_rounded,
                           title: loc.secBlockScreenshotsTitle,
                           subtitle: loc.secBlockScreenshotsSubtitle,
-                          trailing: _switch(value, PrivacyScreen.setBlockScreenshots),
-                          onTap: () => PrivacyScreen.setBlockScreenshots(!value),
+                          trailing: _switch(
+                            value,
+                            PrivacyScreen.setBlockScreenshots,
+                          ),
+                          onTap: () =>
+                              PrivacyScreen.setBlockScreenshots(!value),
                         ),
                       ),
                     ],
@@ -404,6 +426,31 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
                         trailing: _switch(value, AnalyticsConsent.setChoice),
                         onTap: () => AnalyticsConsent.setChoice(!value),
                       ),
+                    ),
+                    // Gemini can ask what is expiring; only on phones that
+                    // support it, and off until the user turns it on.
+                    FutureBuilder<bool>(
+                      future: _geminiSupported,
+                      builder: (context, supported) => supported.data != true
+                          ? const SizedBox.shrink()
+                          : Padding(
+                              padding: const EdgeInsets.only(top: 12),
+                              child: ValueListenableBuilder<bool>(
+                                valueListenable: GeminiShare.enabled,
+                                builder: (context, value, _) => SettingsTile(
+                                  icon: Icons.auto_awesome_rounded,
+                                  title: loc.geminiShareTitle,
+                                  subtitle: loc.geminiShareSubtitle,
+                                  trailing: _switch(
+                                    value,
+                                    (on) =>
+                                        unawaited(GeminiShare.setEnabled(on)),
+                                  ),
+                                  onTap: () =>
+                                      unawaited(GeminiShare.setEnabled(!value)),
+                                ),
+                              ),
+                            ),
                     ),
                     const SizedBox(height: 12),
                     SettingsTile(

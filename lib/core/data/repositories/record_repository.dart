@@ -3,6 +3,7 @@ import 'dart:io' show Platform;
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:vaultara/features/assistant/services/gemini_share.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/navigation/navigator_key.dart';
@@ -81,6 +82,8 @@ class RecordRepository {
     // reload does not need to reschedule them again.
     if (_hasLoadedForUser) _reminderSignature = _signatureOf(_allRecords());
     changes.value++;
+    // Gemini's list of what is expiring, when the user shares it.
+    GeminiShare.syncSoon();
     final loc = _loc();
     if (loc == null) return;
     unawaited(HomeWidgetSync.updateWith(loc));

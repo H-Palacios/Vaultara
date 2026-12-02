@@ -1,3 +1,4 @@
+import 'package:vaultara/features/assistant/services/gemini_share.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
@@ -86,6 +87,7 @@ class SignOutService {
       AttachmentRepository.clearForSignOut,
       AvatarRepository.clearForSignOut,
       SealedReferences.clear,
+      () => unawaited(GeminiShare.clearForSignOut()),
     ]) {
       try {
         clear();
