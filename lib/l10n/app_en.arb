@@ -1383,6 +1383,94 @@
   "@householdRemovedNotice": {
     "description": "Message when the household ended or the owner removed this person"
   },
+  "downgradeTitle": "Before you switch",
+  "@downgradeTitle": {
+    "description": "Title of the warning before moving to a smaller plan"
+  },
+  "downgradeEndsHousehold": "Your shared household ends. Shared records go back to the person who added them. Nothing is deleted.",
+  "@downgradeEndsHousehold": {
+    "description": "Smaller plan warning: the household the person owns ends"
+  },
+  "downgradeExtraMembers": "Your household has {count} members. Family allows {limit}. You'll have {days} days to choose who stays. After that, the newest members are taken out.",
+  "@downgradeExtraMembers": {
+    "description": "Smaller plan warning: members above Family limit and the days to choose",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "downgradeExtraPeople": "You have {count} people saved. Family allows {limit}. The rest are kept but locked until you remove some.",
+  "@downgradeExtraPeople": {
+    "description": "Smaller plan warning: saved people above Family limit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "downgradePeopleHidden": "Saved people: {count}. They're kept, but filtering by person turns off.",
+  "@downgradePeopleHidden": {
+    "description": "Smaller plan warning: saved people kept, person filters off",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downgradeSwitchAnyway": "Switch anyway",
+  "@downgradeSwitchAnyway": {
+    "description": "Button that goes ahead with the smaller plan"
+  },
+  "householdOverLimitOwner": "This household has {count} members and your plan allows {limit}. Remove some by {date}, or the newest members will be taken out then. Their records go back to them.",
+  "@householdOverLimitOwner": {
+    "description": "Household card for the owner while over the member limit",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "householdOverLimitMember": "This household has more members than its plan allows. The owner has until {date} to choose who stays.",
+  "@householdOverLimitMember": {
+    "description": "Household card for a member while over the member limit",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "personLocked": "Locked",
+  "@personLocked": {
+    "description": "Tag on a saved person above the plan limit"
+  },
+  "peopleOverLimit": "You have {count} people saved and your plan allows {limit}. Locked people are kept; remove some to unlock the rest.",
+  "@peopleOverLimit": {
+    "description": "Family screen note when more people are saved than the plan allows",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
   "familyPickerLabel": "Whose record is this?",
   "@familyPickerLabel": {
     "description": "Label above the person chips in the record editor"
