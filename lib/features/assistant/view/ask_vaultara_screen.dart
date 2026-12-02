@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:vaultara/features/scan/services/document_reader.dart';
 import 'package:vaultara/features/scan/services/document_scanner.dart';
+import 'package:vaultara/features/assistant/services/ivy_intro.dart';
 import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
 import 'package:vaultara/features/assistant/logic/assistant_hand_off.dart';
 import 'package:flutter/material.dart';
@@ -257,6 +258,20 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     if (widget.startTalk) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _enterTalk());
     }
+    // The first time Ivy is opened on its own, a short tour shows how to
+    // use it. Not when it opened with a question or for Talk mode.
+    final openedWithRequest =
+        shared.isNotEmpty || widget.startTalk || widget.talkAboutRecord != null;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      unawaited(
+        IvyIntro.maybePlay(
+          context,
+          unlocked: widget.isPremium,
+          openedWithRequest: openedWithRequest,
+        ),
+      );
+    });
   }
 
   /// Lets cards undo the last change, stop saving this chat, or forget it.
@@ -611,6 +626,38 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     });
     _saveUserMessage(message);
     return _request();
+  }
+
+  /// A message the user typed or dictated. When it asked to be shown or
+  /// taken somewhere ("show me how to renew", "open the renewal tutorial")
+  /// and the answer offers that screen, it opens straight away, as in Talk
+  /// mode. A question such as "how do I renew?" keeps its Open button.
+  Future<void> _sendTyped(String text) async {
+    final asked = text.trim();
+    final reply = await _send(text);
+    if (reply == null || !mounted) return;
+    await _openIfAsked(reply, asked);
+  }
+
+  Future<void> _openIfAsked(AssistantMessage reply, String asked) async {
+    final opens = _openCards(reply);
+    if (opens.isEmpty || asked.isEmpty) return;
+    final loc = AppLocalizations.of(context)!;
+    final agreed = await TalkIntentService.ask(
+      heard: asked,
+      context: TalkContext.before,
+      locale: loc.localeName,
+      cards: <String>[for (final i in opens) _cardTitle(reply, i)],
+    );
+    if (!mounted || _talk || agreed == null) return;
+    if (agreed.kind != TalkIntentKind.confirm) return;
+    // Only while this answer is still the newest and nothing was tapped.
+    if (_messages.isEmpty || !identical(_messages.last, reply)) return;
+    final chosen = agreed.pick(opens);
+    if (chosen.isEmpty) return;
+    final index = chosen.first;
+    if (reply.actionStates[index] != AssistantActionState.pending) return;
+    await _confirm(reply, index);
   }
 
   /// Asks for an answer to the conversation so far. Returns the answer, or
@@ -1744,7 +1791,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
   Future<void> _sendVoice() async {
     await _voice.finish();
     if (!mounted) return;
-    if (_input.text.trim().isNotEmpty) _send(_input.text);
+    if (_input.text.trim().isNotEmpty) _sendTyped(_input.text);
   }
 
   /// Puts the spoken words in the text field to fix before sending.
@@ -2273,7 +2320,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
                                         busy: _busy || _loadingChat,
                                         listening: listening,
                                         hintText: loc.assistantHint,
-                                        onSend: () => _send(_input.text),
+                                        onSend: () => _sendTyped(_input.text),
                                         onMic: _toggleMic,
                                         onPhoto: _takePhoto,
                                         onStop: _busy ? _stop : null,
