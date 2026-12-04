@@ -11,8 +11,8 @@ import 'package:vaultara/features/billing/data/trial_period.dart';
 enum PurchaseCheck { confirmed, inactive, otherAccount, failed }
 
 class PremiumSync {
-  static const monthlyId = 'vaultara_premium_monthly';
-  static const yearlyId = 'vaultara_premium_yearly';
+  static const monthlyId = 'vaultara_individual_monthly';
+  static const yearlyId = 'vaultara_individual_yearly';
   static const familyMonthlyId = 'vaultara_family_monthly';
   static const familyYearlyId = 'vaultara_family_yearly';
   static const businessMonthlyId = 'vaultara_business_monthly';
@@ -27,8 +27,21 @@ class PremiumSync {
     businessYearlyId,
   };
 
+  /// The first Individual IDs. Store product IDs can never be renamed, so
+  /// Individual is now sold under the IDs above. Someone who bought under
+  /// an old ID still has Individual, and a store that only has the old IDs
+  /// is still shown, but the new IDs come first.
+  static const legacyMonthlyId = 'vaultara_premium_monthly';
+  static const legacyYearlyId = 'vaultara_premium_yearly';
+
+  static const legacyIds = <String>{legacyMonthlyId, legacyYearlyId};
+
+  /// Every ID asked from the store: the plans on sale and the old ones.
+  static const queryIds = <String>{...allIds, ...legacyIds};
+
   static const yearlyIds = <String>{
     yearlyId,
+    legacyYearlyId,
     familyYearlyId,
     businessYearlyId,
   };
@@ -40,6 +53,11 @@ class PremiumSync {
       id == businessMonthlyId || id == businessYearlyId;
 
   static bool isYearlyProduct(String id) => yearlyIds.contains(id);
+
+  /// Whether two products bill the same way (both yearly or both monthly),
+  /// so an old Individual ID and its new ID count as the same plan.
+  static bool isSamePeriod(String a, String b) =>
+      isYearlyProduct(a) == isYearlyProduct(b);
 
   static TrialPeriod? appStoreTrial(ProductDetails product) {
     if (product is! AppStoreProductDetails) return null;
@@ -55,7 +73,8 @@ class PremiumSync {
     return period?.times(intro.numberOfPeriods);
   }
 
-  static bool isPremiumProduct(String id) => allIds.contains(id);
+  static bool isPremiumProduct(String id) =>
+      allIds.contains(id) || legacyIds.contains(id);
 
   static String? accountTag() {
     final uid = FirebaseAuth.instance.currentUser?.uid;

@@ -13,6 +13,7 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/data/repositories/attachment_repository.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/features/billing/services/subscription_service.dart';
+import 'package:vaultara/features/billing/services/premium_sync.dart';
 import 'package:vaultara/features/billing/services/entitlement_service.dart';
 
 import 'package:vaultara/core/navigation/navigator_key.dart';
@@ -363,7 +364,9 @@ class _PlansScreenState extends State<PlansScreen> {
     final isCurrent =
         paid &&
         onThisTier &&
-        (currentId == null || product == null || currentId == product.id);
+        (currentId == null ||
+            product == null ||
+            PremiumSync.isSamePeriod(currentId, product.id));
     final otherPeriod = paid && onThisTier && !isCurrent;
 
     final trial = (!paid && product != null)

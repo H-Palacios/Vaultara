@@ -104,8 +104,10 @@ class SubscriptionService {
     return null;
   }
 
-  ProductDetails? get monthly => _base(kMonthlyId);
-  ProductDetails? get yearly => _base(kYearlyId);
+  ProductDetails? get monthly =>
+      _base(kMonthlyId) ?? _base(PremiumSync.legacyMonthlyId);
+  ProductDetails? get yearly =>
+      _base(kYearlyId) ?? _base(PremiumSync.legacyYearlyId);
   ProductDetails? get familyMonthly => _base(kFamilyMonthlyId);
   ProductDetails? get familyYearly => _base(kFamilyYearlyId);
   ProductDetails? get businessMonthly => _base(kBusinessMonthlyId);
@@ -182,7 +184,7 @@ class SubscriptionService {
   Future<void> _loadProducts() async {
     loading = true;
     try {
-      final response = await _iap.queryProductDetails(PremiumSync.allIds);
+      final response = await _iap.queryProductDetails(PremiumSync.queryIds);
       products = response.productDetails;
     } catch (e) {
       _emit(SubscriptionUiEvent(SubscriptionUiEventType.error, error: e));
