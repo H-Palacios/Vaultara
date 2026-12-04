@@ -3,7 +3,7 @@
 # (Start new build > ios-release). Setup steps are in the README under
 # "Releasing on iPhone and iPad".
 #
-# ios-simulator runs the app on an iPhone simulator for screenshots, with no
+# ios-simulator takes App Store screenshots on an iPhone simulator, with no
 # Apple signing needed. See that workflow for how to use it.
 workflows:
   ios-release:
@@ -61,19 +61,15 @@ workflows:
         submit_to_testflight: true
         submit_to_app_store: false
 
-  # Runs Vaultara on an iPhone simulator so you can take screenshots without
-  # an iPhone or a Mac, for example the App Review screenshot of the Plans
-  # screen. Needs no Apple signing or App Store Connect key.
+  # Takes App Store screenshots on an iPhone simulator, so no iPhone or Mac
+  # is needed. Needs no Apple signing or App Store Connect key.
   #
-  # Start new build > ios-simulator, tick "Enable remote access", then
-  # connect with a VNC viewer using the details Codemagic shows. The app is
-  # already open in the simulator. Sign in, open the screen and press Cmd+S
-  # in the Simulator (or File > Save Screen). Screenshots go to the Desktop
-  # and come back as build artifacts when the build ends. The build waits
-  # 25 minutes for you; to finish sooner, create the file ~/Desktop/done.
-  #
-  # With App Preview turned on for a Codemagic team, the Runner.app artifact
-  # also has a Quick Launch button that opens the app in your browser.
+  # The app is built with VAULTARA_SCREENSHOT=plans, which opens the Plans
+  # screen straight away (lib/features/screenshots/screenshot_mode.dart).
+  # The workflow opens it on an iPhone Pro Max simulator, sets the status bar
+  # to 9:41 with a full battery, and saves screenshots as build artifacts.
+  # Start new build > "iPhone simulator for screenshots", wait about 15
+  # minutes, then download plans-*.png from Artifacts. No VNC needed.
   ios-simulator:
     name: iPhone simulator for screenshots
     max_build_duration: 60
@@ -89,9 +85,9 @@ workflows:
         script: flutter gen-l10n
       - name: Install CocoaPods
         script: cd ios && pod install --repo-update
-      - name: Build for the iPhone simulator
-        script: flutter build ios --simulator --debug
-      - name: Open the app in an iPhone simulator
+      - name: Build for the iPhone simulator, opening on Plans
+        script: flutter build ios --simulator --debug --dart-define=VAULTARA_SCREENSHOT=plans
+      - name: Take the screenshots
         script: |
           DEVICE=$(xcrun simctl list devices available -j | python3 -c '
           import json, sys
@@ -103,19 +99,20 @@ workflows:
             xcrun simctl list devices available
             exit 1
           fi
+          mkdir -p screenshots
           xcrun simctl boot "$DEVICE"
-          open -a Simulator
           xcrun simctl bootstatus "$DEVICE"
+          xcrun simctl status_bar "$DEVICE" override --time 9:41 \
+            --batteryState charged --batteryLevel 100 \
+            --cellularMode active --cellularBars 4 --wifiBars 3
           xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
           xcrun simctl launch "$DEVICE" com.vaultara.app
-          echo "Vaultara is open on $DEVICE. Connect with VNC now."
-      - name: Wait while you take screenshots
-        script: |
-          for i in $(seq 1 150); do
-            if [ -f "$HOME/Desktop/done" ]; then break; fi
-            sleep 10
-          done
-          ls -l "$HOME/Desktop"/*.png 2>/dev/null || echo "No screenshots were saved."
+          # The first is taken once the screen has loaded; the second later,
+          # in case the first launch of a debug build is slow.
+          sleep 30
+          xcrun simctl io "$DEVICE" screenshot screenshots/plans-1.png
+          sleep 30
+          xcrun simctl io "$DEVICE" screenshot screenshots/plans-2.png
+          ls -l screenshots
     artifacts:
-      - build/ios/iphonesimulator/Runner.app
-      - /Users/builder/Desktop/*.png
+      - screenshots/*.png

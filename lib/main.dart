@@ -20,6 +20,7 @@ import 'features/travel/data/home_trip_hint.dart';
 import 'core/data/app_prefs.dart';
 import 'core/view/splash_gate.dart';
 import 'core/theme/theme_preference.dart';
+import 'features/screenshots/screenshot_mode.dart';
 
 Future<void> _initAppServices() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
@@ -81,6 +82,12 @@ Future<void> main() async {
   } catch (_) {}
 
   ThemePreference.applySaved();
+
+  final screenshot = ScreenshotMode.homeFor(ScreenshotMode.screen);
+  if (screenshot != null) {
+    runApp(ScreenshotApp(home: screenshot));
+    return;
+  }
 
   runApp(const MainApp());
 
