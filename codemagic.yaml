@@ -2,6 +2,9 @@
 # to TestFlight, so no Mac is needed. Start it from the Codemagic dashboard
 # (Start new build > ios-release). Setup steps are in the README under
 # "Releasing on iPhone and iPad".
+#
+# ios-simulator runs the app on an iPhone simulator for screenshots, with no
+# Apple signing needed. See that workflow for how to use it.
 workflows:
   ios-release:
     name: iOS release to TestFlight
@@ -57,3 +60,62 @@ workflows:
         auth: integration
         submit_to_testflight: true
         submit_to_app_store: false
+
+  # Runs Vaultara on an iPhone simulator so you can take screenshots without
+  # an iPhone or a Mac, for example the App Review screenshot of the Plans
+  # screen. Needs no Apple signing or App Store Connect key.
+  #
+  # Start new build > ios-simulator, tick "Enable remote access", then
+  # connect with a VNC viewer using the details Codemagic shows. The app is
+  # already open in the simulator. Sign in, open the screen and press Cmd+S
+  # in the Simulator (or File > Save Screen). Screenshots go to the Desktop
+  # and come back as build artifacts when the build ends. The build waits
+  # 25 minutes for you; to finish sooner, create the file ~/Desktop/done.
+  #
+  # With App Preview turned on for a Codemagic team, the Runner.app artifact
+  # also has a Quick Launch button that opens the app in your browser.
+  ios-simulator:
+    name: iPhone simulator for screenshots
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build the strings for every language
+        script: flutter gen-l10n
+      - name: Install CocoaPods
+        script: cd ios && pod install --repo-update
+      - name: Build for the iPhone simulator
+        script: flutter build ios --simulator --debug
+      - name: Open the app in an iPhone simulator
+        script: |
+          DEVICE=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          phones = [d for r, ds in json.load(sys.stdin)["devices"].items() if "iOS" in r
+                    for d in ds if d["name"].startswith("iPhone") and "Pro Max" in d["name"]]
+          print(phones[-1]["udid"] if phones else "")')
+          if [ -z "$DEVICE" ]; then
+            echo "No iPhone Pro Max simulator found."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          xcrun simctl boot "$DEVICE"
+          open -a Simulator
+          xcrun simctl bootstatus "$DEVICE"
+          xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
+          xcrun simctl launch "$DEVICE" com.vaultara.app
+          echo "Vaultara is open on $DEVICE. Connect with VNC now."
+      - name: Wait while you take screenshots
+        script: |
+          for i in $(seq 1 150); do
+            if [ -f "$HOME/Desktop/done" ]; then break; fi
+            sleep 10
+          done
+          ls -l "$HOME/Desktop"/*.png 2>/dev/null || echo "No screenshots were saved."
+    artifacts:
+      - build/ios/iphonesimulator/Runner.app
+      - /Users/builder/Desktop/*.png
