@@ -781,3 +781,6 @@ exports.yearlyRenewalReminderJob = onSchedule(
 );
 
 exports.recomputeUser = recomputeUser;
+
+// For unit tests only.
+exports._test = { evaluate };

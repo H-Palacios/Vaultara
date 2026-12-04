@@ -1,4 +1,10 @@
+// Store product ID to plan. Individual was first sold as
+// vaultara_premium_*. Store IDs can never be renamed, so it is now sold as
+// vaultara_individual_*; the old IDs stay so people who bought them keep
+// their plan.
 const PRODUCTS = {
+  vaultara_individual_monthly: "premium",
+  vaultara_individual_yearly: "premium",
   vaultara_premium_monthly: "premium",
   vaultara_premium_yearly: "premium",
   vaultara_family_monthly: "family",
