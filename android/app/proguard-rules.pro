@@ -21,3 +21,10 @@
 -dontwarn com.google.mlkit.vision.text.devanagari.**
 -dontwarn com.google.mlkit.vision.text.japanese.**
 -dontwarn com.google.mlkit.vision.text.korean.**
+
+# WorkManager keeps its jobs in a Room database. Room opens it by building
+# the class name (WorkDatabase_Impl) and calling its empty constructor, which
+# R8 cannot see. Without these rules R8 strips that constructor and the app
+# crashes on start with "Failed to create an instance of WorkDatabase".
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep class androidx.work.impl.WorkDatabase_Impl { *; }
