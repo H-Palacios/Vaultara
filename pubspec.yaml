@@ -1,7 +1,7 @@
 name: vaultara
 description: "A smart global expiry tracker for important documents."
 publish_to: 'none'
-version: 0.9.0+49
+version: 0.9.0+50
 
 environment:
   sdk: ^3.8.1
