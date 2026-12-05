@@ -14,6 +14,11 @@ enum ForwardItemStatus {
 
   /// The account forwarded too many emails today.
   limit,
+
+  /// It came from one of the person's addresses, but that address's domain
+  /// did not confirm it sent it (DMARC), so it may be forged and was not
+  /// read.
+  unverified,
 }
 
 /// One forwarded email waiting in Forward emails, written only by the

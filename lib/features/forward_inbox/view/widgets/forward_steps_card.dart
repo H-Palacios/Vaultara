@@ -2,17 +2,22 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// How forwarding works, in three short steps. The first names the address
-/// the email must come from, as email from anyone else is ignored.
+/// the email must come from, as email from anyone else is ignored. With no
+/// address to name yet (an Apple "Hide My Email" sign-in), it says to add
+/// one.
 class ForwardStepsCard extends StatelessWidget {
-  final String accountEmail;
+  final String? fromEmail;
 
-  const ForwardStepsCard({super.key, required this.accountEmail});
+  const ForwardStepsCard({super.key, required this.fromEmail});
 
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final steps = <(IconData, String)>[
-      (Icons.forward_to_inbox_rounded, loc.forwardStep1(accountEmail)),
+      (
+        Icons.forward_to_inbox_rounded,
+        fromEmail == null ? loc.forwardRelayNote : loc.forwardStep1(fromEmail!),
+      ),
       (Icons.auto_awesome_rounded, loc.forwardStep2),
       (Icons.fact_check_rounded, loc.forwardStep3),
     ];

@@ -6,10 +6,15 @@ import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/features/forward_inbox/data/forward_inbox_item.dart';
 import 'package:vaultara/features/forward_inbox/data/forward_inbox_repository.dart';
+import 'package:vaultara/features/forward_inbox/data/forward_setup.dart';
+import 'package:vaultara/features/forward_inbox/logic/forward_from.dart';
 import 'package:vaultara/features/forward_inbox/logic/forward_inbox_prefill.dart';
 import 'package:vaultara/features/forward_inbox/services/forward_address_service.dart';
+import 'package:vaultara/features/forward_inbox/services/forward_sender_service.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_address_card.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_inbox_tile.dart';
+import 'package:vaultara/features/forward_inbox/view/widgets/forward_sender_dialogs.dart';
+import 'package:vaultara/features/forward_inbox/view/widgets/forward_senders_card.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_steps_card.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_ids.dart';
@@ -36,6 +41,7 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
   static const String _sampleEmail = 'you@example.com';
 
   String? _address;
+  List<String> _senders = const [];
   bool _failed = false;
   late final Stream<List<ForwardInboxItem>> _items;
 
@@ -54,11 +60,12 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
 
   Future<void> _loadAddress() async {
     setState(() => _failed = false);
-    final address = await ForwardAddressService.address();
+    final ForwardSetup? setup = await ForwardAddressService.setup();
     if (!mounted) return;
     setState(() {
-      _address = address;
-      _failed = address == null;
+      _address = setup?.address;
+      _senders = setup?.senders ?? const [];
+      _failed = setup == null;
     });
   }
 
@@ -102,6 +109,49 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
       return;
     }
     setState(() => _address = address);
+  }
+
+  /// Adds another address to forward from: asks for it, sends it a code,
+  /// then asks for the code.
+  Future<void> _addSender() async {
+    if (widget.tour) return;
+    final loc = AppLocalizations.of(context)!;
+    final email = await askForwardSender(context);
+    if (email == null || !mounted) return;
+    final sent = await ForwardSenderService.start(email);
+    if (!mounted) return;
+    if (sent != SenderCodeResult.sent) {
+      ActionFeedbackSnackbar.showError(
+        context,
+        sent == SenderCodeResult.refused
+            ? loc.forwardSenderError
+            : loc.verifyCodeFailed,
+      );
+      return;
+    }
+    final code = await askForwardSenderCode(context, email);
+    if (code == null || !mounted) return;
+    final senders = await ForwardSenderService.confirm(code);
+    if (!mounted) return;
+    if (senders == null) {
+      ActionFeedbackSnackbar.showError(context, loc.forwardCodeWrong);
+      return;
+    }
+    setState(() => _senders = senders);
+  }
+
+  Future<void> _removeSender(String email) async {
+    if (widget.tour) return;
+    final senders = await ForwardSenderService.remove(email);
+    if (!mounted) return;
+    if (senders == null) {
+      ActionFeedbackSnackbar.showError(
+        context,
+        AppLocalizations.of(context)!.verifyCodeFailed,
+      );
+      return;
+    }
+    setState(() => _senders = senders);
   }
 
   void _review(ForwardInboxItem item) {
@@ -170,8 +220,19 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
               const SizedBox(height: 12),
               TutorialTarget(
                 steps: const [TutorialStep.forwardFrom],
-                child: ForwardStepsCard(accountEmail: accountEmail),
+                child: ForwardStepsCard(
+                  fromEmail: ForwardFrom.shown(accountEmail, _senders),
+                ),
               ),
+              if (!widget.tour && _address != null) ...[
+                const SizedBox(height: 12),
+                ForwardSendersCard(
+                  senders: _senders,
+                  canAdd: _senders.length < ForwardFrom.maxSenders,
+                  onAdd: _addSender,
+                  onRemove: _removeSender,
+                ),
+              ],
               const SizedBox(height: 20),
               Text(
                 loc.forwardWaitingTitle,

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
 import 'package:vaultara/features/backup/view/backup_screen.dart';
+import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/forward_inbox/view/forward_inbox_screen.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/profile/view/export_calendar_screen.dart';
@@ -50,8 +51,18 @@ class ProfileYourDataSection extends StatelessWidget {
           icon: Icons.forward_to_inbox_rounded,
           title: t.forwardTileTitle,
           subtitle: t.forwardTileSubtitle,
-          onTap: () =>
-              openProfilePage<void>(context, const ForwardInboxScreen()),
+          // Each forwarded email is read by the model, so it is part of the
+          // paid plans; the free plan sees what it is and is offered them.
+          trailing: isPremium
+              ? null
+              : Icon(
+                  Icons.lock_rounded,
+                  size: 18,
+                  color: Theme.of(context).colorScheme.onSurfaceVariant,
+                ),
+          onTap: () => isPremium
+              ? openProfilePage<void>(context, const ForwardInboxScreen())
+              : openPlans(context),
         ),
         SettingsTile(
           icon: Icons.cloud_upload_rounded,

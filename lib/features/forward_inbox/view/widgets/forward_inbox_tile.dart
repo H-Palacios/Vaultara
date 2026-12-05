@@ -30,6 +30,8 @@ class ForwardInboxTile extends StatelessWidget {
         return loc.forwardFailed;
       case ForwardItemStatus.limit:
         return loc.forwardLimit;
+      case ForwardItemStatus.unverified:
+        return loc.forwardUnverified;
     }
   }
 

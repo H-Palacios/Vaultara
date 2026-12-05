@@ -10,7 +10,6 @@ import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
-import 'package:vaultara/core/data/repositories/attachment_repository.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/features/billing/services/subscription_service.dart';
 import 'package:vaultara/features/billing/services/premium_sync.dart';
@@ -21,6 +20,7 @@ import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/billing/data/trial_period.dart';
 import 'package:vaultara/features/billing/logic/downgrade_impact.dart';
+import 'package:vaultara/features/billing/logic/plan_benefits.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'widgets/downgrade_dialog.dart';
 import 'billing_history_screen.dart';
@@ -250,54 +250,6 @@ class _PlansScreenState extends State<PlansScreen> {
       case PlanTier.premium:
       case PlanTier.free:
         return Icons.person_rounded;
-    }
-  }
-
-  List<String> _benefits(AppLocalizations loc, PlanTier tier) {
-    switch (tier) {
-      case PlanTier.family:
-        return [
-          loc.planBenefitEverythingIndividual,
-          loc.familyBenefitPeople(PlanRepository.familyPeopleLimit),
-          loc.familyBenefitOwnRecords,
-          loc.familyBenefitRenewer,
-          loc.planBenefitPets,
-          loc.planBenefitPetCare,
-          loc.familyBenefitOneSubscription,
-        ];
-      case PlanTier.business:
-        // Written for a business: no family wording, and pets come with
-        // Everything in Individual rather than being listed again.
-        return [
-          loc.planBenefitEverythingIndividual,
-          loc.familyBenefitPeople(PlanRepository.businessPeopleLimit),
-          loc.businessBenefitStaffRecords,
-          loc.familyBenefitRenewer,
-          loc.businessBenefitStaffVehicles,
-          loc.businessBenefitRoles,
-          loc.businessBenefitStaffImport,
-          loc.businessBenefitClientLink,
-          loc.businessBenefitBulk,
-          loc.businessBenefitPdf,
-          loc.businessBenefitHistory,
-        ];
-      case PlanTier.premium:
-      case PlanTier.free:
-        return [
-          // The two biggest Premium features first, by their own names.
-          loc.assistantTitle,
-          loc.travelTitle,
-          loc.planFeatureUnlimitedRecords,
-          loc.planFeatureUnlimitedCategories,
-          loc.planFeatureCustomGroups,
-          loc.planFeatureOwnReminderDates,
-          loc.planFeaturePhotos(AttachmentRepository.premiumPerRecord),
-          loc.planFeatureBatchScan,
-          // No members on Individual, so no "not counted as members".
-          loc.planBenefitPetsSolo,
-          loc.planBenefitPetCare,
-          loc.planBenefitCalendar,
-        ];
     }
   }
 
@@ -548,7 +500,7 @@ class _PlansScreenState extends State<PlansScreen> {
                     accentLine: accent,
                     badge: badge,
                     highlighted: true,
-                    features: _benefits(loc, tier),
+                    features: PlanBenefits.of(loc, tier),
                     footer: footer,
                   ),
                 ),
