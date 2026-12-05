@@ -79,13 +79,20 @@ workflows:
     instance_type: mac_mini_m2
     environment:
       flutter: stable
-      xcode: latest
+      # Google ML Kit (text, barcode and language checks) only runs on the
+      # simulator as an Intel (x86_64) app. iOS 26 and later simulators
+      # cannot run Intel apps, so the app installed but never opened. Xcode
+      # 16.4 has the iOS 18 simulator, which runs it through Rosetta. The
+      # ios-release workflow is not affected: real iPhones are not Intel.
+      xcode: 16.4
       cocoapods: default
     scripts:
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build the strings for every language
         script: flutter gen-l10n
+      - name: Install Rosetta for the Intel simulator build
+        script: sudo softwareupdate --install-rosetta --agree-to-license || true
       - name: Install CocoaPods
         script: cd ios && pod install --repo-update
       - name: Build for the iPhone simulator
@@ -94,8 +101,12 @@ workflows:
         script: |
           DEVICE=$(xcrun simctl list devices available -j | python3 -c '
           import json, sys
-          phones = [d for r, ds in json.load(sys.stdin)["devices"].items() if "iOS" in r
-                    for d in ds if d["name"].startswith("iPhone") and "Pro Max" in d["name"]]
+          runtimes = json.load(sys.stdin)["devices"]
+          def pro_max(match):
+              return [d for r, ds in runtimes.items() if match(r)
+                      for d in ds if d["name"].startswith("iPhone") and "Pro Max" in d["name"]]
+          # iOS 18 first: newer simulators cannot run the Intel build.
+          phones = pro_max(lambda r: "iOS-18" in r) or pro_max(lambda r: "iOS" in r)
           print(phones[-1]["udid"] if phones else "")')
           if [ -z "$DEVICE" ]; then
             echo "No iPhone Pro Max simulator found."
