@@ -65,8 +65,9 @@ workflows:
   # is needed. Needs no Apple signing or App Store Connect key.
   #
   # The simulator only runs debug builds, and a debug build closes at once
-  # when it is opened without Flutter attached. So each screenshot uses
-  # flutter run, with VAULTARA_SCREENSHOT naming the screen to open
+  # when it is opened without Flutter attached. So the app is built once,
+  # then each screenshot starts that build with flutter run, which stays
+  # attached. VAULTARA_SCREEN names the screen to open
   # (lib/features/screenshots/screenshot_mode.dart): Individual, Family and
   # Business, each monthly and yearly. The status bar shows 9:41 and a full
   # battery. Start new build > "iPhone simulator for screenshots", wait
@@ -87,6 +88,8 @@ workflows:
         script: flutter gen-l10n
       - name: Install CocoaPods
         script: cd ios && pod install --repo-update
+      - name: Build for the iPhone simulator
+        script: flutter build ios --simulator --debug --dart-define=VAULTARA_SCREENSHOT=plans
       - name: Take the screenshots
         script: |
           DEVICE=$(xcrun simctl list devices available -j | python3 -c '
@@ -110,9 +113,13 @@ workflows:
               NAME="plans-$PLAN-$PERIOD"
               LOG="logs/$NAME.log"
               echo "== $NAME"
-              # flutter run stays attached; the sleep keeps its input open.
+              # flutter run starts the build made above and stays attached; the
+              # sleep keeps its input open. simctl passes SIMCTL_CHILD_ values
+              # on to the app, so it opens on $NAME.
+              export SIMCTL_CHILD_VAULTARA_SCREEN="$NAME"
               sleep 100000 | flutter run -d "$DEVICE" --debug \
-                --dart-define=VAULTARA_SCREENSHOT="$NAME" > "$LOG" 2>&1 &
+                --use-application-binary=build/ios/iphonesimulator/Runner.app \
+                --dart-define=VAULTARA_SCREENSHOT=plans > "$LOG" 2>&1 &
               RUN=$!
               STARTED=no
               for i in $(seq 1 90); do
