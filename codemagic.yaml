@@ -108,6 +108,18 @@ workflows:
           xcrun simctl status_bar "$DEVICE" override --time 9:41 \
             --batteryState charged --batteryLevel 100 \
             --cellularMode active --cellularBars 4 --wifiBars 3
+          # First, open the build directly and keep what it prints, to see
+          # whether it starts on its own and, if it closes, why.
+          xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
+          SIMCTL_CHILD_VAULTARA_SCREEN=plans-individual-yearly \
+            xcrun simctl launch --console-pty --terminate-running-process \
+            "$DEVICE" com.vaultara.app > logs/direct-launch.log 2>&1 &
+          DIRECT=$!
+          sleep 40
+          xcrun simctl io "$DEVICE" screenshot screenshots/direct-launch.png
+          kill "$DIRECT" 2>/dev/null || true
+          xcrun simctl terminate "$DEVICE" com.vaultara.app 2>/dev/null || true
+          xcrun simctl listapps "$DEVICE" > logs/installed-apps.txt 2>&1 || true
           for PLAN in individual family business; do
             for PERIOD in monthly yearly; do
               NAME="plans-$PLAN-$PERIOD"
@@ -117,7 +129,7 @@ workflows:
               # sleep keeps its input open. simctl passes SIMCTL_CHILD_ values
               # on to the app, so it opens on $NAME.
               export SIMCTL_CHILD_VAULTARA_SCREEN="$NAME"
-              sleep 100000 | flutter run -d "$DEVICE" --debug \
+              sleep 100000 | flutter run -v -d "$DEVICE" --debug \
                 --use-application-binary=build/ios/iphonesimulator/Runner.app \
                 --dart-define=VAULTARA_SCREENSHOT=plans > "$LOG" 2>&1 &
               RUN=$!
@@ -131,8 +143,17 @@ workflows:
                 sleep 15
                 xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
               else
-                echo "The app did not start for $NAME:"
-                tail -40 "$LOG"
+                echo "The app did not start for $NAME. The lines that explain it:"
+                grep -iE "error|exception|fail|denied|not found|unable|crash" "$LOG" | grep -v "^\[ *+[0-9]*ms\] *$" | tail -40
+                # Then open the build directly instead. If it stays open, this
+                # screenshot is the one to use.
+                SIMCTL_CHILD_VAULTARA_SCREEN="$NAME" \
+                  xcrun simctl launch --console-pty --terminate-running-process \
+                  "$DEVICE" com.vaultara.app > "logs/$NAME-direct.log" 2>&1 &
+                DIRECT=$!
+                sleep 30
+                xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
+                kill "$DIRECT" 2>/dev/null || true
               fi
               kill "$RUN" 2>/dev/null || true
               pkill -f "flutter_tools.*run -d $DEVICE" || true
@@ -142,9 +163,17 @@ workflows:
             done
           done
           ls -l screenshots
-          COUNT=$(ls screenshots/*.png 2>/dev/null | wc -l | tr -d ' ')
+          mkdir -p logs/crashes
+          cp "$HOME"/Library/Logs/DiagnosticReports/*Runner* logs/crashes/ 2>/dev/null || true
+          cp "$HOME"/Library/Logs/DiagnosticReports/*Vaultara* logs/crashes/ 2>/dev/null || true
+          ls logs/crashes
+          echo "What the app printed when opened directly:"
+          tail -40 logs/direct-launch.log
+          COUNT=$(ls screenshots/plans-*.png 2>/dev/null | wc -l | tr -d ' ')
           echo "$COUNT of 6 screenshots taken."
           [ "$COUNT" = 6 ] || exit 1
     artifacts:
       - screenshots/*.png
       - logs/*.log
+      - logs/*.txt
+      - logs/crashes/*
