@@ -276,3 +276,7 @@ exports.passwordResetHelp = onCall(CALLABLE_MAIL, async (request) => {
 });
 
 exports._test = { strongPassword, cleanEmail, hashCode, sameHash, docId };
+
+// Shared with forward-senders.js, which confirms an address with a code the
+// same way.
+exports.codeHelpers = { cleanEmail, hashCode, sameHash };

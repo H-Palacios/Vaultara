@@ -10,9 +10,11 @@
 //      only records the email id (inboundSeen/{emailId}) and answers at once,
 //      so Resend never waits on the model.
 //   3. onForwardedEmail fetches the email from Resend, checks it was sent
-//      from the account's own address, hides long numbers, reads it and
-//      writes only the result to users/{uid}/inbox/{emailId} for the app.
-//      The email itself is never stored or logged.
+//      from one of the person's own addresses with DMARC passing, hides long
+//      numbers, reads it and writes only the result to
+//      users/{uid}/inbox/{emailId} for the app. The email itself is never
+//      stored or logged.
+// Forwarding is part of the paid plans: each email is read by the model.
 // inboundSeen and users/{uid}/inbox are removed by their expireAt TTL.
 
 const { onRequest, HttpsError } = require("firebase-functions/v2/https");
@@ -25,6 +27,8 @@ const { admin, ENFORCE_APP_CHECK, consumeRateLimit } = require("./shared");
 const { userLanguage } = require("./expiry-data");
 const mail = require("./forward-mail");
 const { readForwardedEmail, found } = require("./forward-reader");
+const senders = require("./forward-senders");
+const { isPaid } = require("./plans");
 
 const RESEND_API_KEY = defineSecret("RESEND_API_KEY");
 const RESEND_WEBHOOK_SECRET = defineSecret("RESEND_WEBHOOK_SECRET");
@@ -79,13 +83,15 @@ async function assignToken(uid, oldToken) {
 exports.forwardAddressGet = onCall({ enforceAppCheck: ENFORCE_APP_CHECK }, async (request) => {
   const uid = request.auth?.uid;
   if (!uid) throw new HttpsError("unauthenticated", "Sign in first.");
+  await senders.requirePaid(uid);
   const token = await tokenFor(uid, { create: true });
-  return { address: mail.addressFor(token) };
+  return { address: mail.addressFor(token), senders: await senders.sendersFor(uid) };
 });
 
 exports.forwardAddressReset = onCall({ enforceAppCheck: ENFORCE_APP_CHECK }, async (request) => {
   const uid = request.auth?.uid;
   if (!uid) throw new HttpsError("unauthenticated", "Sign in first.");
+  await senders.requirePaid(uid);
   if (!(await consumeRateLimit(`forward-reset:${uid}`, RESETS_PER_DAY, DAY_MS))) {
     throw new HttpsError("resource-exhausted", "limit-day");
   }
@@ -182,12 +188,6 @@ async function firstPdf(emailId, attachments) {
   return { bytes, filename: String(match.filename || listed[0].filename || "").slice(0, FILE_MAX) };
 }
 
-async function accountEmails(uid) {
-  const user = await admin.auth().getUser(uid);
-  const emails = [user.email, ...(user.providerData || []).map((p) => p.email)];
-  return emails.filter((e) => typeof e === "string" && e);
-}
-
 function cleanSubject(value) {
   return mail.maskNumbers(
     String(value || "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim()
@@ -218,16 +218,24 @@ exports.onForwardedEmail = onDocumentCreated(
       return;
     }
 
-    let allowed = false;
+    let sender = "stranger";
     try {
-      allowed = mail.senderAllowed(email.from, await accountEmails(uid), email.authentication);
+      sender = mail.senderStatus(email.from, await senders.ownEmails(uid), email.authentication);
     } catch (err) {
       logger.warn("forward sender check failed", { message: err?.message });
     }
     // Email from anyone else is dropped without a trace in the account, so
     // the address cannot be used to fill someone's list.
-    if (!allowed) {
+    if (sender === "stranger") {
       logger.info("forwarded email ignored: sender is not the account");
+      return;
+    }
+
+    const userSnap = await db().collection("users").doc(uid).get();
+    const userData = userSnap.exists ? userSnap.data() : {};
+    // The plan ended after the address was made: nothing is read.
+    if (!isPaid(userData)) {
+      logger.info("forwarded email ignored: no paid plan");
       return;
     }
 
@@ -236,17 +244,22 @@ exports.onForwardedEmail = onDocumentCreated(
       await inboxRef.set({ ...base, status: "limit", subject });
       return;
     }
+    // From the person's address, but its domain did not vouch for it (DMARC),
+    // so it may be forged. It is not read, and the person is told why.
+    if (sender !== "allowed") {
+      await inboxRef.set({ ...base, status: "unverified", subject });
+      return;
+    }
 
     try {
       const text = mail.maskNumbers(mail.emailText(email));
       const pdf = await firstPdf(emailId, email.attachments).catch(() => null);
-      const userSnap = await db().collection("users").doc(uid).get();
       const result = await readForwardedEmail({
         apiKey: ANTHROPIC_API_KEY.value(),
         subject,
         text,
         pdf: pdf?.bytes || null,
-        locale: userLanguage(userSnap.exists ? userSnap.data() : {}),
+        locale: userLanguage(userData),
         today: new Date(now).toISOString().slice(0, 10),
       });
       if (!found(result)) {
@@ -283,6 +296,7 @@ async function deleteForUser(uid) {
   if (typeof token === "string" && token) batch.delete(db().collection("forwardAddresses").doc(token));
   batch.delete(ownerRef);
   await batch.commit();
+  await senders.deleteForUser(uid);
 }
 
 exports.deleteForUser = deleteForUser;

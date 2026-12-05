@@ -6,9 +6,10 @@
 //   account.
 // - Resend receives the email and calls our webhook. Its signature (Svix) is
 //   checked before anything is read.
-// - Only email sent from the account's own address, and passing the sender's
-//   own SPF or DKIM check, is read, so a person who learns the address cannot
-//   add anything to the account.
+// - Only email sent from the account's own address (or another address the
+//   person confirmed with a code), and passing DMARC for that address, is
+//   read, so a person who learns the address cannot add anything to the
+//   account.
 // - Long numbers (policy, ID and card numbers) are hidden before the text
 //   goes to the model, the same way Snap to add does on the phone.
 
@@ -84,16 +85,24 @@ function verifySignature({ id, timestamp, signature }, rawBody, secret, nowMs = 
   return false;
 }
 
-// Read only email the account holder sent themselves, from one of the
-// account's own addresses, that the sender's own domain vouches for.
-function senderAllowed(from, accountEmails, authentication) {
+// Who sent a forwarded email:
+//   "allowed"    one of the person's own addresses, and DMARC passed, so the
+//                address's own domain vouches that it really sent it;
+//   "unconfirmed" one of the person's own addresses, but DMARC did not pass
+//                (no DMARC record, or a forged sender), so it is not read;
+//   "stranger"   anyone else, ignored without a trace.
+// DMARC is required, not just SPF or DKIM: those can pass for a stranger's
+// own domain while the From line shows the person's address.
+function senderStatus(from, ownEmails, authentication) {
   const sender = bareAddress(from);
-  if (!sender) return false;
-  const own = new Set((accountEmails || []).map(bareAddress).filter(Boolean));
-  if (!own.has(sender)) return false;
-  const auth = authentication || {};
-  if (auth.dmarc === "fail") return false;
-  return auth.dkim === "pass" || auth.spf === "pass";
+  if (!sender) return "stranger";
+  const own = new Set((ownEmails || []).map(bareAddress).filter(Boolean));
+  if (!own.has(sender)) return "stranger";
+  return authentication?.dmarc === "pass" ? "allowed" : "unconfirmed";
+}
+
+function senderAllowed(from, ownEmails, authentication) {
+  return senderStatus(from, ownEmails, authentication) === "allowed";
 }
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -156,6 +165,7 @@ module.exports = {
   bareAddress,
   tokenFromRecipients,
   verifySignature,
+  senderStatus,
   senderAllowed,
   emailText,
   maskNumbers,

@@ -370,6 +370,23 @@ async function sendSignUpCodeEmail({ email, code, lang }, transporter) {
   await deliver(email, message, transporter);
 }
 
+// The code that confirms another address to forward emails from
+// (forward-senders.js). Sent to that address, in the person's language.
+async function sendForwardSenderCodeEmail({ email, code, lang }, transporter) {
+  const s = securityStrings(cleanLanguage(lang) || "en");
+  const message = compose(s, {
+    subject: s.t("forwardSenderSubject"),
+    heading: s.t("forwardSenderHeading"),
+    name: "",
+    paragraphs: [s.t("forwardSenderBody", { email })],
+    code,
+    rows: [],
+    after: { after: [s.t("forwardSenderExpiry")] },
+    footer: s.t("securityFooter"),
+  });
+  await deliver(email, message, transporter);
+}
+
 async function sendAlreadyRegisteredEmail({ email, lang, userData }, transporter) {
   const s = securityStrings(cleanLanguage(lang) || userLanguage(userData || {}));
   const message = compose(s, {
@@ -401,6 +418,7 @@ async function sendNoAccountEmail({ email, lang }, transporter) {
 
 module.exports = {
   sendSignUpCodeEmail,
+  sendForwardSenderCodeEmail,
   signUpCodeLink,
   sendAlreadyRegisteredEmail,
   sendNoAccountEmail,
