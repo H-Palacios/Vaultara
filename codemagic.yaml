@@ -64,12 +64,14 @@ workflows:
   # Takes App Store screenshots on an iPhone simulator, so no iPhone or Mac
   # is needed. Needs no Apple signing or App Store Connect key.
   #
-  # The app is built with VAULTARA_SCREENSHOT=plans, which opens the Plans
-  # screen straight away (lib/features/screenshots/screenshot_mode.dart).
-  # The workflow opens it on an iPhone Pro Max simulator, sets the status bar
-  # to 9:41 with a full battery, and saves screenshots as build artifacts.
-  # Start new build > "iPhone simulator for screenshots", wait about 15
-  # minutes, then download plans-*.png from Artifacts. No VNC needed.
+  # The simulator only runs debug builds, and a debug build closes at once
+  # when it is opened without Flutter attached. So each screenshot uses
+  # flutter run, with VAULTARA_SCREENSHOT naming the screen to open
+  # (lib/features/screenshots/screenshot_mode.dart): Individual, Family and
+  # Business, each monthly and yearly. The status bar shows 9:41 and a full
+  # battery. Start new build > "iPhone simulator for screenshots", wait
+  # about 20 minutes, then download the 6 plans-*.png files from Artifacts.
+  # The logs folder has what the app printed, in case one goes wrong.
   ios-simulator:
     name: iPhone simulator for screenshots
     max_build_duration: 60
@@ -85,8 +87,6 @@ workflows:
         script: flutter gen-l10n
       - name: Install CocoaPods
         script: cd ios && pod install --repo-update
-      - name: Build for the iPhone simulator, opening on Plans
-        script: flutter build ios --simulator --debug --dart-define=VAULTARA_SCREENSHOT=plans
       - name: Take the screenshots
         script: |
           DEVICE=$(xcrun simctl list devices available -j | python3 -c '
@@ -99,20 +99,45 @@ workflows:
             xcrun simctl list devices available
             exit 1
           fi
-          mkdir -p screenshots
+          mkdir -p screenshots logs
           xcrun simctl boot "$DEVICE"
           xcrun simctl bootstatus "$DEVICE"
           xcrun simctl status_bar "$DEVICE" override --time 9:41 \
             --batteryState charged --batteryLevel 100 \
             --cellularMode active --cellularBars 4 --wifiBars 3
-          xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
-          xcrun simctl launch "$DEVICE" com.vaultara.app
-          # The first is taken once the screen has loaded; the second later,
-          # in case the first launch of a debug build is slow.
-          sleep 30
-          xcrun simctl io "$DEVICE" screenshot screenshots/plans-1.png
-          sleep 30
-          xcrun simctl io "$DEVICE" screenshot screenshots/plans-2.png
+          for PLAN in individual family business; do
+            for PERIOD in monthly yearly; do
+              NAME="plans-$PLAN-$PERIOD"
+              LOG="logs/$NAME.log"
+              echo "== $NAME"
+              # flutter run stays attached; the sleep keeps its input open.
+              sleep 100000 | flutter run -d "$DEVICE" --debug \
+                --dart-define=VAULTARA_SCREENSHOT="$NAME" > "$LOG" 2>&1 &
+              RUN=$!
+              STARTED=no
+              for i in $(seq 1 90); do
+                if grep -q "Flutter run key commands" "$LOG"; then STARTED=yes; break; fi
+                kill -0 "$RUN" 2>/dev/null || break
+                sleep 10
+              done
+              if [ "$STARTED" = yes ]; then
+                sleep 15
+                xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
+              else
+                echo "The app did not start for $NAME:"
+                tail -40 "$LOG"
+              fi
+              kill "$RUN" 2>/dev/null || true
+              pkill -f "flutter_tools.*run -d $DEVICE" || true
+              pkill -f "sleep 100000" || true
+              xcrun simctl terminate "$DEVICE" com.vaultara.app 2>/dev/null || true
+              sleep 3
+            done
+          done
           ls -l screenshots
+          COUNT=$(ls screenshots/*.png 2>/dev/null | wc -l | tr -d ' ')
+          echo "$COUNT of 6 screenshots taken."
+          [ "$COUNT" = 6 ] || exit 1
     artifacts:
       - screenshots/*.png
+      - logs/*.log

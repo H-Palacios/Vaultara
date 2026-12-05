@@ -34,6 +34,10 @@ class PlansScreen extends StatefulWidget {
 
   final PlanTier? initialTier;
 
+  /// Whether yearly prices show first. Yearly saves money, so it is the
+  /// usual start; monthly is for a screenshot of the monthly prices.
+  final bool initialYearly;
+
   final VoidCallback onUpgrade;
 
   const PlansScreen({
@@ -41,6 +45,7 @@ class PlansScreen extends StatefulWidget {
     required this.isPremium,
     required this.onUpgrade,
     this.initialTier,
+    this.initialYearly = true,
   });
 
   @override
@@ -65,7 +70,7 @@ class _PlansScreenState extends State<PlansScreen> {
   late bool _isPremium;
   late PlanTier _tab;
   bool _tabSettled = false;
-  bool _yearlySelected = true;
+  late bool _yearlySelected;
 
   /// The plan of the product last tapped, until its purchase is confirmed.
   PlanTier? _boughtTier;
@@ -74,6 +79,7 @@ class _PlansScreenState extends State<PlansScreen> {
   void initState() {
     super.initState();
     _isPremium = widget.isPremium;
+    _yearlySelected = widget.initialYearly;
     final initial = widget.initialTier;
     if (initial != null && _tabs.contains(initial)) {
       _tab = initial;
