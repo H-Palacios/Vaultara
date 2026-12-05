@@ -19,7 +19,7 @@
       <a href="/terms/">Terms of Service</a>
     </nav>
     <h1 id="top">Privacy Policy</h1>
-    <p class="meta"><span>Version 2026-12-02</span><span>Last updated 2 December 2026</span></p>
+    <p class="meta"><span>Version 2026-12-05</span><span>Last updated 5 December 2026</span></p>
   </div>
 </header>
 
@@ -123,7 +123,7 @@
   <li><strong>Calendar link:</strong> if you turn on calendar sync, we keep a private link that your calendar app reads, and the choices you make for it: which people and categories to include, whether to add "Renew soon" events and trips, and whether to hide record names. The calendar shows expiry dates, and, if you choose, trip names and dates. Anyone who has the link can read that calendar, so you can make a new link or turn it off at any time, and the old link stops working. Locked records never show their name in the calendar.</li>
   <li><strong>Change history (Business plan):</strong> when someone adds, changes, deletes or restores a shared record, we note who did it, when, the record's name and which fields changed. We never keep the old or new values, and for a locked record we keep no name. Only the business owner can see the history, and only while the account is on the Business plan.</li>
   <li><strong>Messages to the Ivy assistant (paid plans):</strong> the text you type or dictate to it, and the answers it gives. These are saved to your account as chat history so that you can come back to them. A card you have not confirmed yet (for example a new record or a renewal plan) is saved with its details for up to 7 days, so you can still confirm it later; once you confirm or cancel it, only a one-line summary is kept (see <a href="#ai-assistant">section 13</a>). If you take a photo in the chat, only the text your phone reads from it is sent, never the photo.</li>
-  <li><strong>Forwarded emails:</strong> if you forward an email to your private Vaultara address, we read it to get a record ready for you, keep only what was found for 30 days, and never store the email itself (see <a href="#forwarded-emails">section 13.3</a>).</li>
+  <li><strong>Forwarded emails:</strong> if you forward an email to your private Vaultara address, we read it to get a record ready for you, keep only what was found for 30 days, and never store the email itself. If you add other addresses you forward from, we keep those addresses (see <a href="#forwarded-emails">section 13.3</a>).</li>
   <li><strong>Ratings and reports of assistant answers:</strong> if you mark an answer as helpful or not helpful, or report it, we save your rating or the reason for the report, the question you asked and the answer (see <a href="#ai-assistant">section 13</a>).</li>
   <li><strong>Support messages:</strong> anything you send us when you contact us. When you email us from the app's Help screen, the message already contains your app version, phone model, system version, language and whether you are on a free or paid plan, so we can help without asking. It never contains your records, and you can delete those lines before sending. If you ask Ivy to email us, it writes the email for you and shows it first; it is sent only when you tap Confirm. That email contains your message, the same app details, your email address so that we can reply, your account's user ID and, if the problem is about one record, that record's name (never its details or document numbers). After Confirm you can choose to add one screenshot. Your phone saves the picture again first, which removes details such as where it was taken, and only a JPEG or PNG picture of up to 2 MB is accepted. Check that a screenshot shows no ID numbers, passwords or bank details before you add it.</li>
 </ul>
@@ -442,6 +442,10 @@
       <td>We do not store the email. What was found in it is kept for 30 days, then deleted automatically. Resend, Inc. keeps received emails under its own policy.</td>
     </tr>
     <tr>
+      <td>Addresses you forward from</td>
+      <td>Until you remove them or delete your account. A confirmation code is kept only as a scrambled version. It stops working after 15 minutes and is removed when it is used, when you ask for a new one, or when you delete your account.</td>
+    </tr>
+    <tr>
       <td>Emails we send</td>
       <td>Delivery logs kept by Namecheap, Inc. (Private Email) under its own policy</td>
     </tr>
@@ -520,10 +524,11 @@
   <li>If you do not agree, or have no internet connection, the app keeps what your phone read. The same deletion and training terms apply as for the assistant above.</li>
 </ul>
 <h3 id="forwarded-emails">13.3 Forwarding emails to Vaultara</h3>
-<p>You can forward an email about a document, such as a policy renewal or a licence confirmation, to your own private Vaultara address. Vaultara then gets a record ready for you to check.</p>
+<p>You can forward an email about a document, such as a policy renewal or a licence confirmation, to your own private Vaultara address. Vaultara then gets a record ready for you to check. Forwarding emails is part of the paid plans.</p>
 <ul>
   <li>Your address is made of random letters and is not based on your name or email address. You can replace it at any time in the app, and the old address stops working.</li>
-  <li>Emails are received for us by Resend, Inc. (see <a href="#sharing">section 9</a>). Vaultara reads an email only if it was sent from the email address on your account and passes the sender's own email checks (SPF or DKIM). Email from anyone else is ignored, and nothing is added to your account.</li>
+  <li>Emails are received for us by Resend, Inc. (see <a href="#sharing">section 9</a>). Vaultara reads an email only if it was sent from the email address on your account, or from another address you confirmed, and its email provider confirms that it really sent it (DMARC). Email from anyone else is ignored, and nothing is added to your account. If an email shows your address but this cannot be confirmed, it is not read, and the app shows you it was not read.</li>
+  <li>You can add up to 3 other addresses you forward from, for example if you signed in with Apple and hid your email. We send a 6-digit code to the address to check it is yours, and keep the address until you remove it or delete your account. The code is stored only as a scrambled version and stops working after 15 minutes.</li>
   <li>To read it, the subject and text of the email, and its first PDF attachment if there is one and it is small enough, are sent through our servers to Anthropic's AI model. It says what the document is, which country issued it and when it expires. Before the text is sent, every long number, such as policy, ID, account and card numbers, is replaced with # characters. A PDF attachment is sent as it is, so that its dates can be read. Do not forward anything you would not want processed by Anthropic.</li>
   <li>We do not store or log the email itself. We keep only what the app needs to show you: the subject, and the name, type, country and expiry date that were found, and the name of the PDF file. This is deleted automatically after 30 days. A record is added only if you confirm it in the app.</li>
   <li>To prevent misuse, only a limited number of emails per account are read each day.</li>

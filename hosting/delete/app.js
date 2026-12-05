@@ -23,6 +23,7 @@ var FALLBACK={
 "item5":"Your sign-in details and account",
 "item6":"Your life plans and assistant chats",
 "item7":"Your forwarding address and anything found in forwarded emails",
+"item8":"The other addresses you added to forward emails from",
 "subscriptionNote":"Deleting your account does not cancel a subscription. Cancel it in Google Play or the App Store so you are not charged again.",
 "confirmCheck":"I understand that this cannot be undone.",
 "confirmRequired":"Tick the box to confirm.",
@@ -214,7 +215,7 @@ function fillText(){
 document.title=pick("page");
 setText("loadingText",pick("loading"));
 ["requestTitle","requestBody","emailLabel","send","privacy","sentTitle","sentBody","reviewTitle","reviewIntro",
-"item1","item2","item3","item4","item5","item6","item7","subscriptionNote","confirmCheck","doneTitle","newLink"].forEach(function(key){
+"item1","item2","item3","item4","item5","item6","item7","item8","subscriptionNote","confirmCheck","doneTitle","newLink"].forEach(function(key){
 setText(key,pick(key));
 });
 setText("delete",pick("deleteButton"));
