@@ -96,7 +96,7 @@ workflows:
       - name: Install CocoaPods
         script: cd ios && pod install --repo-update
       - name: Build for the iPhone simulator
-        script: flutter build ios --simulator --debug --dart-define=VAULTARA_SCREENSHOT=plans
+        script: flutter build ios --simulator --debug --dart-define=VAULTARA_SCREENSHOT=plans-all
       - name: Take the screenshots
         script: |
           DEVICE=$(xcrun simctl list devices available -j | python3 -c '
@@ -119,67 +119,55 @@ workflows:
           xcrun simctl status_bar "$DEVICE" override --time 9:41 \
             --batteryState charged --batteryLevel 100 \
             --cellularMode active --cellularBars 4 --wifiBars 3
-          # First, open the build directly and keep what it prints, to see
-          # whether it starts on its own and, if it closes, why.
           xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
-          SIMCTL_CHILD_VAULTARA_SCREEN=plans-individual-yearly \
-            xcrun simctl launch --console-pty --terminate-running-process \
-            "$DEVICE" com.vaultara.app > logs/direct-launch.log 2>&1 &
-          DIRECT=$!
-          sleep 40
-          xcrun simctl io "$DEVICE" screenshot screenshots/direct-launch.png
-          kill "$DIRECT" 2>/dev/null || true
-          xcrun simctl terminate "$DEVICE" com.vaultara.app 2>/dev/null || true
-          xcrun simctl listapps "$DEVICE" > logs/installed-apps.txt 2>&1 || true
-          for PLAN in individual family business; do
-            for PERIOD in monthly yearly; do
-              NAME="plans-$PLAN-$PERIOD"
-              LOG="logs/$NAME.log"
-              echo "== $NAME"
-              # flutter run starts the build made above and stays attached; the
-              # sleep keeps its input open. simctl passes SIMCTL_CHILD_ values
-              # on to the app, so it opens on $NAME.
-              export SIMCTL_CHILD_VAULTARA_SCREEN="$NAME"
-              sleep 100000 | flutter run -v -d "$DEVICE" --debug \
-                --use-application-binary=build/ios/iphonesimulator/Runner.app \
-                --dart-define=VAULTARA_SCREENSHOT=plans > "$LOG" 2>&1 &
-              RUN=$!
-              STARTED=no
-              for i in $(seq 1 90); do
-                if grep -q "Flutter run key commands" "$LOG"; then STARTED=yes; break; fi
-                kill -0 "$RUN" 2>/dev/null || break
-                sleep 10
-              done
-              if [ "$STARTED" = yes ]; then
-                sleep 15
-                xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
-              else
-                echo "The app did not start for $NAME. The lines that explain it:"
-                grep -iE "error|exception|fail|denied|not found|unable|crash" "$LOG" | grep -v "^\[ *+[0-9]*ms\] *$" | tail -40
-                # Then open the build directly instead. If it stays open, this
-                # screenshot is the one to use.
-                SIMCTL_CHILD_VAULTARA_SCREEN="$NAME" \
-                  xcrun simctl launch --console-pty --terminate-running-process \
-                  "$DEVICE" com.vaultara.app > "logs/$NAME-direct.log" 2>&1 &
-                DIRECT=$!
-                sleep 30
-                xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
-                kill "$DIRECT" 2>/dev/null || true
-              fi
-              kill "$RUN" 2>/dev/null || true
-              pkill -f "flutter_tools.*run -d $DEVICE" || true
-              pkill -f "sleep 100000" || true
-              xcrun simctl terminate "$DEVICE" com.vaultara.app 2>/dev/null || true
-              sleep 3
-            done
+          CONTAINER=$(xcrun simctl get_app_container "$DEVICE" com.vaultara.app data)
+          MARKS="$CONTAINER/tmp/vaultara_screens.txt"
+          rm -f "$MARKS"
+          # The app shows the 6 plan screens in turn by itself and writes
+          # "VAULTARA_SCREEN_READY <name>" to $MARKS when each is ready.
+          # flutter run keeps it attached; if that cannot start it, the app
+          # is opened directly instead.
+          sleep 100000 | flutter run -v -d "$DEVICE" --debug \
+            --use-application-binary=build/ios/iphonesimulator/Runner.app \
+            --dart-define=VAULTARA_SCREENSHOT=plans-all > logs/flutter-run.log 2>&1 &
+          RUN=$!
+          for i in $(seq 1 60); do
+            if [ -f "$MARKS" ] || grep -q "Flutter run key commands" logs/flutter-run.log; then break; fi
+            kill -0 "$RUN" 2>/dev/null || break
+            sleep 5
           done
+          if ! kill -0 "$RUN" 2>/dev/null && [ ! -f "$MARKS" ]; then
+            echo "flutter run could not start the app; opening it directly."
+            grep -iE "error|exception|fail|unable" logs/flutter-run.log | tail -20
+            xcrun simctl launch --console-pty --terminate-running-process \
+              "$DEVICE" com.vaultara.app > logs/direct-launch.log 2>&1 &
+            DIRECT=$!
+          fi
+          for NAME in plans-individual-monthly plans-individual-yearly \
+                      plans-family-monthly plans-family-yearly \
+                      plans-business-monthly plans-business-yearly; do
+            READY=no
+            for i in $(seq 1 120); do
+              if grep -q "VAULTARA_SCREEN_READY $NAME" "$MARKS" 2>/dev/null; then READY=yes; break; fi
+              sleep 2
+            done
+            if [ "$READY" = yes ]; then
+              xcrun simctl io "$DEVICE" screenshot "screenshots/$NAME.png"
+              echo "Took $NAME"
+            else
+              echo "$NAME never showed."
+            fi
+          done
+          kill "$RUN" 2>/dev/null || true
+          kill "${DIRECT:-}" 2>/dev/null || true
+          pkill -f "flutter_tools.*run -d $DEVICE" || true
+          pkill -f "sleep 100000" || true
+          cp "$MARKS" logs/vaultara_screens.txt 2>/dev/null || true
           ls -l screenshots
           mkdir -p logs/crashes
           cp "$HOME"/Library/Logs/DiagnosticReports/*Runner* logs/crashes/ 2>/dev/null || true
           cp "$HOME"/Library/Logs/DiagnosticReports/*Vaultara* logs/crashes/ 2>/dev/null || true
           ls logs/crashes
-          echo "What the app printed when opened directly:"
-          tail -40 logs/direct-launch.log
           COUNT=$(ls screenshots/plans-*.png 2>/dev/null | wc -l | tr -d ' ')
           echo "$COUNT of 6 screenshots taken."
           [ "$COUNT" = 6 ] || exit 1
