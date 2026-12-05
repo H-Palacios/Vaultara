@@ -99,5 +99,9 @@
   "openAppButton": "باز کردن Vaultara",
   "passkeyAddedSubject": "یک کلید عبور به حساب شما افزوده شد",
   "passkeyAddedHeading": "کلید عبور افزوده شد",
-  "passkeyAddedBody": "همین حالا یک کلید عبور به حساب Vaultara شما افزوده شد. با آن می‌توان بدون رمز شما وارد شد."
+  "passkeyAddedBody": "همین حالا یک کلید عبور به حساب Vaultara شما افزوده شد. با آن می‌توان بدون رمز شما وارد شد.",
+  "forwardSenderSubject": "کد Vaultara شما برای بازارسال ایمیل‌ها",
+  "forwardSenderHeading": "این نشانی را تأیید کنید",
+  "forwardSenderBody": "این کد را در Vaultara وارد کنید تا ایمیل‌ها را از {email} بازارسال کنید.",
+  "forwardSenderExpiry": "کد ۱۵ دقیقه کار می‌کند. اگر آن را درخواست نکرده‌اید، می‌توانید این ایمیل را نادیده بگیرید. بدون کد چیزی تغییر نمی‌کند."
 }

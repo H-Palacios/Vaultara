@@ -99,5 +99,9 @@
   "openAppButton": "Buɗe Vaultara",
   "passkeyAddedSubject": "An ƙara maɓallin shiga a asusunka",
   "passkeyAddedHeading": "An ƙara maɓallin shiga",
-  "passkeyAddedBody": "Yanzu an ƙara maɓallin shiga a asusunka na Vaultara. Ana iya amfani da shi don shiga ba tare da kalmar sirrinka ba."
+  "passkeyAddedBody": "Yanzu an ƙara maɓallin shiga a asusunka na Vaultara. Ana iya amfani da shi don shiga ba tare da kalmar sirrinka ba.",
+  "forwardSenderSubject": "Lambar Vaultara ɗinka don tura imel",
+  "forwardSenderHeading": "Tabbatar da wannan adireshin",
+  "forwardSenderBody": "Shigar da wannan lambar a Vaultara don tura imel daga {email}.",
+  "forwardSenderExpiry": "Lambar tana aiki na minti 15. Idan ba kai ka nema ba, za ka iya watsi da wannan imel. Babu abin da zai canza ba tare da lambar ba."
 }

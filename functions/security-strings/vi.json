@@ -99,5 +99,9 @@
   "openAppButton": "Mở Vaultara",
   "passkeyAddedSubject": "Một khóa truy cập đã được thêm vào tài khoản của bạn",
   "passkeyAddedHeading": "Đã thêm khóa truy cập",
-  "passkeyAddedBody": "Một khóa truy cập vừa được thêm vào tài khoản Vaultara của bạn. Có thể dùng nó để đăng nhập mà không cần mật khẩu của bạn."
+  "passkeyAddedBody": "Một khóa truy cập vừa được thêm vào tài khoản Vaultara của bạn. Có thể dùng nó để đăng nhập mà không cần mật khẩu của bạn.",
+  "forwardSenderSubject": "Mã Vaultara của bạn để chuyển tiếp email",
+  "forwardSenderHeading": "Xác nhận địa chỉ này",
+  "forwardSenderBody": "Nhập mã này trong Vaultara để chuyển tiếp email từ {email}.",
+  "forwardSenderExpiry": "Mã có hiệu lực trong 15 phút. Nếu bạn không yêu cầu, hãy bỏ qua email này. Không có gì thay đổi nếu không có mã."
 }

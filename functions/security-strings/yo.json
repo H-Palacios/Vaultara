@@ -99,5 +99,9 @@
   "openAppButton": "Ṣí Vaultara",
   "passkeyAddedSubject": "A ṣafikun kọ́kọ́rọ́ ìwọlé sí àkọọ́lẹ̀ rẹ",
   "passkeyAddedHeading": "A ti ṣafikun kọ́kọ́rọ́ ìwọlé",
-  "passkeyAddedBody": "A ṣẹ̀ṣẹ̀ ṣafikun kọ́kọ́rọ́ ìwọlé sí àkọọ́lẹ̀ Vaultara rẹ. A lè fi wọlé láìsí ọ̀rọ̀ aṣínà rẹ."
+  "passkeyAddedBody": "A ṣẹ̀ṣẹ̀ ṣafikun kọ́kọ́rọ́ ìwọlé sí àkọọ́lẹ̀ Vaultara rẹ. A lè fi wọlé láìsí ọ̀rọ̀ aṣínà rẹ.",
+  "forwardSenderSubject": "Koodu Vaultara rẹ lati firanṣẹ awọn imeeli siwaju",
+  "forwardSenderHeading": "Jẹrisi adirẹsi yii",
+  "forwardSenderBody": "Tẹ koodu yii sinu Vaultara lati firanṣẹ awọn imeeli siwaju lati {email}.",
+  "forwardSenderExpiry": "Koodu naa n ṣiṣẹ fun iṣẹju 15. Ti o ko ba beere fun un, o le foju imeeli yii. Ko si ohun ti yoo yipada laisi koodu naa."
 }

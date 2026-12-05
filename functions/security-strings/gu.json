@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara ખોલો",
   "passkeyAddedSubject": "તમારા એકાઉન્ટમાં પાસકી ઉમેરાઈ",
   "passkeyAddedHeading": "પાસકી ઉમેરાઈ",
-  "passkeyAddedBody": "હમણાં જ તમારા Vaultara એકાઉન્ટમાં પાસકી ઉમેરાઈ છે. તેનાથી તમારા પાસવર્ડ વિના સાઇન ઇન કરી શકાય છે."
+  "passkeyAddedBody": "હમણાં જ તમારા Vaultara એકાઉન્ટમાં પાસકી ઉમેરાઈ છે. તેનાથી તમારા પાસવર્ડ વિના સાઇન ઇન કરી શકાય છે.",
+  "forwardSenderSubject": "ઇમેઇલ ફોરવર્ડ કરવા માટે તમારો Vaultara કોડ",
+  "forwardSenderHeading": "આ સરનામાની પુષ્ટિ કરો",
+  "forwardSenderBody": "{email} પરથી ઇમેઇલ ફોરવર્ડ કરવા માટે Vaultaraમાં આ કોડ દાખલ કરો.",
+  "forwardSenderExpiry": "કોડ 15 મિનિટ ચાલે છે. જો તમે તે માંગ્યો નથી, તો આ ઇમેઇલને અવગણી શકો છો. કોડ વિના કંઈ બદલાતું નથી."
 }

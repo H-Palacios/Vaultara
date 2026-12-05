@@ -4666,5 +4666,15 @@
   "passkeySignIn": "Inicia la sessió amb una clau d'accés",
   "passkeyNotRecognised": "Aquesta clau d'accés no està vinculada a cap compte de Vaultara.",
   "passkeyUnsupported": "Les claus d'accés no es poden fer servir en aquest telèfon.",
-  "passkeyTooMany": "Massa intents. Espera una estona i torna-ho a provar."
+  "passkeyTooMany": "Massa intents. Espera una estona i torna-ho a provar.",
+  "forwardAlsoFrom": "També pots reenviar des de",
+  "forwardAddSender": "Afegeix una altra adreça",
+  "forwardAddSenderBody": "Introdueix una adreça des de la qual reenvies. Vaultara hi envia un codi de 6 xifres per comprovar que és teva.",
+  "forwardSendCode": "Envia el codi",
+  "forwardCodeTitle": "Introdueix el codi",
+  "forwardCodeBody": "Vaultara ha enviat un codi de 6 xifres a {email}. Funciona durant 15 minuts.",
+  "forwardCodeWrong": "Aquest codi és incorrecte o ha caducat.",
+  "forwardSenderError": "No es pot afegir aquesta adreça. Comprova-la i torna-ho a provar.",
+  "forwardRelayNote": "Vas amagar el correu en iniciar la sessió amb Apple, així que ningú pot enviar des d'aquesta adreça. Afegeix l'adreça des de la qual reenvies.",
+  "forwardUnverified": "No s'ha pogut confirmar que aquest correu sigui teu, així que no s'ha llegit."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Opne Vaultara",
   "passkeyAddedSubject": "Ein tilgangsnøkkel er lagd til i kontoen din",
   "passkeyAddedHeading": "Tilgangsnøkkel lagd til",
-  "passkeyAddedBody": "Ein tilgangsnøkkel vart nettopp lagd til i Vaultara-kontoen din. Han kan brukast til å logge på utan passordet ditt."
+  "passkeyAddedBody": "Ein tilgangsnøkkel vart nettopp lagd til i Vaultara-kontoen din. Han kan brukast til å logge på utan passordet ditt.",
+  "forwardSenderSubject": "Vaultara-koden din for å vidaresende e-post",
+  "forwardSenderHeading": "Stadfest denne adressa",
+  "forwardSenderBody": "Skriv inn denne koden i Vaultara for å vidaresende e-post frå {email}.",
+  "forwardSenderExpiry": "Koden verkar i 15 minutt. Om du ikkje bad om han, kan du sjå bort frå denne e-posten. Ingenting endrar seg utan koden."
 }

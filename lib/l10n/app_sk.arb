@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Prihlásiť sa prístupovým kľúčom",
   "passkeyNotRecognised": "Tento prístupový kľúč nie je prepojený so žiadnym účtom Vaultara.",
   "passkeyUnsupported": "Na tomto telefóne nemožno prístupové kľúče používať.",
-  "passkeyTooMany": "Príliš veľa pokusov. Chvíľu počkajte a skúste to znova."
+  "passkeyTooMany": "Príliš veľa pokusov. Chvíľu počkajte a skúste to znova.",
+  "forwardAlsoFrom": "Preposielať môžete aj z",
+  "forwardAddSender": "Pridať ďalšiu adresu",
+  "forwardAddSenderBody": "Zadajte adresu, z ktorej preposielate. Vaultara na ňu pošle 6-miestny kód, aby overil, že je vaša.",
+  "forwardSendCode": "Poslať kód",
+  "forwardCodeTitle": "Zadajte kód",
+  "forwardCodeBody": "Vaultara poslal 6-miestny kód na {email}. Platí 15 minút.",
+  "forwardCodeWrong": "Tento kód je nesprávny alebo vypršal.",
+  "forwardSenderError": "Túto adresu nemožno pridať. Skontrolujte ju a skúste to znova.",
+  "forwardRelayNote": "Pri prihlásení cez Apple ste skryli svoj e-mail, takže z tej adresy nemôže nikto posielať. Pridajte adresu, z ktorej preposielate.",
+  "forwardUnverified": "Nepodarilo sa potvrdiť, že tento e-mail je od vás, preto nebol prečítaný."
 }

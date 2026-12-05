@@ -99,5 +99,9 @@
   "openAppButton": "Ava Vaultara",
   "passkeyAddedSubject": "Sinu kontole lisati pääsuvõti",
   "passkeyAddedHeading": "Pääsuvõti lisatud",
-  "passkeyAddedBody": "Sinu Vaultara kontole lisati just pääsuvõti. Sellega saab sisse logida ilma sinu paroolita."
+  "passkeyAddedBody": "Sinu Vaultara kontole lisati just pääsuvõti. Sellega saab sisse logida ilma sinu paroolita.",
+  "forwardSenderSubject": "Sinu Vaultara kood e-kirjade edasisaatmiseks",
+  "forwardSenderHeading": "Kinnita see aadress",
+  "forwardSenderBody": "Sisesta see kood Vaultaras, et saata e-kirju edasi aadressilt {email}.",
+  "forwardSenderExpiry": "Kood kehtib 15 minutit. Kui sa seda ei küsinud, võid selle e-kirja eirata. Ilma koodita ei muutu midagi."
 }

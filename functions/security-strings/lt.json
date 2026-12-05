@@ -99,5 +99,9 @@
   "openAppButton": "Atidaryti Vaultara",
   "passkeyAddedSubject": "Prie jūsų paskyros pridėtas prieigos raktas",
   "passkeyAddedHeading": "Prieigos raktas pridėtas",
-  "passkeyAddedBody": "Prie jūsų Vaultara paskyros ką tik pridėtas prieigos raktas. Juo galima prisijungti be jūsų slaptažodžio."
+  "passkeyAddedBody": "Prie jūsų Vaultara paskyros ką tik pridėtas prieigos raktas. Juo galima prisijungti be jūsų slaptažodžio.",
+  "forwardSenderSubject": "Jūsų Vaultara kodas laiškams persiųsti",
+  "forwardSenderHeading": "Patvirtinkite šį adresą",
+  "forwardSenderBody": "Įveskite šį kodą Vaultara, kad galėtumėte persiųsti laiškus iš {email}.",
+  "forwardSenderExpiry": "Kodas galioja 15 minučių. Jei jo neprašėte, galite nekreipti dėmesio į šį laišką. Be kodo niekas nepasikeis."
 }

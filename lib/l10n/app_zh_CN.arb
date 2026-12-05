@@ -4635,5 +4635,15 @@
   "passkeySignIn": "使用通行密钥登录",
   "passkeyNotRecognised": "此通行密钥未关联任何 Vaultara 账户。",
   "passkeyUnsupported": "此手机无法使用通行密钥。",
-  "passkeyTooMany": "尝试次数过多。请稍等后再试。"
+  "passkeyTooMany": "尝试次数过多。请稍等后再试。",
+  "forwardAlsoFrom": "你也可以从以下地址转发",
+  "forwardAddSender": "添加其他地址",
+  "forwardAddSenderBody": "输入你用来转发的地址。Vaultara 会向该地址发送 6 位验证码，确认它属于你。",
+  "forwardSendCode": "发送验证码",
+  "forwardCodeTitle": "输入验证码",
+  "forwardCodeBody": "Vaultara 已向 {email} 发送 6 位验证码，15 分钟内有效。",
+  "forwardCodeWrong": "验证码错误或已过期。",
+  "forwardSenderError": "无法添加此地址。请检查后重试。",
+  "forwardRelayNote": "你用 Apple 登录时隐藏了邮箱，因此没有人能从该地址发送邮件。请添加你用来转发的地址。",
+  "forwardUnverified": "无法确认这封邮件来自你，因此未读取。"
 }

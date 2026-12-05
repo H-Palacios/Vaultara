@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Inloggen met een passkey",
   "passkeyNotRecognised": "Deze passkey hoort bij geen enkel Vaultara-account.",
   "passkeyUnsupported": "Passkeys werken niet op deze telefoon.",
-  "passkeyTooMany": "Te veel pogingen. Wacht even en probeer het opnieuw."
+  "passkeyTooMany": "Te veel pogingen. Wacht even en probeer het opnieuw.",
+  "forwardAlsoFrom": "Je kunt ook doorsturen vanaf",
+  "forwardAddSender": "Ander adres toevoegen",
+  "forwardAddSenderBody": "Vul een adres in waarvandaan je doorstuurt. Vaultara stuurt er een 6-cijferige code naartoe om te controleren dat het van jou is.",
+  "forwardSendCode": "Code sturen",
+  "forwardCodeTitle": "Vul de code in",
+  "forwardCodeBody": "Vaultara heeft een 6-cijferige code naar {email} gestuurd. Hij werkt 15 minuten.",
+  "forwardCodeWrong": "Die code is onjuist of verlopen.",
+  "forwardSenderError": "Dit adres kan niet worden toegevoegd. Controleer het en probeer het opnieuw.",
+  "forwardRelayNote": "Je hebt je e-mailadres verborgen toen je inlogde met Apple, dus niemand kan vanaf dat adres sturen. Voeg het adres toe waarvandaan je doorstuurt.",
+  "forwardUnverified": "Er kon niet worden bevestigd dat deze e-mail van jou kwam, dus hij is niet gelezen."
 }

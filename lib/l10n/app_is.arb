@@ -4640,5 +4640,15 @@
   "passkeySignIn": "Skrá inn með aðgangslykli",
   "passkeyNotRecognised": "Þessi aðgangslykill er ekki tengdur neinum Vaultara-reikningi.",
   "passkeyUnsupported": "Ekki er hægt að nota aðgangslykla í þessum síma.",
-  "passkeyTooMany": "Of margar tilraunir. Bíddu aðeins og reyndu aftur."
+  "passkeyTooMany": "Of margar tilraunir. Bíddu aðeins og reyndu aftur.",
+  "forwardAlsoFrom": "Þú getur líka áframsent frá",
+  "forwardAddSender": "Bæta við öðru netfangi",
+  "forwardAddSenderBody": "Sláðu inn netfang sem þú áframsendir frá. Vaultara sendir þangað 6 stafa kóða til að staðfesta að það sé þitt.",
+  "forwardSendCode": "Senda kóða",
+  "forwardCodeTitle": "Sláðu inn kóðann",
+  "forwardCodeBody": "Vaultara sendi 6 stafa kóða á {email}. Hann virkar í 15 mínútur.",
+  "forwardCodeWrong": "Kóðinn er rangur eða útrunninn.",
+  "forwardSenderError": "Ekki er hægt að bæta þessu netfangi við. Athugaðu það og reyndu aftur.",
+  "forwardRelayNote": "Þú faldir netfangið þitt þegar þú skráðir þig inn með Apple, svo enginn getur sent frá því netfangi. Bættu við netfanginu sem þú áframsendir frá.",
+  "forwardUnverified": "Ekki tókst að staðfesta að þessi tölvupóstur væri frá þér, svo hann var ekki lesinn."
 }

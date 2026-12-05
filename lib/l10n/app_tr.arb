@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Geçiş anahtarıyla giriş yap",
   "passkeyNotRecognised": "Bu geçiş anahtarı hiçbir Vaultara hesabına bağlı değil.",
   "passkeyUnsupported": "Bu telefonda geçiş anahtarları kullanılamıyor.",
-  "passkeyTooMany": "Çok fazla deneme. Biraz bekleyip tekrar dene."
+  "passkeyTooMany": "Çok fazla deneme. Biraz bekleyip tekrar dene.",
+  "forwardAlsoFrom": "Şu adresten de iletebilirsiniz",
+  "forwardAddSender": "Başka bir adres ekle",
+  "forwardAddSenderBody": "İlettiğiniz adresi girin. Vaultara, adresin size ait olduğunu kontrol etmek için oraya 6 haneli bir kod gönderir.",
+  "forwardSendCode": "Kodu gönder",
+  "forwardCodeTitle": "Kodu girin",
+  "forwardCodeBody": "Vaultara, {email} adresine 6 haneli bir kod gönderdi. 15 dakika geçerlidir.",
+  "forwardCodeWrong": "Bu kod yanlış veya süresi dolmuş.",
+  "forwardSenderError": "Bu adres eklenemiyor. Kontrol edip tekrar deneyin.",
+  "forwardRelayNote": "Apple ile giriş yaparken e-postanızı gizlediniz, bu yüzden o adresten kimse gönderemez. İlettiğiniz adresi ekleyin.",
+  "forwardUnverified": "Bu e-postanın sizden geldiği doğrulanamadı, bu yüzden okunmadı."
 }

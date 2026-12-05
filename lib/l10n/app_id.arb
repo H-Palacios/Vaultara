@@ -4640,5 +4640,15 @@
   "passkeySignIn": "Masuk dengan kunci sandi",
   "passkeyNotRecognised": "Kunci sandi ini tidak terhubung ke akun Vaultara mana pun.",
   "passkeyUnsupported": "Kunci sandi tidak dapat digunakan di ponsel ini.",
-  "passkeyTooMany": "Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi."
+  "passkeyTooMany": "Terlalu banyak percobaan. Tunggu sebentar lalu coba lagi.",
+  "forwardAlsoFrom": "Anda juga bisa meneruskan dari",
+  "forwardAddSender": "Tambah alamat lain",
+  "forwardAddSenderBody": "Masukkan alamat yang Anda gunakan untuk meneruskan. Vaultara mengirim kode 6 digit ke alamat itu untuk memastikan alamat itu milik Anda.",
+  "forwardSendCode": "Kirim kode",
+  "forwardCodeTitle": "Masukkan kode",
+  "forwardCodeBody": "Vaultara mengirim kode 6 digit ke {email}. Kode berlaku 15 menit.",
+  "forwardCodeWrong": "Kode itu salah atau sudah kedaluwarsa.",
+  "forwardSenderError": "Alamat ini tidak dapat ditambahkan. Periksa lalu coba lagi.",
+  "forwardRelayNote": "Anda menyembunyikan email saat masuk dengan Apple, jadi tidak ada yang bisa mengirim dari alamat itu. Tambahkan alamat yang Anda gunakan untuk meneruskan.",
+  "forwardUnverified": "Email ini tidak dapat dipastikan berasal dari Anda, jadi tidak dibaca."
 }

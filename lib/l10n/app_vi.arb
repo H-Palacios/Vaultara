@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Đăng nhập bằng khóa truy cập",
   "passkeyNotRecognised": "Khóa truy cập này không được liên kết với tài khoản Vaultara nào.",
   "passkeyUnsupported": "Không thể dùng khóa truy cập trên điện thoại này.",
-  "passkeyTooMany": "Quá nhiều lần thử. Hãy đợi một lúc rồi thử lại."
+  "passkeyTooMany": "Quá nhiều lần thử. Hãy đợi một lúc rồi thử lại.",
+  "forwardAlsoFrom": "Bạn cũng có thể chuyển tiếp từ",
+  "forwardAddSender": "Thêm địa chỉ khác",
+  "forwardAddSenderBody": "Nhập địa chỉ bạn dùng để chuyển tiếp. Vaultara sẽ gửi mã 6 chữ số đến đó để kiểm tra địa chỉ là của bạn.",
+  "forwardSendCode": "Gửi mã",
+  "forwardCodeTitle": "Nhập mã",
+  "forwardCodeBody": "Vaultara đã gửi mã 6 chữ số đến {email}. Mã có hiệu lực trong 15 phút.",
+  "forwardCodeWrong": "Mã này sai hoặc đã hết hạn.",
+  "forwardSenderError": "Không thể thêm địa chỉ này. Hãy kiểm tra và thử lại.",
+  "forwardRelayNote": "Bạn đã ẩn email khi đăng nhập bằng Apple, nên không ai có thể gửi từ địa chỉ đó. Hãy thêm địa chỉ bạn dùng để chuyển tiếp.",
+  "forwardUnverified": "Không thể xác nhận email này đến từ bạn, nên nó chưa được đọc."
 }

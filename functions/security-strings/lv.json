@@ -99,5 +99,9 @@
   "openAppButton": "Atvērt Vaultara",
   "passkeyAddedSubject": "Tavam kontam tika pievienota piekļuves atslēga",
   "passkeyAddedHeading": "Piekļuves atslēga pievienota",
-  "passkeyAddedBody": "Tavam Vaultara kontam tikko tika pievienota piekļuves atslēga. Ar to var pierakstīties bez tavas paroles."
+  "passkeyAddedBody": "Tavam Vaultara kontam tikko tika pievienota piekļuves atslēga. Ar to var pierakstīties bez tavas paroles.",
+  "forwardSenderSubject": "Jūsu Vaultara kods e-pastu pārsūtīšanai",
+  "forwardSenderHeading": "Apstipriniet šo adresi",
+  "forwardSenderBody": "Ievadiet šo kodu Vaultara, lai pārsūtītu e-pastus no {email}.",
+  "forwardSenderExpiry": "Kods darbojas 15 minūtes. Ja to nepieprasījāt, varat ignorēt šo e-pastu. Bez koda nekas nemainās."
 }

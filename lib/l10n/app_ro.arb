@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Conectează-te cu o cheie de acces",
   "passkeyNotRecognised": "Această cheie de acces nu este legată de niciun cont Vaultara.",
   "passkeyUnsupported": "Cheile de acces nu pot fi folosite pe acest telefon.",
-  "passkeyTooMany": "Prea multe încercări. Așteaptă puțin și încearcă din nou."
+  "passkeyTooMany": "Prea multe încercări. Așteaptă puțin și încearcă din nou.",
+  "forwardAlsoFrom": "Poți redirecționa și de la",
+  "forwardAddSender": "Adaugă altă adresă",
+  "forwardAddSenderBody": "Introdu o adresă de la care redirecționezi. Vaultara îi trimite un cod din 6 cifre ca să verifice că este a ta.",
+  "forwardSendCode": "Trimite codul",
+  "forwardCodeTitle": "Introdu codul",
+  "forwardCodeBody": "Vaultara a trimis un cod din 6 cifre la {email}. Este valabil 15 minute.",
+  "forwardCodeWrong": "Codul este greșit sau a expirat.",
+  "forwardSenderError": "Această adresă nu poate fi adăugată. Verific-o și încearcă din nou.",
+  "forwardRelayNote": "Ți-ai ascuns e-mailul când te-ai conectat cu Apple, așa că nimeni nu poate trimite de la acea adresă. Adaugă adresa de la care redirecționezi.",
+  "forwardUnverified": "Nu s-a putut confirma că acest e-mail vine de la tine, așa că nu a fost citit."
 }

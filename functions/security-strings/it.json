@@ -99,5 +99,9 @@
   "openAppButton": "Apri Vaultara",
   "passkeyAddedSubject": "Al tuo account è stata aggiunta una passkey",
   "passkeyAddedHeading": "Passkey aggiunta",
-  "passkeyAddedBody": "Al tuo account Vaultara è appena stata aggiunta una passkey. Può essere usata per accedere senza la tua password."
+  "passkeyAddedBody": "Al tuo account Vaultara è appena stata aggiunta una passkey. Può essere usata per accedere senza la tua password.",
+  "forwardSenderSubject": "Il tuo codice Vaultara per inoltrare email",
+  "forwardSenderHeading": "Conferma questo indirizzo",
+  "forwardSenderBody": "Inserisci questo codice in Vaultara per inoltrare email da {email}.",
+  "forwardSenderExpiry": "Il codice vale per 15 minuti. Se non l'hai richiesto, puoi ignorare questa email. Senza il codice non cambia nulla."
 }

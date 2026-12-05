@@ -99,5 +99,9 @@
   "openAppButton": "Открыть Vaultara",
   "passkeyAddedSubject": "В ваш аккаунт добавлен ключ доступа",
   "passkeyAddedHeading": "Ключ доступа добавлен",
-  "passkeyAddedBody": "В ваш аккаунт Vaultara только что добавлен ключ доступа. С ним можно войти без вашего пароля."
+  "passkeyAddedBody": "В ваш аккаунт Vaultara только что добавлен ключ доступа. С ним можно войти без вашего пароля.",
+  "forwardSenderSubject": "Ваш код Vaultara для пересылки писем",
+  "forwardSenderHeading": "Подтвердите этот адрес",
+  "forwardSenderBody": "Введите этот код в Vaultara, чтобы пересылать письма с {email}.",
+  "forwardSenderExpiry": "Код действует 15 минут. Если вы его не запрашивали, просто проигнорируйте это письмо. Без кода ничего не изменится."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Otevřít Vaultaru",
   "passkeyAddedSubject": "K vašemu účtu byl přidán přístupový klíč",
   "passkeyAddedHeading": "Přístupový klíč přidán",
-  "passkeyAddedBody": "K vašemu účtu Vaultara byl právě přidán přístupový klíč. Lze se jím přihlásit bez vašeho hesla."
+  "passkeyAddedBody": "K vašemu účtu Vaultara byl právě přidán přístupový klíč. Lze se jím přihlásit bez vašeho hesla.",
+  "forwardSenderSubject": "Váš kód Vaultara pro přeposílání e-mailů",
+  "forwardSenderHeading": "Potvrďte tuto adresu",
+  "forwardSenderBody": "Zadejte tento kód ve Vaultara, abyste mohli přeposílat e-maily z {email}.",
+  "forwardSenderExpiry": "Kód platí 15 minut. Pokud jste o něj nežádali, můžete tento e-mail ignorovat. Bez kódu se nic nezmění."
 }

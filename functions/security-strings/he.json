@@ -99,5 +99,9 @@
   "openAppButton": "פתיחת Vaultara",
   "passkeyAddedSubject": "מפתח גישה נוסף לחשבון שלך",
   "passkeyAddedHeading": "מפתח הגישה נוסף",
-  "passkeyAddedBody": "מפתח גישה נוסף עכשיו לחשבון Vaultara שלך. אפשר להשתמש בו כדי להיכנס בלי הסיסמה שלך."
+  "passkeyAddedBody": "מפתח גישה נוסף עכשיו לחשבון Vaultara שלך. אפשר להשתמש בו כדי להיכנס בלי הסיסמה שלך.",
+  "forwardSenderSubject": "קוד Vaultara שלכם להעברת אימיילים",
+  "forwardSenderHeading": "אישור הכתובת הזו",
+  "forwardSenderBody": "הזינו את הקוד הזה ב-Vaultara כדי להעביר אימיילים מ-{email}.",
+  "forwardSenderExpiry": "הקוד תקף ל-15 דקות. אם לא ביקשתם אותו, אפשר להתעלם מהאימייל הזה. שום דבר לא משתנה בלי הקוד."
 }

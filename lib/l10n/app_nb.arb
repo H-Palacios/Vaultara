@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Logg på med en tilgangsnøkkel",
   "passkeyNotRecognised": "Denne tilgangsnøkkelen er ikke knyttet til en Vaultara-konto.",
   "passkeyUnsupported": "Tilgangsnøkler kan ikke brukes på denne telefonen.",
-  "passkeyTooMany": "For mange forsøk. Vent litt og prøv igjen."
+  "passkeyTooMany": "For mange forsøk. Vent litt og prøv igjen.",
+  "forwardAlsoFrom": "Du kan også videresende fra",
+  "forwardAddSender": "Legg til en annen adresse",
+  "forwardAddSenderBody": "Skriv inn en adresse du videresender fra. Vaultara sender en 6-sifret kode dit for å sjekke at den er din.",
+  "forwardSendCode": "Send kode",
+  "forwardCodeTitle": "Skriv inn koden",
+  "forwardCodeBody": "Vaultara sendte en 6-sifret kode til {email}. Den virker i 15 minutter.",
+  "forwardCodeWrong": "Koden er feil eller utløpt.",
+  "forwardSenderError": "Denne adressen kan ikke legges til. Sjekk den og prøv igjen.",
+  "forwardRelayNote": "Du skjulte e-postadressen din da du logget inn med Apple, så ingen kan sende fra den adressen. Legg til adressen du videresender fra.",
+  "forwardUnverified": "Det kunne ikke bekreftes at denne e-posten kom fra deg, så den ble ikke lest."
 }

@@ -4649,5 +4649,15 @@
   "passkeySignIn": "Hyr me një çelës kalimi",
   "passkeyNotRecognised": "Ky çelës kalimi nuk është i lidhur me asnjë llogari Vaultara.",
   "passkeyUnsupported": "Çelësat e kalimit nuk mund të përdoren në këtë telefon.",
-  "passkeyTooMany": "Shumë përpjekje. Prit pak dhe provo përsëri."
+  "passkeyTooMany": "Shumë përpjekje. Prit pak dhe provo përsëri.",
+  "forwardAlsoFrom": "Mund të përcillni edhe nga",
+  "forwardAddSender": "Shto një adresë tjetër",
+  "forwardAddSenderBody": "Shkruani një adresë nga e cila përcillni. Vaultara i dërgon një kod 6-shifror për të kontrolluar që është e juaja.",
+  "forwardSendCode": "Dërgo kodin",
+  "forwardCodeTitle": "Shkruani kodin",
+  "forwardCodeBody": "Vaultara dërgoi një kod 6-shifror te {email}. Vlen për 15 minuta.",
+  "forwardCodeWrong": "Ky kod është i gabuar ose ka skaduar.",
+  "forwardSenderError": "Kjo adresë nuk mund të shtohet. Kontrollojeni dhe provoni përsëri.",
+  "forwardRelayNote": "E fshehët email-in tuaj kur hytë me Apple, ndaj askush nuk mund të dërgojë nga ajo adresë. Shtoni adresën nga e cila përcillni.",
+  "forwardUnverified": "Nuk u konfirmua që ky email vjen nga ju, ndaj nuk u lexua."
 }

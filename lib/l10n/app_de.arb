@@ -4666,5 +4666,15 @@
   "passkeySignIn": "Mit Passkey anmelden",
   "passkeyNotRecognised": "Dieser Passkey gehört zu keinem Vaultara-Konto.",
   "passkeyUnsupported": "Passkeys funktionieren auf diesem Handy nicht.",
-  "passkeyTooMany": "Zu viele Versuche. Warte eine Weile und versuche es noch einmal."
+  "passkeyTooMany": "Zu viele Versuche. Warte eine Weile und versuche es noch einmal.",
+  "forwardAlsoFrom": "Du kannst auch weiterleiten von",
+  "forwardAddSender": "Weitere Adresse hinzufügen",
+  "forwardAddSenderBody": "Gib eine Adresse ein, von der du weiterleitest. Vaultara schickt ihr einen 6-stelligen Code, um zu prüfen, dass sie dir gehört.",
+  "forwardSendCode": "Code senden",
+  "forwardCodeTitle": "Code eingeben",
+  "forwardCodeBody": "Vaultara hat einen 6-stelligen Code an {email} geschickt. Er gilt 15 Minuten.",
+  "forwardCodeWrong": "Dieser Code ist falsch oder abgelaufen.",
+  "forwardSenderError": "Diese Adresse kann nicht hinzugefügt werden. Prüfe sie und versuche es noch einmal.",
+  "forwardRelayNote": "Du hast deine E-Mail bei der Anmeldung mit Apple verborgen, daher kann niemand von dieser Adresse senden. Füge die Adresse hinzu, von der du weiterleitest.",
+  "forwardUnverified": "Es konnte nicht bestätigt werden, dass diese E-Mail von dir kommt, daher wurde sie nicht gelesen."
 }

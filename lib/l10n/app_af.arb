@@ -4673,5 +4673,15 @@
   "passkeySignIn": "Meld aan met 'n wagwoordsleutel",
   "passkeyNotRecognised": "Hierdie wagwoordsleutel is nie aan 'n Vaultara-rekening gekoppel nie.",
   "passkeyUnsupported": "Wagwoordsleutels kan nie op hierdie foon gebruik word nie.",
-  "passkeyTooMany": "Te veel pogings. Wag 'n rukkie en probeer weer."
+  "passkeyTooMany": "Te veel pogings. Wag 'n rukkie en probeer weer.",
+  "forwardAlsoFrom": "Jy kan ook aanstuur vanaf",
+  "forwardAddSender": "Voeg nog 'n adres by",
+  "forwardAddSenderBody": "Voer 'n adres in waarvandaan jy aanstuur. Vaultara e-pos 'n 6-syferkode daarheen om te kyk dat dit joune is.",
+  "forwardSendCode": "Stuur kode",
+  "forwardCodeTitle": "Voer die kode in",
+  "forwardCodeBody": "Vaultara het 'n 6-syferkode na {email} gestuur. Dit werk vir 15 minute.",
+  "forwardCodeWrong": "Daardie kode is verkeerd of het verval.",
+  "forwardSenderError": "Hierdie adres kan nie bygevoeg word nie. Gaan dit na en probeer weer.",
+  "forwardRelayNote": "Jy het jou e-pos versteek toe jy met Apple aangemeld het, so niemand kan van daardie adres af stuur nie. Voeg die adres by waarvandaan jy aanstuur.",
+  "forwardUnverified": "Daar kon nie bevestig word dat hierdie e-pos van jou kom nie, so dit is nie gelees nie."
 }

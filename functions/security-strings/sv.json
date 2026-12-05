@@ -99,5 +99,9 @@
   "openAppButton": "Öppna Vaultara",
   "passkeyAddedSubject": "En nyckel har lagts till i ditt konto",
   "passkeyAddedHeading": "Nyckel tillagd",
-  "passkeyAddedBody": "En nyckel har just lagts till i ditt Vaultara-konto. Den kan användas för att logga in utan ditt lösenord."
+  "passkeyAddedBody": "En nyckel har just lagts till i ditt Vaultara-konto. Den kan användas för att logga in utan ditt lösenord.",
+  "forwardSenderSubject": "Din Vaultara-kod för att vidarebefordra mejl",
+  "forwardSenderHeading": "Bekräfta den här adressen",
+  "forwardSenderBody": "Ange den här koden i Vaultara för att vidarebefordra mejl från {email}.",
+  "forwardSenderExpiry": "Koden gäller i 15 minuter. Om du inte bad om den kan du strunta i det här mejlet. Inget ändras utan koden."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Otvori Vaultaru",
   "passkeyAddedSubject": "Vašem računu je dodan pristupni ključ",
   "passkeyAddedHeading": "Pristupni ključ je dodan",
-  "passkeyAddedBody": "Vašem Vaultara računu upravo je dodan pristupni ključ. Njime se može prijaviti bez vaše lozinke."
+  "passkeyAddedBody": "Vašem Vaultara računu upravo je dodan pristupni ključ. Njime se može prijaviti bez vaše lozinke.",
+  "forwardSenderSubject": "Vaš Vaultara kod za prosljeđivanje e-mailova",
+  "forwardSenderHeading": "Potvrdite ovu adresu",
+  "forwardSenderBody": "Unesite ovaj kod u Vaultara da prosljeđujete e-mailove sa {email}.",
+  "forwardSenderExpiry": "Kod važi 15 minuta. Ako ga niste tražili, možete zanemariti ovaj e-mail. Bez koda se ništa ne mijenja."
 }

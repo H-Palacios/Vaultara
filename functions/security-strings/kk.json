@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara-ны ашу",
   "passkeyAddedSubject": "Аккаунтыңызға кіру кілті қосылды",
   "passkeyAddedHeading": "Кіру кілті қосылды",
-  "passkeyAddedBody": "Vaultara аккаунтыңызға жаңа ғана кіру кілті қосылды. Онымен құпиясөзіңізсіз кіруге болады."
+  "passkeyAddedBody": "Vaultara аккаунтыңызға жаңа ғана кіру кілті қосылды. Онымен құпиясөзіңізсіз кіруге болады.",
+  "forwardSenderSubject": "Хаттарды бағыттауға арналған Vaultara кодыңыз",
+  "forwardSenderHeading": "Бұл мекенжайды растаңыз",
+  "forwardSenderBody": "{email} мекенжайынан хаттарды бағыттау үшін бұл кодты Vaultara-ға енгізіңіз.",
+  "forwardSenderExpiry": "Код 15 минут жарамды. Егер сіз сұрамасаңыз, бұл хатты елемеуге болады. Кодсыз ештеңе өзгермейді."
 }

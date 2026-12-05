@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Bi mifteya derbasbûnê têkeve",
   "passkeyNotRecognised": "Ev mifteya derbasbûnê bi tu hesabekî Vaultara ve girêdayî nîne.",
   "passkeyUnsupported": "Mifteyên derbasbûnê li ser vê telefonê nayên bikaranîn.",
-  "passkeyTooMany": "Gelek hewldan. Hinekî bisekine û dîsa biceribîne."
+  "passkeyTooMany": "Gelek hewldan. Hinekî bisekine û dîsa biceribîne.",
+  "forwardAlsoFrom": "Tu dikarî ji vê navnîşanê jî bişînî",
+  "forwardAddSender": "Navnîşaneke din lê zêde bike",
+  "forwardAddSenderBody": "Navnîşana ku tu jê dişînî binivîse. Vaultara kodeke 6 hejmarî dişîne wê da ku piştrast bike ku ya te ye.",
+  "forwardSendCode": "Kodê bişîne",
+  "forwardCodeTitle": "Kodê binivîse",
+  "forwardCodeBody": "Vaultara kodeke 6 hejmarî şand {email}. 15 deqîqeyan dixebite.",
+  "forwardCodeWrong": "Ev kod şaş e an jî dema wê derbas bûye.",
+  "forwardSenderError": "Ev navnîşan nayê zêdekirin. Kontrol bike û dîsa biceribîne.",
+  "forwardRelayNote": "Dema ku te bi Apple têket, te e-nameya xwe veşart, ji ber vê yekê kes nikare ji wê navnîşanê bişîne. Navnîşana ku tu jê dişînî lê zêde bike.",
+  "forwardUnverified": "Nehat piştrastkirin ku ev e-name ji te hatiye, ji ber vê yekê nehat xwendin."
 }

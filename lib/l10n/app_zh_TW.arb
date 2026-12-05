@@ -4628,5 +4628,15 @@
   "passkeySignIn": "使用通行金鑰登入",
   "passkeyNotRecognised": "此通行金鑰未連結任何 Vaultara 帳戶。",
   "passkeyUnsupported": "此手機無法使用通行金鑰。",
-  "passkeyTooMany": "嘗試次數過多。請稍候再試。"
+  "passkeyTooMany": "嘗試次數過多。請稍候再試。",
+  "forwardAlsoFrom": "你也可以從以下地址轉寄",
+  "forwardAddSender": "新增其他地址",
+  "forwardAddSenderBody": "輸入你用來轉寄的地址。Vaultara 會寄送 6 位數驗證碼到該地址，確認它屬於你。",
+  "forwardSendCode": "寄送驗證碼",
+  "forwardCodeTitle": "輸入驗證碼",
+  "forwardCodeBody": "Vaultara 已寄送 6 位數驗證碼到 {email}，15 分鐘內有效。",
+  "forwardCodeWrong": "驗證碼錯誤或已過期。",
+  "forwardSenderError": "無法新增此地址。請檢查後再試一次。",
+  "forwardRelayNote": "你使用 Apple 登入時隱藏了電子郵件，因此沒有人能從該地址寄信。請新增你用來轉寄的地址。",
+  "forwardUnverified": "無法確認這封郵件來自你，因此未讀取。"
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara openen",
   "passkeyAddedSubject": "Er is een passkey aan je account toegevoegd",
   "passkeyAddedHeading": "Passkey toegevoegd",
-  "passkeyAddedBody": "Er is zojuist een passkey aan je Vaultara-account toegevoegd. Daarmee kan worden ingelogd zonder je wachtwoord."
+  "passkeyAddedBody": "Er is zojuist een passkey aan je Vaultara-account toegevoegd. Daarmee kan worden ingelogd zonder je wachtwoord.",
+  "forwardSenderSubject": "Je Vaultara-code om e-mails door te sturen",
+  "forwardSenderHeading": "Bevestig dit adres",
+  "forwardSenderBody": "Vul deze code in Vaultara in om e-mails vanaf {email} door te sturen.",
+  "forwardSenderExpiry": "De code werkt 15 minuten. Als je er niet om hebt gevraagd, kun je deze e-mail negeren. Zonder de code verandert er niets."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Otwórz Vaultarę",
   "passkeyAddedSubject": "Do Twojego konta dodano klucz dostępu",
   "passkeyAddedHeading": "Dodano klucz dostępu",
-  "passkeyAddedBody": "Do Twojego konta Vaultara właśnie dodano klucz dostępu. Można nim zalogować się bez Twojego hasła."
+  "passkeyAddedBody": "Do Twojego konta Vaultara właśnie dodano klucz dostępu. Można nim zalogować się bez Twojego hasła.",
+  "forwardSenderSubject": "Twój kod Vaultara do przekazywania e-maili",
+  "forwardSenderHeading": "Potwierdź ten adres",
+  "forwardSenderBody": "Wpisz ten kod w Vaultara, aby przekazywać e-maile z {email}.",
+  "forwardSenderExpiry": "Kod działa przez 15 minut. Jeśli o niego nie prosiłeś, możesz zignorować tę wiadomość. Bez kodu nic się nie zmieni."
 }

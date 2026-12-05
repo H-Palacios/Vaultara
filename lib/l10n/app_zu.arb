@@ -4627,5 +4627,15 @@
   "passkeySignIn": "Ngena ngokhiye wokungena",
   "passkeyNotRecognised": "Lo khiye wokungena awuxhunyiwe nanoma iyiphi i-akhawunti ye-Vaultara.",
   "passkeyUnsupported": "Okhiye bokungena abakwazi ukusetshenziswa kule foni.",
-  "passkeyTooMany": "Imizamo eminingi kakhulu. Linda kancane bese uzama futhi."
+  "passkeyTooMany": "Imizamo eminingi kakhulu. Linda kancane bese uzama futhi.",
+  "forwardAlsoFrom": "Ungadlulisela futhi ukusuka ku",
+  "forwardAddSender": "Engeza elinye ikheli",
+  "forwardAddSenderBody": "Faka ikheli odlulisela ngalo. I-Vaultara izothumela ikhodi enezinombolo ezi-6 lapho ukuze iqinisekise ukuthi ngelakho.",
+  "forwardSendCode": "Thumela ikhodi",
+  "forwardCodeTitle": "Faka ikhodi",
+  "forwardCodeBody": "I-Vaultara ithumele ikhodi enezinombolo ezi-6 ku-{email}. Isebenza imizuzu engu-15.",
+  "forwardCodeWrong": "Leyo khodi ayilungile noma iphelelwe yisikhathi.",
+  "forwardSenderError": "Leli kheli alikwazi ukwengezwa. Lihlole bese uzama futhi.",
+  "forwardRelayNote": "Ufihle i-imeyili yakho ngesikhathi ungena nge-Apple, ngakho akekho ongathumela kuleli kheli. Engeza ikheli odlulisela ngalo.",
+  "forwardUnverified": "Akukwazanga ukuqinisekiswa ukuthi le imeyili ivela kuwe, ngakho ayifundwanga."
 }

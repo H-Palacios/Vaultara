@@ -99,5 +99,9 @@
   "openAppButton": "Vula i-Vaultara",
   "passkeyAddedSubject": "Kwengezwe ukhiye wokungena ku-akhawunti yakho",
   "passkeyAddedHeading": "Ukhiye wokungena wengeziwe",
-  "passkeyAddedBody": "Kusanda kwengezwa ukhiye wokungena ku-akhawunti yakho ye-Vaultara. Ungasetshenziswa ukungena ngaphandle kwephasiwedi yakho."
+  "passkeyAddedBody": "Kusanda kwengezwa ukhiye wokungena ku-akhawunti yakho ye-Vaultara. Ungasetshenziswa ukungena ngaphandle kwephasiwedi yakho.",
+  "forwardSenderSubject": "Ikhodi yakho ye-Vaultara yokudlulisela ama-imeyili",
+  "forwardSenderHeading": "Qinisekisa leli kheli",
+  "forwardSenderBody": "Faka le khodi ku-Vaultara ukuze udlulisele ama-imeyili avela ku-{email}.",
+  "forwardSenderExpiry": "Ikhodi isebenza imizuzu engu-15. Uma ungayicelanga, ungayinaki le imeyili. Akukho okushintshayo ngaphandle kwekhodi."
 }

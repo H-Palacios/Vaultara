@@ -4635,5 +4635,15 @@
   "passkeySignIn": "د پاس کي سره ننوتل",
   "passkeyNotRecognised": "دا پاس کي له هېڅ Vaultara حساب سره تړلی نه دی.",
   "passkeyUnsupported": "پاس کیز په دې تلیفون کې نه شي کارېدای.",
-  "passkeyTooMany": "ډېرې هڅې. لږ انتظار وکړئ او بیا هڅه وکړئ."
+  "passkeyTooMany": "ډېرې هڅې. لږ انتظار وکړئ او بیا هڅه وکړئ.",
+  "forwardAlsoFrom": "تاسو له دې پتې هم لېږدولی شئ",
+  "forwardAddSender": "بله پته زیاته کړئ",
+  "forwardAddSenderBody": "هغه پته ولیکئ چې ترې لېږدوئ. Vaultara هلته ۶ عددي کوډ لېږي ترڅو وګوري چې ستاسو ده.",
+  "forwardSendCode": "کوډ ولېږئ",
+  "forwardCodeTitle": "کوډ ولیکئ",
+  "forwardCodeBody": "Vaultara {email} ته ۶ عددي کوډ ولېږه. دا ۱۵ دقیقې کار کوي.",
+  "forwardCodeWrong": "دا کوډ غلط دی یا یې موده تېره شوې.",
+  "forwardSenderError": "دا پته نشي زیاتېدای. وې ګورئ او بیا هڅه وکړئ.",
+  "forwardRelayNote": "کله چې مو له Apple سره ننوتل وکړ خپل برېښلیک مو پټ کړ، نو هېڅوک له هغې پتې نشي لېږلی. هغه پته زیاته کړئ چې ترې لېږدوئ.",
+  "forwardUnverified": "دا تایید نشو چې دا برېښلیک ستاسو له خوا راغلی، نو ونه لوستل شو."
 }

@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Zaloguj się kluczem dostępu",
   "passkeyNotRecognised": "Ten klucz dostępu nie jest powiązany z żadnym kontem Vaultara.",
   "passkeyUnsupported": "Na tym telefonie nie można używać kluczy dostępu.",
-  "passkeyTooMany": "Zbyt wiele prób. Odczekaj chwilę i spróbuj ponownie."
+  "passkeyTooMany": "Zbyt wiele prób. Odczekaj chwilę i spróbuj ponownie.",
+  "forwardAlsoFrom": "Możesz też przekazywać z adresu",
+  "forwardAddSender": "Dodaj inny adres",
+  "forwardAddSenderBody": "Wpisz adres, z którego przekazujesz. Vaultara wyśle na niego 6-cyfrowy kod, aby sprawdzić, że jest Twój.",
+  "forwardSendCode": "Wyślij kod",
+  "forwardCodeTitle": "Wpisz kod",
+  "forwardCodeBody": "Vaultara wysłał 6-cyfrowy kod na {email}. Działa przez 15 minut.",
+  "forwardCodeWrong": "Ten kod jest błędny lub wygasł.",
+  "forwardSenderError": "Nie można dodać tego adresu. Sprawdź go i spróbuj ponownie.",
+  "forwardRelayNote": "Ukryłeś swój e-mail podczas logowania przez Apple, więc nikt nie może wysyłać z tego adresu. Dodaj adres, z którego przekazujesz.",
+  "forwardUnverified": "Nie udało się potwierdzić, że ten e-mail jest od Ciebie, więc nie został przeczytany."
 }

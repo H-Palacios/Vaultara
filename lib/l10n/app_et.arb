@@ -4800,5 +4800,15 @@
   "passkeySignIn": "Logi sisse pääsuvõtmega",
   "passkeyNotRecognised": "See pääsuvõti pole seotud ühegi Vaultara kontoga.",
   "passkeyUnsupported": "Pääsuvõtmeid ei saa selles telefonis kasutada.",
-  "passkeyTooMany": "Liiga palju katseid. Oota veidi ja proovi uuesti."
+  "passkeyTooMany": "Liiga palju katseid. Oota veidi ja proovi uuesti.",
+  "forwardAlsoFrom": "Saad edasi saata ka aadressilt",
+  "forwardAddSender": "Lisa teine aadress",
+  "forwardAddSenderBody": "Sisesta aadress, millelt edasi saadad. Vaultara saadab sinna 6-kohalise koodi, et kontrollida, et see on sinu oma.",
+  "forwardSendCode": "Saada kood",
+  "forwardCodeTitle": "Sisesta kood",
+  "forwardCodeBody": "Vaultara saatis 6-kohalise koodi aadressile {email}. See kehtib 15 minutit.",
+  "forwardCodeWrong": "See kood on vale või aegunud.",
+  "forwardSenderError": "Seda aadressi ei saa lisada. Kontrolli seda ja proovi uuesti.",
+  "forwardRelayNote": "Peitsid Apple'iga sisse logides oma e-posti, seega sellelt aadressilt ei saa keegi saata. Lisa aadress, millelt edasi saadad.",
+  "forwardUnverified": "Ei õnnestunud kinnitada, et see e-kiri on sinult, seega seda ei loetud."
 }

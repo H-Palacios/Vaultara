@@ -99,5 +99,9 @@
   "openAppButton": "Åbn Vaultara",
   "passkeyAddedSubject": "Der er tilføjet en adgangsnøgle til din konto",
   "passkeyAddedHeading": "Adgangsnøgle tilføjet",
-  "passkeyAddedBody": "Der er netop tilføjet en adgangsnøgle til din Vaultara-konto. Den kan bruges til at logge ind uden din adgangskode."
+  "passkeyAddedBody": "Der er netop tilføjet en adgangsnøgle til din Vaultara-konto. Den kan bruges til at logge ind uden din adgangskode.",
+  "forwardSenderSubject": "Din Vaultara-kode til at videresende e-mails",
+  "forwardSenderHeading": "Bekræft denne adresse",
+  "forwardSenderBody": "Indtast denne kode i Vaultara for at videresende e-mails fra {email}.",
+  "forwardSenderExpiry": "Koden virker i 15 minutter. Hvis du ikke har bedt om den, kan du se bort fra denne e-mail. Intet ændres uden koden."
 }

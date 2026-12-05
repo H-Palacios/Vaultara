@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara нээх",
   "passkeyAddedSubject": "Таны бүртгэлд нэвтрэх түлхүүр нэмэгдлээ",
   "passkeyAddedHeading": "Нэвтрэх түлхүүр нэмэгдлээ",
-  "passkeyAddedBody": "Таны Vaultara бүртгэлд саяхан нэвтрэх түлхүүр нэмэгдлээ. Үүгээр таны нууц үггүйгээр нэвтэрч болно."
+  "passkeyAddedBody": "Таны Vaultara бүртгэлд саяхан нэвтрэх түлхүүр нэмэгдлээ. Үүгээр таны нууц үггүйгээр нэвтэрч болно.",
+  "forwardSenderSubject": "Имэйл дамжуулах таны Vaultara код",
+  "forwardSenderHeading": "Энэ хаягийг баталгаажуулна уу",
+  "forwardSenderBody": "{email} хаягаас имэйл дамжуулахын тулд энэ кодыг Vaultara-д оруулна уу.",
+  "forwardSenderExpiry": "Код 15 минут хүчинтэй. Хэрэв та хүсээгүй бол энэ имэйлийг үл тоож болно. Кодгүйгээр юу ч өөрчлөгдөхгүй."
 }

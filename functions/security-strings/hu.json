@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara megnyitása",
   "passkeyAddedSubject": "Azonosítókulcsot adtak a fiókodhoz",
   "passkeyAddedHeading": "Azonosítókulcs hozzáadva",
-  "passkeyAddedBody": "Épp most azonosítókulcsot adtak a Vaultara-fiókodhoz. Ezzel jelszó nélkül is be lehet jelentkezni."
+  "passkeyAddedBody": "Épp most azonosítókulcsot adtak a Vaultara-fiókodhoz. Ezzel jelszó nélkül is be lehet jelentkezni.",
+  "forwardSenderSubject": "Vaultara-kódod e-mailek továbbításához",
+  "forwardSenderHeading": "Erősítsd meg ezt a címet",
+  "forwardSenderBody": "Add meg ezt a kódot a Vaultarában, hogy e-maileket továbbíthass innen: {email}.",
+  "forwardSenderExpiry": "A kód 15 percig érvényes. Ha nem te kérted, figyelmen kívül hagyhatod ezt az e-mailt. Kód nélkül semmi sem változik."
 }

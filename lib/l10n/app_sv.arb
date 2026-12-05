@@ -4628,5 +4628,15 @@
   "passkeySignIn": "Logga in med en nyckel",
   "passkeyNotRecognised": "Den här nyckeln är inte kopplad till något Vaultara-konto.",
   "passkeyUnsupported": "Nycklar kan inte användas på den här telefonen.",
-  "passkeyTooMany": "För många försök. Vänta en stund och försök igen."
+  "passkeyTooMany": "För många försök. Vänta en stund och försök igen.",
+  "forwardAlsoFrom": "Du kan också vidarebefordra från",
+  "forwardAddSender": "Lägg till en annan adress",
+  "forwardAddSenderBody": "Ange en adress du vidarebefordrar från. Vaultara skickar en 6-siffrig kod dit för att kontrollera att den är din.",
+  "forwardSendCode": "Skicka kod",
+  "forwardCodeTitle": "Ange koden",
+  "forwardCodeBody": "Vaultara skickade en 6-siffrig kod till {email}. Den gäller i 15 minuter.",
+  "forwardCodeWrong": "Koden är fel eller har gått ut.",
+  "forwardSenderError": "Den här adressen kan inte läggas till. Kontrollera den och försök igen.",
+  "forwardRelayNote": "Du dolde din e-post när du loggade in med Apple, så ingen kan skicka från den adressen. Lägg till adressen du vidarebefordrar från.",
+  "forwardUnverified": "Det gick inte att bekräfta att mejlet kom från dig, så det lästes inte."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara'yı aç",
   "passkeyAddedSubject": "Hesabına bir geçiş anahtarı eklendi",
   "passkeyAddedHeading": "Geçiş anahtarı eklendi",
-  "passkeyAddedBody": "Vaultara hesabına az önce bir geçiş anahtarı eklendi. Bununla şifren olmadan giriş yapılabilir."
+  "passkeyAddedBody": "Vaultara hesabına az önce bir geçiş anahtarı eklendi. Bununla şifren olmadan giriş yapılabilir.",
+  "forwardSenderSubject": "E-posta iletmek için Vaultara kodunuz",
+  "forwardSenderHeading": "Bu adresi onaylayın",
+  "forwardSenderBody": "{email} adresinden e-posta iletmek için bu kodu Vaultara'ya girin.",
+  "forwardSenderExpiry": "Kod 15 dakika geçerlidir. Bunu siz istemediyseniz bu e-postayı yok sayabilirsiniz. Kod olmadan hiçbir şey değişmez."
 }

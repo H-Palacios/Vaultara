@@ -4653,5 +4653,15 @@
   "passkeySignIn": "Bejelentkezés azonosítókulccsal",
   "passkeyNotRecognised": "Ez az azonosítókulcs nincs Vaultara-fiókhoz kapcsolva.",
   "passkeyUnsupported": "Ezen a telefonon nem használhatók azonosítókulcsok.",
-  "passkeyTooMany": "Túl sok próbálkozás. Várj egy kicsit, és próbáld újra."
+  "passkeyTooMany": "Túl sok próbálkozás. Várj egy kicsit, és próbáld újra.",
+  "forwardAlsoFrom": "Erről a címről is továbbíthatsz",
+  "forwardAddSender": "Másik cím hozzáadása",
+  "forwardAddSenderBody": "Add meg a címet, ahonnan továbbítasz. A Vaultara egy 6 jegyű kódot küld rá, hogy ellenőrizze, hogy a tiéd.",
+  "forwardSendCode": "Kód küldése",
+  "forwardCodeTitle": "Add meg a kódot",
+  "forwardCodeBody": "A Vaultara 6 jegyű kódot küldött ide: {email}. 15 percig érvényes.",
+  "forwardCodeWrong": "Ez a kód hibás vagy lejárt.",
+  "forwardSenderError": "Ez a cím nem adható hozzá. Ellenőrizd, és próbáld újra.",
+  "forwardRelayNote": "Az Apple-bejelentkezéskor elrejtetted az e-mail-címed, ezért arról a címről senki sem küldhet. Add hozzá a címet, ahonnan továbbítasz.",
+  "forwardUnverified": "Nem sikerült megerősíteni, hogy ez az e-mail tőled jött, ezért nem olvastuk el."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Fur Vaultara",
   "passkeyAddedSubject": "Fure gelitaan ayaa lagu daray akoonkaaga",
   "passkeyAddedHeading": "Furaha gelitaanka waa la daray",
-  "passkeyAddedBody": "Hadda ayaa fure gelitaan lagu daray akoonkaaga Vaultara. Waxaa loo isticmaali karaa in lagu galo iyadoo aan furaha sirtaada la isticmaalin."
+  "passkeyAddedBody": "Hadda ayaa fure gelitaan lagu daray akoonkaaga Vaultara. Waxaa loo isticmaali karaa in lagu galo iyadoo aan furaha sirtaada la isticmaalin.",
+  "forwardSenderSubject": "Koodhkaaga Vaultara ee gudbinta iimaylada",
+  "forwardSenderHeading": "Xaqiiji ciwaankan",
+  "forwardSenderBody": "Geli koodhkan Vaultara si aad iimaylada uga gudbiso {email}.",
+  "forwardSenderExpiry": "Koodhku wuxuu shaqeeyaa 15 daqiiqo. Haddii aadan codsan, iska dhaaf iimaylkan. Waxba isma beddelaan koodh la'aan."
 }

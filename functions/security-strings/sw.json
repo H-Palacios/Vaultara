@@ -99,5 +99,9 @@
   "openAppButton": "Fungua Vaultara",
   "passkeyAddedSubject": "Ufunguo wa siri umeongezwa kwenye akaunti yako",
   "passkeyAddedHeading": "Ufunguo wa siri umeongezwa",
-  "passkeyAddedBody": "Ufunguo wa siri umeongezwa sasa hivi kwenye akaunti yako ya Vaultara. Unaweza kutumiwa kuingia bila nenosiri lako."
+  "passkeyAddedBody": "Ufunguo wa siri umeongezwa sasa hivi kwenye akaunti yako ya Vaultara. Unaweza kutumiwa kuingia bila nenosiri lako.",
+  "forwardSenderSubject": "Msimbo wako wa Vaultara wa kusambaza barua pepe",
+  "forwardSenderHeading": "Thibitisha anwani hii",
+  "forwardSenderBody": "Weka msimbo huu kwenye Vaultara ili kusambaza barua pepe kutoka {email}.",
+  "forwardSenderExpiry": "Msimbo unafanya kazi kwa dakika 15. Ikiwa hukuuomba, unaweza kupuuza barua pepe hii. Hakuna kinachobadilika bila msimbo."
 }

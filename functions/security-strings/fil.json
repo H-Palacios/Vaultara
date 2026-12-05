@@ -99,5 +99,9 @@
   "openAppButton": "Buksan ang Vaultara",
   "passkeyAddedSubject": "May idinagdag na passkey sa iyong account",
   "passkeyAddedHeading": "Naidagdag ang passkey",
-  "passkeyAddedBody": "Kakadagdag lang ng passkey sa iyong Vaultara account. Magagamit ito para mag-sign in nang walang password mo."
+  "passkeyAddedBody": "Kakadagdag lang ng passkey sa iyong Vaultara account. Magagamit ito para mag-sign in nang walang password mo.",
+  "forwardSenderSubject": "Ang iyong Vaultara code para mag-forward ng mga email",
+  "forwardSenderHeading": "Kumpirmahin ang address na ito",
+  "forwardSenderBody": "Ilagay ang code na ito sa Vaultara para mag-forward ng mga email mula sa {email}.",
+  "forwardSenderExpiry": "Gumagana ang code nang 15 minuto. Kung hindi mo ito hiningi, puwede mong balewalain ang email na ito. Walang magbabago nang walang code."
 }

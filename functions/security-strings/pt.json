@@ -99,5 +99,9 @@
   "openAppButton": "Abrir o Vaultara",
   "passkeyAddedSubject": "Foi adicionada uma chave de acesso à sua conta",
   "passkeyAddedHeading": "Chave de acesso adicionada",
-  "passkeyAddedBody": "Acabou de ser adicionada uma chave de acesso à sua conta Vaultara. Pode ser usada para iniciar sessão sem a sua palavra-passe."
+  "passkeyAddedBody": "Acabou de ser adicionada uma chave de acesso à sua conta Vaultara. Pode ser usada para iniciar sessão sem a sua palavra-passe.",
+  "forwardSenderSubject": "O seu código Vaultara para reencaminhar e-mails",
+  "forwardSenderHeading": "Confirme este endereço",
+  "forwardSenderBody": "Introduza este código no Vaultara para reencaminhar e-mails de {email}.",
+  "forwardSenderExpiry": "O código funciona durante 15 minutos. Se não o pediu, pode ignorar este e-mail. Nada muda sem o código."
 }

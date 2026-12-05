@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Iniciar sessão com uma chave de acesso",
   "passkeyNotRecognised": "Esta chave de acesso não está ligada a nenhuma conta Vaultara.",
   "passkeyUnsupported": "As chaves de acesso não funcionam neste telemóvel.",
-  "passkeyTooMany": "Demasiadas tentativas. Aguarde um pouco e tente novamente."
+  "passkeyTooMany": "Demasiadas tentativas. Aguarde um pouco e tente novamente.",
+  "forwardAlsoFrom": "Também pode reencaminhar de",
+  "forwardAddSender": "Adicionar outro endereço",
+  "forwardAddSenderBody": "Introduza um endereço a partir do qual reencaminha. O Vaultara envia-lhe um código de 6 dígitos para confirmar que é seu.",
+  "forwardSendCode": "Enviar código",
+  "forwardCodeTitle": "Introduza o código",
+  "forwardCodeBody": "O Vaultara enviou um código de 6 dígitos para {email}. Funciona durante 15 minutos.",
+  "forwardCodeWrong": "Esse código está errado ou expirou.",
+  "forwardSenderError": "Este endereço não pode ser adicionado. Verifique-o e tente novamente.",
+  "forwardRelayNote": "Ocultou o seu e-mail ao iniciar sessão com a Apple, por isso ninguém pode enviar a partir desse endereço. Adicione o endereço a partir do qual reencaminha.",
+  "forwardUnverified": "Não foi possível confirmar que este e-mail veio de si, por isso não foi lido."
 }

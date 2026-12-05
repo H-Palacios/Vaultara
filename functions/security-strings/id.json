@@ -99,5 +99,9 @@
   "openAppButton": "Buka Vaultara",
   "passkeyAddedSubject": "Kunci sandi ditambahkan ke akun Anda",
   "passkeyAddedHeading": "Kunci sandi ditambahkan",
-  "passkeyAddedBody": "Kunci sandi baru saja ditambahkan ke akun Vaultara Anda. Kunci ini bisa dipakai untuk masuk tanpa kata sandi Anda."
+  "passkeyAddedBody": "Kunci sandi baru saja ditambahkan ke akun Vaultara Anda. Kunci ini bisa dipakai untuk masuk tanpa kata sandi Anda.",
+  "forwardSenderSubject": "Kode Vaultara Anda untuk meneruskan email",
+  "forwardSenderHeading": "Konfirmasi alamat ini",
+  "forwardSenderBody": "Masukkan kode ini di Vaultara untuk meneruskan email dari {email}.",
+  "forwardSenderExpiry": "Kode berlaku 15 menit. Jika Anda tidak memintanya, abaikan email ini. Tidak ada yang berubah tanpa kode."
 }

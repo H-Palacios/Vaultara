@@ -4640,5 +4640,15 @@
   "passkeySignIn": "כניסה עם מפתח גישה",
   "passkeyNotRecognised": "מפתח הגישה הזה לא מקושר לאף חשבון Vaultara.",
   "passkeyUnsupported": "לא ניתן להשתמש במפתחות גישה בטלפון הזה.",
-  "passkeyTooMany": "יותר מדי ניסיונות. המתינו קצת ונסו שוב."
+  "passkeyTooMany": "יותר מדי ניסיונות. המתינו קצת ונסו שוב.",
+  "forwardAlsoFrom": "אפשר להעביר גם מהכתובת",
+  "forwardAddSender": "הוספת כתובת נוספת",
+  "forwardAddSenderBody": "הזינו כתובת שממנה אתם מעבירים. Vaultara שולחת אליה קוד בן 6 ספרות כדי לוודא שהיא שלכם.",
+  "forwardSendCode": "שליחת קוד",
+  "forwardCodeTitle": "הזינו את הקוד",
+  "forwardCodeBody": "Vaultara שלחה קוד בן 6 ספרות אל {email}. הוא תקף ל-15 דקות.",
+  "forwardCodeWrong": "הקוד שגוי או שפג תוקפו.",
+  "forwardSenderError": "לא ניתן להוסיף את הכתובת הזו. בדקו אותה ונסו שוב.",
+  "forwardRelayNote": "הסתרתם את האימייל כשנכנסתם עם Apple, ולכן אף אחד לא יכול לשלוח מהכתובת הזו. הוסיפו את הכתובת שממנה אתם מעבירים.",
+  "forwardUnverified": "לא ניתן היה לאשר שהאימייל הזה הגיע מכם, ולכן הוא לא נקרא."
 }

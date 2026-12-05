@@ -4642,5 +4642,15 @@
   "passkeySignIn": "Iniciar sesión con una llave de acceso",
   "passkeyNotRecognised": "Esta llave de acceso no está vinculada a ninguna cuenta de Vaultara.",
   "passkeyUnsupported": "Las llaves de acceso no funcionan en este teléfono.",
-  "passkeyTooMany": "Demasiados intentos. Espera un rato e inténtalo de nuevo."
+  "passkeyTooMany": "Demasiados intentos. Espera un rato e inténtalo de nuevo.",
+  "forwardAlsoFrom": "También puedes reenviar desde",
+  "forwardAddSender": "Añadir otra dirección",
+  "forwardAddSenderBody": "Escribe una dirección desde la que reenvías. Vaultara le envía un código de 6 dígitos para comprobar que es tuya.",
+  "forwardSendCode": "Enviar código",
+  "forwardCodeTitle": "Escribe el código",
+  "forwardCodeBody": "Vaultara envió un código de 6 dígitos a {email}. Funciona durante 15 minutos.",
+  "forwardCodeWrong": "Ese código es incorrecto o ha caducado.",
+  "forwardSenderError": "No se puede añadir esta dirección. Revísala e inténtalo de nuevo.",
+  "forwardRelayNote": "Ocultaste tu correo al iniciar sesión con Apple, así que nadie puede enviar desde esa dirección. Añade la dirección desde la que reenvías.",
+  "forwardUnverified": "No se pudo confirmar que este correo venga de ti, así que no se leyó."
 }

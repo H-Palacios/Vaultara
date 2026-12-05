@@ -99,5 +99,9 @@
   "openAppButton": "បើក Vaultara",
   "passkeyAddedSubject": "បានបន្ថែម passkey មួយទៅគណនីរបស់អ្នក",
   "passkeyAddedHeading": "បានបន្ថែម passkey",
-  "passkeyAddedBody": "ទើបតែបន្ថែម passkey មួយទៅគណនី Vaultara របស់អ្នក។ វាអាចប្រើដើម្បីចូលដោយគ្មានពាក្យសម្ងាត់របស់អ្នក។"
+  "passkeyAddedBody": "ទើបតែបន្ថែម passkey មួយទៅគណនី Vaultara របស់អ្នក។ វាអាចប្រើដើម្បីចូលដោយគ្មានពាក្យសម្ងាត់របស់អ្នក។",
+  "forwardSenderSubject": "លេខកូដ Vaultara របស់អ្នកសម្រាប់បញ្ជូនបន្តអ៊ីមែល",
+  "forwardSenderHeading": "បញ្ជាក់អាសយដ្ឋាននេះ",
+  "forwardSenderBody": "បញ្ចូលលេខកូដនេះក្នុង Vaultara ដើម្បីបញ្ជូនបន្តអ៊ីមែលពី {email}។",
+  "forwardSenderExpiry": "លេខកូដប្រើបាន 15 នាទី។ ប្រសិនបើអ្នកមិនបានស្នើវាទេ អ្នកអាចមិនអើពើអ៊ីមែលនេះ។ គ្មានអ្វីផ្លាស់ប្តូរដោយគ្មានលេខកូដទេ។"
 }

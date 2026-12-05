@@ -4653,5 +4653,15 @@
   "passkeySignIn": "Pierakstīties ar piekļuves atslēgu",
   "passkeyNotRecognised": "Šī piekļuves atslēga nav saistīta ne ar vienu Vaultara kontu.",
   "passkeyUnsupported": "Šajā tālrunī piekļuves atslēgas nevar izmantot.",
-  "passkeyTooMany": "Pārāk daudz mēģinājumu. Pagaidi brīdi un mēģini vēlreiz."
+  "passkeyTooMany": "Pārāk daudz mēģinājumu. Pagaidi brīdi un mēģini vēlreiz.",
+  "forwardAlsoFrom": "Varat pārsūtīt arī no",
+  "forwardAddSender": "Pievienot citu adresi",
+  "forwardAddSenderBody": "Ievadiet adresi, no kuras pārsūtāt. Vaultara uz to nosūtīs 6 ciparu kodu, lai pārbaudītu, ka tā ir jūsu.",
+  "forwardSendCode": "Sūtīt kodu",
+  "forwardCodeTitle": "Ievadiet kodu",
+  "forwardCodeBody": "Vaultara nosūtīja 6 ciparu kodu uz {email}. Tas darbojas 15 minūtes.",
+  "forwardCodeWrong": "Šis kods ir nepareizs vai beidzies.",
+  "forwardSenderError": "Šo adresi nevar pievienot. Pārbaudiet to un mēģiniet vēlreiz.",
+  "forwardRelayNote": "Pierakstoties ar Apple, jūs paslēpāt savu e-pastu, tāpēc no tās adreses neviens nevar sūtīt. Pievienojiet adresi, no kuras pārsūtāt.",
+  "forwardUnverified": "Neizdevās apstiprināt, ka šis e-pasts ir no jums, tāpēc tas netika lasīts."
 }

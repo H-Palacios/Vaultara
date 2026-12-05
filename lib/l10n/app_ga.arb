@@ -4647,5 +4647,15 @@
   "passkeySignIn": "Sínigh isteach le heochair rochtana",
   "passkeyNotRecognised": "Níl an eochair rochtana seo nasctha le cuntas Vaultara.",
   "passkeyUnsupported": "Ní féidir eochracha rochtana a úsáid ar an nguthán seo.",
-  "passkeyTooMany": "An iomarca iarrachtaí. Fan tamall agus bain triail eile as."
+  "passkeyTooMany": "An iomarca iarrachtaí. Fan tamall agus bain triail eile as.",
+  "forwardAlsoFrom": "Is féidir leat cur ar aghaidh ó",
+  "forwardAddSender": "Cuir seoladh eile leis",
+  "forwardAddSenderBody": "Cuir isteach seoladh a gcuireann tú ar aghaidh uaidh. Seolann Vaultara cód 6 dhigit chuige lena dheimhniú gur leatsa é.",
+  "forwardSendCode": "Seol cód",
+  "forwardCodeTitle": "Cuir isteach an cód",
+  "forwardCodeBody": "Sheol Vaultara cód 6 dhigit chuig {email}. Oibríonn sé ar feadh 15 nóiméad.",
+  "forwardCodeWrong": "Tá an cód sin mícheart nó imithe in éag.",
+  "forwardSenderError": "Ní féidir an seoladh seo a chur leis. Seiceáil é agus bain triail eile as.",
+  "forwardRelayNote": "Chuir tú do ríomhphost i bhfolach nuair a shínigh tú isteach le Apple, mar sin ní féidir le duine ar bith seoladh ón seoladh sin. Cuir leis an seoladh a gcuireann tú ar aghaidh uaidh.",
+  "forwardUnverified": "Níorbh fhéidir a dhearbhú gur uaitse a tháinig an ríomhphost seo, mar sin níor léadh é."
 }

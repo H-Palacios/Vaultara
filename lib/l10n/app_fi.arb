@@ -4653,5 +4653,15 @@
   "passkeySignIn": "Kirjaudu pääsyavaimella",
   "passkeyNotRecognised": "Tätä pääsyavainta ei ole liitetty mihinkään Vaultara-tiliin.",
   "passkeyUnsupported": "Pääsyavaimia ei voi käyttää tässä puhelimessa.",
-  "passkeyTooMany": "Liian monta yritystä. Odota hetki ja yritä uudelleen."
+  "passkeyTooMany": "Liian monta yritystä. Odota hetki ja yritä uudelleen.",
+  "forwardAlsoFrom": "Voit lähettää eteenpäin myös osoitteesta",
+  "forwardAddSender": "Lisää toinen osoite",
+  "forwardAddSenderBody": "Anna osoite, josta lähetät eteenpäin. Vaultara lähettää siihen 6-numeroisen koodin varmistaakseen, että se on sinun.",
+  "forwardSendCode": "Lähetä koodi",
+  "forwardCodeTitle": "Anna koodi",
+  "forwardCodeBody": "Vaultara lähetti 6-numeroisen koodin osoitteeseen {email}. Se toimii 15 minuuttia.",
+  "forwardCodeWrong": "Koodi on väärä tai vanhentunut.",
+  "forwardSenderError": "Tätä osoitetta ei voi lisätä. Tarkista se ja yritä uudelleen.",
+  "forwardRelayNote": "Piilotit sähköpostisi kirjautuessasi Applella, joten kukaan ei voi lähettää siitä osoitteesta. Lisää osoite, josta lähetät eteenpäin.",
+  "forwardUnverified": "Ei voitu vahvistaa, että tämä viesti on sinulta, joten sitä ei luettu."
 }

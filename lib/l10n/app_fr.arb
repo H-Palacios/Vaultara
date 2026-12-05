@@ -4647,5 +4647,15 @@
   "passkeySignIn": "Se connecter avec une clé d'accès",
   "passkeyNotRecognised": "Cette clé d'accès n'est liée à aucun compte Vaultara.",
   "passkeyUnsupported": "Les clés d'accès ne fonctionnent pas sur ce téléphone.",
-  "passkeyTooMany": "Trop de tentatives. Patientez un moment et réessayez."
+  "passkeyTooMany": "Trop de tentatives. Patientez un moment et réessayez.",
+  "forwardAlsoFrom": "Vous pouvez aussi transférer depuis",
+  "forwardAddSender": "Ajouter une autre adresse",
+  "forwardAddSenderBody": "Saisissez une adresse depuis laquelle vous transférez. Vaultara y envoie un code à 6 chiffres pour vérifier qu'elle est à vous.",
+  "forwardSendCode": "Envoyer le code",
+  "forwardCodeTitle": "Saisissez le code",
+  "forwardCodeBody": "Vaultara a envoyé un code à 6 chiffres à {email}. Il est valable 15 minutes.",
+  "forwardCodeWrong": "Ce code est incorrect ou a expiré.",
+  "forwardSenderError": "Cette adresse ne peut pas être ajoutée. Vérifiez-la et réessayez.",
+  "forwardRelayNote": "Vous avez masqué votre e-mail en vous connectant avec Apple, donc personne ne peut envoyer depuis cette adresse. Ajoutez l'adresse depuis laquelle vous transférez.",
+  "forwardUnverified": "Impossible de confirmer que cet e-mail vient de vous, il n'a donc pas été lu."
 }

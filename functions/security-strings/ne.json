@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara खोल्नुहोस्",
   "passkeyAddedSubject": "तपाईंको खातामा एउटा पासकी थपियो",
   "passkeyAddedHeading": "पासकी थपियो",
-  "passkeyAddedBody": "भर्खरै तपाईंको Vaultara खातामा एउटा पासकी थपियो। यसले तपाईंको पासवर्डबिना साइन इन गर्न सकिन्छ।"
+  "passkeyAddedBody": "भर्खरै तपाईंको Vaultara खातामा एउटा पासकी थपियो। यसले तपाईंको पासवर्डबिना साइन इन गर्न सकिन्छ।",
+  "forwardSenderSubject": "इमेल फर्वार्ड गर्न तपाईंको Vaultara कोड",
+  "forwardSenderHeading": "यो ठेगाना पुष्टि गर्नुहोस्",
+  "forwardSenderBody": "{email} बाट इमेल फर्वार्ड गर्न Vaultara मा यो कोड लेख्नुहोस्।",
+  "forwardSenderExpiry": "कोड १५ मिनेट चल्छ। तपाईंले नमागेको भए यो इमेल बेवास्ता गर्न सक्नुहुन्छ। कोडबिना केही बदलिँदैन।"
 }

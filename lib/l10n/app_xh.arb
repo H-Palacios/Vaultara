@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Ngena ngesitshixo sokungena",
   "passkeyNotRecognised": "Esi sitshixo sokungena asidibaniswanga nayo nayiphi na iakhawunti yeVaultara.",
   "passkeyUnsupported": "Izitshixo zokungena azinakusetyenziswa kule fowuni.",
-  "passkeyTooMany": "Imizamo emininzi kakhulu. Linda kancinci uzame kwakhona."
+  "passkeyTooMany": "Imizamo emininzi kakhulu. Linda kancinci uzame kwakhona.",
+  "forwardAlsoFrom": "Ungadlulisela nakwidilesi",
+  "forwardAddSender": "Yongeza enye idilesi",
+  "forwardAddSenderBody": "Faka idilesi odlulisela kuyo. I-Vaultara ithumela ikhowudi yamanani ama-6 apho ukuqinisekisa ukuba yeyakho.",
+  "forwardSendCode": "Thumela ikhowudi",
+  "forwardCodeTitle": "Faka ikhowudi",
+  "forwardCodeBody": "I-Vaultara ithumele ikhowudi yamanani ama-6 ku-{email}. Isebenza imizuzu eli-15.",
+  "forwardCodeWrong": "Loo khowudi ayichanekanga okanye iphelelwe lixesha.",
+  "forwardSenderError": "Le dilesi ayinakongezwa. Yijonge uze uzame kwakhona.",
+  "forwardRelayNote": "Ufihle i-imeyile yakho xa ungena nge-Apple, ngoko akukho mntu unokuthumela kuloo dilesi. Yongeza idilesi odlulisela kuyo.",
+  "forwardUnverified": "Ayikwazanga ukuqinisekiswa ukuba le imeyile ivela kuwe, ngoko ayifundwanga."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "เปิด Vaultara",
   "passkeyAddedSubject": "มีการเพิ่มพาสคีย์ในบัญชีของคุณ",
   "passkeyAddedHeading": "เพิ่มพาสคีย์แล้ว",
-  "passkeyAddedBody": "เพิ่งมีการเพิ่มพาสคีย์ในบัญชี Vaultara ของคุณ ใช้ลงชื่อเข้าใช้ได้โดยไม่ต้องใช้รหัสผ่านของคุณ"
+  "passkeyAddedBody": "เพิ่งมีการเพิ่มพาสคีย์ในบัญชี Vaultara ของคุณ ใช้ลงชื่อเข้าใช้ได้โดยไม่ต้องใช้รหัสผ่านของคุณ",
+  "forwardSenderSubject": "รหัส Vaultara ของคุณสำหรับส่งต่ออีเมล",
+  "forwardSenderHeading": "ยืนยันที่อยู่นี้",
+  "forwardSenderBody": "ป้อนรหัสนี้ใน Vaultara เพื่อส่งต่ออีเมลจาก {email}",
+  "forwardSenderExpiry": "รหัสใช้ได้ 15 นาที หากคุณไม่ได้ขอ ไม่ต้องสนใจอีเมลนี้ ไม่มีอะไรเปลี่ยนหากไม่มีรหัส"
 }

@@ -14929,5 +14929,51 @@
   "passkeyTooMany": "Too many tries. Wait a while and try again.",
   "@passkeyTooMany": {
     "description": "Snack bar: too many passkey attempts."
+  },
+  "forwardAlsoFrom": "You can also forward from",
+  "@forwardAlsoFrom": {
+    "description": "Forward emails: label above the other addresses the person confirmed they forward from"
+  },
+  "forwardAddSender": "Add another address",
+  "@forwardAddSender": {
+    "description": "Forward emails: button and dialog title to add another address the person forwards from"
+  },
+  "forwardAddSenderBody": "Enter an address you forward from. Vaultara emails it a 6-digit code to check it is yours.",
+  "@forwardAddSenderBody": {
+    "description": "Forward emails: explains that a 6-digit code is emailed to the new address"
+  },
+  "forwardSendCode": "Send code",
+  "@forwardSendCode": {
+    "description": "Forward emails: button that sends the code to the new address"
+  },
+  "forwardCodeTitle": "Enter the code",
+  "@forwardCodeTitle": {
+    "description": "Forward emails: title of the dialog asking for the code"
+  },
+  "forwardCodeBody": "Vaultara sent a 6-digit code to {email}. It works for 15 minutes.",
+  "@forwardCodeBody": {
+    "description": "Forward emails: where the code was sent and how long it works",
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "me@example.com"
+      }
+    }
+  },
+  "forwardCodeWrong": "That code is wrong or has expired.",
+  "@forwardCodeWrong": {
+    "description": "Forward emails: the code was wrong, expired or tried too often"
+  },
+  "forwardSenderError": "This address cannot be added. Check it and try again.",
+  "@forwardSenderError": {
+    "description": "Forward emails: the address cannot be added (not an email, already allowed, or 3 already added)"
+  },
+  "forwardRelayNote": "You hid your email when you signed in with Apple, so nobody can send from that address. Add the address you forward from.",
+  "@forwardRelayNote": {
+    "description": "Forward emails: shown when the account uses Apple Hide My Email, which nobody can send from"
+  },
+  "forwardUnverified": "This email could not be confirmed as coming from you, so it was not read.",
+  "@forwardUnverified": {
+    "description": "Forward emails: status of an email from the person's address whose domain did not confirm it (DMARC), so it was not read"
   }
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara を開く",
   "passkeyAddedSubject": "アカウントにパスキーが追加されました",
   "passkeyAddedHeading": "パスキーが追加されました",
-  "passkeyAddedBody": "あなたの Vaultara アカウントにパスキーが追加されました。パスワードなしでサインインに使えます。"
+  "passkeyAddedBody": "あなたの Vaultara アカウントにパスキーが追加されました。パスワードなしでサインインに使えます。",
+  "forwardSenderSubject": "メール転送用の Vaultara コード",
+  "forwardSenderHeading": "このアドレスを確認",
+  "forwardSenderBody": "{email} からメールを転送するには、Vaultara でこのコードを入力してください。",
+  "forwardSenderExpiry": "コードは15分間有効です。心当たりがない場合は、このメールを無視してください。コードがなければ何も変わりません。"
 }

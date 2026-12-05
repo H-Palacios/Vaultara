@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara veke",
   "passkeyAddedSubject": "Mifteyeke derbasbûnê li hesabê te hat zêdekirin",
   "passkeyAddedHeading": "Mifteya derbasbûnê hat zêdekirin",
-  "passkeyAddedBody": "Niha mifteyeke derbasbûnê li hesabê te yê Vaultara hat zêdekirin. Bi wê bê şîfreya te têketin dibe."
+  "passkeyAddedBody": "Niha mifteyeke derbasbûnê li hesabê te yê Vaultara hat zêdekirin. Bi wê bê şîfreya te têketin dibe.",
+  "forwardSenderSubject": "Koda te ya Vaultara ji bo şandina e-nameyan",
+  "forwardSenderHeading": "Vê navnîşanê piştrast bike",
+  "forwardSenderBody": "Vê kodê di Vaultara de binivîse da ku e-nameyan ji {email} bişînî.",
+  "forwardSenderExpiry": "Kod 15 deqîqeyan dixebite. Heke te ew nexwestibe, tu dikarî vê e-nameyê paşguh bikî. Bê kod tiştek naguhere."
 }

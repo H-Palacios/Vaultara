@@ -99,5 +99,9 @@
   "openAppButton": "開啟 Vaultara",
   "passkeyAddedSubject": "你的帳戶新增了一個通行金鑰",
   "passkeyAddedHeading": "已新增通行金鑰",
-  "passkeyAddedBody": "你的 Vaultara 帳戶剛剛新增了一個通行金鑰。它可以在不用密碼的情況下登入。"
+  "passkeyAddedBody": "你的 Vaultara 帳戶剛剛新增了一個通行金鑰。它可以在不用密碼的情況下登入。",
+  "forwardSenderSubject": "你的 Vaultara 轉寄郵件驗證碼",
+  "forwardSenderHeading": "確認此地址",
+  "forwardSenderBody": "在 Vaultara 中輸入此驗證碼，即可從 {email} 轉寄郵件。",
+  "forwardSenderExpiry": "驗證碼 15 分鐘內有效。如果不是你本人要求，可以忽略此郵件。沒有驗證碼，什麼都不會改變。"
 }

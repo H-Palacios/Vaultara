@@ -99,5 +99,9 @@
   "openAppButton": "Maak Vaultara oop",
   "passkeyAddedSubject": "'n Wagwoordsleutel is by jou rekening gevoeg",
   "passkeyAddedHeading": "Wagwoordsleutel bygevoeg",
-  "passkeyAddedBody": "'n Wagwoordsleutel is so pas by jou Vaultara-rekening gevoeg. Dit kan gebruik word om sonder jou wagwoord aan te meld."
+  "passkeyAddedBody": "'n Wagwoordsleutel is so pas by jou Vaultara-rekening gevoeg. Dit kan gebruik word om sonder jou wagwoord aan te meld.",
+  "forwardSenderSubject": "Jou Vaultara-kode om e-posse aan te stuur",
+  "forwardSenderHeading": "Bevestig hierdie adres",
+  "forwardSenderBody": "Voer hierdie kode in Vaultara in om e-posse vanaf {email} aan te stuur.",
+  "forwardSenderExpiry": "Die kode werk vir 15 minute. As jy nie daarvoor gevra het nie, kan jy hierdie e-pos ignoreer. Niks verander sonder die kode nie."
 }

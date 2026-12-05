@@ -4385,5 +4385,15 @@
   "passkeySignIn": "Kirish kaliti bilan kirish",
   "passkeyNotRecognised": "Bu kirish kaliti hech qaysi Vaultara hisobiga bogʻlanmagan.",
   "passkeyUnsupported": "Bu telefonda kirish kalitlaridan foydalanib boʻlmaydi.",
-  "passkeyTooMany": "Juda koʻp urinish. Biroz kuting va qayta urining."
+  "passkeyTooMany": "Juda koʻp urinish. Biroz kuting va qayta urining.",
+  "forwardAlsoFrom": "Bu manzildan ham yo'naltirishingiz mumkin",
+  "forwardAddSender": "Boshqa manzil qo'shish",
+  "forwardAddSenderBody": "Xat yo'naltiradigan manzilingizni kiriting. Uning sizniki ekanini tekshirish uchun Vaultara unga 6 xonali kod yuboradi.",
+  "forwardSendCode": "Kodni yuborish",
+  "forwardCodeTitle": "Kodni kiriting",
+  "forwardCodeBody": "Vaultara {email} manziliga 6 xonali kod yubordi. U 15 daqiqa amal qiladi.",
+  "forwardCodeWrong": "Bu kod noto'g'ri yoki muddati o'tgan.",
+  "forwardSenderError": "Bu manzilni qo'shib bo'lmaydi. Tekshirib, qayta urinib ko'ring.",
+  "forwardRelayNote": "Apple orqali kirganda e-pochtangizni yashirgansiz, shuning uchun u manzildan hech kim yubora olmaydi. Xat yo'naltiradigan manzilingizni qo'shing.",
+  "forwardUnverified": "Bu xat sizdan kelgani tasdiqlanmadi, shuning uchun u o'qilmadi."
 }

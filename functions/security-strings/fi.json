@@ -99,5 +99,9 @@
   "openAppButton": "Avaa Vaultara",
   "passkeyAddedSubject": "Tiliisi lisättiin pääsyavain",
   "passkeyAddedHeading": "Pääsyavain lisätty",
-  "passkeyAddedBody": "Vaultara-tiliisi lisättiin juuri pääsyavain. Sillä voi kirjautua ilman salasanaasi."
+  "passkeyAddedBody": "Vaultara-tiliisi lisättiin juuri pääsyavain. Sillä voi kirjautua ilman salasanaasi.",
+  "forwardSenderSubject": "Vaultara-koodisi sähköpostien edelleenlähetykseen",
+  "forwardSenderHeading": "Vahvista tämä osoite",
+  "forwardSenderBody": "Anna tämä koodi Vaultarassa lähettääksesi sähköposteja eteenpäin osoitteesta {email}.",
+  "forwardSenderExpiry": "Koodi toimii 15 minuuttia. Jos et pyytänyt sitä, voit jättää tämän viestin huomiotta. Mikään ei muutu ilman koodia."
 }

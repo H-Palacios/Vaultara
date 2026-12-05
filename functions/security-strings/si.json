@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara විවෘත කරන්න",
   "passkeyAddedSubject": "ඔබේ ගිණුමට මුරයතුරක් එක් කළා",
   "passkeyAddedHeading": "මුරයතුර එක් කළා",
-  "passkeyAddedBody": "ඔබේ Vaultara ගිණුමට මුරයතුරක් දැන් එක් කළා. එයින් ඔබේ මුරපදය නොමැතිව පුරනය විය හැක."
+  "passkeyAddedBody": "ඔබේ Vaultara ගිණුමට මුරයතුරක් දැන් එක් කළා. එයින් ඔබේ මුරපදය නොමැතිව පුරනය විය හැක.",
+  "forwardSenderSubject": "ඊමේල් යොමු කිරීමට ඔබගේ Vaultara කේතය",
+  "forwardSenderHeading": "මෙම ලිපිනය තහවුරු කරන්න",
+  "forwardSenderBody": "{email} වෙතින් ඊමේල් යොමු කිරීමට Vaultara හි මෙම කේතය ඇතුළත් කරන්න.",
+  "forwardSenderExpiry": "කේතය මිනිත්තු 15 ක් ක්‍රියා කරයි. ඔබ එය ඉල්ලුවේ නැතිනම්, මෙම ඊමේල් නොසලකා හරින්න. කේතය නොමැතිව කිසිවක් වෙනස් නොවේ."
 }

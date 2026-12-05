@@ -99,5 +99,9 @@
   "openAppButton": "Vaultaraን ይክፈቱ",
   "passkeyAddedSubject": "ወደ መለያዎ የመግቢያ ቁልፍ ታክሏል",
   "passkeyAddedHeading": "የመግቢያ ቁልፍ ታክሏል",
-  "passkeyAddedBody": "አሁን ወደ Vaultara መለያዎ የመግቢያ ቁልፍ ታክሏል። ያለ የይለፍ ቃልዎ ለመግባት ሊያገለግል ይችላል።"
+  "passkeyAddedBody": "አሁን ወደ Vaultara መለያዎ የመግቢያ ቁልፍ ታክሏል። ያለ የይለፍ ቃልዎ ለመግባት ሊያገለግል ይችላል።",
+  "forwardSenderSubject": "ኢሜይሎችን ለማስተላለፍ የእርስዎ የVaultara ኮድ",
+  "forwardSenderHeading": "ይህን አድራሻ ያረጋግጡ",
+  "forwardSenderBody": "ከ{email} ኢሜይሎችን ለማስተላለፍ ይህን ኮድ በVaultara ውስጥ ያስገቡ።",
+  "forwardSenderExpiry": "ኮዱ ለ15 ደቂቃዎች ይሰራል። ካልጠየቁት ይህን ኢሜይል ችላ ማለት ይችላሉ። ያለ ኮዱ ምንም አይለወጥም።"
 }

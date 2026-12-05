@@ -99,5 +99,9 @@
   "openAppButton": "Hap Vaultara",
   "passkeyAddedSubject": "Një çelës kalimi u shtua në llogarinë tënde",
   "passkeyAddedHeading": "Çelësi i kalimit u shtua",
-  "passkeyAddedBody": "Sapo u shtua një çelës kalimi në llogarinë tënde Vaultara. Mund të përdoret për të hyrë pa fjalëkalimin tënd."
+  "passkeyAddedBody": "Sapo u shtua një çelës kalimi në llogarinë tënde Vaultara. Mund të përdoret për të hyrë pa fjalëkalimin tënd.",
+  "forwardSenderSubject": "Kodi juaj Vaultara për të përcjellë email-e",
+  "forwardSenderHeading": "Konfirmoni këtë adresë",
+  "forwardSenderBody": "Shkruani këtë kod në Vaultara për të përcjellë email-e nga {email}.",
+  "forwardSenderExpiry": "Kodi vlen për 15 minuta. Nëse nuk e kërkuat, mund ta shpërfillni këtë email. Asgjë nuk ndryshon pa kodin."
 }

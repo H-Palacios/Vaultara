@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Log masuk dengan kunci laluan",
   "passkeyNotRecognised": "Kunci laluan ini tidak dipautkan ke mana-mana akaun Vaultara.",
   "passkeyUnsupported": "Kunci laluan tidak boleh digunakan pada telefon ini.",
-  "passkeyTooMany": "Terlalu banyak cubaan. Tunggu sebentar dan cuba lagi."
+  "passkeyTooMany": "Terlalu banyak cubaan. Tunggu sebentar dan cuba lagi.",
+  "forwardAlsoFrom": "Anda juga boleh memajukan daripada",
+  "forwardAddSender": "Tambah alamat lain",
+  "forwardAddSenderBody": "Masukkan alamat yang anda gunakan untuk memajukan. Vaultara akan menghantar kod 6 digit ke alamat itu untuk memastikan ia milik anda.",
+  "forwardSendCode": "Hantar kod",
+  "forwardCodeTitle": "Masukkan kod",
+  "forwardCodeBody": "Vaultara telah menghantar kod 6 digit ke {email}. Ia berfungsi selama 15 minit.",
+  "forwardCodeWrong": "Kod itu salah atau telah tamat tempoh.",
+  "forwardSenderError": "Alamat ini tidak dapat ditambah. Semak dan cuba lagi.",
+  "forwardRelayNote": "Anda menyembunyikan e-mel semasa log masuk dengan Apple, jadi tiada sesiapa boleh menghantar daripada alamat itu. Tambah alamat yang anda gunakan untuk memajukan.",
+  "forwardUnverified": "E-mel ini tidak dapat disahkan datang daripada anda, jadi ia tidak dibaca."
 }

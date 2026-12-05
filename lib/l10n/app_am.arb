@@ -4673,5 +4673,15 @@
   "passkeySignIn": "በመግቢያ ቁልፍ ይግቡ",
   "passkeyNotRecognised": "ይህ የመግቢያ ቁልፍ ከማንኛውም የVaultara መለያ ጋር አልተገናኘም።",
   "passkeyUnsupported": "በዚህ ስልክ ላይ የመግቢያ ቁልፎችን መጠቀም አይቻልም።",
-  "passkeyTooMany": "በጣም ብዙ ሙከራዎች። ትንሽ ቆይተው እንደገና ይሞክሩ።"
+  "passkeyTooMany": "በጣም ብዙ ሙከራዎች። ትንሽ ቆይተው እንደገና ይሞክሩ።",
+  "forwardAlsoFrom": "ከዚህም ማስተላለፍ ይችላሉ",
+  "forwardAddSender": "ሌላ አድራሻ ያክሉ",
+  "forwardAddSenderBody": "የሚያስተላልፉበትን አድራሻ ያስገቡ። የእርስዎ መሆኑን ለማረጋገጥ Vaultara ባለ 6 አሃዝ ኮድ ይልካል።",
+  "forwardSendCode": "ኮድ ላክ",
+  "forwardCodeTitle": "ኮዱን ያስገቡ",
+  "forwardCodeBody": "Vaultara ባለ 6 አሃዝ ኮድ ወደ {email} ልኳል። ለ15 ደቂቃዎች ይሰራል።",
+  "forwardCodeWrong": "ያ ኮድ የተሳሳተ ነው ወይም ጊዜው አልፏል።",
+  "forwardSenderError": "ይህ አድራሻ ሊታከል አይችልም። ያረጋግጡና እንደገና ይሞክሩ።",
+  "forwardRelayNote": "በApple ሲገቡ ኢሜይልዎን ደብቀዋል፣ ስለዚህ ማንም ከዚያ አድራሻ መላክ አይችልም። የሚያስተላልፉበትን አድራሻ ያክሉ።",
+  "forwardUnverified": "ይህ ኢሜይል ከእርስዎ እንደመጣ ሊረጋገጥ አልቻለም፣ ስለዚህ አልተነበበም።"
 }

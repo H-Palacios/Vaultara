@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara ကိုဖွင့်ရန်",
   "passkeyAddedSubject": "သင့်အကောင့်တွင် passkey တစ်ခု ထည့်ခဲ့သည်",
   "passkeyAddedHeading": "Passkey ထည့်ပြီးပါပြီ",
-  "passkeyAddedBody": "သင်၏ Vaultara အကောင့်တွင် passkey တစ်ခု ယခုလေးတင် ထည့်ခဲ့သည်။ ၎င်းဖြင့် သင့်စကားဝှက်မပါဘဲ ဝင်ရောက်နိုင်သည်။"
+  "passkeyAddedBody": "သင်၏ Vaultara အကောင့်တွင် passkey တစ်ခု ယခုလေးတင် ထည့်ခဲ့သည်။ ၎င်းဖြင့် သင့်စကားဝှက်မပါဘဲ ဝင်ရောက်နိုင်သည်။",
+  "forwardSenderSubject": "အီးမေးလ် ထပ်ဆင့်ပို့ရန် သင့် Vaultara ကုဒ်",
+  "forwardSenderHeading": "ဤလိပ်စာကို အတည်ပြုပါ",
+  "forwardSenderBody": "{email} မှ အီးမေးလ်များ ထပ်ဆင့်ပို့ရန် Vaultara တွင် ဤကုဒ်ကို ထည့်ပါ။",
+  "forwardSenderExpiry": "ကုဒ်သည် ၁၅ မိနစ်ကြာ အသုံးပြုနိုင်သည်။ သင်မတောင်းခဲ့ပါက ဤအီးမေးလ်ကို လျစ်လျူရှုနိုင်သည်။ ကုဒ်မရှိဘဲ ဘာမှမပြောင်းပါ။"
 }

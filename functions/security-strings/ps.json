@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara پرانیزئ",
   "passkeyAddedSubject": "ستاسو حساب ته یو پاس کي اضافه شو",
   "passkeyAddedHeading": "پاس کي اضافه شو",
-  "passkeyAddedBody": "همدا اوس ستاسو د Vaultara حساب ته یو پاس کي اضافه شو. ورسره ستاسو له پټ نوم پرته ننوتل کېدای شي."
+  "passkeyAddedBody": "همدا اوس ستاسو د Vaultara حساب ته یو پاس کي اضافه شو. ورسره ستاسو له پټ نوم پرته ننوتل کېدای شي.",
+  "forwardSenderSubject": "د برېښلیکونو د لېږدولو لپاره ستاسو د Vaultara کوډ",
+  "forwardSenderHeading": "دا پته تایید کړئ",
+  "forwardSenderBody": "دا کوډ په Vaultara کې ولیکئ ترڅو له {email} برېښلیکونه ولېږدوئ.",
+  "forwardSenderExpiry": "کوډ ۱۵ دقیقې کار کوي. که تاسو نه وي غوښتی، دا برېښلیک له پامه غورځولی شئ. له کوډ پرته هېڅ نه بدلېږي."
 }

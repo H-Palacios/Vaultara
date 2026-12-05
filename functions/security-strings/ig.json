@@ -99,5 +99,9 @@
   "openAppButton": "Mepee Vaultara",
   "passkeyAddedSubject": "Etinyere igodo nbanye na akaụntụ gị",
   "passkeyAddedHeading": "Etinyela igodo nbanye",
-  "passkeyAddedBody": "Etinyere igodo nbanye na akaụntụ Vaultara gị ugbu a. Enwere ike iji ya banye na-enweghị paswọọdụ gị."
+  "passkeyAddedBody": "Etinyere igodo nbanye na akaụntụ Vaultara gị ugbu a. Enwere ike iji ya banye na-enweghị paswọọdụ gị.",
+  "forwardSenderSubject": "Koodu Vaultara gị iji bufee email",
+  "forwardSenderHeading": "Kwado adreesị a",
+  "forwardSenderBody": "Tinye koodu a na Vaultara iji bufee email site na {email}.",
+  "forwardSenderExpiry": "Koodu ahụ na-arụ ọrụ maka nkeji 15. Ọ bụrụ na ị rịọghị ya, ị nwere ike ileghara email a anya. Ọ dịghị ihe na-agbanwe na-enweghị koodu ahụ."
 }

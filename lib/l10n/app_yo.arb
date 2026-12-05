@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Wọlé pẹ̀lú kọ́kọ́rọ́ ìwọlé",
   "passkeyNotRecognised": "Kọ́kọ́rọ́ ìwọlé yìí kò so mọ́ àkọọ́lẹ̀ Vaultara kankan.",
   "passkeyUnsupported": "A kò lè lo kọ́kọ́rọ́ ìwọlé lórí fóònù yìí.",
-  "passkeyTooMany": "Ìgbìyànjú ti pọ̀ jù. Dúró díẹ̀ kí o tún gbìyànjú."
+  "passkeyTooMany": "Ìgbìyànjú ti pọ̀ jù. Dúró díẹ̀ kí o tún gbìyànjú.",
+  "forwardAlsoFrom": "O tún le firanṣẹ siwaju lati",
+  "forwardAddSender": "Ṣafikun adirẹsi miiran",
+  "forwardAddSenderBody": "Tẹ adirẹsi ti o n firanṣẹ siwaju lati. Vaultara yoo fi koodu oni-nọmba 6 ranṣẹ sibẹ lati ṣayẹwo pe tirẹ ni.",
+  "forwardSendCode": "Fi koodu ranṣẹ",
+  "forwardCodeTitle": "Tẹ koodu naa",
+  "forwardCodeBody": "Vaultara fi koodu oni-nọmba 6 ranṣẹ si {email}. O n ṣiṣẹ fun iṣẹju 15.",
+  "forwardCodeWrong": "Koodu yẹn ko tọ tabi o ti pari.",
+  "forwardSenderError": "A ko le ṣafikun adirẹsi yii. Ṣayẹwo rẹ ki o tun gbiyanju.",
+  "forwardRelayNote": "O fi imeeli rẹ pamọ nigbati o wọle pẹlu Apple, nitorina ko si ẹni ti o le firanṣẹ lati adirẹsi yẹn. Ṣafikun adirẹsi ti o n firanṣẹ siwaju lati.",
+  "forwardUnverified": "A ko le jẹrisi pe imeeli yii wa lati ọdọ rẹ, nitorina a ko ka a."
 }

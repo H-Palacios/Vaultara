@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Prijava s ključem za dostop",
   "passkeyNotRecognised": "Ta ključ za dostop ni povezan z nobenim računom Vaultara.",
   "passkeyUnsupported": "Ključev za dostop na tem telefonu ni mogoče uporabljati.",
-  "passkeyTooMany": "Preveč poskusov. Malo počakajte in poskusite znova."
+  "passkeyTooMany": "Preveč poskusov. Malo počakajte in poskusite znova.",
+  "forwardAlsoFrom": "Posredujete lahko tudi z naslova",
+  "forwardAddSender": "Dodaj drug naslov",
+  "forwardAddSenderBody": "Vnesite naslov, s katerega posredujete. Vaultara mu pošlje 6-mestno kodo, da preveri, da je vaš.",
+  "forwardSendCode": "Pošlji kodo",
+  "forwardCodeTitle": "Vnesite kodo",
+  "forwardCodeBody": "Vaultara je poslal 6-mestno kodo na {email}. Velja 15 minut.",
+  "forwardCodeWrong": "Ta koda je napačna ali je potekla.",
+  "forwardSenderError": "Tega naslova ni mogoče dodati. Preverite ga in poskusite znova.",
+  "forwardRelayNote": "Ob prijavi z Apple ste skrili svoj e-poštni naslov, zato z njega nihče ne more pošiljati. Dodajte naslov, s katerega posredujete.",
+  "forwardUnverified": "Ni bilo mogoče potrditi, da je to sporočilo od vas, zato ni bilo prebrano."
 }

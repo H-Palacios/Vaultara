@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Ingia kwa ufunguo wa siri",
   "passkeyNotRecognised": "Ufunguo huu wa siri haujaunganishwa na akaunti yoyote ya Vaultara.",
   "passkeyUnsupported": "Funguo za siri haziwezi kutumika kwenye simu hii.",
-  "passkeyTooMany": "Majaribio mengi mno. Subiri kidogo kisha ujaribu tena."
+  "passkeyTooMany": "Majaribio mengi mno. Subiri kidogo kisha ujaribu tena.",
+  "forwardAlsoFrom": "Unaweza pia kusambaza kutoka",
+  "forwardAddSender": "Ongeza anwani nyingine",
+  "forwardAddSenderBody": "Weka anwani unayosambaza kutoka. Vaultara itatuma msimbo wa tarakimu 6 huko ili kuhakikisha ni yako.",
+  "forwardSendCode": "Tuma msimbo",
+  "forwardCodeTitle": "Weka msimbo",
+  "forwardCodeBody": "Vaultara imetuma msimbo wa tarakimu 6 kwa {email}. Unafanya kazi kwa dakika 15.",
+  "forwardCodeWrong": "Msimbo huo si sahihi au umeisha muda.",
+  "forwardSenderError": "Anwani hii haiwezi kuongezwa. Iangalie na ujaribu tena.",
+  "forwardRelayNote": "Ulificha barua pepe yako ulipoingia kwa Apple, kwa hivyo hakuna anayeweza kutuma kutoka anwani hiyo. Ongeza anwani unayosambaza kutoka.",
+  "forwardUnverified": "Haikuweza kuthibitishwa kuwa barua pepe hii imetoka kwako, kwa hivyo haikusomwa."
 }

@@ -99,5 +99,9 @@
   "openAppButton": "Opna Vaultara",
   "passkeyAddedSubject": "Aðgangslykli var bætt við reikninginn þinn",
   "passkeyAddedHeading": "Aðgangslykli bætt við",
-  "passkeyAddedBody": "Aðgangslykli var rétt í þessu bætt við Vaultara-reikninginn þinn. Hægt er að nota hann til að skrá sig inn án lykilorðsins."
+  "passkeyAddedBody": "Aðgangslykli var rétt í þessu bætt við Vaultara-reikninginn þinn. Hægt er að nota hann til að skrá sig inn án lykilorðsins.",
+  "forwardSenderSubject": "Vaultara-kóðinn þinn til að áframsenda tölvupóst",
+  "forwardSenderHeading": "Staðfestu þetta netfang",
+  "forwardSenderBody": "Sláðu þennan kóða inn í Vaultara til að áframsenda tölvupóst frá {email}.",
+  "forwardSenderExpiry": "Kóðinn virkar í 15 mínútur. Ef þú baðst ekki um hann geturðu hunsað þennan tölvupóst. Ekkert breytist án kóðans."
 }

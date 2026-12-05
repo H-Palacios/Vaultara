@@ -99,5 +99,9 @@
   "openAppButton": "Oscail Vaultara",
   "passkeyAddedSubject": "Cuireadh eochair rochtana le do chuntas",
   "passkeyAddedHeading": "Cuireadh eochair rochtana leis",
-  "passkeyAddedBody": "Cuireadh eochair rochtana le do chuntas Vaultara díreach anois. Is féidir í a úsáid chun síniú isteach gan do phasfhocal."
+  "passkeyAddedBody": "Cuireadh eochair rochtana le do chuntas Vaultara díreach anois. Is féidir í a úsáid chun síniú isteach gan do phasfhocal.",
+  "forwardSenderSubject": "Do chód Vaultara chun ríomhphoist a chur ar aghaidh",
+  "forwardSenderHeading": "Deimhnigh an seoladh seo",
+  "forwardSenderBody": "Cuir isteach an cód seo in Vaultara chun ríomhphoist a chur ar aghaidh ó {email}.",
+  "forwardSenderExpiry": "Oibríonn an cód ar feadh 15 nóiméad. Mura ndearna tú é a iarraidh, is féidir leat neamhaird a dhéanamh den ríomhphost seo. Ní athraíonn aon rud gan an cód."
 }

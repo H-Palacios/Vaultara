@@ -4647,5 +4647,15 @@
   "passkeySignIn": "パスキーでサインイン",
   "passkeyNotRecognised": "このパスキーはどの Vaultara アカウントにもつながっていません。",
   "passkeyUnsupported": "このスマホではパスキーを使えません。",
-  "passkeyTooMany": "試行回数が多すぎます。しばらく待ってからもう一度お試しください。"
+  "passkeyTooMany": "試行回数が多すぎます。しばらく待ってからもう一度お試しください。",
+  "forwardAlsoFrom": "次のアドレスからも転送できます",
+  "forwardAddSender": "別のアドレスを追加",
+  "forwardAddSenderBody": "転送に使うアドレスを入力してください。あなたのものか確かめるため、Vaultara がそのアドレスに6桁のコードを送ります。",
+  "forwardSendCode": "コードを送信",
+  "forwardCodeTitle": "コードを入力",
+  "forwardCodeBody": "Vaultara が {email} に6桁のコードを送りました。15分間有効です。",
+  "forwardCodeWrong": "コードが間違っているか、期限が切れています。",
+  "forwardSenderError": "このアドレスは追加できません。確認してもう一度お試しください。",
+  "forwardRelayNote": "Apple でサインインしたときにメールを非公開にしたため、そのアドレスからは誰も送信できません。転送に使うアドレスを追加してください。",
+  "forwardUnverified": "このメールがあなたから送られたことを確認できなかったため、読み取っていません。"
 }

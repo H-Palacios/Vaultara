@@ -99,5 +99,9 @@
   "openAppButton": "Odpri Vaultaro",
   "passkeyAddedSubject": "V vaš račun je bil dodan ključ za dostop",
   "passkeyAddedHeading": "Ključ za dostop je dodan",
-  "passkeyAddedBody": "V vaš račun Vaultara je bil pravkar dodan ključ za dostop. Z njim se je mogoče prijaviti brez vašega gesla."
+  "passkeyAddedBody": "V vaš račun Vaultara je bil pravkar dodan ključ za dostop. Z njim se je mogoče prijaviti brez vašega gesla.",
+  "forwardSenderSubject": "Vaša koda Vaultara za posredovanje e-pošte",
+  "forwardSenderHeading": "Potrdite ta naslov",
+  "forwardSenderBody": "Vnesite to kodo v Vaultara, da boste lahko posredovali e-pošto z {email}.",
+  "forwardSenderExpiry": "Koda velja 15 minut. Če je niste zahtevali, lahko to sporočilo prezrete. Brez kode se nič ne spremeni."
 }

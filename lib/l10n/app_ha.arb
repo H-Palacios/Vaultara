@@ -4647,5 +4647,15 @@
   "passkeySignIn": "Shiga da maɓallin shiga",
   "passkeyNotRecognised": "Wannan maɓallin shiga ba a haɗa shi da wani asusun Vaultara ba.",
   "passkeyUnsupported": "Ba za a iya amfani da maɓallan shiga a wannan wayar ba.",
-  "passkeyTooMany": "Ƙoƙari ya yi yawa. Jira kaɗan sannan ka sake gwadawa."
+  "passkeyTooMany": "Ƙoƙari ya yi yawa. Jira kaɗan sannan ka sake gwadawa.",
+  "forwardAlsoFrom": "Kana iya turawa daga nan ma",
+  "forwardAddSender": "Ƙara wani adireshi",
+  "forwardAddSenderBody": "Shigar da adireshin da kake turawa daga shi. Vaultara zai aika masa lambar lamba 6 don tabbatar da cewa naka ne.",
+  "forwardSendCode": "Aika lamba",
+  "forwardCodeTitle": "Shigar da lambar",
+  "forwardCodeBody": "Vaultara ya aika lambar lamba 6 zuwa {email}. Tana aiki na minti 15.",
+  "forwardCodeWrong": "Wannan lambar ba daidai ba ce ko ta ƙare.",
+  "forwardSenderError": "Ba za a iya ƙara wannan adireshin ba. Duba shi ka sake gwadawa.",
+  "forwardRelayNote": "Ka ɓoye imel ɗinka lokacin da ka shiga da Apple, don haka babu wanda zai iya aikawa daga wannan adireshin. Ƙara adireshin da kake turawa daga shi.",
+  "forwardUnverified": "Ba a iya tabbatar da cewa wannan imel daga gare ka ya fito ba, don haka ba a karanta shi ba."
 }

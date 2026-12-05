@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara ਖੋਲ੍ਹੋ",
   "passkeyAddedSubject": "ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਇੱਕ ਪਾਸਕੀ ਜੋੜੀ ਗਈ",
   "passkeyAddedHeading": "ਪਾਸਕੀ ਜੋੜੀ ਗਈ",
-  "passkeyAddedBody": "ਹੁਣੇ ਤੁਹਾਡੇ Vaultara ਖਾਤੇ ਵਿੱਚ ਇੱਕ ਪਾਸਕੀ ਜੋੜੀ ਗਈ ਹੈ। ਇਸ ਨਾਲ ਤੁਹਾਡੇ ਪਾਸਵਰਡ ਤੋਂ ਬਿਨਾਂ ਸਾਈਨ ਇਨ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।"
+  "passkeyAddedBody": "ਹੁਣੇ ਤੁਹਾਡੇ Vaultara ਖਾਤੇ ਵਿੱਚ ਇੱਕ ਪਾਸਕੀ ਜੋੜੀ ਗਈ ਹੈ। ਇਸ ਨਾਲ ਤੁਹਾਡੇ ਪਾਸਵਰਡ ਤੋਂ ਬਿਨਾਂ ਸਾਈਨ ਇਨ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।",
+  "forwardSenderSubject": "ਈਮੇਲ ਫਾਰਵਰਡ ਕਰਨ ਲਈ ਤੁਹਾਡਾ Vaultara ਕੋਡ",
+  "forwardSenderHeading": "ਇਸ ਪਤੇ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+  "forwardSenderBody": "{email} ਤੋਂ ਈਮੇਲ ਫਾਰਵਰਡ ਕਰਨ ਲਈ Vaultara ਵਿੱਚ ਇਹ ਕੋਡ ਦਰਜ ਕਰੋ।",
+  "forwardSenderExpiry": "ਕੋਡ 15 ਮਿੰਟ ਚੱਲਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਇਹ ਨਹੀਂ ਮੰਗਿਆ, ਤਾਂ ਇਸ ਈਮੇਲ ਨੂੰ ਅਣਡਿੱਠਾ ਕਰ ਸਕਦੇ ਹੋ। ਕੋਡ ਤੋਂ ਬਿਨਾਂ ਕੁਝ ਨਹੀਂ ਬਦਲਦਾ।"
 }

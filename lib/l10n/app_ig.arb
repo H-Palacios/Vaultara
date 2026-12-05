@@ -4640,5 +4640,15 @@
   "passkeySignIn": "Banye site na igodo nbanye",
   "passkeyNotRecognised": "Igodo nbanye a ejikọtaghị na akaụntụ Vaultara ọ bụla.",
   "passkeyUnsupported": "A pụghị iji igodo nbanye na ekwentị a.",
-  "passkeyTooMany": "Mgbalị karịrị akarị. Chere ntakịrị ma nwaa ọzọ."
+  "passkeyTooMany": "Mgbalị karịrị akarị. Chere ntakịrị ma nwaa ọzọ.",
+  "forwardAlsoFrom": "Ị nwekwara ike ibufe site na",
+  "forwardAddSender": "Tinye adreesị ọzọ",
+  "forwardAddSenderBody": "Tinye adreesị ị na-esi bufee. Vaultara ga-ezigara ya koodu nwere ọnụọgụ 6 iji hụ na ọ bụ nke gị.",
+  "forwardSendCode": "Ziga koodu",
+  "forwardCodeTitle": "Tinye koodu ahụ",
+  "forwardCodeBody": "Vaultara zigara koodu nwere ọnụọgụ 6 na {email}. Ọ na-arụ ọrụ maka nkeji 15.",
+  "forwardCodeWrong": "Koodu ahụ ezighi ezi ma ọ bụ ọ gafeela oge.",
+  "forwardSenderError": "Enweghị ike ịgbakwunye adreesị a. Lelee ya ma nwaa ọzọ.",
+  "forwardRelayNote": "Ị zoro email gị mgbe i ji Apple banye, ya mere ọ dịghị onye nwere ike iziga site na adreesị ahụ. Tinye adreesị ị na-esi bufee.",
+  "forwardUnverified": "Enweghị ike ịkwado na email a si n'aka gị, ya mere a gụghị ya."
 }

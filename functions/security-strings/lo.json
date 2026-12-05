@@ -99,5 +99,9 @@
   "openAppButton": "ເປີດ Vaultara",
   "passkeyAddedSubject": "ມີການເພີ່ມພາສຄີໃນບັນຊີຂອງທ່ານ",
   "passkeyAddedHeading": "ເພີ່ມພາສຄີແລ້ວ",
-  "passkeyAddedBody": "ຫາກໍ່ມີການເພີ່ມພາສຄີໃນບັນຊີ Vaultara ຂອງທ່ານ. ມັນໃຊ້ເຂົ້າສູ່ລະບົບໄດ້ໂດຍບໍ່ຕ້ອງໃຊ້ລະຫັດຜ່ານຂອງທ່ານ."
+  "passkeyAddedBody": "ຫາກໍ່ມີການເພີ່ມພາສຄີໃນບັນຊີ Vaultara ຂອງທ່ານ. ມັນໃຊ້ເຂົ້າສູ່ລະບົບໄດ້ໂດຍບໍ່ຕ້ອງໃຊ້ລະຫັດຜ່ານຂອງທ່ານ.",
+  "forwardSenderSubject": "ລະຫັດ Vaultara ຂອງທ່ານສຳລັບສົ່ງຕໍ່ອີເມວ",
+  "forwardSenderHeading": "ຢືນຢັນທີ່ຢູ່ນີ້",
+  "forwardSenderBody": "ໃສ່ລະຫັດນີ້ໃນ Vaultara ເພື່ອສົ່ງຕໍ່ອີເມວຈາກ {email}.",
+  "forwardSenderExpiry": "ລະຫັດໃຊ້ໄດ້ 15 ນາທີ. ຖ້າທ່ານບໍ່ໄດ້ຂໍມັນ ທ່ານສາມາດບໍ່ສົນໃຈອີເມວນີ້ໄດ້. ບໍ່ມີຫຍັງປ່ຽນແປງຖ້າບໍ່ມີລະຫັດ."
 }

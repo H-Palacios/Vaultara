@@ -99,5 +99,9 @@
   "openAppButton": "افتح Vaultara",
   "passkeyAddedSubject": "أضيف مفتاح مرور إلى حسابك",
   "passkeyAddedHeading": "تمت إضافة مفتاح المرور",
-  "passkeyAddedBody": "أضيف للتو مفتاح مرور إلى حسابك في Vaultara. يمكن استخدامه لتسجيل الدخول دون كلمة المرور."
+  "passkeyAddedBody": "أضيف للتو مفتاح مرور إلى حسابك في Vaultara. يمكن استخدامه لتسجيل الدخول دون كلمة المرور.",
+  "forwardSenderSubject": "رمز Vaultara لإعادة توجيه الرسائل",
+  "forwardSenderHeading": "أكّد هذا العنوان",
+  "forwardSenderBody": "أدخل هذا الرمز في Vaultara لإعادة توجيه الرسائل من {email}.",
+  "forwardSenderExpiry": "يعمل الرمز لمدة 15 دقيقة. إذا لم تطلبه، يمكنك تجاهل هذه الرسالة. لا يتغير شيء بدون الرمز."
 }

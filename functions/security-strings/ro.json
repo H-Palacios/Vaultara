@@ -99,5 +99,9 @@
   "openAppButton": "Deschide Vaultara",
   "passkeyAddedSubject": "O cheie de acces a fost adăugată în contul tău",
   "passkeyAddedHeading": "Cheie de acces adăugată",
-  "passkeyAddedBody": "Tocmai a fost adăugată o cheie de acces în contul tău Vaultara. Poate fi folosită pentru conectare fără parola ta."
+  "passkeyAddedBody": "Tocmai a fost adăugată o cheie de acces în contul tău Vaultara. Poate fi folosită pentru conectare fără parola ta.",
+  "forwardSenderSubject": "Codul tău Vaultara pentru redirecționarea e-mailurilor",
+  "forwardSenderHeading": "Confirmă această adresă",
+  "forwardSenderBody": "Introdu acest cod în Vaultara pentru a redirecționa e-mailuri de la {email}.",
+  "forwardSenderExpiry": "Codul este valabil 15 minute. Dacă nu l-ai cerut, poți ignora acest e-mail. Nimic nu se schimbă fără cod."
 }

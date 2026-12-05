@@ -99,5 +99,9 @@
   "openAppButton": "Buka Vaultara",
   "passkeyAddedSubject": "Kunci laluan telah ditambah pada akaun anda",
   "passkeyAddedHeading": "Kunci laluan ditambah",
-  "passkeyAddedBody": "Kunci laluan baru sahaja ditambah pada akaun Vaultara anda. Ia boleh digunakan untuk log masuk tanpa kata laluan anda."
+  "passkeyAddedBody": "Kunci laluan baru sahaja ditambah pada akaun Vaultara anda. Ia boleh digunakan untuk log masuk tanpa kata laluan anda.",
+  "forwardSenderSubject": "Kod Vaultara anda untuk memajukan e-mel",
+  "forwardSenderHeading": "Sahkan alamat ini",
+  "forwardSenderBody": "Masukkan kod ini dalam Vaultara untuk memajukan e-mel daripada {email}.",
+  "forwardSenderExpiry": "Kod berfungsi selama 15 minit. Jika anda tidak memintanya, abaikan e-mel ini. Tiada apa-apa berubah tanpa kod."
 }

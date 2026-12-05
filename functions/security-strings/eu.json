@@ -99,5 +99,9 @@
   "openAppButton": "Ireki Vaultara",
   "passkeyAddedSubject": "Sarbide-gako bat gehitu da zure kontuan",
   "passkeyAddedHeading": "Sarbide-gakoa gehitu da",
-  "passkeyAddedBody": "Sarbide-gako bat gehitu berri da zure Vaultara kontuan. Zure pasahitzik gabe saioa hasteko erabil daiteke."
+  "passkeyAddedBody": "Sarbide-gako bat gehitu berri da zure Vaultara kontuan. Zure pasahitzik gabe saioa hasteko erabil daiteke.",
+  "forwardSenderSubject": "Mezuak birbidaltzeko zure Vaultara kodea",
+  "forwardSenderHeading": "Berretsi helbide hau",
+  "forwardSenderBody": "Idatzi kode hau Vaultaran {email} helbidetik mezuak birbidaltzeko.",
+  "forwardSenderExpiry": "Kodeak 15 minutuz balio du. Ez baduzu eskatu, mezu honi ez ikusiarena egin diezaiokezu. Koderik gabe ez da ezer aldatzen."
 }

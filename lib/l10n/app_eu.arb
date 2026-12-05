@@ -4649,5 +4649,15 @@
   "passkeySignIn": "Hasi saioa sarbide-gako batekin",
   "passkeyNotRecognised": "Sarbide-gako hau ez dago Vaultarako inongo konturi lotuta.",
   "passkeyUnsupported": "Telefono honetan ezin dira sarbide-gakoak erabili.",
-  "passkeyTooMany": "Saiakera gehiegi. Itxaron pixka bat eta saiatu berriro."
+  "passkeyTooMany": "Saiakera gehiegi. Itxaron pixka bat eta saiatu berriro.",
+  "forwardAlsoFrom": "Hemendik ere birbidal dezakezu",
+  "forwardAddSender": "Gehitu beste helbide bat",
+  "forwardAddSenderBody": "Idatzi birbidaltzeko erabiltzen duzun helbidea. Vaultarak 6 digituko kode bat bidaltzen dio zurea dela egiaztatzeko.",
+  "forwardSendCode": "Bidali kodea",
+  "forwardCodeTitle": "Idatzi kodea",
+  "forwardCodeBody": "Vaultarak 6 digituko kode bat bidali dio {email} helbideari. 15 minutuz balio du.",
+  "forwardCodeWrong": "Kode hori okerra da edo iraungi da.",
+  "forwardSenderError": "Ezin da helbide hau gehitu. Egiaztatu eta saiatu berriro.",
+  "forwardRelayNote": "Applerekin saioa hastean posta ezkutatu zenuen, beraz inork ezin du helbide horretatik bidali. Gehitu birbidaltzeko erabiltzen duzun helbidea.",
+  "forwardUnverified": "Ezin izan da baieztatu mezu hau zuregandik datorrela, beraz ez da irakurri."
 }

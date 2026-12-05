@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara کھولیں",
   "passkeyAddedSubject": "آپ کے اکاؤنٹ میں ایک پاس کی شامل کی گئی",
   "passkeyAddedHeading": "پاس کی شامل ہو گئی",
-  "passkeyAddedBody": "ابھی آپ کے Vaultara اکاؤنٹ میں ایک پاس کی شامل کی گئی ہے۔ اس سے آپ کے پاس ورڈ کے بغیر سائن ان کیا جا سکتا ہے۔"
+  "passkeyAddedBody": "ابھی آپ کے Vaultara اکاؤنٹ میں ایک پاس کی شامل کی گئی ہے۔ اس سے آپ کے پاس ورڈ کے بغیر سائن ان کیا جا سکتا ہے۔",
+  "forwardSenderSubject": "ای میلز فارورڈ کرنے کے لیے آپ کا Vaultara کوڈ",
+  "forwardSenderHeading": "اس پتے کی تصدیق کریں",
+  "forwardSenderBody": "{email} سے ای میلز فارورڈ کرنے کے لیے Vaultara میں یہ کوڈ درج کریں۔",
+  "forwardSenderExpiry": "کوڈ 15 منٹ تک کام کرتا ہے۔ اگر آپ نے یہ نہیں مانگا تو اس ای میل کو نظر انداز کر دیں۔ کوڈ کے بغیر کچھ نہیں بدلتا۔"
 }

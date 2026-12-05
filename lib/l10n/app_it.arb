@@ -4640,5 +4640,15 @@
   "passkeySignIn": "Accedi con una passkey",
   "passkeyNotRecognised": "Questa passkey non è collegata a nessun account Vaultara.",
   "passkeyUnsupported": "Le passkey non funzionano su questo telefono.",
-  "passkeyTooMany": "Troppi tentativi. Aspetta un po' e riprova."
+  "passkeyTooMany": "Troppi tentativi. Aspetta un po' e riprova.",
+  "forwardAlsoFrom": "Puoi inoltrare anche da",
+  "forwardAddSender": "Aggiungi un altro indirizzo",
+  "forwardAddSenderBody": "Inserisci un indirizzo da cui inoltri. Vaultara gli invia un codice di 6 cifre per verificare che sia tuo.",
+  "forwardSendCode": "Invia codice",
+  "forwardCodeTitle": "Inserisci il codice",
+  "forwardCodeBody": "Vaultara ha inviato un codice di 6 cifre a {email}. Vale per 15 minuti.",
+  "forwardCodeWrong": "Il codice è errato o è scaduto.",
+  "forwardSenderError": "Impossibile aggiungere questo indirizzo. Controllalo e riprova.",
+  "forwardRelayNote": "Hai nascosto la tua email quando hai effettuato l'accesso con Apple, quindi nessuno può inviare da quell'indirizzo. Aggiungi l'indirizzo da cui inoltri.",
+  "forwardUnverified": "Non è stato possibile confermare che questa email provenga da te, quindi non è stata letta."
 }

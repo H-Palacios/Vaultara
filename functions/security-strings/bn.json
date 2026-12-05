@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara খুলুন",
   "passkeyAddedSubject": "আপনার অ্যাকাউন্টে একটি পাসকি যোগ করা হয়েছে",
   "passkeyAddedHeading": "পাসকি যোগ করা হয়েছে",
-  "passkeyAddedBody": "এইমাত্র আপনার Vaultara অ্যাকাউন্টে একটি পাসকি যোগ করা হয়েছে। এটি দিয়ে আপনার পাসওয়ার্ড ছাড়াই সাইন ইন করা যায়।"
+  "passkeyAddedBody": "এইমাত্র আপনার Vaultara অ্যাকাউন্টে একটি পাসকি যোগ করা হয়েছে। এটি দিয়ে আপনার পাসওয়ার্ড ছাড়াই সাইন ইন করা যায়।",
+  "forwardSenderSubject": "ইমেল ফরোয়ার্ড করার জন্য আপনার Vaultara কোড",
+  "forwardSenderHeading": "এই ঠিকানা নিশ্চিত করুন",
+  "forwardSenderBody": "{email} থেকে ইমেল ফরোয়ার্ড করতে Vaultara-তে এই কোডটি লিখুন।",
+  "forwardSenderExpiry": "কোডটি 15 মিনিট কাজ করে। আপনি না চাইলে এই ইমেলটি উপেক্ষা করতে পারেন। কোড ছাড়া কিছুই বদলায় না।"
 }

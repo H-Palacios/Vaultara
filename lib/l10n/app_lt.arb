@@ -4653,5 +4653,15 @@
   "passkeySignIn": "Prisijungti su prieigos raktu",
   "passkeyNotRecognised": "Šis prieigos raktas nesusietas su jokia Vaultara paskyra.",
   "passkeyUnsupported": "Šiame telefone prieigos raktų naudoti negalima.",
-  "passkeyTooMany": "Per daug bandymų. Palaukite ir bandykite dar kartą."
+  "passkeyTooMany": "Per daug bandymų. Palaukite ir bandykite dar kartą.",
+  "forwardAlsoFrom": "Persiųsti galite ir iš",
+  "forwardAddSender": "Pridėti kitą adresą",
+  "forwardAddSenderBody": "Įveskite adresą, iš kurio persiunčiate. Vaultara į jį atsiųs 6 skaitmenų kodą, kad patikrintų, ar jis jūsų.",
+  "forwardSendCode": "Siųsti kodą",
+  "forwardCodeTitle": "Įveskite kodą",
+  "forwardCodeBody": "Vaultara išsiuntė 6 skaitmenų kodą adresu {email}. Jis galioja 15 minučių.",
+  "forwardCodeWrong": "Šis kodas neteisingas arba nebegalioja.",
+  "forwardSenderError": "Šio adreso pridėti negalima. Patikrinkite jį ir bandykite dar kartą.",
+  "forwardRelayNote": "Prisijungdami per Apple paslėpėte savo el. paštą, todėl niekas negali siųsti iš to adreso. Pridėkite adresą, iš kurio persiunčiate.",
+  "forwardUnverified": "Nepavyko patvirtinti, kad šis laiškas iš jūsų, todėl jis nebuvo perskaitytas."
 }

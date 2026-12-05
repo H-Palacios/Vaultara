@@ -4635,5 +4635,15 @@
   "passkeySignIn": "Ku gal fure gelitaan",
   "passkeyNotRecognised": "Furahan gelitaanka kuma xirna akoon Vaultara ah.",
   "passkeyUnsupported": "Furayaasha gelitaanka laguma isticmaali karo taleefankan.",
-  "passkeyTooMany": "Isku dayo aad u badan. Wax yar sug oo mar kale isku day."
+  "passkeyTooMany": "Isku dayo aad u badan. Wax yar sug oo mar kale isku day.",
+  "forwardAlsoFrom": "Waxaad sidoo kale ka gudbin kartaa",
+  "forwardAddSender": "Ku dar ciwaan kale",
+  "forwardAddSenderBody": "Geli ciwaanka aad ka gudbiso. Vaultara waxay u diraysaa koodh 6 lambar ah si ay u hubiso inuu adiga kuu yahay.",
+  "forwardSendCode": "Dir koodhka",
+  "forwardCodeTitle": "Geli koodhka",
+  "forwardCodeBody": "Vaultara waxay koodh 6 lambar ah u dirtay {email}. Wuxuu shaqeeyaa 15 daqiiqo.",
+  "forwardCodeWrong": "Koodhkaasi waa khalad ama waa dhacay.",
+  "forwardSenderError": "Ciwaankan lama dari karo. Hubi oo isku day mar kale.",
+  "forwardRelayNote": "Waxaad qarisay iimaylkaaga markaad Apple ku gashay, sidaas darteed qofna kama diri karo ciwaankaas. Ku dar ciwaanka aad ka gudbiso.",
+  "forwardUnverified": "Lama xaqiijin karin in iimaylkani adiga kaa yimid, sidaas darteed lama akhrin."
 }

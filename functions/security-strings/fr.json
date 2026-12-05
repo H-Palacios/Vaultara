@@ -99,5 +99,9 @@
   "openAppButton": "Ouvrir Vaultara",
   "passkeyAddedSubject": "Une clé d'accès a été ajoutée à votre compte",
   "passkeyAddedHeading": "Clé d'accès ajoutée",
-  "passkeyAddedBody": "Une clé d'accès vient d'être ajoutée à votre compte Vaultara. Elle permet de se connecter sans votre mot de passe."
+  "passkeyAddedBody": "Une clé d'accès vient d'être ajoutée à votre compte Vaultara. Elle permet de se connecter sans votre mot de passe.",
+  "forwardSenderSubject": "Votre code Vaultara pour transférer des e-mails",
+  "forwardSenderHeading": "Confirmez cette adresse",
+  "forwardSenderBody": "Saisissez ce code dans Vaultara pour transférer des e-mails depuis {email}.",
+  "forwardSenderExpiry": "Le code est valable 15 minutes. Si vous ne l'avez pas demandé, vous pouvez ignorer cet e-mail. Rien ne change sans le code."
 }

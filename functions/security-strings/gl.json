@@ -99,5 +99,9 @@
   "openAppButton": "Abrir Vaultara",
   "passkeyAddedSubject": "Engadiuse unha clave de acceso á túa conta",
   "passkeyAddedHeading": "Clave de acceso engadida",
-  "passkeyAddedBody": "Acaba de engadirse unha clave de acceso á túa conta de Vaultara. Pódese usar para iniciar sesión sen o teu contrasinal."
+  "passkeyAddedBody": "Acaba de engadirse unha clave de acceso á túa conta de Vaultara. Pódese usar para iniciar sesión sen o teu contrasinal.",
+  "forwardSenderSubject": "O teu código de Vaultara para reenviar correos",
+  "forwardSenderHeading": "Confirma este enderezo",
+  "forwardSenderBody": "Escribe este código en Vaultara para reenviar correos desde {email}.",
+  "forwardSenderExpiry": "O código funciona durante 15 minutos. Se non o pediches, podes ignorar este correo. Nada cambia sen o código."
 }

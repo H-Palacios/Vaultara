@@ -99,5 +99,9 @@
   "openAppButton": "Vaultara’ni ochish",
   "passkeyAddedSubject": "Hisobingizga kirish kaliti qoʻshildi",
   "passkeyAddedHeading": "Kirish kaliti qoʻshildi",
-  "passkeyAddedBody": "Vaultara hisobingizga hozirgina kirish kaliti qoʻshildi. U bilan parolingizsiz kirish mumkin."
+  "passkeyAddedBody": "Vaultara hisobingizga hozirgina kirish kaliti qoʻshildi. U bilan parolingizsiz kirish mumkin.",
+  "forwardSenderSubject": "Xatlarni yo'naltirish uchun Vaultara kodingiz",
+  "forwardSenderHeading": "Bu manzilni tasdiqlang",
+  "forwardSenderBody": "{email} manzilidan xatlarni yo'naltirish uchun bu kodni Vaultara'ga kiriting.",
+  "forwardSenderExpiry": "Kod 15 daqiqa amal qiladi. Agar buni so'ramagan bo'lsangiz, bu xatga e'tibor bermang. Kodsiz hech narsa o'zgarmaydi."
 }
