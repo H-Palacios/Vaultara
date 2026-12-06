@@ -120,23 +120,32 @@ workflows:
             --batteryState charged --batteryLevel 100 \
             --cellularMode active --cellularBars 4 --wifiBars 3
           xcrun simctl install "$DEVICE" build/ios/iphonesimulator/Runner.app
-          CONTAINER=$(xcrun simctl get_app_container "$DEVICE" com.vaultara.app data)
-          MARKS="$CONTAINER/tmp/vaultara_screens.txt"
-          rm -f "$MARKS"
-          # The app shows the 6 plan screens in turn by itself and writes
-          # "VAULTARA_SCREEN_READY <name>" to $MARKS when each is ready.
-          # flutter run keeps it attached; if that cannot start it, the app
-          # is opened directly instead.
+          # The app shows the 6 plan screens in turn by itself. When each is
+          # ready it prints "VAULTARA_SCREEN_READY <name>" and writes it to
+          # tmp/vaultara_screens.txt in its own folder. flutter run installs
+          # the app again, which gives it a new folder, so the folder is
+          # searched for each time rather than looked up once.
+          APPS="$HOME/Library/Developer/CoreSimulator/Devices/$DEVICE/data/Containers/Data/Application"
+          ready() {
+            grep -qs "VAULTARA_SCREEN_READY $1" logs/flutter-run.log logs/direct-launch.log && return 0
+            find "$APPS" -name vaultara_screens.txt -exec grep -qs "VAULTARA_SCREEN_READY $1" {} \; -print 2>/dev/null | grep -q .
+          }
+          started() {
+            grep -qs "VAULTARA_SCREEN_READY" logs/flutter-run.log logs/direct-launch.log && return 0
+            find "$APPS" -name vaultara_screens.txt 2>/dev/null | grep -q .
+          }
+          # flutter run keeps the app attached; if that cannot start it, the
+          # app is opened directly instead.
           sleep 100000 | flutter run -v -d "$DEVICE" --debug \
             --use-application-binary=build/ios/iphonesimulator/Runner.app \
             --dart-define=VAULTARA_SCREENSHOT=plans-all > logs/flutter-run.log 2>&1 &
           RUN=$!
-          for i in $(seq 1 60); do
-            if [ -f "$MARKS" ] || grep -q "Flutter run key commands" logs/flutter-run.log; then break; fi
+          for i in $(seq 1 120); do
+            if started || grep -q "Flutter run key commands" logs/flutter-run.log; then break; fi
             kill -0 "$RUN" 2>/dev/null || break
             sleep 5
           done
-          if ! kill -0 "$RUN" 2>/dev/null && [ ! -f "$MARKS" ]; then
+          if ! kill -0 "$RUN" 2>/dev/null && ! started; then
             echo "flutter run could not start the app; opening it directly."
             grep -iE "error|exception|fail|unable" logs/flutter-run.log | tail -20
             xcrun simctl launch --console-pty --terminate-running-process \
@@ -148,7 +157,7 @@ workflows:
                       plans-business-monthly plans-business-yearly; do
             READY=no
             for i in $(seq 1 120); do
-              if grep -q "VAULTARA_SCREEN_READY $NAME" "$MARKS" 2>/dev/null; then READY=yes; break; fi
+              if ready "$NAME"; then READY=yes; break; fi
               sleep 2
             done
             if [ "$READY" = yes ]; then
@@ -162,7 +171,11 @@ workflows:
           kill "${DIRECT:-}" 2>/dev/null || true
           pkill -f "flutter_tools.*run -d $DEVICE" || true
           pkill -f "sleep 100000" || true
-          cp "$MARKS" logs/vaultara_screens.txt 2>/dev/null || true
+          find "$APPS" -name vaultara_screens.txt -exec cp {} logs/ \; 2>/dev/null || true
+          echo "What the app said:"
+          grep -hs "VAULTARA_" logs/flutter-run.log logs/direct-launch.log logs/vaultara_screens.txt | tail -10
+          echo "The end of the flutter run log:"
+          tail -25 logs/flutter-run.log
           ls -l screenshots
           mkdir -p logs/crashes
           cp "$HOME"/Library/Logs/DiagnosticReports/*Runner* logs/crashes/ 2>/dev/null || true
