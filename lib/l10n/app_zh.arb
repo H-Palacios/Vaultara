@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "已填写到期日期和分组。保存前请检查。",
   "scanFoundExpiryAndCategory": "已填写到期日期和类别。请选择分组，保存前再检查一遍。",
   "scanFoundExpiry": "已填写到期日期。保存前请检查。",
+  "scanFoundExpiryOn": "到期日期：{date}",
   "scanFoundGroup": "已填写分组。保存前请添加到期日期。",
   "scanFoundCategory": "已填写类别。请选择分组并添加到期日期。",
   "scanFoundNumberOnly": "已将号码添加到备注中。请在下方填写其余信息。",

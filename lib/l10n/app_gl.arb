@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "Enchemos a data de caducidade e o grupo. Revísaos antes de gardar.",
   "scanFoundExpiryAndCategory": "Enchemos a data de caducidade e a categoría. Escolle un grupo e revisa todo antes de gardar.",
   "scanFoundExpiry": "Enchemos a data de caducidade. Revísaa antes de gardar.",
+  "scanFoundExpiryOn": "Data de caducidade: {date}",
   "scanFoundGroup": "Enchemos o grupo. Engade a data de caducidade antes de gardar.",
   "scanFoundCategory": "Enchemos a categoría. Escolle un grupo e engade a data de caducidade.",
   "scanFoundNumberOnly": "Engadimos o número ás túas notas. Enche o resto embaixo.",

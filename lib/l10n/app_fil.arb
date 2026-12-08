@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "Pinunan namin ang petsa ng pag-expire at grupo. Suriin ang mga ito bago i-save.",
   "scanFoundExpiryAndCategory": "Pinunan namin ang petsa ng pag-expire at kategorya. Pumili ng grupo, pagkatapos ay suriin bago i-save.",
   "scanFoundExpiry": "Pinunan namin ang petsa ng pag-expire. Suriin ito bago i-save.",
+  "scanFoundExpiryOn": "Petsa ng pag-expire: {date}",
   "scanFoundGroup": "Pinunan namin ang grupo. Idagdag ang petsa ng pag-expire bago i-save.",
   "scanFoundCategory": "Pinunan namin ang kategorya. Pumili ng grupo at idagdag ang petsa ng pag-expire.",
   "scanFoundNumberOnly": "Idinagdag namin ang numero sa iyong mga tala. Punan ang iba sa ibaba.",

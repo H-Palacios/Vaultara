@@ -893,6 +893,7 @@
   "scanFoundExpiryAndGroup": "Rellenamos la fecha de vencimiento y el grupo. Revísalos antes de guardar.",
   "scanFoundExpiryAndCategory": "Rellenamos la fecha de vencimiento y la categoría. Elige un grupo y revísalos antes de guardar.",
   "scanFoundExpiry": "Rellenamos la fecha de vencimiento. Revísala antes de guardar.",
+  "scanFoundExpiryOn": "Fecha de vencimiento: {date}",
   "scanFoundGroup": "Rellenamos el grupo. Añade la fecha de vencimiento antes de guardar.",
   "scanFoundCategory": "Rellenamos la categoría. Elige un grupo y añade la fecha de vencimiento.",
   "scanFoundNumberOnly": "Añadimos el número a tus notas. Rellena el resto abajo.",

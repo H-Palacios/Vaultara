@@ -904,6 +904,7 @@
   "scanFoundExpiryAndGroup": "Kitöltöttük a lejárati dátumot és a csoportot. Mentés előtt ellenőrizze őket.",
   "scanFoundExpiryAndCategory": "Kitöltöttük a lejárati dátumot és a kategóriát. Válasszon csoportot, majd mentés előtt ellenőrizze őket.",
   "scanFoundExpiry": "Kitöltöttük a lejárati dátumot. Mentés előtt ellenőrizze.",
+  "scanFoundExpiryOn": "Lejárati dátum: {date}",
   "scanFoundGroup": "Kitöltöttük a csoportot. Mentés előtt adja meg a lejárati dátumot.",
   "scanFoundCategory": "Kitöltöttük a kategóriát. Válasszon csoportot, és adja meg a lejárati dátumot.",
   "scanFoundNumberOnly": "A számot hozzáadtuk a jegyzeteihez. Lent töltse ki a többit.",

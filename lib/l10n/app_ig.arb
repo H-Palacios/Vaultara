@@ -891,6 +891,7 @@
   "scanFoundExpiryAndGroup": "Anyị dejupụtara ụbọchị ngwụcha na otu. Lelee ha tupu ị chekwaa.",
   "scanFoundExpiryAndCategory": "Anyị dejupụtara ụbọchị ngwụcha na ngalaba. Họrọ otu, wee lelee ha tupu ị chekwaa.",
   "scanFoundExpiry": "Anyị dejupụtara ụbọchị ngwụcha. Lelee ya tupu ị chekwaa.",
+  "scanFoundExpiryOn": "Ụbọchị ngwụcha: {date}",
   "scanFoundGroup": "Anyị dejupụtara otu. Tinye ụbọchị ngwụcha tupu ị chekwaa.",
   "scanFoundCategory": "Anyị dejupụtara ngalaba. Họrọ otu ma tinye ụbọchị ngwụcha.",
   "scanFoundNumberOnly": "Anyị tinyere nọmba ahụ na ndetu gị. Dejupụta ndị fọdụrụ n'okpuru.",

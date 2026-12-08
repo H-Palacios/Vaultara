@@ -891,6 +891,7 @@
   "scanFoundExpiryAndGroup": "Kami telah mengisi tanggal kedaluwarsa dan grup. Periksa sebelum menyimpan.",
   "scanFoundExpiryAndCategory": "Kami telah mengisi tanggal kedaluwarsa dan kategori. Pilih grup, lalu periksa sebelum menyimpan.",
   "scanFoundExpiry": "Kami telah mengisi tanggal kedaluwarsa. Periksa sebelum menyimpan.",
+  "scanFoundExpiryOn": "Tanggal kedaluwarsa: {date}",
   "scanFoundGroup": "Kami telah mengisi grup. Tambahkan tanggal kedaluwarsa sebelum menyimpan.",
   "scanFoundCategory": "Kami telah mengisi kategori. Pilih grup dan tambahkan tanggal kedaluwarsa.",
   "scanFoundNumberOnly": "Kami menambahkan nomornya ke Catatan Anda. Isi sisanya di bawah.",

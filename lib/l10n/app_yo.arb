@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "A ti kún ọjọ ipari àti ẹgbẹ. Ṣàyẹ̀wò wọn kí o tó fipamọ́.",
   "scanFoundExpiryAndCategory": "A ti kún ọjọ ipari àti ẹka. Yan ẹgbẹ kan, lẹ́yìn náà ṣàyẹ̀wò wọn kí o tó fipamọ́.",
   "scanFoundExpiry": "A ti kún ọjọ ipari. Ṣàyẹ̀wò rẹ̀ kí o tó fipamọ́.",
+  "scanFoundExpiryOn": "Ọjọ ipari: {date}",
   "scanFoundGroup": "A ti kún ẹgbẹ. Ṣafikun ọjọ ipari kí o tó fipamọ́.",
   "scanFoundCategory": "A ti kún ẹka. Yan ẹgbẹ kan kí o sì ṣafikun ọjọ ipari.",
   "scanFoundNumberOnly": "A ti fi nọ́mbà náà kún àwọn àkọsílẹ̀ rẹ. Kún èyí tó kù nísàlẹ̀.",

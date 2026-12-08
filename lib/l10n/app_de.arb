@@ -917,6 +917,7 @@
   "scanFoundExpiryAndGroup": "Wir haben Ablaufdatum und Gruppe ausgefüllt. Prüfe sie vor dem Speichern.",
   "scanFoundExpiryAndCategory": "Wir haben Ablaufdatum und Kategorie ausgefüllt. Wähle eine Gruppe und prüfe alles vor dem Speichern.",
   "scanFoundExpiry": "Wir haben das Ablaufdatum ausgefüllt. Prüfe es vor dem Speichern.",
+  "scanFoundExpiryOn": "Ablaufdatum: {date}",
   "scanFoundGroup": "Wir haben die Gruppe ausgefüllt. Füge vor dem Speichern das Ablaufdatum hinzu.",
   "scanFoundCategory": "Wir haben die Kategorie ausgefüllt. Wähle eine Gruppe und füge das Ablaufdatum hinzu.",
   "scanFoundNumberOnly": "Wir haben die Nummer zu deinen Notizen hinzugefügt. Füll den Rest unten aus.",

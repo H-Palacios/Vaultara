@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Me dîroka bidawîbûnê û kom tije kir. Berî qeydkirinê wan kontrol bike.",
   "scanFoundExpiryAndCategory": "Me dîroka bidawîbûnê û kategorî tije kir. Komekê hilbijêre, paşê berî qeydkirinê kontrol bike.",
   "scanFoundExpiry": "Me dîroka bidawîbûnê tije kir. Berî qeydkirinê kontrol bike.",
+  "scanFoundExpiryOn": "Dîroka bidawîbûnê: {date}",
   "scanFoundGroup": "Me kom tije kir. Berî qeydkirinê dîroka bidawîbûnê zêde bike.",
   "scanFoundCategory": "Me kategorî tije kir. Komekê hilbijêre û dîroka bidawîbûnê zêde bike.",
   "scanFoundNumberOnly": "Me jimare li nîşeyên te zêde kir. Yên mayî li jêr tije bike.",

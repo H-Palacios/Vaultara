@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "We hebben de vervaldatum en groep ingevuld. Controleer ze voor je opslaat.",
   "scanFoundExpiryAndCategory": "We hebben de vervaldatum en categorie ingevuld. Kies een groep en controleer alles voor je opslaat.",
   "scanFoundExpiry": "We hebben de vervaldatum ingevuld. Controleer die voor je opslaat.",
+  "scanFoundExpiryOn": "Vervaldatum: {date}",
   "scanFoundGroup": "We hebben de groep ingevuld. Voeg de vervaldatum toe voor je opslaat.",
   "scanFoundCategory": "We hebben de categorie ingevuld. Kies een groep en voeg de vervaldatum toe.",
   "scanFoundNumberOnly": "We hebben het nummer aan je notities toegevoegd. Vul hieronder de rest in.",

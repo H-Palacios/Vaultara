@@ -636,6 +636,7 @@
   "scanFoundExpiryAndGroup": "Bitmə tarixini və qrupu doldurduq. Yadda saxlamazdan əvvəl yoxlayın.",
   "scanFoundExpiryAndCategory": "Bitmə tarixini və kateqoriyanı doldurduq. Qrup seçin, sonra yadda saxlamazdan əvvəl yoxlayın.",
   "scanFoundExpiry": "Bitmə tarixini doldurduq. Yadda saxlamazdan əvvəl yoxlayın.",
+  "scanFoundExpiryOn": "Bitmə tarixi: {date}",
   "scanFoundGroup": "Qrupu doldurduq. Yadda saxlamazdan əvvəl bitmə tarixini əlavə edin.",
   "scanFoundCategory": "Kateqoriyanı doldurduq. Qrup seçin və bitmə tarixini əlavə edin.",
   "scanFoundNumberOnly": "Nömrəni qeydlərinizə əlavə etdik. Qalanını aşağıda doldurun.",

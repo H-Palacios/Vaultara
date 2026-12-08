@@ -904,6 +904,7 @@
   "scanFoundExpiryAndGroup": "Užpildėme galiojimo datą ir grupę. Patikrinkite jas prieš išsaugodami.",
   "scanFoundExpiryAndCategory": "Užpildėme galiojimo datą ir kategoriją. Pasirinkite grupę ir viską patikrinkite prieš išsaugodami.",
   "scanFoundExpiry": "Užpildėme galiojimo datą. Patikrinkite ją prieš išsaugodami.",
+  "scanFoundExpiryOn": "Galiojimo data: {date}",
   "scanFoundGroup": "Užpildėme grupę. Prieš išsaugodami pridėkite galiojimo datą.",
   "scanFoundCategory": "Užpildėme kategoriją. Pasirinkite grupę ir pridėkite galiojimo datą.",
   "scanFoundNumberOnly": "Numerį pridėjome į pastabas. Kitus laukus užpildykite žemiau.",

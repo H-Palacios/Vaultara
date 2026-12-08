@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Am completat data expirării și grupul. Verifică-le înainte să salvezi.",
   "scanFoundExpiryAndCategory": "Am completat data expirării și categoria. Alege un grup, apoi verifică-le înainte să salvezi.",
   "scanFoundExpiry": "Am completat data expirării. Verific-o înainte să salvezi.",
+  "scanFoundExpiryOn": "Data expirării: {date}",
   "scanFoundGroup": "Am completat grupul. Adaugă data expirării înainte să salvezi.",
   "scanFoundCategory": "Am completat categoria. Alege un grup și adaugă data expirării.",
   "scanFoundNumberOnly": "Am adăugat numărul în note. Completează restul mai jos.",

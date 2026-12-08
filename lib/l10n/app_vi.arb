@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Chúng tôi đã điền ngày hết hạn và nhóm. Hãy kiểm tra trước khi lưu.",
   "scanFoundExpiryAndCategory": "Chúng tôi đã điền ngày hết hạn và danh mục. Hãy chọn nhóm rồi kiểm tra trước khi lưu.",
   "scanFoundExpiry": "Chúng tôi đã điền ngày hết hạn. Hãy kiểm tra trước khi lưu.",
+  "scanFoundExpiryOn": "Ngày hết hạn: {date}",
   "scanFoundGroup": "Chúng tôi đã điền nhóm. Hãy thêm ngày hết hạn trước khi lưu.",
   "scanFoundCategory": "Chúng tôi đã điền danh mục. Hãy chọn nhóm và thêm ngày hết hạn.",
   "scanFoundNumberOnly": "Chúng tôi đã thêm số vào ghi chú. Hãy điền phần còn lại bên dưới.",

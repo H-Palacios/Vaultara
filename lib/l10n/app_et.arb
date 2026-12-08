@@ -1051,6 +1051,7 @@
   "scanFoundExpiryAndGroup": "Täitsime aegumiskuupäeva ja grupi. Kontrolli neid enne salvestamist.",
   "scanFoundExpiryAndCategory": "Täitsime aegumiskuupäeva ja kategooria. Vali grupp ja kontrolli andmeid enne salvestamist.",
   "scanFoundExpiry": "Täitsime aegumiskuupäeva. Kontrolli seda enne salvestamist.",
+  "scanFoundExpiryOn": "Aegumiskuupäev: {date}",
   "scanFoundGroup": "Täitsime grupi. Lisa enne salvestamist aegumiskuupäev.",
   "scanFoundCategory": "Täitsime kategooria. Vali grupp ja lisa aegumiskuupäev.",
   "scanFoundNumberOnly": "Lisasime numbri sinu märkmetesse. Täida ülejäänu allpool.",

@@ -891,6 +891,7 @@
   "scanFoundExpiryAndGroup": "Ispunili smo datum isteka i grupu. Provjerite ih prije spremanja.",
   "scanFoundExpiryAndCategory": "Ispunili smo datum isteka i kategoriju. Odaberite grupu, a zatim sve provjerite prije spremanja.",
   "scanFoundExpiry": "Ispunili smo datum isteka. Provjerite ga prije spremanja.",
+  "scanFoundExpiryOn": "Datum isteka: {date}",
   "scanFoundGroup": "Ispunili smo grupu. Dodajte datum isteka prije spremanja.",
   "scanFoundCategory": "Ispunili smo kategoriju. Odaberite grupu i dodajte datum isteka.",
   "scanFoundNumberOnly": "Broj smo dodali u vaše bilješke. Ostalo ispunite u nastavku.",

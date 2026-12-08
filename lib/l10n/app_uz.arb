@@ -636,6 +636,7 @@
   "scanFoundExpiryAndGroup": "Tugash sanasi va guruhni toʻldirdik. Saqlashdan oldin tekshiring.",
   "scanFoundExpiryAndCategory": "Tugash sanasi va turkumni toʻldirdik. Guruhni tanlang, soʻng saqlashdan oldin tekshiring.",
   "scanFoundExpiry": "Tugash sanasini toʻldirdik. Saqlashdan oldin tekshiring.",
+  "scanFoundExpiryOn": "Tugash sanasi: {date}",
   "scanFoundGroup": "Guruhni toʻldirdik. Saqlashdan oldin tugash sanasini qoʻshing.",
   "scanFoundCategory": "Turkumni toʻldirdik. Guruhni tanlang va tugash sanasini qoʻshing.",
   "scanFoundNumberOnly": "Raqamni izohlaringizga qoʻshdik. Qolganini quyida toʻldiring.",

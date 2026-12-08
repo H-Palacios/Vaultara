@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "有効期限とグループを入力しました。保存する前に確認してください。",
   "scanFoundExpiryAndCategory": "有効期限とカテゴリを入力しました。グループを選び、保存する前に確認してください。",
   "scanFoundExpiry": "有効期限を入力しました。保存する前に確認してください。",
+  "scanFoundExpiryOn": "有効期限：{date}",
   "scanFoundGroup": "グループを入力しました。保存する前に有効期限を追加してください。",
   "scanFoundCategory": "カテゴリを入力しました。グループを選び、有効期限を追加してください。",
   "scanFoundNumberOnly": "番号をメモに追加しました。残りは下で入力してください。",

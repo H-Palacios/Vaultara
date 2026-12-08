@@ -917,6 +917,7 @@
   "scanFoundExpiryAndGroup": "Hem omplert la data de caducitat i el grup. Comprova-ho abans de desar.",
   "scanFoundExpiryAndCategory": "Hem omplert la data de caducitat i la categoria. Tria un grup i comprova-ho abans de desar.",
   "scanFoundExpiry": "Hem omplert la data de caducitat. Comprova-la abans de desar.",
+  "scanFoundExpiryOn": "Data de caducitat: {date}",
   "scanFoundGroup": "Hem omplert el grup. Afegeix la data de caducitat abans de desar.",
   "scanFoundCategory": "Hem omplert la categoria. Tria un grup i afegeix la data de caducitat.",
   "scanFoundNumberOnly": "Hem afegit el número a les notes. Omple la resta a continuació.",

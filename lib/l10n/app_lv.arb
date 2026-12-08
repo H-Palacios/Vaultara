@@ -904,6 +904,7 @@
   "scanFoundExpiryAndGroup": "Aizpildījām derīguma termiņu un grupu. Pārbaudiet tos pirms saglabāšanas.",
   "scanFoundExpiryAndCategory": "Aizpildījām derīguma termiņu un kategoriju. Izvēlieties grupu un pirms saglabāšanas pārbaudiet.",
   "scanFoundExpiry": "Aizpildījām derīguma termiņu. Pārbaudiet to pirms saglabāšanas.",
+  "scanFoundExpiryOn": "Derīguma termiņš: {date}",
   "scanFoundGroup": "Aizpildījām grupu. Pirms saglabāšanas pievienojiet derīguma termiņu.",
   "scanFoundCategory": "Aizpildījām kategoriju. Izvēlieties grupu un pievienojiet derīguma termiņu.",
   "scanFoundNumberOnly": "Numuru pievienojām jūsu piezīmēm. Pārējo aizpildiet zemāk.",

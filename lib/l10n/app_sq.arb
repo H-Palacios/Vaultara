@@ -900,6 +900,7 @@
   "scanFoundExpiryAndGroup": "Plotësuam datën e skadimit dhe grupin. Kontrollojini para se të ruani.",
   "scanFoundExpiryAndCategory": "Plotësuam datën e skadimit dhe kategorinë. Zgjidhni një grup, pastaj kontrollojini para se të ruani.",
   "scanFoundExpiry": "Plotësuam datën e skadimit. Kontrollojeni para se të ruani.",
+  "scanFoundExpiryOn": "Data e skadimit: {date}",
   "scanFoundGroup": "Plotësuam grupin. Shtoni datën e skadimit para se të ruani.",
   "scanFoundCategory": "Plotësuam kategorinë. Zgjidhni një grup dhe shtoni datën e skadimit.",
   "scanFoundNumberOnly": "E shtuam numrin te shënimet tuaja. Plotësoni pjesën tjetër më poshtë.",

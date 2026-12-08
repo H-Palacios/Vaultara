@@ -879,6 +879,7 @@
   "scanFoundExpiryAndGroup": "Vi fyllde i utgångsdatum och grupp. Kontrollera dem innan du sparar.",
   "scanFoundExpiryAndCategory": "Vi fyllde i utgångsdatum och kategori. Välj en grupp och kontrollera dem innan du sparar.",
   "scanFoundExpiry": "Vi fyllde i utgångsdatumet. Kontrollera det innan du sparar.",
+  "scanFoundExpiryOn": "Utgångsdatum: {date}",
   "scanFoundGroup": "Vi fyllde i gruppen. Lägg till utgångsdatumet innan du sparar.",
   "scanFoundCategory": "Vi fyllde i kategorin. Välj en grupp och lägg till utgångsdatumet.",
   "scanFoundNumberOnly": "Vi lade till numret i dina anteckningar. Fyll i resten nedan.",

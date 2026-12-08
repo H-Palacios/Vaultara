@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Tumejaza tarehe ya kuisha muda na kikundi. Viangalie kabla ya kuhifadhi.",
   "scanFoundExpiryAndCategory": "Tumejaza tarehe ya kuisha muda na kategoria. Chagua kikundi, kisha uviangalie kabla ya kuhifadhi.",
   "scanFoundExpiry": "Tumejaza tarehe ya kuisha muda. Iangalie kabla ya kuhifadhi.",
+  "scanFoundExpiryOn": "Tarehe ya kuisha muda: {date}",
   "scanFoundGroup": "Tumejaza kikundi. Ongeza tarehe ya kuisha muda kabla ya kuhifadhi.",
   "scanFoundCategory": "Tumejaza kategoria. Chagua kikundi na uongeze tarehe ya kuisha muda.",
   "scanFoundNumberOnly": "Tumeongeza nambari kwenye madokezo yako. Jaza vilivyobaki hapa chini.",

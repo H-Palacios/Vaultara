@@ -900,6 +900,7 @@
   "scanFoundExpiryAndGroup": "Iraungitze-data eta taldea bete ditugu. Egiaztatu gorde aurretik.",
   "scanFoundExpiryAndCategory": "Iraungitze-data eta kategoria bete ditugu. Aukeratu talde bat eta egiaztatu gorde aurretik.",
   "scanFoundExpiry": "Iraungitze-data bete dugu. Egiaztatu gorde aurretik.",
+  "scanFoundExpiryOn": "Iraungitze-data: {date}",
   "scanFoundGroup": "Taldea bete dugu. Gehitu iraungitze-data gorde aurretik.",
   "scanFoundCategory": "Kategoria bete dugu. Aukeratu talde bat eta gehitu iraungitze-data.",
   "scanFoundNumberOnly": "Zenbakia zure oharretan gehitu dugu. Bete gainerakoa behean.",

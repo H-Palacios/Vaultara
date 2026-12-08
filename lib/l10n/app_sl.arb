@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Izpolnili smo datum poteka in skupino. Preverite ju pred shranjevanjem.",
   "scanFoundExpiryAndCategory": "Izpolnili smo datum poteka in kategorijo. Izberite skupino in ju pred shranjevanjem preverite.",
   "scanFoundExpiry": "Izpolnili smo datum poteka. Preverite ga pred shranjevanjem.",
+  "scanFoundExpiryOn": "Datum poteka: {date}",
   "scanFoundGroup": "Izpolnili smo skupino. Pred shranjevanjem dodajte datum poteka.",
   "scanFoundCategory": "Izpolnili smo kategorijo. Izberite skupino in dodajte datum poteka.",
   "scanFoundNumberOnly": "Številko smo dodali v vaše opombe. Ostalo izpolnite spodaj.",

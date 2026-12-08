@@ -904,6 +904,7 @@
   "scanFoundExpiryAndGroup": "Täytimme vanhentumispäivän ja ryhmän. Tarkista ne ennen tallennusta.",
   "scanFoundExpiryAndCategory": "Täytimme vanhentumispäivän ja kategorian. Valitse ryhmä ja tarkista tiedot ennen tallennusta.",
   "scanFoundExpiry": "Täytimme vanhentumispäivän. Tarkista se ennen tallennusta.",
+  "scanFoundExpiryOn": "Vanhentumispäivä: {date}",
   "scanFoundGroup": "Täytimme ryhmän. Lisää vanhentumispäivä ennen tallennusta.",
   "scanFoundCategory": "Täytimme kategorian. Valitse ryhmä ja lisää vanhentumispäivä.",
   "scanFoundNumberOnly": "Lisäsimme numeron muistiinpanoihisi. Täytä loput alla.",

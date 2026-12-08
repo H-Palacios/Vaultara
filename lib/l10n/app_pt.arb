@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Preenchemos a data de expiração e o grupo. Confirme-os antes de salvar.",
   "scanFoundExpiryAndCategory": "Preenchemos a data de expiração e a categoria. Escolha um grupo e confirme-os antes de salvar.",
   "scanFoundExpiry": "Preenchemos a data de expiração. Confirme-a antes de salvar.",
+  "scanFoundExpiryOn": "Data de expiração: {date}",
   "scanFoundGroup": "Preenchemos o grupo. Adicione a data de expiração antes de salvar.",
   "scanFoundCategory": "Preenchemos a categoria. Escolha um grupo e adicione a data de expiração.",
   "scanFoundNumberOnly": "Adicionámos o número às suas notas. Preencha o resto abaixo.",

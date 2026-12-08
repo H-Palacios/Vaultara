@@ -891,6 +891,7 @@
   "scanFoundExpiryAndGroup": "Abbiamo compilato data di scadenza e gruppo. Controllali prima di salvare.",
   "scanFoundExpiryAndCategory": "Abbiamo compilato data di scadenza e categoria. Scegli un gruppo, poi controlla prima di salvare.",
   "scanFoundExpiry": "Abbiamo compilato la data di scadenza. Controllala prima di salvare.",
+  "scanFoundExpiryOn": "Data di scadenza: {date}",
   "scanFoundGroup": "Abbiamo compilato il gruppo. Aggiungi la data di scadenza prima di salvare.",
   "scanFoundCategory": "Abbiamo compilato la categoria. Scegli un gruppo e aggiungi la data di scadenza.",
   "scanFoundNumberOnly": "Abbiamo aggiunto il numero alle note. Compila il resto qui sotto.",

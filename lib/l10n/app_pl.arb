@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Uzupełniliśmy datę wygaśnięcia i grupę. Sprawdź je przed zapisaniem.",
   "scanFoundExpiryAndCategory": "Uzupełniliśmy datę wygaśnięcia i kategorię. Wybierz grupę, a potem sprawdź dane przed zapisaniem.",
   "scanFoundExpiry": "Uzupełniliśmy datę wygaśnięcia. Sprawdź ją przed zapisaniem.",
+  "scanFoundExpiryOn": "Data wygaśnięcia: {date}",
   "scanFoundGroup": "Uzupełniliśmy grupę. Dodaj datę wygaśnięcia przed zapisaniem.",
   "scanFoundCategory": "Uzupełniliśmy kategorię. Wybierz grupę i dodaj datę wygaśnięcia.",
   "scanFoundNumberOnly": "Dodaliśmy numer do Twoich notatek. Resztę uzupełnij poniżej.",

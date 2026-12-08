@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Vi fylte inn utløpsdatoen og gruppa. Sjekk dei før du lagrar.",
   "scanFoundExpiryAndCategory": "Vi fylte inn utløpsdatoen og kategorien. Vel ei gruppe, og sjekk dei før du lagrar.",
   "scanFoundExpiry": "Vi fylte inn utløpsdatoen. Sjekk han før du lagrar.",
+  "scanFoundExpiryOn": "Utløpsdato: {date}",
   "scanFoundGroup": "Vi fylte inn gruppa. Legg til utløpsdatoen før du lagrar.",
   "scanFoundCategory": "Vi fylte inn kategorien. Vel ei gruppe og legg til utløpsdatoen.",
   "scanFoundNumberOnly": "Vi la nummeret til i notata dine. Fyll ut resten nedanfor.",

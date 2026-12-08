@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "Mun cika ranar karewa da ƙungiya. Duba su kafin ka ajiye.",
   "scanFoundExpiryAndCategory": "Mun cika ranar karewa da rukuni. Zaɓi ƙungiya, sannan duba su kafin ka ajiye.",
   "scanFoundExpiry": "Mun cika ranar karewa. Duba ta kafin ka ajiye.",
+  "scanFoundExpiryOn": "Ranar karewa: {date}",
   "scanFoundGroup": "Mun cika ƙungiya. Ƙara ranar karewa kafin ka ajiye.",
   "scanFoundCategory": "Mun cika rukuni. Zaɓi ƙungiya kuma ƙara ranar karewa.",
   "scanFoundNumberOnly": "Mun ƙara lambar a bayanan kula naka. Cika sauran a ƙasa.",

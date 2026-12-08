@@ -924,6 +924,7 @@
   "scanFoundExpiryAndGroup": "የማብቂያ ቀኑን እና ቡድኑን ሞልተናል። ከማስቀመጥዎ በፊት ያረጋግጧቸው።",
   "scanFoundExpiryAndCategory": "የማብቂያ ቀኑን እና ምድቡን ሞልተናል። ቡድን ይምረጡ፣ ከዚያ ከማስቀመጥዎ በፊት ያረጋግጡ።",
   "scanFoundExpiry": "የማብቂያ ቀኑን ሞልተናል። ከማስቀመጥዎ በፊት ያረጋግጡት።",
+  "scanFoundExpiryOn": "የማብቂያ ቀን: {date}",
   "scanFoundGroup": "ቡድኑን ሞልተናል። ከማስቀመጥዎ በፊት የማብቂያ ቀኑን ያክሉ።",
   "scanFoundCategory": "ምድቡን ሞልተናል። ቡድን ይምረጡ እና የማብቂያ ቀኑን ያክሉ።",
   "scanFoundNumberOnly": "ቁጥሩን ወደ ማስታወሻዎችዎ አክለናል። ቀሪውን ከታች ይሙሉ።",

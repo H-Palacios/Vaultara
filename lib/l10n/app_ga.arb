@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "Líonamar an dáta éaga agus an grúpa. Seiceáil iad sula sábhálann tú.",
   "scanFoundExpiryAndCategory": "Líonamar an dáta éaga agus an chatagóir. Roghnaigh grúpa, ansin seiceáil iad sula sábhálann tú.",
   "scanFoundExpiry": "Líonamar an dáta éaga. Seiceáil é sula sábhálann tú.",
+  "scanFoundExpiryOn": "Dáta éaga: {date}",
   "scanFoundGroup": "Líonamar an grúpa. Cuir an dáta éaga leis sula sábhálann tú.",
   "scanFoundCategory": "Líonamar an chatagóir. Roghnaigh grúpa agus cuir an dáta éaga leis.",
   "scanFoundNumberOnly": "Chuireamar an uimhir le do nótaí. Líon an chuid eile thíos.",

@@ -917,6 +917,7 @@
   "scanFoundExpiryAndGroup": "Vyplnili jsme datum expirace a skupinu. Před uložením je zkontrolujte.",
   "scanFoundExpiryAndCategory": "Vyplnili jsme datum expirace a kategorii. Vyberte skupinu a před uložením vše zkontrolujte.",
   "scanFoundExpiry": "Vyplnili jsme datum expirace. Před uložením ho zkontrolujte.",
+  "scanFoundExpiryOn": "Datum expirace: {date}",
   "scanFoundGroup": "Vyplnili jsme skupinu. Před uložením přidejte datum expirace.",
   "scanFoundCategory": "Vyplnili jsme kategorii. Vyberte skupinu a přidejte datum expirace.",
   "scanFoundNumberOnly": "Číslo jsme přidali do poznámek. Zbytek vyplňte níže.",

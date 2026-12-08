@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Waxaan buuxinay taariikhda dhicista iyo kooxda. Hubi ka hor intaadan kaydin.",
   "scanFoundExpiryAndCategory": "Waxaan buuxinay taariikhda dhicista iyo qaybta. Dooro koox, kadibna hubi ka hor intaadan kaydin.",
   "scanFoundExpiry": "Waxaan buuxinay taariikhda dhicista. Hubi ka hor intaadan kaydin.",
+  "scanFoundExpiryOn": "Taariikhda dhicista: {date}",
   "scanFoundGroup": "Waxaan buuxinay kooxda. Ku dar taariikhda dhicista ka hor intaadan kaydin.",
   "scanFoundCategory": "Waxaan buuxinay qaybta. Dooro koox oo ku dar taariikhda dhicista.",
   "scanFoundNumberOnly": "Lambarka waxaan ku darnay qoraalladaada. Inta kale hoos ku buuxi.",

@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Son kullanma tarihini ve grubu doldurduk. Kaydetmeden önce kontrol edin.",
   "scanFoundExpiryAndCategory": "Son kullanma tarihini ve kategoriyi doldurduk. Bir grup seçin ve kaydetmeden önce kontrol edin.",
   "scanFoundExpiry": "Son kullanma tarihini doldurduk. Kaydetmeden önce kontrol edin.",
+  "scanFoundExpiryOn": "Son kullanma tarihi: {date}",
   "scanFoundGroup": "Grubu doldurduk. Kaydetmeden önce son kullanma tarihini ekleyin.",
   "scanFoundCategory": "Kategoriyi doldurduk. Bir grup seçin ve son kullanma tarihini ekleyin.",
   "scanFoundNumberOnly": "Numarayı notlarınıza ekledik. Gerisini aşağıda doldurun.",

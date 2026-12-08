@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Sigcwalise umhla wokuphelelwa neqela. Zijonge ngaphambi kokugcina.",
   "scanFoundExpiryAndCategory": "Sigcwalise umhla wokuphelelwa nodidi. Khetha iqela, uze uzijonge ngaphambi kokugcina.",
   "scanFoundExpiry": "Sigcwalise umhla wokuphelelwa. Wujonge ngaphambi kokugcina.",
+  "scanFoundExpiryOn": "Umhla wokuphelelwa: {date}",
   "scanFoundGroup": "Sigcwalise iqela. Yongeza umhla wokuphelelwa ngaphambi kokugcina.",
   "scanFoundCategory": "Sigcwalise udidi. Khetha iqela uze wongeze umhla wokuphelelwa.",
   "scanFoundNumberOnly": "Songeze inombolo kumanqaku akho. Gcwalisa okuseleyo ngezantsi.",

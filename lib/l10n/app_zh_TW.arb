@@ -879,6 +879,7 @@
   "scanFoundExpiryAndGroup": "我們已填入到期日期和群組。儲存前請先確認。",
   "scanFoundExpiryAndCategory": "我們已填入到期日期和類別。請選擇群組，並在儲存前確認。",
   "scanFoundExpiry": "我們已填入到期日期。儲存前請先確認。",
+  "scanFoundExpiryOn": "到期日期：{date}",
   "scanFoundGroup": "我們已填入群組。儲存前請新增到期日期。",
   "scanFoundCategory": "我們已填入類別。請選擇群組並新增到期日期。",
   "scanFoundNumberOnly": "我們已將號碼加入備註。請在下方填寫其餘資料。",

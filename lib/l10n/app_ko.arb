@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "만료 날짜와 그룹을 채웠습니다. 저장하기 전에 확인하세요.",
   "scanFoundExpiryAndCategory": "만료 날짜와 카테고리를 채웠습니다. 그룹을 선택한 후 저장하기 전에 확인하세요.",
   "scanFoundExpiry": "만료 날짜를 채웠습니다. 저장하기 전에 확인하세요.",
+  "scanFoundExpiryOn": "만료 날짜: {date}",
   "scanFoundGroup": "그룹을 채웠습니다. 저장하기 전에 만료 날짜를 추가하세요.",
   "scanFoundCategory": "카테고리를 채웠습니다. 그룹을 선택하고 만료 날짜를 추가하세요.",
   "scanFoundNumberOnly": "번호를 메모에 추가했습니다. 나머지는 아래에 입력하세요.",

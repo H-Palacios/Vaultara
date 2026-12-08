@@ -898,6 +898,7 @@
   "scanFoundExpiryAndGroup": "Nous avons rempli la date d'expiration et le groupe. Vérifiez-les avant d'enregistrer.",
   "scanFoundExpiryAndCategory": "Nous avons rempli la date d'expiration et la catégorie. Choisissez un groupe, puis vérifiez avant d'enregistrer.",
   "scanFoundExpiry": "Nous avons rempli la date d'expiration. Vérifiez-la avant d'enregistrer.",
+  "scanFoundExpiryOn": "Date d’expiration : {date}",
   "scanFoundGroup": "Nous avons rempli le groupe. Ajoutez la date d'expiration avant d'enregistrer.",
   "scanFoundCategory": "Nous avons rempli la catégorie. Choisissez un groupe et ajoutez la date d'expiration.",
   "scanFoundNumberOnly": "Nous avons ajouté le numéro à vos notes. Remplissez le reste ci-dessous.",

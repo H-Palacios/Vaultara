@@ -886,6 +886,7 @@
   "scanFoundExpiryAndGroup": "Kami telah mengisi tarikh tamat tempoh dan kumpulan. Semak sebelum menyimpan.",
   "scanFoundExpiryAndCategory": "Kami telah mengisi tarikh tamat tempoh dan kategori. Pilih kumpulan, kemudian semak sebelum menyimpan.",
   "scanFoundExpiry": "Kami telah mengisi tarikh tamat tempoh. Semak sebelum menyimpan.",
+  "scanFoundExpiryOn": "Tarikh tamat tempoh: {date}",
   "scanFoundGroup": "Kami telah mengisi kumpulan. Tambah tarikh tamat tempoh sebelum menyimpan.",
   "scanFoundCategory": "Kami telah mengisi kategori. Pilih kumpulan dan tambah tarikh tamat tempoh.",
   "scanFoundNumberOnly": "Kami telah menambah nombor itu pada nota anda. Isi selebihnya di bawah.",

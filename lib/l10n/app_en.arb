@@ -2115,6 +2115,16 @@
   "@scanFoundExpiry": {
     "description": "Banner on the add-record form after a photo was read and only the expiry date was filled in"
   },
+  "scanFoundExpiryOn": "Expiry date: {date}",
+  "@scanFoundExpiryOn": {
+    "description": "Line under the scan banner title with the expiry date that was read, for example Expiry date: 18 Mar 2034",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "18 Mar 2034"
+      }
+    }
+  },
   "scanFoundGroup": "We filled in the group. Add the expiry date before saving.",
   "@scanFoundGroup": {
     "description": "Banner on the add-record form after a photo was read and only the category and group were filled in"

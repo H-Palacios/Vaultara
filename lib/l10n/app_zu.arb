@@ -878,6 +878,7 @@
   "scanFoundExpiryAndGroup": "Sigcwalise usuku lokuphelelwa neqembu. Kuhlole ngaphambi kokulondoloza.",
   "scanFoundExpiryAndCategory": "Sigcwalise usuku lokuphelelwa nesigaba. Khetha iqembu, bese ukuhlola ngaphambi kokulondoloza.",
   "scanFoundExpiry": "Sigcwalise usuku lokuphelelwa. Luhlole ngaphambi kokulondoloza.",
+  "scanFoundExpiryOn": "Usuku lokuphelelwa: {date}",
   "scanFoundGroup": "Sigcwalise iqembu. Engeza usuku lokuphelelwa ngaphambi kokulondoloza.",
   "scanFoundCategory": "Sigcwalise isigaba. Khetha iqembu bese wengeza usuku lokuphelelwa.",
   "scanFoundNumberOnly": "Sengeze inombolo kumanothi akho. Gcwalisa okunye ngezansi.",

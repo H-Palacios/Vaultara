@@ -891,6 +891,7 @@
   "scanFoundExpiryAndGroup": "Við fylltum út gildistíma og hóp. Athugaðu þau áður en þú vistar.",
   "scanFoundExpiryAndCategory": "Við fylltum út gildistíma og flokk. Veldu hóp og athugaðu svo allt áður en þú vistar.",
   "scanFoundExpiry": "Við fylltum út gildistímann. Athugaðu hann áður en þú vistar.",
+  "scanFoundExpiryOn": "Gildistími: {date}",
   "scanFoundGroup": "Við fylltum út hópinn. Bættu við gildistíma áður en þú vistar.",
   "scanFoundCategory": "Við fylltum út flokkinn. Veldu hóp og bættu við gildistíma.",
   "scanFoundNumberOnly": "Við bættum númerinu við athugasemdirnar þínar. Fylltu út restina hér fyrir neðan.",

@@ -917,6 +917,7 @@
   "scanFoundExpiryAndGroup": "Vi har udfyldt udløbsdato og gruppe. Tjek dem, før du gemmer.",
   "scanFoundExpiryAndCategory": "Vi har udfyldt udløbsdato og kategori. Vælg en gruppe, og tjek dem, før du gemmer.",
   "scanFoundExpiry": "Vi har udfyldt udløbsdatoen. Tjek den, før du gemmer.",
+  "scanFoundExpiryOn": "Udløbsdato: {date}",
   "scanFoundGroup": "Vi har udfyldt gruppen. Tilføj udløbsdatoen, før du gemmer.",
   "scanFoundCategory": "Vi har udfyldt kategorien. Vælg en gruppe, og tilføj udløbsdatoen.",
   "scanFoundNumberOnly": "Vi har tilføjet nummeret til dine noter. Udfyld resten nedenfor.",
