@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/util/short_date.dart';
+import 'package:vaultara/features/records/logic/expiry_dates.dart';
 import 'package:vaultara/features/scan/logic/scan_parser.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -75,6 +77,12 @@ class ScanFoundBanner extends StatelessWidget {
     final bool showNumberNote = _filledMain && result.hasDocumentNumber;
     final String? title = _title(loc);
     final String? holder = result.matchedPersonName;
+    // The date that was read, so it can be checked at a glance.
+    // Only a date the form took: one too far off is not filled in.
+    final DateTime? read = noExpiry ? null : result.expiryDate;
+    final DateTime? expiry = read == null || !ExpiryDates.inRange(read)
+        ? null
+        : DateUtils.dateOnly(read);
     final bool showLicenceCardNote =
         result.kind == ScanDocumentKind.licenceCard;
     final List<String> notes = <String>[
@@ -137,6 +145,32 @@ class ScanFoundBanner extends StatelessWidget {
                       color: scheme.onSurface,
                     ),
                   ),
+                  if (expiry != null) ...[
+                    const SizedBox(height: 4),
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.event_rounded,
+                          size: 16,
+                          color: scheme.primary,
+                        ),
+                        const SizedBox(width: 6),
+                        Flexible(
+                          child: Text(
+                            loc.scanFoundExpiryOn(
+                              ShortDate.format(context, expiry),
+                            ),
+                            style: TextStyle(
+                              fontSize: 13.5,
+                              height: 1.3,
+                              fontWeight: FontWeight.w700,
+                              color: scheme.onSurface,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
                   if (showLicenceCardNote) ...[
                     const SizedBox(height: 2),
                     Text(

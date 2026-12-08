@@ -8,6 +8,13 @@ class AppBrand {
   static const Color navyBottom = Color(0xFF0D1226);
   static const Color purple = Color(0xFF8B3DFF);
   static const Color blue = Color(0xFF00AAFF);
+
+  /// Brand blue for text on a light blue background (chips, tonal
+  /// buttons): a little deeper than [blue] so small words stay easy to read.
+  static const Color blueText = Color(0xFF0080C8);
+
+  /// The light blue behind a chosen chip and a tonal button.
+  static const Color blueTint = Color(0xFFE6F4FF);
   static const LinearGradient wordmarkGradient = LinearGradient(
     colors: [purple, blue],
   );

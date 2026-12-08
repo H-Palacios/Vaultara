@@ -2,17 +2,20 @@ import 'package:flutter/material.dart';
 
 /// A small badge per document group: filled when something is saved. With
 /// a [label], a short name sits under it, so the icons are clear without
-/// guessing.
+/// guessing. With [showLabel] off the badge stays small, for a tidy row,
+/// and the name is its tooltip and what a screen reader says.
 class PetSavedBadge extends StatelessWidget {
   final IconData icon;
   final bool saved;
   final String? label;
+  final bool showLabel;
 
   const PetSavedBadge({
     super.key,
     required this.icon,
     required this.saved,
     this.label,
+    this.showLabel = true,
   });
 
   @override
@@ -21,6 +24,12 @@ class PetSavedBadge extends StatelessWidget {
     final badge = _badge(scheme);
     final text = label;
     if (text == null) return badge;
+    if (!showLabel) {
+      return Tooltip(
+        message: text,
+        child: Semantics(label: text, selected: saved, child: badge),
+      );
+    }
     return SizedBox(
       width: 52,
       child: Column(

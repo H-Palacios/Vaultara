@@ -11,8 +11,9 @@ import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// A pet in the list: its animal, type and age, the next date coming up
-/// (amber within 30 days) and a labelled badge for each kind of document,
-/// filled when one is saved.
+/// (amber within 30 days) and one tidy row of small badges, one for each
+/// kind of document, filled when one is saved. Each badge's name is its
+/// tooltip, so the row never wraps onto a second line.
 class PetCard extends StatelessWidget {
   final Pet pet;
   final List<TrackedItem> records;
@@ -82,6 +83,7 @@ class PetCard extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(14, 14, 10, 14),
           child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               PetAvatar(pet: pet, size: 50),
               const SizedBox(width: 14),
@@ -119,15 +121,16 @@ class PetCard extends StatelessWidget {
                         ),
                       ),
                     ],
-                    const SizedBox(height: 8),
+                    const SizedBox(height: 10),
                     Wrap(
-                      spacing: 2,
+                      spacing: 6,
                       runSpacing: 6,
                       children: [
                         for (final group in PetDocumentGroups.all)
                           PetSavedBadge(
                             icon: PetDocumentGroups.icon(group),
                             label: badgeLabel(loc, group),
+                            showLabel: false,
                             saved:
                                 mine.any((r) => r.subcategoryName == group) ||
                                 (group == PetDocumentGroups.microchips &&
@@ -138,7 +141,13 @@ class PetCard extends StatelessWidget {
                   ],
                 ),
               ),
-              Icon(Icons.chevron_right_rounded, color: scheme.onSurfaceVariant),
+              Padding(
+                padding: const EdgeInsets.only(top: 14),
+                child: Icon(
+                  Icons.chevron_right_rounded,
+                  color: scheme.onSurfaceVariant,
+                ),
+              ),
             ],
           ),
         ),

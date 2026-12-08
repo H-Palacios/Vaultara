@@ -13,6 +13,7 @@ import 'package:vaultara/features/travel/data/countries.dart';
 import 'package:vaultara/features/travel/data/nationality_repository.dart';
 import 'package:vaultara/features/platform/privacy_screen.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
+import 'package:vaultara/core/util/short_date.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/records/logic/record_defaults.dart';
@@ -421,6 +422,12 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
   }
 
   void _initFromContext() {
+    // The date as words in the phone's language ("18 Mar 2034"), now that
+    // the language is known; initState could only write it as 2034-03-18.
+    final DateTime? shown = expiryDate;
+    if (shown != null) {
+      expiryController.text = ShortDate.format(context, shown);
+    }
     if (selectedCategoryKey == null && widget.categoryLabel != null) {
       selectedCategoryKey = PresetCatalog.categoryKeyFromLabel(
         context,
@@ -757,7 +764,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       final DateTime d = DateUtils.dateOnly(scannedExpiry);
       if (ExpiryDates.inRange(d)) {
         expiryDate = d;
-        expiryController.text = d.toIso8601String().substring(0, 10);
+        expiryController.text = ShortDate.format(context, d);
         expiryError = null;
         appliedExpiry = d;
       }
@@ -1315,7 +1322,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       final DateTime day = DateUtils.dateOnly(expiry);
       if (ExpiryDates.inRange(day)) {
         expiryDate = day;
-        expiryController.text = day.toIso8601String().substring(0, 10);
+        expiryController.text = ShortDate.format(context, day);
         expiryError = null;
       }
     }
@@ -1446,7 +1453,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     setState(() {
       _expiryGuessed = false;
       expiryDate = normalized;
-      expiryController.text = ExpiryDates.iso(normalized);
+      expiryController.text = ShortDate.format(context, normalized);
       expiryError = null;
     });
   }

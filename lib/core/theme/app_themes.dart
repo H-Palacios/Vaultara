@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'app_brand.dart';
+import 'app_chips.dart';
 
 class AppThemes {
   const AppThemes._();
@@ -16,6 +17,10 @@ class AppThemes {
           onSecondary: Colors.white,
           // The brand purple, so gradients from primary end in purple rather
           // than the seed's muddy mauve.
+          // Tonal buttons ("Add a pet", "Update date"): brand blue on a
+          // light blue fill, the same as a chosen chip.
+          secondaryContainer: AppBrand.blueTint,
+          onSecondaryContainer: AppBrand.blueText,
           tertiary: AppBrand.purple,
           onTertiary: Colors.white,
           tertiaryContainer: const Color(0xFFEFE6FF),
@@ -29,6 +34,13 @@ class AppThemes {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      chipTheme: AppChips.theme(
+        chosenFill: AppBrand.blueTint,
+        chosenText: AppBrand.blueText,
+        fill: Colors.white,
+        text: scheme.onSurface,
+        edge: const Color(0xFFD3DAE5),
+      ),
       scaffoldBackgroundColor: const Color(0xFFF5F7FA),
       bottomAppBarTheme: BottomAppBarThemeData(color: scheme.surface),
       dialogTheme: DialogThemeData(
@@ -48,6 +60,8 @@ class AppThemes {
           onPrimary: Colors.white,
           secondary: AppBrand.purple,
           onSecondary: Colors.white,
+          secondaryContainer: const Color(0xFF12324A),
+          onSecondaryContainer: const Color(0xFF9EDCFF),
           tertiary: AppBrand.purple,
           onTertiary: Colors.white,
           tertiaryContainer: const Color(0xFF2E1F52),
@@ -61,6 +75,13 @@ class AppThemes {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      chipTheme: AppChips.theme(
+        chosenFill: const Color(0xFF12324A),
+        chosenText: const Color(0xFF9EDCFF),
+        fill: scheme.surface,
+        text: scheme.onSurface,
+        edge: const Color(0xFF2A3247),
+      ),
       scaffoldBackgroundColor: const Color(0xFF0A0E1A),
       bottomAppBarTheme: BottomAppBarThemeData(color: scheme.surface),
       dialogTheme: DialogThemeData(
