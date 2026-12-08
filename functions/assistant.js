@@ -900,6 +900,7 @@ const NAMES_V22 = new Set(TOOLS_V22.map((t) => t.name));
 // Protocol 23: noting what Ask Vaultara could not do, and support that
 // tries the fix before the email (with an optional screenshot in the app).
 const V23 = require("./assistant-v23")({ admin, str, isoDay, logger });
+const EMPTY_ANSWER = require("./assistant-empty-answer");
 const TOOLS_V23 = [
   ...TOOLS_V22.filter((t) => t.name !== "suggest_replies"),
   ...V23.TOOLS.map(V17.withFields),
@@ -2391,6 +2392,8 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
       "For people use propose_create_person and propose_update_person. For trips use propose_create_trip and propose_update_trip, with ISO alpha-2 country codes.",
       "Find record and trip ids with list_records and list_trips first. If several records match, ask which one, or prepare one card per record when the user clearly means all of them.",
       "Doing things for the user: when the user tells you to add, change or set up something (\"add my passport\", \"set a reminder on my licence\"), do it with the matching propose_ tool. Ask in one short message for anything you need that is missing.",
+      "Short commands: a few words such as \"add record\", \"add a record\", \"new record\" or \"add something\" ask you to add, they are not a how-to question. Never explain how or play a tutorial for them. Ask in one short message what they want to add and call suggest_replies with 3 or 4 likely records in the user's language (ones they track already, or a passport, a driving licence and car insurance). Explain how only when the user asks how or where, or asks to be shown.",
+      "Telling you about a trip: a sentence such as \"I am going to Portugal for work from 10 to 24 March 2027\" asks you to add that trip, even with no question in it. Call list_people, then propose_create_trip as soon as you have what it needs, or ask in one short message only for what is still missing. Never end that turn without a card or a question.",
       "How-to questions: when the user asks how or where to add, change or set up something (\"how do I add my car licence\", \"where do I add a passport\"), answer how in one short sentence using the exact buttons and screens in the app guide (for a record: the round + in the middle of the bottom bar), never a button or tab the guide does not name. Then offer to do it for them, for example \"Do you want me to add it for you?\", and call suggest_replies with \"Yes, add it for me\" and \"Show me how\" when that tool is available. If they say yes, do it with the propose_ tool.",
       "Showing the way: when the user asks to be shown (\"show me how\", \"take me there\", \"where is the Pets screen\"), play the matching tutorial with open_screen screen tutorial when there is one (add_record for adding a record, pets for pets, travel for trips, family for people), because it walks them through it; otherwise call open_screen for the screen so they get an Open button.",
       "If a tool returns an error, fix the input or explain the problem to the user in plain words. Only when no tool can do what they asked, explain how to do it in the app and offer open_screen.",
@@ -3107,32 +3110,26 @@ exports.askVaultara = onCall(
     if (!reply) reply = intent === "propose" ? "" : lastText;
 
     // Nothing to say and nothing to confirm: ask once more for a plain
-    // answer, so the user never gets an empty reply.
+    // answer, so the user never gets an empty reply. If that try fails too,
+    // the conversation goes again as plain text with no tools.
     if (!reply && actions.length === 0 && intent !== "propose") {
       logger.warn("askVaultara empty answer, asking again", { iterations, stop: lastStop, tools: toolCounts });
       retried = true;
-      try {
-        const again = await callModel({
-          model: models.smart,
-          max_tokens: MAX_TOKENS,
-          system,
-          tools,
-          tool_choice: { type: "none" },
-          messages: withCacheBreakpoint([
-            ...conversation,
-            { role: "user", content: [{ type: "text", text: EMPTY_RETRY }] },
-          ]),
-        }, progress);
-        inputTokens += Number(again.usage?.input_tokens) || 0;
-        outputTokens += Number(again.usage?.output_tokens) || 0;
-        const content = Array.isArray(again.content) ? again.content : [];
-        COACH_MODULE.mergeSources(sources, COACH_MODULE.citationsOf(content));
-        const blocks = content.filter((b) => b.type === "text" && typeof b.text === "string");
-        const cited = blocks.some((b) => Array.isArray(b.citations) && b.citations.length > 0);
-        reply = blocks.map((b) => b.text).join(cited ? "" : "\n").trim();
-      } catch (err) {
-        logger.warn("askVaultara second try failed", { status: Number(err?.status) || null });
-      }
+      const again = await EMPTY_ANSWER.answerAgain({
+        callModel,
+        models,
+        system,
+        tools,
+        conversation,
+        retryText: EMPTY_RETRY,
+        progress,
+        cacheBreakpoint: withCacheBreakpoint,
+      });
+      inputTokens += again.inputTokens;
+      outputTokens += again.outputTokens;
+      COACH_MODULE.mergeSources(sources, COACH_MODULE.citationsOf(again.content));
+      reply = again.reply;
+      if (again.failures.length) logger.warn("askVaultara second try", { attempt: again.attempt, failures: again.failures });
     }
     await progress.finish();
 
