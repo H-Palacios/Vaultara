@@ -12,4 +12,14 @@ class ShortDate {
 
   static String inLocale(String localeTag, DateTime date) =>
       DateFormat('d MMM y', SafeLocale.date(localeTag)).format(date);
+
+  static final RegExp _letter = RegExp(r'\p{L}', unicode: true);
+
+  /// The language's usual medium date ("Mar 10, 2027", "10. März 2027",
+  /// "10 de mar. de 2027"), except where that is only numbers, such as
+  /// 10/03/2027 in Portugal: then the month is written as a word too.
+  static String withMonthName(String localeTag, DateTime date) {
+    final usual = DateFormat.yMMMd(SafeLocale.date(localeTag)).format(date);
+    return _letter.hasMatch(usual) ? usual : inLocale(localeTag, date);
+  }
 }

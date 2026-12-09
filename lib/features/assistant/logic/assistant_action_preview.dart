@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 import 'package:vaultara/features/records/view/editor/editor_details_fields.dart';
 import 'package:vaultara/features/records/logic/record_details.dart';
 import 'package:vaultara/features/guides/data/renewal_plan.dart';
@@ -8,7 +7,7 @@ import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
-import 'package:vaultara/core/util/safe_locale.dart';
+import 'package:vaultara/core/util/short_date.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/data/assistant_message.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_launcher.dart';
@@ -1311,7 +1310,7 @@ class _Formatter {
   _Formatter(this.context) : loc = AppLocalizations.of(context)!;
 
   String date(DateTime value) =>
-      DateFormat.yMMMd(SafeLocale.date(loc.localeName)).format(value);
+      ShortDate.withMonthName(loc.localeName, value);
 
   String group(String key) {
     final custom = GroupRepository.labelForKey(key);
