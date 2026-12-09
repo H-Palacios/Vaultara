@@ -275,11 +275,23 @@ class SubscriptionService {
     return null;
   }
 
-  Future<void> openStoreSubscriptions({String? platform}) async {
-    final store = platform ?? (Platform.isIOS ? 'ios' : 'android');
-    final url = store == 'ios' ? _appleSubscriptionsUrl : _playSubscriptionsUrl;
+  /// The store page where people manage or cancel their subscription.
+  /// [store] is 'ios' for the App Store; anything else means Google Play.
+  static String storeSubscriptionsUrl(String store) =>
+      store == 'ios' ? _appleSubscriptionsUrl : _playSubscriptionsUrl;
+
+  Future<void> openStoreSubscriptions({String? platform}) =>
+      openSubscriptionsPage(platform ?? (Platform.isIOS ? 'ios' : 'android'));
+
+  /// Opens the store page for [store] where the person manages or cancels
+  /// their subscription. Needs no store connection, so it also works when
+  /// the store is not reachable.
+  static Future<void> openSubscriptionsPage(String store) async {
     try {
-      await launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
+      await launchUrl(
+        Uri.parse(storeSubscriptionsUrl(store)),
+        mode: LaunchMode.externalApplication,
+      );
     } catch (_) {}
   }
 

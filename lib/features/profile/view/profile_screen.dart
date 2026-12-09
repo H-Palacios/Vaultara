@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
+import 'package:vaultara/features/billing/services/entitlement_service.dart';
 import 'package:vaultara/features/billing/view/plans_screen.dart';
 import 'package:vaultara/features/costs/data/display_currency.dart';
 import 'package:vaultara/features/costs/data/fx_repository.dart';
@@ -74,14 +74,10 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  Future<void> _openSubscriptionManagement() async {
-    final uri = Uri.parse(
-      'https://play.google.com/store/account/subscriptions',
-    );
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    }
-  }
+  // Opens the App Store's subscriptions page on iPhone and iPad and
+  // Google Play's on Android.
+  Future<void> _openSubscriptionManagement() =>
+      EntitlementService.instance.service.openStoreSubscriptions();
 
   @override
   Widget build(BuildContext context) {
