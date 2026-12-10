@@ -1978,6 +1978,8 @@
   "secConsentAgree": "Pranoj {terms} dhe {privacy}",
   "secTermsUpdatedTitle": "Përditësuam Kushtet dhe Politikën e privatësisë",
   "secTermsUpdatedBody": "Lexoni Kushtet e shërbimit dhe Politikën e privatësisë të përditësuara. Prekni Prano për të vazhduar përdorimin e Vaultara.",
+  "secTermsNewTitle": "Para se të filloni",
+  "secTermsNewBody": "Lexoni Kushtet e shërbimit dhe Politikën e privatësisë. Prekni Prano për të filluar përdorimin e Vaultara.",
   "secAccept": "Prano",
   "secBillingTitle": "Historiku i pagesave",
   "secBillingNote": "Google Play ose Apple ju dërgon faturën zyrtare me shumën e tarifuar.",

@@ -1978,6 +1978,8 @@
   "secConsentAgree": "{terms} eta {privacy} onartzen ditut",
   "secTermsUpdatedTitle": "Gure Baldintzak eta Pribatutasun-politika eguneratu ditugu",
   "secTermsUpdatedBody": "Irakurri Zerbitzu-baldintza eta Pribatutasun-politika eguneratuak. Sakatu Onartu Vaultara erabiltzen jarraitzeko.",
+  "secTermsNewTitle": "Hasi aurretik",
+  "secTermsNewBody": "Irakurri Zerbitzu-baldintzak eta Pribatutasun-politika. Sakatu Onartu Vaultara erabiltzen hasteko.",
   "secAccept": "Onartu",
   "secBillingTitle": "Fakturazio-historia",
   "secBillingNote": "Google Playk edo Applek kobratutako zenbatekoa duen ordainagiri ofiziala bidaltzen dizu.",

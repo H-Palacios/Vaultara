@@ -2002,6 +2002,8 @@
   "secConsentAgree": "በ{terms} እና በ{privacy} እስማማለሁ",
   "secTermsUpdatedTitle": "ውሎቻችንን እና የግላዊነት መመሪያችንን አዘምነናል",
   "secTermsUpdatedBody": "እባክዎ የተዘመነውን የአገልግሎት ውል እና የግላዊነት መመሪያ ያንብቡ። Vaultaraን መጠቀም ለመቀጠል ተቀበል የሚለውን ይንኩ።",
+  "secTermsNewTitle": "ከመጀመርዎ በፊት",
+  "secTermsNewBody": "እባክዎ የአገልግሎት ውሉን እና የግላዊነት መመሪያውን ያንብቡ። Vaultaraን መጠቀም ለመጀመር ተቀበል የሚለውን ይንኩ።",
   "secAccept": "ተቀበል",
   "secBillingTitle": "የክፍያ ታሪክ",
   "secBillingNote": "Google Play ወይም Apple የተከፈለውን መጠን የያዘ ይፋዊ ደረሰኝዎን ይልካል።",

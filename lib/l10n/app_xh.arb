@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Ndiyavumelana ne-{terms} kunye ne-{privacy}",
   "secTermsUpdatedTitle": "Sihlaziye iMimiselo yethu noMgaqo-nkqubo wobumfihlo",
   "secTermsUpdatedBody": "Nceda ufunde iMimiselo yeNkonzo noMgaqo-nkqubo wobumfihlo ohlaziyiweyo. Cofa u-Yamkela ukuze uqhubeke usebenzisa i-Vaultara.",
+  "secTermsNewTitle": "Ngaphambi kokuba uqale",
+  "secTermsNewBody": "Nceda ufunde iMimiselo yeNkonzo noMgaqo-nkqubo wobumfihlo. Cofa u-Yamkela ukuze uqalise ukusebenzisa i-Vaultara.",
   "secAccept": "Yamkela",
   "secBillingTitle": "Imbali yeentlawulo",
   "secBillingNote": "I-Google Play okanye i-Apple ikuthumelela irisithi esemthethweni enexabiso elihlawulisiweyo.",

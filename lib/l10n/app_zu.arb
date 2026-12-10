@@ -1956,6 +1956,8 @@
   "secConsentAgree": "Ngiyavumelana ne-{terms} kanye ne-{privacy}",
   "secTermsUpdatedTitle": "Sibuyekeze Imigomo yethu kanye Nenqubomgomo Yobumfihlo",
   "secTermsUpdatedBody": "Sicela ufunde Imigomo Yesevisi kanye Nenqubomgomo Yobumfihlo ebuyekeziwe. Thepha u-Yamukela ukuze uqhubeke usebenzisa i-Vaultara.",
+  "secTermsNewTitle": "Ngaphambi kokuthi uqale",
+  "secTermsNewBody": "Sicela ufunde Imigomo Yesevisi kanye Nenqubomgomo Yobumfihlo. Thepha u-Yamukela ukuze uqale ukusebenzisa i-Vaultara.",
   "secAccept": "Yamukela",
   "secBillingTitle": "Umlando wezinkokhelo",
   "secBillingNote": "I-Google Play noma i-Apple ikuthumelela irisidi esemthethweni enenani elikhokhisiwe.",

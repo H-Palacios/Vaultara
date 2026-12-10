@@ -1995,6 +1995,8 @@
   "secConsentAgree": "আমি {terms} এবং {privacy}-তে সম্মত",
   "secTermsUpdatedTitle": "আমরা আমাদের শর্তাবলি ও গোপনীয়তা নীতি হালনাগাদ করেছি",
   "secTermsUpdatedBody": "অনুগ্রহ করে হালনাগাদ করা পরিষেবার শর্তাবলি ও গোপনীয়তা নীতি পড়ুন। Vaultara ব্যবহার চালিয়ে যেতে গ্রহণ করুন-এ ট্যাপ করুন।",
+  "secTermsNewTitle": "শুরু করার আগে",
+  "secTermsNewBody": "অনুগ্রহ করে পরিষেবার শর্তাবলি ও গোপনীয়তা নীতি পড়ুন। Vaultara ব্যবহার শুরু করতে গ্রহণ করুন-এ ট্যাপ করুন।",
   "secAccept": "গ্রহণ করুন",
   "secBillingTitle": "বিলিং ইতিহাস",
   "secBillingNote": "Google Play বা Apple চার্জ করা পরিমাণসহ আপনার অফিশিয়াল রসিদ পাঠায়।",

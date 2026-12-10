@@ -2002,6 +2002,8 @@
   "secConsentAgree": "أوافق على {terms} و{privacy}",
   "secTermsUpdatedTitle": "حدّثنا الشروط وسياسة الخصوصية",
   "secTermsUpdatedBody": "يُرجى قراءة شروط الخدمة وسياسة الخصوصية المحدّثتين. اضغط على قبول لمواصلة استخدام Vaultara.",
+  "secTermsNewTitle": "قبل أن تبدأ",
+  "secTermsNewBody": "يُرجى قراءة شروط الخدمة وسياسة الخصوصية. اضغط على قبول لبدء استخدام Vaultara.",
   "secAccept": "قبول",
   "secBillingTitle": "سجل الفواتير",
   "secBillingNote": "يرسل Google Play أو Apple إيصالك الرسمي بالمبلغ المحصّل.",

@@ -1969,6 +1969,8 @@
   "secConsentAgree": "Ekwenyere m na {terms} na {privacy}",
   "secTermsUpdatedTitle": "Anyị emelitela Usoro na Iwu Nzuzo anyị",
   "secTermsUpdatedBody": "Biko gụọ Usoro Ọrụ na Iwu Nzuzo emelitere. Pịa Nabata ka ị gaa n'ihu iji Vaultara.",
+  "secTermsNewTitle": "Tupu ị malite",
+  "secTermsNewBody": "Biko gụọ Usoro Ọrụ na Iwu Nzuzo. Pịa Nabata ka ị malite iji Vaultara.",
   "secAccept": "Nabata",
   "secBillingTitle": "Akụkọ ịkwụ ụgwọ",
   "secBillingNote": "Google Play ma ọ bụ Apple na-eziga gị nnata akwadoro nke nwere ego a nara.",

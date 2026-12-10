@@ -1969,6 +1969,8 @@
   "secConsentAgree": "Saya menyetujui {terms} dan {privacy}",
   "secTermsUpdatedTitle": "Kami memperbarui Ketentuan dan Kebijakan Privasi kami",
   "secTermsUpdatedBody": "Silakan baca Ketentuan Layanan dan Kebijakan Privasi yang telah diperbarui. Ketuk Terima untuk terus menggunakan Vaultara.",
+  "secTermsNewTitle": "Sebelum mulai",
+  "secTermsNewBody": "Silakan baca Ketentuan Layanan dan Kebijakan Privasi. Ketuk Terima untuk mulai menggunakan Vaultara.",
   "secAccept": "Terima",
   "secBillingTitle": "Riwayat tagihan",
   "secBillingNote": "Google Play atau Apple mengirimkan tanda terima resmi beserta jumlah yang ditagihkan.",

@@ -1964,6 +1964,8 @@
   "secConsentAgree": "زه له {terms} او {privacy} سره موافق یم",
   "secTermsUpdatedTitle": "موږ خپل شرطونه او د محرمیت تګلاره تازه کړې",
   "secTermsUpdatedBody": "مهرباني وکړئ تازه شوي د خدمت شرطونه او د محرمیت تګلاره ولولئ. د Vaultara د کارولو د دوام لپاره منل کېکاږئ.",
+  "secTermsNewTitle": "مخکې له دې چې پیل کړئ",
+  "secTermsNewBody": "مهرباني وکړئ د خدمت شرطونه او د محرمیت تګلاره ولولئ. د Vaultara د کارولو د پیل لپاره منل کېکاږئ.",
   "secAccept": "منل",
   "secBillingTitle": "د بلینګ تاریخچه",
   "secBillingNote": "Google Play یا Apple تاسو ته رسمي رسید د اخیستل شوې پیسو سره لېږي.",

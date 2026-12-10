@@ -1938,6 +1938,8 @@
   "secConsentAgree": "Prihvatam {terms} i {privacy}",
   "secTermsUpdatedTitle": "Ažurirali smo Uslove i Politiku privatnosti",
   "secTermsUpdatedBody": "Pročitajte ažurirane Uslove korišćenja i Politiku privatnosti. Dodirnite Prihvati da biste nastavili da koristite Vaultara.",
+  "secTermsNewTitle": "Pre nego što počnete",
+  "secTermsNewBody": "Pročitajte Uslove korišćenja i Politiku privatnosti. Dodirnite Prihvati da biste počeli da koristite Vaultara.",
   "secAccept": "Prihvati",
   "secBillingTitle": "Istorija plaćanja",
   "secBillingNote": "Google Play ili Apple vam šalje zvaničnu potvrdu sa naplaćenim iznosom.",

@@ -1714,6 +1714,8 @@
   "secConsentAgree": "{terms} va {privacy} bilan roziman",
   "secTermsUpdatedTitle": "Shartlar va Maxfiylik siyosatini yangiladik",
   "secTermsUpdatedBody": "Iltimos, yangilangan Foydalanish shartlari va Maxfiylik siyosatini oʻqing. Vaultaradan foydalanishni davom ettirish uchun Qabul qilish tugmasini bosing.",
+  "secTermsNewTitle": "Boshlashdan oldin",
+  "secTermsNewBody": "Iltimos, Foydalanish shartlari va Maxfiylik siyosatini oʻqing. Vaultaradan foydalanishni boshlash uchun Qabul qilish tugmasini bosing.",
   "secAccept": "Qabul qilish",
   "secBillingTitle": "Toʻlovlar tarixi",
   "secBillingNote": "Yechib olingan summa koʻrsatilgan rasmiy kvitansiyangizni Google Play yoki Apple yuboradi.",

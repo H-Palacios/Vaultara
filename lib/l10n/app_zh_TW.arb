@@ -1957,6 +1957,8 @@
   "secConsentAgree": "我同意{terms}和{privacy}",
   "secTermsUpdatedTitle": "我們更新了條款和隱私權政策",
   "secTermsUpdatedBody": "請閱讀更新後的服務條款和隱私權政策。輕觸「接受」即可繼續使用 Vaultara。",
+  "secTermsNewTitle": "開始之前",
+  "secTermsNewBody": "請閱讀服務條款和隱私權政策。輕觸「接受」即可開始使用 Vaultara。",
   "secAccept": "接受",
   "secBillingTitle": "帳單記錄",
   "secBillingNote": "Google Play 或 Apple 會寄給您載有收費金額的正式收據。",

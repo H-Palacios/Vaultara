@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Sunt de acord cu {terms} și cu {privacy}",
   "secTermsUpdatedTitle": "Am actualizat Termenii și Politica de confidențialitate",
   "secTermsUpdatedBody": "Citește Termenii serviciului și Politica de confidențialitate actualizate. Atinge Accept ca să folosești în continuare Vaultara.",
+  "secTermsNewTitle": "Înainte să începi",
+  "secTermsNewBody": "Citește Termenii serviciului și Politica de confidențialitate. Atinge Accept ca să începi să folosești Vaultara.",
   "secAccept": "Accept",
   "secBillingTitle": "Istoric de facturare",
   "secBillingNote": "Google Play sau Apple îți trimite chitanța oficială cu suma încasată.",

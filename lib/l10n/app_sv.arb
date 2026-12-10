@@ -1957,6 +1957,8 @@
   "secConsentAgree": "Jag godkänner {terms} och {privacy}",
   "secTermsUpdatedTitle": "Vi har uppdaterat våra villkor och vår integritetspolicy",
   "secTermsUpdatedBody": "Läs de uppdaterade användarvillkoren och integritetspolicyn. Tryck på Godkänn för att fortsätta använda Vaultara.",
+  "secTermsNewTitle": "Innan du börjar",
+  "secTermsNewBody": "Läs användarvillkoren och integritetspolicyn. Tryck på Godkänn för att börja använda Vaultara.",
   "secAccept": "Godkänn",
   "secBillingTitle": "Betalningshistorik",
   "secBillingNote": "Google Play eller Apple skickar ditt officiella kvitto med det debiterade beloppet.",

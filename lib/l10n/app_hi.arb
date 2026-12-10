@@ -1976,6 +1976,8 @@
   "secConsentAgree": "मैं {terms} और {privacy} से सहमत हूँ",
   "secTermsUpdatedTitle": "हमने अपनी शर्तें और गोपनीयता नीति अपडेट की हैं",
   "secTermsUpdatedBody": "कृपया अपडेट की गई सेवा की शर्तें और गोपनीयता नीति पढ़ें। Vaultara का उपयोग जारी रखने के लिए स्वीकार करें पर टैप करें।",
+  "secTermsNewTitle": "शुरू करने से पहले",
+  "secTermsNewBody": "कृपया सेवा की शर्तें और गोपनीयता नीति पढ़ें। Vaultara का उपयोग शुरू करने के लिए स्वीकार करें पर टैप करें।",
   "secAccept": "स्वीकार करें",
   "secBillingTitle": "बिलिंग इतिहास",
   "secBillingNote": "Google Play या Apple आपको ली गई राशि के साथ आधिकारिक रसीद भेजता है।",

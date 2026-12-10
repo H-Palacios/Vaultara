@@ -1714,6 +1714,8 @@
   "secConsentAgree": "मला {terms} आणि {privacy} मान्य आहेत",
   "secTermsUpdatedTitle": "आम्ही आमच्या अटी आणि गोपनीयता धोरण अपडेट केले आहे",
   "secTermsUpdatedBody": "कृपया अपडेट केलेल्या सेवा अटी आणि गोपनीयता धोरण वाचा. Vaultara वापरणे सुरू ठेवण्यासाठी स्वीकारा वर टॅप करा.",
+  "secTermsNewTitle": "सुरू करण्यापूर्वी",
+  "secTermsNewBody": "कृपया सेवा अटी आणि गोपनीयता धोरण वाचा. Vaultara वापरणे सुरू करण्यासाठी स्वीकारा वर टॅप करा.",
   "secAccept": "स्वीकारा",
   "secBillingTitle": "बिलिंग इतिहास",
   "secBillingNote": "Google Play किंवा Apple आकारलेल्या रकमेसह तुमची अधिकृत पावती पाठवते.",

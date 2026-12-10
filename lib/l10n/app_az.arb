@@ -1714,6 +1714,8 @@
   "secConsentAgree": "{terms} və {privacy} ilə razıyam",
   "secTermsUpdatedTitle": "Şərtlərimizi və Məxfilik Siyasətimizi yenilədik",
   "secTermsUpdatedBody": "Zəhmət olmasa, yenilənmiş Xidmət Şərtlərini və Məxfilik Siyasətini oxuyun. Vaultara-dan istifadəyə davam etmək üçün Qəbul et düyməsinə toxunun.",
+  "secTermsNewTitle": "Başlamazdan əvvəl",
+  "secTermsNewBody": "Zəhmət olmasa, Xidmət Şərtlərini və Məxfilik Siyasətini oxuyun. Vaultara-dan istifadəyə başlamaq üçün Qəbul et düyməsinə toxunun.",
   "secAccept": "Qəbul et",
   "secBillingTitle": "Ödəniş tarixçəsi",
   "secBillingNote": "Rəsmi qəbzi tutulan məbləğlə birlikdə Google Play və ya Apple göndərir.",

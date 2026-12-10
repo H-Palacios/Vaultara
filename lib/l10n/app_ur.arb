@@ -1964,6 +1964,8 @@
   "secConsentAgree": "میں {terms} اور {privacy} سے متفق ہوں",
   "secTermsUpdatedTitle": "ہم نے اپنی شرائط اور رازداری کی پالیسی اپ ڈیٹ کی ہے",
   "secTermsUpdatedBody": "براہ کرم اپ ڈیٹ شدہ سروس کی شرائط اور رازداری کی پالیسی پڑھیں۔ Vaultara استعمال کرتے رہنے کے لیے قبول کریں پر ٹیپ کریں۔",
+  "secTermsNewTitle": "شروع کرنے سے پہلے",
+  "secTermsNewBody": "براہ کرم سروس کی شرائط اور رازداری کی پالیسی پڑھیں۔ Vaultara استعمال کرنا شروع کرنے کے لیے قبول کریں پر ٹیپ کریں۔",
   "secAccept": "قبول کریں",
   "secBillingTitle": "بلنگ کی تاریخ",
   "secBillingNote": "Google Play یا Apple آپ کو وصول شدہ رقم کے ساتھ آپ کی سرکاری رسید بھیجتا ہے۔",

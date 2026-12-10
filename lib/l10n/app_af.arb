@@ -2002,6 +2002,8 @@
   "secConsentAgree": "Ek stem in tot die {terms} en die {privacy}",
   "secTermsUpdatedTitle": "Ons het ons bepalings en privaatheidsbeleid bygewerk",
   "secTermsUpdatedBody": "Lees asseblief die bygewerkte diensbepalings en privaatheidsbeleid. Tik op Aanvaar om Vaultara te bly gebruik.",
+  "secTermsNewTitle": "Voor jy begin",
+  "secTermsNewBody": "Lees die diensbepalings en privaatheidsbeleid. Tik op Aanvaar om Vaultara te begin gebruik.",
   "secAccept": "Aanvaar",
   "secBillingTitle": "Faktureringsgeskiedenis",
   "secBillingNote": "Google Play of Apple stuur jou amptelike kwitansie met die bedrag wat gehef is.",

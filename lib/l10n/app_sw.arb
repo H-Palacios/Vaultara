@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Ninakubali {terms} na {privacy}",
   "secTermsUpdatedTitle": "Tumesasisha Masharti na Sera ya Faragha",
   "secTermsUpdatedBody": "Tafadhali soma Masharti ya Huduma na Sera ya Faragha yaliyosasishwa. Gusa Kubali ili uendelee kutumia Vaultara.",
+  "secTermsNewTitle": "Kabla hujaanza",
+  "secTermsNewBody": "Tafadhali soma Masharti ya Huduma na Sera ya Faragha. Gusa Kubali ili uanze kutumia Vaultara.",
   "secAccept": "Kubali",
   "secBillingTitle": "Historia ya malipo",
   "secBillingNote": "Google Play au Apple hukutumia risiti yako rasmi yenye kiasi kilichotozwa.",

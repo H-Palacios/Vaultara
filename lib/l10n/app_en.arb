@@ -7694,6 +7694,14 @@
   "@secTermsUpdatedBody": {
     "description": "Body of the sheet that asks existing users to accept the updated legal terms. Accept refers to the button below."
   },
+  "secTermsNewTitle": "Before you start",
+  "@secTermsNewTitle": {
+    "description": "Title of the sheet where a new Google or Apple account accepts the Terms of Service and Privacy Policy before using the app."
+  },
+  "secTermsNewBody": "Please read the Terms of Service and Privacy Policy. Tap Accept to start using Vaultara.",
+  "@secTermsNewBody": {
+    "description": "Body of that sheet. Accept refers to the button below."
+  },
   "secAccept": "Accept",
   "@secAccept": {
     "description": "Button that accepts the updated legal terms."

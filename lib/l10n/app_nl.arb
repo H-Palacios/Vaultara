@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Ik ga akkoord met de {terms} en het {privacy}",
   "secTermsUpdatedTitle": "We hebben onze voorwaarden en ons privacybeleid bijgewerkt",
   "secTermsUpdatedBody": "Lees de bijgewerkte Servicevoorwaarden en het Privacybeleid. Tik op Accepteren om Vaultara te blijven gebruiken.",
+  "secTermsNewTitle": "Voordat je begint",
+  "secTermsNewBody": "Lees de Servicevoorwaarden en het Privacybeleid. Tik op Accepteren om Vaultara te gaan gebruiken.",
   "secAccept": "Accepteren",
   "secBillingTitle": "Betalingsgeschiedenis",
   "secBillingNote": "Google Play of Apple stuurt je de officiële bon met het afgeschreven bedrag.",

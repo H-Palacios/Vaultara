@@ -1969,6 +1969,8 @@
   "secConsentAgree": "Ég samþykki {terms} og {privacy}",
   "secTermsUpdatedTitle": "Við höfum uppfært skilmálana og persónuverndarstefnuna",
   "secTermsUpdatedBody": "Lestu uppfærða þjónustuskilmála og persónuverndarstefnu. Ýttu á Samþykkja til að halda áfram að nota Vaultara.",
+  "secTermsNewTitle": "Áður en þú byrjar",
+  "secTermsNewBody": "Lestu þjónustuskilmálana og persónuverndarstefnuna. Ýttu á Samþykkja til að byrja að nota Vaultara.",
   "secAccept": "Samþykkja",
   "secBillingTitle": "Greiðslusaga",
   "secBillingNote": "Google Play eða Apple sendir þér opinbera kvittun með upphæðinni sem var gjaldfærð.",

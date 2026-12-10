@@ -1982,6 +1982,8 @@
   "secConsentAgree": "Hyväksyn {terms} ja {privacy}",
   "secTermsUpdatedTitle": "Päivitimme käyttöehtomme ja tietosuojakäytäntömme",
   "secTermsUpdatedBody": "Lue päivitetyt käyttöehdot ja tietosuojakäytäntö. Napauta Hyväksy, niin voit jatkaa Vaultaran käyttöä.",
+  "secTermsNewTitle": "Ennen kuin aloitat",
+  "secTermsNewBody": "Lue käyttöehdot ja tietosuojakäytäntö. Napauta Hyväksy, niin voit aloittaa Vaultaran käytön.",
   "secAccept": "Hyväksy",
   "secBillingTitle": "Laskutushistoria",
   "secBillingNote": "Google Play tai Apple lähettää sinulle virallisen kuitin veloitetusta summasta.",

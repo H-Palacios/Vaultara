@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Akceptuję {terms} i {privacy}",
   "secTermsUpdatedTitle": "Zaktualizowaliśmy Warunki i Politykę prywatności",
   "secTermsUpdatedBody": "Przeczytaj zaktualizowane Warunki korzystania z usługi i Politykę prywatności. Kliknij Akceptuj, aby dalej korzystać z aplikacji Vaultara.",
+  "secTermsNewTitle": "Zanim zaczniesz",
+  "secTermsNewBody": "Przeczytaj Warunki korzystania z usługi i Politykę prywatności. Kliknij Akceptuj, aby zacząć korzystać z aplikacji Vaultara.",
   "secAccept": "Akceptuj",
   "secBillingTitle": "Historia płatności",
   "secBillingNote": "Google Play lub Apple wysyła ci oficjalny paragon z pobraną kwotą.",

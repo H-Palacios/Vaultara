@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'package:vaultara/features/auth/services/first_run.dart';
 import 'package:vaultara/features/auth/services/new_account_setup.dart';
 import 'package:vaultara/features/auth/services/sign_up_service.dart';
 import 'package:vaultara/features/auth/services/verification_code_clipboard.dart';
@@ -164,6 +165,9 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
       return;
     }
 
+    // Home waits for the new account to be set up before its first-run
+    // steps, so the Face ID dialog and the tour show on the first open.
+    FirstRun.signInStarted();
     try {
       final credential = await FirebaseAuth.instance.signInWithEmailAndPassword(
         email: widget.email,
@@ -171,17 +175,22 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
       );
       final user = credential.user;
       if (user == null) throw StateError('no user');
-      await NewAccountSetup.run(
-        user: user,
-        firstName: widget.firstName,
-        lastName: widget.lastName,
-        acceptedTerms: true,
-        strongPassword: true,
-      );
+      try {
+        await NewAccountSetup.run(
+          user: user,
+          firstName: widget.firstName,
+          lastName: widget.lastName,
+          acceptedTerms: true,
+          strongPassword: true,
+        );
+      } finally {
+        FirstRun.signInSettled();
+      }
       TextInput.finishAutofillContext();
       if (!mounted) return;
       widget.onCreated();
     } catch (_) {
+      FirstRun.signInSettled();
       if (!mounted) return;
       // The account exists now; signing in from the sign-in tab will work.
       setState(() {

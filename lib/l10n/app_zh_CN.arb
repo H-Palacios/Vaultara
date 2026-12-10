@@ -1964,6 +1964,8 @@
   "secConsentAgree": "我同意{terms}和{privacy}",
   "secTermsUpdatedTitle": "我们更新了条款和隐私政策",
   "secTermsUpdatedBody": "请阅读更新后的服务条款和隐私政策。点按“接受”以继续使用 Vaultara。",
+  "secTermsNewTitle": "开始之前",
+  "secTermsNewBody": "请阅读服务条款和隐私政策。点按“接受”即可开始使用 Vaultara。",
   "secAccept": "接受",
   "secBillingTitle": "账单记录",
   "secBillingNote": "Google Play 或 Apple 会向您发送包含扣款金额的正式收据。",

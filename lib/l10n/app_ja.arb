@@ -1976,6 +1976,8 @@
   "secConsentAgree": "{terms}と{privacy}に同意します",
   "secTermsUpdatedTitle": "利用規約とプライバシーポリシーを更新しました",
   "secTermsUpdatedBody": "更新された利用規約とプライバシーポリシーをお読みください。Vaultara を引き続き使用するには、［同意する］をタップしてください。",
+  "secTermsNewTitle": "ご利用の前に",
+  "secTermsNewBody": "利用規約とプライバシーポリシーをお読みください。Vaultara の利用を始めるには、［同意する］をタップしてください。",
   "secAccept": "同意する",
   "secBillingTitle": "請求履歴",
   "secBillingNote": "請求額が記載された正式な領収書は Google Play または Apple から届きます。",

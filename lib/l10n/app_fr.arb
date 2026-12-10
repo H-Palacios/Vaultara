@@ -1976,6 +1976,8 @@
   "secConsentAgree": "J'accepte les {terms} et la {privacy}",
   "secTermsUpdatedTitle": "Nous avons mis à jour nos Conditions et notre Politique de confidentialité",
   "secTermsUpdatedBody": "Veuillez lire les Conditions d'utilisation et la Politique de confidentialité mises à jour. Appuyez sur Accepter pour continuer à utiliser Vaultara.",
+  "secTermsNewTitle": "Avant de commencer",
+  "secTermsNewBody": "Veuillez lire les Conditions d'utilisation et la Politique de confidentialité. Appuyez sur Accepter pour commencer à utiliser Vaultara.",
   "secAccept": "Accepter",
   "secBillingTitle": "Historique de facturation",
   "secBillingNote": "Google Play ou Apple vous envoie le reçu officiel avec le montant facturé.",

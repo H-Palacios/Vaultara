@@ -1995,6 +1995,8 @@
   "secConsentAgree": "Ich stimme den {terms} und der {privacy} zu",
   "secTermsUpdatedTitle": "Wir haben unsere Nutzungsbedingungen und Datenschutzerklärung aktualisiert",
   "secTermsUpdatedBody": "Bitte lies die aktualisierten Nutzungsbedingungen und die Datenschutzerklärung. Tippe auf Akzeptieren, um Vaultara weiter zu nutzen.",
+  "secTermsNewTitle": "Bevor du loslegst",
+  "secTermsNewBody": "Bitte lies die Nutzungsbedingungen und die Datenschutzerklärung. Tippe auf Akzeptieren, um Vaultara zu nutzen.",
   "secAccept": "Akzeptieren",
   "secBillingTitle": "Abrechnungsverlauf",
   "secBillingNote": "Google Play oder Apple sendet dir den offiziellen Beleg mit dem berechneten Betrag.",

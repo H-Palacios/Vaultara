@@ -1982,6 +1982,8 @@
   "secConsentAgree": "Es piekrītu {terms} un {privacy}",
   "secTermsUpdatedTitle": "Mēs atjauninājām noteikumus un privātuma politiku",
   "secTermsUpdatedBody": "Lūdzu, izlasiet atjauninātos pakalpojumu sniegšanas noteikumus un privātuma politiku. Pieskarieties Piekrist, lai turpinātu lietot Vaultara.",
+  "secTermsNewTitle": "Pirms sākat",
+  "secTermsNewBody": "Lūdzu, izlasiet pakalpojumu sniegšanas noteikumus un privātuma politiku. Pieskarieties Piekrist, lai sāktu lietot Vaultara.",
   "secAccept": "Piekrist",
   "secBillingTitle": "Norēķinu vēsture",
   "secBillingNote": "Google Play vai Apple nosūta oficiālo kvīti ar iekasēto summu.",

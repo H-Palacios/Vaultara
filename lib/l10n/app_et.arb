@@ -2129,6 +2129,8 @@
   "secConsentAgree": "Nõustun dokumentidega {terms} ja {privacy}",
   "secTermsUpdatedTitle": "Uuendasime oma tingimusi ja privaatsuspoliitikat",
   "secTermsUpdatedBody": "Loe uuendatud kasutustingimused ja privaatsuspoliitika läbi. Vaultara kasutamise jätkamiseks puuduta Nõustu.",
+  "secTermsNewTitle": "Enne alustamist",
+  "secTermsNewBody": "Loe kasutustingimused ja privaatsuspoliitika läbi. Vaultara kasutamise alustamiseks puuduta Nõustu.",
   "secAccept": "Nõustu",
   "secBillingTitle": "Arveldusajalugu",
   "secBillingNote": "Google Play või Apple saadab sulle ametliku kviitungi koos makstud summaga.",

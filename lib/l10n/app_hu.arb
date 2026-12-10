@@ -1982,6 +1982,8 @@
   "secConsentAgree": "Elfogadom a következőket: {terms} és {privacy}",
   "secTermsUpdatedTitle": "Frissítettük a Feltételeket és az Adatvédelmi irányelveket",
   "secTermsUpdatedBody": "Olvassa el a frissített Szolgáltatási feltételeket és Adatvédelmi irányelveket. A Vaultara további használatához koppintson az Elfogadás gombra.",
+  "secTermsNewTitle": "Mielőtt elkezdené",
+  "secTermsNewBody": "Olvassa el a Szolgáltatási feltételeket és az Adatvédelmi irányelveket. A Vaultara használatának megkezdéséhez koppintson az Elfogadás gombra.",
   "secAccept": "Elfogadás",
   "secBillingTitle": "Számlázási előzmények",
   "secBillingNote": "A hivatalos nyugtát a terhelt összeggel a Google Play vagy az Apple küldi el.",

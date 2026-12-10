@@ -5,8 +5,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:vaultara/core/data/user_name.dart';
-import 'package:vaultara/features/auth/services/biometric_onboarding_service.dart'
-    show kIsNewUserKey;
+import 'package:vaultara/features/auth/services/first_run.dart';
 import 'package:vaultara/features/security/services/device_registry.dart';
 import 'package:vaultara/features/security/services/legal_consent.dart';
 import 'package:vaultara/features/security/services/session_guard.dart';
@@ -51,8 +50,7 @@ class NewAccountSetup {
     if (strongPassword) await StrongPasswordFlag.mark(user.uid);
     await markSignedIn(user);
 
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(kIsNewUserKey, true);
+    await FirstRun.markNewUser();
   }
 
   /// What every successful sign-in does, new account or not.

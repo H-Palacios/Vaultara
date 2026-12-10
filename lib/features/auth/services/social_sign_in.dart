@@ -1,6 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
+import 'package:vaultara/features/auth/services/first_run.dart';
 import 'package:vaultara/features/auth/services/google_account_picker.dart';
 import 'package:vaultara/features/auth/services/new_account_setup.dart';
 import 'package:vaultara/features/auth/view/two_step/mfa_challenge_sheet.dart';
@@ -43,19 +44,26 @@ class SocialSignIn {
     SocialProvider provider,
   ) async {
     UserCredential credential;
+    // Home waits for this sign-in to finish before its first-run steps.
+    FirstRun.signInStarted();
     try {
       credential = await MfaChallenge.run(
         () => _signInWith(provider),
         context: context,
       );
     } on FirebaseAuthException catch (e) {
+      FirstRun.signInSettled();
       return outcomeFor(e.code);
     } catch (_) {
+      FirstRun.signInSettled();
       return SocialSignInOutcome.failed;
     }
 
     final user = credential.user;
-    if (user == null) return SocialSignInOutcome.failed;
+    if (user == null) {
+      FirstRun.signInSettled();
+      return SocialSignInOutcome.failed;
+    }
 
     try {
       if (credential.additionalUserInfo?.isNewUser ?? false) {
@@ -75,6 +83,8 @@ class SocialSignIn {
     } catch (_) {
       // The account is signed in; the profile is filled in later from
       // Settings if this did not finish.
+    } finally {
+      FirstRun.signInSettled();
     }
     return SocialSignInOutcome.signedIn;
   }

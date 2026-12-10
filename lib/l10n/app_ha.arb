@@ -1976,6 +1976,8 @@
   "secConsentAgree": "Na amince da {terms} da {privacy}",
   "secTermsUpdatedTitle": "Mun sabunta Sharuɗɗanmu da Manufar Sirri",
   "secTermsUpdatedBody": "Da fatan za ka karanta sabbin Sharuɗɗan Sabis da Manufar Sirri. Matsa Amince don ci gaba da amfani da Vaultara.",
+  "secTermsNewTitle": "Kafin ka fara",
+  "secTermsNewBody": "Da fatan za ka karanta Sharuɗɗan Sabis da Manufar Sirri. Matsa Amince don fara amfani da Vaultara.",
   "secAccept": "Amince",
   "secBillingTitle": "Tarihin biyan kuɗi",
   "secBillingNote": "Google Play ko Apple ne ke aiko maka da rasidin hukuma tare da adadin da aka caje.",

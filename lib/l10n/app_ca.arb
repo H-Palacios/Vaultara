@@ -1995,6 +1995,8 @@
   "secConsentAgree": "Accepto les {terms} i la {privacy}",
   "secTermsUpdatedTitle": "Hem actualitzat les condicions i la política de privadesa",
   "secTermsUpdatedBody": "Llegeix les condicions del servei i la política de privadesa actualitzades. Toca Accepta per continuar fent servir Vaultara.",
+  "secTermsNewTitle": "Abans de començar",
+  "secTermsNewBody": "Llegeix les condicions del servei i la política de privadesa. Toca Accepta per començar a fer servir Vaultara.",
   "secAccept": "Accepta",
   "secBillingTitle": "Historial de facturació",
   "secBillingNote": "Google Play o Apple t'envia el rebut oficial amb l'import cobrat.",

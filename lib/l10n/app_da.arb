@@ -1995,6 +1995,8 @@
   "secConsentAgree": "Jeg accepterer {terms} og {privacy}",
   "secTermsUpdatedTitle": "Vi har opdateret vores vilkår og privatlivspolitik",
   "secTermsUpdatedBody": "Læs de opdaterede servicevilkår og privatlivspolitikken. Tryk på Accepter for at fortsætte med at bruge Vaultara.",
+  "secTermsNewTitle": "Før du går i gang",
+  "secTermsNewBody": "Læs servicevilkårene og privatlivspolitikken. Tryk på Accepter for at begynde at bruge Vaultara.",
   "secAccept": "Accepter",
   "secBillingTitle": "Betalingshistorik",
   "secBillingNote": "Google Play eller Apple sender din officielle kvittering med det opkrævede beløb.",

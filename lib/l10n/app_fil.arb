@@ -1976,6 +1976,8 @@
   "secConsentAgree": "Sumasang-ayon ako sa {terms} at sa {privacy}",
   "secTermsUpdatedTitle": "In-update namin ang aming Mga Tuntunin at Patakaran sa Privacy",
   "secTermsUpdatedBody": "Pakibasa ang in-update na Mga Tuntunin ng Serbisyo at Patakaran sa Privacy. I-tap ang Tanggapin para patuloy na magamit ang Vaultara.",
+  "secTermsNewTitle": "Bago ka magsimula",
+  "secTermsNewBody": "Pakibasa ang Mga Tuntunin ng Serbisyo at Patakaran sa Privacy. I-tap ang Tanggapin para simulang gamitin ang Vaultara.",
   "secAccept": "Tanggapin",
   "secBillingTitle": "History ng billing",
   "secBillingNote": "Ang Google Play o Apple ang nagpapadala ng opisyal na resibo mo kasama ang halagang siningil.",

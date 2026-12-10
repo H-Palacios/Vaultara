@@ -89,19 +89,30 @@ class _LegalAgreementTextState extends State<LegalAgreementText> {
   }
 }
 
-Future<void> showUpdatedTermsSheet(BuildContext context) {
+/// Asks for the Terms of Service and Privacy Policy to be accepted. A new
+/// Google or Apple account ([newAccount]) sees "Before you start"; an
+/// existing account sees that the terms were updated.
+Future<void> showUpdatedTermsSheet(
+  BuildContext context, {
+  bool newAccount = false,
+}) {
   return AppSheet.show<void>(
     context: context,
     wideStyle: WideSheetStyle.dialog,
-      showDragHandle: false,
+    showDragHandle: false,
     isDismissible: false,
     enableDrag: false,
-    builder: (_) => const PopScope(canPop: false, child: _UpdatedTermsSheet()),
-    );
+    builder: (_) => PopScope(
+      canPop: false,
+      child: _UpdatedTermsSheet(newAccount: newAccount),
+    ),
+  );
 }
 
 class _UpdatedTermsSheet extends StatefulWidget {
-  const _UpdatedTermsSheet();
+  final bool newAccount;
+
+  const _UpdatedTermsSheet({required this.newAccount});
 
   @override
   State<_UpdatedTermsSheet> createState() => _UpdatedTermsSheetState();
@@ -129,92 +140,94 @@ class _UpdatedTermsSheetState extends State<_UpdatedTermsSheet> {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
 
-    // Full height, with Accept and Sign out pinned at the bottom. It used to
-    // open only as tall as its text, so on smaller phones and in longer
-    // languages the buttons sat below the edge and had to be dragged up.
-    final height = MediaQuery.sizeOf(context).height * 0.92;
-
-    return SizedBox(
-      height: height,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Expanded(
-            child: Center(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(24, 24, 24, 12),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
+    // Only as tall as it needs to be, with Accept and Sign out always in
+    // view. It used to fill the whole screen, which left a large empty
+    // space. When the text does not fit (a small phone, a long language or
+    // large text), the text scrolls and the buttons stay put.
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Flexible(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(24, 24, 24, 8),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Icon(Icons.policy_rounded, size: 44, color: scheme.primary),
+                const SizedBox(height: 12),
+                Text(
+                  widget.newAccount
+                      ? loc.secTermsNewTitle
+                      : loc.secTermsUpdatedTitle,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  widget.newAccount
+                      ? loc.secTermsNewBody
+                      : loc.secTermsUpdatedBody,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 14.5,
+                    height: 1.45,
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+                const SizedBox(height: 16),
+                Wrap(
+                  alignment: WrapAlignment.center,
+                  spacing: 10,
+                  runSpacing: 8,
                   children: [
-                    Icon(Icons.policy_rounded, size: 56, color: scheme.primary),
-                    const SizedBox(height: 16),
-                    Text(
-                      loc.secTermsUpdatedTitle,
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        fontSize: 20,
-                        fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                    const SizedBox(height: 10),
-                    Text(
-                      loc.secTermsUpdatedBody,
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 14.5,
-                        height: 1.45,
-                        color: scheme.onSurfaceVariant,
-                      ),
-                    ),
-                    const SizedBox(height: 20),
                     OutlinedButton.icon(
                       onPressed: LegalConsent.openTerms,
                       icon: const Icon(Icons.open_in_new_rounded, size: 16),
-                      label: Text(
-                        loc.secTermsOfService,
-                        textAlign: TextAlign.center,
-                      ),
+                      label: Text(loc.secTermsOfService),
                     ),
-                    const SizedBox(height: 10),
                     OutlinedButton.icon(
                       onPressed: LegalConsent.openPrivacy,
                       icon: const Icon(Icons.open_in_new_rounded, size: 16),
-                      label: Text(
-                        loc.secPrivacyPolicy,
-                        textAlign: TextAlign.center,
-                      ),
+                      label: Text(loc.secPrivacyPolicy),
                     ),
                   ],
-                ),
-              ),
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                FilledButton(
-                  onPressed: _busy ? null : _accept,
-                  child: _busy
-                      ? const SizedBox(
-                          width: 18,
-                          height: 18,
-                          child: CircularProgressIndicator(strokeWidth: 2),
-                        )
-                      : Text(loc.secAccept),
-                ),
-                const SizedBox(height: 6),
-                TextButton(
-                  onPressed: _busy ? null : _signOut,
-                  child: Text(loc.profile_sign_out_action),
                 ),
               ],
             ),
           ),
-        ],
-      ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(24, 12, 24, 12),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              FilledButton(
+                key: const ValueKey<String>('termsAccept'),
+                onPressed: _busy ? null : _accept,
+                child: _busy
+                    ? const SizedBox(
+                        width: 18,
+                        height: 18,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      )
+                    : Text(loc.secAccept),
+              ),
+              const SizedBox(height: 4),
+              TextButton(
+                key: const ValueKey<String>('termsSignOut'),
+                onPressed: _busy ? null : _signOut,
+                child: Text(loc.profile_sign_out_action),
+              ),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

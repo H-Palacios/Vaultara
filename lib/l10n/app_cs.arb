@@ -1995,6 +1995,8 @@
   "secConsentAgree": "Souhlasím s dokumenty {terms} a {privacy}",
   "secTermsUpdatedTitle": "Aktualizovali jsme podmínky a zásady ochrany osobních údajů",
   "secTermsUpdatedBody": "Přečtěte si prosím aktualizované Podmínky služby a Zásady ochrany osobních údajů. Klepnutím na Přijmout můžete aplikaci Vaultara dál používat.",
+  "secTermsNewTitle": "Než začnete",
+  "secTermsNewBody": "Přečtěte si prosím Podmínky služby a Zásady ochrany osobních údajů. Klepnutím na Přijmout můžete začít aplikaci Vaultara používat.",
   "secAccept": "Přijmout",
   "secBillingTitle": "Historie plateb",
   "secBillingNote": "Oficiální doklad s účtovanou částkou vám pošle Google Play nebo Apple.",

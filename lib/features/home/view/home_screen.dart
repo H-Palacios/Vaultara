@@ -3,8 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_step_groups.dart';
 import 'package:vaultara/features/tutorials/data/models/tour_samples.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:firebase_auth/firebase_auth.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/layout/adaptive_columns.dart';
@@ -12,7 +10,7 @@ import 'package:vaultara/core/layout/wide_layout.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/search_field.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
-import 'package:vaultara/features/auth/services/biometric_onboarding_service.dart';
+import 'package:vaultara/features/auth/services/first_run.dart';
 import 'package:vaultara/features/home/data/home_overview.dart';
 import 'package:vaultara/features/home/data/home_overview_loader.dart';
 import 'package:vaultara/features/home/logic/home_welcome_message.dart';
@@ -25,12 +23,9 @@ import 'package:vaultara/features/profile/view/widgets/my_avatar.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tour_screen.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
-import 'package:vaultara/features/tutorials/view/whats_new_card.dart';
 import 'package:vaultara/features/tools/view/life_plans_home_section.dart';
 import 'package:vaultara/features/travel/view/travel_check_card.dart';
 import 'package:vaultara/features/tutorials/services/tutorial_controller.dart';
-
-const String kShowTourBannerKey = 'showTourBanner';
 
 class HomeScreen extends StatefulWidget {
   final bool isNewUser;
@@ -55,8 +50,6 @@ class HomeScreenState extends State<HomeScreen>
     with AutomaticKeepAliveClientMixin {
   final ScrollController _scrollController = ScrollController();
 
-  bool _showTourBanner = false;
-
   @override
   bool get wantKeepAlive => true;
 
@@ -70,46 +63,26 @@ class HomeScreenState extends State<HomeScreen>
     HomeOverviewLoader.loadCached();
     HomeOverviewLoader.load(force: true);
 
-    WidgetsBinding.instance.addPostFrameCallback((_) => _initFirstRun());
+    // The tour banner is shown by the first-run steps after sign-in
+    // (SecurityStartup), right after the Face ID dialog is answered. One
+    // still waiting from before the app was closed comes back.
+    FirstRun.tourBanner.addListener(_onTourBannerChanged);
+    unawaited(FirstRun.restoreTourBanner());
   }
 
   @override
   void dispose() {
+    FirstRun.tourBanner.removeListener(_onTourBannerChanged);
     HomeOverviewLoader.revision.removeListener(_onOverviewChanged);
     _scrollController.dispose();
     super.dispose();
   }
 
-  Future<void> _initFirstRun() async {
-    final prefs = await SharedPreferences.getInstance();
-
-    final isNew = prefs.getBool(kIsNewUserKey) ?? false;
-    if (isNew) {
-      await prefs.setBool(kIsNewUserKey, false);
-      await prefs.setBool(kShowTourBannerKey, true);
-
-      final uid = FirebaseAuth.instance.currentUser?.uid;
-      if (uid != null && mounted) {
-        await BiometricOnboardingService.maybePromptForBiometrics(
-          context,
-          uid: uid,
-        );
-      }
-    }
-
-    if (!mounted) return;
-
-    final showBanner = prefs.getBool(kShowTourBannerKey) ?? false;
-    if (showBanner && !_showTourBanner) {
-      setState(() => _showTourBanner = true);
-    }
+  void _onTourBannerChanged() {
+    if (mounted) setState(() {});
   }
 
-  Future<void> _dismissTourBanner() async {
-    setState(() => _showTourBanner = false);
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setBool(kShowTourBannerKey, false);
-  }
+  Future<void> _dismissTourBanner() => FirstRun.hideTourBanner();
 
   Future<void> _startTour() async {
     await _dismissTourBanner();
@@ -263,14 +236,13 @@ class HomeScreenState extends State<HomeScreen>
                 height: 1.2,
               ),
             ),
-            if (_showTourBanner) ...[
+            if (FirstRun.tourBanner.value) ...[
               const SizedBox(height: 16),
               HomeTourBanner(
                 onDismiss: _dismissTourBanner,
                 onStart: _startTour,
               ),
-            ] else
-              WhatsNewCard(newUser: widget.isNewUser),
+            ],
             const SizedBox(height: 20),
             // Where there is room (a tablet, or a phone turned sideways),
             // what is next sits on the left and pinned categories, travel

@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Waan oggolahay {terms} iyo {privacy}",
   "secTermsUpdatedTitle": "Waxaan cusboonaysiinay Shuruudaha iyo Siyaasadda Asturnaanta",
   "secTermsUpdatedBody": "Fadlan akhri Shuruudaha Adeegga iyo Siyaasadda Asturnaanta ee la cusboonaysiiyay. Taabo Aqbal si aad u sii isticmaasho Vaultara.",
+  "secTermsNewTitle": "Ka hor intaadan bilaabin",
+  "secTermsNewBody": "Fadlan akhri Shuruudaha Adeegga iyo Siyaasadda Asturnaanta. Taabo Aqbal si aad u bilowdo isticmaalka Vaultara.",
   "secAccept": "Aqbal",
   "secBillingTitle": "Taariikhda lacag-bixinta",
   "secBillingNote": "Google Play ama Apple ayaa kuu soo dira rasiidkaaga rasmiga ah oo leh lacagta lagaa jaray.",

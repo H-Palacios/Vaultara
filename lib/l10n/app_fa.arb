@@ -1976,6 +1976,8 @@
   "secConsentAgree": "با {terms} و {privacy} موافقم",
   "secTermsUpdatedTitle": "شرایط و سیاست حفظ حریم خصوصی خود را به‌روزرسانی کردیم",
   "secTermsUpdatedBody": "لطفاً شرایط خدمات و سیاست حفظ حریم خصوصی به‌روزشده را بخوانید. برای ادامه استفاده از Vaultara روی پذیرفتن ضربه بزنید.",
+  "secTermsNewTitle": "پیش از شروع",
+  "secTermsNewBody": "لطفاً شرایط خدمات و سیاست حفظ حریم خصوصی را بخوانید. برای شروع استفاده از Vaultara روی پذیرفتن ضربه بزنید.",
   "secAccept": "پذیرفتن",
   "secBillingTitle": "سابقه صورت‌حساب",
   "secBillingNote": "Google Play یا Apple رسید رسمی را با مبلغ پرداخت‌شده برای شما می‌فرستد.",

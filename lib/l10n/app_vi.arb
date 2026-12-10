@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Tôi đồng ý với {terms} và {privacy}",
   "secTermsUpdatedTitle": "Chúng tôi đã cập nhật Điều khoản và Chính sách quyền riêng tư",
   "secTermsUpdatedBody": "Vui lòng đọc Điều khoản dịch vụ và Chính sách quyền riêng tư đã cập nhật. Nhấn Chấp nhận để tiếp tục dùng Vaultara.",
+  "secTermsNewTitle": "Trước khi bắt đầu",
+  "secTermsNewBody": "Vui lòng đọc Điều khoản dịch vụ và Chính sách quyền riêng tư. Nhấn Chấp nhận để bắt đầu dùng Vaultara.",
   "secAccept": "Chấp nhận",
   "secBillingTitle": "Lịch sử thanh toán",
   "secBillingNote": "Google Play hoặc Apple sẽ gửi cho bạn biên lai chính thức kèm số tiền đã tính phí.",

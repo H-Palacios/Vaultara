@@ -1971,6 +1971,8 @@
   "secConsentAgree": "ਮੈਂ {terms} ਅਤੇ {privacy} ਨਾਲ ਸਹਿਮਤ ਹਾਂ",
   "secTermsUpdatedTitle": "ਅਸੀਂ ਆਪਣੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਹੈ",
   "secTermsUpdatedBody": "ਕਿਰਪਾ ਕਰਕੇ ਅੱਪਡੇਟ ਕੀਤੀਆਂ ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਪੜ੍ਹੋ। Vaultara ਵਰਤਦੇ ਰਹਿਣ ਲਈ ਸਵੀਕਾਰ ਕਰੋ ਉੱਤੇ ਟੈਪ ਕਰੋ।",
+  "secTermsNewTitle": "ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ",
+  "secTermsNewBody": "ਕਿਰਪਾ ਕਰਕੇ ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਪਰਦੇਦਾਰੀ ਨੀਤੀ ਪੜ੍ਹੋ। Vaultara ਵਰਤਣਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਸਵੀਕਾਰ ਕਰੋ ਉੱਤੇ ਟੈਪ ਕਰੋ।",
   "secAccept": "ਸਵੀਕਾਰ ਕਰੋ",
   "secBillingTitle": "ਬਿਲਿੰਗ ਇਤਿਹਾਸ",
   "secBillingNote": "Google Play ਜਾਂ Apple ਵਸੂਲੀ ਗਈ ਰਕਮ ਸਮੇਤ ਤੁਹਾਡੀ ਅਧਿਕਾਰਤ ਰਸੀਦ ਭੇਜਦਾ ਹੈ।",

@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Mo gbà pẹ̀lú {terms} àti {privacy}",
   "secTermsUpdatedTitle": "A ti ṣe àtúnṣe sí Àwọn Òfin àti Ìlànà Àṣírí wa",
   "secTermsUpdatedBody": "Jọ̀wọ́ ka Àwọn Òfin Iṣẹ́ àti Ìlànà Àṣírí tí a ṣàtúnṣe. Tẹ Gbà láti máa lo Vaultara lọ.",
+  "secTermsNewTitle": "Kí o tó bẹ̀rẹ̀",
+  "secTermsNewBody": "Jọ̀wọ́ ka Àwọn Òfin Iṣẹ́ àti Ìlànà Àṣírí. Tẹ Gbà láti bẹ̀rẹ̀ sí í lo Vaultara.",
   "secAccept": "Gbà",
   "secBillingTitle": "Ìtàn ìsanwó",
   "secBillingNote": "Google Play tàbí Apple ló ń fi ìwé-ẹ̀rí ìsanwó rẹ ránṣẹ́ pẹ̀lú iye tí a gbà.",

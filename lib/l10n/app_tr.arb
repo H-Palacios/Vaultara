@@ -1964,6 +1964,8 @@
   "secConsentAgree": "{terms} ve {privacy} metinlerini kabul ediyorum",
   "secTermsUpdatedTitle": "Şartlarımızı ve Gizlilik Politikamızı güncelledik",
   "secTermsUpdatedBody": "Lütfen güncellenen Hizmet Şartları ve Gizlilik Politikası metinlerini okuyun. Vaultara'yı kullanmaya devam etmek için Kabul et düğmesine dokunun.",
+  "secTermsNewTitle": "Başlamadan önce",
+  "secTermsNewBody": "Lütfen Hizmet Şartları ve Gizlilik Politikası metinlerini okuyun. Vaultara'yı kullanmaya başlamak için Kabul et düğmesine dokunun.",
   "secAccept": "Kabul et",
   "secBillingTitle": "Fatura geçmişi",
   "secBillingNote": "Tahsil edilen tutarı içeren resmi makbuzunuzu Google Play veya Apple gönderir.",

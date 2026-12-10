@@ -1982,6 +1982,8 @@
   "secConsentAgree": "Sutinku su {terms} ir {privacy}",
   "secTermsUpdatedTitle": "Atnaujinome sąlygas ir privatumo politiką",
   "secTermsUpdatedBody": "Perskaitykite atnaujintas paslaugų teikimo sąlygas ir privatumo politiką. Bakstelėkite Sutinku, kad toliau naudotumėte Vaultara.",
+  "secTermsNewTitle": "Prieš pradėdami",
+  "secTermsNewBody": "Perskaitykite paslaugų teikimo sąlygas ir privatumo politiką. Bakstelėkite Sutinku, kad pradėtumėte naudoti Vaultara.",
   "secAccept": "Sutinku",
   "secBillingTitle": "Mokėjimų istorija",
   "secBillingNote": "Google Play arba Apple atsiunčia oficialų kvitą su nuskaičiuota suma.",

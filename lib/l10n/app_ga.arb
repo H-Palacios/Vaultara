@@ -1976,6 +1976,8 @@
   "secConsentAgree": "Aontaím leis na {terms} agus leis an {privacy}",
   "secTermsUpdatedTitle": "Nuashonraíomar ár dTéarmaí agus ár mBeartas Príobháideachta",
   "secTermsUpdatedBody": "Léigh na Téarmaí Seirbhíse agus an Beartas Príobháideachta nuashonraithe. Tapáil Glac leis chun leanúint ar aghaidh ag úsáid Vaultara.",
+  "secTermsNewTitle": "Sula dtosaíonn tú",
+  "secTermsNewBody": "Léigh na Téarmaí Seirbhíse agus an Beartas Príobháideachta. Tapáil Glac leis chun tosú ag úsáid Vaultara.",
   "secAccept": "Glac leis",
   "secBillingTitle": "Stair billeála",
   "secBillingNote": "Seolann Google Play nó Apple d'admháil oifigiúil chugat leis an méid a gearradh.",

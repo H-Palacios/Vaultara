@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Saya bersetuju dengan {terms} dan {privacy}",
   "secTermsUpdatedTitle": "Kami telah mengemas kini Terma dan Dasar Privasi kami",
   "secTermsUpdatedBody": "Sila baca Terma Perkhidmatan dan Dasar Privasi yang dikemas kini. Ketik Terima untuk terus menggunakan Vaultara.",
+  "secTermsNewTitle": "Sebelum anda bermula",
+  "secTermsNewBody": "Sila baca Terma Perkhidmatan dan Dasar Privasi. Ketik Terima untuk mula menggunakan Vaultara.",
   "secAccept": "Terima",
   "secBillingTitle": "Sejarah pengebilan",
   "secBillingNote": "Google Play atau Apple menghantar resit rasmi anda bersama jumlah yang dicaj.",

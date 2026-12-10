@@ -1969,6 +1969,8 @@
   "secConsentAgree": "Prihvaćam {terms} i {privacy}",
   "secTermsUpdatedTitle": "Ažurirali smo Uvjete i Pravila o privatnosti",
   "secTermsUpdatedBody": "Pročitajte ažurirane Uvjete pružanja usluge i Pravila o privatnosti. Dodirnite Prihvati kako biste nastavili koristiti Vaultaru.",
+  "secTermsNewTitle": "Prije nego što počnete",
+  "secTermsNewBody": "Pročitajte Uvjete pružanja usluge i Pravila o privatnosti. Dodirnite Prihvati kako biste počeli koristiti Vaultaru.",
   "secAccept": "Prihvati",
   "secBillingTitle": "Povijest naplate",
   "secBillingNote": "Google Play ili Apple šalje vam službeni račun s naplaćenim iznosom.",

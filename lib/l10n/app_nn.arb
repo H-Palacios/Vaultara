@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Eg godtek {terms} og {privacy}",
   "secTermsUpdatedTitle": "Vi har oppdatert vilkåra og personvernerklæringa",
   "secTermsUpdatedBody": "Les dei oppdaterte vilkåra for bruk og personvernerklæringa. Trykk på Godta for å halde fram med å bruke Vaultara.",
+  "secTermsNewTitle": "Før du byrjar",
+  "secTermsNewBody": "Les vilkåra for bruk og personvernerklæringa. Trykk på Godta for å byrje å bruke Vaultara.",
   "secAccept": "Godta",
   "secBillingTitle": "Betalingshistorikk",
   "secBillingNote": "Google Play eller Apple sender deg den offisielle kvitteringa med beløpet som vart trekt.",

@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Strinjam se s {terms} in {privacy}",
   "secTermsUpdatedTitle": "Posodobili smo Pogoje in Pravilnik o zasebnosti",
   "secTermsUpdatedBody": "Preberite posodobljene Pogoje storitve in Pravilnik o zasebnosti. Tapnite Sprejmi, če želite še naprej uporabljati Vaultara.",
+  "secTermsNewTitle": "Preden začnete",
+  "secTermsNewBody": "Preberite Pogoje storitve in Pravilnik o zasebnosti. Tapnite Sprejmi, če želite začeti uporabljati Vaultara.",
   "secAccept": "Sprejmi",
   "secBillingTitle": "Zgodovina plačil",
   "secBillingNote": "Uradno potrdilo z zaračunanim zneskom vam pošlje Google Play ali Apple.",

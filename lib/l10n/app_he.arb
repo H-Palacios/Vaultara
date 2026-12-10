@@ -1969,6 +1969,8 @@
   "secConsentAgree": "אני מסכים ל{terms} ול{privacy}",
   "secTermsUpdatedTitle": "עדכנו את התנאים ואת מדיניות הפרטיות שלנו",
   "secTermsUpdatedBody": "קרא את תנאי השירות ומדיניות הפרטיות המעודכנים. הקש על אישור כדי להמשיך להשתמש ב-Vaultara.",
+  "secTermsNewTitle": "לפני שמתחילים",
+  "secTermsNewBody": "קרא את תנאי השירות ואת מדיניות הפרטיות. הקש על אישור כדי להתחיל להשתמש ב-Vaultara.",
   "secAccept": "אישור",
   "secBillingTitle": "היסטוריית חיובים",
   "secBillingNote": "Google Play או Apple שולחות לך את הקבלה הרשמית עם הסכום שחויב.",

@@ -1964,6 +1964,8 @@
   "secConsentAgree": "{terms} 및 {privacy}에 동의합니다",
   "secTermsUpdatedTitle": "약관 및 개인정보 처리방침이 업데이트되었습니다",
   "secTermsUpdatedBody": "업데이트된 서비스 약관 및 개인정보 처리방침을 읽어 주세요. Vaultara를 계속 사용하려면 동의를 탭하세요.",
+  "secTermsNewTitle": "시작하기 전에",
+  "secTermsNewBody": "서비스 약관 및 개인정보 처리방침을 읽어 주세요. Vaultara를 사용하려면 동의를 탭하세요.",
   "secAccept": "동의",
   "secBillingTitle": "결제 내역",
   "secBillingNote": "Google Play 또는 Apple에서 청구 금액이 포함된 공식 영수증을 보내 드립니다.",

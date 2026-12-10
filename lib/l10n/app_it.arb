@@ -1969,6 +1969,8 @@
   "secConsentAgree": "Accetto i {terms} e l'{privacy}",
   "secTermsUpdatedTitle": "Abbiamo aggiornato i Termini e l'Informativa sulla privacy",
   "secTermsUpdatedBody": "Leggi i Termini di servizio e l'Informativa sulla privacy aggiornati. Tocca Accetta per continuare a usare Vaultara.",
+  "secTermsNewTitle": "Prima di iniziare",
+  "secTermsNewBody": "Leggi i Termini di servizio e l'Informativa sulla privacy. Tocca Accetta per iniziare a usare Vaultara.",
   "secAccept": "Accetta",
   "secBillingTitle": "Cronologia fatturazione",
   "secBillingNote": "Google Play o Apple ti invia la ricevuta ufficiale con l'importo addebitato.",

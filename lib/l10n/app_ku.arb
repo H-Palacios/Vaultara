@@ -1964,6 +1964,8 @@
   "secConsentAgree": "Ez {terms} û {privacy} qebûl dikim",
   "secTermsUpdatedTitle": "Me Merc û Siyaseta Nepeniyê nû kirin",
   "secTermsUpdatedBody": "Ji kerema xwe Mercên Karûbarê û Siyaseta Nepeniyê ya nûkirî bixwîne. Ji bo ku tu Vaultara bi kar bînî, li ser Qebûl bike bitikîne.",
+  "secTermsNewTitle": "Berî ku dest pê bikî",
+  "secTermsNewBody": "Ji kerema xwe Mercên Karûbarê û Siyaseta Nepeniyê bixwîne. Ji bo ku dest bi karanîna Vaultara bikî, li ser Qebûl bike bitikîne.",
   "secAccept": "Qebûl bike",
   "secBillingTitle": "Dîroka dravdanê",
   "secBillingNote": "Google Play an Apple meqbûza te ya fermî bi mîqdara hatî girtin dişîne.",
