@@ -2839,10 +2839,6 @@
   "tourSkipped": "Vahele jäetud",
   "tourDone": "Oled kogu tuuri näinud",
   "tourRestart": "Alusta uuesti",
-  "whatsNewBadge": "Uus",
-  "whatsNewTitle": "Kadunud või varastatud",
-  "whatsNewBody": "Salvesta, kus sa kaarte hoiad, ja iga panga sulgemisnumber. Kui rahakott kaob, sulged kõik mõne minutiga.",
-  "whatsNewDismiss": "Selge",
   "tutorialAddRecordMoreDetails2": "Rohkem üksikasju sisaldab lisasid: märkmed, kordumine, kellele kirje kuulub, kus seda hoiad, lukk ja fotod. Ava ainult vajadusel.",
   "tutorialAddRecordProtect2": "Lukusta kirje, et see nõuaks enne kuvamist sõrmejälge või ekraanilukku. Vali, kus seda hoiad, näiteks rahakotis, ja lisa dokumendi fotod.",
   "tutorialSmartLostWallet2": "Kaotasid rahakoti? Vaata, mis selles oli, helista igale pangale ühe puudutusega ja järgi ülejäänud samme.",
@@ -4813,5 +4809,8 @@
   "forwardCodeWrong": "See kood on vale või aegunud.",
   "forwardSenderError": "Seda aadressi ei saa lisada. Kontrolli seda ja proovi uuesti.",
   "forwardRelayNote": "Peitsid Apple'iga sisse logides oma e-posti, seega sellelt aadressilt ei saa keegi saata. Lisa aadress, millelt edasi saadad.",
-  "forwardUnverified": "Ei õnnestunud kinnitada, et see e-kiri on sinult, seega seda ei loetud."
+  "forwardUnverified": "Ei õnnestunud kinnitada, et see e-kiri on sinult, seega seda ei loetud.",
+  "familyIntroNoPhone": "Jälgi nende inimeste kirjeid, kelle eest hoolitsed. Nende meeldetuletustes on nende nimi, et teaksid, kelle kirjega on tegu. Neil pole vaja oma telefoni ega kontot.",
+  "householdCreateIntroOwnPhone": "Pereliikmetele, kellel on oma telefon. {count, plural, one{Kutsu oma leibkonda veel {count} Vaultara konto.} other{Kutsu oma leibkonda kuni {count} muud Vaultara kontot.}} Igaüks saab Premiumi sinu paketi kaudu ja säilitab oma privaatsed kirjed. Sina valid, milliseid kirjeid kõik näevad.",
+  "profileVersion": "Versioon {version}"
 }

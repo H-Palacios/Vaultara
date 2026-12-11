@@ -2686,10 +2686,6 @@
   "tourSkipped": "Nilaktawan",
   "tourDone": "Napanood mo na ang buong tour",
   "tourRestart": "Magsimula muli",
-  "whatsNewBadge": "Bago",
-  "whatsNewTitle": "Nawala o ninakaw",
-  "whatsNewBody": "I-save kung saan mo itinatago ang mga card at ang block number ng bawat bangko. Kapag nawala ang wallet, mabo-block mo ang lahat sa loob ng ilang minuto.",
-  "whatsNewDismiss": "Gets ko",
   "tutorialAddRecordMoreDetails2": "Ang Higit pang detalye ay may mga dagdag: tala, pag-ulit, kanino ito, saan itinatago, lock at mga larawan. Buksan lang kapag kailangan.",
   "tutorialAddRecordProtect2": "I-lock ang record para humingi ng fingerprint o screen lock bago ito ipakita. Piliin kung saan mo ito itinatago, gaya ng wallet, at magdagdag ng larawan ng dokumento.",
   "tutorialSmartLostWallet2": "Nawala ang wallet? Tingnan ang lahat ng laman nito, tawagan ang bawat bangko sa isang tap at sundin ang mga hakbang para sa iba pa.",
@@ -4660,5 +4656,8 @@
   "forwardCodeWrong": "Mali o expired na ang code na iyan.",
   "forwardSenderError": "Hindi maidaragdag ang address na ito. Tingnan ito at subukang muli.",
   "forwardRelayNote": "Itinago mo ang email mo nang mag-sign in ka gamit ang Apple, kaya walang makakapagpadala mula sa address na iyon. Idagdag ang address na pinagfo-forward-an mo.",
-  "forwardUnverified": "Hindi makumpirma na galing sa iyo ang email na ito, kaya hindi ito binasa."
+  "forwardUnverified": "Hindi makumpirma na galing sa iyo ang email na ito, kaya hindi ito binasa.",
+  "familyIntroNoPhone": "Subaybayan ang mga rekord ng mga taong inaalagaan mo. Makikita ang pangalan nila sa mga paalala para alam mo kung kanino ang rekord. Hindi nila kailangan ng sariling phone o account.",
+  "householdCreateIntroOwnPhone": "Para sa mga kapamilyang may sariling phone. {count, plural, one{Mag-imbita ng {count} pang Vaultara account sa sambahayan mo.} other{Mag-imbita ng hanggang {count} pang Vaultara account sa sambahayan mo.}} Nakakakuha ang bawat isa ng Premium sa pamamagitan ng plan mo at nananatiling pribado ang sarili nilang mga rekord. Ikaw ang pipili kung aling mga rekord ang makikita ng lahat.",
+  "profileVersion": "Bersyon {version}"
 }

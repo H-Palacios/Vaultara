@@ -2674,10 +2674,6 @@
   "tourSkipped": "건너뜀",
   "tourDone": "투어를 모두 봤어요",
   "tourRestart": "처음부터",
-  "whatsNewBadge": "새 기능",
-  "whatsNewTitle": "분실 또는 도난",
-  "whatsNewBody": "카드를 어디에 두는지와 은행별 분실 신고 번호를 저장하세요. 지갑을 잃어버려도 몇 분 만에 모두 정지할 수 있어요.",
-  "whatsNewDismiss": "알겠어요",
   "tutorialAddRecordMoreDetails2": "세부 정보 더보기에는 추가 항목이 있어요: 메모, 반복, 소유자, 보관 장소, 잠금, 사진. 필요할 때만 여세요.",
   "tutorialAddRecordProtect2": "기록을 잠그면 표시 전에 지문이나 화면 잠금이 필요해요. 지갑 등 보관 장소를 고르고 서류 사진을 추가하세요.",
   "tutorialSmartLostWallet2": "지갑을 잃어버렸나요? 안에 있던 것을 모두 확인하고, 탭 한 번으로 은행마다 전화하고, 나머지 단계를 따라가세요.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "코드가 틀렸거나 만료되었어요.",
   "forwardSenderError": "이 주소는 추가할 수 없어요. 확인한 후 다시 시도하세요.",
   "forwardRelayNote": "Apple로 로그인할 때 이메일을 가렸기 때문에 그 주소에서는 아무도 보낼 수 없어요. 전달에 사용하는 주소를 추가하세요.",
-  "forwardUnverified": "이 이메일이 본인에게서 왔는지 확인할 수 없어 읽지 않았어요."
+  "forwardUnverified": "이 이메일이 본인에게서 왔는지 확인할 수 없어 읽지 않았어요.",
+  "familyIntroNoPhone": "돌보는 사람들의 기록을 관리하세요. 알림에 이름이 표시되어 누구의 기록인지 알 수 있습니다. 본인 휴대폰이나 계정이 없어도 돼요.",
+  "householdCreateIntroOwnPhone": "본인 휴대폰이 있는 가족을 위한 기능이에요. {count, plural, other{다른 Vaultara 계정을 최대 {count}개까지 가구에 초대하세요.}} 각 구성원은 내 플랜으로 Premium을 이용하며 자신의 비공개 기록은 따로 보관합니다. 모두가 볼 수 있는 기록은 내가 정합니다.",
+  "profileVersion": "버전 {version}"
 }

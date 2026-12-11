@@ -2674,10 +2674,6 @@
   "tourSkipped": "Hate derbaskirin",
   "tourDone": "Te tevahiya gerê dît",
   "tourRestart": "Ji nû ve dest pê bike",
-  "whatsNewBadge": "Nû",
-  "whatsNewTitle": "Winda an dizî",
-  "whatsNewBody": "Tomar bike tu kartên xwe li ku digirî û hejmara astengkirinê ya her bankê. Eger cûzdanê te winda bibe, tu di çend deqîqeyan de her tiştî asteng dikî.",
-  "whatsNewDismiss": "Fêm kir",
   "tutorialAddRecordMoreDetails2": "Hûrguliyên din tiştên zêde dihewîne: not, dubarekirin, ya kê ye, tu li ku digirî, kilît û wêne. Tenê gava pêwîst be veke.",
   "tutorialAddRecordProtect2": "Tomarekê kilît bike da ku berî nîşandanê şopa tilîyê an kilîta ekranê bixwaze. Hilbijêre tu li ku digirî, wek cûzdanê xwe, û wêneyên belgeyê lê zêde bike.",
   "tutorialSmartLostWallet2": "Cûzdanê te winda bû? Her tiştê ku tê de bû bibîne, bi yek destlêdanê li her bankê bigere û gavên mayî bişopîne.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Ev kod şaş e an jî dema wê derbas bûye.",
   "forwardSenderError": "Ev navnîşan nayê zêdekirin. Kontrol bike û dîsa biceribîne.",
   "forwardRelayNote": "Dema ku te bi Apple têket, te e-nameya xwe veşart, ji ber vê yekê kes nikare ji wê navnîşanê bişîne. Navnîşana ku tu jê dişînî lê zêde bike.",
-  "forwardUnverified": "Nehat piştrastkirin ku ev e-name ji te hatiye, ji ber vê yekê nehat xwendin."
+  "forwardUnverified": "Nehat piştrastkirin ku ev e-name ji te hatiye, ji ber vê yekê nehat xwendin.",
+  "familyIntroNoPhone": "Tomarên kesên ku tu lê xwedî derdikevî bişopîne. Bîrxistinên wan navê wan nîşan didin da ku tu bizanî tomar a kê ye. Ne hewce ye ku telefon an hesabê wan ê xwe hebe.",
+  "householdCreateIntroOwnPhone": "Ji bo endamên malbatê yên ku telefona wan a xwe heye. {count, plural, one{{count} hesabê din ê Vaultara vexwîne malê xwe.} other{Heta {count} hesabên din ên Vaultara vexwîne malê xwe.}} Her kes bi riya plana te Premium distîne û tomarên xwe yên taybet diparêze. Tu hildibijêrî ka kîjan tomar ji hemûyan re xuya bin.",
+  "profileVersion": "Guherto {version}"
 }

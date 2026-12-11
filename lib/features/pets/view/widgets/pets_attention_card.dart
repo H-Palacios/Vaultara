@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/theme/app_buttons.dart';
 import 'package:intl/intl.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
@@ -289,7 +290,7 @@ class _MissingRow extends StatelessWidget {
                     runSpacing: 8,
                     children: [
                       for (final group in entry.groups)
-                        ActionChip(
+                        ButtonChip(
                           avatar: Icon(
                             add == null
                                 ? PetDocumentGroups.icon(group)

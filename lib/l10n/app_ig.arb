@@ -2679,10 +2679,6 @@
   "tourSkipped": "Awụfeela",
   "tourDone": "Ị hụla njem niile",
   "tourRestart": "Malite ọzọ",
-  "whatsNewBadge": "Ọhụrụ",
-  "whatsNewTitle": "Furu efu ma ọ bụ e zuru ohi",
-  "whatsNewBody": "Chekwaa ebe ị na-edebe kaadị gị na nọmba mkpọchi nke ụlọ akụ ọ bụla. Ọ bụrụ na akpa ego gị efuo, ị na-egbochi ihe niile n'ime nkeji ole na ole.",
-  "whatsNewDismiss": "Aghọtara m",
   "tutorialAddRecordMoreDetails2": "Nkọwa ndị ọzọ nwere ihe mgbakwunye: ndetu, ikwughachi, onye nwe ya, ebe ị na-edebe ya, mkpọchi na foto. Mepee ya naanị mgbe ọ dị mkpa.",
   "tutorialAddRecordProtect2": "Kpọchie ndekọ ka ọ chọọ akara mkpịsị aka ma ọ bụ mkpọchi ihuenyo tupu e gosi ya. Họrọ ebe ị na-edebe ya, dịka akpa ego gị, ma tinye foto akwụkwọ ahụ.",
   "tutorialSmartLostWallet2": "Akpa ego furu efu? Hụ ihe niile dị n'ime ya, kpọọ ụlọ akụ ọ bụla site na mmetụ otu ma soro nzọụkwụ maka ndị fọdụrụ.",
@@ -4653,5 +4649,8 @@
   "forwardCodeWrong": "Koodu ahụ ezighi ezi ma ọ bụ ọ gafeela oge.",
   "forwardSenderError": "Enweghị ike ịgbakwunye adreesị a. Lelee ya ma nwaa ọzọ.",
   "forwardRelayNote": "Ị zoro email gị mgbe i ji Apple banye, ya mere ọ dịghị onye nwere ike iziga site na adreesị ahụ. Tinye adreesị ị na-esi bufee.",
-  "forwardUnverified": "Enweghị ike ịkwado na email a si n'aka gị, ya mere a gụghị ya."
+  "forwardUnverified": "Enweghị ike ịkwado na email a si n'aka gị, ya mere a gụghị ya.",
+  "familyIntroNoPhone": "Soro ndekọ ndị mmadụ ị na-elekọta. Ihe ncheta ha na-egosi aha ha ka ị mara onye nwe ndekọ ahụ. Ha achọghị ekwentị ma ọ bụ akaụntụ nke ha.",
+  "householdCreateIntroOwnPhone": "Maka ndị ezinụlọ nwere ekwentị nke ha. {count, plural, other{Kpọọ akaụntụ Vaultara ọzọ ruo {count} ka ha banye n'ụlọ gị.}} Onye ọ bụla na-enweta Premium site n'atụmatụ gị ma na-edebe ndekọ nzuzo nke ha. Ị na-ahọrọ ndekọ ndị onye ọ bụla nwere ike ịhụ.",
+  "profileVersion": "Ụdị {version}"
 }

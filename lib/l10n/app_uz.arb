@@ -2424,10 +2424,6 @@
   "tourSkipped": "Oʻtkazib yuborildi",
   "tourDone": "Turni toʻliq koʻrdingiz",
   "tourRestart": "Qaytadan boshlash",
-  "whatsNewBadge": "Yangi",
-  "whatsNewTitle": "Yoʻqolgan yoki oʻgʻirlangan",
-  "whatsNewBody": "Kartalaringizni qayerda saqlashingizni va har bir bankning bloklash raqamini saqlang. Hamyon yoʻqolsa, hammasini bir necha daqiqada bloklaysiz.",
-  "whatsNewDismiss": "Tushunarli",
   "tutorialAddRecordMoreDetails2": "Batafsil maʼlumotlarda qoʻshimchalar bor: izohlar, takrorlash, kimniki, qayerda saqlanadi, qulf va rasmlar. Faqat kerak boʻlganda oching.",
   "tutorialAddRecordProtect2": "Yozuvni koʻrsatishdan oldin barmoq izi yoki ekran qulfini soʻraydigan qilib qulflang. Qayerda saqlashingizni tanlang, masalan hamyon, va hujjat rasmlarini qoʻshing.",
   "tutorialSmartLostWallet2": "Hamyon yoʻqoldimi? Ichidagi hamma narsani koʻring, bir bosishda har bir bankka qoʻngʻiroq qiling va qolgan qadamlarni bajaring.",
@@ -4398,5 +4394,8 @@
   "forwardCodeWrong": "Bu kod noto'g'ri yoki muddati o'tgan.",
   "forwardSenderError": "Bu manzilni qo'shib bo'lmaydi. Tekshirib, qayta urinib ko'ring.",
   "forwardRelayNote": "Apple orqali kirganda e-pochtangizni yashirgansiz, shuning uchun u manzildan hech kim yubora olmaydi. Xat yo'naltiradigan manzilingizni qo'shing.",
-  "forwardUnverified": "Bu xat sizdan kelgani tasdiqlanmadi, shuning uchun u o'qilmadi."
+  "forwardUnverified": "Bu xat sizdan kelgani tasdiqlanmadi, shuning uchun u o'qilmadi.",
+  "familyIntroNoPhone": "Gʻamxoʻrlik qiladigan odamlaringiz yozuvlarini kuzatib boring. Ularning eslatmalarida ismi koʻrsatiladi, shuning uchun yozuv kimniki ekanini bilasiz. Ularga oʻz telefoni yoki akkaunti kerak emas.",
+  "householdCreateIntroOwnPhone": "Oʻz telefoni bor oila aʼzolari uchun. {count, plural, one{Xonadoningizga yana {count} ta Vaultara hisobini taklif qiling.} other{Xonadoningizga {count} tagacha boshqa Vaultara hisobini taklif qiling.}} Har bir kishi Premiumni sizning tarifingiz orqali oladi va oʻz yozuvlarini maxfiy saqlaydi. Qaysi yozuvlarni hamma koʻrishini siz tanlaysiz.",
+  "profileVersion": "Versiya {version}"
 }

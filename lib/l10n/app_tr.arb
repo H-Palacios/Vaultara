@@ -2674,10 +2674,6 @@
   "tourSkipped": "Atlandı",
   "tourDone": "Turun tamamını izledin",
   "tourRestart": "Baştan başla",
-  "whatsNewBadge": "Yeni",
-  "whatsNewTitle": "Kayıp veya çalıntı",
-  "whatsNewBody": "Kartlarını nerede tuttuğunu ve her bankanın kart iptal numarasını kaydet. Cüzdanını kaybedersen her şeyi dakikalar içinde kapatırsın.",
-  "whatsNewDismiss": "Anladım",
   "tutorialAddRecordMoreDetails2": "Daha fazla ayrıntı ekstraları içerir: notlar, tekrar, kaydın kime ait olduğu, nerede tuttuğun, kilit ve fotoğraflar. Yalnızca gerektiğinde aç.",
   "tutorialAddRecordProtect2": "Bir kaydı kilitle, gösterilmeden önce parmak izi ya da ekran kilidi istesin. Nerede tuttuğunu seç, örneğin cüzdanında, ve belgenin fotoğraflarını ekle.",
   "tutorialSmartLostWallet2": "Cüzdanını mı kaybettin? İçinde ne olduğunu gör, her bankayı tek dokunuşla ara ve geri kalan adımları izle.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Bu kod yanlış veya süresi dolmuş.",
   "forwardSenderError": "Bu adres eklenemiyor. Kontrol edip tekrar deneyin.",
   "forwardRelayNote": "Apple ile giriş yaparken e-postanızı gizlediniz, bu yüzden o adresten kimse gönderemez. İlettiğiniz adresi ekleyin.",
-  "forwardUnverified": "Bu e-postanın sizden geldiği doğrulanamadı, bu yüzden okunmadı."
+  "forwardUnverified": "Bu e-postanın sizden geldiği doğrulanamadı, bu yüzden okunmadı.",
+  "familyIntroNoPhone": "Baktığınız kişilerin kayıtlarını takip edin. Hatırlatıcılarında adları görünür, böylece kaydın kime ait olduğunu bilirsiniz. Kendi telefonlarına veya hesaplarına ihtiyaçları yoktur.",
+  "householdCreateIntroOwnPhone": "Kendi telefonu olan aile üyeleri için. {count, plural, one{Hanenize {count} Vaultara hesabı daha davet edin.} other{Hanenize en fazla {count} Vaultara hesabı daha davet edin.}} Herkes planınız üzerinden Premium alır ve kendi özel kayıtlarını korur. Hangi kayıtları herkesin görebileceğini siz seçersiniz.",
+  "profileVersion": "Sürüm {version}"
 }

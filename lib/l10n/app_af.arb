@@ -2712,10 +2712,6 @@
   "tourSkipped": "Oorgeslaan",
   "tourDone": "Jy het die hele toer gesien",
   "tourRestart": "Begin oor",
-  "whatsNewBadge": "Nuut",
-  "whatsNewTitle": "Verloor of gesteel",
-  "whatsNewBody": "Stoor waar jy jou kaarte hou en elke bank se blokkeernommer. As jy jou beursie verloor, blokkeer jy alles binne minute.",
-  "whatsNewDismiss": "Verstaan",
   "tutorialAddRecordMoreDetails2": "Meer besonderhede hou die ekstras: notas, herhaling, wie s'n dit is, waar jy dit hou, slot en foto's. Maak dit net oop wanneer nodig.",
   "tutorialAddRecordProtect2": "Sluit 'n inskrywing sodat dit 'n vingerafdruk of skermslot vra voordat dit wys. Kies waar jy dit hou, soos jou beursie, en voeg foto's van die dokument by.",
   "tutorialSmartLostWallet2": "Beursie verloor? Sien alles wat daarin was, bel elke bank met een tik en volg die stappe vir die res.",
@@ -4686,5 +4682,8 @@
   "forwardCodeWrong": "Daardie kode is verkeerd of het verval.",
   "forwardSenderError": "Hierdie adres kan nie bygevoeg word nie. Gaan dit na en probeer weer.",
   "forwardRelayNote": "Jy het jou e-pos versteek toe jy met Apple aangemeld het, so niemand kan van daardie adres af stuur nie. Voeg die adres by waarvandaan jy aanstuur.",
-  "forwardUnverified": "Daar kon nie bevestig word dat hierdie e-pos van jou kom nie, so dit is nie gelees nie."
+  "forwardUnverified": "Daar kon nie bevestig word dat hierdie e-pos van jou kom nie, so dit is nie gelees nie.",
+  "familyIntroNoPhone": "Hou rekords dop vir die mense na wie jy omsien. Hulle herinneringe wys hul naam sodat jy weet wie se rekord dit is. Hulle het nie hul eie foon of rekening nodig nie.",
+  "householdCreateIntroOwnPhone": "Vir gesinslede met hul eie foon. {count, plural, one{Nooi {count} ander Vaultara-rekening na jou huishouding.} other{Nooi tot {count} ander Vaultara-rekeninge na jou huishouding.}} Elke persoon kry Premium deur jou plan en hou hulle eie private rekords. Jy kies watter rekords almal kan sien.",
+  "profileVersion": "Weergawe {version}"
 }

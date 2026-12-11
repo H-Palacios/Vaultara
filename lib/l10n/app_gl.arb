@@ -2686,10 +2686,6 @@
   "tourSkipped": "Saltado",
   "tourDone": "Xa viches todo o percorrido",
   "tourRestart": "Comezar de novo",
-  "whatsNewBadge": "Novo",
-  "whatsNewTitle": "Perdido ou roubado",
-  "whatsNewBody": "Garda onde levas as tarxetas e o número de bloqueo de cada banco. Se perdes a carteira, bloquéalo todo en minutos.",
-  "whatsNewDismiss": "Entendido",
   "tutorialAddRecordMoreDetails2": "Máis detalles garda os extras: notas, repetición, de quen é o rexistro, onde o gardas, bloqueo e fotos. Ábreo só cando o precises.",
   "tutorialAddRecordProtect2": "Bloquea un rexistro para pedir a pegada ou o bloqueo de pantalla antes de amosalo. Escolle onde o gardas, como a carteira, e engade fotos do documento.",
   "tutorialSmartLostWallet2": "Perdiches a carteira? Mira todo o que levabas, chama a cada banco cun toque e segue os pasos para o resto.",
@@ -4660,5 +4656,8 @@
   "forwardCodeWrong": "Ese código é incorrecto ou caducou.",
   "forwardSenderError": "Non se pode engadir este enderezo. Revísao e téntao de novo.",
   "forwardRelayNote": "Ocultaches o teu correo ao iniciar sesión con Apple, así que ninguén pode enviar desde ese enderezo. Engade o enderezo desde o que reenvías.",
-  "forwardUnverified": "Non se puido confirmar que este correo veña de ti, así que non se leu."
+  "forwardUnverified": "Non se puido confirmar que este correo veña de ti, así que non se leu.",
+  "familyIntroNoPhone": "Leva o control dos rexistros das persoas que coidas. Os seus lembretes mostran o seu nome para que saibas de quen é cada rexistro. Non necesitan un teléfono nin unha conta propios.",
+  "householdCreateIntroOwnPhone": "Para familiares que teñen o seu propio teléfono. {count, plural, one{Convida {count} conta máis de Vaultara ao teu fogar.} other{Convida ata {count} contas máis de Vaultara ao teu fogar.}} Cada persoa recibe Premium a través do teu plan e mantén os seus propios rexistros privados. Ti escolles que rexistros pode ver todo o mundo.",
+  "profileVersion": "Versión {version}"
 }

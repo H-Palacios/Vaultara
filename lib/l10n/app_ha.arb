@@ -2686,10 +2686,6 @@
   "tourSkipped": "An tsallake",
   "tourDone": "Ka ga dukan rangadin",
   "tourRestart": "Fara daga farko",
-  "whatsNewBadge": "Sabo",
-  "whatsNewTitle": "Ya ɓace ko an sace",
-  "whatsNewBody": "Ajiye inda kake ajiye katunanka da lambar dakatarwa ta kowane banki. Idan walat ɗinka ya ɓace, za ka dakatar da komai cikin mintuna.",
-  "whatsNewDismiss": "Na gane",
   "tutorialAddRecordMoreDetails2": "Ƙarin bayani yana ɗauke da ƙari: bayanin kula, maimaitawa, na wane ne, inda kake ajiye shi, kulle da hotuna. Buɗe shi kawai idan kana buƙata.",
   "tutorialAddRecordProtect2": "Kulle bayani don ya nemi zanen yatsa ko kullin allo kafin a nuna shi. Zaɓi inda kake ajiye shi, kamar walat ɗinka, ka ƙara hotunan takardar.",
   "tutorialSmartLostWallet2": "Walat ya ɓace? Ga duk abin da ke ciki, kira kowane banki da taɓawa ɗaya kuma bi matakan sauran.",
@@ -4660,5 +4656,8 @@
   "forwardCodeWrong": "Wannan lambar ba daidai ba ce ko ta ƙare.",
   "forwardSenderError": "Ba za a iya ƙara wannan adireshin ba. Duba shi ka sake gwadawa.",
   "forwardRelayNote": "Ka ɓoye imel ɗinka lokacin da ka shiga da Apple, don haka babu wanda zai iya aikawa daga wannan adireshin. Ƙara adireshin da kake turawa daga shi.",
-  "forwardUnverified": "Ba a iya tabbatar da cewa wannan imel daga gare ka ya fito ba, don haka ba a karanta shi ba."
+  "forwardUnverified": "Ba a iya tabbatar da cewa wannan imel daga gare ka ya fito ba, don haka ba a karanta shi ba.",
+  "familyIntroNoPhone": "Bibiyi rikodin mutanen da kake kula da su. Tunatarwarsu tana nuna sunansu don ka san rikodin wane ne. Ba sa bukatar wayarsu ko asusunsu na kansu.",
+  "householdCreateIntroOwnPhone": "Don ’yan uwa masu wayarsu ta kansu. {count, plural, one{Gayyaci asusun Vaultara {count} zuwa gidanka.} other{Gayyaci har asusun Vaultara {count} zuwa gidanka.}} Kowane mutum yana samun Premium ta tsarinka kuma yana riƙe da rikodinsa a sirri. Kai ne ke zaɓar rikodin da kowa zai iya gani.",
+  "profileVersion": "Sigar {version}"
 }

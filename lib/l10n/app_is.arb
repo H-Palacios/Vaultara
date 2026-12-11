@@ -2679,10 +2679,6 @@
   "tourSkipped": "Sleppt",
   "tourDone": "Þú hefur séð alla kynninguna",
   "tourRestart": "Byrja aftur",
-  "whatsNewBadge": "Nýtt",
-  "whatsNewTitle": "Týnt eða stolið",
-  "whatsNewBody": "Vistaðu hvar þú geymir kortin og lokunarnúmer hvers banka. Ef veskið týnist lokar þú öllu á nokkrum mínútum.",
-  "whatsNewDismiss": "Skilið",
   "tutorialAddRecordMoreDetails2": "Nánari upplýsingar geyma aukaatriðin: athugasemdir, endurtekningu, hver á færsluna, hvar þú geymir hana, læsingu og myndir. Opnaðu það aðeins þegar þú þarft.",
   "tutorialAddRecordProtect2": "Læstu færslu svo hún krefjist fingrafars eða skjálæsingar áður en hún birtist. Veldu hvar þú geymir hana, t.d. í veskinu, og bættu við myndum af skjalinu.",
   "tutorialSmartLostWallet2": "Týndirðu veskinu? Sjáðu allt sem var í því, hringdu í hvern banka með einni snertingu og fylgdu skrefunum fyrir rest.",
@@ -4653,5 +4649,8 @@
   "forwardCodeWrong": "Kóðinn er rangur eða útrunninn.",
   "forwardSenderError": "Ekki er hægt að bæta þessu netfangi við. Athugaðu það og reyndu aftur.",
   "forwardRelayNote": "Þú faldir netfangið þitt þegar þú skráðir þig inn með Apple, svo enginn getur sent frá því netfangi. Bættu við netfanginu sem þú áframsendir frá.",
-  "forwardUnverified": "Ekki tókst að staðfesta að þessi tölvupóstur væri frá þér, svo hann var ekki lesinn."
+  "forwardUnverified": "Ekki tókst að staðfesta að þessi tölvupóstur væri frá þér, svo hann var ekki lesinn.",
+  "familyIntroNoPhone": "Haltu utan um færslur fólksins sem þú annast. Áminningar þeirra sýna nafn þeirra svo þú vitir hver á færsluna. Þau þurfa ekki eigin síma eða aðgang.",
+  "householdCreateIntroOwnPhone": "Fyrir fjölskyldumeðlimi með eigin síma. {count, plural, one{Bjóddu {count} öðrum Vaultara-reikningi á heimilið þitt.} other{Bjóddu allt að {count} öðrum Vaultara-reikningum á heimilið þitt.}} Hver manneskja fær Premium í gegnum áskriftina þína og heldur sínum eigin einkafærslum. Þú velur hvaða færslur allir geta séð.",
+  "profileVersion": "Útgáfa {version}"
 }

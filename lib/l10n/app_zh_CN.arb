@@ -2674,10 +2674,6 @@
   "tourSkipped": "已跳过",
   "tourDone": "你已看完整个导览",
   "tourRestart": "重新开始",
-  "whatsNewBadge": "新功能",
-  "whatsNewTitle": "丢失或被盗",
-  "whatsNewBody": "保存你放卡的位置以及每家银行的挂失电话。钱包丢了，几分钟就能全部冻结。",
-  "whatsNewDismiss": "知道了",
   "tutorialAddRecordMoreDetails2": "更多详情包含附加信息：备注、重复、归属人、存放位置、锁定和照片。需要时再打开。",
   "tutorialAddRecordProtect2": "锁定记录后，显示前需要指纹或屏幕锁。选择存放位置（例如钱包）并添加证件照片。",
   "tutorialSmartLostWallet2": "钱包丢了？查看里面的所有物品，一键致电每家银行，并按步骤处理其余事项。",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "验证码错误或已过期。",
   "forwardSenderError": "无法添加此地址。请检查后重试。",
   "forwardRelayNote": "你用 Apple 登录时隐藏了邮箱，因此没有人能从该地址发送邮件。请添加你用来转发的地址。",
-  "forwardUnverified": "无法确认这封邮件来自你，因此未读取。"
+  "forwardUnverified": "无法确认这封邮件来自你，因此未读取。",
+  "familyIntroNoPhone": "管理你照顾的家人的记录。他们的提醒会显示姓名，让你知道是谁的记录。他们不需要自己的手机或账号。",
+  "householdCreateIntroOwnPhone": "适合有自己手机的家人。{count, plural, other{最多可邀请另外 {count} 个 Vaultara 账号加入你的家庭组。}}每个人都通过你的方案获得高级版，并保留各自的私人记录。由你决定哪些记录让所有人可见。",
+  "profileVersion": "版本 {version}"
 }

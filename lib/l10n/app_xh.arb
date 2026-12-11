@@ -2674,10 +2674,6 @@
   "tourSkipped": "Kutsibiwe",
   "tourDone": "Ubone lonke ukhenketho",
   "tourRestart": "Qala kwakhona",
-  "whatsNewBadge": "Okutsha",
-  "whatsNewTitle": "Ilahlekile okanye ibiwe",
-  "whatsNewBody": "Gcina apho ugcina khona amakhadi akho nenombolo yokuvala yebhanki nganye. Ukuba ulahlekelwe yingxowa, uvala yonke into kwimizuzu.",
-  "whatsNewDismiss": "Ndiyaqonda",
   "tutorialAddRecordMoreDetails2": "Iinkcukacha ezongezelelweyo ziqulethe izongezo: amanqaku, ukuphinda, ukuba yeyabani, apho uyigcina khona, isitshixo neefoto. Yivule kuphela xa uyidinga.",
   "tutorialAddRecordProtect2": "Tshixa irekhodi ukuze lifune umnwe okanye isitshixo sesikrini phambi kokuboniswa. Khetha apho uligcina khona, njengengxowa yakho, uze wongeze iifoto zoxwebhu.",
   "tutorialSmartLostWallet2": "Ulahlekelwe yingxowa? Bona yonke into ebikuyo, tsalela ibhanki nganye ngokuchukumisa kanye uze ulandele amanyathelo okunye.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Loo khowudi ayichanekanga okanye iphelelwe lixesha.",
   "forwardSenderError": "Le dilesi ayinakongezwa. Yijonge uze uzame kwakhona.",
   "forwardRelayNote": "Ufihle i-imeyile yakho xa ungena nge-Apple, ngoko akukho mntu unokuthumela kuloo dilesi. Yongeza idilesi odlulisela kuyo.",
-  "forwardUnverified": "Ayikwazanga ukuqinisekiswa ukuba le imeyile ivela kuwe, ngoko ayifundwanga."
+  "forwardUnverified": "Ayikwazanga ukuqinisekiswa ukuba le imeyile ivela kuwe, ngoko ayifundwanga.",
+  "familyIntroNoPhone": "Landelela iirekhodi zabantu obakhathalelayo. Izikhumbuzo zabo zibonisa igama labo ukuze wazi ukuba yirekhodi kabani. Abayidingi ifowuni okanye iakhawunti yabo.",
+  "householdCreateIntroOwnPhone": "Kumalungu entsapho anefowuni yawo. {count, plural, one{Mema iakhawunti e-{count} eyenye yeVaultara kwikhaya lakho.} other{Mema ukuya kwiiakhawunti ezi-{count} ezinye zeVaultara kwikhaya lakho.}} Umntu ngamnye ufumana i-Premium ngesicwangciso sakho kwaye agcina iirekhodi zakhe ezizizo. Wena ukhetha ukuba zeziphi iirekhodi ababona bonke abantu.",
+  "profileVersion": "Uguqulelo {version}"
 }

@@ -2692,10 +2692,6 @@
   "tourSkipped": "Kihagyva",
   "tourDone": "Megnézted a teljes bemutatót",
   "tourRestart": "Újrakezdés",
-  "whatsNewBadge": "Új",
-  "whatsNewTitle": "Elveszett vagy ellopták",
-  "whatsNewBody": "Mentsd el, hol tartod a kártyáidat, és minden bank letiltási számát. Ha elveszted a pénztárcát, perceken belül mindent letilthatsz.",
-  "whatsNewDismiss": "Értem",
   "tutorialAddRecordMoreDetails2": "A További részletek az extrákat tartalmazza: jegyzetek, ismétlés, kié a tétel, hol tartod, zárolás és fotók. Csak akkor nyisd meg, ha kell.",
   "tutorialAddRecordProtect2": "Zárolj egy tételt, hogy megjelenítés előtt ujjlenyomatot vagy képernyőzárat kérjen. Válaszd ki, hol tartod, például a pénztárcában, és adj hozzá fotókat a dokumentumról.",
   "tutorialSmartLostWallet2": "Elvesztetted a pénztárcát? Nézd meg, mi volt benne, hívd fel egy koppintással az összes bankot, és kövesd a többi lépést.",
@@ -4666,5 +4662,8 @@
   "forwardCodeWrong": "Ez a kód hibás vagy lejárt.",
   "forwardSenderError": "Ez a cím nem adható hozzá. Ellenőrizd, és próbáld újra.",
   "forwardRelayNote": "Az Apple-bejelentkezéskor elrejtetted az e-mail-címed, ezért arról a címről senki sem küldhet. Add hozzá a címet, ahonnan továbbítasz.",
-  "forwardUnverified": "Nem sikerült megerősíteni, hogy ez az e-mail tőled jött, ezért nem olvastuk el."
+  "forwardUnverified": "Nem sikerült megerősíteni, hogy ez az e-mail tőled jött, ezért nem olvastuk el.",
+  "familyIntroNoPhone": "Kövesse nyomon azoknak a bejegyzéseit, akikről gondoskodik. Az emlékeztetőikben a nevük is szerepel, így tudja, kié a bejegyzés. Nincs szükségük saját telefonra vagy fiókra.",
+  "householdCreateIntroOwnPhone": "Saját telefonnal rendelkező családtagoknak. {count, plural, one{Hívjon meg {count} másik Vaultara-fiókot a háztartásába.} other{Hívjon meg legfeljebb {count} másik Vaultara-fiókot a háztartásába.}} Mindenki Premiumot kap az Ön csomagján keresztül, és a saját bejegyzései privátak maradnak. Ön dönti el, mely bejegyzéseket láthatja mindenki.",
+  "profileVersion": "Verzió: {version}"
 }

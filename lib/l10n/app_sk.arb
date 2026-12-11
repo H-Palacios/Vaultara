@@ -2674,10 +2674,6 @@
   "tourSkipped": "Preskočené",
   "tourDone": "Videli ste celú prehliadku",
   "tourRestart": "Začať znova",
-  "whatsNewBadge": "Novinka",
-  "whatsNewTitle": "Stratené alebo ukradnuté",
-  "whatsNewBody": "Uložte si, kde nosíte karty, a blokovacie číslo každej banky. Keď peňaženku stratíte, všetko zablokujete za pár minút.",
-  "whatsNewDismiss": "Rozumiem",
   "tutorialAddRecordMoreDetails2": "Ďalšie podrobnosti obsahujú doplnky: poznámky, opakovanie, čí je záznam, kde ho máte, zámok a fotky. Otvárajte ich len v prípade potreby.",
   "tutorialAddRecordProtect2": "Zamknite záznam, aby pred zobrazením vyžadoval odtlačok prsta alebo zámok obrazovky. Zvoľte, kde ho máte, napríklad v peňaženke, a pridajte fotky dokladu.",
   "tutorialSmartLostWallet2": "Stratili ste peňaženku? Pozrite si všetko, čo v nej bolo, zavolajte každej banke jedným ťuknutím a prejdite zvyšné kroky.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Tento kód je nesprávny alebo vypršal.",
   "forwardSenderError": "Túto adresu nemožno pridať. Skontrolujte ju a skúste to znova.",
   "forwardRelayNote": "Pri prihlásení cez Apple ste skryli svoj e-mail, takže z tej adresy nemôže nikto posielať. Pridajte adresu, z ktorej preposielate.",
-  "forwardUnverified": "Nepodarilo sa potvrdiť, že tento e-mail je od vás, preto nebol prečítaný."
+  "forwardUnverified": "Nepodarilo sa potvrdiť, že tento e-mail je od vás, preto nebol prečítaný.",
+  "familyIntroNoPhone": "Sledujte záznamy ľudí, o ktorých sa staráte. Ich pripomienky zobrazujú meno, aby ste vedeli, čí je to záznam. Nepotrebujú vlastný telefón ani účet.",
+  "householdCreateIntroOwnPhone": "Pre členov rodiny s vlastným telefónom. {count, plural, one{Pozvite {count} ďalší účet Vaultara do svojej domácnosti.} few{Pozvite až {count} ďalšie účty Vaultara do svojej domácnosti.} many{Pozvite až {count} ďalšieho účtu Vaultara do svojej domácnosti.} other{Pozvite až {count} ďalších účtov Vaultara do svojej domácnosti.}} Každý získa Premium cez vašu tarifu a svoje záznamy si ponechá súkromné. Vy určujete, ktoré záznamy uvidia všetci.",
+  "profileVersion": "Verzia {version}"
 }

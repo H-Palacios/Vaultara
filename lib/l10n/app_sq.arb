@@ -2688,10 +2688,6 @@
   "tourSkipped": "U kapërcye",
   "tourDone": "E pe gjithë turin",
   "tourRestart": "Fillo nga e para",
-  "whatsNewBadge": "E re",
-  "whatsNewTitle": "Humbur ose vjedhur",
-  "whatsNewBody": "Ruaj ku i mban kartat dhe numrin e bllokimit të çdo banke. Nëse humbet portofolin, bllokon gjithçka brenda pak minutash.",
-  "whatsNewDismiss": "E kuptova",
   "tutorialAddRecordMoreDetails2": "Më shumë detaje mban shtesat: shënime, përsëritje, i kujt është, ku e mban, kyçjen dhe fotot. Hape vetëm kur të duhet.",
   "tutorialAddRecordProtect2": "Kyç një regjistrim që të kërkojë gjurmë gishti ose kyçjen e ekranit para shfaqjes. Zgjidh ku e mban, p.sh. në portofol, dhe shto foto të dokumentit.",
   "tutorialSmartLostWallet2": "Humbe portofolin? Shiko gjithçka që kishte brenda, telefono çdo bankë me një prekje dhe ndiq hapat për pjesën tjetër.",
@@ -4662,5 +4658,8 @@
   "forwardCodeWrong": "Ky kod është i gabuar ose ka skaduar.",
   "forwardSenderError": "Kjo adresë nuk mund të shtohet. Kontrollojeni dhe provoni përsëri.",
   "forwardRelayNote": "E fshehët email-in tuaj kur hytë me Apple, ndaj askush nuk mund të dërgojë nga ajo adresë. Shtoni adresën nga e cila përcillni.",
-  "forwardUnverified": "Nuk u konfirmua që ky email vjen nga ju, ndaj nuk u lexua."
+  "forwardUnverified": "Nuk u konfirmua që ky email vjen nga ju, ndaj nuk u lexua.",
+  "familyIntroNoPhone": "Ndiqni regjistrimet e njerëzve për të cilët kujdeseni. Kujtesat e tyre tregojnë emrin, që ta dini kujt i përket regjistrimi. Nuk u duhet telefon apo llogari e tyre.",
+  "householdCreateIntroOwnPhone": "Për anëtarët e familjes me telefonin e tyre. {count, plural, one{Ftoni edhe {count} llogari tjetër Vaultara në grupin tuaj të shtëpisë.} other{Ftoni deri në {count} llogari të tjera Vaultara në grupin tuaj të shtëpisë.}} Secili merr Premium përmes planit tuaj dhe i mban regjistrimet e veta private. Ju vendosni cilat regjistrime mund t'i shohë kushdo.",
+  "profileVersion": "Versioni {version}"
 }

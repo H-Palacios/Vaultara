@@ -2705,10 +2705,6 @@
   "tourSkipped": "Übersprungen",
   "tourDone": "Du hast die ganze Tour gesehen",
   "tourRestart": "Neu starten",
-  "whatsNewBadge": "Neu",
-  "whatsNewTitle": "Verloren oder gestohlen",
-  "whatsNewBody": "Speichere, wo du deine Karten aufbewahrst, und die Sperrnummer jeder Bank. Geht deine Geldbörse verloren, sperrst du alles in Minuten.",
-  "whatsNewDismiss": "Verstanden",
   "tutorialAddRecordMoreDetails2": "Unter Weitere Details findest du die Extras: Notizen, Wiederholung, wem der Eintrag gehört, wo du ihn aufbewahrst, Sperre und Fotos. Öffne sie nur bei Bedarf.",
   "tutorialAddRecordProtect2": "Sperre einen Eintrag, damit vor dem Anzeigen Fingerabdruck oder Bildschirmsperre nötig sind. Wähle, wo du ihn aufbewahrst, etwa in der Geldbörse, und füge Fotos des Dokuments hinzu.",
   "tutorialSmartLostWallet2": "Geldbörse verloren? Sieh alles, was darin war, ruf jede Bank mit einem Tipp an und folge den Schritten für den Rest.",
@@ -4679,5 +4675,8 @@
   "forwardCodeWrong": "Dieser Code ist falsch oder abgelaufen.",
   "forwardSenderError": "Diese Adresse kann nicht hinzugefügt werden. Prüfe sie und versuche es noch einmal.",
   "forwardRelayNote": "Du hast deine E-Mail bei der Anmeldung mit Apple verborgen, daher kann niemand von dieser Adresse senden. Füge die Adresse hinzu, von der du weiterleitest.",
-  "forwardUnverified": "Es konnte nicht bestätigt werden, dass diese E-Mail von dir kommt, daher wurde sie nicht gelesen."
+  "forwardUnverified": "Es konnte nicht bestätigt werden, dass diese E-Mail von dir kommt, daher wurde sie nicht gelesen.",
+  "familyIntroNoPhone": "Behalte die Einträge der Menschen im Blick, um die du dich kümmerst. Ihre Erinnerungen zeigen ihren Namen, damit du weißt, wessen Eintrag es ist. Ein eigenes Handy oder Konto brauchen sie nicht.",
+  "householdCreateIntroOwnPhone": "Für Familienmitglieder mit eigenem Handy. {count, plural, one{Lade {count} weiteres Vaultara-Konto in deinen Haushalt ein.} other{Lade bis zu {count} weitere Vaultara-Konten in deinen Haushalt ein.}} Jede Person erhält Premium über deinen Tarif und behält ihre eigenen privaten Einträge. Du bestimmst, welche Einträge alle sehen können.",
+  "profileVersion": "Version {version}"
 }

@@ -2674,10 +2674,6 @@
   "tourSkipped": "Dilangkau",
   "tourDone": "Anda telah melihat keseluruhan lawatan",
   "tourRestart": "Mula semula",
-  "whatsNewBadge": "Baharu",
-  "whatsNewTitle": "Hilang atau dicuri",
-  "whatsNewBody": "Simpan tempat anda letak kad dan nombor sekatan setiap bank. Jika dompet hilang, anda menyekat semuanya dalam beberapa minit.",
-  "whatsNewDismiss": "Faham",
   "tutorialAddRecordMoreDetails2": "Butiran lanjut mengandungi tambahan: nota, ulangan, milik siapa, disimpan di mana, kunci dan foto. Buka hanya apabila perlu.",
   "tutorialAddRecordProtect2": "Kunci rekod supaya ia meminta cap jari atau kunci skrin sebelum dipaparkan. Pilih tempat anda menyimpannya, contohnya dompet, dan tambah foto dokumen.",
   "tutorialSmartLostWallet2": "Dompet hilang? Lihat semua yang ada di dalamnya, telefon setiap bank dengan satu ketikan dan ikut langkah untuk selebihnya.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Kod itu salah atau telah tamat tempoh.",
   "forwardSenderError": "Alamat ini tidak dapat ditambah. Semak dan cuba lagi.",
   "forwardRelayNote": "Anda menyembunyikan e-mel semasa log masuk dengan Apple, jadi tiada sesiapa boleh menghantar daripada alamat itu. Tambah alamat yang anda gunakan untuk memajukan.",
-  "forwardUnverified": "E-mel ini tidak dapat disahkan datang daripada anda, jadi ia tidak dibaca."
+  "forwardUnverified": "E-mel ini tidak dapat disahkan datang daripada anda, jadi ia tidak dibaca.",
+  "familyIntroNoPhone": "Jejaki rekod orang yang anda jaga. Peringatan mereka memaparkan nama mereka supaya anda tahu rekod siapa itu. Mereka tidak perlukan telefon atau akaun sendiri.",
+  "householdCreateIntroOwnPhone": "Untuk ahli keluarga yang ada telefon sendiri. {count, plural, other{Jemput sehingga {count} akaun Vaultara lain ke dalam isi rumah anda.}} Setiap orang mendapat Premium melalui pelan anda dan menyimpan rekod peribadi mereka sendiri. Anda memilih rekod yang boleh dilihat oleh semua orang.",
+  "profileVersion": "Versi {version}"
 }

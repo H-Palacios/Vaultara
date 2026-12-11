@@ -2705,10 +2705,6 @@
   "tourSkipped": "Omès",
   "tourDone": "Has vist tot el recorregut",
   "tourRestart": "Torna a començar",
-  "whatsNewBadge": "Nou",
-  "whatsNewTitle": "Perdut o robat",
-  "whatsNewBody": "Desa on guardes les targetes i el número de bloqueig de cada banc. Si perds la cartera, ho bloqueges tot en minuts.",
-  "whatsNewDismiss": "Entesos",
   "tutorialAddRecordMoreDetails2": "Més detalls té els extres: notes, repetició, de qui és el registre, on el guardes, bloqueig i fotos. Obre-ho només quan calgui.",
   "tutorialAddRecordProtect2": "Bloqueja un registre per demanar l'empremta o el bloqueig de pantalla abans de mostrar-lo. Tria on el guardes, com la cartera, i afegeix fotos del document.",
   "tutorialSmartLostWallet2": "Has perdut la cartera? Mira tot el que hi havia, truca a cada banc amb un toc i segueix els passos per a la resta.",
@@ -4679,5 +4675,8 @@
   "forwardCodeWrong": "Aquest codi és incorrecte o ha caducat.",
   "forwardSenderError": "No es pot afegir aquesta adreça. Comprova-la i torna-ho a provar.",
   "forwardRelayNote": "Vas amagar el correu en iniciar la sessió amb Apple, així que ningú pot enviar des d'aquesta adreça. Afegeix l'adreça des de la qual reenvies.",
-  "forwardUnverified": "No s'ha pogut confirmar que aquest correu sigui teu, així que no s'ha llegit."
+  "forwardUnverified": "No s'ha pogut confirmar que aquest correu sigui teu, així que no s'ha llegit.",
+  "familyIntroNoPhone": "Fes el seguiment dels registres de les persones que tens a càrrec. Els seus recordatoris mostren el seu nom perquè sàpigues de qui és cada registre. No necessiten un telèfon ni un compte propis.",
+  "householdCreateIntroOwnPhone": "Per als membres de la família amb telèfon propi. {count, plural, one{Convida {count} altre compte de Vaultara a la teva llar.} other{Convida fins a {count} altres comptes de Vaultara a la teva llar.}} Cada persona obté Premium amb el teu pla i conserva els seus registres privats. Tu tries quins registres pot veure tothom.",
+  "profileVersion": "Versió {version}"
 }

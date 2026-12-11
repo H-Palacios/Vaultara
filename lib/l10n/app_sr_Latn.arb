@@ -2648,10 +2648,6 @@
   "tourSkipped": "Preskočeno",
   "tourDone": "Pogledali ste ceo obilazak",
   "tourRestart": "Počni ispočetka",
-  "whatsNewBadge": "Novo",
-  "whatsNewTitle": "Izgubljeno ili ukradeno",
-  "whatsNewBody": "Sačuvajte gde držite kartice i broj za blokadu svake banke. Ako izgubite novčanik, sve blokirate za nekoliko minuta.",
-  "whatsNewDismiss": "Razumem",
   "tutorialAddRecordMoreDetails2": "Više detalja sadrži dodatke: beleške, ponavljanje, čiji je zapis, gde ga držite, zaključavanje i fotografije. Otvorite samo kad treba.",
   "tutorialAddRecordProtect2": "Zaključajte zapis da pre prikaza traži otisak prsta ili zaključavanje ekrana. Izaberite gde ga držite, npr. u novčaniku, i dodajte fotografije dokumenta.",
   "tutorialSmartLostWallet2": "Izgubili ste novčanik? Pogledajte sve što je bilo u njemu, pozovite svaku banku jednim dodirom i pratite ostale korake.",
@@ -4622,5 +4618,8 @@
   "forwardCodeWrong": "Taj kod je pogrešan ili je istekao.",
   "forwardSenderError": "Ova adresa ne može da se doda. Proverite je i pokušajte ponovo.",
   "forwardRelayNote": "Sakrili ste imejl kada ste se prijavili preko Apple naloga, pa niko ne može da šalje sa te adrese. Dodajte adresu sa koje prosleđujete.",
-  "forwardUnverified": "Nije moguće potvrditi da je ovaj imejl od vas, pa nije pročitan."
+  "forwardUnverified": "Nije moguće potvrditi da je ovaj imejl od vas, pa nije pročitan.",
+  "familyIntroNoPhone": "Pratite zapise ljudi o kojima brinete. Njihovi podsetnici prikazuju ime, pa znate čiji je zapis. Ne treba im sopstveni telefon ni nalog.",
+  "householdCreateIntroOwnPhone": "Za članove porodice sa sopstvenim telefonom. {count, plural, one{Pozovite još {count} Vaultara nalog u svoje domaćinstvo.} few{Pozovite do {count} druga Vaultara naloga u svoje domaćinstvo.} other{Pozovite do {count} drugih Vaultara naloga u svoje domaćinstvo.}} Svako dobija Premium preko vašeg plana i čuva svoje privatne zapise. Vi birate koje zapise svi mogu da vide.",
+  "profileVersion": "Verzija {version}"
 }

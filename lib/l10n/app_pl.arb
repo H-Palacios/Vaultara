@@ -2674,10 +2674,6 @@
   "tourSkipped": "Pominięto",
   "tourDone": "Obejrzałeś cały przewodnik",
   "tourRestart": "Zacznij od nowa",
-  "whatsNewBadge": "Nowość",
-  "whatsNewTitle": "Zgubione lub skradzione",
-  "whatsNewBody": "Zapisz, gdzie trzymasz karty, i numer zastrzegania każdego banku. Gdy zgubisz portfel, zablokujesz wszystko w kilka minut.",
-  "whatsNewDismiss": "Rozumiem",
   "tutorialAddRecordMoreDetails2": "Więcej szczegółów zawiera dodatki: notatki, powtarzanie, czyj jest wpis, gdzie go trzymasz, blokadę i zdjęcia. Otwieraj tylko w razie potrzeby.",
   "tutorialAddRecordProtect2": "Zablokuj wpis, aby przed wyświetleniem wymagał odcisku palca lub blokady ekranu. Wybierz, gdzie go trzymasz, np. w portfelu, i dodaj zdjęcia dokumentu.",
   "tutorialSmartLostWallet2": "Zgubiony portfel? Zobacz wszystko, co w nim było, zadzwoń do każdego banku jednym dotknięciem i wykonaj resztę kroków.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Ten kod jest błędny lub wygasł.",
   "forwardSenderError": "Nie można dodać tego adresu. Sprawdź go i spróbuj ponownie.",
   "forwardRelayNote": "Ukryłeś swój e-mail podczas logowania przez Apple, więc nikt nie może wysyłać z tego adresu. Dodaj adres, z którego przekazujesz.",
-  "forwardUnverified": "Nie udało się potwierdzić, że ten e-mail jest od ciebie, więc nie został przeczytany."
+  "forwardUnverified": "Nie udało się potwierdzić, że ten e-mail jest od ciebie, więc nie został przeczytany.",
+  "familyIntroNoPhone": "Śledź rekordy osób, którymi się opiekujesz. Ich przypomnienia pokazują imię, więc wiesz, czyj to rekord. Nie potrzebują własnego telefonu ani konta.",
+  "householdCreateIntroOwnPhone": "Dla członków rodziny z własnym telefonem. {count, plural, one{Zaproś jeszcze {count} konto Vaultara do swojego gospodarstwa domowego.} few{Zaproś do {count} innych kont Vaultara do swojego gospodarstwa domowego.} many{Zaproś do {count} innych kont Vaultara do swojego gospodarstwa domowego.} other{Zaproś do {count} innego konta Vaultara do swojego gospodarstwa domowego.}} Każda osoba dostaje Premium w ramach twojego planu i zachowuje własne prywatne rekordy. Ty wybierasz, które rekordy mogą widzieć wszyscy.",
+  "profileVersion": "Wersja {version}"
 }

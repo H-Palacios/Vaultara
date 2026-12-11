@@ -2681,10 +2681,6 @@
   "tourSkipped": "Saltado",
   "tourDone": "Has visto todo el recorrido",
   "tourRestart": "Empezar de nuevo",
-  "whatsNewBadge": "Nuevo",
-  "whatsNewTitle": "Perdido o robado",
-  "whatsNewBody": "Guarda dónde llevas tus tarjetas y el número de bloqueo de cada banco. Si pierdes la cartera, lo bloqueas todo en minutos.",
-  "whatsNewDismiss": "Entendido",
   "tutorialAddRecordMoreDetails2": "Más detalles guarda los extras: notas, repetición, de quién es el registro, dónde lo guardas, bloqueo y fotos. Ábrelo solo cuando lo necesites.",
   "tutorialAddRecordProtect2": "Bloquea un registro para pedir tu huella o el bloqueo de pantalla antes de mostrarlo. Elige dónde lo guardas, como tu cartera, y añade fotos del documento.",
   "tutorialSmartLostWallet2": "¿Perdiste la cartera? Mira todo lo que llevabas, llama a cada banco con un toque y sigue los pasos para reponer el resto.",
@@ -4655,5 +4651,8 @@
   "forwardCodeWrong": "Ese código es incorrecto o ha caducado.",
   "forwardSenderError": "No se puede añadir esta dirección. Revísala e inténtalo de nuevo.",
   "forwardRelayNote": "Ocultaste tu correo al iniciar sesión con Apple, así que nadie puede enviar desde esa dirección. Añade la dirección desde la que reenvías.",
-  "forwardUnverified": "No se pudo confirmar que este correo venga de ti, así que no se leyó."
+  "forwardUnverified": "No se pudo confirmar que este correo venga de ti, así que no se leyó.",
+  "familyIntroNoPhone": "Lleva el control de los registros de las personas que cuidas. Sus recordatorios muestran su nombre para que sepas de quién es cada registro. No necesitan su propio móvil ni una cuenta.",
+  "householdCreateIntroOwnPhone": "Para familiares que tienen su propio móvil. {count, plural, one{Invita a {count} cuenta más de Vaultara a tu hogar.} other{Invita hasta a {count} cuentas más de Vaultara a tu hogar.}} Cada persona tiene Premium con tu plan y mantiene sus propios registros privados. Tú eliges qué registros puede ver todo el mundo.",
+  "profileVersion": "Versión {version}"
 }

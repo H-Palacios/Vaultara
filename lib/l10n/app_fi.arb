@@ -2692,10 +2692,6 @@
   "tourSkipped": "Ohitettu",
   "tourDone": "Olet nähnyt koko esittelyn",
   "tourRestart": "Aloita alusta",
-  "whatsNewBadge": "Uutta",
-  "whatsNewTitle": "Kadonnut tai varastettu",
-  "whatsNewBody": "Tallenna, missä pidät korttejasi, ja jokaisen pankin sulkunumero. Jos lompakko katoaa, suljet kaiken muutamassa minuutissa.",
-  "whatsNewDismiss": "Selvä",
   "tutorialAddRecordMoreDetails2": "Lisätiedoissa ovat lisät: muistiinpanot, toisto, kenen tietue on, missä pidät sitä, lukitus ja kuvat. Avaa vain tarvittaessa.",
   "tutorialAddRecordProtect2": "Lukitse tietue, niin se vaatii sormenjäljen tai näytön lukituksen ennen näyttämistä. Valitse, missä pidät sitä, kuten lompakossa, ja lisää kuvia asiakirjasta.",
   "tutorialSmartLostWallet2": "Kadotitko lompakon? Näe kaikki, mitä siinä oli, soita jokaiseen pankkiin yhdellä napautuksella ja seuraa loppujen vaiheita.",
@@ -4666,5 +4662,8 @@
   "forwardCodeWrong": "Koodi on väärä tai vanhentunut.",
   "forwardSenderError": "Tätä osoitetta ei voi lisätä. Tarkista se ja yritä uudelleen.",
   "forwardRelayNote": "Piilotit sähköpostisi kirjautuessasi Applella, joten kukaan ei voi lähettää siitä osoitteesta. Lisää osoite, josta lähetät eteenpäin.",
-  "forwardUnverified": "Ei voitu vahvistaa, että tämä viesti on sinulta, joten sitä ei luettu."
+  "forwardUnverified": "Ei voitu vahvistaa, että tämä viesti on sinulta, joten sitä ei luettu.",
+  "familyIntroNoPhone": "Seuraa läheistesi tietueita. Heidän muistutuksissaan näkyy heidän nimensä, joten tiedät, kenen tietue on kyseessä. He eivät tarvitse omaa puhelinta tai tiliä.",
+  "householdCreateIntroOwnPhone": "Perheenjäsenille, joilla on oma puhelin. {count, plural, one{Kutsu {count} toinen Vaultara-tili kotitalouteesi.} other{Kutsu enintään {count} muuta Vaultara-tiliä kotitalouteesi.}} Jokainen saa Premiumin sinun tilauksesi kautta ja pitää omat tietueensa yksityisinä. Sinä päätät, mitkä tietueet kaikki näkevät.",
+  "profileVersion": "Versio {version}"
 }

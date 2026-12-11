@@ -10211,22 +10211,6 @@
   "@tourRestart": {
     "description": "Button that restarts the tour."
   },
-  "whatsNewBadge": "New",
-  "@whatsNewBadge": {
-    "description": "Badge on the What's new card."
-  },
-  "whatsNewTitle": "Lost or stolen",
-  "@whatsNewTitle": {
-    "description": "Title of the What's new card."
-  },
-  "whatsNewBody": "Save where you keep your cards and each bank's lost card number. If your wallet goes missing, block everything in minutes.",
-  "@whatsNewBody": {
-    "description": "Body of the What's new card."
-  },
-  "whatsNewDismiss": "Got it",
-  "@whatsNewDismiss": {
-    "description": "Button that closes the What's new card."
-  },
   "tutorialAddRecordMoreDetails2": "More details holds the extras: notes, repeat, whose record it is, where you keep it, lock and photos. Open it only when you need it.",
   "@tutorialAddRecordMoreDetails2": {
     "description": "Tip in a guided tutorial."
@@ -14993,5 +14977,28 @@
   "forwardUnverified": "This email could not be confirmed as coming from you, so it was not read.",
   "@forwardUnverified": {
     "description": "Forward emails: status of an email from the person's address whose domain did not confirm it (DMARC), so it was not read"
+  },
+  "familyIntroNoPhone": "Keep track of records for the people you look after. Their reminders show their name so you know whose record it is. They don't need their own phone or account.",
+  "@familyIntroNoPhone": {
+    "description": "Intro at the top of the Family screen on a Family plan: who the people here are, and that they need no phone or account of their own"
+  },
+  "householdCreateIntroOwnPhone": "For family members with their own phone. {count, plural, one{Invite {count} other Vaultara account to your household.} other{Invite up to {count} other Vaultara accounts to your household.}} Each person gets Premium through your plan and keeps their own private records. You choose which records everyone can see.",
+  "@householdCreateIntroOwnPhone": {
+    "description": "Household intro on a Family plan, starting with who it is for (family members with their own phone), so it is not mixed up with the people you look after",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileVersion": "Version {version}",
+  "@profileVersion": {
+    "description": "Last line on Profile: the app version and build number, for example Version 0.9.0 (57)",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "0.9.0 (57)"
+      }
+    }
   }
 }

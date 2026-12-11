@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/theme/app_buttons.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/util/dates.dart';
@@ -79,7 +80,7 @@ class PetDocuments extends StatelessWidget {
             runSpacing: 8,
             children: [
               for (final group in missing)
-                ActionChip(
+                ButtonChip(
                   avatar: Icon(PetDocumentGroups.icon(group), size: 17),
                   label: Text(PresetCatalog.groupLabelFor(loc, group)),
                   onPressed: add == null ? null : () => add(group),

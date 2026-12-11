@@ -158,21 +158,19 @@ class PremiumCard extends StatelessWidget {
                         icon: Icon(
                           Icons.open_in_new_rounded,
                           size: 18,
-                          color: scheme.primary,
+                          color: scheme.onSecondaryContainer,
                         ),
                         label: Text(
                           t.profile_manage_subscription_button,
                           style: TextStyle(
                             fontSize: 13.5,
                             fontWeight: FontWeight.w900,
-                            color: scheme.primary,
+                            color: scheme.onSecondaryContainer,
                           ),
                         ),
                         style: OutlinedButton.styleFrom(
                           padding: const EdgeInsets.symmetric(vertical: 12),
-                          side: BorderSide(
-                            color: scheme.primary.withValues(alpha: 0.45),
-                          ),
+                          side: BorderSide.none,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(14),
                           ),

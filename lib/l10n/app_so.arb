@@ -2674,10 +2674,6 @@
   "tourSkipped": "Laga booday",
   "tourDone": "Waxaad aragtay socdaalka oo dhan",
   "tourRestart": "Dib u bilow",
-  "whatsNewBadge": "Cusub",
-  "whatsNewTitle": "Lumay ama la xaday",
-  "whatsNewBody": "Kaydi halka aad kaararkaaga ku haysato iyo lambarka xannibaadda bangi kasta. Haddii boorsadu kaa lunto, wax walba waxaad ku xannibaysaa daqiiqado.",
-  "whatsNewDismiss": "Waan fahmay",
   "tutorialAddRecordMoreDetails2": "Faahfaahin dheeraad ah waxay haysaa waxyaabaha dheeraadka ah: qoraallo, ku celin, cidda iska leh, halka aad ku haysato, quful iyo sawirro. Fur kaliya marka aad u baahato.",
   "tutorialAddRecordProtect2": "Quful diiwaan si uu u weydiiyo faraha ama qufulka shaashadda ka hor inta aan la muujin. Dooro halka aad ku haysato, sida boorsadaada, oo ku dar sawirrada dukumentiga.",
   "tutorialSmartLostWallet2": "Boorsada ma kaa luntay? Arag wax walba oo ku jiray, wac bangi kasta hal taabasho oo raac tallaabooyinka inta kale.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Koodhkaasi waa khalad ama waa dhacay.",
   "forwardSenderError": "Ciwaankan lama dari karo. Hubi oo isku day mar kale.",
   "forwardRelayNote": "Waxaad qarisay iimaylkaaga markaad Apple ku gashay, sidaas darteed qofna kama diri karo ciwaankaas. Ku dar ciwaanka aad ka gudbiso.",
-  "forwardUnverified": "Lama xaqiijin karin in iimaylkani adiga kaa yimid, sidaas darteed lama akhrin."
+  "forwardUnverified": "Lama xaqiijin karin in iimaylkani adiga kaa yimid, sidaas darteed lama akhrin.",
+  "familyIntroNoPhone": "La soco diiwaannada dadka aad daryeesho. Xasuusiyadooda waxaa ku jira magacooda si aad u ogaato diiwaanka cidda uu leeyahay. Uma baahna taleefan ama akoon u gaar ah.",
+  "householdCreateIntroOwnPhone": "Xubnaha qoyska ee leh taleefankooda. {count, plural, one{Casuum {count} akoon oo Vaultara ah oo kale gurigaaga.} other{Casuum ilaa {count} akoon oo Vaultara ah oo kale gurigaaga.}} Qof kastaa wuxuu helaa Premium qorshahaaga, wuxuuna haystaa diiwaannadiisa gaarka ah. Adigaa dooranaya diiwaannada qof walba arki karo.",
+  "profileVersion": "Nooca {version}"
 }

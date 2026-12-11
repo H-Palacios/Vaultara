@@ -2705,10 +2705,6 @@
   "tourSkipped": "Sprunget over",
   "tourDone": "Du har set hele rundvisningen",
   "tourRestart": "Start forfra",
-  "whatsNewBadge": "Ny",
-  "whatsNewTitle": "Mistet eller stjålet",
-  "whatsNewBody": "Gem, hvor du har dine kort, og hver banks spærrenummer. Mister du pungen, spærrer du det hele på få minutter.",
-  "whatsNewDismiss": "Forstået",
   "tutorialAddRecordMoreDetails2": "Flere detaljer rummer det ekstra: noter, gentagelse, hvis posten er, hvor du har den, lås og fotos. Åbn det kun, når du har brug for det.",
   "tutorialAddRecordProtect2": "Lås en post, så den kræver fingeraftryk eller skærmlås, før den vises. Vælg, hvor du har den, fx i pungen, og tilføj fotos af dokumentet.",
   "tutorialSmartLostWallet2": "Mistet pungen? Se alt, der var i den, ring til hver bank med ét tryk, og følg trinene for resten.",
@@ -4679,5 +4675,8 @@
   "forwardCodeWrong": "Koden er forkert eller udløbet.",
   "forwardSenderError": "Denne adresse kan ikke tilføjes. Tjek den, og prøv igen.",
   "forwardRelayNote": "Du skjulte din e-mail, da du loggede ind med Apple, så ingen kan sende fra den adresse. Tilføj den adresse, du videresender fra.",
-  "forwardUnverified": "Det kunne ikke bekræftes, at denne e-mail kom fra dig, så den blev ikke læst."
+  "forwardUnverified": "Det kunne ikke bekræftes, at denne e-mail kom fra dig, så den blev ikke læst.",
+  "familyIntroNoPhone": "Hold styr på poster for de mennesker, du tager dig af. Deres påmindelser viser deres navn, så du ved, hvis post det er. De behøver ikke deres egen telefon eller konto.",
+  "householdCreateIntroOwnPhone": "Til familiemedlemmer med deres egen telefon. {count, plural, one{Inviter {count} anden Vaultara-konto til din husstand.} other{Inviter op til {count} andre Vaultara-konti til din husstand.}} Hver person får Premium gennem din plan og beholder sine egne private poster. Du vælger, hvilke poster alle kan se.",
+  "profileVersion": "Version {version}"
 }

@@ -2705,10 +2705,6 @@
   "tourSkipped": "Preskočeno",
   "tourDone": "Pogledali ste cijeli obilazak",
   "tourRestart": "Počni ispočetka",
-  "whatsNewBadge": "Novo",
-  "whatsNewTitle": "Izgubljeno ili ukradeno",
-  "whatsNewBody": "Sačuvajte gdje držite kartice i broj za blokadu svake banke. Ako izgubite novčanik, sve blokirate za nekoliko minuta.",
-  "whatsNewDismiss": "Razumijem",
   "tutorialAddRecordMoreDetails2": "Više detalja sadrži dodatke: bilješke, ponavljanje, čiji je zapis, gdje ga držite, zaključavanje i fotografije. Otvorite samo kad trebate.",
   "tutorialAddRecordProtect2": "Zaključajte zapis da prije prikaza traži otisak prsta ili zaključavanje ekrana. Odaberite gdje ga držite, npr. u novčaniku, i dodajte fotografije dokumenta.",
   "tutorialSmartLostWallet2": "Izgubili ste novčanik? Pogledajte sve što je bilo u njemu, pozovite svaku banku jednim dodirom i slijedite ostale korake.",
@@ -4679,5 +4675,8 @@
   "forwardCodeWrong": "Taj kod je pogrešan ili je istekao.",
   "forwardSenderError": "Ova adresa se ne može dodati. Provjerite je i pokušajte ponovo.",
   "forwardRelayNote": "Sakrili ste e-mail kada ste se prijavili putem Applea, pa niko ne može slati s te adrese. Dodajte adresu s koje prosljeđujete.",
-  "forwardUnverified": "Nije moguće potvrditi da je ovaj e-mail od vas, pa nije pročitan."
+  "forwardUnverified": "Nije moguće potvrditi da je ovaj e-mail od vas, pa nije pročitan.",
+  "familyIntroNoPhone": "Pratite zapise osoba o kojima brinete. Njihovi podsjetnici prikazuju njihovo ime, pa znate čiji je zapis. Ne trebaju vlastiti telefon ni račun.",
+  "householdCreateIntroOwnPhone": "Za članove porodice koji imaju vlastiti telefon. {count, plural, one{Pozovite još {count} Vaultara račun u svoje domaćinstvo.} few{Pozovite do {count} druga Vaultara računa u svoje domaćinstvo.} other{Pozovite do {count} drugih Vaultara računa u svoje domaćinstvo.}} Svako dobija Premium putem vašeg plana i zadržava vlastite privatne zapise. Vi birate koje zapise svi mogu vidjeti.",
+  "profileVersion": "Verzija {version}"
 }

@@ -2679,10 +2679,6 @@
   "tourSkipped": "Dilewati",
   "tourDone": "Anda telah melihat seluruh tur",
   "tourRestart": "Mulai lagi",
-  "whatsNewBadge": "Baru",
-  "whatsNewTitle": "Hilang atau dicuri",
-  "whatsNewBody": "Simpan tempat Anda menyimpan kartu dan nomor blokir setiap bank. Jika dompet hilang, Anda memblokir semuanya dalam hitungan menit.",
-  "whatsNewDismiss": "Mengerti",
   "tutorialAddRecordMoreDetails2": "Detail lainnya berisi tambahan: catatan, pengulangan, milik siapa, disimpan di mana, kunci, dan foto. Buka hanya saat perlu.",
   "tutorialAddRecordProtect2": "Kunci catatan agar meminta sidik jari atau kunci layar sebelum ditampilkan. Pilih tempat Anda menyimpannya, misalnya dompet, lalu tambahkan foto dokumen.",
   "tutorialSmartLostWallet2": "Dompet hilang? Lihat semua yang ada di dalamnya, telepon setiap bank dengan satu ketukan, dan ikuti langkah untuk sisanya.",
@@ -4653,5 +4649,8 @@
   "forwardCodeWrong": "Kode itu salah atau sudah kedaluwarsa.",
   "forwardSenderError": "Alamat ini tidak dapat ditambahkan. Periksa lalu coba lagi.",
   "forwardRelayNote": "Anda menyembunyikan email saat masuk dengan Apple, jadi tidak ada yang bisa mengirim dari alamat itu. Tambahkan alamat yang Anda gunakan untuk meneruskan.",
-  "forwardUnverified": "Email ini tidak dapat dipastikan berasal dari Anda, jadi tidak dibaca."
+  "forwardUnverified": "Email ini tidak dapat dipastikan berasal dari Anda, jadi tidak dibaca.",
+  "familyIntroNoPhone": "Pantau catatan orang-orang yang Anda urus. Pengingat mereka menampilkan nama sehingga Anda tahu catatan itu milik siapa. Mereka tidak perlu ponsel atau akun sendiri.",
+  "householdCreateIntroOwnPhone": "Untuk anggota keluarga yang punya ponsel sendiri. {count, plural, other{Undang hingga {count} akun Vaultara lain ke rumah tangga Anda.}} Setiap orang mendapat Premium lewat paket Anda dan menyimpan catatan pribadinya sendiri. Anda yang memilih catatan mana yang dapat dilihat semua orang.",
+  "profileVersion": "Versi {version}"
 }

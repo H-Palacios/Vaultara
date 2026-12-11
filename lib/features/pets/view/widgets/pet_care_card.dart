@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/theme/app_buttons.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
@@ -68,7 +69,7 @@ class PetCareCard extends StatelessWidget {
           runSpacing: 8,
           children: [
             for (final (group, name, icon) in ideas)
-              ActionChip(
+              ButtonChip(
                 avatar: Icon(icon, size: 17),
                 label: Text(name),
                 onPressed: add == null ? null : () => add(group, name),

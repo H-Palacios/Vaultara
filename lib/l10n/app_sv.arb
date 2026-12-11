@@ -2667,10 +2667,6 @@
   "tourSkipped": "Överhoppat",
   "tourDone": "Du har sett hela rundturen",
   "tourRestart": "Börja om",
-  "whatsNewBadge": "Nytt",
-  "whatsNewTitle": "Borttappat eller stulet",
-  "whatsNewBody": "Spara var du har dina kort och varje banks spärrnummer. Tappar du plånboken spärrar du allt på några minuter.",
-  "whatsNewDismiss": "Uppfattat",
   "tutorialAddRecordMoreDetails2": "Fler detaljer rymmer det extra: anteckningar, upprepning, vems posten är, var du har den, lås och foton. Öppna det bara när du behöver.",
   "tutorialAddRecordProtect2": "Lås en post så att den kräver fingeravtryck eller skärmlås innan den visas. Välj var du har den, till exempel plånboken, och lägg till foton av dokumentet.",
   "tutorialSmartLostWallet2": "Tappat plånboken? Se allt som fanns i den, ring varje bank med ett tryck och följ stegen för resten.",
@@ -4641,5 +4637,8 @@
   "forwardCodeWrong": "Koden är fel eller har gått ut.",
   "forwardSenderError": "Den här adressen kan inte läggas till. Kontrollera den och försök igen.",
   "forwardRelayNote": "Du dolde din e-post när du loggade in med Apple, så ingen kan skicka från den adressen. Lägg till adressen du vidarebefordrar från.",
-  "forwardUnverified": "Det gick inte att bekräfta att mejlet kom från dig, så det lästes inte."
+  "forwardUnverified": "Det gick inte att bekräfta att mejlet kom från dig, så det lästes inte.",
+  "familyIntroNoPhone": "Håll koll på poster för personer du tar hand om. Deras påminnelser visar namnet så att du vet vems post det är. De behöver ingen egen telefon eller eget konto.",
+  "householdCreateIntroOwnPhone": "För familjemedlemmar med egen telefon. {count, plural, one{Bjud in {count} annat Vaultara-konto till ditt hushåll.} other{Bjud in upp till {count} andra Vaultara-konton till ditt hushåll.}} Var och en får Premium genom din plan och behåller sina egna privata poster. Du väljer vilka poster alla kan se.",
+  "profileVersion": "Version {version}"
 }

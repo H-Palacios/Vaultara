@@ -2667,10 +2667,6 @@
   "tourSkipped": "已略過",
   "tourDone": "你已看完整個導覽",
   "tourRestart": "重新開始",
-  "whatsNewBadge": "新功能",
-  "whatsNewTitle": "遺失或遭竊",
-  "whatsNewBody": "儲存你放卡片的位置以及每家銀行的掛失電話。錢包掉了，幾分鐘就能全部停用。",
-  "whatsNewDismiss": "知道了",
   "tutorialAddRecordMoreDetails2": "更多詳細資料包含額外項目：備註、重複、所屬人、存放位置、鎖定與照片。需要時再開啟。",
   "tutorialAddRecordProtect2": "鎖定記錄後，顯示前需要指紋或螢幕鎖定。選擇存放位置（例如錢包）並新增證件照片。",
   "tutorialSmartLostWallet2": "錢包掉了？查看裡面的所有物品，一鍵致電每家銀行，並依步驟處理其餘事項。",
@@ -4641,5 +4637,8 @@
   "forwardCodeWrong": "驗證碼錯誤或已過期。",
   "forwardSenderError": "無法新增此地址。請檢查後再試一次。",
   "forwardRelayNote": "你使用 Apple 登入時隱藏了電子郵件，因此沒有人能從該地址寄信。請新增你用來轉寄的地址。",
-  "forwardUnverified": "無法確認這封郵件來自你，因此未讀取。"
+  "forwardUnverified": "無法確認這封郵件來自你，因此未讀取。",
+  "familyIntroNoPhone": "追蹤你所照顧之人的記錄。他們的提醒會顯示姓名，讓你知道是誰的記錄。他們不需要自己的手機或帳號。",
+  "householdCreateIntroOwnPhone": "適合有自己手機的家人。{count, plural, other{最多可邀請其他 {count} 個 Vaultara 帳戶加入你的家庭空間。}}每個人都能透過你的方案使用進階版，並保有自己的私人記錄。由你選擇哪些記錄讓所有人都能看到。",
+  "profileVersion": "版本 {version}"
 }

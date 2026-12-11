@@ -2674,10 +2674,6 @@
   "tourSkipped": "Ti fo",
   "tourDone": "O ti ri gbogbo irin-ajo naa",
   "tourRestart": "Bẹrẹ lẹẹkansi",
-  "whatsNewBadge": "Tuntun",
-  "whatsNewTitle": "Sọnù tàbí wọ́n jí i",
-  "whatsNewBody": "Fi ibi ti o tọju awọn kaadi rẹ pamọ ati nọmba idinamọ ti banki kọọkan. Ti apamọwọ rẹ ba sọnu, o dina ohun gbogbo ni iṣẹju diẹ.",
-  "whatsNewDismiss": "O ye mi",
   "tutorialAddRecordMoreDetails2": "Awọn alaye diẹ sii ni awọn afikun: awọn akọsilẹ, atunṣe, ti tani o jẹ, ibi ti o tọju rẹ, titiipa ati awọn fọto. Ṣi i nikan nigbati o ba nilo rẹ.",
   "tutorialAddRecordProtect2": "Tii igbasilẹ kan ki o beere fun itẹka tabi titiipa iboju ṣaaju ki o to han. Yan ibi ti o tọju rẹ, bii apamọwọ rẹ, ki o ṣafikun awọn fọto iwe naa.",
   "tutorialSmartLostWallet2": "Apamọwọ sọnu? Wo ohun gbogbo ti o wa ninu rẹ, pe banki kọọkan pẹlu fifọwọkan kan ki o tẹle awọn igbesẹ fun iyoku.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Koodu yẹn ko tọ tabi o ti pari.",
   "forwardSenderError": "A ko le ṣafikun adirẹsi yii. Ṣayẹwo rẹ ki o tun gbiyanju.",
   "forwardRelayNote": "O fi imeeli rẹ pamọ nigbati o wọle pẹlu Apple, nitorina ko si ẹni ti o le firanṣẹ lati adirẹsi yẹn. Ṣafikun adirẹsi ti o n firanṣẹ siwaju lati.",
-  "forwardUnverified": "A ko le jẹrisi pe imeeli yii wa lati ọdọ rẹ, nitorina a ko ka a."
+  "forwardUnverified": "A ko le jẹrisi pe imeeli yii wa lati ọdọ rẹ, nitorina a ko ka a.",
+  "familyIntroNoPhone": "Tọpinpin àwọn igbasilẹ àwọn ènìyàn tí o ń tọ́jú. Àwọn iranti wọn máa ń fi orúkọ wọn hàn kí o lè mọ ẹni tí igbasilẹ náà jẹ́ tirẹ̀. Wọn kò nílò fóònù tàbí àkáǹtì tiwọn.",
+  "householdCreateIntroOwnPhone": "Fún àwọn ará ilé tí wọ́n ní fóònù tiwọn. {count, plural, other{Pe àkáǹtì Vaultara mìíràn tó tó {count} sí ilé rẹ.}} Ènìyàn kọ̀ọ̀kan ń gba Premium nípasẹ̀ ètò rẹ, wọ́n sì ń pa àwọn igbasilẹ àṣírí tiwọn mọ́. Ìwọ ni o yan àwọn igbasilẹ tí gbogbo ènìyàn lè rí.",
+  "profileVersion": "Ẹ̀dà {version}"
 }

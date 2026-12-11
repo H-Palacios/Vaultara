@@ -271,9 +271,13 @@ class _HouseholdSectionState extends State<HouseholdSection> {
           _Heading(title: loc.householdTitle),
           const SizedBox(height: 10),
           Text(
-            canCreate
+            !canCreate
+                ? loc.householdJoinIntro
+                // On a Family plan, say who this is for, so it is not mixed
+                // up with the people you look after above.
+                : tier == PlanTier.business
                 ? loc.householdCreateIntro(limit)
-                : loc.householdJoinIntro,
+                : loc.householdCreateIntroOwnPhone(limit),
             style: TextStyle(
               fontSize: 13,
               height: 1.4,

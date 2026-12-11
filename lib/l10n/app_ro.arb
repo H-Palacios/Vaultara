@@ -2674,10 +2674,6 @@
   "tourSkipped": "Omis",
   "tourDone": "Ai văzut tot turul",
   "tourRestart": "Ia-o de la capăt",
-  "whatsNewBadge": "Nou",
-  "whatsNewTitle": "Pierdut sau furat",
-  "whatsNewBody": "Salvează unde ții cardurile și numărul de blocare al fiecărei bănci. Dacă pierzi portofelul, blochezi totul în câteva minute.",
-  "whatsNewDismiss": "Am înțeles",
   "tutorialAddRecordMoreDetails2": "Mai multe detalii conține extrasele: note, repetare, al cui este, unde îl ții, blocare și fotografii. Deschide-l doar când ai nevoie.",
   "tutorialAddRecordProtect2": "Blochează o înregistrare ca să ceară amprenta sau blocarea ecranului înainte de afișare. Alege unde o ții, de pildă în portofel, și adaugă fotografii ale documentului.",
   "tutorialSmartLostWallet2": "Ai pierdut portofelul? Vezi tot ce era în el, sună fiecare bancă cu o atingere și urmează pașii pentru rest.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Codul este greșit sau a expirat.",
   "forwardSenderError": "Această adresă nu poate fi adăugată. Verific-o și încearcă din nou.",
   "forwardRelayNote": "Ți-ai ascuns e-mailul când te-ai conectat cu Apple, așa că nimeni nu poate trimite de la acea adresă. Adaugă adresa de la care redirecționezi.",
-  "forwardUnverified": "Nu s-a putut confirma că acest e-mail vine de la tine, așa că nu a fost citit."
+  "forwardUnverified": "Nu s-a putut confirma că acest e-mail vine de la tine, așa că nu a fost citit.",
+  "familyIntroNoPhone": "Urmărește înregistrările persoanelor de care ai grijă. Mementourile lor afișează numele, ca să știi a cui este înregistrarea. Nu au nevoie de telefon sau cont propriu.",
+  "householdCreateIntroOwnPhone": "Pentru membrii familiei care au propriul telefon. {count, plural, one{Invită {count} alt cont Vaultara în gospodăria ta.} few{Invită până la {count} alte conturi Vaultara în gospodăria ta.} other{Invită până la {count} de alte conturi Vaultara în gospodăria ta.}} Fiecare persoană primește Premium prin planul tău și își păstrează înregistrările private. Tu alegi ce înregistrări pot vedea toți.",
+  "profileVersion": "Versiunea {version}"
 }

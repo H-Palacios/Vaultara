@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'app_brand.dart';
+import 'app_buttons.dart';
 import 'app_chips.dart';
 
 class AppThemes {
@@ -41,6 +42,12 @@ class AppThemes {
         text: scheme.onSurface,
         edge: const Color(0xFFD3DAE5),
       ),
+      // Two button colours in the whole app: the main button is solid brand
+      // blue, every other button is light blue with blue words.
+      outlinedButtonTheme: AppButtons.second(
+        fill: AppBrand.blueTint,
+        text: AppBrand.blueText,
+      ),
       scaffoldBackgroundColor: const Color(0xFFF5F7FA),
       bottomAppBarTheme: BottomAppBarThemeData(color: scheme.surface),
       dialogTheme: DialogThemeData(
@@ -81,6 +88,10 @@ class AppThemes {
         fill: scheme.surface,
         text: scheme.onSurface,
         edge: const Color(0xFF2A3247),
+      ),
+      outlinedButtonTheme: AppButtons.second(
+        fill: const Color(0xFF12324A),
+        text: const Color(0xFF9EDCFF),
       ),
       scaffoldBackgroundColor: const Color(0xFF0A0E1A),
       bottomAppBarTheme: BottomAppBarThemeData(color: scheme.surface),

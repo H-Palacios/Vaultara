@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/theme/app_buttons.dart';
 
 /// One of the trip page buttons: Edit, Share PDF or Add to calendar.
 class TripActionChip extends StatelessWidget {
@@ -15,7 +16,7 @@ class TripActionChip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ActionChip(
+    return ButtonChip(
       avatar: Icon(icon, size: 16),
       label: Text(label),
       labelPadding: const EdgeInsets.only(left: 2, right: 6),

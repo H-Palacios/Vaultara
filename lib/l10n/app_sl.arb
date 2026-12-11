@@ -2674,10 +2674,6 @@
   "tourSkipped": "Preskočeno",
   "tourDone": "Ogledali ste si celoten ogled",
   "tourRestart": "Začni znova",
-  "whatsNewBadge": "Novo",
-  "whatsNewTitle": "Izgubljeno ali ukradeno",
-  "whatsNewBody": "Shranite, kje imate kartice, in številko za blokado vsake banke. Če izgubite denarnico, vse blokirate v nekaj minutah.",
-  "whatsNewDismiss": "Razumem",
   "tutorialAddRecordMoreDetails2": "Več podrobnosti vsebuje dodatke: opombe, ponavljanje, čigav je zapis, kje ga hranite, zaklep in fotografije. Odprite le, ko je treba.",
   "tutorialAddRecordProtect2": "Zaklenite zapis, da pred prikazom zahteva prstni odtis ali zaklep zaslona. Izberite, kje ga hranite, na primer v denarnici, in dodajte fotografije dokumenta.",
   "tutorialSmartLostWallet2": "Izgubili denarnico? Oglejte si vse, kar je bilo v njej, pokličite vsako banko z enim dotikom in sledite preostalim korakom.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Ta koda je napačna ali je potekla.",
   "forwardSenderError": "Tega naslova ni mogoče dodati. Preverite ga in poskusite znova.",
   "forwardRelayNote": "Ob prijavi z Apple ste skrili svoj e-poštni naslov, zato z njega nihče ne more pošiljati. Dodajte naslov, s katerega posredujete.",
-  "forwardUnverified": "Ni bilo mogoče potrditi, da je to sporočilo od vas, zato ni bilo prebrano."
+  "forwardUnverified": "Ni bilo mogoče potrditi, da je to sporočilo od vas, zato ni bilo prebrano.",
+  "familyIntroNoPhone": "Spremljajte zapise ljudi, za katere skrbite. V njihovih opomnikih je prikazano ime, da veste, čigav je zapis. Ne potrebujejo lastnega telefona ali računa.",
+  "householdCreateIntroOwnPhone": "Za družinske člane z lastnim telefonom. {count, plural, one{V svoje gospodinjstvo lahko povabite še {count} račun Vaultara.} two{V svoje gospodinjstvo lahko povabite še {count} računa Vaultara.} few{V svoje gospodinjstvo lahko povabite še {count} račune Vaultara.} other{V svoje gospodinjstvo lahko povabite še {count} računov Vaultara.}} Vsak dobi Premium prek vašega paketa in svoje zapise obdrži zasebne. Vi izberete, katere zapise lahko vidijo vsi.",
+  "profileVersion": "Različica {version}"
 }

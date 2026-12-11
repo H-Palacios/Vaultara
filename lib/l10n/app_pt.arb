@@ -2674,10 +2674,6 @@
   "tourSkipped": "Saltado",
   "tourDone": "Já viu a visita toda",
   "tourRestart": "Recomeçar",
-  "whatsNewBadge": "Novo",
-  "whatsNewTitle": "Perdido ou roubado",
-  "whatsNewBody": "Guarde onde tem os cartões e o número de cancelamento de cada banco. Se perder a carteira, bloqueia tudo em minutos.",
-  "whatsNewDismiss": "Percebi",
   "tutorialAddRecordMoreDetails2": "Mais detalhes tem os extras: notas, repetição, de quem é o registo, onde o guarda, bloqueio e fotos. Abra só quando precisar.",
   "tutorialAddRecordProtect2": "Bloqueie um registo para pedir a impressão digital ou o bloqueio do ecrã antes de o mostrar. Escolha onde o guarda, como a carteira, e adicione fotos do documento.",
   "tutorialSmartLostWallet2": "Perdeu a carteira? Veja tudo o que lá estava, ligue a cada banco com um toque e siga os passos para o resto.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Esse código está errado ou expirou.",
   "forwardSenderError": "Este endereço não pode ser adicionado. Verifique-o e tente novamente.",
   "forwardRelayNote": "Ocultou o seu e-mail ao iniciar sessão com a Apple, por isso ninguém pode enviar a partir desse endereço. Adicione o endereço a partir do qual reencaminha.",
-  "forwardUnverified": "Não foi possível confirmar que este e-mail veio de si, por isso não foi lido."
+  "forwardUnverified": "Não foi possível confirmar que este e-mail veio de si, por isso não foi lido.",
+  "familyIntroNoPhone": "Acompanhe os registos das pessoas de quem cuida. Os lembretes mostram o nome delas para saber de quem é cada registo. Não precisam de telemóvel nem de conta próprios.",
+  "householdCreateIntroOwnPhone": "Para familiares que têm o seu próprio telemóvel. {count, plural, one{Convide {count} outra conta Vaultara para o seu agregado familiar.} other{Convide até {count} outras contas Vaultara para o seu agregado familiar.}} Cada pessoa tem Premium através do seu plano e mantém os seus registos privados. Você escolhe que registos todos podem ver.",
+  "profileVersion": "Versão {version}"
 }

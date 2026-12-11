@@ -2692,10 +2692,6 @@
   "tourSkipped": "Izlaists",
   "tourDone": "Jūs redzējāt visu ekskursiju",
   "tourRestart": "Sākt no jauna",
-  "whatsNewBadge": "Jaunums",
-  "whatsNewTitle": "Pazaudēts vai nozagts",
-  "whatsNewBody": "Saglabā, kur glabā kartes, un katras bankas bloķēšanas numuru. Ja pazaudēsi maku, visu nobloķēsi dažās minūtēs.",
-  "whatsNewDismiss": "Skaidrs",
   "tutorialAddRecordMoreDetails2": "Vairāk informācijas ietver papildu lietas: piezīmes, atkārtošanu, kam ieraksts pieder, kur to glabājat, bloķēšanu un fotoattēlus. Atveriet to tikai tad, kad vajag.",
   "tutorialAddRecordProtect2": "Bloķējiet ierakstu, lai pirms parādīšanas tas prasītu pirksta nospiedumu vai ekrāna bloķēšanu. Izvēlieties, kur to glabājat, piemēram, makā, un pievienojiet dokumenta fotoattēlus.",
   "tutorialSmartLostWallet2": "Pazaudējāt maku? Apskatiet visu, kas tajā bija, piezvaniet katrai bankai ar vienu pieskārienu un izpildiet pārējos soļus.",
@@ -4666,5 +4662,8 @@
   "forwardCodeWrong": "Šis kods ir nepareizs vai beidzies.",
   "forwardSenderError": "Šo adresi nevar pievienot. Pārbaudiet to un mēģiniet vēlreiz.",
   "forwardRelayNote": "Pierakstoties ar Apple, jūs paslēpāt savu e-pastu, tāpēc no tās adreses neviens nevar sūtīt. Pievienojiet adresi, no kuras pārsūtāt.",
-  "forwardUnverified": "Neizdevās apstiprināt, ka šis e-pasts ir no jums, tāpēc tas netika lasīts."
+  "forwardUnverified": "Neizdevās apstiprināt, ka šis e-pasts ir no jums, tāpēc tas netika lasīts.",
+  "familyIntroNoPhone": "Sekojiet to cilvēku ierakstiem, par kuriem rūpējaties. Viņu atgādinājumos redzams vārds, lai zinātu, kura ieraksts tas ir. Viņiem nav vajadzīgs savs tālrunis vai konts.",
+  "householdCreateIntroOwnPhone": "Ģimenes locekļiem ar savu tālruni. {count, plural, zero{Uzaiciniet līdz {count} citiem Vaultara kontiem savā mājsaimniecībā.} one{Uzaiciniet {count} citu Vaultara kontu savā mājsaimniecībā.} other{Uzaiciniet līdz {count} citiem Vaultara kontiem savā mājsaimniecībā.}} Katrs saņem Premium ar jūsu plānu un saglabā savus ierakstus privātus. Jūs izvēlaties, kurus ierakstus var redzēt visi.",
+  "profileVersion": "Versija {version}"
 }

@@ -2674,10 +2674,6 @@
   "tourSkipped": "Hoppet over",
   "tourDone": "Du har sett hele omvisningen",
   "tourRestart": "Start på nytt",
-  "whatsNewBadge": "Nytt",
-  "whatsNewTitle": "Mistet eller stjålet",
-  "whatsNewBody": "Lagre hvor du har kortene, og sperrenummeret til hver bank. Mister du lommeboken, sperrer du alt på noen minutter.",
-  "whatsNewDismiss": "Skjønner",
   "tutorialAddRecordMoreDetails2": "Flere detaljer har det ekstra: notater, gjentakelse, hvem oppføringen tilhører, hvor du har den, lås og bilder. Åpne det bare når du trenger det.",
   "tutorialAddRecordProtect2": "Lås en oppføring så den krever fingeravtrykk eller skjermlås før den vises. Velg hvor du har den, for eksempel lommeboken, og legg til bilder av dokumentet.",
   "tutorialSmartLostWallet2": "Mistet lommeboken? Se alt som var i den, ring hver bank med ett trykk, og følg trinnene for resten.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Koden er feil eller utløpt.",
   "forwardSenderError": "Denne adressen kan ikke legges til. Sjekk den og prøv igjen.",
   "forwardRelayNote": "Du skjulte e-postadressen din da du logget inn med Apple, så ingen kan sende fra den adressen. Legg til adressen du videresender fra.",
-  "forwardUnverified": "Det kunne ikke bekreftes at denne e-posten kom fra deg, så den ble ikke lest."
+  "forwardUnverified": "Det kunne ikke bekreftes at denne e-posten kom fra deg, så den ble ikke lest.",
+  "familyIntroNoPhone": "Hold oversikt over oppføringer for dem du tar vare på. Påminnelsene deres viser navnet, så du vet hvem oppføringen tilhører. De trenger ikke egen telefon eller konto.",
+  "householdCreateIntroOwnPhone": "For familiemedlemmer med egen telefon. {count, plural, one{Inviter {count} annen Vaultara-konto til husstanden din.} other{Inviter opptil {count} andre Vaultara-kontoer til husstanden din.}} Hver person får Premium gjennom planen din og beholder sine egne private oppføringer. Du velger hvilke oppføringer alle kan se.",
+  "profileVersion": "Versjon {version}"
 }

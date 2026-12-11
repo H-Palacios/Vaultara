@@ -393,6 +393,7 @@ class _EncryptedPhotosScreenState extends State<EncryptedPhotosScreen> {
           onPressed: busy ? null : _turnOff,
           style: OutlinedButton.styleFrom(
             foregroundColor: scheme.error,
+            backgroundColor: scheme.error.withValues(alpha: 0.08),
             side: BorderSide(color: scheme.error.withValues(alpha: 0.5)),
             minimumSize: const Size.fromHeight(48),
           ),

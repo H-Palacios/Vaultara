@@ -2686,10 +2686,6 @@
   "tourSkipped": "Passé",
   "tourDone": "Vous avez vu toute la visite",
   "tourRestart": "Recommencer",
-  "whatsNewBadge": "Nouveau",
-  "whatsNewTitle": "Perdu ou volé",
-  "whatsNewBody": "Enregistrez où vous gardez vos cartes et le numéro d'opposition de chaque banque. Si votre portefeuille disparaît, bloquez tout en quelques minutes.",
-  "whatsNewDismiss": "Compris",
   "tutorialAddRecordMoreDetails2": "Plus de détails contient les options : notes, répétition, à qui appartient l'élément, où vous le rangez, verrou et photos. Ouvrez-le seulement si besoin.",
   "tutorialAddRecordProtect2": "Verrouillez un élément pour demander votre empreinte ou le verrouillage de l'écran avant de l'afficher. Choisissez où vous le rangez, par exemple dans votre portefeuille, et ajoutez des photos du document.",
   "tutorialSmartLostWallet2": "Portefeuille perdu ? Voyez tout ce qu'il contenait, appelez chaque banque d'un geste et suivez les étapes pour le reste.",
@@ -4660,5 +4656,8 @@
   "forwardCodeWrong": "Ce code est incorrect ou a expiré.",
   "forwardSenderError": "Cette adresse ne peut pas être ajoutée. Vérifiez-la et réessayez.",
   "forwardRelayNote": "Vous avez masqué votre e-mail en vous connectant avec Apple, donc personne ne peut envoyer depuis cette adresse. Ajoutez l'adresse depuis laquelle vous transférez.",
-  "forwardUnverified": "Impossible de confirmer que cet e-mail vient de vous, il n'a donc pas été lu."
+  "forwardUnverified": "Impossible de confirmer que cet e-mail vient de vous, il n'a donc pas été lu.",
+  "familyIntroNoPhone": "Suivez les enregistrements des personnes dont vous vous occupez. Leurs rappels affichent leur nom pour que vous sachiez à qui appartient l'enregistrement. Ils n'ont pas besoin de leur propre téléphone ni d'un compte.",
+  "householdCreateIntroOwnPhone": "Pour les membres de la famille qui ont leur propre téléphone. {count, plural, one{Invitez {count} autre compte Vaultara dans votre foyer.} other{Invitez jusqu'à {count} autres comptes Vaultara dans votre foyer.}} Chaque personne obtient Premium grâce à votre offre et garde ses propres enregistrements privés. Vous choisissez quels enregistrements tout le monde peut voir.",
+  "profileVersion": "Version {version}"
 }

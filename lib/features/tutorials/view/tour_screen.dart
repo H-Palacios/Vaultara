@@ -255,6 +255,8 @@ class _Hero extends StatelessWidget {
                     onPressed: onRestart,
                     style: OutlinedButton.styleFrom(
                       foregroundColor: scheme.onPrimary,
+                      // On the blue tour page: white outline, no light fill.
+                      backgroundColor: Colors.transparent,
                       side: BorderSide(color: scheme.onPrimary),
                       minimumSize: const Size.fromHeight(48),
                     ),

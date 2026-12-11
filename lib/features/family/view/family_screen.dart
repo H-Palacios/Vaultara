@@ -267,7 +267,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
                           const TutorialHint(id: TutorialIds.family),
                           const SizedBox(height: 12),
                           Text(
-                            team ? loc.teamIntro : loc.familyIntro,
+                            team ? loc.teamIntro : loc.familyIntroNoPhone,
                             style: TextStyle(
                               fontSize: 13,
                               height: 1.4,

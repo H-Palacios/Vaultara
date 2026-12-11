@@ -14,6 +14,7 @@ import 'package:vaultara/features/profile/data/user_profile.dart';
 import 'package:vaultara/features/profile/view/widgets/home_country_section.dart';
 import 'package:vaultara/features/profile/view/widgets/premium_card.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_account_security_section.dart';
+import 'package:vaultara/features/profile/view/widgets/app_version_line.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_header_card.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_help_section.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_people_section.dart';
@@ -141,6 +142,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   ],
                   const SizedBox(height: 24),
                   const SignOutButton(),
+                  const SizedBox(height: 12),
+                  const AppVersionLine(),
                   const SizedBox(height: 16),
                 ],
               ),

@@ -2679,10 +2679,6 @@
   "tourSkipped": "Saltato",
   "tourDone": "Hai visto tutto il tour",
   "tourRestart": "Ricomincia",
-  "whatsNewBadge": "Nuovo",
-  "whatsNewTitle": "Perso o rubato",
-  "whatsNewBody": "Salva dove tieni le carte e il numero di blocco di ogni banca. Se perdi il portafoglio, blocchi tutto in pochi minuti.",
-  "whatsNewDismiss": "Ho capito",
   "tutorialAddRecordMoreDetails2": "Altri dettagli contiene gli extra: note, ripetizione, di chi è l'elemento, dove lo tieni, blocco e foto. Aprilo solo quando serve.",
   "tutorialAddRecordProtect2": "Blocca un elemento per chiedere l'impronta o il blocco schermo prima di mostrarlo. Scegli dove lo tieni, ad esempio nel portafoglio, e aggiungi foto del documento.",
   "tutorialSmartLostWallet2": "Hai perso il portafoglio? Vedi tutto ciò che conteneva, chiama ogni banca con un tocco e segui i passaggi per il resto.",
@@ -4653,5 +4649,8 @@
   "forwardCodeWrong": "Il codice è errato o è scaduto.",
   "forwardSenderError": "Impossibile aggiungere questo indirizzo. Controllalo e riprova.",
   "forwardRelayNote": "Hai nascosto la tua email quando hai effettuato l'accesso con Apple, quindi nessuno può inviare da quell'indirizzo. Aggiungi l'indirizzo da cui inoltri.",
-  "forwardUnverified": "Non è stato possibile confermare che questa email provenga da te, quindi non è stata letta."
+  "forwardUnverified": "Non è stato possibile confermare che questa email provenga da te, quindi non è stata letta.",
+  "familyIntroNoPhone": "Tieni traccia dei record delle persone di cui ti occupi. I loro promemoria mostrano il nome, così sai di chi è il record. Non serve che abbiano un telefono o un account propri.",
+  "householdCreateIntroOwnPhone": "Per i familiari che hanno un telefono proprio. {count, plural, one{Invita {count} altro account Vaultara nel tuo nucleo familiare.} other{Invita fino a {count} altri account Vaultara nel tuo nucleo familiare.}} Ogni persona ottiene Premium tramite il tuo piano e mantiene privati i propri record. Scegli tu quali record possono vedere tutti.",
+  "profileVersion": "Versione {version}"
 }

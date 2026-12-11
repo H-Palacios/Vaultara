@@ -2424,10 +2424,6 @@
   "tourSkipped": "Keçildi",
   "tourDone": "Bütün turu izlədiniz",
   "tourRestart": "Yenidən başla",
-  "whatsNewBadge": "Yeni",
-  "whatsNewTitle": "İtib və ya oğurlanıb",
-  "whatsNewBody": "Kartlarınızı harada saxladığınızı və hər bankın bloklama nömrəsini yadda saxlayın. Pul kisəniz itsə, hər şeyi bir neçə dəqiqəyə bloklayarsınız.",
-  "whatsNewDismiss": "Aydındır",
   "tutorialAddRecordMoreDetails2": "Daha çox təfərrüat əlavələri saxlayır: qeydlər, təkrar, kimə aiddir, harada saxlayırsınız, kilid və fotolar. Yalnız lazım olanda açın.",
   "tutorialAddRecordProtect2": "Qeydi kilidləyin ki, göstərilməzdən əvvəl barmaq izi və ya ekran kilidi istəsin. Harada saxladığınızı seçin, məsələn pul kisəsi, və sənədin fotolarını əlavə edin.",
   "tutorialSmartLostWallet2": "Pul kisəsi itib? İçində olan hər şeyə baxın, bir toxunuşla hər banka zəng edin və qalan addımları izləyin.",
@@ -4398,5 +4394,8 @@
   "forwardCodeWrong": "Bu kod səhvdir və ya vaxtı keçib.",
   "forwardSenderError": "Bu ünvan əlavə edilə bilməz. Yoxlayın və yenidən cəhd edin.",
   "forwardRelayNote": "Apple ilə daxil olarkən e-poçtunuzu gizlətmisiniz, ona görə heç kim həmin ünvandan göndərə bilməz. Yönləndirdiyiniz ünvanı əlavə edin.",
-  "forwardUnverified": "Bu e-poçtun sizdən gəldiyi təsdiqlənmədi, ona görə oxunmadı."
+  "forwardUnverified": "Bu e-poçtun sizdən gəldiyi təsdiqlənmədi, ona görə oxunmadı.",
+  "familyIntroNoPhone": "Qayğısına qaldığınız insanların sənədlərini izləyin. Onların xatırlatmalarında adları göstərilir ki, sənədin kimə aid olduğunu biləsiniz. Onların öz telefonu və ya hesabı olması lazım deyil.",
+  "householdCreateIntroOwnPhone": "Öz telefonu olan ailə üzvləri üçün. {count, plural, one{Ev qrupunuza daha {count} Vaultara hesabını dəvət edin.} other{Ev qrupunuza ən çox {count} Vaultara hesabı dəvət edin.}} Hər kəs sizin plan vasitəsilə Premium alır və öz sənədlərini məxfi saxlayır. Hansı sənədləri hamının görə biləcəyini siz seçirsiniz.",
+  "profileVersion": "Versiya {version}"
 }

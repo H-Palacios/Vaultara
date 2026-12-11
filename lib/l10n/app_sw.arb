@@ -2674,10 +2674,6 @@
   "tourSkipped": "Imerukwa",
   "tourDone": "Umeona ziara yote",
   "tourRestart": "Anza upya",
-  "whatsNewBadge": "Mpya",
-  "whatsNewTitle": "Imepotea au imeibiwa",
-  "whatsNewBody": "Hifadhi mahali unapoweka kadi zako na nambari ya kuzuia ya kila benki. Ukipoteza pochi, unazuia kila kitu ndani ya dakika.",
-  "whatsNewDismiss": "Nimeelewa",
   "tutorialAddRecordMoreDetails2": "Maelezo zaidi yanabeba ziada: madokezo, kurudia, ni ya nani, unaiweka wapi, kufuli na picha. Ifungue tu unapohitaji.",
   "tutorialAddRecordProtect2": "Funga rekodi ili iombe alama ya kidole au kufuli ya skrini kabla ya kuonyesha. Chagua unapoiweka, kama pochi yako, na uongeze picha za hati.",
   "tutorialSmartLostWallet2": "Umepoteza pochi? Ona kila kilichokuwemo, piga simu kila benki kwa mguso mmoja na ufuate hatua za vingine.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Msimbo huo si sahihi au umeisha muda.",
   "forwardSenderError": "Anwani hii haiwezi kuongezwa. Iangalie na ujaribu tena.",
   "forwardRelayNote": "Ulificha barua pepe yako ulipoingia kwa Apple, kwa hivyo hakuna anayeweza kutuma kutoka anwani hiyo. Ongeza anwani unayosambaza kutoka.",
-  "forwardUnverified": "Haikuweza kuthibitishwa kuwa barua pepe hii imetoka kwako, kwa hivyo haikusomwa."
+  "forwardUnverified": "Haikuweza kuthibitishwa kuwa barua pepe hii imetoka kwako, kwa hivyo haikusomwa.",
+  "familyIntroNoPhone": "Fuatilia rekodi za watu unaowahudumia. Vikumbusho vyao vinaonyesha jina lao ili ujue ni rekodi ya nani. Hawahitaji simu wala akaunti yao wenyewe.",
+  "householdCreateIntroOwnPhone": "Kwa wanafamilia walio na simu yao wenyewe. {count, plural, one{Alika akaunti {count} nyingine ya Vaultara kwenye kaya yako.} other{Alika hadi akaunti {count} nyingine za Vaultara kwenye kaya yako.}} Kila mtu anapata Premium kupitia mpango wako na anaweka rekodi zake za faragha. Wewe ndiye unayechagua rekodi ambazo kila mtu anaweza kuona.",
+  "profileVersion": "Toleo {version}"
 }

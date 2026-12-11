@@ -2688,10 +2688,6 @@
   "tourSkipped": "Saltatuta",
   "tourDone": "Bisita osoa ikusi duzu",
   "tourRestart": "Hasi berriro",
-  "whatsNewBadge": "Berria",
-  "whatsNewTitle": "Galdua edo lapurtua",
-  "whatsNewBody": "Gorde non dituzun txartelak eta banku bakoitzaren blokeatze-zenbakia. Zorroa galtzen baduzu, dena minututan blokeatuko duzu.",
-  "whatsNewDismiss": "Ulertuta",
   "tutorialAddRecordMoreDetails2": "Xehetasun gehiagok gehigarriak ditu: oharrak, errepikapena, norena den, non gordetzen duzun, blokeoa eta argazkiak. Ireki behar duzunean bakarrik.",
   "tutorialAddRecordProtect2": "Blokeatu erregistro bat erakutsi aurretik hatz-marka edo pantaila-blokeoa eskatzeko. Aukeratu non gordetzen duzun, adibidez zorroan, eta gehitu dokumentuaren argazkiak.",
   "tutorialSmartLostWallet2": "Zorroa galdu duzu? Ikusi barruan zegoen guztia, deitu banku bakoitzari ukitu batekin eta jarraitu gainerakoaren urratsei.",
@@ -4662,5 +4658,8 @@
   "forwardCodeWrong": "Kode hori okerra da edo iraungi da.",
   "forwardSenderError": "Ezin da helbide hau gehitu. Egiaztatu eta saiatu berriro.",
   "forwardRelayNote": "Applerekin saioa hastean posta ezkutatu zenuen, beraz inork ezin du helbide horretatik bidali. Gehitu birbidaltzeko erabiltzen duzun helbidea.",
-  "forwardUnverified": "Ezin izan da baieztatu mezu hau zuregandik datorrela, beraz ez da irakurri."
+  "forwardUnverified": "Ezin izan da baieztatu mezu hau zuregandik datorrela, beraz ez da irakurri.",
+  "familyIntroNoPhone": "Jarraitu zaintzen dituzun pertsonen erregistroei. Haien gogorarazleek izena erakusten dute, norena den jakin dezazun. Ez dute telefono edo kontu propiorik behar.",
+  "householdCreateIntroOwnPhone": "Telefono propioa duten familiakideentzat. {count, plural, one{Gonbidatu beste Vaultara kontu {count} zure etxeko taldera.} other{Gonbidatu gehienez beste {count} Vaultara kontu zure etxeko taldera.}} Bakoitzak Premium jasotzen du zure planaren bidez eta bere erregistro pribatuak mantentzen ditu. Zuk erabakitzen duzu zein erregistro ikus ditzakeen jende guztiak.",
+  "profileVersion": "{version} bertsioa"
 }

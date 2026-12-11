@@ -2686,10 +2686,6 @@
   "tourSkipped": "Scipeáilte",
   "tourDone": "Chonaic tú an turas ar fad",
   "tourRestart": "Tosaigh arís",
-  "whatsNewBadge": "Nua",
-  "whatsNewTitle": "Caillte nó goidte",
-  "whatsNewBody": "Sábháil cá gcoinníonn tú do chártaí agus uimhir bhlocála gach bainc. Má chailleann tú do sparán, blocálann tú gach rud i gceann nóiméad.",
-  "whatsNewDismiss": "Tuigim",
   "tutorialAddRecordMoreDetails2": "Coinníonn Tuilleadh sonraí na breiseáin: nótaí, athdhéanamh, cé leis é, cá gcoinníonn tú é, glas agus grianghraif. Ná hoscail é ach nuair is gá.",
   "tutorialAddRecordProtect2": "Cuir glas ar thaifead ionas go n-iarrfaidh sé méarlorg nó glas scáileáin sula dtaispeántar é. Roghnaigh cá gcoinníonn tú é, mar shampla i do sparán, agus cuir grianghraif den doiciméad leis.",
   "tutorialSmartLostWallet2": "Sparán caillte? Féach ar gach a raibh ann, cuir glao ar gach banc le haon tapáil agus lean na céimeanna don chuid eile.",
@@ -4660,5 +4656,8 @@
   "forwardCodeWrong": "Tá an cód sin mícheart nó imithe in éag.",
   "forwardSenderError": "Ní féidir an seoladh seo a chur leis. Seiceáil é agus bain triail eile as.",
   "forwardRelayNote": "Chuir tú do ríomhphost i bhfolach nuair a shínigh tú isteach le Apple, mar sin ní féidir le duine ar bith seoladh ón seoladh sin. Cuir leis an seoladh a gcuireann tú ar aghaidh uaidh.",
-  "forwardUnverified": "Níorbh fhéidir a dhearbhú gur uaitse a tháinig an ríomhphost seo, mar sin níor léadh é."
+  "forwardUnverified": "Níorbh fhéidir a dhearbhú gur uaitse a tháinig an ríomhphost seo, mar sin níor léadh é.",
+  "familyIntroNoPhone": "Coinnigh súil ar thaifid na ndaoine a dtugann tú aire dóibh. Taispeánann a meabhrúcháin a n-ainm ionas go mbeidh a fhios agat cé leis an taifead. Níl a bhfón ná a gcuntas féin de dhíth orthu.",
+  "householdCreateIntroOwnPhone": "Do bhaill teaghlaigh a bhfuil a bhfón féin acu. {count, plural, one{Tabhair cuireadh do {count} chuntas Vaultara eile isteach i do líon tí.} two{Tabhair cuireadh do suas le {count} chuntas Vaultara eile isteach i do líon tí.} few{Tabhair cuireadh do suas le {count} chuntas Vaultara eile isteach i do líon tí.} many{Tabhair cuireadh do suas le {count} gcuntas Vaultara eile isteach i do líon tí.} other{Tabhair cuireadh do suas le {count} cuntas Vaultara eile isteach i do líon tí.}} Faigheann gach duine Premium trí do phlean agus coinníonn siad a dtaifid phríobháideacha féin. Roghnaíonn tú na taifid a fheiceann gach duine.",
+  "profileVersion": "Leagan {version}"
 }

@@ -88,18 +88,16 @@ class SmartInsightPage extends StatelessWidget {
                       InsightPillButton(
                         icon: Icons.snooze_rounded,
                         label: loc.insightSnooze,
-                        foreground: scheme.onSurfaceVariant,
-                        background: scheme.onSurfaceVariant.withValues(
-                          alpha: 0.10,
-                        ),
+                        foreground: scheme.onSecondaryContainer,
+                        background: scheme.secondaryContainer,
                         onTap: () => snooze(insight),
                       ),
                     if (ask != null)
                       InsightPillButton(
                         icon: Icons.auto_awesome_rounded,
                         label: loc.insightAsk,
-                        foreground: scheme.primary,
-                        background: scheme.primary.withValues(alpha: 0.10),
+                        foreground: scheme.onSecondaryContainer,
+                        background: scheme.secondaryContainer,
                         onTap: () => ask(insight),
                       ),
                   ],

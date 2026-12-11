@@ -2692,10 +2692,6 @@
   "tourSkipped": "Praleista",
   "tourDone": "Peržiūrėjote visą turą",
   "tourRestart": "Pradėti iš naujo",
-  "whatsNewBadge": "Nauja",
-  "whatsNewTitle": "Pamesta ar pavogta",
-  "whatsNewBody": "Išsaugokite, kur laikote korteles, ir kiekvieno banko blokavimo numerį. Pametę piniginę, viską užblokuosite per kelias minutes.",
-  "whatsNewDismiss": "Supratau",
   "tutorialAddRecordMoreDetails2": "Daugiau informacijos apima papildomus dalykus: pastabas, kartojimą, kieno įrašas, kur jį laikote, užraktą ir nuotraukas. Atidarykite tik kai reikia.",
   "tutorialAddRecordProtect2": "Užrakinkite įrašą, kad prieš rodant būtų prašoma piršto atspaudo ar ekrano užrakto. Pasirinkite, kur jį laikote, pvz., piniginėje, ir pridėkite dokumento nuotraukų.",
   "tutorialSmartLostWallet2": "Pametėte piniginę? Pamatykite viską, kas joje buvo, vienu palietimu paskambinkite kiekvienam bankui ir atlikite likusius žingsnius.",
@@ -4666,5 +4662,8 @@
   "forwardCodeWrong": "Šis kodas neteisingas arba nebegalioja.",
   "forwardSenderError": "Šio adreso pridėti negalima. Patikrinkite jį ir bandykite dar kartą.",
   "forwardRelayNote": "Prisijungdami per Apple paslėpėte savo el. paštą, todėl niekas negali siųsti iš to adreso. Pridėkite adresą, iš kurio persiunčiate.",
-  "forwardUnverified": "Nepavyko patvirtinti, kad šis laiškas iš jūsų, todėl jis nebuvo perskaitytas."
+  "forwardUnverified": "Nepavyko patvirtinti, kad šis laiškas iš jūsų, todėl jis nebuvo perskaitytas.",
+  "familyIntroNoPhone": "Sekite įrašus žmonių, kuriais rūpinatės. Jų priminimuose rodomas vardas, todėl žinosite, kieno tai įrašas. Jiems nereikia savo telefono ar paskyros.",
+  "householdCreateIntroOwnPhone": "Šeimos nariams, turintiems savo telefoną. {count, plural, one{Pakvieskite {count} kitą Vaultara paskyrą į savo namų ūkį.} few{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} many{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} other{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.}} Kiekvienas asmuo gauna Premium per jūsų planą ir išsaugo savo įrašus privačius. Jūs pasirenkate, kuriuos įrašus mato visi.",
+  "profileVersion": "Versija {version}"
 }

@@ -315,6 +315,7 @@ class _DevicesScreenState extends State<DevicesScreen> {
                     onPressed: _signingOutOthers ? null : _signOutOthers,
                     style: OutlinedButton.styleFrom(
                       foregroundColor: scheme.error,
+                      backgroundColor: scheme.error.withValues(alpha: 0.08),
                       side: BorderSide(
                         color: scheme.error.withValues(alpha: 0.5),
                       ),

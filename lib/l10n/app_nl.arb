@@ -2674,10 +2674,6 @@
   "tourSkipped": "Overgeslagen",
   "tourDone": "Je hebt de hele rondleiding gezien",
   "tourRestart": "Opnieuw beginnen",
-  "whatsNewBadge": "Nieuw",
-  "whatsNewTitle": "Verloren of gestolen",
-  "whatsNewBody": "Sla op waar je je passen bewaart en het blokkeernummer van elke bank. Ben je je portemonnee kwijt, dan blokkeer je alles in een paar minuten.",
-  "whatsNewDismiss": "Begrepen",
   "tutorialAddRecordMoreDetails2": "Meer details bevat de extra's: notities, herhaling, van wie het item is, waar je het bewaart, vergrendeling en foto's. Open het alleen als je het nodig hebt.",
   "tutorialAddRecordProtect2": "Vergrendel een item zodat je vingerafdruk of schermvergrendeling nodig is om het te tonen. Kies waar je het bewaart, zoals je portemonnee, en voeg foto's van het document toe.",
   "tutorialSmartLostWallet2": "Portemonnee kwijt? Zie alles wat erin zat, bel elke bank met één tik en volg de stappen voor de rest.",
@@ -4648,5 +4644,8 @@
   "forwardCodeWrong": "Die code is onjuist of verlopen.",
   "forwardSenderError": "Dit adres kan niet worden toegevoegd. Controleer het en probeer het opnieuw.",
   "forwardRelayNote": "Je hebt je e-mailadres verborgen toen je inlogde met Apple, dus niemand kan vanaf dat adres sturen. Voeg het adres toe waarvandaan je doorstuurt.",
-  "forwardUnverified": "Er kon niet worden bevestigd dat deze e-mail van jou kwam, dus hij is niet gelezen."
+  "forwardUnverified": "Er kon niet worden bevestigd dat deze e-mail van jou kwam, dus hij is niet gelezen.",
+  "familyIntroNoPhone": "Houd de records bij van de mensen voor wie je zorgt. Hun herinneringen tonen hun naam, zodat je weet van wie het record is. Ze hebben geen eigen telefoon of account nodig.",
+  "householdCreateIntroOwnPhone": "Voor gezinsleden met een eigen telefoon. {count, plural, one{Nodig {count} ander Vaultara-account uit voor je huishouden.} other{Nodig maximaal {count} andere Vaultara-accounts uit voor je huishouden.}} Iedereen krijgt Premium via jouw abonnement en houdt zijn eigen records privé. Jij kiest welke records iedereen kan zien.",
+  "profileVersion": "Versie {version}"
 }

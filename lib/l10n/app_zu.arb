@@ -2666,10 +2666,6 @@
   "tourSkipped": "Kweqiwe",
   "tourDone": "Ubone lonke uhambo",
   "tourRestart": "Qala kabusha",
-  "whatsNewBadge": "Okusha",
-  "whatsNewTitle": "Ilahlekile noma intshontshiwe",
-  "whatsNewBody": "Londoloza lapho ugcina khona amakhadi akho nenombolo yokuvimba yebhange ngalinye. Uma ulahlekelwa yisikhwama, uvimba konke emizuzwini.",
-  "whatsNewDismiss": "Ngiyaqonda",
   "tutorialAddRecordMoreDetails2": "Imininingwane eyengeziwe iqukethe okwengeziwe: amanothi, ukuphindaphinda, ukuthi ngeyani, lapho uyigcina khona, ukukhiya nezithombe. Yivule kuphela uma uyidinga.",
   "tutorialAddRecordProtect2": "Khiya irekhodi ukuze lidinge isigxivizo somunwe noma ukukhiya isikrini ngaphambi kokuboniswa. Khetha lapho uligcina khona, njengesikhwama sakho, bese wengeza izithombe zombhalo.",
   "tutorialSmartLostWallet2": "Ulahlekelwe yisikhwama? Bona konke obekukuso, shayela ibhange ngalinye ngokuthinta okukodwa bese ulandela izinyathelo zokunye.",
@@ -4640,5 +4636,8 @@
   "forwardCodeWrong": "Leyo khodi ayilungile noma iphelelwe yisikhathi.",
   "forwardSenderError": "Leli kheli alikwazi ukwengezwa. Lihlole bese uzama futhi.",
   "forwardRelayNote": "Ufihle i-imeyili yakho ngesikhathi ungena nge-Apple, ngakho akekho ongathumela kuleli kheli. Engeza ikheli odlulisela ngalo.",
-  "forwardUnverified": "Akukwazanga ukuqinisekiswa ukuthi le imeyili ivela kuwe, ngakho ayifundwanga."
+  "forwardUnverified": "Akukwazanga ukuqinisekiswa ukuthi le imeyili ivela kuwe, ngakho ayifundwanga.",
+  "familyIntroNoPhone": "Landelela amarekhodi abantu obanakekelayo. Izikhumbuzo zabo zikhombisa igama labo ukuze wazi ukuthi irekhodi ngelikabani. Abadingi ifoni noma i-akhawunti yabo.",
+  "householdCreateIntroOwnPhone": "Kumalungu omndeni anefoni yawo. {count, plural, one{Mema i-akhawunti e-{count} ye-Vaultara emzini wakho.} other{Mema kufika ezi-akhawunti ezingu-{count} ze-Vaultara emzini wakho.}} Umuntu ngamunye uthola i-Premium ngohlelo lwakho futhi agcine amarekhodi akhe ayimfihlo. Wena ukhetha ukuthi yimaphi amarekhodi wonke umuntu angawabona.",
+  "profileVersion": "Inguqulo {version}"
 }

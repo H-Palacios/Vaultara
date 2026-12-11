@@ -66,24 +66,21 @@ class _SignOutButtonState extends State<SignOutButton> {
                 height: 18,
                 child: CircularProgressIndicator(
                   strokeWidth: 2.2,
-                  color: scheme.primary,
+                  color: scheme.onSecondaryContainer,
                 ),
               )
-            : Icon(Icons.logout_rounded, size: 18, color: scheme.primary),
+            : Icon(Icons.logout_rounded, size: 18, color: scheme.onSecondaryContainer),
         label: Text(
           t.profile_sign_out_title,
           style: TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w800,
-            color: scheme.primary,
+            color: scheme.onSecondaryContainer,
           ),
         ),
         style: OutlinedButton.styleFrom(
           padding: const EdgeInsets.symmetric(vertical: 14),
-          side: BorderSide(
-            color: scheme.primary.withValues(alpha: 0.45),
-            width: 1,
-          ),
+          side: BorderSide.none,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
