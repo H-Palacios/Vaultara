@@ -23,7 +23,6 @@ import 'package:vaultara/features/reminders/services/daily_digest_service.dart';
 import 'package:vaultara/features/family/logic/record_display_name.dart';
 import 'package:vaultara/features/platform/background_notification_actions.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/user_name.dart';
 import 'package:vaultara/core/navigation/navigator_key.dart';
 import 'package:vaultara/features/reminders/logic/reminder_plan.dart';
@@ -408,7 +407,7 @@ class ReminderScheduler {
     final name = (firstName ?? '').trim().isNotEmpty
         ? firstName!.trim()
         : UserName.first;
-    final person = PeopleRepository.byId(item.holderId)?.name;
+    final person = RecordDisplayName.holderOf(item);
     final details = <String, NotificationDetails>{};
     NotificationDetails detailsFor(String sound) => details.putIfAbsent(
       sound,

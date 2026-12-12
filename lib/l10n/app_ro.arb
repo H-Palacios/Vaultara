@@ -732,7 +732,7 @@
   "familyPickerLabel": "A cui este această înregistrare?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Treci la Familie",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Familie",
   "familyProfileTileSubtitle": "Urmărește înregistrările persoanelor de care ai grijă",
   "planSwitchNote": "Google Play îți schimbă planul imediat și îți oferă credit pentru timpul rămas. Nu plătești niciodată de două ori.",

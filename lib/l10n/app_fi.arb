@@ -750,7 +750,7 @@
   "familyPickerLabel": "Kenen tietue tämä on?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Hanki Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Perhe",
   "familyProfileTileSubtitle": "Seuraa läheistesi tietueita",
   "planSwitchNote": "Google Play vaihtaa tilauksesi heti ja hyvittää jäljellä olevan ajan. Sinua ei koskaan veloiteta kahdesti.",

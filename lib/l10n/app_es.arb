@@ -739,7 +739,7 @@
   "familyPickerLabel": "¿De quién es este registro?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Obtener Familia",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} de {person}",
   "familyProfileTileTitle": "Familia",
   "familyProfileTileSubtitle": "Lleva el control de los registros de las personas que cuidas",
   "planSwitchNote": "Google Play cambia tu plan al instante y te da crédito por el tiempo que te queda. Nunca se te cobra dos veces.",

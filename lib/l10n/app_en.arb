@@ -1483,9 +1483,9 @@
   "@familyPlanBuy": {
     "description": "Buy button on the Family plan card"
   },
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{person}'s {recordName}",
   "@familyRecordDisplayName": {
-    "description": "Record name with the person's name in front, used in reminder notifications, e.g. Thabo: Passport",
+    "description": "A record named as belonging to a person or a pet, used in insights, lists and reminders, e.g. Bella's Rabies Vaccination",
     "placeholders": {
       "person": {
         "type": "String"
@@ -6553,7 +6553,7 @@
   "@smartInsightCostIncreaseHeading": {
     "description": "Smart insight heading when a record's latest renewal cost was clearly higher than the one before"
   },
-  "smartInsightCostIncreaseBody": "Your {name} renewal cost went up {percent}% compared with last time.",
+  "smartInsightCostIncreaseBody": "The renewal cost for {name} went up {percent}% compared with last time.",
   "@smartInsightCostIncreaseBody": {
     "description": "Smart insight body. name is the record name, percent is the increase",
     "placeholders": {

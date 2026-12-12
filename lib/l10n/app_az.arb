@@ -482,7 +482,7 @@
   "familyPickerLabel": "Bu sənəd kimindir?",
   "familyPlanName": "Ailə",
   "familyPlanBuy": "Ailə planını al",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Ailə",
   "familyProfileTileSubtitle": "Qayğısına qaldığınız insanların sənədlərini izləyin",
   "planSwitchNote": "Google Play planınızı dərhal dəyişir və qalan vaxt üçün sizə kredit verir. Sizdən heç vaxt iki dəfə ödəniş alınmır.",

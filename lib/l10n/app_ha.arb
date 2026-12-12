@@ -744,7 +744,7 @@
   "familyPickerLabel": "Rikodin wane ne wannan?",
   "familyPlanName": "Iyali",
   "familyPlanBuy": "Samu Iyali",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} na {person}",
   "familyProfileTileTitle": "Iyali",
   "familyProfileTileSubtitle": "Bibiyi rikodin mutanen da kake kula da su",
   "planSwitchNote": "Google Play yana canza tsarinka nan take kuma yana ba ka kiredit na lokacin da ya rage maka. Ba za a taɓa cire maka kuɗi sau biyu ba.",

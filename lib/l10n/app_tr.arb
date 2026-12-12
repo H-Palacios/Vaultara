@@ -732,7 +732,7 @@
   "familyPickerLabel": "Bu kayıt kime ait?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family'yi edinin",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Aile",
   "familyProfileTileSubtitle": "Baktığınız kişilerin kayıtlarını takip edin",
   "planSwitchNote": "Google Play planınızı hemen değiştirir ve kalan süreniz için size kredi verir. Asla iki kez ücretlendirilmezsiniz.",

@@ -737,7 +737,7 @@
   "familyPickerLabel": "של מי הרשומה הזו?",
   "familyPlanName": "משפחתי",
   "familyPlanBuy": "שדרג למשפחתי",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} של {person}",
   "familyProfileTileTitle": "משפחה",
   "familyProfileTileSubtitle": "עקוב אחר הרשומות של האנשים שאתה דואג להם",
   "planSwitchNote": "Google Play מחליף את התוכנית שלך מיד ומזכה אותך על הזמן שנותר. לעולם לא תחויב פעמיים.",

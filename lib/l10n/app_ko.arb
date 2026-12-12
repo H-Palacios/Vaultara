@@ -732,7 +732,7 @@
   "familyPickerLabel": "누구의 기록인가요?",
   "familyPlanName": "가족",
   "familyPlanBuy": "가족 요금제 시작",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{person}의 {recordName}",
   "familyProfileTileTitle": "가족",
   "familyProfileTileSubtitle": "돌보는 사람들의 기록 관리",
   "planSwitchNote": "Google Play에서 요금제가 바로 변경되며 남은 기간만큼 크레딧이 적용됩니다. 이중으로 청구되는 일은 없습니다.",

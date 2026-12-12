@@ -482,7 +482,7 @@
   "familyPickerLabel": "Bu yozuv kimniki?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Familyga oʻtish",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Oila",
   "familyProfileTileSubtitle": "Gʻamxoʻrlik qiladigan odamlaringiz yozuvlarini kuzating",
   "planSwitchNote": "Google Play tarifingizni darhol almashtiradi va qolgan vaqtingiz uchun kredit beradi. Sizdan hech qachon ikki marta pul olinmaydi.",

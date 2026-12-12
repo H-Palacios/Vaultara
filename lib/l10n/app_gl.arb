@@ -744,7 +744,7 @@
   "familyPickerLabel": "De quen é este rexistro?",
   "familyPlanName": "Familia",
   "familyPlanBuy": "Obter Familia",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} de {person}",
   "familyProfileTileTitle": "Familia",
   "familyProfileTileSubtitle": "Controla os rexistros das persoas que coidas",
   "planSwitchNote": "Google Play cambia o teu plan ao momento e dáche crédito polo tempo que che queda. Nunca se che cobra dúas veces.",

@@ -770,7 +770,7 @@
   "familyPickerLabel": "لمن هذا السجل؟",
   "familyPlanName": "العائلة",
   "familyPlanBuy": "احصل على خطة العائلة",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "العائلة",
   "familyProfileTileSubtitle": "تابع سجلات الأشخاص الذين ترعاهم",
   "planSwitchNote": "يبدّل Google Play خطتك فورًا ويمنحك رصيدًا مقابل الوقت المتبقي. لن تُحاسب مرتين أبدًا.",

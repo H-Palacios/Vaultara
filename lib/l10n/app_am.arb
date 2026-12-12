@@ -770,7 +770,7 @@
   "familyPickerLabel": "ይህ የማን መዝገብ ነው?",
   "familyPlanName": "ቤተሰብ",
   "familyPlanBuy": "ቤተሰብ ያግኙ",
-  "familyRecordDisplayName": "{person}፦ {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "ቤተሰብ",
   "familyProfileTileSubtitle": "የሚንከባከቧቸውን ሰዎች መዝገቦች ይከታተሉ",
   "planSwitchNote": "Google Play ዕቅድዎን ወዲያውኑ ይቀይራል፣ ለቀረው ጊዜም ክሬዲት ይሰጥዎታል። በፍጹም ሁለት ጊዜ አይከፍሉም።",

@@ -750,7 +750,7 @@
   "familyPickerLabel": "Kura ieraksts tas ir?",
   "familyPlanName": "Ģimene",
   "familyPlanBuy": "Iegūt Ģimene",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Ģimene",
   "familyProfileTileSubtitle": "Sekojiet to cilvēku ierakstiem, par kuriem rūpējaties",
   "planSwitchNote": "Google Play nekavējoties maina jūsu plānu un ieskaita atlikušo laiku. Maksa no jums nekad netiek iekasēta divreiz.",

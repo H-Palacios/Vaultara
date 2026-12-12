@@ -737,7 +737,7 @@
   "familyPickerLabel": "Hver á þessa færslu?",
   "familyPlanName": "Fjölskylda",
   "familyPlanBuy": "Fá Fjölskyldu",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Fjölskylda",
   "familyProfileTileSubtitle": "Haltu utan um færslur fólksins sem þú annast",
   "planSwitchNote": "Google Play skiptir um leið strax og gefur þér inneign fyrir tímann sem þú átt eftir. Þú greiðir aldrei tvisvar.",

@@ -732,7 +732,7 @@
   "familyPickerLabel": "Czyj to rekord?",
   "familyPlanName": "Rodzinny",
   "familyPlanBuy": "Wybierz Rodzinny",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Rodzina",
   "familyProfileTileSubtitle": "Śledź rekordy osób, którymi się opiekujesz",
   "planSwitchNote": "Google Play od razu zmienia twój plan i zalicza ci pozostały czas. Nigdy nie płacisz podwójnie.",

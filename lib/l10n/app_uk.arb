@@ -749,7 +749,7 @@
   "familyPickerLabel": "Чий це запис?",
   "familyPlanName": "Сімейний",
   "familyPlanBuy": "Отримати «Сімейний»",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Сім'я",
   "familyProfileTileSubtitle": "Стежте за записами людей, про яких ви дбаєте",
   "planSwitchNote": "Google Play одразу змінить ваш тариф і зарахує час, що залишився. Двічі платити не доведеться.",

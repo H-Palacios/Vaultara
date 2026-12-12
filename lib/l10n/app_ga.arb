@@ -744,7 +744,7 @@
   "familyPickerLabel": "Cé leis an taifead seo?",
   "familyPlanName": "Teaghlach",
   "familyPlanBuy": "Faigh Teaghlach",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Teaghlach",
   "familyProfileTileSubtitle": "Coinnigh súil ar thaifid na ndaoine a dtugann tú aire dóibh",
   "planSwitchNote": "Athraíonn Google Play do phlean láithreach agus tugann sé creidmheas duit as an am atá fágtha agat. Ní ghearrtar táille ort faoi dhó choíche.",

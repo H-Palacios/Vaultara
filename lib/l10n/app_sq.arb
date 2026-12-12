@@ -746,7 +746,7 @@
   "familyPickerLabel": "I kujt është ky regjistrim?",
   "familyPlanName": "Familja",
   "familyPlanBuy": "Merrni Familja",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Familja",
   "familyProfileTileSubtitle": "Ndiqni regjistrimet e njerëzve për të cilët kujdeseni",
   "planSwitchNote": "Google Play e ndryshon planin tuaj menjëherë dhe ju jep kredit për kohën që ju ka mbetur. Nuk paguani kurrë dy herë.",

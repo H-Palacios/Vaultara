@@ -744,7 +744,7 @@
   "familyPickerLabel": "Kanino ang rekord na ito?",
   "familyPlanName": "Pamilya",
   "familyPlanBuy": "Kunin ang Pamilya",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ni {person}",
   "familyProfileTileTitle": "Pamilya",
   "familyProfileTileSubtitle": "Subaybayan ang mga rekord ng mga taong inaalagaan mo",
   "planSwitchNote": "Agad na pinapalitan ng Google Play ang plan mo at binibigyan ka ng credit para sa natitirang oras. Hindi ka kailanman sisingilin nang dalawang beses.",

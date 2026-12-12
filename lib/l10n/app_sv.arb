@@ -725,7 +725,7 @@
   "familyPickerLabel": "Vems post är det här?",
   "familyPlanName": "Familj",
   "familyPlanBuy": "Skaffa Familj",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{person}s {recordName}",
   "familyProfileTileTitle": "Familj",
   "familyProfileTileSubtitle": "Håll koll på poster för personer du tar hand om",
   "planSwitchNote": "Google Play byter ditt abonnemang direkt och ger dig kredit för den tid du har kvar. Du debiteras aldrig två gånger.",

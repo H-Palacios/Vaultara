@@ -750,7 +750,7 @@
   "familyPickerLabel": "Kié ez a bejegyzés?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Family előfizetése",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Család",
   "familyProfileTileSubtitle": "Kövesse nyomon azoknak a bejegyzéseit, akikről gondoskodik",
   "planSwitchNote": "A Google Play azonnal váltja a csomagját, és jóváírja a hátralévő időt. Soha nem kell kétszer fizetnie.",

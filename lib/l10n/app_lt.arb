@@ -750,7 +750,7 @@
   "familyPickerLabel": "Kieno tai įrašas?",
   "familyPlanName": "Šeima",
   "familyPlanBuy": "Įsigyti Šeimos planą",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Šeima",
   "familyProfileTileSubtitle": "Sekite įrašus žmonių, kuriais rūpinatės",
   "planSwitchNote": "Google Play iš karto pakeičia jūsų planą ir įskaito likusį laiką. Mokestis niekada nenuskaičiuojamas du kartus.",

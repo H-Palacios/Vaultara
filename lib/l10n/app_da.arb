@@ -763,7 +763,7 @@
   "familyPickerLabel": "Hvis post er det?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Få Familie",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{person}s {recordName}",
   "familyProfileTileTitle": "Familie",
   "familyProfileTileSubtitle": "Hold styr på poster for dem, du tager dig af",
   "planSwitchNote": "Google Play skifter dit abonnement med det samme og giver dig kredit for den tid, du har tilbage. Du bliver aldrig opkrævet to gange.",

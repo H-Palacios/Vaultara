@@ -732,7 +732,7 @@
   "familyPickerLabel": "Kven si oppføring er dette?",
   "familyPlanName": "Familie",
   "familyPlanBuy": "Skaff Familie",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} til {person}",
   "familyProfileTileTitle": "Familie",
   "familyProfileTileSubtitle": "Hald oversikt over oppføringane til dei du tek deg av",
   "planSwitchNote": "Google Play byter abonnementet ditt med ein gong og gir deg kreditt for tida du har att. Du blir aldri belasta to gonger.",

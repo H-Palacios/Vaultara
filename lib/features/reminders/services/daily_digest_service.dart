@@ -9,7 +9,6 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:timezone/timezone.dart' as tz;
 
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/data/user_name.dart';
 import 'package:vaultara/core/navigation/navigator_key.dart';
@@ -241,7 +240,7 @@ class DailyDigestService {
         offsetDays: Dates.daysBetween(day, record.expiryDate),
         expiryDate: record.expiryDate,
         recordName: record.name,
-        personName: PeopleRepository.byId(record.holderId)?.name,
+        personName: RecordDisplayName.holderOf(record),
         firstName: UserName.first,
         locked: record.locked,
         isLead: false,

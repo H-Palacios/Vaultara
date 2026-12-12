@@ -750,7 +750,7 @@
   "familyPickerLabel": "Бұл кімнің жазбасы?",
   "familyPlanName": "Отбасы",
   "familyPlanBuy": "Отбасы тарифін алу",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Отбасы",
   "familyProfileTileSubtitle": "Өзіңіз қамқорлық жасайтын адамдардың жазбаларын бақылаңыз",
   "planSwitchNote": "Google Play тарифіңізді бірден ауыстырады және қалған уақытыңыз үшін кредит береді. Сізден ешқашан екі рет ақы алынбайды.",

@@ -737,7 +737,7 @@
   "familyPickerLabel": "Čiji je ovo zapis?",
   "familyPlanName": "Obiteljski",
   "familyPlanBuy": "Odaberi Obiteljski",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Obitelj",
   "familyProfileTileSubtitle": "Pratite zapise osoba o kojima brinete",
   "planSwitchNote": "Google Play odmah mijenja vaš plan i daje vam kredit za preostalo vrijeme. Nikada vam se ne naplaćuje dvaput.",

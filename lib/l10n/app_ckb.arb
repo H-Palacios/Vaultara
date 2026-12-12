@@ -732,7 +732,7 @@
   "familyPickerLabel": "ئەم تۆمارە هی کێیە؟",
   "familyPlanName": "خێزان",
   "familyPlanBuy": "وەرگرتنی خێزان",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "خێزان",
   "familyProfileTileSubtitle": "تۆماری ئەو کەسانە بپارێزە کە ئاگاداریانی",
   "planSwitchNote": "Google Play دەستبەجێ پلانەکەت دەگۆڕێت و بۆ ئەو کاتەی ماوەتەوە کرێدیتت پێدەدات. هەرگیز دوو جار پارەت لێ وەرناگیرێت.",

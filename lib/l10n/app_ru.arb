@@ -707,7 +707,7 @@
   "familyPickerLabel": "Чья это запись?",
   "familyPlanName": "Семейный",
   "familyPlanBuy": "Подключить «Семейный»",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Семья",
   "familyProfileTileSubtitle": "Записи людей, о которых вы заботитесь",
   "planSwitchNote": "Google Play сразу сменит ваш тариф и зачтёт оставшееся время. Дважды платить не придётся.",

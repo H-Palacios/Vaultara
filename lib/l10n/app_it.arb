@@ -737,7 +737,7 @@
   "familyPickerLabel": "Di chi è questo record?",
   "familyPlanName": "Famiglia",
   "familyPlanBuy": "Scegli Famiglia",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} di {person}",
   "familyProfileTileTitle": "Famiglia",
   "familyProfileTileSubtitle": "Gestisci i record delle persone di cui ti occupi",
   "planSwitchNote": "Google Play cambia subito il tuo piano e ti accredita il tempo che ti resta. Non ti verrà mai addebitato due volte.",

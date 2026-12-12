@@ -732,7 +732,7 @@
   "familyPickerLabel": "Diiwaankan yaa leh?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Hel Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ee {person}",
   "familyProfileTileTitle": "Qoyska",
   "familyProfileTileSubtitle": "La soco diiwaannada dadka aad daryeesho",
   "planSwitchNote": "Google Play isla markiiba wuu beddelaa qorshahaaga, wuxuuna kuu xisaabiyaa waqtiga kuu haray. Weligaa laba jeer lacag lagaama qaado.",

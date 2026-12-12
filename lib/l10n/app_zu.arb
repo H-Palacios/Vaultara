@@ -724,7 +724,7 @@
   "familyPickerLabel": "Leli rekhodi ngelikabani?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Thola i-Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Umndeni",
   "familyProfileTileSubtitle": "Landelela amarekhodi abantu obanakekelayo",
   "planSwitchNote": "I-Google Play ishintsha uhlelo lwakho ngokushesha futhi ikunikeze ikhredithi yesikhathi esisele. Awusoze wakhokhiswa kabili.",

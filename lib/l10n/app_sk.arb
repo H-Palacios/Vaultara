@@ -732,7 +732,7 @@
   "familyPickerLabel": "Čí je tento záznam?",
   "familyPlanName": "Rodina",
   "familyPlanBuy": "Získať Rodinu",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Rodina",
   "familyProfileTileSubtitle": "Sledujte záznamy ľudí, o ktorých sa staráte",
   "planSwitchNote": "Google Play vám tarifu zmení okamžite a za zostávajúci čas vám poskytne kredit. Nikdy nezaplatíte dvakrát.",

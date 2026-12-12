@@ -14,8 +14,8 @@ class ReminderText {
 /// The code picks the case (today, tomorrow, a number of days, the last
 /// reminder, after expiry) instead of relying on "=0" and "=1" plural
 /// branches, which some languages also use for other numbers. A record of
-/// someone in the family is named as theirs, and a locked record is never
-/// named at all.
+/// someone in the family or of a pet is named as theirs, and a locked record
+/// is never named at all.
 class ReminderCopy {
   const ReminderCopy._();
 

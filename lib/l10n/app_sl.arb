@@ -732,7 +732,7 @@
   "familyPickerLabel": "Čigav je ta zapis?",
   "familyPlanName": "Družina",
   "familyPlanBuy": "Pridobi Družina",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Družina",
   "familyProfileTileSubtitle": "Spremljajte zapise ljudi, za katere skrbite",
   "planSwitchNote": "Google Play vaš paket zamenja takoj in vam za preostali čas dodeli dobroimetje. Nikoli ne plačate dvakrat.",

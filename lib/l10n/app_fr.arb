@@ -744,7 +744,7 @@
   "familyPickerLabel": "À qui appartient cet enregistrement ?",
   "familyPlanName": "Famille",
   "familyPlanBuy": "Passer à Famille",
-  "familyRecordDisplayName": "{person} : {recordName}",
+  "familyRecordDisplayName": "{recordName} de {person}",
   "familyProfileTileTitle": "Famille",
   "familyProfileTileSubtitle": "Suivez les enregistrements des personnes dont vous vous occupez",
   "planSwitchNote": "Google Play change votre offre immédiatement et vous crédite le temps restant. Vous n'êtes jamais facturé deux fois.",

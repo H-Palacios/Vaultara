@@ -739,7 +739,7 @@
   "familyPickerLabel": "Σε ποιον ανήκει αυτή η εγγραφή;",
   "familyPlanName": "Οικογενειακό",
   "familyPlanBuy": "Αποκτήστε το Οικογενειακό",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Οικογένεια",
   "familyProfileTileSubtitle": "Παρακολουθήστε τις εγγραφές των ατόμων που φροντίζετε",
   "planSwitchNote": "Το Google Play αλλάζει αμέσως το πρόγραμμά σας και σας δίνει πίστωση για τον χρόνο που απομένει. Δεν χρεώνεστε ποτέ δύο φορές.",

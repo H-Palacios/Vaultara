@@ -739,7 +739,7 @@
   "familyPickerLabel": "Hvem tilhører denne oppføringen?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Få Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} til {person}",
   "familyProfileTileTitle": "Familie",
   "familyProfileTileSubtitle": "Hold oversikt over oppføringene til de du tar vare på",
   "planSwitchNote": "Google Play bytter abonnementet ditt med en gang og gir deg kreditt for tiden du har igjen. Du blir aldri belastet to ganger.",

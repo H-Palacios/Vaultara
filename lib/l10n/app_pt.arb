@@ -732,7 +732,7 @@
   "familyPickerLabel": "De quem é este registo?",
   "familyPlanName": "Família",
   "familyPlanBuy": "Obter Família",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} de {person}",
   "familyProfileTileTitle": "Família",
   "familyProfileTileSubtitle": "Acompanhe os registos das pessoas de quem cuida",
   "planSwitchNote": "O Google Play muda o seu plano de imediato e dá-lhe crédito pelo tempo que lhe resta. Nunca é cobrado duas vezes.",

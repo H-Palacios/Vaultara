@@ -482,7 +482,7 @@
   "familyPickerLabel": "Чий е този запис?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Вземете Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} на {person}",
   "familyProfileTileTitle": "Семейство",
   "familyProfileTileSubtitle": "Следете записите на хората, за които се грижите",
   "planSwitchNote": "Google Play сменя плана ви веднага и ви дава кредит за оставащото време. Никога не плащате два пъти.",

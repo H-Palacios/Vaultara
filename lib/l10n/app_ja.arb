@@ -744,7 +744,7 @@
   "familyPickerLabel": "誰の記録ですか？",
   "familyPlanName": "ファミリー",
   "familyPlanBuy": "ファミリーを購入",
-  "familyRecordDisplayName": "{person}：{recordName}",
+  "familyRecordDisplayName": "{person}の{recordName}",
   "familyProfileTileTitle": "家族",
   "familyProfileTileSubtitle": "あなたが面倒を見ている人の記録を管理",
   "planSwitchNote": "Google Play ですぐにプランが切り替わり、残りの期間分はクレジットとして反映されます。二重に請求されることはありません。",

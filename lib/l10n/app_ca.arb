@@ -763,7 +763,7 @@
   "familyPickerLabel": "De qui és aquest registre?",
   "familyPlanName": "Family",
   "familyPlanBuy": "Obtén Family",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} de {person}",
   "familyProfileTileTitle": "Família",
   "familyProfileTileSubtitle": "Fes el seguiment dels registres de les persones que tens a càrrec",
   "planSwitchNote": "Google Play canvia el teu pla a l'instant i et dona crèdit pel temps que et queda. Mai no se't cobrarà dues vegades.",

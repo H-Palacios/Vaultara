@@ -750,7 +750,7 @@
   "familyPickerLabel": "Бул кимдин жазуусу?",
   "familyPlanName": "Үй-бүлө",
   "familyPlanBuy": "Үй-бүлө тарифин алуу",
-  "familyRecordDisplayName": "{person}: {recordName}",
+  "familyRecordDisplayName": "{recordName} ({person})",
   "familyProfileTileTitle": "Үй-бүлө",
   "familyProfileTileSubtitle": "Сиз кам көргөн адамдардын жазууларын көзөмөлдөңүз",
   "planSwitchNote": "Google Play тарифиңизди дароо алмаштырат жана калган убактыңыз үчүн кредит берет. Сизден эч качан эки жолу акы алынбайт.",
