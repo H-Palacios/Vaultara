@@ -381,12 +381,12 @@
   "profileFamilyActiveTitle": "A Family csomag aktív",
   "profileBusinessActiveTitle": "Az Üzleti csomag aktív",
   "profileIndividualActiveTitle": "Az Egyéni csomag aktív",
-  "profileIndividualActiveSubtitle": "Kérdezze a Vaultarát, utazási tervek, korlátlan bejegyzés és fotó.",
+  "profileIndividualActiveSubtitle": "Ivy, utazási tervek, korlátlan bejegyzés és fotó.",
   "profileFamilyActiveSubtitle": "Minden, ami az Egyéni csomagban van, a háztartás minden tagjának.",
   "profileBusinessActiveSubtitle": "Minden, ami az Egyéni csomagban van, a csapatának, munkatársi bejegyzésekkel és ügyfélhivatkozásokkal.",
   "profile_premium_upgrade_title": "Frissítés Premiumra",
   "profile_premium_active_subtitle": "Speciális emlékeztetők feloldva.",
-  "profile_premium_upgrade_subtitle": "Kérdezze a Vaultarát, utazási tervek, korlátlan bejegyzés és fotó.",
+  "profile_premium_upgrade_subtitle": "Ivy, utazási tervek, korlátlan bejegyzés és fotó.",
   "profile_manage_cancel_hint": "Kezelje vagy mondja le bármikor a Google Playen.",
   "profile_manage_subscription_button": "Előfizetés kezelése",
   "plansTitle": "Csomagok",
@@ -1657,7 +1657,7 @@
   "householdIncludedBusiness": "{owner} Üzleti csomagja tartalmazza",
   "householdIncludedFamilyNoName": "A háztartása Family csomagja tartalmazza",
   "householdIncludedBusinessNoName": "A háztartása Üzleti csomagja tartalmazza",
-  "assistantTitle": "Kérdezze a Vaultarát",
+  "assistantTitle": "Kérdezze Ivyt",
   "assistantTileSubtitle": "Kérdezzen bejegyzésekről, utazásokról és beállításokról egyszerű szavakkal",
   "assistantIntro": "Kérdezzen a bejegyzéseiről és a megújításokról. Új bejegyzéseket is elő tudok készíteni, hogy Ön ellenőrizhesse őket.",
   "assistantHint": "Kérdezzen bejegyzésekről, utazásokról vagy az appról",
@@ -1674,7 +1674,7 @@
   "assistantErrorBusy": "A Ivy jelenleg elfoglalt. Kérjük, próbálja újra egy pillanat múlva.",
   "assistantErrorFailed": "Valami hiba történt. Kérjük, próbálja újra.",
   "assistantRetry": "Próbálja újra",
-  "assistantPremiumTitle": "A Premium része: Kérdezze a Vaultarát",
+  "assistantPremiumTitle": "Ivy a Premium része",
   "assistantPremiumBody": "Frissítsen Premiumra, hogy kérdezhessen a bejegyzéseiről, utazásairól és beállításairól, és egyszerű szavakkal módosíthasson.",
   "assistantSeePlans": "Csomagok megtekintése",
   "assistantEmptyReply": "Nem találtam választ. Próbálja meg másképp megfogalmazni a kérdést.",
@@ -2000,7 +2000,7 @@
   "secStoreGoogle": "Google Play",
   "secStoreApple": "App Store",
   "assistantActionFailed": "Ezt nem sikerült menteni. Ellenőrizze a kapcsolatot, és próbálja újra.",
-  "assistantActionNotPossible": "Ez a módosítás már nem lehetséges. Kérdezze újra a Vaultarát, vagy végezze el a módosítást saját maga.",
+  "assistantActionNotPossible": "Ez a módosítás már nem lehetséges. Kérdezze újra Ivyt, vagy végezze el a módosítást saját maga.",
   "assistantActionOpensForm": "A Megerősítés megnyitja a bejegyzés hozzáadása űrlapot, hogy befejezhesse.",
   "assistantCardCancelled": "Megszakítva",
   "assistantCardDone": "Kész",
@@ -2010,14 +2010,14 @@
   "assistantDeleteNote": "A Helyreállítási központba kerül, ahol 30 napig visszaállíthatja.",
   "assistantHistoryAllDeleted": "Minden csevegés törölve",
   "assistantHistoryDeleteAll": "Összes csevegés törlése",
-  "assistantHistoryDeleteAllBody": "A Kérdezze a Vaultarát funkcióval folytatott összes mentett csevegése törlődik. Ez nem vonható vissza. A bejegyzéseit ez nem érinti.",
+  "assistantHistoryDeleteAllBody": "Az Ivyval folytatott összes mentett csevegése törlődik. Ez nem vonható vissza. A bejegyzéseit ez nem érinti.",
   "assistantHistoryDeleteAllTitle": "Törli az összes csevegést?",
   "assistantHistoryDeleteBody": "Ez a csevegés törlődik a fiókjából. A bejegyzéseit ez nem érinti.",
   "assistantHistoryDeleteChat": "Csevegés törlése",
   "assistantHistoryDeleteFailed": "A csevegést nem sikerült törölni. Ellenőrizze a kapcsolatot, és próbálja újra.",
   "assistantHistoryDeleteTitle": "Törli ezt a csevegést?",
   "assistantHistoryDeleted": "Csevegés törölve",
-  "assistantHistoryEmpty": "Még nincsenek mentett csevegések. A Kérdezze a Vaultarát funkcióval folytatott csevegései itt jelennek meg.",
+  "assistantHistoryEmpty": "Még nincsenek mentett csevegések. Az Ivyval folytatott csevegései itt jelennek meg.",
   "assistantHistoryLoadError": "Nem sikerült betölteni a csevegéseit. Ellenőrizze a kapcsolatot, és próbálja újra.",
   "assistantHistoryNote": "A csevegések a fiókjába mentődnek, így később visszatérhet hozzájuk. 90 nap után automatikusan törlődnek.",
   "assistantHistoryTitle": "Csevegési előzmények",
@@ -2651,7 +2651,7 @@
   "tutorialsSubLostWallet": "Készülj fel most, és cselekedj gyorsan, ha elveszik",
   "tutorialsTitleLifeEvents": "Életesemények",
   "tutorialsSubLifeEvents": "Terv költözéshez, babához, új munkához és máshoz",
-  "tutorialsTitleAsk": "Kérdezze a Vaultarát",
+  "tutorialsTitleAsk": "Kérdezze Ivyt",
   "tutorialsSubAsk": "Csevegj vagy beszélj a tételeiddel",
   "tutorialsTitleBusiness": "Business-eszközök",
   "tutorialsSubBusiness": "Munkatársi dokumentumok, emlékeztetők és jelentések",
@@ -2703,13 +2703,13 @@
   "tourHome3Title": "Utak és tervek",
   "tourHome3Body": "Itt jelennek meg a tervezett utak és a folyamatban lévő élethelyzet-tervek, a hátralévő teendőkkel.",
   "tourHome4Title": "Segítség egy koppintással",
-  "tourHome4Body": "A szikra gomb megnyitja a(z) „Kérdezze a Vaultarát” funkciót. A mellette lévő profil gomb a profilt, a beállításokat és az oktatóanyagokat nyitja meg.",
+  "tourHome4Body": "A szikra gomb megnyitja Ivyt. A mellette lévő profil gomb a profilt, a beállításokat és az oktatóanyagokat nyitja meg.",
   "tourRenew1Title": "Emlékeztető érkezik",
   "tourRenew1Body": "Mielőtt egy tétel lejár, a Vaultara emlékeztet. Az emlékeztetőre koppintva megnyithatod a tételt.",
   "tourRenew2Title": "Mentsd el az új dátumot",
   "tourRenew2Body": "Megújította? Itt válassza ki az új lejárati dátumot, és mentse. Az emlékeztetők átkerülnek az új dátumra.",
   "tourRenew3Title": "Nem tudod, hogyan?",
-  "tourRenew3Body": "Sok tételhez tartozik megújítási ellenőrzőlista. A Kérdezze a Vaultarát megtalálja az országa lépéseit, hivatalos linkekkel.",
+  "tourRenew3Body": "Sok tételhez tartozik megújítási ellenőrzőlista. Ivy megtalálja az országa lépéseit, hivatalos linkekkel.",
   "tourRenew4Title": "Legyen ismétlődő",
   "tourRenew4Body": "Előfizetéseknél és éves fizetéseknél kapcsolja be a Magától megújul opciót, és a dátum magától előre lép.",
   "tourAsk1Title": "Kérdezz a saját szavaiddal",
@@ -3777,7 +3777,7 @@
   "@exportCalendarTileSubtitle": {
     "description": "exportCalendarTileSubtitle"
   },
-  "helpTileSubtitle": "Útmutatók, Kérdezze a Vaultarát és e-mail a támogatásnak",
+  "helpTileSubtitle": "Útmutatók, Ivy és e-mail a támogatásnak",
   "@helpTileSubtitle": {
     "description": "helpTileSubtitle"
   },
@@ -3974,7 +3974,7 @@
   "@coachAppointmentWhere": {
     "description": "coachAppointmentWhere"
   },
-  "coachAskNext": "Kérdezze meg a Vaultarát a következő lépésről",
+  "coachAskNext": "Kérdezze meg Ivyt a következő lépésről",
   "@coachAskNext": {
     "description": "coachAskNext"
   },
@@ -4154,7 +4154,7 @@
   "@talkReady": {
     "description": "talkReady"
   },
-  "talkShortcut": "Beszélgetés a Vaultarával",
+  "talkShortcut": "Beszélgetés Ivyval",
   "@talkShortcut": {
     "description": "talkShortcut"
   },
@@ -4360,7 +4360,7 @@
   "@detailsReference": {
     "description": "Optional record field for a policy, card or document number."
   },
-  "detailsReferenceHelper": "A képernyőn rejtve, és soha nem kerül az Ask Vaultarához.",
+  "detailsReferenceHelper": "A képernyőn rejtve, és soha nem kerül Ivyhoz.",
   "@detailsReferenceHelper": {
     "description": "detailsReferenceHelper"
   },
@@ -4569,7 +4569,7 @@
   "chatNotSaved": "Ez a csevegés nincs mentve. Ami korábban mentve volt belőle, törlődött.",
   "chatForgetTitle": "Csevegés elfelejtése",
   "chatForgetNote": "A csevegés törlődik a fiókodból és a képernyőről.",
-  "secretPassword": "Jelszó soha nem kerül a csevegésbe, és az Ask Vaultarának soha nincs rá szüksége. Az üzenetet nem küldtük el és nem mentettük.",
+  "secretPassword": "Jelszó soha nem kerül a csevegésbe, és Ivynak soha nincs rá szüksége. Az üzenetet nem küldtük el és nem mentettük.",
   "secretCode": "Egyszeri kód soha nem kerül a csevegésbe. A Vaultara soha nem kér ilyet, ezért ne add meg senkinek, aki kéri. Az üzenetet nem küldtük el és nem mentettük.",
   "secretCard": "Kártyaszám soha nem kerül a csevegésbe. Ha egy kártyát követni szeretnél, add hozzá tételként a lejárati dátummal. Az üzenetet nem küldtük el és nem mentettük.",
   "numberEnding": "{last} végű szám",
