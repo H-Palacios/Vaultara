@@ -4678,5 +4678,9 @@
   "forwardUnverified": "Es konnte nicht bestätigt werden, dass diese E-Mail von dir kommt, daher wurde sie nicht gelesen.",
   "familyIntroNoPhone": "Behalte die Einträge der Menschen im Blick, um die du dich kümmerst. Ihre Erinnerungen zeigen ihren Namen, damit du weißt, wessen Eintrag es ist. Ein eigenes Handy oder Konto brauchen sie nicht.",
   "householdCreateIntroOwnPhone": "Für Familienmitglieder mit eigenem Handy. {count, plural, one{Lade {count} weiteres Vaultara-Konto in deinen Haushalt ein.} other{Lade bis zu {count} weitere Vaultara-Konten in deinen Haushalt ein.}} Jede Person erhält Premium über deinen Tarif und behält ihre eigenen privaten Einträge. Du bestimmst, welche Einträge alle sehen können.",
-  "profileVersion": "Version {version}"
+  "profileVersion": "Version {version}",
+  "assistantDoneAdded": "Hinzugefügt",
+  "assistantDoneUpdated": "Aktualisiert",
+  "assistantDoneRenewed": "Verlängert",
+  "assistantDoneRemoved": "Entfernt"
 }

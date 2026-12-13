@@ -4397,5 +4397,9 @@
   "forwardUnverified": "Bu xat sizdan kelgani tasdiqlanmadi, shuning uchun u o'qilmadi.",
   "familyIntroNoPhone": "Gʻamxoʻrlik qiladigan odamlaringiz yozuvlarini kuzatib boring. Ularning eslatmalarida ismi koʻrsatiladi, shuning uchun yozuv kimniki ekanini bilasiz. Ularga oʻz telefoni yoki akkaunti kerak emas.",
   "householdCreateIntroOwnPhone": "Oʻz telefoni bor oila aʼzolari uchun. {count, plural, one{Xonadoningizga yana {count} ta Vaultara hisobini taklif qiling.} other{Xonadoningizga {count} tagacha boshqa Vaultara hisobini taklif qiling.}} Har bir kishi Premiumni sizning tarifingiz orqali oladi va oʻz yozuvlarini maxfiy saqlaydi. Qaysi yozuvlarni hamma koʻrishini siz tanlaysiz.",
-  "profileVersion": "Versiya {version}"
+  "profileVersion": "Versiya {version}",
+  "assistantDoneAdded": "Qo‘shildi",
+  "assistantDoneUpdated": "Yangilandi",
+  "assistantDoneRenewed": "Uzaytirildi",
+  "assistantDoneRemoved": "Olib tashlandi"
 }

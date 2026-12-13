@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Nehat piştrastkirin ku ev e-name ji te hatiye, ji ber vê yekê nehat xwendin.",
   "familyIntroNoPhone": "Tomarên kesên ku tu lê xwedî derdikevî bişopîne. Bîrxistinên wan navê wan nîşan didin da ku tu bizanî tomar a kê ye. Ne hewce ye ku telefon an hesabê wan ê xwe hebe.",
   "householdCreateIntroOwnPhone": "Ji bo endamên malbatê yên ku telefona wan a xwe heye. {count, plural, one{{count} hesabê din ê Vaultara vexwîne malê xwe.} other{Heta {count} hesabên din ên Vaultara vexwîne malê xwe.}} Her kes bi riya plana te Premium distîne û tomarên xwe yên taybet diparêze. Tu hildibijêrî ka kîjan tomar ji hemûyan re xuya bin.",
-  "profileVersion": "Guherto {version}"
+  "profileVersion": "Guherto {version}",
+  "assistantDoneAdded": "Hat zêdekirin",
+  "assistantDoneUpdated": "Nûkirî",
+  "assistantDoneRenewed": "Hat nûkirin",
+  "assistantDoneRemoved": "Hat rakirin"
 }

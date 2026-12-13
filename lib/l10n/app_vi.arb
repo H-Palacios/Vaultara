@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Không thể xác nhận email này đến từ bạn, nên nó chưa được đọc.",
   "familyIntroNoPhone": "Theo dõi bản ghi của những người bạn chăm sóc. Lời nhắc sẽ hiện tên của họ để bạn biết bản ghi đó của ai. Họ không cần điện thoại hay tài khoản riêng.",
   "householdCreateIntroOwnPhone": "Dành cho người nhà có điện thoại riêng. {count, plural, other{Mời tối đa {count} tài khoản Vaultara khác vào hộ gia đình của bạn.}} Mỗi người được dùng Premium qua gói của bạn và giữ các bản ghi riêng tư của mình. Bạn chọn bản ghi nào mọi người có thể xem.",
-  "profileVersion": "Phiên bản {version}"
+  "profileVersion": "Phiên bản {version}",
+  "assistantDoneAdded": "Đã thêm",
+  "assistantDoneUpdated": "Đã cập nhật",
+  "assistantDoneRenewed": "Đã gia hạn",
+  "assistantDoneRemoved": "Đã xóa"
 }

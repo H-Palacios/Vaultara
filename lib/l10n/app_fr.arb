@@ -4659,5 +4659,9 @@
   "forwardUnverified": "Impossible de confirmer que cet e-mail vient de vous, il n'a donc pas été lu.",
   "familyIntroNoPhone": "Suivez les enregistrements des personnes dont vous vous occupez. Leurs rappels affichent leur nom pour que vous sachiez à qui appartient l'enregistrement. Ils n'ont pas besoin de leur propre téléphone ni d'un compte.",
   "householdCreateIntroOwnPhone": "Pour les membres de la famille qui ont leur propre téléphone. {count, plural, one{Invitez {count} autre compte Vaultara dans votre foyer.} other{Invitez jusqu'à {count} autres comptes Vaultara dans votre foyer.}} Chaque personne obtient Premium grâce à votre offre et garde ses propres enregistrements privés. Vous choisissez quels enregistrements tout le monde peut voir.",
-  "profileVersion": "Version {version}"
+  "profileVersion": "Version {version}",
+  "assistantDoneAdded": "Ajouté",
+  "assistantDoneUpdated": "Mis à jour",
+  "assistantDoneRenewed": "Renouvelé",
+  "assistantDoneRemoved": "Supprimé"
 }

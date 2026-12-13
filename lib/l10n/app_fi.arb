@@ -4665,5 +4665,9 @@
   "forwardUnverified": "Ei voitu vahvistaa, että tämä viesti on sinulta, joten sitä ei luettu.",
   "familyIntroNoPhone": "Seuraa läheistesi tietueita. Heidän muistutuksissaan näkyy heidän nimensä, joten tiedät, kenen tietue on kyseessä. He eivät tarvitse omaa puhelinta tai tiliä.",
   "householdCreateIntroOwnPhone": "Perheenjäsenille, joilla on oma puhelin. {count, plural, one{Kutsu {count} toinen Vaultara-tili kotitalouteesi.} other{Kutsu enintään {count} muuta Vaultara-tiliä kotitalouteesi.}} Jokainen saa Premiumin sinun tilauksesi kautta ja pitää omat tietueensa yksityisinä. Sinä päätät, mitkä tietueet kaikki näkevät.",
-  "profileVersion": "Versio {version}"
+  "profileVersion": "Versio {version}",
+  "assistantDoneAdded": "Lisätty",
+  "assistantDoneUpdated": "Päivitetty",
+  "assistantDoneRenewed": "Uusittu",
+  "assistantDoneRemoved": "Poistettu"
 }

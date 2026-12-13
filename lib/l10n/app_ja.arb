@@ -4659,5 +4659,9 @@
   "forwardUnverified": "このメールがあなたから送られたことを確認できなかったため、読み取っていません。",
   "familyIntroNoPhone": "あなたが面倒を見ている人の記録を管理できます。リマインダーには名前が表示されるので、誰の記録かすぐにわかります。自分のスマホやアカウントは必要ありません。",
   "householdCreateIntroOwnPhone": "自分のスマホを持っている家族向けです。{count, plural, other{最大{count}個の他の Vaultara アカウントを世帯に招待できます。}}参加した人はあなたのプランでプレミアムを利用でき、自分の記録は非公開のままです。全員が見られる記録はあなたが選びます。",
-  "profileVersion": "バージョン {version}"
+  "profileVersion": "バージョン {version}",
+  "assistantDoneAdded": "追加しました",
+  "assistantDoneUpdated": "更新済み",
+  "assistantDoneRenewed": "更新済み",
+  "assistantDoneRemoved": "削除しました"
 }

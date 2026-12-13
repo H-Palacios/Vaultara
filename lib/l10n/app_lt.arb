@@ -4665,5 +4665,9 @@
   "forwardUnverified": "Nepavyko patvirtinti, kad šis laiškas iš jūsų, todėl jis nebuvo perskaitytas.",
   "familyIntroNoPhone": "Sekite įrašus žmonių, kuriais rūpinatės. Jų priminimuose rodomas vardas, todėl žinosite, kieno tai įrašas. Jiems nereikia savo telefono ar paskyros.",
   "householdCreateIntroOwnPhone": "Šeimos nariams, turintiems savo telefoną. {count, plural, one{Pakvieskite {count} kitą Vaultara paskyrą į savo namų ūkį.} few{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} many{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} other{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.}} Kiekvienas asmuo gauna Premium per jūsų planą ir išsaugo savo įrašus privačius. Jūs pasirenkate, kuriuos įrašus mato visi.",
-  "profileVersion": "Versija {version}"
+  "profileVersion": "Versija {version}",
+  "assistantDoneAdded": "Pridėta",
+  "assistantDoneUpdated": "Atnaujinta",
+  "assistantDoneRenewed": "Atnaujinta",
+  "assistantDoneRemoved": "Pašalinta"
 }

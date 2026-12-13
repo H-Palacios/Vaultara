@@ -4652,5 +4652,9 @@
   "forwardUnverified": "Enweghị ike ịkwado na email a si n'aka gị, ya mere a gụghị ya.",
   "familyIntroNoPhone": "Soro ndekọ ndị mmadụ ị na-elekọta. Ihe ncheta ha na-egosi aha ha ka ị mara onye nwe ndekọ ahụ. Ha achọghị ekwentị ma ọ bụ akaụntụ nke ha.",
   "householdCreateIntroOwnPhone": "Maka ndị ezinụlọ nwere ekwentị nke ha. {count, plural, other{Kpọọ akaụntụ Vaultara ọzọ ruo {count} ka ha banye n'ụlọ gị.}} Onye ọ bụla na-enweta Premium site n'atụmatụ gị ma na-edebe ndekọ nzuzo nke ha. Ị na-ahọrọ ndekọ ndị onye ọ bụla nwere ike ịhụ.",
-  "profileVersion": "Ụdị {version}"
+  "profileVersion": "Ụdị {version}",
+  "assistantDoneAdded": "Agbakwunyela",
+  "assistantDoneUpdated": "Emelitere",
+  "assistantDoneRenewed": "Emegharịrị ya",
+  "assistantDoneRemoved": "Wepụrụ"
 }

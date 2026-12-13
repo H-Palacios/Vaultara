@@ -4678,5 +4678,9 @@
   "forwardUnverified": "Nije moguće potvrditi da je ovaj e-mail od vas, pa nije pročitan.",
   "familyIntroNoPhone": "Pratite zapise osoba o kojima brinete. Njihovi podsjetnici prikazuju njihovo ime, pa znate čiji je zapis. Ne trebaju vlastiti telefon ni račun.",
   "householdCreateIntroOwnPhone": "Za članove porodice koji imaju vlastiti telefon. {count, plural, one{Pozovite još {count} Vaultara račun u svoje domaćinstvo.} few{Pozovite do {count} druga Vaultara računa u svoje domaćinstvo.} other{Pozovite do {count} drugih Vaultara računa u svoje domaćinstvo.}} Svako dobija Premium putem vašeg plana i zadržava vlastite privatne zapise. Vi birate koje zapise svi mogu vidjeti.",
-  "profileVersion": "Verzija {version}"
+  "profileVersion": "Verzija {version}",
+  "assistantDoneAdded": "Dodano",
+  "assistantDoneUpdated": "Ažurirano",
+  "assistantDoneRenewed": "Obnovljeno",
+  "assistantDoneRemoved": "Uklonjeno"
 }

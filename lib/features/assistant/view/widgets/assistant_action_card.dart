@@ -12,6 +12,9 @@ class AssistantActionCard extends StatelessWidget {
   final VoidCallback onCancel;
   final VoidCallback? onUndo;
 
+  /// What the card says once it is used, such as Added. Null keeps Done.
+  final String? doneText;
+
   const AssistantActionCard({
     super.key,
     required this.preview,
@@ -19,12 +22,20 @@ class AssistantActionCard extends StatelessWidget {
     required this.onConfirm,
     required this.onCancel,
     this.onUndo,
+    this.doneText,
   });
 
   /// New items with several fields show them in two columns, so the card
   /// stays short. Changes keep one row each, with the old value crossed out.
   bool get _grid =>
       preview.rows.length >= 4 && preview.rows.every((r) => r.before == null);
+
+  /// The note, such as 'Confirm opens the add record form', belongs to a card
+  /// that is still waiting. Once the card has been used it is out of date: the
+  /// card is rebuilt after the record exists and would wrongly bring it back.
+  bool get _showsNote =>
+      state == AssistantActionState.pending ||
+      state == AssistantActionState.busy;
 
   List<Widget> _pairs(ColorScheme scheme) {
     final out = <Widget>[
@@ -127,7 +138,7 @@ class AssistantActionCard extends StatelessWidget {
             const SizedBox(height: 6),
             AssistantSourceLinks(sources: preview.links),
           ],
-          if (preview.note != null) ...[
+          if (preview.note != null && _showsNote) ...[
             const SizedBox(height: 6),
             Text(
               preview.note!,
@@ -187,7 +198,7 @@ class AssistantActionCard extends StatelessWidget {
         );
       case AssistantActionState.applied:
         return AssistantDoneLine(
-          text: loc.assistantCardDone,
+          text: doneText ?? loc.assistantCardDone,
           undoLabel: loc.assistantUndo,
           onUndo: onUndo,
         );
@@ -244,14 +255,16 @@ class AssistantDoneLine extends StatelessWidget {
       text: text,
     );
     if (onUndo == null) return line;
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
+    // Done is a status and Undo is the only button, so they sit on two lines.
+    // Side by side they looked like two buttons, and people tapped Done.
+    return Column(
+      mainAxisSize: MainAxisSize.min,
       children: [
-        Flexible(child: line),
-        const SizedBox(width: 8),
+        line,
         TextButton.icon(
+          style: TextButton.styleFrom(visualDensity: VisualDensity.compact),
           onPressed: onUndo,
-          icon: const Icon(Icons.undo_rounded, size: 18),
+          icon: const Icon(Icons.undo_rounded, size: 16),
           label: Text(undoLabel),
         ),
       ],
@@ -398,7 +411,9 @@ class AssistantArchivedProposal extends StatelessWidget {
     switch (proposal.status) {
       case 'applied':
         icon = Icons.check_circle_rounded;
-        status = loc.assistantCardDone;
+        status =
+            AssistantActionPreview.doneTextForStored(loc, proposal.type) ??
+            loc.assistantCardDone;
       case 'opened':
         icon = Icons.open_in_new_rounded;
         status = loc.assistantActionOpened;

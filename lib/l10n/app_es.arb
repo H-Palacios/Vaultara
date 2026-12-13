@@ -4654,5 +4654,9 @@
   "forwardUnverified": "No se pudo confirmar que este correo venga de ti, así que no se leyó.",
   "familyIntroNoPhone": "Lleva el control de los registros de las personas que cuidas. Sus recordatorios muestran su nombre para que sepas de quién es cada registro. No necesitan su propio móvil ni una cuenta.",
   "householdCreateIntroOwnPhone": "Para familiares que tienen su propio móvil. {count, plural, one{Invita a {count} cuenta más de Vaultara a tu hogar.} other{Invita hasta a {count} cuentas más de Vaultara a tu hogar.}} Cada persona tiene Premium con tu plan y mantiene sus propios registros privados. Tú eliges qué registros puede ver todo el mundo.",
-  "profileVersion": "Versión {version}"
+  "profileVersion": "Versión {version}",
+  "assistantDoneAdded": "Añadido",
+  "assistantDoneUpdated": "Actualizado",
+  "assistantDoneRenewed": "Renovado",
+  "assistantDoneRemoved": "Eliminado"
 }

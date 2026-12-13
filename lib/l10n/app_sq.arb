@@ -4661,5 +4661,9 @@
   "forwardUnverified": "Nuk u konfirmua që ky email vjen nga ju, ndaj nuk u lexua.",
   "familyIntroNoPhone": "Ndiqni regjistrimet e njerëzve për të cilët kujdeseni. Kujtesat e tyre tregojnë emrin, që ta dini kujt i përket regjistrimi. Nuk u duhet telefon apo llogari e tyre.",
   "householdCreateIntroOwnPhone": "Për anëtarët e familjes me telefonin e tyre. {count, plural, one{Ftoni edhe {count} llogari tjetër Vaultara në grupin tuaj të shtëpisë.} other{Ftoni deri në {count} llogari të tjera Vaultara në grupin tuaj të shtëpisë.}} Secili merr Premium përmes planit tuaj dhe i mban regjistrimet e veta private. Ju vendosni cilat regjistrime mund t'i shohë kushdo.",
-  "profileVersion": "Versioni {version}"
+  "profileVersion": "Versioni {version}",
+  "assistantDoneAdded": "U shtua",
+  "assistantDoneUpdated": "Përditësuar",
+  "assistantDoneRenewed": "U rinovua",
+  "assistantDoneRemoved": "U hoq"
 }

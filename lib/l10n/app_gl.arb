@@ -4659,5 +4659,9 @@
   "forwardUnverified": "Non se puido confirmar que este correo veña de ti, así que non se leu.",
   "familyIntroNoPhone": "Leva o control dos rexistros das persoas que coidas. Os seus lembretes mostran o seu nome para que saibas de quen é cada rexistro. Non necesitan un teléfono nin unha conta propios.",
   "householdCreateIntroOwnPhone": "Para familiares que teñen o seu propio teléfono. {count, plural, one{Convida {count} conta máis de Vaultara ao teu fogar.} other{Convida ata {count} contas máis de Vaultara ao teu fogar.}} Cada persoa recibe Premium a través do teu plan e mantén os seus propios rexistros privados. Ti escolles que rexistros pode ver todo o mundo.",
-  "profileVersion": "Versión {version}"
+  "profileVersion": "Versión {version}",
+  "assistantDoneAdded": "Engadido",
+  "assistantDoneUpdated": "Actualizado",
+  "assistantDoneRenewed": "Renovado",
+  "assistantDoneRemoved": "Eliminado"
 }

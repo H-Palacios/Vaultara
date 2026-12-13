@@ -4664,5 +4664,9 @@
   "forwardUnverified": "ยืนยันไม่ได้ว่าอีเมลนี้มาจากคุณ จึงไม่ได้อ่าน",
   "familyIntroNoPhone": "ติดตามรายการของคนที่คุณดูแล การเตือนจะแสดงชื่อของพวกเขา เพื่อให้คุณรู้ว่าเป็นรายการของใคร พวกเขาไม่จำเป็นต้องมีโทรศัพท์หรือบัญชีของตัวเอง",
   "householdCreateIntroOwnPhone": "สำหรับสมาชิกในครอบครัวที่มีโทรศัพท์ของตัวเอง {count, plural, other{เชิญบัญชี Vaultara อื่นได้สูงสุด {count} บัญชีเข้าร่วมครัวเรือนของคุณ}} ทุกคนจะได้ใช้ Premium ผ่านแผนของคุณ และเก็บรายการของตัวเองเป็นส่วนตัว คุณเลือกได้ว่าทุกคนจะเห็นรายการใดบ้าง",
-  "profileVersion": "เวอร์ชัน {version}"
+  "profileVersion": "เวอร์ชัน {version}",
+  "assistantDoneAdded": "เพิ่มแล้ว",
+  "assistantDoneUpdated": "อัปเดตแล้ว",
+  "assistantDoneRenewed": "ต่ออายุแล้ว",
+  "assistantDoneRemoved": "ลบแล้ว"
 }

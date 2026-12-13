@@ -4647,5 +4647,9 @@
   "forwardUnverified": "E-mel ini tidak dapat disahkan datang daripada anda, jadi ia tidak dibaca.",
   "familyIntroNoPhone": "Jejaki rekod orang yang anda jaga. Peringatan mereka memaparkan nama mereka supaya anda tahu rekod siapa itu. Mereka tidak perlukan telefon atau akaun sendiri.",
   "householdCreateIntroOwnPhone": "Untuk ahli keluarga yang ada telefon sendiri. {count, plural, other{Jemput sehingga {count} akaun Vaultara lain ke dalam isi rumah anda.}} Setiap orang mendapat Premium melalui pelan anda dan menyimpan rekod peribadi mereka sendiri. Anda memilih rekod yang boleh dilihat oleh semua orang.",
-  "profileVersion": "Versi {version}"
+  "profileVersion": "Versi {version}",
+  "assistantDoneAdded": "Ditambah",
+  "assistantDoneUpdated": "Dikemas kini",
+  "assistantDoneRenewed": "Diperbaharui",
+  "assistantDoneRemoved": "Dialih keluar"
 }

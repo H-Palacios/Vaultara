@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Haikuweza kuthibitishwa kuwa barua pepe hii imetoka kwako, kwa hivyo haikusomwa.",
   "familyIntroNoPhone": "Fuatilia rekodi za watu unaowahudumia. Vikumbusho vyao vinaonyesha jina lao ili ujue ni rekodi ya nani. Hawahitaji simu wala akaunti yao wenyewe.",
   "householdCreateIntroOwnPhone": "Kwa wanafamilia walio na simu yao wenyewe. {count, plural, one{Alika akaunti {count} nyingine ya Vaultara kwenye kaya yako.} other{Alika hadi akaunti {count} nyingine za Vaultara kwenye kaya yako.}} Kila mtu anapata Premium kupitia mpango wako na anaweka rekodi zake za faragha. Wewe ndiye unayechagua rekodi ambazo kila mtu anaweza kuona.",
-  "profileVersion": "Toleo {version}"
+  "profileVersion": "Toleo {version}",
+  "assistantDoneAdded": "Imeongezwa",
+  "assistantDoneUpdated": "Imesasishwa",
+  "assistantDoneRenewed": "Imehuishwa",
+  "assistantDoneRemoved": "Imeondolewa"
 }

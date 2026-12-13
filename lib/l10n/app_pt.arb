@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Não foi possível confirmar que este e-mail veio de si, por isso não foi lido.",
   "familyIntroNoPhone": "Acompanhe os registos das pessoas de quem cuida. Os lembretes mostram o nome delas para saber de quem é cada registo. Não precisam de telemóvel nem de conta próprios.",
   "householdCreateIntroOwnPhone": "Para familiares que têm o seu próprio telemóvel. {count, plural, one{Convide {count} outra conta Vaultara para o seu agregado familiar.} other{Convide até {count} outras contas Vaultara para o seu agregado familiar.}} Cada pessoa tem Premium através do seu plano e mantém os seus registos privados. Você escolhe que registos todos podem ver.",
-  "profileVersion": "Versão {version}"
+  "profileVersion": "Versão {version}",
+  "assistantDoneAdded": "Adicionado",
+  "assistantDoneUpdated": "Atualizado",
+  "assistantDoneRenewed": "Renovado",
+  "assistantDoneRemoved": "Removido"
 }

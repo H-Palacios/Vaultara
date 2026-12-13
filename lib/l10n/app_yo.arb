@@ -4647,5 +4647,9 @@
   "forwardUnverified": "A ko le jẹrisi pe imeeli yii wa lati ọdọ rẹ, nitorina a ko ka a.",
   "familyIntroNoPhone": "Tọpinpin àwọn igbasilẹ àwọn ènìyàn tí o ń tọ́jú. Àwọn iranti wọn máa ń fi orúkọ wọn hàn kí o lè mọ ẹni tí igbasilẹ náà jẹ́ tirẹ̀. Wọn kò nílò fóònù tàbí àkáǹtì tiwọn.",
   "householdCreateIntroOwnPhone": "Fún àwọn ará ilé tí wọ́n ní fóònù tiwọn. {count, plural, other{Pe àkáǹtì Vaultara mìíràn tó tó {count} sí ilé rẹ.}} Ènìyàn kọ̀ọ̀kan ń gba Premium nípasẹ̀ ètò rẹ, wọ́n sì ń pa àwọn igbasilẹ àṣírí tiwọn mọ́. Ìwọ ni o yan àwọn igbasilẹ tí gbogbo ènìyàn lè rí.",
-  "profileVersion": "Ẹ̀dà {version}"
+  "profileVersion": "Ẹ̀dà {version}",
+  "assistantDoneAdded": "A ti fi kun",
+  "assistantDoneUpdated": "Ti ṣàtúnṣe",
+  "assistantDoneRenewed": "O ti di tuntun",
+  "assistantDoneRemoved": "A ti yọ kuro"
 }

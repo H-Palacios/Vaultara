@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Er kon niet worden bevestigd dat deze e-mail van jou kwam, dus hij is niet gelezen.",
   "familyIntroNoPhone": "Houd de records bij van de mensen voor wie je zorgt. Hun herinneringen tonen hun naam, zodat je weet van wie het record is. Ze hebben geen eigen telefoon of account nodig.",
   "householdCreateIntroOwnPhone": "Voor gezinsleden met een eigen telefoon. {count, plural, one{Nodig {count} ander Vaultara-account uit voor je huishouden.} other{Nodig maximaal {count} andere Vaultara-accounts uit voor je huishouden.}} Iedereen krijgt Premium via jouw abonnement en houdt zijn eigen records privé. Jij kiest welke records iedereen kan zien.",
-  "profileVersion": "Versie {version}"
+  "profileVersion": "Versie {version}",
+  "assistantDoneAdded": "Toegevoegd",
+  "assistantDoneUpdated": "Bijgewerkt",
+  "assistantDoneRenewed": "Vernieuwd",
+  "assistantDoneRemoved": "Verwijderd"
 }

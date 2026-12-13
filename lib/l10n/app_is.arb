@@ -4652,5 +4652,9 @@
   "forwardUnverified": "Ekki tókst að staðfesta að þessi tölvupóstur væri frá þér, svo hann var ekki lesinn.",
   "familyIntroNoPhone": "Haltu utan um færslur fólksins sem þú annast. Áminningar þeirra sýna nafn þeirra svo þú vitir hver á færsluna. Þau þurfa ekki eigin síma eða aðgang.",
   "householdCreateIntroOwnPhone": "Fyrir fjölskyldumeðlimi með eigin síma. {count, plural, one{Bjóddu {count} öðrum Vaultara-reikningi á heimilið þitt.} other{Bjóddu allt að {count} öðrum Vaultara-reikningum á heimilið þitt.}} Hver manneskja fær Premium í gegnum áskriftina þína og heldur sínum eigin einkafærslum. Þú velur hvaða færslur allir geta séð.",
-  "profileVersion": "Útgáfa {version}"
+  "profileVersion": "Útgáfa {version}",
+  "assistantDoneAdded": "Bætt við",
+  "assistantDoneUpdated": "Uppfært",
+  "assistantDoneRenewed": "Endurnýjað",
+  "assistantDoneRemoved": "Fjarlægt"
 }

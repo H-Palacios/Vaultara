@@ -4647,5 +4647,9 @@
   "forwardUnverified": "نەتوانرا دڵنیا بکرێتەوە کە ئەم ئیمەیڵە لە تۆوە هاتووە، بۆیە نەخوێندرایەوە.",
   "familyIntroNoPhone": "تۆماری ئەو کەسانە بپارێزە کە ئاگاداریانی. ناویان لە بیرخەرەوەکاندا دەردەکەوێت بۆ ئەوەی بزانیت تۆمارەکە هی کێیە. پێویستیان بە مۆبایل یان هەژماری خۆیان نییە.",
   "householdCreateIntroOwnPhone": "بۆ ئەندامانی خێزان کە مۆبایلی خۆیان هەیە. {count, plural, one{{count} هەژماری تری Vaultara بانگهێشت بکە بۆ ماڵەکەت.} other{تا {count} هەژماری تری Vaultara بانگهێشت بکە بۆ ماڵەکەت.}} هەر کەسێک Premium دەگرێت لە ڕێگەی پلانەکەتەوە و تۆمارە تایبەتەکانی خۆی دەپارێزێت. تۆ هەڵدەبژێریت کام تۆمار هەمووان دەتوانن ببینن.",
-  "profileVersion": "وەشانی {version}"
+  "profileVersion": "وەشانی {version}",
+  "assistantDoneAdded": "زیادکرا",
+  "assistantDoneUpdated": "نوێکرایەوە",
+  "assistantDoneRenewed": "نوێکرایەوە",
+  "assistantDoneRemoved": "لابرا"
 }

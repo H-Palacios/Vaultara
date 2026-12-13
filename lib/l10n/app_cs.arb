@@ -4678,5 +4678,9 @@
   "forwardUnverified": "Nepodařilo se potvrdit, že tento e-mail je od vás, proto nebyl přečten.",
   "familyIntroNoPhone": "Sledujte záznamy lidí, o které se staráte. Jejich připomenutí ukazují jméno, takže víte, čí záznam to je. Nepotřebují vlastní telefon ani účet.",
   "householdCreateIntroOwnPhone": "Pro členy rodiny s vlastním telefonem. {count, plural, one{Pozvěte {count} další účet Vaultara do své domácnosti.} few{Pozvěte až {count} další účty Vaultara do své domácnosti.} many{Pozvěte až {count} dalšího účtu Vaultara do své domácnosti.} other{Pozvěte až {count} dalších účtů Vaultara do své domácnosti.}} Každý získá Premium přes váš tarif a ponechá si vlastní soukromé záznamy. Vy určujete, které záznamy uvidí všichni.",
-  "profileVersion": "Verze {version}"
+  "profileVersion": "Verze {version}",
+  "assistantDoneAdded": "Přidáno",
+  "assistantDoneUpdated": "Aktualizováno",
+  "assistantDoneRenewed": "Obnoveno",
+  "assistantDoneRemoved": "Odebráno"
 }

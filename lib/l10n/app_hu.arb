@@ -4665,5 +4665,9 @@
   "forwardUnverified": "Nem sikerült megerősíteni, hogy ez az e-mail tőled jött, ezért nem olvastuk el.",
   "familyIntroNoPhone": "Kövesse nyomon azoknak a bejegyzéseit, akikről gondoskodik. Az emlékeztetőikben a nevük is szerepel, így tudja, kié a bejegyzés. Nincs szükségük saját telefonra vagy fiókra.",
   "householdCreateIntroOwnPhone": "Saját telefonnal rendelkező családtagoknak. {count, plural, one{Hívjon meg {count} másik Vaultara-fiókot a háztartásába.} other{Hívjon meg legfeljebb {count} másik Vaultara-fiókot a háztartásába.}} Mindenki Premiumot kap az Ön csomagján keresztül, és a saját bejegyzései privátak maradnak. Ön dönti el, mely bejegyzéseket láthatja mindenki.",
-  "profileVersion": "Verzió: {version}"
+  "profileVersion": "Verzió: {version}",
+  "assistantDoneAdded": "Hozzáadva",
+  "assistantDoneUpdated": "Frissítve",
+  "assistantDoneRenewed": "Megújítva",
+  "assistantDoneRemoved": "Eltávolítva"
 }

@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Det kunne ikkje stadfestast at denne e-posten kom frå deg, så han vart ikkje lesen.",
   "familyIntroNoPhone": "Hald oversikt over oppføringane til dei du tek deg av. Påminningane deira viser namnet, så du veit kven oppføringa høyrer til. Dei treng ikkje eigen telefon eller konto.",
   "householdCreateIntroOwnPhone": "For familiemedlemer med eigen telefon. {count, plural, one{Inviter {count} anna Vaultara-konto til hushaldet ditt.} other{Inviter opptil {count} andre Vaultara-kontoar til hushaldet ditt.}} Alle får Premium gjennom abonnementet ditt og held sine eigne oppføringar private. Du vel kva oppføringar alle kan sjå.",
-  "profileVersion": "Versjon {version}"
+  "profileVersion": "Versjon {version}",
+  "assistantDoneAdded": "Lagt til",
+  "assistantDoneUpdated": "Oppdatert",
+  "assistantDoneRenewed": "Fornya",
+  "assistantDoneRemoved": "Fjerna"
 }

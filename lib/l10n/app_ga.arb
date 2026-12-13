@@ -4659,5 +4659,9 @@
   "forwardUnverified": "Níorbh fhéidir a dhearbhú gur uaitse a tháinig an ríomhphost seo, mar sin níor léadh é.",
   "familyIntroNoPhone": "Coinnigh súil ar thaifid na ndaoine a dtugann tú aire dóibh. Taispeánann a meabhrúcháin a n-ainm ionas go mbeidh a fhios agat cé leis an taifead. Níl a bhfón ná a gcuntas féin de dhíth orthu.",
   "householdCreateIntroOwnPhone": "Do bhaill teaghlaigh a bhfuil a bhfón féin acu. {count, plural, one{Tabhair cuireadh do {count} chuntas Vaultara eile isteach i do líon tí.} two{Tabhair cuireadh do suas le {count} chuntas Vaultara eile isteach i do líon tí.} few{Tabhair cuireadh do suas le {count} chuntas Vaultara eile isteach i do líon tí.} many{Tabhair cuireadh do suas le {count} gcuntas Vaultara eile isteach i do líon tí.} other{Tabhair cuireadh do suas le {count} cuntas Vaultara eile isteach i do líon tí.}} Faigheann gach duine Premium trí do phlean agus coinníonn siad a dtaifid phríobháideacha féin. Roghnaíonn tú na taifid a fheiceann gach duine.",
-  "profileVersion": "Leagan {version}"
+  "profileVersion": "Leagan {version}",
+  "assistantDoneAdded": "Curtha leis",
+  "assistantDoneUpdated": "Nuashonraithe",
+  "assistantDoneRenewed": "Athnuaite",
+  "assistantDoneRemoved": "Bainte"
 }

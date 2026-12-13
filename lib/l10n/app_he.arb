@@ -4652,5 +4652,9 @@
   "forwardUnverified": "לא ניתן היה לאשר שהאימייל הזה הגיע מכם, ולכן הוא לא נקרא.",
   "familyIntroNoPhone": "עקוב אחר הרשומות של האנשים שאתה דואג להם. בתזכורות שלהם מופיע השם שלהם, כך שתדע של מי הרשומה. הם לא צריכים טלפון או חשבון משלהם.",
   "householdCreateIntroOwnPhone": "לבני משפחה עם טלפון משלהם. {count, plural, one{הזמן עוד חשבון Vaultara אחד למשק הבית שלך.} other{הזמן עד {count} חשבונות Vaultara נוספים למשק הבית שלך.}} כל אחד מקבל פרימיום דרך התוכנית שלך ושומר על הרשומות הפרטיות שלו. אתה בוחר אילו רשומות כולם יכולים לראות.",
-  "profileVersion": "גרסה {version}"
+  "profileVersion": "גרסה {version}",
+  "assistantDoneAdded": "נוסף",
+  "assistantDoneUpdated": "עודכן",
+  "assistantDoneRenewed": "חודש",
+  "assistantDoneRemoved": "הוסר"
 }

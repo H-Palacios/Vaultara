@@ -4647,5 +4647,9 @@
   "forwardUnverified": "이 이메일이 본인에게서 왔는지 확인할 수 없어 읽지 않았어요.",
   "familyIntroNoPhone": "돌보는 사람들의 기록을 관리하세요. 알림에 이름이 표시되어 누구의 기록인지 알 수 있습니다. 본인 휴대폰이나 계정이 없어도 돼요.",
   "householdCreateIntroOwnPhone": "본인 휴대폰이 있는 가족을 위한 기능이에요. {count, plural, other{다른 Vaultara 계정을 최대 {count}개까지 가구에 초대하세요.}} 각 구성원은 내 플랜으로 Premium을 이용하며 자신의 비공개 기록은 따로 보관합니다. 모두가 볼 수 있는 기록은 내가 정합니다.",
-  "profileVersion": "버전 {version}"
+  "profileVersion": "버전 {version}",
+  "assistantDoneAdded": "추가됨",
+  "assistantDoneUpdated": "업데이트함",
+  "assistantDoneRenewed": "갱신 완료",
+  "assistantDoneRemoved": "삭제됨"
 }

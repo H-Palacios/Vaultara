@@ -4652,5 +4652,9 @@
   "forwardUnverified": "Non è stato possibile confermare che questa email provenga da te, quindi non è stata letta.",
   "familyIntroNoPhone": "Tieni traccia dei record delle persone di cui ti occupi. I loro promemoria mostrano il nome, così sai di chi è il record. Non serve che abbiano un telefono o un account propri.",
   "householdCreateIntroOwnPhone": "Per i familiari che hanno un telefono proprio. {count, plural, one{Invita {count} altro account Vaultara nel tuo nucleo familiare.} other{Invita fino a {count} altri account Vaultara nel tuo nucleo familiare.}} Ogni persona ottiene Premium tramite il tuo piano e mantiene privati i propri record. Scegli tu quali record possono vedere tutti.",
-  "profileVersion": "Versione {version}"
+  "profileVersion": "Versione {version}",
+  "assistantDoneAdded": "Aggiunto",
+  "assistantDoneUpdated": "Aggiornato",
+  "assistantDoneRenewed": "Rinnovato",
+  "assistantDoneRemoved": "Rimosso"
 }

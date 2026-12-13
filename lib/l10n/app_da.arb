@@ -4678,5 +4678,9 @@
   "forwardUnverified": "Det kunne ikke bekræftes, at denne e-mail kom fra dig, så den blev ikke læst.",
   "familyIntroNoPhone": "Hold styr på poster for de mennesker, du tager dig af. Deres påmindelser viser deres navn, så du ved, hvis post det er. De behøver ikke deres egen telefon eller konto.",
   "householdCreateIntroOwnPhone": "Til familiemedlemmer med deres egen telefon. {count, plural, one{Inviter {count} anden Vaultara-konto til din husstand.} other{Inviter op til {count} andre Vaultara-konti til din husstand.}} Hver person får Premium gennem din plan og beholder sine egne private poster. Du vælger, hvilke poster alle kan se.",
-  "profileVersion": "Version {version}"
+  "profileVersion": "Version {version}",
+  "assistantDoneAdded": "Tilføjet",
+  "assistantDoneUpdated": "Opdateret",
+  "assistantDoneRenewed": "Fornyet",
+  "assistantDoneRemoved": "Fjernet"
 }

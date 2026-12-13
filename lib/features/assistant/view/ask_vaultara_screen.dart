@@ -2429,6 +2429,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       extras.add(
         AssistantActionCard(
           preview: AssistantActionPreview.build(context, action),
+          doneText: AssistantActionPreview.doneText(
+            AppLocalizations.of(context)!,
+            action.type,
+          ),
           state: message.actionStates[i],
           onConfirm: () => _confirm(message, index),
           onCancel: () => _cancel(message, index),
@@ -2664,6 +2668,10 @@ class _TourChat extends StatelessWidget {
             steps: const [TutorialStep.askConfirm, TutorialStep.askUndo],
             child: AssistantActionCard(
               preview: AssistantActionPreview.build(context, action),
+              doneText: AssistantActionPreview.doneText(
+                AppLocalizations.of(context)!,
+                action.type,
+              ),
               state: saved
                   ? AssistantActionState.applied
                   : AssistantActionState.pending,

@@ -4659,5 +4659,9 @@
   "forwardUnverified": "Hindi makumpirma na galing sa iyo ang email na ito, kaya hindi ito binasa.",
   "familyIntroNoPhone": "Subaybayan ang mga rekord ng mga taong inaalagaan mo. Makikita ang pangalan nila sa mga paalala para alam mo kung kanino ang rekord. Hindi nila kailangan ng sariling phone o account.",
   "householdCreateIntroOwnPhone": "Para sa mga kapamilyang may sariling phone. {count, plural, one{Mag-imbita ng {count} pang Vaultara account sa sambahayan mo.} other{Mag-imbita ng hanggang {count} pang Vaultara account sa sambahayan mo.}} Nakakakuha ang bawat isa ng Premium sa pamamagitan ng plan mo at nananatiling pribado ang sarili nilang mga rekord. Ikaw ang pipili kung aling mga rekord ang makikita ng lahat.",
-  "profileVersion": "Bersyon {version}"
+  "profileVersion": "Bersyon {version}",
+  "assistantDoneAdded": "Naidagdag",
+  "assistantDoneUpdated": "Na-update",
+  "assistantDoneRenewed": "Na-renew na",
+  "assistantDoneRemoved": "Naalis"
 }

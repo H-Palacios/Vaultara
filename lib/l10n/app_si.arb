@@ -4647,5 +4647,9 @@
   "forwardUnverified": "මෙම ඊමේල් ඔබෙන් පැමිණි බව තහවුරු කළ නොහැකි වූ නිසා එය කියවා නැත.",
   "familyIntroNoPhone": "ඔබ රැකබලා ගන්නා අයගේ වාර්තා නිරීක්ෂණය කරන්න. ඔවුන්ගේ මතක් කිරීම්වල නම පෙන්වන නිසා එය කාගේ වාර්තාවදැයි ඔබට දැනගත හැක. ඔවුන්ට තමන්ගේම දුරකථනයක් හෝ ගිණුමක් අවශ්‍ය නැත.",
   "householdCreateIntroOwnPhone": "තමන්ගේම දුරකථනයක් ඇති පවුලේ සාමාජිකයන් සඳහා. {count, plural, one{ඔබේ ගෘහයට තවත් Vaultara ගිණුම් {count}කට ආරාධනා කරන්න.} other{ඔබේ ගෘහයට තවත් Vaultara ගිණුම් {count} දක්වා ආරාධනා කරන්න.}} සෑම කෙනෙකුටම ඔබේ සැලසුම හරහා Premium ලැබෙන අතර ඔවුන්ගේම පෞද්ගලික වාර්තා තබා ගනී. සියලු දෙනාට දැකිය හැකි වාර්තා ඔබ තෝරයි.",
-  "profileVersion": "අනුවාදය {version}"
+  "profileVersion": "අනුවාදය {version}",
+  "assistantDoneAdded": "එක් කළා",
+  "assistantDoneUpdated": "යාවත්කාලීන කළා",
+  "assistantDoneRenewed": "අලුත් කළා",
+  "assistantDoneRemoved": "ඉවත් කළා"
 }

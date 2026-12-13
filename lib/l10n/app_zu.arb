@@ -4639,5 +4639,9 @@
   "forwardUnverified": "Akukwazanga ukuqinisekiswa ukuthi le imeyili ivela kuwe, ngakho ayifundwanga.",
   "familyIntroNoPhone": "Landelela amarekhodi abantu obanakekelayo. Izikhumbuzo zabo zikhombisa igama labo ukuze wazi ukuthi irekhodi ngelikabani. Abadingi ifoni noma i-akhawunti yabo.",
   "householdCreateIntroOwnPhone": "Kumalungu omndeni anefoni yawo. {count, plural, one{Mema i-akhawunti e-{count} ye-Vaultara emzini wakho.} other{Mema kufika ezi-akhawunti ezingu-{count} ze-Vaultara emzini wakho.}} Umuntu ngamunye uthola i-Premium ngohlelo lwakho futhi agcine amarekhodi akhe ayimfihlo. Wena ukhetha ukuthi yimaphi amarekhodi wonke umuntu angawabona.",
-  "profileVersion": "Inguqulo {version}"
+  "profileVersion": "Inguqulo {version}",
+  "assistantDoneAdded": "Kwengeziwe",
+  "assistantDoneUpdated": "Kubuyekeziwe",
+  "assistantDoneRenewed": "Livuselelwe",
+  "assistantDoneRemoved": "Kususiwe"
 }

@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Ni bilo mogoče potrditi, da je to sporočilo od vas, zato ni bilo prebrano.",
   "familyIntroNoPhone": "Spremljajte zapise ljudi, za katere skrbite. V njihovih opomnikih je prikazano ime, da veste, čigav je zapis. Ne potrebujejo lastnega telefona ali računa.",
   "householdCreateIntroOwnPhone": "Za družinske člane z lastnim telefonom. {count, plural, one{V svoje gospodinjstvo lahko povabite še {count} račun Vaultara.} two{V svoje gospodinjstvo lahko povabite še {count} računa Vaultara.} few{V svoje gospodinjstvo lahko povabite še {count} račune Vaultara.} other{V svoje gospodinjstvo lahko povabite še {count} računov Vaultara.}} Vsak dobi Premium prek vašega paketa in svoje zapise obdrži zasebne. Vi izberete, katere zapise lahko vidijo vsi.",
-  "profileVersion": "Različica {version}"
+  "profileVersion": "Različica {version}",
+  "assistantDoneAdded": "Dodano",
+  "assistantDoneUpdated": "Posodobljeno",
+  "assistantDoneRenewed": "Obnovljeno",
+  "assistantDoneRemoved": "Odstranjeno"
 }

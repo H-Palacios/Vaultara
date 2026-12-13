@@ -15000,5 +15000,21 @@
         "example": "0.9.0 (57)"
       }
     }
+  },
+  "assistantDoneAdded": "Added",
+  "@assistantDoneAdded": {
+    "description": "Status on an assistant card after a record, person, pet or trip was added."
+  },
+  "assistantDoneUpdated": "Updated",
+  "@assistantDoneUpdated": {
+    "description": "Status on an assistant card after something was changed."
+  },
+  "assistantDoneRenewed": "Renewed",
+  "@assistantDoneRenewed": {
+    "description": "Status on an assistant card after a record was renewed."
+  },
+  "assistantDoneRemoved": "Removed",
+  "@assistantDoneRemoved": {
+    "description": "Status on an assistant card after a record, person, pet or trip was removed."
   }
 }

@@ -4621,5 +4621,9 @@
   "forwardUnverified": "Није могуће потврдити да је овај имејл од вас, па није прочитан.",
   "familyIntroNoPhone": "Пратите записе особа о којима бринете. Њихови подсетници приказују њихово име, па знате чији је запис. Не треба им сопствени телефон ни налог.",
   "householdCreateIntroOwnPhone": "За чланове породице са сопственим телефоном. {count, plural, one{Позовите још {count} Vaultara налог у своје домаћинство.} few{Позовите до {count} Vaultara налога у своје домаћинство.} other{Позовите до {count} Vaultara налога у своје домаћинство.}} Свако добија Premium преко вашег плана и своје записе држи приватним. Ви бирате које записе сви могу да виде.",
-  "profileVersion": "Верзија {version}"
+  "profileVersion": "Верзија {version}",
+  "assistantDoneAdded": "Додато",
+  "assistantDoneUpdated": "Ажурирано",
+  "assistantDoneRenewed": "Обновљено",
+  "assistantDoneRemoved": "Уклоњено"
 }

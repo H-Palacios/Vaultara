@@ -4685,5 +4685,9 @@
   "forwardUnverified": "تعذر التأكد من أن هذا البريد مرسل منك، لذلك لم تتم قراءته.",
   "familyIntroNoPhone": "تابع سجلات الأشخاص الذين ترعاهم. تُظهر تذكيراتهم أسماءهم حتى تعرف لمن يعود السجل. لا يحتاجون إلى هاتف أو حساب خاص بهم.",
   "householdCreateIntroOwnPhone": "لأفراد العائلة الذين لديهم هاتف خاص بهم. {count, plural, zero{ادعُ حتى {count} حسابات Vaultara أخرى إلى أسرتك.} one{ادعُ حساب Vaultara آخر واحدًا إلى أسرتك.} two{ادعُ حتى {count} حسابين آخرين من Vaultara إلى أسرتك.} few{ادعُ حتى {count} حسابات Vaultara أخرى إلى أسرتك.} many{ادعُ حتى {count} حسابًا آخر من Vaultara إلى أسرتك.} other{ادعُ حتى {count} حساب Vaultara آخر إلى أسرتك.}} يحصل كل شخص على Premium عبر خطتك ويحتفظ بسجلاته الخاصة. أنت تختار السجلات التي يراها الجميع.",
-  "profileVersion": "الإصدار {version}"
+  "profileVersion": "الإصدار {version}",
+  "assistantDoneAdded": "تمت الإضافة",
+  "assistantDoneUpdated": "تم التحديث",
+  "assistantDoneRenewed": "تم التجديد",
+  "assistantDoneRemoved": "تمت الإزالة"
 }

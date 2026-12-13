@@ -4678,5 +4678,9 @@
   "forwardUnverified": "No s'ha pogut confirmar que aquest correu sigui teu, així que no s'ha llegit.",
   "familyIntroNoPhone": "Fes el seguiment dels registres de les persones que tens a càrrec. Els seus recordatoris mostren el seu nom perquè sàpigues de qui és cada registre. No necessiten un telèfon ni un compte propis.",
   "householdCreateIntroOwnPhone": "Per als membres de la família amb telèfon propi. {count, plural, one{Convida {count} altre compte de Vaultara a la teva llar.} other{Convida fins a {count} altres comptes de Vaultara a la teva llar.}} Cada persona obté Premium amb el teu pla i conserva els seus registres privats. Tu tries quins registres pot veure tothom.",
-  "profileVersion": "Versió {version}"
+  "profileVersion": "Versió {version}",
+  "assistantDoneAdded": "Afegit",
+  "assistantDoneUpdated": "Actualitzat",
+  "assistantDoneRenewed": "Renovat",
+  "assistantDoneRemoved": "Eliminat"
 }

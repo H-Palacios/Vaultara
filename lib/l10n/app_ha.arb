@@ -4659,5 +4659,9 @@
   "forwardUnverified": "Ba a iya tabbatar da cewa wannan imel daga gare ka ya fito ba, don haka ba a karanta shi ba.",
   "familyIntroNoPhone": "Bibiyi rikodin mutanen da kake kula da su. Tunatarwarsu tana nuna sunansu don ka san rikodin wane ne. Ba sa bukatar wayarsu ko asusunsu na kansu.",
   "householdCreateIntroOwnPhone": "Don ’yan uwa masu wayarsu ta kansu. {count, plural, one{Gayyaci asusun Vaultara {count} zuwa gidanka.} other{Gayyaci har asusun Vaultara {count} zuwa gidanka.}} Kowane mutum yana samun Premium ta tsarinka kuma yana riƙe da rikodinsa a sirri. Kai ne ke zaɓar rikodin da kowa zai iya gani.",
-  "profileVersion": "Sigar {version}"
+  "profileVersion": "Sigar {version}",
+  "assistantDoneAdded": "An ƙara",
+  "assistantDoneUpdated": "An sabunta",
+  "assistantDoneRenewed": "An sabunta",
+  "assistantDoneRemoved": "An cire"
 }

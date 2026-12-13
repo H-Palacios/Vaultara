@@ -4647,5 +4647,9 @@
   "forwardUnverified": "یہ تصدیق نہیں ہو سکی کہ یہ ای میل آپ کی طرف سے آئی ہے، اس لیے اسے پڑھا نہیں گیا۔",
   "familyIntroNoPhone": "ان لوگوں کے ریکارڈز کا حساب رکھیں جن کی آپ دیکھ بھال کرتے ہیں۔ ان کی یاد دہانیوں میں ان کا نام دکھایا جاتا ہے تاکہ آپ جان سکیں کہ ریکارڈ کس کا ہے۔ انہیں اپنے فون یا اکاؤنٹ کی ضرورت نہیں۔",
   "householdCreateIntroOwnPhone": "اپنا فون رکھنے والے گھر والوں کے لیے۔ {count, plural, one{اپنے گھرانے میں {count} اور Vaultara اکاؤنٹ کو مدعو کریں۔} other{اپنے گھرانے میں {count} تک دوسرے Vaultara اکاؤنٹس کو مدعو کریں۔}} ہر فرد کو آپ کے پلان کے ذریعے Premium ملتا ہے اور وہ اپنے نجی ریکارڈ رکھتا ہے۔ آپ طے کرتے ہیں کہ سب کون سے ریکارڈ دیکھ سکتے ہیں۔",
-  "profileVersion": "ورژن {version}"
+  "profileVersion": "ورژن {version}",
+  "assistantDoneAdded": "شامل کر دیا گیا",
+  "assistantDoneUpdated": "اپ ڈیٹ ہو گیا",
+  "assistantDoneRenewed": "تجدید ہو گئی",
+  "assistantDoneRemoved": "ہٹا دیا گیا"
 }

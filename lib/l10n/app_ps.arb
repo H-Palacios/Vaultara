@@ -4647,5 +4647,9 @@
   "forwardUnverified": "دا تایید نشو چې دا برېښلیک ستاسو له خوا راغلی، نو ونه لوستل شو.",
   "familyIntroNoPhone": "د هغو خلکو ریکارډونه تعقیب کړئ چې پاملرنه یې کوئ. د هغوی په یادونو کې د هغوی نوم ښکاري، نو پوهېږئ چې ریکارډ د چا دی. هغوی خپل تلیفون یا حساب ته اړتیا نه لري.",
   "householdCreateIntroOwnPhone": "د کورنۍ هغو غړو لپاره چې خپل تلیفون لري. {count, plural, one{خپل کور ته {count} بل Vaultara حساب بلنه ورکړئ.} other{خپل کور ته تر {count} پورې نور Vaultara حسابونه بلنه ورکړئ.}} هر کس ستاسو د پلان له لارې پریمیم ترلاسه کوي او خپل شخصي ریکارډونه ځان سره ساتي. تاسو ټاکئ چې کوم ریکارډونه ټول وینی.",
-  "profileVersion": "نسخه {version}"
+  "profileVersion": "نسخه {version}",
+  "assistantDoneAdded": "اضافه شو",
+  "assistantDoneUpdated": "تازه شو",
+  "assistantDoneRenewed": "نوی شو",
+  "assistantDoneRemoved": "لرې شو"
 }

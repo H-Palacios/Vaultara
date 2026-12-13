@@ -4397,5 +4397,9 @@
   "forwardUnverified": "Не може да се потвърди, че този имейл е от вас, затова не беше прочетен.",
   "familyIntroNoPhone": "Следете записите на хората, за които се грижите. В напомнянията им се показва името им, за да знаете чий е записът. Не им трябва собствен телефон или акаунт.",
   "householdCreateIntroOwnPhone": "За членове на семейството със собствен телефон. {count, plural, one{Поканете още {count} акаунт във Vaultara във вашето домакинство.} other{Поканете до {count} други акаунта във Vaultara във вашето домакинство.}} Всеки получава Premium чрез вашия план и запазва личните си записи. Вие избирате кои записи могат да виждат всички.",
-  "profileVersion": "Версия {version}"
+  "profileVersion": "Версия {version}",
+  "assistantDoneAdded": "Добавено",
+  "assistantDoneUpdated": "Обновено",
+  "assistantDoneRenewed": "Подновено",
+  "assistantDoneRemoved": "Премахнато"
 }

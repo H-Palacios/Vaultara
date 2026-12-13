@@ -4652,5 +4652,9 @@
   "forwardUnverified": "Email ini tidak dapat dipastikan berasal dari Anda, jadi tidak dibaca.",
   "familyIntroNoPhone": "Pantau catatan orang-orang yang Anda urus. Pengingat mereka menampilkan nama sehingga Anda tahu catatan itu milik siapa. Mereka tidak perlu ponsel atau akun sendiri.",
   "householdCreateIntroOwnPhone": "Untuk anggota keluarga yang punya ponsel sendiri. {count, plural, other{Undang hingga {count} akun Vaultara lain ke rumah tangga Anda.}} Setiap orang mendapat Premium lewat paket Anda dan menyimpan catatan pribadinya sendiri. Anda yang memilih catatan mana yang dapat dilihat semua orang.",
-  "profileVersion": "Versi {version}"
+  "profileVersion": "Versi {version}",
+  "assistantDoneAdded": "Ditambahkan",
+  "assistantDoneUpdated": "Diperbarui",
+  "assistantDoneRenewed": "Sudah diperpanjang",
+  "assistantDoneRemoved": "Dihapus"
 }

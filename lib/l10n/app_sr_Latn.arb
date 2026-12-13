@@ -4621,5 +4621,9 @@
   "forwardUnverified": "Nije moguće potvrditi da je ovaj imejl od vas, pa nije pročitan.",
   "familyIntroNoPhone": "Pratite zapise ljudi o kojima brinete. Njihovi podsetnici prikazuju ime, pa znate čiji je zapis. Ne treba im sopstveni telefon ni nalog.",
   "householdCreateIntroOwnPhone": "Za članove porodice sa sopstvenim telefonom. {count, plural, one{Pozovite još {count} Vaultara nalog u svoje domaćinstvo.} few{Pozovite do {count} druga Vaultara naloga u svoje domaćinstvo.} other{Pozovite do {count} drugih Vaultara naloga u svoje domaćinstvo.}} Svako dobija Premium preko vašeg plana i čuva svoje privatne zapise. Vi birate koje zapise svi mogu da vide.",
-  "profileVersion": "Verzija {version}"
+  "profileVersion": "Verzija {version}",
+  "assistantDoneAdded": "Dodato",
+  "assistantDoneUpdated": "Ažurirano",
+  "assistantDoneRenewed": "Obnovljeno",
+  "assistantDoneRemoved": "Uklonjeno"
 }

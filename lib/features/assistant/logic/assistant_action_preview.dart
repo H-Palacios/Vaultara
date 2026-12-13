@@ -90,6 +90,35 @@ class AssistantActionPreview {
     return '$first $second';
   }
 
+  /// What a used card says in place of the general Done, so a person can see
+  /// what happened. Null for every other action, which keeps Done.
+  static String? doneText(AppLocalizations loc, AssistantActionType type) =>
+      doneTextForStored(loc, storedType(type));
+
+  /// The same words for a card kept in the chat history, by its stored type.
+  static String? doneTextForStored(AppLocalizations loc, String stored) {
+    switch (stored) {
+      case 'record_add':
+      case 'person_add':
+      case 'trip_add':
+      case 'pet_add':
+        return loc.assistantDoneAdded;
+      case 'record_edit':
+      case 'person_edit':
+      case 'trip_edit':
+        return loc.assistantDoneUpdated;
+      case 'record_renew':
+        return loc.assistantDoneRenewed;
+      case 'record_delete':
+      case 'pet_delete':
+      case 'trip_delete':
+      case 'person_delete':
+        return loc.assistantDoneRemoved;
+      default:
+        return null;
+    }
+  }
+
   static String storedType(AssistantActionType type) {
     switch (type) {
       case AssistantActionType.add:

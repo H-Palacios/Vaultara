@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Lama xaqiijin karin in iimaylkani adiga kaa yimid, sidaas darteed lama akhrin.",
   "familyIntroNoPhone": "La soco diiwaannada dadka aad daryeesho. Xasuusiyadooda waxaa ku jira magacooda si aad u ogaato diiwaanka cidda uu leeyahay. Uma baahna taleefan ama akoon u gaar ah.",
   "householdCreateIntroOwnPhone": "Xubnaha qoyska ee leh taleefankooda. {count, plural, one{Casuum {count} akoon oo Vaultara ah oo kale gurigaaga.} other{Casuum ilaa {count} akoon oo Vaultara ah oo kale gurigaaga.}} Qof kastaa wuxuu helaa Premium qorshahaaga, wuxuuna haystaa diiwaannadiisa gaarka ah. Adigaa dooranaya diiwaannada qof walba arki karo.",
-  "profileVersion": "Nooca {version}"
+  "profileVersion": "Nooca {version}",
+  "assistantDoneAdded": "Waa lagu daray",
+  "assistantDoneUpdated": "La cusboonaysiiyay",
+  "assistantDoneRenewed": "La cusboonaysiiyay",
+  "assistantDoneRemoved": "Waa laga saaray"
 }

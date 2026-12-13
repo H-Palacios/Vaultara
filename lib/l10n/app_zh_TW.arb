@@ -4640,5 +4640,9 @@
   "forwardUnverified": "無法確認這封郵件來自你，因此未讀取。",
   "familyIntroNoPhone": "追蹤你所照顧之人的記錄。他們的提醒會顯示姓名，讓你知道是誰的記錄。他們不需要自己的手機或帳號。",
   "householdCreateIntroOwnPhone": "適合有自己手機的家人。{count, plural, other{最多可邀請其他 {count} 個 Vaultara 帳戶加入你的家庭空間。}}每個人都能透過你的方案使用進階版，並保有自己的私人記錄。由你選擇哪些記錄讓所有人都能看到。",
-  "profileVersion": "版本 {version}"
+  "profileVersion": "版本 {version}",
+  "assistantDoneAdded": "已新增",
+  "assistantDoneUpdated": "已更新",
+  "assistantDoneRenewed": "已續期",
+  "assistantDoneRemoved": "已移除"
 }

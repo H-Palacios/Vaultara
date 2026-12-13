@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Bu e-postanın sizden geldiği doğrulanamadı, bu yüzden okunmadı.",
   "familyIntroNoPhone": "Baktığınız kişilerin kayıtlarını takip edin. Hatırlatıcılarında adları görünür, böylece kaydın kime ait olduğunu bilirsiniz. Kendi telefonlarına veya hesaplarına ihtiyaçları yoktur.",
   "householdCreateIntroOwnPhone": "Kendi telefonu olan aile üyeleri için. {count, plural, one{Hanenize {count} Vaultara hesabı daha davet edin.} other{Hanenize en fazla {count} Vaultara hesabı daha davet edin.}} Herkes planınız üzerinden Premium alır ve kendi özel kayıtlarını korur. Hangi kayıtları herkesin görebileceğini siz seçersiniz.",
-  "profileVersion": "Sürüm {version}"
+  "profileVersion": "Sürüm {version}",
+  "assistantDoneAdded": "Eklendi",
+  "assistantDoneUpdated": "Güncellendi",
+  "assistantDoneRenewed": "Yenilendi",
+  "assistantDoneRemoved": "Kaldırıldı"
 }

@@ -4665,5 +4665,9 @@
   "forwardUnverified": "Энэ имэйл танаас ирсэн гэдгийг баталгаажуулж чадсангүй, тиймээс уншаагүй.",
   "familyIntroNoPhone": "Таны асран халамжилдаг хүмүүсийн бичлэгийг хянаарай. Тэдний сануулгад нэр нь харагдах тул хэний бичлэг болохыг мэдэх болно. Тэдэнд өөрийн утас, бүртгэл хэрэггүй.",
   "householdCreateIntroOwnPhone": "Өөрийн утастай гэр бүлийн гишүүдэд. {count, plural, one{Өөрийн өрхөд өөр {count} Vaultara бүртгэлийг урина уу.} other{Өөрийн өрхөд өөр {count} хүртэлх Vaultara бүртгэлийг урина уу.}} Хүн бүр таны багцаар Premium авч, өөрийн хувийн бичлэгээ хадгална. Хэн ямар бичлэгийг харахыг та сонгоно.",
-  "profileVersion": "Хувилбар {version}"
+  "profileVersion": "Хувилбар {version}",
+  "assistantDoneAdded": "Нэмэгдлээ",
+  "assistantDoneUpdated": "Шинэчилсэн",
+  "assistantDoneRenewed": "Сунгасан",
+  "assistantDoneRemoved": "Устгагдлаа"
 }

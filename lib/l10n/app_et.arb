@@ -4812,5 +4812,9 @@
   "forwardUnverified": "Ei õnnestunud kinnitada, et see e-kiri on sinult, seega seda ei loetud.",
   "familyIntroNoPhone": "Jälgi nende inimeste kirjeid, kelle eest hoolitsed. Nende meeldetuletustes on nende nimi, et teaksid, kelle kirjega on tegu. Neil pole vaja oma telefoni ega kontot.",
   "householdCreateIntroOwnPhone": "Pereliikmetele, kellel on oma telefon. {count, plural, one{Kutsu oma leibkonda veel {count} Vaultara konto.} other{Kutsu oma leibkonda kuni {count} muud Vaultara kontot.}} Igaüks saab Premiumi sinu paketi kaudu ja säilitab oma privaatsed kirjed. Sina valid, milliseid kirjeid kõik näevad.",
-  "profileVersion": "Versioon {version}"
+  "profileVersion": "Versioon {version}",
+  "assistantDoneAdded": "Lisatud",
+  "assistantDoneUpdated": "Uuendatud",
+  "assistantDoneRenewed": "Uuendatud",
+  "assistantDoneRemoved": "Eemaldatud"
 }

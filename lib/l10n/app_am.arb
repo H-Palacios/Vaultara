@@ -4685,5 +4685,9 @@
   "forwardUnverified": "ይህ ኢሜይል ከእርስዎ እንደመጣ ሊረጋገጥ አልቻለም፣ ስለዚህ አልተነበበም።",
   "familyIntroNoPhone": "የሚንከባከቧቸውን ሰዎች መዝገቦች ይከታተሉ። አስታዋሾቻቸው ስማቸውን ስለሚያሳዩ መዝገቡ የማን እንደሆነ ያውቃሉ። የራሳቸው ስልክ ወይም መለያ አያስፈልጋቸውም።",
   "householdCreateIntroOwnPhone": "የራሳቸው ስልክ ላላቸው የቤተሰብ አባላት። {count, plural, one{ወደ የቤት ቡድንዎ {count} ሌላ የVaultara መለያ ይጋብዙ።} other{ወደ የቤት ቡድንዎ እስከ {count} ሌሎች የVaultara መለያዎችን ይጋብዙ።}} እያንዳንዱ ሰው በእርስዎ ዕቅድ በኩል ፕሪሚየም ያገኛል፤ የራሱን የግል መዝገቦችም ይይዛል። ሁሉም ሰው ማየት የሚችላቸውን መዝገቦች እርስዎ ይመርጣሉ።",
-  "profileVersion": "ስሪት {version}"
+  "profileVersion": "ስሪት {version}",
+  "assistantDoneAdded": "ተጨምሯል",
+  "assistantDoneUpdated": "ተዘምኗል",
+  "assistantDoneRenewed": "ታድሷል",
+  "assistantDoneRemoved": "ተወግዷል"
 }

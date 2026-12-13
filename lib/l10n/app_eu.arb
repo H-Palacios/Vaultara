@@ -4661,5 +4661,9 @@
   "forwardUnverified": "Ezin izan da baieztatu mezu hau zuregandik datorrela, beraz ez da irakurri.",
   "familyIntroNoPhone": "Jarraitu zaintzen dituzun pertsonen erregistroei. Haien gogorarazleek izena erakusten dute, norena den jakin dezazun. Ez dute telefono edo kontu propiorik behar.",
   "householdCreateIntroOwnPhone": "Telefono propioa duten familiakideentzat. {count, plural, one{Gonbidatu beste Vaultara kontu {count} zure etxeko taldera.} other{Gonbidatu gehienez beste {count} Vaultara kontu zure etxeko taldera.}} Bakoitzak Premium jasotzen du zure planaren bidez eta bere erregistro pribatuak mantentzen ditu. Zuk erabakitzen duzu zein erregistro ikus ditzakeen jende guztiak.",
-  "profileVersion": "{version} bertsioa"
+  "profileVersion": "{version} bertsioa",
+  "assistantDoneAdded": "Gehituta",
+  "assistantDoneUpdated": "Eguneratuta",
+  "assistantDoneRenewed": "Berrituta",
+  "assistantDoneRemoved": "Kenduta"
 }

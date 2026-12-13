@@ -4647,5 +4647,9 @@
   "forwardUnverified": "Nie udało się potwierdzić, że ten e-mail jest od ciebie, więc nie został przeczytany.",
   "familyIntroNoPhone": "Śledź rekordy osób, którymi się opiekujesz. Ich przypomnienia pokazują imię, więc wiesz, czyj to rekord. Nie potrzebują własnego telefonu ani konta.",
   "householdCreateIntroOwnPhone": "Dla członków rodziny z własnym telefonem. {count, plural, one{Zaproś jeszcze {count} konto Vaultara do swojego gospodarstwa domowego.} few{Zaproś do {count} innych kont Vaultara do swojego gospodarstwa domowego.} many{Zaproś do {count} innych kont Vaultara do swojego gospodarstwa domowego.} other{Zaproś do {count} innego konta Vaultara do swojego gospodarstwa domowego.}} Każda osoba dostaje Premium w ramach twojego planu i zachowuje własne prywatne rekordy. Ty wybierasz, które rekordy mogą widzieć wszyscy.",
-  "profileVersion": "Wersja {version}"
+  "profileVersion": "Wersja {version}",
+  "assistantDoneAdded": "Dodano",
+  "assistantDoneUpdated": "Zaktualizowano",
+  "assistantDoneRenewed": "Odnowiono",
+  "assistantDoneRemoved": "Usunięto"
 }

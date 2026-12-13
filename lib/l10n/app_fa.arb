@@ -4659,5 +4659,9 @@
   "forwardUnverified": "تأیید نشد که این ایمیل از طرف شماست، پس خوانده نشد.",
   "familyIntroNoPhone": "رکوردهای افرادی را که از آن‌ها مراقبت می‌کنید پیگیری کنید. یادآوری‌هایشان نام آن‌ها را نشان می‌دهد تا بدانید رکورد متعلق به کیست. به گوشی یا حساب شخصی نیاز ندارند.",
   "householdCreateIntroOwnPhone": "برای اعضای خانواده که گوشی خودشان را دارند. {count, plural, one{{count} حساب Vaultara دیگر را به خانوار خود دعوت کنید.} other{تا {count} حساب Vaultara دیگر را به خانوار خود دعوت کنید.}} هر نفر از طریق طرح شما Premium می‌گیرد و رکوردهای خصوصی خودش را نگه می‌دارد. شما انتخاب می‌کنید که همه کدام رکوردها را ببینند.",
-  "profileVersion": "نسخهٔ {version}"
+  "profileVersion": "نسخهٔ {version}",
+  "assistantDoneAdded": "افزوده شد",
+  "assistantDoneUpdated": "به‌روز شد",
+  "assistantDoneRenewed": "تمدید شد",
+  "assistantDoneRemoved": "حذف شد"
 }

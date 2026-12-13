@@ -4685,5 +4685,9 @@
   "forwardUnverified": "Daar kon nie bevestig word dat hierdie e-pos van jou kom nie, so dit is nie gelees nie.",
   "familyIntroNoPhone": "Hou rekords dop vir die mense na wie jy omsien. Hulle herinneringe wys hul naam sodat jy weet wie se rekord dit is. Hulle het nie hul eie foon of rekening nodig nie.",
   "householdCreateIntroOwnPhone": "Vir gesinslede met hul eie foon. {count, plural, one{Nooi {count} ander Vaultara-rekening na jou huishouding.} other{Nooi tot {count} ander Vaultara-rekeninge na jou huishouding.}} Elke persoon kry Premium deur jou plan en hou hulle eie private rekords. Jy kies watter rekords almal kan sien.",
-  "profileVersion": "Weergawe {version}"
+  "profileVersion": "Weergawe {version}",
+  "assistantDoneAdded": "Bygevoeg",
+  "assistantDoneUpdated": "Opgedateer",
+  "assistantDoneRenewed": "Hernu",
+  "assistantDoneRemoved": "Verwyder"
 }
