@@ -10,6 +10,7 @@ import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:flutter/services.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:vaultara/core/data/models/person.dart';
+import 'package:vaultara/features/family/view/person_records_screen.dart';
 import 'package:vaultara/core/view/widgets/unsaved_changes_guard.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
@@ -104,6 +105,18 @@ class _FamilyScreenState extends State<FamilyScreen> {
       context,
       AppLocalizations.of(context)!.verifyCodeFailed,
       icon: Icons.error_outline_rounded,
+    );
+  }
+
+  void _openRecords(String? personId, String name, PlanTier? tier) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => PersonRecordsScreen(
+          personId: personId,
+          name: name,
+          isPremium: tier?.isPaid ?? false,
+        ),
+      ),
     );
   }
 
@@ -290,6 +303,9 @@ class _FamilyScreenState extends State<FamilyScreen> {
                               residence: tour
                                   ? null
                                   : NationalityRepository.myResidence.value,
+                              onOpen: tour
+                                  ? null
+                                  : () => _openRecords(null, loc.familyMe, tier),
                               onAction: (action) {
                                 // A tour shows made-up people: nothing changes.
                                 if (tour) return;
@@ -339,6 +355,18 @@ class _FamilyScreenState extends State<FamilyScreen> {
                                             : RecordRepository.allActive(),
                                       )
                                     : const <String>[],
+                                onOpen:
+                                    tour ||
+                                        PeopleRepository.isLocked(
+                                          person.id,
+                                          tier,
+                                        )
+                                    ? null
+                                    : () => _openRecords(
+                                        person.id,
+                                        person.name,
+                                        tier,
+                                      ),
                                 onAction: (action) {
                                   if (tour) return;
                                   switch (action) {
