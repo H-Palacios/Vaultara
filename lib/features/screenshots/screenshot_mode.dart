@@ -70,7 +70,7 @@ class ScreenshotMode {
   /// The screen for [name], or null when it is not a screenshot screen.
   ///
   /// plans-all shows every plan screen in turn (see [ScreenshotTour]).
-  /// plans opens Plans as a new customer sees it. plans-<plan>-<period>
+  /// plans opens Plans as a new customer sees it. `plans-<plan>-<period>`
   /// opens one plan's tab with its monthly or yearly prices, where plan is
   /// individual, family or business.
   static Widget? homeFor(String name) {
@@ -101,7 +101,7 @@ class ScreenshotMode {
 
 /// Shows each screen in [names] in turn, so one start of the app gives every
 /// screenshot. When a screen has had [settle] to load, it prints
-/// "VAULTARA_SCREEN_READY <name>", stays for [hold] while the build machine
+/// `VAULTARA_SCREEN_READY <name>`, stays for [hold] while the build machine
 /// takes the screenshot, then moves on. "VAULTARA_SCREENS_DONE" ends it.
 class ScreenshotTour extends StatefulWidget {
   final List<String> names;

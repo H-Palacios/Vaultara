@@ -84,8 +84,9 @@ class TalkIntent {
     required String stop,
     required bool waiting,
   }) {
-    if (TalkWords.isStop(heard, stop))
+    if (TalkWords.isStop(heard, stop)) {
       return const TalkIntent(TalkIntentKind.stop);
+    }
     if (TalkWords.isRepeat(heard)) {
       return const TalkIntent(TalkIntentKind.repeat);
     }

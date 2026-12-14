@@ -1,6 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
+import 'package:vaultara/features/assistant/logic/assistant_list_row.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_mask.dart';
 import 'package:vaultara/features/assistant/logic/assistant_plain_text.dart';
 import 'package:vaultara/features/security/logic/identity_gate.dart';
@@ -26,6 +27,22 @@ class AssistantLinkedText extends StatefulWidget {
   });
 
   static const int minName = 3;
+
+  static final RegExp _dateWithMonth = RegExp(
+    r'\b\d{1,2} (?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|'
+    r'Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|'
+    r'Nov(?:ember)?|Dec(?:ember)?)\b(?: \d{4})?',
+  );
+  static final RegExp _dateWithYear = RegExp(
+    r'\b\d{1,2} \p{L}+\.? \d{4}\b',
+    unicode: true,
+  );
+
+  /// Keeps a date such as "3 Jan 2027" together, so a list item never wraps
+  /// with the day at the end of one line and the month on the next.
+  static String keepDatesTogether(String value) => value
+      .replaceAllMapped(_dateWithMonth, (m) => m[0]!.replaceAll(' ', '\u00A0'))
+      .replaceAllMapped(_dateWithYear, (m) => m[0]!.replaceAll(' ', '\u00A0'));
 
   /// Record names that can be linked, mapped to their record id.
   static Map<String, String> linkable() {
@@ -134,19 +151,25 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
     return out;
   }
 
-  @override
-  Widget build(BuildContext context) {
-    _clear();
-    final text = AssistantPlainText.clean(widget.text);
-    final matches = _matches(text);
-    if (matches.isEmpty) return Text(text);
-
-    final scheme = Theme.of(context).colorScheme;
+  List<InlineSpan> _spans(
+    String text,
+    List<_Match> matches,
+    ColorScheme scheme,
+    int from,
+    int to,
+  ) {
     final spans = <InlineSpan>[];
-    var cursor = 0;
+    var cursor = from;
     for (final m in matches) {
+      if (m.start < from || m.end > to) continue;
       if (m.start > cursor) {
-        spans.add(TextSpan(text: text.substring(cursor, m.start)));
+        spans.add(
+          TextSpan(
+            text: AssistantLinkedText.keepDatesTogether(
+              text.substring(cursor, m.start),
+            ),
+          ),
+        );
       }
       final id = m.id;
       final value = text.substring(m.start, m.end);
@@ -171,7 +194,169 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
       );
       cursor = m.end;
     }
-    if (cursor < text.length) spans.add(TextSpan(text: text.substring(cursor)));
-    return Text.rich(TextSpan(children: spans));
+    if (cursor < to) {
+      spans.add(
+        TextSpan(
+          text: AssistantLinkedText.keepDatesTogether(
+            text.substring(cursor, to),
+          ),
+        ),
+      );
+    }
+    return spans;
+  }
+
+  Widget _plainBullet(Widget body) => Padding(
+    padding: const EdgeInsets.only(top: 3),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const SizedBox(width: 16, child: Text('•')),
+        Expanded(child: body),
+      ],
+    ),
+  );
+
+  /// A record in a list: the name on the left, its date on the right, and
+  /// the person it belongs to under the name.
+  Widget _recordRow(
+    String text,
+    List<_Match> matches,
+    ColorScheme scheme,
+    TextTheme textTheme,
+    AssistantListRow row,
+    int lineStart, {
+    required bool divider,
+  }) {
+    final muted = scheme.onSurfaceVariant;
+    final holder = row.holder;
+    final holderStart = row.holderStart;
+    return Container(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      decoration: BoxDecoration(
+        border: divider
+            ? Border(
+                bottom: BorderSide(
+                  color: scheme.outlineVariant.withValues(alpha: 0.5),
+                ),
+              )
+            : null,
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text.rich(
+                  TextSpan(
+                    children: _spans(
+                      text,
+                      matches,
+                      scheme,
+                      lineStart + row.nameStart,
+                      lineStart + row.nameStart + row.name.length,
+                    ),
+                  ),
+                ),
+                if (holder != null && holderStart != null)
+                  Padding(
+                    padding: const EdgeInsets.only(top: 2),
+                    child: Text.rich(
+                      TextSpan(
+                        children: _spans(
+                          text,
+                          matches,
+                          scheme,
+                          lineStart + holderStart,
+                          lineStart + holderStart + holder.length,
+                        ),
+                      ),
+                      style: textTheme.bodySmall?.copyWith(color: muted),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 12),
+          Text(
+            AssistantLinkedText.keepDatesTogether(row.date),
+            textAlign: TextAlign.right,
+            style: textTheme.bodyMedium?.copyWith(color: muted),
+          ),
+        ],
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    _clear();
+    final text = AssistantPlainText.clean(widget.text);
+    final matches = _matches(text);
+    final scheme = Theme.of(context).colorScheme;
+    final textTheme = Theme.of(context).textTheme;
+
+    if (!text.contains(AssistantListRow.bullet)) {
+      if (matches.isEmpty) {
+        return Text(AssistantLinkedText.keepDatesTogether(text));
+      }
+      return Text.rich(
+        TextSpan(children: _spans(text, matches, scheme, 0, text.length)),
+      );
+    }
+
+    final lines = text.split('\n');
+    final starts = <int>[];
+    var offset = 0;
+    for (final line in lines) {
+      starts.add(offset);
+      offset += line.length + 1;
+    }
+    final parsed = [for (final line in lines) AssistantListRow.parse(line)];
+
+    final rows = <Widget>[];
+    for (var i = 0; i < lines.length; i++) {
+      final line = lines[i];
+      if (line.trim().isEmpty) {
+        rows.add(const SizedBox(height: 6));
+        continue;
+      }
+      final row = parsed[i];
+      if (row != null) {
+        final more = i + 1 < lines.length && parsed[i + 1] != null;
+        rows.add(
+          _recordRow(
+            text,
+            matches,
+            scheme,
+            textTheme,
+            row,
+            starts[i],
+            divider: more,
+          ),
+        );
+        continue;
+      }
+      final bullet = line.startsWith(AssistantListRow.bullet);
+      final body = Text.rich(
+        TextSpan(
+          children: _spans(
+            text,
+            matches,
+            scheme,
+            bullet ? starts[i] + AssistantListRow.bullet.length : starts[i],
+            starts[i] + line.length,
+          ),
+        ),
+      );
+      rows.add(bullet ? _plainBullet(body) : body);
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: rows,
+    );
   }
 }

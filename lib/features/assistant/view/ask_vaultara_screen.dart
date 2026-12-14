@@ -1219,7 +1219,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       _talkLastLanguage = language;
     }
     final voiced = await _talkVoice.useLanguage(language);
-    if (!_talkLive(token)) return false;
+    if (!mounted || !_talkLive(token)) return false;
     if (!voiced && language != null && !_noVoiceShown) {
       // No voice for that language on this phone: say so once, and read it
       // with the voice there is.
@@ -1539,7 +1539,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
         }
       },
     );
-    if (!_talkLive(token)) {
+    if (!mounted || !_talkLive(token)) {
       if (started) unawaited(_voice.cancel());
       return;
     }
