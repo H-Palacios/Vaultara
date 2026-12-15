@@ -52,6 +52,7 @@ import 'package:vaultara/features/assistant/view/widgets/assistant_source_links.
 import 'package:vaultara/features/assistant/view/widgets/assistant_talk_panel.dart';
 import 'package:vaultara/features/assistant/view/assistant_chat_panel.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_action_card.dart';
+import 'package:vaultara/features/assistant/view/widgets/assistant_answer_scroll.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_batch_card.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_bubble.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_input_bar.dart';
@@ -143,6 +144,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
   final TextEditingController _input = TextEditingController();
   final FocusNode _focus = FocusNode();
   final ScrollController _scroll = ScrollController();
+
+  /// The question the newest answer belongs to, so the chat can scroll to
+  /// the start of that answer.
+  final GlobalKey _answerKey = GlobalKey();
+  int? _answerIndex;
   final VoiceInput _voice = VoiceInput();
   final GlobalKey<ScaffoldState> _scaffold = GlobalKey<ScaffoldState>();
 
@@ -730,7 +736,13 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       _messages.add(message);
     });
     _saveAssistantMessage(message);
-    _scrollToEnd();
+    final asked = _messages.length - 2;
+    if (asked >= 0 && _messages[asked].isUser) {
+      setState(() => _answerIndex = asked);
+      AssistantAnswerScroll.toTop(_scroll, _answerKey);
+    } else {
+      _scrollToEnd();
+    }
     return message;
   }
 
@@ -2258,11 +2270,14 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
                             }
                             return _LiveThinking(run: _run);
                           }
-                          return _buildMessage(
+                          final item = _buildMessage(
                             context,
                             _messages[i],
                             newest: i == _messages.length - 1,
                           );
+                          return i == _answerIndex
+                              ? KeyedSubtree(key: _answerKey, child: item)
+                              : item;
                         },
                       ),
               ),
