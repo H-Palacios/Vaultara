@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} – {next}",
   "renewDone": "Megújítva. Az emlékeztetők mostantól az új dátumot követik.",
   "notificationActionRenewed": "Megújítva",
-  "notificationActionTomorrow": "Holnap emlékeztessen",
+  "notificationActionTomorrow": "Szundi",
   "snoozeTitle": "Emlékeztető: {recordName}",
   "snoozeBody": "A(z) {recordName} ekkor jár le: {date}. Újítsa meg, vagy frissítse a dátumát a Vaultarában.",
   "snoozeConfirmed": "Holnap újra emlékeztetjük.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Emelkedett a megújítás költsége",
   "smartInsightCostIncreaseBody": "A(z) {name} megújítási költsége {percent}%-kal emelkedett a legutóbbihoz képest.",
   "reminderStartRenewingTitle": "Ideje megkezdeni a(z) {recordName} megújítását",
-  "reminderStartRenewingBody": "{firstName}, ideje megkezdeni a(z) {recordName} megújítását. Lejárati dátuma: {date}, így ha most kezdi, bőven van ideje.",
+  "reminderStartRenewingBody": "{firstName}, a(z) {recordName} lejárati dátuma: {date}. Ha most kezdi a megújítást, lesz ideje előkészíteni a szükségeseket, időpontot foglalni és sietség nélkül fizetni.",
   "renewChecklistProgress": "{total} lépésből {done} kész",
   "renewChecklistStart": "Megújítási ellenőrzőlista megnyitása",
   "scanUpdateTitle": "Frissíti a meglévő bejegyzést ({name}) az új dátummal?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "A korai megújítás biztonságban tartja.",
   "remTipLast": "Ez az utolsó emlékeztető a lejárat előtt.",
   "remTipExpired": "Újítsa meg, vagy frissítse a dátumát, ha már megtette.",
-  "remStartBody": "Ideje elkezdeni a(z) „{recordName}” megújítását. Ekkor jár le: {date}, így ha most kezdi, bőven lesz ideje.",
+  "remStartBody": "A(z) {recordName} lejárati dátuma: {date}. Ha most kezdi a megújítást, lesz ideje előkészíteni a szükségeseket, időpontot foglalni és sietség nélkül fizetni.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Ideje elkezdeni a(z) „{recordName}” ({person}) megújítását. Ekkor jár le: {date}, így ha most kezdik, bőven lesz idő.",
+  "remStartBodyFamily": "{person} {recordName} nevű bejegyzése {date} napon jár le. Ha most kezdi a megújítást, lesz ideje előkészíteni a szükségeseket, időpontot foglalni és sietség nélkül fizetni.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

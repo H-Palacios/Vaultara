@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} થી {next}",
   "renewDone": "રિન્યૂ થઈ ગયું. તમારા રિમાઇન્ડર હવે નવી તારીખ મુજબ આવશે.",
   "notificationActionRenewed": "રિન્યૂ કર્યું",
-  "notificationActionTomorrow": "કાલે યાદ અપાવો",
+  "notificationActionTomorrow": "સ્નૂઝ",
   "snoozeTitle": "રિમાઇન્ડર: \"{recordName}\"",
   "snoozeBody": "\"{recordName}\" {date}ના રોજ સમાપ્ત થાય છે. તેને રિન્યૂ કરો અથવા Vaultaraમાં તેની તારીખ અપડેટ કરો.",
   "snoozeConfirmed": "અમે તમને આવતીકાલે ફરી યાદ અપાવીશું.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "રિન્યૂઅલનો ખર્ચ વધ્યો",
   "smartInsightCostIncreaseBody": "{name} ના રિન્યૂઅલનો ખર્ચ ગયા વખત કરતાં {percent}% વધ્યો.",
   "reminderStartRenewingTitle": "{recordName} રિન્યૂ કરવાનું શરૂ કરવાનો સમય",
-  "reminderStartRenewingBody": "{firstName}, તમારું {recordName} રિન્યૂ કરવાનું શરૂ કરવાનો સમય થઈ ગયો છે. તે {date} ના રોજ સમાપ્ત થાય છે, તેથી હવે શરૂ કરશો તો પૂરતો સમય મળશે.",
+  "reminderStartRenewingBody": "{firstName}, તમારું {recordName} {date}ના રોજ સમાપ્ત થાય છે. હમણાં રિન્યૂઅલ શરૂ કરશો તો જરૂરી વસ્તુઓ તૈયાર કરવા, એપોઇન્ટમેન્ટ બુક કરવા અને ઉતાવળ વગર ચુકવણી કરવા માટે સમય મળશે.",
   "renewChecklistProgress": "{total}માંથી {done} પગલાં પૂર્ણ",
   "renewChecklistStart": "તમારી રિન્યૂઅલ ચેકલિસ્ટ ખોલો",
   "scanUpdateTitle": "તમારા હાલના {name} ને નવી તારીખ સાથે અપડેટ કરવું છે?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "વહેલું રિન્યૂ કરવાથી તમે સુરક્ષિત રહો છો.",
   "remTipLast": "સમાપ્તિ પહેલાંનું આ તમારું છેલ્લું રિમાઇન્ડર છે.",
   "remTipExpired": "રિન્યૂ કરો, અથવા પહેલેથી કર્યું હોય તો તારીખ અપડેટ કરો.",
-  "remStartBody": "\"{recordName}\" રિન્યૂ કરવાનું શરૂ કરવાનો સમય છે. તે {date}ના રોજ સમાપ્ત થાય છે, તેથી હમણાં શરૂ કરશો તો તમારી પાસે પૂરતો સમય રહેશે.",
+  "remStartBody": "{recordName} {date}ના રોજ સમાપ્ત થાય છે. હમણાં રિન્યૂઅલ શરૂ કરશો તો જરૂરી વસ્તુઓ તૈયાર કરવા, એપોઇન્ટમેન્ટ બુક કરવા અને ઉતાવળ વગર ચુકવણી કરવા માટે સમય મળશે.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) રિન્યૂ કરવાનું શરૂ કરવાનો સમય છે. તે {date}ના રોજ સમાપ્ત થાય છે, તેથી હમણાં શરૂ કરવાથી પૂરતો સમય રહેશે.",
+  "remStartBodyFamily": "{person}નું {recordName} {date}ના રોજ સમાપ્ત થાય છે. હમણાં રિન્યૂઅલ શરૂ કરશો તો જરૂરી વસ્તુઓ તૈયાર કરવા, એપોઇન્ટમેન્ટ બુક કરવા અને ઉતાવળ વગર ચુકવણી કરવા માટે સમય મળશે.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

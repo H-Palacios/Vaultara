@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} күнінен {next} күніне",
   "renewDone": "Жаңартылды. Еске салғыштарыңыз енді жаңа күнге сәйкес келеді.",
   "notificationActionRenewed": "Жаңартылды",
-  "notificationActionTomorrow": "Ертең еске салу",
+  "notificationActionTomorrow": "Кейінге қалдыру",
   "snoozeTitle": "Еске салғыш: {recordName}",
   "snoozeBody": "{recordName} мерзімі {date} күні аяқталады. Оны жаңартыңыз немесе Vaultara ішінде күнін өзгертіңіз.",
   "snoozeConfirmed": "Ертең сізге тағы еске саламыз.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Жаңарту құны өсті",
   "smartInsightCostIncreaseBody": "{name} жаңарту құны өткен реттегімен салыстырғанда {percent}% өсті.",
   "reminderStartRenewingTitle": "{recordName} жаңартуды бастайтын уақыт",
-  "reminderStartRenewingBody": "{firstName}, {recordName} жаңартуды бастайтын уақыт келді. Оның мерзімі {date} күні бітеді, сондықтан қазір бастасаңыз, уақыт жеткілікті болады.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} мерзімі {date} күні аяқталады. Жаңартуды қазір бастасаңыз, қажеттісін дайындауға, жазылуға және асықпай төлеуге уақытыңыз болады.",
   "renewChecklistProgress": "{total} қадамның {done} орындалды",
   "renewChecklistStart": "Жаңарту тексеру тізімін ашу",
   "scanUpdateTitle": "Қолданыстағы {name} жазбасын жаңа күнмен жаңартасыз ба?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Ерте жаңарту сізді қорғаулы ұстайды.",
   "remTipLast": "Бұл мерзім аяқталғанға дейінгі соңғы еске салу.",
   "remTipExpired": "Жаңартыңыз немесе жаңартып қойсаңыз, күнін өзгертіңіз.",
-  "remStartBody": "«{recordName}» жаңартуды бастайтын уақыт келді. Мерзімі {date} күні аяқталады, қазір бастасаңыз, уақытыңыз жеткілікті болады.",
+  "remStartBody": "{recordName} мерзімі {date} күні аяқталады. Жаңартуды қазір бастасаңыз, қажеттісін дайындауға, жазылуға және асықпай төлеуге уақытыңыз болады.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "«{recordName}» ({person}) жаңартуды бастайтын уақыт келді. Мерзімі {date} күні аяқталады, қазір бастаса, уақыт жеткілікті болады.",
+  "remStartBodyFamily": "{person} иесінің {recordName} мерзімі {date} күні аяқталады. Жаңартуды қазір бастасаңыз, қажеттісін дайындауға, жазылуға және асықпай төлеуге уақытыңыз болады.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

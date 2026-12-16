@@ -686,7 +686,7 @@
   "renewHistoryEntry": "Daga {previous} zuwa {next}",
   "renewDone": "An sabunta. Yanzu tunatarwa za su bi sabuwar ranar.",
   "notificationActionRenewed": "An sabunta",
-  "notificationActionTomorrow": "Tuna min gobe",
+  "notificationActionTomorrow": "Jinkirta",
   "snoozeTitle": "Tunatarwa: {recordName}",
   "snoozeBody": "\"{recordName}\" zai ƙare a ranar {date}. Sabunta shi ko canza kwanan watansa a Vaultara.",
   "snoozeConfirmed": "Za mu sake tuna maka gobe.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "Kuɗin sabuntawa ya ƙaru",
   "smartInsightCostIncreaseBody": "Kuɗin sabunta {name} ya ƙaru da {percent}% idan aka kwatanta da lokacin da ya gabata.",
   "reminderStartRenewingTitle": "Lokaci ya yi da za a fara sabunta {recordName}",
-  "reminderStartRenewingBody": "{firstName}, lokaci ya yi da za ka fara sabunta {recordName}. Yana ƙarewa a ranar {date}, don haka farawa yanzu zai ba ka isasshen lokaci.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} naka zai ƙare a ranar {date}. Idan ka fara sabuntawa yanzu, za ka sami lokacin shirya abin da ake buƙata, yin alƙawari da biyan kuɗi ba tare da gaggawa ba.",
   "renewChecklistProgress": "An yi matakai {done} cikin {total}",
   "renewChecklistStart": "Buɗe jerin sabuntawarka",
   "scanUpdateTitle": "A sabunta {name} ɗinka da ke akwai da sabuwar rana?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "Sabuntawa da wuri yana kiyaye ka.",
   "remTipLast": "Wannan shi ne tunatarwarka ta ƙarshe kafin ya ƙare.",
   "remTipExpired": "Sabunta shi, ko ka canza kwanan watansa idan ka riga ka yi.",
-  "remStartBody": "Lokaci ya yi da za ka fara sabunta \"{recordName}\". Zai ƙare a ranar {date}, don haka idan ka fara yanzu za ka sami isasshen lokaci.",
+  "remStartBody": "{recordName} zai ƙare a ranar {date}. Idan ka fara sabuntawa yanzu, za ka sami lokacin shirya abin da ake buƙata, yin alƙawari da biyan kuɗi ba tare da gaggawa ba.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Lokaci ya yi da za a fara sabunta \"{recordName}\" na {person}. Zai ƙare a ranar {date}, don haka fara yanzu zai bar isasshen lokaci.",
+  "remStartBodyFamily": "{recordName} na {person} zai ƙare a ranar {date}. Idan ka fara sabuntawa yanzu, za ka sami lokacin shirya abin da ake buƙata, yin alƙawari da biyan kuɗi ba tare da gaggawa ba.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

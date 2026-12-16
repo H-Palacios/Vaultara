@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} – {next}",
   "renewDone": "Atnaujinta. Jūsų priminimai dabar atitinka naują datą.",
   "notificationActionRenewed": "Atnaujinta",
-  "notificationActionTomorrow": "Priminti rytoj",
+  "notificationActionTomorrow": "Atidėti",
   "snoozeTitle": "Priminimas: {recordName}",
   "snoozeBody": "„{recordName}“ galiojimas baigiasi {date}. Atnaujinkite arba pakeiskite datą programėlėje Vaultara.",
   "snoozeConfirmed": "Rytoj jums priminsime dar kartą.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Atnaujinimo kaina išaugo",
   "smartInsightCostIncreaseBody": "Atnaujinimo kaina ({name}) išaugo {percent}% palyginti su praėjusiu kartu.",
   "reminderStartRenewingTitle": "Metas pradėti atnaujinimą: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, metas pradėti atnaujinimą: {recordName}. Galiojimas baigiasi {date}, todėl pradėję dabar turėsite daug laiko.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} galiojimas baigiasi {date}. Jei atnaujinimą pradėsite dabar, turėsite laiko paruošti viską, ko reikia, užsiregistruoti ir sumokėti neskubėdami.",
   "renewChecklistProgress": "Atlikta žingsnių: {done} iš {total}",
   "renewChecklistStart": "Atidaryti atnaujinimo kontrolinį sąrašą",
   "scanUpdateTitle": "Atnaujinti esamą įrašą ({name}) nauja data?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Ankstyvas atnaujinimas palaiko jūsų apsaugą.",
   "remTipLast": "Tai paskutinis priminimas prieš pasibaigiant galiojimui.",
   "remTipExpired": "Atnaujinkite arba pakeiskite datą, jei jau atnaujinote.",
-  "remStartBody": "Laikas pradėti atnaujinti „{recordName}“. Galiojimas baigiasi {date}, todėl pradėję dabar turėsite daug laiko.",
+  "remStartBody": "{recordName} galiojimas baigiasi {date}. Jei atnaujinimą pradėsite dabar, turėsite laiko paruošti viską, ko reikia, užsiregistruoti ir sumokėti neskubėdami.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Laikas pradėti atnaujinti „{recordName}“ ({person}). Galiojimas baigiasi {date}, todėl pradėjus dabar laiko bus daug.",
+  "remStartBodyFamily": "{person} įrašo {recordName} galiojimas baigiasi {date}. Jei atnaujinimą pradėsite dabar, turėsite laiko paruošti viską, ko reikia, užsiregistruoti ir sumokėti neskubėdami.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

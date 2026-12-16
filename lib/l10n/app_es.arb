@@ -681,7 +681,7 @@
   "renewHistoryEntry": "De {previous} a {next}",
   "renewDone": "Renovado. Tus recordatorios ahora siguen la nueva fecha.",
   "notificationActionRenewed": "Renovado",
-  "notificationActionTomorrow": "Recuérdame mañana",
+  "notificationActionTomorrow": "Posponer",
   "snoozeTitle": "Recordatorio: {recordName}",
   "snoozeBody": "{recordName} vence el {date}. Renuévalo o actualiza su fecha en Vaultara.",
   "snoozeConfirmed": "Te lo recordaremos de nuevo mañana.",
@@ -1765,7 +1765,7 @@
   "smartInsightCostIncreaseHeading": "El costo de renovación subió",
   "smartInsightCostIncreaseBody": "El costo de renovación de {name} subió un {percent}% respecto a la última vez.",
   "reminderStartRenewingTitle": "Es hora de empezar a renovar {recordName}",
-  "reminderStartRenewingBody": "{firstName}, es hora de empezar a renovar {recordName}. Vence el {date}, así que empezar ahora te da mucho tiempo.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} vence el {date}. Si empiezas la renovación ahora, tendrás tiempo para reunir lo necesario, pedir cita y pagar sin prisas.",
   "renewChecklistProgress": "{done} de {total} pasos hechos",
   "renewChecklistStart": "Abre tu lista de renovación",
   "scanUpdateTitle": "¿Actualizar tu {name} actual con la nueva fecha?",
@@ -3468,7 +3468,7 @@
   "remTipEarly": "Renovar pronto te mantiene cubierto.",
   "remTipLast": "Este es tu último recordatorio antes de que venza.",
   "remTipExpired": "Renuévalo, o actualiza su fecha si ya lo hiciste.",
-  "remStartBody": "Es hora de empezar a renovar «{recordName}». Vence el {date}, así que si empiezas ahora tendrás tiempo de sobra.",
+  "remStartBody": "{recordName} vence el {date}. Si empiezas la renovación ahora, tendrás tiempo para reunir lo necesario, pedir cita y pagar sin prisas.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3479,7 +3479,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Es hora de empezar a renovar «{recordName}» de {person}. Vence el {date}, así que empezar ahora deja tiempo de sobra.",
+  "remStartBodyFamily": "{recordName} de {person} vence el {date}. Si empiezas la renovación ahora, tendrás tiempo para reunir lo necesario, pedir cita y pagar sin prisas.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

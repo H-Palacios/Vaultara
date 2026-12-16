@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Od {previous} do {next}",
   "renewDone": "Odnowiono. Twoje przypomnienia uwzględniają teraz nową datę.",
   "notificationActionRenewed": "Odnowiono",
-  "notificationActionTomorrow": "Przypomnij jutro",
+  "notificationActionTomorrow": "Drzemka",
   "snoozeTitle": "Przypomnienie: {recordName}",
   "snoozeBody": "Rekord „{recordName}” wygasa {date}. Odnów go lub zaktualizuj jego datę w Vaultara.",
   "snoozeConfirmed": "Jutro przypomnimy ci ponownie.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Koszt odnowienia wzrósł",
   "smartInsightCostIncreaseBody": "Koszt odnowienia rekordu {name} wzrósł o {percent}% w porównaniu z poprzednim razem.",
   "reminderStartRenewingTitle": "Czas zacząć odnawiać: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, czas zacząć odnawiać: {recordName}. Wygasa {date}, więc jeśli zaczniesz teraz, masz dużo czasu.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} wygasa {date}. Jeśli zaczniesz odnawianie teraz, zostanie czas na przygotowanie potrzebnych rzeczy, umówienie wizyty i spokojną płatność.",
   "renewChecklistProgress": "Wykonano {done} z {total} kroków",
   "renewChecklistStart": "Otwórz listę kontrolną odnowienia",
   "scanUpdateTitle": "Zaktualizować istniejący rekord {name} nową datą?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Wczesne odnowienie zapewnia ciągłość.",
   "remTipLast": "To ostatnie przypomnienie przed wygaśnięciem.",
   "remTipExpired": "Odnów go albo zaktualizuj datę, jeśli już to zrobiono.",
-  "remStartBody": "Czas zacząć odnawianie „{recordName}”. Rekord wygasa {date}, więc zaczynając teraz, masz mnóstwo czasu.",
+  "remStartBody": "{recordName} wygasa {date}. Jeśli zaczniesz odnawianie teraz, zostanie czas na przygotowanie potrzebnych rzeczy, umówienie wizyty i spokojną płatność.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Czas zacząć odnawianie „{recordName}” ({person}). Rekord wygasa {date}, więc zaczynając teraz, jest mnóstwo czasu.",
+  "remStartBodyFamily": "{recordName} ({person}) wygasa {date}. Jeśli zaczniesz odnawianie teraz, zostanie czas na przygotowanie potrzebnych rzeczy, umówienie wizyty i spokojną płatność.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} සිට {next} දක්වා",
   "renewDone": "අලුත් කරන ලදී. ඔබේ මතක් කිරීම් දැන් නව දිනය අනුගමනය කරයි.",
   "notificationActionRenewed": "අලුත් කළා",
-  "notificationActionTomorrow": "හෙට මතක් කරන්න",
+  "notificationActionTomorrow": "ප්‍රමාද කරන්න",
   "snoozeTitle": "මතක් කිරීම: {recordName}",
   "snoozeBody": "{recordName} {date} දින කල් ඉකුත් වේ. එය අලුත් කරන්න හෝ Vaultara හි එහි දිනය යාවත්කාලීන කරන්න.",
   "snoozeConfirmed": "අපි හෙට නැවත ඔබට මතක් කරන්නෙමු.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "අලුත් කිරීමේ වියදම ඉහළ ගියා",
   "smartInsightCostIncreaseBody": "{name} අලුත් කිරීමේ වියදම පසුගිය වතාවට වඩා {percent}% කින් ඉහළ ගියා.",
   "reminderStartRenewingTitle": "{recordName} අලුත් කිරීම ආරම්භ කිරීමට කාලයයි",
-  "reminderStartRenewingBody": "{firstName}, ඔබේ {recordName} අලුත් කිරීම ආරම්භ කිරීමට කාලයයි. එය {date} දින කල් ඉකුත් වේ, එබැවින් දැන් ආරම්භ කිරීමෙන් ඔබට ප්‍රමාණවත් කාලයක් ලැබේ.",
+  "reminderStartRenewingBody": "{firstName}, ඔබේ {recordName} {date} දින කල් ඉකුත් වේ. දැන් අලුත් කිරීම ආරම්භ කළොත් අවශ්‍ය දේ සූදානම් කිරීමට, වේලාවක් වෙන් කර ගැනීමට සහ ඉක්මන් නොවී ගෙවීමට ඔබට කාලය ලැබේ.",
   "renewChecklistProgress": "පියවර {total}න් {done} ක් සම්පූර්ණයි",
   "renewChecklistStart": "ඔබේ අලුත් කිරීමේ පිරික්සුම් ලැයිස්තුව විවෘත කරන්න",
   "scanUpdateTitle": "ඔබේ දැනට ඇති {name} නව දිනයෙන් යාවත්කාලීන කරන්නද?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "කලින් අලුත් කිරීම ඔබව ආරක්ෂිතව තබයි.",
   "remTipLast": "කල් ඉකුත් වීමට පෙර ඔබේ අවසාන සිහිකැඳවීම මෙයයි.",
   "remTipExpired": "අලුත් කරන්න, නැතහොත් දැනටමත් කර ඇත්නම් දිනය යාවත්කාලීන කරන්න.",
-  "remStartBody": "\"{recordName}\" අලුත් කිරීම ආරම්භ කිරීමට කාලයයි. එය {date} දින කල් ඉකුත් වේ, එබැවින් දැන් ආරම්භ කළොත් ඔබට ප්‍රමාණවත් කාලයක් ලැබේ.",
+  "remStartBody": "{recordName} {date} දින කල් ඉකුත් වේ. දැන් අලුත් කිරීම ආරම්භ කළොත් අවශ්‍ය දේ සූදානම් කිරීමට, වේලාවක් වෙන් කර ගැනීමට සහ ඉක්මන් නොවී ගෙවීමට ඔබට කාලය ලැබේ.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) අලුත් කිරීම ආරම්භ කිරීමට කාලයයි. එය {date} දින කල් ඉකුත් වේ, එබැවින් දැන් ආරම්භ කළොත් ප්‍රමාණවත් කාලයක් ඇත.",
+  "remStartBodyFamily": "{person}ගේ {recordName} {date} දින කල් ඉකුත් වේ. දැන් අලුත් කිරීම ආරම්භ කළොත් අවශ්‍ය දේ සූදානම් කිරීමට, වේලාවක් වෙන් කර ගැනීමට සහ ඉක්මන් නොවී ගෙවීමට ඔබට කාලය ලැබේ.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

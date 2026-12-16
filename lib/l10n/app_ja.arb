@@ -686,7 +686,7 @@
   "renewHistoryEntry": "{previous} → {next}",
   "renewDone": "更新しました。リマインダーは新しい日付に合わせて通知されます。",
   "notificationActionRenewed": "更新済み",
-  "notificationActionTomorrow": "明日また通知",
+  "notificationActionTomorrow": "スヌーズ",
   "snoozeTitle": "リマインダー: {recordName}",
   "snoozeBody": "{recordName} は {date} に有効期限が切れます。更新するか、Vaultara で日付を変更してください。",
   "snoozeConfirmed": "明日もう一度お知らせします。",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "更新費用が上がりました",
   "smartInsightCostIncreaseBody": "{name}の更新費用が、前回より{percent}%上がりました。",
   "reminderStartRenewingTitle": "{recordName}の更新を始める時期です",
-  "reminderStartRenewingBody": "{firstName}さん、{recordName}の更新を始める時期です。有効期限は{date}です。今から始めれば十分に余裕があります。",
+  "reminderStartRenewingBody": "{firstName}さん、{recordName}の有効期限は{date}です。今から更新を始めれば、必要なものを準備し、予約を取り、慌てずに支払う時間が十分にあります。",
   "renewChecklistProgress": "{total}ステップ中{done}ステップ完了",
   "renewChecklistStart": "更新チェックリストを開く",
   "scanUpdateTitle": "既存の{name}を新しい日付に更新しますか？",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "早めの更新で安心です。",
   "remTipLast": "期限前の最後のリマインダーです。",
   "remTipExpired": "更新するか、更新済みなら日付を変更してください。",
-  "remStartBody": "「{recordName}」の更新を始める時期です。期限は {date} なので、今始めれば時間に余裕があります。",
+  "remStartBody": "{recordName}の有効期限は{date}です。今から更新を始めれば、必要なものを準備し、予約を取り、慌てずに支払う時間が十分にあります。",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "{person}さんの「{recordName}」の更新を始める時期です。期限は {date} なので、今始めれば時間に余裕があります。",
+  "remStartBodyFamily": "{person}さんの{recordName}の有効期限は{date}です。今から更新を始めれば、必要なものを準備し、予約を取り、慌てずに支払う時間が十分にあります。",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

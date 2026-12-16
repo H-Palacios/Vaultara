@@ -705,7 +705,7 @@
   "renewHistoryEntry": "{previous} থেকে {next}",
   "renewDone": "নবায়ন হয়েছে। আপনার রিমাইন্ডারগুলো এখন নতুন তারিখ অনুসরণ করবে।",
   "notificationActionRenewed": "নবায়ন হয়েছে",
-  "notificationActionTomorrow": "আগামীকাল মনে করান",
+  "notificationActionTomorrow": "স্নুজ",
   "snoozeTitle": "রিমাইন্ডার: {recordName}",
   "snoozeBody": "{recordName}-এর মেয়াদ {date} তারিখে শেষ হবে। এটি নবায়ন করুন অথবা Vaultara-তে এর তারিখ আপডেট করুন।",
   "snoozeConfirmed": "আমরা আগামীকাল আপনাকে আবার মনে করিয়ে দেব।",
@@ -1789,7 +1789,7 @@
   "smartInsightCostIncreaseHeading": "নবায়নের খরচ বেড়েছে",
   "smartInsightCostIncreaseBody": "{name}-এর নবায়নের খরচ গতবারের তুলনায় {percent}% বেড়েছে।",
   "reminderStartRenewingTitle": "{recordName} নবায়ন শুরু করার সময়",
-  "reminderStartRenewingBody": "{firstName}, আপনার {recordName} নবায়ন শুরু করার সময় হয়েছে। এর মেয়াদ {date} তারিখে শেষ হবে, তাই এখন শুরু করলে আপনি যথেষ্ট সময় পাবেন।",
+  "reminderStartRenewingBody": "{firstName}, আপনার {recordName}-এর মেয়াদ {date} তারিখে শেষ হবে। এখন নবায়ন শুরু করলে প্রয়োজনীয় সবকিছু প্রস্তুত করতে, অ্যাপয়েন্টমেন্ট নিতে এবং তাড়াহুড়ো ছাড়া পেমেন্ট করতে আপনার সময় থাকবে।",
   "renewChecklistProgress": "{total}টির মধ্যে {done}টি ধাপ সম্পন্ন",
   "renewChecklistStart": "আপনার নবায়ন চেকলিস্ট খুলুন",
   "scanUpdateTitle": "আপনার বিদ্যমান {name} নতুন তারিখ দিয়ে আপডেট করবেন?",
@@ -3492,7 +3492,7 @@
   "remTipEarly": "আগে নবায়ন করলে আপনি সুরক্ষিত থাকেন।",
   "remTipLast": "মেয়াদ শেষ হওয়ার আগে এটিই আপনার শেষ রিমাইন্ডার।",
   "remTipExpired": "নবায়ন করুন, অথবা ইতিমধ্যে করে থাকলে তারিখ আপডেট করুন।",
-  "remStartBody": "\"{recordName}\" নবায়ন শুরু করার সময় হয়েছে। এর মেয়াদ {date} তারিখে শেষ হবে, তাই এখন শুরু করলে আপনি যথেষ্ট সময় পাবেন।",
+  "remStartBody": "{recordName}-এর মেয়াদ {date} তারিখে শেষ হবে। এখন নবায়ন শুরু করলে প্রয়োজনীয় সবকিছু প্রস্তুত করতে, অ্যাপয়েন্টমেন্ট নিতে এবং তাড়াহুড়ো ছাড়া পেমেন্ট করতে আপনার সময় থাকবে।",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3503,7 +3503,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) নবায়ন শুরু করার সময় হয়েছে। এর মেয়াদ {date} তারিখে শেষ হবে, তাই এখন শুরু করলে যথেষ্ট সময় থাকবে।",
+  "remStartBodyFamily": "{person}-এর {recordName}-এর মেয়াদ {date} তারিখে শেষ হবে। এখন নবায়ন শুরু করলে প্রয়োজনীয় সবকিছু প্রস্তুত করতে, অ্যাপয়েন্টমেন্ট নিতে এবং তাড়াহুড়ো ছাড়া পেমেন্ট করতে আপনার সময় থাকবে।",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

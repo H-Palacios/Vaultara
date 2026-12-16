@@ -686,7 +686,7 @@
   "renewHistoryEntry": "Du {previous} au {next}",
   "renewDone": "Renouvellement enregistré. Vos rappels suivent désormais la nouvelle date.",
   "notificationActionRenewed": "Renouvelé",
-  "notificationActionTomorrow": "Me rappeler demain",
+  "notificationActionTomorrow": "Reporter",
   "snoozeTitle": "Rappel : {recordName}",
   "snoozeBody": "{recordName} expire le {date}. Renouvelez-le ou mettez à jour sa date dans Vaultara.",
   "snoozeConfirmed": "Nous vous le rappellerons à nouveau demain.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "Le coût du renouvellement a augmenté",
   "smartInsightCostIncreaseBody": "Le coût du renouvellement de {name} a augmenté de {percent} % par rapport à la dernière fois.",
   "reminderStartRenewingTitle": "C’est le moment de commencer le renouvellement de {recordName}",
-  "reminderStartRenewingBody": "{firstName}, il est temps de commencer le renouvellement de {recordName}. Il expire le {date}, donc commencer maintenant vous laisse largement le temps.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} expire le {date}. Commencer le renouvellement maintenant vous laisse le temps de rassembler ce qu'il faut, de prendre rendez-vous et de payer sans vous presser.",
   "renewChecklistProgress": "{done} étapes sur {total} terminées",
   "renewChecklistStart": "Ouvrir votre liste de renouvellement",
   "scanUpdateTitle": "Mettre à jour votre enregistrement {name} avec la nouvelle date ?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "Renouveler tôt vous permet de rester couvert.",
   "remTipLast": "C'est votre dernier rappel avant l'expiration.",
   "remTipExpired": "Renouvelez-le, ou mettez à jour sa date si c'est déjà fait.",
-  "remStartBody": "Il est temps de commencer le renouvellement de « {recordName} ». Il expire le {date}, donc commencer maintenant vous laisse largement le temps.",
+  "remStartBody": "{recordName} expire le {date}. Commencer le renouvellement maintenant vous laisse le temps de rassembler ce qu'il faut, de prendre rendez-vous et de payer sans vous presser.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Il est temps de commencer le renouvellement de « {recordName} » de {person}. Il expire le {date}, donc commencer maintenant laisse largement le temps.",
+  "remStartBodyFamily": "{recordName} de {person} expire le {date}. Commencer le renouvellement maintenant vous laisse le temps de rassembler ce qu'il faut, de prendre rendez-vous et de payer sans vous presser.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

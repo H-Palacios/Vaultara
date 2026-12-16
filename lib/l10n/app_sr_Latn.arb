@@ -648,7 +648,7 @@
   "renewHistoryEntry": "{previous} → {next}",
   "renewDone": "Obnovljeno. Podsetnici sada prate novi datum.",
   "notificationActionRenewed": "Obnovljeno",
-  "notificationActionTomorrow": "Podseti me sutra",
+  "notificationActionTomorrow": "Odloži",
   "snoozeTitle": "Podsetnik: {recordName}",
   "snoozeBody": "Važenje zapisa {recordName} ističe {date}. Obnovite ga ili ažurirajte njegov datum u aplikaciji Vaultara.",
   "snoozeConfirmed": "Podsetićemo vas ponovo sutra.",
@@ -1732,7 +1732,7 @@
   "smartInsightCostIncreaseHeading": "Trošak obnove je porastao",
   "smartInsightCostIncreaseBody": "Trošak obnove za {name} porastao je {percent}% u odnosu na prošli put.",
   "reminderStartRenewingTitle": "Vreme je da počnete obnovu: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, vreme je da počnete obnovu zapisa {recordName}. Ističe {date}, pa vam početak sada daje dovoljno vremena.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} ističe {date}. Ako obnovu započnete sada, ostaje vam vremena da pripremite sve potrebno, zakažete termin i platite bez žurbe.",
   "renewChecklistProgress": "Završeno koraka: {done} od {total}",
   "renewChecklistStart": "Otvori listu za obnovu",
   "scanUpdateTitle": "Ažurirati postojeći zapis {name} novim datumom?",
@@ -3435,7 +3435,7 @@
   "remTipEarly": "Rana obnova vas drži pokrivenim.",
   "remTipLast": "Ovo je vaš poslednji podsetnik pre isteka.",
   "remTipExpired": "Obnovite ga ili ažurirajte datum ako ste to već uradili.",
-  "remStartBody": "Vreme je da počnete obnovu zapisa {recordName}. Ističe {date}, pa ako počnete sada, imaćete dovoljno vremena.",
+  "remStartBody": "{recordName} ističe {date}. Ako obnovu započnete sada, ostaje vam vremena da pripremite sve potrebno, zakažete termin i platite bez žurbe.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3446,7 +3446,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Vreme je da počnete obnovu zapisa {recordName} ({person}). Ističe {date}, pa ako počnete sada, biće dovoljno vremena.",
+  "remStartBodyFamily": "{recordName} ({person}) ističe {date}. Ako obnovu započnete sada, ostaje vam vremena da pripremite sve potrebno, zakažete termin i platite bez žurbe.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

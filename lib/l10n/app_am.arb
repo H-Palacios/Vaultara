@@ -712,7 +712,7 @@
   "renewHistoryEntry": "ከ{previous} እስከ {next}",
   "renewDone": "ታድሷል። አስታዋሾችዎ አሁን አዲሱን ቀን ይከተላሉ።",
   "notificationActionRenewed": "ታድሷል",
-  "notificationActionTomorrow": "ነገ አስታውሰኝ",
+  "notificationActionTomorrow": "አሸልብ",
   "snoozeTitle": "አስታዋሽ፡ {recordName}",
   "snoozeBody": "{recordName} በ {date} ያበቃል። ያድሱት ወይም በ Vaultara ውስጥ ቀኑን ያዘምኑ።",
   "snoozeConfirmed": "ነገ እንደገና እናስታውስዎታለን።",
@@ -1796,7 +1796,7 @@
   "smartInsightCostIncreaseHeading": "የእድሳት ወጪ ጨምሯል",
   "smartInsightCostIncreaseBody": "የ{name} እድሳት ወጪዎ ከባለፈው ጊዜ ጋር ሲነጻጸር በ{percent}% ጨምሯል።",
   "reminderStartRenewingTitle": "{recordName}ን ማደስ የሚጀምሩበት ጊዜ ነው",
-  "reminderStartRenewingBody": "{firstName}፣ {recordName}ን ማደስ የሚጀምሩበት ጊዜ ነው። በ{date} ያበቃል፣ ስለዚህ አሁን መጀመር ብዙ ጊዜ ይሰጥዎታል።",
+  "reminderStartRenewingBody": "{firstName}፣ የእርስዎ {recordName} በ{date} ያበቃል። እድሳቱን አሁን ከጀመሩ የሚያስፈልገውን ለማዘጋጀት፣ ቀጠሮ ለመያዝ እና ሳይጣደፉ ለመክፈል ጊዜ ይኖርዎታል።",
   "renewChecklistProgress": "ከ{total} እርምጃዎች {done} ተጠናቅቀዋል",
   "renewChecklistStart": "የእድሳት የማረጋገጫ ዝርዝርዎን ይክፈቱ",
   "scanUpdateTitle": "ያለዎትን {name} በአዲሱ ቀን ያዘምኑ?",
@@ -3499,7 +3499,7 @@
   "remTipEarly": "ቀደም ብሎ ማደስ ጥበቃ ያደርግልዎታል።",
   "remTipLast": "ከማብቃቱ በፊት ይህ የመጨረሻ አስታዋሽዎ ነው።",
   "remTipExpired": "ያድሱት፣ ወይም አስቀድመው ካደረጉት ቀኑን ያዘምኑ።",
-  "remStartBody": "\"{recordName}\"ን ማደስ የሚጀምሩበት ጊዜ ነው። በ{date} ያበቃል፣ ስለዚህ አሁን ከጀመሩ በቂ ጊዜ ይኖርዎታል።",
+  "remStartBody": "{recordName} በ{date} ያበቃል። እድሳቱን አሁን ከጀመሩ የሚያስፈልገውን ለማዘጋጀት፣ ቀጠሮ ለመያዝ እና ሳይጣደፉ ለመክፈል ጊዜ ይኖርዎታል።",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3510,7 +3510,7 @@
       }
     }
   },
-  "remStartBodyFamily": "የ{person}ን \"{recordName}\" ማደስ የሚጀመርበት ጊዜ ነው። በ{date} ያበቃል፣ ስለዚህ አሁን መጀመር በቂ ጊዜ ይተዋል።",
+  "remStartBodyFamily": "የ{person} {recordName} በ{date} ያበቃል። እድሳቱን አሁን ከጀመሩ የሚያስፈልገውን ለማዘጋጀት፣ ቀጠሮ ለመያዝ እና ሳይጣደፉ ለመክፈል ጊዜ ይኖርዎታል።",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

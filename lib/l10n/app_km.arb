@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} ដល់ {next}",
   "renewDone": "បានបន្តសុពលភាព។ ការរំលឹករបស់អ្នកឥឡូវនេះអនុវត្តតាមកាលបរិច្ឆេទថ្មី។",
   "notificationActionRenewed": "បានបន្តសុពលភាព",
-  "notificationActionTomorrow": "រំលឹកខ្ញុំថ្ងៃស្អែក",
+  "notificationActionTomorrow": "ពន្យារ",
   "snoozeTitle": "ការរំលឹក៖ {recordName}",
   "snoozeBody": "{recordName} ផុតកំណត់នៅ {date}។ សូមបន្តសុពលភាពវា ឬធ្វើបច្ចុប្បន្នភាពកាលបរិច្ឆេទរបស់វានៅក្នុង Vaultara។",
   "snoozeConfirmed": "យើងនឹងរំលឹកអ្នកម្តងទៀតនៅថ្ងៃស្អែក។",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "តម្លៃបន្តសុពលភាពបានកើនឡើង",
   "smartInsightCostIncreaseBody": "តម្លៃបន្តសុពលភាព {name} បានកើនឡើង {percent}% បើធៀបនឹងលើកមុន។",
   "reminderStartRenewingTitle": "ដល់ពេលចាប់ផ្តើមបន្តសុពលភាព {recordName}",
-  "reminderStartRenewingBody": "{firstName}, ដល់ពេលចាប់ផ្តើមបន្តសុពលភាព {recordName} របស់អ្នកហើយ។ វាផុតកំណត់នៅ {date} ដូច្នេះការចាប់ផ្តើមឥឡូវនេះផ្តល់ពេលគ្រប់គ្រាន់ដល់អ្នក។",
+  "reminderStartRenewingBody": "{firstName}, {recordName} របស់អ្នកនឹងផុតកំណត់នៅ {date}។ ប្រសិនបើចាប់ផ្តើមបន្តឥឡូវនេះ អ្នកនឹងមានពេលរៀបចំអ្វីដែលត្រូវការ ណាត់ជួប និងបង់ប្រាក់ដោយមិនប្រញាប់។",
   "renewChecklistProgress": "បានធ្វើ {done} ក្នុងចំណោម {total} ជំហាន",
   "renewChecklistStart": "បើកបញ្ជីត្រួតពិនិត្យការបន្តសុពលភាពរបស់អ្នក",
   "scanUpdateTitle": "អាប់ដេត {name} ដែលមានស្រាប់របស់អ្នកដោយកាលបរិច្ឆេទថ្មីឬ?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "ការបន្តមុនៗ ធ្វើឱ្យអ្នកមានសុវត្ថិភាព។",
   "remTipLast": "នេះជាការរំលឹកចុងក្រោយមុនពេលផុតកំណត់។",
   "remTipExpired": "បន្តវា ឬធ្វើបច្ចុប្បន្នភាពកាលបរិច្ឆេទ ប្រសិនបើអ្នកបានធ្វើរួចហើយ។",
-  "remStartBody": "ដល់ពេលចាប់ផ្ដើមបន្ត \"{recordName}\" ហើយ។ វានឹងផុតកំណត់នៅ {date} ដូច្នេះបើចាប់ផ្ដើមឥឡូវនេះ អ្នកនឹងមានពេលច្រើន។",
+  "remStartBody": "{recordName} នឹងផុតកំណត់នៅ {date}។ ប្រសិនបើចាប់ផ្តើមបន្តឥឡូវនេះ អ្នកនឹងមានពេលរៀបចំអ្វីដែលត្រូវការ ណាត់ជួប និងបង់ប្រាក់ដោយមិនប្រញាប់។",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "ដល់ពេលចាប់ផ្ដើមបន្ត \"{recordName}\" ({person}) ហើយ។ វានឹងផុតកំណត់នៅ {date} ដូច្នេះបើចាប់ផ្ដើមឥឡូវនេះ នឹងមានពេលច្រើន។",
+  "remStartBodyFamily": "{recordName} របស់ {person} នឹងផុតកំណត់នៅ {date}។ ប្រសិនបើចាប់ផ្តើមបន្តឥឡូវនេះ អ្នកនឹងមានពេលរៀបចំអ្វីដែលត្រូវការ ណាត់ជួប និងបង់ប្រាក់ដោយមិនប្រញាប់។",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

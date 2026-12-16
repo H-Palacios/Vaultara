@@ -679,7 +679,7 @@
   "renewHistoryEntry": "מ-{previous} ל-{next}",
   "renewDone": "חודש. התזכורות שלך מתבססות עכשיו על התאריך החדש.",
   "notificationActionRenewed": "חודש",
-  "notificationActionTomorrow": "הזכר לי מחר",
+  "notificationActionTomorrow": "נודניק",
   "snoozeTitle": "תזכורת: {recordName}",
   "snoozeBody": "התוקף של {recordName} פג ב-{date}. חדש אותו או עדכן את התאריך ב-Vaultara.",
   "snoozeConfirmed": "נזכיר לך שוב מחר.",
@@ -1763,7 +1763,7 @@
   "smartInsightCostIncreaseHeading": "עלות החידוש עלתה",
   "smartInsightCostIncreaseBody": "עלות החידוש של {name} עלתה ב־{percent}% בהשוואה לפעם הקודמת.",
   "reminderStartRenewingTitle": "הגיע הזמן להתחיל לחדש את {recordName}",
-  "reminderStartRenewingBody": "{firstName}, הגיע הזמן להתחיל לחדש את {recordName}. התוקף פג ב־{date}, אז אם תתחיל עכשיו יהיה לך מספיק זמן.",
+  "reminderStartRenewingBody": "{firstName}, התוקף של {recordName} פג ב-{date}. אם תתחיל לחדש עכשיו, יהיה לך זמן להכין את מה שנדרש, לקבוע תור ולשלם בלי למהר.",
   "renewChecklistProgress": "{done} מתוך {total} שלבים הושלמו",
   "renewChecklistStart": "פתח את רשימת המשימות לחידוש",
   "scanUpdateTitle": "לעדכן את {name} הקיים בתאריך החדש?",
@@ -3466,7 +3466,7 @@
   "remTipEarly": "חידוש מוקדם שומר עליך מכוסה.",
   "remTipLast": "זו התזכורת האחרונה לפני שהתוקף פג.",
   "remTipExpired": "חדש, או עדכן את התאריך אם כבר עשית זאת.",
-  "remStartBody": "הגיע הזמן להתחיל לחדש את \"{recordName}\". התוקף פג ב-{date}, כך שאם תתחיל עכשיו יהיה לך זמן רב.",
+  "remStartBody": "התוקף של {recordName} פג ב-{date}. אם תתחיל לחדש עכשיו, יהיה לך זמן להכין את מה שנדרש, לקבוע תור ולשלם בלי למהר.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3477,7 +3477,7 @@
       }
     }
   },
-  "remStartBodyFamily": "הגיע הזמן להתחיל לחדש את \"{recordName}\" ({person}). התוקף פג ב-{date}, כך שהתחלה עכשיו משאירה זמן רב.",
+  "remStartBodyFamily": "התוקף של {recordName} ({person}) פג ב-{date}. אם תתחיל לחדש עכשיו, יהיה לך זמן להכין את מה שנדרש, לקבוע תור ולשלם בלי למהר.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

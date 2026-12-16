@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Eski: {previous}, yeni: {next}",
   "renewDone": "Yenilendi. Hatırlatıcılarınız artık yeni tarihe göre çalışıyor.",
   "notificationActionRenewed": "Yenilendi",
-  "notificationActionTomorrow": "Yarın hatırlat",
+  "notificationActionTomorrow": "Ertele",
   "snoozeTitle": "Hatırlatıcı: {recordName}",
   "snoozeBody": "{recordName} kaydınızın süresi {date} tarihinde doluyor. Yenileyin veya tarihini Vaultara'da güncelleyin.",
   "snoozeConfirmed": "Yarın size tekrar hatırlatacağız.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Yenileme ücreti arttı",
   "smartInsightCostIncreaseBody": "{name} yenileme ücretiniz geçen seferle karşılaştırıldığında %{percent} arttı.",
   "reminderStartRenewingTitle": "{recordName} yenilemesine başlama zamanı",
-  "reminderStartRenewingBody": "{firstName}, {recordName} kaydınızı yenilemeye başlama zamanı geldi. Süresi {date} tarihinde doluyor, bu yüzden şimdi başlarsanız bol zamanınız olur.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} kaydınızın süresi {date} tarihinde doluyor. Yenilemeye şimdi başlarsanız, gerekenleri hazırlamak, randevu almak ve acele etmeden ödeme yapmak için vaktiniz olur.",
   "renewChecklistProgress": "{total} adımın {done} tanesi tamamlandı",
   "renewChecklistStart": "Yenileme kontrol listenizi açın",
   "scanUpdateTitle": "Mevcut {name} kaydınız yeni tarihle güncellensin mi?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Erken yenilemek sizi güvende tutar.",
   "remTipLast": "Bu, süresi dolmadan önceki son hatırlatmanız.",
   "remTipExpired": "Yenileyin veya zaten yenilediyseniz tarihini güncelleyin.",
-  "remStartBody": "\"{recordName}\" kaydını yenilemeye başlama zamanı. Süresi {date} tarihinde doluyor, şimdi başlarsanız bolca zamanınız olur.",
+  "remStartBody": "{recordName} kaydının süresi {date} tarihinde doluyor. Yenilemeye şimdi başlarsanız, gerekenleri hazırlamak, randevu almak ve acele etmeden ödeme yapmak için vaktiniz olur.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) kaydını yenilemeye başlama zamanı. Süresi {date} tarihinde doluyor, şimdi başlanırsa bolca zaman olur.",
+  "remStartBodyFamily": "{person} kişisine ait {recordName} kaydının süresi {date} tarihinde doluyor. Yenilemeye şimdi başlarsanız, gerekenleri hazırlamak, randevu almak ve acele etmeden ödeme yapmak için vaktiniz olur.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

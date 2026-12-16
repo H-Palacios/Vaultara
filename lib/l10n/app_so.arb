@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} ilaa {next}",
   "renewDone": "Waa la cusboonaysiiyay. Xasuusinahaagu hadda waxay raacayaan taariikhda cusub.",
   "notificationActionRenewed": "La cusboonaysiiyay",
-  "notificationActionTomorrow": "I xasuusi berri",
+  "notificationActionTomorrow": "Dib u dhig",
   "snoozeTitle": "Xasuusin: {recordName}",
   "snoozeBody": "Diiwaankaaga {recordName} wuxuu dhacayaa {date}. Cusboonaysii ama taariikhdiisa wax ka beddel gudaha Vaultara.",
   "snoozeConfirmed": "Berri ayaan mar kale ku xasuusin doonnaa.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Qiimaha cusboonaysiinta wuu kor u kacay",
   "smartInsightCostIncreaseBody": "Qiimaha cusboonaysiinta {name} wuxuu kor u kacay {percent}% marka la barbardhigo markii hore.",
   "reminderStartRenewingTitle": "Waa waqtigii la bilaabi lahaa cusboonaysiinta {recordName}",
-  "reminderStartRenewingBody": "{firstName}, waa waqtigii aad bilaabi lahayd cusboonaysiinta {recordName}. Wuxuu dhacayaa {date}, haddaba haddii aad hadda bilowdo waqti badan ayaad heli doontaa.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} aad leedahay wuxuu dhacayaa {date}. Haddii aad hadda bilowdo cusboonaysiinta, waxaad heli doontaa waqti aad ku diyaarsato waxa loo baahan yahay, ballan ku qabsato oo bixiso lacag adigoon degdegin.",
   "renewChecklistProgress": "{done} ka mid ah {total} tallaabo ayaa dhammaaday",
   "renewChecklistStart": "Fur liiska hubinta cusboonaysiintaada",
   "scanUpdateTitle": "Ma cusboonaysiisaa {name} jira adigoo isticmaalaya taariikhda cusub?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Cusboonaysiinta goor hore waxay kuu haysaa ammaan.",
   "remTipLast": "Kani waa xusuusinta kuugu dambaysa ka hor inta uusan dhicin.",
   "remTipExpired": "Cusboonaysii, ama cusboonaysii taariikhdiisa haddii aad horeba u samaysay.",
-  "remStartBody": "Waa waqtigii aad bilaabi lahayd cusboonaysiinta \"{recordName}\". Wuxuu dhacayaa {date}, markaa haddii aad hadda bilowdo waqti badan ayaad haysan doontaa.",
+  "remStartBody": "{recordName} wuxuu dhacayaa {date}. Haddii aad hadda bilowdo cusboonaysiinta, waxaad heli doontaa waqti aad ku diyaarsato waxa loo baahan yahay, ballan ku qabsato oo bixiso lacag adigoon degdegin.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Waa waqtigii la bilaabi lahaa cusboonaysiinta \"{recordName}\" ee {person}. Wuxuu dhacayaa {date}, markaa bilaabidda hadda waxay reebaysaa waqti badan.",
+  "remStartBodyFamily": "{recordName} ee {person} wuxuu dhacayaa {date}. Haddii aad hadda bilowdo cusboonaysiinta, waxaad heli doontaa waqti aad ku diyaarsato waxa loo baahan yahay, ballan ku qabsato oo bixiso lacag adigoon degdegin.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

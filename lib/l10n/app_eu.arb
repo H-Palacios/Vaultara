@@ -688,7 +688,7 @@
   "renewHistoryEntry": "{previous} datatik {next} datara",
   "renewDone": "Berrituta. Zure gogorarazleek data berria jarraitzen dute orain.",
   "notificationActionRenewed": "Berrituta",
-  "notificationActionTomorrow": "Gogorarazi bihar",
+  "notificationActionTomorrow": "Atzeratu",
   "snoozeTitle": "Gogorarazlea: {recordName}",
   "snoozeBody": "{recordName} {date} datan iraungitzen da. Berritu edo eguneratu haren data Vaultaran.",
   "snoozeConfirmed": "Bihar berriro gogoraraziko dizugu.",
@@ -1772,7 +1772,7 @@
   "smartInsightCostIncreaseHeading": "Berritzearen kostua igo da",
   "smartInsightCostIncreaseBody": "{name} berritzearen kostua % {percent} igo da azken aldiarekin alderatuta.",
   "reminderStartRenewingTitle": "{recordName} berritzen hasteko garaia",
-  "reminderStartRenewingBody": "{firstName}, zure {recordName} berritzen hasteko garaia da. {date} egunean iraungitzen da, beraz orain hasita denbora ugari izango duzu.",
+  "reminderStartRenewingBody": "{firstName}, zure {recordName} {date} datan iraungitzen da. Berrikuntza orain hasten baduzu, denbora izango duzu behar dena prestatzeko, hitzordua hartzeko eta presarik gabe ordaintzeko.",
   "renewChecklistProgress": "{done} urrats egin dira {total} urratsetik",
   "renewChecklistStart": "Ireki zure berritze-zerrenda",
   "scanUpdateTitle": "Zure {name} dagoena data berriarekin eguneratu?",
@@ -3475,7 +3475,7 @@
   "remTipEarly": "Goiz berritzeak babestuta mantentzen zaitu.",
   "remTipLast": "Iraungi aurreko azken oroigarria da hau.",
   "remTipExpired": "Berritu, edo eguneratu data dagoeneko egin baduzu.",
-  "remStartBody": "«{recordName}» berritzen hasteko garaia da. {date} datan iraungitzen da; beraz, orain hasten bazara, denbora asko izango duzu.",
+  "remStartBody": "{recordName} {date} datan iraungitzen da. Berrikuntza orain hasten baduzu, denbora izango duzu behar dena prestatzeko, hitzordua hartzeko eta presarik gabe ordaintzeko.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3486,7 +3486,7 @@
       }
     }
   },
-  "remStartBodyFamily": "«{recordName}» ({person}) berritzen hasteko garaia da. {date} datan iraungitzen da; beraz, orain hasiz gero, denbora asko egongo da.",
+  "remStartBodyFamily": "{person}ren {recordName} {date} datan iraungitzen da. Berrikuntza orain hasten baduzu, denbora izango duzu behar dena prestatzeko, hitzordua hartzeko eta presarik gabe ordaintzeko.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

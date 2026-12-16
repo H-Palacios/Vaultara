@@ -649,7 +649,7 @@
   "renewHistoryEntry": "Было {previous}, стало {next}",
   "renewDone": "Продлено. Напоминания теперь привязаны к новой дате.",
   "notificationActionRenewed": "Продлено",
-  "notificationActionTomorrow": "Напомнить завтра",
+  "notificationActionTomorrow": "Отложить",
   "snoozeTitle": "Напоминание: {recordName}",
   "snoozeBody": "Срок действия «{recordName}» истекает {date}. Продлите или обновите дату в Vaultara.",
   "snoozeConfirmed": "Завтра мы напомним вам ещё раз.",
@@ -1733,7 +1733,7 @@
   "smartInsightCostIncreaseHeading": "Стоимость продления выросла",
   "smartInsightCostIncreaseBody": "Продление «{name}» стоило на {percent}% больше, чем в прошлый раз.",
   "reminderStartRenewingTitle": "Пора начинать продлевать: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, пора начинать продлевать: {recordName}. Срок действия истекает {date}, так что если начать сейчас, времени будет достаточно.",
+  "reminderStartRenewingBody": "{firstName}, срок действия {recordName} истекает {date}. Если начать продление сейчас, останется время подготовить всё необходимое, записаться на приём и оплатить без спешки.",
   "renewChecklistProgress": "Выполнено шагов: {done} из {total}",
   "renewChecklistStart": "Открыть список шагов для продления",
   "scanUpdateTitle": "Обновить имеющуюся запись «{name}» новой датой?",
@@ -3436,7 +3436,7 @@
   "remTipEarly": "Раннее продление гарантирует непрерывную защиту.",
   "remTipLast": "Это последнее напоминание до окончания срока.",
   "remTipExpired": "Продлите или обновите дату, если уже продлили.",
-  "remStartBody": "Пора начинать продлевать «{recordName}». Срок истекает {date}, так что если начать сейчас, времени будет достаточно.",
+  "remStartBody": "Срок действия «{recordName}» истекает {date}. Если начать продление сейчас, останется время подготовить всё необходимое, записаться на приём и оплатить без спешки.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3447,7 +3447,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Пора начинать продлевать запись «{recordName}» ({person}). Срок истекает {date}, так что если начать сейчас, времени будет достаточно.",
+  "remStartBodyFamily": "Срок действия «{recordName}» ({person}) истекает {date}. Если начать продление сейчас, останется время подготовить всё необходимое, записаться на приём и оплатить без спешки.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

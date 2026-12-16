@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Từ {previous} sang {next}",
   "renewDone": "Đã gia hạn. Lời nhắc của bạn giờ sẽ theo ngày mới.",
   "notificationActionRenewed": "Đã gia hạn",
-  "notificationActionTomorrow": "Nhắc tôi ngày mai",
+  "notificationActionTomorrow": "Tạm hoãn",
   "snoozeTitle": "Lời nhắc: {recordName}",
   "snoozeBody": "{recordName} hết hạn vào {date}. Hãy gia hạn hoặc cập nhật ngày trong Vaultara.",
   "snoozeConfirmed": "Chúng tôi sẽ nhắc lại bạn vào ngày mai.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Chi phí gia hạn đã tăng",
   "smartInsightCostIncreaseBody": "Chi phí gia hạn {name} đã tăng {percent}% so với lần trước.",
   "reminderStartRenewingTitle": "Đã đến lúc bắt đầu gia hạn {recordName}",
-  "reminderStartRenewingBody": "{firstName}, đã đến lúc bắt đầu gia hạn {recordName} của bạn. Mục này hết hạn vào {date}, nên bắt đầu ngay bây giờ sẽ cho bạn nhiều thời gian.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} của bạn hết hạn vào {date}. Nếu bắt đầu gia hạn ngay bây giờ, bạn sẽ có thời gian chuẩn bị những gì cần thiết, đặt lịch hẹn và thanh toán mà không phải vội.",
   "renewChecklistProgress": "Đã xong {done} trên {total} bước",
   "renewChecklistStart": "Mở danh sách việc cần làm khi gia hạn",
   "scanUpdateTitle": "Cập nhật {name} hiện có với ngày mới?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Gia hạn sớm giúp bạn luôn được bảo đảm.",
   "remTipLast": "Đây là lời nhắc cuối cùng trước khi hết hạn.",
   "remTipExpired": "Hãy gia hạn, hoặc cập nhật ngày nếu bạn đã làm.",
-  "remStartBody": "Đã đến lúc bắt đầu gia hạn \"{recordName}\". Nó hết hạn vào {date}, nên bắt đầu ngay bây giờ bạn sẽ có nhiều thời gian.",
+  "remStartBody": "{recordName} hết hạn vào {date}. Nếu bắt đầu gia hạn ngay bây giờ, bạn sẽ có thời gian chuẩn bị những gì cần thiết, đặt lịch hẹn và thanh toán mà không phải vội.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Đã đến lúc bắt đầu gia hạn \"{recordName}\" ({person}). Nó hết hạn vào {date}, nên bắt đầu ngay bây giờ sẽ có nhiều thời gian.",
+  "remStartBodyFamily": "{recordName} của {person} hết hạn vào {date}. Nếu bắt đầu gia hạn ngay bây giờ, bạn sẽ có thời gian chuẩn bị những gì cần thiết, đặt lịch hẹn và thanh toán mà không phải vội.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

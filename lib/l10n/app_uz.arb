@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} – {next}",
   "renewDone": "Uzaytirildi. Eslatmalaringiz endi yangi sanaga moslashadi.",
   "notificationActionRenewed": "Uzaytirildi",
-  "notificationActionTomorrow": "Ertaga eslatish",
+  "notificationActionTomorrow": "Keyinroq",
   "snoozeTitle": "Eslatma: {recordName}",
   "snoozeBody": "{recordName} muddati {date} kuni tugaydi. Uni uzaytiring yoki Vaultarada sanasini yangilang.",
   "snoozeConfirmed": "Ertaga sizga yana eslatamiz.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "Uzaytirish narxi oshdi",
   "smartInsightCostIncreaseBody": "{name} uzaytirish narxi oxirgi martaga nisbatan {percent}% oshdi.",
   "reminderStartRenewingTitle": "{recordName} uzaytirishni boshlash vaqti",
-  "reminderStartRenewingBody": "{firstName}, {recordName} yozuvini uzaytirishni boshlash vaqti keldi. Muddati {date} da tugaydi, shuning uchun hozir boshlasangiz, vaqt yetarli.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} muddati {date} kuni tugaydi. Uzaytirishni hozir boshlasangiz, kerakli narsalarni tayyorlash, uchrashuvga yozilish va shoshilmasdan to'lash uchun vaqtingiz qoladi.",
   "renewChecklistProgress": "{total} bosqichdan {done} tasi bajarildi",
   "renewChecklistStart": "Uzaytirish nazorat roʻyxatini ochish",
   "scanUpdateTitle": "Mavjud {name} yozuvi yangi sana bilan yangilansinmi?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "Erta uzaytirish sizni himoyalangan holda saqlaydi.",
   "remTipLast": "Bu muddat tugashidan oldingi oxirgi eslatma.",
   "remTipExpired": "Uzaytiring yoki allaqachon qilgan bo'lsangiz, sanasini yangilang.",
-  "remStartBody": "“{recordName}” yozuvini uzaytirishni boshlash vaqti keldi. Muddati {date} kuni tugaydi, hozir boshlasangiz, vaqtingiz yetarli bo'ladi.",
+  "remStartBody": "{recordName} muddati {date} kuni tugaydi. Uzaytirishni hozir boshlasangiz, kerakli narsalarni tayyorlash, uchrashuvga yozilish va shoshilmasdan to'lash uchun vaqtingiz qoladi.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "“{recordName}” ({person}) yozuvini uzaytirishni boshlash vaqti keldi. Muddati {date} kuni tugaydi, hozir boshlansa, vaqt yetarli bo'ladi.",
+  "remStartBodyFamily": "{person}ning {recordName} muddati {date} kuni tugaydi. Uzaytirishni hozir boshlasangiz, kerakli narsalarni tayyorlash, uchrashuvga yozilish va shoshilmasdan to'lash uchun vaqtingiz qoladi.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

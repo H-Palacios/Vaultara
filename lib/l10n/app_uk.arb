@@ -691,7 +691,7 @@
   "renewHistoryEntry": "Було {previous}, стало {next}",
   "renewDone": "Продовжено. Нагадування тепер прив'язані до нової дати.",
   "notificationActionRenewed": "Продовжено",
-  "notificationActionTomorrow": "Нагадати завтра",
+  "notificationActionTomorrow": "Відкласти",
   "snoozeTitle": "Нагадування: {recordName}",
   "snoozeBody": "Термін дії «{recordName}» закінчується {date}. Продовжте або оновіть дату у Vaultara.",
   "snoozeConfirmed": "Завтра ми нагадаємо вам ще раз.",
@@ -1775,7 +1775,7 @@
   "smartInsightCostIncreaseHeading": "Вартість продовження зросла",
   "smartInsightCostIncreaseBody": "Вартість продовження {name} зросла на {percent}% порівняно з минулим разом.",
   "reminderStartRenewingTitle": "Час починати продовження: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, час починати продовження: {recordName}. Термін дії закінчується {date}, тож якщо почати зараз, часу буде достатньо.",
+  "reminderStartRenewingBody": "{firstName}, термін дії {recordName} закінчується {date}. Якщо почати продовження зараз, залишиться час підготувати все необхідне, записатися на прийом і сплатити без поспіху.",
   "renewChecklistProgress": "Виконано кроків: {done} з {total}",
   "renewChecklistStart": "Відкрийте контрольний список продовження",
   "scanUpdateTitle": "Оновити наявний запис {name} новою датою?",
@@ -3478,7 +3478,7 @@
   "remTipEarly": "Раннє продовження тримає вас захищеними.",
   "remTipLast": "Це останнє нагадування до закінчення терміну.",
   "remTipExpired": "Продовжте або оновіть дату, якщо вже продовжили.",
-  "remStartBody": "Час починати продовжувати «{recordName}». Термін закінчується {date}, тож якщо почати зараз, часу буде достатньо.",
+  "remStartBody": "Термін дії «{recordName}» закінчується {date}. Якщо почати продовження зараз, залишиться час підготувати все необхідне, записатися на прийом і сплатити без поспіху.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3489,7 +3489,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Час починати продовжувати запис «{recordName}» ({person}). Термін закінчується {date}, тож якщо почати зараз, часу буде достатньо.",
+  "remStartBodyFamily": "Термін дії «{recordName}» ({person}) закінчується {date}. Якщо почати продовження зараз, залишиться час підготувати все необхідне, записатися на прийом і сплатити без поспіху.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

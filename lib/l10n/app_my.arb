@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} မှ {next} သို့",
   "renewDone": "သက်တမ်းတိုးပြီးပါပြီ။ သင်၏ သတိပေးချက်များသည် ယခု ရက်စွဲအသစ်အတိုင်း လုပ်ဆောင်ပါမည်။",
   "notificationActionRenewed": "သက်တမ်းတိုးပြီး",
-  "notificationActionTomorrow": "မနက်ဖြန် သတိပေးပါ",
+  "notificationActionTomorrow": "ရွှေ့ဆိုင်း",
   "snoozeTitle": "သတိပေးချက်: {recordName}",
   "snoozeBody": "သင်၏ {recordName} {date} တွင် သက်တမ်းကုန်မည်။ Vaultara တွင် သက်တမ်းတိုးပါ သို့မဟုတ် ရက်စွဲကို အပ်ဒိတ်လုပ်ပါ။",
   "snoozeConfirmed": "မနက်ဖြန် ထပ်မံ သတိပေးပါမည်။",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "သက်တမ်းတိုးစရိတ် တက်သွားသည်",
   "smartInsightCostIncreaseBody": "{name} သက်တမ်းတိုးစရိတ်သည် ယခင်ကထက် {percent}% တက်သွားသည်။",
   "reminderStartRenewingTitle": "{recordName} သက်တမ်းတိုးခြင်း စတင်ရန် အချိန်ရောက်ပြီ",
-  "reminderStartRenewingBody": "{firstName}၊ သင်၏ {recordName} ကို သက်တမ်းတိုးခြင်း စတင်ရန် အချိန်ရောက်ပြီ။ {date} တွင် သက်တမ်းကုန်မည်ဖြစ်၍ ယခုစတင်ပါက အချိန်လုံလောက်စွာ ရမည်။",
+  "reminderStartRenewingBody": "{firstName}၊ သင်၏ {recordName} သည် {date} တွင် သက်တမ်းကုန်မည်။ ယခု သက်တမ်းတိုးခြင်း စတင်ပါက လိုအပ်သည်များ ပြင်ဆင်ရန်၊ ချိန်းဆိုရန်နှင့် မလောဘဲ ပေးချေရန် အချိန်ရပါမည်။",
   "renewChecklistProgress": "အဆင့် {total} ခုအနက် {done} ခု ပြီးပြီ",
   "renewChecklistStart": "သင်၏ သက်တမ်းတိုး စစ်ဆေးစာရင်းကို ဖွင့်ရန်",
   "scanUpdateTitle": "ရှိပြီးသား {name} ကို ရက်စွဲအသစ်ဖြင့် ပြင်မလား။",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "စောစီးစွာ သက်တမ်းတိုးခြင်းက သင့်ကို အကာအကွယ်ရှိစေသည်။",
   "remTipLast": "သက်တမ်းမကုန်မီ နောက်ဆုံးသတိပေးချက် ဖြစ်သည်။",
   "remTipExpired": "သက်တမ်းတိုးပါ၊ သို့မဟုတ် ပြုလုပ်ပြီးပါက ရက်စွဲကို အပ်ဒိတ်လုပ်ပါ။",
-  "remStartBody": "\"{recordName}\" ကို သက်တမ်းတိုးရန် စတင်ချိန် ရောက်ပြီ။ {date} တွင် သက်တမ်းကုန်မည်ဖြစ်၍ ယခုစတင်ပါက အချိန်အလုံအလောက် ရှိပါမည်။",
+  "remStartBody": "{recordName} သည် {date} တွင် သက်တမ်းကုန်မည်။ ယခု သက်တမ်းတိုးခြင်း စတင်ပါက လိုအပ်သည်များ ပြင်ဆင်ရန်၊ ချိန်းဆိုရန်နှင့် မလောဘဲ ပေးချေရန် အချိန်ရပါမည်။",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) ကို သက်တမ်းတိုးရန် စတင်ချိန် ရောက်ပြီ။ {date} တွင် သက်တမ်းကုန်မည်ဖြစ်၍ ယခုစတင်ပါက အချိန်အလုံအလောက် ရှိပါမည်။",
+  "remStartBodyFamily": "{person} ၏ {recordName} သည် {date} တွင် သက်တမ်းကုန်မည်။ ယခု သက်တမ်းတိုးခြင်း စတင်ပါက လိုအပ်သည်များ ပြင်ဆင်ရန်၊ ချိန်းဆိုရန်နှင့် မလောဘဲ ပေးချေရန် အချိန်ရပါမည်။",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

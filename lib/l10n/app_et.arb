@@ -839,7 +839,7 @@
   "renewHistoryEntry": "Varem {previous}, nüüd {next}",
   "renewDone": "Uuendatud. Sinu meeldetuletused järgivad nüüd uut kuupäeva.",
   "notificationActionRenewed": "Uuendatud",
-  "notificationActionTomorrow": "Tuleta homme meelde",
+  "notificationActionTomorrow": "Edasta",
   "snoozeTitle": "Meeldetuletus: {recordName}",
   "snoozeBody": "{recordName} aegub kuupäeval {date}. Uuenda seda või muuda kuupäeva rakenduses Vaultara.",
   "snoozeConfirmed": "Tuletame sulle homme uuesti meelde.",
@@ -1923,7 +1923,7 @@
   "smartInsightCostIncreaseHeading": "Uuendamise hind tõusis",
   "smartInsightCostIncreaseBody": "Kirje {name} uuendamise hind tõusis {percent}% võrreldes eelmise korraga.",
   "reminderStartRenewingTitle": "On aeg alustada kirje {recordName} uuendamist",
-  "reminderStartRenewingBody": "{firstName}, on aeg alustada kirje {recordName} uuendamist. See aegub {date}, nii et kui alustad praegu, jääb piisavalt aega.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} aegub kuupäeval {date}. Kui alustad uuendamist praegu, jääb sul aega vajalik valmis seada, aeg broneerida ja kiirustamata tasuda.",
   "renewChecklistProgress": "Tehtud on {done} sammu {total}-st",
   "renewChecklistStart": "Ava oma uuendamise kontrollnimekiri",
   "scanUpdateTitle": "Kas uuendad olemasoleva kirje {name} uue kuupäevaga?",
@@ -3626,7 +3626,7 @@
   "remTipEarly": "Varakult uuendamine hoiab sind kaitstuna.",
   "remTipLast": "See on viimane meeldetuletus enne aegumist.",
   "remTipExpired": "Uuenda see või muuda kuupäeva, kui oled seda juba teinud.",
-  "remStartBody": "On aeg alustada kirje „{recordName}“ uuendamist. See aegub kuupäeval {date}, nii et kohe alustades on sul palju aega.",
+  "remStartBody": "{recordName} aegub kuupäeval {date}. Kui alustad uuendamist praegu, jääb sul aega vajalik valmis seada, aeg broneerida ja kiirustamata tasuda.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3637,7 +3637,7 @@
       }
     }
   },
-  "remStartBodyFamily": "On aeg alustada kasutaja {person} kirje „{recordName}“ uuendamist. See aegub kuupäeval {date}, nii et kohe alustades on palju aega.",
+  "remStartBodyFamily": "Kasutaja {person} kirje {recordName} aegub kuupäeval {date}. Kui alustad uuendamist praegu, jääb sul aega vajalik valmis seada, aeg broneerida ja kiirustamata tasuda.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

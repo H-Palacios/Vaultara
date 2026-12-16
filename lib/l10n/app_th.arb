@@ -691,7 +691,7 @@
   "renewHistoryEntry": "จาก {previous} เป็น {next}",
   "renewDone": "ต่ออายุแล้ว การเตือนของคุณจะใช้วันที่ใหม่นับจากนี้",
   "notificationActionRenewed": "ต่ออายุแล้ว",
-  "notificationActionTomorrow": "เตือนพรุ่งนี้",
+  "notificationActionTomorrow": "เลื่อน",
   "snoozeTitle": "การเตือน: {recordName}",
   "snoozeBody": "{recordName} จะหมดอายุในวันที่ {date} ต่ออายุหรืออัปเดตวันที่ใน Vaultara",
   "snoozeConfirmed": "เราจะเตือนคุณอีกครั้งพรุ่งนี้",
@@ -1775,7 +1775,7 @@
   "smartInsightCostIncreaseHeading": "ค่าต่ออายุเพิ่มขึ้น",
   "smartInsightCostIncreaseBody": "ค่าต่ออายุ {name} เพิ่มขึ้น {percent}% เมื่อเทียบกับครั้งก่อน",
   "reminderStartRenewingTitle": "ถึงเวลาเริ่มต่ออายุ {recordName}",
-  "reminderStartRenewingBody": "{firstName} ถึงเวลาเริ่มต่ออายุ {recordName} ของคุณแล้ว จะหมดอายุในวันที่ {date} ถ้าเริ่มตอนนี้จะมีเวลาเหลือเฟือ",
+  "reminderStartRenewingBody": "{firstName} {recordName} ของคุณจะหมดอายุในวันที่ {date} ถ้าเริ่มต่ออายุตอนนี้ คุณจะมีเวลาเตรียมสิ่งที่จำเป็น นัดหมาย และชำระเงินโดยไม่ต้องรีบร้อน",
   "renewChecklistProgress": "ทำแล้ว {done} จาก {total} ขั้นตอน",
   "renewChecklistStart": "เปิดรายการตรวจสอบการต่ออายุของคุณ",
   "scanUpdateTitle": "อัปเดต {name} ที่มีอยู่ด้วยวันที่ใหม่ไหม",
@@ -3478,7 +3478,7 @@
   "remTipEarly": "การต่ออายุแต่เนิ่นๆ ช่วยให้คุณไม่ขาดความคุ้มครอง",
   "remTipLast": "นี่คือการแจ้งเตือนครั้งสุดท้ายก่อนหมดอายุ",
   "remTipExpired": "ต่ออายุ หรืออัปเดตวันที่หากคุณทำแล้ว",
-  "remStartBody": "ถึงเวลาเริ่มต่ออายุ \"{recordName}\" แล้ว จะหมดอายุในวันที่ {date} ถ้าเริ่มตอนนี้คุณจะมีเวลาเหลือเฟือ",
+  "remStartBody": "{recordName} จะหมดอายุในวันที่ {date} ถ้าเริ่มต่ออายุตอนนี้ คุณจะมีเวลาเตรียมสิ่งที่จำเป็น นัดหมาย และชำระเงินโดยไม่ต้องรีบร้อน",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3489,7 +3489,7 @@
       }
     }
   },
-  "remStartBodyFamily": "ถึงเวลาเริ่มต่ออายุ \"{recordName}\" ({person}) แล้ว จะหมดอายุในวันที่ {date} ถ้าเริ่มตอนนี้จะมีเวลาเหลือเฟือ",
+  "remStartBodyFamily": "{recordName} ของ {person} จะหมดอายุในวันที่ {date} ถ้าเริ่มต่ออายุตอนนี้ คุณจะมีเวลาเตรียมสิ่งที่จำเป็น นัดหมาย และชำระเงินโดยไม่ต้องรีบร้อน",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

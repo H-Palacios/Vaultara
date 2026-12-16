@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} 至 {next}",
   "renewDone": "已续期。你的提醒现在将按新日期发送。",
   "notificationActionRenewed": "已续期",
-  "notificationActionTomorrow": "明天提醒我",
+  "notificationActionTomorrow": "稍后提醒",
   "snoozeTitle": "提醒：{recordName}",
   "snoozeBody": "{recordName} 将于 {date} 到期。请续期，或在 Vaultara 中更新其日期。",
   "snoozeConfirmed": "我们明天会再次提醒你。",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "续期费用上涨了",
   "smartInsightCostIncreaseBody": "{name}的续期费用比上次高出 {percent}%。",
   "reminderStartRenewingTitle": "该开始办理 {recordName} 续期了",
-  "reminderStartRenewingBody": "{firstName}，该开始办理 {recordName} 的续期了。它将于 {date} 到期，现在开始办理时间很充裕。",
+  "reminderStartRenewingBody": "{firstName}，你的 {recordName} 将于 {date} 到期。现在开始续期，你有足够的时间准备所需材料、预约办理并从容付款。",
   "renewChecklistProgress": "已完成 {done}/{total} 步",
   "renewChecklistStart": "打开你的续期清单",
   "scanUpdateTitle": "用新日期更新你已有的 {name}？",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "提早续期，安心无忧。",
   "remTipLast": "这是到期前的最后一次提醒。",
   "remTipExpired": "请续期；如果已经续期，请更新日期。",
-  "remStartBody": "是时候开始为“{recordName}”续期了。它将于 {date} 到期，现在开始时间很充裕。",
+  "remStartBody": "{recordName} 将于 {date} 到期。现在开始续期，你有足够的时间准备所需材料、预约办理并从容付款。",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "是时候开始为{person}的“{recordName}”续期了。它将于 {date} 到期，现在开始时间很充裕。",
+  "remStartBodyFamily": "{person}的{recordName} 将于 {date} 到期。现在开始续期，你有足够的时间准备所需材料、预约办理并从容付款。",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Ji {previous} heta {next}",
   "renewDone": "Hat nûkirin. Bîrxistinên te êdî li gorî dîroka nû ne.",
   "notificationActionRenewed": "Hat nûkirin",
-  "notificationActionTomorrow": "Sibê bîne bîra min",
+  "notificationActionTomorrow": "Paşve bixe",
   "snoozeTitle": "Bîrxistin: {recordName}",
   "snoozeBody": "{recordName} a te di {date} de bi dawî dibe. Wê nû bike an jî dîroka wê di Vaultara de biguherîne.",
   "snoozeConfirmed": "Em ê sibê dîsa bînin bîra te.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Bihayê nûkirinê zêde bû",
   "smartInsightCostIncreaseBody": "Bihayê nûkirina {name} li gorî cara dawî %{percent} zêde bû.",
   "reminderStartRenewingTitle": "Wext e dest bi nûkirina {recordName} bikî",
-  "reminderStartRenewingBody": "{firstName}, wext e dest bi nûkirina {recordName} bikî. Dîroka bidawîbûnê {date} ye, ji ber vê yekê heke niha dest pê bikî wextê te yê têr heye.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} a te di {date} de diqede. Heke tu nûkirinê niha dest pê bikî, wextê te heye ku tiştê pêwîst amade bikî, randevûyê bigirî û bêyî lez bidî.",
   "renewChecklistProgress": "{done} ji {total} gavan qediyan",
   "renewChecklistStart": "Lîsteya kontrolê ya nûkirinê veke",
   "scanUpdateTitle": "{name} a heyî bi dîroka nû nûve bikî?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Nûkirina zû te parastî dihêle.",
   "remTipLast": "Ev bîranîna te ya dawî ye berî ku bi dawî bibe.",
   "remTipExpired": "Nû bike, an jî heke te berê kiribe dîroka wê nû bike.",
-  "remStartBody": "Dem hatiye ku dest bi nûkirina \"{recordName}\" bikî. Di {date} de bi dawî dibe, ji ber vê heke niha dest pê bikî dê wext bes be.",
+  "remStartBody": "{recordName} di {date} de diqede. Heke tu nûkirinê niha dest pê bikî, wextê te heye ku tiştê pêwîst amade bikî, randevûyê bigirî û bêyî lez bidî.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Dem hatiye ku dest bi nûkirina \"{recordName}\" ({person}) bê kirin. Di {date} de bi dawî dibe, ji ber vê destpêkirina niha wext bes dihêle.",
+  "remStartBodyFamily": "{recordName} a {person} di {date} de diqede. Heke tu nûkirinê niha dest pê bikî, wextê te heye ku tiştê pêwîst amade bikî, randevûyê bigirî û bêyî lez bidî.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -688,7 +688,7 @@
   "renewHistoryEntry": "{previous} → {next}",
   "renewDone": "Նորացված է: Ձեր հիշեցումներն այժմ հետևում են նոր ամսաթվին:",
   "notificationActionRenewed": "Նորացված է",
-  "notificationActionTomorrow": "Հիշեցնել վաղը",
+  "notificationActionTomorrow": "Հետաձգել",
   "snoozeTitle": "Հիշեցում՝ {recordName}",
   "snoozeBody": "«{recordName}»-ի ժամկետն ավարտվում է {date}-ին: Նորացրեք այն կամ թարմացրեք դրա ամսաթիվը Vaultara-ում:",
   "snoozeConfirmed": "Վաղը կրկին կհիշեցնենք ձեզ:",
@@ -1772,7 +1772,7 @@
   "smartInsightCostIncreaseHeading": "Նորացման արժեքը բարձրացել է",
   "smartInsightCostIncreaseBody": "{name}-ի նորացման արժեքը բարձրացել է {percent}%-ով՝ անցած անգամվա համեմատ։",
   "reminderStartRenewingTitle": "Ժամանակն է սկսել {recordName}-ի նորացումը",
-  "reminderStartRenewingBody": "{firstName}, ժամանակն է սկսել ձեր {recordName}-ի նորացումը։ Ժամկետը լրանում է {date}, ուստի հիմա սկսելը ձեզ շատ ժամանակ կտա։",
+  "reminderStartRenewingBody": "{firstName}, ձեր {recordName}-ի ժամկետը լրանում է {date}-ին։ Եթե նորացումը սկսեք հիմա, կունենաք ժամանակ անհրաժեշտը պատրաստելու, գրանցվելու և առանց շտապելու վճարելու։",
   "renewChecklistProgress": "{total} քայլից {done}-ը կատարված է",
   "renewChecklistStart": "Բացել նորացման ստուգաթերթը",
   "scanUpdateTitle": "Թարմացնե՞լ առկա {name}-ը նոր ամսաթվով",
@@ -3475,7 +3475,7 @@
   "remTipEarly": "Վաղ նորացումը ձեզ պաշտպանված է պահում:",
   "remTipLast": "Սա ձեր վերջին հիշեցումն է ժամկետի ավարտից առաջ:",
   "remTipExpired": "Նորացրեք կամ թարմացրեք ամսաթիվը, եթե արդեն արել եք:",
-  "remStartBody": "Ժամանակն է սկսել «{recordName}»-ի նորացումը: Ժամկետն ավարտվում է {date}-ին, ուստի եթե հիմա սկսեք, շատ ժամանակ կունենաք:",
+  "remStartBody": "{recordName}-ի ժամկետը լրանում է {date}-ին։ Եթե նորացումը սկսեք հիմա, կունենաք ժամանակ անհրաժեշտը պատրաստելու, գրանցվելու և առանց շտապելու վճարելու։",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3486,7 +3486,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Ժամանակն է սկսել «{recordName}»-ի ({person}) նորացումը: Ժամկետն ավարտվում է {date}-ին, ուստի հիմա սկսելով շատ ժամանակ կլինի:",
+  "remStartBodyFamily": "{person}-ի {recordName}-ի ժամկետը լրանում է {date}-ին։ Եթե նորացումը սկսեք հիմա, կունենաք ժամանակ անհրաժեշտը պատրաստելու, գրանցվելու և առանց շտապելու վճարելու։",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

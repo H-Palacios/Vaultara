@@ -424,7 +424,7 @@
   "renewHistoryEntry": "От {previous} до {next}",
   "renewDone": "Записът е подновен. Напомнянията ви вече следват новата дата.",
   "notificationActionRenewed": "Подновено",
-  "notificationActionTomorrow": "Напомняне утре",
+  "notificationActionTomorrow": "Отложи",
   "snoozeTitle": "Напомняне: {recordName}",
   "snoozeBody": "„{recordName}“ изтича на {date}. Подновете записа или актуализирайте датата му във Vaultara.",
   "snoozeConfirmed": "Ще ви напомним отново утре.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "Цената за подновяване се увеличи",
   "smartInsightCostIncreaseBody": "Цената за подновяване на {name} се увеличи с {percent}% спрямо миналия път.",
   "reminderStartRenewingTitle": "Време е да започнете подновяването на {recordName}",
-  "reminderStartRenewingBody": "{firstName}, време е да започнете подновяването на {recordName}. Изтича на {date}, така че ако започнете сега, ще имате достатъчно време.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} изтича на {date}. Ако започнете подновяването сега, ще имате време да подготвите нужното, да запишете час и да платите без бързане.",
   "renewChecklistProgress": "{done} от {total} стъпки са готови",
   "renewChecklistStart": "Отворете контролния си списък за подновяване",
   "scanUpdateTitle": "Да обновите ли съществуващия {name} с новата дата?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "Ранното подновяване ви държи защитени.",
   "remTipLast": "Това е последното ви напомняне преди изтичането.",
   "remTipExpired": "Подновете го или актуализирайте датата, ако вече сте го направили.",
-  "remStartBody": "Време е да започнете подновяването на „{recordName}“. Изтича на {date}, така че ако започнете сега, ще имате достатъчно време.",
+  "remStartBody": "{recordName} изтича на {date}. Ако започнете подновяването сега, ще имате време да подготвите нужното, да запишете час и да платите без бързане.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Време е да започнете подновяването на „{recordName}“ на {person}. Изтича на {date}, така че ако започнете сега, ще има достатъчно време.",
+  "remStartBodyFamily": "{recordName} на {person} изтича на {date}. Ако започнете подновяването сега, ще имате време да подготвите нужното, да запишете час и да платите без бързане.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -712,7 +712,7 @@
   "renewHistoryEntry": "من {previous} إلى {next}",
   "renewDone": "تم التجديد. تتبع تذكيراتك الآن التاريخ الجديد.",
   "notificationActionRenewed": "تم التجديد",
-  "notificationActionTomorrow": "ذكّرني غداً",
+  "notificationActionTomorrow": "غفوة",
   "snoozeTitle": "تذكير: {recordName}",
   "snoozeBody": "ينتهي \"{recordName}\" في {date}. جدده أو قم بتحديث تاريخه في Vaultara.",
   "snoozeConfirmed": "سنذكّرك مرة أخرى غداً.",
@@ -1796,7 +1796,7 @@
   "smartInsightCostIncreaseHeading": "ارتفعت تكلفة التجديد",
   "smartInsightCostIncreaseBody": "ارتفعت تكلفة تجديد {name} بنسبة {percent}% مقارنة بالمرة السابقة.",
   "reminderStartRenewingTitle": "حان وقت بدء تجديد {recordName}",
-  "reminderStartRenewingBody": "{firstName}، حان وقت بدء تجديد {recordName}. تنتهي صلاحيته في {date}، لذا فالبدء الآن يمنحك وقتًا كافيًا.",
+  "reminderStartRenewingBody": "{firstName}، تنتهي صلاحية {recordName} الخاص بك في {date}. إذا بدأت التجديد الآن، فسيكون لديك وقت لتجهيز ما يلزم وحجز أي موعد والدفع دون استعجال.",
   "renewChecklistProgress": "تم {done} من {total} خطوات",
   "renewChecklistStart": "افتح قائمة التحقق الخاصة بالتجديد",
   "scanUpdateTitle": "تحديث {name} الموجود لديك بالتاريخ الجديد؟",
@@ -3499,7 +3499,7 @@
   "remTipEarly": "التجديد المبكر يبقيك محميًا.",
   "remTipLast": "هذا آخر تذكير قبل انتهائه.",
   "remTipExpired": "جدده، أو حدّث تاريخه إن كنت قد جددته.",
-  "remStartBody": "حان وقت بدء تجديد \"{recordName}\". ينتهي في {date}، لذا إن بدأت الآن فلديك وقت كافٍ.",
+  "remStartBody": "تنتهي صلاحية {recordName} في {date}. إذا بدأت التجديد الآن، فسيكون لديك وقت لتجهيز ما يلزم وحجز أي موعد والدفع دون استعجال.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3510,7 +3510,7 @@
       }
     }
   },
-  "remStartBodyFamily": "حان وقت بدء تجديد \"{recordName}\" ({person}). ينتهي في {date}، لذا فالبدء الآن يترك وقتًا كافيًا.",
+  "remStartBodyFamily": "تنتهي صلاحية {recordName} ({person}) في {date}. إذا بدأت التجديد الآن، فسيكون لديك وقت لتجهيز ما يلزم وحجز أي موعد والدفع دون استعجال.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Daripada {previous} kepada {next}",
   "renewDone": "Diperbaharui. Peringatan anda kini mengikut tarikh baharu.",
   "notificationActionRenewed": "Diperbaharui",
-  "notificationActionTomorrow": "Ingatkan esok",
+  "notificationActionTomorrow": "Tunda",
   "snoozeTitle": "Peringatan: {recordName}",
   "snoozeBody": "{recordName} tamat tempoh pada {date}. Perbaharuinya atau kemaskini tarikhnya dalam Vaultara.",
   "snoozeConfirmed": "Kami akan mengingatkan anda lagi esok.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Kos pembaharuan meningkat",
   "smartInsightCostIncreaseBody": "Kos pembaharuan {name} meningkat {percent}% berbanding kali terakhir.",
   "reminderStartRenewingTitle": "Masa untuk mula memperbaharui {recordName}",
-  "reminderStartRenewingBody": "{firstName}, sudah tiba masanya untuk mula memperbaharui {recordName} anda. Ia tamat tempoh pada {date}, jadi bermula sekarang memberi anda banyak masa.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} anda tamat tempoh pada {date}. Jika anda mula memperbaharui sekarang, anda mempunyai masa untuk menyediakan apa yang diperlukan, membuat temu janji dan membayar tanpa tergesa-gesa.",
   "renewChecklistProgress": "{done} daripada {total} langkah selesai",
   "renewChecklistStart": "Buka senarai semak pembaharuan anda",
   "scanUpdateTitle": "Kemas kini {name} sedia ada dengan tarikh baharu?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Memperbaharui awal memastikan anda terlindung.",
   "remTipLast": "Ini peringatan terakhir sebelum tamat tempoh.",
   "remTipExpired": "Perbaharuinya, atau kemas kini tarikhnya jika sudah.",
-  "remStartBody": "Sudah tiba masanya untuk mula memperbaharui \"{recordName}\". Ia tamat tempoh pada {date}, jadi jika mula sekarang anda ada banyak masa.",
+  "remStartBody": "{recordName} tamat tempoh pada {date}. Jika anda mula memperbaharui sekarang, anda mempunyai masa untuk menyediakan apa yang diperlukan, membuat temu janji dan membayar tanpa tergesa-gesa.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Sudah tiba masanya untuk mula memperbaharui \"{recordName}\" milik {person}. Ia tamat tempoh pada {date}, jadi bermula sekarang memberi banyak masa.",
+  "remStartBodyFamily": "{recordName} milik {person} tamat tempoh pada {date}. Jika anda mula memperbaharui sekarang, anda mempunyai masa untuk menyediakan apa yang diperlukan, membuat temu janji dan membayar tanpa tergesa-gesa.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

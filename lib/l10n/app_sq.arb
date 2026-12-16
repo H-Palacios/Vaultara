@@ -688,7 +688,7 @@
   "renewHistoryEntry": "Nga {previous} në {next}",
   "renewDone": "U rinovua. Kujtesat tuaja tani ndjekin datën e re.",
   "notificationActionRenewed": "U rinovua",
-  "notificationActionTomorrow": "Më kujto nesër",
+  "notificationActionTomorrow": "Shtyje",
   "snoozeTitle": "Kujtesa: {recordName}",
   "snoozeBody": "Vlefshmëria e {recordName} skadon më {date}. Rinovojeni ose përditësoni datën në Vaultara.",
   "snoozeConfirmed": "Do t'jua kujtojmë sërish nesër.",
@@ -1772,7 +1772,7 @@
   "smartInsightCostIncreaseHeading": "Kostoja e rinovimit u rrit",
   "smartInsightCostIncreaseBody": "Kostoja e rinovimit të {name} u rrit me {percent}% krahasuar me herën e fundit.",
   "reminderStartRenewingTitle": "Koha për të nisur rinovimin e {recordName}",
-  "reminderStartRenewingBody": "{firstName}, është koha të nisni rinovimin e {recordName}. Skadon më {date}, kështu që nëse filloni tani do të keni shumë kohë.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} juaj skadon më {date}. Nëse e filloni rinovimin tani, do të keni kohë të përgatisni gjithçka të nevojshme, të caktoni një takim dhe të paguani pa nxitim.",
   "renewChecklistProgress": "{done} nga {total} hapa të kryer",
   "renewChecklistStart": "Hapni listën e kontrollit për rinovimin",
   "scanUpdateTitle": "Ta përditësoni {name} që keni me datën e re?",
@@ -3475,7 +3475,7 @@
   "remTipEarly": "Rinovimi herët ju mban të mbuluar.",
   "remTipLast": "Ky është kujtuesi juaj i fundit para skadimit.",
   "remTipExpired": "Rinovojeni, ose përditësoni datën nëse e keni bërë tashmë.",
-  "remStartBody": "Është koha të filloni rinovimin e \"{recordName}\". Skadon më {date}, kështu që nëse filloni tani do të keni kohë të mjaftueshme.",
+  "remStartBody": "{recordName} skadon më {date}. Nëse e filloni rinovimin tani, do të keni kohë të përgatisni gjithçka të nevojshme, të caktoni një takim dhe të paguani pa nxitim.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3486,7 +3486,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Është koha të filloni rinovimin e \"{recordName}\" të {person}. Skadon më {date}, kështu që duke filluar tani ka kohë të mjaftueshme.",
+  "remStartBodyFamily": "{recordName} i {person} skadon më {date}. Nëse e filloni rinovimin tani, do të keni kohë të përgatisni gjithçka të nevojshme, të caktoni një takim dhe të paguani pa nxitim.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

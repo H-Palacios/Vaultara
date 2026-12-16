@@ -674,7 +674,7 @@
   "renewHistoryEntry": "لە {previous} بۆ {next}",
   "renewDone": "نوێکرایەوە. بیرخەرەوەکانت ئێستا بەدوای بەروارە نوێیەکە دەکەون.",
   "notificationActionRenewed": "نوێکرایەوە",
-  "notificationActionTomorrow": "سبەی بیرم بخەرەوە",
+  "notificationActionTomorrow": "دواخستن",
   "snoozeTitle": "بیرخەرەوە: {recordName}",
   "snoozeBody": "\"{recordName}\" لە بەرواری {date} بەسەردەچێت. نوێی بکەرەوە یان بەروارەکەی لە Vaultara بگۆڕە.",
   "snoozeConfirmed": "سبەی دووبارە بیرت دەخەینەوە.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "تێچووی نوێکردنەوە زیادی کرد",
   "smartInsightCostIncreaseBody": "تێچووی نوێکردنەوەی {name} بە ڕێژەی {percent}% زیادی کردووە بەراورد بە جاری پێشوو.",
   "reminderStartRenewingTitle": "کاتی دەستپێکردنی نوێکردنەوەی {recordName} هاتووە",
-  "reminderStartRenewingBody": "{firstName}، کاتی دەستپێکردنی نوێکردنەوەی {recordName}ەکەت هاتووە. لە {date} بەسەر دەچێت، بۆیە ئێستا دەستپێکردن کاتی زۆرت دەداتێ.",
+  "reminderStartRenewingBody": "{firstName}، {recordName}ەکەت لە {date} بەسەردەچێت. ئەگەر ئێستا نوێکردنەوەکە دەست پێبکەیت، کاتت دەبێت بۆ ئامادەکردنی ئەوەی پێویستە، گرتنی کات و بێ پەلە پارەدان.",
   "renewChecklistProgress": "{done} لە {total} هەنگاو تەواو بوون",
   "renewChecklistStart": "لیستی نوێکردنەوەکەت بکەرەوە",
   "scanUpdateTitle": "{name}ی ئێستات بە بەرواری نوێ نوێ بکرێتەوە؟",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "نوێکردنەوەی زوو بە پارێزراوی دەتهێڵێتەوە.",
   "remTipLast": "ئەمە دوایین بیرخستنەوەیە پێش بەسەرچوون.",
   "remTipExpired": "نوێی بکەرەوە، یان ئەگەر پێشتر کردووتە بەروارەکەی نوێ بکەرەوە.",
-  "remStartBody": "کاتی دەستپێکردنی نوێکردنەوەی \"{recordName}\"ـە. لە {date} بەسەردەچێت، بۆیە ئەگەر ئێستا دەست پێبکەیت کاتی زۆرت دەبێت.",
+  "remStartBody": "{recordName} لە {date} بەسەردەچێت. ئەگەر ئێستا نوێکردنەوەکە دەست پێبکەیت، کاتت دەبێت بۆ ئامادەکردنی ئەوەی پێویستە، گرتنی کات و بێ پەلە پارەدان.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "کاتی دەستپێکردنی نوێکردنەوەی \"{recordName}\" ({person})ـە. لە {date} بەسەردەچێت، بۆیە دەستپێکردن لە ئێستاوە کاتی زۆر دەهێڵێتەوە.",
+  "remStartBodyFamily": "{recordName}ی {person} لە {date} بەسەردەچێت. ئەگەر ئێستا نوێکردنەوەکە دەست پێبکەیت، کاتت دەبێت بۆ ئامادەکردنی ئەوەی پێویستە، گرتنی کات و بێ پەلە پارەدان.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

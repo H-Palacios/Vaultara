@@ -681,7 +681,7 @@
   "renewHistoryEntry": "{previous} έως {next}",
   "renewDone": "Ανανεώθηκε. Οι υπενθυμίσεις σας ακολουθούν πλέον τη νέα ημερομηνία.",
   "notificationActionRenewed": "Ανανεώθηκε",
-  "notificationActionTomorrow": "Υπενθύμιση αύριο",
+  "notificationActionTomorrow": "Αναβολή",
   "snoozeTitle": "Υπενθύμιση: {recordName}",
   "snoozeBody": "Το στοιχείο «{recordName}» λήγει στις {date}. Ανανεώστε το ή ενημερώστε την ημερομηνία του στο Vaultara.",
   "snoozeConfirmed": "Θα σας το υπενθυμίσουμε ξανά αύριο.",
@@ -1765,7 +1765,7 @@
   "smartInsightCostIncreaseHeading": "Το κόστος ανανέωσης αυξήθηκε",
   "smartInsightCostIncreaseBody": "Το κόστος ανανέωσης του {name} αυξήθηκε κατά {percent}% σε σχέση με την προηγούμενη φορά.",
   "reminderStartRenewingTitle": "Ώρα να ξεκινήσετε την ανανέωση: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, ήρθε η ώρα να ξεκινήσετε την ανανέωση: {recordName}. Λήγει στις {date}, οπότε αν ξεκινήσετε τώρα έχετε άφθονο χρόνο.",
+  "reminderStartRenewingBody": "{firstName}, το {recordName} λήγει στις {date}. Αν ξεκινήσετε την ανανέωση τώρα, θα έχετε χρόνο να ετοιμάσετε ό,τι χρειάζεται, να κλείσετε ραντεβού και να πληρώσετε χωρίς βιασύνη.",
   "renewChecklistProgress": "{done} από {total} βήματα ολοκληρώθηκαν",
   "renewChecklistStart": "Ανοίξτε τη λίστα ελέγχου ανανέωσης",
   "scanUpdateTitle": "Να ενημερωθεί η υπάρχουσα εγγραφή {name} με τη νέα ημερομηνία;",
@@ -3468,7 +3468,7 @@
   "remTipEarly": "Η έγκαιρη ανανέωση σας κρατά καλυμμένους.",
   "remTipLast": "Αυτή είναι η τελευταία υπενθύμιση πριν από τη λήξη.",
   "remTipExpired": "Ανανεώστε την ή ενημερώστε την ημερομηνία αν το κάνατε ήδη.",
-  "remStartBody": "Ήρθε η ώρα να ξεκινήσετε την ανανέωση του «{recordName}». Λήγει στις {date}, οπότε αν ξεκινήσετε τώρα θα έχετε άφθονο χρόνο.",
+  "remStartBody": "Το «{recordName}» λήγει στις {date}. Αν ξεκινήσετε την ανανέωση τώρα, θα έχετε χρόνο να ετοιμάσετε ό,τι χρειάζεται, να κλείσετε ραντεβού και να πληρώσετε χωρίς βιασύνη.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3479,7 +3479,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Ήρθε η ώρα να ξεκινήσετε την ανανέωση του «{recordName}» ({person}). Λήγει στις {date}, οπότε αν ξεκινήσετε τώρα υπάρχει άφθονος χρόνος.",
+  "remStartBodyFamily": "Το «{recordName}» ({person}) λήγει στις {date}. Αν ξεκινήσετε την ανανέωση τώρα, θα έχετε χρόνο να ετοιμάσετε ό,τι χρειάζεται, να κλείσετε ραντεβού και να πληρώσετε χωρίς βιασύνη.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

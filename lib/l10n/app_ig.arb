@@ -679,7 +679,7 @@
   "renewHistoryEntry": "{previous} ruo {next}",
   "renewDone": "Emegharịrị ya. Ihe ncheta gị na-agbaso ụbọchị ọhụrụ ugbu a.",
   "notificationActionRenewed": "Emegharịrị ya",
-  "notificationActionTomorrow": "Chetara m echi",
+  "notificationActionTomorrow": "Chere",
   "snoozeTitle": "Ihe ncheta: {recordName}",
   "snoozeBody": "{recordName} gị na-agwụ na {date}. Megharịa ya ma ọ bụ melite ụbọchị ya na Vaultara.",
   "snoozeConfirmed": "Anyị ga-echetara gị ọzọ echi.",
@@ -1763,7 +1763,7 @@
   "smartInsightCostIncreaseHeading": "Ọnụ ahịa mmegharị arịla elu",
   "smartInsightCostIncreaseBody": "Ọnụ ahịa mmegharị {name} arịla elu {percent}% ma e jiri nke oge gara aga tụnyere ya.",
   "reminderStartRenewingTitle": "Oge eruola ịmalite ịmegharị {recordName}",
-  "reminderStartRenewingBody": "{firstName}, oge eruola ịmalite ịmegharị {recordName} gị. Ọ ga-agwụ na {date}, ya mere ọ bụrụ na ị malite ugbu a, ị ga-enwe oge zuru ezu.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} gị na-agwụ na {date}. Ọ bụrụ na ị malite imegharị ugbu a, ị ga-enwe oge ịkwado ihe ndị dị mkpa, ịme oge nzukọ na ịkwụ ụgwọ n'enweghị ọsọ.",
   "renewChecklistProgress": "Nzọụkwụ {done} n’ime {total} agwụla",
   "renewChecklistStart": "Meghee ndepụta mmegharị gị",
   "scanUpdateTitle": "Melite {name} gị dị ugbu a site na ụbọchị ọhụrụ?",
@@ -3466,7 +3466,7 @@
   "remTipEarly": "Imegharị n'oge na-eme ka ị nọrọ n'udo.",
   "remTipLast": "Nke a bụ ncheta ikpeazụ tupu ọ gwụ.",
   "remTipExpired": "Megharịa ya, ma ọ bụ melite ụbọchị ya ma ọ bụrụ na i meela ya.",
-  "remStartBody": "Oge eruola ịmalite imegharị \"{recordName}\". Ọ na-agwụ na {date}, ya mere ọ bụrụ na ịmalite ugbu a, ị ga-enwe oge zuru ezu.",
+  "remStartBody": "{recordName} na-agwụ na {date}. Ọ bụrụ na ị malite imegharị ugbu a, ị ga-enwe oge ịkwado ihe ndị dị mkpa, ịme oge nzukọ na ịkwụ ụgwọ n'enweghị ọsọ.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3477,7 +3477,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Oge eruola ịmalite imegharị \"{recordName}\" nke {person}. Ọ na-agwụ na {date}, ya mere ịmalite ugbu a na-ahapụ oge zuru ezu.",
+  "remStartBodyFamily": "{recordName} nke {person} na-agwụ na {date}. Ọ bụrụ na ị malite imegharị ugbu a, ị ga-enwe oge ịkwado ihe ndị dị mkpa, ịme oge nzukọ na ịkwụ ụgwọ n'enweghị ọsọ.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

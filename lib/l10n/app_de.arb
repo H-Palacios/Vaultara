@@ -705,7 +705,7 @@
   "renewHistoryEntry": "{previous} bis {next}",
   "renewDone": "Verlängert. Deine Erinnerungen richten sich jetzt nach dem neuen Datum.",
   "notificationActionRenewed": "Verlängert",
-  "notificationActionTomorrow": "Morgen erinnern",
+  "notificationActionTomorrow": "Später",
   "snoozeTitle": "Erinnerung: {recordName}",
   "snoozeBody": "Dein Eintrag „{recordName}“ läuft am {date} ab. Verlängere ihn oder aktualisiere sein Datum in Vaultara.",
   "snoozeConfirmed": "Wir erinnern dich morgen noch einmal.",
@@ -1789,7 +1789,7 @@
   "smartInsightCostIncreaseHeading": "Verlängerung wurde teurer",
   "smartInsightCostIncreaseBody": "Die Verlängerung für {name} kostete {percent} % mehr als beim letzten Mal.",
   "reminderStartRenewingTitle": "Zeit, die Verlängerung von {recordName} zu beginnen",
-  "reminderStartRenewingBody": "{firstName}, es ist Zeit, die Verlängerung von {recordName} zu beginnen. Der Eintrag läuft am {date} ab, mit einem Start jetzt hast du viel Zeit.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} läuft am {date} ab. Wenn du die Verlängerung jetzt beginnst, hast du Zeit, alles Nötige vorzubereiten, einen Termin zu vereinbaren und ohne Eile zu bezahlen.",
   "renewChecklistProgress": "{done} von {total} Schritten erledigt",
   "renewChecklistStart": "Deine Verlängerungs-Checkliste öffnen",
   "scanUpdateTitle": "Deinen vorhandenen Eintrag {name} mit dem neuen Datum aktualisieren?",
@@ -3492,7 +3492,7 @@
   "remTipEarly": "Wer früh verlängert, bleibt abgesichert.",
   "remTipLast": "Das ist deine letzte Erinnerung vor dem Ablauf.",
   "remTipExpired": "Verlängere jetzt oder aktualisiere das Datum, falls schon erledigt.",
-  "remStartBody": "Es ist Zeit, die Verlängerung von „{recordName}“ zu beginnen. Der Eintrag läuft am {date} ab, mit einem Start jetzt hast du viel Zeit.",
+  "remStartBody": "{recordName} läuft am {date} ab. Wenn du die Verlängerung jetzt beginnst, hast du Zeit, alles Nötige vorzubereiten, einen Termin zu vereinbaren und ohne Eile zu bezahlen.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3503,7 +3503,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Es ist Zeit, die Verlängerung von „{recordName}“ von {person} zu beginnen. Der Eintrag läuft am {date} ab, mit einem Start jetzt bleibt viel Zeit.",
+  "remStartBodyFamily": "{recordName} von {person} läuft am {date} ab. Wenn du die Verlängerung jetzt beginnst, hast du Zeit, alles Nötige vorzubereiten, einen Termin zu vereinbaren und ohne Eile zu bezahlen.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

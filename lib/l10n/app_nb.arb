@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} til {next}",
   "renewDone": "Fornyet. Påminnelsene dine følger nå den nye datoen.",
   "notificationActionRenewed": "Fornyet",
-  "notificationActionTomorrow": "Minn meg på i morgen",
+  "notificationActionTomorrow": "Utsett",
   "snoozeTitle": "Påminnelse: {recordName}",
   "snoozeBody": "{recordName} utløper den {date}. Forny den, eller oppdater datoen i Vaultara.",
   "snoozeConfirmed": "Vi minner deg på det igjen i morgen.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Prisen for fornyelse økte",
   "smartInsightCostIncreaseBody": "Fornyelsen av {name} kostet {percent} % mer enn forrige gang.",
   "reminderStartRenewingTitle": "På tide å begynne å fornye {recordName}",
-  "reminderStartRenewingBody": "{firstName}, det er på tide å begynne å fornye {recordName}. Den utløper {date}, så hvis du starter nå, har du god tid.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} utløper den {date}. Hvis du begynner fornyelsen nå, har du tid til å samle det som trengs, bestille time og betale uten hast.",
   "renewChecklistProgress": "{done} av {total} trinn fullført",
   "renewChecklistStart": "Åpne sjekklisten for fornyelse",
   "scanUpdateTitle": "Oppdatere din eksisterende {name} med den nye datoen?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Å fornye tidlig holder deg dekket.",
   "remTipLast": "Dette er den siste påminnelsen før den utløper.",
   "remTipExpired": "Forny den, eller oppdater datoen hvis du allerede har gjort det.",
-  "remStartBody": "Det er på tide å begynne å fornye «{recordName}». Den utløper den {date}, så hvis du begynner nå, har du god tid.",
+  "remStartBody": "{recordName} utløper den {date}. Hvis du begynner fornyelsen nå, har du tid til å samle det som trengs, bestille time og betale uten hast.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Det er på tide å begynne å fornye «{recordName}» til {person}. Den utløper den {date}, så å begynne nå gir god tid.",
+  "remStartBodyFamily": "{person} sin {recordName} utløper den {date}. Hvis du begynner fornyelsen nå, har du tid til å samle det som trengs, bestille time og betale uten hast.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

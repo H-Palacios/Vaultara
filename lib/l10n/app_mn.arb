@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} өдрөөс {next} хүртэл",
   "renewDone": "Сунгагдлаа. Таны сануулгууд одоо шинэ огноог дагана.",
   "notificationActionRenewed": "Сунгасан",
-  "notificationActionTomorrow": "Маргааш сануулах",
+  "notificationActionTomorrow": "Хойшлуулах",
   "snoozeTitle": "Сануулга: {recordName}",
   "snoozeBody": "{recordName}-ийн хугацаа {date} өдөр дуусна. Үүнийг сунгах эсвэл огноог нь Vaultara дээр шинэчилнэ үү.",
   "snoozeConfirmed": "Бид маргааш танд дахин сануулна.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Сунгалтын зардал өслөө",
   "smartInsightCostIncreaseBody": "{name}-ийн сунгалтын зардал өмнөхөөс {percent}% өслөө.",
   "reminderStartRenewingTitle": "{recordName}-ийг сунгаж эхлэх цаг боллоо",
-  "reminderStartRenewingBody": "{firstName}, таны {recordName}-ийг сунгаж эхлэх цаг болжээ. Хугацаа нь {date}-нд дуусах тул одоо эхэлбэл хангалттай хугацаа гарна.",
+  "reminderStartRenewingBody": "{firstName}, таны {recordName} {date}-нд дуусна. Одоо сунгаж эхэлбэл шаардлагатай зүйлээ бэлтгэх, цаг товлох, яарахгүйгээр төлөх хугацаа танд гарна.",
   "renewChecklistProgress": "{total} алхмын {done} нь хийгдлээ",
   "renewChecklistStart": "Сунгалтын жагсаалтаа нээх",
   "scanUpdateTitle": "Одоо байгаа {name}-ээ шинэ огноогоор шинэчлэх үү?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Эрт сунгах нь таныг хамгаалалттай байлгана.",
   "remTipLast": "Энэ бол хугацаа дуусахаас өмнөх сүүлийн сануулга.",
   "remTipExpired": "Сунгана уу, эсвэл аль хэдийн сунгасан бол огноог нь шинэчилнэ үү.",
-  "remStartBody": "\"{recordName}\"-ийг сунгаж эхлэх цаг боллоо. Хугацаа нь {date}-нд дуусах тул одоо эхэлбэл танд хангалттай хугацаа байна.",
+  "remStartBody": "{recordName} {date}-нд дуусна. Одоо сунгаж эхэлбэл шаардлагатай зүйлээ бэлтгэх, цаг товлох, яарахгүйгээр төлөх хугацаа танд гарна.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person})-ийг сунгаж эхлэх цаг боллоо. Хугацаа нь {date}-нд дуусах тул одоо эхэлбэл хангалттай хугацаа байна.",
+  "remStartBodyFamily": "{person}-ийн {recordName} {date}-нд дуусна. Одоо сунгаж эхэлбэл шаардлагатай зүйлээ бэлтгэх, цаг товлох, яарахгүйгээр төлөх хугацаа танд гарна.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

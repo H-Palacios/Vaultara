@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} tarixindən {next} tarixinə",
   "renewDone": "Müddət uzadıldı. Xatırlatmalarınız artıq yeni tarixə əsaslanır.",
   "notificationActionRenewed": "Müddət uzadıldı",
-  "notificationActionTomorrow": "Sabah xatırlat",
+  "notificationActionTomorrow": "Təxirə sal",
   "snoozeTitle": "Xatırlatma: {recordName}",
   "snoozeBody": "“{recordName}” sənədinin müddəti {date} tarixində bitir. Müddətini uzadın və ya Vaultara tətbiqində tarixini yeniləyin.",
   "snoozeConfirmed": "Sabah sizə yenidən xatırladacağıq.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "Müddət uzatma xərci artdı",
   "smartInsightCostIncreaseBody": "{name} üçün müddət uzatma xərci əvvəlkinə nisbətən {percent}% artdı.",
   "reminderStartRenewingTitle": "{recordName} üçün müddəti uzatmağa başlamaq vaxtıdır",
-  "reminderStartRenewingBody": "{firstName}, {recordName} sənədinin müddətini uzatmağa başlamaq vaxtıdır. Müddəti {date} tarixində bitir, ona görə indi başlasanız kifayət qədər vaxtınız olacaq.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} sənədinizin müddəti {date} tarixində bitir. Yeniləməyə indi başlasanız, lazım olanı hazırlamaq, görüş təyin etmək və tələsmədən ödəniş etmək üçün vaxtınız olacaq.",
   "renewChecklistProgress": "{total} addımdan {done} tamamlandı",
   "renewChecklistStart": "Müddət uzatma siyahınızı açın",
   "scanUpdateTitle": "Mövcud {name} sənədiniz yeni tarixlə yenilənsin?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "Erkən yeniləmək sizi qorunmuş saxlayır.",
   "remTipLast": "Bu, müddət bitməzdən əvvəl son xatırlatmanızdır.",
   "remTipExpired": "Yeniləyin və ya artıq etmisinizsə, tarixi dəyişin.",
-  "remStartBody": "“{recordName}” sənədini yeniləməyə başlamaq vaxtıdır. Müddəti {date} tarixində bitir, indi başlasanız, kifayət qədər vaxtınız olacaq.",
+  "remStartBody": "{recordName} üçün müddət {date} tarixində bitir. Yeniləməyə indi başlasanız, lazım olanı hazırlamaq, görüş təyin etmək və tələsmədən ödəniş etmək üçün vaxtınız olacaq.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "“{recordName}” ({person}) sənədini yeniləməyə başlamaq vaxtıdır. Müddəti {date} tarixində bitir, indi başlasaq, kifayət qədər vaxt olacaq.",
+  "remStartBodyFamily": "{person} adlı şəxsin {recordName} sənədinin müddəti {date} tarixində bitir. Yeniləməyə indi başlasanız, lazım olanı hazırlamaq, görüş təyin etmək və tələsmədən ödəniş etmək üçün vaxtınız olacaq.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

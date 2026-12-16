@@ -686,7 +686,7 @@
   "renewHistoryEntry": "Mula {previous} patungong {next}",
   "renewDone": "Na-renew na. Susundin na ng iyong mga paalala ang bagong petsa.",
   "notificationActionRenewed": "Na-renew na",
-  "notificationActionTomorrow": "Ipaalala bukas",
+  "notificationActionTomorrow": "I-snooze",
   "snoozeTitle": "Paalala: {recordName}",
   "snoozeBody": "Mag-e-expire ang {recordName} sa {date}. I-renew ito o i-update ang petsa nito sa Vaultara.",
   "snoozeConfirmed": "Ipapaalala namin ulit sa iyo bukas.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "Tumaas ang gastos sa pag-renew",
   "smartInsightCostIncreaseBody": "Tumaas ng {percent}% ang gastos sa pag-renew ng {name} kumpara noong nakaraan.",
   "reminderStartRenewingTitle": "Oras na para simulan ang pag-renew ng {recordName}",
-  "reminderStartRenewingBody": "{firstName}, oras na para simulan ang pag-renew ng {recordName} mo. Mag-e-expire ito sa {date}, kaya kung magsisimula ka ngayon, marami kang oras.",
+  "reminderStartRenewingBody": "{firstName}, mag-e-expire ang {recordName} mo sa {date}. Kung sisimulan mo ang pag-renew ngayon, may oras kang ihanda ang kailangan, mag-book ng appointment, at magbayad nang hindi nagmamadali.",
   "renewChecklistProgress": "{done} sa {total} hakbang ang tapos na",
   "renewChecklistStart": "Buksan ang checklist mo sa pag-renew",
   "scanUpdateTitle": "I-update ang kasalukuyan mong {name} gamit ang bagong petsa?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "Ang maagang pag-renew ay nagpapanatili sa iyong protektado.",
   "remTipLast": "Ito na ang huling paalala bago ito mag-expire.",
   "remTipExpired": "I-renew ito, o i-update ang petsa nito kung nagawa mo na.",
-  "remStartBody": "Oras na para simulan ang pag-renew ng \"{recordName}\". Mag-e-expire ito sa {date}, kaya kung magsisimula ka ngayon, marami kang oras.",
+  "remStartBody": "Mag-e-expire ang {recordName} sa {date}. Kung sisimulan mo ang pag-renew ngayon, may oras kang ihanda ang kailangan, mag-book ng appointment, at magbayad nang hindi nagmamadali.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Oras na para simulan ang pag-renew ng \"{recordName}\" ni {person}. Mag-e-expire ito sa {date}, kaya kung magsisimula ngayon, maraming oras.",
+  "remStartBodyFamily": "Mag-e-expire ang {recordName} ni {person} sa {date}. Kung sisimulan mo ang pag-renew ngayon, may oras kang ihanda ang kailangan, mag-book ng appointment, at magbayad nang hindi nagmamadali.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

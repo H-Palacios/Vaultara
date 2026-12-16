@@ -674,7 +674,7 @@
   "renewHistoryEntry": "De {previous} para {next}",
   "renewDone": "Renovado. Os seus lembretes agora seguem a nova data.",
   "notificationActionRenewed": "Renovado",
-  "notificationActionTomorrow": "Lembrar amanhã",
+  "notificationActionTomorrow": "Adiar",
   "snoozeTitle": "Lembrete: {recordName}",
   "snoozeBody": "{recordName} expira em {date}. Renove-o ou atualize a data no Vaultara.",
   "snoozeConfirmed": "Enviaremos um novo lembrete amanhã.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "O custo de renovação subiu",
   "smartInsightCostIncreaseBody": "O custo de renovação de {name} subiu {percent}% em comparação com a última vez.",
   "reminderStartRenewingTitle": "Está na hora de começar a renovar {recordName}",
-  "reminderStartRenewingBody": "{firstName}, está na hora de começar a renovar {recordName}. Expira em {date}, por isso começar agora dá-lhe bastante tempo.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} expira em {date}. Se começar a renovação agora, terá tempo para reunir o necessário, marcar horário e pagar sem pressa.",
   "renewChecklistProgress": "{done} de {total} passos concluídos",
   "renewChecklistStart": "Abrir a lista de renovação",
   "scanUpdateTitle": "Atualizar {name} existente com a nova data?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Renovar cedo mantém-no coberto.",
   "remTipLast": "Este é o seu último lembrete antes de expirar.",
   "remTipExpired": "Renove, ou atualize a data se já o fez.",
-  "remStartBody": "Está na hora de começar a renovar \"{recordName}\". Expira em {date}, por isso começar agora dá-lhe tempo de sobra.",
+  "remStartBody": "{recordName} expira em {date}. Se começar a renovação agora, terá tempo para reunir o necessário, marcar horário e pagar sem pressa.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Está na hora de começar a renovar \"{recordName}\" de {person}. Expira em {date}, por isso começar agora dá tempo de sobra.",
+  "remStartBodyFamily": "{recordName} de {person} expira em {date}. Se começar a renovação agora, terá tempo para reunir o necessário, marcar horário e pagar sem pressa.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

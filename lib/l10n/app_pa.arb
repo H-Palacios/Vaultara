@@ -681,7 +681,7 @@
   "renewHistoryEntry": "{previous} ਤੋਂ {next}",
   "renewDone": "ਨਵੀਨੀਕ੍ਰਿਤ ਹੋ ਗਿਆ। ਤੁਹਾਡੇ ਰਿਮਾਈਂਡਰ ਹੁਣ ਨਵੀਂ ਤਾਰੀਖ ਅਨੁਸਾਰ ਆਉਣਗੇ।",
   "notificationActionRenewed": "ਨਵੀਨੀਕ੍ਰਿਤ ਹੋ ਗਿਆ",
-  "notificationActionTomorrow": "ਕੱਲ੍ਹ ਯਾਦ ਦਿਵਾਓ",
+  "notificationActionTomorrow": "ਸਨੂਜ਼",
   "snoozeTitle": "ਰਿਮਾਈਂਡਰ: {recordName}",
   "snoozeBody": "{recordName} ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੋ ਰਹੀ ਹੈ। ਇਸਨੂੰ ਨਵੀਨੀਕ੍ਰਿਤ ਕਰੋ ਜਾਂ Vaultara ਵਿੱਚ ਇਸਦੀ ਤਾਰੀਖ ਅੱਪਡੇਟ ਕਰੋ।",
   "snoozeConfirmed": "ਅਸੀਂ ਤੁਹਾਨੂੰ ਕੱਲ੍ਹ ਦੁਬਾਰਾ ਯਾਦ ਦਿਵਾਵਾਂਗੇ।",
@@ -1765,7 +1765,7 @@
   "smartInsightCostIncreaseHeading": "ਨਵੀਨੀਕਰਨ ਦਾ ਖਰਚਾ ਵਧ ਗਿਆ",
   "smartInsightCostIncreaseBody": "{name} ਦੇ ਨਵੀਨੀਕਰਨ ਦਾ ਖਰਚਾ ਪਿਛਲੀ ਵਾਰ ਦੇ ਮੁਕਾਬਲੇ {percent}% ਵਧ ਗਿਆ।",
   "reminderStartRenewingTitle": "{recordName} ਦਾ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸਮਾਂ",
-  "reminderStartRenewingBody": "{firstName}, ਤੁਹਾਡੇ {recordName} ਦਾ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸਮਾਂ ਹੋ ਗਿਆ ਹੈ। ਇਸ ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਤੁਹਾਨੂੰ ਕਾਫ਼ੀ ਸਮਾਂ ਮਿਲਦਾ ਹੈ।",
+  "reminderStartRenewingBody": "{firstName}, ਤੁਹਾਡੇ {recordName} ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ। ਹੁਣ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਲੋੜੀਂਦੀਆਂ ਚੀਜ਼ਾਂ ਤਿਆਰ ਕਰਨ, ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰਨ ਅਤੇ ਬਿਨਾਂ ਜਲਦੀ ਦੇ ਭੁਗਤਾਨ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਹੋਵੇਗਾ।",
   "renewChecklistProgress": "{total} ਵਿੱਚੋਂ {done} ਕਦਮ ਪੂਰੇ",
   "renewChecklistStart": "ਆਪਣੀ ਨਵੀਨੀਕਰਨ ਚੈੱਕਲਿਸਟ ਖੋਲ੍ਹੋ",
   "scanUpdateTitle": "ਆਪਣੇ ਮੌਜੂਦਾ {name} ਨੂੰ ਨਵੀਂ ਤਾਰੀਖ ਨਾਲ ਅੱਪਡੇਟ ਕਰਨਾ ਹੈ?",
@@ -3468,7 +3468,7 @@
   "remTipEarly": "ਜਲਦੀ ਨਵੀਨੀਕਰਨ ਤੁਹਾਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ।",
   "remTipLast": "ਮਿਆਦ ਖਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਤੁਹਾਡਾ ਆਖਰੀ ਰਿਮਾਈਂਡਰ ਹੈ।",
   "remTipExpired": "ਨਵੀਨੀਕਰਨ ਕਰੋ, ਜਾਂ ਜੇ ਪਹਿਲਾਂ ਹੀ ਕਰ ਲਿਆ ਹੈ ਤਾਂ ਤਾਰੀਖ ਅੱਪਡੇਟ ਕਰੋ।",
-  "remStartBody": "\"{recordName}\" ਦਾ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸਮਾਂ ਹੈ। ਇਸਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਤੁਹਾਡੇ ਕੋਲ ਕਾਫ਼ੀ ਸਮਾਂ ਹੋਵੇਗਾ।",
+  "remStartBody": "{recordName} ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ। ਹੁਣ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਲੋੜੀਂਦੀਆਂ ਚੀਜ਼ਾਂ ਤਿਆਰ ਕਰਨ, ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰਨ ਅਤੇ ਬਿਨਾਂ ਜਲਦੀ ਦੇ ਭੁਗਤਾਨ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਹੋਵੇਗਾ।",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3479,7 +3479,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) ਦਾ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਦਾ ਸਮਾਂ ਹੈ। ਇਸਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਹੁਣ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਕਾਫ਼ੀ ਸਮਾਂ ਰਹੇਗਾ।",
+  "remStartBodyFamily": "{person} ਦੇ {recordName} ਦੀ ਮਿਆਦ {date} ਨੂੰ ਖਤਮ ਹੁੰਦੀ ਹੈ। ਹੁਣ ਨਵੀਨੀਕਰਨ ਸ਼ੁਰੂ ਕਰਨ ਨਾਲ ਲੋੜੀਂਦੀਆਂ ਚੀਜ਼ਾਂ ਤਿਆਰ ਕਰਨ, ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰਨ ਅਤੇ ਬਿਨਾਂ ਜਲਦੀ ਦੇ ਭੁਗਤਾਨ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਹੋਵੇਗਾ।",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

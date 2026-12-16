@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} – {next}",
   "renewDone": "Uusittu. Muistutuksesi seuraavat nyt uutta päivämäärää.",
   "notificationActionRenewed": "Uusittu",
-  "notificationActionTomorrow": "Muistuta huomenna",
+  "notificationActionTomorrow": "Torkuta",
   "snoozeTitle": "Muistutus: {recordName}",
   "snoozeBody": "Kohde {recordName} vanhenee {date}. Uusi se tai päivitä sen päivämäärä Vaultarassa.",
   "snoozeConfirmed": "Muistutamme sinua uudelleen huomenna.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Uusimisen hinta nousi",
   "smartInsightCostIncreaseBody": "Tietueen {name} uusimisen hinta nousi {percent} % viimeksi maksettuun verrattuna.",
   "reminderStartRenewingTitle": "Aika aloittaa tietueen {recordName} uusiminen",
-  "reminderStartRenewingBody": "{firstName}, on aika aloittaa tietueen {recordName} uusiminen. Se vanhenee {date}, joten nyt aloittaen aikaa on runsaasti.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} vanhenee {date}. Jos aloitat uusimisen nyt, ehdit valmistella tarvittavat asiat, varata ajan ja maksaa rauhassa.",
   "renewChecklistProgress": "{done} / {total} vaihetta tehty",
   "renewChecklistStart": "Avaa uusimisen tarkistuslista",
   "scanUpdateTitle": "Päivitetäänkö olemassa oleva tietue {name} uudella päivällä?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Ajoissa uusiminen pitää sinut turvassa.",
   "remTipLast": "Tämä on viimeinen muistutus ennen vanhenemista.",
   "remTipExpired": "Uusi se, tai päivitä päivämäärä, jos olet jo uusinut sen.",
-  "remStartBody": "On aika aloittaa tietueen {recordName} uusiminen. Se vanhenee {date}, joten aloittamalla nyt sinulla on reilusti aikaa.",
+  "remStartBody": "{recordName} vanhenee {date}. Jos aloitat uusimisen nyt, ehdit valmistella tarvittavat asiat, varata ajan ja maksaa rauhassa.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "On aika aloittaa henkilön {person} tietueen {recordName} uusiminen. Se vanhenee {date}, joten aloittamalla nyt aikaa on reilusti.",
+  "remStartBodyFamily": "Henkilön {person} tietue {recordName} vanhenee {date}. Jos aloitat uusimisen nyt, ehdit valmistella tarvittavat asiat, varata ajan ja maksaa rauhassa.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

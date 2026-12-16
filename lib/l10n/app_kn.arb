@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} ರಿಂದ {next}",
   "renewDone": "ನವೀಕರಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ರಿಮೈಂಡರ್‌ಗಳು ಈಗ ಹೊಸ ದಿನಾಂಕವನ್ನು ಅನುಸರಿಸುತ್ತವೆ.",
   "notificationActionRenewed": "ನವೀಕರಿಸಲಾಗಿದೆ",
-  "notificationActionTomorrow": "ನಾಳೆ ನೆನಪಿಸಿ",
+  "notificationActionTomorrow": "ಸ್ನೂಜ್",
   "snoozeTitle": "ರಿಮೈಂಡರ್: {recordName}",
   "snoozeBody": "ನಿಮ್ಮ {recordName} {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ. ಅದನ್ನು ನವೀಕರಿಸಿ ಅಥವಾ Vaultara ನಲ್ಲಿ ಅದರ ದಿನಾಂಕವನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.",
   "snoozeConfirmed": "ನಾಳೆ ನಾವು ನಿಮಗೆ ಮತ್ತೆ ನೆನಪಿಸುತ್ತೇವೆ.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "ನವೀಕರಣ ವೆಚ್ಚ ಹೆಚ್ಚಾಗಿದೆ",
   "smartInsightCostIncreaseBody": "{name} ನವೀಕರಣ ವೆಚ್ಚ ಕಳೆದ ಬಾರಿಗೆ ಹೋಲಿಸಿದರೆ {percent}% ಹೆಚ್ಚಾಗಿದೆ.",
   "reminderStartRenewingTitle": "{recordName} ನವೀಕರಣ ಪ್ರಾರಂಭಿಸುವ ಸಮಯ",
-  "reminderStartRenewingBody": "{firstName}, ನಿಮ್ಮ {recordName} ನವೀಕರಣವನ್ನು ಪ್ರಾರಂಭಿಸುವ ಸಮಯ ಬಂದಿದೆ. ಇದು {date} ರಂದು ಮುಕ್ತಾಯವಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ಈಗ ಪ್ರಾರಂಭಿಸಿದರೆ ಸಾಕಷ್ಟು ಸಮಯ ಸಿಗುತ್ತದೆ.",
+  "reminderStartRenewingBody": "{firstName}, ನಿಮ್ಮ {recordName} {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ. ಈಗಲೇ ನವೀಕರಣ ಆರಂಭಿಸಿದರೆ ಬೇಕಾದುದನ್ನು ಸಿದ್ಧಪಡಿಸಲು, ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಲು ಮತ್ತು ಆತುರವಿಲ್ಲದೆ ಪಾವತಿಸಲು ನಿಮಗೆ ಸಮಯ ಸಿಗುತ್ತದೆ.",
   "renewChecklistProgress": "{total} ಹಂತಗಳಲ್ಲಿ {done} ಪೂರ್ಣಗೊಂಡಿವೆ",
   "renewChecklistStart": "ನಿಮ್ಮ ನವೀಕರಣ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯನ್ನು ತೆರೆಯಿರಿ",
   "scanUpdateTitle": "ನಿಮ್ಮ ಈಗಿರುವ {name} ಅನ್ನು ಹೊಸ ದಿನಾಂಕದೊಂದಿಗೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕೇ?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "ಬೇಗ ನವೀಕರಿಸುವುದು ನಿಮ್ಮನ್ನು ಸುರಕ್ಷಿತವಾಗಿರಿಸುತ್ತದೆ.",
   "remTipLast": "ಮುಕ್ತಾಯದ ಮೊದಲು ಇದು ನಿಮ್ಮ ಕೊನೆಯ ಜ್ಞಾಪನೆ.",
   "remTipExpired": "ನವೀಕರಿಸಿ, ಅಥವಾ ಈಗಾಗಲೇ ಮಾಡಿದ್ದರೆ ದಿನಾಂಕವನ್ನು ನವೀಕರಿಸಿ.",
-  "remStartBody": "\"{recordName}\" ನವೀಕರಣ ಆರಂಭಿಸುವ ಸಮಯ ಬಂದಿದೆ. ಅದು {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಈಗ ಆರಂಭಿಸಿದರೆ ನಿಮಗೆ ಸಾಕಷ್ಟು ಸಮಯವಿರುತ್ತದೆ.",
+  "remStartBody": "{recordName} {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ. ಈಗಲೇ ನವೀಕರಣ ಆರಂಭಿಸಿದರೆ ಬೇಕಾದುದನ್ನು ಸಿದ್ಧಪಡಿಸಲು, ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಲು ಮತ್ತು ಆತುರವಿಲ್ಲದೆ ಪಾವತಿಸಲು ನಿಮಗೆ ಸಮಯ ಸಿಗುತ್ತದೆ.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) ನವೀಕರಣ ಆರಂಭಿಸುವ ಸಮಯ ಬಂದಿದೆ. ಅದು {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ, ಆದ್ದರಿಂದ ಈಗ ಆರಂಭಿಸಿದರೆ ಸಾಕಷ್ಟು ಸಮಯವಿರುತ್ತದೆ.",
+  "remStartBodyFamily": "{person} ಅವರ {recordName} {date} ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ. ಈಗಲೇ ನವೀಕರಣ ಆರಂಭಿಸಿದರೆ ಬೇಕಾದುದನ್ನು ಸಿದ್ಧಪಡಿಸಲು, ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಲು ಮತ್ತು ಆತುರವಿಲ್ಲದೆ ಪಾವತಿಸಲು ನಿಮಗೆ ಸಮಯ ಸಿಗುತ್ತದೆ.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -686,7 +686,7 @@
   "renewHistoryEntry": "{previous} go {next}",
   "renewDone": "Athnuaite. Leanann do mheabhrúcháin an dáta nua anois.",
   "notificationActionRenewed": "Athnuaite",
-  "notificationActionTomorrow": "Meabhraigh dom amárach",
+  "notificationActionTomorrow": "Cuir siar",
   "snoozeTitle": "Meabhrúchán: {recordName}",
   "snoozeBody": "Rachaidh {recordName} in éag ar {date}. Athnuaigh é nó nuashonraigh a dháta in Vaultara.",
   "snoozeConfirmed": "Cuirfimid i gcuimhne duit arís amárach.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "Tá costas na hathnuachana méadaithe",
   "smartInsightCostIncreaseBody": "Tá costas athnuachan do {name} méadaithe {percent}% i gcomparáid leis an uair dheireanach.",
   "reminderStartRenewingTitle": "Am tosú ag athnuachan {recordName}",
-  "reminderStartRenewingBody": "{firstName}, tá sé in am tosú ag athnuachan do {recordName}. Éagann sé an {date}, mar sin má thosaíonn tú anois, tá neart ama agat.",
+  "reminderStartRenewingBody": "{firstName}, rachaidh do {recordName} in éag ar {date}. Má thosaíonn tú ag athnuachan anois, beidh am agat an méid is gá a ullmhú, coinne a chur in áirithe agus íoc gan deifir.",
   "renewChecklistProgress": "{done} as {total} céim déanta",
   "renewChecklistStart": "Oscail do liosta seiceála athnuachana",
   "scanUpdateTitle": "An nuashonrófar do {name} atá agat cheana leis an dáta nua?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "Coinníonn athnuachan luath clúdaithe thú.",
   "remTipLast": "Seo do mheabhrúchán deireanach sula rachaidh sé in éag.",
   "remTipExpired": "Athnuaigh é, nó nuashonraigh a dháta má tá sé déanta agat cheana.",
-  "remStartBody": "Tá sé in am tosú ar \"{recordName}\" a athnuachan. Rachaidh sé in éag ar {date}, mar sin má thosaíonn tú anois beidh neart ama agat.",
+  "remStartBody": "Rachaidh {recordName} in éag ar {date}. Má thosaíonn tú ag athnuachan anois, beidh am agat an méid is gá a ullmhú, coinne a chur in áirithe agus íoc gan deifir.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Tá sé in am tosú ar \"{recordName}\" ({person}) a athnuachan. Rachaidh sé in éag ar {date}, mar sin má thosaítear anois beidh neart ama ann.",
+  "remStartBodyFamily": "Rachaidh {recordName} {person} in éag ar {date}. Má thosaíonn tú ag athnuachan anois, beidh am agat an méid is gá a ullmhú, coinne a chur in áirithe agus íoc gan deifir.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

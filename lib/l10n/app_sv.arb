@@ -667,7 +667,7 @@
   "renewHistoryEntry": "{previous} till {next}",
   "renewDone": "Förnyad. Dina påminnelser följer nu det nya datumet.",
   "notificationActionRenewed": "Förnyad",
-  "notificationActionTomorrow": "Påminn i morgon",
+  "notificationActionTomorrow": "Skjut upp",
   "snoozeTitle": "Påminnelse: {recordName}",
   "snoozeBody": "Giltigheten för {recordName} går ut den {date}. Förnya eller uppdatera datumet i Vaultara.",
   "snoozeConfirmed": "Vi påminner dig igen i morgon.",
@@ -1751,7 +1751,7 @@
   "smartInsightCostIncreaseHeading": "Förnyelsekostnaden ökade",
   "smartInsightCostIncreaseBody": "Kostnaden för att förnya {name} ökade med {percent} % jämfört med förra gången.",
   "reminderStartRenewingTitle": "Dags att börja förnya {recordName}",
-  "reminderStartRenewingBody": "{firstName}, det är dags att börja förnya {recordName}. Den går ut {date}, så om du börjar nu har du gott om tid.",
+  "reminderStartRenewingBody": "{firstName}, din {recordName} går ut den {date}. Om du börjar förnya nu hinner du ordna det som behövs, boka tid och betala utan stress.",
   "renewChecklistProgress": "{done} av {total} steg klara",
   "renewChecklistStart": "Öppna din förnyelsechecklista",
   "scanUpdateTitle": "Uppdatera din befintliga post {name} med det nya datumet?",
@@ -3454,7 +3454,7 @@
   "remTipEarly": "Att förnya tidigt håller dig täckt.",
   "remTipLast": "Det här är din sista påminnelse innan den går ut.",
   "remTipExpired": "Förnya den, eller uppdatera datumet om du redan har gjort det.",
-  "remStartBody": "Det är dags att börja förnya \"{recordName}\". Den går ut den {date}, så om du börjar nu har du gott om tid.",
+  "remStartBody": "{recordName} går ut den {date}. Om du börjar förnya nu hinner du ordna det som behövs, boka tid och betala utan stress.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3465,7 +3465,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Det är dags att börja förnya {person}s \"{recordName}\". Den går ut den {date}, så att börja nu ger gott om tid.",
+  "remStartBodyFamily": "{person}s {recordName} går ut den {date}. Om du börjar förnya nu hinner du ordna det som behövs, boka tid och betala utan stress.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

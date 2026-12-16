@@ -686,7 +686,7 @@
   "renewHistoryEntry": "De {previous} a {next}",
   "renewDone": "Renovado. Os teus lembretes seguen agora a nova data.",
   "notificationActionRenewed": "Renovado",
-  "notificationActionTomorrow": "Lémbramo mañá",
+  "notificationActionTomorrow": "Pospoñer",
   "snoozeTitle": "Lembrete: {recordName}",
   "snoozeBody": "O rexistro «{recordName}» caduca o {date}. Renóvao ou actualiza a súa data en Vaultara.",
   "snoozeConfirmed": "Mañá volveremos lembrarcho.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "O custo da renovación subiu",
   "smartInsightCostIncreaseBody": "A renovación de {name} custou un {percent} % máis que a última vez.",
   "reminderStartRenewingTitle": "Hora de comezar a renovar {recordName}",
-  "reminderStartRenewingBody": "{firstName}, é hora de comezar a renovar {recordName}. Caduca o {date}, así que comezar agora dáche moito tempo.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} caduca o {date}. Se comezas a renovación agora, terás tempo para reunir o necesario, pedir cita e pagar sen présa.",
   "renewChecklistProgress": "{done} de {total} pasos feitos",
   "renewChecklistStart": "Abrir a túa lista de renovación",
   "scanUpdateTitle": "Actualizar o teu rexistro {name} coa nova data?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "Renovar cedo mantente cuberto.",
   "remTipLast": "Este é o teu último recordatorio antes de que caduque.",
   "remTipExpired": "Renóvao, ou actualiza a súa data se xa o fixeches.",
-  "remStartBody": "É hora de comezar a renovar «{recordName}». Caduca o {date}, así que se comezas agora terás tempo de sobra.",
+  "remStartBody": "{recordName} caduca o {date}. Se comezas a renovación agora, terás tempo para reunir o necesario, pedir cita e pagar sen présa.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "É hora de comezar a renovar «{recordName}» de {person}. Caduca o {date}, así que comezar agora deixa tempo de sobra.",
+  "remStartBodyFamily": "{recordName} de {person} caduca o {date}. Se comezas a renovación agora, terás tempo para reunir o necesario, pedir cita e pagar sen présa.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

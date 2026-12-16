@@ -686,7 +686,7 @@
   "renewHistoryEntry": "{previous} से {next}",
   "renewDone": "नवीनीकृत हो गया। आपके रिमाइंडर अब नई तिथि के अनुसार आएंगे।",
   "notificationActionRenewed": "नवीनीकृत हो गया",
-  "notificationActionTomorrow": "कल याद दिलाएं",
+  "notificationActionTomorrow": "स्नूज़",
   "snoozeTitle": "रिमाइंडर: {recordName}",
   "snoozeBody": "{recordName} की समाप्ति {date} को है। इसे नवीनीकृत करें या Vaultara में इसकी तिथि अपडेट करें।",
   "snoozeConfirmed": "हम कल आपको फिर याद दिलाएंगे।",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "नवीनीकरण का खर्च बढ़ गया",
   "smartInsightCostIncreaseBody": "{name} के नवीनीकरण का खर्च पिछली बार की तुलना में {percent}% बढ़ गया।",
   "reminderStartRenewingTitle": "{recordName} का नवीनीकरण शुरू करने का समय",
-  "reminderStartRenewingBody": "{firstName}, आपके {recordName} का नवीनीकरण शुरू करने का समय हो गया है। यह {date} को समाप्त होता है, इसलिए अभी शुरू करने से आपको काफ़ी समय मिलता है।",
+  "reminderStartRenewingBody": "{firstName}, आपके {recordName} की समाप्ति {date} को है। अभी नवीनीकरण शुरू करने पर आपके पास ज़रूरी चीज़ें जुटाने, अपॉइंटमेंट बुक करने और बिना जल्दबाज़ी के भुगतान करने का समय रहता है।",
   "renewChecklistProgress": "{total} में से {done} चरण पूरे",
   "renewChecklistStart": "अपनी नवीनीकरण चेकलिस्ट खोलें",
   "scanUpdateTitle": "अपने मौजूदा {name} को नई तारीख से अपडेट करें?",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "जल्दी नवीनीकरण आपको सुरक्षित रखता है।",
   "remTipLast": "समाप्ति से पहले यह आपका आखिरी रिमाइंडर है।",
   "remTipExpired": "इसे नवीनीकृत करें, या अगर कर चुके हैं तो इसकी तिथि अपडेट करें।",
-  "remStartBody": "\"{recordName}\" का नवीनीकरण शुरू करने का समय है। इसकी समाप्ति {date} को है, इसलिए अभी शुरू करने पर आपके पास भरपूर समय होगा।",
+  "remStartBody": "{recordName} की समाप्ति {date} को है। अभी नवीनीकरण शुरू करने पर आपके पास ज़रूरी चीज़ें जुटाने, अपॉइंटमेंट बुक करने और बिना जल्दबाज़ी के भुगतान करने का समय रहता है।",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) का नवीनीकरण शुरू करने का समय है। इसकी समाप्ति {date} को है, इसलिए अभी शुरू करने पर भरपूर समय रहेगा।",
+  "remStartBodyFamily": "{person} के {recordName} की समाप्ति {date} को है। अभी नवीनीकरण शुरू करने पर आपके पास ज़रूरी चीज़ें जुटाने, अपॉइंटमेंट बुक करने और बिना जल्दबाज़ी के भुगतान करने का समय रहता है।",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

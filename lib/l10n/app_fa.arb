@@ -686,7 +686,7 @@
   "renewHistoryEntry": "{previous} تا {next}",
   "renewDone": "تمدید شد. یادآوری‌های شما اکنون از تاریخ جدید پیروی می‌کنند.",
   "notificationActionRenewed": "تمدید شد",
-  "notificationActionTomorrow": "فردا یادآوری کن",
+  "notificationActionTomorrow": "تعویق",
   "snoozeTitle": "یادآوری: {recordName}",
   "snoozeBody": "{recordName} در تاریخ {date} منقضی می‌شود. آن را تمدید کنید یا تاریخ آن را در Vaultara به‌روزرسانی کنید.",
   "snoozeConfirmed": "فردا دوباره به شما یادآوری می‌کنیم.",
@@ -1770,7 +1770,7 @@
   "smartInsightCostIncreaseHeading": "هزینه تمدید افزایش یافت",
   "smartInsightCostIncreaseBody": "هزینه تمدید {name} نسبت به دفعه قبل {percent}% افزایش یافته است.",
   "reminderStartRenewingTitle": "زمان شروع تمدید {recordName} است",
-  "reminderStartRenewingBody": "{firstName}، زمان شروع تمدید {recordName} شما رسیده است. تاریخ انقضای آن {date} است و شروع از همین حالا زمان کافی به شما می‌دهد.",
+  "reminderStartRenewingBody": "{firstName}، {recordName} شما در تاریخ {date} منقضی می‌شود. اگر تمدید را همین حالا شروع کنید، وقت دارید مدارک لازم را آماده کنید، وقت بگیرید و بدون عجله پرداخت کنید.",
   "renewChecklistProgress": "{done} از {total} مرحله انجام شد",
   "renewChecklistStart": "فهرست تمدید خود را باز کنید",
   "scanUpdateTitle": "{name} موجود شما با تاریخ جدید به‌روز شود؟",
@@ -3473,7 +3473,7 @@
   "remTipEarly": "تمدید زودهنگام شما را تحت پوشش نگه می‌دارد.",
   "remTipLast": "این آخرین یادآوری قبل از انقضا است.",
   "remTipExpired": "تمدید کنید، یا اگر قبلاً تمدید کرده‌اید تاریخ را به‌روز کنید.",
-  "remStartBody": "وقت آن است که تمدید «{recordName}» را شروع کنید. در تاریخ {date} منقضی می‌شود، پس اگر الان شروع کنید وقت کافی دارید.",
+  "remStartBody": "{recordName} در تاریخ {date} منقضی می‌شود. اگر تمدید را همین حالا شروع کنید، وقت دارید مدارک لازم را آماده کنید، وقت بگیرید و بدون عجله پرداخت کنید.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3484,7 +3484,7 @@
       }
     }
   },
-  "remStartBodyFamily": "وقت آن است که تمدید «{recordName}» ({person}) را شروع کنید. در تاریخ {date} منقضی می‌شود، پس شروع از الان وقت کافی می‌دهد.",
+  "remStartBodyFamily": "{recordName} ({person}) در تاریخ {date} منقضی می‌شود. اگر تمدید را همین حالا شروع کنید، وقت دارید مدارک لازم را آماده کنید، وقت بگیرید و بدون عجله پرداخت کنید.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -679,7 +679,7 @@
   "renewHistoryEntry": "Dari {previous} ke {next}",
   "renewDone": "Sudah diperpanjang. Pengingat Anda kini mengikuti tanggal baru.",
   "notificationActionRenewed": "Sudah diperpanjang",
-  "notificationActionTomorrow": "Ingatkan besok",
+  "notificationActionTomorrow": "Tunda",
   "snoozeTitle": "Pengingat: {recordName}",
   "snoozeBody": "{recordName} kedaluwarsa pada {date}. Perpanjang atau ubah tanggalnya di Vaultara.",
   "snoozeConfirmed": "Kami akan mengingatkan Anda lagi besok.",
@@ -1763,7 +1763,7 @@
   "smartInsightCostIncreaseHeading": "Biaya perpanjangan naik",
   "smartInsightCostIncreaseBody": "Biaya perpanjangan {name} naik {percent}% dibandingkan sebelumnya.",
   "reminderStartRenewingTitle": "Saatnya mulai memperpanjang {recordName}",
-  "reminderStartRenewingBody": "{firstName}, saatnya mulai memperpanjang {recordName} Anda. Masa berlakunya habis pada {date}, jadi memulai sekarang memberi Anda banyak waktu.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} Anda kedaluwarsa pada {date}. Jika Anda memulai perpanjangan sekarang, Anda punya waktu untuk menyiapkan yang diperlukan, membuat janji, dan membayar tanpa terburu-buru.",
   "renewChecklistProgress": "{done} dari {total} langkah selesai",
   "renewChecklistStart": "Buka daftar periksa perpanjangan Anda",
   "scanUpdateTitle": "Perbarui {name} Anda yang sudah ada dengan tanggal baru?",
@@ -3466,7 +3466,7 @@
   "remTipEarly": "Memperpanjang lebih awal membuat Anda tetap terlindungi.",
   "remTipLast": "Ini pengingat terakhir sebelum kedaluwarsa.",
   "remTipExpired": "Perpanjang, atau perbarui tanggalnya jika sudah.",
-  "remStartBody": "Saatnya mulai memperpanjang \"{recordName}\". Kedaluwarsa pada {date}, jadi jika mulai sekarang Anda punya banyak waktu.",
+  "remStartBody": "{recordName} kedaluwarsa pada {date}. Jika Anda memulai perpanjangan sekarang, Anda punya waktu untuk menyiapkan yang diperlukan, membuat janji, dan membayar tanpa terburu-buru.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3477,7 +3477,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Saatnya mulai memperpanjang \"{recordName}\" milik {person}. Kedaluwarsa pada {date}, jadi mulai sekarang memberi banyak waktu.",
+  "remStartBodyFamily": "{recordName} milik {person} kedaluwarsa pada {date}. Jika Anda memulai perpanjangan sekarang, Anda punya waktu untuk menyiapkan yang diperlukan, membuat janji, dan membayar tanpa terburu-buru.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

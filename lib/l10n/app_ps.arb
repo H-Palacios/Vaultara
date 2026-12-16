@@ -674,7 +674,7 @@
   "renewHistoryEntry": "له {previous} څخه تر {next}",
   "renewDone": "نوی شو. ستاسو یادونې اوس نوې نېټه تعقیبوي.",
   "notificationActionRenewed": "نوی شو",
-  "notificationActionTomorrow": "سبا یادونه وکړئ",
+  "notificationActionTomorrow": "وځنډوه",
   "snoozeTitle": "یادونه: {recordName}",
   "snoozeBody": "\"{recordName}\" په {date} پای ته رسیږي. نوی یې کړئ یا یې نېټه په Vaultara کې تازه کړئ.",
   "snoozeConfirmed": "موږ به تاسو ته سبا بیا یادونه وکړو.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "د نوي کولو لګښت لوړ شو",
   "smartInsightCostIncreaseBody": "د {name} د نوي کولو لګښت له تیرې وارې سره پرتله {percent}% لوړ شو.",
   "reminderStartRenewingTitle": "د {recordName} د نوي کولو د پیل وخت",
-  "reminderStartRenewingBody": "{firstName}، د خپل {recordName} د نوي کولو د پیل وخت دی. دا په {date} پای ته رسیږي، نو اوس پیل کول تاسو ته ډېر وخت درکوي.",
+  "reminderStartRenewingBody": "{firstName}، ستاسو {recordName} په {date} پای ته رسیږي. که اوس نوي کول پیل کړئ، تاسو به د اړینو شیانو چمتو کولو، ملاقات ټاکلو او پرته له بیړې د تادیې وخت ولرئ.",
   "renewChecklistProgress": "له {total} ګامونو {done} بشپړ شول",
   "renewChecklistStart": "د نوي کولو چک لیست پرانیزئ",
   "scanUpdateTitle": "ستاسو شته {name} په نوې نېټه اپډېټ کړو؟",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "ژر نوي کول تاسو خوندي ساتي.",
   "remTipLast": "دا د پای ته رسېدو مخکې ستاسو وروستۍ یادونه ده.",
   "remTipExpired": "نوی یې کړئ، یا که مو مخکې کړی وي نېټه یې تازه کړئ.",
-  "remStartBody": "د \"{recordName}\" د نوي کولو د پیل وخت دی. په {date} پای ته رسیږي، نو که اوس پیل کړئ ډېر وخت به ولرئ.",
+  "remStartBody": "{recordName} په {date} پای ته رسیږي. که اوس نوي کول پیل کړئ، تاسو به د اړینو شیانو چمتو کولو، ملاقات ټاکلو او پرته له بیړې د تادیې وخت ولرئ.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "د \"{recordName}\" ({person}) د نوي کولو د پیل وخت دی. په {date} پای ته رسیږي، نو اوس پیل کول کافي وخت ورکوي.",
+  "remStartBodyFamily": "د {person} {recordName} په {date} پای ته رسیږي. که اوس نوي کول پیل کړئ، تاسو به د اړینو شیانو چمتو کولو، ملاقات ټاکلو او پرته له بیړې د تادیې وخت ولرئ.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

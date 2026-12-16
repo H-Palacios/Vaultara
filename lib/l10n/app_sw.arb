@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} hadi {next}",
   "renewDone": "Imehuishwa. Vikumbusho vyako sasa vinafuata tarehe mpya.",
   "notificationActionRenewed": "Imehuishwa",
-  "notificationActionTomorrow": "Nikumbushe kesho",
+  "notificationActionTomorrow": "Ahirisha",
   "snoozeTitle": "Ukumbusho: {recordName}",
   "snoozeBody": "Rekodi yako ya {recordName} inakwisha muda wake tarehe {date}. Ihuishe au sasisha tarehe yake katika Vaultara.",
   "snoozeConfirmed": "Tutakukumbusha tena kesho.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Gharama ya usasishaji imepanda",
   "smartInsightCostIncreaseBody": "Gharama ya kusasisha {name} imepanda kwa {percent}% ikilinganishwa na mara iliyopita.",
   "reminderStartRenewingTitle": "Ni wakati wa kuanza kusasisha {recordName}",
-  "reminderStartRenewingBody": "{firstName}, ni wakati wa kuanza kusasisha {recordName} yako. Inaisha muda tarehe {date}, kwa hivyo ukianza sasa utakuwa na muda wa kutosha.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} yako inaisha muda tarehe {date}. Ukianza kuhuisha sasa, utakuwa na muda wa kuandaa mahitaji, kupanga miadi na kulipa bila haraka.",
   "renewChecklistProgress": "Hatua {done} kati ya {total} zimekamilika",
   "renewChecklistStart": "Fungua orodha yako ya usasishaji",
   "scanUpdateTitle": "Sasisha {name} yako iliyopo kwa tarehe mpya?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Kuhuisha mapema kunakuweka salama.",
   "remTipLast": "Hiki ni kikumbusho chako cha mwisho kabla muda haujaisha.",
   "remTipExpired": "Ihuishe, au sasisha tarehe yake kama tayari umefanya hivyo.",
-  "remStartBody": "Ni wakati wa kuanza kuhuisha \"{recordName}\". Inaisha muda wake tarehe {date}, kwa hiyo ukianza sasa utakuwa na muda wa kutosha.",
+  "remStartBody": "{recordName} inaisha muda tarehe {date}. Ukianza kuhuisha sasa, utakuwa na muda wa kuandaa mahitaji, kupanga miadi na kulipa bila haraka.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Ni wakati wa kuanza kuhuisha \"{recordName}\" ya {person}. Inaisha muda wake tarehe {date}, kwa hiyo kuanza sasa kunaacha muda wa kutosha.",
+  "remStartBodyFamily": "{recordName} ya {person} inaisha muda tarehe {date}. Ukianza kuhuisha sasa, utakuwa na muda wa kuandaa mahitaji, kupanga miadi na kulipa bila haraka.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

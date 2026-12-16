@@ -674,7 +674,7 @@
   "renewHistoryEntry": "De la {previous} la {next}",
   "renewDone": "Reînnoire salvată. Mementourile tale urmează acum noua dată.",
   "notificationActionRenewed": "Am reînnoit",
-  "notificationActionTomorrow": "Amintește-mi mâine",
+  "notificationActionTomorrow": "Amână",
   "snoozeTitle": "Memento: {recordName}",
   "snoozeBody": "{recordName} expiră pe {date}. Reînnoiește-l sau actualizează-i data în Vaultara.",
   "snoozeConfirmed": "Îți vom aminti din nou mâine.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Costul reînnoirii a crescut",
   "smartInsightCostIncreaseBody": "Costul reînnoirii pentru {name} a crescut cu {percent}% față de data trecută.",
   "reminderStartRenewingTitle": "E timpul să începi reînnoirea pentru {recordName}",
-  "reminderStartRenewingBody": "{firstName}, e timpul să începi reînnoirea pentru {recordName}. Expiră pe {date}, așa că dacă începi acum ai suficient timp.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} expiră pe {date}. Dacă începi reînnoirea acum, ai timp să pregătești ce este necesar, să faci o programare și să plătești fără grabă.",
   "renewChecklistProgress": "{done} din {total} pași finalizați",
   "renewChecklistStart": "Deschide lista ta de reînnoire",
   "scanUpdateTitle": "Actualizezi {name} existent cu data nouă?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Reînnoirea din timp te menține acoperit.",
   "remTipLast": "Acesta este ultimul memento înainte de expirare.",
   "remTipExpired": "Reînnoiește-o sau actualizează-i data dacă ai făcut-o deja.",
-  "remStartBody": "Este momentul să începi reînnoirea pentru „{recordName}”. Expiră pe {date}, așa că dacă începi acum ai timp suficient.",
+  "remStartBody": "{recordName} expiră pe {date}. Dacă începi reînnoirea acum, ai timp să pregătești ce este necesar, să faci o programare și să plătești fără grabă.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Este momentul să începi reînnoirea pentru „{recordName}” a lui {person}. Expiră pe {date}, așa că dacă începi acum e timp suficient.",
+  "remStartBodyFamily": "{recordName} a lui {person} expiră pe {date}. Dacă începi reînnoirea acum, ai timp să pregătești ce este necesar, să faci o programare și să plătești fără grabă.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

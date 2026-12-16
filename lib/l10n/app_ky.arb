@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} күнүнөн {next} күнүнө",
   "renewDone": "Жаңыланды. Эскертүүлөрүңүз эми жаңы күнгө ылайык келет.",
   "notificationActionRenewed": "Жаңыланды",
-  "notificationActionTomorrow": "Эртең эскертиңиз",
+  "notificationActionTomorrow": "Кечиктирүү",
   "snoozeTitle": "Эскертүү: {recordName}",
   "snoozeBody": "{recordName} мөөнөтү {date} күнү бүтөт. Аны жаңылаңыз же Vaultara ичинде күнүн жаңыртыңыз.",
   "snoozeConfirmed": "Эртең сизге кайра эскертебиз.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Узартуунун баасы өстү",
   "smartInsightCostIncreaseBody": "{name} узартууңуздун баасы өткөн жолкудан {percent}% көп болду.",
   "reminderStartRenewingTitle": "{recordName} узартууну баштай турган убакыт болду",
-  "reminderStartRenewingBody": "{firstName}, {recordName} узартууну баштай турган убакыт болду. Анын мөөнөтү {date} күнү бүтөт, андыктан азыр баштасаңыз, убакыт жетиштүү болот.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} мөөнөтү {date} күнү бүтөт. Жаңылоону азыр баштасаңыз, керектүүнү даярдоого, жазылууга жана шашпай төлөөгө убактыңыз болот.",
   "renewChecklistProgress": "{total} кадамдын {done} аткарылды",
   "renewChecklistStart": "Узартуу тизмесин ачуу",
   "scanUpdateTitle": "Бар болгон {name} жазууңузду жаңы дата менен жаңыртасызбы?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Эрте жаңылоо сизди корголгон кармайт.",
   "remTipLast": "Бул мөөнөт бүткөнгө чейинки акыркы эскертүү.",
   "remTipExpired": "Жаңылаңыз же жаңылап койсоңуз, күнүн өзгөртүңүз.",
-  "remStartBody": "«{recordName}» жаңылоону баштоо убагы келди. Мөөнөтү {date} күнү бүтөт, азыр баштасаңыз, убактыңыз жетиштүү болот.",
+  "remStartBody": "{recordName} мөөнөтү {date} күнү бүтөт. Жаңылоону азыр баштасаңыз, керектүүнү даярдоого, жазылууга жана шашпай төлөөгө убактыңыз болот.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "«{recordName}» ({person}) жаңылоону баштоо убагы келди. Мөөнөтү {date} күнү бүтөт, азыр башталса, убакыт жетиштүү болот.",
+  "remStartBodyFamily": "{person} кишисинин {recordName} мөөнөтү {date} күнү бүтөт. Жаңылоону азыр баштасаңыз, керектүүнү даярдоого, жазылууга жана шашпай төлөөгө убактыңыз болот.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

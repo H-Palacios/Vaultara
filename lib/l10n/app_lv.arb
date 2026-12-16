@@ -692,7 +692,7 @@
   "renewHistoryEntry": "{previous} → {next}",
   "renewDone": "Atjaunots. Jūsu atgādinājumi tagad seko jaunajam datumam.",
   "notificationActionRenewed": "Atjaunots",
-  "notificationActionTomorrow": "Atgādināt rīt",
+  "notificationActionTomorrow": "Atlikt",
   "snoozeTitle": "Atgādinājums: {recordName}",
   "snoozeBody": "{recordName} termiņš beidzas {date}. Atjaunojiet to vai atjauniniet tā datumu lietotnē Vaultara.",
   "snoozeConfirmed": "Mēs jums atgādināsim vēlreiz rīt.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "Atjaunošanas izmaksas pieauga",
   "smartInsightCostIncreaseBody": "Ieraksta {name} atjaunošanas izmaksas pieauga par {percent}%, salīdzinot ar iepriekšējo reizi.",
   "reminderStartRenewingTitle": "Laiks sākt atjaunot: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, ir laiks sākt atjaunot: {recordName}. Termiņš beidzas {date}, tāpēc, ja sāksiet tagad, laika būs pietiekami.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} termiņš beidzas {date}. Ja atjaunošanu sāksiet tagad, jums būs laiks sagatavot nepieciešamo, pierakstīties un samaksāt bez steigas.",
   "renewChecklistProgress": "Izpildīti {done} no {total} soļiem",
   "renewChecklistStart": "Atveriet atjaunošanas kontrolsarakstu",
   "scanUpdateTitle": "Vai atjaunināt esošo ierakstu {name} ar jauno datumu?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "Laicīga atjaunošana jūs pasargā.",
   "remTipLast": "Šis ir pēdējais atgādinājums pirms termiņa beigām.",
   "remTipExpired": "Atjaunojiet vai atjauniniet datumu, ja jau esat to izdarījis.",
-  "remStartBody": "Ir laiks sākt atjaunot “{recordName}”. Termiņš beidzas {date}, tāpēc, sākot tagad, jums būs daudz laika.",
+  "remStartBody": "{recordName} termiņš beidzas {date}. Ja atjaunošanu sāksiet tagad, jums būs laiks sagatavot nepieciešamo, pierakstīties un samaksāt bez steigas.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Ir laiks sākt atjaunot “{recordName}” ({person}). Termiņš beidzas {date}, tāpēc, sākot tagad, laika būs daudz.",
+  "remStartBodyFamily": "{person} ieraksta {recordName} termiņš beidzas {date}. Ja atjaunošanu sāksiet tagad, jums būs laiks sagatavot nepieciešamo, pierakstīties un samaksāt bez steigas.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

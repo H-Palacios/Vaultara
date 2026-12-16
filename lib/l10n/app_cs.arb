@@ -705,7 +705,7 @@
   "renewHistoryEntry": "Z {previous} na {next}",
   "renewDone": "Obnoveno. Připomenutí se nyní řídí novým datem.",
   "notificationActionRenewed": "Obnoveno",
-  "notificationActionTomorrow": "Připomenout zítra",
+  "notificationActionTomorrow": "Odložit",
   "snoozeTitle": "Připomenutí: {recordName}",
   "snoozeBody": "Platnost položky {recordName} vyprší {date}. Obnovte ji nebo aktualizujte její datum v aplikaci Vaultara.",
   "snoozeConfirmed": "Zítra vám to znovu připomeneme.",
@@ -1789,7 +1789,7 @@
   "smartInsightCostIncreaseHeading": "Cena obnovy vzrostla",
   "smartInsightCostIncreaseBody": "Cena obnovy položky {name} vzrostla oproti minulému razu o {percent} %.",
   "reminderStartRenewingTitle": "Je čas začít s obnovou: {recordName}",
-  "reminderStartRenewingBody": "{firstName}, je čas začít s obnovou položky {recordName}. Platnost končí {date}, takže když začnete teď, budete mít spoustu času.",
+  "reminderStartRenewingBody": "{firstName}, platnost položky {recordName} vyprší {date}. Když s obnovou začnete teď, budete mít čas připravit vše potřebné, domluvit si termín a zaplatit bez spěchu.",
   "renewChecklistProgress": "Hotovo kroků: {done} z {total}",
   "renewChecklistStart": "Otevřít kontrolní seznam obnovy",
   "scanUpdateTitle": "Aktualizovat váš stávající záznam {name} novým datem?",
@@ -3492,7 +3492,7 @@
   "remTipEarly": "Včasné obnovení vás udrží v bezpečí.",
   "remTipLast": "Toto je poslední připomínka před vypršením.",
   "remTipExpired": "Obnovte ho, nebo aktualizujte datum, pokud už je obnovený.",
-  "remStartBody": "Je čas začít s obnovou záznamu {recordName}. Platnost vyprší {date}, takže když začnete teď, budete mít dost času.",
+  "remStartBody": "Platnost záznamu {recordName} vyprší {date}. Když s obnovou začnete teď, budete mít čas připravit vše potřebné, domluvit si termín a zaplatit bez spěchu.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3503,7 +3503,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Je čas začít s obnovou záznamu {recordName} ({person}). Platnost vyprší {date}, takže když začnete teď, bude dost času.",
+  "remStartBodyFamily": "Platnost záznamu {recordName} ({person}) vyprší {date}. Když s obnovou začnete teď, budete mít čas připravit vše potřebné, domluvit si termín a zaplatit bez spěchu.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -712,7 +712,7 @@
   "renewHistoryEntry": "{previous} tot {next}",
   "renewDone": "Hernu. Jou herinneringe volg nou die nuwe datum.",
   "notificationActionRenewed": "Hernu",
-  "notificationActionTomorrow": "Herinner my môre",
+  "notificationActionTomorrow": "Sluimer",
   "snoozeTitle": "Herinnering: {recordName}",
   "snoozeBody": "{recordName} verval op {date}. Hernu dit of dateer die datum in Vaultara op.",
   "snoozeConfirmed": "Ons herinner jou môre weer.",
@@ -1796,7 +1796,7 @@
   "smartInsightCostIncreaseHeading": "Hernuwingskoste het gestyg",
   "smartInsightCostIncreaseBody": "Die hernuwingskoste vir {name} het {percent}% gestyg in vergelyking met die vorige keer.",
   "reminderStartRenewingTitle": "Tyd om {recordName} te begin hernu",
-  "reminderStartRenewingBody": "{firstName}, dit is tyd om jou {recordName} te begin hernu. Dit verval op {date}, so as jy nou begin, het jy genoeg tyd.",
+  "reminderStartRenewingBody": "{firstName}, jou {recordName} verval op {date}. As die hernuwing nou begin word, is daar tyd om alles te reël wat nodig is, 'n afspraak te maak en sonder haas te betaal.",
   "renewChecklistProgress": "{done} van {total} stappe klaar",
   "renewChecklistStart": "Maak jou hernuwingskontrolelys oop",
   "scanUpdateTitle": "Dateer jou bestaande {name} op met die nuwe datum?",
@@ -3499,7 +3499,7 @@
   "remTipEarly": "Vroeg hernu hou jou gedek.",
   "remTipLast": "Dit is jou laaste herinnering voordat dit verval.",
   "remTipExpired": "Hernu dit, of dateer die datum op as jy dit reeds gedoen het.",
-  "remStartBody": "Dit is tyd om met die hernuwing van \"{recordName}\" te begin. Dit verval op {date}, so as jy nou begin, het jy genoeg tyd.",
+  "remStartBody": "{recordName} verval op {date}. As die hernuwing nou begin word, is daar tyd om alles te reël wat nodig is, 'n afspraak te maak en sonder haas te betaal.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3510,7 +3510,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Dit is tyd om met die hernuwing van {person} se \"{recordName}\" te begin. Dit verval op {date}, so om nou te begin gee genoeg tyd.",
+  "remStartBodyFamily": "{person} se {recordName} verval op {date}. As die hernuwing nou begin word, is daar tyd om alles te reël wat nodig is, 'n afspraak te maak en sonder haas te betaal.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

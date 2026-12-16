@@ -679,7 +679,7 @@
   "renewHistoryEntry": "{previous} til {next}",
   "renewDone": "Endurnýjað. Áminningarnar þínar fylgja nú nýju dagsetningunni.",
   "notificationActionRenewed": "Endurnýjað",
-  "notificationActionTomorrow": "Minntu mig á morgun",
+  "notificationActionTomorrow": "Fresta",
   "snoozeTitle": "Áminning: {recordName}",
   "snoozeBody": "Færslan „{recordName}“ rennur út þann {date}. Endurnýjaðu hana eða uppfærðu gildistímann í Vaultara.",
   "snoozeConfirmed": "Við minnum þig aftur á þetta á morgun.",
@@ -1763,7 +1763,7 @@
   "smartInsightCostIncreaseHeading": "Kostnaður við endurnýjun hækkaði",
   "smartInsightCostIncreaseBody": "Endurnýjun á {name} kostaði {percent}% meira en síðast.",
   "reminderStartRenewingTitle": "Kominn tími til að byrja að endurnýja {recordName}",
-  "reminderStartRenewingBody": "{firstName}, það er kominn tími til að byrja að endurnýja {recordName}. Það rennur út {date}, svo ef þú byrjar núna hefurðu nægan tíma.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} rennur út {date}. Ef þú byrjar endurnýjunina núna hefurðu tíma til að undirbúa það sem þarf, bóka tíma og borga án þess að flýta þér.",
   "renewChecklistProgress": "{done} af {total} skrefum lokið",
   "renewChecklistStart": "Opna endurnýjunargátlistann þinn",
   "scanUpdateTitle": "Uppfæra {name} sem þú átt með nýju dagsetningunni?",
@@ -3466,7 +3466,7 @@
   "remTipEarly": "Að endurnýja snemma heldur þér tryggðum.",
   "remTipLast": "Þetta er síðasta áminningin áður en hún rennur út.",
   "remTipExpired": "Endurnýjaðu, eða uppfærðu dagsetninguna ef þú hefur þegar gert það.",
-  "remStartBody": "Það er kominn tími til að byrja að endurnýja „{recordName}“. Hún rennur út þann {date}, svo ef þú byrjar núna hefur þú nægan tíma.",
+  "remStartBody": "{recordName} rennur út {date}. Ef þú byrjar endurnýjunina núna hefurðu tíma til að undirbúa það sem þarf, bóka tíma og borga án þess að flýta þér.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3477,7 +3477,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Það er kominn tími til að byrja að endurnýja „{recordName}“ hjá {person}. Hún rennur út þann {date}, svo það gefst nægur tími ef byrjað er núna.",
+  "remStartBodyFamily": "{recordName} hjá {person} rennur út {date}. Ef þú byrjar endurnýjunina núna hefurðu tíma til að undirbúa það sem þarf, bóka tíma og borga án þess að flýta þér.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

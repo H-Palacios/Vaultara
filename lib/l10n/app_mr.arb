@@ -424,7 +424,7 @@
   "renewHistoryEntry": "{previous} ते {next}",
   "renewDone": "नूतनीकरण झाले. तुमचे रिमाइंडर आता नवीन तारखेनुसार येतील.",
   "notificationActionRenewed": "नूतनीकरण झाले",
-  "notificationActionTomorrow": "उद्या आठवण करून द्या",
+  "notificationActionTomorrow": "स्नूझ",
   "snoozeTitle": "रिमाइंडर: {recordName}",
   "snoozeBody": "{recordName} या नोंदीची मुदत {date} रोजी संपते. तिचे नूतनीकरण करा किंवा Vaultara मध्ये तिची तारीख अपडेट करा.",
   "snoozeConfirmed": "आम्ही तुम्हाला उद्या पुन्हा आठवण करून देऊ.",
@@ -1508,7 +1508,7 @@
   "smartInsightCostIncreaseHeading": "नूतनीकरणाचा खर्च वाढला",
   "smartInsightCostIncreaseBody": "{name} च्या नूतनीकरणाचा खर्च मागच्या वेळेपेक्षा {percent}% वाढला आहे.",
   "reminderStartRenewingTitle": "{recordName} चे नूतनीकरण सुरू करण्याची वेळ",
-  "reminderStartRenewingBody": "{firstName}, तुमच्या {recordName} चे नूतनीकरण सुरू करण्याची वेळ आली आहे. त्याची मुदत {date} रोजी संपते, त्यामुळे आता सुरू केल्यास भरपूर वेळ मिळतो.",
+  "reminderStartRenewingBody": "{firstName}, तुमच्या {recordName} ची मुदत {date} रोजी संपते. आता नूतनीकरण सुरू केल्यास आवश्यक गोष्टी तयार करण्यासाठी, अपॉइंटमेंट घेण्यासाठी आणि घाई न करता पैसे भरण्यासाठी तुम्हाला वेळ मिळतो.",
   "renewChecklistProgress": "{total} पैकी {done} पायऱ्या पूर्ण",
   "renewChecklistStart": "तुमची नूतनीकरण तपासणी सूची उघडा",
   "scanUpdateTitle": "तुमचे सध्याचे {name} नवीन तारखेसह अपडेट करायचे?",
@@ -3211,7 +3211,7 @@
   "remTipEarly": "लवकर नूतनीकरण केल्याने तुम्ही सुरक्षित राहता.",
   "remTipLast": "मुदत संपण्यापूर्वीचे हे तुमचे शेवटचे स्मरणपत्र आहे.",
   "remTipExpired": "नूतनीकरण करा, किंवा आधीच केले असल्यास तारीख अपडेट करा.",
-  "remStartBody": "\"{recordName}\" चे नूतनीकरण सुरू करण्याची वेळ झाली आहे. मुदत {date} रोजी संपते, त्यामुळे आत्ता सुरू केल्यास तुमच्याकडे भरपूर वेळ असेल.",
+  "remStartBody": "{recordName} ची मुदत {date} रोजी संपते. आता नूतनीकरण सुरू केल्यास आवश्यक गोष्टी तयार करण्यासाठी, अपॉइंटमेंट घेण्यासाठी आणि घाई न करता पैसे भरण्यासाठी तुम्हाला वेळ मिळतो.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3222,7 +3222,7 @@
       }
     }
   },
-  "remStartBodyFamily": "\"{recordName}\" ({person}) चे नूतनीकरण सुरू करण्याची वेळ झाली आहे. मुदत {date} रोजी संपते, त्यामुळे आत्ता सुरू केल्यास भरपूर वेळ राहील.",
+  "remStartBodyFamily": "{person} यांच्या {recordName} ची मुदत {date} रोजी संपते. आता नूतनीकरण सुरू केल्यास आवश्यक गोष्टी तयार करण्यासाठी, अपॉइंटमेंट घेण्यासाठी आणि घाई न करता पैसे भरण्यासाठी तुम्हाला वेळ मिळतो.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

@@ -1135,7 +1135,7 @@
   },
   "renewDone": "Renewed. Your reminders now follow the new date.",
   "notificationActionRenewed": "Renewed",
-  "notificationActionTomorrow": "Remind me tomorrow",
+  "notificationActionTomorrow": "Snooze",
   "snoozeTitle": "Reminder: {recordName}",
   "@snoozeTitle": {
     "placeholders": {
@@ -6574,7 +6574,7 @@
       }
     }
   },
-  "reminderStartRenewingBody": "{firstName}, it is time to start renewing your {recordName}. It expires on {date}, so starting now gives you plenty of time.",
+  "reminderStartRenewingBody": "{firstName}, your {recordName} expires on {date}. Starting the renewal now gives you time to arrange what you need, book any appointment and pay without rushing.",
   "@reminderStartRenewingBody": {
     "description": "Notification body on the start renewing day. date is the formatted expiry date",
     "placeholders": {
@@ -12546,7 +12546,7 @@
   "@remTipExpired": {
     "description": "Second sentence of a reminder after the expiry date."
   },
-  "remStartBody": "It is time to start renewing your {recordName}. It expires on {date}, so starting now gives you plenty of time.",
+  "remStartBody": "{recordName} expires on {date}. Starting the renewal now gives you time to arrange what you need, book any appointment and pay without rushing.",
   "@remStartBody": {
     "description": "Text of the start renewing reminder without the first name.",
     "placeholders": {
@@ -12558,7 +12558,7 @@
       }
     }
   },
-  "remStartBodyFamily": "It is time to start renewing {person}'s {recordName}. It expires on {date}, so starting now gives you plenty of time.",
+  "remStartBodyFamily": "{person}'s {recordName} expires on {date}. Starting the renewal now gives you time to arrange what you need, book any appointment and pay without rushing.",
   "@remStartBodyFamily": {
     "description": "Start renewing reminder for someone else's record.",
     "placeholders": {

@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} si {next}",
   "renewDone": "O ti di tuntun. Awọn iranti rẹ yoo tẹle ọjọ tuntun bayi.",
   "notificationActionRenewed": "O ti di tuntun",
-  "notificationActionTomorrow": "Ran mi leti lọla",
+  "notificationActionTomorrow": "Falẹ̀",
   "snoozeTitle": "Iranti: {recordName}",
   "snoozeBody": "{recordName} rẹ ń parí ní {date}. Sọ ọ di tuntun tabi ṣe imudojuiwọn ọjọ rẹ ni Vaultara.",
   "snoozeConfirmed": "A o tun ran ọ leti lọla.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Owó àtúnṣe ti pọ̀ sí i",
   "smartInsightCostIncreaseBody": "Owó àtúnṣe {name} ti pọ̀ sí i ní {percent}% ní ìfiwéra pẹ̀lú ìgbà tó kọjá.",
   "reminderStartRenewingTitle": "Àkókò tó láti bẹ̀rẹ̀ àtúnṣe {recordName}",
-  "reminderStartRenewingBody": "{firstName}, àkókò tó láti bẹ̀rẹ̀ àtúnṣe {recordName} rẹ. Ó parí ní {date}, nítorí náà tí o bá bẹ̀rẹ̀ báyìí, o ní àkókò tó pọ̀.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} rẹ ń parí ní {date}. Tí o bá bẹ̀rẹ̀ àtúnṣe báyìí, o ní àkókò láti pèsè ohun tí ó yẹ, ṣe ìpèsè ìpàdé àti sanwó láìsáré.",
   "renewChecklistProgress": "Ìgbésẹ̀ {done} nínú {total} ti parí",
   "renewChecklistStart": "Ṣí àtòjọ àtúnṣe rẹ",
   "scanUpdateTitle": "Ṣe àtúnṣe {name} rẹ tó wà pẹ̀lú ọjọ́ tuntun?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Sísọ di tuntun ní kùtùkùtù ń dáàbò bò ọ́.",
   "remTipLast": "Èyí ni ìránnilétí rẹ tó kẹ́yìn kí ó tó parí.",
   "remTipExpired": "Sọ ọ́ di tuntun, tàbí ṣe imudojuiwọn ọjọ́ rẹ̀ bí o bá ti ṣe é.",
-  "remStartBody": "Àkókò ti tó láti bẹ̀rẹ̀ sí sọ \"{recordName}\" di tuntun. Ó ń parí ní {date}, nítorí náà bí o bá bẹ̀rẹ̀ nísinsìnyí, o máa ní àkókò tó pọ̀.",
+  "remStartBody": "{recordName} ń parí ní {date}. Tí o bá bẹ̀rẹ̀ àtúnṣe báyìí, o ní àkókò láti pèsè ohun tí ó yẹ, ṣe ìpèsè ìpàdé àti sanwó láìsáré.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Àkókò ti tó láti bẹ̀rẹ̀ sí sọ \"{recordName}\" ti {person} di tuntun. Ó ń parí ní {date}, nítorí náà bíbẹ̀rẹ̀ nísinsìnyí máa fi àkókò tó pọ̀ sílẹ̀.",
+  "remStartBodyFamily": "{recordName} ti {person} ń parí ní {date}. Tí o bá bẹ̀rẹ̀ àtúnṣe báyìí, o ní àkókò láti pèsè ohun tí ó yẹ, ṣe ìpèsè ìpàdé àti sanwó láìsáré.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

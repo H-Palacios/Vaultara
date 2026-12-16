@@ -692,7 +692,7 @@
   "renewHistoryEntry": "იყო {previous}, ახლა {next}",
   "renewDone": "განახლდა. შეხსენებები ახლა ახალ თარიღს მიჰყვება.",
   "notificationActionRenewed": "განახლდა",
-  "notificationActionTomorrow": "შემახსენეთ ხვალ",
+  "notificationActionTomorrow": "გადადება",
   "snoozeTitle": "შეხსენება: {recordName}",
   "snoozeBody": "{recordName}-ს ვადა {date}-ს იწურება. განაახლეთ ის ან შეცვალეთ თარიღი Vaultara-ში.",
   "snoozeConfirmed": "ხვალ კიდევ შეგახსენებთ.",
@@ -1776,7 +1776,7 @@
   "smartInsightCostIncreaseHeading": "განახლების ფასი გაიზარდა",
   "smartInsightCostIncreaseBody": "{name}-ის განახლების ფასი {percent}%-ით გაიზარდა წინა ჯერთან შედარებით.",
   "reminderStartRenewingTitle": "დროა დაიწყოთ {recordName}-ის განახლება",
-  "reminderStartRenewingBody": "{firstName}, დროა დაიწყოთ {recordName}-ის განახლება. მისი ვადა იწურება {date}, ამიტომ ახლა დაწყებით საკმარისი დრო გექნებათ.",
+  "reminderStartRenewingBody": "{firstName}, თქვენი {recordName}-ის ვადა იწურება {date}-ს. თუ განახლებას ახლა დაიწყებთ, გექნებათ დრო საჭიროს მოსამზადებლად, ვიზიტის დასაჯავშნად და ჩქარობის გარეშე გადასახდელად.",
   "renewChecklistProgress": "{total}-დან {done} ნაბიჯი შესრულებულია",
   "renewChecklistStart": "გახსენით განახლების საკონტროლო სია",
   "scanUpdateTitle": "განვაახლოთ თქვენი არსებული {name} ახალი თარიღით?",
@@ -3479,7 +3479,7 @@
   "remTipEarly": "ადრეული განახლება დაცულს გტოვებთ.",
   "remTipLast": "ეს არის ბოლო შეხსენება ვადის ამოწურვამდე.",
   "remTipExpired": "განაახლეთ, ან შეცვალეთ თარიღი, თუ უკვე განაახლეთ.",
-  "remStartBody": "დროა დაიწყოთ „{recordName}“-ს განახლება. ვადა {date}-ს იწურება, ასე რომ, თუ ახლა დაიწყებთ, საკმარისი დრო გექნებათ.",
+  "remStartBody": "{recordName}-ის ვადა იწურება {date}-ს. თუ განახლებას ახლა დაიწყებთ, გექნებათ დრო საჭიროს მოსამზადებლად, ვიზიტის დასაჯავშნად და ჩქარობის გარეშე გადასახდელად.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3490,7 +3490,7 @@
       }
     }
   },
-  "remStartBodyFamily": "დროა დაიწყოთ „{recordName}“-ს ({person}) განახლება. ვადა {date}-ს იწურება, ასე რომ, ახლა დაწყებით საკმარისი დრო იქნება.",
+  "remStartBodyFamily": "{person}-ის {recordName}-ის ვადა იწურება {date}-ს. თუ განახლებას ახლა დაიწყებთ, გექნებათ დრო საჭიროს მოსამზადებლად, ვიზიტის დასაჯავშნად და ჩქარობის გარეშე გადასახდელად.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

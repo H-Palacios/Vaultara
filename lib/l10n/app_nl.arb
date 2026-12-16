@@ -674,7 +674,7 @@
   "renewHistoryEntry": "{previous} tot {next}",
   "renewDone": "Vernieuwd. Je herinneringen volgen nu de nieuwe datum.",
   "notificationActionRenewed": "Vernieuwd",
-  "notificationActionTomorrow": "Herinner me morgen",
+  "notificationActionTomorrow": "Sluimer",
   "snoozeTitle": "Herinnering: {recordName}",
   "snoozeBody": "{recordName} verloopt op {date}. Vernieuw op tijd, of werk de datum bij in Vaultara.",
   "snoozeConfirmed": "We herinneren je morgen opnieuw.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Vernieuwingskosten zijn gestegen",
   "smartInsightCostIncreaseBody": "De vernieuwing voor {name} kostte {percent}% meer dan de vorige keer.",
   "reminderStartRenewingTitle": "Tijd om {recordName} te vernieuwen",
-  "reminderStartRenewingBody": "{firstName}, het is tijd om je {recordName} te gaan vernieuwen. Het verloopt op {date}, dus als je nu begint, heb je ruim de tijd.",
+  "reminderStartRenewingBody": "{firstName}, je {recordName} verloopt op {date}. Als je nu met de verlenging begint, heb je tijd om te regelen wat nodig is, een afspraak te maken en zonder haast te betalen.",
   "renewChecklistProgress": "{done} van {total} stappen klaar",
   "renewChecklistStart": "Open je checklist voor de vernieuwing",
   "scanUpdateTitle": "Je bestaande {name} bijwerken met de nieuwe datum?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Vroeg vernieuwen houdt je gedekt.",
   "remTipLast": "Dit is je laatste herinnering voordat het verloopt.",
   "remTipExpired": "Vernieuw het, of werk de datum bij als je dat al hebt gedaan.",
-  "remStartBody": "Het is tijd om \"{recordName}\" te gaan vernieuwen. Het verloopt op {date}, dus als je nu begint heb je ruim de tijd.",
+  "remStartBody": "{recordName} verloopt op {date}. Als je nu met de verlenging begint, heb je tijd om te regelen wat nodig is, een afspraak te maken en zonder haast te betalen.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Het is tijd om \"{recordName}\" van {person} te gaan vernieuwen. Het verloopt op {date}, dus nu beginnen geeft ruim de tijd.",
+  "remStartBodyFamily": "{recordName} van {person} verloopt op {date}. Als je nu met de verlenging begint, heb je tijd om te regelen wat nodig is, een afspraak te maken en zonder haast te betalen.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

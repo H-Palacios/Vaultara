@@ -705,7 +705,7 @@
   "renewHistoryEntry": "De {previous} a {next}",
   "renewDone": "Renovat. Ara els teus recordatoris segueixen la nova data.",
   "notificationActionRenewed": "Renovat",
-  "notificationActionTomorrow": "Recorda-m'ho demà",
+  "notificationActionTomorrow": "Posposa",
   "snoozeTitle": "Recordatori: {recordName}",
   "snoozeBody": "«{recordName}» venç el {date}. Renova'l o actualitza'n la data a Vaultara.",
   "snoozeConfirmed": "Demà t'ho tornarem a recordar.",
@@ -1789,7 +1789,7 @@
   "smartInsightCostIncreaseHeading": "El cost de la renovació ha pujat",
   "smartInsightCostIncreaseBody": "El cost de la renovació de {name} ha pujat un {percent}% respecte a l’última vegada.",
   "reminderStartRenewingTitle": "Hora de començar a renovar {recordName}",
-  "reminderStartRenewingBody": "{firstName}, és hora de començar a renovar {recordName}. Caduca el {date}, així que començar ara et dona molt de temps.",
+  "reminderStartRenewingBody": "{firstName}, {recordName} caduca el {date}. Si comences la renovació ara, tindràs temps per preparar el que calgui, demanar cita i pagar sense presses.",
   "renewChecklistProgress": "{done} de {total} passos fets",
   "renewChecklistStart": "Obre la teva llista de renovació",
   "scanUpdateTitle": "Vols actualitzar el teu {name} existent amb la nova data?",
@@ -3492,7 +3492,7 @@
   "remTipEarly": "Renovar aviat et manté cobert.",
   "remTipLast": "Aquest és el teu últim recordatori abans que venci.",
   "remTipExpired": "Renova'l, o actualitza'n la data si ja ho has fet.",
-  "remStartBody": "És hora de començar a renovar «{recordName}». Venç el {date}, així que si comences ara tindràs temps de sobres.",
+  "remStartBody": "{recordName} caduca el {date}. Si comences la renovació ara, tindràs temps per preparar el que calgui, demanar cita i pagar sense presses.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3503,7 +3503,7 @@
       }
     }
   },
-  "remStartBodyFamily": "És hora de començar a renovar «{recordName}» de {person}. Venç el {date}, així que començar ara deixa temps de sobres.",
+  "remStartBodyFamily": "{recordName} de {person} caduca el {date}. Si comences la renovació ara, tindràs temps per preparar el que calgui, demanar cita i pagar sense presses.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {

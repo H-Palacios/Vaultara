@@ -674,7 +674,7 @@
   "renewHistoryEntry": "Ukusuka ku-{previous} ukuya ku-{next}",
   "renewDone": "Ivuselelwe. Izikhumbuzo zakho ngoku zilandela umhla omtsha.",
   "notificationActionRenewed": "Ivuselelwe",
-  "notificationActionTomorrow": "Ndikhumbuze ngomso",
+  "notificationActionTomorrow": "Libazisa",
   "snoozeTitle": "Isikhumbuzo: {recordName}",
   "snoozeBody": "Irekhodi yakho ye-{recordName} iphelelwa ngomhla we-{date}. Yivuselele okanye uhlaziye umhla wayo ku-Vaultara.",
   "snoozeConfirmed": "Siza kukukhumbuza kwakhona ngomso.",
@@ -1758,7 +1758,7 @@
   "smartInsightCostIncreaseHeading": "Iindleko zokuvuselela ziye zanyuka",
   "smartInsightCostIncreaseBody": "Iindleko zokuvuselela i-{name} ziye zanyuka nge-{percent}% xa kuthelekiswa nexesha lokugqibela.",
   "reminderStartRenewingTitle": "Lixesha lokuqala ukuvuselela i-{recordName}",
-  "reminderStartRenewingBody": "{firstName}, lixesha lokuqala ukuvuselela i-{recordName} yakho. Iphelelwa ngomhla: {date}, ngoko ukuqala ngoku kukunika ixesha elaneleyo.",
+  "reminderStartRenewingBody": "{firstName}, i-{recordName} yakho iphelelwa ngomhla we-{date}. Ukuba uqala ukuvuselela ngoku, uya kuba nexesha lokulungiselela okufunekayo, ukwenza idinga kunye nokuhlawula ngaphandle kokukhawuleza.",
   "renewChecklistProgress": "Amanyathelo agqityiweyo: {done} kwi-{total}",
   "renewChecklistStart": "Vula uluhlu lwakho lokuvuselela",
   "scanUpdateTitle": "Hlaziya i-{name} esele unayo ngomhla omtsha?",
@@ -3461,7 +3461,7 @@
   "remTipEarly": "Ukuvuselela kwangethuba kukugcina ukhuselekile.",
   "remTipLast": "Esi sisikhumbuzo sakho sokugqibela phambi kokuba iphelelwe.",
   "remTipExpired": "Yivuselele, okanye uhlaziye umhla wayo ukuba sele uyenzile.",
-  "remStartBody": "Lixesha lokuqala ukuvuselela i-\"{recordName}\". Iphelelwa ngomhla we-{date}, ngoko ukuba uqala ngoku uya kuba nexesha elaneleyo.",
+  "remStartBody": "I-{recordName} iphelelwa ngomhla we-{date}. Ukuba uqala ukuvuselela ngoku, uya kuba nexesha lokulungiselela okufunekayo, ukwenza idinga kunye nokuhlawula ngaphandle kokukhawuleza.",
   "@remStartBody": {
     "placeholders": {
       "recordName": {
@@ -3472,7 +3472,7 @@
       }
     }
   },
-  "remStartBodyFamily": "Lixesha lokuqala ukuvuselela i-\"{recordName}\" ka-{person}. Iphelelwa ngomhla we-{date}, ngoko ukuqala ngoku kushiya ixesha elaneleyo.",
+  "remStartBodyFamily": "I-{recordName} ka-{person} iphelelwa ngomhla we-{date}. Ukuba uqala ukuvuselela ngoku, uya kuba nexesha lokulungiselela okufunekayo, ukwenza idinga kunye nokuhlawula ngaphandle kokukhawuleza.",
   "@remStartBodyFamily": {
     "placeholders": {
       "person": {
