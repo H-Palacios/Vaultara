@@ -30,6 +30,9 @@ import 'package:vaultara/features/travel/view/trip_purpose_picker.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/features/records/view/kept_in_text.dart';
 
+/// A value on a card that the person can change before confirming.
+enum AssistantEditField { date }
+
 class AssistantChangeRow {
   final String label;
   final String? before;
@@ -39,11 +42,15 @@ class AssistantChangeRow {
   /// that otherwise shows its rows in two columns.
   final bool wide;
 
+  /// Set when tapping this row lets the person change the value.
+  final AssistantEditField? edit;
+
   const AssistantChangeRow({
     required this.label,
     required this.after,
     this.before,
     this.wide = false,
+    this.edit,
   });
 }
 
@@ -630,6 +637,7 @@ class AssistantActionPreview {
         after: action.expiryDate == null
             ? loc.assistantActionNoDate
             : f.date(action.expiryDate!),
+        edit: AssistantEditField.date,
       ),
     );
     if (action.personId != null) {

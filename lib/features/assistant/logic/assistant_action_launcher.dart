@@ -893,6 +893,19 @@ class AssistantActionLauncher {
     return AssistantApplyResult.applied;
   }
 
+  /// Opens the add record form with what the card says already filled in,
+  /// for a person who wants to change more than the card lets them.
+  static bool openForm(BuildContext context, AssistantAction action) {
+    final shell = ShellState.current;
+    if (shell == null) return false;
+    openAddRecord(
+      context,
+      shell,
+      prefill: action.toPrefill(reference: AssistantPhotoDraft.takeNumber()),
+    );
+    return true;
+  }
+
   static Future<AssistantApplyResult> _add(
     BuildContext context,
     AssistantAction action,

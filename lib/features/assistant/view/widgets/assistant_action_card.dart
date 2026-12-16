@@ -15,6 +15,13 @@ class AssistantActionCard extends StatelessWidget {
   /// What the card says once it is used, such as Added. Null keeps Done.
   final String? doneText;
 
+  /// Set when the person may change the name or the date on the card, or
+  /// open the full form. Without [onEditForm] the card keeps just Cancel and
+  /// Confirm.
+  final VoidCallback? onEditName;
+  final VoidCallback? onEditDate;
+  final VoidCallback? onEditForm;
+
   const AssistantActionCard({
     super.key,
     required this.preview,
@@ -23,6 +30,9 @@ class AssistantActionCard extends StatelessWidget {
     required this.onCancel,
     this.onUndo,
     this.doneText,
+    this.onEditName,
+    this.onEditDate,
+    this.onEditForm,
   });
 
   /// New items with several fields show them in two columns, so the card
@@ -49,11 +59,11 @@ class AssistantActionCard extends StatelessWidget {
           Row(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Expanded(child: _ChangeRowView(row: pending[i])),
+              Expanded(child: _rowView(scheme, pending[i])),
               const SizedBox(width: 12),
               Expanded(
                 child: i + 1 < pending.length
-                    ? _ChangeRowView(row: pending[i + 1])
+                    ? _rowView(scheme, pending[i + 1])
                     : const SizedBox.shrink(),
               ),
             ],
@@ -69,7 +79,7 @@ class AssistantActionCard extends StatelessWidget {
         out.add(
           Padding(
             padding: const EdgeInsets.only(top: 4),
-            child: _ChangeRowView(row: row),
+            child: _rowView(scheme, row),
           ),
         );
       } else {
@@ -119,21 +129,13 @@ class AssistantActionCard extends StatelessWidget {
           ),
           if (preview.subject.isNotEmpty) ...[
             const SizedBox(height: 4),
-            Text(
-              preview.subject,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 14.5,
-                fontWeight: FontWeight.w600,
-                color: scheme.onSurfaceVariant,
-              ),
-            ),
+            _subject(scheme),
           ],
           if (preview.rows.isNotEmpty) const SizedBox(height: 8),
           if (_grid)
             ..._pairs(scheme)
           else
-            for (final row in preview.rows) _ChangeRowView(row: row),
+            for (final row in preview.rows) _rowView(scheme, row),
           if (preview.links.isNotEmpty) ...[
             const SizedBox(height: 6),
             AssistantSourceLinks(sources: preview.links),
@@ -157,6 +159,84 @@ class AssistantActionCard extends StatelessWidget {
     );
   }
 
+  /// The name of the record. It can be tapped to change it while the card is
+  /// waiting.
+  Widget _subject(ColorScheme scheme) {
+    final text = Text(
+      preview.subject,
+      textAlign: TextAlign.center,
+      style: TextStyle(
+        fontSize: 14.5,
+        fontWeight: FontWeight.w600,
+        color: scheme.onSurfaceVariant,
+      ),
+    );
+    if (state != AssistantActionState.pending || onEditName == null) {
+      return text;
+    }
+    return InkWell(
+      onTap: onEditName,
+      borderRadius: BorderRadius.circular(8),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 2, horizontal: 6),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Flexible(child: text),
+            const SizedBox(width: 6),
+            Icon(Icons.edit_outlined, size: 15, color: scheme.primary),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// A row of the card. The date can be tapped to change it while the card
+  /// is waiting.
+  Widget _rowView(ColorScheme scheme, AssistantChangeRow row) {
+    final view = _ChangeRowView(row: row);
+    final tap = state == AssistantActionState.pending &&
+            row.edit == AssistantEditField.date
+        ? onEditDate
+        : null;
+    if (tap == null) return view;
+    return InkWell(
+      onTap: tap,
+      borderRadius: BorderRadius.circular(8),
+      child: Row(
+        children: [
+          Expanded(child: view),
+          Icon(Icons.edit_outlined, size: 15, color: scheme.primary),
+        ],
+      ),
+    );
+  }
+
+  /// Cancel, Edit and Confirm in one row. Cancel is quiet, Edit is outlined
+  /// and Confirm is the main button.
+  Widget _threeButtons(AppLocalizations loc) {
+    Widget label(String text) => FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Text(text, maxLines: 1),
+    );
+    return Row(
+      children: [
+        Expanded(
+          child: TextButton(onPressed: onCancel, child: label(loc.cancel)),
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: OutlinedButton(onPressed: onEditForm, child: label(loc.edit)),
+        ),
+        const SizedBox(width: 8),
+        Expanded(
+          child: FilledButton(onPressed: onConfirm, child: label(loc.confirm)),
+        ),
+      ],
+    );
+  }
+
   Widget _footer(
     BuildContext context,
     AppLocalizations loc,
@@ -165,6 +245,7 @@ class AssistantActionCard extends StatelessWidget {
   ) {
     switch (state) {
       case AssistantActionState.pending:
+        if (onEditForm != null) return _threeButtons(loc);
         return Row(
           children: [
             Expanded(

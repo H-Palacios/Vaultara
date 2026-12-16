@@ -53,6 +53,8 @@ import 'package:vaultara/features/assistant/view/widgets/assistant_talk_panel.da
 import 'package:vaultara/features/assistant/view/assistant_chat_panel.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_action_card.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_answer_scroll.dart';
+import 'package:vaultara/features/assistant/view/widgets/assistant_card_editor.dart';
+import 'package:vaultara/features/assistant/logic/assistant_card_edit.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_batch_card.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_bubble.dart';
 import 'package:vaultara/features/assistant/view/widgets/assistant_input_bar.dart';
@@ -148,6 +150,9 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
   /// The question the newest answer belongs to, so the chat can scroll to
   /// the start of that answer.
   final GlobalKey _answerKey = GlobalKey();
+
+  /// The first card of the newest answer, for an answer with several cards.
+  final GlobalKey _firstCardKey = GlobalKey();
   int? _answerIndex;
   final VoiceInput _voice = VoiceInput();
   final GlobalKey<ScaffoldState> _scaffold = GlobalKey<ScaffoldState>();
@@ -739,7 +744,18 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final asked = _messages.length - 2;
     if (asked >= 0 && _messages[asked].isUser) {
       setState(() => _answerIndex = asked);
-      AssistantAnswerScroll.toTop(_scroll, _answerKey);
+      // A card to confirm must be on the screen, so such an answer is taken
+      // to its end. With several separate cards it starts at the first one.
+      // Any other answer starts at its first line.
+      final separate =
+          message.actions.length >= 2 &&
+          !AssistantBatchCard.fits(message.actions);
+      AssistantAnswerScroll.show(
+        _scroll,
+        _answerKey,
+        hasCard: message.actions.isNotEmpty,
+        firstCardKey: separate ? _firstCardKey : null,
+      );
     } else {
       _scrollToEnd();
     }
@@ -1914,6 +1930,58 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     });
   }
 
+  /// Asks for a new name for a card that is waiting for Confirm.
+  Future<void> _editCardName(AssistantMessage message, int index) async {
+    final action = message.actions[index];
+    final name = await AssistantCardEditor.askName(context, action.name ?? '');
+    if (name == null || !mounted) return;
+    _replaceCard(message, index, AssistantCardEdit.withName(action, name));
+  }
+
+  /// Asks for a new date for a card that is waiting for Confirm.
+  Future<void> _editCardDate(AssistantMessage message, int index) async {
+    final action = message.actions[index];
+    final date = await AssistantCardEditor.askDate(context, action.expiryDate);
+    if (date == null || !mounted) return;
+    _replaceCard(message, index, AssistantCardEdit.withDate(action, date));
+  }
+
+  /// Puts a changed card in place of the one it came from, and keeps it with
+  /// the chat so it comes back the same way when the chat is opened again.
+  void _replaceCard(
+    AssistantMessage message,
+    int index,
+    AssistantAction? next,
+  ) {
+    if (next == null) return;
+    if (message.actionStates[index] != AssistantActionState.pending) return;
+    setState(() {
+      message.actions[index] = next;
+      if (index < message.proposals.length) {
+        message.proposals[index] = _storedFor(next, 'pending');
+      }
+    });
+    final chatId = _chatId;
+    final id = message.id;
+    if (chatId == null || id == null || index >= message.proposals.length) {
+      return;
+    }
+    AssistantChatStore.updateProposals(
+      chatId: chatId,
+      messageId: id,
+      proposals: message.proposals,
+    );
+  }
+
+  /// Opens the add record form with the card's details in it. The card then
+  /// says it was opened, and nothing is saved from the chat.
+  Future<void> _openCardForm(AssistantMessage message, int index) async {
+    final action = message.actions[index];
+    if (!AssistantActionLauncher.openForm(context, action)) return;
+    setState(() => message.actionStates[index] = AssistantActionState.opened);
+    _setStatus(message, index, 'opened');
+  }
+
   void _cancel(AssistantMessage message, int index) {
     setState(() {
       message.actionStates[index] = AssistantActionState.cancelled;
@@ -2431,6 +2499,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
         ),
       );
     }
+    var shownCard = false;
     for (var i = 0; i < message.actions.length && !batch; i++) {
       final action = message.actions[i];
       final index = i;
@@ -2441,17 +2510,30 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
         );
         continue;
       }
+      final editable = AssistantCardEdit.canEdit(action);
+      final firstCard = !shownCard;
+      shownCard = true;
       extras.add(
         AssistantActionCard(
+          key: newest && firstCard ? _firstCardKey : null,
           preview: AssistantActionPreview.build(context, action),
           doneText: AssistantActionPreview.doneText(
             AppLocalizations.of(context)!,
             action.type,
           ),
           state: message.actionStates[i],
-          onConfirm: () => _confirm(message, index),
+          // A card that was opened in the form opens it again, so it cannot
+          // be added a second time from here.
+          onConfirm: () =>
+              editable &&
+                  message.actionStates[index] == AssistantActionState.opened
+              ? _openCardForm(message, index)
+              : _confirm(message, index),
           onCancel: () => _cancel(message, index),
           onUndo: message.undos[i] == null ? null : () => _undo(message, index),
+          onEditName: editable ? () => _editCardName(message, index) : null,
+          onEditDate: editable ? () => _editCardDate(message, index) : null,
+          onEditForm: editable ? () => _openCardForm(message, index) : null,
         ),
       );
     }

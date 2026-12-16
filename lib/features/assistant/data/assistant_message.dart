@@ -164,7 +164,7 @@ class AssistantMessage {
     List<String> replies = const <String>[],
     this.failure,
     this.id,
-  }) : actions = List<AssistantAction>.unmodifiable(actions),
+  }) : actions = List<AssistantAction>.of(actions),
        undos = List<AssistantUndo?>.filled(actions.length, null),
        replies = List<String>.of(replies),
        actionStates = List<AssistantActionState>.filled(
