@@ -1,5 +1,6 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'package:vaultara/features/family/logic/record_name_parts.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -20,10 +21,22 @@ class RecordDisplayName {
     return trimmed.isEmpty ? null : trimmed;
   }
 
+  /// The record name and the person or pet it belongs to, with the holder
+  /// taken out of the name when the name already carries it.
+  static RecordNameParts partsOf(TrackedItem record) => RecordNameParts.of(
+    name: record.name,
+    holder: holderOf(record),
+    knownHolders: <String>[
+      for (final person in PeopleRepository.people.value) person.name,
+      for (final pet in PetRepository.pets.value) pet.name,
+    ],
+  );
+
   static String of(TrackedItem record, [AppLocalizations? loc]) {
-    final holder = holderOf(record);
-    if (holder == null) return record.name;
-    if (loc != null) return loc.familyRecordDisplayName(holder, record.name);
-    return "$holder's ${record.name}";
+    final parts = partsOf(record);
+    final holder = parts.holder;
+    if (holder == null) return parts.name;
+    if (loc != null) return loc.familyRecordDisplayName(holder, parts.name);
+    return "$holder's ${parts.name}";
   }
 }

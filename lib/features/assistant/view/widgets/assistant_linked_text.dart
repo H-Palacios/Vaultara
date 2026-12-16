@@ -4,6 +4,7 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/assistant/logic/assistant_list_row.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_mask.dart';
 import 'package:vaultara/features/assistant/logic/assistant_plain_text.dart';
+import 'package:vaultara/features/family/logic/record_name_parts.dart';
 import 'package:vaultara/features/security/logic/identity_gate.dart';
 
 /// An answer where the names of the user's records can be tapped to open
@@ -217,8 +218,8 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
     ),
   );
 
-  /// A record in a list: the name on the left, its date on the right, and
-  /// the person it belongs to under the name.
+  /// A record in a list, on two lines: the name, then the date in a muted
+  /// colour with the person it belongs to after it.
   Widget _recordRow(
     String text,
     List<_Match> matches,
@@ -228,10 +229,15 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
     int lineStart, {
     required bool divider,
   }) {
-    final muted = scheme.onSurfaceVariant;
     final holder = row.holder;
     final holderStart = row.holderStart;
+    final nameFrom = lineStart + row.nameStart;
+    final nameTo = nameFrom + row.name.length;
+    // The person is shown on the date line, so a name that repeats them,
+    // such as "Rabies Vaccination (Luna)", is shown without it.
+    final shown = RecordNameParts.of(name: row.name, holder: holder).name;
     return Container(
+      width: double.infinity,
       padding: const EdgeInsets.symmetric(vertical: 8),
       decoration: BoxDecoration(
         border: divider
@@ -242,52 +248,75 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
               )
             : null,
       ),
-      child: Row(
+      child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text.rich(
-                  TextSpan(
-                    children: _spans(
-                      text,
-                      matches,
-                      scheme,
-                      lineStart + row.nameStart,
-                      lineStart + row.nameStart + row.name.length,
-                    ),
-                  ),
-                ),
-                if (holder != null && holderStart != null)
-                  Padding(
-                    padding: const EdgeInsets.only(top: 2),
-                    child: Text.rich(
-                      TextSpan(
-                        children: _spans(
-                          text,
-                          matches,
-                          scheme,
-                          lineStart + holderStart,
-                          lineStart + holderStart + holder.length,
-                        ),
-                      ),
-                      style: textTheme.bodySmall?.copyWith(color: muted),
-                    ),
-                  ),
-              ],
+          Text.rich(
+            TextSpan(
+              children: shown == row.name
+                  ? _spans(text, matches, scheme, nameFrom, nameTo)
+                  : _shortName(shown, matches, scheme, nameFrom, nameTo),
             ),
           ),
-          const SizedBox(width: 12),
-          Text(
-            AssistantLinkedText.keepDatesTogether(row.date),
-            textAlign: TextAlign.right,
-            style: textTheme.bodyMedium?.copyWith(color: muted),
+          const SizedBox(height: 2),
+          Text.rich(
+            TextSpan(
+              children: <InlineSpan>[
+                TextSpan(text: AssistantLinkedText.keepDatesTogether(row.date)),
+                if (holder != null && holderStart != null) ...<InlineSpan>[
+                  const TextSpan(text: ' \u00B7 '),
+                  ..._spans(
+                    text,
+                    matches,
+                    scheme,
+                    lineStart + holderStart,
+                    lineStart + holderStart + holder.length,
+                  ),
+                ],
+              ],
+            ),
+            style: textTheme.bodySmall?.copyWith(
+              color: scheme.onSurfaceVariant,
+            ),
           ),
         ],
       ),
     );
+  }
+
+  /// The name of a record with the person taken out. It still opens the
+  /// record that the full name pointed to.
+  List<InlineSpan> _shortName(
+    String shown,
+    List<_Match> matches,
+    ColorScheme scheme,
+    int from,
+    int to,
+  ) {
+    String? id;
+    for (final m in matches) {
+      if (m.start >= from && m.end <= to && m.id != null) {
+        id = m.id;
+        break;
+      }
+    }
+    final openId = id;
+    if (openId == null) return <InlineSpan>[TextSpan(text: shown)];
+    final recognizer = TapGestureRecognizer()
+      ..onTap = () => widget.onOpenRecord?.call(openId);
+    _recognizers.add(recognizer);
+    return <InlineSpan>[
+      TextSpan(
+        text: shown,
+        recognizer: recognizer,
+        style: TextStyle(
+          color: scheme.primary,
+          fontWeight: FontWeight.w700,
+          decoration: TextDecoration.underline,
+          decorationColor: scheme.primary.withValues(alpha: 0.5),
+        ),
+      ),
+    ];
   }
 
   @override

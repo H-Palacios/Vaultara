@@ -1,4 +1,5 @@
 import 'package:intl/intl.dart';
+import 'package:vaultara/features/family/logic/record_name_parts.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 
@@ -23,6 +24,34 @@ class ReminderCopy {
   static const Set<String> _noSpace = <String>{'ja', 'zh'};
 
   static ReminderText forStep({
+    required AppLocalizations loc,
+    required int offsetDays,
+    required DateTime expiryDate,
+    required String recordName,
+    String? personName,
+    String firstName = '',
+    bool locked = false,
+    bool isLead = false,
+    bool isLast = false,
+    bool useName = false,
+  }) {
+    // The person is named once, whatever the record is called.
+    final parts = RecordNameParts.of(name: recordName, holder: personName);
+    return _build(
+      loc: loc,
+      offsetDays: offsetDays,
+      expiryDate: expiryDate,
+      recordName: parts.name,
+      personName: parts.holder,
+      firstName: firstName,
+      locked: locked,
+      isLead: isLead,
+      isLast: isLast,
+      useName: useName,
+    );
+  }
+
+  static ReminderText _build({
     required AppLocalizations loc,
     required int offsetDays,
     required DateTime expiryDate,

@@ -25,7 +25,11 @@ const prompts = Object.entries(t).filter(([name, value]) => name.startsWith("STA
 assert.ok(prompts.length >= 5, "the prompts are exported");
 
 for (const [name, text] of prompts) {
-  assert.ok(text.includes("• Name, 3 Jan 2027"), `${name}: the list line format`);
+  assert.ok(text.includes("• Name, 14 April 2027"), `${name}: the list line format`);
+  assert.ok(text.includes("full month name"), `${name}: the full month`);
+  assert.ok(text.includes("never repeat that name inside the record name"), `${name}: the person is not repeated`);
+  assert.ok(text.includes("Open with one short sentence"), `${name}: one short opening sentence`);
+  assert.ok(text.includes("Write nothing after the list"), `${name}: nothing after the list`);
   assert.ok(text.includes("Never put a date on a line of its own"), `${name}: no date alone`);
   assert.ok(text.includes("write exactly that many lines"), `${name}: the count matches the lines`);
   assert.ok(text.includes("the first 12 of 20"), `${name}: says when only some are shown`);

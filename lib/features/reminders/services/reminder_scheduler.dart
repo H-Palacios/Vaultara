@@ -407,7 +407,7 @@ class ReminderScheduler {
     final name = (firstName ?? '').trim().isNotEmpty
         ? firstName!.trim()
         : UserName.first;
-    final person = RecordDisplayName.holderOf(item);
+    final parts = RecordDisplayName.partsOf(item);
     final details = <String, NotificationDetails>{};
     NotificationDetails detailsFor(String sound) => details.putIfAbsent(
       sound,
@@ -439,8 +439,8 @@ class ReminderScheduler {
         loc: loc,
         offsetDays: step.offsetDays,
         expiryDate: item.expiryDate,
-        recordName: item.name,
-        personName: person,
+        recordName: parts.name,
+        personName: parts.holder,
         firstName: name,
         locked: item.locked,
         isLead: step.isLead,
