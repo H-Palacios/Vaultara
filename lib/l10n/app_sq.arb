@@ -4685,7 +4685,7 @@
   "proofPackNumbersMasked": "E maskuar",
   "proofPackNumbersFull": "E plotë",
   "proofPackPresetEverything": "Gjithçka",
-  "proofPackPresetSafe": "Përmbledhje e sigurt",
+  "proofPackPresetSafe": "Pa foto dhe numra",
   "proofPackSmaller": "Skedar më i vogël",
   "proofPackPhotosWarning": "Janë përfshirë fotografitë e dokumenteve të tua. Këtë skedar dërgoje vetëm te njerëz që u beson.",
   "proofPackSizeEstimate": "Fotografi: {count} · rreth {size}",
@@ -4695,5 +4695,6 @@
   "proofPackContents": "Përmbajtja",
   "proofPackFileSize": "Madhësia e skedarit: {size}",
   "proofPackNameHint": "Shkruaj emrin e këtij paketi",
-  "proofPackNoteHint": "Shkruaj shënime për lexuesin (opsionale)"
+  "proofPackNoteHint": "Shkruaj shënime për lexuesin (opsionale)",
+  "proofPackSelectAll": "Zgjidh të gjitha"
 }

@@ -4702,7 +4702,7 @@
   "proofPackNumbersMasked": "Maskirano",
   "proofPackNumbersFull": "Cijeli",
   "proofPackPresetEverything": "Sve",
-  "proofPackPresetSafe": "Sigurni sažetak",
+  "proofPackPresetSafe": "Bez fotografija i brojeva",
   "proofPackSmaller": "Manja datoteka",
   "proofPackPhotosWarning": "Uključene su fotografije vaših dokumenata. Ovu datoteku šaljite samo osobama kojima vjerujete.",
   "proofPackSizeEstimate": "Fotografije: {count} · oko {size}",
@@ -4712,5 +4712,6 @@
   "proofPackContents": "Sadržaj",
   "proofPackFileSize": "Veličina datoteke: {size}",
   "proofPackNameHint": "Unesite naziv ovog paketa",
-  "proofPackNoteHint": "Unesite napomene za čitaoca (nije obavezno)"
+  "proofPackNoteHint": "Unesite napomene za čitaoca (nije obavezno)",
+  "proofPackSelectAll": "Odaberi sve"
 }

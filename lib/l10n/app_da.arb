@@ -4702,7 +4702,7 @@
   "proofPackNumbersMasked": "Maskeret",
   "proofPackNumbersFull": "Fuldt",
   "proofPackPresetEverything": "Alt",
-  "proofPackPresetSafe": "Sikkert resumé",
+  "proofPackPresetSafe": "Uden fotos og numre",
   "proofPackSmaller": "Mindre fil",
   "proofPackPhotosWarning": "Billeder af dine dokumenter er med. Send kun denne fil til personer, du stoler på.",
   "proofPackSizeEstimate": "Billeder: {count} · cirka {size}",
@@ -4712,5 +4712,6 @@
   "proofPackContents": "Indhold",
   "proofPackFileSize": "Filstørrelse: {size}",
   "proofPackNameHint": "Indtast navnet på denne pakke",
-  "proofPackNoteHint": "Indtast noter til læseren (valgfri)"
+  "proofPackNoteHint": "Indtast noter til læseren (valgfri)",
+  "proofPackSelectAll": "Vælg alle"
 }

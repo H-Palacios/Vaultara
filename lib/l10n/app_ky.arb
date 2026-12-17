@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Жарым-жартылай жашырылган",
   "proofPackNumbersFull": "Толук",
   "proofPackPresetEverything": "Баары",
-  "proofPackPresetSafe": "Коопсуз кыскача маалымат",
+  "proofPackPresetSafe": "Сүрөтсүз жана номерсиз",
   "proofPackSmaller": "Кичирээк файл",
   "proofPackPhotosWarning": "Документтериңиздин сүрөттөрү кошулган. Бул файлды ишенген адамдарыңызга гана жөнөтүңүз.",
   "proofPackSizeEstimate": "Сүрөттөр: {count} · болжол менен {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Мазмуну",
   "proofPackFileSize": "Файлдын көлөмү: {size}",
   "proofPackNameHint": "Бул топтомдун аталышын киргизиңиз",
-  "proofPackNoteHint": "Окурман үчүн жазууларды киргизиңиз (милдеттүү эмес)"
+  "proofPackNoteHint": "Окурман үчүн жазууларды киргизиңиз (милдеттүү эмес)",
+  "proofPackSelectAll": "Баарын тандоо"
 }

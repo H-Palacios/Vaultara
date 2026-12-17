@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Qayb la qariyay",
   "proofPackNumbersFull": "Dhammaystiran",
   "proofPackPresetEverything": "Wax kasta",
-  "proofPackPresetSafe": "Kooban ammaan ah",
+  "proofPackPresetSafe": "Sawir iyo lambar la'aan",
   "proofPackSmaller": "Fayl yar",
   "proofPackPhotosWarning": "Sawirrada dukumentiyadaada waa la daray. Fayladan u dir dadka aad aamintay oo keliya.",
   "proofPackSizeEstimate": "Sawirro: {count} · qiyaastii {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Tusmada",
   "proofPackFileSize": "Cabbirka faylka: {size}",
   "proofPackNameHint": "Geli magaca xirmadan",
-  "proofPackNoteHint": "Geli qoraallo loogu talagalay akhristaha (ikhtiyaari)"
+  "proofPackNoteHint": "Geli qoraallo loogu talagalay akhristaha (ikhtiyaari)",
+  "proofPackSelectAll": "Dooro dhammaan"
 }

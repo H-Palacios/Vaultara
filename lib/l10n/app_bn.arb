@@ -4702,7 +4702,7 @@
   "proofPackNumbersMasked": "আংশিক ঢাকা",
   "proofPackNumbersFull": "সম্পূর্ণ",
   "proofPackPresetEverything": "সবকিছু",
-  "proofPackPresetSafe": "নিরাপদ সারসংক্ষেপ",
+  "proofPackPresetSafe": "ছবি ও নম্বর ছাড়া",
   "proofPackSmaller": "ছোট ফাইল",
   "proofPackPhotosWarning": "আপনার নথির ছবি অন্তর্ভুক্ত আছে। এই ফাইল শুধু বিশ্বস্ত মানুষকে পাঠান।",
   "proofPackSizeEstimate": "ছবি: {count} · প্রায় {size}",
@@ -4712,5 +4712,6 @@
   "proofPackContents": "সূচিপত্র",
   "proofPackFileSize": "ফাইলের আকার: {size}",
   "proofPackNameHint": "এই প্যাকের নাম লিখুন",
-  "proofPackNoteHint": "পাঠকের জন্য নোট লিখুন (ঐচ্ছিক)"
+  "proofPackNoteHint": "পাঠকের জন্য নোট লিখুন (ঐচ্ছিক)",
+  "proofPackSelectAll": "সব নির্বাচন করুন"
 }

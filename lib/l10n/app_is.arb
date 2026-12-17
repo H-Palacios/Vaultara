@@ -4676,7 +4676,7 @@
   "proofPackNumbersMasked": "Hulið að hluta",
   "proofPackNumbersFull": "Allt",
   "proofPackPresetEverything": "Allt",
-  "proofPackPresetSafe": "Öruggt yfirlit",
+  "proofPackPresetSafe": "Án mynda og númera",
   "proofPackSmaller": "Minni skrá",
   "proofPackPhotosWarning": "Myndir af skjölunum þínum fylgja með. Sendu þessa skrá aðeins til fólks sem þú treystir.",
   "proofPackSizeEstimate": "Myndir: {count} · um {size}",
@@ -4686,5 +4686,6 @@
   "proofPackContents": "Efnisyfirlit",
   "proofPackFileSize": "Stærð skrár: {size}",
   "proofPackNameHint": "Sláðu inn nafn þessa pakka",
-  "proofPackNoteHint": "Sláðu inn athugasemdir fyrir lesandann (valfrjálst)"
+  "proofPackNoteHint": "Sláðu inn athugasemdir fyrir lesandann (valfrjálst)",
+  "proofPackSelectAll": "Velja allt"
 }

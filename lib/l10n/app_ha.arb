@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "An rufe wani ɓangare",
   "proofPackNumbersFull": "Cikakke",
   "proofPackPresetEverything": "Komai",
-  "proofPackPresetSafe": "Taƙaitaccen bayani mai tsaro",
+  "proofPackPresetSafe": "Ba hotuna ko lambobi",
   "proofPackSmaller": "Ƙaramin fayil",
   "proofPackPhotosWarning": "An haɗa hotunan takardunka. Aika wannan fayil ga mutanen da kake amincewa da su kaɗai.",
   "proofPackSizeEstimate": "Hotuna: {count} · kusan {size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "Abubuwan da ke ciki",
   "proofPackFileSize": "Girman fayil: {size}",
   "proofPackNameHint": "Shigar da sunan wannan fakitin",
-  "proofPackNoteHint": "Shigar da bayanai ga mai karatu (zaɓi)"
+  "proofPackNoteHint": "Shigar da bayanai ga mai karatu (zaɓi)",
+  "proofPackSelectAll": "Zaɓi duka"
 }

@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Хэсэгчлэн нууцалсан",
   "proofPackNumbersFull": "Бүтэн",
   "proofPackPresetEverything": "Бүгд",
-  "proofPackPresetSafe": "Аюулгүй хураангуй",
+  "proofPackPresetSafe": "Зураг, дугааргүй",
   "proofPackSmaller": "Жижиг файл",
   "proofPackPhotosWarning": "Таны баримтуудын зургууд орсон байна. Энэ файлыг зөвхөн итгэдэг хүмүүстээ илгээнэ үү.",
   "proofPackSizeEstimate": "Зураг: {count} · ойролцоогоор {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Агуулга",
   "proofPackFileSize": "Файлын хэмжээ: {size}",
   "proofPackNameHint": "Энэ багцын нэрийг оруулна уу",
-  "proofPackNoteHint": "Уншигчид зориулсан тэмдэглэлийг оруулна уу (заавал биш)"
+  "proofPackNoteHint": "Уншигчид зориулсан тэмдэглэлийг оруулна уу (заавал биш)",
+  "proofPackSelectAll": "Бүгдийг сонгох"
 }

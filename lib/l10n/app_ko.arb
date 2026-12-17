@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "일부 가림",
   "proofPackNumbersFull": "전체",
   "proofPackPresetEverything": "모두",
-  "proofPackPresetSafe": "안전 요약",
+  "proofPackPresetSafe": "사진·번호 제외",
   "proofPackSmaller": "더 작은 파일",
   "proofPackPhotosWarning": "서류 사진이 포함되어 있습니다. 이 파일은 믿을 수 있는 사람에게만 보내세요.",
   "proofPackSizeEstimate": "사진: {count}장 · 약 {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "목차",
   "proofPackFileSize": "파일 크기: {size}",
   "proofPackNameHint": "이 패키지의 이름을 입력하세요",
-  "proofPackNoteHint": "읽는 사람에게 남길 메모를 입력하세요 (선택)"
+  "proofPackNoteHint": "읽는 사람에게 남길 메모를 입력하세요 (선택)",
+  "proofPackSelectAll": "모두 선택"
 }

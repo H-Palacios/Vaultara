@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "A bo apá kan",
   "proofPackNumbersFull": "Kíkún",
   "proofPackPresetEverything": "Gbogbo rẹ̀",
-  "proofPackPresetSafe": "Àkópọ̀ tó ní ààbò",
+  "proofPackPresetSafe": "Láìsí fọ́tò àti nọ́ńbà",
   "proofPackSmaller": "Fáìlì kékeré",
   "proofPackPhotosWarning": "A ti fi àwòrán àwọn ìwé rẹ kún. Fi fáìlì yìí ránṣẹ́ sí àwọn ènìyàn tí o gbẹ́kẹ̀lé nìkan.",
   "proofPackSizeEstimate": "Àwòrán: {count} · tó bíi {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Àkóónú",
   "proofPackFileSize": "Ìwọ̀n fáìlì: {size}",
   "proofPackNameHint": "Tẹ orúkọ àpò yìí sí",
-  "proofPackNoteHint": "Tẹ àwọn àkọsílẹ̀ fún olùkàwé sí (àṣàyàn)"
+  "proofPackNoteHint": "Tẹ àwọn àkọsílẹ̀ fún olùkàwé sí (àṣàyàn)",
+  "proofPackSelectAll": "Yan gbogbo rẹ̀"
 }

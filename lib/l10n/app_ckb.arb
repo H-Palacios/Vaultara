@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "داپۆشراو",
   "proofPackNumbersFull": "تەواو",
   "proofPackPresetEverything": "هەموو شتێک",
-  "proofPackPresetSafe": "پوختەی پارێزراو",
+  "proofPackPresetSafe": "بێ وێنە و ژمارە",
   "proofPackSmaller": "فایلی بچووکتر",
   "proofPackPhotosWarning": "وێنەی بەڵگەنامەکانت تێدایە. ئەم فایلە تەنها بنێرە بۆ ئەو کەسانەی متمانەیان پێدەکەیت.",
   "proofPackSizeEstimate": "وێنەکان: {count} · نزیکەی {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "ناوەڕۆک",
   "proofPackFileSize": "قەبارەی فایل: {size}",
   "proofPackNameHint": "ناوی ئەم پاکێتە بنووسە",
-  "proofPackNoteHint": "تێبینی بۆ خوێنەر بنووسە (ئارەزوومەندانە)"
+  "proofPackNoteHint": "تێبینی بۆ خوێنەر بنووسە (ئارەزوومەندانە)",
+  "proofPackSelectAll": "هەموو هەڵبژێرە"
 }

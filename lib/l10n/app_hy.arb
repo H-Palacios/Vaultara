@@ -4685,7 +4685,7 @@
   "proofPackNumbersMasked": "Մասամբ թաքցված",
   "proofPackNumbersFull": "Ամբողջական",
   "proofPackPresetEverything": "Ամեն ինչ",
-  "proofPackPresetSafe": "Անվտանգ ամփոփում",
+  "proofPackPresetSafe": "Առանց լուսանկարների և համարների",
   "proofPackSmaller": "Ավելի փոքր ֆայլ",
   "proofPackPhotosWarning": "Ներառված են ձեր փաստաթղթերի լուսանկարները։ Այս ֆայլն ուղարկեք միայն ձեր վստահած մարդկանց։",
   "proofPackSizeEstimate": "Լուսանկարներ՝ {count} · մոտ {size}",
@@ -4695,5 +4695,6 @@
   "proofPackContents": "Բովանդակություն",
   "proofPackFileSize": "Ֆայլի չափը՝ {size}",
   "proofPackNameHint": "Մուտքագրեք այս փաթեթի անունը",
-  "proofPackNoteHint": "Մուտքագրեք նշումներ ընթերցողի համար (ըստ ցանկության)"
+  "proofPackNoteHint": "Մուտքագրեք նշումներ ընթերցողի համար (ըստ ցանկության)",
+  "proofPackSelectAll": "Ընտրել բոլորը"
 }

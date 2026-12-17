@@ -4685,7 +4685,7 @@
   "proofPackNumbersMasked": "Maskaratuta",
   "proofPackNumbersFull": "Osoa",
   "proofPackPresetEverything": "Dena",
-  "proofPackPresetSafe": "Laburpen segurua",
+  "proofPackPresetSafe": "Argazkirik eta zenbakirik gabe",
   "proofPackSmaller": "Fitxategi txikiagoa",
   "proofPackPhotosWarning": "Zure dokumentuen argazkiak sartuta daude. Bidali fitxategi hau konfiantza duzun pertsonei bakarrik.",
   "proofPackSizeEstimate": "Argazkiak: {count} · gutxi gorabehera {size}",
@@ -4695,5 +4695,6 @@
   "proofPackContents": "Edukia",
   "proofPackFileSize": "Fitxategiaren tamaina: {size}",
   "proofPackNameHint": "Sartu pakete honen izena",
-  "proofPackNoteHint": "Sartu irakurlearentzako oharrak (aukerakoa)"
+  "proofPackNoteHint": "Sartu irakurlearentzako oharrak (aukerakoa)",
+  "proofPackSelectAll": "Hautatu guztiak"
 }

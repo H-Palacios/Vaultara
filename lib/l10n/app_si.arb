@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "කොටසක් සඟවා ඇත",
   "proofPackNumbersFull": "සම්පූර්ණ",
   "proofPackPresetEverything": "සියල්ල",
-  "proofPackPresetSafe": "ආරක්ෂිත සාරාංශය",
+  "proofPackPresetSafe": "ඡායාරූප හා අංක නැතිව",
   "proofPackSmaller": "කුඩා ගොනුව",
   "proofPackPhotosWarning": "ඔබේ ලේඛනවල ඡායාරූප ඇතුළත් කර ඇත. මෙම ගොනුව ඔබ විශ්වාස කරන අයට පමණක් යවන්න.",
   "proofPackSizeEstimate": "ඡායාරූප: {count} · ආසන්න වශයෙන් {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "පටුන",
   "proofPackFileSize": "ගොනුවේ ප්‍රමාණය: {size}",
   "proofPackNameHint": "මෙම පැකේජයේ නම ඇතුළත් කරන්න",
-  "proofPackNoteHint": "කියවන්නාට සටහන් ඇතුළත් කරන්න (අත්‍යවශ්‍ය නොවේ)"
+  "proofPackNoteHint": "කියවන්නාට සටහන් ඇතුළත් කරන්න (අත්‍යවශ්‍ය නොවේ)",
+  "proofPackSelectAll": "සියල්ල තෝරන්න"
 }

@@ -4664,7 +4664,7 @@
   "proofPackNumbersMasked": "部分隱藏",
   "proofPackNumbersFull": "完整",
   "proofPackPresetEverything": "全部",
-  "proofPackPresetSafe": "安全摘要",
+  "proofPackPresetSafe": "無照片和編號",
   "proofPackSmaller": "較小的檔案",
   "proofPackPhotosWarning": "已包含您的證件照片。請只將此檔案傳送給您信任的人。",
   "proofPackSizeEstimate": "照片：{count} 張 · 約 {size}",
@@ -4674,5 +4674,6 @@
   "proofPackContents": "目錄",
   "proofPackFileSize": "檔案大小：{size}",
   "proofPackNameHint": "輸入此包的名稱",
-  "proofPackNoteHint": "輸入給閱讀者的備註（選填）"
+  "proofPackNoteHint": "輸入給閱讀者的備註（選填）",
+  "proofPackSelectAll": "全選"
 }

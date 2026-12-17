@@ -4678,7 +4678,7 @@
   "proofPackNumbersMasked": "ਅੰਸ਼ਕ ਤੌਰ ’ਤੇ ਲੁਕਾਇਆ",
   "proofPackNumbersFull": "ਪੂਰਾ",
   "proofPackPresetEverything": "ਸਭ ਕੁਝ",
-  "proofPackPresetSafe": "ਸੁਰੱਖਿਅਤ ਸਾਰ",
+  "proofPackPresetSafe": "ਫੋਟੋ ਅਤੇ ਨੰਬਰ ਤੋਂ ਬਿਨਾਂ",
   "proofPackSmaller": "ਛੋਟੀ ਫ਼ਾਈਲ",
   "proofPackPhotosWarning": "ਤੁਹਾਡੇ ਦਸਤਾਵੇਜ਼ਾਂ ਦੀਆਂ ਫ਼ੋਟੋਆਂ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਫ਼ਾਈਲ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ ਨੂੰ ਭੇਜੋ ਜਿਨ੍ਹਾਂ ’ਤੇ ਤੁਸੀਂ ਭਰੋਸਾ ਕਰਦੇ ਹੋ।",
   "proofPackSizeEstimate": "ਫ਼ੋਟੋਆਂ: {count} · ਲਗਭਗ {size}",
@@ -4688,5 +4688,6 @@
   "proofPackContents": "ਵਿਸ਼ਾ-ਸੂਚੀ",
   "proofPackFileSize": "ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: {size}",
   "proofPackNameHint": "ਇਸ ਪੈਕ ਦਾ ਨਾਮ ਦਾਖਲ ਕਰੋ",
-  "proofPackNoteHint": "ਪਾਠਕ ਲਈ ਨੋਟ ਦਾਖਲ ਕਰੋ (ਵਿਕਲਪਿਕ)"
+  "proofPackNoteHint": "ਪਾਠਕ ਲਈ ਨੋਟ ਦਾਖਲ ਕਰੋ (ਵਿਕਲਪਿਕ)",
+  "proofPackSelectAll": "ਸਭ ਚੁਣੋ"
 }

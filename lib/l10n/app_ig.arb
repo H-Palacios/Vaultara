@@ -4676,7 +4676,7 @@
   "proofPackNumbersMasked": "Ekpuchiri akụkụ",
   "proofPackNumbersFull": "Zuru ezu",
   "proofPackPresetEverything": "Ihe niile",
-  "proofPackPresetSafe": "Nchịkọta dị mma",
+  "proofPackPresetSafe": "Na-enweghị foto ma ọ bụ nọmba",
   "proofPackSmaller": "Faịlụ pere mpe",
   "proofPackPhotosWarning": "Foto nke akwụkwọ gị gụnyere. Zipu faịlụ a naanị nye ndị ị tụkwasịrị obi.",
   "proofPackSizeEstimate": "Foto: {count} · ihe dị ka {size}",
@@ -4686,5 +4686,6 @@
   "proofPackContents": "Ọdịnaya",
   "proofPackFileSize": "Nha faịlụ: {size}",
   "proofPackNameHint": "Tinye aha nke ngwugwu a",
-  "proofPackNoteHint": "Tinye ndetu maka onye na-agụ (nhọrọ)"
+  "proofPackNoteHint": "Tinye ndetu maka onye na-agụ (nhọrọ)",
+  "proofPackSelectAll": "Họrọ niile"
 }

@@ -4702,7 +4702,7 @@
   "proofPackNumbersMasked": "Emmascarat",
   "proofPackNumbersFull": "Complet",
   "proofPackPresetEverything": "Tot",
-  "proofPackPresetSafe": "Resum segur",
+  "proofPackPresetSafe": "Sense fotos ni números",
   "proofPackSmaller": "Fitxer més petit",
   "proofPackPhotosWarning": "S'inclouen fotos dels teus documents. Envia aquest fitxer només a persones de confiança.",
   "proofPackSizeEstimate": "Fotos: {count} · uns {size}",
@@ -4712,5 +4712,6 @@
   "proofPackContents": "Contingut",
   "proofPackFileSize": "Mida del fitxer: {size}",
   "proofPackNameHint": "Introdueix el nom d'aquest paquet",
-  "proofPackNoteHint": "Introdueix notes per al lector (opcional)"
+  "proofPackNoteHint": "Introdueix notes per al lector (opcional)",
+  "proofPackSelectAll": "Selecciona-ho tot"
 }

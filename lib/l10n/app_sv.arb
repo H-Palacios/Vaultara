@@ -4664,7 +4664,7 @@
   "proofPackNumbersMasked": "Maskerad",
   "proofPackNumbersFull": "Fullständig",
   "proofPackPresetEverything": "Allt",
-  "proofPackPresetSafe": "Säker sammanfattning",
+  "proofPackPresetSafe": "Utan foton och nummer",
   "proofPackSmaller": "Mindre fil",
   "proofPackPhotosWarning": "Foton av dina dokument ingår. Skicka bara den här filen till personer du litar på.",
   "proofPackSizeEstimate": "Foton: {count} · ungefär {size}",
@@ -4674,5 +4674,6 @@
   "proofPackContents": "Innehåll",
   "proofPackFileSize": "Filstorlek: {size}",
   "proofPackNameHint": "Ange namnet på det här paketet",
-  "proofPackNoteHint": "Ange anteckningar till läsaren (valfritt)"
+  "proofPackNoteHint": "Ange anteckningar till läsaren (valfritt)",
+  "proofPackSelectAll": "Markera alla"
 }

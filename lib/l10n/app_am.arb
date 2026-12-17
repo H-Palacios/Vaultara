@@ -4709,7 +4709,7 @@
   "proofPackNumbersMasked": "ተሸፍኗል",
   "proofPackNumbersFull": "ሙሉ",
   "proofPackPresetEverything": "ሁሉም",
-  "proofPackPresetSafe": "ደህንነቱ የተጠበቀ ማጠቃለያ",
+  "proofPackPresetSafe": "ያለ ፎቶና ቁጥር",
   "proofPackSmaller": "ያነሰ ፋይል",
   "proofPackPhotosWarning": "የሰነዶችዎ ፎቶዎች ተካተዋል። ይህን ፋይል ለሚያምኗቸው ሰዎች ብቻ ይላኩ።",
   "proofPackSizeEstimate": "ፎቶዎች፦ {count} · በግምት {size}",
@@ -4719,5 +4719,6 @@
   "proofPackContents": "ይዘት",
   "proofPackFileSize": "የፋይል መጠን፦ {size}",
   "proofPackNameHint": "የዚህን ጥቅል ስም ያስገቡ",
-  "proofPackNoteHint": "ለአንባቢው ማስታወሻዎችን ያስገቡ (አማራጭ)"
+  "proofPackNoteHint": "ለአንባቢው ማስታወሻዎችን ያስገቡ (አማራጭ)",
+  "proofPackSelectAll": "ሁሉንም ምረጥ"
 }

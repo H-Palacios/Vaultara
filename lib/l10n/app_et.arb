@@ -4836,7 +4836,7 @@
   "proofPackNumbersMasked": "Maskeeritud",
   "proofPackNumbersFull": "Täielik",
   "proofPackPresetEverything": "Kõik",
-  "proofPackPresetSafe": "Turvaline kokkuvõte",
+  "proofPackPresetSafe": "Ilma fotode ja numbriteta",
   "proofPackSmaller": "Väiksem fail",
   "proofPackPhotosWarning": "Kaasatud on sinu dokumentide fotod. Saada see fail ainult inimestele, keda usaldad.",
   "proofPackSizeEstimate": "Fotod: {count} · umbes {size}",
@@ -4846,5 +4846,6 @@
   "proofPackContents": "Sisukord",
   "proofPackFileSize": "Faili suurus: {size}",
   "proofPackNameHint": "Sisesta selle paketi nimi",
-  "proofPackNoteHint": "Sisesta lugejale märkused (valikuline)"
+  "proofPackNoteHint": "Sisesta lugejale märkused (valikuline)",
+  "proofPackSelectAll": "Vali kõik"
 }

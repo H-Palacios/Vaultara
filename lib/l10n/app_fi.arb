@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Peitetty",
   "proofPackNumbersFull": "Koko",
   "proofPackPresetEverything": "Kaikki",
-  "proofPackPresetSafe": "Turvallinen yhteenveto",
+  "proofPackPresetSafe": "Ei kuvia eikä numeroita",
   "proofPackSmaller": "Pienempi tiedosto",
   "proofPackPhotosWarning": "Mukana on kuvia asiakirjoistasi. Lähetä tämä tiedosto vain luottamillesi ihmisille.",
   "proofPackSizeEstimate": "Kuvat: {count} · noin {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Sisältö",
   "proofPackFileSize": "Tiedoston koko: {size}",
   "proofPackNameHint": "Anna tämän paketin nimi",
-  "proofPackNoteHint": "Anna muistiinpanot lukijalle (valinnainen)"
+  "proofPackNoteHint": "Anna muistiinpanot lukijalle (valinnainen)",
+  "proofPackSelectAll": "Valitse kaikki"
 }

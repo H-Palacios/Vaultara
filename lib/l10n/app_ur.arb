@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "جزوی طور پر چھپایا ہوا",
   "proofPackNumbersFull": "مکمل",
   "proofPackPresetEverything": "سب کچھ",
-  "proofPackPresetSafe": "محفوظ خلاصہ",
+  "proofPackPresetSafe": "بغیر تصاویر اور نمبروں کے",
   "proofPackSmaller": "چھوٹی فائل",
   "proofPackPhotosWarning": "آپ کی دستاویزات کی تصاویر شامل ہیں۔ یہ فائل صرف ان لوگوں کو بھیجیں جن پر آپ بھروسا کرتے ہیں۔",
   "proofPackSizeEstimate": "تصاویر: {count} · تقریباً {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "فہرست مضامین",
   "proofPackFileSize": "فائل کا سائز: {size}",
   "proofPackNameHint": "اس پیک کا نام درج کریں",
-  "proofPackNoteHint": "پڑھنے والے کے لیے نوٹس درج کریں (اختیاری)"
+  "proofPackNoteHint": "پڑھنے والے کے لیے نوٹس درج کریں (اختیاری)",
+  "proofPackSelectAll": "سب منتخب کریں"
 }

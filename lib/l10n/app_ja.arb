@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "一部を隠す",
   "proofPackNumbersFull": "すべて表示",
   "proofPackPresetEverything": "すべて",
-  "proofPackPresetSafe": "安全な要約",
+  "proofPackPresetSafe": "写真と番号なし",
   "proofPackSmaller": "小さいファイル",
   "proofPackPhotosWarning": "書類の写真が含まれています。このファイルは信頼できる相手にだけ送ってください。",
   "proofPackSizeEstimate": "写真：{count}枚 · 約{size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "目次",
   "proofPackFileSize": "ファイルサイズ：{size}",
   "proofPackNameHint": "このパックの名前を入力",
-  "proofPackNoteHint": "読む人へのメモを入力（任意）"
+  "proofPackNoteHint": "読む人へのメモを入力（任意）",
+  "proofPackSelectAll": "すべて選択"
 }

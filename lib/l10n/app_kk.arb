@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Ішінара жасырылған",
   "proofPackNumbersFull": "Толық",
   "proofPackPresetEverything": "Барлығы",
-  "proofPackPresetSafe": "Қауіпсіз қысқаша мазмұн",
+  "proofPackPresetSafe": "Фотосыз және нөмірсіз",
   "proofPackSmaller": "Кішірек файл",
   "proofPackPhotosWarning": "Құжаттарыңыздың фотосуреттері қосылған. Бұл файлды тек сенетін адамдарға жіберіңіз.",
   "proofPackSizeEstimate": "Фотосуреттер: {count} · шамамен {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Мазмұны",
   "proofPackFileSize": "Файл өлшемі: {size}",
   "proofPackNameHint": "Осы топтаманың атауын енгізіңіз",
-  "proofPackNoteHint": "Оқырманға арналған жазбаларды енгізіңіз (міндетті емес)"
+  "proofPackNoteHint": "Оқырманға арналған жазбаларды енгізіңіз (міндетті емес)",
+  "proofPackSelectAll": "Барлығын таңдау"
 }

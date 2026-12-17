@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "ಭಾಗಶಃ ಮರೆಮಾಡಲಾಗಿದೆ",
   "proofPackNumbersFull": "ಪೂರ್ಣ",
   "proofPackPresetEverything": "ಎಲ್ಲವೂ",
-  "proofPackPresetSafe": "ಸುರಕ್ಷಿತ ಸಾರಾಂಶ",
+  "proofPackPresetSafe": "ಫೋಟೋ, ಸಂಖ್ಯೆ ಇಲ್ಲದೆ",
   "proofPackSmaller": "ಚಿಕ್ಕ ಫೈಲ್",
   "proofPackPhotosWarning": "ನಿಮ್ಮ ದಾಖಲೆಗಳ ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ. ಈ ಫೈಲ್ ಅನ್ನು ನೀವು ನಂಬುವವರಿಗೆ ಮಾತ್ರ ಕಳುಹಿಸಿ.",
   "proofPackSizeEstimate": "ಫೋಟೋಗಳು: {count} · ಸುಮಾರು {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "ವಿಷಯಗಳು",
   "proofPackFileSize": "ಫೈಲ್ ಗಾತ್ರ: {size}",
   "proofPackNameHint": "ಈ ಪ್ಯಾಕ್‌ನ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
-  "proofPackNoteHint": "ಓದುವವರಿಗೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)"
+  "proofPackNoteHint": "ಓದುವವರಿಗೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)",
+  "proofPackSelectAll": "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ"
 }

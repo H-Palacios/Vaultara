@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Maskeli",
   "proofPackNumbersFull": "Tam",
   "proofPackPresetEverything": "Her şey",
-  "proofPackPresetSafe": "Güvenli özet",
+  "proofPackPresetSafe": "Fotoğraf ve numara olmadan",
   "proofPackSmaller": "Daha küçük dosya",
   "proofPackPhotosWarning": "Belgelerinizin fotoğrafları dahil edildi. Bu dosyayı yalnızca güvendiğiniz kişilere gönderin.",
   "proofPackSizeEstimate": "Fotoğraflar: {count} · yaklaşık {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "İçindekiler",
   "proofPackFileSize": "Dosya boyutu: {size}",
   "proofPackNameHint": "Bu paketin adını girin",
-  "proofPackNoteHint": "Okuyucu için notları girin (isteğe bağlı)"
+  "proofPackNoteHint": "Okuyucu için notları girin (isteğe bağlı)",
+  "proofPackSelectAll": "Tümünü seç"
 }

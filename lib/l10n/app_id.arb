@@ -4676,7 +4676,7 @@
   "proofPackNumbersMasked": "Disamarkan",
   "proofPackNumbersFull": "Lengkap",
   "proofPackPresetEverything": "Semua",
-  "proofPackPresetSafe": "Ringkasan aman",
+  "proofPackPresetSafe": "Tanpa foto atau nomor",
   "proofPackSmaller": "File lebih kecil",
   "proofPackPhotosWarning": "Foto dokumen Anda disertakan. Kirim file ini hanya kepada orang yang Anda percaya.",
   "proofPackSizeEstimate": "Foto: {count} · sekitar {size}",
@@ -4686,5 +4686,6 @@
   "proofPackContents": "Daftar isi",
   "proofPackFileSize": "Ukuran file: {size}",
   "proofPackNameHint": "Masukkan nama paket ini",
-  "proofPackNoteHint": "Masukkan catatan untuk pembaca (opsional)"
+  "proofPackNoteHint": "Masukkan catatan untuk pembaca (opsional)",
+  "proofPackSelectAll": "Pilih semua"
 }

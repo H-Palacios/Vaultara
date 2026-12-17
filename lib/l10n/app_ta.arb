@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "பகுதி மறைக்கப்பட்டது",
   "proofPackNumbersFull": "முழுமை",
   "proofPackPresetEverything": "அனைத்தும்",
-  "proofPackPresetSafe": "பாதுகாப்பான சுருக்கம்",
+  "proofPackPresetSafe": "புகைப்படம், எண் இல்லாமல்",
   "proofPackSmaller": "சிறிய கோப்பு",
   "proofPackPhotosWarning": "உங்கள் ஆவணங்களின் புகைப்படங்கள் சேர்க்கப்பட்டுள்ளன. இந்தக் கோப்பை நீங்கள் நம்பும் நபர்களுக்கு மட்டும் அனுப்புங்கள்.",
   "proofPackSizeEstimate": "புகைப்படங்கள்: {count} · சுமார் {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "உள்ளடக்கம்",
   "proofPackFileSize": "கோப்பு அளவு: {size}",
   "proofPackNameHint": "இந்தத் தொகுப்பின் பெயரை உள்ளிடவும்",
-  "proofPackNoteHint": "படிப்பவருக்கான குறிப்புகளை உள்ளிடவும் (விருப்பம்)"
+  "proofPackNoteHint": "படிப்பவருக்கான குறிப்புகளை உள்ளிடவும் (விருப்பம்)",
+  "proofPackSelectAll": "அனைத்தையும் தேர்ந்தெடு"
 }

@@ -4709,7 +4709,7 @@
   "proofPackNumbersMasked": "مُقنَّع",
   "proofPackNumbersFull": "كامل",
   "proofPackPresetEverything": "كل شيء",
-  "proofPackPresetSafe": "ملخص آمن",
+  "proofPackPresetSafe": "بدون صور أو أرقام",
   "proofPackSmaller": "ملف أصغر",
   "proofPackPhotosWarning": "صور مستنداتك مُضمَّنة. أرسل هذا الملف فقط إلى أشخاص تثق بهم.",
   "proofPackSizeEstimate": "الصور: {count} · حوالي {size}",
@@ -4719,5 +4719,6 @@
   "proofPackContents": "المحتويات",
   "proofPackFileSize": "حجم الملف: {size}",
   "proofPackNameHint": "أدخل اسم هذه الحزمة",
-  "proofPackNoteHint": "أدخل ملاحظات للقارئ (اختيارية)"
+  "proofPackNoteHint": "أدخل ملاحظات للقارئ (اختيارية)",
+  "proofPackSelectAll": "تحديد الكل"
 }

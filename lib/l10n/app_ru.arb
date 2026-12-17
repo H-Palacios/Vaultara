@@ -4646,7 +4646,7 @@
   "proofPackNumbersMasked": "Частично скрыто",
   "proofPackNumbersFull": "Полностью",
   "proofPackPresetEverything": "Всё",
-  "proofPackPresetSafe": "Безопасная сводка",
+  "proofPackPresetSafe": "Без фото и номеров",
   "proofPackSmaller": "Файл поменьше",
   "proofPackPhotosWarning": "Фотографии ваших документов включены. Отправляйте этот файл только тем, кому доверяете.",
   "proofPackSizeEstimate": "Фотографии: {count} · около {size}",
@@ -4656,5 +4656,6 @@
   "proofPackContents": "Содержание",
   "proofPackFileSize": "Размер файла: {size}",
   "proofPackNameHint": "Введите название этого пакета",
-  "proofPackNoteHint": "Введите заметки для читателя (необязательно)"
+  "proofPackNoteHint": "Введите заметки для читателя (необязательно)",
+  "proofPackSelectAll": "Выбрать все"
 }

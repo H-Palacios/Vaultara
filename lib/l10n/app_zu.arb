@@ -4663,7 +4663,7 @@
   "proofPackNumbersMasked": "Kufihlwe ingxenye",
   "proofPackNumbersFull": "Okuphelele",
   "proofPackPresetEverything": "Konke",
-  "proofPackPresetSafe": "Isifinyezo esiphephile",
+  "proofPackPresetSafe": "Ngaphandle kwezithombe nezinombolo",
   "proofPackSmaller": "Ifayela elincane",
   "proofPackPhotosWarning": "Izithombe zamadokhumenti akho ziphakathi. Thumela le fayela kubantu obathembayo kuphela.",
   "proofPackSizeEstimate": "Izithombe: {count} · cishe u-{size}",
@@ -4673,5 +4673,6 @@
   "proofPackContents": "Okuqukethwe",
   "proofPackFileSize": "Usayizi wefayela: {size}",
   "proofPackNameHint": "Faka igama lale phakheji",
-  "proofPackNoteHint": "Faka amanothi omfundi (akuphoqelekile)"
+  "proofPackNoteHint": "Faka amanothi omfundi (akuphoqelekile)",
+  "proofPackSelectAll": "Khetha konke"
 }

@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Mascat",
   "proofPackNumbersFull": "Complet",
   "proofPackPresetEverything": "Tot",
-  "proofPackPresetSafe": "Rezumat sigur",
+  "proofPackPresetSafe": "Fără fotografii și numere",
   "proofPackSmaller": "Fișier mai mic",
   "proofPackPhotosWarning": "Sunt incluse fotografii ale documentelor tale. Trimite acest fișier doar persoanelor în care ai încredere.",
   "proofPackSizeEstimate": "Fotografii: {count} · aproximativ {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Cuprins",
   "proofPackFileSize": "Dimensiunea fișierului: {size}",
   "proofPackNameHint": "Introdu numele acestui pachet",
-  "proofPackNoteHint": "Introdu note pentru cititor (opțional)"
+  "proofPackNoteHint": "Introdu note pentru cititor (opțional)",
+  "proofPackSelectAll": "Selectează tot"
 }

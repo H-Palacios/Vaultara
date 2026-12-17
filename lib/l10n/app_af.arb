@@ -4709,7 +4709,7 @@
   "proofPackNumbersMasked": "Gemasker",
   "proofPackNumbersFull": "Volledig",
   "proofPackPresetEverything": "Alles",
-  "proofPackPresetSafe": "Veilige opsomming",
+  "proofPackPresetSafe": "Geen foto's of nommers",
   "proofPackSmaller": "Kleiner lêer",
   "proofPackPhotosWarning": "Foto's van jou dokumente is ingesluit. Stuur hierdie lêer net aan mense wat jy vertrou.",
   "proofPackSizeEstimate": "Foto's: {count} · ongeveer {size}",
@@ -4719,5 +4719,6 @@
   "proofPackContents": "Inhoud",
   "proofPackFileSize": "Lêergrootte: {size}",
   "proofPackNameHint": "Voer die naam van hierdie pakket in",
-  "proofPackNoteHint": "Voer notas vir die leser in (opsioneel)"
+  "proofPackNoteHint": "Voer notas vir die leser in (opsioneel)",
+  "proofPackSelectAll": "Kies alles"
 }

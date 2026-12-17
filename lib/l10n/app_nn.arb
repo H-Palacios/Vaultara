@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Maskert",
   "proofPackNumbersFull": "Full",
   "proofPackPresetEverything": "Alt",
-  "proofPackPresetSafe": "Trygt samandrag",
+  "proofPackPresetSafe": "Utan bilete og nummer",
   "proofPackSmaller": "Mindre fil",
   "proofPackPhotosWarning": "Bilete av dokumenta dine er med. Send berre denne fila til folk du stolar på.",
   "proofPackSizeEstimate": "Bilete: {count} · omtrent {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Innhald",
   "proofPackFileSize": "Filstorleik: {size}",
   "proofPackNameHint": "Skriv inn namnet på denne pakken",
-  "proofPackNoteHint": "Skriv inn notat til lesaren (valfritt)"
+  "proofPackNoteHint": "Skriv inn notat til lesaren (valfritt)",
+  "proofPackSelectAll": "Vel alle"
 }

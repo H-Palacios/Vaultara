@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "Natakpan",
   "proofPackNumbersFull": "Buo",
   "proofPackPresetEverything": "Lahat",
-  "proofPackPresetSafe": "Ligtas na buod",
+  "proofPackPresetSafe": "Walang larawan o numero",
   "proofPackSmaller": "Mas maliit na file",
   "proofPackPhotosWarning": "Kasama ang mga larawan ng iyong mga dokumento. Ipadala lang ang file na ito sa mga taong pinagkakatiwalaan mo.",
   "proofPackSizeEstimate": "Mga larawan: {count} · humigit-kumulang {size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "Nilalaman",
   "proofPackFileSize": "Laki ng file: {size}",
   "proofPackNameHint": "Ilagay ang pangalan ng pakete na ito",
-  "proofPackNoteHint": "Maglagay ng mga tala para sa babasa (opsyonal)"
+  "proofPackNoteHint": "Maglagay ng mga tala para sa babasa (opsyonal)",
+  "proofPackSelectAll": "Piliin lahat"
 }

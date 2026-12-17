@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Che một phần",
   "proofPackNumbersFull": "Đầy đủ",
   "proofPackPresetEverything": "Tất cả",
-  "proofPackPresetSafe": "Bản tóm tắt an toàn",
+  "proofPackPresetSafe": "Không ảnh và số",
   "proofPackSmaller": "Tệp nhỏ hơn",
   "proofPackPhotosWarning": "Ảnh chụp giấy tờ của bạn đã được đưa vào. Chỉ gửi tệp này cho người bạn tin tưởng.",
   "proofPackSizeEstimate": "Ảnh: {count} · khoảng {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Mục lục",
   "proofPackFileSize": "Dung lượng tệp: {size}",
   "proofPackNameHint": "Nhập tên của gói này",
-  "proofPackNoteHint": "Nhập ghi chú cho người đọc (không bắt buộc)"
+  "proofPackNoteHint": "Nhập ghi chú cho người đọc (không bắt buộc)",
+  "proofPackSelectAll": "Chọn tất cả"
 }

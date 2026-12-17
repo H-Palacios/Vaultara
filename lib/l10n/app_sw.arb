@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Imefichwa kiasi",
   "proofPackNumbersFull": "Kamili",
   "proofPackPresetEverything": "Vyote",
-  "proofPackPresetSafe": "Muhtasari salama",
+  "proofPackPresetSafe": "Bila picha au namba",
   "proofPackSmaller": "Faili ndogo zaidi",
   "proofPackPhotosWarning": "Picha za hati zako zimejumuishwa. Tuma faili hii kwa watu unaowaamini tu.",
   "proofPackSizeEstimate": "Picha: {count} · takriban {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Yaliyomo",
   "proofPackFileSize": "Ukubwa wa faili: {size}",
   "proofPackNameHint": "Weka jina la kifurushi hiki",
-  "proofPackNoteHint": "Weka maelezo kwa msomaji (si lazima)"
+  "proofPackNoteHint": "Weka maelezo kwa msomaji (si lazima)",
+  "proofPackSelectAll": "Chagua zote"
 }

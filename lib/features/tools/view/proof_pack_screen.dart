@@ -6,7 +6,7 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
-import 'package:vaultara/features/family/view/person_chip.dart';
+
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
@@ -14,6 +14,7 @@ import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
+import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 class ProofPackScreen extends StatefulWidget {
@@ -135,7 +136,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
           (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
         );
     final count = records.where((r) => _selected.contains(r.id)).length;
-    final holders = ProofPackSelection.holders(records);
+
 
     return Scaffold(
       body: WideCentered(
@@ -180,69 +181,32 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                         const SizedBox(height: 4),
                       ],
                       right: [
-                        if (holders.length > 1) ...[
-                          Wrap(
-                            spacing: 8,
-                            children: [
-                              for (final h in holders)
-                                FilterChip(
-                                  key: Key('pack-holder-${h.key}'),
-                                  label: Text(h.value),
-                                  selected: ProofPackSelection.allSelected(
-                                    _selected,
-                                    records,
-                                    h.key,
-                                  ),
-                                  onSelected: _busy
-                                      ? null
-                                      : (_) => setState(() {
-                                          final next =
-                                              ProofPackSelection.toggleHolder(
-                                                _selected,
-                                                records,
-                                                h.key,
-                                              );
-                                          _selected
-                                            ..clear()
-                                            ..addAll(next);
-                                        }),
-                                ),
-                            ],
-                          ),
-                          const SizedBox(height: 8),
-                        ],
-                        for (final record in records) ...[
-                          Material(
-                            color: scheme.surface,
-                            borderRadius: BorderRadius.circular(14),
-                            child: CheckboxListTile(
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(14),
-                              ),
-                              controlAffinity: ListTileControlAffinity.leading,
-                              value: _selected.contains(record.id),
-                              onChanged: _busy
-                                  ? null
-                                  : (v) => _toggle(record, v ?? false),
-                              title: Text(
-                                record.name,
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(fontWeight: FontWeight.w700),
-                              ),
-                              secondary: record.holderId == null
-                                  ? (record.locked
-                                        ? Icon(
-                                            Icons.lock_rounded,
-                                            size: 18,
-                                            color: scheme.onSurfaceVariant,
-                                          )
-                                        : null)
-                                  : PersonChip(holderId: record.holderId),
-                            ),
-                          ),
-                          const SizedBox(height: 8),
-                        ],
+                        ProofPackRecordList(
+                          records: records,
+                          selected: _selected,
+                          busy: _busy,
+                          onToggle: _toggle,
+                          onSelectVisible: (visible) => setState(() {
+                            final next = ProofPackSelection.selectVisible(
+                              _selected,
+                              visible,
+                            );
+                            _selected
+                              ..clear()
+                              ..addAll(next);
+                          }),
+                          onClear: () => setState(_selected.clear),
+                          onToggleHolder: (id) => setState(() {
+                            final next = ProofPackSelection.toggleHolder(
+                              _selected,
+                              records,
+                              id,
+                            );
+                            _selected
+                              ..clear()
+                              ..addAll(next);
+                          }),
+                        ),
                       ],
                     ),
                   ],

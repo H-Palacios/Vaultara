@@ -4645,7 +4645,7 @@
   "proofPackNumbersMasked": "Маскирано",
   "proofPackNumbersFull": "Цео",
   "proofPackPresetEverything": "Све",
-  "proofPackPresetSafe": "Безбедан резиме",
+  "proofPackPresetSafe": "Без фотографија и бројева",
   "proofPackSmaller": "Мања датотека",
   "proofPackPhotosWarning": "Укључене су фотографије ваших докумената. Ову датотеку шаљите само људима којима верујете.",
   "proofPackSizeEstimate": "Фотографије: {count} · око {size}",
@@ -4655,5 +4655,6 @@
   "proofPackContents": "Садржај",
   "proofPackFileSize": "Величина датотеке: {size}",
   "proofPackNameHint": "Унесите назив овог пакета",
-  "proofPackNoteHint": "Унесите напомене за читаоца (није обавезно)"
+  "proofPackNoteHint": "Унесите напомене за читаоца (није обавезно)",
+  "proofPackSelectAll": "Изабери све"
 }

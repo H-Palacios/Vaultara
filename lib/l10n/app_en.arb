@@ -15093,7 +15093,7 @@
   "@proofPackPresetEverything": {
     "description": "Quick choice: photos, provider, country and masked numbers, no notes."
   },
-  "proofPackPresetSafe": "Safe summary",
+  "proofPackPresetSafe": "No photos or numbers",
   "@proofPackPresetSafe": {
     "description": "Quick choice: no photos and no numbers."
   },
@@ -15154,5 +15154,9 @@
   "proofPackNoteHint": "Enter notes for the reader (optional)",
   "@proofPackNoteHint": {
     "description": "Hint inside the empty note field of a Document pack."
+  },
+  "proofPackSelectAll": "Select all",
+  "@proofPackSelectAll": {
+    "description": "Button above the records of a Document pack that ticks every record shown."
   }
 }

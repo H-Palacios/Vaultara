@@ -4688,7 +4688,7 @@
   "proofPackNumbersMasked": "Частково приховано",
   "proofPackNumbersFull": "Повністю",
   "proofPackPresetEverything": "Усе",
-  "proofPackPresetSafe": "Безпечний підсумок",
+  "proofPackPresetSafe": "Без фото й номерів",
   "proofPackSmaller": "Менший файл",
   "proofPackPhotosWarning": "Фотографії ваших документів включено. Надсилайте цей файл лише тим, кому довіряєте.",
   "proofPackSizeEstimate": "Фотографії: {count} · приблизно {size}",
@@ -4698,5 +4698,6 @@
   "proofPackContents": "Зміст",
   "proofPackFileSize": "Розмір файлу: {size}",
   "proofPackNameHint": "Введіть назву цього пакета",
-  "proofPackNoteHint": "Введіть примітки для читача (необов'язково)"
+  "proofPackNoteHint": "Введіть примітки для читача (необов'язково)",
+  "proofPackSelectAll": "Вибрати все"
 }

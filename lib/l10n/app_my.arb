@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "တစ်စိတ်တစ်ပိုင်း ဖုံးထားသည်",
   "proofPackNumbersFull": "အပြည့်အစုံ",
   "proofPackPresetEverything": "အားလုံး",
-  "proofPackPresetSafe": "လုံခြုံသော အကျဉ်းချုပ်",
+  "proofPackPresetSafe": "ဓာတ်ပုံနှင့် နံပါတ်မပါ",
   "proofPackSmaller": "ပိုသေးသော ဖိုင်",
   "proofPackPhotosWarning": "သင့်စာရွက်စာတမ်းများ၏ ဓာတ်ပုံများ ပါဝင်သည်။ ဤဖိုင်ကို သင်ယုံကြည်သူများထံသာ ပို့ပါ။",
   "proofPackSizeEstimate": "ဓာတ်ပုံများ- {count} · ခန့်မှန်း {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "မာတိကာ",
   "proofPackFileSize": "ဖိုင်အရွယ်အစား- {size}",
   "proofPackNameHint": "ဤအစုံ၏ အမည်ကို ထည့်ပါ",
-  "proofPackNoteHint": "ဖတ်သူအတွက် မှတ်ချက်များကို ထည့်ပါ (ရွေးချယ်နိုင်)"
+  "proofPackNoteHint": "ဖတ်သူအတွက် မှတ်ချက်များကို ထည့်ပါ (ရွေးချယ်နိုင်)",
+  "proofPackSelectAll": "အားလုံးရွေးရန်"
 }

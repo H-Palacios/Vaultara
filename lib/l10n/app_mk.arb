@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Маскирано",
   "proofPackNumbersFull": "Целосно",
   "proofPackPresetEverything": "Сè",
-  "proofPackPresetSafe": "Безбедно резиме",
+  "proofPackPresetSafe": "Без слики и броеви",
   "proofPackSmaller": "Помала датотека",
   "proofPackPhotosWarning": "Вклучени се фотографии од вашите документи. Оваа датотека испраќајте ја само на луѓе на кои им верувате.",
   "proofPackSizeEstimate": "Фотографии: {count} · околу {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Содржина",
   "proofPackFileSize": "Големина на датотеката: {size}",
   "proofPackNameHint": "Внесете го името на овој пакет",
-  "proofPackNoteHint": "Внесете белешки за читателот (по желба)"
+  "proofPackNoteHint": "Внесете белешки за читателот (по желба)",
+  "proofPackSelectAll": "Избери сѐ"
 }

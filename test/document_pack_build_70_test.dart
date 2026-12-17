@@ -782,7 +782,7 @@ void main() {
       expect(en.proofPackNumbersMasked, 'Masked');
       expect(en.proofPackNumbersFull, 'Full');
       expect(en.proofPackPresetEverything, 'Everything');
-      expect(en.proofPackPresetSafe, 'Safe summary');
+      expect(en.proofPackPresetSafe, 'No photos or numbers');
       expect(en.proofPackSmaller, 'Smaller file');
       expect(en.proofPackColNumber, 'Number');
       expect(en.proofPackContents, 'Contents');

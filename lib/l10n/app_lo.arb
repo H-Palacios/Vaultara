@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "ເຊື່ອງບາງສ່ວນ",
   "proofPackNumbersFull": "ເຕັມ",
   "proofPackPresetEverything": "ທັງໝົດ",
-  "proofPackPresetSafe": "ສະຫຼຸບທີ່ປອດໄພ",
+  "proofPackPresetSafe": "ບໍ່ມີຮູບ ແລະ ເລກ",
   "proofPackSmaller": "ໄຟລ໌ນ້ອຍກວ່າ",
   "proofPackPhotosWarning": "ຮູບຖ່າຍເອກະສານຂອງທ່ານຖືກລວມໄວ້. ສົ່ງໄຟລ໌ນີ້ໃຫ້ແຕ່ຄົນທີ່ທ່ານໄວ້ໃຈເທົ່ານັ້ນ.",
   "proofPackSizeEstimate": "ຮູບຖ່າຍ: {count} · ປະມານ {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "ສາລະບານ",
   "proofPackFileSize": "ຂະໜາດໄຟລ໌: {size}",
   "proofPackNameHint": "ໃສ່ຊື່ຂອງຊຸດນີ້",
-  "proofPackNoteHint": "ໃສ່ບັນທຶກສຳລັບຜູ້ອ່ານ (ບໍ່ບັງຄັບ)"
+  "proofPackNoteHint": "ໃສ່ບັນທຶກສຳລັບຜູ້ອ່ານ (ບໍ່ບັງຄັບ)",
+  "proofPackSelectAll": "ເລືອກທັງໝົດ"
 }

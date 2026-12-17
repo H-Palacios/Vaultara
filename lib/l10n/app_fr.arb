@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "Partiel",
   "proofPackNumbersFull": "Complet",
   "proofPackPresetEverything": "Tout",
-  "proofPackPresetSafe": "Résumé sûr",
+  "proofPackPresetSafe": "Sans photos ni numéros",
   "proofPackSmaller": "Fichier plus léger",
   "proofPackPhotosWarning": "Les photos de vos documents sont incluses. N'envoyez ce fichier qu'à des personnes de confiance.",
   "proofPackSizeEstimate": "Photos : {count} · environ {size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "Sommaire",
   "proofPackFileSize": "Taille du fichier : {size}",
   "proofPackNameHint": "Saisissez le nom de ce dossier",
-  "proofPackNoteHint": "Saisissez des notes pour le lecteur (facultatif)"
+  "proofPackNoteHint": "Saisissez des notes pour le lecteur (facultatif)",
+  "proofPackSelectAll": "Tout sélectionner"
 }

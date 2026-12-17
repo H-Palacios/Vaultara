@@ -4676,7 +4676,7 @@
   "proofPackNumbersMasked": "מוסתר חלקית",
   "proofPackNumbersFull": "מלא",
   "proofPackPresetEverything": "הכול",
-  "proofPackPresetSafe": "סיכום בטוח",
+  "proofPackPresetSafe": "בלי תמונות ומספרים",
   "proofPackSmaller": "קובץ קטן יותר",
   "proofPackPhotosWarning": "תמונות של המסמכים שלך נכללות. שלח את הקובץ הזה רק לאנשים שאתה סומך עליהם.",
   "proofPackSizeEstimate": "תמונות: {count} · כ-{size}",
@@ -4686,5 +4686,6 @@
   "proofPackContents": "תוכן עניינים",
   "proofPackFileSize": "גודל הקובץ: {size}",
   "proofPackNameHint": "הזינו את שם החבילה הזו",
-  "proofPackNoteHint": "הזינו הערות לקורא (אופציונלי)"
+  "proofPackNoteHint": "הזינו הערות לקורא (אופציונלי)",
+  "proofPackSelectAll": "בחר הכול"
 }

@@ -4688,7 +4688,7 @@
   "proofPackNumbersMasked": "ปิดบางส่วน",
   "proofPackNumbersFull": "ครบถ้วน",
   "proofPackPresetEverything": "ทั้งหมด",
-  "proofPackPresetSafe": "สรุปแบบปลอดภัย",
+  "proofPackPresetSafe": "ไม่มีรูปและหมายเลข",
   "proofPackSmaller": "ไฟล์ขนาดเล็กลง",
   "proofPackPhotosWarning": "รวมรูปถ่ายเอกสารของคุณไว้แล้ว ส่งไฟล์นี้ให้เฉพาะคนที่คุณไว้ใจเท่านั้น",
   "proofPackSizeEstimate": "รูปภาพ: {count} · ประมาณ {size}",
@@ -4698,5 +4698,6 @@
   "proofPackContents": "สารบัญ",
   "proofPackFileSize": "ขนาดไฟล์: {size}",
   "proofPackNameHint": "ป้อนชื่อของชุดนี้",
-  "proofPackNoteHint": "ป้อนบันทึกสำหรับผู้อ่าน (ไม่บังคับ)"
+  "proofPackNoteHint": "ป้อนบันทึกสำหรับผู้อ่าน (ไม่บังคับ)",
+  "proofPackSelectAll": "เลือกทั้งหมด"
 }

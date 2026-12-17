@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Qismî veşartî",
   "proofPackNumbersFull": "Tevahî",
   "proofPackPresetEverything": "Hemû",
-  "proofPackPresetSafe": "Kurteya ewle",
+  "proofPackPresetSafe": "Bê wêne û hejmar",
   "proofPackSmaller": "Pelê biçûktir",
   "proofPackPhotosWarning": "Wêneyên belgeyên te tê de ne. Vî pelî tenê ji kesên ku tu pê bawer î re bişîne.",
   "proofPackSizeEstimate": "Wêne: {count} · nêzîkî {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Naverok",
   "proofPackFileSize": "Mezinahiya pelê: {size}",
   "proofPackNameHint": "Navê vê pakêtê binivîse",
-  "proofPackNoteHint": "Têbînî ji bo xwendevan binivîse (bijarte)"
+  "proofPackNoteHint": "Têbînî ji bo xwendevan binivîse (bijarte)",
+  "proofPackSelectAll": "Hemûyan hilbijêre"
 }

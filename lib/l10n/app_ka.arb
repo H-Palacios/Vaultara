@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "ნაწილობრივ დამალული",
   "proofPackNumbersFull": "სრული",
   "proofPackPresetEverything": "ყველაფერი",
-  "proofPackPresetSafe": "უსაფრთხო შეჯამება",
+  "proofPackPresetSafe": "ფოტოებისა და ნომრების გარეშე",
   "proofPackSmaller": "უფრო პატარა ფაილი",
   "proofPackPhotosWarning": "შედის თქვენი დოკუმენტების ფოტოები. ეს ფაილი გაუგზავნეთ მხოლოდ იმ ადამიანებს, ვისაც ენდობით.",
   "proofPackSizeEstimate": "ფოტოები: {count} · დაახლოებით {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "შინაარსი",
   "proofPackFileSize": "ფაილის ზომა: {size}",
   "proofPackNameHint": "შეიყვანეთ ამ ნაკრების სახელი",
-  "proofPackNoteHint": "შეიყვანეთ შენიშვნები მკითხველისთვის (არასავალდებულო)"
+  "proofPackNoteHint": "შეიყვანეთ შენიშვნები მკითხველისთვის (არასავალდებულო)",
+  "proofPackSelectAll": "ყველას არჩევა"
 }

@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Užmaskuota",
   "proofPackNumbersFull": "Visas",
   "proofPackPresetEverything": "Viskas",
-  "proofPackPresetSafe": "Saugi santrauka",
+  "proofPackPresetSafe": "Be nuotraukų ir numerių",
   "proofPackSmaller": "Mažesnis failas",
   "proofPackPhotosWarning": "Įtrauktos jūsų dokumentų nuotraukos. Šį failą siųskite tik žmonėms, kuriais pasitikite.",
   "proofPackSizeEstimate": "Nuotraukos: {count} · apie {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Turinys",
   "proofPackFileSize": "Failo dydis: {size}",
   "proofPackNameHint": "Įveskite šio paketo pavadinimą",
-  "proofPackNoteHint": "Įveskite pastabas skaitytojui (neprivaloma)"
+  "proofPackNoteHint": "Įveskite pastabas skaitytojui (neprivaloma)",
+  "proofPackSelectAll": "Pasirinkti viską"
 }

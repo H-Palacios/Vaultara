@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Maszkolva",
   "proofPackNumbersFull": "Teljes",
   "proofPackPresetEverything": "Minden",
-  "proofPackPresetSafe": "Biztonságos összegzés",
+  "proofPackPresetSafe": "Fotók és számok nélkül",
   "proofPackSmaller": "Kisebb fájl",
   "proofPackPhotosWarning": "A dokumentumaid fotói is benne vannak. Ezt a fájlt csak olyanoknak küldd el, akikben megbízol.",
   "proofPackSizeEstimate": "Fotók: {count} · körülbelül {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Tartalom",
   "proofPackFileSize": "Fájlméret: {size}",
   "proofPackNameHint": "Adja meg a csomag nevét",
-  "proofPackNoteHint": "Adjon meg megjegyzéseket az olvasónak (nem kötelező)"
+  "proofPackNoteHint": "Adjon meg megjegyzéseket az olvasónak (nem kötelező)",
+  "proofPackSelectAll": "Összes kijelölése"
 }

@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "پوشانده‌شده",
   "proofPackNumbersFull": "کامل",
   "proofPackPresetEverything": "همه چیز",
-  "proofPackPresetSafe": "خلاصه امن",
+  "proofPackPresetSafe": "بدون عکس و شماره",
   "proofPackSmaller": "فایل کوچک‌تر",
   "proofPackPhotosWarning": "عکس‌های مدارک شما گنجانده شده است. این فایل را فقط برای افراد مورد اعتماد بفرستید.",
   "proofPackSizeEstimate": "عکس‌ها: {count} · حدود {size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "فهرست مطالب",
   "proofPackFileSize": "حجم فایل: {size}",
   "proofPackNameHint": "نام این بسته را وارد کنید",
-  "proofPackNoteHint": "یادداشت‌هایی برای خواننده وارد کنید (اختیاری)"
+  "proofPackNoteHint": "یادداشت‌هایی برای خواننده وارد کنید (اختیاری)",
+  "proofPackSelectAll": "انتخاب همه"
 }

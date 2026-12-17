@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "आंशिक रूपमा लुकाइएको",
   "proofPackNumbersFull": "पूर्ण",
   "proofPackPresetEverything": "सबै कुरा",
-  "proofPackPresetSafe": "सुरक्षित सारांश",
+  "proofPackPresetSafe": "फोटो र नम्बर बिना",
   "proofPackSmaller": "सानो फाइल",
   "proofPackPhotosWarning": "तपाईंका कागजातका तस्बिरहरू समावेश छन्। यो फाइल विश्वास गर्ने मानिसलाई मात्र पठाउनुहोस्।",
   "proofPackSizeEstimate": "तस्बिरहरू: {count} · लगभग {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "विषयसूची",
   "proofPackFileSize": "फाइलको आकार: {size}",
   "proofPackNameHint": "यस प्याकको नाम हाल्नुहोस्",
-  "proofPackNoteHint": "पढ्नेका लागि टिप्पणीहरू हाल्नुहोस् (ऐच्छिक)"
+  "proofPackNoteHint": "पढ्नेका लागि टिप्पणीहरू हाल्नुहोस् (ऐच्छिक)",
+  "proofPackSelectAll": "सबै छान्नुहोस्"
 }

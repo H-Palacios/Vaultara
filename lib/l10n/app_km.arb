@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "លាក់មួយផ្នែក",
   "proofPackNumbersFull": "ពេញលេញ",
   "proofPackPresetEverything": "ទាំងអស់",
-  "proofPackPresetSafe": "សេចក្តីសង្ខេបសុវត្ថិភាព",
+  "proofPackPresetSafe": "គ្មានរូបថត និងលេខ",
   "proofPackSmaller": "ឯកសារតូចជាង",
   "proofPackPhotosWarning": "រូបថតឯកសាររបស់អ្នកត្រូវបានបញ្ចូល។ សូមផ្ញើឯកសារនេះទៅកាន់តែអ្នកដែលអ្នកទុកចិត្តប៉ុណ្ណោះ។",
   "proofPackSizeEstimate": "រូបថត៖ {count} · ប្រហែល {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "មាតិកា",
   "proofPackFileSize": "ទំហំឯកសារ៖ {size}",
   "proofPackNameHint": "បញ្ចូលឈ្មោះកញ្ចប់នេះ",
-  "proofPackNoteHint": "បញ្ចូលកំណត់ចំណាំសម្រាប់អ្នកអាន (ស្រេចចិត្ត)"
+  "proofPackNoteHint": "បញ្ចូលកំណត់ចំណាំសម្រាប់អ្នកអាន (ស្រេចចិត្ត)",
+  "proofPackSelectAll": "ជ្រើសរើសទាំងអស់"
 }

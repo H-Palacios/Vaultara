@@ -4689,7 +4689,7 @@
   "proofPackNumbersMasked": "Maskēts",
   "proofPackNumbersFull": "Pilns",
   "proofPackPresetEverything": "Viss",
-  "proofPackPresetSafe": "Drošs kopsavilkums",
+  "proofPackPresetSafe": "Bez fotoattēliem un numuriem",
   "proofPackSmaller": "Mazāks fails",
   "proofPackPhotosWarning": "Iekļautas jūsu dokumentu fotogrāfijas. Šo failu sūtiet tikai cilvēkiem, kuriem uzticaties.",
   "proofPackSizeEstimate": "Fotogrāfijas: {count} · apmēram {size}",
@@ -4699,5 +4699,6 @@
   "proofPackContents": "Saturs",
   "proofPackFileSize": "Faila izmērs: {size}",
   "proofPackNameHint": "Ievadiet šī komplekta nosaukumu",
-  "proofPackNoteHint": "Ievadiet piezīmes lasītājam (neobligāti)"
+  "proofPackNoteHint": "Ievadiet piezīmes lasītājam (neobligāti)",
+  "proofPackSelectAll": "Atlasīt visu"
 }

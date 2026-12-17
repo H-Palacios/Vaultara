@@ -4683,7 +4683,7 @@
   "proofPackNumbersMasked": "Folaithe go páirteach",
   "proofPackNumbersFull": "Iomlán",
   "proofPackPresetEverything": "Gach rud",
-  "proofPackPresetSafe": "Achoimre shábháilte",
+  "proofPackPresetSafe": "Gan grianghraif ná uimhreacha",
   "proofPackSmaller": "Comhad níos lú",
   "proofPackPhotosWarning": "Tá grianghraif de do dhoiciméid san áireamh. Seol an comhad seo chuig daoine iontaofa amháin.",
   "proofPackSizeEstimate": "Grianghraif: {count} · timpeall {size}",
@@ -4693,5 +4693,6 @@
   "proofPackContents": "Clár ábhair",
   "proofPackFileSize": "Méid an chomhaid: {size}",
   "proofPackNameHint": "Cuir isteach ainm an phacaiste seo",
-  "proofPackNoteHint": "Cuir isteach nótaí don léitheoir (roghnach)"
+  "proofPackNoteHint": "Cuir isteach nótaí don léitheoir (roghnach)",
+  "proofPackSelectAll": "Roghnaigh uile"
 }

@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "ഭാഗികമായി മറച്ചത്",
   "proofPackNumbersFull": "പൂർണ്ണം",
   "proofPackPresetEverything": "എല്ലാം",
-  "proofPackPresetSafe": "സുരക്ഷിത സംഗ്രഹം",
+  "proofPackPresetSafe": "ഫോട്ടോയും നമ്പറും ഇല്ലാതെ",
   "proofPackSmaller": "ചെറിയ ഫയൽ",
   "proofPackPhotosWarning": "നിങ്ങളുടെ രേഖകളുടെ ഫോട്ടോകൾ ഉൾപ്പെടുത്തിയിട്ടുണ്ട്. ഈ ഫയൽ നിങ്ങൾ വിശ്വസിക്കുന്നവർക്ക് മാത്രം അയയ്ക്കുക.",
   "proofPackSizeEstimate": "ഫോട്ടോകൾ: {count} · ഏകദേശം {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "ഉള്ളടക്കം",
   "proofPackFileSize": "ഫയൽ വലുപ്പം: {size}",
   "proofPackNameHint": "ഈ പായ്ക്കിന്റെ പേര് നൽകുക",
-  "proofPackNoteHint": "വായനക്കാരനുള്ള കുറിപ്പുകൾ നൽകുക (ഐച്ഛികം)"
+  "proofPackNoteHint": "വായനക്കാരനുള്ള കുറിപ്പുകൾ നൽകുക (ഐച്ഛികം)",
+  "proofPackSelectAll": "എല്ലാം തിരഞ്ഞെടുക്കുക"
 }

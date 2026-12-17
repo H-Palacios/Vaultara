@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "अंशतः लपवलेले",
   "proofPackNumbersFull": "पूर्ण",
   "proofPackPresetEverything": "सर्व काही",
-  "proofPackPresetSafe": "सुरक्षित सारांश",
+  "proofPackPresetSafe": "फोटो आणि क्रमांकाशिवाय",
   "proofPackSmaller": "लहान फाइल",
   "proofPackPhotosWarning": "तुमच्या कागदपत्रांचे फोटो समाविष्ट आहेत. ही फाइल फक्त तुमचा विश्वास असलेल्या लोकांनाच पाठवा.",
   "proofPackSizeEstimate": "फोटो: {count} · सुमारे {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "अनुक्रमणिका",
   "proofPackFileSize": "फाइलचा आकार: {size}",
   "proofPackNameHint": "या पॅकचे नाव टाका",
-  "proofPackNoteHint": "वाचकासाठी टिपा टाका (ऐच्छिक)"
+  "proofPackNoteHint": "वाचकासाठी टिपा टाका (ऐच्छिक)",
+  "proofPackSelectAll": "सर्व निवडा"
 }

@@ -4702,7 +4702,7 @@
   "proofPackNumbersMasked": "Maskiert",
   "proofPackNumbersFull": "Vollständig",
   "proofPackPresetEverything": "Alles",
-  "proofPackPresetSafe": "Sichere Übersicht",
+  "proofPackPresetSafe": "Ohne Fotos und Nummern",
   "proofPackSmaller": "Kleinere Datei",
   "proofPackPhotosWarning": "Fotos Ihrer Dokumente sind enthalten. Senden Sie diese Datei nur an Personen, denen Sie vertrauen.",
   "proofPackSizeEstimate": "Fotos: {count} · etwa {size}",
@@ -4712,5 +4712,6 @@
   "proofPackContents": "Inhalt",
   "proofPackFileSize": "Dateigröße: {size}",
   "proofPackNameHint": "Namen dieses Pakets eingeben",
-  "proofPackNoteHint": "Notizen für die lesende Person eingeben (optional)"
+  "proofPackNoteHint": "Notizen für die lesende Person eingeben (optional)",
+  "proofPackSelectAll": "Alle auswählen"
 }

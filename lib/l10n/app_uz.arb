@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "Qisman yashirilgan",
   "proofPackNumbersFull": "Toʻliq",
   "proofPackPresetEverything": "Hammasi",
-  "proofPackPresetSafe": "Xavfsiz xulosa",
+  "proofPackPresetSafe": "Rasm va raqamsiz",
   "proofPackSmaller": "Kichikroq fayl",
   "proofPackPhotosWarning": "Hujjatlaringiz suratlari kiritilgan. Bu faylni faqat ishongan odamlaringizga yuboring.",
   "proofPackSizeEstimate": "Suratlar: {count} · taxminan {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "Mundarija",
   "proofPackFileSize": "Fayl hajmi: {size}",
   "proofPackNameHint": "Ushbu toʻplam nomini kiriting",
-  "proofPackNoteHint": "Oʻquvchi uchun izohlarni kiriting (ixtiyoriy)"
+  "proofPackNoteHint": "Oʻquvchi uchun izohlarni kiriting (ixtiyoriy)",
+  "proofPackSelectAll": "Hammasini tanlash"
 }

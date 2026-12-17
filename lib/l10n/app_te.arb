@@ -4688,7 +4688,7 @@
   "proofPackNumbersMasked": "పాక్షికంగా దాచినది",
   "proofPackNumbersFull": "పూర్తి",
   "proofPackPresetEverything": "అన్నీ",
-  "proofPackPresetSafe": "సురక్షిత సారాంశం",
+  "proofPackPresetSafe": "ఫోటోలు, నంబర్లు లేకుండా",
   "proofPackSmaller": "చిన్న ఫైల్",
   "proofPackPhotosWarning": "మీ పత్రాల ఫోటోలు చేర్చబడ్డాయి. ఈ ఫైల్‌ను మీరు నమ్మే వ్యక్తులకు మాత్రమే పంపండి.",
   "proofPackSizeEstimate": "ఫోటోలు: {count} · సుమారు {size}",
@@ -4698,5 +4698,6 @@
   "proofPackContents": "విషయ సూచిక",
   "proofPackFileSize": "ఫైల్ పరిమాణం: {size}",
   "proofPackNameHint": "ఈ ప్యాక్ పేరును నమోదు చేయండి",
-  "proofPackNoteHint": "చదివేవారికి గమనికలను నమోదు చేయండి (ఐచ్ఛికం)"
+  "proofPackNoteHint": "చదివేవారికి గమనికలను నమోదు చేయండి (ఐచ్ఛికం)",
+  "proofPackSelectAll": "అన్నీ ఎంచుకోండి"
 }

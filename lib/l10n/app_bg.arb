@@ -4421,7 +4421,7 @@
   "proofPackNumbersMasked": "Маскиран",
   "proofPackNumbersFull": "Пълен",
   "proofPackPresetEverything": "Всичко",
-  "proofPackPresetSafe": "Безопасно резюме",
+  "proofPackPresetSafe": "Без снимки и номера",
   "proofPackSmaller": "По-малък файл",
   "proofPackPhotosWarning": "Включени са снимки на документите ви. Изпращайте този файл само на хора, на които имате доверие.",
   "proofPackSizeEstimate": "Снимки: {count} · около {size}",
@@ -4431,5 +4431,6 @@
   "proofPackContents": "Съдържание",
   "proofPackFileSize": "Размер на файла: {size}",
   "proofPackNameHint": "Въведете името на този пакет",
-  "proofPackNoteHint": "Въведете бележки за читателя (по избор)"
+  "proofPackNoteHint": "Въведете бележки за читателя (по избор)",
+  "proofPackSelectAll": "Избери всички"
 }

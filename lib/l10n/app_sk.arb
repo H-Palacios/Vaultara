@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Zamaskované",
   "proofPackNumbersFull": "Celé",
   "proofPackPresetEverything": "Všetko",
-  "proofPackPresetSafe": "Bezpečný súhrn",
+  "proofPackPresetSafe": "Bez fotiek a čísel",
   "proofPackSmaller": "Menší súbor",
   "proofPackPhotosWarning": "Sú zahrnuté fotografie vašich dokumentov. Tento súbor posielajte iba ľuďom, ktorým dôverujete.",
   "proofPackSizeEstimate": "Fotografie: {count} · približne {size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Obsah",
   "proofPackFileSize": "Veľkosť súboru: {size}",
   "proofPackNameHint": "Zadajte názov tohto balíka",
-  "proofPackNoteHint": "Zadajte poznámky pre čitateľa (voliteľné)"
+  "proofPackNoteHint": "Zadajte poznámky pre čitateľa (voliteľné)",
+  "proofPackSelectAll": "Vybrať všetko"
 }

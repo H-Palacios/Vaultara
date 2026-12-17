@@ -4671,7 +4671,7 @@
   "proofPackNumbersMasked": "Ifihliwe ngokuyinxalenye",
   "proofPackNumbersFull": "Epheleleyo",
   "proofPackPresetEverything": "Yonke into",
-  "proofPackPresetSafe": "Isishwankathelo esikhuselekileyo",
+  "proofPackPresetSafe": "Akukho zifoto namanani",
   "proofPackSmaller": "Ifayile encinci",
   "proofPackPhotosWarning": "Iifoto zamaxwebhu akho ziqukiwe. Thumela le fayile kubantu obathembayo kuphela.",
   "proofPackSizeEstimate": "Iifoto: {count} · malunga ne-{size}",
@@ -4681,5 +4681,6 @@
   "proofPackContents": "Okuqulathiweyo",
   "proofPackFileSize": "Ubungakanani befayile: {size}",
   "proofPackNameHint": "Faka igama lale pakethi",
-  "proofPackNoteHint": "Faka amanqaku omfundi (akunyanzelekanga)"
+  "proofPackNoteHint": "Faka amanqaku omfundi (akunyanzelekanga)",
+  "proofPackSelectAll": "Khetha konke"
 }

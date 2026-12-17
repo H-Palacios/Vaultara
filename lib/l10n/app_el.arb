@@ -4678,7 +4678,7 @@
   "proofPackNumbersMasked": "Καλυμμένο",
   "proofPackNumbersFull": "Πλήρες",
   "proofPackPresetEverything": "Όλα",
-  "proofPackPresetSafe": "Ασφαλής σύνοψη",
+  "proofPackPresetSafe": "Χωρίς φωτογραφίες και αριθμούς",
   "proofPackSmaller": "Μικρότερο αρχείο",
   "proofPackPhotosWarning": "Περιλαμβάνονται φωτογραφίες των εγγράφων σας. Στείλτε αυτό το αρχείο μόνο σε άτομα που εμπιστεύεστε.",
   "proofPackSizeEstimate": "Φωτογραφίες: {count} · περίπου {size}",
@@ -4688,5 +4688,6 @@
   "proofPackContents": "Περιεχόμενα",
   "proofPackFileSize": "Μέγεθος αρχείου: {size}",
   "proofPackNameHint": "Εισαγάγετε το όνομα αυτού του φακέλου",
-  "proofPackNoteHint": "Εισαγάγετε σημειώσεις για τον αναγνώστη (προαιρετικό)"
+  "proofPackNoteHint": "Εισαγάγετε σημειώσεις για τον αναγνώστη (προαιρετικό)",
+  "proofPackSelectAll": "Επιλογή όλων"
 }

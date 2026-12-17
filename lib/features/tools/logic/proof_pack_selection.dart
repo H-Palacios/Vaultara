@@ -67,4 +67,55 @@ class ProofPackSelection {
     }
     return count;
   }
+
+  /// The text the search box looks in: name, category, provider and holder.
+  static String _haystack(TrackedItem r) => <String>[
+    r.name,
+    r.categoryLabel,
+    r.provider ?? '',
+    _holderName(r) ?? '',
+  ].join('\n').toLowerCase();
+
+  /// The records that match what was typed in the search box. An empty box
+  /// matches everything.
+  static List<TrackedItem> filter(List<TrackedItem> records, String query) {
+    final q = query.trim().toLowerCase();
+    if (q.isEmpty) return records;
+    return <TrackedItem>[
+      for (final r in records)
+        if (_haystack(r).contains(q)) r,
+    ];
+  }
+
+  /// The records grouped by category, groups in name order and records in
+  /// name order within each group.
+  static List<MapEntry<String, List<TrackedItem>>> groups(
+    List<TrackedItem> records,
+  ) {
+    final byLabel = <String, List<TrackedItem>>{};
+    for (final r in records) {
+      byLabel.putIfAbsent(r.categoryLabel.trim(), () => <TrackedItem>[]).add(r);
+    }
+    final list = byLabel.entries.toList()
+      ..sort((a, b) => a.key.toLowerCase().compareTo(b.key.toLowerCase()));
+    for (final e in list) {
+      e.value.sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+    }
+    return list;
+  }
+
+  /// Ticks every shown record that can be ticked in one go. Locked records
+  /// are left for the user to unlock and tick themselves.
+  static Set<String> selectVisible(
+    Set<String> selected,
+    Iterable<TrackedItem> visible,
+  ) => <String>{
+    ...selected,
+    for (final r in visible)
+      if (r.id != null && !r.locked) r.id!,
+  };
+
+  /// How many of [records] are ticked.
+  static int selectedIn(Iterable<TrackedItem> records, Set<String> selected) =>
+      records.where((r) => r.id != null && selected.contains(r.id)).length;
 }
