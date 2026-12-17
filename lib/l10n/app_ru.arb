@@ -4626,5 +4626,8 @@
   "assistantDoneAdded": "Добавлено",
   "assistantDoneUpdated": "Обновлено",
   "assistantDoneRenewed": "Продлено",
-  "assistantDoneRemoved": "Удалено"
+  "assistantDoneRemoved": "Удалено",
+  "updateDialogTitle": "Доступна новая версия",
+  "updateDialogBody": "Новая версия Vaultara готова. Обновите приложение сейчас, чтобы получить последние улучшения и исправления. Ваши записи останутся такими же, как сейчас.",
+  "updateDialogAction": "Обновить"
 }

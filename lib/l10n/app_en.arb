@@ -3332,7 +3332,7 @@
       }
     }
   },
-  "proofPackTitle": "Proof pack",
+  "proofPackTitle": "Document pack",
   "@proofPackTitle": {
     "description": "Feature name: one PDF with chosen documents to prove things to someone. Screen and tile title"
   },
@@ -4112,7 +4112,7 @@
   "@tutorialsSmartToolsTitle": {
     "description": "Title of the Smart tools tutorial card on the Tutorials screen."
   },
-  "tutorialsSmartToolsSubtitle": "Lost or stolen, life events, proof packs and shared links",
+  "tutorialsSmartToolsSubtitle": "Lost or stolen, life events, document packs and shared links",
   "@tutorialsSmartToolsSubtitle": {
     "description": "Short description of the Smart tools tutorial card."
   },
@@ -4176,7 +4176,7 @@
   "@tutorialSmartLifeEvents": {
     "description": "Smart tools tutorial message over the Life events tile."
   },
-  "tutorialSmartProofPack": "Proof pack puts the records you choose, with their photos, into one PDF you can share.",
+  "tutorialSmartProofPack": "Document pack puts the records you choose, with their photos, into one PDF you can share.",
   "@tutorialSmartProofPack": {
     "description": "Smart tools tutorial message over the Proof pack tile."
   },
@@ -4856,7 +4856,7 @@
   "@photoLockPointShare": {
     "description": ""
   },
-  "photoLockPointProofPack": "Proof packs still include your photos when you make them on your phone.",
+  "photoLockPointProofPack": "Document packs still include your photos when you make them on your phone.",
   "@photoLockPointProofPack": {
     "description": ""
   },
@@ -9301,7 +9301,7 @@
   "@lifeTaskDisasterContactInsurer": {
     "description": "A step in a life event plan that is not a saved record. Imperative, short."
   },
-  "lifeTaskDisasterProofPack": "Send copies of your documents with Proof pack",
+  "lifeTaskDisasterProofPack": "Send copies of your documents with Document pack",
   "@lifeTaskDisasterProofPack": {
     "description": "A step in a life event plan that is not a saved record. Imperative, short."
   },
@@ -9443,7 +9443,7 @@
   "@lifePlanStopReading": {
     "description": "Button that stops reading a life event plan aloud."
   },
-  "lifePlanProofPack": "Make a proof pack",
+  "lifePlanProofPack": "Make a document pack",
   "@lifePlanProofPack": {
     "description": "Opens Proof pack with the records of a life event plan ticked."
   },
@@ -10061,7 +10061,7 @@
   "@tutorialsTitleSharing": {
     "description": "Short title of a tutorial."
   },
-  "tutorialsSubSharing": "Share a record, make a Proof pack, stop a link",
+  "tutorialsSubSharing": "Share a record, make a Document pack, stop a link",
   "@tutorialsSubSharing": {
     "description": "One line on what a tutorial covers."
   },
@@ -10476,7 +10476,7 @@
       }
     }
   },
-  "tourShare2Title": "Proof pack",
+  "tourShare2Title": "Document pack",
   "@tourShare2Title": {
     "description": "Title of a tutorial step. Short."
   },
@@ -15016,5 +15016,17 @@
   "assistantDoneRemoved": "Removed",
   "@assistantDoneRemoved": {
     "description": "Status on an assistant card after a record, person, pet or trip was removed."
+  },
+  "updateDialogTitle": "A new version is available",
+  "@updateDialogTitle": {
+    "description": "Title of the dialog that tells the person a newer version of the app is on Google Play."
+  },
+  "updateDialogBody": "A new version of Vaultara is ready. Update now to get the latest improvements and fixes. Your records stay exactly as they are.",
+  "@updateDialogBody": {
+    "description": "Text of the update dialog. It says the update is ready and that the person's records stay as they are."
+  },
+  "updateDialogAction": "Update",
+  "@updateDialogAction": {
+    "description": "Button on the update dialog that starts the update."
   }
 }

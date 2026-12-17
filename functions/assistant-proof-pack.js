@@ -1,5 +1,5 @@
-// Ask Vaultara and the Proof pack (protocol 18): "make a pack with my
-// passport and visa for the embassy" opens Proof pack with those records
+// Ask Vaultara and the Document pack (protocol 18): "make a pack with my
+// passport and visa for the embassy" opens Document pack with those records
 // already chosen, ready to create the PDF.
 //
 // Built with helpers from assistant.js passed in, like assistant-v14.js.
@@ -12,7 +12,7 @@ module.exports = function build(h) {
   const PROPOSE_PROOF_PACK = {
     name: "propose_proof_pack",
     description:
-      "Prepare a Proof pack: one PDF with the chosen records and their photos, for an embassy, employer or insurer. Give " +
+      "Prepare a Document pack: one PDF with the chosen records and their photos, for an embassy, employer or insurer. Give " +
       "record_ids from list_records (locked records cannot be included). The user checks the choice and creates the PDF in the app.",
     input_schema: {
       type: "object",
@@ -41,7 +41,7 @@ module.exports = function build(h) {
       chosen.push(record);
     }
     if (!chosen.length) {
-      return { error: locked ? "Locked records cannot go in a Proof pack." : "None of those ids is a record. Call list_records first." };
+      return { error: locked ? "Locked records cannot go in a Document pack." : "None of those ids is a record. Call list_records first." };
     }
     const failed = pushAction(actions, {
       type: "proof_pack",
@@ -53,7 +53,7 @@ module.exports = function build(h) {
       status: "card_ready",
       records: chosen.length,
       locked_left_out: locked,
-      note: "The user sees the records with an Open button; Proof pack opens with them chosen and they create the PDF there. Say what is in it in a few words.",
+      note: "The user sees the records with an Open button; Document pack opens with them chosen and they create the PDF there. Say what is in it in a few words.",
     };
   }
 
@@ -67,7 +67,7 @@ module.exports = function build(h) {
   }
 
   const GUIDE = [
-    "Proof pack: when the user needs documents together for someone (an embassy, employer, landlord or insurer), find them with list_records and call propose_proof_pack. Proof pack is on paid plans.",
+    "Document pack: when the user needs documents together for someone (an embassy, employer, landlord or insurer), find them with list_records and call propose_proof_pack. Document pack is on paid plans.",
   ];
 
   return { TOOLS, NAMES, run, step, GUIDE, proposeProofPack };

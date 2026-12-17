@@ -4651,5 +4651,8 @@
   "assistantDoneAdded": "Lagt til",
   "assistantDoneUpdated": "Oppdatert",
   "assistantDoneRenewed": "Fornya",
-  "assistantDoneRemoved": "Fjerna"
+  "assistantDoneRemoved": "Fjerna",
+  "updateDialogTitle": "Ein ny versjon er tilgjengeleg",
+  "updateDialogBody": "Ein ny versjon av Vaultara er klar. Oppdater no for å få dei nyaste forbetringane og rettingane. Oppføringane dine blir ståande nøyaktig som dei er.",
+  "updateDialogAction": "Oppdater"
 }

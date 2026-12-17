@@ -13,7 +13,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:package_info_plus/package_info_plus.dart';
 import 'package:vaultara/core/theme/app_brand.dart';
 import 'package:vaultara/core/theme/app_buttons.dart';
 import 'package:vaultara/core/theme/app_themes.dart';
@@ -23,7 +22,6 @@ import 'package:vaultara/features/insights/data/models/smart_insight_kind.dart';
 import 'package:vaultara/features/insights/logic/insight_tone.dart';
 import 'package:vaultara/features/insights/view/widgets/insight_pill_button.dart';
 import 'package:vaultara/features/insights/view/widgets/smart_insight_page.dart';
-import 'package:vaultara/features/profile/view/widgets/app_version_line.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 const lightFill = AppBrand.blueTint;
@@ -226,44 +224,10 @@ void main() {
   });
 
   group('Build number on Profile', () {
-    setUp(() {
-      PackageInfo.setMockInitialValues(
-        appName: 'Vaultara',
-        packageName: 'com.vorkalis.vaultara',
-        version: '0.9.0',
-        buildNumber: '58',
-        buildSignature: '',
-      );
-    });
-
-    for (final c in const [
-      ['en', 'Version 0.9.0 (58)'],
-      ['de', 'Version 0.9.0 (58)'],
-      ['es', 'Versión 0.9.0 (58)'],
-      ['ja', 'バージョン 0.9.0 (58)'],
-    ]) {
-      testWidgets('shows "${c[1]}" in ${c[0]}', (tester) async {
-        await tester.pumpWidget(
-            app(AppThemes.light(), const AppVersionLine(), locale: Locale(c[0])));
-        await tester.pumpAndSettle();
-        expect(find.text(c[1]), findsOneWidget);
-      });
-    }
-
-    test('without a build number it shows only the version', () {
-      final info = PackageInfo(
-        appName: 'Vaultara',
-        packageName: 'x',
-        version: '0.9.0',
-        buildNumber: '',
-      );
-      expect(AppVersionLine.label(info), '0.9.0');
-    });
-
-    test('Profile shows the line under Sign out', () {
+    test('Profile no longer shows the version line', () {
       final profile = File('lib/features/profile/view/profile_screen.dart').readAsStringSync();
-      expect(profile.indexOf('const AppVersionLine()'),
-          greaterThan(profile.indexOf('const SignOutButton()')));
+      expect(profile, isNot(contains('AppVersionLine')));
+      expect(File('lib/features/profile/view/widgets/app_version_line.dart').existsSync(), isFalse);
     });
   });
 

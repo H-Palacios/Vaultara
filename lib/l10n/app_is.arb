@@ -4656,5 +4656,8 @@
   "assistantDoneAdded": "Bætt við",
   "assistantDoneUpdated": "Uppfært",
   "assistantDoneRenewed": "Endurnýjað",
-  "assistantDoneRemoved": "Fjarlægt"
+  "assistantDoneRemoved": "Fjarlægt",
+  "updateDialogTitle": "Ný útgáfa er í boði",
+  "updateDialogBody": "Ný útgáfa af Vaultara er tilbúin. Uppfærðu núna til að fá nýjustu endurbætur og lagfæringar. Færslurnar þínar haldast nákvæmlega eins og þær eru.",
+  "updateDialogAction": "Uppfæra"
 }

@@ -42,6 +42,7 @@ import 'package:vaultara/features/assistant/services/share_intake.dart';
 import 'package:vaultara/features/assistant/logic/share_intake_handler.dart';
 import 'package:vaultara/features/security/services/security_startup.dart';
 import 'package:vaultara/features/travel/services/passport_rule_sync.dart';
+import 'package:vaultara/features/app_update/logic/update_prompt.dart';
 
 const String kIsNewUserKey = 'isNewUser';
 const String kUserFirstNameKey = 'userFirstName';
@@ -101,6 +102,7 @@ class ShellState extends State<Shell> {
     unawaited(BackupRunner.runIfDue());
     _preload();
     _listenToPlan();
+    unawaited(_askToUpdate());
     TutorialController.instance.addListener(_onTutorialChanged);
     TutorialController.instance.register(TutorialStep.addRecordFab, fabKey);
   }
@@ -195,6 +197,15 @@ class ShellState extends State<Shell> {
       if (code == null) return;
       showJoinHouseholdSheet(context, initialCode: code);
     });
+  }
+
+  // A newer version on Google Play: ask once the app is up, never during a tutorial.
+  Future<void> _askToUpdate() async {
+    try {
+      await _planKnown.future.timeout(const Duration(seconds: 6));
+    } catch (_) {}
+    if (!mounted || tutorialActive) return;
+    await UpdatePrompt.maybeShow(context);
   }
 
   final Completer<void> _planKnown = Completer<void>();
