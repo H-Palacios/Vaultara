@@ -212,11 +212,12 @@ class ProofPack {
 
     final columns = <_Col>[
       _Col(loc.proofPackColRecord, 3.2, recordCell),
-      _Col(
-        loc.proofPackColHolder,
-        1.7,
-        (row, _) => cell(text(row.holder, size: 10)),
-      ),
+      if (model.showHolder)
+        _Col(
+          loc.proofPackColHolder,
+          1.7,
+          (row, _) => cell(text(row.holder, size: 10)),
+        ),
       if (model.showProvider)
         _Col(
           loc.detailsProvider,
@@ -306,7 +307,7 @@ class ProofPack {
               spacing: 22,
               runSpacing: 8,
               children: [
-                detail(loc.proofPackColHolder, row.holder),
+                if (model.showHolder) detail(loc.proofPackColHolder, row.holder),
                 if (row.provider != null)
                   detail(loc.detailsProvider, row.provider!),
                 if (row.number != null)

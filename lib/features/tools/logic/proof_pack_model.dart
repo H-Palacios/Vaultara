@@ -90,6 +90,10 @@ class ProofPackModel {
   bool get showCountry => rows.any((r) => r.country != null);
   bool get showNotes => rows.any((r) => r.note != null);
 
+  /// The Holder column only earns its place when two or more different
+  /// people hold records. With one person, "Prepared for" already says it.
+  bool get showHolder => rows.map((r) => r.holder).toSet().length > 1;
+
   static ProofPackModel from(
     List<TrackedItem> records,
     ProofPackOptions options, {
