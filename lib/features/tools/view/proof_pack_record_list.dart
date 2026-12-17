@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' show DateFormat;
 import 'package:vaultara/core/data/item_lifecycle_manager.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
@@ -166,11 +167,14 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
   ) {
     final ticked = widget.selected.contains(record.id);
     final days = RecordStatus.daysLeftFor(record.expiryDate);
-    final statusColor = days < 0
-        ? scheme.error
-        : (days <= ItemLifecycleManager.expiringThresholdDays
-              ? scheme.tertiary
-              : scheme.onSurfaceVariant);
+    // Same colour scale as the rest of the app: red expired, orange within
+    // a week, amber within the expiring-soon window.
+    final statusColor = days <= ItemLifecycleManager.expiringThresholdDays
+        ? RecordStatusColours.foreground(
+            RecordStatusColours.fromDaysLeft(days),
+            Theme.of(context).brightness,
+          )
+        : scheme.onSurfaceVariant;
     final provider = (record.provider ?? '').trim();
     final detail = <String>[
       if (provider.isNotEmpty) provider,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -21,6 +22,10 @@ class ImportRowTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
+    final needsCategoryColour = RecordStatusColours.foreground(
+      RecordStatusColours.urgent,
+      Theme.of(context).brightness,
+    );
 
     final Color accent;
     final IconData icon;
@@ -30,7 +35,7 @@ class ImportRowTile extends StatelessWidget {
         icon = Icons.check_circle_rounded;
         break;
       case ImportRowStatus.needsCategory:
-        accent = scheme.tertiary;
+        accent = needsCategoryColour;
         icon = Icons.help_rounded;
         break;
       case ImportRowStatus.skipped:
@@ -126,7 +131,7 @@ class ImportRowTile extends StatelessWidget {
                         fontSize: 12.5,
                         fontWeight: FontWeight.w700,
                         color: row.status == ImportRowStatus.needsCategory
-                            ? scheme.tertiary
+                            ? needsCategoryColour
                             : scheme.error,
                       ),
                     ),

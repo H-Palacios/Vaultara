@@ -8,6 +8,7 @@ import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
@@ -357,7 +358,10 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
           if (plan.needsCategoryCount > 0)
             _CountPill(
               text: loc.csvImportNeedsCategoryCount(plan.needsCategoryCount),
-              colour: scheme.tertiary,
+              colour: RecordStatusColours.foreground(
+                RecordStatusColours.urgent,
+                Theme.of(context).brightness,
+              ),
             ),
         ],
       ),
@@ -753,7 +757,12 @@ class _InfoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final tint = highlight ? scheme.tertiary : scheme.primary;
+    final tint = highlight
+        ? RecordStatusColours.foreground(
+            RecordStatusColours.urgent,
+            Theme.of(context).brightness,
+          )
+        : scheme.primary;
 
     return Container(
       padding: const EdgeInsets.all(14),

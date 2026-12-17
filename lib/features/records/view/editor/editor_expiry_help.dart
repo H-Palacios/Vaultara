@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/records/logic/expiry_dates.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -70,7 +71,12 @@ class EditorExpiryHelp extends StatelessWidget {
         if (status != null && status <= 0)
           note(
             status < 0 ? Icons.history_rounded : Icons.today_rounded,
-            status < 0 ? scheme.error : scheme.tertiary,
+            status < 0
+                ? scheme.error
+                : RecordStatusColours.foreground(
+                    RecordStatusColours.urgent,
+                    Theme.of(context).brightness,
+                  ),
             status < 0 ? loc.expiryAlreadyPassed : loc.expiryEndsToday,
           ),
         if (others.isNotEmpty) ...[
