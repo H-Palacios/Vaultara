@@ -6,6 +6,7 @@ import 'package:vaultara/features/assistant/data/assistant_v22_cards.dart';
 import 'package:vaultara/features/guides/data/renewal_plan.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/records/data/models/record_prefill.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
 import 'package:vaultara/features/travel/data/trip_purpose.dart';
@@ -351,6 +352,10 @@ class AssistantAction {
   final List<String> recordIds;
   final List<String> recordNames;
 
+  /// What Ask Ivy set on a Document pack card: its name, note and switches.
+  /// Only valid choices are kept, and only the ones that were given.
+  final Map<String, Object?> packChoices;
+
   /// A renewal plan card: the record's expiry date it was made for
   /// (YYYY-MM-DD), the country whose rules it follows, its steps, the
   /// official booking page, the fee and processing time as written there,
@@ -477,6 +482,7 @@ class AssistantAction {
     this.groupName,
     this.recordIds = const <String>[],
     this.recordNames = const <String>[],
+    this.packChoices = const <String, Object?>{},
     this.planExpiry,
     this.planCountry,
     this.planLivesIn,
@@ -1089,6 +1095,7 @@ class AssistantAction {
       type: AssistantActionType.proofPack,
       recordIds: ids,
       recordNames: names,
+      packChoices: ProofPackOptions.cleanChoices(raw['pack']),
     );
   }
 

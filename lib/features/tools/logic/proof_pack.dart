@@ -1,4 +1,5 @@
 import 'dart:typed_data';
+import 'dart:ui' show PlatformDispatcher;
 
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart' show DateFormat;
@@ -7,44 +8,28 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/attachment_repository.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/user_name.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
-import 'package:vaultara/features/records/logic/record_status.dart';
 import 'package:vaultara/features/sharing/pdf_export.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_photos.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// How a record stands, for the status label. The colours are muted so the
-/// PDF also reads well printed in black and white, and the label always
-/// carries the word.
-enum _PackStatus { valid, soon, expired }
+class _Col {
+  final String header;
+  final double flex;
+  final pw.Widget Function(PackRow row, int index) cell;
 
-class _PackEntry {
-  final String name;
-  final String holder;
-  final String expires;
-  final String statusLabel;
-  final _PackStatus status;
-  final List<String> lines;
-  final List<Uint8List> photos;
-  final bool skippedPdf;
-
-  const _PackEntry({
-    required this.name,
-    required this.holder,
-    required this.expires,
-    required this.statusLabel,
-    required this.status,
-    required this.lines,
-    required this.photos,
-    required this.skippedPdf,
-  });
+  const _Col(this.header, this.flex, this.cell);
 }
 
-/// The PDF someone sends to an employer, an embassy or an insurer: a quiet
-/// branded header, a summary table, then a card per record with its status
-/// and photos two across, and "Page 2 of 5 · Prepared with Vaultara" at the
-/// foot of every page. It makes no claim that Vaultara checked any document.
+/// The PDF someone sends to a landlord, an embassy, an employer or an
+/// insurer. A warm, quiet header with the pack's name and whose documents
+/// they are, a status line, one table with a row per record, then a page for
+/// each record that has photos, and "Page 2 of 5 · Prepared with Vaultara"
+/// at the foot of every page. It makes no claim that Vaultara checked any
+/// document.
 class ProofPack {
   const ProofPack._();
 
@@ -52,29 +37,44 @@ class ProofPack {
 
   static const PdfColor _ink = PdfColor.fromInt(0xFF1B2A41);
   static const PdfColor _accent = PdfColor.fromInt(0xFF2F5D9E);
-  static const PdfColor _muted = PdfColor.fromInt(0xFF5F6B7A);
-  static const PdfColor _line = PdfColor.fromInt(0xFFD9DEE5);
-  static const PdfColor _panel = PdfColor.fromInt(0xFFF4F6F9);
+  static const PdfColor _muted = PdfColor.fromInt(0xFF666055);
+  static const PdfColor _line = PdfColor.fromInt(0xFFE3DED3);
+  static const PdfColor _panel = PdfColor.fromInt(0xFFF8F5EE);
 
-  static PdfColor _statusInk(_PackStatus s) => switch (s) {
-    _PackStatus.valid => const PdfColor.fromInt(0xFF2E6B3F),
-    _PackStatus.soon => const PdfColor.fromInt(0xFF7A5A00),
-    _PackStatus.expired => const PdfColor.fromInt(0xFF9B2C2C),
+  /// Countries that use US Letter paper. Everyone else gets A4.
+  static const Set<String> _letterCountries = <String>{
+    'US', 'CA', 'MX', 'PH', 'CL', 'CO', 'VE', 'CR', 'DO', 'GT', 'PA', 'PR', //
+    'NI', 'SV', 'HN', 'BZ', 'BO',
   };
 
-  static PdfColor _statusFill(_PackStatus s) => switch (s) {
-    _PackStatus.valid => const PdfColor.fromInt(0xFFE6F1E9),
-    _PackStatus.soon => const PdfColor.fromInt(0xFFF7EFD9),
-    _PackStatus.expired => const PdfColor.fromInt(0xFFF6E3E3),
+  static PdfPageFormat pageFormatFor(String? countryCode) {
+    final code = (countryCode ?? '').toUpperCase();
+    return _letterCountries.contains(code)
+        ? PdfPageFormat.letter
+        : PdfPageFormat.a4;
+  }
+
+  static PdfColor _statusInk(PackStatus s) => switch (s) {
+    PackStatus.valid => const PdfColor.fromInt(0xFF2E6B3F),
+    PackStatus.soon => const PdfColor.fromInt(0xFF7A5A00),
+    PackStatus.expired => const PdfColor.fromInt(0xFF9B2C2C),
+  };
+
+  static PdfColor _statusFill(PackStatus s) => switch (s) {
+    PackStatus.valid => const PdfColor.fromInt(0xFFE6F1E9),
+    PackStatus.soon => const PdfColor.fromInt(0xFFF7EFD9),
+    PackStatus.expired => const PdfColor.fromInt(0xFFF6E3E3),
   };
 
   /// Builds the pack. A report such as the lost wallet one passes its own
   /// [title], a few [intro] lines for the top of the first page, and a
-  /// [notes] line per record id, such as "Blocked".
+  /// [notes] line per record id, such as "Blocked"; with no [options] it
+  /// shows only the basics, as it always has.
   static Future<Uint8List> build(
     BuildContext context,
     List<TrackedItem> records, {
     required bool includePhotos,
+    ProofPackOptions options = ProofPackOptions.plain,
     String? title,
     List<String> intro = const <String>[],
     Map<String, String> notes = const <String, String>{},
@@ -86,8 +86,11 @@ class ProofPack {
         PdfExport.isRtlLanguage(locale.languageCode);
     final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
     final ownName = UserName.first;
+    final format = pageFormatFor(
+      PlatformDispatcher.instance.locale.countryCode ?? locale.countryCode,
+    );
 
-    final heading = title ?? loc.proofPackTitle;
+    final heading = title ?? options.titleOr(loc.proofPackTitle);
     final prepared = loc.proofPackPrepared(dateFormat.format(DateTime.now()));
     final skippedNote = loc.proofPackPdfSkipped;
 
@@ -102,116 +105,155 @@ class ProofPack {
           ),
     };
 
-    final entries = <_PackEntry>[];
-    for (final r in records) {
-      final group = groups[r.subcategoryName] ?? '';
-      final holder =
-          PeopleRepository.byId(r.holderId)?.name ??
-          (ownName.isEmpty ? '-' : ownName);
-      final days = RecordStatus.daysLeftFor(r.expiryDate);
-      final status = days < 0
-          ? _PackStatus.expired
-          : (days <= 30 ? _PackStatus.soon : _PackStatus.valid);
-      final note = r.id == null ? null : notes[r.id];
+    final model = ProofPackModel.from(
+      records,
+      options,
+      loc: loc,
+      dateFormat: dateFormat,
+      ownName: ownName,
+      groupLabel: (r) => groups[r.subcategoryName] ?? '',
+      reportNotes: notes,
+    );
 
-      final photos = <Uint8List>[];
-      var skipped = false;
-      for (final a in r.attachments) {
-        if (!a.isImage) {
-          skipped = true;
-          continue;
+    // Photos, made small enough to send. One that cannot be read is left out
+    // rather than stopping the whole pack.
+    final photos = <String, List<pw.MemoryImage>>{};
+    if (includePhotos && options.photos) {
+      for (var i = 0; i < records.length; i++) {
+        final r = records[i];
+        final list = <pw.MemoryImage>[];
+        for (final a in r.attachments) {
+          if (!a.isImage) continue;
+          final bytes = await AttachmentRepository.bytesFor(a);
+          if (bytes == null) continue;
+          final small = await ProofPackPhotos.shrink(
+            bytes,
+            smaller: options.smaller,
+          );
+          try {
+            list.add(pw.MemoryImage(small));
+          } catch (_) {
+            // A format the PDF cannot hold.
+          }
         }
-        if (!includePhotos) continue;
-        final bytes = await AttachmentRepository.bytesFor(a);
-        if (bytes != null) photos.add(bytes);
+        photos[r.id ?? 'n$i'] = list;
       }
-      entries.add(
-        _PackEntry(
-          name: r.name,
-          holder: holder,
-          expires: dateFormat.format(r.expiryDate),
-          statusLabel: RecordStatus.labelFor(days, loc),
-          status: status,
-          lines: [
-            if (group.isNotEmpty) group,
-            loc.proofPackExpires(dateFormat.format(r.expiryDate)),
-            if (PeopleRepository.byId(r.holderId) != null) holder,
-            if (note != null && note.isNotEmpty) note,
-          ],
-          photos: photos,
-          skippedPdf: skipped,
-        ),
-      );
     }
+    List<pw.MemoryImage> photosOf(PackRow row) =>
+        photos[row.id] ?? const <pw.MemoryImage>[];
 
     final theme = await PdfExport.themeFor(locale);
     final direction = rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
     final doc = pw.Document(title: heading, author: 'Vaultara');
 
-    pw.Widget statusPill(_PackEntry e) => pw.Container(
-      padding: const pw.EdgeInsets.symmetric(horizontal: 7, vertical: 2.5),
-      decoration: pw.BoxDecoration(
-        color: _statusFill(e.status),
-        borderRadius: pw.BorderRadius.circular(8),
-        border: pw.Border.all(color: _statusInk(e.status), width: 0.6),
+    pw.Widget pill(String text, PackStatus? status) {
+      final ink = status == null ? _muted : _statusInk(status);
+      return pw.Container(
+        padding: const pw.EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+        decoration: pw.BoxDecoration(
+          color: status == null ? _panel : _statusFill(status),
+          borderRadius: pw.BorderRadius.circular(9),
+          border: pw.Border.all(color: status == null ? _line : ink, width: 0.6),
+        ),
+        child: pw.Text(
+          text,
+          style: pw.TextStyle(
+            fontSize: 9,
+            fontWeight: pw.FontWeight.bold,
+            color: ink,
+          ),
+        ),
+      );
+    }
+
+    pw.Widget cell(pw.Widget child) => pw.Padding(
+      padding: const pw.EdgeInsets.symmetric(horizontal: 6, vertical: 6),
+      child: child,
+    );
+
+    pw.Widget text(
+      String value, {
+      double size = 10.5,
+      PdfColor color = _ink,
+      bool bold = false,
+    }) => pw.Text(
+      value,
+      style: pw.TextStyle(
+        fontSize: size,
+        color: color,
+        fontWeight: bold ? pw.FontWeight.bold : pw.FontWeight.normal,
       ),
-      child: pw.Text(
-        e.statusLabel,
-        style: pw.TextStyle(
-          fontSize: 8.5,
-          fontWeight: pw.FontWeight.bold,
-          color: _statusInk(e.status),
+    );
+
+    // Which records get a page of their own: the ones with photos.
+    final pageRows = <int>[
+      for (var i = 0; i < model.rows.length; i++)
+        if (photosOf(model.rows[i]).isNotEmpty) i,
+    ];
+
+    pw.Widget recordCell(PackRow row, int index) {
+      final name = text(row.name, size: 11, bold: true);
+      return cell(
+        pw.Column(
+          crossAxisAlignment: pw.CrossAxisAlignment.start,
+          children: [
+            pageRows.contains(index)
+                ? pw.Link(destination: 'rec$index', child: name)
+                : name,
+            if (row.kind.isNotEmpty)
+              text(row.kind, size: 8.5, color: _muted),
+            if (row.extra != null && row.extra!.isNotEmpty)
+              text(row.extra!, size: 9, color: _ink),
+            if (row.hasPdfFile) text(skippedNote, size: 7.5, color: _muted),
+          ],
+        ),
+      );
+    }
+
+    final columns = <_Col>[
+      _Col(loc.proofPackColRecord, 3.2, recordCell),
+      _Col(
+        loc.proofPackColHolder,
+        1.7,
+        (row, _) => cell(text(row.holder, size: 10)),
+      ),
+      if (model.showProvider)
+        _Col(
+          loc.detailsProvider,
+          1.8,
+          (row, _) => cell(text(row.provider ?? '', size: 10)),
+        ),
+      if (model.showNumber)
+        _Col(
+          loc.proofPackColNumber,
+          1.8,
+          (row, _) => cell(text(row.number ?? '', size: 10)),
+        ),
+      if (model.showCountry)
+        _Col(
+          loc.detailsCountry,
+          1.5,
+          (row, _) => cell(text(row.country ?? '', size: 10)),
+        ),
+      _Col(
+        loc.proofPackColExpires,
+        1.6,
+        (row, _) => cell(text(row.expires, size: 10)),
+      ),
+      _Col(
+        loc.proofPackColStatus,
+        2.0,
+        (row, _) => cell(
+          pw.Align(
+            alignment: pw.Alignment.centerLeft,
+            child: pill(row.statusLabel, row.status),
+          ),
         ),
       ),
-    );
+    ];
 
-    pw.Widget cell(String text, {bool head = false, pw.Widget? child}) =>
-        pw.Padding(
-          padding: const pw.EdgeInsets.symmetric(horizontal: 6, vertical: 5),
-          child:
-              child ??
-              pw.Text(
-                text,
-                maxLines: 2,
-                style: pw.TextStyle(
-                  fontSize: head ? 8.5 : 9.5,
-                  fontWeight: head ? pw.FontWeight.bold : pw.FontWeight.normal,
-                  color: head ? _muted : _ink,
-                ),
-              ),
-        );
-
-    pw.Widget photoRow(List<Uint8List> pair) => pw.Padding(
-      padding: const pw.EdgeInsets.only(top: 8),
-      child: pw.Row(
-        crossAxisAlignment: pw.CrossAxisAlignment.start,
-        children: [
-          for (var i = 0; i < 2; i++) ...[
-            if (i > 0) pw.SizedBox(width: 10),
-            pw.Expanded(
-              child: i < pair.length
-                  ? pw.Container(
-                      height: 230,
-                      padding: const pw.EdgeInsets.all(4),
-                      decoration: pw.BoxDecoration(
-                        border: pw.Border.all(color: _line, width: 0.6),
-                        borderRadius: pw.BorderRadius.circular(6),
-                      ),
-                      child: pw.Center(
-                        child: pw.Image(
-                          pw.MemoryImage(pair[i]),
-                          fit: pw.BoxFit.contain,
-                        ),
-                      ),
-                    )
-                  : pw.SizedBox(),
-            ),
-          ],
-        ],
-      ),
-    );
-
-    pw.Widget recordHeader(_PackEntry e) => pw.Container(
+    pw.Widget panel(List<pw.Widget> children) => pw.Container(
+      width: double.infinity,
       padding: const pw.EdgeInsets.all(12),
       decoration: pw.BoxDecoration(
         color: _panel,
@@ -220,45 +262,103 @@ class ProofPack {
       ),
       child: pw.Column(
         crossAxisAlignment: pw.CrossAxisAlignment.start,
-        children: [
-          pw.Row(
-            crossAxisAlignment: pw.CrossAxisAlignment.start,
-            children: [
-              pw.Expanded(
-                child: pw.Text(
-                  e.name,
-                  style: pw.TextStyle(
-                    fontSize: 13.5,
-                    fontWeight: pw.FontWeight.bold,
-                    color: _ink,
-                  ),
-                ),
-              ),
-              pw.SizedBox(width: 8),
-              statusPill(e),
-            ],
-          ),
-          pw.SizedBox(height: 4),
-          pw.Text(
-            e.lines.join('   ·   '),
-            style: const pw.TextStyle(fontSize: 9.5, color: _muted),
-          ),
-          if (e.skippedPdf) ...[
-            pw.SizedBox(height: 3),
-            pw.Text(
-              skippedNote,
-              style: const pw.TextStyle(fontSize: 8.5, color: _muted),
-            ),
-          ],
-        ],
+        children: children,
       ),
     );
+
+    pw.Widget detail(String label, String value) => pw.Column(
+      crossAxisAlignment: pw.CrossAxisAlignment.start,
+      children: [
+        text(label, size: 8, color: _muted),
+        pw.SizedBox(height: 1.5),
+        text(value, size: 10.5),
+      ],
+    );
+
+    // The page for one record: its details, then its photos one under the
+    // other, as large as the page allows.
+    List<pw.Widget> recordPage(PackRow row, int index) {
+      final images = photosOf(row);
+      final photoHeight = format.height - 360;
+      return [
+        pw.NewPage(),
+        pw.Anchor(
+          name: 'rec$index',
+          child: panel([
+            pw.Row(
+              crossAxisAlignment: pw.CrossAxisAlignment.start,
+              children: [
+                pw.Expanded(child: text(row.name, size: 15, bold: true)),
+                pw.SizedBox(width: 8),
+                pill(row.statusLabel, row.status),
+              ],
+            ),
+            if (row.kind.isNotEmpty) ...[
+              pw.SizedBox(height: 3),
+              text(row.kind, size: 9.5, color: _muted),
+            ],
+            if (row.extra != null && row.extra!.isNotEmpty) ...[
+              pw.SizedBox(height: 3),
+              text(row.extra!, size: 10),
+            ],
+            pw.SizedBox(height: 10),
+            pw.Wrap(
+              spacing: 22,
+              runSpacing: 8,
+              children: [
+                detail(loc.proofPackColHolder, row.holder),
+                if (row.provider != null)
+                  detail(loc.detailsProvider, row.provider!),
+                if (row.number != null)
+                  detail(loc.proofPackColNumber, row.number!),
+                if (row.country != null)
+                  detail(loc.detailsCountry, row.country!),
+                detail(loc.proofPackColExpires, row.expires),
+              ],
+            ),
+            if (row.note != null) ...[
+              pw.SizedBox(height: 8),
+              detail(loc.editorNotes, row.note!),
+            ],
+            if (row.hasPdfFile) ...[
+              pw.SizedBox(height: 6),
+              text(skippedNote, size: 8.5, color: _muted),
+            ],
+          ]),
+        ),
+        for (var p = 0; p < images.length; p++) ...[
+          pw.SizedBox(height: 10),
+          pw.Container(
+            height: photoHeight,
+            width: double.infinity,
+            padding: const pw.EdgeInsets.all(4),
+            decoration: pw.BoxDecoration(
+              border: pw.Border.all(color: _line, width: 0.6),
+              borderRadius: pw.BorderRadius.circular(6),
+            ),
+            child: pw.Center(
+              child: pw.Image(images[p], fit: pw.BoxFit.contain),
+            ),
+          ),
+          if (images.length > 1)
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(top: 3),
+              child: text('${p + 1} / ${images.length}', size: 8, color: _muted),
+            ),
+        ],
+      ];
+    }
+
+    final notesOnly = <int>[
+      for (var i = 0; i < model.rows.length; i++)
+        if (model.rows[i].note != null && !pageRows.contains(i)) i,
+    ];
 
     doc.addPage(
       pw.MultiPage(
         theme: theme,
         textDirection: direction,
-        pageFormat: PdfPageFormat.a4,
+        pageFormat: format,
         margin: const pw.EdgeInsets.fromLTRB(40, 36, 40, 32),
         header: (ctx) {
           if (ctx.pageNumber > 1) {
@@ -313,24 +413,16 @@ class ProofPack {
                     child: pw.Text(
                       heading,
                       style: pw.TextStyle(
-                        fontSize: 22,
+                        fontSize: 24,
                         fontWeight: pw.FontWeight.bold,
                         color: _ink,
                       ),
                     ),
                   ),
-                  pw.Column(
-                    crossAxisAlignment: pw.CrossAxisAlignment.end,
-                    children: [
-                      pw.Text(
-                        prepared,
-                        style: const pw.TextStyle(fontSize: 9.5, color: _muted),
-                      ),
-                      pw.Text(
-                        loc.expiryTimelineDetailCount(entries.length),
-                        style: const pw.TextStyle(fontSize: 9.5, color: _muted),
-                      ),
-                    ],
+                  pw.SizedBox(width: 12),
+                  pw.Text(
+                    prepared,
+                    style: const pw.TextStyle(fontSize: 9.5, color: _muted),
                   ),
                 ],
               ),
@@ -346,44 +438,77 @@ class ProofPack {
           decoration: const pw.BoxDecoration(
             border: pw.Border(top: pw.BorderSide(color: _line, width: 0.6)),
           ),
-          child: pw.Text(
-            loc.proofPackFooter(ctx.pageNumber, ctx.pagesCount),
-            style: const pw.TextStyle(fontSize: 8.5, color: _muted),
+          child: pw.Column(
+            crossAxisAlignment: pw.CrossAxisAlignment.start,
+            children: [
+              text(
+                loc.proofPackFooter(ctx.pageNumber, ctx.pagesCount),
+                size: 8.5,
+                color: _muted,
+              ),
+              if (options.disclaimer) ...[
+                pw.SizedBox(height: 2),
+                text(loc.proofPackDisclaimer, size: 8, color: _muted),
+              ],
+            ],
           ),
         ),
         build: (_) => [
           if (intro.isNotEmpty) ...[
-            pw.Container(
-              width: double.infinity,
-              padding: const pw.EdgeInsets.all(12),
-              decoration: pw.BoxDecoration(
-                color: _panel,
-                borderRadius: pw.BorderRadius.circular(8),
-                border: pw.Border.all(color: _line, width: 0.6),
-              ),
-              child: pw.Column(
-                crossAxisAlignment: pw.CrossAxisAlignment.start,
-                children: [
-                  for (final line in intro)
-                    pw.Padding(
-                      padding: const pw.EdgeInsets.only(bottom: 3),
-                      child: pw.Text(
-                        line,
-                        style: const pw.TextStyle(fontSize: 10.5, color: _ink),
+            panel([
+              for (final line in intro)
+                pw.Padding(
+                  padding: const pw.EdgeInsets.only(bottom: 3),
+                  child: text(line),
+                ),
+            ]),
+            pw.SizedBox(height: 14),
+          ],
+          if (options.disclaimer && model.preparedFor.isNotEmpty) ...[
+            text(
+              loc.proofPackPreparedFor(model.preparedFor),
+              size: 12,
+              bold: true,
+            ),
+            pw.SizedBox(height: 8),
+          ],
+          if (options.note.trim().isNotEmpty) ...[
+            panel([text(options.note.trim())]),
+            pw.SizedBox(height: 12),
+          ],
+          pw.Wrap(
+            spacing: 6,
+            runSpacing: 6,
+            children: [for (final p in model.summary) pill(p.label, p.status)],
+          ),
+          pw.SizedBox(height: 16),
+          if (pageRows.length >= 2) ...[
+            text(loc.proofPackContents, size: 9, color: _muted, bold: true),
+            pw.SizedBox(height: 4),
+            pw.Wrap(
+              spacing: 14,
+              runSpacing: 4,
+              children: [
+                for (final i in pageRows)
+                  pw.Link(
+                    destination: 'rec$i',
+                    child: pw.Text(
+                      model.rows[i].name,
+                      style: pw.TextStyle(
+                        fontSize: 10,
+                        color: _accent,
+                        decoration: pw.TextDecoration.underline,
                       ),
                     ),
-                ],
-              ),
+                  ),
+              ],
             ),
             pw.SizedBox(height: 16),
           ],
-          // The summary table.
           pw.Table(
-            columnWidths: const {
-              0: pw.FlexColumnWidth(3.2),
-              1: pw.FlexColumnWidth(2),
-              2: pw.FlexColumnWidth(1.7),
-              3: pw.FlexColumnWidth(2),
+            columnWidths: {
+              for (var i = 0; i < columns.length; i++)
+                i: pw.FlexColumnWidth(columns[i].flex),
             },
             border: const pw.TableBorder(
               horizontalInside: pw.BorderSide(color: _line, width: 0.6),
@@ -393,45 +518,34 @@ class ProofPack {
               pw.TableRow(
                 decoration: const pw.BoxDecoration(color: _panel),
                 children: [
-                  cell(loc.proofPackColRecord, head: true),
-                  cell(loc.proofPackColHolder, head: true),
-                  cell(loc.proofPackColExpires, head: true),
-                  cell(loc.proofPackColStatus, head: true),
+                  for (final c in columns)
+                    cell(text(c.header, size: 8.5, color: _muted, bold: true)),
                 ],
               ),
-              for (final e in entries)
+              for (var r = 0; r < model.rows.length; r++)
                 pw.TableRow(
                   verticalAlignment: pw.TableCellVerticalAlignment.middle,
-                  children: [
-                    cell(e.name),
-                    cell(e.holder),
-                    cell(e.expires),
-                    cell(
-                      '',
-                      child: pw.Align(
-                        alignment: pw.Alignment.centerLeft,
-                        child: statusPill(e),
-                      ),
-                    ),
-                  ],
+                  children: [for (final c in columns) c.cell(model.rows[r], r)],
                 ),
             ],
           ),
-          pw.SizedBox(height: 22),
-          // A card per record. The heading and its first row of photos stay
-          // together, so a heading is never left alone at the foot of a page.
-          for (final e in entries) ...[
-            pw.Column(
-              crossAxisAlignment: pw.CrossAxisAlignment.start,
-              children: [
-                recordHeader(e),
-                if (e.photos.isNotEmpty) photoRow(e.photos.take(2).toList()),
-              ],
-            ),
-            for (var i = 2; i < e.photos.length; i += 2)
-              photoRow(e.photos.skip(i).take(2).toList()),
+          if (notesOnly.isNotEmpty) ...[
             pw.SizedBox(height: 18),
+            text(loc.editorNotes, size: 9, color: _muted, bold: true),
+            pw.SizedBox(height: 4),
+            for (final i in notesOnly)
+              pw.Padding(
+                padding: const pw.EdgeInsets.only(bottom: 5),
+                child: pw.Wrap(
+                  spacing: 6,
+                  children: [
+                    text(model.rows[i].name, size: 10, bold: true),
+                    text(model.rows[i].note!, size: 10),
+                  ],
+                ),
+              ),
           ],
+          for (final i in pageRows) ...recordPage(model.rows[i], i),
         ],
       ),
     );

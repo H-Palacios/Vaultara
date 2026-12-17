@@ -976,9 +976,71 @@ class AssistantActionPreview {
           after: names.join('\n'),
           wide: true,
         ),
+        ..._packChoiceRows(loc, action.packChoices),
       ],
       note: loc.proofPackSubtitle,
     );
+  }
+
+  /// What Ask Ivy chose for the pack: its name, its note, what to show, and
+  /// what to hide. Nothing is listed that Ivy did not set.
+  static List<AssistantChangeRow> _packChoiceRows(
+    AppLocalizations loc,
+    Map<String, Object?> choices,
+  ) {
+    final rows = <AssistantChangeRow>[];
+    final name = choices['name'];
+    if (name is String) {
+      rows.add(AssistantChangeRow(label: loc.proofPackNameLabel, after: name));
+    }
+    final note = choices['note'];
+    if (note is String) {
+      rows.add(
+        AssistantChangeRow(
+          label: loc.proofPackNoteLabel,
+          after: note,
+          wide: true,
+        ),
+      );
+    }
+    final labels = <String, String>{
+      'provider': loc.detailsProvider,
+      'country': loc.detailsCountry,
+      'notes': loc.editorNotes,
+      'photos': loc.proofPackPhotos,
+    };
+    final shown = <String>[
+      for (final e in labels.entries)
+        if (choices[e.key] == true) e.value,
+      if (choices['smaller'] == true) loc.proofPackSmaller,
+    ];
+    if (shown.isNotEmpty) {
+      rows.add(
+        AssistantChangeRow(
+          label: loc.proofPackIncludeTitle,
+          after: shown.join(', '),
+          wide: true,
+        ),
+      );
+    }
+    for (final e in labels.entries) {
+      if (choices[e.key] == false) {
+        rows.add(
+          AssistantChangeRow(label: e.value, after: loc.proofPackNumbersHidden),
+        );
+      }
+    }
+    final numbers = choices['numbers'];
+    final modeLabel = switch (numbers) {
+      'hidden' => loc.proofPackNumbersHidden,
+      'masked' => loc.proofPackNumbersMasked,
+      'full' => loc.proofPackNumbersFull,
+      _ => null,
+    };
+    if (modeLabel != null) {
+      rows.add(AssistantChangeRow(label: loc.detailsReference, after: modeLabel));
+    }
+    return rows;
   }
 
   /// The new pet's name, with its type, birthday, microchip, registry and

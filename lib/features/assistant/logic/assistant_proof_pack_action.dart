@@ -16,7 +16,10 @@ class AssistantProofPackAction {
     if (action.recordIds.isEmpty) return AssistantApplyResult.failed;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => ProofPackScreen(initialSelected: action.recordIds),
+        builder: (_) => ProofPackScreen(
+          initialSelected: action.recordIds,
+          initialChoices: action.packChoices,
+        ),
       ),
     );
     return AssistantApplyResult.opened;

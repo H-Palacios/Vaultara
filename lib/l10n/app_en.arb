@@ -15044,5 +15044,107 @@
   "proofPackSaveError": "Could not save the PDF. Try again.",
   "@proofPackSaveError": {
     "description": "Message when the Proof pack PDF could not be saved on the phone."
+  },
+  "proofPackNameLabel": "Name of this pack",
+  "@proofPackNameLabel": {
+    "description": "Label of the field for the name of a Document pack."
+  },
+  "proofPackNoteLabel": "Note for the reader (optional)",
+  "@proofPackNoteLabel": {
+    "description": "Label of the optional note field on a Document pack."
+  },
+  "proofPackPurposeRental": "Rental application",
+  "@proofPackPurposeRental": {
+    "description": "Quick choice that fills in the name of a Document pack."
+  },
+  "proofPackPurposeVisa": "Visa application",
+  "@proofPackPurposeVisa": {
+    "description": "Quick choice that fills in the name of a Document pack."
+  },
+  "proofPackPurposeInsurance": "Insurance claim",
+  "@proofPackPurposeInsurance": {
+    "description": "Quick choice that fills in the name of a Document pack."
+  },
+  "proofPackPurposeJob": "Job application",
+  "@proofPackPurposeJob": {
+    "description": "Quick choice that fills in the name of a Document pack."
+  },
+  "proofPackPurposeSchool": "School enrolment",
+  "@proofPackPurposeSchool": {
+    "description": "Quick choice that fills in the name of a Document pack."
+  },
+  "proofPackIncludeTitle": "What to include",
+  "@proofPackIncludeTitle": {
+    "description": "Heading above the switches that choose what a Document pack shows."
+  },
+  "proofPackNumbersHidden": "Hidden",
+  "@proofPackNumbersHidden": {
+    "description": "Reference numbers are left out of the PDF."
+  },
+  "proofPackNumbersMasked": "Masked",
+  "@proofPackNumbersMasked": {
+    "description": "Reference numbers show only their last four characters."
+  },
+  "proofPackNumbersFull": "Full",
+  "@proofPackNumbersFull": {
+    "description": "Reference numbers show in full."
+  },
+  "proofPackPresetEverything": "Everything",
+  "@proofPackPresetEverything": {
+    "description": "Quick choice: photos, provider, country and masked numbers, no notes."
+  },
+  "proofPackPresetSafe": "Safe summary",
+  "@proofPackPresetSafe": {
+    "description": "Quick choice: no photos and no numbers."
+  },
+  "proofPackSmaller": "Smaller file",
+  "@proofPackSmaller": {
+    "description": "Switch that makes the photos smaller so the file is easier to send."
+  },
+  "proofPackPhotosWarning": "Photos of your documents are included. Only send this file to people you trust.",
+  "@proofPackPhotosWarning": {
+    "description": "Warning under the photos switch."
+  },
+  "proofPackSizeEstimate": "Photos: {count} · about {size}",
+  "@proofPackSizeEstimate": {
+    "description": "Rough size of the PDF. count is a number, size is such as 1.2 MB.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "proofPackPreparedFor": "Prepared for {name}",
+  "@proofPackPreparedFor": {
+    "description": "Line in the PDF with the name of the person the documents belong to.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "proofPackColNumber": "Number",
+  "@proofPackColNumber": {
+    "description": "Column heading in the PDF for the reference number."
+  },
+  "proofPackDisclaimer": "Details entered by the holder. Check the attached documents for the original.",
+  "@proofPackDisclaimer": {
+    "description": "Line at the foot of every page of the PDF."
+  },
+  "proofPackContents": "Contents",
+  "@proofPackContents": {
+    "description": "Heading of the list of links to each record page in the PDF."
+  },
+  "proofPackFileSize": "File size: {size}",
+  "@proofPackFileSize": {
+    "description": "Size of the finished PDF under its preview. size is such as 1.2 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
   }
 }
