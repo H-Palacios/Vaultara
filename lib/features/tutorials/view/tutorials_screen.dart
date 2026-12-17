@@ -250,7 +250,7 @@ class _PlanChip extends StatelessWidget {
             : _Chip(
                 icon: Icons.workspace_premium_rounded,
                 text: planName(t, plan),
-                colour: scheme.tertiary,
+                colour: scheme.primary,
               );
       },
     );

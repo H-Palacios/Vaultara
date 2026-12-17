@@ -84,7 +84,7 @@ class ForwardInboxTile extends StatelessWidget {
                           loc.forwardFromFile(file),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: TextStyle(color: scheme.tertiary),
+                          style: TextStyle(color: scheme.onSecondaryContainer),
                         ),
                       ],
                     ],

@@ -389,7 +389,7 @@ class _RenewSheetState extends State<_RenewSheet> {
                       vertical: 10,
                     ),
                     decoration: BoxDecoration(
-                      color: scheme.tertiaryContainer.withValues(alpha: 0.5),
+                      color: scheme.secondaryContainer,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Row(
@@ -398,7 +398,7 @@ class _RenewSheetState extends State<_RenewSheet> {
                         Icon(
                           Icons.trending_up_rounded,
                           size: 18,
-                          color: scheme.onTertiaryContainer,
+                          color: scheme.onSecondaryContainer,
                         ),
                         const SizedBox(width: 8),
                         Expanded(
@@ -413,7 +413,7 @@ class _RenewSheetState extends State<_RenewSheet> {
                             ),
                             style: TextStyle(
                               fontSize: 12.5,
-                              color: scheme.onTertiaryContainer,
+                              color: scheme.onSecondaryContainer,
                             ),
                           ),
                         ),

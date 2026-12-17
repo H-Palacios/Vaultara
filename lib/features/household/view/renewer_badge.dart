@@ -38,7 +38,7 @@ class RenewerBadge extends StatelessWidget {
         final chip = Container(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
           decoration: BoxDecoration(
-            color: scheme.tertiary.withValues(alpha: 0.12),
+            color: scheme.secondaryContainer,
             borderRadius: BorderRadius.circular(999),
           ),
           child: Row(
@@ -47,7 +47,7 @@ class RenewerBadge extends StatelessWidget {
               Icon(
                 Icons.assignment_ind_rounded,
                 size: 12,
-                color: scheme.tertiary,
+                color: scheme.onSecondaryContainer,
               ),
               const SizedBox(width: 4),
               Flexible(
@@ -58,7 +58,7 @@ class RenewerBadge extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 10.5,
                     fontWeight: FontWeight.w800,
-                    color: scheme.tertiary,
+                    color: scheme.onSecondaryContainer,
                     height: 1.1,
                   ),
                 ),
