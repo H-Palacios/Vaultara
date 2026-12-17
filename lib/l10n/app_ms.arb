@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Dialih keluar",
   "updateDialogTitle": "Versi baharu tersedia",
   "updateDialogBody": "Versi baharu Vaultara sudah sedia. Kemas kini sekarang untuk mendapatkan penambahbaikan dan pembetulan terkini. Rekod anda kekal seperti sedia ada.",
-  "updateDialogAction": "Kemas kini"
+  "updateDialogAction": "Kemas kini",
+  "proofPackShare": "Kongsi",
+  "proofPackSave": "Simpan pada telefon",
+  "proofPackSaved": "Disimpan pada telefon anda",
+  "proofPackSaveError": "PDF tidak dapat disimpan. Cuba lagi."
 }

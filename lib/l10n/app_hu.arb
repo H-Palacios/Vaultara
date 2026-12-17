@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Eltávolítva",
   "updateDialogTitle": "Új verzió érhető el",
   "updateDialogBody": "A Vaultara új verziója elkészült. Frissítsen most, hogy megkapja a legújabb fejlesztéseket és javításokat. A tételei pontosan úgy maradnak, ahogy vannak.",
-  "updateDialogAction": "Frissítés"
+  "updateDialogAction": "Frissítés",
+  "proofPackShare": "Megosztás",
+  "proofPackSave": "Mentés a telefonra",
+  "proofPackSaved": "Elmentve a telefonjára",
+  "proofPackSaveError": "A PDF mentése nem sikerült. Próbálja újra."
 }

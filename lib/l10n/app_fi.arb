@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Poistettu",
   "updateDialogTitle": "Uusi versio on saatavilla",
   "updateDialogBody": "Vaultaran uusi versio on valmis. Päivitä nyt, niin saat uusimmat parannukset ja korjaukset. Tietueesi pysyvät täsmälleen ennallaan.",
-  "updateDialogAction": "Päivitä"
+  "updateDialogAction": "Päivitä",
+  "proofPackShare": "Jaa",
+  "proofPackSave": "Tallenna puhelimeen",
+  "proofPackSaved": "Tallennettu puhelimeesi",
+  "proofPackSaveError": "PDF:n tallennus epäonnistui. Yritä uudelleen."
 }

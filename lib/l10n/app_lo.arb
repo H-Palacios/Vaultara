@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "ລຶບແລ້ວ",
   "updateDialogTitle": "ມີເວີຊັນໃໝ່",
   "updateDialogBody": "Vaultara ເວີຊັນໃໝ່ພ້ອມແລ້ວ. ອັບເດດດຽວນີ້ເພື່ອໃຫ້ໄດ້ການປັບປຸງ ແລະ ການແກ້ໄຂຫຼ້າສຸດ. ບັນທຶກຂອງທ່ານຍັງຄືເກົ່າທຸກຢ່າງ.",
-  "updateDialogAction": "ອັບເດດ"
+  "updateDialogAction": "ອັບເດດ",
+  "proofPackShare": "ແບ່ງປັນ",
+  "proofPackSave": "ບັນທຶກໃສ່ໂທລະສັບ",
+  "proofPackSaved": "ບັນທຶກໃສ່ໂທລະສັບຂອງທ່ານແລ້ວ",
+  "proofPackSaveError": "ບໍ່ສາມາດບັນທຶກ PDF ໄດ້. ກະລຸນາລອງໃໝ່."
 }

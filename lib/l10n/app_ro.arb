@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Eliminat",
   "updateDialogTitle": "Este disponibilă o versiune nouă",
   "updateDialogBody": "O versiune nouă Vaultara este gata. Actualizează acum pentru a primi cele mai noi îmbunătățiri și remedieri. Înregistrările tale rămân exact cum sunt.",
-  "updateDialogAction": "Actualizează"
+  "updateDialogAction": "Actualizează",
+  "proofPackShare": "Distribuie",
+  "proofPackSave": "Salvează pe telefon",
+  "proofPackSaved": "Salvat pe telefonul tău",
+  "proofPackSaveError": "Nu s-a putut salva PDF-ul. Încearcă din nou."
 }

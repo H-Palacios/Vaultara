@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Отстрането",
   "updateDialogTitle": "Достапна е нова верзија",
   "updateDialogBody": "Нова верзија на Vaultara е подготвена. Ажурирајте сега за да ги добиете најновите подобрувања и поправки. Вашите записи остануваат точно како што се.",
-  "updateDialogAction": "Ажурирај"
+  "updateDialogAction": "Ажурирај",
+  "proofPackShare": "Сподели",
+  "proofPackSave": "Зачувај на телефонот",
+  "proofPackSaved": "Зачувано на вашиот телефон",
+  "proofPackSaveError": "PDF-от не можеше да се зачува. Обидете се повторно."
 }

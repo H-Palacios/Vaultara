@@ -4692,5 +4692,9 @@
   "assistantDoneRemoved": "ተወግዷል",
   "updateDialogTitle": "አዲስ ስሪት አለ",
   "updateDialogBody": "አዲስ የ Vaultara ስሪት ዝግጁ ነው። የቅርብ ጊዜ ማሻሻያዎችን እና ጥገናዎችን ለማግኘት አሁን ያዘምኑ። መዝገቦችዎ ልክ እንዳሉ ይቆያሉ።",
-  "updateDialogAction": "አዘምን"
+  "updateDialogAction": "አዘምን",
+  "proofPackShare": "አጋራ",
+  "proofPackSave": "በስልክ ላይ አስቀምጥ",
+  "proofPackSaved": "በስልክዎ ላይ ተቀምጧል",
+  "proofPackSaveError": "PDF ማስቀመጥ አልተቻለም። እንደገና ይሞክሩ።"
 }

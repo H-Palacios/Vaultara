@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "Supprimé",
   "updateDialogTitle": "Une nouvelle version est disponible",
   "updateDialogBody": "Une nouvelle version de Vaultara est prête. Mettez à jour maintenant pour profiter des dernières améliorations et corrections. Vos éléments restent exactement tels quels.",
-  "updateDialogAction": "Mettre à jour"
+  "updateDialogAction": "Mettre à jour",
+  "proofPackShare": "Partager",
+  "proofPackSave": "Enregistrer sur le téléphone",
+  "proofPackSaved": "Enregistré sur votre téléphone",
+  "proofPackSaveError": "Impossible d'enregistrer le PDF. Réessayez."
 }

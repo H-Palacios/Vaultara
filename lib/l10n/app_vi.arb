@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Đã xóa",
   "updateDialogTitle": "Đã có phiên bản mới",
   "updateDialogBody": "Phiên bản mới của Vaultara đã sẵn sàng. Hãy cập nhật ngay để nhận các cải tiến và bản sửa lỗi mới nhất. Các mục của bạn vẫn giữ nguyên như hiện tại.",
-  "updateDialogAction": "Cập nhật"
+  "updateDialogAction": "Cập nhật",
+  "proofPackShare": "Chia sẻ",
+  "proofPackSave": "Lưu vào điện thoại",
+  "proofPackSaved": "Đã lưu vào điện thoại của bạn",
+  "proofPackSaveError": "Không thể lưu PDF. Hãy thử lại."
 }

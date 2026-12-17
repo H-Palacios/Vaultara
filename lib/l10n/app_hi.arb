@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "हटाया गया",
   "updateDialogTitle": "नया संस्करण उपलब्ध है",
   "updateDialogBody": "Vaultara का नया संस्करण तैयार है। नवीनतम सुधार और फ़िक्स पाने के लिए अभी अपडेट करें। आपके रिकॉर्ड ठीक वैसे ही रहेंगे जैसे वे हैं।",
-  "updateDialogAction": "अपडेट करें"
+  "updateDialogAction": "अपडेट करें",
+  "proofPackShare": "शेयर करें",
+  "proofPackSave": "फ़ोन में सेव करें",
+  "proofPackSaved": "आपके फ़ोन में सेव हो गया",
+  "proofPackSaveError": "PDF सेव नहीं हो सका। फिर से कोशिश करें।"
 }

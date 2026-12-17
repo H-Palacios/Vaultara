@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "நீக்கப்பட்டது",
   "updateDialogTitle": "புதிய பதிப்பு கிடைக்கிறது",
   "updateDialogBody": "Vaultara-வின் புதிய பதிப்பு தயாராக உள்ளது. சமீபத்திய மேம்பாடுகளையும் திருத்தங்களையும் பெற இப்போது புதுப்பிக்கவும். உங்கள் பதிவுகள் இருப்பது போலவே இருக்கும்.",
-  "updateDialogAction": "புதுப்பி"
+  "updateDialogAction": "புதுப்பி",
+  "proofPackShare": "பகிர்",
+  "proofPackSave": "தொலைபேசியில் சேமி",
+  "proofPackSaved": "உங்கள் தொலைபேசியில் சேமிக்கப்பட்டது",
+  "proofPackSaveError": "PDF-ஐ சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்."
 }

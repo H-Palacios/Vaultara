@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "काढले",
   "updateDialogTitle": "नवीन आवृत्ती उपलब्ध आहे",
   "updateDialogBody": "Vaultara ची नवीन आवृत्ती तयार आहे. नवीनतम सुधारणा आणि दुरुस्त्या मिळवण्यासाठी आता अपडेट करा. तुमचे रेकॉर्ड जसे आहेत तसेच राहतील.",
-  "updateDialogAction": "अपडेट करा"
+  "updateDialogAction": "अपडेट करा",
+  "proofPackShare": "शेअर करा",
+  "proofPackSave": "फोनमध्ये सेव्ह करा",
+  "proofPackSaved": "तुमच्या फोनमध्ये सेव्ह झाले",
+  "proofPackSaveError": "PDF सेव्ह करता आली नाही. पुन्हा प्रयत्न करा."
 }

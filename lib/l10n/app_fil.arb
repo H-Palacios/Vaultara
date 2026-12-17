@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "Naalis",
   "updateDialogTitle": "May bagong bersyon na",
   "updateDialogBody": "May bagong bersyon na ng Vaultara. I-update ngayon para makuha ang mga pinakabagong pagpapabuti at pag-aayos. Mananatiling eksakto ang iyong mga record.",
-  "updateDialogAction": "I-update"
+  "updateDialogAction": "I-update",
+  "proofPackShare": "Ibahagi",
+  "proofPackSave": "I-save sa telepono",
+  "proofPackSaved": "Na-save sa iyong telepono",
+  "proofPackSaveError": "Hindi ma-save ang PDF. Subukan muli."
 }

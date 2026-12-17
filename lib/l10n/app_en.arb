@@ -15028,5 +15028,21 @@
   "updateDialogAction": "Update",
   "@updateDialogAction": {
     "description": "Button on the update dialog that starts the update."
+  },
+  "proofPackShare": "Share",
+  "@proofPackShare": {
+    "description": "Button on the finished Proof pack PDF that opens the phone share menu."
+  },
+  "proofPackSave": "Save to phone",
+  "@proofPackSave": {
+    "description": "Button on the finished Proof pack PDF that saves the PDF on the phone."
+  },
+  "proofPackSaved": "Saved to your phone",
+  "@proofPackSaved": {
+    "description": "Message after the Proof pack PDF was saved on the phone."
+  },
+  "proofPackSaveError": "Could not save the PDF. Try again.",
+  "@proofPackSaveError": {
+    "description": "Message when the Proof pack PDF could not be saved on the phone."
   }
 }

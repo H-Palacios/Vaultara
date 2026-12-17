@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "ဖယ်ရှားပြီး",
   "updateDialogTitle": "ဗားရှင်းအသစ် ရနိုင်ပါပြီ",
   "updateDialogBody": "Vaultara ဗားရှင်းအသစ် အဆင်သင့်ဖြစ်ပါပြီ။ နောက်ဆုံး တိုးတက်မှုများနှင့် ပြင်ဆင်မှုများရရန် ယခု အပ်ဒိတ်လုပ်ပါ။ သင့်မှတ်တမ်းများသည် ယခုအတိုင်း ဆက်ရှိနေပါမည်။",
-  "updateDialogAction": "အပ်ဒိတ်"
+  "updateDialogAction": "အပ်ဒိတ်",
+  "proofPackShare": "မျှဝေရန်",
+  "proofPackSave": "ဖုန်းတွင် သိမ်းရန်",
+  "proofPackSaved": "သင့်ဖုန်းတွင် သိမ်းပြီးပါပြီ",
+  "proofPackSaveError": "PDF ကို သိမ်း၍ မရပါ။ ထပ်စမ်းကြည့်ပါ။"
 }

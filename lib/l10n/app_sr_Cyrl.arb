@@ -4628,5 +4628,9 @@
   "assistantDoneRemoved": "Уклоњено",
   "updateDialogTitle": "Доступна је нова верзија",
   "updateDialogBody": "Нова верзија апликације Vaultara је спремна. Ажурирајте сада да добијете најновија побољшања и исправке. Ваши записи остају тачно онакви какви јесу.",
-  "updateDialogAction": "Ажурирај"
+  "updateDialogAction": "Ажурирај",
+  "proofPackShare": "Подели",
+  "proofPackSave": "Сачувај на телефон",
+  "proofPackSaved": "Сачувано на вашем телефону",
+  "proofPackSaveError": "Није могуће сачувати PDF. Покушајте поново."
 }

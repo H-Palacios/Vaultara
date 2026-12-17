@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Жойылды",
   "updateDialogTitle": "Жаңа нұсқа қолжетімді",
   "updateDialogBody": "Vaultara қолданбасының жаңа нұсқасы дайын. Соңғы жақсартулар мен түзетулерді алу үшін қазір жаңартыңыз. Жазбаларыңыз дәл бұрынғыдай қалады.",
-  "updateDialogAction": "Жаңарту"
+  "updateDialogAction": "Жаңарту",
+  "proofPackShare": "Бөлісу",
+  "proofPackSave": "Телефонға сақтау",
+  "proofPackSaved": "Телефоныңызға сақталды",
+  "proofPackSaveError": "PDF файлын сақтау мүмкін болмады. Қайталап көріңіз."
 }

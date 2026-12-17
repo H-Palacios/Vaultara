@@ -4668,5 +4668,9 @@
   "assistantDoneRemoved": "Հեռացվեց",
   "updateDialogTitle": "Հասանելի է նոր տարբերակ",
   "updateDialogBody": "Vaultara-ի նոր տարբերակը պատրաստ է։ Թարմացրեք հիմա՝ վերջին բարելավումներն ու ուղղումները ստանալու համար։ Ձեր գրառումները կմնան ճիշտ այնպես, ինչպես կան։",
-  "updateDialogAction": "Թարմացնել"
+  "updateDialogAction": "Թարմացնել",
+  "proofPackShare": "Կիսվել",
+  "proofPackSave": "Պահել հեռախոսում",
+  "proofPackSaved": "Պահվեց ձեր հեռախոսում",
+  "proofPackSaveError": "PDF-ը չհաջողվեց պահել։ Փորձեք կրկին։"
 }

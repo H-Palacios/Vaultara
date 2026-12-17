@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Устгагдлаа",
   "updateDialogTitle": "Шинэ хувилбар бэлэн боллоо",
   "updateDialogBody": "Vaultara-гийн шинэ хувилбар бэлэн боллоо. Хамгийн сүүлийн сайжруулалт, засваруудыг авахын тулд одоо шинэчилнэ үү. Таны бүртгэлүүд яг одоогийнхоороо үлдэнэ.",
-  "updateDialogAction": "Шинэчлэх"
+  "updateDialogAction": "Шинэчлэх",
+  "proofPackShare": "Хуваалцах",
+  "proofPackSave": "Утсандаа хадгалах",
+  "proofPackSaved": "Утсандаа хадгалагдлаа",
+  "proofPackSaveError": "PDF-ийг хадгалж чадсангүй. Дахин оролдоно уу."
 }

@@ -4668,5 +4668,9 @@
   "assistantDoneRemoved": "Kenduta",
   "updateDialogTitle": "Bertsio berri bat dago eskuragarri",
   "updateDialogBody": "Vaultara-ren bertsio berri bat prest dago. Eguneratu orain azken hobekuntzak eta konponketak lortzeko. Zure erregistroak zeuden bezalaxe geratuko dira.",
-  "updateDialogAction": "Eguneratu"
+  "updateDialogAction": "Eguneratu",
+  "proofPackShare": "Partekatu",
+  "proofPackSave": "Gorde telefonoan",
+  "proofPackSaved": "Zure telefonoan gorde da",
+  "proofPackSaveError": "Ezin izan da PDFa gorde. Saiatu berriro."
 }

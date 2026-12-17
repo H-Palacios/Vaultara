@@ -3,7 +3,6 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
-import 'package:printing/printing.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
@@ -11,6 +10,7 @@ import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
+import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 class ProofPackScreen extends StatefulWidget {
@@ -63,7 +63,12 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
         loc.proofPackBuilding,
         () => ProofPack.build(context, chosen, includePhotos: _photos),
       );
-      await Printing.sharePdf(bytes: bytes, filename: ProofPack.fileName);
+      if (!mounted) return;
+      await Navigator.of(context).push<void>(
+        MaterialPageRoute<void>(
+          builder: (_) => ProofPackPreviewScreen(bytes: bytes),
+        ),
+      );
     } catch (_) {
       if (mounted) SharingSupport.showError(context, loc.proofPackError);
     } finally {

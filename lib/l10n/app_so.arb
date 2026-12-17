@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Waa laga saaray",
   "updateDialogTitle": "Nooc cusub ayaa diyaar ah",
   "updateDialogBody": "Nooca cusub ee Vaultara waa diyaar. Hadda cusboonaysii si aad u hesho horumarinta iyo hagaajinta ugu dambeysay. Diiwaannadaada waxay ku sii jiraan sidooda.",
-  "updateDialogAction": "Cusboonaysii"
+  "updateDialogAction": "Cusboonaysii",
+  "proofPackShare": "La wadaag",
+  "proofPackSave": "Ku kaydi taleefanka",
+  "proofPackSaved": "Waxaa lagu kaydiyay taleefankaaga",
+  "proofPackSaveError": "Lama kaydin karin PDF-ka. Mar kale isku day."
 }

@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Hat rakirin",
   "updateDialogTitle": "Guhertoyek nû heye",
   "updateDialogBody": "Guhertoyek nû ya Vaultara amade ye. Niha nû bike da ku başkirin û serastkirinên herî dawî bistînî. Tomarên te wekî xwe dimînin.",
-  "updateDialogAction": "Nû bike"
+  "updateDialogAction": "Nû bike",
+  "proofPackShare": "Parve bike",
+  "proofPackSave": "Li ser têlefonê tomar bike",
+  "proofPackSaved": "Li ser têlefona te hate tomarkirin",
+  "proofPackSaveError": "PDF nehat tomarkirin. Dîsa biceribîne."
 }

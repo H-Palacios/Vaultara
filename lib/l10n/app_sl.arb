@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Odstranjeno",
   "updateDialogTitle": "Na voljo je nova različica",
   "updateDialogBody": "Nova različica aplikacije Vaultara je pripravljena. Posodobite zdaj, da dobite najnovejše izboljšave in popravke. Vaši zapisi ostanejo natanko takšni, kot so.",
-  "updateDialogAction": "Posodobi"
+  "updateDialogAction": "Posodobi",
+  "proofPackShare": "Deli",
+  "proofPackSave": "Shrani v telefon",
+  "proofPackSaved": "Shranjeno v vaš telefon",
+  "proofPackSaveError": "PDF-ja ni bilo mogoče shraniti. Poskusite znova."
 }

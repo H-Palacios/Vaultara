@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "A ti yọ kuro",
   "updateDialogTitle": "Ẹ̀yà tuntun wà",
   "updateDialogBody": "Ẹ̀yà tuntun ti Vaultara ti ṣetan. Ṣe imudojuiwọn bayi lati gba awọn ilọsiwaju ati awọn atunṣe tuntun. Awọn igbasilẹ rẹ yoo wa bi wọn ṣe wà.",
-  "updateDialogAction": "Ṣe imudojuiwọn"
+  "updateDialogAction": "Ṣe imudojuiwọn",
+  "proofPackShare": "Pín",
+  "proofPackSave": "Fi pamọ́ sórí fóònù",
+  "proofPackSaved": "A ti fi pamọ́ sórí fóònù rẹ",
+  "proofPackSaveError": "A kò lè fi PDF pamọ́. Gbìyànjú lẹ́ẹ̀kan sí i."
 }

@@ -4647,5 +4647,9 @@
   "assistantDoneRemoved": "Borttagen",
   "updateDialogTitle": "En ny version är tillgänglig",
   "updateDialogBody": "En ny version av Vaultara är klar. Uppdatera nu för att få de senaste förbättringarna och rättningarna. Dina poster förblir exakt som de är.",
-  "updateDialogAction": "Uppdatera"
+  "updateDialogAction": "Uppdatera",
+  "proofPackShare": "Dela",
+  "proofPackSave": "Spara på telefonen",
+  "proofPackSaved": "Sparat på din telefon",
+  "proofPackSaveError": "PDF-filen kunde inte sparas. Försök igen."
 }

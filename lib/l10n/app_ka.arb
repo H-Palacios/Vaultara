@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "წაიშალა",
   "updateDialogTitle": "ხელმისაწვდომია ახალი ვერსია",
   "updateDialogBody": "Vaultara-ს ახალი ვერსია მზადაა. განაახლეთ ახლა, რომ მიიღოთ უახლესი გაუმჯობესებები და შესწორებები. თქვენი ჩანაწერები ზუსტად ისე დარჩება, როგორც არის.",
-  "updateDialogAction": "განახლება"
+  "updateDialogAction": "განახლება",
+  "proofPackShare": "გაზიარება",
+  "proofPackSave": "ტელეფონში შენახვა",
+  "proofPackSaved": "შენახულია თქვენს ტელეფონში",
+  "proofPackSaveError": "PDF-ის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა."
 }

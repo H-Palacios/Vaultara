@@ -4671,5 +4671,9 @@
   "assistantDoneRemoved": "ลบแล้ว",
   "updateDialogTitle": "มีเวอร์ชันใหม่",
   "updateDialogBody": "Vaultara เวอร์ชันใหม่พร้อมแล้ว อัปเดตตอนนี้เพื่อรับการปรับปรุงและการแก้ไขล่าสุด รายการของคุณจะยังคงเหมือนเดิมทุกอย่าง",
-  "updateDialogAction": "อัปเดต"
+  "updateDialogAction": "อัปเดต",
+  "proofPackShare": "แชร์",
+  "proofPackSave": "บันทึกลงโทรศัพท์",
+  "proofPackSaved": "บันทึกลงโทรศัพท์ของคุณแล้ว",
+  "proofPackSaveError": "ไม่สามารถบันทึก PDF ได้ ลองอีกครั้ง"
 }

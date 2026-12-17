@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Noņemts",
   "updateDialogTitle": "Ir pieejama jauna versija",
   "updateDialogBody": "Ir gatava jauna Vaultara versija. Atjauniniet tagad, lai saņemtu jaunākos uzlabojumus un labojumus. Jūsu ieraksti paliek tieši tādi, kādi tie ir.",
-  "updateDialogAction": "Atjaunināt"
+  "updateDialogAction": "Atjaunināt",
+  "proofPackShare": "Kopīgot",
+  "proofPackSave": "Saglabāt tālrunī",
+  "proofPackSaved": "Saglabāts jūsu tālrunī",
+  "proofPackSaveError": "Neizdevās saglabāt PDF. Mēģiniet vēlreiz."
 }

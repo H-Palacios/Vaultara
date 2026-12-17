@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "已移除",
   "updateDialogTitle": "有新版本可用",
   "updateDialogBody": "Vaultara 的新版本已准备就绪。立即更新，获取最新的改进和修复。你的记录将保持原样。",
-  "updateDialogAction": "更新"
+  "updateDialogAction": "更新",
+  "proofPackShare": "分享",
+  "proofPackSave": "保存到手机",
+  "proofPackSaved": "已保存到你的手机",
+  "proofPackSaveError": "无法保存 PDF。请重试。"
 }

@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "An cire",
   "updateDialogTitle": "Sabon sigar yana nan",
   "updateDialogBody": "Sabon sigar Vaultara ya shirya. Sabunta yanzu don samun sabbin ingantawa da gyare-gyare. Bayananka za su kasance yadda suke.",
-  "updateDialogAction": "Sabunta"
+  "updateDialogAction": "Sabunta",
+  "proofPackShare": "Raba",
+  "proofPackSave": "Ajiye a waya",
+  "proofPackSaved": "An ajiye a wayarka",
+  "proofPackSaveError": "Ba a iya ajiye PDF ba. Sake gwadawa."
 }

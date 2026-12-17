@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "Olib tashlandi",
   "updateDialogTitle": "Yangi versiya mavjud",
   "updateDialogBody": "Vaultara ilovasining yangi versiyasi tayyor. Eng so‘nggi yaxshilanish va tuzatishlarni olish uchun hozir yangilang. Yozuvlaringiz aynan shundayligicha qoladi.",
-  "updateDialogAction": "Yangilash"
+  "updateDialogAction": "Yangilash",
+  "proofPackShare": "Ulashish",
+  "proofPackSave": "Telefonga saqlash",
+  "proofPackSaved": "Telefoningizga saqlandi",
+  "proofPackSaveError": "PDF saqlanmadi. Qayta urinib koʻring."
 }

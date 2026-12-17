@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "ඉවත් කළා",
   "updateDialogTitle": "නව අනුවාදයක් ඇත",
   "updateDialogBody": "Vaultara හි නව අනුවාදයක් සූදානම්. නවතම වැඩිදියුණු කිරීම් සහ නිවැරදි කිරීම් ලබා ගැනීමට දැන් යාවත්කාලීන කරන්න. ඔබේ වාර්තා තිබෙන ආකාරයටම පවතී.",
-  "updateDialogAction": "යාවත්කාලීන කරන්න"
+  "updateDialogAction": "යාවත්කාලීන කරන්න",
+  "proofPackShare": "බෙදාගන්න",
+  "proofPackSave": "දුරකථනයට සුරකින්න",
+  "proofPackSaved": "ඔබේ දුරකථනයට සුරකින ලදී",
+  "proofPackSaveError": "PDF සුරැකීමට නොහැකි විය. නැවත උත්සාහ කරන්න."
 }

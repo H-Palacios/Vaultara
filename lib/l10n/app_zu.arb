@@ -4646,5 +4646,9 @@
   "assistantDoneRemoved": "Kususiwe",
   "updateDialogTitle": "Inguqulo entsha iyatholakala",
   "updateDialogBody": "Inguqulo entsha ye-Vaultara isilungile. Buyekeza manje ukuze uthole intuthuko nezilungiso zakamuva. Amarekhodi akho ahlala injalo.",
-  "updateDialogAction": "Buyekeza"
+  "updateDialogAction": "Buyekeza",
+  "proofPackShare": "Yabelana",
+  "proofPackSave": "Gcina efonini",
+  "proofPackSaved": "Igcinwe efonini yakho",
+  "proofPackSaveError": "Ayikwazanga ukulondoloza i-PDF. Zama futhi."
 }

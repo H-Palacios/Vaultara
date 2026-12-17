@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Imeondolewa",
   "updateDialogTitle": "Toleo jipya linapatikana",
   "updateDialogBody": "Toleo jipya la Vaultara liko tayari. Sasisha sasa ili upate maboresho na marekebisho ya hivi karibuni. Rekodi zako zitabaki kama zilivyo.",
-  "updateDialogAction": "Sasisha"
+  "updateDialogAction": "Sasisha",
+  "proofPackShare": "Shiriki",
+  "proofPackSave": "Hifadhi kwenye simu",
+  "proofPackSaved": "Imehifadhiwa kwenye simu yako",
+  "proofPackSaveError": "Imeshindwa kuhifadhi PDF. Jaribu tena."
 }

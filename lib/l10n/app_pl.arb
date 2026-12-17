@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Usunięto",
   "updateDialogTitle": "Dostępna jest nowa wersja",
   "updateDialogBody": "Nowa wersja aplikacji Vaultara jest gotowa. Zaktualizuj ją teraz, aby otrzymać najnowsze ulepszenia i poprawki. Twoje wpisy pozostaną dokładnie takie, jakie są.",
-  "updateDialogAction": "Aktualizuj"
+  "updateDialogAction": "Aktualizuj",
+  "proofPackShare": "Udostępnij",
+  "proofPackSave": "Zapisz w telefonie",
+  "proofPackSaved": "Zapisano w telefonie",
+  "proofPackSaveError": "Nie udało się zapisać pliku PDF. Spróbuj ponownie."
 }

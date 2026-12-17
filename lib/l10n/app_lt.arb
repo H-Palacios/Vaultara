@@ -4672,5 +4672,9 @@
   "assistantDoneRemoved": "Pašalinta",
   "updateDialogTitle": "Yra nauja versija",
   "updateDialogBody": "Paruošta nauja „Vaultara“ versija. Atnaujinkite dabar, kad gautumėte naujausius patobulinimus ir pataisymus. Jūsų įrašai liks tokie, kokie yra.",
-  "updateDialogAction": "Atnaujinti"
+  "updateDialogAction": "Atnaujinti",
+  "proofPackShare": "Bendrinti",
+  "proofPackSave": "Išsaugoti telefone",
+  "proofPackSaved": "Išsaugota jūsų telefone",
+  "proofPackSaveError": "Nepavyko išsaugoti PDF. Bandykite dar kartą."
 }

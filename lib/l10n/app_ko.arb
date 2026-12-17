@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "삭제됨",
   "updateDialogTitle": "새 버전이 있습니다",
   "updateDialogBody": "Vaultara의 새 버전이 준비되었습니다. 지금 업데이트하여 최신 개선 사항과 수정 사항을 받아 보세요. 기록은 그대로 유지됩니다.",
-  "updateDialogAction": "업데이트"
+  "updateDialogAction": "업데이트",
+  "proofPackShare": "공유",
+  "proofPackSave": "휴대전화에 저장",
+  "proofPackSaved": "휴대전화에 저장했습니다",
+  "proofPackSaveError": "PDF를 저장하지 못했습니다. 다시 시도해 주세요."
 }

@@ -4659,5 +4659,9 @@
   "assistantDoneRemoved": "Wepụrụ",
   "updateDialogTitle": "Ụdị ọhụrụ dị",
   "updateDialogBody": "Ụdị Vaultara ọhụrụ dị njikere. Melite ugbu a iji nweta nkwalite na mmezi kachasị ọhụrụ. Ndekọ gị ga-anọgide dị ka ha dị.",
-  "updateDialogAction": "Melite"
+  "updateDialogAction": "Melite",
+  "proofPackShare": "Kekọrịta",
+  "proofPackSave": "Chekwaa na ekwentị",
+  "proofPackSaved": "Echekwara na ekwentị gị",
+  "proofPackSaveError": "enweghị ike ichekwa PDF. Nwaa ọzọ."
 }

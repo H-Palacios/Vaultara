@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "បានលុប",
   "updateDialogTitle": "មានកំណែថ្មី",
   "updateDialogBody": "កំណែថ្មីរបស់ Vaultara រួចរាល់ហើយ។ សូមធ្វើបច្ចុប្បន្នភាពឥឡូវនេះ ដើម្បីទទួលបានការកែលម្អ និងការជួសជុលចុងក្រោយបំផុត។ កំណត់ត្រារបស់អ្នកនៅដដែល។",
-  "updateDialogAction": "ធ្វើបច្ចុប្បន្នភាព"
+  "updateDialogAction": "ធ្វើបច្ចុប្បន្នភាព",
+  "proofPackShare": "ចែករំលែក",
+  "proofPackSave": "រក្សាទុកក្នុងទូរសព្ទ",
+  "proofPackSaved": "បានរក្សាទុកក្នុងទូរសព្ទរបស់អ្នក",
+  "proofPackSaveError": "មិនអាចរក្សាទុក PDF បានទេ។ សូមព្យាយាមម្តងទៀត។"
 }

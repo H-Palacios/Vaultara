@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Isusiwe",
   "updateDialogTitle": "Inguqulelo entsha iyafumaneka",
   "updateDialogBody": "Inguqulelo entsha ye-Vaultara ikulungele. Hlaziya ngoku ukufumana uphuculo nezilungiso zakutshanje. Iirekhodi zakho ziya kuhlala zinjalo kanye.",
-  "updateDialogAction": "Hlaziya"
+  "updateDialogAction": "Hlaziya",
+  "proofPackShare": "Yabelana",
+  "proofPackSave": "Gcina efonini",
+  "proofPackSaved": "Igcinwe efonini yakho",
+  "proofPackSaveError": "Ayikwazanga ukugcina i-PDF. Zama kwakhona."
 }

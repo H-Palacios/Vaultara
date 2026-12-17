@@ -4685,5 +4685,9 @@
   "assistantDoneRemoved": "Uklonjeno",
   "updateDialogTitle": "Dostupna je nova verzija",
   "updateDialogBody": "Nova verzija aplikacije Vaultara je spremna. Ažurirajte sada da dobijete najnovija poboljšanja i ispravke. Vaši zapisi ostaju upravo onakvi kakvi jesu.",
-  "updateDialogAction": "Ažuriraj"
+  "updateDialogAction": "Ažuriraj",
+  "proofPackShare": "Podijeli",
+  "proofPackSave": "Spremi na telefon",
+  "proofPackSaved": "Spremljeno na vaš telefon",
+  "proofPackSaveError": "Nije moguće spremiti PDF. Pokušajte ponovo."
 }

@@ -4685,5 +4685,9 @@
   "assistantDoneRemoved": "Fjernet",
   "updateDialogTitle": "En ny version er tilgængelig",
   "updateDialogBody": "En ny version af Vaultara er klar. Opdater nu for at få de nyeste forbedringer og rettelser. Dine registreringer forbliver præcis, som de er.",
-  "updateDialogAction": "Opdater"
+  "updateDialogAction": "Opdater",
+  "proofPackShare": "Del",
+  "proofPackSave": "Gem på telefonen",
+  "proofPackSaved": "Gemt på din telefon",
+  "proofPackSaveError": "PDF-filen kunne ikke gemmes. Prøv igen."
 }

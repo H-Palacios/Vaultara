@@ -4659,5 +4659,9 @@
   "assistantDoneRemoved": "Dihapus",
   "updateDialogTitle": "Versi baru tersedia",
   "updateDialogBody": "Versi baru Vaultara sudah siap. Perbarui sekarang untuk mendapatkan peningkatan dan perbaikan terbaru. Catatan Anda tetap persis seperti sekarang.",
-  "updateDialogAction": "Perbarui"
+  "updateDialogAction": "Perbarui",
+  "proofPackShare": "Bagikan",
+  "proofPackSave": "Simpan di ponsel",
+  "proofPackSaved": "Tersimpan di ponsel Anda",
+  "proofPackSaveError": "PDF tidak dapat disimpan. Coba lagi."
 }

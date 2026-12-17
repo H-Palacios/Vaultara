@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "നീക്കം ചെയ്തു",
   "updateDialogTitle": "പുതിയ പതിപ്പ് ലഭ്യമാണ്",
   "updateDialogBody": "Vaultara-യുടെ പുതിയ പതിപ്പ് തയ്യാറാണ്. ഏറ്റവും പുതിയ മെച്ചപ്പെടുത്തലുകളും പരിഹാരങ്ങളും ലഭിക്കാൻ ഇപ്പോൾ അപ്ഡേറ്റ് ചെയ്യുക. നിങ്ങളുടെ റെക്കോർഡുകൾ ഇപ്പോഴുള്ളതുപോലെ തന്നെ തുടരും.",
-  "updateDialogAction": "അപ്ഡേറ്റ്"
+  "updateDialogAction": "അപ്ഡേറ്റ്",
+  "proofPackShare": "പങ്കിടുക",
+  "proofPackSave": "ഫോണിൽ സേവ് ചെയ്യുക",
+  "proofPackSaved": "നിങ്ങളുടെ ഫോണിൽ സേവ് ചെയ്തു",
+  "proofPackSaveError": "PDF സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക."
 }

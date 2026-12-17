@@ -4661,5 +4661,9 @@
   "assistantDoneRemoved": "Αφαιρέθηκε",
   "updateDialogTitle": "Διατίθεται νέα έκδοση",
   "updateDialogBody": "Μια νέα έκδοση του Vaultara είναι έτοιμη. Ενημερώστε τώρα για να λάβετε τις τελευταίες βελτιώσεις και διορθώσεις. Οι εγγραφές σας παραμένουν ακριβώς όπως είναι.",
-  "updateDialogAction": "Ενημέρωση"
+  "updateDialogAction": "Ενημέρωση",
+  "proofPackShare": "Κοινοποίηση",
+  "proofPackSave": "Αποθήκευση στο τηλέφωνο",
+  "proofPackSaved": "Αποθηκεύτηκε στο τηλέφωνό σας",
+  "proofPackSaveError": "Δεν ήταν δυνατή η αποθήκευση του PDF. Δοκιμάστε ξανά."
 }

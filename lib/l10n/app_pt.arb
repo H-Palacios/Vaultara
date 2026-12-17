@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Removido",
   "updateDialogTitle": "Há uma nova versão disponível",
   "updateDialogBody": "Está pronta uma nova versão do Vaultara. Atualize agora para obter as melhorias e correções mais recentes. Os seus registos ficam exatamente como estão.",
-  "updateDialogAction": "Atualizar"
+  "updateDialogAction": "Atualizar",
+  "proofPackShare": "Partilhar",
+  "proofPackSave": "Guardar no telemóvel",
+  "proofPackSaved": "Guardado no seu telemóvel",
+  "proofPackSaveError": "Não foi possível guardar o PDF. Tente novamente."
 }

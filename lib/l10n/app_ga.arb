@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "Bainte",
   "updateDialogTitle": "Tá leagan nua ar fáil",
   "updateDialogBody": "Tá leagan nua de Vaultara réidh. Nuashonraigh anois chun na feabhsuithe agus na deisiúcháin is déanaí a fháil. Fanann do thaifid díreach mar atá siad.",
-  "updateDialogAction": "Nuashonraigh"
+  "updateDialogAction": "Nuashonraigh",
+  "proofPackShare": "Comhroinn",
+  "proofPackSave": "Sábháil ar an bhfón",
+  "proofPackSaved": "Sábháilte ar do ghuthán",
+  "proofPackSaveError": "Níorbh fhéidir an PDF a shábháil. Bain triail eile as."
 }

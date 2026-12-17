@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
   "updateDialogTitle": "ಹೊಸ ಆವೃತ್ತಿ ಲಭ್ಯವಿದೆ",
   "updateDialogBody": "Vaultara ದ ಹೊಸ ಆವೃತ್ತಿ ಸಿದ್ಧವಾಗಿದೆ. ಇತ್ತೀಚಿನ ಸುಧಾರಣೆಗಳು ಮತ್ತು ಪರಿಹಾರಗಳನ್ನು ಪಡೆಯಲು ಈಗ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ. ನಿಮ್ಮ ದಾಖಲೆಗಳು ಇರುವಂತೆಯೇ ಉಳಿಯುತ್ತವೆ.",
-  "updateDialogAction": "ಅಪ್‌ಡೇಟ್"
+  "updateDialogAction": "ಅಪ್‌ಡೇಟ್",
+  "proofPackShare": "ಹಂಚಿಕೊಳ್ಳಿ",
+  "proofPackSave": "ಫೋನ್‌ನಲ್ಲಿ ಉಳಿಸಿ",
+  "proofPackSaved": "ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ",
+  "proofPackSaveError": "PDF ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
 }

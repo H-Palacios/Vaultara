@@ -4692,5 +4692,9 @@
   "assistantDoneRemoved": "تمت الإزالة",
   "updateDialogTitle": "يتوفر إصدار جديد",
   "updateDialogBody": "إصدار جديد من Vaultara جاهز. حدّث الآن للحصول على آخر التحسينات والإصلاحات. تبقى سجلاتك كما هي تمامًا.",
-  "updateDialogAction": "تحديث"
+  "updateDialogAction": "تحديث",
+  "proofPackShare": "مشاركة",
+  "proofPackSave": "حفظ على الهاتف",
+  "proofPackSaved": "تم الحفظ على هاتفك",
+  "proofPackSaveError": "تعذّر حفظ ملف PDF. حاول مرة أخرى."
 }

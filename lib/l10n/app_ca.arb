@@ -4685,5 +4685,9 @@
   "assistantDoneRemoved": "Eliminat",
   "updateDialogTitle": "Hi ha una versió nova disponible",
   "updateDialogBody": "Hi ha una versió nova de Vaultara preparada. Actualitza ara per obtenir les últimes millores i correccions. Els teus registres es queden exactament com estan.",
-  "updateDialogAction": "Actualitza"
+  "updateDialogAction": "Actualitza",
+  "proofPackShare": "Comparteix",
+  "proofPackSave": "Desa al telèfon",
+  "proofPackSaved": "S'ha desat al telèfon",
+  "proofPackSaveError": "No s'ha pogut desar el PDF. Torna-ho a provar."
 }

@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Kaldırıldı",
   "updateDialogTitle": "Yeni bir sürüm var",
   "updateDialogBody": "Vaultara’nın yeni sürümü hazır. En son iyileştirmeleri ve düzeltmeleri almak için şimdi güncelleyin. Kayıtlarınız olduğu gibi kalır.",
-  "updateDialogAction": "Güncelle"
+  "updateDialogAction": "Güncelle",
+  "proofPackShare": "Paylaş",
+  "proofPackSave": "Telefona kaydet",
+  "proofPackSaved": "Telefonunuza kaydedildi",
+  "proofPackSaveError": "PDF kaydedilemedi. Tekrar deneyin."
 }

@@ -4666,5 +4666,9 @@
   "assistantDoneRemoved": "حذف شد",
   "updateDialogTitle": "نسخه جدید در دسترس است",
   "updateDialogBody": "نسخه جدیدی از Vaultara آماده است. برای دریافت آخرین بهبودها و رفع اشکال‌ها همین حالا به‌روزرسانی کنید. سوابق شما دقیقاً همان‌طور که هستند باقی می‌مانند.",
-  "updateDialogAction": "به‌روزرسانی"
+  "updateDialogAction": "به‌روزرسانی",
+  "proofPackShare": "اشتراک‌گذاری",
+  "proofPackSave": "ذخیره در گوشی",
+  "proofPackSaved": "در گوشی شما ذخیره شد",
+  "proofPackSaveError": "ذخیره PDF ممکن نشد. دوباره تلاش کنید."
 }

@@ -4659,5 +4659,9 @@
   "assistantDoneRemoved": "Fjarlægt",
   "updateDialogTitle": "Ný útgáfa er í boði",
   "updateDialogBody": "Ný útgáfa af Vaultara er tilbúin. Uppfærðu núna til að fá nýjustu endurbætur og lagfæringar. Færslurnar þínar haldast nákvæmlega eins og þær eru.",
-  "updateDialogAction": "Uppfæra"
+  "updateDialogAction": "Uppfæra",
+  "proofPackShare": "Deila",
+  "proofPackSave": "Vista í símann",
+  "proofPackSaved": "Vistað í símanum þínum",
+  "proofPackSaveError": "Ekki tókst að vista PDF-skjalið. Reyndu aftur."
 }

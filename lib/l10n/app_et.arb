@@ -4819,5 +4819,9 @@
   "assistantDoneRemoved": "Eemaldatud",
   "updateDialogTitle": "Saadaval on uus versioon",
   "updateDialogBody": "Vaultara uus versioon on valmis. Uuenda kohe, et saada uusimad täiustused ja parandused. Sinu kirjed jäävad täpselt samaks.",
-  "updateDialogAction": "Uuenda"
+  "updateDialogAction": "Uuenda",
+  "proofPackShare": "Jaga",
+  "proofPackSave": "Salvesta telefoni",
+  "proofPackSaved": "Salvestatud sinu telefoni",
+  "proofPackSaveError": "PDF-i salvestamine ebaõnnestus. Proovi uuesti."
 }

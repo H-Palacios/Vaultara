@@ -4661,5 +4661,9 @@
   "assistantDoneRemoved": "Eliminado",
   "updateDialogTitle": "Hay una versión nueva disponible",
   "updateDialogBody": "Hay una versión nueva de Vaultara lista. Actualiza ahora para obtener las últimas mejoras y correcciones. Tus registros se quedan exactamente como están.",
-  "updateDialogAction": "Actualizar"
+  "updateDialogAction": "Actualizar",
+  "proofPackShare": "Compartir",
+  "proofPackSave": "Guardar en el teléfono",
+  "proofPackSaved": "Guardado en tu teléfono",
+  "proofPackSaveError": "No se pudo guardar el PDF. Inténtalo de nuevo."
 }

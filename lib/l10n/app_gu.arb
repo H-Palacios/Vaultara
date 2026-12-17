@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "દૂર કર્યું",
   "updateDialogTitle": "નવું વર્ઝન ઉપલબ્ધ છે",
   "updateDialogBody": "Vaultara નું નવું વર્ઝન તૈયાર છે. નવીનતમ સુધારા અને ફિક્સ મેળવવા માટે હમણાં અપડેટ કરો. તમારા રેકોર્ડ બરાબર જેમ છે તેમ જ રહેશે.",
-  "updateDialogAction": "અપડેટ કરો"
+  "updateDialogAction": "અપડેટ કરો",
+  "proofPackShare": "શેર કરો",
+  "proofPackSave": "ફોનમાં સાચવો",
+  "proofPackSaved": "તમારા ફોનમાં સાચવ્યું",
+  "proofPackSaveError": "PDF સાચવી શકાયું નથી. ફરી પ્રયાસ કરો."
 }

@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "لابرا",
   "updateDialogTitle": "وەشانێکی نوێ بەردەستە",
   "updateDialogBody": "وەشانێکی نوێی Vaultara ئامادەیە. ئێستا نوێی بکەرەوە بۆ وەرگرتنی نوێترین باشکردن و چاکسازییەکان. تۆمارەکانت وەک خۆیان دەمێننەوە.",
-  "updateDialogAction": "نوێکردنەوە"
+  "updateDialogAction": "نوێکردنەوە",
+  "proofPackShare": "هاوبەشکردن",
+  "proofPackSave": "پاشەکەوتکردن لەسەر مۆبایل",
+  "proofPackSaved": "لەسەر مۆبایلەکەت پاشەکەوت کرا",
+  "proofPackSaveError": "نەتوانرا PDF پاشەکەوت بکرێت. دووبارە هەوڵ بدەرەوە."
 }

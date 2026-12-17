@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Verwijderd",
   "updateDialogTitle": "Er is een nieuwe versie beschikbaar",
   "updateDialogBody": "Er staat een nieuwe versie van Vaultara klaar. Werk nu bij om de nieuwste verbeteringen en oplossingen te krijgen. Je items blijven precies zoals ze zijn.",
-  "updateDialogAction": "Bijwerken"
+  "updateDialogAction": "Bijwerken",
+  "proofPackShare": "Delen",
+  "proofPackSave": "Opslaan op telefoon",
+  "proofPackSaved": "Opgeslagen op je telefoon",
+  "proofPackSaveError": "De PDF kon niet worden opgeslagen. Probeer het opnieuw."
 }

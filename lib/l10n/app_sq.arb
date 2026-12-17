@@ -4668,5 +4668,9 @@
   "assistantDoneRemoved": "U hoq",
   "updateDialogTitle": "Ka një version të ri",
   "updateDialogBody": "Një version i ri i Vaultara është gati. Përditëso tani për të marrë përmirësimet dhe rregullimet më të fundit. Regjistrimet e tua mbeten saktësisht siç janë.",
-  "updateDialogAction": "Përditëso"
+  "updateDialogAction": "Përditëso",
+  "proofPackShare": "Ndaj",
+  "proofPackSave": "Ruaje në telefon",
+  "proofPackSaved": "U ruajt në telefonin tënd",
+  "proofPackSaveError": "PDF nuk u ruajt dot. Provo përsëri."
 }

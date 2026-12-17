@@ -4404,5 +4404,9 @@
   "assistantDoneRemoved": "Silindi",
   "updateDialogTitle": "Yeni versiya mövcuddur",
   "updateDialogBody": "Vaultara-nın yeni versiyası hazırdır. Ən son təkmilləşdirmələri və düzəlişləri əldə etmək üçün indi yeniləyin. Qeydləriniz olduğu kimi qalır.",
-  "updateDialogAction": "Yenilə"
+  "updateDialogAction": "Yenilə",
+  "proofPackShare": "Paylaş",
+  "proofPackSave": "Telefonda saxla",
+  "proofPackSaved": "Telefonunuzda saxlanıldı",
+  "proofPackSaveError": "PDF saxlanıla bilmədi. Yenidən cəhd edin."
 }

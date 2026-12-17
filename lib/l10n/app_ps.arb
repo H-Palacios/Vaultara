@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "لرې شو",
   "updateDialogTitle": "نوی نسخه شته",
   "updateDialogBody": "د Vaultara نوی نسخه چمتو دی. اوس یې تازه کړئ ترڅو وروستۍ ښه والی او اصلاحات ترلاسه کړئ. ستاسو ریکارډونه لکه څنګه چې دي همداسې پاتې کیږي.",
-  "updateDialogAction": "تازه کړئ"
+  "updateDialogAction": "تازه کړئ",
+  "proofPackShare": "شریکول",
+  "proofPackSave": "په تلیفون کې خوندي کړئ",
+  "proofPackSaved": "ستاسو په تلیفون کې خوندي شو",
+  "proofPackSaveError": "PDF خوندي نه شو. بیا هڅه وکړئ."
 }

@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Fjerna",
   "updateDialogTitle": "Ein ny versjon er tilgjengeleg",
   "updateDialogBody": "Ein ny versjon av Vaultara er klar. Oppdater no for å få dei nyaste forbetringane og rettingane. Oppføringane dine blir ståande nøyaktig som dei er.",
-  "updateDialogAction": "Oppdater"
+  "updateDialogAction": "Oppdater",
+  "proofPackShare": "Del",
+  "proofPackSave": "Lagre på telefonen",
+  "proofPackSaved": "Lagra på telefonen din",
+  "proofPackSaveError": "Kunne ikkje lagre PDF-en. Prøv igjen."
 }

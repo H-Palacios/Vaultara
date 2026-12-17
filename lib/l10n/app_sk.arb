@@ -4654,5 +4654,9 @@
   "assistantDoneRemoved": "Odstránené",
   "updateDialogTitle": "Je dostupná nová verzia",
   "updateDialogBody": "Nová verzia aplikácie Vaultara je pripravená. Aktualizujte teraz a získate najnovšie vylepšenia a opravy. Vaše záznamy zostanú presne také, aké sú.",
-  "updateDialogAction": "Aktualizovať"
+  "updateDialogAction": "Aktualizovať",
+  "proofPackShare": "Zdieľať",
+  "proofPackSave": "Uložiť do telefónu",
+  "proofPackSaved": "Uložené do telefónu",
+  "proofPackSaveError": "PDF sa nepodarilo uložiť. Skúste to znova."
 }

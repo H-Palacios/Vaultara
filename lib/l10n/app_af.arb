@@ -4692,5 +4692,9 @@
   "assistantDoneRemoved": "Verwyder",
   "updateDialogTitle": "'n Nuwe weergawe is beskikbaar",
   "updateDialogBody": "'n Nuwe weergawe van Vaultara is gereed. Werk nou op om die nuutste verbeterings en regstellings te kry. Jou rekords bly presies soos hulle is.",
-  "updateDialogAction": "Werk op"
+  "updateDialogAction": "Werk op",
+  "proofPackShare": "Deel",
+  "proofPackSave": "Stoor op foon",
+  "proofPackSaved": "Op jou foon gestoor",
+  "proofPackSaveError": "Kon nie die PDF stoor nie. Probeer weer."
 }
