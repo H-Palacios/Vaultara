@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "Номер",
   "proofPackDisclaimer": "Данните са въведени от притежателя. Проверете приложените документи за оригинала.",
   "proofPackContents": "Съдържание",
-  "proofPackFileSize": "Размер на файла: {size}"
+  "proofPackFileSize": "Размер на файла: {size}",
+  "proofPackNameHint": "Въведете името на този пакет",
+  "proofPackNoteHint": "Въведете бележки за читателя (по избор)"
 }

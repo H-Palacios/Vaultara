@@ -4684,5 +4684,7 @@
   "proofPackColNumber": "Numero",
   "proofPackDisclaimer": "Dati inseriti dal titolare. Per l'originale consulta i documenti allegati.",
   "proofPackContents": "Indice",
-  "proofPackFileSize": "Dimensione del file: {size}"
+  "proofPackFileSize": "Dimensione del file: {size}",
+  "proofPackNameHint": "Inserisci il nome di questo pacchetto",
+  "proofPackNoteHint": "Inserisci le note per chi legge (facoltativa)"
 }

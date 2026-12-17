@@ -4684,5 +4684,7 @@
   "proofPackColNumber": "Nọmba",
   "proofPackDisclaimer": "Onye nwe akwụkwọ ahụ detara nkọwa ndị a. Lee akwụkwọ ndị e jikọtara maka nke mbụ.",
   "proofPackContents": "Ọdịnaya",
-  "proofPackFileSize": "Nha faịlụ: {size}"
+  "proofPackFileSize": "Nha faịlụ: {size}",
+  "proofPackNameHint": "Tinye aha nke ngwugwu a",
+  "proofPackNoteHint": "Tinye ndetu maka onye na-agụ (nhọrọ)"
 }

@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "ژمارە",
   "proofPackDisclaimer": "وردەکارییەکان لەلایەن خاوەنەکەیەوە نووسراون. بۆ ئەسڵەکە سەیری بەڵگەنامە هاوپێچکراوەکان بکە.",
   "proofPackContents": "ناوەڕۆک",
-  "proofPackFileSize": "قەبارەی فایل: {size}"
+  "proofPackFileSize": "قەبارەی فایل: {size}",
+  "proofPackNameHint": "ناوی ئەم پاکێتە بنووسە",
+  "proofPackNoteHint": "تێبینی بۆ خوێنەر بنووسە (ئارەزوومەندانە)"
 }

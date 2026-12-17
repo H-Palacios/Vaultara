@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Номер",
   "proofPackDisclaimer": "Маалыматты ээси киргизген. Түп нускасын тиркелген документтерден караңыз.",
   "proofPackContents": "Мазмуну",
-  "proofPackFileSize": "Файлдын көлөмү: {size}"
+  "proofPackFileSize": "Файлдын көлөмү: {size}",
+  "proofPackNameHint": "Бул топтомдун аталышын киргизиңиз",
+  "proofPackNoteHint": "Окурман үчүн жазууларды киргизиңиз (милдеттүү эмес)"
 }

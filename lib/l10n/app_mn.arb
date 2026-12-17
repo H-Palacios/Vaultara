@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Дугаар",
   "proofPackDisclaimer": "Мэдээллийг эзэмшигч нь оруулсан. Эх хувийг хавсаргасан баримтуудаас үзнэ үү.",
   "proofPackContents": "Агуулга",
-  "proofPackFileSize": "Файлын хэмжээ: {size}"
+  "proofPackFileSize": "Файлын хэмжээ: {size}",
+  "proofPackNameHint": "Энэ багцын нэрийг оруулна уу",
+  "proofPackNoteHint": "Уншигчид зориулсан тэмдэглэлийг оруулна уу (заавал биш)"
 }

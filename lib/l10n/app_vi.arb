@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Số",
   "proofPackDisclaimer": "Thông tin do chủ giấy tờ nhập. Xem các tài liệu đính kèm để biết bản gốc.",
   "proofPackContents": "Mục lục",
-  "proofPackFileSize": "Dung lượng tệp: {size}"
+  "proofPackFileSize": "Dung lượng tệp: {size}",
+  "proofPackNameHint": "Nhập tên của gói này",
+  "proofPackNoteHint": "Nhập ghi chú cho người đọc (không bắt buộc)"
 }

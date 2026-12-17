@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Број",
   "proofPackDisclaimer": "Податоците ги внел сопственикот. Оригиналот погледнете го во приложените документи.",
   "proofPackContents": "Содржина",
-  "proofPackFileSize": "Големина на датотеката: {size}"
+  "proofPackFileSize": "Големина на датотеката: {size}",
+  "proofPackNameHint": "Внесете го името на овој пакет",
+  "proofPackNoteHint": "Внесете белешки за читателот (по желба)"
 }

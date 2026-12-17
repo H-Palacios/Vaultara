@@ -4717,5 +4717,7 @@
   "proofPackColNumber": "ቁጥር",
   "proofPackDisclaimer": "ዝርዝሮቹ የገቡት በባለቤቱ ነው። ዋናውን ለማግኘት የተያያዙትን ሰነዶች ይመልከቱ።",
   "proofPackContents": "ይዘት",
-  "proofPackFileSize": "የፋይል መጠን፦ {size}"
+  "proofPackFileSize": "የፋይል መጠን፦ {size}",
+  "proofPackNameHint": "የዚህን ጥቅል ስም ያስገቡ",
+  "proofPackNoteHint": "ለአንባቢው ማስታወሻዎችን ያስገቡ (አማራጭ)"
 }

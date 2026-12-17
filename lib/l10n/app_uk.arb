@@ -4696,5 +4696,7 @@
   "proofPackColNumber": "Номер",
   "proofPackDisclaimer": "Дані ввів власник. Оригінал дивіться у вкладених документах.",
   "proofPackContents": "Зміст",
-  "proofPackFileSize": "Розмір файлу: {size}"
+  "proofPackFileSize": "Розмір файлу: {size}",
+  "proofPackNameHint": "Введіть назву цього пакета",
+  "proofPackNoteHint": "Введіть примітки для читача (необов'язково)"
 }

@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "Raqam",
   "proofPackDisclaimer": "Maʼlumotlarni egasi kiritgan. Asl nusxasini ilova qilingan hujjatlardan koʻring.",
   "proofPackContents": "Mundarija",
-  "proofPackFileSize": "Fayl hajmi: {size}"
+  "proofPackFileSize": "Fayl hajmi: {size}",
+  "proofPackNameHint": "Ushbu toʻplam nomini kiriting",
+  "proofPackNoteHint": "Oʻquvchi uchun izohlarni kiriting (ixtiyoriy)"
 }

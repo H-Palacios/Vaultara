@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Szám",
   "proofPackDisclaimer": "Az adatokat a tulajdonos adta meg. Az eredetit a csatolt dokumentumokban találod.",
   "proofPackContents": "Tartalom",
-  "proofPackFileSize": "Fájlméret: {size}"
+  "proofPackFileSize": "Fájlméret: {size}",
+  "proofPackNameHint": "Adja meg a csomag nevét",
+  "proofPackNoteHint": "Adjon meg megjegyzéseket az olvasónak (nem kötelező)"
 }

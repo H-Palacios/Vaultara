@@ -4686,5 +4686,7 @@
   "proofPackColNumber": "Αριθμός",
   "proofPackDisclaimer": "Τα στοιχεία καταχωρίστηκαν από τον κάτοχο. Δείτε τα συνημμένα έγγραφα για το πρωτότυπο.",
   "proofPackContents": "Περιεχόμενα",
-  "proofPackFileSize": "Μέγεθος αρχείου: {size}"
+  "proofPackFileSize": "Μέγεθος αρχείου: {size}",
+  "proofPackNameHint": "Εισαγάγετε το όνομα αυτού του φακέλου",
+  "proofPackNoteHint": "Εισαγάγετε σημειώσεις για τον αναγνώστη (προαιρετικό)"
 }

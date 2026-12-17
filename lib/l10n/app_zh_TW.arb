@@ -4672,5 +4672,7 @@
   "proofPackColNumber": "編號",
   "proofPackDisclaimer": "詳細資料由持有人填寫。原件請查看隨附檔案。",
   "proofPackContents": "目錄",
-  "proofPackFileSize": "檔案大小：{size}"
+  "proofPackFileSize": "檔案大小：{size}",
+  "proofPackNameHint": "輸入此包的名稱",
+  "proofPackNoteHint": "輸入給閱讀者的備註（選填）"
 }

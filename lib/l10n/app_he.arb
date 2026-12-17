@@ -4684,5 +4684,7 @@
   "proofPackColNumber": "מספר",
   "proofPackDisclaimer": "הפרטים הוזנו על ידי בעל המסמך. את המקור אפשר לראות במסמכים המצורפים.",
   "proofPackContents": "תוכן עניינים",
-  "proofPackFileSize": "גודל הקובץ: {size}"
+  "proofPackFileSize": "גודל הקובץ: {size}",
+  "proofPackNameHint": "הזינו את שם החבילה הזו",
+  "proofPackNoteHint": "הזינו הערות לקורא (אופציונלי)"
 }

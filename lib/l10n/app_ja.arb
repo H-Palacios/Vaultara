@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "番号",
   "proofPackDisclaimer": "内容は所有者が入力したものです。原本は添付の書類をご確認ください。",
   "proofPackContents": "目次",
-  "proofPackFileSize": "ファイルサイズ：{size}"
+  "proofPackFileSize": "ファイルサイズ：{size}",
+  "proofPackNameHint": "このパックの名前を入力",
+  "proofPackNoteHint": "読む人へのメモを入力（任意）"
 }

@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "നമ്പർ",
   "proofPackDisclaimer": "വിവരങ്ങൾ ഉടമ നൽകിയതാണ്. യഥാർത്ഥ രേഖയ്ക്ക് ഘടിപ്പിച്ച രേഖകൾ കാണുക.",
   "proofPackContents": "ഉള്ളടക്കം",
-  "proofPackFileSize": "ഫയൽ വലുപ്പം: {size}"
+  "proofPackFileSize": "ഫയൽ വലുപ്പം: {size}",
+  "proofPackNameHint": "ഈ പായ്ക്കിന്റെ പേര് നൽകുക",
+  "proofPackNoteHint": "വായനക്കാരനുള്ള കുറിപ്പുകൾ നൽകുക (ഐച്ഛികം)"
 }

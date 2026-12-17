@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/view/proof_pack_text_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// The choices for one Document pack: its name, what it is for, a note for
@@ -78,18 +79,14 @@ class ProofPackOptionsPanel extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         const SizedBox(height: 8),
-        TextField(
-          key: const Key('pack-name'),
+        ProofPackTextField(
+          fieldKey: const Key('pack-name'),
           controller: nameController,
-          enabled: enabled,
+          label: loc.familyNameLabel,
+          hint: loc.proofPackNameHint,
+          icon: Icons.folder_shared_rounded,
           maxLength: ProofPackOptions.maxName,
-          textCapitalization: TextCapitalization.sentences,
-          decoration: InputDecoration(
-            labelText: loc.proofPackNameLabel,
-            hintText: loc.proofPackTitle,
-            counterText: '',
-            border: const OutlineInputBorder(),
-          ),
+          enabled: enabled,
           onChanged: (v) => onChanged(options.copyWith(name: v)),
         ),
         const SizedBox(height: 8),
@@ -111,19 +108,15 @@ class ProofPackOptionsPanel extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 8),
-        TextField(
-          key: const Key('pack-note'),
+        ProofPackTextField(
+          fieldKey: const Key('pack-note'),
           controller: noteController,
-          enabled: enabled,
+          label: loc.editorNotes,
+          hint: loc.proofPackNoteHint,
+          icon: Icons.notes_rounded,
           maxLength: ProofPackOptions.maxNote,
           maxLines: 2,
-          minLines: 1,
-          textCapitalization: TextCapitalization.sentences,
-          decoration: InputDecoration(
-            labelText: loc.proofPackNoteLabel,
-            counterText: '',
-            border: const OutlineInputBorder(),
-          ),
+          enabled: enabled,
           onChanged: (v) => onChanged(options.copyWith(note: v)),
         ),
         sectionTitle(loc.proofPackIncludeTitle),

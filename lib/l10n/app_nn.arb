@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Nummer",
   "proofPackDisclaimer": "Opplysningane er førte inn av innehavaren. Sjå dei vedlagde dokumenta for originalen.",
   "proofPackContents": "Innhald",
-  "proofPackFileSize": "Filstorleik: {size}"
+  "proofPackFileSize": "Filstorleik: {size}",
+  "proofPackNameHint": "Skriv inn namnet på denne pakken",
+  "proofPackNoteHint": "Skriv inn notat til lesaren (valfritt)"
 }

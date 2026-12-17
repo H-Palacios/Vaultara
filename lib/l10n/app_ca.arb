@@ -4710,5 +4710,7 @@
   "proofPackColNumber": "Número",
   "proofPackDisclaimer": "Dades introduïdes pel titular. Consulta els documents adjunts per veure l'original.",
   "proofPackContents": "Contingut",
-  "proofPackFileSize": "Mida del fitxer: {size}"
+  "proofPackFileSize": "Mida del fitxer: {size}",
+  "proofPackNameHint": "Introdueix el nom d'aquest paquet",
+  "proofPackNoteHint": "Introdueix notes per al lector (opcional)"
 }

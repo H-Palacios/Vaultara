@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Numurs",
   "proofPackDisclaimer": "Datus ievadīja īpašnieks. Oriģinālu skatiet pievienotajos dokumentos.",
   "proofPackContents": "Saturs",
-  "proofPackFileSize": "Faila izmērs: {size}"
+  "proofPackFileSize": "Faila izmērs: {size}",
+  "proofPackNameHint": "Ievadiet šī komplekta nosaukumu",
+  "proofPackNoteHint": "Ievadiet piezīmes lasītājam (neobligāti)"
 }

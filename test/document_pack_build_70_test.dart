@@ -532,7 +532,7 @@ void main() {
     testWidgets('typing a name sets it, and a purpose fills it in', (tester) async {
       final seen = await _pumpPanel(tester);
       final field = find.byKey(const Key('pack-name'));
-      expect(tester.widget<TextField>(field).decoration!.hintText, en.proofPackTitle);
+      expect(tester.widget<TextField>(field).decoration!.hintText, en.proofPackNameHint);
       await tester.enterText(field, 'Landlord pack');
       await tester.pump();
       expect(seen.value.name, 'Landlord pack');

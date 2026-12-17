@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Număr",
   "proofPackDisclaimer": "Datele au fost introduse de titular. Pentru original, consultă documentele atașate.",
   "proofPackContents": "Cuprins",
-  "proofPackFileSize": "Dimensiunea fișierului: {size}"
+  "proofPackFileSize": "Dimensiunea fișierului: {size}",
+  "proofPackNameHint": "Introdu numele acestui pachet",
+  "proofPackNoteHint": "Introdu note pentru cititor (opțional)"
 }

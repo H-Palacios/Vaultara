@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "Uimhir",
   "proofPackDisclaimer": "Chuir sealbhóir na ndoiciméad na sonraí isteach. Féach ar na doiciméid cheangailte don bhunleagan.",
   "proofPackContents": "Clár ábhair",
-  "proofPackFileSize": "Méid an chomhaid: {size}"
+  "proofPackFileSize": "Méid an chomhaid: {size}",
+  "proofPackNameHint": "Cuir isteach ainm an phacaiste seo",
+  "proofPackNoteHint": "Cuir isteach nótaí don léitheoir (roghnach)"
 }

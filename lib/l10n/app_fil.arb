@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "Numero",
   "proofPackDisclaimer": "Ang mga detalye ay inilagay ng may-ari. Tingnan ang mga nakalakip na dokumento para sa orihinal.",
   "proofPackContents": "Nilalaman",
-  "proofPackFileSize": "Laki ng file: {size}"
+  "proofPackFileSize": "Laki ng file: {size}",
+  "proofPackNameHint": "Ilagay ang pangalan ng pakete na ito",
+  "proofPackNoteHint": "Maglagay ng mga tala para sa babasa (opsyonal)"
 }

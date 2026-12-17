@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "Número",
   "proofPackDisclaimer": "Datos introducidos polo titular. Consulta os documentos anexos para ver o orixinal.",
   "proofPackContents": "Contido",
-  "proofPackFileSize": "Tamaño do ficheiro: {size}"
+  "proofPackFileSize": "Tamaño do ficheiro: {size}",
+  "proofPackNameHint": "Introduce o nome deste paquete",
+  "proofPackNoteHint": "Introduce notas para quen o lea (opcional)"
 }

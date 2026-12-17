@@ -4671,5 +4671,7 @@
   "proofPackColNumber": "Inombolo",
   "proofPackDisclaimer": "Imininingwane ifakwe umnikazi. Bheka amadokhumenti axhunyiwe ukuze uthole okwangempela.",
   "proofPackContents": "Okuqukethwe",
-  "proofPackFileSize": "Usayizi wefayela: {size}"
+  "proofPackFileSize": "Usayizi wefayela: {size}",
+  "proofPackNameHint": "Faka igama lale phakheji",
+  "proofPackNoteHint": "Faka amanothi omfundi (akuphoqelekile)"
 }

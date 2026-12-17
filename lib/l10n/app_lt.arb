@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Numeris",
   "proofPackDisclaimer": "Duomenis įvedė savininkas. Originalą rasite pridėtuose dokumentuose.",
   "proofPackContents": "Turinys",
-  "proofPackFileSize": "Failo dydis: {size}"
+  "proofPackFileSize": "Failo dydis: {size}",
+  "proofPackNameHint": "Įveskite šio paketo pavadinimą",
+  "proofPackNoteHint": "Įveskite pastabas skaitytojui (neprivaloma)"
 }

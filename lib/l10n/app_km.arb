@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "លេខ",
   "proofPackDisclaimer": "ព័ត៌មានលម្អិតត្រូវបានបញ្ចូលដោយម្ចាស់។ សូមមើលឯកសារភ្ជាប់សម្រាប់ច្បាប់ដើម។",
   "proofPackContents": "មាតិកា",
-  "proofPackFileSize": "ទំហំឯកសារ៖ {size}"
+  "proofPackFileSize": "ទំហំឯកសារ៖ {size}",
+  "proofPackNameHint": "បញ្ចូលឈ្មោះកញ្ចប់នេះ",
+  "proofPackNoteHint": "បញ្ចូលកំណត់ចំណាំសម្រាប់អ្នកអាន (ស្រេចចិត្ត)"
 }

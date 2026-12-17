@@ -15146,5 +15146,13 @@
         "type": "String"
       }
     }
+  },
+  "proofPackNameHint": "Enter the name of this pack",
+  "@proofPackNameHint": {
+    "description": "Hint inside the empty name field of a Document pack."
+  },
+  "proofPackNoteHint": "Enter notes for the reader (optional)",
+  "@proofPackNoteHint": {
+    "description": "Hint inside the empty note field of a Document pack."
   }
 }

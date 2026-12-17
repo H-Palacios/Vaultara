@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "နံပါတ်",
   "proofPackDisclaimer": "အသေးစိတ်ကို ပိုင်ရှင်က ထည့်သွင်းထားသည်။ မူရင်းအတွက် ပူးတွဲစာရွက်စာတမ်းများကို ကြည့်ပါ။",
   "proofPackContents": "မာတိကာ",
-  "proofPackFileSize": "ဖိုင်အရွယ်အစား- {size}"
+  "proofPackFileSize": "ဖိုင်အရွယ်အစား- {size}",
+  "proofPackNameHint": "ဤအစုံ၏ အမည်ကို ထည့်ပါ",
+  "proofPackNoteHint": "ဖတ်သူအတွက် မှတ်ချက်များကို ထည့်ပါ (ရွေးချယ်နိုင်)"
 }

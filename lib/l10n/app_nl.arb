@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Nummer",
   "proofPackDisclaimer": "Gegevens ingevoerd door de houder. Bekijk de bijgevoegde documenten voor het origineel.",
   "proofPackContents": "Inhoud",
-  "proofPackFileSize": "Bestandsgrootte: {size}"
+  "proofPackFileSize": "Bestandsgrootte: {size}",
+  "proofPackNameHint": "Voer de naam van dit pakket in",
+  "proofPackNoteHint": "Voer notities voor de lezer in (optioneel)"
 }

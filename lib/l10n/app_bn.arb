@@ -4710,5 +4710,7 @@
   "proofPackColNumber": "নম্বর",
   "proofPackDisclaimer": "বিবরণ ধারক নিজে লিখেছেন। আসলটির জন্য সংযুক্ত নথিগুলো দেখুন।",
   "proofPackContents": "সূচিপত্র",
-  "proofPackFileSize": "ফাইলের আকার: {size}"
+  "proofPackFileSize": "ফাইলের আকার: {size}",
+  "proofPackNameHint": "এই প্যাকের নাম লিখুন",
+  "proofPackNoteHint": "পাঠকের জন্য নোট লিখুন (ঐচ্ছিক)"
 }

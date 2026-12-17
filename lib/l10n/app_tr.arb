@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Numara",
   "proofPackDisclaimer": "Bilgileri sahibi girdi. Aslı için ekli belgelere bakın.",
   "proofPackContents": "İçindekiler",
-  "proofPackFileSize": "Dosya boyutu: {size}"
+  "proofPackFileSize": "Dosya boyutu: {size}",
+  "proofPackNameHint": "Bu paketin adını girin",
+  "proofPackNoteHint": "Okuyucu için notları girin (isteğe bağlı)"
 }

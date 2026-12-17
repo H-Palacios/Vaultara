@@ -4684,5 +4684,7 @@
   "proofPackColNumber": "Broj",
   "proofPackDisclaimer": "Podatke je unio nositelj. Original provjerite u priloženim dokumentima.",
   "proofPackContents": "Sadržaj",
-  "proofPackFileSize": "Veličina datoteke: {size}"
+  "proofPackFileSize": "Veličina datoteke: {size}",
+  "proofPackNameHint": "Unesite naziv ovog paketa",
+  "proofPackNoteHint": "Unesite napomene za čitatelja (neobavezno)"
 }

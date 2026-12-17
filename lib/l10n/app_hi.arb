@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "नंबर",
   "proofPackDisclaimer": "ब्योरा धारक ने दर्ज किया है। असली के लिए संलग्न दस्तावेज़ देखें।",
   "proofPackContents": "विषय-सूची",
-  "proofPackFileSize": "फ़ाइल का आकार: {size}"
+  "proofPackFileSize": "फ़ाइल का आकार: {size}",
+  "proofPackNameHint": "इस पैक का नाम दर्ज करें",
+  "proofPackNoteHint": "पढ़ने वाले के लिए नोट दर्ज करें (वैकल्पिक)"
 }

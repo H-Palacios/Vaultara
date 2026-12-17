@@ -4696,5 +4696,7 @@
   "proofPackColNumber": "หมายเลข",
   "proofPackDisclaimer": "ข้อมูลกรอกโดยผู้ถือเอกสาร ดูต้นฉบับได้จากเอกสารที่แนบมา",
   "proofPackContents": "สารบัญ",
-  "proofPackFileSize": "ขนาดไฟล์: {size}"
+  "proofPackFileSize": "ขนาดไฟล์: {size}",
+  "proofPackNameHint": "ป้อนชื่อของชุดนี้",
+  "proofPackNoteHint": "ป้อนบันทึกสำหรับผู้อ่าน (ไม่บังคับ)"
 }

@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "Nömrə",
   "proofPackDisclaimer": "Məlumatları sahibi daxil edib. Orijinalı üçün əlavə olunmuş sənədlərə baxın.",
   "proofPackContents": "Məzmun",
-  "proofPackFileSize": "Fayl ölçüsü: {size}"
+  "proofPackFileSize": "Fayl ölçüsü: {size}",
+  "proofPackNameHint": "Bu paketin adını daxil edin",
+  "proofPackNoteHint": "Oxucu üçün qeydləri daxil edin (istəyə bağlı)"
 }

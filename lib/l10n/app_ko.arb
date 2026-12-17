@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "번호",
   "proofPackDisclaimer": "세부 정보는 소유자가 입력했습니다. 원본은 첨부된 서류를 확인하세요.",
   "proofPackContents": "목차",
-  "proofPackFileSize": "파일 크기: {size}"
+  "proofPackFileSize": "파일 크기: {size}",
+  "proofPackNameHint": "이 패키지의 이름을 입력하세요",
+  "proofPackNoteHint": "읽는 사람에게 남길 메모를 입력하세요 (선택)"
 }

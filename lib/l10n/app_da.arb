@@ -4710,5 +4710,7 @@
   "proofPackColNumber": "Nummer",
   "proofPackDisclaimer": "Oplysningerne er indtastet af indehaveren. Se de vedhæftede dokumenter for originalen.",
   "proofPackContents": "Indhold",
-  "proofPackFileSize": "Filstørrelse: {size}"
+  "proofPackFileSize": "Filstørrelse: {size}",
+  "proofPackNameHint": "Indtast navnet på denne pakke",
+  "proofPackNoteHint": "Indtast noter til læseren (valgfri)"
 }

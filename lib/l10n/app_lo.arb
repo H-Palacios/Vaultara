@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "ເລກ",
   "proofPackDisclaimer": "ລາຍລະອຽດຖືກປ້ອນໂດຍເຈົ້າຂອງ. ເບິ່ງເອກະສານທີ່ແນບມາເພື່ອເບິ່ງຕົ້ນສະບັບ.",
   "proofPackContents": "ສາລະບານ",
-  "proofPackFileSize": "ຂະໜາດໄຟລ໌: {size}"
+  "proofPackFileSize": "ຂະໜາດໄຟລ໌: {size}",
+  "proofPackNameHint": "ໃສ່ຊື່ຂອງຊຸດນີ້",
+  "proofPackNoteHint": "ໃສ່ບັນທຶກສຳລັບຜູ້ອ່ານ (ບໍ່ບັງຄັບ)"
 }

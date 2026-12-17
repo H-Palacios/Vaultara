@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "Numéro",
   "proofPackDisclaimer": "Informations saisies par le titulaire. Consultez les documents joints pour l'original.",
   "proofPackContents": "Sommaire",
-  "proofPackFileSize": "Taille du fichier : {size}"
+  "proofPackFileSize": "Taille du fichier : {size}",
+  "proofPackNameHint": "Saisissez le nom de ce dossier",
+  "proofPackNoteHint": "Saisissez des notes pour le lecteur (facultatif)"
 }

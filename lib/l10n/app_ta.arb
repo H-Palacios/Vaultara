@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "எண்",
   "proofPackDisclaimer": "விவரங்களை உரிமையாளர் உள்ளிட்டுள்ளார். அசலுக்கு இணைக்கப்பட்ட ஆவணங்களைப் பாருங்கள்.",
   "proofPackContents": "உள்ளடக்கம்",
-  "proofPackFileSize": "கோப்பு அளவு: {size}"
+  "proofPackFileSize": "கோப்பு அளவு: {size}",
+  "proofPackNameHint": "இந்தத் தொகுப்பின் பெயரை உள்ளிடவும்",
+  "proofPackNoteHint": "படிப்பவருக்கான குறிப்புகளை உள்ளிடவும் (விருப்பம்)"
 }

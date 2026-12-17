@@ -4717,5 +4717,7 @@
   "proofPackColNumber": "Nommer",
   "proofPackDisclaimer": "Besonderhede is deur die houer ingevoer. Kontroleer die aangehegte dokumente vir die oorspronklike.",
   "proofPackContents": "Inhoud",
-  "proofPackFileSize": "Lêergrootte: {size}"
+  "proofPackFileSize": "Lêergrootte: {size}",
+  "proofPackNameHint": "Voer die naam van hierdie pakket in",
+  "proofPackNoteHint": "Voer notas vir die leser in (opsioneel)"
 }

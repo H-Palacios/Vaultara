@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "අංකය",
   "proofPackDisclaimer": "විස්තර ඇතුළත් කළේ හිමිකරු විසිනි. මුල් පිටපත සඳහා අමුණා ඇති ලේඛන බලන්න.",
   "proofPackContents": "පටුන",
-  "proofPackFileSize": "ගොනුවේ ප්‍රමාණය: {size}"
+  "proofPackFileSize": "ගොනුවේ ප්‍රමාණය: {size}",
+  "proofPackNameHint": "මෙම පැකේජයේ නම ඇතුළත් කරන්න",
+  "proofPackNoteHint": "කියවන්නාට සටහන් ඇතුළත් කරන්න (අත්‍යවශ්‍ය නොවේ)"
 }

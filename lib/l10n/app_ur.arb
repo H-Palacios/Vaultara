@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "نمبر",
   "proofPackDisclaimer": "تفصیلات حامل نے درج کی ہیں۔ اصل کے لیے منسلک دستاویزات دیکھیں۔",
   "proofPackContents": "فہرست مضامین",
-  "proofPackFileSize": "فائل کا سائز: {size}"
+  "proofPackFileSize": "فائل کا سائز: {size}",
+  "proofPackNameHint": "اس پیک کا نام درج کریں",
+  "proofPackNoteHint": "پڑھنے والے کے لیے نوٹس درج کریں (اختیاری)"
 }

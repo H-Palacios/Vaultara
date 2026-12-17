@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "ნომერი",
   "proofPackDisclaimer": "მონაცემები შეიყვანა მფლობელმა. დედნისთვის იხილეთ დართული დოკუმენტები.",
   "proofPackContents": "შინაარსი",
-  "proofPackFileSize": "ფაილის ზომა: {size}"
+  "proofPackFileSize": "ფაილის ზომა: {size}",
+  "proofPackNameHint": "შეიყვანეთ ამ ნაკრების სახელი",
+  "proofPackNoteHint": "შეიყვანეთ შენიშვნები მკითხველისთვის (არასავალდებულო)"
 }

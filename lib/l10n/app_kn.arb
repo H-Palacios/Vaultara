@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "ಸಂಖ್ಯೆ",
   "proofPackDisclaimer": "ವಿವರಗಳನ್ನು ಹೊಂದಿರುವವರು ನಮೂದಿಸಿದ್ದಾರೆ. ಮೂಲಕ್ಕಾಗಿ ಲಗತ್ತಿಸಿದ ದಾಖಲೆಗಳನ್ನು ನೋಡಿ.",
   "proofPackContents": "ವಿಷಯಗಳು",
-  "proofPackFileSize": "ಫೈಲ್ ಗಾತ್ರ: {size}"
+  "proofPackFileSize": "ಫೈಲ್ ಗಾತ್ರ: {size}",
+  "proofPackNameHint": "ಈ ಪ್ಯಾಕ್‌ನ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+  "proofPackNoteHint": "ಓದುವವರಿಗೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)"
 }

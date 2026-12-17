@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "नम्बर",
   "proofPackDisclaimer": "विवरण धारकले राखेका हुन्। मूलका लागि संलग्न कागजात हेर्नुहोस्।",
   "proofPackContents": "विषयसूची",
-  "proofPackFileSize": "फाइलको आकार: {size}"
+  "proofPackFileSize": "फाइलको आकार: {size}",
+  "proofPackNameHint": "यस प्याकको नाम हाल्नुहोस्",
+  "proofPackNoteHint": "पढ्नेका लागि टिप्पणीहरू हाल्नुहोस् (ऐच्छिक)"
 }

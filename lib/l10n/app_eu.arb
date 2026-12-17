@@ -4693,5 +4693,7 @@
   "proofPackColNumber": "Zenbakia",
   "proofPackDisclaimer": "Xehetasunak titularrak sartu ditu. Jatorrizkoa ikusteko, begiratu erantsitako dokumentuak.",
   "proofPackContents": "Edukia",
-  "proofPackFileSize": "Fitxategiaren tamaina: {size}"
+  "proofPackFileSize": "Fitxategiaren tamaina: {size}",
+  "proofPackNameHint": "Sartu pakete honen izena",
+  "proofPackNoteHint": "Sartu irakurlearentzako oharrak (aukerakoa)"
 }

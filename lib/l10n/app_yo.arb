@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Nọ́ńbà",
   "proofPackDisclaimer": "Olùdúró ìwé ni ó kọ àwọn àlàyé wọ̀nyí. Wo àwọn ìwé tí a so mọ́ fún ti àkọ́kọ́.",
   "proofPackContents": "Àkóónú",
-  "proofPackFileSize": "Ìwọ̀n fáìlì: {size}"
+  "proofPackFileSize": "Ìwọ̀n fáìlì: {size}",
+  "proofPackNameHint": "Tẹ orúkọ àpò yìí sí",
+  "proofPackNoteHint": "Tẹ àwọn àkọsílẹ̀ fún olùkàwé sí (àṣàyàn)"
 }

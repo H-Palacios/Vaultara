@@ -4696,5 +4696,7 @@
   "proofPackColNumber": "సంఖ్య",
   "proofPackDisclaimer": "వివరాలను హోల్డర్ నమోదు చేశారు. అసలు కోసం జతచేసిన పత్రాలను చూడండి.",
   "proofPackContents": "విషయ సూచిక",
-  "proofPackFileSize": "ఫైల్ పరిమాణం: {size}"
+  "proofPackFileSize": "ఫైల్ పరిమాణం: {size}",
+  "proofPackNameHint": "ఈ ప్యాక్ పేరును నమోదు చేయండి",
+  "proofPackNoteHint": "చదివేవారికి గమనికలను నమోదు చేయండి (ఐచ్ఛికం)"
 }

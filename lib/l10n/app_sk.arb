@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Číslo",
   "proofPackDisclaimer": "Údaje zadal držiteľ. Originál nájdete v priložených dokumentoch.",
   "proofPackContents": "Obsah",
-  "proofPackFileSize": "Veľkosť súboru: {size}"
+  "proofPackFileSize": "Veľkosť súboru: {size}",
+  "proofPackNameHint": "Zadajte názov tohto balíka",
+  "proofPackNoteHint": "Zadajte poznámky pre čitateľa (voliteľné)"
 }

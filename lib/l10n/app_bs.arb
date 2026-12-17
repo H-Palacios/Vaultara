@@ -4710,5 +4710,7 @@
   "proofPackColNumber": "Broj",
   "proofPackDisclaimer": "Podatke je unio vlasnik. Original provjerite u priloženim dokumentima.",
   "proofPackContents": "Sadržaj",
-  "proofPackFileSize": "Veličina datoteke: {size}"
+  "proofPackFileSize": "Veličina datoteke: {size}",
+  "proofPackNameHint": "Unesite naziv ovog paketa",
+  "proofPackNoteHint": "Unesite napomene za čitaoca (nije obavezno)"
 }

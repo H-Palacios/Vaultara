@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Numer",
   "proofPackDisclaimer": "Dane wpisał posiadacz. Oryginał znajdziesz w załączonych dokumentach.",
   "proofPackContents": "Spis treści",
-  "proofPackFileSize": "Rozmiar pliku: {size}"
+  "proofPackFileSize": "Rozmiar pliku: {size}",
+  "proofPackNameHint": "Wpisz nazwę tego pakietu",
+  "proofPackNoteHint": "Wpisz notatki dla czytelnika (opcjonalnie)"
 }

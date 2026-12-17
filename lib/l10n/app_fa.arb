@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "شماره",
   "proofPackDisclaimer": "جزئیات را دارنده وارد کرده است. برای نسخه اصلی، مدارک پیوست را ببینید.",
   "proofPackContents": "فهرست مطالب",
-  "proofPackFileSize": "حجم فایل: {size}"
+  "proofPackFileSize": "حجم فایل: {size}",
+  "proofPackNameHint": "نام این بسته را وارد کنید",
+  "proofPackNoteHint": "یادداشت‌هایی برای خواننده وارد کنید (اختیاری)"
 }

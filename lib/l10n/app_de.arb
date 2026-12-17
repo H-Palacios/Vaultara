@@ -4710,5 +4710,7 @@
   "proofPackColNumber": "Nummer",
   "proofPackDisclaimer": "Angaben vom Inhaber eingegeben. Das Original finden Sie in den angehängten Dokumenten.",
   "proofPackContents": "Inhalt",
-  "proofPackFileSize": "Dateigröße: {size}"
+  "proofPackFileSize": "Dateigröße: {size}",
+  "proofPackNameHint": "Namen dieses Pakets eingeben",
+  "proofPackNoteHint": "Notizen für die lesende Person eingeben (optional)"
 }

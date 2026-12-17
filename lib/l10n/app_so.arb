@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Lambar",
   "proofPackDisclaimer": "Faahfaahinta waxaa geliyay mulkiilaha. Asalka ka eeg dukumentiyada la isku xiray.",
   "proofPackContents": "Tusmada",
-  "proofPackFileSize": "Cabbirka faylka: {size}"
+  "proofPackFileSize": "Cabbirka faylka: {size}",
+  "proofPackNameHint": "Geli magaca xirmadan",
+  "proofPackNoteHint": "Geli qoraallo loogu talagalay akhristaha (ikhtiyaari)"
 }

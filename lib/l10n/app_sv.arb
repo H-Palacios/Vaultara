@@ -4672,5 +4672,7 @@
   "proofPackColNumber": "Nummer",
   "proofPackDisclaimer": "Uppgifterna är inskrivna av innehavaren. Se de bifogade dokumenten för originalet.",
   "proofPackContents": "Innehåll",
-  "proofPackFileSize": "Filstorlek: {size}"
+  "proofPackFileSize": "Filstorlek: {size}",
+  "proofPackNameHint": "Ange namnet på det här paketet",
+  "proofPackNoteHint": "Ange anteckningar till läsaren (valfritt)"
 }

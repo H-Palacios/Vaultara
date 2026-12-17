@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Hejmar",
   "proofPackDisclaimer": "Hûrgiliyan xwediyê belgeyê nivîsandine. Ji bo ya resen belgeyên pêvekirî binêre.",
   "proofPackContents": "Naverok",
-  "proofPackFileSize": "Mezinahiya pelê: {size}"
+  "proofPackFileSize": "Mezinahiya pelê: {size}",
+  "proofPackNameHint": "Navê vê pakêtê binivîse",
+  "proofPackNoteHint": "Têbînî ji bo xwendevan binivîse (bijarte)"
 }

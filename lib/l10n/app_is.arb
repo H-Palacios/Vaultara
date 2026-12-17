@@ -4684,5 +4684,7 @@
   "proofPackColNumber": "Númer",
   "proofPackDisclaimer": "Upplýsingarnar voru færðar inn af handhafa. Frumritið er í meðfylgjandi skjölum.",
   "proofPackContents": "Efnisyfirlit",
-  "proofPackFileSize": "Stærð skrár: {size}"
+  "proofPackFileSize": "Stærð skrár: {size}",
+  "proofPackNameHint": "Sláðu inn nafn þessa pakka",
+  "proofPackNoteHint": "Sláðu inn athugasemdir fyrir lesandann (valfrjálst)"
 }

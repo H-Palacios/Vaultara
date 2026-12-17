@@ -4654,5 +4654,7 @@
   "proofPackColNumber": "Номер",
   "proofPackDisclaimer": "Данные ввёл владелец. Оригинал смотрите во вложенных документах.",
   "proofPackContents": "Содержание",
-  "proofPackFileSize": "Размер файла: {size}"
+  "proofPackFileSize": "Размер файла: {size}",
+  "proofPackNameHint": "Введите название этого пакета",
+  "proofPackNoteHint": "Введите заметки для читателя (необязательно)"
 }

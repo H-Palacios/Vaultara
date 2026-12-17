@@ -4693,5 +4693,7 @@
   "proofPackColNumber": "Համար",
   "proofPackDisclaimer": "Տվյալները մուտքագրել է փաստաթղթի տերը։ Բնօրինակի համար տեսեք կցված փաստաթղթերը։",
   "proofPackContents": "Բովանդակություն",
-  "proofPackFileSize": "Ֆայլի չափը՝ {size}"
+  "proofPackFileSize": "Ֆայլի չափը՝ {size}",
+  "proofPackNameHint": "Մուտքագրեք այս փաթեթի անունը",
+  "proofPackNoteHint": "Մուտքագրեք նշումներ ընթերցողի համար (ըստ ցանկության)"
 }

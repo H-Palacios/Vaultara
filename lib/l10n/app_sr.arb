@@ -4653,5 +4653,7 @@
   "proofPackColNumber": "Број",
   "proofPackDisclaimer": "Податке је унео власник. Оригинал потражите у приложеним документима.",
   "proofPackContents": "Садржај",
-  "proofPackFileSize": "Величина датотеке: {size}"
+  "proofPackFileSize": "Величина датотеке: {size}",
+  "proofPackNameHint": "Унесите назив овог пакета",
+  "proofPackNoteHint": "Унесите напомене за читаоца (није обавезно)"
 }

@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Нөмір",
   "proofPackDisclaimer": "Мәліметтерді иесі енгізген. Түпнұсқасын қоса берілген құжаттардан қараңыз.",
   "proofPackContents": "Мазмұны",
-  "proofPackFileSize": "Файл өлшемі: {size}"
+  "proofPackFileSize": "Файл өлшемі: {size}",
+  "proofPackNameHint": "Осы топтаманың атауын енгізіңіз",
+  "proofPackNoteHint": "Оқырманға арналған жазбаларды енгізіңіз (міндетті емес)"
 }

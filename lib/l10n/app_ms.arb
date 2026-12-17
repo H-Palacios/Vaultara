@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Nombor",
   "proofPackDisclaimer": "Butiran dimasukkan oleh pemegang. Lihat dokumen yang dilampirkan untuk yang asal.",
   "proofPackContents": "Kandungan",
-  "proofPackFileSize": "Saiz fail: {size}"
+  "proofPackFileSize": "Saiz fail: {size}",
+  "proofPackNameHint": "Masukkan nama pek ini",
+  "proofPackNoteHint": "Masukkan nota untuk pembaca (pilihan)"
 }

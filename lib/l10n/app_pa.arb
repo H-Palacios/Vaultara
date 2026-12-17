@@ -4686,5 +4686,7 @@
   "proofPackColNumber": "ਨੰਬਰ",
   "proofPackDisclaimer": "ਵੇਰਵੇ ਧਾਰਕ ਨੇ ਦਰਜ ਕੀਤੇ ਹਨ। ਅਸਲ ਲਈ ਨੱਥੀ ਦਸਤਾਵੇਜ਼ ਵੇਖੋ।",
   "proofPackContents": "ਵਿਸ਼ਾ-ਸੂਚੀ",
-  "proofPackFileSize": "ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: {size}"
+  "proofPackFileSize": "ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: {size}",
+  "proofPackNameHint": "ਇਸ ਪੈਕ ਦਾ ਨਾਮ ਦਾਖਲ ਕਰੋ",
+  "proofPackNoteHint": "ਪਾਠਕ ਲਈ ਨੋਟ ਦਾਖਲ ਕਰੋ (ਵਿਕਲਪਿਕ)"
 }

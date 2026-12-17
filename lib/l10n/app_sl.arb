@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Številka",
   "proofPackDisclaimer": "Podatke je vnesel imetnik. Izvirnik poiščite v priloženih dokumentih.",
   "proofPackContents": "Kazalo",
-  "proofPackFileSize": "Velikost datoteke: {size}"
+  "proofPackFileSize": "Velikost datoteke: {size}",
+  "proofPackNameHint": "Vnesite ime tega paketa",
+  "proofPackNoteHint": "Vnesite opombe za bralca (neobvezno)"
 }

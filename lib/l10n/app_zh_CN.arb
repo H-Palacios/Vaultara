@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "编号",
   "proofPackDisclaimer": "详细信息由持有人填写。原件请查看随附文件。",
   "proofPackContents": "目录",
-  "proofPackFileSize": "文件大小：{size}"
+  "proofPackFileSize": "文件大小：{size}",
+  "proofPackNameHint": "输入此包的名称",
+  "proofPackNoteHint": "输入给阅读者的备注（可选）"
 }

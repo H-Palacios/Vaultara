@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Inombolo",
   "proofPackDisclaimer": "Iinkcukacha zifakwe ngumnini. Jonga amaxwebhu ahlanganisiweyo ukuze ufumane eyokuqala.",
   "proofPackContents": "Okuqulathiweyo",
-  "proofPackFileSize": "Ubungakanani befayile: {size}"
+  "proofPackFileSize": "Ubungakanani befayile: {size}",
+  "proofPackNameHint": "Faka igama lale pakethi",
+  "proofPackNoteHint": "Faka amanqaku omfundi (akunyanzelekanga)"
 }

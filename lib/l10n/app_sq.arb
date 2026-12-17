@@ -4693,5 +4693,7 @@
   "proofPackColNumber": "Numri",
   "proofPackDisclaimer": "Të dhënat i ka futur zotëruesi. Për origjinalin shih dokumentet e bashkëngjitura.",
   "proofPackContents": "Përmbajtja",
-  "proofPackFileSize": "Madhësia e skedarit: {size}"
+  "proofPackFileSize": "Madhësia e skedarit: {size}",
+  "proofPackNameHint": "Shkruaj emrin e këtij paketi",
+  "proofPackNoteHint": "Shkruaj shënime për lexuesin (opsionale)"
 }

@@ -4697,5 +4697,7 @@
   "proofPackColNumber": "Numero",
   "proofPackDisclaimer": "Tiedot on syöttänyt haltija. Alkuperäisen näet liitetyistä asiakirjoista.",
   "proofPackContents": "Sisältö",
-  "proofPackFileSize": "Tiedoston koko: {size}"
+  "proofPackFileSize": "Tiedoston koko: {size}",
+  "proofPackNameHint": "Anna tämän paketin nimi",
+  "proofPackNoteHint": "Anna muistiinpanot lukijalle (valinnainen)"
 }

@@ -4844,5 +4844,7 @@
   "proofPackColNumber": "Number",
   "proofPackDisclaimer": "Andmed sisestas omanik. Originaali leiad lisatud dokumentidest.",
   "proofPackContents": "Sisukord",
-  "proofPackFileSize": "Faili suurus: {size}"
+  "proofPackFileSize": "Faili suurus: {size}",
+  "proofPackNameHint": "Sisesta selle paketi nimi",
+  "proofPackNoteHint": "Sisesta lugejale märkused (valikuline)"
 }

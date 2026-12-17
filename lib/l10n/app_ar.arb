@@ -4717,5 +4717,7 @@
   "proofPackColNumber": "الرقم",
   "proofPackDisclaimer": "أدخل صاحب المستندات هذه التفاصيل. راجع المستندات المرفقة للاطلاع على الأصل.",
   "proofPackContents": "المحتويات",
-  "proofPackFileSize": "حجم الملف: {size}"
+  "proofPackFileSize": "حجم الملف: {size}",
+  "proofPackNameHint": "أدخل اسم هذه الحزمة",
+  "proofPackNoteHint": "أدخل ملاحظات للقارئ (اختيارية)"
 }

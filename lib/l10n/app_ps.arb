@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "شمېره",
   "proofPackDisclaimer": "توضیحات د لرونکي له خوا داخل شوي دي. د اصلي لپاره ضمیمه شوي اسناد وګورئ.",
   "proofPackContents": "منځپانګه",
-  "proofPackFileSize": "د فایل اندازه: {size}"
+  "proofPackFileSize": "د فایل اندازه: {size}",
+  "proofPackNameHint": "د دې کڅوړې نوم دننه کړئ",
+  "proofPackNoteHint": "د لوستونکي لپاره یادښتونه دننه کړئ (اختیاري)"
 }

@@ -4679,5 +4679,7 @@
   "proofPackColNumber": "Nambari",
   "proofPackDisclaimer": "Maelezo yaliingizwa na mmiliki. Tazama hati zilizoambatishwa kwa asili.",
   "proofPackContents": "Yaliyomo",
-  "proofPackFileSize": "Ukubwa wa faili: {size}"
+  "proofPackFileSize": "Ukubwa wa faili: {size}",
+  "proofPackNameHint": "Weka jina la kifurushi hiki",
+  "proofPackNoteHint": "Weka maelezo kwa msomaji (si lazima)"
 }

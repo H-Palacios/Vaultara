@@ -4429,5 +4429,7 @@
   "proofPackColNumber": "क्रमांक",
   "proofPackDisclaimer": "तपशील धारकाने भरले आहेत. मूळ कागदपत्रासाठी जोडलेली कागदपत्रे पहा.",
   "proofPackContents": "अनुक्रमणिका",
-  "proofPackFileSize": "फाइलचा आकार: {size}"
+  "proofPackFileSize": "फाइलचा आकार: {size}",
+  "proofPackNameHint": "या पॅकचे नाव टाका",
+  "proofPackNoteHint": "वाचकासाठी टिपा टाका (ऐच्छिक)"
 }

@@ -4691,5 +4691,7 @@
   "proofPackColNumber": "Lamba",
   "proofPackDisclaimer": "Mai riƙe da takardun ne ya shigar da bayanan. Duba takardun da aka haɗa don ainihin su.",
   "proofPackContents": "Abubuwan da ke ciki",
-  "proofPackFileSize": "Girman fayil: {size}"
+  "proofPackFileSize": "Girman fayil: {size}",
+  "proofPackNameHint": "Shigar da sunan wannan fakitin",
+  "proofPackNoteHint": "Shigar da bayanai ga mai karatu (zaɓi)"
 }
