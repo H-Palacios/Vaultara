@@ -1,15 +1,11 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
 
 /// Choosing records for a pack by person, and counting what the pack holds.
 class ProofPackSelection {
   const ProofPackSelection._();
 
-  static String? _holderName(TrackedItem r) {
-    final name = PeopleRepository.byId(r.holderId)?.name ?? r.holderName;
-    final trimmed = (name ?? '').trim();
-    return trimmed.isEmpty ? null : trimmed;
-  }
+  static String? _holderName(TrackedItem r) => PackNames.holderOf(r);
 
   /// The people who hold at least one of [records], as holder id and name,
   /// in name order.
@@ -71,6 +67,7 @@ class ProofPackSelection {
   /// The text the search box looks in: name, category, provider and holder.
   static String _haystack(TrackedItem r) => <String>[
     r.name,
+    PackNames.of(r),
     r.categoryLabel,
     r.provider ?? '',
     _holderName(r) ?? '',
@@ -99,7 +96,10 @@ class ProofPackSelection {
     final list = byLabel.entries.toList()
       ..sort((a, b) => a.key.toLowerCase().compareTo(b.key.toLowerCase()));
     for (final e in list) {
-      e.value.sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+      e.value.sort(
+        (a, b) =>
+            PackNames.of(a).toLowerCase().compareTo(PackNames.of(b).toLowerCase()),
+      );
     }
     return list;
   }

@@ -1,8 +1,9 @@
 import 'package:intl/intl.dart' show DateFormat;
 import 'package:vaultara/core/data/item_lifecycle_manager.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
+
 import 'package:vaultara/features/records/logic/record_status.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -106,8 +107,7 @@ class ProofPackModel {
     final rows = <PackRow>[];
     for (var i = 0; i < records.length; i++) {
       final r = records[i];
-      final person = PeopleRepository.byId(r.holderId);
-      final holderName = person?.name ?? r.holderName ?? '';
+      final holderName = PackNames.holderOf(r) ?? '';
       final hasHolder = holderName.isNotEmpty;
       final holder = hasHolder ? holderName : (ownName.isEmpty ? '-' : ownName);
       final days = RecordStatus.daysLeftFor(r.expiryDate);
@@ -127,7 +127,7 @@ class ProofPackModel {
       rows.add(
         PackRow(
           id: r.id ?? 'n$i',
-          name: r.name,
+          name: PackNames.of(r, loc),
           kind: kind,
           holder: holder,
           hasHolder: hasHolder || ownName.isNotEmpty,

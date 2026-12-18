@@ -6,6 +6,7 @@ import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_text_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -202,9 +203,7 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
             ? null
             : (v) => widget.onToggle(record, v ?? false),
         title: Text(
-          record.name,
-          maxLines: 1,
-          overflow: TextOverflow.ellipsis,
+          PackNames.of(record, loc),
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         subtitle: Column(
@@ -212,8 +211,6 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
           children: [
             Text(
               detail,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
               style: TextStyle(fontSize: 12.5, color: scheme.onSurfaceVariant),
             ),
             Text(
