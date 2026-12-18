@@ -4657,5 +4657,11 @@
   "proofPackFileSize": "Размер файла: {size}",
   "proofPackNameHint": "Введите название этого пакета",
   "proofPackNoteHint": "Введите заметки для читателя (необязательно)",
-  "proofPackSelectAll": "Выбрать все"
+  "proofPackSelectAll": "Выбрать все",
+  "renewDoneAction": "Я продлил",
+  "proofPackQuickTitle": "Набор для определённой цели",
+  "proofPackQuickTravel": "Поездка",
+  "proofPackQuickVet": "Визит к ветеринару",
+  "proofPackQuickVehicle": "Транспорт",
+  "proofPackQuickHint": "Нажмите на один, чтобы отметить нужные записи. Отметки потом можно изменить."
 }

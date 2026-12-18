@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "ဖိုင်အရွယ်အစား- {size}",
   "proofPackNameHint": "ဤအစုံ၏ အမည်ကို ထည့်ပါ",
   "proofPackNoteHint": "ဖတ်သူအတွက် မှတ်ချက်များကို ထည့်ပါ (ရွေးချယ်နိုင်)",
-  "proofPackSelectAll": "အားလုံးရွေးရန်"
+  "proofPackSelectAll": "အားလုံးရွေးရန်",
+  "renewDoneAction": "ကျွန်ုပ် သက်တမ်းတိုးပြီးပါပြီ",
+  "proofPackQuickTitle": "ရည်ရွယ်ချက်တစ်ခုအတွက် အစုအဝေး",
+  "proofPackQuickTravel": "ခရီးသွားခြင်း",
+  "proofPackQuickVet": "တိရစ္ဆာန်ဆရာဝန်သွားရောက်ခြင်း",
+  "proofPackQuickVehicle": "ယာဉ်",
+  "proofPackQuickHint": "လိုအပ်သော မှတ်တမ်းများကို အမှန်ခြစ်ရန် တစ်ခုကို နှိပ်ပါ။ နောက်မှ အမှန်ခြစ်များကို ပြောင်းနိုင်သည်။"
 }

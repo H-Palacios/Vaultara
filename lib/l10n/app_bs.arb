@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "Veličina datoteke: {size}",
   "proofPackNameHint": "Unesite naziv ovog paketa",
   "proofPackNoteHint": "Unesite napomene za čitaoca (nije obavezno)",
-  "proofPackSelectAll": "Odaberi sve"
+  "proofPackSelectAll": "Odaberi sve",
+  "renewDoneAction": "Obnovio sam",
+  "proofPackQuickTitle": "Paket za svrhu",
+  "proofPackQuickTravel": "Putovanje",
+  "proofPackQuickVet": "Posjeta veterinaru",
+  "proofPackQuickVehicle": "Vozilo",
+  "proofPackQuickHint": "Dodirnite jedan da označite zapise koji su potrebni. Oznake možete kasnije promijeniti."
 }

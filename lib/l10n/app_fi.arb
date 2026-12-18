@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Tiedoston koko: {size}",
   "proofPackNameHint": "Anna tämän paketin nimi",
   "proofPackNoteHint": "Anna muistiinpanot lukijalle (valinnainen)",
-  "proofPackSelectAll": "Valitse kaikki"
+  "proofPackSelectAll": "Valitse kaikki",
+  "renewDoneAction": "Uusin sen",
+  "proofPackQuickTitle": "Paketti tarkoitukseen",
+  "proofPackQuickTravel": "Matka",
+  "proofPackQuickVet": "Eläinlääkärikäynti",
+  "proofPackQuickVehicle": "Ajoneuvo",
+  "proofPackQuickHint": "Napauta yhtä, niin tarvittavat tiedot valitaan. Valintoja voi muuttaa sen jälkeen."
 }

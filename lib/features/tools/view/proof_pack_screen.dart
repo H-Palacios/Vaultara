@@ -14,6 +14,7 @@ import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
+import 'package:vaultara/features/tools/view/proof_pack_purpose_bar.dart';
 import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -181,6 +182,16 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                         const SizedBox(height: 4),
                       ],
                       right: [
+                        ProofPackPurposeBar(
+                          records: records,
+                          selected: _selected,
+                          busy: _busy,
+                          onPick: (ids) => setState(() {
+                            _selected
+                              ..clear()
+                              ..addAll(ids);
+                          }),
+                        ),
                         ProofPackRecordList(
                           records: records,
                           selected: _selected,

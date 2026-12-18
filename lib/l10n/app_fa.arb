@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "حجم فایل: {size}",
   "proofPackNameHint": "نام این بسته را وارد کنید",
   "proofPackNoteHint": "یادداشت‌هایی برای خواننده وارد کنید (اختیاری)",
-  "proofPackSelectAll": "انتخاب همه"
+  "proofPackSelectAll": "انتخاب همه",
+  "renewDoneAction": "تمدید کردم",
+  "proofPackQuickTitle": "بسته برای یک هدف",
+  "proofPackQuickTravel": "سفر",
+  "proofPackQuickVet": "مراجعه به دامپزشک",
+  "proofPackQuickVehicle": "وسیله نقلیه",
+  "proofPackQuickHint": "روی یکی بزنید تا سوابق لازم علامت بخورند. بعداً می‌توانید علامت‌ها را تغییر دهید."
 }

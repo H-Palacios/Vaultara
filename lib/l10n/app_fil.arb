@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "Laki ng file: {size}",
   "proofPackNameHint": "Ilagay ang pangalan ng pakete na ito",
   "proofPackNoteHint": "Maglagay ng mga tala para sa babasa (opsyonal)",
-  "proofPackSelectAll": "Piliin lahat"
+  "proofPackSelectAll": "Piliin lahat",
+  "renewDoneAction": "Na-renew ko na",
+  "proofPackQuickTitle": "Pack para sa isang layunin",
+  "proofPackQuickTravel": "Biyahe",
+  "proofPackQuickVet": "Pagbisita sa beterinaryo",
+  "proofPackQuickVehicle": "Sasakyan",
+  "proofPackQuickHint": "Pindutin ang isa para i-tick ang mga kailangang record. Maaari mo pa ring baguhin ang mga tick."
 }

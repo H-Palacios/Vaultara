@@ -4675,5 +4675,11 @@
   "proofPackFileSize": "檔案大小：{size}",
   "proofPackNameHint": "輸入此包的名稱",
   "proofPackNoteHint": "輸入給閱讀者的備註（選填）",
-  "proofPackSelectAll": "全選"
+  "proofPackSelectAll": "全選",
+  "renewDoneAction": "我已續期",
+  "proofPackQuickTitle": "依用途打包",
+  "proofPackQuickTravel": "旅行",
+  "proofPackQuickVet": "獸醫看診",
+  "proofPackQuickVehicle": "車輛",
+  "proofPackQuickHint": "點選其中一個，即可勾選所需的記錄。之後仍可更改勾選。"
 }

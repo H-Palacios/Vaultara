@@ -4687,5 +4687,11 @@
   "proofPackFileSize": "Stærð skrár: {size}",
   "proofPackNameHint": "Sláðu inn nafn þessa pakka",
   "proofPackNoteHint": "Sláðu inn athugasemdir fyrir lesandann (valfrjálst)",
-  "proofPackSelectAll": "Velja allt"
+  "proofPackSelectAll": "Velja allt",
+  "renewDoneAction": "Ég endurnýjaði það",
+  "proofPackQuickTitle": "Pakki fyrir tilgang",
+  "proofPackQuickTravel": "Ferðalag",
+  "proofPackQuickVet": "Heimsókn til dýralæknis",
+  "proofPackQuickVehicle": "Ökutæki",
+  "proofPackQuickHint": "Ýttu á einn til að merkja færslurnar sem þarf. Þú getur breytt merkingunum á eftir."
 }

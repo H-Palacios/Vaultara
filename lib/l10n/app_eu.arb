@@ -4696,5 +4696,11 @@
   "proofPackFileSize": "Fitxategiaren tamaina: {size}",
   "proofPackNameHint": "Sartu pakete honen izena",
   "proofPackNoteHint": "Sartu irakurlearentzako oharrak (aukerakoa)",
-  "proofPackSelectAll": "Hautatu guztiak"
+  "proofPackSelectAll": "Hautatu guztiak",
+  "renewDoneAction": "Berritu dut",
+  "proofPackQuickTitle": "Helburu baterako paketea",
+  "proofPackQuickTravel": "Bidaia",
+  "proofPackQuickVet": "Albaitariaren bisita",
+  "proofPackQuickVehicle": "Ibilgailua",
+  "proofPackQuickHint": "Sakatu bat behar dituen erregistroak markatzeko. Gero markak alda ditzakezu."
 }

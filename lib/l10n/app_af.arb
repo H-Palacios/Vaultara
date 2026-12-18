@@ -4720,5 +4720,11 @@
   "proofPackFileSize": "Lêergrootte: {size}",
   "proofPackNameHint": "Voer die naam van hierdie pakket in",
   "proofPackNoteHint": "Voer notas vir die leser in (opsioneel)",
-  "proofPackSelectAll": "Kies alles"
+  "proofPackSelectAll": "Kies alles",
+  "renewDoneAction": "Ek het dit hernu",
+  "proofPackQuickTitle": "Pak vir 'n doel",
+  "proofPackQuickTravel": "Reis",
+  "proofPackQuickVet": "Veearts-besoek",
+  "proofPackQuickVehicle": "Voertuig",
+  "proofPackQuickHint": "Tik op een om die rekords te merk wat dit nodig het. Jy kan die merke daarna nog verander."
 }

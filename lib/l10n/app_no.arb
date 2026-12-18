@@ -4689,5 +4689,11 @@
   "proofPackFileSize": "Filstørrelse: {size}",
   "proofPackNameHint": "Skriv inn navnet på denne pakken",
   "proofPackNoteHint": "Skriv inn notater til leseren (valgfritt)",
-  "proofPackSelectAll": "Velg alle"
+  "proofPackSelectAll": "Velg alle",
+  "renewDoneAction": "Jeg har fornyet det",
+  "proofPackQuickTitle": "Pakke for et formål",
+  "proofPackQuickTravel": "Reise",
+  "proofPackQuickVet": "Veterinærbesøk",
+  "proofPackQuickVehicle": "Kjøretøy",
+  "proofPackQuickHint": "Trykk på en for å merke postene den trenger. Du kan endre merkingen etterpå."
 }

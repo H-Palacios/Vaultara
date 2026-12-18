@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Saiz fail: {size}",
   "proofPackNameHint": "Masukkan nama pek ini",
   "proofPackNoteHint": "Masukkan nota untuk pembaca (pilihan)",
-  "proofPackSelectAll": "Pilih semua"
+  "proofPackSelectAll": "Pilih semua",
+  "renewDoneAction": "Saya telah memperbaharuinya",
+  "proofPackQuickTitle": "Pek untuk sesuatu tujuan",
+  "proofPackQuickTravel": "Perjalanan",
+  "proofPackQuickVet": "Lawatan ke doktor haiwan",
+  "proofPackQuickVehicle": "Kenderaan",
+  "proofPackQuickHint": "Ketik satu untuk menanda rekod yang diperlukan. Anda masih boleh menukar tanda selepas itu."
 }

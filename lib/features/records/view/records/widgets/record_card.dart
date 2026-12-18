@@ -229,7 +229,7 @@ class RecordCard extends StatelessWidget {
                           padding: const EdgeInsets.symmetric(horizontal: 10),
                         ),
                         icon: const Icon(Icons.autorenew_rounded, size: 18),
-                        label: Text(loc.renewAction),
+                        label: Text(loc.renewDoneAction),
                       ),
                       PopupMenuButton<_RecordMenuAction>(
                         tooltip: loc.recordMenuMore,

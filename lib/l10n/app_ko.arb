@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "파일 크기: {size}",
   "proofPackNameHint": "이 패키지의 이름을 입력하세요",
   "proofPackNoteHint": "읽는 사람에게 남길 메모를 입력하세요 (선택)",
-  "proofPackSelectAll": "모두 선택"
+  "proofPackSelectAll": "모두 선택",
+  "renewDoneAction": "갱신했어요",
+  "proofPackQuickTitle": "용도별 팩",
+  "proofPackQuickTravel": "여행",
+  "proofPackQuickVet": "동물병원 방문",
+  "proofPackQuickVehicle": "차량",
+  "proofPackQuickHint": "하나를 누르면 필요한 기록이 선택됩니다. 선택은 나중에 바꿀 수 있어요."
 }

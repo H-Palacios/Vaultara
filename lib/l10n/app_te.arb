@@ -4699,5 +4699,11 @@
   "proofPackFileSize": "ఫైల్ పరిమాణం: {size}",
   "proofPackNameHint": "ఈ ప్యాక్ పేరును నమోదు చేయండి",
   "proofPackNoteHint": "చదివేవారికి గమనికలను నమోదు చేయండి (ఐచ్ఛికం)",
-  "proofPackSelectAll": "అన్నీ ఎంచుకోండి"
+  "proofPackSelectAll": "అన్నీ ఎంచుకోండి",
+  "renewDoneAction": "నేను పునరుద్ధరించాను",
+  "proofPackQuickTitle": "ప్రయోజనం కోసం ప్యాక్",
+  "proofPackQuickTravel": "ప్రయాణం",
+  "proofPackQuickVet": "పశువైద్యుని సందర్శన",
+  "proofPackQuickVehicle": "వాహనం",
+  "proofPackQuickHint": "ఒకదానిపై ట్యాప్ చేస్తే అవసరమైన రికార్డులు టిక్ అవుతాయి. తర్వాత టిక్‌లను మార్చవచ్చు."
 }

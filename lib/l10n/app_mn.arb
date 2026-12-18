@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Файлын хэмжээ: {size}",
   "proofPackNameHint": "Энэ багцын нэрийг оруулна уу",
   "proofPackNoteHint": "Уншигчид зориулсан тэмдэглэлийг оруулна уу (заавал биш)",
-  "proofPackSelectAll": "Бүгдийг сонгох"
+  "proofPackSelectAll": "Бүгдийг сонгох",
+  "renewDoneAction": "Шинэчилсэн",
+  "proofPackQuickTitle": "Зорилгод зориулсан багц",
+  "proofPackQuickTravel": "Аялал",
+  "proofPackQuickVet": "Мал эмчид очих",
+  "proofPackQuickVehicle": "Тээврийн хэрэгсэл",
+  "proofPackQuickHint": "Шаардлагатай бичлэгүүдийг тэмдэглэхийн тулд нэгийг нь товшино уу. Тэмдэглэгээг дараа нь өөрчилж болно."
 }

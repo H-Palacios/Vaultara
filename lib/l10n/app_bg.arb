@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "Размер на файла: {size}",
   "proofPackNameHint": "Въведете името на този пакет",
   "proofPackNoteHint": "Въведете бележки за читателя (по избор)",
-  "proofPackSelectAll": "Избери всички"
+  "proofPackSelectAll": "Избери всички",
+  "renewDoneAction": "Поднових го",
+  "proofPackQuickTitle": "Пакет за цел",
+  "proofPackQuickTravel": "Пътуване",
+  "proofPackQuickVet": "Посещение при ветеринар",
+  "proofPackQuickVehicle": "Превозно средство",
+  "proofPackQuickHint": "Докоснете една, за да се отметнат нужните записи. После можете да промените отметките."
 }

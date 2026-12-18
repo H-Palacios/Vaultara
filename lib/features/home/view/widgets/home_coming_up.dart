@@ -202,7 +202,7 @@ class HomeExpiryRow extends StatelessWidget {
                 style: FilledButton.styleFrom(
                   visualDensity: VisualDensity.compact,
                 ),
-                child: Text(loc.renewAction),
+                child: Text(loc.renewDoneAction),
               ),
             ],
           ],

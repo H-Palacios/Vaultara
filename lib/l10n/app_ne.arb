@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "फाइलको आकार: {size}",
   "proofPackNameHint": "यस प्याकको नाम हाल्नुहोस्",
   "proofPackNoteHint": "पढ्नेका लागि टिप्पणीहरू हाल्नुहोस् (ऐच्छिक)",
-  "proofPackSelectAll": "सबै छान्नुहोस्"
+  "proofPackSelectAll": "सबै छान्नुहोस्",
+  "renewDoneAction": "मैले नवीकरण गरेँ",
+  "proofPackQuickTitle": "उद्देश्यका लागि प्याक",
+  "proofPackQuickTravel": "यात्रा",
+  "proofPackQuickVet": "पशु चिकित्सकको भेट",
+  "proofPackQuickVehicle": "सवारी साधन",
+  "proofPackQuickHint": "एउटामा ट्याप गर्नुहोस्, आवश्यक रेकर्डहरू चिन्ह लाग्छन्। पछि चिन्हहरू परिवर्तन गर्न सकिन्छ।"
 }

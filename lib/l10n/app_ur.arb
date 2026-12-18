@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "فائل کا سائز: {size}",
   "proofPackNameHint": "اس پیک کا نام درج کریں",
   "proofPackNoteHint": "پڑھنے والے کے لیے نوٹس درج کریں (اختیاری)",
-  "proofPackSelectAll": "سب منتخب کریں"
+  "proofPackSelectAll": "سب منتخب کریں",
+  "renewDoneAction": "میں نے تجدید کر لی",
+  "proofPackQuickTitle": "کسی مقصد کے لیے پیک",
+  "proofPackQuickTravel": "سفر",
+  "proofPackQuickVet": "جانوروں کے ڈاکٹر کے پاس جانا",
+  "proofPackQuickVehicle": "گاڑی",
+  "proofPackQuickHint": "کسی ایک پر ٹیپ کریں تاکہ ضروری ریکارڈ منتخب ہو جائیں۔ بعد میں آپ انتخاب بدل سکتے ہیں۔"
 }

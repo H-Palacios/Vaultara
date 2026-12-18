@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "ფაილის ზომა: {size}",
   "proofPackNameHint": "შეიყვანეთ ამ ნაკრების სახელი",
   "proofPackNoteHint": "შეიყვანეთ შენიშვნები მკითხველისთვის (არასავალდებულო)",
-  "proofPackSelectAll": "ყველას არჩევა"
+  "proofPackSelectAll": "ყველას არჩევა",
+  "renewDoneAction": "განვაახლე",
+  "proofPackQuickTitle": "პაკეტი კონკრეტული მიზნისთვის",
+  "proofPackQuickTravel": "მოგზაურობა",
+  "proofPackQuickVet": "ვეტერინართან ვიზიტი",
+  "proofPackQuickVehicle": "სატრანსპორტო საშუალება",
+  "proofPackQuickHint": "შეეხეთ ერთს, საჭირო ჩანაწერები მონიშნული იქნება. მონიშვნები მოგვიანებით შეგიძლიათ შეცვალოთ."
 }

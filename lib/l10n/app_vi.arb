@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Dung lượng tệp: {size}",
   "proofPackNameHint": "Nhập tên của gói này",
   "proofPackNoteHint": "Nhập ghi chú cho người đọc (không bắt buộc)",
-  "proofPackSelectAll": "Chọn tất cả"
+  "proofPackSelectAll": "Chọn tất cả",
+  "renewDoneAction": "Tôi đã gia hạn",
+  "proofPackQuickTitle": "Gói cho một mục đích",
+  "proofPackQuickTravel": "Du lịch",
+  "proofPackQuickVet": "Đi khám thú y",
+  "proofPackQuickVehicle": "Phương tiện",
+  "proofPackQuickHint": "Chạm vào một gói để chọn các hồ sơ cần thiết. Bạn vẫn có thể đổi lựa chọn sau đó."
 }

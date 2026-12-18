@@ -4720,5 +4720,11 @@
   "proofPackFileSize": "የፋይል መጠን፦ {size}",
   "proofPackNameHint": "የዚህን ጥቅል ስም ያስገቡ",
   "proofPackNoteHint": "ለአንባቢው ማስታወሻዎችን ያስገቡ (አማራጭ)",
-  "proofPackSelectAll": "ሁሉንም ምረጥ"
+  "proofPackSelectAll": "ሁሉንም ምረጥ",
+  "renewDoneAction": "አድሼዋለሁ",
+  "proofPackQuickTitle": "ለዓላማ የሚሆን ጥቅል",
+  "proofPackQuickTravel": "ጉዞ",
+  "proofPackQuickVet": "የእንስሳት ሐኪም ጉብኝት",
+  "proofPackQuickVehicle": "ተሽከርካሪ",
+  "proofPackQuickHint": "አንዱን ይንኩ እና የሚያስፈልጉትን መዝገቦች ምልክት ያድርጉ። ምልክቶቹን በኋላ መቀየር ይችላሉ።"
 }

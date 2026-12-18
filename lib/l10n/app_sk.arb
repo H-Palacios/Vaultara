@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Veľkosť súboru: {size}",
   "proofPackNameHint": "Zadajte názov tohto balíka",
   "proofPackNoteHint": "Zadajte poznámky pre čitateľa (voliteľné)",
-  "proofPackSelectAll": "Vybrať všetko"
+  "proofPackSelectAll": "Vybrať všetko",
+  "renewDoneAction": "Obnovil som to",
+  "proofPackQuickTitle": "Balík na určitý účel",
+  "proofPackQuickTravel": "Cestovanie",
+  "proofPackQuickVet": "Návšteva veterinára",
+  "proofPackQuickVehicle": "Vozidlo",
+  "proofPackQuickHint": "Klepnite na jeden a označia sa potrebné záznamy. Označenia môžete potom zmeniť."
 }

@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "ഫയൽ വലുപ്പം: {size}",
   "proofPackNameHint": "ഈ പായ്ക്കിന്റെ പേര് നൽകുക",
   "proofPackNoteHint": "വായനക്കാരനുള്ള കുറിപ്പുകൾ നൽകുക (ഐച്ഛികം)",
-  "proofPackSelectAll": "എല്ലാം തിരഞ്ഞെടുക്കുക"
+  "proofPackSelectAll": "എല്ലാം തിരഞ്ഞെടുക്കുക",
+  "renewDoneAction": "ഞാൻ പുതുക്കി",
+  "proofPackQuickTitle": "ഒരു ആവശ്യത്തിനുള്ള പായ്ക്ക്",
+  "proofPackQuickTravel": "യാത്ര",
+  "proofPackQuickVet": "മൃഗഡോക്ടറെ കാണൽ",
+  "proofPackQuickVehicle": "വാഹനം",
+  "proofPackQuickHint": "ഒന്നിൽ ടാപ്പ് ചെയ്യുക, ആവശ്യമായ രേഖകൾ ടിക്ക് ആകും. ടിക്കുകൾ പിന്നീട് മാറ്റാം."
 }

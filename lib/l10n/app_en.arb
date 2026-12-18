@@ -15158,5 +15158,29 @@
   "proofPackSelectAll": "Select all",
   "@proofPackSelectAll": {
     "description": "Button above the records of a Document pack that ticks every record shown."
+  },
+  "renewDoneAction": "I renewed it",
+  "@renewDoneAction": {
+    "description": "Button on a record, Home and the calendar that records a renewal the person has already done. It opens the Mark as renewed sheet."
+  },
+  "proofPackQuickTitle": "Pack for a purpose",
+  "@proofPackQuickTitle": {
+    "description": "Heading above the purpose chips on the Document pack screen."
+  },
+  "proofPackQuickTravel": "Travel",
+  "@proofPackQuickTravel": {
+    "description": "Purpose chip on the Document pack screen. Ticks the passport, visa and travel records."
+  },
+  "proofPackQuickVet": "Vet visit",
+  "@proofPackQuickVet": {
+    "description": "Purpose chip on the Document pack screen. Ticks the records of the pets."
+  },
+  "proofPackQuickVehicle": "Vehicle",
+  "@proofPackQuickVehicle": {
+    "description": "Purpose chip on the Document pack screen. Ticks the licence, registration and vehicle insurance records."
+  },
+  "proofPackQuickHint": "Tap one to tick the records it needs. You can still change the ticks afterwards.",
+  "@proofPackQuickHint": {
+    "description": "Line under the heading above the purpose chips on the Document pack screen."
   }
 }

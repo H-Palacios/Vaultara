@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Cabbirka faylka: {size}",
   "proofPackNameHint": "Geli magaca xirmadan",
   "proofPackNoteHint": "Geli qoraallo loogu talagalay akhristaha (ikhtiyaari)",
-  "proofPackSelectAll": "Dooro dhammaan"
+  "proofPackSelectAll": "Dooro dhammaan",
+  "renewDoneAction": "Waan cusboonaysiiyay",
+  "proofPackQuickTitle": "Xirmo ujeedo gaar ah",
+  "proofPackQuickTravel": "Safar",
+  "proofPackQuickVet": "Booqashada dhakhtarka xoolaha",
+  "proofPackQuickVehicle": "Gaari",
+  "proofPackQuickHint": "Taabo mid si loo calaamadeeyo diiwaannada loo baahan yahay. Calaamadaha dib ayaad u beddeli kartaa."
 }

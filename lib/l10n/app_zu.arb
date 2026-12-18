@@ -4674,5 +4674,11 @@
   "proofPackFileSize": "Usayizi wefayela: {size}",
   "proofPackNameHint": "Faka igama lale phakheji",
   "proofPackNoteHint": "Faka amanothi omfundi (akuphoqelekile)",
-  "proofPackSelectAll": "Khetha konke"
+  "proofPackSelectAll": "Khetha konke",
+  "renewDoneAction": "Ngiyivuselele",
+  "proofPackQuickTitle": "Iphakheji yenjongo",
+  "proofPackQuickTravel": "Uhambo",
+  "proofPackQuickVet": "Ukuvakashela udokotela wezilwane",
+  "proofPackQuickVehicle": "Imoto",
+  "proofPackQuickHint": "Thinta eyodwa ukuphawula amarekhodi adingekayo. Ungashintsha izimpawu ngemuva kwalokho."
 }

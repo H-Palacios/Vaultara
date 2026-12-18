@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "Méid an chomhaid: {size}",
   "proofPackNameHint": "Cuir isteach ainm an phacaiste seo",
   "proofPackNoteHint": "Cuir isteach nótaí don léitheoir (roghnach)",
-  "proofPackSelectAll": "Roghnaigh uile"
+  "proofPackSelectAll": "Roghnaigh uile",
+  "renewDoneAction": "D'athnuaigh mé é",
+  "proofPackQuickTitle": "Pacáiste le haghaidh cuspóra",
+  "proofPackQuickTravel": "Taisteal",
+  "proofPackQuickVet": "Cuairt ar an tréidlia",
+  "proofPackQuickVehicle": "Feithicil",
+  "proofPackQuickHint": "Tapáil ceann chun na taifid atá de dhíth a thiceáil. Is féidir na ticeanna a athrú ina dhiaidh sin."
 }

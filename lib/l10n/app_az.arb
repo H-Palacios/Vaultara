@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "Fayl ölçüsü: {size}",
   "proofPackNameHint": "Bu paketin adını daxil edin",
   "proofPackNoteHint": "Oxucu üçün qeydləri daxil edin (istəyə bağlı)",
-  "proofPackSelectAll": "Hamısını seç"
+  "proofPackSelectAll": "Hamısını seç",
+  "renewDoneAction": "Yenilədim",
+  "proofPackQuickTitle": "Məqsəd üçün paket",
+  "proofPackQuickTravel": "Səyahət",
+  "proofPackQuickVet": "Baytar ziyarəti",
+  "proofPackQuickVehicle": "Nəqliyyat vasitəsi",
+  "proofPackQuickHint": "Birinə toxunun, lazım olan qeydlər seçilsin. Sonra seçimləri dəyişə bilərsiniz."
 }

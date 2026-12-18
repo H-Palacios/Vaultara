@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "ຂະໜາດໄຟລ໌: {size}",
   "proofPackNameHint": "ໃສ່ຊື່ຂອງຊຸດນີ້",
   "proofPackNoteHint": "ໃສ່ບັນທຶກສຳລັບຜູ້ອ່ານ (ບໍ່ບັງຄັບ)",
-  "proofPackSelectAll": "ເລືອກທັງໝົດ"
+  "proofPackSelectAll": "ເລືອກທັງໝົດ",
+  "renewDoneAction": "ຂ້ອຍຕໍ່ອາຍຸແລ້ວ",
+  "proofPackQuickTitle": "ຊຸດສຳລັບຈຸດປະສົງ",
+  "proofPackQuickTravel": "ການເດີນທາງ",
+  "proofPackQuickVet": "ການໄປຫາສັດຕະວະແພດ",
+  "proofPackQuickVehicle": "ຍານພາຫະນະ",
+  "proofPackQuickHint": "ແຕະອັນໜຶ່ງເພື່ອຕິກບັນທຶກທີ່ຕ້ອງການ. ເຈົ້າປ່ຽນເຄື່ອງໝາຍຕິກໄດ້ພາຍຫຼັງ."
 }

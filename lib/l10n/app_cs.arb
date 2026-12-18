@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "Velikost souboru: {size}",
   "proofPackNameHint": "Zadejte název tohoto balíčku",
   "proofPackNoteHint": "Zadejte poznámky pro čtenáře (volitelné)",
-  "proofPackSelectAll": "Vybrat vše"
+  "proofPackSelectAll": "Vybrat vše",
+  "renewDoneAction": "Obnovil jsem to",
+  "proofPackQuickTitle": "Balíček pro účel",
+  "proofPackQuickTravel": "Cestování",
+  "proofPackQuickVet": "Návštěva veterináře",
+  "proofPackQuickVehicle": "Vozidlo",
+  "proofPackQuickHint": "Klepněte na jeden a označí se potřebné záznamy. Označení pak můžete změnit."
 }

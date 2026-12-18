@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "ફાઇલનું કદ: {size}",
   "proofPackNameHint": "આ પૅકનું નામ દાખલ કરો",
   "proofPackNoteHint": "વાચક માટે નોંધ દાખલ કરો (વૈકલ્પિક)",
-  "proofPackSelectAll": "બધું પસંદ કરો"
+  "proofPackSelectAll": "બધું પસંદ કરો",
+  "renewDoneAction": "મેં નવીનીકરણ કર્યું",
+  "proofPackQuickTitle": "હેતુ માટેનું પેક",
+  "proofPackQuickTravel": "મુસાફરી",
+  "proofPackQuickVet": "પશુચિકિત્સકની મુલાકાત",
+  "proofPackQuickVehicle": "વાહન",
+  "proofPackQuickHint": "એક પર ટેપ કરો, જરૂરી રેકોર્ડ ટિક થઈ જશે. પછી તમે ટિક બદલી શકો છો."
 }

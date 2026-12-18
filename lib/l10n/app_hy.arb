@@ -4696,5 +4696,11 @@
   "proofPackFileSize": "Ֆայլի չափը՝ {size}",
   "proofPackNameHint": "Մուտքագրեք այս փաթեթի անունը",
   "proofPackNoteHint": "Մուտքագրեք նշումներ ընթերցողի համար (ըստ ցանկության)",
-  "proofPackSelectAll": "Ընտրել բոլորը"
+  "proofPackSelectAll": "Ընտրել բոլորը",
+  "renewDoneAction": "Ես այն նորացրել եմ",
+  "proofPackQuickTitle": "Փաթեթ նպատակի համար",
+  "proofPackQuickTravel": "Ճամփորդություն",
+  "proofPackQuickVet": "Այց անասնաբույժի մոտ",
+  "proofPackQuickVehicle": "Տրանսպորտային միջոց",
+  "proofPackQuickHint": "Հպեք մեկին՝ անհրաժեշտ գրառումները նշելու համար։ Նշումները հետո կարող եք փոխել։"
 }

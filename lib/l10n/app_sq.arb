@@ -4696,5 +4696,11 @@
   "proofPackFileSize": "Madhësia e skedarit: {size}",
   "proofPackNameHint": "Shkruaj emrin e këtij paketi",
   "proofPackNoteHint": "Shkruaj shënime për lexuesin (opsionale)",
-  "proofPackSelectAll": "Zgjidh të gjitha"
+  "proofPackSelectAll": "Zgjidh të gjitha",
+  "renewDoneAction": "E rinovova",
+  "proofPackQuickTitle": "Paketë për një qëllim",
+  "proofPackQuickTravel": "Udhëtim",
+  "proofPackQuickVet": "Vizitë te veterineri",
+  "proofPackQuickVehicle": "Automjet",
+  "proofPackQuickHint": "Prekni një për të shënuar regjistrimet e nevojshme. Shenjat mund t'i ndryshoni më pas."
 }

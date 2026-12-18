@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Ìwọ̀n fáìlì: {size}",
   "proofPackNameHint": "Tẹ orúkọ àpò yìí sí",
   "proofPackNoteHint": "Tẹ àwọn àkọsílẹ̀ fún olùkàwé sí (àṣàyàn)",
-  "proofPackSelectAll": "Yan gbogbo rẹ̀"
+  "proofPackSelectAll": "Yan gbogbo rẹ̀",
+  "renewDoneAction": "Mo ti tún un ṣe",
+  "proofPackQuickTitle": "Àpò fún ìdí kan",
+  "proofPackQuickTravel": "Ìrìn àjò",
+  "proofPackQuickVet": "Ìbẹ̀wò sí dókítà ẹranko",
+  "proofPackQuickVehicle": "Ọkọ̀",
+  "proofPackQuickHint": "Fọwọ́ kan ọ̀kan láti yan àwọn àkọsílẹ̀ tí ó nílò. O lè yí àwọn àmì padà lẹ́yìn náà."
 }

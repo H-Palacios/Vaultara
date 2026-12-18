@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Файлдын көлөмү: {size}",
   "proofPackNameHint": "Бул топтомдун аталышын киргизиңиз",
   "proofPackNoteHint": "Окурман үчүн жазууларды киргизиңиз (милдеттүү эмес)",
-  "proofPackSelectAll": "Баарын тандоо"
+  "proofPackSelectAll": "Баарын тандоо",
+  "renewDoneAction": "Жаңыртып койдум",
+  "proofPackQuickTitle": "Максатка арналган топтом",
+  "proofPackQuickTravel": "Саякат",
+  "proofPackQuickVet": "Мал догдурга баруу",
+  "proofPackQuickVehicle": "Унаа",
+  "proofPackQuickHint": "Керектүү жазууларды белгилөө үчүн бирин таптаңыз. Белгилерди кийин өзгөртсө болот."
 }

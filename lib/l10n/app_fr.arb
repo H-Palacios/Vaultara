@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "Taille du fichier : {size}",
   "proofPackNameHint": "Saisissez le nom de ce dossier",
   "proofPackNoteHint": "Saisissez des notes pour le lecteur (facultatif)",
-  "proofPackSelectAll": "Tout sélectionner"
+  "proofPackSelectAll": "Tout sélectionner",
+  "renewDoneAction": "Je l'ai renouvelé",
+  "proofPackQuickTitle": "Dossier pour un besoin",
+  "proofPackQuickTravel": "Voyage",
+  "proofPackQuickVet": "Visite chez le vétérinaire",
+  "proofPackQuickVehicle": "Véhicule",
+  "proofPackQuickHint": "Touchez-en un pour cocher les documents nécessaires. Vous pouvez modifier les coches ensuite."
 }

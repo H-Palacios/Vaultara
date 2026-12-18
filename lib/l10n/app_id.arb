@@ -4687,5 +4687,11 @@
   "proofPackFileSize": "Ukuran file: {size}",
   "proofPackNameHint": "Masukkan nama paket ini",
   "proofPackNoteHint": "Masukkan catatan untuk pembaca (opsional)",
-  "proofPackSelectAll": "Pilih semua"
+  "proofPackSelectAll": "Pilih semua",
+  "renewDoneAction": "Sudah saya perbarui",
+  "proofPackQuickTitle": "Paket untuk suatu keperluan",
+  "proofPackQuickTravel": "Perjalanan",
+  "proofPackQuickVet": "Kunjungan ke dokter hewan",
+  "proofPackQuickVehicle": "Kendaraan",
+  "proofPackQuickHint": "Ketuk salah satu untuk mencentang catatan yang diperlukan. Centang masih bisa diubah setelahnya."
 }

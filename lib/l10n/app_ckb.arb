@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "قەبارەی فایل: {size}",
   "proofPackNameHint": "ناوی ئەم پاکێتە بنووسە",
   "proofPackNoteHint": "تێبینی بۆ خوێنەر بنووسە (ئارەزوومەندانە)",
-  "proofPackSelectAll": "هەموو هەڵبژێرە"
+  "proofPackSelectAll": "هەموو هەڵبژێرە",
+  "renewDoneAction": "نوێم کردەوە",
+  "proofPackQuickTitle": "پاکێج بۆ مەبەستێک",
+  "proofPackQuickTravel": "گەشت",
+  "proofPackQuickVet": "سەردانی ڤێتێرنەری",
+  "proofPackQuickVehicle": "ئۆتۆمبێل",
+  "proofPackQuickHint": "لەسەر یەکێکیان کرتە بکە بۆ هەڵبژاردنی تۆمارە پێویستەکان. دواتر دەتوانیت هەڵبژاردنەکان بگۆڕیت."
 }

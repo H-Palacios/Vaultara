@@ -4687,5 +4687,11 @@
   "proofPackFileSize": "Dimensione del file: {size}",
   "proofPackNameHint": "Inserisci il nome di questo pacchetto",
   "proofPackNoteHint": "Inserisci le note per chi legge (facoltativa)",
-  "proofPackSelectAll": "Seleziona tutto"
+  "proofPackSelectAll": "Seleziona tutto",
+  "renewDoneAction": "L'ho rinnovato",
+  "proofPackQuickTitle": "Pacchetto per uno scopo",
+  "proofPackQuickTravel": "Viaggio",
+  "proofPackQuickVet": "Visita dal veterinario",
+  "proofPackQuickVehicle": "Veicolo",
+  "proofPackQuickHint": "Tocca uno per spuntare i documenti necessari. Puoi modificare le spunte in seguito."
 }

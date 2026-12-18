@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "Girman fayil: {size}",
   "proofPackNameHint": "Shigar da sunan wannan fakitin",
   "proofPackNoteHint": "Shigar da bayanai ga mai karatu (zaɓi)",
-  "proofPackSelectAll": "Zaɓi duka"
+  "proofPackSelectAll": "Zaɓi duka",
+  "renewDoneAction": "Na sabunta shi",
+  "proofPackQuickTitle": "Fakiti don wani manufa",
+  "proofPackQuickTravel": "Tafiya",
+  "proofPackQuickVet": "Ziyarar likitan dabbobi",
+  "proofPackQuickVehicle": "Mota",
+  "proofPackQuickHint": "Taɓa ɗaya don yin alamar bayanan da yake buƙata. Daga baya za ka iya canza alamun."
 }

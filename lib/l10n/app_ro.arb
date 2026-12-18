@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Dimensiunea fișierului: {size}",
   "proofPackNameHint": "Introdu numele acestui pachet",
   "proofPackNoteHint": "Introdu note pentru cititor (opțional)",
-  "proofPackSelectAll": "Selectează tot"
+  "proofPackSelectAll": "Selectează tot",
+  "renewDoneAction": "L-am reînnoit",
+  "proofPackQuickTitle": "Pachet pentru un scop",
+  "proofPackQuickTravel": "Călătorie",
+  "proofPackQuickVet": "Vizită la veterinar",
+  "proofPackQuickVehicle": "Vehicul",
+  "proofPackQuickHint": "Atinge unul pentru a bifa înregistrările necesare. Poți schimba bifele după aceea."
 }

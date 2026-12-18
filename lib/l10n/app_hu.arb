@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Fájlméret: {size}",
   "proofPackNameHint": "Adja meg a csomag nevét",
   "proofPackNoteHint": "Adjon meg megjegyzéseket az olvasónak (nem kötelező)",
-  "proofPackSelectAll": "Összes kijelölése"
+  "proofPackSelectAll": "Összes kijelölése",
+  "renewDoneAction": "Megújítottam",
+  "proofPackQuickTitle": "Csomag egy célra",
+  "proofPackQuickTravel": "Utazás",
+  "proofPackQuickVet": "Állatorvosi látogatás",
+  "proofPackQuickVehicle": "Jármű",
+  "proofPackQuickHint": "Koppints az egyikre, és kijelöli a szükséges bejegyzéseket. A jelöléseket utána módosíthatod."
 }

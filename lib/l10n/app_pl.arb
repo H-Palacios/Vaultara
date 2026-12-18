@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Rozmiar pliku: {size}",
   "proofPackNameHint": "Wpisz nazwę tego pakietu",
   "proofPackNoteHint": "Wpisz notatki dla czytelnika (opcjonalnie)",
-  "proofPackSelectAll": "Zaznacz wszystko"
+  "proofPackSelectAll": "Zaznacz wszystko",
+  "renewDoneAction": "Odnowiłem",
+  "proofPackQuickTitle": "Pakiet na jakiś cel",
+  "proofPackQuickTravel": "Podróż",
+  "proofPackQuickVet": "Wizyta u weterynarza",
+  "proofPackQuickVehicle": "Pojazd",
+  "proofPackQuickHint": "Dotknij jednego, aby zaznaczyć potrzebne wpisy. Zaznaczenia możesz potem zmienić."
 }

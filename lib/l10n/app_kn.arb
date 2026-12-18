@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "ಫೈಲ್ ಗಾತ್ರ: {size}",
   "proofPackNameHint": "ಈ ಪ್ಯಾಕ್‌ನ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
   "proofPackNoteHint": "ಓದುವವರಿಗೆ ಟಿಪ್ಪಣಿಗಳನ್ನು ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)",
-  "proofPackSelectAll": "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ"
+  "proofPackSelectAll": "ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ",
+  "renewDoneAction": "ನಾನು ನವೀಕರಿಸಿದ್ದೇನೆ",
+  "proofPackQuickTitle": "ಉದ್ದೇಶಕ್ಕಾಗಿ ಪ್ಯಾಕ್",
+  "proofPackQuickTravel": "ಪ್ರಯಾಣ",
+  "proofPackQuickVet": "ಪಶುವೈದ್ಯರ ಭೇಟಿ",
+  "proofPackQuickVehicle": "ವಾಹನ",
+  "proofPackQuickHint": "ಒಂದನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ಬೇಕಾದ ದಾಖಲೆಗಳು ಟಿಕ್ ಆಗುತ್ತವೆ. ನಂತರ ಟಿಕ್‌ಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು."
 }

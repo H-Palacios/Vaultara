@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "ගොනුවේ ප්‍රමාණය: {size}",
   "proofPackNameHint": "මෙම පැකේජයේ නම ඇතුළත් කරන්න",
   "proofPackNoteHint": "කියවන්නාට සටහන් ඇතුළත් කරන්න (අත්‍යවශ්‍ය නොවේ)",
-  "proofPackSelectAll": "සියල්ල තෝරන්න"
+  "proofPackSelectAll": "සියල්ල තෝරන්න",
+  "renewDoneAction": "මම අලුත් කළා",
+  "proofPackQuickTitle": "අරමුණක් සඳහා පැකේජය",
+  "proofPackQuickTravel": "ගමන",
+  "proofPackQuickVet": "සත්ව වෛද්‍යවරයා බැලීම",
+  "proofPackQuickVehicle": "වාහනය",
+  "proofPackQuickHint": "අවශ්‍ය වාර්තා සලකුණු කිරීමට එකක් තට්ටු කරන්න. පසුව සලකුණු වෙනස් කළ හැක."
 }

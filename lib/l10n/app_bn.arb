@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "ফাইলের আকার: {size}",
   "proofPackNameHint": "এই প্যাকের নাম লিখুন",
   "proofPackNoteHint": "পাঠকের জন্য নোট লিখুন (ঐচ্ছিক)",
-  "proofPackSelectAll": "সব নির্বাচন করুন"
+  "proofPackSelectAll": "সব নির্বাচন করুন",
+  "renewDoneAction": "আমি নবায়ন করেছি",
+  "proofPackQuickTitle": "উদ্দেশ্য অনুযায়ী প্যাক",
+  "proofPackQuickTravel": "ভ্রমণ",
+  "proofPackQuickVet": "পশুচিকিৎসকের কাছে যাওয়া",
+  "proofPackQuickVehicle": "যানবাহন",
+  "proofPackQuickHint": "একটিতে ট্যাপ করুন, প্রয়োজনীয় রেকর্ড টিক হয়ে যাবে। পরে টিক বদলাতে পারবেন।"
 }

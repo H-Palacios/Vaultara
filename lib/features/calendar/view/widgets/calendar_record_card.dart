@@ -230,7 +230,7 @@ class CalendarRecordCard extends StatelessWidget {
                           onPressed: renew,
                           icon: const Icon(Icons.autorenew_rounded, size: 16),
                           label: Text(
-                            loc.renewAction,
+                            loc.renewDoneAction,
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                           ),
@@ -277,7 +277,7 @@ class CalendarRecordCard extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             Text(
-              loc.renewAction,
+              loc.renewDoneAction,
               style: TextStyle(
                 fontWeight: FontWeight.w800,
                 color: RecordStatusColours.foreground(

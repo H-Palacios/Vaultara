@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Файл өлшемі: {size}",
   "proofPackNameHint": "Осы топтаманың атауын енгізіңіз",
   "proofPackNoteHint": "Оқырманға арналған жазбаларды енгізіңіз (міндетті емес)",
-  "proofPackSelectAll": "Барлығын таңдау"
+  "proofPackSelectAll": "Барлығын таңдау",
+  "renewDoneAction": "Жаңарттым",
+  "proofPackQuickTitle": "Мақсатқа арналған пакет",
+  "proofPackQuickTravel": "Саяхат",
+  "proofPackQuickVet": "Мал дәрігеріне бару",
+  "proofPackQuickVehicle": "Көлік",
+  "proofPackQuickHint": "Қажетті жазбаларды белгілеу үшін біреуін түртіңіз. Белгілерді кейін өзгертуге болады."
 }

@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "கோப்பு அளவு: {size}",
   "proofPackNameHint": "இந்தத் தொகுப்பின் பெயரை உள்ளிடவும்",
   "proofPackNoteHint": "படிப்பவருக்கான குறிப்புகளை உள்ளிடவும் (விருப்பம்)",
-  "proofPackSelectAll": "அனைத்தையும் தேர்ந்தெடு"
+  "proofPackSelectAll": "அனைத்தையும் தேர்ந்தெடு",
+  "renewDoneAction": "நான் புதுப்பித்தேன்",
+  "proofPackQuickTitle": "நோக்கத்திற்கான தொகுப்பு",
+  "proofPackQuickTravel": "பயணம்",
+  "proofPackQuickVet": "கால்நடை மருத்துவரிடம் செல்லுதல்",
+  "proofPackQuickVehicle": "வாகனம்",
+  "proofPackQuickHint": "ஒன்றைத் தட்டினால் தேவையான பதிவுகள் தேர்வாகும். பின்னர் தேர்வுகளை மாற்றலாம்."
 }

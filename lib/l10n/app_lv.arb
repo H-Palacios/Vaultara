@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Faila izmērs: {size}",
   "proofPackNameHint": "Ievadiet šī komplekta nosaukumu",
   "proofPackNoteHint": "Ievadiet piezīmes lasītājam (neobligāti)",
-  "proofPackSelectAll": "Atlasīt visu"
+  "proofPackSelectAll": "Atlasīt visu",
+  "renewDoneAction": "Es to atjaunināju",
+  "proofPackQuickTitle": "Komplekts mērķim",
+  "proofPackQuickTravel": "Ceļojums",
+  "proofPackQuickVet": "Vizīte pie veterināra",
+  "proofPackQuickVehicle": "Transportlīdzeklis",
+  "proofPackQuickHint": "Pieskarieties vienam, lai atzīmētu vajadzīgos ierakstus. Atzīmes vēlāk var mainīt."
 }

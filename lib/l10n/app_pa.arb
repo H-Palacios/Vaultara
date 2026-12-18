@@ -4689,5 +4689,11 @@
   "proofPackFileSize": "ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ: {size}",
   "proofPackNameHint": "ਇਸ ਪੈਕ ਦਾ ਨਾਮ ਦਾਖਲ ਕਰੋ",
   "proofPackNoteHint": "ਪਾਠਕ ਲਈ ਨੋਟ ਦਾਖਲ ਕਰੋ (ਵਿਕਲਪਿਕ)",
-  "proofPackSelectAll": "ਸਭ ਚੁਣੋ"
+  "proofPackSelectAll": "ਸਭ ਚੁਣੋ",
+  "renewDoneAction": "ਮੈਂ ਨਵੀਨੀਕਰਨ ਕਰ ਲਿਆ",
+  "proofPackQuickTitle": "ਮਕਸਦ ਲਈ ਪੈਕ",
+  "proofPackQuickTravel": "ਯਾਤਰਾ",
+  "proofPackQuickVet": "ਪਸ਼ੂ ਡਾਕਟਰ ਕੋਲ ਜਾਣਾ",
+  "proofPackQuickVehicle": "ਵਾਹਨ",
+  "proofPackQuickHint": "ਇੱਕ ਉੱਤੇ ਟੈਪ ਕਰੋ, ਲੋੜੀਂਦੇ ਰਿਕਾਰਡ ਟਿਕ ਹੋ ਜਾਣਗੇ। ਬਾਅਦ ਵਿੱਚ ਟਿਕ ਬਦਲੇ ਜਾ ਸਕਦੇ ਹਨ।"
 }

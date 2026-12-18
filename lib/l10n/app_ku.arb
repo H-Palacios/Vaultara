@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Mezinahiya pelê: {size}",
   "proofPackNameHint": "Navê vê pakêtê binivîse",
   "proofPackNoteHint": "Têbînî ji bo xwendevan binivîse (bijarte)",
-  "proofPackSelectAll": "Hemûyan hilbijêre"
+  "proofPackSelectAll": "Hemûyan hilbijêre",
+  "renewDoneAction": "Min nû kir",
+  "proofPackQuickTitle": "Pakêt ji bo armancekê",
+  "proofPackQuickTravel": "Rêwîtî",
+  "proofPackQuickVet": "Serdana bijîşkê heywanan",
+  "proofPackQuickVehicle": "Wesayît",
+  "proofPackQuickHint": "Li yekê bixe da ku tomarên pêwîst werin nîşankirin. Paşê dikarî nîşanan biguherî."
 }

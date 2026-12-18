@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "Tamaño do ficheiro: {size}",
   "proofPackNameHint": "Introduce o nome deste paquete",
   "proofPackNoteHint": "Introduce notas para quen o lea (opcional)",
-  "proofPackSelectAll": "Seleccionar todo"
+  "proofPackSelectAll": "Seleccionar todo",
+  "renewDoneAction": "Xa o renovei",
+  "proofPackQuickTitle": "Paquete para unha finalidade",
+  "proofPackQuickTravel": "Viaxe",
+  "proofPackQuickVet": "Visita ao veterinario",
+  "proofPackQuickVehicle": "Vehículo",
+  "proofPackQuickHint": "Toca un para marcar os rexistros que precisa. Despois podes cambiar as marcas."
 }

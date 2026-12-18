@@ -4847,5 +4847,11 @@
   "proofPackFileSize": "Faili suurus: {size}",
   "proofPackNameHint": "Sisesta selle paketi nimi",
   "proofPackNoteHint": "Sisesta lugejale märkused (valikuline)",
-  "proofPackSelectAll": "Vali kõik"
+  "proofPackSelectAll": "Vali kõik",
+  "renewDoneAction": "Uuendasin selle",
+  "proofPackQuickTitle": "Paket eesmärgi jaoks",
+  "proofPackQuickTravel": "Reis",
+  "proofPackQuickVet": "Loomaarsti külastus",
+  "proofPackQuickVehicle": "Sõiduk",
+  "proofPackQuickHint": "Puuduta ühte, et märkida vajalikud kirjed. Märkeid saab hiljem muuta."
 }

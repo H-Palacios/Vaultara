@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Bestandsgrootte: {size}",
   "proofPackNameHint": "Voer de naam van dit pakket in",
   "proofPackNoteHint": "Voer notities voor de lezer in (optioneel)",
-  "proofPackSelectAll": "Alles selecteren"
+  "proofPackSelectAll": "Alles selecteren",
+  "renewDoneAction": "Ik heb het vernieuwd",
+  "proofPackQuickTitle": "Pakket voor een doel",
+  "proofPackQuickTravel": "Reis",
+  "proofPackQuickVet": "Bezoek aan de dierenarts",
+  "proofPackQuickVehicle": "Voertuig",
+  "proofPackQuickHint": "Tik op een om de benodigde gegevens aan te vinken. Je kunt de vinkjes daarna nog aanpassen."
 }

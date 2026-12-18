@@ -4689,5 +4689,11 @@
   "proofPackFileSize": "Μέγεθος αρχείου: {size}",
   "proofPackNameHint": "Εισαγάγετε το όνομα αυτού του φακέλου",
   "proofPackNoteHint": "Εισαγάγετε σημειώσεις για τον αναγνώστη (προαιρετικό)",
-  "proofPackSelectAll": "Επιλογή όλων"
+  "proofPackSelectAll": "Επιλογή όλων",
+  "renewDoneAction": "Το ανανέωσα",
+  "proofPackQuickTitle": "Πακέτο για συγκεκριμένο σκοπό",
+  "proofPackQuickTravel": "Ταξίδι",
+  "proofPackQuickVet": "Επίσκεψη στον κτηνίατρο",
+  "proofPackQuickVehicle": "Όχημα",
+  "proofPackQuickHint": "Πατήστε ένα για να επιλεγούν οι εγγραφές που χρειάζεται. Μπορείτε να αλλάξετε τις επιλογές μετά."
 }

@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "Filstørrelse: {size}",
   "proofPackNameHint": "Indtast navnet på denne pakke",
   "proofPackNoteHint": "Indtast noter til læseren (valgfri)",
-  "proofPackSelectAll": "Vælg alle"
+  "proofPackSelectAll": "Vælg alle",
+  "renewDoneAction": "Jeg har fornyet det",
+  "proofPackQuickTitle": "Pakke til et formål",
+  "proofPackQuickTravel": "Rejse",
+  "proofPackQuickVet": "Dyrlægebesøg",
+  "proofPackQuickVehicle": "Køretøj",
+  "proofPackQuickHint": "Tryk på en for at markere de poster, den kræver. Du kan stadig ændre markeringerne bagefter."
 }

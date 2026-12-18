@@ -4687,5 +4687,11 @@
   "proofPackFileSize": "Nha faịlụ: {size}",
   "proofPackNameHint": "Tinye aha nke ngwugwu a",
   "proofPackNoteHint": "Tinye ndetu maka onye na-agụ (nhọrọ)",
-  "proofPackSelectAll": "Họrọ niile"
+  "proofPackSelectAll": "Họrọ niile",
+  "renewDoneAction": "Emelitela m ya",
+  "proofPackQuickTitle": "Ngwugwu maka ebumnuche",
+  "proofPackQuickTravel": "Njem",
+  "proofPackQuickVet": "Nleta onye dọkịta anụmanụ",
+  "proofPackQuickVehicle": "Ụgbọ",
+  "proofPackQuickHint": "Pịa otu ka ị kaa akara ndekọ ndị ọ chọrọ. Ị nwere ike ịgbanwe akara ndị ahụ mgbe nke ahụ gasịrị."
 }

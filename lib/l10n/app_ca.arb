@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "Mida del fitxer: {size}",
   "proofPackNameHint": "Introdueix el nom d'aquest paquet",
   "proofPackNoteHint": "Introdueix notes per al lector (opcional)",
-  "proofPackSelectAll": "Selecciona-ho tot"
+  "proofPackSelectAll": "Selecciona-ho tot",
+  "renewDoneAction": "L'he renovat",
+  "proofPackQuickTitle": "Paquet per a una finalitat",
+  "proofPackQuickTravel": "Viatge",
+  "proofPackQuickVet": "Visita al veterinari",
+  "proofPackQuickVehicle": "Vehicle",
+  "proofPackQuickHint": "Toca'n un per marcar els registres que necessita. Després pots canviar les marques."
 }

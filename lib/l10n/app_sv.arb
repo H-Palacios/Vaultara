@@ -4675,5 +4675,11 @@
   "proofPackFileSize": "Filstorlek: {size}",
   "proofPackNameHint": "Ange namnet på det här paketet",
   "proofPackNoteHint": "Ange anteckningar till läsaren (valfritt)",
-  "proofPackSelectAll": "Markera alla"
+  "proofPackSelectAll": "Markera alla",
+  "renewDoneAction": "Jag har förnyat det",
+  "proofPackQuickTitle": "Paket för ett syfte",
+  "proofPackQuickTravel": "Resa",
+  "proofPackQuickVet": "Veterinärbesök",
+  "proofPackQuickVehicle": "Fordon",
+  "proofPackQuickHint": "Tryck på ett för att markera de poster som behövs. Du kan ändra markeringarna efteråt."
 }

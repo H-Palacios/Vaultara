@@ -4687,5 +4687,11 @@
   "proofPackFileSize": "גודל הקובץ: {size}",
   "proofPackNameHint": "הזינו את שם החבילה הזו",
   "proofPackNoteHint": "הזינו הערות לקורא (אופציונלי)",
-  "proofPackSelectAll": "בחר הכול"
+  "proofPackSelectAll": "בחר הכול",
+  "renewDoneAction": "חידשתי את זה",
+  "proofPackQuickTitle": "חבילה למטרה",
+  "proofPackQuickTravel": "נסיעה",
+  "proofPackQuickVet": "ביקור אצל הווטרינר",
+  "proofPackQuickVehicle": "רכב",
+  "proofPackQuickHint": "הקש על אחת כדי לסמן את הרשומות הנחוצות. אפשר לשנות את הסימון אחר כך."
 }

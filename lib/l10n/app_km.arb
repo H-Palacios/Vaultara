@@ -4432,5 +4432,11 @@
   "proofPackFileSize": "ទំហំឯកសារ៖ {size}",
   "proofPackNameHint": "បញ្ចូលឈ្មោះកញ្ចប់នេះ",
   "proofPackNoteHint": "បញ្ចូលកំណត់ចំណាំសម្រាប់អ្នកអាន (ស្រេចចិត្ត)",
-  "proofPackSelectAll": "ជ្រើសរើសទាំងអស់"
+  "proofPackSelectAll": "ជ្រើសរើសទាំងអស់",
+  "renewDoneAction": "ខ្ញុំបានបន្តហើយ",
+  "proofPackQuickTitle": "កញ្ចប់សម្រាប់គោលបំណងមួយ",
+  "proofPackQuickTravel": "ការធ្វើដំណើរ",
+  "proofPackQuickVet": "ការទៅជួបពេទ្យសត្វ",
+  "proofPackQuickVehicle": "យានយន្ត",
+  "proofPackQuickHint": "ប៉ះមួយ ដើម្បីធីកកំណត់ត្រាដែលត្រូវការ។ អ្នកអាចប្តូរការធីកនៅពេលក្រោយ។"
 }

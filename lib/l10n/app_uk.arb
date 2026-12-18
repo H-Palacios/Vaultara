@@ -4699,5 +4699,11 @@
   "proofPackFileSize": "Розмір файлу: {size}",
   "proofPackNameHint": "Введіть назву цього пакета",
   "proofPackNoteHint": "Введіть примітки для читача (необов'язково)",
-  "proofPackSelectAll": "Вибрати все"
+  "proofPackSelectAll": "Вибрати все",
+  "renewDoneAction": "Я продовжив",
+  "proofPackQuickTitle": "Набір для певної мети",
+  "proofPackQuickTravel": "Подорож",
+  "proofPackQuickVet": "Візит до ветеринара",
+  "proofPackQuickVehicle": "Транспорт",
+  "proofPackQuickHint": "Торкніться одного, щоб позначити потрібні записи. Позначки можна змінити пізніше."
 }

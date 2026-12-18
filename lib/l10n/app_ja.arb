@@ -4694,5 +4694,11 @@
   "proofPackFileSize": "ファイルサイズ：{size}",
   "proofPackNameHint": "このパックの名前を入力",
   "proofPackNoteHint": "読む人へのメモを入力（任意）",
-  "proofPackSelectAll": "すべて選択"
+  "proofPackSelectAll": "すべて選択",
+  "renewDoneAction": "更新しました",
+  "proofPackQuickTitle": "目的別パック",
+  "proofPackQuickTravel": "旅行",
+  "proofPackQuickVet": "動物病院の受診",
+  "proofPackQuickVehicle": "車両",
+  "proofPackQuickHint": "1つタップすると、必要な記録にチェックが入ります。チェックは後から変更できます。"
 }

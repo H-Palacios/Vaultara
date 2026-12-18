@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Големина на датотеката: {size}",
   "proofPackNameHint": "Внесете го името на овој пакет",
   "proofPackNoteHint": "Внесете белешки за читателот (по желба)",
-  "proofPackSelectAll": "Избери сѐ"
+  "proofPackSelectAll": "Избери сѐ",
+  "renewDoneAction": "Го обновив",
+  "proofPackQuickTitle": "Пакет за цел",
+  "proofPackQuickTravel": "Патување",
+  "proofPackQuickVet": "Посета на ветеринар",
+  "proofPackQuickVehicle": "Возило",
+  "proofPackQuickHint": "Допрете едно за да се означат потребните записи. Ознаките можете да ги промените потоа."
 }

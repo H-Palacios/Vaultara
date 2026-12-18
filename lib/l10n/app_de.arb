@@ -4713,5 +4713,11 @@
   "proofPackFileSize": "Dateigröße: {size}",
   "proofPackNameHint": "Namen dieses Pakets eingeben",
   "proofPackNoteHint": "Notizen für die lesende Person eingeben (optional)",
-  "proofPackSelectAll": "Alle auswählen"
+  "proofPackSelectAll": "Alle auswählen",
+  "renewDoneAction": "Ich habe verlängert",
+  "proofPackQuickTitle": "Paket für einen Zweck",
+  "proofPackQuickTravel": "Reise",
+  "proofPackQuickVet": "Tierarztbesuch",
+  "proofPackQuickVehicle": "Fahrzeug",
+  "proofPackQuickHint": "Tippe auf eines, um die passenden Einträge anzukreuzen. Die Auswahl lässt sich danach ändern."
 }

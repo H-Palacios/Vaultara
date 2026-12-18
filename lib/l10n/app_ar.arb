@@ -4720,5 +4720,11 @@
   "proofPackFileSize": "حجم الملف: {size}",
   "proofPackNameHint": "أدخل اسم هذه الحزمة",
   "proofPackNoteHint": "أدخل ملاحظات للقارئ (اختيارية)",
-  "proofPackSelectAll": "تحديد الكل"
+  "proofPackSelectAll": "تحديد الكل",
+  "renewDoneAction": "جدّدته",
+  "proofPackQuickTitle": "حزمة لغرض محدد",
+  "proofPackQuickTravel": "السفر",
+  "proofPackQuickVet": "زيارة الطبيب البيطري",
+  "proofPackQuickVehicle": "المركبة",
+  "proofPackQuickHint": "اضغط على واحدة لتحديد السجلات التي تحتاجها. يمكنك تغيير التحديد بعد ذلك."
 }

@@ -4699,5 +4699,11 @@
   "proofPackFileSize": "ขนาดไฟล์: {size}",
   "proofPackNameHint": "ป้อนชื่อของชุดนี้",
   "proofPackNoteHint": "ป้อนบันทึกสำหรับผู้อ่าน (ไม่บังคับ)",
-  "proofPackSelectAll": "เลือกทั้งหมด"
+  "proofPackSelectAll": "เลือกทั้งหมด",
+  "renewDoneAction": "ฉันต่ออายุแล้ว",
+  "proofPackQuickTitle": "ชุดสำหรับวัตถุประสงค์",
+  "proofPackQuickTravel": "การเดินทาง",
+  "proofPackQuickVet": "พาไปหาสัตวแพทย์",
+  "proofPackQuickVehicle": "ยานพาหนะ",
+  "proofPackQuickHint": "แตะหนึ่งรายการเพื่อติ๊กเลือกบันทึกที่จำเป็น คุณเปลี่ยนเครื่องหมายติ๊กได้ภายหลัง"
 }

@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Dosya boyutu: {size}",
   "proofPackNameHint": "Bu paketin adını girin",
   "proofPackNoteHint": "Okuyucu için notları girin (isteğe bağlı)",
-  "proofPackSelectAll": "Tümünü seç"
+  "proofPackSelectAll": "Tümünü seç",
+  "renewDoneAction": "Yeniledim",
+  "proofPackQuickTitle": "Bir amaç için paket",
+  "proofPackQuickTravel": "Seyahat",
+  "proofPackQuickVet": "Veteriner ziyareti",
+  "proofPackQuickVehicle": "Araç",
+  "proofPackQuickHint": "Gereken kayıtları işaretlemek için birine dokunun. İşaretleri sonradan değiştirebilirsiniz."
 }

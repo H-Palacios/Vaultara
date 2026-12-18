@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Ukubwa wa faili: {size}",
   "proofPackNameHint": "Weka jina la kifurushi hiki",
   "proofPackNoteHint": "Weka maelezo kwa msomaji (si lazima)",
-  "proofPackSelectAll": "Chagua zote"
+  "proofPackSelectAll": "Chagua zote",
+  "renewDoneAction": "Nimesasisha",
+  "proofPackQuickTitle": "Kifurushi kwa kusudi",
+  "proofPackQuickTravel": "Safari",
+  "proofPackQuickVet": "Ziara ya daktari wa mifugo",
+  "proofPackQuickVehicle": "Gari",
+  "proofPackQuickHint": "Gusa moja ili kuweka alama kwenye rekodi zinazohitajika. Unaweza kubadilisha alama baadaye."
 }

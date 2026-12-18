@@ -4700,5 +4700,11 @@
   "proofPackFileSize": "Failo dydis: {size}",
   "proofPackNameHint": "Įveskite šio paketo pavadinimą",
   "proofPackNoteHint": "Įveskite pastabas skaitytojui (neprivaloma)",
-  "proofPackSelectAll": "Pasirinkti viską"
+  "proofPackSelectAll": "Pasirinkti viską",
+  "renewDoneAction": "Atnaujinau",
+  "proofPackQuickTitle": "Rinkinys tam tikram tikslui",
+  "proofPackQuickTravel": "Kelionė",
+  "proofPackQuickVet": "Vizitas pas veterinarą",
+  "proofPackQuickVehicle": "Transporto priemonė",
+  "proofPackQuickHint": "Palieskite vieną, kad pažymėtų reikiamus įrašus. Žymas vėliau galėsite pakeisti."
 }

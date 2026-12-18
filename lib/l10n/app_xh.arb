@@ -4682,5 +4682,11 @@
   "proofPackFileSize": "Ubungakanani befayile: {size}",
   "proofPackNameHint": "Faka igama lale pakethi",
   "proofPackNoteHint": "Faka amanqaku omfundi (akunyanzelekanga)",
-  "proofPackSelectAll": "Khetha konke"
+  "proofPackSelectAll": "Khetha konke",
+  "renewDoneAction": "Ndiyivuselele",
+  "proofPackQuickTitle": "Ipakethi yenjongo",
+  "proofPackQuickTravel": "Uhambo",
+  "proofPackQuickVet": "Utyelelo ngugqirha wezilwanyana",
+  "proofPackQuickVehicle": "Imoto",
+  "proofPackQuickHint": "Cofa enye ukuze uphawule iirekhodi ezifunekayo. Unokutshintsha iimpawu emva koko."
 }
