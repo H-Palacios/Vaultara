@@ -37,7 +37,7 @@ class _Body extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final locale = Localizations.localeOf(context).toString();
-    final format = DateFormat('d MMM y', SafeLocale.date(locale));
+    final format = DateFormat('d MMMM y', SafeLocale.date(locale));
     // The sheet is as tall as its rows: three records open a short sheet,
     // and a long list grows to 88% of the screen and then scrolls inside.
     final maxHeight = MediaQuery.of(context).size.height * 0.88;

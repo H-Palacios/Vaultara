@@ -22,7 +22,7 @@ class ForwardInboxTile extends StatelessWidget {
       case ForwardItemStatus.ready:
         final expiry = item.expiry;
         if (expiry == null) return item.kind ?? item.subject;
-        final date = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+        final date = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
         return loc.forwardExpires(date.format(expiry));
       case ForwardItemStatus.nothing:
         return loc.forwardNothingFound;

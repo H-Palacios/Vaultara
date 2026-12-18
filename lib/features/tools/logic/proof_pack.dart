@@ -57,7 +57,7 @@ class ProofPack {
     final rtl =
         Directionality.of(context) == TextDirection.rtl ||
         PdfExport.isRtlLanguage(locale.languageCode);
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final format = PackPaper.formatFor(
       PlatformDispatcher.instance.locale.countryCode ?? locale.countryCode,
     );

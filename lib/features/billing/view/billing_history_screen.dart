@@ -244,7 +244,7 @@ class _BillingRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final kind = _text('kind');
     final at = _time('at');
     final renewsAt = _time('renewsAt');

@@ -161,7 +161,7 @@ class _TwoStepScreenState extends State<TwoStepScreen> {
     final scheme = Theme.of(context).colorScheme;
     final factors = _factors;
     final on = factors != null && factors.isNotEmpty;
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     return Scaffold(
       body: WideCentered(

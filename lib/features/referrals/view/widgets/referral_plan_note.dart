@@ -24,7 +24,7 @@ class ReferralPlanNote extends StatelessWidget {
 
         final loc = AppLocalizations.of(context)!;
         final scheme = Theme.of(context).colorScheme;
-        final date = DateFormat.yMMMd(SafeLocale.date(loc.localeName))
+        final date = DateFormat.yMMMMd(SafeLocale.date(loc.localeName))
             .format(until);
 
         return Padding(

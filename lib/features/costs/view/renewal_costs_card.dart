@@ -310,7 +310,7 @@ class _ForecastBody extends StatelessWidget {
               const SizedBox(height: 12),
               Text(
                 loc.costRatesUpdated(
-                  DateFormat.yMMMd(
+                  DateFormat.yMMMMd(
                     SafeLocale.date(CostFormat.localeTag(context)),
                   ).format(fx.updatedAt.toLocal()),
                 ),
@@ -544,7 +544,7 @@ class _ForecastBody extends StatelessWidget {
                   Expanded(
                     child: Text(
                       loc.costRatesUpdated(
-                        DateFormat.yMMMd(
+                        DateFormat.yMMMMd(
                           dateLocale,
                         ).format(converted.rates.updatedAt.toLocal()),
                       ),

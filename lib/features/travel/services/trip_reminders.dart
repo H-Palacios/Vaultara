@@ -213,7 +213,7 @@ class TripReminders {
     final records = RecordRepository.allActive();
     final today = Dates.only(DateTime.now());
     final format = DateFormat(
-      'd MMM y',
+      'd MMMM y',
       SafeLocale.date(Localizations.localeOf(context).toString()),
     );
 

@@ -24,7 +24,7 @@ class RecordHistoryLines extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final me = FirebaseAuth.instance.currentUser?.uid;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     return FutureBuilder<Map<String, String>>(
       future: HouseholdRepository.memberNames(),

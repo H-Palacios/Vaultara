@@ -18,13 +18,13 @@ class LifePlanText {
 
   static String date(BuildContext context, DateTime date) {
     final locale = SafeLocale.date(Localizations.localeOf(context).toString());
-    return DateFormat('d MMM y', locale).format(date);
+    return DateFormat('d MMMM y', locale).format(date);
   }
 
   /// A day and time, such as 21 Nov 2026, 14:32.
   static String dateTime(BuildContext context, DateTime at) {
     final locale = SafeLocale.date(Localizations.localeOf(context).toString());
-    return '${DateFormat('d MMM y', locale).format(at)}, '
+    return '${DateFormat('d MMMM y', locale).format(at)}, '
         '${DateFormat.Hm(locale).format(at)}';
   }
 

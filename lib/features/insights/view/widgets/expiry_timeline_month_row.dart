@@ -173,7 +173,7 @@ class _RecordTile extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     final locale = Localizations.localeOf(context).toString();
     final dateLabel = DateFormat(
-      'd MMM',
+      'd MMMM',
       SafeLocale.date(locale),
     ).format(record.expiryDate);
     final source = record.record;

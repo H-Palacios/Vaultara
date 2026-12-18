@@ -52,7 +52,7 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final visible = ProofPackSelection.filter(widget.records, _query.text);
     final groups = ProofPackSelection.groups(visible);
     final holders = ProofPackSelection.holders(widget.records);

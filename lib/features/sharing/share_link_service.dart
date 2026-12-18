@@ -105,7 +105,7 @@ class ShareLinkService {
       return;
     }
 
-    final until = DateFormat.yMMMd(SafeLocale.date(loc.localeName))
+    final until = DateFormat.yMMMMd(SafeLocale.date(loc.localeName))
         .add_jm()
         .format(result.expiresAt.toLocal());
 

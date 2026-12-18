@@ -66,7 +66,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('Passport found'), findsOneWidget);
-      expect(find.text('Expiry date: 18 Mar 2034'), findsOneWidget);
+      expect(find.text('Expiry date: 18 March 2034'), findsOneWidget);
       expect(find.byIcon(Icons.event_rounded), findsOneWidget);
     });
 
@@ -78,7 +78,7 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Fecha de vencimiento: 18 mar 2034'), findsOneWidget);
+      expect(find.text('Fecha de vencimiento: 18 marzo 2034'), findsOneWidget);
     });
 
     testWidgets('every language shows its own label and the date', (
@@ -151,8 +151,8 @@ void main() {
 
   group('Dates in the form are words in the phone language', () {
     test('the same date in a few languages', () {
-      expect(ShortDate.inLocale('en', _expiry), '18 Mar 2034');
-      expect(ShortDate.inLocale('es', _expiry), '18 mar 2034');
+      expect(ShortDate.inLocale('en', _expiry), '18 March 2034');
+      expect(ShortDate.inLocale('es', _expiry), '18 marzo 2034');
       expect(ShortDate.inLocale('fr', _expiry), '18 mars 2034');
     });
   });

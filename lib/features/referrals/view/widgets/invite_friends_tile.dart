@@ -37,7 +37,7 @@ class _InviteFriendsTileState extends State<InviteFriendsTile> {
           subtitle: until == null
               ? loc.inviteFriendsTileSubtitle
               : loc.invitePremiumUntil(
-                  DateFormat.yMMMd(
+                  DateFormat.yMMMMd(
                     SafeLocale.date(loc.localeName),
                   ).format(until),
                 ),

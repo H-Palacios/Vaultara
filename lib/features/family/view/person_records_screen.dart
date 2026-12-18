@@ -30,7 +30,7 @@ class PersonRecordsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final dateFormat = DateFormat.yMMMd(
+    final dateFormat = DateFormat.yMMMMd(
       SafeLocale.date(Localizations.localeOf(context).toLanguageTag()),
     );
 

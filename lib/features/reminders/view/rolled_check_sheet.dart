@@ -43,7 +43,7 @@ class RolledCheckSheet {
       to: notice.to,
     );
     if (!undone || !context.mounted) return;
-    final date = DateFormat.yMMMd(
+    final date = DateFormat.yMMMMd(
       SafeLocale.date(loc.localeName),
     ).format(notice.from);
     ActionFeedbackSnackbar.showInfo(
@@ -64,7 +64,7 @@ class _Body extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     return Padding(
       padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),

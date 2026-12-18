@@ -16,7 +16,7 @@ class EditorReminderDates extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final format = DateFormat.yMMMEd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMEEEEd(SafeLocale.date(loc.localeName));
     final upcoming = reminders.where((r) => !r.isAfterExpiry).toList();
 
     final TextStyle caption = TextStyle(

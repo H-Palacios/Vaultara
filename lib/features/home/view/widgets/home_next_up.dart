@@ -134,7 +134,7 @@ class HomeNextUp extends StatelessWidget {
                     Text(
                       loc.homeAllClearNext(
                         HomeComingUp.nameOf(next, loc),
-                        DateFormat.yMMMd(
+                        DateFormat.yMMMMd(
                           SafeLocale.date(loc.localeName),
                         ).format(next.expiryDate),
                       ),

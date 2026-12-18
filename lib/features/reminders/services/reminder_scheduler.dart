@@ -550,7 +550,7 @@ class ReminderScheduler {
     try {
       await init();
       await localiseChannel(loc);
-      final format = DateFormat.yMMMd(loc.localeName);
+      final format = DateFormat.yMMMMd(loc.localeName);
       var slot = 0;
       for (final entry in rolled.take(_rolledMax)) {
         final item = entry.record;

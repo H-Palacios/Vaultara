@@ -134,7 +134,7 @@ class PdfExport {
   }) {
     final loc = AppLocalizations.of(context)!;
     final locale = Localizations.localeOf(context);
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final now = DateTime.now();
 
     final byCategory = <String, List<TrackedItem>>{};
@@ -197,7 +197,7 @@ class PdfExport {
       title: loc.pdfExportTitle,
       companyName: companyName,
       generated: loc.pdfExportGenerated(
-        DateFormat.yMMMd(SafeLocale.date(loc.localeName)).add_jm().format(now),
+        DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).add_jm().format(now),
       ),
       count: loc.pdfExportCount(records.length),
       expiryLabel: loc.editorExpiryDate,

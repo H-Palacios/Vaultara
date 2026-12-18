@@ -93,7 +93,7 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     return Scaffold(
       body: WideCentered(
         child: SafeArea(

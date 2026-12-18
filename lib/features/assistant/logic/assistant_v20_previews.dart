@@ -86,7 +86,7 @@ class AssistantV20Previews {
         if (expiry != null)
           AssistantChangeRow(
             label: loc.editorExpiryDate,
-            after: DateFormat.yMMMd(
+            after: DateFormat.yMMMMd(
               SafeLocale.date(loc.localeName),
             ).format(expiry),
           ),

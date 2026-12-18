@@ -74,7 +74,7 @@ class _SharedLinksScreenState extends State<SharedLinksScreen> {
     final scheme = Theme.of(context).colorScheme;
     final links = _links;
     final format =
-        DateFormat.yMMMd(SafeLocale.date(loc.localeName)).add_jm();
+        DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).add_jm();
 
     return Scaffold(
       body: WideCentered(

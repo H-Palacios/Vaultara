@@ -105,7 +105,7 @@ void main() {
         loc.petBirthday,
       ]);
       expect(preview.rows.first.after, loc.petTypeRabbit);
-      expect(preview.rows.last.after, 'Mar 2, 2024');
+      expect(preview.rows.last.after, 'March 2, 2024');
       expect(preview.destructive, isFalse);
     });
 

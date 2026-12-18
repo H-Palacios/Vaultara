@@ -70,7 +70,7 @@ class ImportLabels {
         final date = DateTime.tryParse(note.value);
         final shown = date == null
             ? note.value
-            : DateFormat.yMMMd(SafeLocale.date(loc.localeName)).format(date);
+            : DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).format(date);
         return loc.csvImportNoteAlreadyTracked(shown);
     }
   }

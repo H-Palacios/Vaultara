@@ -327,7 +327,7 @@ class _HouseholdSectionState extends State<HouseholdSection> {
     final ownerName = details.owner == null
         ? loc.householdMemberFallback
         : _nameOf(loc, details.owner!);
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     final summary = isOwner
         ? loc.householdOwnerSummary(details.otherMemberCount, details.limit)

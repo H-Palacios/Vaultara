@@ -76,7 +76,7 @@ class _RecentlyDeletedScreenState extends State<RecentlyDeletedScreen>
 
   /// The record's group and expiry date, under its name.
   String _recordLine(TrackedItem record, AppLocalizations loc) {
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final group = PresetCatalog.groupLabelFor(loc, record.subcategoryName);
     final date = format.format(record.expiryDate);
     return group.isEmpty ? date : '$group · $date';

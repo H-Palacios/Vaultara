@@ -323,7 +323,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     final ready = plan.readyCount;
     final room = _room(isPremium, ready);
     final overLimit = !isPremium && ready > room;
-    final dateFormat = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     final visible = plan.rows.where((row) {
       switch (_filter) {

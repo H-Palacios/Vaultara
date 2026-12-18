@@ -73,7 +73,7 @@ class _InviteFriendsScreenState extends State<InviteFriendsScreen> {
   }
 
   DateFormat _dateFormat(AppLocalizations loc) =>
-      DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+      DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
   Future<void> _share(ReferralStatus status, BuildContext origin) async {
     final loc = AppLocalizations.of(context)!;

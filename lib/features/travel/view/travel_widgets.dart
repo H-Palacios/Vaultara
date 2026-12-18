@@ -18,7 +18,7 @@ class TravelText {
 
   static String date(BuildContext context, DateTime date) {
     final tag = Localizations.localeOf(context).toString();
-    return DateFormat('d MMM y', SafeLocale.date(tag)).format(date);
+    return DateFormat('d MMMM y', SafeLocale.date(tag)).format(date);
   }
 
   /// How long the trip spends at its destination, worked out from the
@@ -41,7 +41,7 @@ class TravelText {
         : loc.travelAtDestination(days);
     if (!withDates) return text;
     final tag = Localizations.localeOf(context).toString();
-    final format = DateFormat('d MMM', SafeLocale.date(tag));
+    final format = DateFormat('d MMMM', SafeLocale.date(tag));
     return loc.travelStayWithDates(
       text,
       format.format(landed),

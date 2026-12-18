@@ -449,7 +449,7 @@ class _StatusCard extends StatelessWidget {
                   const SizedBox(height: 4),
                   Text(
                     loc.calendarLinkCreatedOn(
-                      DateFormat.yMMMd(locale).format(created),
+                      DateFormat.yMMMMd(locale).format(created),
                     ),
                     style: TextStyle(
                       fontSize: 13,
@@ -462,7 +462,7 @@ class _StatusCard extends StatelessWidget {
                   fetched == null
                       ? loc.calendarLinkNotChecked
                       : loc.calendarLinkLastChecked(
-                          DateFormat.yMMMd(locale).add_jm().format(fetched),
+                          DateFormat.yMMMMd(locale).add_jm().format(fetched),
                         ),
                   style: TextStyle(
                     fontSize: 13,

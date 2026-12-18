@@ -146,7 +146,7 @@ class _RenewalPlanSectionState extends State<RenewalPlanSection> {
   }
 
   String _date(AppLocalizations loc, DateTime day) =>
-      DateFormat.yMMMEd(SafeLocale.date(loc.localeName)).format(day);
+      DateFormat.yMMMMEEEEd(SafeLocale.date(loc.localeName)).format(day);
 
   /// Whose record it is when it is not the user's own, and the company
   /// whose site the steps come from, as on the plan card.

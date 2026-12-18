@@ -14,5 +14,5 @@ String securityRelativeTime(
   if (diff.inHours < 1) return loc.secMinutesAgo(diff.inMinutes);
   if (diff.inDays < 1) return loc.secHoursAgo(diff.inHours);
   if (diff.inDays < 7) return loc.secDaysAgo(diff.inDays);
-  return DateFormat.yMMMd(SafeLocale.date(loc.localeName)).format(at);
+  return DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).format(at);
 }

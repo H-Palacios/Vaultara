@@ -130,7 +130,7 @@ class HomeExpiryRow extends StatelessWidget {
       startLine = loc.startRenewingNow;
     } else if (entry.daysLeft >= 0 && entry.hasStartBy) {
       final start = DateTime.now().add(Duration(days: entry.startByDays!));
-      startLine = loc.startRenewingBy(DateFormat.yMMMd(localeTag).format(start));
+      startLine = loc.startRenewingBy(DateFormat.yMMMMd(localeTag).format(start));
     }
 
     return InkWell(

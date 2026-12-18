@@ -32,7 +32,7 @@ void main() {
     final letter = RegExp(r'\p{L}', unicode: true);
 
     test('the form date in a few languages', () {
-      expect(ShortDate.inLocale('en_GB', _expiry), '18 Mar 2034');
+      expect(ShortDate.inLocale('en_GB', _expiry), '18 March 2034');
       expect(ShortDate.inLocale('fr', _expiry), '18 mars 2034');
       for (final tag in ['pt_PT', 'pt_BR', 'de', 'es']) {
         final shown = ShortDate.inLocale(tag, _expiry);
@@ -42,8 +42,8 @@ void main() {
     });
 
     test('Ask Ivy card dates: the usual date, with the month as a word', () {
-      expect(ShortDate.withMonthName('en_US', _expiry), 'Mar 18, 2034');
-      expect(ShortDate.withMonthName('en_GB', _expiry), '18 Mar 2034');
+      expect(ShortDate.withMonthName('en_US', _expiry), 'March 18, 2034');
+      expect(ShortDate.withMonthName('en_GB', _expiry), '18 March 2034');
       expect(ShortDate.withMonthName('de', _expiry), '18. März 2034');
       final portugal = ShortDate.withMonthName('pt_PT', _expiry);
       expect(letter.hasMatch(portugal), isTrue, reason: portugal);

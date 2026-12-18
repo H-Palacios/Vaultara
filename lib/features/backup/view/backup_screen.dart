@@ -88,7 +88,7 @@ class _BackupScreenState extends State<BackupScreen> {
       ActionFeedbackSnackbar.showError(context, loc.backupNoBackups);
       return;
     }
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName)).add_Hm();
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).add_Hm();
     final chosen = await showModalBottomSheet<DriveBackupFile>(
       context: context,
       showDragHandle: true,
@@ -130,7 +130,7 @@ class _BackupScreenState extends State<BackupScreen> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     return Scaffold(
       body: WideCentered(
         child: SafeArea(

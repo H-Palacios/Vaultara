@@ -186,7 +186,7 @@ class _DueRow extends StatelessWidget {
         ? loc.calendarDaysAgo(-days)
         : (days == 0 ? loc.statusExpiresToday : loc.calendarDaysLeft(days));
     final tag = Localizations.localeOf(context).toString();
-    final date = DateFormat.MMMd(
+    final date = DateFormat.MMMMd(
       SafeLocale.date(tag),
     ).format(item.record.expiryDate);
     final group = item.record.subcategoryName;

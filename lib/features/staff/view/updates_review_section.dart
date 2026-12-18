@@ -68,7 +68,7 @@ class _UpdatesReviewSectionState extends State<UpdatesReviewSection> {
 
   String _formatDate(DateTime date) {
     final loc = AppLocalizations.of(context)!;
-    return DateFormat.yMMMd(SafeLocale.date(loc.localeName)).format(date);
+    return DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).format(date);
   }
 
   Future<void> _approve(UpdateRequestItem item) async {

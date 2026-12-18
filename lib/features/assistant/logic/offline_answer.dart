@@ -26,7 +26,7 @@ class OfflineAnswer {
         .where((r) => !Dates.only(r.expiryDate).isBefore(day))
         .take(shown)
         .toList();
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final parts = <String>[
       if (coming.isEmpty)
         loc.assistantOfflineNothing

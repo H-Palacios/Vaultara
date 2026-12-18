@@ -28,7 +28,7 @@ class EditorExpiryHelp extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final format = DateFormat.yMMMd(SafeLocale.date(loc.localeName));
+    final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
     final int? status =
         expiryDate == null ? null : ExpiryDates.status(expiryDate!);
