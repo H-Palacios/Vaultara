@@ -4666,7 +4666,7 @@
   "proofPackPresetEverything": "全部",
   "proofPackPresetSafe": "無照片和編號",
   "proofPackSmaller": "較小的檔案",
-  "proofPackPhotosWarning": "已包含您的證件照片。請只將此檔案傳送給您信任的人。",
+  "proofPackPhotosWarning": "已包含你的證件照片。請只將此檔案傳送給你信任的人。",
   "proofPackSizeEstimate": "照片：{count} 張 · 約 {size}",
   "proofPackPreparedFor": "為 {name} 準備",
   "proofPackColNumber": "編號",

@@ -4673,7 +4673,7 @@
   "proofPackPresetEverything": "全部",
   "proofPackPresetSafe": "无照片和编号",
   "proofPackSmaller": "更小的文件",
-  "proofPackPhotosWarning": "已包含您的证件照片。请只把此文件发送给您信任的人。",
+  "proofPackPhotosWarning": "已包含你的证件照片。请只把此文件发送给你信任的人。",
   "proofPackSizeEstimate": "照片：{count} 张 · 约 {size}",
   "proofPackPreparedFor": "为 {name} 准备",
   "proofPackColNumber": "编号",

@@ -118,13 +118,11 @@ class CalendarRecordCard extends StatelessWidget {
                             groupLabel,
                             if (showDate)
                               DateFormat(
-                                'd MMM y',
+                                'd MMMM y',
                                 SafeLocale.date(locale),
                               ).format(day),
                             if (repeats) loc.timelineRepeats,
                           ].join(' · '),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                             fontSize: 12,
                             color: scheme.onSurfaceVariant,

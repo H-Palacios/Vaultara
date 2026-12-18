@@ -332,7 +332,7 @@ class _ExpiryDateLine extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
-    final dateText = DateFormat.yMMMd(
+    final dateText = DateFormat.yMMMMd(
       SafeLocale.date(loc.localeName),
     ).format(date);
     final text = repeatMonths == null
@@ -348,10 +348,6 @@ class _ExpiryDateLine extends StatelessWidget {
         Flexible(
           child: Text(
             text,
-            // Two lines, so "Renews by itself every year" is never cut off
-            // on a narrow card or with large text.
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(
               fontSize: 12.5,
               fontWeight: FontWeight.w500,
@@ -379,7 +375,7 @@ class _StartByLine extends StatelessWidget {
     final text = due
         ? loc.startRenewingNow
         : loc.startRenewingBy(
-            DateFormat.yMMMd(SafeLocale.date(loc.localeName)).format(date),
+            DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).format(date),
           );
 
     return Row(
@@ -389,8 +385,6 @@ class _StartByLine extends StatelessWidget {
         Expanded(
           child: Text(
             text,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
             style: TextStyle(
               fontSize: 12,
               fontWeight: due ? FontWeight.w700 : FontWeight.w500,

@@ -4704,7 +4704,7 @@
   "proofPackPresetEverything": "Alles",
   "proofPackPresetSafe": "Ohne Fotos und Nummern",
   "proofPackSmaller": "Kleinere Datei",
-  "proofPackPhotosWarning": "Fotos Ihrer Dokumente sind enthalten. Senden Sie diese Datei nur an Personen, denen Sie vertrauen.",
+  "proofPackPhotosWarning": "Fotos deiner Dokumente sind enthalten. Sende diese Datei nur an Personen, denen du vertraust.",
   "proofPackSizeEstimate": "Fotos: {count} · etwa {size}",
   "proofPackPreparedFor": "Erstellt für {name}",
   "proofPackColNumber": "Nummer",

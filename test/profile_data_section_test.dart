@@ -1,6 +1,6 @@
-// Update 26: forwarded emails are removed. These tests check what a user
-// sees and taps after the removal: the Your data section on Profile, an
-// old forwarded email notification, and the texts in every language.
+// The Your data section on Profile: which tiles it shows, in which order and
+// what the free plan sees, an old forwarded email notification, and the texts
+// in every language.
 import 'dart:convert';
 import 'dart:io';
 
@@ -38,25 +38,39 @@ void main() {
     for (final premium in <bool>[true, false]) {
       final plan = premium ? 'a paid plan' : 'the free plan';
 
-      testWidgets('on $plan it shows the 4 data tiles and no forwarded emails', (
+      testWidgets('on $plan it shows the 5 data tiles', (tester) async {
+        await pumpSection(tester, isPremium: premium);
+
+        expect(find.byType(SettingsTile), findsNWidgets(5));
+        expect(find.text(loc.recentlyDeletedTitle), findsOneWidget);
+        expect(find.text(loc.csvImportTileTitle), findsOneWidget);
+        expect(find.text(loc.forwardTileTitle), findsOneWidget);
+        expect(find.text(loc.backupTitle), findsOneWidget);
+        expect(find.text(loc.exportCalendarScreenTitle), findsOneWidget);
+      });
+
+      testWidgets('on $plan the lock shows only where the plan needs it', (
         tester,
       ) async {
         await pumpSection(tester, isPremium: premium);
 
-        expect(find.byType(SettingsTile), findsNWidgets(4));
-        expect(find.text(loc.recentlyDeletedTitle), findsOneWidget);
-        expect(find.text(loc.csvImportTileTitle), findsOneWidget);
-        expect(find.text(loc.backupTitle), findsOneWidget);
-        expect(find.text(loc.exportCalendarScreenTitle), findsOneWidget);
-
-        expect(find.text('Forwarded emails'), findsNothing);
-        expect(find.byIcon(Icons.forward_to_inbox_rounded), findsNothing);
-        // The lock was only on the forwarded emails tile for free plans.
-        expect(find.byIcon(Icons.lock_rounded), findsNothing);
+        // Forward emails is part of the paid plans, so only the free plan
+        // sees a lock, and only on that one tile.
+        expect(
+          find.byIcon(Icons.lock_rounded),
+          premium ? findsNothing : findsOneWidget,
+        );
+        expect(
+          find.descendant(
+            of: find.widgetWithText(SettingsTile, loc.forwardTileTitle),
+            matching: find.byIcon(Icons.lock_rounded),
+          ),
+          premium ? findsNothing : findsOneWidget,
+        );
       });
     }
 
-    testWidgets('Backup sits right after Import, where the order was before', (
+    testWidgets('the tiles come in this order, Backup right after Forward emails', (
       tester,
     ) async {
       await pumpSection(tester, isPremium: true);
@@ -67,6 +81,7 @@ void main() {
       expect(titles, <String>[
         loc.recentlyDeletedTitle,
         loc.csvImportTileTitle,
+        loc.forwardTileTitle,
         loc.backupTitle,
         loc.exportCalendarScreenTitle,
       ]);
@@ -117,7 +132,7 @@ void main() {
       }
     });
 
-    test('the texts the remaining v24 screens use are in every language', () {
+    test('the texts the Backup and sign-in screens use are in every language', () {
       for (final locale in AppLocalizations.supportedLocales) {
         final l = lookupAppLocalizations(locale);
         for (final text in <String>[

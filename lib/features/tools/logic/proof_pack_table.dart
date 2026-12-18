@@ -57,7 +57,7 @@ class PackTable {
         _Col(loc.proofPackColNumber, 1.8, (row, _) => plain(row.number ?? '')),
       if (model.showCountry)
         _Col(loc.detailsCountry, 1.5, (row, _) => plain(row.country ?? '')),
-      _Col(loc.proofPackColExpires, 1.6, (row, _) => plain(row.expires)),
+      _Col(loc.proofPackColExpires, 2.3, (row, _) => plain(row.expires)),
       _Col(
         loc.proofPackColStatus,
         2.0,

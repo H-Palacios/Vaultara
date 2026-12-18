@@ -4673,7 +4673,7 @@
   "proofPackPresetEverything": "Wszystko",
   "proofPackPresetSafe": "Bez zdjęć i numerów",
   "proofPackSmaller": "Mniejszy plik",
-  "proofPackPhotosWarning": "Dołączono zdjęcia Twoich dokumentów. Wysyłaj ten plik tylko osobom, którym ufasz.",
+  "proofPackPhotosWarning": "Dołączono zdjęcia twoich dokumentów. Wysyłaj ten plik tylko osobom, którym ufasz.",
   "proofPackSizeEstimate": "Zdjęcia: {count} · około {size}",
   "proofPackPreparedFor": "Przygotowano dla: {name}",
   "proofPackColNumber": "Numer",

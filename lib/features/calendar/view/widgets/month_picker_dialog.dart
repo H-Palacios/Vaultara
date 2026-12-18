@@ -80,7 +80,7 @@ class _PickerState extends State<_Picker> {
               children: [
                 for (var m = 1; m <= 12; m++)
                   _MonthButton(
-                    label: DateFormat('MMM', locale).format(DateTime(_year, m)),
+                    label: DateFormat('MMMM', locale).format(DateTime(_year, m)),
                     selected:
                         _year == widget.initial.year &&
                         m == widget.initial.month,
@@ -134,11 +134,20 @@ class _MonthButton extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         onTap: onTap,
         child: Center(
-          child: Text(
-            label,
-            style: TextStyle(
-              fontWeight: FontWeight.w700,
-              color: selected ? scheme.onPrimary : scheme.onSurface,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 6),
+            // The whole month name always shows: a long one is made smaller
+            // to fit its box instead of being cut.
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(
+                label,
+                maxLines: 1,
+                style: TextStyle(
+                  fontWeight: FontWeight.w700,
+                  color: selected ? scheme.onPrimary : scheme.onSurface,
+                ),
+              ),
             ),
           ),
         ),
