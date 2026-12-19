@@ -11,15 +11,18 @@ import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_auto_name.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purpose_check.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purposes.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_scope.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_lock_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
 import 'package:vaultara/features/tools/view/proof_pack_purpose_bar.dart';
 import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
+import 'package:vaultara/features/tools/view/proof_pack_scope_bar.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
 import 'package:vaultara/features/travel/logic/next_trip.dart';
 import 'package:vaultara/features/travel/view/travel_actions.dart';
@@ -55,6 +58,14 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   bool _lock = false;
   ProofPackOptions _options = ProofPackOptions.everything;
   bool _busy = false;
+
+  /// Whose records the pack is made from: the key of one person or pet, ''
+  /// for you, or null for everyone.
+  String? _scope;
+
+  /// The name a purpose last put in the name field, so it can be replaced
+  /// when the purpose changes but a name the person wrote is left alone.
+  String? _autoName;
 
   @override
   void initState() {
@@ -118,13 +129,61 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
         (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
       );
 
+  /// The records the pack is made from: everyone's, or one owner's.
+  List<TrackedItem> _shown() {
+    final all = _records();
+    return ProofPackScope.within(all, ProofPackScope.valid(all, _scope));
+  }
+
+  /// Puts the name of the purpose that is on in the name field, with the
+  /// person's name when the pack is for one person. A name the person wrote
+  /// is never replaced.
+  void _syncName() {
+    if (!PackAutoName.mayReplace(_name.text, _autoName)) return;
+    final loc = AppLocalizations.of(context)!;
+    final shown = _shown();
+    final purpose = ProofPackPurposes.activeOf(shown, _selected);
+    final owner = ProofPackScope.valid(_records(), _scope);
+    String? person;
+    if (owner != null && owner.isNotEmpty) {
+      for (final o in ProofPackScope.ownersOf(shown)) {
+        if (o.key == owner) person = o.name;
+      }
+    }
+    final next = PackAutoName.of(
+      purpose == null ? null : ProofPackPurposes.label(loc, purpose),
+      person: person,
+    );
+    _autoName = next;
+    _name.text = next ?? '';
+    _options = _options.copyWith(name: _name.text);
+  }
+
+  /// Makes the pack for [owner], or for everyone when null. A purpose that
+  /// is on stays on for the new person, and ticks that do not belong to them
+  /// are dropped.
+  void _setScope(String? owner) {
+    final purpose = ProofPackPurposes.activeOf(_shown(), _selected);
+    setState(() {
+      _scope = owner;
+      final shown = _shown();
+      final next = purpose == null
+          ? ProofPackScope.keepWithin(_selected, _records(), _scope)
+          : ProofPackPurposes.idsFor(purpose, shown);
+      _selected
+        ..clear()
+        ..addAll(next);
+      _syncName();
+    });
+  }
+
   /// Opens Add record for a record the check says is missing. When it is
   /// saved it is ticked as part of the purpose that is on, so the purpose
   /// stays on and the line goes away. Nothing changes if the sheet is closed.
   Future<void> _addMissing(PackCheckLine line) async {
     final group = line.groupKey;
     if (group == null || _busy) return;
-    final purpose = ProofPackPurposes.activeOf(_records(), _selected);
+    final purpose = ProofPackPurposes.activeOf(_shown(), _selected);
     final id = await TravelActions.addRecord(
       context,
       group: group,
@@ -136,7 +195,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
       if (purpose == null) return;
       _selected
         ..clear()
-        ..addAll(ProofPackPurposes.idsFor(purpose, _records()));
+        ..addAll(ProofPackPurposes.idsFor(purpose, _shown()));
     });
   }
 
@@ -178,6 +237,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
               options.titleOr(loc.proofPackTitle),
               fallback: loc.proofPackTitle,
             ),
+            title: options.titleOr(loc.proofPackTitle),
           ),
         ),
       );
@@ -192,7 +252,11 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final records = _records();
+    final all = _records();
+    final records = ProofPackScope.within(
+      all,
+      ProofPackScope.valid(all, _scope),
+    );
     final count = records.where((r) => _selected.contains(r.id)).length;
 
 
@@ -245,6 +309,12 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                         const SizedBox(height: 4),
                       ],
                       right: [
+                        ProofPackScopeBar(
+                          owners: ProofPackScope.ownersOf(all),
+                          scope: ProofPackScope.valid(all, _scope),
+                          busy: _busy,
+                          onChanged: _setScope,
+                        ),
                         ProofPackPurposeBar(
                           records: records,
                           selected: _selected,
@@ -259,6 +329,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                             _selected
                               ..clear()
                               ..addAll(ids);
+                            _syncName();
                           }),
                         ),
                         ProofPackRecordList(
