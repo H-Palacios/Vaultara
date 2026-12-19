@@ -7,7 +7,7 @@ import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/search_field.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
-import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_list_names.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -168,7 +168,7 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
             ? null
             : (v) => widget.onToggle(record, v ?? false),
         title: Text(
-          PackNames.of(record, loc),
+          ProofPackListNames.titleOf(record, loc),
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
         subtitle: Column(
@@ -188,15 +188,19 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
             ),
           ],
         ),
-        secondary: record.holderId == null
-            ? (record.locked
+        // A family member's chip says whose it is, and only when the list has
+        // more than one owner. A pet has no chip, its name carries the pet.
+        secondary:
+            ProofPackListNames.isPerson(record) &&
+                ProofPackListNames.showsPersonChips(widget.records)
+            ? PersonChip(holderId: record.holderId)
+            : (record.locked
                   ? Icon(
                       Icons.lock_rounded,
                       size: 18,
                       color: scheme.onSurfaceVariant,
                     )
-                  : null)
-            : PersonChip(holderId: record.holderId),
+                  : null),
       ),
     );
   }

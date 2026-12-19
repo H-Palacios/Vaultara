@@ -174,7 +174,7 @@ void main() {
       // The test font is as wide as it is tall, so the screen is wide enough
       // for the longest word and the name still needs several lines.
       const name =
-          "Luna's Rabies Vaccination Certificate and Booster Record for Travel to the European Union and the United Kingdom";
+          'Rabies Vaccination Certificate and Booster Record for Travel to the European Union and the United Kingdom';
       await _pump(tester, [_rec('a', name, holderId: 'p1')], width: 800);
       final finder = find.text(name);
       expect(finder, findsOneWidget);
@@ -286,7 +286,7 @@ void main() {
       await _pump(tester, saved);
       expect(find.text('Pet Insurance (Luna)'), findsNothing);
       expect(find.text('Pet Insurance (Cooper)'), findsNothing);
-      expect(find.text("Luna's Pet Insurance"), findsOneWidget);
+      expect(find.text('Pet Insurance'), findsOneWidget);
       expect(find.text("Cooper's Pet Insurance"), findsOneWidget);
     });
 
@@ -400,7 +400,9 @@ void main() {
     String read(String path) => File('lib/features/tools/$path').readAsStringSync();
 
     test('the list, the model and the search all use PackNames', () {
-      expect(read('view/proof_pack_record_list.dart'), contains('PackNames.of'));
+      expect(read('view/proof_pack_record_list.dart'), contains('ProofPackListNames.titleOf'));
+      expect(read('logic/proof_pack_list_names.dart'), contains('PackNames.of'));
+      expect(read('logic/proof_pack_list_names.dart'), contains('PackNames.plainOf'));
       expect(read('logic/proof_pack_model.dart'), contains('PackNames.plainOf'));
       expect(read('logic/proof_pack_model.dart'), contains('PackNames.holderOf'));
       expect(read('logic/proof_pack_model.dart'), contains('PackNames.kindOf'));
