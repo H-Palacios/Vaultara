@@ -1,0 +1,12 @@
+{
+  "page": "Sdílený balíček dokumentů Vaultara",
+  "loading": "Načítání balíčku dokumentů...",
+  "sharedWith": "Sdíleno s vámi z aplikace Vaultara",
+  "linkExpires": "Platnost tohoto odkazu vyprší {date}.",
+  "download": "Stáhnout PDF",
+  "expiredTitle": "Platnost tohoto odkazu vypršela",
+  "expiredBody": "Sdílené odkazy fungují jen krátkou dobu. Požádejte osobu, která vám ho poslala, o nový odkaz.",
+  "errorTitle": "Něco se pokazilo",
+  "errorBody": "Tento balíček dokumentů se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.",
+  "retry": "Zkusit znovu"
+}

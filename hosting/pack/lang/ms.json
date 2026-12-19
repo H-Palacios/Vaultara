@@ -1,0 +1,12 @@
+{
+  "page": "Pek dokumen Vaultara yang dikongsi",
+  "loading": "Memuatkan pek dokumen...",
+  "sharedWith": "Dikongsi dengan anda daripada Vaultara",
+  "linkExpires": "Pautan ini tamat tempoh pada {date}.",
+  "download": "Muat turun PDF",
+  "expiredTitle": "Pautan ini telah tamat tempoh",
+  "expiredBody": "Pautan yang dikongsi hanya berfungsi untuk masa yang singkat. Minta pautan baharu daripada orang yang menghantarnya.",
+  "errorTitle": "Sesuatu tidak kena",
+  "errorBody": "Kami tidak dapat memuatkan pek dokumen ini. Semak sambungan anda dan cuba lagi.",
+  "retry": "Cuba lagi"
+}

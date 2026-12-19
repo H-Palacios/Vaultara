@@ -1,0 +1,12 @@
+{
+  "page": "Iphakheji yemibhalo ye-Vaultara eyabelwanayo",
+  "loading": "Iyalayisha iphakheji yemibhalo...",
+  "sharedWith": "Kwabelwane nawe kusuka ku-Vaultara",
+  "linkExpires": "Lesi sixhumanisi siphelelwa yisikhathi ngo-{date}.",
+  "download": "Landa i-PDF",
+  "expiredTitle": "Lesi sixhumanisi siphelelwe yisikhathi",
+  "expiredBody": "Izixhumanisi ezabelwe zisebenza isikhathi esifushane kuphela. Cela isixhumanisi esisha kumuntu osithumelile.",
+  "errorTitle": "Kukhona okungahambanga kahle",
+  "errorBody": "Asikwazanga ukulayisha le phakheji yemibhalo. Hlola uxhumo lwakho uphinde uzame.",
+  "retry": "Zama futhi"
+}

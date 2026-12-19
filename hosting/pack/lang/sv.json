@@ -1,0 +1,12 @@
+{
+  "page": "Delat Vaultara-dokumentpaket",
+  "loading": "Läser in dokumentpaketet...",
+  "sharedWith": "Delad med dig från Vaultara",
+  "linkExpires": "Den här länken upphör att gälla {date}.",
+  "download": "Ladda ner PDF",
+  "expiredTitle": "Den här länken har upphört att gälla",
+  "expiredBody": "Delade länkar fungerar bara en kort stund. Be personen som skickade den om en ny länk.",
+  "errorTitle": "Något gick fel",
+  "errorBody": "Vi kunde inte läsa in det här dokumentpaketet. Kontrollera anslutningen och försök igen.",
+  "retry": "Försök igen"
+}

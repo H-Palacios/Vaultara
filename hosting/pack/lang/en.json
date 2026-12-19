@@ -1,0 +1,12 @@
+{
+  "page": "Shared Vaultara document pack",
+  "loading": "Loading the document pack...",
+  "sharedWith": "Shared with you from Vaultara",
+  "linkExpires": "This link expires on {date}.",
+  "download": "Download the PDF",
+  "expiredTitle": "This link has expired",
+  "expiredBody": "Shared links only work for a short time. Ask the person who sent it for a new link.",
+  "errorTitle": "Something went wrong",
+  "errorBody": "We could not load this document pack. Check your connection and try again.",
+  "retry": "Try again"
+}

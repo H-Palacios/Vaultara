@@ -1,0 +1,12 @@
+{
+  "page": "Udostępniony pakiet dokumentów Vaultara",
+  "loading": "Wczytywanie pakietu dokumentów...",
+  "sharedWith": "Udostępnione Ci z Vaultara",
+  "linkExpires": "Ten link wygasa {date}.",
+  "download": "Pobierz plik PDF",
+  "expiredTitle": "Ten link wygasł",
+  "expiredBody": "Udostępnione linki działają tylko przez krótki czas. Poproś osobę, która go wysłała, o nowy link.",
+  "errorTitle": "Coś poszło nie tak",
+  "errorBody": "Nie udało się wczytać tego pakietu dokumentów. Sprawdź połączenie i spróbuj ponownie.",
+  "retry": "Spróbuj ponownie"
+}

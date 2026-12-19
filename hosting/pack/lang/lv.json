@@ -1,0 +1,12 @@
+{
+  "page": "Kopīgota Vaultara dokumentu pakotne",
+  "loading": "Notiek dokumentu pakotnes ielāde...",
+  "sharedWith": "Kopīgots ar jums no Vaultara",
+  "linkExpires": "Šī saite beigsies {date}.",
+  "download": "Lejupielādēt PDF",
+  "expiredTitle": "Šīs saites derīguma termiņš ir beidzies",
+  "expiredBody": "Kopīgotās saites darbojas tikai īsu laiku. Palūdziet jaunu saiti personai, kas to nosūtīja.",
+  "errorTitle": "Radās kļūda",
+  "errorBody": "Mēs nevarējām ielādēt šo dokumentu pakotni. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
+  "retry": "Mēģināt vēlreiz"
+}

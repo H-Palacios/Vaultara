@@ -1,0 +1,12 @@
+{
+  "page": "Ipakethi yamaxwebhu eVaultara ekwabelwanayo",
+  "loading": "Ilayisha ipakethi yamaxwebhu...",
+  "sharedWith": "Kwabelwana nawe ukusuka ku-Vaultara",
+  "linkExpires": "Eli khonkco liza kuphelelwa ngomhla we-{date}.",
+  "download": "Khuphela i-PDF",
+  "expiredTitle": "Eli khonkco liphelelwe lixesha",
+  "expiredBody": "Amakhonkco ekwabelwana ngawo asebenza ixesha elifutshane kuphela. Cela ikhonkco elitsha kumntu olithumeleyo.",
+  "errorTitle": "Kukho into engahambanga kakuhle",
+  "errorBody": "Asikwazanga ukulayisha le pakethi yamaxwebhu. Khangela uxhulumaniso lwakho uphinde uzame.",
+  "retry": "Zama kwakhona"
+}

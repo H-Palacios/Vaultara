@@ -1,0 +1,12 @@
+{
+  "page": "Paylaşılan Vaultara belge paketi",
+  "loading": "Belge paketi yükleniyor...",
+  "sharedWith": "Vaultara'dan sizinle paylaşıldı",
+  "linkExpires": "Bu bağlantının süresi {date} tarihinde doluyor.",
+  "download": "PDF dosyasını indir",
+  "expiredTitle": "Bu bağlantının süresi doldu",
+  "expiredBody": "Paylaşılan bağlantılar yalnızca kısa bir süre çalışır. Gönderen kişiden yeni bir bağlantı isteyin.",
+  "errorTitle": "Bir şeyler ters gitti",
+  "errorBody": "Bu belge paketi yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.",
+  "retry": "Tekrar deneyin"
+}

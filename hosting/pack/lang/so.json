@@ -1,0 +1,12 @@
+{
+  "page": "Xirmo dukumeenti Vaultara oo la wadaagay",
+  "loading": "Xirmada dukumeentiyada ayaa la soo rarayaa...",
+  "sharedWith": "Lagula wadaagay Vaultara",
+  "linkExpires": "Xiriirkan wuxuu dhacayaa {date}.",
+  "download": "Soo deji PDF-ka",
+  "expiredTitle": "Xiriirkan wuu dhacay",
+  "expiredBody": "Xiriirada la wadaagay waxay shaqeeyaan muddo gaaban oo keliya. Ka codso qofkii kuu soo diray xiriir cusub.",
+  "errorTitle": "Wax baa khaldamay",
+  "errorBody": "Ma awoodin inaan soo raro xirmadan dukumeentiyada. Hubi isku xirkaaga oo isku day mar kale.",
+  "retry": "Isku day mar kale"
+}

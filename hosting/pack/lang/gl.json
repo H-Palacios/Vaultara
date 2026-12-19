@@ -1,0 +1,12 @@
+{
+  "page": "Paquete de documentos de Vaultara compartido",
+  "loading": "Cargando o paquete de documentos...",
+  "sharedWith": "Compartido contigo desde Vaultara",
+  "linkExpires": "Esta ligazón caduca o {date}.",
+  "download": "Descargar o PDF",
+  "expiredTitle": "Esta ligazón caducou",
+  "expiredBody": "As ligazóns compartidas só funcionan durante pouco tempo. Pídelle unha ligazón nova á persoa que cha enviou.",
+  "errorTitle": "Algo saíu mal",
+  "errorBody": "Non puidemos cargar este paquete de documentos. Comproba a conexión e téntao de novo.",
+  "retry": "Téntao de novo"
+}

@@ -1,0 +1,12 @@
+{
+  "page": "Deljen paket dokumentov Vaultara",
+  "loading": "Nalaganje paketa dokumentov...",
+  "sharedWith": "Deljeno z vami iz aplikacije Vaultara",
+  "linkExpires": "Ta povezava poteče {date}.",
+  "download": "Prenesi PDF",
+  "expiredTitle": "Ta povezava je potekla",
+  "expiredBody": "Deljene povezave delujejo le kratek čas. Osebo, ki vam jo je poslala, prosite za novo povezavo.",
+  "errorTitle": "Prišlo je do napake",
+  "errorBody": "Tega paketa dokumentov nismo mogli naložiti. Preverite povezavo in poskusite znova.",
+  "retry": "Poskusite znova"
+}

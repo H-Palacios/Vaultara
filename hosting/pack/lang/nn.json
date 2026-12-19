@@ -1,0 +1,12 @@
+{
+  "page": "Delt Vaultara-dokumentpakke",
+  "loading": "Lastar dokumentpakken...",
+  "sharedWith": "Delt med deg frå Vaultara",
+  "linkExpires": "Denne lenka går ut {date}.",
+  "download": "Last ned PDF",
+  "expiredTitle": "Denne lenka har gått ut",
+  "expiredBody": "Delte lenker verkar berre ei kort stund. Be personen som sende henne, om ei ny lenke.",
+  "errorTitle": "Noko gjekk gale",
+  "errorBody": "Vi kunne ikkje laste denne dokumentpakken. Sjekk tilkoplinga og prøv igjen.",
+  "retry": "Prøv igjen"
+}

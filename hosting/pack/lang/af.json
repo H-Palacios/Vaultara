@@ -1,0 +1,12 @@
+{
+  "page": "Gedeelde Vaultara-dokumentepak",
+  "loading": "Laai tans die dokumentepak...",
+  "sharedWith": "Met jou gedeel vanaf Vaultara",
+  "linkExpires": "Hierdie skakel verval op {date}.",
+  "download": "Laai die PDF af",
+  "expiredTitle": "Hierdie skakel het verval",
+  "expiredBody": "Gedeelde skakels werk net vir 'n kort tydjie. Vra die persoon wat dit gestuur het vir 'n nuwe skakel.",
+  "errorTitle": "Iets het verkeerd geloop",
+  "errorBody": "Ons kon nie hierdie dokumentepak laai nie. Kontroleer jou verbinding en probeer weer.",
+  "retry": "Probeer weer"
+}

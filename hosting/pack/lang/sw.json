@@ -1,0 +1,12 @@
+{
+  "page": "Kifurushi cha hati cha Vaultara kilichoshirikiwa",
+  "loading": "Inapakia kifurushi cha hati...",
+  "sharedWith": "Imeshirikiwa nawe kutoka Vaultara",
+  "linkExpires": "Kiungo hiki kitaisha muda tarehe {date}.",
+  "download": "Pakua PDF",
+  "expiredTitle": "Muda wa kiungo hiki umeisha",
+  "expiredBody": "Viungo vilivyoshirikiwa hufanya kazi kwa muda mfupi tu. Muombe aliyekutumia kiungo kipya.",
+  "errorTitle": "Hitilafu fulani imetokea",
+  "errorBody": "Hatukuweza kupakia kifurushi hiki cha hati. Angalia muunganisho wako na ujaribu tena.",
+  "retry": "Jaribu tena"
+}

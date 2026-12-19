@@ -1,0 +1,12 @@
+{
+  "page": "共有されたVaultaraの書類パック",
+  "loading": "書類パックを読み込んでいます...",
+  "sharedWith": "Vaultara から共有されました",
+  "linkExpires": "このリンクの有効期限は {date} です。",
+  "download": "PDFをダウンロード",
+  "expiredTitle": "このリンクの有効期限が切れています",
+  "expiredBody": "共有リンクは短時間しか使用できません。送信した方に新しいリンクを依頼してください。",
+  "errorTitle": "問題が発生しました",
+  "errorBody": "この書類パックを読み込めませんでした。接続を確認して、もう一度お試しください。",
+  "retry": "再試行"
+}

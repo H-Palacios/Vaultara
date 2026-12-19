@@ -1,0 +1,12 @@
+{
+  "page": "Geteiltes Vaultara-Dokumentpaket",
+  "loading": "Dokumentpaket wird geladen...",
+  "sharedWith": "Über Vaultara mit dir geteilt",
+  "linkExpires": "Dieser Link läuft am {date} ab.",
+  "download": "PDF herunterladen",
+  "expiredTitle": "Dieser Link ist abgelaufen",
+  "expiredBody": "Geteilte Links funktionieren nur für kurze Zeit. Bitte die Person, die ihn dir geschickt hat, um einen neuen Link.",
+  "errorTitle": "Etwas ist schiefgelaufen",
+  "errorBody": "Wir konnten dieses Dokumentpaket nicht laden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+  "retry": "Erneut versuchen"
+}

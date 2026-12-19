@@ -1,0 +1,12 @@
+{
+  "page": "Gói tài liệu Vaultara được chia sẻ",
+  "loading": "Đang tải gói tài liệu...",
+  "sharedWith": "Được chia sẻ với bạn từ Vaultara",
+  "linkExpires": "Liên kết này hết hạn vào {date}.",
+  "download": "Tải PDF xuống",
+  "expiredTitle": "Liên kết này đã hết hạn",
+  "expiredBody": "Liên kết chia sẻ chỉ hoạt động trong thời gian ngắn. Hãy xin người đã gửi liên kết mới.",
+  "errorTitle": "Đã xảy ra lỗi",
+  "errorBody": "Chúng tôi không thể tải gói tài liệu này. Hãy kiểm tra kết nối và thử lại.",
+  "retry": "Thử lại"
+}

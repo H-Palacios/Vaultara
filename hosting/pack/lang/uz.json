@@ -1,0 +1,12 @@
+{
+  "page": "Ulashilgan Vaultara hujjatlar to‘plami",
+  "loading": "Hujjatlar to‘plami yuklanmoqda...",
+  "sharedWith": "Vaultara orqali siz bilan ulashildi",
+  "linkExpires": "Bu havolaning muddati {date} kuni tugaydi.",
+  "download": "PDF yuklab olish",
+  "expiredTitle": "Bu havolaning muddati tugagan",
+  "expiredBody": "Ulashilgan havolalar faqat qisqa vaqt ishlaydi. Uni yuborgan odamdan yangi havola soʻrang.",
+  "errorTitle": "Nimadir xato ketdi",
+  "errorBody": "Bu hujjatlar to‘plamini yuklab bo‘lmadi. Ulanishni tekshirib, qayta urinib ko‘ring.",
+  "retry": "Qayta urinish"
+}

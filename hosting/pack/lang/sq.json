@@ -1,0 +1,12 @@
+{
+  "page": "Paketë dokumentesh e Vaultara e ndarë",
+  "loading": "Po ngarkohet paketa e dokumenteve...",
+  "sharedWith": "U nda me ju nga Vaultara",
+  "linkExpires": "Kjo lidhje skadon më {date}.",
+  "download": "Shkarko PDF-në",
+  "expiredTitle": "Kjo lidhje ka skaduar",
+  "expiredBody": "Lidhjet e ndara funksionojnë vetëm për një kohë të shkurtër. Kërkojini personit që jua dërgoi një lidhje të re.",
+  "errorTitle": "Diçka shkoi keq",
+  "errorBody": "Nuk e ngarkuam dot këtë paketë dokumentesh. Kontrolloni lidhjen dhe provoni përsëri.",
+  "retry": "Provo përsëri"
+}

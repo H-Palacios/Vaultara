@@ -1,0 +1,12 @@
+{
+  "page": "Fakitin takardun Vaultara da aka raba",
+  "loading": "Ana loda fakitin takardu...",
+  "sharedWith": "An raba maka daga Vaultara",
+  "linkExpires": "Wannan hanyar haɗi za ta ƙare a ranar {date}.",
+  "download": "Zazzage PDF",
+  "expiredTitle": "Wannan hanyar haɗi ta ƙare",
+  "expiredBody": "Hanyoyin haɗi da aka raba suna aiki na ɗan lokaci kaɗan kawai. Ka nemi sabuwar hanyar haɗi daga wanda ya aiko maka.",
+  "errorTitle": "Wani abu ya faru ba daidai ba",
+  "errorBody": "Ba mu iya loda wannan fakitin takardu ba. Duba haɗinka ka sake gwadawa.",
+  "retry": "Sake gwadawa"
+}

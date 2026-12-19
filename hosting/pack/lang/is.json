@@ -1,0 +1,12 @@
+{
+  "page": "Deildur Vaultara skjalapakki",
+  "loading": "Hleð skjalapakkann...",
+  "sharedWith": "Deilt með þér úr Vaultara",
+  "linkExpires": "Þessi tengill rennur út {date}.",
+  "download": "Sækja PDF",
+  "expiredTitle": "Þessi tengill er útrunninn",
+  "expiredBody": "Deildir tenglar virka aðeins í stuttan tíma. Biddu þann sem sendi hann um nýjan tengil.",
+  "errorTitle": "Eitthvað fór úrskeiðis",
+  "errorBody": "Okkur tókst ekki að hlaða þessum skjalapakka. Athugaðu tenginguna og reyndu aftur.",
+  "retry": "Reyna aftur"
+}

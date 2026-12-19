@@ -1,0 +1,12 @@
+{
+  "page": "Pachet de documente Vaultara partajat",
+  "loading": "Se încarcă pachetul de documente...",
+  "sharedWith": "Partajat cu tine din Vaultara",
+  "linkExpires": "Acest link expiră pe {date}.",
+  "download": "Descarcă PDF-ul",
+  "expiredTitle": "Acest link a expirat",
+  "expiredBody": "Linkurile partajate funcționează doar pentru scurt timp. Cere un link nou persoanei care ți l-a trimis.",
+  "errorTitle": "Ceva nu a mers bine",
+  "errorBody": "Nu am putut încărca acest pachet de documente. Verificați conexiunea și încercați din nou.",
+  "retry": "Încearcă din nou"
+}

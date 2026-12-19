@@ -1,0 +1,12 @@
+{
+  "page": "Podijeljeni Vaultara paket dokumenata",
+  "loading": "Učitavanje paketa dokumenata...",
+  "sharedWith": "Podijeljeno s vama iz aplikacije Vaultara",
+  "linkExpires": "Ovaj link ističe {date}.",
+  "download": "Preuzmi PDF",
+  "expiredTitle": "Ovaj link je istekao",
+  "expiredBody": "Podijeljeni linkovi rade samo kratko vrijeme. Zamolite osobu koja vam ga je poslala za novi link.",
+  "errorTitle": "Nešto nije u redu",
+  "errorBody": "Nismo mogli učitati ovaj paket dokumenata. Provjerite vezu i pokušajte ponovo.",
+  "retry": "Pokušajte ponovo"
+}

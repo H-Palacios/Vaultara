@@ -1,0 +1,12 @@
+{
+  "page": "Ngwugwu akwụkwọ Vaultara kewara",
+  "loading": "Na-ebubata ngwugwu akwụkwọ ahụ...",
+  "sharedWith": "E kesara gị site na Vaultara",
+  "linkExpires": "Njikọ a ga-agwụ na {date}.",
+  "download": "Budata PDF",
+  "expiredTitle": "Njikọ a agwụla",
+  "expiredBody": "Njikọ e kesara na-arụ ọrụ naanị obere oge. Rịọ onye zitere ya ka o zitere gị njikọ ọhụrụ.",
+  "errorTitle": "Ihe adịghị mma mere",
+  "errorBody": "Anyị enweghị ike ibubata ngwugwu akwụkwọ a. Lelee njikọ gị ma nwaa ọzọ.",
+  "retry": "Nwaa ọzọ"
+}

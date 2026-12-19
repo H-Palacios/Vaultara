@@ -1,0 +1,12 @@
+{
+  "page": "Jaettu Vaultara-asiakirjapaketti",
+  "loading": "Ladataan asiakirjapakettia...",
+  "sharedWith": "Jaettu sinulle Vaultarasta",
+  "linkExpires": "Tämä linkki vanhenee {date}.",
+  "download": "Lataa PDF",
+  "expiredTitle": "Tämä linkki on vanhentunut",
+  "expiredBody": "Jaetut linkit toimivat vain lyhyen aikaa. Pyydä lähettäjältä uusi linkki.",
+  "errorTitle": "Jokin meni pieleen",
+  "errorBody": "Tätä asiakirjapakettia ei voitu ladata. Tarkista yhteytesi ja yritä uudelleen.",
+  "retry": "Yritä uudelleen"
+}

@@ -1,0 +1,12 @@
+{
+  "page": "공유된 Vaultara 문서 팩",
+  "loading": "문서 팩을 불러오는 중...",
+  "sharedWith": "Vaultara에서 공유된 항목",
+  "linkExpires": "이 링크는 {date}에 만료됩니다.",
+  "download": "PDF 다운로드",
+  "expiredTitle": "이 링크가 만료되었습니다",
+  "expiredBody": "공유 링크는 짧은 시간 동안만 작동합니다. 링크를 보낸 사람에게 새 링크를 요청하세요.",
+  "errorTitle": "문제가 발생했습니다",
+  "errorBody": "이 문서 팩을 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.",
+  "retry": "다시 시도"
+}

@@ -1,0 +1,12 @@
+{
+  "page": "Paket dokumen Vaultara yang dibagikan",
+  "loading": "Memuat paket dokumen...",
+  "sharedWith": "Dibagikan kepada Anda dari Vaultara",
+  "linkExpires": "Tautan ini kedaluwarsa pada {date}.",
+  "download": "Unduh PDF",
+  "expiredTitle": "Tautan ini sudah kedaluwarsa",
+  "expiredBody": "Tautan yang dibagikan hanya berfungsi untuk waktu singkat. Mintalah tautan baru kepada orang yang mengirimkannya.",
+  "errorTitle": "Terjadi kesalahan",
+  "errorBody": "Kami tidak dapat memuat paket dokumen ini. Periksa koneksi Anda dan coba lagi.",
+  "retry": "Coba lagi"
+}

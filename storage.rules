@@ -86,6 +86,21 @@ service firebase.storage {
         && request.resource.contentType == 'image/jpeg';
     }
 
+    // A Document pack PDF kept for a day behind a secret link. Only the
+    // verified owner can put it here, under a 32 character name, and nobody
+    // can read it directly: the link page gets a short-lived address from the
+    // server instead. The server deletes the file when the day is over.
+    match /users/{uid}/packs/{fileName} {
+      allow read: if false;
+      allow delete: if isVerifiedOwner(uid);
+      allow create: if isVerifiedOwner(uid)
+        && fileName.matches('[A-Za-z0-9_-]{32}\\.pdf')
+        && request.resource.size > 0
+        && request.resource.size <= 10 * 1024 * 1024
+        && request.resource.contentType == 'application/pdf';
+      allow update: if false;
+    }
+
     match /users/{uid}/updateRequests/{allPaths=**} {
       allow read: if isOwner(uid);
       allow write: if false;

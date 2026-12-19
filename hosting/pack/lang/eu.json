@@ -1,0 +1,12 @@
+{
+  "page": "Partekatutako Vaultara dokumentu-paketea",
+  "loading": "Dokumentu-paketea kargatzen...",
+  "sharedWith": "Vaultara-tik zurekin partekatua",
+  "linkExpires": "Esteka hau {date} egunean iraungiko da.",
+  "download": "Deskargatu PDFa",
+  "expiredTitle": "Esteka hau iraungi da",
+  "expiredBody": "Partekatutako estekek denbora laburrez bakarrik funtzionatzen dute. Eskatu esteka berri bat bidali zizun pertsonari.",
+  "errorTitle": "Zerbait gaizki joan da",
+  "errorBody": "Ezin izan dugu dokumentu-pakete hau kargatu. Egiaztatu konexioa eta saiatu berriro.",
+  "retry": "Saiatu berriro"
+}

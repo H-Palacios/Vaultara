@@ -1,0 +1,12 @@
+{
+  "page": "共享的Vaultara文件包",
+  "loading": "正在加载文件包...",
+  "sharedWith": "通过 Vaultara 与您共享",
+  "linkExpires": "此链接将于 {date} 到期。",
+  "download": "下载PDF",
+  "expiredTitle": "此链接已过期",
+  "expiredBody": "共享链接仅在短时间内有效。请向发送链接的人索取新链接。",
+  "errorTitle": "出错了",
+  "errorBody": "无法加载此文件包。请检查网络连接后重试。",
+  "retry": "重试"
+}

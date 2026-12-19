@@ -1,0 +1,12 @@
+{
+  "page": "Megosztott Vaultara dokumentumcsomag",
+  "loading": "A dokumentumcsomag betöltése...",
+  "sharedWith": "Megosztva Önnel a Vaultarából",
+  "linkExpires": "Ez a link ekkor jár le: {date}.",
+  "download": "PDF letöltése",
+  "expiredTitle": "Ez a link lejárt",
+  "expiredBody": "A megosztott linkek csak rövid ideig működnek. Kérjen új linket attól, aki elküldte.",
+  "errorTitle": "Hiba történt",
+  "errorBody": "Nem sikerült betölteni ezt a dokumentumcsomagot. Ellenőrizze a kapcsolatot, és próbálja újra.",
+  "retry": "Próbálja újra"
+}

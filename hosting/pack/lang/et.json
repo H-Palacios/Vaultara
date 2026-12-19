@@ -1,0 +1,12 @@
+{
+  "page": "Jagatud Vaultara dokumendipakett",
+  "loading": "Dokumendipaketti laaditakse...",
+  "sharedWith": "Sinuga jagatud Vaultarast",
+  "linkExpires": "See link aegub {date}.",
+  "download": "Laadi PDF alla",
+  "expiredTitle": "See link on aegunud",
+  "expiredBody": "Jagatud lingid toimivad ainult lühikest aega. Palu saatjalt uus link.",
+  "errorTitle": "Midagi läks valesti",
+  "errorBody": "Me ei saanud seda dokumendipaketti laadida. Kontrollige ühendust ja proovige uuesti.",
+  "retry": "Proovi uuesti"
+}

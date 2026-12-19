@@ -1,0 +1,12 @@
+{
+  "page": "Pacáiste doiciméad Vaultara roinnte",
+  "loading": "Pacáiste na ndoiciméad á lódáil...",
+  "sharedWith": "Comhroinnte leat ó Vaultara",
+  "linkExpires": "Rachaidh an nasc seo in éag ar {date}.",
+  "download": "Íoslódáil an PDF",
+  "expiredTitle": "Tá an nasc seo imithe in éag",
+  "expiredBody": "Ní oibríonn naisc chomhroinnte ach ar feadh tamaill ghearr. Iarr nasc nua ar an duine a sheol chugat é.",
+  "errorTitle": "Tharla earráid",
+  "errorBody": "Níorbh fhéidir linn an pacáiste doiciméad seo a lódáil. Seiceáil do cheangal agus bain triail eile as.",
+  "retry": "Bain triail eile as"
+}

@@ -1,0 +1,12 @@
+{
+  "page": "Pacchetto di documenti Vaultara condiviso",
+  "loading": "Caricamento del pacchetto di documenti...",
+  "sharedWith": "Condiviso con te da Vaultara",
+  "linkExpires": "Questo link scade il {date}.",
+  "download": "Scarica il PDF",
+  "expiredTitle": "Questo link è scaduto",
+  "expiredBody": "I link condivisi funzionano solo per poco tempo. Chiedi un nuovo link alla persona che te l'ha inviato.",
+  "errorTitle": "Si è verificato un problema",
+  "errorBody": "Non siamo riusciti a caricare questo pacchetto di documenti. Controlla la connessione e riprova.",
+  "retry": "Riprova"
+}

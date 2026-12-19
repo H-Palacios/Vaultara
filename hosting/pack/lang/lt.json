@@ -1,0 +1,12 @@
+{
+  "page": "Bendrinamas Vaultara dokumentų paketas",
+  "loading": "Įkeliamas dokumentų paketas...",
+  "sharedWith": "Su jumis pasidalyta iš Vaultara",
+  "linkExpires": "Ši nuoroda nustos galioti {date}.",
+  "download": "Atsisiųsti PDF",
+  "expiredTitle": "Ši nuoroda nebegalioja",
+  "expiredBody": "Bendrinamos nuorodos veikia tik trumpai. Paprašykite jas atsiuntusio asmens naujos nuorodos.",
+  "errorTitle": "Kažkas nepavyko",
+  "errorBody": "Nepavyko įkelti šio dokumentų paketo. Patikrinkite ryšį ir bandykite dar kartą.",
+  "retry": "Bandyti dar kartą"
+}

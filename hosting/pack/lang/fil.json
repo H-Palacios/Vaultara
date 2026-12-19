@@ -1,0 +1,12 @@
+{
+  "page": "Ibinahaging Vaultara document pack",
+  "loading": "Nilo-load ang document pack...",
+  "sharedWith": "Ibinahagi sa iyo mula sa Vaultara",
+  "linkExpires": "Mag-e-expire ang link na ito sa {date}.",
+  "download": "I-download ang PDF",
+  "expiredTitle": "Nag-expire na ang link na ito",
+  "expiredBody": "Gumagana lang nang maikling panahon ang mga ibinahaging link. Humingi ng bagong link sa taong nagpadala nito.",
+  "errorTitle": "May nangyaring mali",
+  "errorBody": "Hindi namin ma-load ang document pack na ito. Suriin ang iyong koneksyon at subukan ulit.",
+  "retry": "Subukang muli"
+}

@@ -1,0 +1,12 @@
+{
+  "page": "Pakêta belgeyan a Vaultara ya parvekirî",
+  "loading": "Pakêta belgeyan tê barkirin...",
+  "sharedWith": "Ji Vaultara bi te re hat parvekirin",
+  "linkExpires": "Ev girêdan di {date} de bi dawî dibe.",
+  "download": "PDFyê daxe",
+  "expiredTitle": "Dema vê girêdanê derbas bûye",
+  "expiredBody": "Girêdanên parvekirî tenê ji bo demeke kurt dixebitin. Ji kesê ku ew şandiye girêdaneke nû bixwaze.",
+  "errorTitle": "Tiştek xelet çû",
+  "errorBody": "Me nikaribû vê pakêta belgeyan bar bikira. Girêdana xwe kontrol bikin û dîsa biceribînin.",
+  "retry": "Dîsa biceribîne"
+}

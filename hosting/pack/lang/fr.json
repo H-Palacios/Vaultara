@@ -1,0 +1,12 @@
+{
+  "page": "Dossier de documents Vaultara partagé",
+  "loading": "Chargement du dossier de documents...",
+  "sharedWith": "Partagé avec vous depuis Vaultara",
+  "linkExpires": "Ce lien expire le {date}.",
+  "download": "Télécharger le PDF",
+  "expiredTitle": "Ce lien a expiré",
+  "expiredBody": "Les liens partagés ne fonctionnent que pendant peu de temps. Demandez un nouveau lien à la personne qui vous l’a envoyé.",
+  "errorTitle": "Une erreur s’est produite",
+  "errorBody": "Nous n’avons pas pu charger ce dossier de documents. Vérifiez votre connexion et réessayez.",
+  "retry": "Réessayer"
+}
