@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Kunci dengan kata laluan",
   "proofPackLockHelp": "PDF yang anda simpan atau hantar meminta kata laluan ini sebelum dibuka. Vaultara tidak menyimpan kata laluan, jadi berikan kepada pembaca dengan cara lain.",
   "proofPackLockRule": "Gunakan 6 hingga 32 huruf, nombor atau simbol. Ruang kosong dan tanda aksen tidak dibenarkan.",
-  "proofPackLockedNote": "Fail yang anda simpan atau hantar meminta kata laluan. Pratonton ini tidak dikunci."
+  "proofPackLockedNote": "Fail yang anda simpan atau hantar meminta kata laluan. Pratonton ini tidak dikunci.",
+  "proofPackCheckTitle": "Semak sebelum menghantar",
+  "proofPackCheckMissing": "{kind}: tiada ditemui",
+  "proofPackCheckMissingFor": "{kind}: tiada ditemui untuk {who}",
+  "proofPackCheckPassportNote": "Banyak negara meminta pasport yang sah selama 6 bulan atau lebih. Semak peraturan di tempat yang anda tuju.",
+  "proofPackPurposeMedical": "Perubatan",
+  "proofPackPurposeBoarding": "Penginapan haiwan peliharaan",
+  "proofPackPurposeExpiring": "Hampir tamat tempoh"
 }

@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Khóa bằng mật khẩu",
   "proofPackLockHelp": "Tệp PDF bạn lưu hoặc gửi sẽ hỏi mật khẩu này trước khi mở. Vaultara không lưu mật khẩu, vì vậy hãy đưa nó cho người đọc bằng cách khác.",
   "proofPackLockRule": "Dùng từ 6 đến 32 chữ cái, chữ số hoặc ký hiệu. Không được dùng dấu cách và dấu phụ.",
-  "proofPackLockedNote": "Tệp bạn lưu hoặc gửi sẽ hỏi mật khẩu. Bản xem trước này không bị khóa."
+  "proofPackLockedNote": "Tệp bạn lưu hoặc gửi sẽ hỏi mật khẩu. Bản xem trước này không bị khóa.",
+  "proofPackCheckTitle": "Kiểm tra trước khi gửi",
+  "proofPackCheckMissing": "{kind}: không tìm thấy",
+  "proofPackCheckMissingFor": "{kind}: không tìm thấy cho {who}",
+  "proofPackCheckPassportNote": "Nhiều quốc gia yêu cầu hộ chiếu còn hiệu lực từ 6 tháng trở lên. Hãy kiểm tra quy định của nơi bạn đến.",
+  "proofPackPurposeMedical": "Y tế",
+  "proofPackPurposeBoarding": "Gửi thú cưng",
+  "proofPackPurposeExpiring": "Sắp hết hạn"
 }

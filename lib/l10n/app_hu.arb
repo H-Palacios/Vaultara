@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "Zárolás jelszóval",
   "proofPackLockHelp": "A mentett vagy elküldött PDF megnyitás előtt ezt a jelszót kéri. A Vaultara nem őrzi meg a jelszót, ezért más módon add át az olvasónak.",
   "proofPackLockRule": "Használj 6–32 betűt, számot vagy jelet. Szóköz és ékezet nem megengedett.",
-  "proofPackLockedNote": "A mentett vagy elküldött fájl kéri a jelszót. Ez az előnézet nincs zárolva."
+  "proofPackLockedNote": "A mentett vagy elküldött fájl kéri a jelszót. Ez az előnézet nincs zárolva.",
+  "proofPackCheckTitle": "Ellenőrzés küldés előtt",
+  "proofPackCheckMissing": "{kind}: nem található",
+  "proofPackCheckMissingFor": "{kind}: nem található ({who})",
+  "proofPackCheckPassportNote": "Sok ország legalább 6 hónapig érvényes útlevelet kér. Nézze meg a célország szabályát.",
+  "proofPackPurposeMedical": "Orvosi",
+  "proofPackPurposeBoarding": "Kisállat-panzió",
+  "proofPackPurposeExpiring": "Hamarosan lejár"
 }

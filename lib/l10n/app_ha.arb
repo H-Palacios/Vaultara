@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "Kulle da kalmar sirri",
   "proofPackLockHelp": "PDF din da ka ajiye ko ka aika zai nemi wannan kalmar sirri kafin ya buɗe. Vaultara ba ta ajiye kalmar sirrin ba, don haka ka ba mai karatu ta wata hanya dabam.",
   "proofPackLockRule": "Yi amfani da haruffa, lambobi ko alamomi 6 zuwa 32. Ba a yarda da sarari da alamomin lafazi ba.",
-  "proofPackLockedNote": "Fayil ɗin da ka ajiye ko ka aika zai nemi kalmar sirri. Wannan samfoti ba a kulle yake ba."
+  "proofPackLockedNote": "Fayil ɗin da ka ajiye ko ka aika zai nemi kalmar sirri. Wannan samfoti ba a kulle yake ba.",
+  "proofPackCheckTitle": "Duba kafin ka aika",
+  "proofPackCheckMissing": "{kind}: ba a samu ba",
+  "proofPackCheckMissingFor": "{kind}: ba a samu ba na {who}",
+  "proofPackCheckPassportNote": "Kasashe da yawa suna neman fasfo mai inganci na watanni 6 ko fiye. Duba ƙa'idar wurin da za ka je.",
+  "proofPackPurposeMedical": "Lafiya",
+  "proofPackPurposeBoarding": "Wurin kula da dabbar gida",
+  "proofPackPurposeExpiring": "Zai ƙare nan ba da jimawa ba"
 }

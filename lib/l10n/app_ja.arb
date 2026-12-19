@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "パスワードでロックする",
   "proofPackLockHelp": "保存または送信するPDFは、開く前にこのパスワードを求めます。Vaultaraはパスワードを保存しないので、読む人には別の方法で伝えてください。",
   "proofPackLockRule": "6〜32文字の英数字または記号を使ってください。スペースとアクセント記号は使えません。",
-  "proofPackLockedNote": "保存または送信するファイルはパスワードを求めます。このプレビューはロックされていません。"
+  "proofPackLockedNote": "保存または送信するファイルはパスワードを求めます。このプレビューはロックされていません。",
+  "proofPackCheckTitle": "送信前の確認",
+  "proofPackCheckMissing": "{kind}：見つかりません",
+  "proofPackCheckMissingFor": "{who}の{kind}：見つかりません",
+  "proofPackCheckPassportNote": "多くの国では、有効期間が6か月以上残っているパスポートが求められます。渡航先の規則を確認してください。",
+  "proofPackPurposeMedical": "医療",
+  "proofPackPurposeBoarding": "ペットの預かり",
+  "proofPackPurposeExpiring": "まもなく期限切れ"
 }

@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Vergrendelen met een wachtwoord",
   "proofPackLockHelp": "De pdf die je opslaat of verstuurt vraagt om dit wachtwoord voordat hij opent. Vaultara bewaart het wachtwoord niet, dus geef het op een andere manier aan de lezer.",
   "proofPackLockRule": "Gebruik 6 tot 32 letters, cijfers of symbolen. Spaties en accenten zijn niet toegestaan.",
-  "proofPackLockedNote": "Het bestand dat je opslaat of verstuurt vraagt om het wachtwoord. Deze voorvertoning is niet vergrendeld."
+  "proofPackLockedNote": "Het bestand dat je opslaat of verstuurt vraagt om het wachtwoord. Deze voorvertoning is niet vergrendeld.",
+  "proofPackCheckTitle": "Controleer voor je verstuurt",
+  "proofPackCheckMissing": "{kind}: geen gevonden",
+  "proofPackCheckMissingFor": "{kind}: geen gevonden voor {who}",
+  "proofPackCheckPassportNote": "Veel landen vragen een paspoort dat nog 6 maanden of langer geldig is. Controleer de regel voor je bestemming.",
+  "proofPackPurposeMedical": "Medisch",
+  "proofPackPurposeBoarding": "Dierenpension",
+  "proofPackPurposeExpiring": "Verloopt binnenkort"
 }

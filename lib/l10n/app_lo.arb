@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "ລັອກດ້ວຍລະຫັດຜ່ານ",
   "proofPackLockHelp": "ໄຟລ໌ PDF ທີ່ທ່ານບັນທຶກ ຫຼື ສົ່ງ ຈະຖາມລະຫັດຜ່ານນີ້ກ່ອນເປີດ. Vaultara ບໍ່ເກັບລະຫັດຜ່ານ ດັ່ງນັ້ນໃຫ້ມອບໃຫ້ຜູ້ອ່ານດ້ວຍວິທີອື່ນ.",
   "proofPackLockRule": "ໃຊ້ຕົວອັກສອນ, ຕົວເລກ ຫຼື ສັນຍາລັກ 6 ຫາ 32 ໂຕ. ບໍ່ອະນຸຍາດໃຫ້ມີຍະຫວ່າງ ແລະ ເຄື່ອງໝາຍເນັ້ນສຽງ.",
-  "proofPackLockedNote": "ໄຟລ໌ທີ່ທ່ານບັນທຶກ ຫຼື ສົ່ງ ຈະຖາມລະຫັດຜ່ານ. ຕົວຢ່າງນີ້ບໍ່ໄດ້ຖືກລັອກ."
+  "proofPackLockedNote": "ໄຟລ໌ທີ່ທ່ານບັນທຶກ ຫຼື ສົ່ງ ຈະຖາມລະຫັດຜ່ານ. ຕົວຢ່າງນີ້ບໍ່ໄດ້ຖືກລັອກ.",
+  "proofPackCheckTitle": "ກວດກ່ອນສົ່ງ",
+  "proofPackCheckMissing": "{kind}: ບໍ່ພົບ",
+  "proofPackCheckMissingFor": "{kind}: ບໍ່ພົບສຳລັບ {who}",
+  "proofPackCheckPassportNote": "ຫຼາຍປະເທດຕ້ອງການໜັງສືຜ່ານແດນທີ່ໃຊ້ໄດ້ 6 ເດືອນຂຶ້ນໄປ. ກວດກົດຂອງບ່ອນທີ່ທ່ານຈະໄປ.",
+  "proofPackPurposeMedical": "ການແພດ",
+  "proofPackPurposeBoarding": "ຝາກສັດລ້ຽງ",
+  "proofPackPurposeExpiring": "ໃກ້ໝົດອາຍຸ"
 }

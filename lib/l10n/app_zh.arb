@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "用密码锁定",
   "proofPackLockHelp": "你保存或发送的 PDF 会在打开前要求输入此密码。Vaultara 不会保存密码，所以请通过其他方式把密码告诉阅读的人。",
   "proofPackLockRule": "请使用 6 到 32 个字母、数字或符号。不允许使用空格和带重音的字符。",
-  "proofPackLockedNote": "你保存或发送的文件会要求输入密码。此预览没有锁定。"
+  "proofPackLockedNote": "你保存或发送的文件会要求输入密码。此预览没有锁定。",
+  "proofPackCheckTitle": "发送前请检查",
+  "proofPackCheckMissing": "{kind}：未找到",
+  "proofPackCheckMissingFor": "{who}的{kind}：未找到",
+  "proofPackCheckPassportNote": "许多国家要求护照有效期在6个月以上。请查看你要前往的地方的规定。",
+  "proofPackPurposeMedical": "医疗",
+  "proofPackPurposeBoarding": "宠物寄养",
+  "proofPackPurposeExpiring": "即将到期"
 }

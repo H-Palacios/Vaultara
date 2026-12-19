@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Lås med passord",
   "proofPackLockHelp": "PDF-en du lagrar eller sender bed om dette passordet før han vert opna. Vaultara lagrar ikkje passordet, så gi det til mottakaren på ein annan måte.",
   "proofPackLockRule": "Bruk 6 til 32 bokstavar, tal eller symbol. Mellomrom og aksentar er ikkje tillatne.",
-  "proofPackLockedNote": "Fila du lagrar eller sender bed om passordet. Denne førehandsvisinga er ikkje låst."
+  "proofPackLockedNote": "Fila du lagrar eller sender bed om passordet. Denne førehandsvisinga er ikkje låst.",
+  "proofPackCheckTitle": "Sjekk før du sender",
+  "proofPackCheckMissing": "{kind}: ingen funne",
+  "proofPackCheckMissingFor": "{kind}: ingen funne for {who}",
+  "proofPackCheckPassportNote": "Mange land krev eit pass som er gyldig i 6 månader eller meir. Sjekk regelen for staden du reiser til.",
+  "proofPackPurposeMedical": "Medisinsk",
+  "proofPackPurposeBoarding": "Dyrepensjonat",
+  "proofPackPurposeExpiring": "Går snart ut"
 }

@@ -4699,5 +4699,12 @@
   "proofPackLockTitle": "Læsa með lykilorði",
   "proofPackLockHelp": "PDF-skráin sem þú vistar eða sendir biður um þetta lykilorð áður en hún opnast. Vaultara geymir ekki lykilorðið, svo gefðu lesandanum það á annan hátt.",
   "proofPackLockRule": "Notaðu 6 til 32 stafi, tölustafi eða tákn. Bil og broddstafir eru ekki leyfðir.",
-  "proofPackLockedNote": "Skráin sem þú vistar eða sendir biður um lykilorðið. Þessi forskoðun er ekki læst."
+  "proofPackLockedNote": "Skráin sem þú vistar eða sendir biður um lykilorðið. Þessi forskoðun er ekki læst.",
+  "proofPackCheckTitle": "Athugaðu áður en þú sendir",
+  "proofPackCheckMissing": "{kind}: ekkert fannst",
+  "proofPackCheckMissingFor": "{kind}: ekkert fannst fyrir {who}",
+  "proofPackCheckPassportNote": "Mörg lönd krefjast vegabréfs sem gildir í 6 mánuði eða lengur. Athugaðu reglur áfangastaðarins.",
+  "proofPackPurposeMedical": "Læknisfræðilegt",
+  "proofPackPurposeBoarding": "Gæludýravistun",
+  "proofPackPurposeExpiring": "Rennur bráðum út"
 }

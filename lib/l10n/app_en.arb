@@ -15222,5 +15222,40 @@
   "proofPackLockedNote": "The file you save or send asks for the password. This preview is not locked.",
   "@proofPackLockedNote": {
     "description": "Shown on the Document pack preview when a password was chosen."
+  },
+  "proofPackCheckTitle": "Check before you send",
+  "@proofPackCheckTitle": {
+    "description": "Heading of the box under the Document pack purposes that lists what is missing or about to expire."
+  },
+  "proofPackCheckMissing": "{kind}: none found",
+  "@proofPackCheckMissing": {
+    "description": "A line in that box: no record of this kind was found. The kind is a record type such as Passports.",
+    "placeholders": {
+      "kind": { "type": "String" }
+    }
+  },
+  "proofPackCheckMissingFor": "{kind}: none found for {who}",
+  "@proofPackCheckMissingFor": {
+    "description": "A line in that box: no record of this kind was found for this person or pet.",
+    "placeholders": {
+      "kind": { "type": "String" },
+      "who": { "type": "String" }
+    }
+  },
+  "proofPackCheckPassportNote": "Many countries ask for a passport that is valid for 6 months or more. Check the rule for where you are going.",
+  "@proofPackCheckPassportNote": {
+    "description": "Note shown under a passport that is close to expiring when a travel or visa purpose is on."
+  },
+  "proofPackPurposeMedical": "Medical",
+  "@proofPackPurposeMedical": {
+    "description": "Document pack purpose that ticks health insurance, vaccinations and medical certificates."
+  },
+  "proofPackPurposeBoarding": "Pet boarding",
+  "@proofPackPurposeBoarding": {
+    "description": "Document pack purpose that ticks the records a pet needs for a stay in a kennel or pet hotel."
+  },
+  "proofPackPurposeExpiring": "Expiring soon",
+  "@proofPackPurposeExpiring": {
+    "description": "Document pack purpose that ticks every record that has expired or is due within 90 days."
   }
 }

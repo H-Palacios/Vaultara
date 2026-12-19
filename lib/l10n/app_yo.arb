@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Fi ọ̀rọ̀ aṣínà tì í",
   "proofPackLockHelp": "PDF tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà yìí kí ó tó ṣí. Vaultara kì í pa ọ̀rọ̀ aṣínà mọ́, nítorí náà fún olùkàwé ní ọ̀nà mìíràn.",
   "proofPackLockRule": "Lo lẹ́tà, nọ́ńbà tàbí àmì 6 sí 32. A kò gba àlàfo àti àmì ohùn.",
-  "proofPackLockedNote": "Fáìlì tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà. A kò tì àyẹ̀wò yìí."
+  "proofPackLockedNote": "Fáìlì tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà. A kò tì àyẹ̀wò yìí.",
+  "proofPackCheckTitle": "Ṣàyẹ̀wò kí o tó firánṣẹ́",
+  "proofPackCheckMissing": "{kind}: a kò rí i",
+  "proofPackCheckMissingFor": "{kind}: a kò rí i fún {who}",
+  "proofPackCheckPassportNote": "Ọ̀pọ̀lọpọ̀ orílẹ̀-èdè ń béèrè fún ìwé àṣẹ ìrìnàjò tó wúlò fún oṣù mẹ́fà tàbí jù bẹ́ẹ̀ lọ. Ṣàyẹ̀wò òfin ibi tí ò ń lọ.",
+  "proofPackPurposeMedical": "Ìṣègùn",
+  "proofPackPurposeBoarding": "Ibùgbé ẹran ọ̀sìn",
+  "proofPackPurposeExpiring": "Yóò parí láìpẹ́"
 }

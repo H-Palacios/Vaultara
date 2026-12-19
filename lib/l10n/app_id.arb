@@ -4699,5 +4699,12 @@
   "proofPackLockTitle": "Kunci dengan kata sandi",
   "proofPackLockHelp": "PDF yang kamu simpan atau kirim meminta kata sandi ini sebelum terbuka. Vaultara tidak menyimpan kata sandi, jadi berikan kepada pembaca dengan cara lain.",
   "proofPackLockRule": "Gunakan 6 sampai 32 huruf, angka, atau simbol. Spasi dan aksen tidak diperbolehkan.",
-  "proofPackLockedNote": "File yang kamu simpan atau kirim meminta kata sandi. Pratinjau ini tidak terkunci."
+  "proofPackLockedNote": "File yang kamu simpan atau kirim meminta kata sandi. Pratinjau ini tidak terkunci.",
+  "proofPackCheckTitle": "Periksa sebelum mengirim",
+  "proofPackCheckMissing": "{kind}: tidak ditemukan",
+  "proofPackCheckMissingFor": "{kind}: tidak ditemukan untuk {who}",
+  "proofPackCheckPassportNote": "Banyak negara meminta paspor yang berlaku 6 bulan atau lebih. Periksa aturan di tempat tujuan Anda.",
+  "proofPackPurposeMedical": "Medis",
+  "proofPackPurposeBoarding": "Penitipan hewan",
+  "proofPackPurposeExpiring": "Segera kedaluwarsa"
 }

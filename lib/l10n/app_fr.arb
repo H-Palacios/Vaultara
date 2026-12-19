@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "Verrouiller avec un mot de passe",
   "proofPackLockHelp": "Le PDF que tu enregistres ou envoies demande ce mot de passe avant de s'ouvrir. Vaultara ne conserve pas le mot de passe, donne-le donc au lecteur par un autre moyen.",
   "proofPackLockRule": "Utilise de 6 à 32 lettres, chiffres ou symboles. Les espaces et les accents ne sont pas autorisés.",
-  "proofPackLockedNote": "Le fichier que tu enregistres ou envoies demande le mot de passe. Cet aperçu n'est pas verrouillé."
+  "proofPackLockedNote": "Le fichier que tu enregistres ou envoies demande le mot de passe. Cet aperçu n'est pas verrouillé.",
+  "proofPackCheckTitle": "Vérifiez avant d'envoyer",
+  "proofPackCheckMissing": "{kind} : aucun trouvé",
+  "proofPackCheckMissingFor": "{kind} : aucun trouvé pour {who}",
+  "proofPackCheckPassportNote": "De nombreux pays exigent un passeport valable 6 mois ou plus. Vérifiez la règle du pays où vous allez.",
+  "proofPackPurposeMedical": "Médical",
+  "proofPackPurposeBoarding": "Pension pour animaux",
+  "proofPackPurposeExpiring": "Expire bientôt"
 }

@@ -4725,5 +4725,12 @@
   "proofPackLockTitle": "পাসওয়ার্ড দিয়ে লক করুন",
   "proofPackLockHelp": "আপনি যে পিডিএফ সংরক্ষণ বা পাঠান, সেটি খোলার আগে এই পাসওয়ার্ড চাইবে। Vaultara পাসওয়ার্ড রাখে না, তাই এটি পাঠকের কাছে অন্য উপায়ে পৌঁছে দিন।",
   "proofPackLockRule": "৬ থেকে ৩২টি অক্ষর, সংখ্যা বা চিহ্ন ব্যবহার করুন। ফাঁকা স্থান ও উচ্চারণ চিহ্ন চলবে না।",
-  "proofPackLockedNote": "আপনি যে ফাইল সংরক্ষণ বা পাঠান, সেটি পাসওয়ার্ড চাইবে। এই প্রিভিউ লক করা নয়।"
+  "proofPackLockedNote": "আপনি যে ফাইল সংরক্ষণ বা পাঠান, সেটি পাসওয়ার্ড চাইবে। এই প্রিভিউ লক করা নয়।",
+  "proofPackCheckTitle": "পাঠানোর আগে দেখে নিন",
+  "proofPackCheckMissing": "{kind}: পাওয়া যায়নি",
+  "proofPackCheckMissingFor": "{kind}: {who}-এর জন্য পাওয়া যায়নি",
+  "proofPackCheckPassportNote": "অনেক দেশ ৬ মাস বা তার বেশি মেয়াদের পাসপোর্ট চায়। আপনি যেখানে যাচ্ছেন সেখানকার নিয়ম দেখে নিন।",
+  "proofPackPurposeMedical": "চিকিৎসা",
+  "proofPackPurposeBoarding": "পোষা প্রাণীর বোর্ডিং",
+  "proofPackPurposeExpiring": "শীঘ্রই মেয়াদ শেষ"
 }

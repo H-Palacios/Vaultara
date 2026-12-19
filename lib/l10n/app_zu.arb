@@ -4686,5 +4686,12 @@
   "proofPackLockTitle": "Khiya ngephasiwedi",
   "proofPackLockHelp": "I-PDF oyigcinayo noma oyithumelayo izocela le phasiwedi ngaphambi kokuthi ivuleke. I-Vaultara ayigcini iphasiwedi, ngakho yinike umfundi ngenye indlela.",
   "proofPackLockRule": "Sebenzisa oleta, izinombolo noma izimpawu ezingu-6 kuya kwezingu-32. Izikhala nezimpawu zokugcizelela azivunyelwe.",
-  "proofPackLockedNote": "Ifayela oyigcinayo noma oyithumelayo lizocela iphasiwedi. Lokhu kubuka kuqala akukhiyiwe."
+  "proofPackLockedNote": "Ifayela oyigcinayo noma oyithumelayo lizocela iphasiwedi. Lokhu kubuka kuqala akukhiyiwe.",
+  "proofPackCheckTitle": "Hlola ngaphambi kokuthumela",
+  "proofPackCheckMissing": "{kind}: akutholakalanga",
+  "proofPackCheckMissingFor": "{kind}: akutholakalanga ku-{who}",
+  "proofPackCheckPassportNote": "Amazwe amaningi acela iphasiphothi esebenza izinyanga eziyi-6 noma ngaphezulu. Hlola umthetho wendawo oya kuyo.",
+  "proofPackPurposeMedical": "Ezokwelapha",
+  "proofPackPurposeBoarding": "Indawo yokuhlala yezilwane ezifuywayo",
+  "proofPackPurposeExpiring": "Iphela maduze"
 }

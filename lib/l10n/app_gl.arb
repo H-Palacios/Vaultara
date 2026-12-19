@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "Bloquear cun contrasinal",
   "proofPackLockHelp": "O PDF que gardes ou envíes pide este contrasinal antes de abrirse. Vaultara non garda o contrasinal, así que dállo ao lector por outra vía.",
   "proofPackLockRule": "Usa de 6 a 32 letras, números ou símbolos. Non se permiten espazos nin acentos.",
-  "proofPackLockedNote": "O ficheiro que gardes ou envíes pide o contrasinal. Esta vista previa non está bloqueada."
+  "proofPackLockedNote": "O ficheiro que gardes ou envíes pide o contrasinal. Esta vista previa non está bloqueada.",
+  "proofPackCheckTitle": "Revisa antes de enviar",
+  "proofPackCheckMissing": "{kind}: non se atopou",
+  "proofPackCheckMissingFor": "{kind}: non se atopou para {who}",
+  "proofPackCheckPassportNote": "Moitos países piden un pasaporte válido durante 6 meses ou máis. Consulta a norma do lugar ao que vas.",
+  "proofPackPurposeMedical": "Médico",
+  "proofPackPurposeBoarding": "Aloxamento de mascotas",
+  "proofPackPurposeExpiring": "Caduca pronto"
 }

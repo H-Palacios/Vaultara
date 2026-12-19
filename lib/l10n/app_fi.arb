@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "Lukitse salasanalla",
   "proofPackLockHelp": "Tallentamasi tai lähettämäsi PDF pyytää tätä salasanaa ennen avautumista. Vaultara ei säilytä salasanaa, joten anna se lukijalle toista kautta.",
   "proofPackLockRule": "Käytä 6–32 kirjainta, numeroa tai merkkiä. Välilyöntejä ja aksentteja ei sallita.",
-  "proofPackLockedNote": "Tallentamasi tai lähettämäsi tiedosto pyytää salasanaa. Tämä esikatselu ei ole lukittu."
+  "proofPackLockedNote": "Tallentamasi tai lähettämäsi tiedosto pyytää salasanaa. Tämä esikatselu ei ole lukittu.",
+  "proofPackCheckTitle": "Tarkista ennen lähettämistä",
+  "proofPackCheckMissing": "{kind}: ei löytynyt",
+  "proofPackCheckMissingFor": "{kind}: ei löytynyt henkilölle {who}",
+  "proofPackCheckPassportNote": "Monet maat vaativat passin, joka on voimassa vähintään 6 kuukautta. Tarkista matkakohteen sääntö.",
+  "proofPackPurposeMedical": "Lääketieteellinen",
+  "proofPackPurposeBoarding": "Lemmikin hoitopaikka",
+  "proofPackPurposeExpiring": "Vanhenee pian"
 }

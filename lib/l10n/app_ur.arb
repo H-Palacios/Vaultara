@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "پاس ورڈ سے لاک کریں",
   "proofPackLockHelp": "آپ جو PDF محفوظ کرتے یا بھیجتے ہیں وہ کھلنے سے پہلے یہ پاس ورڈ مانگے گی۔ Vaultara پاس ورڈ نہیں رکھتا، اس لیے اسے پڑھنے والے کو کسی اور طریقے سے دیں۔",
   "proofPackLockRule": "6 سے 32 حروف، ہندسے یا علامات استعمال کریں۔ خالی جگہ اور اعراب کی اجازت نہیں ہے۔",
-  "proofPackLockedNote": "آپ جو فائل محفوظ کرتے یا بھیجتے ہیں وہ پاس ورڈ مانگے گی۔ یہ پیش منظر لاک نہیں ہے۔"
+  "proofPackLockedNote": "آپ جو فائل محفوظ کرتے یا بھیجتے ہیں وہ پاس ورڈ مانگے گی۔ یہ پیش منظر لاک نہیں ہے۔",
+  "proofPackCheckTitle": "بھیجنے سے پہلے جانچ لیں",
+  "proofPackCheckMissing": "{kind}: نہیں ملا",
+  "proofPackCheckMissingFor": "{kind}: {who} کے لیے نہیں ملا",
+  "proofPackCheckPassportNote": "کئی ممالک 6 ماہ یا زیادہ مدت کے لیے درست پاسپورٹ مانگتے ہیں۔ جہاں جا رہے ہیں وہاں کا اصول جانچ لیں۔",
+  "proofPackPurposeMedical": "طبی",
+  "proofPackPurposeBoarding": "پالتو جانوروں کی بورڈنگ",
+  "proofPackPurposeExpiring": "جلد ختم ہونے والے"
 }

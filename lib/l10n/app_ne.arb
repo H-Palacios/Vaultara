@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "पासवर्डले लक गर्नुहोस्",
   "proofPackLockHelp": "तपाईंले सेभ गर्ने वा पठाउने PDF खुल्नुअघि यो पासवर्ड माग्नेछ। Vaultara ले पासवर्ड राख्दैन, त्यसैले पाठकलाई अर्कै तरिकाले दिनुहोस्।",
   "proofPackLockRule": "६ देखि ३२ अक्षर, अङ्क वा चिह्न प्रयोग गर्नुहोस्। खाली ठाउँ र उच्चारण चिह्नको अनुमति छैन।",
-  "proofPackLockedNote": "तपाईंले सेभ गर्ने वा पठाउने फाइलले पासवर्ड माग्नेछ। यो पूर्वावलोकन लक गरिएको छैन।"
+  "proofPackLockedNote": "तपाईंले सेभ गर्ने वा पठाउने फाइलले पासवर्ड माग्नेछ। यो पूर्वावलोकन लक गरिएको छैन।",
+  "proofPackCheckTitle": "पठाउनुअघि जाँच गर्नुहोस्",
+  "proofPackCheckMissing": "{kind}: फेला परेन",
+  "proofPackCheckMissingFor": "{kind}: {who} का लागि फेला परेन",
+  "proofPackCheckPassportNote": "धेरै देशले ६ महिना वा बढी मान्य हुने राहदानी माग्छन्। तपाईं जाने ठाउँको नियम जाँच गर्नुहोस्।",
+  "proofPackPurposeMedical": "चिकित्सा",
+  "proofPackPurposeBoarding": "घरपालुवा जनावर बोर्डिङ",
+  "proofPackPurposeExpiring": "छिट्टै समाप्त हुँदै"
 }

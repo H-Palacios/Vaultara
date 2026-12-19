@@ -4668,5 +4668,12 @@
   "proofPackLockTitle": "Закључај лозинком",
   "proofPackLockHelp": "PDF који сачувате или пошаљете тражи ову лозинку пре отварања. Vaultara не чува лозинку, па је дајте примаоцу на други начин.",
   "proofPackLockRule": "Користите од 6 до 32 слова, цифара или симбола. Размаци и акценти нису дозвољени.",
-  "proofPackLockedNote": "Датотека коју сачувате или пошаљете тражи лозинку. Овај преглед није закључан."
+  "proofPackLockedNote": "Датотека коју сачувате или пошаљете тражи лозинку. Овај преглед није закључан.",
+  "proofPackCheckTitle": "Проверите пре слања",
+  "proofPackCheckMissing": "{kind}: није пронађено",
+  "proofPackCheckMissingFor": "{kind}: није пронађено за {who}",
+  "proofPackCheckPassportNote": "Многе земље траже пасош који важи 6 месеци или дуже. Проверите правило за одредиште.",
+  "proofPackPurposeMedical": "Медицински",
+  "proofPackPurposeBoarding": "Смештај кућног љубимца",
+  "proofPackPurposeExpiring": "Ускоро истиче"
 }

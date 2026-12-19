@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Zablokuj hasłem",
   "proofPackLockHelp": "Plik PDF, który zapisujesz lub wysyłasz, poprosi o to hasło przed otwarciem. Vaultara nie przechowuje hasła, więc przekaż je odbiorcy w inny sposób.",
   "proofPackLockRule": "Użyj od 6 do 32 liter, cyfr lub symboli. Spacje i znaki diakrytyczne są niedozwolone.",
-  "proofPackLockedNote": "Plik, który zapisujesz lub wysyłasz, poprosi o hasło. Ten podgląd nie jest zablokowany."
+  "proofPackLockedNote": "Plik, który zapisujesz lub wysyłasz, poprosi o hasło. Ten podgląd nie jest zablokowany.",
+  "proofPackCheckTitle": "Sprawdź przed wysłaniem",
+  "proofPackCheckMissing": "{kind}: nie znaleziono",
+  "proofPackCheckMissingFor": "{kind}: nie znaleziono dla: {who}",
+  "proofPackCheckPassportNote": "Wiele krajów wymaga paszportu ważnego co najmniej 6 miesięcy. Sprawdź zasady kraju, do którego jedziesz.",
+  "proofPackPurposeMedical": "Medyczne",
+  "proofPackPurposeBoarding": "Hotel dla zwierząt",
+  "proofPackPurposeExpiring": "Wkrótce wygasają"
 }

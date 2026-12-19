@@ -4725,5 +4725,12 @@
   "proofPackLockTitle": "Bloqueja amb una contrasenya",
   "proofPackLockHelp": "El PDF que desis o enviïs demana aquesta contrasenya abans d'obrir-se. Vaultara no guarda la contrasenya, així que dona-la al lector per una altra via.",
   "proofPackLockRule": "Fes servir de 6 a 32 lletres, números o símbols. No es permeten espais ni accents.",
-  "proofPackLockedNote": "El fitxer que desis o enviïs demana la contrasenya. Aquesta vista prèvia no està bloquejada."
+  "proofPackLockedNote": "El fitxer que desis o enviïs demana la contrasenya. Aquesta vista prèvia no està bloquejada.",
+  "proofPackCheckTitle": "Comprova-ho abans d'enviar",
+  "proofPackCheckMissing": "{kind}: cap resultat",
+  "proofPackCheckMissingFor": "{kind}: cap resultat per a {who}",
+  "proofPackCheckPassportNote": "Molts països demanen un passaport vàlid durant 6 mesos o més. Comprova la norma del lloc on vas.",
+  "proofPackPurposeMedical": "Mèdic",
+  "proofPackPurposeBoarding": "Allotjament de mascotes",
+  "proofPackPurposeExpiring": "Caduca aviat"
 }

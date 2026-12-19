@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "قفل با گذرواژه",
   "proofPackLockHelp": "فایل PDF که ذخیره یا ارسال می‌کنید پیش از باز شدن این گذرواژه را می‌خواهد. Vaultara گذرواژه را نگه نمی‌دارد، پس آن را از راه دیگری به گیرنده بدهید.",
   "proofPackLockRule": "از ۶ تا ۳۲ حرف، عدد یا نماد استفاده کنید. فاصله و علامت‌های تلفظ مجاز نیست.",
-  "proofPackLockedNote": "فایلی که ذخیره یا ارسال می‌کنید گذرواژه را می‌خواهد. این پیش‌نمایش قفل نیست."
+  "proofPackLockedNote": "فایلی که ذخیره یا ارسال می‌کنید گذرواژه را می‌خواهد. این پیش‌نمایش قفل نیست.",
+  "proofPackCheckTitle": "قبل از ارسال بررسی کنید",
+  "proofPackCheckMissing": "{kind}: پیدا نشد",
+  "proofPackCheckMissingFor": "{kind}: برای {who} پیدا نشد",
+  "proofPackCheckPassportNote": "بسیاری از کشورها گذرنامه‌ای می‌خواهند که ۶ ماه یا بیشتر اعتبار داشته باشد. قانون مقصد خود را بررسی کنید.",
+  "proofPackPurposeMedical": "پزشکی",
+  "proofPackPurposeBoarding": "نگهداری حیوان خانگی",
+  "proofPackPurposeExpiring": "به‌زودی منقضی می‌شود"
 }

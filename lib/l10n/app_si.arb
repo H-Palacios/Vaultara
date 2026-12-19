@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "මුරපදයකින් අගුළු දමන්න",
   "proofPackLockHelp": "ඔබ සුරකින හෝ යවන PDF එක විවෘත වීමට පෙර මෙම මුරපදය ඉල්ලයි. Vaultara මුරපදය තබා නොගන්නා නිසා එය කියවන්නාට වෙනත් ක්‍රමයකින් දෙන්න.",
   "proofPackLockRule": "අකුරු, ඉලක්කම් හෝ සංකේත 6 සිට 32 දක්වා භාවිතා කරන්න. හිස්තැන් සහ උච්චාරණ ලකුණු ඉඩ නොදේ.",
-  "proofPackLockedNote": "ඔබ සුරකින හෝ යවන ගොනුව මුරපදය ඉල්ලයි. මෙම පෙරදසුන අගුළු දමා නැත."
+  "proofPackLockedNote": "ඔබ සුරකින හෝ යවන ගොනුව මුරපදය ඉල්ලයි. මෙම පෙරදසුන අගුළු දමා නැත.",
+  "proofPackCheckTitle": "යැවීමට පෙර පරීක්ෂා කරන්න",
+  "proofPackCheckMissing": "{kind}: හමු නොවීය",
+  "proofPackCheckMissingFor": "{kind}: {who} සඳහා හමු නොවීය",
+  "proofPackCheckPassportNote": "බොහෝ රටවල් මාස 6ක් හෝ ඊට වැඩි කාලයක් වලංගු ගමන් බලපත්‍රයක් ඉල්ලයි. ඔබ යන රටේ නීතිය පරීක්ෂා කරන්න.",
+  "proofPackPurposeMedical": "වෛද්‍ය",
+  "proofPackPurposeBoarding": "සුරතල් සතුන් නවාතැන්",
+  "proofPackPurposeExpiring": "ඉක්මනින් කල් ඉකුත් වේ"
 }

@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "Cuir pasfhocal air",
   "proofPackLockHelp": "Iarrfaidh an PDF a shábhálann tú nó a sheolann tú an pasfhocal seo sula n-osclaítear é. Ní choinníonn Vaultara an pasfhocal, mar sin tabhair don léitheoir ar bhealach eile é.",
   "proofPackLockRule": "Úsáid 6 go 32 litir, uimhir nó siombail. Ní cheadaítear spásanna ná accenta.",
-  "proofPackLockedNote": "Iarrfaidh an comhad a shábhálann tú nó a sheolann tú an pasfhocal. Níl an réamhamharc seo faoi ghlas."
+  "proofPackLockedNote": "Iarrfaidh an comhad a shábhálann tú nó a sheolann tú an pasfhocal. Níl an réamhamharc seo faoi ghlas.",
+  "proofPackCheckTitle": "Seiceáil sula seolann tú",
+  "proofPackCheckMissing": "{kind}: níor aimsíodh ceann",
+  "proofPackCheckMissingFor": "{kind}: níor aimsíodh ceann do {who}",
+  "proofPackCheckPassportNote": "Iarrann a lán tíortha pas atá bailí ar feadh 6 mhí nó níos mó. Seiceáil an riail don áit a bhfuil tú ag dul.",
+  "proofPackPurposeMedical": "Leighis",
+  "proofPackPurposeBoarding": "Cóiríocht peataí",
+  "proofPackPurposeExpiring": "Éagfaidh go luath"
 }

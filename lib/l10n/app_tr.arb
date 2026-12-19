@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Parolayla kilitle",
   "proofPackLockHelp": "Kaydettiğiniz veya gönderdiğiniz PDF açılmadan önce bu parolayı ister. Vaultara parolayı saklamaz, bu yüzden okuyucuya başka bir yoldan verin.",
   "proofPackLockRule": "6 ile 32 arasında harf, rakam veya sembol kullanın. Boşluklara ve aksanlara izin verilmez.",
-  "proofPackLockedNote": "Kaydettiğiniz veya gönderdiğiniz dosya parolayı ister. Bu önizleme kilitli değildir."
+  "proofPackLockedNote": "Kaydettiğiniz veya gönderdiğiniz dosya parolayı ister. Bu önizleme kilitli değildir.",
+  "proofPackCheckTitle": "Göndermeden önce kontrol edin",
+  "proofPackCheckMissing": "{kind}: bulunamadı",
+  "proofPackCheckMissingFor": "{kind}: {who} için bulunamadı",
+  "proofPackCheckPassportNote": "Birçok ülke 6 ay veya daha uzun geçerli bir pasaport ister. Gideceğiniz yerin kuralını kontrol edin.",
+  "proofPackPurposeMedical": "Tıbbi",
+  "proofPackPurposeBoarding": "Evcil hayvan oteli",
+  "proofPackPurposeExpiring": "Yakında bitiyor"
 }

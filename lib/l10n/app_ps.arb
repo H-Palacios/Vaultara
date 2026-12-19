@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "په پټنوم سره بندول",
   "proofPackLockHelp": "هغه PDF چې تاسو یې ساتئ یا لیږئ، د پرانیستلو مخکې دا پټنوم غواړي. Vaultara پټنوم نه ساتي، نو لوستونکي ته یې په بل ډول ورکړئ.",
   "proofPackLockRule": "له ۶ څخه تر ۳۲ پورې توري، شمېرې یا سمبولونه وکاروئ. تشې ځایونه او غږیز نښې نه منل کیږي.",
-  "proofPackLockedNote": "هغه فایل چې تاسو یې ساتئ یا لیږئ، پټنوم غواړي. دا مخکتنه بنده نه ده."
+  "proofPackLockedNote": "هغه فایل چې تاسو یې ساتئ یا لیږئ، پټنوم غواړي. دا مخکتنه بنده نه ده.",
+  "proofPackCheckTitle": "د لیږلو مخکې وګورئ",
+  "proofPackCheckMissing": "{kind}: ونه موندل شو",
+  "proofPackCheckMissingFor": "{kind}: د {who} لپاره ونه موندل شو",
+  "proofPackCheckPassportNote": "ډېر هیوادونه داسې پاسپورټ غواړي چې ۶ میاشتې یا ډېر اعتبار ولري. د هغه ځای قانون وګورئ چېرته چې ځئ.",
+  "proofPackPurposeMedical": "طبي",
+  "proofPackPurposeBoarding": "د کورني څارویو ساتنځای",
+  "proofPackPurposeExpiring": "ژر پای ته رسېږي"
 }

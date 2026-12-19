@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Funga kwa nenosiri",
   "proofPackLockHelp": "PDF unayohifadhi au kutuma itaomba nenosiri hili kabla ya kufunguka. Vaultara haihifadhi nenosiri, kwa hiyo mpe msomaji kwa njia nyingine.",
   "proofPackLockRule": "Tumia herufi, namba au alama 6 hadi 32. Nafasi na alama za matamshi haziruhusiwi.",
-  "proofPackLockedNote": "Faili unayohifadhi au kutuma itaomba nenosiri. Onyesho hili la awali halijafungwa."
+  "proofPackLockedNote": "Faili unayohifadhi au kutuma itaomba nenosiri. Onyesho hili la awali halijafungwa.",
+  "proofPackCheckTitle": "Hakiki kabla ya kutuma",
+  "proofPackCheckMissing": "{kind}: haijapatikana",
+  "proofPackCheckMissingFor": "{kind}: haijapatikana kwa {who}",
+  "proofPackCheckPassportNote": "Nchi nyingi zinahitaji pasipoti inayotumika kwa miezi 6 au zaidi. Angalia sheria ya mahali unapokwenda.",
+  "proofPackPurposeMedical": "Matibabu",
+  "proofPackPurposeBoarding": "Malazi ya wanyama kipenzi",
+  "proofPackPurposeExpiring": "Inaisha hivi karibuni"
 }

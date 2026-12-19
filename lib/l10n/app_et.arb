@@ -4859,5 +4859,12 @@
   "proofPackLockTitle": "Lukusta parooliga",
   "proofPackLockHelp": "Salvestatav või saadetav PDF küsib enne avamist seda parooli. Vaultara ei salvesta parooli, seega anna see lugejale muud teed pidi.",
   "proofPackLockRule": "Kasuta 6 kuni 32 tähte, numbrit või sümbolit. Tühikud ja diakriitikud pole lubatud.",
-  "proofPackLockedNote": "Salvestatav või saadetav fail küsib parooli. See eelvaade ei ole lukus."
+  "proofPackLockedNote": "Salvestatav või saadetav fail küsib parooli. See eelvaade ei ole lukus.",
+  "proofPackCheckTitle": "Kontrolli enne saatmist",
+  "proofPackCheckMissing": "{kind}: ei leitud",
+  "proofPackCheckMissingFor": "{kind}: ei leitud ({who})",
+  "proofPackCheckPassportNote": "Paljud riigid nõuavad passi, mis kehtib vähemalt 6 kuud. Kontrolli reeglit sihtkohas.",
+  "proofPackPurposeMedical": "Meditsiin",
+  "proofPackPurposeBoarding": "Lemmiklooma hoiupaik",
+  "proofPackPurposeExpiring": "Aegub peagi"
 }

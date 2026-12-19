@@ -4708,5 +4708,12 @@
   "proofPackLockTitle": "Blokeatu pasahitzarekin",
   "proofPackLockHelp": "Gordetzen edo bidaltzen duzun PDFak pasahitz hau eskatzen du irekitu aurretik. Vaultarak ez du pasahitza gordetzen, beraz eman irakurleari beste bide batetik.",
   "proofPackLockRule": "Erabili 6tik 32ra letra, zenbaki edo sinbolo. Zuriuneak eta azentuak ez dira onartzen.",
-  "proofPackLockedNote": "Gordetzen edo bidaltzen duzun fitxategiak pasahitza eskatzen du. Aurrebista hau ez dago blokeatuta."
+  "proofPackLockedNote": "Gordetzen edo bidaltzen duzun fitxategiak pasahitza eskatzen du. Aurrebista hau ez dago blokeatuta.",
+  "proofPackCheckTitle": "Egiaztatu bidali aurretik",
+  "proofPackCheckMissing": "{kind}: ez da aurkitu",
+  "proofPackCheckMissingFor": "{kind}: ez da aurkitu {who}(r)entzat",
+  "proofPackCheckPassportNote": "Herrialde askok gutxienez 6 hilabetez baliozkoa den pasaportea eskatzen dute. Egiaztatu zoazen lekuko araua.",
+  "proofPackPurposeMedical": "Medikuntza",
+  "proofPackPurposeBoarding": "Maskoten ostatua",
+  "proofPackPurposeExpiring": "Laster iraungiko da"
 }

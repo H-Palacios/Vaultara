@@ -4711,5 +4711,12 @@
   "proofPackLockTitle": "ล็อกด้วยรหัสผ่าน",
   "proofPackLockHelp": "ไฟล์ PDF ที่คุณบันทึกหรือส่งจะขอรหัสผ่านนี้ก่อนเปิด Vaultara ไม่เก็บรหัสผ่านไว้ ดังนั้นโปรดแจ้งผู้อ่านด้วยวิธีอื่น",
   "proofPackLockRule": "ใช้ตัวอักษร ตัวเลข หรือสัญลักษณ์ 6 ถึง 32 ตัว ไม่อนุญาตให้ใช้ช่องว่างและเครื่องหมายวรรณยุกต์",
-  "proofPackLockedNote": "ไฟล์ที่คุณบันทึกหรือส่งจะขอรหัสผ่าน ตัวอย่างนี้ไม่ได้ถูกล็อก"
+  "proofPackLockedNote": "ไฟล์ที่คุณบันทึกหรือส่งจะขอรหัสผ่าน ตัวอย่างนี้ไม่ได้ถูกล็อก",
+  "proofPackCheckTitle": "ตรวจสอบก่อนส่ง",
+  "proofPackCheckMissing": "{kind}: ไม่พบ",
+  "proofPackCheckMissingFor": "{kind}: ไม่พบสำหรับ {who}",
+  "proofPackCheckPassportNote": "หลายประเทศกำหนดให้หนังสือเดินทางมีอายุ 6 เดือนขึ้นไป ตรวจสอบกฎของที่ที่คุณจะไป",
+  "proofPackPurposeMedical": "การแพทย์",
+  "proofPackPurposeBoarding": "ที่พักสัตว์เลี้ยง",
+  "proofPackPurposeExpiring": "ใกล้หมดอายุ"
 }

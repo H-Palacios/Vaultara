@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Zakleni z geslom",
   "proofPackLockHelp": "PDF, ki ga shranite ali pošljete, pred odpiranjem zahteva to geslo. Vaultara gesla ne hrani, zato ga bralcu posredujte na drug način.",
   "proofPackLockRule": "Uporabite od 6 do 32 črk, številk ali simbolov. Presledki in naglasi niso dovoljeni.",
-  "proofPackLockedNote": "Datoteka, ki jo shranite ali pošljete, zahteva geslo. Ta predogled ni zaklenjen."
+  "proofPackLockedNote": "Datoteka, ki jo shranite ali pošljete, zahteva geslo. Ta predogled ni zaklenjen.",
+  "proofPackCheckTitle": "Preverite pred pošiljanjem",
+  "proofPackCheckMissing": "{kind}: ni najdeno",
+  "proofPackCheckMissingFor": "{kind}: ni najdeno za {who}",
+  "proofPackCheckPassportNote": "Številne države zahtevajo potni list, veljaven 6 mesecev ali dlje. Preverite pravilo za cilj potovanja.",
+  "proofPackPurposeMedical": "Zdravstveno",
+  "proofPackPurposeBoarding": "Hotel za živali",
+  "proofPackPurposeExpiring": "Kmalu poteče"
 }

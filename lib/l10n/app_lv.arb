@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "Bloķēt ar paroli",
   "proofPackLockHelp": "PDF, ko saglabājat vai sūtāt, pirms atvēršanas prasīs šo paroli. Vaultara paroli neglabā, tāpēc nododiet to lasītājam citā veidā.",
   "proofPackLockRule": "Izmantojiet no 6 līdz 32 burtiem, cipariem vai simboliem. Atstarpes un diakritiskās zīmes nav atļautas.",
-  "proofPackLockedNote": "Fails, ko saglabājat vai sūtāt, prasīs paroli. Šis priekšskatījums nav bloķēts."
+  "proofPackLockedNote": "Fails, ko saglabājat vai sūtāt, prasīs paroli. Šis priekšskatījums nav bloķēts.",
+  "proofPackCheckTitle": "Pārbaudiet pirms sūtīšanas",
+  "proofPackCheckMissing": "{kind}: nav atrasts",
+  "proofPackCheckMissingFor": "{kind}: nav atrasts personai {who}",
+  "proofPackCheckPassportNote": "Daudzas valstis pieprasa pasi, kas derīga 6 mēnešus vai ilgāk. Pārbaudiet noteikumu galamērķī.",
+  "proofPackPurposeMedical": "Medicīniski",
+  "proofPackPurposeBoarding": "Dzīvnieku viesnīca",
+  "proofPackPurposeExpiring": "Drīz beigsies"
 }

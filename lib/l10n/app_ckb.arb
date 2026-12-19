@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "بە وشەی نهێنی قفڵ بکە",
   "proofPackLockHelp": "ئەو PDFـەی هەڵیدەگریت یان دەینێریت پێش کردنەوەی ئەم وشەی نهێنییە دەخوازێت. Vaultara وشەی نهێنی ناپارێزێت، بۆیە بە ڕێگایەکی تر بیدە بە خوێنەر.",
   "proofPackLockRule": "٦ بۆ ٣٢ پیت، ژمارە یان هێما بەکاربهێنە. بۆشایی و نیشانەی دەنگ ڕێگەپێدراو نین.",
-  "proofPackLockedNote": "ئەو فایلەی هەڵیدەگریت یان دەینێریت وشەی نهێنی دەخوازێت. ئەم پێشبینینە قفڵ نەکراوە."
+  "proofPackLockedNote": "ئەو فایلەی هەڵیدەگریت یان دەینێریت وشەی نهێنی دەخوازێت. ئەم پێشبینینە قفڵ نەکراوە.",
+  "proofPackCheckTitle": "پێش ناردن بپشکنە",
+  "proofPackCheckMissing": "{kind}: نەدۆزرایەوە",
+  "proofPackCheckMissingFor": "{kind}: بۆ {who} نەدۆزرایەوە",
+  "proofPackCheckPassportNote": "زۆر وڵات پاسپۆرتێک داوا دەکەن کە ٦ مانگ یان زیاتر بەردەوام بێت. یاسای ئەو شوێنەی دەچیت بپشکنە.",
+  "proofPackPurposeMedical": "پزیشکی",
+  "proofPackPurposeBoarding": "مانەوەی ئاژەڵی ماڵی",
+  "proofPackPurposeExpiring": "بەم زووانە بەسەردەچێت"
 }

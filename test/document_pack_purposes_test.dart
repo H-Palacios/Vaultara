@@ -1,4 +1,4 @@
-// Build 76: packs for a purpose (Travel, Visa application, Vet visit,
+// Packs for a purpose (Travel, Visa application, Vet visit,
 // Vehicle) tick the right records in one tap, and the button on a record
 // that records a renewal says "I renewed it".
 
@@ -151,7 +151,12 @@ void main() {
     test('only the ones that have a record to tick, in a fixed order', () {
       final onlyPets = <TrackedItem>[_rec('a', 'pet_checkups'), _rec('b', 'gym_memberships')];
       expect(ProofPackPurposes.available(onlyPets), <PackPurpose>[PackPurpose.vet]);
-      expect(ProofPackPurposes.available(_all()), PackPurpose.values);
+      expect(ProofPackPurposes.available(_all()), <PackPurpose>[
+        PackPurpose.travel,
+        PackPurpose.visa,
+        PackPurpose.vet,
+        PackPurpose.vehicle,
+      ]);
     });
 
     test('none are offered when no record fits', () {

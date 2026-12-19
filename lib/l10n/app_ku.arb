@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Bi şîfreyê qefl bike",
   "proofPackLockHelp": "PDFya ku tu tomar dikî an dişînî berî vebûnê vê şîfreyê dipirse. Vaultara şîfreyê naparêze, ji ber vê yekê wê bi rêyeke din bide xwendevan.",
   "proofPackLockRule": "Ji 6 heta 32 tîp, hejmar an sembolan bi kar bîne. Cih û nîşaneyên dengî nayên qebûlkirin.",
-  "proofPackLockedNote": "Pelê ku tu tomar dikî an dişînî şîfreyê dipirse. Ev pêşdîtin ne qeflkirî ye."
+  "proofPackLockedNote": "Pelê ku tu tomar dikî an dişînî şîfreyê dipirse. Ev pêşdîtin ne qeflkirî ye.",
+  "proofPackCheckTitle": "Berî şandinê kontrol bike",
+  "proofPackCheckMissing": "{kind}: nehat dîtin",
+  "proofPackCheckMissingFor": "{kind}: ji bo {who} nehat dîtin",
+  "proofPackCheckPassportNote": "Gelek welat pasaportek dixwazin ku 6 meh an zêdetir derbasdar be. Rêzika cihê ku diçî kontrol bike.",
+  "proofPackPurposeMedical": "Bijîşkî",
+  "proofPackPurposeBoarding": "Mêvandariya heywanên malê",
+  "proofPackPurposeExpiring": "Zû diqede"
 }

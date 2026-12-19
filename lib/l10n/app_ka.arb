@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "პაროლით დაბლოკვა",
   "proofPackLockHelp": "შენახული ან გაგზავნილი PDF გახსნამდე ამ პაროლს მოითხოვს. Vaultara პაროლს არ ინახავს, ამიტომ მკითხველს სხვა გზით გადასცეთ.",
   "proofPackLockRule": "გამოიყენეთ 6-დან 32-მდე ასო, ციფრი ან სიმბოლო. ინტერვალები და აქცენტები დაუშვებელია.",
-  "proofPackLockedNote": "შენახული ან გაგზავნილი ფაილი პაროლს მოითხოვს. ეს გადახედვა დაბლოკილი არ არის."
+  "proofPackLockedNote": "შენახული ან გაგზავნილი ფაილი პაროლს მოითხოვს. ეს გადახედვა დაბლოკილი არ არის.",
+  "proofPackCheckTitle": "შეამოწმეთ გაგზავნამდე",
+  "proofPackCheckMissing": "{kind}: ვერ მოიძებნა",
+  "proofPackCheckMissingFor": "{kind}: ვერ მოიძებნა {who}-სთვის",
+  "proofPackCheckPassportNote": "ბევრ ქვეყანას სჭირდება პასპორტი, რომელიც 6 თვე ან მეტი ვადით მოქმედებს. შეამოწმეთ დანიშნულების ადგილის წესი.",
+  "proofPackPurposeMedical": "სამედიცინო",
+  "proofPackPurposeBoarding": "შინაური ცხოველის სასტუმრო",
+  "proofPackPurposeExpiring": "მალე იწურება"
 }

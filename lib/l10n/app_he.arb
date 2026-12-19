@@ -4699,5 +4699,12 @@
   "proofPackLockTitle": "נעילה בסיסמה",
   "proofPackLockHelp": "קובץ ה-PDF ששומרים או שולחים יבקש את הסיסמה הזו לפני שייפתח. Vaultara לא שומרת את הסיסמה, ולכן מסרו אותה לקורא בדרך אחרת.",
   "proofPackLockRule": "השתמשו ב-6 עד 32 אותיות, ספרות או סימנים. רווחים וסימני הגייה אינם מותרים.",
-  "proofPackLockedNote": "הקובץ ששומרים או שולחים יבקש את הסיסמה. התצוגה המקדימה הזו אינה נעולה."
+  "proofPackLockedNote": "הקובץ ששומרים או שולחים יבקש את הסיסמה. התצוגה המקדימה הזו אינה נעולה.",
+  "proofPackCheckTitle": "בדקו לפני השליחה",
+  "proofPackCheckMissing": "{kind}: לא נמצא",
+  "proofPackCheckMissingFor": "{kind}: לא נמצא עבור {who}",
+  "proofPackCheckPassportNote": "מדינות רבות דורשות דרכון בתוקף של 6 חודשים או יותר. בדקו את הכלל ביעד שלכם.",
+  "proofPackPurposeMedical": "רפואי",
+  "proofPackPurposeBoarding": "פנסיון לחיות מחמד",
+  "proofPackPurposeExpiring": "פג תוקף בקרוב"
 }

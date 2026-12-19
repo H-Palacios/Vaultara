@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Blochează cu parolă",
   "proofPackLockHelp": "PDF-ul pe care îl salvezi sau îl trimiți cere această parolă înainte de a se deschide. Vaultara nu păstrează parola, așa că oferă-o cititorului pe altă cale.",
   "proofPackLockRule": "Folosește de la 6 la 32 de litere, cifre sau simboluri. Spațiile și accentele nu sunt permise.",
-  "proofPackLockedNote": "Fișierul pe care îl salvezi sau îl trimiți cere parola. Această previzualizare nu este blocată."
+  "proofPackLockedNote": "Fișierul pe care îl salvezi sau îl trimiți cere parola. Această previzualizare nu este blocată.",
+  "proofPackCheckTitle": "Verifică înainte de a trimite",
+  "proofPackCheckMissing": "{kind}: nu s-a găsit",
+  "proofPackCheckMissingFor": "{kind}: nu s-a găsit pentru {who}",
+  "proofPackCheckPassportNote": "Multe țări cer un pașaport valabil 6 luni sau mai mult. Verifică regula pentru destinația ta.",
+  "proofPackPurposeMedical": "Medical",
+  "proofPackPurposeBoarding": "Pensiune pentru animale",
+  "proofPackPurposeExpiring": "Expiră în curând"
 }

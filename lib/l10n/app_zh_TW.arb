@@ -4687,5 +4687,12 @@
   "proofPackLockTitle": "用密碼鎖定",
   "proofPackLockHelp": "你儲存或傳送的 PDF 會在開啟前要求輸入此密碼。Vaultara 不會儲存密碼，所以請用其他方式把密碼告訴閱讀的人。",
   "proofPackLockRule": "請使用 6 到 32 個字母、數字或符號。不允許使用空格和帶重音的字元。",
-  "proofPackLockedNote": "你儲存或傳送的檔案會要求輸入密碼。此預覽沒有鎖定。"
+  "proofPackLockedNote": "你儲存或傳送的檔案會要求輸入密碼。此預覽沒有鎖定。",
+  "proofPackCheckTitle": "傳送前請檢查",
+  "proofPackCheckMissing": "{kind}：找不到",
+  "proofPackCheckMissingFor": "{who}的{kind}：找不到",
+  "proofPackCheckPassportNote": "許多國家要求護照效期在6個月以上。請查看你要前往地點的規定。",
+  "proofPackPurposeMedical": "醫療",
+  "proofPackPurposeBoarding": "寵物寄宿",
+  "proofPackPurposeExpiring": "即將到期"
 }

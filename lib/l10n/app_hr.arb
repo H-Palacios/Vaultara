@@ -4699,5 +4699,12 @@
   "proofPackLockTitle": "Zaključaj lozinkom",
   "proofPackLockHelp": "PDF koji spremite ili pošaljete traži ovu lozinku prije otvaranja. Vaultara ne sprema lozinku, zato je primatelju dajte na drugi način.",
   "proofPackLockRule": "Koristite 6 do 32 slova, brojke ili simbola. Razmaci i naglasci nisu dopušteni.",
-  "proofPackLockedNote": "Datoteka koju spremite ili pošaljete traži lozinku. Ovaj pregled nije zaključan."
+  "proofPackLockedNote": "Datoteka koju spremite ili pošaljete traži lozinku. Ovaj pregled nije zaključan.",
+  "proofPackCheckTitle": "Provjerite prije slanja",
+  "proofPackCheckMissing": "{kind}: nije pronađeno",
+  "proofPackCheckMissingFor": "{kind}: nije pronađeno za {who}",
+  "proofPackCheckPassportNote": "Mnoge zemlje traže putovnicu koja vrijedi 6 mjeseci ili dulje. Provjerite pravilo za odredište.",
+  "proofPackPurposeMedical": "Medicinski",
+  "proofPackPurposeBoarding": "Smještaj kućnog ljubimca",
+  "proofPackPurposeExpiring": "Uskoro istječe"
 }

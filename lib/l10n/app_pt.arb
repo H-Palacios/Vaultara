@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "Bloquear com palavra-passe",
   "proofPackLockHelp": "O PDF que guarda ou envia pede esta palavra-passe antes de abrir. O Vaultara não guarda a palavra-passe, por isso dê-a ao leitor por outro meio.",
   "proofPackLockRule": "Use de 6 a 32 letras, números ou símbolos. Não são permitidos espaços nem acentos.",
-  "proofPackLockedNote": "O ficheiro que guarda ou envia pede a palavra-passe. Esta pré-visualização não está bloqueada."
+  "proofPackLockedNote": "O ficheiro que guarda ou envia pede a palavra-passe. Esta pré-visualização não está bloqueada.",
+  "proofPackCheckTitle": "Confira antes de enviar",
+  "proofPackCheckMissing": "{kind}: nenhum encontrado",
+  "proofPackCheckMissingFor": "{kind}: nenhum encontrado para {who}",
+  "proofPackCheckPassportNote": "Muitos países exigem um passaporte válido por 6 meses ou mais. Confira a regra do destino.",
+  "proofPackPurposeMedical": "Médico",
+  "proofPackPurposeBoarding": "Hospedagem de animais",
+  "proofPackPurposeExpiring": "Vence em breve"
 }

@@ -4725,5 +4725,12 @@
   "proofPackLockTitle": "Zamknout heslem",
   "proofPackLockHelp": "PDF, které uložíte nebo odešlete, si před otevřením vyžádá toto heslo. Vaultara heslo neukládá, proto ho příjemci předejte jinou cestou.",
   "proofPackLockRule": "Použijte 6 až 32 písmen, číslic nebo symbolů. Mezery a diakritika nejsou povoleny.",
-  "proofPackLockedNote": "Soubor, který uložíte nebo odešlete, si vyžádá heslo. Tento náhled není zamčený."
+  "proofPackLockedNote": "Soubor, který uložíte nebo odešlete, si vyžádá heslo. Tento náhled není zamčený.",
+  "proofPackCheckTitle": "Zkontrolujte před odesláním",
+  "proofPackCheckMissing": "{kind}: nic nenalezeno",
+  "proofPackCheckMissingFor": "{kind}: nic nenalezeno pro {who}",
+  "proofPackCheckPassportNote": "Mnoho zemí vyžaduje pas platný 6 měsíců nebo déle. Zjistěte si pravidlo pro zemi, kam cestujete.",
+  "proofPackPurposeMedical": "Zdravotní",
+  "proofPackPurposeBoarding": "Hotel pro zvířata",
+  "proofPackPurposeExpiring": "Brzy vyprší"
 }

@@ -4725,5 +4725,12 @@
   "proofPackLockTitle": "Mit einem Passwort sperren",
   "proofPackLockHelp": "Die PDF, die du speicherst oder sendest, fragt dieses Passwort ab, bevor sie sich öffnet. Vaultara speichert das Passwort nicht, gib es dem Empfänger also auf anderem Weg weiter.",
   "proofPackLockRule": "Verwende 6 bis 32 Buchstaben, Ziffern oder Symbole. Leerzeichen und Akzente sind nicht erlaubt.",
-  "proofPackLockedNote": "Die Datei, die du speicherst oder sendest, fragt nach dem Passwort. Diese Vorschau ist nicht gesperrt."
+  "proofPackLockedNote": "Die Datei, die du speicherst oder sendest, fragt nach dem Passwort. Diese Vorschau ist nicht gesperrt.",
+  "proofPackCheckTitle": "Vor dem Senden prüfen",
+  "proofPackCheckMissing": "{kind}: keines gefunden",
+  "proofPackCheckMissingFor": "{kind}: keines für {who} gefunden",
+  "proofPackCheckPassportNote": "Viele Länder verlangen einen Reisepass, der mindestens 6 Monate gültig ist. Prüfen Sie die Regel für Ihr Reiseziel.",
+  "proofPackPurposeMedical": "Medizinisch",
+  "proofPackPurposeBoarding": "Tierpension",
+  "proofPackPurposeExpiring": "Läuft bald ab"
 }

@@ -4444,5 +4444,12 @@
   "proofPackLockTitle": "पासवर्डने लॉक करा",
   "proofPackLockHelp": "तुम्ही सेव्ह केलेली किंवा पाठवलेली PDF उघडण्यापूर्वी हा पासवर्ड विचारेल. Vaultara पासवर्ड ठेवत नाही, म्हणून तो वाचकाला दुसऱ्या मार्गाने द्या.",
   "proofPackLockRule": "6 ते 32 अक्षरे, अंक किंवा चिन्हे वापरा. रिकाम्या जागा आणि उच्चार चिन्हांना परवानगी नाही.",
-  "proofPackLockedNote": "तुम्ही सेव्ह केलेली किंवा पाठवलेली फाइल पासवर्ड विचारेल. हे पूर्वावलोकन लॉक केलेले नाही."
+  "proofPackLockedNote": "तुम्ही सेव्ह केलेली किंवा पाठवलेली फाइल पासवर्ड विचारेल. हे पूर्वावलोकन लॉक केलेले नाही.",
+  "proofPackCheckTitle": "पाठवण्यापूर्वी तपासा",
+  "proofPackCheckMissing": "{kind}: सापडले नाही",
+  "proofPackCheckMissingFor": "{kind}: {who} साठी सापडले नाही",
+  "proofPackCheckPassportNote": "अनेक देश 6 महिने किंवा अधिक वैध असलेला पासपोर्ट मागतात. तुम्ही जात असलेल्या ठिकाणचा नियम तपासा.",
+  "proofPackPurposeMedical": "वैद्यकीय",
+  "proofPackPurposeBoarding": "पाळीव प्राणी बोर्डिंग",
+  "proofPackPurposeExpiring": "लवकरच संपत आहे"
 }

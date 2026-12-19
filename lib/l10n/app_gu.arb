@@ -4444,5 +4444,12 @@
   "proofPackLockTitle": "પાસવર્ડથી લૉક કરો",
   "proofPackLockHelp": "તમે સાચવો કે મોકલો તે PDF ખુલતા પહેલાં આ પાસવર્ડ માગશે. Vaultara પાસવર્ડ સાચવતું નથી, તેથી તે વાચકને બીજી રીતે આપો.",
   "proofPackLockRule": "6 થી 32 અક્ષરો, અંકો કે ચિહ્નોનો ઉપયોગ કરો. ખાલી જગ્યા અને ઉચ્ચાર ચિહ્નોની મંજૂરી નથી.",
-  "proofPackLockedNote": "તમે સાચવો કે મોકલો તે ફાઇલ પાસવર્ડ માગશે. આ પૂર્વાવલોકન લૉક નથી."
+  "proofPackLockedNote": "તમે સાચવો કે મોકલો તે ફાઇલ પાસવર્ડ માગશે. આ પૂર્વાવલોકન લૉક નથી.",
+  "proofPackCheckTitle": "મોકલતા પહેલાં તપાસો",
+  "proofPackCheckMissing": "{kind}: મળ્યું નથી",
+  "proofPackCheckMissingFor": "{kind}: {who} માટે મળ્યું નથી",
+  "proofPackCheckPassportNote": "ઘણા દેશો 6 મહિના કે તેથી વધુ માન્ય પાસપોર્ટ માંગે છે. તમે જ્યાં જઈ રહ્યા છો ત્યાંનો નિયમ તપાસો.",
+  "proofPackPurposeMedical": "તબીબી",
+  "proofPackPurposeBoarding": "પાલતુ બોર્ડિંગ",
+  "proofPackPurposeExpiring": "જલદી સમાપ્ત થશે"
 }

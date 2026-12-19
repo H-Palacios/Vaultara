@@ -4694,5 +4694,12 @@
   "proofPackLockTitle": "비밀번호로 잠금",
   "proofPackLockHelp": "저장하거나 보내는 PDF는 열기 전에 이 비밀번호를 요청합니다. Vaultara는 비밀번호를 보관하지 않으므로 받는 사람에게 다른 방법으로 알려 주세요.",
   "proofPackLockRule": "영문자, 숫자, 기호를 6자에서 32자까지 사용하세요. 공백과 악센트 문자는 사용할 수 없습니다.",
-  "proofPackLockedNote": "저장하거나 보내는 파일은 비밀번호를 요청합니다. 이 미리보기는 잠겨 있지 않습니다."
+  "proofPackLockedNote": "저장하거나 보내는 파일은 비밀번호를 요청합니다. 이 미리보기는 잠겨 있지 않습니다.",
+  "proofPackCheckTitle": "보내기 전에 확인",
+  "proofPackCheckMissing": "{kind}: 찾을 수 없음",
+  "proofPackCheckMissingFor": "{who}의 {kind}: 찾을 수 없음",
+  "proofPackCheckPassportNote": "많은 나라에서 6개월 이상 유효한 여권을 요구합니다. 가려는 곳의 규정을 확인하세요.",
+  "proofPackPurposeMedical": "의료",
+  "proofPackPurposeBoarding": "반려동물 위탁",
+  "proofPackPurposeExpiring": "곧 만료"
 }

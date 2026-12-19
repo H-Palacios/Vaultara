@@ -4712,5 +4712,12 @@
   "proofPackLockTitle": "Заклучи со лозинка",
   "proofPackLockHelp": "PDF-датотеката што ја зачувувате или праќате бара оваа лозинка пред да се отвори. Vaultara не ја чува лозинката, па дајте ја на читателот на друг начин.",
   "proofPackLockRule": "Користете од 6 до 32 букви, бројки или симболи. Празни места и акценти не се дозволени.",
-  "proofPackLockedNote": "Датотеката што ја зачувувате или праќате бара лозинка. Овој преглед не е заклучен."
+  "proofPackLockedNote": "Датотеката што ја зачувувате или праќате бара лозинка. Овој преглед не е заклучен.",
+  "proofPackCheckTitle": "Проверете пред да испратите",
+  "proofPackCheckMissing": "{kind}: не е пронајдено",
+  "proofPackCheckMissingFor": "{kind}: не е пронајдено за {who}",
+  "proofPackCheckPassportNote": "Многу земји бараат пасош валиден 6 или повеќе месеци. Проверете го правилото за местото каде одите.",
+  "proofPackPurposeMedical": "Медицински",
+  "proofPackPurposeBoarding": "Сместување на миленик",
+  "proofPackPurposeExpiring": "Наскоро истекува"
 }

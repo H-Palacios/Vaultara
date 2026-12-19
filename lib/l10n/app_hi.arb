@@ -4706,5 +4706,12 @@
   "proofPackLockTitle": "पासवर्ड से लॉक करें",
   "proofPackLockHelp": "आप जो PDF सहेजते या भेजते हैं, वह खुलने से पहले यह पासवर्ड मांगेगी। Vaultara पासवर्ड नहीं रखता, इसलिए इसे पढ़ने वाले को किसी और तरीके से दें।",
   "proofPackLockRule": "6 से 32 अक्षर, अंक या चिह्न इस्तेमाल करें। खाली जगह और उच्चारण चिह्नों की अनुमति नहीं है।",
-  "proofPackLockedNote": "आप जो फ़ाइल सहेजते या भेजते हैं, वह पासवर्ड मांगेगी। यह पूर्वावलोकन लॉक नहीं है।"
+  "proofPackLockedNote": "आप जो फ़ाइल सहेजते या भेजते हैं, वह पासवर्ड मांगेगी। यह पूर्वावलोकन लॉक नहीं है।",
+  "proofPackCheckTitle": "भेजने से पहले जाँच लें",
+  "proofPackCheckMissing": "{kind}: नहीं मिला",
+  "proofPackCheckMissingFor": "{kind}: {who} के लिए नहीं मिला",
+  "proofPackCheckPassportNote": "कई देश 6 महीने या उससे अधिक वैध पासपोर्ट माँगते हैं। जहाँ जा रहे हैं वहाँ का नियम जाँच लें।",
+  "proofPackPurposeMedical": "चिकित्सा",
+  "proofPackPurposeBoarding": "पालतू बोर्डिंग",
+  "proofPackPurposeExpiring": "जल्द समाप्त हो रहे"
 }

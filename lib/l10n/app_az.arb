@@ -4444,5 +4444,12 @@
   "proofPackLockTitle": "Parolla kilidlə",
   "proofPackLockHelp": "Saxladığınız və ya göndərdiyiniz PDF açılmazdan əvvəl bu parolu tələb edir. Vaultara parolu saxlamır, ona görə də onu oxucuya başqa yolla verin.",
   "proofPackLockRule": "6 ilə 32 arasında hərf, rəqəm və ya simvol istifadə edin. Boşluqlar və vurğu işarələri qəbul edilmir.",
-  "proofPackLockedNote": "Saxladığınız və ya göndərdiyiniz fayl parol tələb edir. Bu önizləmə kilidlənməyib."
+  "proofPackLockedNote": "Saxladığınız və ya göndərdiyiniz fayl parol tələb edir. Bu önizləmə kilidlənməyib.",
+  "proofPackCheckTitle": "Göndərməzdən əvvəl yoxlayın",
+  "proofPackCheckMissing": "{kind}: tapılmadı",
+  "proofPackCheckMissingFor": "{kind}: {who} üçün tapılmadı",
+  "proofPackCheckPassportNote": "Bir çox ölkə 6 ay və ya daha uzun müddət etibarlı olan pasport tələb edir. Getdiyiniz ölkənin qaydasını yoxlayın.",
+  "proofPackPurposeMedical": "Tibbi",
+  "proofPackPurposeBoarding": "Ev heyvanı otelində qalma",
+  "proofPackPurposeExpiring": "Tezliklə bitir"
 }

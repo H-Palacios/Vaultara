@@ -4444,5 +4444,12 @@
   "proofPackLockTitle": "Parol bilan qulflash",
   "proofPackLockHelp": "Saqlagan yoki yuborgan PDF faylingiz ochilishidan oldin shu parolni so‘raydi. Vaultara parolni saqlamaydi, shuning uchun uni o‘quvchiga boshqa yo‘l bilan bering.",
   "proofPackLockRule": "6 dan 32 gacha harf, raqam yoki belgi ishlating. Bo‘sh joy va urg‘u belgilariga ruxsat berilmaydi.",
-  "proofPackLockedNote": "Saqlagan yoki yuborgan faylingiz parolni so‘raydi. Bu oldindan ko‘rish qulflanmagan."
+  "proofPackLockedNote": "Saqlagan yoki yuborgan faylingiz parolni so‘raydi. Bu oldindan ko‘rish qulflanmagan.",
+  "proofPackCheckTitle": "Yuborishdan oldin tekshiring",
+  "proofPackCheckMissing": "{kind}: topilmadi",
+  "proofPackCheckMissingFor": "{kind}: {who} uchun topilmadi",
+  "proofPackCheckPassportNote": "Ko'p davlatlar 6 oy yoki undan uzoq amal qiladigan pasport talab qiladi. Boradigan joyingiz qoidasini tekshiring.",
+  "proofPackPurposeMedical": "Tibbiy",
+  "proofPackPurposeBoarding": "Uy hayvonlari mehmonxonasi",
+  "proofPackPurposeExpiring": "Tez orada tugaydi"
 }
