@@ -12,6 +12,9 @@ import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/tools/logic/pack_history_store.dart';
+import 'package:vaultara/features/tools/logic/pack_requirement.dart';
+import 'package:vaultara/features/tools/logic/pack_requirement_check.dart';
+import 'package:vaultara/features/tools/logic/pack_requirement_store.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_auto_name.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purpose_check.dart';
@@ -19,6 +22,7 @@ import 'package:vaultara/features/tools/logic/proof_pack_purposes.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_scope.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/pack_history_screen.dart';
+import 'package:vaultara/features/tools/view/pack_requirements_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_lock_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
@@ -69,6 +73,14 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   /// when the purpose changes but a name the person wrote is left alone.
   String? _autoName;
 
+  /// The same for the note, which a purpose also fills.
+  String? _autoNote;
+
+  /// The person's requirements lists, one for each purpose and one for a pack
+  /// with no purpose.
+  Map<String, List<PackRequirement>> _requirements =
+      <String, List<PackRequirement>>{};
+
   @override
   void initState() {
     super.initState();
@@ -81,6 +93,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
     _note.text = _options.note;
     _lockPassword.addListener(_onLockPasswordChanged);
     _loadLastChoices();
+    _loadRequirements();
   }
 
   /// The Create button waits for a usable password, so it has to follow the
@@ -99,6 +112,25 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
           .apply(widget.initialChoices)
           .copyWith(name: _name.text, note: _note.text);
     });
+  }
+
+  Future<void> _loadRequirements() async {
+    final saved = await PackRequirementStore.load();
+    if (!mounted) return;
+    setState(() => _requirements = saved);
+  }
+
+  /// The list that belongs to the purpose that is on, or the general one.
+  String _requirementKey(List<TrackedItem> shown) =>
+      ProofPackPurposes.activeOf(shown, _selected)?.name ??
+      PackRequirementStore.general;
+
+  void _setRequirements(String key, List<PackRequirement> lines) {
+    setState(() => _requirements = <String, List<PackRequirement>>{
+      ..._requirements,
+      key: lines,
+    });
+    PackRequirementStore.save(_requirements);
   }
 
   @override
@@ -141,10 +173,11 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   /// person's name when the pack is for one person. A name the person wrote
   /// is never replaced.
   void _syncName() {
-    if (!PackAutoName.mayReplace(_name.text, _autoName)) return;
     final loc = AppLocalizations.of(context)!;
     final shown = _shown();
     final purpose = ProofPackPurposes.activeOf(shown, _selected);
+    _syncNote(loc, purpose);
+    if (!PackAutoName.mayReplace(_name.text, _autoName)) return;
     final owner = ProofPackScope.valid(_records(), _scope);
     String? person;
     if (owner != null && owner.isNotEmpty) {
@@ -159,6 +192,17 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
     _autoName = next;
     _name.text = next ?? '';
     _options = _options.copyWith(name: _name.text);
+  }
+
+  /// Puts a line about what the pack holds in the note when a purpose is on,
+  /// and takes it out again when the purpose goes. A note the person wrote is
+  /// never replaced.
+  void _syncNote(AppLocalizations loc, PackPurpose? purpose) {
+    if (!PackAutoName.mayReplace(_note.text, _autoNote)) return;
+    final next = purpose == null ? null : ProofPackPurposes.noteFor(loc, purpose);
+    _autoNote = next;
+    _note.text = next ?? '';
+    _options = _options.copyWith(note: _note.text);
   }
 
   /// Makes the pack for [owner], or for everyone when null. A purpose that
@@ -207,6 +251,30 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
     if (chosen.isEmpty || _busy || !_lockReady) return;
     final options = _options.copyWith(name: _name.text, note: _note.text);
     final password = _lock ? _lockPassword.text : null;
+    final lines = _requirements[_requirementKey(all)] ?? const <PackRequirement>[];
+    if (PackRequirementCheck.problems(lines, all, _selected, DateTime.now()) >
+        0) {
+      final go = await showDialog<bool>(
+        context: context,
+        builder: (dialog) => AlertDialog(
+          title: Text(loc.packReqTitle),
+          content: Text(loc.packReqWarn),
+          actions: [
+            TextButton(
+              key: const Key('pack-req-warn-no'),
+              onPressed: () => Navigator.of(dialog).pop(false),
+              child: Text(loc.cancel),
+            ),
+            TextButton(
+              key: const Key('pack-req-warn-yes'),
+              onPressed: () => Navigator.of(dialog).pop(true),
+              child: Text(loc.packReqCreateAnyway),
+            ),
+          ],
+        ),
+      );
+      if (go != true || !mounted) return;
+    }
     setState(() => _busy = true);
     try {
       await ProofPackOptionsStore.save(options);
@@ -350,6 +418,17 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                               ..addAll(ids);
                             _syncName();
                           }),
+                        ),
+                        PackRequirementsSection(
+                          requirements:
+                              _requirements[_requirementKey(records)] ??
+                              const <PackRequirement>[],
+                          records: records,
+                          ticked: _selected,
+                          busy: _busy,
+                          onChanged: (lines) =>
+                              _setRequirements(_requirementKey(records), lines),
+                          onTick: (record) => _toggle(record, true),
                         ),
                         ProofPackRecordList(
                           records: records,

@@ -209,6 +209,28 @@ class ProofPackPurposes {
     return null;
   }
 
+  /// A plain line for the note that says what the pack holds, such as
+  /// "Documents for a visa application." It describes the records the purpose
+  /// ticks and claims nothing about what anyone requires.
+  static String noteFor(AppLocalizations loc, PackPurpose purpose) {
+    switch (purpose) {
+      case PackPurpose.travel:
+        return loc.packNoteTravel;
+      case PackPurpose.visa:
+        return loc.packNoteVisa;
+      case PackPurpose.vet:
+        return loc.packNoteVet;
+      case PackPurpose.vehicle:
+        return loc.packNoteVehicle;
+      case PackPurpose.medical:
+        return loc.packNoteMedical;
+      case PackPurpose.boarding:
+        return loc.packNoteBoarding;
+      case PackPurpose.expiring:
+        return loc.packNoteExpiring;
+    }
+  }
+
   static String label(AppLocalizations loc, PackPurpose purpose) {
     switch (purpose) {
       case PackPurpose.travel:
