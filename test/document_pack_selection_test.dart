@@ -1,12 +1,14 @@
-// Build 73: the Document pack record list has a search box, Select all and
-// Clear, groups by category, and rows that show provider, expiry and status.
-// The preset that hides photos and numbers is called "No photos or numbers".
+// The Document pack record list: a search box like the one on Records, Select
+// all and Clear, one list in name order, and rows that show provider, expiry
+// and status. The preset that hides photos and numbers is called "No photos or
+// numbers".
 
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/view/widgets/search_field.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -102,11 +104,19 @@ void main() {
       expect(ProofPackSelection.filter(records, 'nothing like this'), isEmpty);
     });
 
-    test('groups are in name order, with the records in name order inside', () {
-      final groups = ProofPackSelection.groups(_sample());
-      expect(groups.map((g) => g.key).toList(), <String>['Insurance', 'Travel']);
-      expect(groups[0].value.map((r) => r.name).toList(), <String>['Car policy', 'Health plan']);
-      expect(groups[1].value.map((r) => r.name).toList(), <String>['Passport', 'Passport', 'Secret']);
+    test('the records are one list in name order, whatever their category', () {
+      final ordered = ProofPackSelection.inNameOrder(_sample());
+      expect(
+        ordered.map((r) => r.name).toList(),
+        <String>['Car policy', 'Health plan', 'Passport', 'Passport', 'Secret'],
+      );
+    });
+
+    test('putting them in order leaves the list that was passed in alone', () {
+      final records = _sample();
+      final before = records.map((r) => r.id).toList();
+      ProofPackSelection.inNameOrder(records);
+      expect(records.map((r) => r.id).toList(), before);
     });
 
     test('Select all ticks what is shown and skips locked records', () {
@@ -115,11 +125,6 @@ void main() {
       expect(all, <String>{'a', 'b', 'c', 'd'});
       final some = ProofPackSelection.selectVisible(<String>{'e'}, ProofPackSelection.filter(records, 'passport'));
       expect(some, <String>{'e', 'c', 'd'});
-    });
-
-    test('the count per group counts only ticked records', () {
-      final records = _sample();
-      expect(ProofPackSelection.selectedIn(records, <String>{'a', 'c', 'zzz'}), 2);
     });
   });
 
@@ -133,15 +138,24 @@ void main() {
       expect(find.text('Passport'), findsNWidgets(2));
     });
 
-    testWidgets('records sit under their category with a ticked count', (tester) async {
+    testWidgets('the records are one list in name order with no heading above them', (tester) async {
       await _pump(tester);
-      expect(find.byKey(const Key('pack-group-Insurance')), findsOneWidget);
-      expect(find.byKey(const Key('pack-group-Travel')), findsOneWidget);
-      expect(find.text('0/2'), findsOneWidget);
-      expect(find.text('0/3'), findsOneWidget);
+      final headings = find.byWidgetPredicate((w) => '${w.key}'.contains('pack-group'));
+      expect(headings, findsNothing);
+      expect(find.text('0/2'), findsNothing);
+      double top(String id) => tester.getTopLeft(find.byKey(Key('pack-record-$id'))).dy;
+      // Car policy, Health plan, the two passports, then Secret.
+      expect(top('a'), lessThan(top('b')));
+      expect(top('b'), lessThan(top('c')));
+      expect(top('c'), lessThan(top('d')));
+      expect(top('d'), lessThan(top('e')));
+    });
+
+    testWidgets('ticking a record ticks only that record', (tester) async {
+      final state = await _pump(tester);
       await tester.tap(find.byKey(const Key('pack-record-a')));
       await tester.pump();
-      expect(find.text('1/2'), findsOneWidget);
+      expect(state.selected, <String>{'a'});
     });
 
     testWidgets('typing in the search box narrows the list', (tester) async {
@@ -150,10 +164,43 @@ void main() {
       await tester.pump();
       expect(find.text('Health plan'), findsOneWidget);
       expect(find.text('Car policy'), findsNothing);
-      expect(find.byKey(const Key('pack-group-Travel')), findsNothing);
       await tester.enterText(find.byKey(const Key('pack-search')), 'zzzz');
       await tester.pump();
       expect(find.text(en.globalSearchNoMatches), findsOneWidget);
+    });
+
+    testWidgets('the search box is the round one from Home and Records, and its X clears it', (tester) async {
+      await _pump(tester);
+      expect(find.byType(SearchField), findsOneWidget);
+      final field = tester.widget<TextField>(
+        find.descendant(of: find.byType(SearchField), matching: find.byType(TextField)),
+      );
+      final border = field.decoration!.border! as OutlineInputBorder;
+      expect(border.borderRadius, BorderRadius.circular(999));
+      expect(find.byIcon(Icons.close_rounded), findsNothing);
+
+      await tester.enterText(find.byKey(const Key('pack-search')), 'momentum');
+      await tester.pump();
+      expect(find.text('Car policy'), findsNothing);
+      expect(find.byIcon(Icons.close_rounded), findsOneWidget);
+
+      await tester.tap(find.byIcon(Icons.close_rounded));
+      await tester.pump();
+      expect(find.text('Car policy'), findsOneWidget);
+      expect(find.text('Health plan'), findsOneWidget);
+      expect(find.byIcon(Icons.close_rounded), findsNothing);
+    });
+
+    testWidgets('a search that is cleared keeps what was ticked', (tester) async {
+      final state = await _pump(tester);
+      await tester.tap(find.byKey(const Key('pack-record-b')));
+      await tester.pump();
+      await tester.enterText(find.byKey(const Key('pack-search')), 'passport');
+      await tester.pump();
+      await tester.tap(find.byIcon(Icons.close_rounded));
+      await tester.pump();
+      expect(state.selected, <String>{'b'});
+      expect(find.byKey(const Key('pack-record-a')), findsOneWidget);
     });
 
     testWidgets('Select all then Clear', (tester) async {

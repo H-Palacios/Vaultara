@@ -4,16 +4,16 @@ import 'package:vaultara/core/data/item_lifecycle_manager.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
+import 'package:vaultara/core/view/widgets/search_field.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
-import 'package:vaultara/features/tools/view/proof_pack_text_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// The records to choose from on the Document pack screen: a search box,
-/// Select all and Clear, one chip per person, and the records grouped by
-/// category. Each record shows its provider, its expiry date and its status,
+/// Select all and Clear, one chip per person, and the records in one list in
+/// name order. Each record shows its provider, its expiry date and its status,
 /// so two records with the same name can still be told apart.
 class ProofPackRecordList extends StatefulWidget {
   final List<TrackedItem> records;
@@ -54,20 +54,17 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
     final scheme = Theme.of(context).colorScheme;
     final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final visible = ProofPackSelection.filter(widget.records, _query.text);
-    final groups = ProofPackSelection.groups(visible);
+    final shown = ProofPackSelection.inNameOrder(visible);
     final holders = ProofPackSelection.holders(widget.records);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        ProofPackTextField(
-          fieldKey: const Key('pack-search'),
+        SearchField(
+          key: const Key('pack-search'),
           controller: _query,
-          label: loc.searchRecords,
-          hint: loc.searchRecords,
-          icon: Icons.search_rounded,
-          maxLength: 60,
-          onChanged: (_) => setState(() {}),
+          hintText: loc.searchRecords,
+          onChanged: () => setState(() {}),
         ),
         const SizedBox(height: 4),
         Row(
@@ -118,42 +115,10 @@ class _ProofPackRecordListState extends State<ProofPackRecordList> {
               style: TextStyle(color: scheme.onSurfaceVariant),
             ),
           ),
-        for (final group in groups) ...[
-          if (group.key.isNotEmpty)
-            Padding(
-              key: Key('pack-group-${group.key}'),
-              padding: const EdgeInsets.fromLTRB(6, 14, 6, 6),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      group.key,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
-                        fontSize: 12.5,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: 0.4,
-                        color: scheme.onSurfaceVariant,
-                      ),
-                    ),
-                  ),
-                  Text(
-                    '${ProofPackSelection.selectedIn(group.value, widget.selected)}'
-                    '/${group.value.length}',
-                    style: TextStyle(
-                      fontSize: 12.5,
-                      fontWeight: FontWeight.w700,
-                      color: scheme.onSurfaceVariant,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          for (final record in group.value) ...[
-            _row(context, loc, scheme, format, record),
-            const SizedBox(height: 8),
-          ],
+        const SizedBox(height: 8),
+        for (final record in shown) ...[
+          _row(context, loc, scheme, format, record),
+          const SizedBox(height: 8),
         ],
       ],
     );

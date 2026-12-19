@@ -84,25 +84,16 @@ class ProofPackSelection {
     ];
   }
 
-  /// The records grouped by category, groups in name order and records in
-  /// name order within each group.
-  static List<MapEntry<String, List<TrackedItem>>> groups(
-    List<TrackedItem> records,
-  ) {
-    final byLabel = <String, List<TrackedItem>>{};
-    for (final r in records) {
-      byLabel.putIfAbsent(r.categoryLabel.trim(), () => <TrackedItem>[]).add(r);
-    }
-    final list = byLabel.entries.toList()
-      ..sort((a, b) => a.key.toLowerCase().compareTo(b.key.toLowerCase()));
-    for (final e in list) {
-      e.value.sort(
-        (a, b) =>
-            PackNames.of(a).toLowerCase().compareTo(PackNames.of(b).toLowerCase()),
-      );
-    }
-    return list;
-  }
+  /// The records in the order they are listed: by the name people read, so
+  /// "Cooper's Rabies Vaccination" sorts under C. Records with the same name
+  /// come soonest to expire first, so the order never changes between looks.
+  static List<TrackedItem> inNameOrder(List<TrackedItem> records) =>
+      List<TrackedItem>.of(records)..sort((a, b) {
+        final byName = PackNames.of(a).toLowerCase().compareTo(
+          PackNames.of(b).toLowerCase(),
+        );
+        return byName != 0 ? byName : a.expiryDate.compareTo(b.expiryDate);
+      });
 
   /// Ticks every shown record that can be ticked in one go. Locked records
   /// are left for the user to unlock and tick themselves.
@@ -114,8 +105,4 @@ class ProofPackSelection {
     for (final r in visible)
       if (r.id != null && !r.locked) r.id!,
   };
-
-  /// How many of [records] are ticked.
-  static int selectedIn(Iterable<TrackedItem> records, Set<String> selected) =>
-      records.where((r) => r.id != null && selected.contains(r.id)).length;
 }
