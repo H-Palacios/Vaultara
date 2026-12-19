@@ -36,14 +36,15 @@ TrackedItem _rec(String id, String name) => TrackedItem(
 
 void main() {
   group('The rules for the password', () {
-    test('six to thirty-two letters, numbers and symbols are fine', () {
-      for (final ok in ['abcdef', 'Abc123', 'x' * 32, 'p@ss-w0rd!', '123456']) {
+    test('ten to thirty-two letters, numbers and symbols are fine', () {
+      for (final ok in ['abcdefghij', 'Abc123Xyz9', 'x' * 32, 'p@ss-w0rd!', '1234567890']) {
         expect(PackPassword.problem(ok), isNull, reason: ok);
         expect(PackPassword.isValid(ok), isTrue, reason: ok);
       }
     });
 
-    test('fewer than six characters is too short, and so is nothing', () {
+    test('fewer than ten characters is too short, and so is nothing', () {
+      expect(PackPassword.problem('abcdefghi'), PackPasswordProblem.tooShort);
       expect(PackPassword.problem('abcde'), PackPasswordProblem.tooShort);
       expect(PackPassword.problem(''), PackPasswordProblem.tooShort);
     });
@@ -118,7 +119,7 @@ void main() {
       await tester.pump();
       expect(deco().errorText, en.proofPackLockRule);
 
-      await tester.enterText(find.byKey(const Key('pack-lock-password')), 'abcdef');
+      await tester.enterText(find.byKey(const Key('pack-lock-password')), 'abcdefghij');
       await tester.pump();
       expect(deco().errorText, isNull);
     });
@@ -269,10 +270,11 @@ void main() {
     });
 
     testWidgets('with a password it is locked, in the older layout', (tester) async {
-      final text = latin1.decode(await build(tester, password: 'secret12'));
+      final text = latin1.decode(await build(tester, password: 'secret12345'));
       expect(text.startsWith('%PDF-1.4'), isTrue);
       expect(text, contains('/Encrypt'));
-      expect(text, contains('/AESV2'));
+      expect(text, contains('/AESV3'));
+      expect(text, isNot(contains('/AESV2')));
       expect(text, isNot(contains('/ObjStm')));
     });
 
@@ -281,7 +283,7 @@ void main() {
           RegExp(r'/Type\s*/Page(?![a-z])').allMatches(latin1.decode(b)).length;
       final records = [for (var i = 0; i < 40; i++) _rec('r$i', 'Record number $i')];
       final open = await build(tester, records: records);
-      final locked = await build(tester, password: 'secret12', records: records);
+      final locked = await build(tester, password: 'secret12345', records: records);
       expect(pages(locked), pages(open));
       expect(pages(open), greaterThan(0));
     });

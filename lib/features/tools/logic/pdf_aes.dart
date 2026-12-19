@@ -1,14 +1,20 @@
 import 'dart:typed_data';
 
-/// AES with a 128-bit key in CBC mode, the way a PDF stores a locked page:
-/// 16 random bytes first, then the data padded to a whole number of blocks.
+/// AES in CBC mode with a 128-bit or a 256-bit key, written for the PDF lock.
 /// It only encrypts, because the app never has to open a locked PDF.
 ///
 /// The PDF library has a hook for locking a file but no lock of its own, and
-/// the hook is not async, so the lock is written here with 32-bit lookup
-/// tables to stay fast on files with photos.
-class PdfAes128 {
-  const PdfAes128._();
+/// the hook is not async, so the cipher is written here with 32-bit lookup
+/// tables to stay fast on files with photos. The key is expanded once when
+/// the object is made, so one object can lock every part of a file.
+class PdfAes {
+  final Uint32List _roundKeys;
+  final int _rounds;
+
+  /// [key] is 16 bytes (AES-128) or 32 bytes (AES-256).
+  PdfAes(List<int> key)
+    : _rounds = key.length == 16 ? 10 : 14,
+      _roundKeys = _expand(key);
 
   static final Uint8List _sbox = Uint8List.fromList(const <int>[
     0x63, 0x7c, 0x77, 0x7b, 0xf2, 0x6b, 0x6f, 0xc5, 0x30, 0x01, 0x67, 0x2b, 0xfe, 0xd7, 0xab, 0x76,
@@ -27,6 +33,7 @@ class PdfAes128 {
     0x70, 0x3e, 0xb5, 0x66, 0x48, 0x03, 0xf6, 0x0e, 0x61, 0x35, 0x57, 0xb9, 0x86, 0xc1, 0x1d, 0x9e,
     0xe1, 0xf8, 0x98, 0x11, 0x69, 0xd9, 0x8e, 0x94, 0x9b, 0x1e, 0x87, 0xe9, 0xce, 0x55, 0x28, 0xdf,
     0x8c, 0xa1, 0x89, 0x0d, 0xbf, 0xe6, 0x42, 0x68, 0x41, 0x99, 0x2d, 0x0f, 0xb0, 0x54, 0xbb, 0x16,
+  
   ]);
 
   static int _xtime(int a) =>
@@ -50,28 +57,34 @@ class PdfAes128 {
     return t;
   }
 
+  static int _subWord(int t) =>
+      (_sbox[t >> 24] << 24) |
+      (_sbox[(t >> 16) & 255] << 16) |
+      (_sbox[(t >> 8) & 255] << 8) |
+      _sbox[t & 255];
+
+  static int _rotWord(int t) => ((t << 8) | (t >> 24)) & 0xFFFFFFFF;
+
   static Uint32List _expand(List<int> key) {
-    final w = Uint32List(44);
-    for (var i = 0; i < 4; i++) {
-      w[i] =
-          (key[4 * i] << 24) |
-          (key[4 * i + 1] << 16) |
-          (key[4 * i + 2] << 8) |
-          key[4 * i + 3];
+    if (key.length != 16 && key.length != 32) {
+      throw ArgumentError('The key must be 16 or 32 bytes.');
+    }
+    final nk = key.length ~/ 4;
+    final rounds = nk + 6;
+    final w = Uint32List(4 * (rounds + 1));
+    for (var i = 0; i < nk; i++) {
+      w[i] = _word(key, 4 * i);
     }
     var rcon = 1;
-    for (var i = 4; i < 44; i++) {
+    for (var i = nk; i < w.length; i++) {
       var t = w[i - 1];
-      if (i % 4 == 0) {
-        t =
-            ((_sbox[(t >> 16) & 255] << 24) |
-                (_sbox[(t >> 8) & 255] << 16) |
-                (_sbox[t & 255] << 8) |
-                _sbox[t >> 24]) ^
-            (rcon << 24);
+      if (i % nk == 0) {
+        t = _subWord(_rotWord(t)) ^ (rcon << 24);
         rcon = _xtime(rcon);
+      } else if (nk > 6 && i % nk == 4) {
+        t = _subWord(t);
       }
-      w[i] = w[i - 4] ^ t;
+      w[i] = w[i - nk] ^ t;
     }
     return w;
   }
@@ -86,19 +99,17 @@ class PdfAes128 {
     out[at + 3] = word & 255;
   }
 
-  /// [iv] (16 bytes) followed by [data] encrypted with [key] (16 bytes) in CBC
-  /// mode with PKCS#7 padding.
-  static Uint8List encryptCbc(List<int> key, List<int> iv, List<int> data) {
-    if (key.length != 16) throw ArgumentError('The key must be 16 bytes.');
+  /// [data] encrypted in CBC mode with no padding and no IV in front. The
+  /// length of [data] must be a whole number of 16-byte blocks. The PDF
+  /// standard uses this to work out its check values and to hide the key.
+  Uint8List encryptCbcRaw(List<int> iv, List<int> data) {
     if (iv.length != 16) throw ArgumentError('The IV must be 16 bytes.');
-    final rk = _expand(key);
-    final pad = 16 - data.length % 16;
-    final total = data.length + pad;
-    final padded = Uint8List(total)
-      ..setRange(0, data.length, data)
-      ..fillRange(data.length, total, pad);
-    final out = Uint8List(16 + total)..setRange(0, 16, iv);
-
+    if (data.length % 16 != 0) {
+      throw ArgumentError('The data must be whole 16-byte blocks.');
+    }
+    final out = Uint8List(data.length);
+    final rk = _roundKeys;
+    final rounds = _rounds;
     var c0 = _word(iv, 0);
     var c1 = _word(iv, 4);
     var c2 = _word(iv, 8);
@@ -108,13 +119,14 @@ class PdfAes128 {
     final te2 = _te2;
     final te3 = _te3;
     final sb = _sbox;
+    final last = 4 * rounds;
 
-    for (var off = 0; off < total; off += 16) {
-      var s0 = _word(padded, off) ^ c0 ^ rk[0];
-      var s1 = _word(padded, off + 4) ^ c1 ^ rk[1];
-      var s2 = _word(padded, off + 8) ^ c2 ^ rk[2];
-      var s3 = _word(padded, off + 12) ^ c3 ^ rk[3];
-      for (var r = 1; r < 10; r++) {
+    for (var off = 0; off < data.length; off += 16) {
+      var s0 = _word(data, off) ^ c0 ^ rk[0];
+      var s1 = _word(data, off + 4) ^ c1 ^ rk[1];
+      var s2 = _word(data, off + 8) ^ c2 ^ rk[2];
+      var s3 = _word(data, off + 12) ^ c3 ^ rk[3];
+      for (var r = 1; r < rounds; r++) {
         final t0 =
             te0[s0 >> 24] ^
             te1[(s1 >> 16) & 255] ^
@@ -149,30 +161,45 @@ class PdfAes128 {
               (sb[(s1 >> 16) & 255] << 16) |
               (sb[(s2 >> 8) & 255] << 8) |
               sb[s3 & 255]) ^
-          rk[40];
+          rk[last];
       c1 =
           ((sb[s1 >> 24] << 24) |
               (sb[(s2 >> 16) & 255] << 16) |
               (sb[(s3 >> 8) & 255] << 8) |
               sb[s0 & 255]) ^
-          rk[41];
+          rk[last + 1];
       c2 =
           ((sb[s2 >> 24] << 24) |
               (sb[(s3 >> 16) & 255] << 16) |
               (sb[(s0 >> 8) & 255] << 8) |
               sb[s1 & 255]) ^
-          rk[42];
+          rk[last + 2];
       c3 =
           ((sb[s3 >> 24] << 24) |
               (sb[(s0 >> 16) & 255] << 16) |
               (sb[(s1 >> 8) & 255] << 8) |
               sb[s2 & 255]) ^
-          rk[43];
-      _put(out, 16 + off, c0);
-      _put(out, 16 + off + 4, c1);
-      _put(out, 16 + off + 8, c2);
-      _put(out, 16 + off + 12, c3);
+          rk[last + 3];
+      _put(out, off, c0);
+      _put(out, off + 4, c1);
+      _put(out, off + 8, c2);
+      _put(out, off + 12, c3);
     }
     return out;
+  }
+
+  /// [iv] (16 bytes) followed by [data] encrypted in CBC mode with PKCS#7
+  /// padding: the way a PDF stores a locked string or stream.
+  Uint8List encryptCbc(List<int> iv, List<int> data) {
+    if (iv.length != 16) throw ArgumentError('The IV must be 16 bytes.');
+    final pad = 16 - data.length % 16;
+    final total = data.length + pad;
+    final padded = Uint8List(total)
+      ..setRange(0, data.length, data)
+      ..fillRange(data.length, total, pad);
+    final body = encryptCbcRaw(iv, padded);
+    return Uint8List(16 + total)
+      ..setRange(0, 16, iv)
+      ..setRange(16, 16 + total, body);
   }
 }

@@ -3,11 +3,13 @@ enum PackPasswordProblem { tooShort, tooLong, badCharacter }
 
 /// The rules for the password that locks a Document pack PDF. It is kept to
 /// plain letters, numbers and symbols without accents or spaces, so every PDF
-/// viewer on every phone and computer opens the file with it.
+/// viewer on every phone and computer opens the file with it. It has to be at
+/// least ten characters, because a file can be copied and guessed at for as
+/// long as someone likes, and a short password falls to that.
 class PackPassword {
   const PackPassword._();
 
-  static const int minLength = 6;
+  static const int minLength = 10;
   static const int maxLength = 32;
 
   /// What is wrong with [text], or null when it can be used.

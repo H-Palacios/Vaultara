@@ -1,25 +1,44 @@
+import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:crypto/crypto.dart' show md5;
-import 'package:vaultara/features/tools/logic/pdf_rc4.dart';
+import 'package:crypto/crypto.dart' show sha256, sha384, sha512;
+import 'package:vaultara/features/tools/logic/pdf_aes.dart';
 
-/// The numbers a locked PDF is built from, worked out the way the PDF
-/// standard says (version 4, AES with a 128-bit key): the two check values
-/// stored in the file, the key for the whole file, and the key for each
-/// object in it. Nothing here touches the PDF library, so each part can be
-/// checked on its own against known answers.
+/// Gives [count] random bytes.
+typedef RandomBytes = Uint8List Function(int count);
+
+/// The numbers a locked PDF is built from, worked out the way the PDF 2.0
+/// standard says (version 5, revision 6, AES with a 256-bit key): a new random
+/// key for the whole file, the check values and the hidden copies of that key
+/// that the password opens, and the permission block. The password goes
+/// through a slow hash of at least 64 rounds, so every guess costs far more
+/// than it did in the older layouts. Nothing here touches the PDF library, so
+/// each part can be checked on its own against known answers.
 class PdfLockKeys {
   /// The file may be opened, printed and copied by anyone who has the
   /// password. These are the permission bits the standard calls "all".
   static const int allPermissions = -4;
 
-  /// The owner check value stored in the file (32 bytes).
+  /// The most bytes of a password the standard looks at.
+  static const int maxPasswordBytes = 127;
+
+  /// The owner check value stored in the file (/O, 48 bytes).
   final Uint8List ownerEntry;
 
-  /// The user check value stored in the file (32 bytes).
+  /// The user check value stored in the file (/U, 48 bytes).
   final Uint8List userEntry;
 
-  /// The key for the whole file (16 bytes).
+  /// The file key hidden for the owner password (/OE, 32 bytes).
+  final Uint8List ownerKeyEntry;
+
+  /// The file key hidden for the user password (/UE, 32 bytes).
+  final Uint8List userKeyEntry;
+
+  /// The permission block (/Perms, 16 bytes).
+  final Uint8List permissionsEntry;
+
+  /// The key for the whole file (32 bytes). Every string and stream is locked
+  /// with it directly.
   final Uint8List fileKey;
 
   final int permissions;
@@ -27,105 +46,134 @@ class PdfLockKeys {
   const PdfLockKeys._({
     required this.ownerEntry,
     required this.userEntry,
+    required this.ownerKeyEntry,
+    required this.userKeyEntry,
+    required this.permissionsEntry,
     required this.fileKey,
     required this.permissions,
   });
 
-  static const List<int> _padding = <int>[
-    0x28, 0xBF, 0x4E, 0x5E, 0x4E, 0x75, 0x8A, 0x41, 0x64, 0x00, 0x4E, 0x56, //
-    0xFF, 0xFA, 0x01, 0x08, 0x2E, 0x2E, 0x00, 0xB6, 0xD0, 0x68, 0x3E, 0x80,
-    0x2F, 0x0C, 0xA9, 0xFE, 0x64, 0x53, 0x69, 0x7A,
-  ];
-
   /// The keys for a file opened with [userPassword]. The owner password is
-  /// the same unless one is given. [documentId] is the id written in the
-  /// PDF's trailer.
+  /// the same unless one is given. [randomBytes] gives the random file key and
+  /// salts; it is only replaced in tests.
   factory PdfLockKeys.from({
     required String userPassword,
     String? ownerPassword,
-    required List<int> documentId,
     int permissions = allPermissions,
+    RandomBytes? randomBytes,
   }) {
-    final user = _padded(_latin1(userPassword));
-    final owner = _padded(_latin1(ownerPassword ?? userPassword));
+    final random = randomBytes ?? _secureBytes;
+    final user = _passwordBytes(userPassword);
+    final owner = _passwordBytes(ownerPassword ?? userPassword);
 
-    // The owner entry: the padded user password, run through RC4 20 times
-    // with keys made from the owner password.
-    var h = md5.convert(owner).bytes;
-    for (var i = 0; i < 50; i++) {
-      h = md5.convert(h).bytes;
-    }
-    final ownerKey = h.sublist(0, 16);
-    var o = Uint8List.fromList(user);
-    for (var i = 0; i < 20; i++) {
-      o = PdfRc4.transform(_xorKey(ownerKey, i), o);
-    }
+    final fileKey = random(32);
+    final userValidation = random(8);
+    final userKeySalt = random(8);
+    final ownerValidation = random(8);
+    final ownerKeySalt = random(8);
+    final spare = random(4);
+    final none = Uint8List(0);
+    final zeroIv = Uint8List(16);
 
-    // The key for the file.
-    final seed = <int>[
-      ...user,
-      ...o,
-      permissions & 255,
-      (permissions >> 8) & 255,
-      (permissions >> 16) & 255,
-      (permissions >> 24) & 255,
-      ...documentId,
-    ];
-    var k = md5.convert(seed).bytes;
-    for (var i = 0; i < 50; i++) {
-      k = md5.convert(k.sublist(0, 16)).bytes;
-    }
-    final fileKey = Uint8List.fromList(k.sublist(0, 16));
+    // The user entry: a check value for the password, then the two salts.
+    final userEntry = Uint8List.fromList(<int>[
+      ...hash(user, userValidation, none),
+      ...userValidation,
+      ...userKeySalt,
+    ]);
+    final userKeyEntry = PdfAes(
+      hash(user, userKeySalt, none),
+    ).encryptCbcRaw(zeroIv, fileKey);
 
-    // The user entry: a fixed text and the document id, run through RC4 20
-    // times with keys made from the file key, then 16 bytes of zeros.
-    var u = PdfRc4.transform(
-      fileKey,
-      md5.convert(<int>[..._padding, ...documentId]).bytes,
-    );
-    for (var i = 1; i < 20; i++) {
-      u = PdfRc4.transform(_xorKey(fileKey, i), u);
+    // The owner entry works the same way, and also covers the user entry.
+    final ownerEntry = Uint8List.fromList(<int>[
+      ...hash(owner, ownerValidation, userEntry),
+      ...ownerValidation,
+      ...ownerKeySalt,
+    ]);
+    final ownerKeyEntry = PdfAes(
+      hash(owner, ownerKeySalt, userEntry),
+    ).encryptCbcRaw(zeroIv, fileKey);
+
+    // The permission block lets a viewer see that the entries were not
+    // changed: the permission bits, a flag that the metadata is locked, a
+    // marker and four spare bytes, locked with the file key.
+    final block = Uint8List(16);
+    final bits = permissions & 0xFFFFFFFF;
+    for (var i = 0; i < 4; i++) {
+      block[i] = (bits >> (8 * i)) & 255;
+      block[4 + i] = 255;
     }
-    final userEntry = Uint8List(32)..setRange(0, 16, u);
+    block[8] = 0x54; // T: the metadata is locked too
+    block[9] = 0x61; // a
+    block[10] = 0x64; // d
+    block[11] = 0x62; // b
+    block.setRange(12, 16, spare);
+    final permissionsEntry = PdfAes(fileKey).encryptCbcRaw(zeroIv, block);
 
     return PdfLockKeys._(
-      ownerEntry: o,
+      ownerEntry: ownerEntry,
       userEntry: userEntry,
+      ownerKeyEntry: ownerKeyEntry,
+      userKeyEntry: userKeyEntry,
+      permissionsEntry: permissionsEntry,
       fileKey: fileKey,
       permissions: permissions,
     );
   }
 
-  /// The key for one object of the file: its own number mixed into the key
-  /// for the whole file, so no two objects share a key.
-  Uint8List objectKey(int number, int generation) {
-    final mixed = <int>[
-      ...fileKey,
-      number & 255,
-      (number >> 8) & 255,
-      (number >> 16) & 255,
-      generation & 255,
-      (generation >> 8) & 255,
-      0x73, 0x41, 0x6C, 0x54, // "sAlT": marks the key as an AES key
-    ];
-    return Uint8List.fromList(md5.convert(mixed).bytes.sublist(0, 16));
+  /// The slow hash the standard calls algorithm 2.B. At least 64 rounds, each
+  /// one locking a long repeat of the password with AES and then hashing the
+  /// result with SHA-256, SHA-384 or SHA-512, whichever the lock itself picks.
+  /// It stops after the first round past 64 where the last byte allows it.
+  static Uint8List hash(List<int> password, List<int> salt, List<int> udata) {
+    var k = Uint8List.fromList(
+      sha256.convert(<int>[...password, ...salt, ...udata]).bytes,
+    );
+    var round = 0;
+    Uint8List e = Uint8List(1);
+    while (round < 64 || e.last > round - 32) {
+      final unit = <int>[...password, ...k, ...udata];
+      final repeated = Uint8List(unit.length * 64);
+      for (var n = 0; n < 64; n++) {
+        repeated.setRange(n * unit.length, (n + 1) * unit.length, unit);
+      }
+      e = PdfAes(
+        k.sublist(0, 16),
+      ).encryptCbcRaw(k.sublist(16, 32), repeated);
+      var sum = 0;
+      for (var n = 0; n < 16; n++) {
+        sum += e[n];
+      }
+      final next = switch (sum % 3) {
+        0 => sha256.convert(e).bytes,
+        1 => sha384.convert(e).bytes,
+        _ => sha512.convert(e).bytes,
+      };
+      k = Uint8List.fromList(next);
+      round++;
+    }
+    return Uint8List.fromList(k.sublist(0, 32));
   }
 
-  static List<int> _xorKey(List<int> key, int mask) => <int>[
-    for (final b in key) b ^ mask,
-  ];
-
-  static List<int> _padded(List<int> password) {
-    final out = <int>[...password, ..._padding];
-    return out.sublist(0, 32);
-  }
-
-  static List<int> _latin1(String text) {
+  static Uint8List _passwordBytes(String text) {
     for (final unit in text.codeUnits) {
-      if (unit > 255) {
-        throw ArgumentError('The password must use only Latin-1 characters.');
+      if (unit < 0x21 || unit > 0x7E) {
+        throw ArgumentError(
+          'The password must use only letters, numbers and symbols.',
+        );
       }
     }
-    return text.codeUnits;
+    final bytes = Uint8List.fromList(text.codeUnits);
+    return bytes.length <= maxPasswordBytes
+        ? bytes
+        : Uint8List.fromList(bytes.sublist(0, maxPasswordBytes));
+  }
+
+  static Uint8List _secureBytes(int count) {
+    final random = Random.secure();
+    return Uint8List.fromList(
+      List<int>.generate(count, (_) => random.nextInt(256)),
+    );
   }
 }
