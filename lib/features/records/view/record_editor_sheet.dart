@@ -17,6 +17,7 @@ import 'package:vaultara/core/util/short_date.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/records/logic/record_defaults.dart';
+import 'package:vaultara/features/records/logic/record_identity_edit.dart';
 import 'package:vaultara/features/records/logic/record_match.dart';
 import 'package:vaultara/features/records/view/record_editor_launcher.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
@@ -53,7 +54,6 @@ import 'package:vaultara/features/records/view/editor/editor_expiry_help.dart';
 import 'package:vaultara/features/scan/logic/document_names.dart';
 import 'package:vaultara/features/scan/services/document_reader.dart';
 import 'package:vaultara/features/scan/view/scan_review_banner.dart';
-import 'package:vaultara/core/util/input_validator.dart';
 import 'package:vaultara/features/records/logic/expiry_dates.dart';
 import 'package:vaultara/features/records/view/editor/editor_category_group_fields.dart';
 import 'package:vaultara/features/records/view/editor/editor_free_limit_banner.dart';
@@ -1095,7 +1095,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     Navigator.pop(context);
   }
 
-  Future<String?> _askDuplicate(TrackedItem existing) {
+  Future<String?> _askDuplicate(TrackedItem existing, {bool canUpdate = true}) {
     final loc = AppLocalizations.of(context)!;
     return showDialog<String>(
       context: context,
@@ -1122,15 +1122,23 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
             onPressed: () => Navigator.pop(dialogContext, 'cancel'),
             child: Text(loc.cancel),
           ),
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, 'keep'),
-            child: Text(loc.duplicateKeepBoth),
-          ),
-          FilledButton(
-            autofocus: true,
-            onPressed: () => Navigator.pop(dialogContext, 'update'),
-            child: Text(loc.duplicateUpdateExisting),
-          ),
+          if (canUpdate)
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, 'keep'),
+              child: Text(loc.duplicateKeepBoth),
+            )
+          else
+            FilledButton(
+              autofocus: true,
+              onPressed: () => Navigator.pop(dialogContext, 'keep'),
+              child: Text(loc.duplicateKeepBoth),
+            ),
+          if (canUpdate)
+            FilledButton(
+              autofocus: true,
+              onPressed: () => Navigator.pop(dialogContext, 'update'),
+              child: Text(loc.duplicateUpdateExisting),
+            ),
         ],
       ),
     );
@@ -1538,21 +1546,31 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     _clearErrorsOnInput();
     saveError = null;
 
-    final formattedName = normaliseTitleCase(nameController.text);
+    final draft = widget.initialInput;
+    final formattedName = draft == null
+        ? normaliseTitleCase(nameController.text)
+        : RecordIdentityEdit.nameToSave(
+            typed: nameController.text,
+            original: draft.name,
+            format: normaliseTitleCase,
+          );
 
-    if (!isEditMode) {
-      categoryError = selectedCategoryKey == null
-          ? loc.editorErrorCategory
-          : null;
-      subcategoryError = selectedSubcategory == null
-          ? loc.editorErrorGroup
-          : null;
-      nameError = formattedName.trim().isEmpty
-          ? loc.recordEditorErrorName
-          : !InputValidator.hasLetterOrNumber(formattedName)
-          ? loc.recordNameNeedsLetter
-          : null;
-    }
+    categoryError = selectedCategoryKey == null
+        ? loc.editorErrorCategory
+        : null;
+    subcategoryError =
+        RecordIdentityEdit.needsGroupChoice(
+          editing: isEditMode,
+          selectedCategoryKey: selectedCategoryKey,
+          originalCategoryKey: draft?.categoryKey ?? '',
+          selectedGroup: selectedSubcategory,
+        )
+        ? loc.editorErrorGroup
+        : null;
+    // A name that was not touched is not checked again.
+    nameError = draft != null && formattedName == draft.name
+        ? null
+        : _nameErrorText(loc, RecordIdentityEdit.problemWith(formattedName));
 
     if (expiryDate == null) {
       expiryError = loc.editorErrorExpiry;
@@ -1569,23 +1587,11 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       return;
     }
 
-    if (!isEditMode && selectedSubcategory != null) {
-      final TrackedItem? existing = RecordMatch.duplicateOf(
-        name: formattedName,
-        groupKey: selectedSubcategory!,
-        holderId: holderId,
-        anyGroup: true,
-      );
-      if (existing != null && existing.id != _declinedMatchId) {
-        final choice = await _askDuplicate(existing);
-        if (!mounted) return;
-        if (choice == 'update') {
-          await _openExistingForEdit(existing);
-          return;
-        }
-        if (choice != 'keep') return;
-      }
-    }
+    final String groupForSave = RecordIdentityEdit.groupToSave(
+      selected: selectedSubcategory,
+      original: draft?.subcategoryName ?? '',
+    );
+    if (!await _confirmNotDuplicate(formattedName, groupForSave)) return;
 
     setState(() => isSaving = true);
 
@@ -1595,12 +1601,11 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     try {
       await widget.onSave(
         RecordInput(
-          name: isEditMode ? widget.initialInput!.name : formattedName,
+          name: formattedName,
           expiryDate: DateUtils.dateOnly(expiryDate!),
           categoryKey: ck,
           categoryLabel: cl,
-          subcategoryName:
-              selectedSubcategory ?? widget.initialInput?.subcategoryName ?? '',
+          subcategoryName: groupForSave,
           notes: notesController.text.trim().isEmpty
               ? null
               : notesController.text.trim(),
@@ -1650,12 +1655,56 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     if (!mounted) return;
 
     if (isEditMode) {
-      ActionFeedbackSnackbar.showUpdated(context, widget.initialInput!.name);
+      ActionFeedbackSnackbar.showUpdated(context, formattedName);
     } else {
       ActionFeedbackSnackbar.showAdded(context, formattedName);
     }
 
     Navigator.pop(context);
+  }
+
+  String? _nameErrorText(AppLocalizations loc, NameProblem problem) {
+    switch (problem) {
+      case NameProblem.none:
+        return null;
+      case NameProblem.empty:
+        return loc.recordEditorErrorName;
+      case NameProblem.needsLetter:
+        return loc.recordNameNeedsLetter;
+    }
+  }
+
+  /// Asks what to do when this record would be a copy of another one, and
+  /// says whether saving should go on. A new record can update the one that
+  /// is there; a record being edited can only be kept next to it, because
+  /// opening the other one would throw this edit away.
+  Future<bool> _confirmNotDuplicate(String name, String groupKey) async {
+    final TrackedItem? edited = widget.editedRecord;
+    if (isEditMode &&
+        (edited == null ||
+            !RecordIdentityEdit.needsDuplicateCheck(
+              record: edited,
+              name: name,
+              groupKey: groupKey,
+              holderId: holderId,
+            ))) {
+      return true;
+    }
+    final TrackedItem? existing = RecordMatch.duplicateOf(
+      name: name,
+      groupKey: groupKey,
+      holderId: holderId,
+      anyGroup: true,
+      excludeId: edited?.id,
+    );
+    if (existing == null || existing.id == _declinedMatchId) return true;
+    final choice = await _askDuplicate(existing, canUpdate: !isEditMode);
+    if (!mounted) return false;
+    if (choice == 'update') {
+      await _openExistingForEdit(existing);
+      return false;
+    }
+    return choice == 'keep';
   }
 
   /// Scrolls to the first field with an error and puts the cursor in the name
@@ -2025,14 +2074,17 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
                                 ),
                                 const SizedBox(height: 12),
                               ],
-                              if (!isEditMode) ...[
+                              ...[
                                 EditorCategoryGroupFields(
                                   categoryFieldKey: categoryFieldKey,
                                   subcategoryFieldKey: subcategoryFieldKey,
                                   nameFieldKey: nameFieldKey,
                                   categories: categories,
                                   subcategories: subcategories,
-                                  selectedCategoryKey: selectedCategoryKey,
+                                  selectedCategoryKey:
+                                      categories.contains(selectedCategoryKey)
+                                      ? selectedCategoryKey
+                                      : null,
                                   selectedSubcategory: selectedSubcategory,
                                   categoryLabelFor: (key) =>
                                       _categoryLabelForKey(context, key),

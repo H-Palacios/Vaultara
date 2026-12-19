@@ -2,6 +2,7 @@ import 'package:vaultara/features/reminders/view/notification_ask_sheet.dart';
 import 'package:vaultara/features/security/logic/reference_cipher.dart';
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/records/data/models/record_input.dart';
+import 'package:vaultara/features/records/logic/record_identity_edit.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/records/view/record_editor_sheet.dart';
@@ -62,7 +63,7 @@ Future<void> openRecordEditor({
       assigneeUid: record.assigneeUid,
     ),
     onSave: (draft) async {
-      final updated = record.copyWith(
+      final updated = RecordIdentityEdit.apply(record, draft).copyWith(
         expiryDate: DateUtils.dateOnly(draft.expiryDate),
         notes: draft.notes,
         clearNotes: draft.notes == null,

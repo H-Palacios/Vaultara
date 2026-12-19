@@ -14,14 +14,20 @@ class RecordMatch {
   static String _compact(String value) =>
       value.replaceAll(RegExp(r'[\s\-]'), '').toUpperCase();
 
+  /// True when two names are the same name: capitals, spaces and the number
+  /// of spaces do not matter.
+  static bool sameName(String a, String b) => _name(a) == _name(b);
+
   /// A record with the same name for the same person. With [anyGroup] it
   /// looks in every group, preferring one in [groupKey]; records for other
-  /// people never count.
+  /// people never count. [excludeId] is the record being edited, which is
+  /// never a copy of itself.
   static TrackedItem? duplicateOf({
     required String name,
     required String groupKey,
     required String? holderId,
     bool anyGroup = false,
+    String? excludeId,
   }) {
     return duplicateIn(
       RecordRepository.allActive(),
@@ -29,6 +35,7 @@ class RecordMatch {
       groupKey: groupKey,
       holderId: holderId,
       anyGroup: anyGroup,
+      excludeId: excludeId,
     );
   }
 
@@ -38,12 +45,14 @@ class RecordMatch {
     required String groupKey,
     required String? holderId,
     bool anyGroup = false,
+    String? excludeId,
   }) {
     final wanted = _name(name);
     if (wanted.isEmpty) return null;
     TrackedItem? best;
     for (final record in records) {
       if (record.isDeleted) continue;
+      if (excludeId != null && record.id == excludeId) continue;
       if (!anyGroup && record.subcategoryName != groupKey) continue;
       if (record.holderId != holderId) continue;
       if (_name(record.name) != wanted) continue;
