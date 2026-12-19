@@ -5,8 +5,9 @@ import 'dart:typed_data';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_storage/firebase_storage.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_link_lifetime.dart';
 
-/// A Document pack link that works for a day.
+/// A Document pack link that works for the time the person chose.
 class ProofPackLink {
   final String url;
   final String token;
@@ -28,14 +29,13 @@ typedef PackCall =
 typedef PackRemove = Future<void> Function(String path);
 
 /// Puts a finished Document pack PDF on the server behind a link that works
-/// for 24 hours. The PDF goes into the person's own folder under a name
+/// for an hour, a day or three days. The PDF goes into the person's own folder under a name
 /// nobody can guess, then the server is asked for the link. If the server
 /// refuses, the uploaded file is removed again. The upload, the server call
 /// and the signed-in user can be replaced so this can be tested.
 class ProofPackLinkService {
   /// The most the server accepts, the same as the storage rule.
   static const int maxBytes = 10 * 1024 * 1024;
-  static const int linkHours = 24;
   static const String region = 'us-central1';
 
   final PackUpload _upload;
@@ -71,7 +71,11 @@ class ProofPackLinkService {
     return base64Url.encode(bytes).replaceAll('=', '');
   }
 
-  Future<ProofPackLink> create(Uint8List pdf, {required String name}) async {
+  Future<ProofPackLink> create(
+    Uint8List pdf, {
+    required String name,
+    PackLinkLifetime lifetime = PackLinkLifetime.standard,
+  }) async {
     final uid = _uid();
     if (uid == null || uid.isEmpty) throw StateError('signed-out');
     if (!fits(pdf)) throw StateError('too-large');
@@ -82,6 +86,7 @@ class ProofPackLinkService {
       final data = await _call('createPackLink', <String, dynamic>{
         'token': token,
         'name': name,
+        'hours': lifetime.hours,
       });
       final url = data['url'];
       if (url is! String || url.isEmpty) throw StateError('missing-url');
@@ -91,7 +96,7 @@ class ProofPackLinkService {
         token: token,
         expiresAt:
             (expires is String ? DateTime.tryParse(expires) : null) ??
-            DateTime.now().add(const Duration(hours: linkHours)),
+            DateTime.now().add(lifetime.duration),
       );
     } catch (_) {
       try {

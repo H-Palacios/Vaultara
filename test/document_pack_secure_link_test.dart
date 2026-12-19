@@ -1,5 +1,5 @@
-// A finished Document pack can be sent as a secure link that works for 24
-// hours. The PDF is uploaded under a name nobody can guess, the server is
+// A finished Document pack can be sent as a secure link that works for an
+// hour, a day or three days. The PDF is uploaded under a name nobody can guess, the server is
 // asked for the link, and the file is taken back if the server says no.
 // The upload, the server and the share menu are replaced by stand-ins.
 
@@ -10,6 +10,7 @@ import 'dart:typed_data';
 import 'package:cloud_functions/cloud_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_link_lifetime.dart';
 import 'package:vaultara/features/tools/services/proof_pack_link_sender.dart';
 import 'package:vaultara/features/tools/services/proof_pack_link_service.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
@@ -122,7 +123,7 @@ void main() {
       expect(ProofPackLinkService.fits(Uint8List(ProofPackLinkService.maxBytes)), isTrue);
       expect(ProofPackLinkService.fits(Uint8List(ProofPackLinkService.maxBytes + 1)), isFalse);
       expect(ProofPackLinkService.maxBytes, 10 * 1024 * 1024);
-      expect(ProofPackLinkService.linkHours, 24);
+      expect(PackLinkLifetime.standard.hours, 24);
     });
 
     test('stopping a link asks the server', () async {
@@ -273,12 +274,12 @@ void main() {
       ),
     );
 
-    testWidgets('it offers the secure link with a line about the 24 hours', (tester) async {
+    testWidgets('it offers the secure link with a line about when it stops', (tester) async {
       await tester.pumpWidget(screen(sender: const ProofPackLinkSender()));
       expect(find.byKey(const Key('pack-link')), findsOneWidget);
       expect(find.text(en.proofPackLinkButton), findsOneWidget);
       expect(find.text(en.proofPackLinkHint), findsOneWidget);
-      expect(en.proofPackLinkHint, contains('24 hours'));
+      expect(en.proofPackLinkHint, contains('deleted'));
       expect(find.text('Save to phone'), findsOneWidget);
       expect(find.text('Share'), findsOneWidget);
     });
@@ -346,15 +347,16 @@ void main() {
     test('the service uses the same folder, size and day as the server', () {
       final server = File('functions/pack-links.js').readAsStringSync();
       expect(server, contains(r'users/${uid}/packs/${token}.pdf'));
-      expect(server, contains('const LINK_HOURS = 24;'));
+      expect(server, contains('const ALLOWED_HOURS = [1, 24, 72];'));
+      expect(server, contains('const DEFAULT_HOURS = 24;'));
       expect(server, contains('const MAX_BYTES = 10 * 1024 * 1024;'));
     });
   });
 
   group('The new words in every language', () {
-    test('the button and the line about the day', () {
+    test('the button and the line about when the link stops', () {
       expect(en.proofPackLinkButton, 'Send as a secure link');
-      expect(en.proofPackLinkHint, contains('24 hours'));
+      expect(en.proofPackLinkHint, contains('deleted'));
       expect(en.proofPackSizeWarning('5.0 MB'), contains('5.0 MB'));
     });
 
@@ -375,7 +377,13 @@ class _RecordingSender extends ProofPackLinkSender {
   const _RecordingSender({required this.onSend});
 
   @override
-  Future<void> send(BuildContext context, Uint8List pdf, {required String name}) async {
+  Future<ProofPackLink?> send(
+    BuildContext context,
+    Uint8List pdf, {
+    required String name,
+    PackLinkLifetime lifetime = PackLinkLifetime.standard,
+  }) async {
     onSend(pdf, name);
+    return null;
   }
 }

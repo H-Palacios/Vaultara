@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:printing/printing.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
+import 'package:vaultara/features/tools/logic/pack_history_store.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_link_lifetime.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
 import 'package:vaultara/features/tools/services/proof_pack_delivery.dart';
 import 'package:vaultara/features/tools/services/proof_pack_link_sender.dart';
@@ -38,6 +40,10 @@ class ProofPackPreviewScreen extends StatefulWidget {
   /// Sends the pack as a secure link. Null uses the real one.
   final ProofPackLinkSender? linkSender;
 
+  /// The pack's place in the pack history, so a secure link made here can be
+  /// noted there. Null when the pack is not in the history.
+  final String? historyId;
+
   const ProofPackPreviewScreen({
     super.key,
     required this.bytes,
@@ -48,6 +54,7 @@ class ProofPackPreviewScreen extends StatefulWidget {
     this.previewBuilder,
     this.title,
     this.linkSender,
+    this.historyId,
   });
 
   @override
@@ -64,6 +71,7 @@ class ProofPackPreviewScreen extends StatefulWidget {
 
 class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
   Uint8List? _locked;
+  PackLinkLifetime _lifetime = PackLinkLifetime.standard;
 
   Uint8List get bytes => widget.bytes;
   String? get fileName => widget.fileName;
@@ -125,8 +133,19 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
     }
   }
 
-  /// Puts the pack on the server for a day and shares the link. A locked
-  /// pack sends the locked file.
+  static String _lifetimeLabel(AppLocalizations loc, PackLinkLifetime time) {
+    switch (time) {
+      case PackLinkLifetime.oneHour:
+        return loc.proofPackLinkOneHour;
+      case PackLinkLifetime.oneDay:
+        return loc.proofPackLinkOneDay;
+      case PackLinkLifetime.threeDays:
+        return loc.proofPackLinkThreeDays;
+    }
+  }
+
+  /// Puts the pack on the server for the time chosen and shares the link, and
+  /// notes the link in the pack history. A locked pack sends the locked file.
   Future<void> _sendLink() async {
     final loc = AppLocalizations.of(context)!;
     final Uint8List toSend;
@@ -139,11 +158,20 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
       return;
     }
     if (!mounted) return;
-    await (widget.linkSender ?? const ProofPackLinkSender()).send(
+    final link = await (widget.linkSender ?? const ProofPackLinkSender()).send(
       context,
       toSend,
       name: widget.title ?? loc.proofPackTitle,
+      lifetime: _lifetime,
     );
+    final id = widget.historyId;
+    if (link != null && id != null) {
+      await PackHistoryStore.attachLink(
+        id,
+        token: link.token,
+        expiresAt: link.expiresAt,
+      );
+    }
   }
 
   @override
@@ -276,6 +304,22 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                       ),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: Wrap(
+                      alignment: WrapAlignment.center,
+                      spacing: 8,
+                      children: [
+                        for (final time in PackLinkLifetime.values)
+                          ChoiceChip(
+                            key: Key('pack-link-hours-${time.hours}'),
+                            label: Text(_lifetimeLabel(loc, time)),
+                            selected: _lifetime == time,
+                            onSelected: (_) => setState(() => _lifetime = time),
+                          ),
+                      ],
                     ),
                   ),
                   Padding(
