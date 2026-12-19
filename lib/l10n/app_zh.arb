@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "旅行",
   "proofPackQuickVet": "兽医就诊",
   "proofPackQuickVehicle": "车辆",
-  "proofPackQuickHint": "点按其中一个，即可勾选所需的记录。之后仍可更改勾选。"
+  "proofPackQuickHint": "点按其中一个，即可勾选所需的记录。之后仍可更改勾选。",
+  "nameListTwo": "{first}和{second}",
+  "nameListLast": "{others}和{last}",
+  "nameListSeparator": "、"
 }

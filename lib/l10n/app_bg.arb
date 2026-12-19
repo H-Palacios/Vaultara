@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "Пътуване",
   "proofPackQuickVet": "Посещение при ветеринар",
   "proofPackQuickVehicle": "Превозно средство",
-  "proofPackQuickHint": "Докоснете една, за да се отметнат нужните записи. После можете да промените отметките."
+  "proofPackQuickHint": "Докоснете една, за да се отметнат нужните записи. После можете да промените отметките.",
+  "nameListTwo": "{first} и {second}",
+  "nameListLast": "{others} и {last}",
+  "nameListSeparator": ", "
 }

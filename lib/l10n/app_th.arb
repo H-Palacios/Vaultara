@@ -4705,5 +4705,8 @@
   "proofPackQuickTravel": "การเดินทาง",
   "proofPackQuickVet": "พาไปหาสัตวแพทย์",
   "proofPackQuickVehicle": "ยานพาหนะ",
-  "proofPackQuickHint": "แตะหนึ่งรายการเพื่อติ๊กเลือกบันทึกที่จำเป็น คุณเปลี่ยนเครื่องหมายติ๊กได้ภายหลัง"
+  "proofPackQuickHint": "แตะหนึ่งรายการเพื่อติ๊กเลือกบันทึกที่จำเป็น คุณเปลี่ยนเครื่องหมายติ๊กได้ภายหลัง",
+  "nameListTwo": "{first} และ {second}",
+  "nameListLast": "{others} และ {last}",
+  "nameListSeparator": ", "
 }

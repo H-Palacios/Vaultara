@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Utazás",
   "proofPackQuickVet": "Állatorvosi látogatás",
   "proofPackQuickVehicle": "Jármű",
-  "proofPackQuickHint": "Koppints az egyikre, és kijelöli a szükséges bejegyzéseket. A jelöléseket utána módosíthatod."
+  "proofPackQuickHint": "Koppints az egyikre, és kijelöli a szükséges bejegyzéseket. A jelöléseket utána módosíthatod.",
+  "nameListTwo": "{first} és {second}",
+  "nameListLast": "{others} és {last}",
+  "nameListSeparator": ", "
 }

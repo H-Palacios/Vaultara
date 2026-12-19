@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "Biyahe",
   "proofPackQuickVet": "Pagbisita sa beterinaryo",
   "proofPackQuickVehicle": "Sasakyan",
-  "proofPackQuickHint": "Pindutin ang isa para i-tick ang mga kailangang record. Maaari mo pa ring baguhin ang mga tick."
+  "proofPackQuickHint": "Pindutin ang isa para i-tick ang mga kailangang record. Maaari mo pa ring baguhin ang mga tick.",
+  "nameListTwo": "{first} at {second}",
+  "nameListLast": "{others} at {last}",
+  "nameListSeparator": ", "
 }

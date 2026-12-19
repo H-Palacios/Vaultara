@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Safar",
   "proofPackQuickVet": "Booqashada dhakhtarka xoolaha",
   "proofPackQuickVehicle": "Gaari",
-  "proofPackQuickHint": "Taabo mid si loo calaamadeeyo diiwaannada loo baahan yahay. Calaamadaha dib ayaad u beddeli kartaa."
+  "proofPackQuickHint": "Taabo mid si loo calaamadeeyo diiwaannada loo baahan yahay. Calaamadaha dib ayaad u beddeli kartaa.",
+  "nameListTwo": "{first} iyo {second}",
+  "nameListLast": "{others} iyo {last}",
+  "nameListSeparator": ", "
 }

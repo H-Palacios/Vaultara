@@ -4702,5 +4702,8 @@
   "proofPackQuickTravel": "Ճամփորդություն",
   "proofPackQuickVet": "Այց անասնաբույժի մոտ",
   "proofPackQuickVehicle": "Տրանսպորտային միջոց",
-  "proofPackQuickHint": "Հպեք մեկին՝ անհրաժեշտ գրառումները նշելու համար։ Նշումները հետո կարող եք փոխել։"
+  "proofPackQuickHint": "Հպեք մեկին՝ անհրաժեշտ գրառումները նշելու համար։ Նշումները հետո կարող եք փոխել։",
+  "nameListTwo": "{first} և {second}",
+  "nameListLast": "{others} և {last}",
+  "nameListSeparator": ", "
 }

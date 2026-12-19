@@ -4681,5 +4681,8 @@
   "proofPackQuickTravel": "Resa",
   "proofPackQuickVet": "Veterinärbesök",
   "proofPackQuickVehicle": "Fordon",
-  "proofPackQuickHint": "Tryck på ett för att markera de poster som behövs. Du kan ändra markeringarna efteråt."
+  "proofPackQuickHint": "Tryck på ett för att markera de poster som behövs. Du kan ändra markeringarna efteråt.",
+  "nameListTwo": "{first} och {second}",
+  "nameListLast": "{others} och {last}",
+  "nameListSeparator": ", "
 }

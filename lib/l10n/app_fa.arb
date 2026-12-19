@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "سفر",
   "proofPackQuickVet": "مراجعه به دامپزشک",
   "proofPackQuickVehicle": "وسیله نقلیه",
-  "proofPackQuickHint": "روی یکی بزنید تا سوابق لازم علامت بخورند. بعداً می‌توانید علامت‌ها را تغییر دهید."
+  "proofPackQuickHint": "روی یکی بزنید تا سوابق لازم علامت بخورند. بعداً می‌توانید علامت‌ها را تغییر دهید.",
+  "nameListTwo": "{first} و {second}",
+  "nameListLast": "{others} و {last}",
+  "nameListSeparator": "، "
 }

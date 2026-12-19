@@ -4702,5 +4702,8 @@
   "proofPackQuickTravel": "Udhëtim",
   "proofPackQuickVet": "Vizitë te veterineri",
   "proofPackQuickVehicle": "Automjet",
-  "proofPackQuickHint": "Prekni një për të shënuar regjistrimet e nevojshme. Shenjat mund t'i ndryshoni më pas."
+  "proofPackQuickHint": "Prekni një për të shënuar regjistrimet e nevojshme. Shenjat mund t'i ndryshoni më pas.",
+  "nameListTwo": "{first} dhe {second}",
+  "nameListLast": "{others} dhe {last}",
+  "nameListSeparator": ", "
 }

@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "Sayohat",
   "proofPackQuickVet": "Veterinarga borish",
   "proofPackQuickVehicle": "Transport vositasi",
-  "proofPackQuickHint": "Kerakli yozuvlarni belgilash uchun birini bosing. Belgilarni keyin o'zgartirishingiz mumkin."
+  "proofPackQuickHint": "Kerakli yozuvlarni belgilash uchun birini bosing. Belgilarni keyin o'zgartirishingiz mumkin.",
+  "nameListTwo": "{first} va {second}",
+  "nameListLast": "{others} va {last}",
+  "nameListSeparator": ", "
 }

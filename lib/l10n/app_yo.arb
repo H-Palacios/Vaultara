@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Ìrìn àjò",
   "proofPackQuickVet": "Ìbẹ̀wò sí dókítà ẹranko",
   "proofPackQuickVehicle": "Ọkọ̀",
-  "proofPackQuickHint": "Fọwọ́ kan ọ̀kan láti yan àwọn àkọsílẹ̀ tí ó nílò. O lè yí àwọn àmì padà lẹ́yìn náà."
+  "proofPackQuickHint": "Fọwọ́ kan ọ̀kan láti yan àwọn àkọsílẹ̀ tí ó nílò. O lè yí àwọn àmì padà lẹ́yìn náà.",
+  "nameListTwo": "{first} àti {second}",
+  "nameListLast": "{others} àti {last}",
+  "nameListSeparator": ", "
 }

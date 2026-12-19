@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "旅行",
   "proofPackQuickVet": "動物病院の受診",
   "proofPackQuickVehicle": "車両",
-  "proofPackQuickHint": "1つタップすると、必要な記録にチェックが入ります。チェックは後から変更できます。"
+  "proofPackQuickHint": "1つタップすると、必要な記録にチェックが入ります。チェックは後から変更できます。",
+  "nameListTwo": "{first}と{second}",
+  "nameListLast": "{others}と{last}",
+  "nameListSeparator": "、"
 }

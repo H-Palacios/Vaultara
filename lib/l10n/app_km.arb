@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "ការធ្វើដំណើរ",
   "proofPackQuickVet": "ការទៅជួបពេទ្យសត្វ",
   "proofPackQuickVehicle": "យានយន្ត",
-  "proofPackQuickHint": "ប៉ះមួយ ដើម្បីធីកកំណត់ត្រាដែលត្រូវការ។ អ្នកអាចប្តូរការធីកនៅពេលក្រោយ។"
+  "proofPackQuickHint": "ប៉ះមួយ ដើម្បីធីកកំណត់ត្រាដែលត្រូវការ។ អ្នកអាចប្តូរការធីកនៅពេលក្រោយ។",
+  "nameListTwo": "{first} និង {second}",
+  "nameListLast": "{others} និង {last}",
+  "nameListSeparator": ", "
 }

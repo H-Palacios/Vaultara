@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Uhambo",
   "proofPackQuickVet": "Utyelelo ngugqirha wezilwanyana",
   "proofPackQuickVehicle": "Imoto",
-  "proofPackQuickHint": "Cofa enye ukuze uphawule iirekhodi ezifunekayo. Unokutshintsha iimpawu emva koko."
+  "proofPackQuickHint": "Cofa enye ukuze uphawule iirekhodi ezifunekayo. Unokutshintsha iimpawu emva koko.",
+  "nameListTwo": "{first} kunye {second}",
+  "nameListLast": "{others} kunye {last}",
+  "nameListSeparator": ", "
 }

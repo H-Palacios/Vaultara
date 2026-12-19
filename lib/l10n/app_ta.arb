@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "பயணம்",
   "proofPackQuickVet": "கால்நடை மருத்துவரிடம் செல்லுதல்",
   "proofPackQuickVehicle": "வாகனம்",
-  "proofPackQuickHint": "ஒன்றைத் தட்டினால் தேவையான பதிவுகள் தேர்வாகும். பின்னர் தேர்வுகளை மாற்றலாம்."
+  "proofPackQuickHint": "ஒன்றைத் தட்டினால் தேவையான பதிவுகள் தேர்வாகும். பின்னர் தேர்வுகளை மாற்றலாம்.",
+  "nameListTwo": "{first} மற்றும் {second}",
+  "nameListLast": "{others} மற்றும் {last}",
+  "nameListSeparator": ", "
 }

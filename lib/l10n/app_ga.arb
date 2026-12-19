@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "Taisteal",
   "proofPackQuickVet": "Cuairt ar an tréidlia",
   "proofPackQuickVehicle": "Feithicil",
-  "proofPackQuickHint": "Tapáil ceann chun na taifid atá de dhíth a thiceáil. Is féidir na ticeanna a athrú ina dhiaidh sin."
+  "proofPackQuickHint": "Tapáil ceann chun na taifid atá de dhíth a thiceáil. Is féidir na ticeanna a athrú ina dhiaidh sin.",
+  "nameListTwo": "{first} agus {second}",
+  "nameListLast": "{others} agus {last}",
+  "nameListSeparator": ", "
 }

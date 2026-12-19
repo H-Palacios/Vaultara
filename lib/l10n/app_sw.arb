@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Safari",
   "proofPackQuickVet": "Ziara ya daktari wa mifugo",
   "proofPackQuickVehicle": "Gari",
-  "proofPackQuickHint": "Gusa moja ili kuweka alama kwenye rekodi zinazohitajika. Unaweza kubadilisha alama baadaye."
+  "proofPackQuickHint": "Gusa moja ili kuweka alama kwenye rekodi zinazohitajika. Unaweza kubadilisha alama baadaye.",
+  "nameListTwo": "{first} na {second}",
+  "nameListLast": "{others} na {last}",
+  "nameListSeparator": ", "
 }

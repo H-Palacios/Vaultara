@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Kelionė",
   "proofPackQuickVet": "Vizitas pas veterinarą",
   "proofPackQuickVehicle": "Transporto priemonė",
-  "proofPackQuickHint": "Palieskite vieną, kad pažymėtų reikiamus įrašus. Žymas vėliau galėsite pakeisti."
+  "proofPackQuickHint": "Palieskite vieną, kad pažymėtų reikiamus įrašus. Žymas vėliau galėsite pakeisti.",
+  "nameListTwo": "{first} ir {second}",
+  "nameListLast": "{others} ir {last}",
+  "nameListSeparator": ", "
 }

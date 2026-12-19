@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "여행",
   "proofPackQuickVet": "동물병원 방문",
   "proofPackQuickVehicle": "차량",
-  "proofPackQuickHint": "하나를 누르면 필요한 기록이 선택됩니다. 선택은 나중에 바꿀 수 있어요."
+  "proofPackQuickHint": "하나를 누르면 필요한 기록이 선택됩니다. 선택은 나중에 바꿀 수 있어요.",
+  "nameListTwo": "{first} 및 {second}",
+  "nameListLast": "{others} 및 {last}",
+  "nameListSeparator": ", "
 }

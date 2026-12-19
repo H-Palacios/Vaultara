@@ -4726,5 +4726,8 @@
   "proofPackQuickTravel": "السفر",
   "proofPackQuickVet": "زيارة الطبيب البيطري",
   "proofPackQuickVehicle": "المركبة",
-  "proofPackQuickHint": "اضغط على واحدة لتحديد السجلات التي تحتاجها. يمكنك تغيير التحديد بعد ذلك."
+  "proofPackQuickHint": "اضغط على واحدة لتحديد السجلات التي تحتاجها. يمكنك تغيير التحديد بعد ذلك.",
+  "nameListTwo": "{first} و{second}",
+  "nameListLast": "{others} و{last}",
+  "nameListSeparator": "، "
 }

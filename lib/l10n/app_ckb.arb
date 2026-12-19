@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "گەشت",
   "proofPackQuickVet": "سەردانی ڤێتێرنەری",
   "proofPackQuickVehicle": "ئۆتۆمبێل",
-  "proofPackQuickHint": "لەسەر یەکێکیان کرتە بکە بۆ هەڵبژاردنی تۆمارە پێویستەکان. دواتر دەتوانیت هەڵبژاردنەکان بگۆڕیت."
+  "proofPackQuickHint": "لەسەر یەکێکیان کرتە بکە بۆ هەڵبژاردنی تۆمارە پێویستەکان. دواتر دەتوانیت هەڵبژاردنەکان بگۆڕیت.",
+  "nameListTwo": "{first} و {second}",
+  "nameListLast": "{others} و {last}",
+  "nameListSeparator": "، "
 }

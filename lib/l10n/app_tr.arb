@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Seyahat",
   "proofPackQuickVet": "Veteriner ziyareti",
   "proofPackQuickVehicle": "Araç",
-  "proofPackQuickHint": "Gereken kayıtları işaretlemek için birine dokunun. İşaretleri sonradan değiştirebilirsiniz."
+  "proofPackQuickHint": "Gereken kayıtları işaretlemek için birine dokunun. İşaretleri sonradan değiştirebilirsiniz.",
+  "nameListTwo": "{first} ve {second}",
+  "nameListLast": "{others} ve {last}",
+  "nameListSeparator": ", "
 }

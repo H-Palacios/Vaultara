@@ -4719,5 +4719,8 @@
   "proofPackQuickTravel": "Reise",
   "proofPackQuickVet": "Tierarztbesuch",
   "proofPackQuickVehicle": "Fahrzeug",
-  "proofPackQuickHint": "Tippe auf eines, um die passenden Einträge anzukreuzen. Die Auswahl lässt sich danach ändern."
+  "proofPackQuickHint": "Tippe auf eines, um die passenden Einträge anzukreuzen. Die Auswahl lässt sich danach ändern.",
+  "nameListTwo": "{first} und {second}",
+  "nameListLast": "{others} und {last}",
+  "nameListSeparator": ", "
 }

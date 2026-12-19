@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "ခရီးသွားခြင်း",
   "proofPackQuickVet": "တိရစ္ဆာန်ဆရာဝန်သွားရောက်ခြင်း",
   "proofPackQuickVehicle": "ယာဉ်",
-  "proofPackQuickHint": "လိုအပ်သော မှတ်တမ်းများကို အမှန်ခြစ်ရန် တစ်ခုကို နှိပ်ပါ။ နောက်မှ အမှန်ခြစ်များကို ပြောင်းနိုင်သည်။"
+  "proofPackQuickHint": "လိုအပ်သော မှတ်တမ်းများကို အမှန်ခြစ်ရန် တစ်ခုကို နှိပ်ပါ။ နောက်မှ အမှန်ခြစ်များကို ပြောင်းနိုင်သည်။",
+  "nameListTwo": "{first} နှင့် {second}",
+  "nameListLast": "{others} နှင့် {last}",
+  "nameListSeparator": "၊ "
 }

@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "ගමන",
   "proofPackQuickVet": "සත්ව වෛද්‍යවරයා බැලීම",
   "proofPackQuickVehicle": "වාහනය",
-  "proofPackQuickHint": "අවශ්‍ය වාර්තා සලකුණු කිරීමට එකක් තට්ටු කරන්න. පසුව සලකුණු වෙනස් කළ හැක."
+  "proofPackQuickHint": "අවශ්‍ය වාර්තා සලකුණු කිරීමට එකක් තට්ටු කරන්න. පසුව සලකුණු වෙනස් කළ හැක.",
+  "nameListTwo": "{first} සහ {second}",
+  "nameListLast": "{others} සහ {last}",
+  "nameListSeparator": ", "
 }

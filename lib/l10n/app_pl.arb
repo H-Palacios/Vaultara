@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Podróż",
   "proofPackQuickVet": "Wizyta u weterynarza",
   "proofPackQuickVehicle": "Pojazd",
-  "proofPackQuickHint": "Dotknij jednego, aby zaznaczyć potrzebne wpisy. Zaznaczenia możesz potem zmienić."
+  "proofPackQuickHint": "Dotknij jednego, aby zaznaczyć potrzebne wpisy. Zaznaczenia możesz potem zmienić.",
+  "nameListTwo": "{first} i {second}",
+  "nameListLast": "{others} i {last}",
+  "nameListSeparator": ", "
 }

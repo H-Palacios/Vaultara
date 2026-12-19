@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Ceļojums",
   "proofPackQuickVet": "Vizīte pie veterināra",
   "proofPackQuickVehicle": "Transportlīdzeklis",
-  "proofPackQuickHint": "Pieskarieties vienam, lai atzīmētu vajadzīgos ierakstus. Atzīmes vēlāk var mainīt."
+  "proofPackQuickHint": "Pieskarieties vienam, lai atzīmētu vajadzīgos ierakstus. Atzīmes vēlāk var mainīt.",
+  "nameListTwo": "{first} un {second}",
+  "nameListLast": "{others} un {last}",
+  "nameListSeparator": ", "
 }

@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Патување",
   "proofPackQuickVet": "Посета на ветеринар",
   "proofPackQuickVehicle": "Возило",
-  "proofPackQuickHint": "Допрете едно за да се означат потребните записи. Ознаките можете да ги промените потоа."
+  "proofPackQuickHint": "Допрете едно за да се означат потребните записи. Ознаките можете да ги промените потоа.",
+  "nameListTwo": "{first} и {second}",
+  "nameListLast": "{others} и {last}",
+  "nameListSeparator": ", "
 }

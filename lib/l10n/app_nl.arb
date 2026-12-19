@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Reis",
   "proofPackQuickVet": "Bezoek aan de dierenarts",
   "proofPackQuickVehicle": "Voertuig",
-  "proofPackQuickHint": "Tik op een om de benodigde gegevens aan te vinken. Je kunt de vinkjes daarna nog aanpassen."
+  "proofPackQuickHint": "Tik op een om de benodigde gegevens aan te vinken. Je kunt de vinkjes daarna nog aanpassen.",
+  "nameListTwo": "{first} en {second}",
+  "nameListLast": "{others} en {last}",
+  "nameListSeparator": ", "
 }

@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Саяхат",
   "proofPackQuickVet": "Мал дәрігеріне бару",
   "proofPackQuickVehicle": "Көлік",
-  "proofPackQuickHint": "Қажетті жазбаларды белгілеу үшін біреуін түртіңіз. Белгілерді кейін өзгертуге болады."
+  "proofPackQuickHint": "Қажетті жазбаларды белгілеу үшін біреуін түртіңіз. Белгілерді кейін өзгертуге болады.",
+  "nameListTwo": "{first} және {second}",
+  "nameListLast": "{others} және {last}",
+  "nameListSeparator": ", "
 }

@@ -4680,5 +4680,8 @@
   "proofPackQuickTravel": "Uhambo",
   "proofPackQuickVet": "Ukuvakashela udokotela wezilwane",
   "proofPackQuickVehicle": "Imoto",
-  "proofPackQuickHint": "Thinta eyodwa ukuphawula amarekhodi adingekayo. Ungashintsha izimpawu ngemuva kwalokho."
+  "proofPackQuickHint": "Thinta eyodwa ukuphawula amarekhodi adingekayo. Ungashintsha izimpawu ngemuva kwalokho.",
+  "nameListTwo": "{first} na {second}",
+  "nameListLast": "{others} na {last}",
+  "nameListSeparator": ", "
 }

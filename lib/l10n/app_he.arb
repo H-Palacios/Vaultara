@@ -4693,5 +4693,8 @@
   "proofPackQuickTravel": "נסיעה",
   "proofPackQuickVet": "ביקור אצל הווטרינר",
   "proofPackQuickVehicle": "רכב",
-  "proofPackQuickHint": "הקש על אחת כדי לסמן את הרשומות הנחוצות. אפשר לשנות את הסימון אחר כך."
+  "proofPackQuickHint": "הקש על אחת כדי לסמן את הרשומות הנחוצות. אפשר לשנות את הסימון אחר כך.",
+  "nameListTwo": "{first} ו-{second}",
+  "nameListLast": "{others} ו-{last}",
+  "nameListSeparator": ", "
 }

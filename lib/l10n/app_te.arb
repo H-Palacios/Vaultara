@@ -4705,5 +4705,8 @@
   "proofPackQuickTravel": "ప్రయాణం",
   "proofPackQuickVet": "పశువైద్యుని సందర్శన",
   "proofPackQuickVehicle": "వాహనం",
-  "proofPackQuickHint": "ఒకదానిపై ట్యాప్ చేస్తే అవసరమైన రికార్డులు టిక్ అవుతాయి. తర్వాత టిక్‌లను మార్చవచ్చు."
+  "proofPackQuickHint": "ఒకదానిపై ట్యాప్ చేస్తే అవసరమైన రికార్డులు టిక్ అవుతాయి. తర్వాత టిక్‌లను మార్చవచ్చు.",
+  "nameListTwo": "{first} మరియు {second}",
+  "nameListLast": "{others} మరియు {last}",
+  "nameListSeparator": ", "
 }

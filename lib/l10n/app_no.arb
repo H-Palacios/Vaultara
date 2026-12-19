@@ -4695,5 +4695,8 @@
   "proofPackQuickTravel": "Reise",
   "proofPackQuickVet": "Veterinærbesøk",
   "proofPackQuickVehicle": "Kjøretøy",
-  "proofPackQuickHint": "Trykk på en for å merke postene den trenger. Du kan endre merkingen etterpå."
+  "proofPackQuickHint": "Trykk på en for å merke postene den trenger. Du kan endre merkingen etterpå.",
+  "nameListTwo": "{first} og {second}",
+  "nameListLast": "{others} og {last}",
+  "nameListSeparator": ", "
 }

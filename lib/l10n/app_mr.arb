@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "प्रवास",
   "proofPackQuickVet": "पशुवैद्यकाची भेट",
   "proofPackQuickVehicle": "वाहन",
-  "proofPackQuickHint": "एकावर टॅप करा, आवश्यक नोंदी निवडल्या जातील. नंतर तुम्ही निवड बदलू शकता."
+  "proofPackQuickHint": "एकावर टॅप करा, आवश्यक नोंदी निवडल्या जातील. नंतर तुम्ही निवड बदलू शकता.",
+  "nameListTwo": "{first} आणि {second}",
+  "nameListLast": "{others} आणि {last}",
+  "nameListSeparator": ", "
 }

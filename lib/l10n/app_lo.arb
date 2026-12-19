@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "ການເດີນທາງ",
   "proofPackQuickVet": "ການໄປຫາສັດຕະວະແພດ",
   "proofPackQuickVehicle": "ຍານພາຫະນະ",
-  "proofPackQuickHint": "ແຕະອັນໜຶ່ງເພື່ອຕິກບັນທຶກທີ່ຕ້ອງການ. ເຈົ້າປ່ຽນເຄື່ອງໝາຍຕິກໄດ້ພາຍຫຼັງ."
+  "proofPackQuickHint": "ແຕະອັນໜຶ່ງເພື່ອຕິກບັນທຶກທີ່ຕ້ອງການ. ເຈົ້າປ່ຽນເຄື່ອງໝາຍຕິກໄດ້ພາຍຫຼັງ.",
+  "nameListTwo": "{first} ແລະ {second}",
+  "nameListLast": "{others} ແລະ {last}",
+  "nameListSeparator": ", "
 }

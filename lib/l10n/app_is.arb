@@ -4693,5 +4693,8 @@
   "proofPackQuickTravel": "Ferðalag",
   "proofPackQuickVet": "Heimsókn til dýralæknis",
   "proofPackQuickVehicle": "Ökutæki",
-  "proofPackQuickHint": "Ýttu á einn til að merkja færslurnar sem þarf. Þú getur breytt merkingunum á eftir."
+  "proofPackQuickHint": "Ýttu á einn til að merkja færslurnar sem þarf. Þú getur breytt merkingunum á eftir.",
+  "nameListTwo": "{first} og {second}",
+  "nameListLast": "{others} og {last}",
+  "nameListSeparator": ", "
 }

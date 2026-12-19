@@ -15182,5 +15182,33 @@
   "proofPackQuickHint": "Tap one to tick the records it needs. You can still change the ticks afterwards.",
   "@proofPackQuickHint": {
     "description": "Line under the heading above the purpose chips on the Document pack screen."
+  },
+  "nameListTwo": "{first} and {second}",
+  "@nameListTwo": {
+    "description": "Two names in a list, such as the people a Document pack is prepared for. Example: Jordan and Luna.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "nameListLast": "{others} and {last}",
+  "@nameListLast": {
+    "description": "Three or more names. {others} is the earlier names joined with the separator and {last} is the last name. Example: Jordan, Luna and Cooper.",
+    "placeholders": {
+      "others": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "nameListSeparator": ", ",
+  "@nameListSeparator": {
+    "description": "What goes between the names in a list of three or more, including the space after it. Example: a comma and a space in English."
   }
 }

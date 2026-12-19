@@ -4693,5 +4693,8 @@
   "proofPackQuickTravel": "Njem",
   "proofPackQuickVet": "Nleta onye dọkịta anụmanụ",
   "proofPackQuickVehicle": "Ụgbọ",
-  "proofPackQuickHint": "Pịa otu ka ị kaa akara ndekọ ndị ọ chọrọ. Ị nwere ike ịgbanwe akara ndị ahụ mgbe nke ahụ gasịrị."
+  "proofPackQuickHint": "Pịa otu ka ị kaa akara ndekọ ndị ọ chọrọ. Ị nwere ike ịgbanwe akara ndị ahụ mgbe nke ahụ gasịrị.",
+  "nameListTwo": "{first} na {second}",
+  "nameListLast": "{others} na {last}",
+  "nameListSeparator": ", "
 }

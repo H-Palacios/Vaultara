@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "سفر",
   "proofPackQuickVet": "جانوروں کے ڈاکٹر کے پاس جانا",
   "proofPackQuickVehicle": "گاڑی",
-  "proofPackQuickHint": "کسی ایک پر ٹیپ کریں تاکہ ضروری ریکارڈ منتخب ہو جائیں۔ بعد میں آپ انتخاب بدل سکتے ہیں۔"
+  "proofPackQuickHint": "کسی ایک پر ٹیپ کریں تاکہ ضروری ریکارڈ منتخب ہو جائیں۔ بعد میں آپ انتخاب بدل سکتے ہیں۔",
+  "nameListTwo": "{first} اور {second}",
+  "nameListLast": "{others} اور {last}",
+  "nameListSeparator": "، "
 }

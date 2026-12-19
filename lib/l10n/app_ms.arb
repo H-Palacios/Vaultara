@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Perjalanan",
   "proofPackQuickVet": "Lawatan ke doktor haiwan",
   "proofPackQuickVehicle": "Kenderaan",
-  "proofPackQuickHint": "Ketik satu untuk menanda rekod yang diperlukan. Anda masih boleh menukar tanda selepas itu."
+  "proofPackQuickHint": "Ketik satu untuk menanda rekod yang diperlukan. Anda masih boleh menukar tanda selepas itu.",
+  "nameListTwo": "{first} dan {second}",
+  "nameListLast": "{others} dan {last}",
+  "nameListSeparator": ", "
 }

@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Саякат",
   "proofPackQuickVet": "Мал догдурга баруу",
   "proofPackQuickVehicle": "Унаа",
-  "proofPackQuickHint": "Керектүү жазууларды белгилөө үчүн бирин таптаңыз. Белгилерди кийин өзгөртсө болот."
+  "proofPackQuickHint": "Керектүү жазууларды белгилөө үчүн бирин таптаңыз. Белгилерди кийин өзгөртсө болот.",
+  "nameListTwo": "{first} жана {second}",
+  "nameListLast": "{others} жана {last}",
+  "nameListSeparator": ", "
 }

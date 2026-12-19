@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Du lịch",
   "proofPackQuickVet": "Đi khám thú y",
   "proofPackQuickVehicle": "Phương tiện",
-  "proofPackQuickHint": "Chạm vào một gói để chọn các hồ sơ cần thiết. Bạn vẫn có thể đổi lựa chọn sau đó."
+  "proofPackQuickHint": "Chạm vào một gói để chọn các hồ sơ cần thiết. Bạn vẫn có thể đổi lựa chọn sau đó.",
+  "nameListTwo": "{first} và {second}",
+  "nameListLast": "{others} và {last}",
+  "nameListSeparator": ", "
 }

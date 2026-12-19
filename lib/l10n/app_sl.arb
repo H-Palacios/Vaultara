@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Potovanje",
   "proofPackQuickVet": "Obisk pri veterinarju",
   "proofPackQuickVehicle": "Vozilo",
-  "proofPackQuickHint": "Tapnite enega, da se označijo potrebni zapisi. Oznake lahko pozneje spremenite."
+  "proofPackQuickHint": "Tapnite enega, da se označijo potrebni zapisi. Oznake lahko pozneje spremenite.",
+  "nameListTwo": "{first} in {second}",
+  "nameListLast": "{others} in {last}",
+  "nameListSeparator": ", "
 }

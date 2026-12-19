@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Matka",
   "proofPackQuickVet": "Eläinlääkärikäynti",
   "proofPackQuickVehicle": "Ajoneuvo",
-  "proofPackQuickHint": "Napauta yhtä, niin tarvittavat tiedot valitaan. Valintoja voi muuttaa sen jälkeen."
+  "proofPackQuickHint": "Napauta yhtä, niin tarvittavat tiedot valitaan. Valintoja voi muuttaa sen jälkeen.",
+  "nameListTwo": "{first} ja {second}",
+  "nameListLast": "{others} ja {last}",
+  "nameListSeparator": ", "
 }

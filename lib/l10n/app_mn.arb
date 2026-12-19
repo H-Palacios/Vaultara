@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "Аялал",
   "proofPackQuickVet": "Мал эмчид очих",
   "proofPackQuickVehicle": "Тээврийн хэрэгсэл",
-  "proofPackQuickHint": "Шаардлагатай бичлэгүүдийг тэмдэглэхийн тулд нэгийг нь товшино уу. Тэмдэглэгээг дараа нь өөрчилж болно."
+  "proofPackQuickHint": "Шаардлагатай бичлэгүүдийг тэмдэглэхийн тулд нэгийг нь товшино уу. Тэмдэглэгээг дараа нь өөрчилж болно.",
+  "nameListTwo": "{first} болон {second}",
+  "nameListLast": "{others} болон {last}",
+  "nameListSeparator": ", "
 }

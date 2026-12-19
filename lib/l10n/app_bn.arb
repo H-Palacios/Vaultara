@@ -4719,5 +4719,8 @@
   "proofPackQuickTravel": "ভ্রমণ",
   "proofPackQuickVet": "পশুচিকিৎসকের কাছে যাওয়া",
   "proofPackQuickVehicle": "যানবাহন",
-  "proofPackQuickHint": "একটিতে ট্যাপ করুন, প্রয়োজনীয় রেকর্ড টিক হয়ে যাবে। পরে টিক বদলাতে পারবেন।"
+  "proofPackQuickHint": "একটিতে ট্যাপ করুন, প্রয়োজনীয় রেকর্ড টিক হয়ে যাবে। পরে টিক বদলাতে পারবেন।",
+  "nameListTwo": "{first} এবং {second}",
+  "nameListLast": "{others} এবং {last}",
+  "nameListSeparator": ", "
 }

@@ -4693,5 +4693,8 @@
   "proofPackQuickTravel": "Viaggio",
   "proofPackQuickVet": "Visita dal veterinario",
   "proofPackQuickVehicle": "Veicolo",
-  "proofPackQuickHint": "Tocca uno per spuntare i documenti necessari. Puoi modificare le spunte in seguito."
+  "proofPackQuickHint": "Tocca uno per spuntare i documenti necessari. Puoi modificare le spunte in seguito.",
+  "nameListTwo": "{first} e {second}",
+  "nameListLast": "{others} e {last}",
+  "nameListSeparator": ", "
 }

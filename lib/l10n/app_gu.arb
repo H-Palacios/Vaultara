@@ -4438,5 +4438,8 @@
   "proofPackQuickTravel": "મુસાફરી",
   "proofPackQuickVet": "પશુચિકિત્સકની મુલાકાત",
   "proofPackQuickVehicle": "વાહન",
-  "proofPackQuickHint": "એક પર ટેપ કરો, જરૂરી રેકોર્ડ ટિક થઈ જશે. પછી તમે ટિક બદલી શકો છો."
+  "proofPackQuickHint": "એક પર ટેપ કરો, જરૂરી રેકોર્ડ ટિક થઈ જશે. પછી તમે ટિક બદલી શકો છો.",
+  "nameListTwo": "{first} અને {second}",
+  "nameListLast": "{others} અને {last}",
+  "nameListSeparator": ", "
 }

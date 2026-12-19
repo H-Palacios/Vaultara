@@ -4705,5 +4705,8 @@
   "proofPackQuickTravel": "Подорож",
   "proofPackQuickVet": "Візит до ветеринара",
   "proofPackQuickVehicle": "Транспорт",
-  "proofPackQuickHint": "Торкніться одного, щоб позначити потрібні записи. Позначки можна змінити пізніше."
+  "proofPackQuickHint": "Торкніться одного, щоб позначити потрібні записи. Позначки можна змінити пізніше.",
+  "nameListTwo": "{first} та {second}",
+  "nameListLast": "{others} та {last}",
+  "nameListSeparator": ", "
 }

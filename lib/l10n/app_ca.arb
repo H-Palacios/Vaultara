@@ -4719,5 +4719,8 @@
   "proofPackQuickTravel": "Viatge",
   "proofPackQuickVet": "Visita al veterinari",
   "proofPackQuickVehicle": "Vehicle",
-  "proofPackQuickHint": "Toca'n un per marcar els registres que necessita. Després pots canviar les marques."
+  "proofPackQuickHint": "Toca'n un per marcar els registres que necessita. Després pots canviar les marques.",
+  "nameListTwo": "{first} i {second}",
+  "nameListLast": "{others} i {last}",
+  "nameListSeparator": ", "
 }

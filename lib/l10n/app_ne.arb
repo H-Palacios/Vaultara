@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "यात्रा",
   "proofPackQuickVet": "पशु चिकित्सकको भेट",
   "proofPackQuickVehicle": "सवारी साधन",
-  "proofPackQuickHint": "एउटामा ट्याप गर्नुहोस्, आवश्यक रेकर्डहरू चिन्ह लाग्छन्। पछि चिन्हहरू परिवर्तन गर्न सकिन्छ।"
+  "proofPackQuickHint": "एउटामा ट्याप गर्नुहोस्, आवश्यक रेकर्डहरू चिन्ह लाग्छन्। पछि चिन्हहरू परिवर्तन गर्न सकिन्छ।",
+  "nameListTwo": "{first} र {second}",
+  "nameListLast": "{others} र {last}",
+  "nameListSeparator": ", "
 }

@@ -4706,5 +4706,8 @@
   "proofPackQuickTravel": "მოგზაურობა",
   "proofPackQuickVet": "ვეტერინართან ვიზიტი",
   "proofPackQuickVehicle": "სატრანსპორტო საშუალება",
-  "proofPackQuickHint": "შეეხეთ ერთს, საჭირო ჩანაწერები მონიშნული იქნება. მონიშვნები მოგვიანებით შეგიძლიათ შეცვალოთ."
+  "proofPackQuickHint": "შეეხეთ ერთს, საჭირო ჩანაწერები მონიშნული იქნება. მონიშვნები მოგვიანებით შეგიძლიათ შეცვალოთ.",
+  "nameListTwo": "{first} და {second}",
+  "nameListLast": "{others} და {last}",
+  "nameListSeparator": ", "
 }

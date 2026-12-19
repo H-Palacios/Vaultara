@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Viagem",
   "proofPackQuickVet": "Consulta no veterinário",
   "proofPackQuickVehicle": "Veículo",
-  "proofPackQuickHint": "Toque em um para marcar os registos de que precisa. Depois pode alterar as marcas."
+  "proofPackQuickHint": "Toque em um para marcar os registos de que precisa. Depois pode alterar as marcas.",
+  "nameListTwo": "{first} e {second}",
+  "nameListLast": "{others} e {last}",
+  "nameListSeparator": ", "
 }

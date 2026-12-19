@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Călătorie",
   "proofPackQuickVet": "Vizită la veterinar",
   "proofPackQuickVehicle": "Vehicul",
-  "proofPackQuickHint": "Atinge unul pentru a bifa înregistrările necesare. Poți schimba bifele după aceea."
+  "proofPackQuickHint": "Atinge unul pentru a bifa înregistrările necesare. Poți schimba bifele după aceea.",
+  "nameListTwo": "{first} și {second}",
+  "nameListLast": "{others} și {last}",
+  "nameListSeparator": ", "
 }

@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "سفر",
   "proofPackQuickVet": "د څارویو ډاکټر ته تګ",
   "proofPackQuickVehicle": "موټر",
-  "proofPackQuickHint": "پر یو کلیک وکړئ چې اړین ریکارډونه نښه شي. وروسته نښې بدلولی شئ."
+  "proofPackQuickHint": "پر یو کلیک وکړئ چې اړین ریکارډونه نښه شي. وروسته نښې بدلولی شئ.",
+  "nameListTwo": "{first} او {second}",
+  "nameListLast": "{others} او {last}",
+  "nameListSeparator": "، "
 }

@@ -4663,5 +4663,8 @@
   "proofPackQuickTravel": "Поездка",
   "proofPackQuickVet": "Визит к ветеринару",
   "proofPackQuickVehicle": "Транспорт",
-  "proofPackQuickHint": "Нажмите на один, чтобы отметить нужные записи. Отметки потом можно изменить."
+  "proofPackQuickHint": "Нажмите на один, чтобы отметить нужные записи. Отметки потом можно изменить.",
+  "nameListTwo": "{first} и {second}",
+  "nameListLast": "{others} и {last}",
+  "nameListSeparator": ", "
 }

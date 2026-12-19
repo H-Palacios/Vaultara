@@ -4688,5 +4688,8 @@
   "proofPackQuickTravel": "Rêwîtî",
   "proofPackQuickVet": "Serdana bijîşkê heywanan",
   "proofPackQuickVehicle": "Wesayît",
-  "proofPackQuickHint": "Li yekê bixe da ku tomarên pêwîst werin nîşankirin. Paşê dikarî nîşanan biguherî."
+  "proofPackQuickHint": "Li yekê bixe da ku tomarên pêwîst werin nîşankirin. Paşê dikarî nîşanan biguherî.",
+  "nameListTwo": "{first} û {second}",
+  "nameListLast": "{others} û {last}",
+  "nameListSeparator": ", "
 }

@@ -4719,5 +4719,8 @@
   "proofPackQuickTravel": "Rejse",
   "proofPackQuickVet": "Dyrlægebesøg",
   "proofPackQuickVehicle": "Køretøj",
-  "proofPackQuickHint": "Tryk på en for at markere de poster, den kræver. Du kan stadig ændre markeringerne bagefter."
+  "proofPackQuickHint": "Tryk på en for at markere de poster, den kræver. Du kan stadig ændre markeringerne bagefter.",
+  "nameListTwo": "{first} og {second}",
+  "nameListLast": "{others} og {last}",
+  "nameListSeparator": ", "
 }

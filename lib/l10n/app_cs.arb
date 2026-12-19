@@ -4719,5 +4719,8 @@
   "proofPackQuickTravel": "Cestování",
   "proofPackQuickVet": "Návštěva veterináře",
   "proofPackQuickVehicle": "Vozidlo",
-  "proofPackQuickHint": "Klepněte na jeden a označí se potřebné záznamy. Označení pak můžete změnit."
+  "proofPackQuickHint": "Klepněte na jeden a označí se potřebné záznamy. Označení pak můžete změnit.",
+  "nameListTwo": "{first} a {second}",
+  "nameListLast": "{others} a {last}",
+  "nameListSeparator": ", "
 }

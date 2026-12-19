@@ -4726,5 +4726,8 @@
   "proofPackQuickTravel": "Reis",
   "proofPackQuickVet": "Veearts-besoek",
   "proofPackQuickVehicle": "Voertuig",
-  "proofPackQuickHint": "Tik op een om die rekords te merk wat dit nodig het. Jy kan die merke daarna nog verander."
+  "proofPackQuickHint": "Tik op een om die rekords te merk wat dit nodig het. Jy kan die merke daarna nog verander.",
+  "nameListTwo": "{first} en {second}",
+  "nameListLast": "{others} en {last}",
+  "nameListSeparator": ", "
 }

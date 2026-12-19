@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "Voyage",
   "proofPackQuickVet": "Visite chez le vétérinaire",
   "proofPackQuickVehicle": "Véhicule",
-  "proofPackQuickHint": "Touchez-en un pour cocher les documents nécessaires. Vous pouvez modifier les coches ensuite."
+  "proofPackQuickHint": "Touchez-en un pour cocher les documents nécessaires. Vous pouvez modifier les coches ensuite.",
+  "nameListTwo": "{first} et {second}",
+  "nameListLast": "{others} et {last}",
+  "nameListSeparator": ", "
 }

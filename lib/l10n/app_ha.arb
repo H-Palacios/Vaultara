@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "Tafiya",
   "proofPackQuickVet": "Ziyarar likitan dabbobi",
   "proofPackQuickVehicle": "Mota",
-  "proofPackQuickHint": "Taɓa ɗaya don yin alamar bayanan da yake buƙata. Daga baya za ka iya canza alamun."
+  "proofPackQuickHint": "Taɓa ɗaya don yin alamar bayanan da yake buƙata. Daga baya za ka iya canza alamun.",
+  "nameListTwo": "{first} da {second}",
+  "nameListLast": "{others} da {last}",
+  "nameListSeparator": ", "
 }

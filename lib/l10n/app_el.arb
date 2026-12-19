@@ -4695,5 +4695,8 @@
   "proofPackQuickTravel": "Ταξίδι",
   "proofPackQuickVet": "Επίσκεψη στον κτηνίατρο",
   "proofPackQuickVehicle": "Όχημα",
-  "proofPackQuickHint": "Πατήστε ένα για να επιλεγούν οι εγγραφές που χρειάζεται. Μπορείτε να αλλάξετε τις επιλογές μετά."
+  "proofPackQuickHint": "Πατήστε ένα για να επιλεγούν οι εγγραφές που χρειάζεται. Μπορείτε να αλλάξετε τις επιλογές μετά.",
+  "nameListTwo": "{first} και {second}",
+  "nameListLast": "{others} και {last}",
+  "nameListSeparator": ", "
 }

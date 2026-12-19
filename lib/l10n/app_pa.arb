@@ -4695,5 +4695,8 @@
   "proofPackQuickTravel": "ਯਾਤਰਾ",
   "proofPackQuickVet": "ਪਸ਼ੂ ਡਾਕਟਰ ਕੋਲ ਜਾਣਾ",
   "proofPackQuickVehicle": "ਵਾਹਨ",
-  "proofPackQuickHint": "ਇੱਕ ਉੱਤੇ ਟੈਪ ਕਰੋ, ਲੋੜੀਂਦੇ ਰਿਕਾਰਡ ਟਿਕ ਹੋ ਜਾਣਗੇ। ਬਾਅਦ ਵਿੱਚ ਟਿਕ ਬਦਲੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  "proofPackQuickHint": "ਇੱਕ ਉੱਤੇ ਟੈਪ ਕਰੋ, ਲੋੜੀਂਦੇ ਰਿਕਾਰਡ ਟਿਕ ਹੋ ਜਾਣਗੇ। ਬਾਅਦ ਵਿੱਚ ਟਿਕ ਬਦਲੇ ਜਾ ਸਕਦੇ ਹਨ।",
+  "nameListTwo": "{first} ਅਤੇ {second}",
+  "nameListLast": "{others} ਅਤੇ {last}",
+  "nameListSeparator": ", "
 }

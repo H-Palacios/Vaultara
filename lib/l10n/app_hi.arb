@@ -4700,5 +4700,8 @@
   "proofPackQuickTravel": "यात्रा",
   "proofPackQuickVet": "पशु चिकित्सक के पास जाना",
   "proofPackQuickVehicle": "वाहन",
-  "proofPackQuickHint": "किसी एक पर टैप करें, ज़रूरी रिकॉर्ड चुन लिए जाएँगे। बाद में आप चयन बदल सकते हैं।"
+  "proofPackQuickHint": "किसी एक पर टैप करें, ज़रूरी रिकॉर्ड चुन लिए जाएँगे। बाद में आप चयन बदल सकते हैं।",
+  "nameListTwo": "{first} और {second}",
+  "nameListLast": "{others} और {last}",
+  "nameListSeparator": ", "
 }

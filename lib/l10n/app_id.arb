@@ -4693,5 +4693,8 @@
   "proofPackQuickTravel": "Perjalanan",
   "proofPackQuickVet": "Kunjungan ke dokter hewan",
   "proofPackQuickVehicle": "Kendaraan",
-  "proofPackQuickHint": "Ketuk salah satu untuk mencentang catatan yang diperlukan. Centang masih bisa diubah setelahnya."
+  "proofPackQuickHint": "Ketuk salah satu untuk mencentang catatan yang diperlukan. Centang masih bisa diubah setelahnya.",
+  "nameListTwo": "{first} dan {second}",
+  "nameListLast": "{others} dan {last}",
+  "nameListSeparator": ", "
 }
