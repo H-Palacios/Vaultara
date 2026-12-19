@@ -1,6 +1,7 @@
 import 'package:intl/intl.dart' show DateFormat;
 import 'package:vaultara/core/data/item_lifecycle_manager.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/util/name_list.dart';
 
 import 'package:vaultara/features/records/logic/record_status.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_names.dart';
@@ -117,9 +118,10 @@ class ProofPackModel {
                 ? PackStatus.soon
                 : PackStatus.valid);
       final group = groupLabel(r);
+      final label = PackNames.kindOf(r);
       final kind = <String>[
-        if (r.categoryLabel.trim().isNotEmpty) r.categoryLabel.trim(),
-        if (group.isNotEmpty && group != r.categoryLabel.trim()) group,
+        if (label.isNotEmpty) label,
+        if (group.isNotEmpty && group != label) group,
       ].join(' · ');
       final note = (r.notes ?? '').trim();
       final provider = (r.provider ?? '').trim();
@@ -127,7 +129,7 @@ class ProofPackModel {
       rows.add(
         PackRow(
           id: r.id ?? 'n$i',
-          name: PackNames.of(r, loc),
+          name: PackNames.plainOf(r),
           kind: kind,
           holder: holder,
           hasHolder: hasHolder || ownName.isNotEmpty,
@@ -150,9 +152,9 @@ class ProofPackModel {
     // The records that need attention first: expired, then soonest to expire.
     rows.sort((a, b) {
       final byDate = a.expiry.compareTo(b.expiry);
-      return byDate != 0
-          ? byDate
-          : a.name.toLowerCase().compareTo(b.name.toLowerCase());
+      if (byDate != 0) return byDate;
+      final byName = a.name.toLowerCase().compareTo(b.name.toLowerCase());
+      return byName != 0 ? byName : a.holder.compareTo(b.holder);
     });
 
     int count(PackStatus s) => rows.where((r) => r.status == s).length;
@@ -175,9 +177,7 @@ class ProofPackModel {
     for (final r in rows) {
       if (r.hasHolder && !names.contains(r.holder)) names.add(r.holder);
     }
-    final preparedFor = names.length <= 3
-        ? names.join(', ')
-        : '${names.take(3).join(', ')} +${names.length - 3}';
+    final preparedFor = NameList.of(loc, names);
 
     return ProofPackModel(
       rows: rows,

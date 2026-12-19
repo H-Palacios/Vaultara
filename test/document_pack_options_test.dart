@@ -383,17 +383,18 @@ void main() {
       for (final name in <String>['Jordan', 'Luna', 'Rico']) {
         expect(text, contains(name));
       }
+      expect(','.allMatches(text).length, 1);
+      expect(text, contains(' and '));
       expect(_model(<TrackedItem>[_rec('a', 'Mine')], ProofPackOptions.everything).preparedFor, isEmpty);
     });
 
-    test('many people are shortened to three and a count', () {
+    test('many people are all named, with and before the last', () {
       PeopleRepository.people.value = <Person>[
         for (var i = 1; i <= 5; i++) Person(id: 'p$i', name: 'Person$i', colourIndex: 0),
       ];
       final records = <TrackedItem>[for (var i = 1; i <= 5; i++) _rec('r$i', 'R$i', holderId: 'p$i')];
       final text = _model(records, ProofPackOptions.everything).preparedFor;
-      expect(text, endsWith('+2'));
-      expect(','.allMatches(text).length, 2);
+      expect(text, 'Person1, Person2, Person3, Person4 and Person5');
     });
   });
 

@@ -29,13 +29,14 @@ TrackedItem _rec(
   String? holderId,
   String? holderName,
   String? provider,
+  String categoryLabel = 'Pets',
   int days = 200,
 }) => TrackedItem(
   id: id,
   name: name,
   expiryDate: DateUtils.dateOnly(DateTime.now()).add(Duration(days: days)),
   categoryKey: 'pets',
-  categoryLabel: 'Pets',
+  categoryLabel: categoryLabel,
   subcategoryName: 'vaccination',
   reminderBaseId: 1,
   holderId: holderId,
@@ -262,28 +263,60 @@ void main() {
       );
     });
 
-    test('records in a group follow the order they are read in', () {
+    test('records follow the order they are read in', () {
       final records = [
         _rec('a', 'Rabies', holderId: 'pet1'),
         _rec('b', 'Annual check', holderId: 'p1'),
         _rec('c', 'Zinc'),
       ];
-      final names = ProofPackSelection.groups(records).single.value.map(PackNames.of).toList();
+      final names = ProofPackSelection.inNameOrder(records).map(PackNames.of).toList();
       expect(names, <String>["Cooper's Rabies", "Luna's Annual check", 'Zinc']);
     });
   });
 
+  group('A pet saved in the category label', () {
+    // Pet records are saved with the pet in brackets in the category label
+    // too, "Pet Insurance (Luna)". The pack shows the pet once, in the name.
+    final saved = [
+      _rec('a', 'Pet Insurance (Luna)', holderId: 'p1', categoryLabel: 'Pet Insurance (Luna)'),
+      _rec('b', 'Pet Insurance (Cooper)', holderId: 'pet1', categoryLabel: 'Pet Insurance (Cooper)'),
+    ];
+
+    testWidgets('the list has no heading with the pet in brackets', (tester) async {
+      await _pump(tester, saved);
+      expect(find.text('Pet Insurance (Luna)'), findsNothing);
+      expect(find.text('Pet Insurance (Cooper)'), findsNothing);
+      expect(find.text("Luna's Pet Insurance"), findsOneWidget);
+      expect(find.text("Cooper's Pet Insurance"), findsOneWidget);
+    });
+
+    test('the kind line in the PDF has the type without the pet', () {
+      final model = _model(saved);
+      for (final row in model.rows) {
+        expect(row.kind, startsWith('Pet Insurance'));
+        expect(row.kind, isNot(contains('(')));
+      }
+    });
+
+    test('a label that never carried a pet is left as it is', () {
+      final plain = _rec('c', 'Passport', categoryLabel: 'Travel documents');
+      expect(PackNames.kindOf(plain), 'Travel documents');
+      final own = _rec('d', 'Driver Licence', categoryLabel: "Driver's Licence");
+      expect(PackNames.kindOf(own), "Driver's Licence");
+    });
+  });
+
   group('The PDF', () {
-    test('rows carry the clean name and the pet as the holder', () {
+    test('rows carry the plain name and the pet as the holder', () {
       final model = _model([
         _rec('a', 'Heart Worm prevention (Cooper)', holderId: 'pet1', days: 5),
         _rec('b', 'Passport', days: 50),
       ]);
-      expect(model.rows.first.name, "Cooper's Heart Worm prevention");
+      expect(model.rows.first.name, 'Heart Worm prevention');
       expect(model.rows.first.holder, 'Cooper');
       expect(model.rows.last.holder, 'Jordan');
       expect(model.showHolder, isTrue);
-      expect(model.preparedFor, 'Cooper, Jordan');
+      expect(model.preparedFor, 'Cooper and Jordan');
     });
 
     test('a pet is not mistaken for the account owner', () {
@@ -298,7 +331,38 @@ void main() {
         _rec('a', 'Rabies', holderId: 'pet1'),
         _rec('b', 'Annual check', holderId: 'p1'),
       ]);
-      expect(model.rows.map((r) => r.name).toList(), <String>["Cooper's Rabies", "Luna's Annual check"]);
+      expect(model.rows.map((r) => r.name).toList(), <String>['Annual check', 'Rabies']);
+    });
+
+    test('two pets with the same record and date are ordered by who holds them', () {
+      final model = _model([
+        _rec('a', 'Rabies Vaccination', holderId: 'p1'),
+        _rec('b', 'Rabies Vaccination', holderId: 'pet1'),
+      ]);
+      expect(model.rows.map((r) => r.holder).toList(), <String>['Cooper', 'Luna']);
+    });
+
+    test('whose record it is appears once, in the Holder column, not in the name', () {
+      final model = _model([
+        _rec('a', "Luna's Rabies Vaccination", holderId: 'p1'),
+        _rec('b', 'Rabies Vaccination (Cooper)', holderId: 'pet1'),
+        _rec('c', 'Passport', days: 400),
+      ]);
+      expect(model.showHolder, isTrue);
+      for (final row in model.rows) {
+        expect(row.name, isNot(contains('Luna')), reason: row.name);
+        expect(row.name, isNot(contains('Cooper')), reason: row.name);
+        expect(row.name, isNot(contains("'s ")), reason: row.name);
+      }
+      final byHolder = {for (final r in model.rows) r.holder: r.name};
+      expect(byHolder['Luna'], 'Rabies Vaccination');
+      expect(byHolder['Cooper'], 'Rabies Vaccination');
+      expect(byHolder['Jordan'], 'Passport');
+    });
+
+    test('a name that only looks possessive is kept whole', () {
+      final model = _model([_rec('a', "Driver's Licence")]);
+      expect(model.rows.single.name, "Driver's Licence");
     });
 
     testWidgets('it builds with a long name, a pet and a person together', (tester) async {
@@ -337,8 +401,9 @@ void main() {
 
     test('the list, the model and the search all use PackNames', () {
       expect(read('view/proof_pack_record_list.dart'), contains('PackNames.of'));
-      expect(read('logic/proof_pack_model.dart'), contains('PackNames.of'));
+      expect(read('logic/proof_pack_model.dart'), contains('PackNames.plainOf'));
       expect(read('logic/proof_pack_model.dart'), contains('PackNames.holderOf'));
+      expect(read('logic/proof_pack_model.dart'), contains('PackNames.kindOf'));
       expect(read('logic/proof_pack_selection.dart'), contains('PackNames.holderOf'));
     });
 

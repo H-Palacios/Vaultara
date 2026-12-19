@@ -26,11 +26,22 @@ class RecordDisplayName {
   static RecordNameParts partsOf(TrackedItem record) => RecordNameParts.of(
     name: record.name,
     holder: holderOf(record),
-    knownHolders: <String>[
-      for (final person in PeopleRepository.people.value) person.name,
-      for (final pet in PetRepository.pets.value) pet.name,
-    ],
+    knownHolders: _knownHolders(),
   );
+
+  /// The category label of [record] without the holder saved in it: a pet's
+  /// "Pet Insurance (Luna)" is "Pet Insurance". A label that does not carry
+  /// the holder comes back as it is.
+  static String categoryOf(TrackedItem record) => RecordNameParts.of(
+    name: record.categoryLabel,
+    holder: holderOf(record),
+    knownHolders: _knownHolders(),
+  ).name;
+
+  static List<String> _knownHolders() => <String>[
+    for (final person in PeopleRepository.people.value) person.name,
+    for (final pet in PetRepository.pets.value) pet.name,
+  ];
 
   static String of(TrackedItem record, [AppLocalizations? loc]) {
     final parts = partsOf(record);
