@@ -2821,16 +2821,20 @@ class _EmptyState extends StatelessWidget {
           style: TextStyle(fontSize: 15, height: 1.4, color: scheme.onSurface),
         ),
         const SizedBox(height: 20),
-        Wrap(
-          alignment: WrapAlignment.center,
-          spacing: 8,
-          runSpacing: 8,
+        // One column, every question the same width, so a long one that goes
+        // onto a second line does not leave the others ragged.
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             for (final text in suggestions)
-              AssistantQuestionChip(
-                icon: Icons.chat_bubble_outline_rounded,
-                text: text,
-                onTap: () => onSuggestion(text),
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: AssistantQuestionChip(
+                  expand: true,
+                  icon: Icons.chat_bubble_outline_rounded,
+                  text: text,
+                  onTap: () => onSuggestion(text),
+                ),
               ),
           ],
         ),

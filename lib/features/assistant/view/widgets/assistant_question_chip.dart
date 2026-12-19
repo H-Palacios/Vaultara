@@ -2,17 +2,23 @@ import 'package:flutter/material.dart';
 
 /// A question to tap in Ask Vaultara: the suggestions in a new chat and the
 /// replies under an answer. A question too long for one line goes onto a
-/// second line instead of being cut off.
+/// second line instead of being cut off, and the icon stays beside the first
+/// line.
+///
+/// With [expand] the chip fills the width it is given, so a column of them
+/// lines up. Without it the chip is only as wide as its words.
 class AssistantQuestionChip extends StatelessWidget {
   final String text;
   final VoidCallback? onTap;
   final IconData? icon;
+  final bool expand;
 
   const AssistantQuestionChip({
     super.key,
     required this.text,
     required this.onTap,
     this.icon,
+    this.expand = false,
   });
 
   static const int maxLines = 2;
@@ -36,15 +42,20 @@ class AssistantQuestionChip extends StatelessWidget {
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
             child: Row(
-              mainAxisSize: MainAxisSize.min,
+              mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (icon != null) ...[
-                  Icon(icon, size: 16, color: color),
+                  Padding(
+                    padding: const EdgeInsets.only(top: 1),
+                    child: Icon(icon, size: 16, color: color),
+                  ),
                   const SizedBox(width: 6),
                 ],
                 Flexible(
                   child: Text(
                     text,
+                    textAlign: TextAlign.start,
                     maxLines: maxLines,
                     softWrap: true,
                     overflow: TextOverflow.ellipsis,
