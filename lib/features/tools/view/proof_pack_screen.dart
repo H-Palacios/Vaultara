@@ -12,13 +12,19 @@ import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_purpose_check.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_purposes.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
 import 'package:vaultara/features/tools/view/proof_pack_lock_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
 import 'package:vaultara/features/tools/view/proof_pack_purpose_bar.dart';
 import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
+import 'package:vaultara/features/travel/data/trip_repository.dart';
+import 'package:vaultara/features/travel/logic/next_trip.dart';
+import 'package:vaultara/features/travel/view/travel_actions.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
+import 'package:vaultara/shell/shell_state.dart';
 
 class ProofPackScreen extends StatefulWidget {
   /// Records to tick when the screen opens, such as the ones in a life
@@ -106,6 +112,34 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
 
   bool get _lockReady => !_lock || PackPassword.isValid(_lockPassword.text);
 
+  /// The records to choose from, in name order.
+  List<TrackedItem> _records() =>
+      RecordRepository.allActive().where((r) => r.id != null).toList()..sort(
+        (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
+      );
+
+  /// Opens Add record for a record the check says is missing. When it is
+  /// saved it is ticked as part of the purpose that is on, so the purpose
+  /// stays on and the line goes away. Nothing changes if the sheet is closed.
+  Future<void> _addMissing(PackCheckLine line) async {
+    final group = line.groupKey;
+    if (group == null || _busy) return;
+    final purpose = ProofPackPurposes.activeOf(_records(), _selected);
+    final id = await TravelActions.addRecord(
+      context,
+      group: group,
+      holderId: line.holderId,
+      isPremium: ShellState.current?.isPremium ?? false,
+    );
+    if (!mounted || id == null) return;
+    setState(() {
+      if (purpose == null) return;
+      _selected
+        ..clear()
+        ..addAll(ProofPackPurposes.idsFor(purpose, _records()));
+    });
+  }
+
   Future<void> _create(List<TrackedItem> all) async {
     final loc = AppLocalizations.of(context)!;
     final chosen = all.where((r) => _selected.contains(r.id)).toList();
@@ -158,10 +192,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final records =
-        RecordRepository.allActive().where((r) => r.id != null).toList()..sort(
-          (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
-        );
+    final records = _records();
     final count = records.where((r) => _selected.contains(r.id)).length;
 
 
@@ -218,6 +249,12 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                           records: records,
                           selected: _selected,
                           busy: _busy,
+                          onAddMissing: _addMissing,
+                          trip: NextTrip.pick(
+                            TripRepository.trips.value,
+                            DateTime.now(),
+                          ),
+                          photosIncluded: _options.photos,
                           onPick: (ids) => setState(() {
                             _selected
                               ..clear()
