@@ -1,4 +1,6 @@
+import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
+import 'package:vaultara/features/family/logic/record_display_name.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -6,25 +8,36 @@ import 'package:vaultara/l10n/app_localizations.dart';
 /// Starter questions for an empty chat, built from the user's own records
 /// and trips so the first screen fits them. Falls back to the general
 /// examples when there is nothing personal to suggest. Locked records are
-/// never named.
+/// never named. A record is named the way the rest of the app names it, so a
+/// pet's record reads "Luna's Flea and Tick Treatment" and not the saved
+/// "Flea and Tick Treatment (Luna)".
 class AssistantSuggestions {
   const AssistantSuggestions._();
 
   static const int max = 4;
   static const int soonDays = 60;
 
-  static List<String> build(AppLocalizations loc, {DateTime? now}) {
+  /// [records] is the user's records; it is only given in tests.
+  static List<String> build(
+    AppLocalizations loc, {
+    DateTime? now,
+    Iterable<TrackedItem>? records,
+  }) {
     final today = _day(now ?? DateTime.now());
     final out = <String>[];
 
-    final visible = RecordRepository.allActive()
+    final visible = (records ?? RecordRepository.allActive())
         .where((r) => !r.locked && r.name.trim().isNotEmpty)
         .toList()
       ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
 
     final expired = visible.where((r) => _day(r.expiryDate).isBefore(today));
     if (expired.isNotEmpty) {
-      out.add(loc.assistantSuggestExpired(expired.last.name.trim()));
+      out.add(
+        loc.assistantSuggestExpired(
+          RecordDisplayName.of(expired.last, loc).trim(),
+        ),
+      );
     }
 
     final soon = visible.where((r) {
@@ -33,7 +46,9 @@ class AssistantSuggestions {
           day.difference(today).inDays <= soonDays;
     });
     if (soon.isNotEmpty) {
-      out.add(loc.assistantSuggestRenew(soon.first.name.trim()));
+      out.add(
+        loc.assistantSuggestRenew(RecordDisplayName.of(soon.first, loc).trim()),
+      );
     }
 
     final upcoming = TripRepository.trips.value
