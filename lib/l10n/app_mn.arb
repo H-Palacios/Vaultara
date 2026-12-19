@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Тэжээвэр амьтны буудал",
   "proofPackPurposeExpiring": "Удахгүй дуусна",
   "proofPackCheckTripPassport": "{record} {trip}-д {date} хүртэл хүчинтэй байх ёстой",
-  "proofPackCheckNoScan": "Зураг эсвэл скангүй бүртгэлүүд: {count}"
+  "proofPackCheckNoScan": "Зураг эсвэл скангүй бүртгэлүүд: {count}",
+  "proofPackWatermarkOption": "Хуудас бүрт усан тэмдэг",
+  "proofPackWatermarkHint": "Хуудас бүрт багц юуны тулд болохыг, мөн огноог хэлсэн бүдэг мөр нэмнэ. Хуулбарыг өөр зорилгоор ашиглахад хэцүү болно.",
+  "proofPackWatermark": "Зөвхөн {purpose}-д, {date}",
+  "proofPackWatermarkPlain": "Зөвхөн энэ хүсэлтэд, {date}",
+  "proofPackSizeWarning": "Энэ файл {limit}-ээс том байна. Олон байршуулах маягт ийм том файлыг хүлээн авдаггүй. Буцаад жижиг файлын сонголтыг асааж эсвэл зарим зургийг орхиод багцыг дахин үүсгэнэ үү.",
+  "proofPackLinkButton": "Аюулгүй холбоос болгон илгээх",
+  "proofPackLinkHint": "Холбоос 24 цаг ажиллана. Таны PDF-г тэр хүртэл манай сервер дээр хадгалж, дараа нь устгана."
 }

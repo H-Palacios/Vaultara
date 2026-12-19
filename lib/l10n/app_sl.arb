@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Hotel za živali",
   "proofPackPurposeExpiring": "Kmalu poteče",
   "proofPackCheckTripPassport": "{record} mora veljati do {date} za {trip}",
-  "proofPackCheckNoScan": "Zapisi brez fotografije ali skeniranja: {count}"
+  "proofPackCheckNoScan": "Zapisi brez fotografije ali skeniranja: {count}",
+  "proofPackWatermarkOption": "Vodni žig na vsaki strani",
+  "proofPackWatermarkHint": "Na vsako stran doda bledo vrstico, ki pove, za kaj je paket, in datum. Kopijo je težje uporabiti za kaj drugega.",
+  "proofPackWatermark": "Samo za {purpose}, {date}",
+  "proofPackWatermarkPlain": "Samo za to zahtevo, {date}",
+  "proofPackSizeWarning": "Ta datoteka je večja od {limit}. Številni obrazci za nalaganje takšnih velikih datotek ne sprejmejo. Vrnite se, vklopite možnost manjše datoteke ali izpustite nekaj fotografij in ponovno ustvarite paket.",
+  "proofPackLinkButton": "Pošlji kot varno povezavo",
+  "proofPackLinkHint": "Povezava deluje 24 ur. Vaš PDF se do takrat hrani na našem strežniku, nato pa se izbriše."
 }

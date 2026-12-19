@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Сместување на миленик",
   "proofPackPurposeExpiring": "Наскоро истекува",
   "proofPackCheckTripPassport": "{record} мора да важи до {date} за {trip}",
-  "proofPackCheckNoScan": "Записи без фотографија или скенирање: {count}"
+  "proofPackCheckNoScan": "Записи без фотографија или скенирање: {count}",
+  "proofPackWatermarkOption": "Воден жиг на секоја страница",
+  "proofPackWatermarkHint": "Додава бледа линија на секоја страница што кажува за што е пакетот и датумот. Копијата потешко може да се употреби за нешто друго.",
+  "proofPackWatermark": "Само за {purpose}, {date}",
+  "proofPackWatermarkPlain": "Само за ова барање, {date}",
+  "proofPackSizeWarning": "Оваа датотека е поголема од {limit}. Многу формулари за поставување ги одбиваат толку големи датотеки. Вратете се, вклучете ја опцијата за помала датотека или изоставете некои фотографии и направете го пакетот повторно.",
+  "proofPackLinkButton": "Испрати како безбедна врска",
+  "proofPackLinkHint": "Врската работи 24 часа. Вашиот PDF се чува на нашиот сервер до тогаш и потоа се брише."
 }

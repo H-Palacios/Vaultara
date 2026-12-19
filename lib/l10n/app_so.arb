@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Xerinta xayawaanka guriga",
   "proofPackPurposeExpiring": "Dhawaan ayuu dhacayaa",
   "proofPackCheckTripPassport": "{record} waa inuu ansax ahaadaa ilaa {date} {trip}",
-  "proofPackCheckNoScan": "Diiwaanno aan sawir ama sawir-qaad lahayn: {count}"
+  "proofPackCheckNoScan": "Diiwaanno aan sawir ama sawir-qaad lahayn: {count}",
+  "proofPackWatermarkOption": "Calaamad biyood bog kasta",
+  "proofPackWatermarkHint": "Wuxuu bog walba ku daraa khad cirro leh oo sheegaya waxa xirmadu u tahay iyo taariikhda. Nuqulka waa ka adag tahay in loo isticmaalo wax kale.",
+  "proofPackWatermark": "Kaliya {purpose}, {date}",
+  "proofPackWatermarkPlain": "Kaliya codsigan, {date}",
+  "proofPackSizeWarning": "Faylkani wuu ka weyn yahay {limit}. Foomam badan oo soo rarid ah way diidaan faylal intaa le’eg. Dib u noqo, shid doorashada fayl yar ama ka tag sawirro qaar, kadibna samee xirmada mar kale.",
+  "proofPackLinkButton": "U dir sida xiriir ammaan ah",
+  "proofPackLinkHint": "Xiriirku wuxuu shaqeeyaa 24 saacadood. PDF-kaaga waxaa lagu hayaa serverkayaga ilaa wakhtigaas, ka dibna waa la tirtiraa."
 }

@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Ukulondolozwa kwezilwanyana ezifuyiweyo",
   "proofPackPurposeExpiring": "Iza kuphela kungekudala",
   "proofPackCheckTripPassport": "{record} kufuneka isebenze ukuza kuthi ga {date} ye-{trip}",
-  "proofPackCheckNoScan": "Iirekhodi ezingenaso ifoto okanye iskeni: {count}"
+  "proofPackCheckNoScan": "Iirekhodi ezingenaso ifoto okanye iskeni: {count}",
+  "proofPackWatermarkOption": "Uphawu lwamanzi kwiphepha ngalinye",
+  "proofPackWatermarkHint": "Longeza umgca ophuyayo kwiphepha ngalinye ochaza ukuba ipakethi yeyantoni kunye nomhla. Ikopi inzima ngakumbi ukuyisebenzisela enye into.",
+  "proofPackWatermark": "Kuphela ye-{purpose}, {date}",
+  "proofPackWatermarkPlain": "Kuphela koku kucelwa, {date}",
+  "proofPackSizeWarning": "Le fayile inkulu kune-{limit}. Iifomu ezininzi zokulayisha ziyazala iifayile ezinkulu kangaka. Buya umva, vula ukhetho lwefayile encinci okanye shiya eminye imifanekiso, uze wenze ipakethi kwakhona.",
+  "proofPackLinkButton": "Thumela njengesixhumanisi esikhuselekileyo",
+  "proofPackLinkHint": "Isixhumanisi sisebenza iiyure ezingama-24. I-PDF yakho igcinwa kwiseva yethu ukuza kutsho ngelo xesha kwaze kuthi emva koko icinywe."
 }

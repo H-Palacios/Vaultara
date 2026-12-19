@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Evcil hayvan oteli",
   "proofPackPurposeExpiring": "Yakında bitiyor",
   "proofPackCheckTripPassport": "{record}, {trip} için {date} tarihine kadar geçerli olmalı",
-  "proofPackCheckNoScan": "Fotoğrafı veya taraması olmayan kayıtlar: {count}"
+  "proofPackCheckNoScan": "Fotoğrafı veya taraması olmayan kayıtlar: {count}",
+  "proofPackWatermarkOption": "Her sayfada filigran",
+  "proofPackWatermarkHint": "Her sayfaya paketin ne için olduğunu ve tarihi söyleyen soluk bir satır ekler. Kopyayı başka bir şey için kullanmak zorlaşır.",
+  "proofPackWatermark": "Yalnızca {purpose} için, {date}",
+  "proofPackWatermarkPlain": "Yalnızca bu istek için, {date}",
+  "proofPackSizeWarning": "Bu dosya {limit} boyutundan büyük. Birçok yükleme formu bu kadar büyük dosyaları reddeder. Geri dönün, daha küçük dosya seçeneğini açın veya bazı fotoğrafları dışarıda bırakın, sonra paketi yeniden oluşturun.",
+  "proofPackLinkButton": "Güvenli bağlantı olarak gönder",
+  "proofPackLinkHint": "Bağlantı 24 saat çalışır. PDF dosyanız o zamana kadar sunucumuzda tutulur ve sonra silinir."
 }

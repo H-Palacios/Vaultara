@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "宠物寄养",
   "proofPackPurposeExpiring": "即将到期",
   "proofPackCheckTripPassport": "为{trip}，{record}必须在{date}前有效",
-  "proofPackCheckNoScan": "没有照片或扫描件的记录：{count}"
+  "proofPackCheckNoScan": "没有照片或扫描件的记录：{count}",
+  "proofPackWatermarkOption": "每页添加水印",
+  "proofPackWatermarkHint": "在每一页加一行淡淡的文字，说明这个资料包的用途和日期。副本更难被用于其他目的。",
+  "proofPackWatermark": "仅用于{purpose}，{date}",
+  "proofPackWatermarkPlain": "仅用于此请求，{date}",
+  "proofPackSizeWarning": "此文件大于{limit}。许多上传表单会拒绝这么大的文件。请返回，开启较小文件选项或去掉一些照片，然后重新创建资料包。",
+  "proofPackLinkButton": "以安全链接发送",
+  "proofPackLinkHint": "链接有效期为24小时。你的PDF在此之前保存在我们的服务器上，之后会被删除。"
 }

@@ -4741,5 +4741,12 @@
   "proofPackPurposeBoarding": "የቤት እንስሳ ማረፊያ",
   "proofPackPurposeExpiring": "በቅርቡ የሚያልቅ",
   "proofPackCheckTripPassport": "{record} ለ{trip} እስከ {date} ድረስ የሚያገለግል መሆን አለበት",
-  "proofPackCheckNoScan": "ፎቶ ወይም ስካን የሌላቸው መዝገቦች፡ {count}"
+  "proofPackCheckNoScan": "ፎቶ ወይም ስካን የሌላቸው መዝገቦች፡ {count}",
+  "proofPackWatermarkOption": "በእያንዳንዱ ገጽ ላይ የውሃ ምልክት",
+  "proofPackWatermarkHint": "የጥቅሉ ዓላማ እና ቀኑን የሚገልጽ ደብዛዛ መስመር በእያንዳንዱ ገጽ ላይ ይጨምራል። ቅጂውን ለሌላ ዓላማ መጠቀም ከባድ ይሆናል።",
+  "proofPackWatermark": "ለ{purpose} ብቻ፣ {date}",
+  "proofPackWatermarkPlain": "ለዚህ ጥያቄ ብቻ፣ {date}",
+  "proofPackSizeWarning": "ይህ ፋይል ከ{limit} ይበልጣል። ብዙ የመስቀያ ቅጾች እንዲህ ያሉ ትልልቅ ፋይሎችን አይቀበሉም። ተመልሰው ትንሽ ፋይል አማራጩን ያብሩ ወይም ጥቂት ፎቶዎችን ያስቀሩ፣ ከዚያ ጥቅሉን እንደገና ይፍጠሩ።",
+  "proofPackLinkButton": "እንደ ደህንነቱ የተጠበቀ አገናኝ ላክ",
+  "proofPackLinkHint": "አገናኙ ለ24 ሰዓታት ይሠራል። PDFዎ እስከዚያ ድረስ በአገልጋያችን ላይ ተቀምጦ ከዚያ በኋላ ይሰረዛል።"
 }

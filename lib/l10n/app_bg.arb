@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "Настаняване на домашен любимец",
   "proofPackPurposeExpiring": "Изтича скоро",
   "proofPackCheckTripPassport": "{record} трябва да е валиден до {date} за {trip}",
-  "proofPackCheckNoScan": "Записи без снимка или сканиране: {count}"
+  "proofPackCheckNoScan": "Записи без снимка или сканиране: {count}",
+  "proofPackWatermarkOption": "Воден знак на всяка страница",
+  "proofPackWatermarkHint": "Добавя бледа линия на всяка страница, която показва за какво е пакетът и датата. Копието е по-трудно да се използва за друго.",
+  "proofPackWatermark": "Само за {purpose}, {date}",
+  "proofPackWatermarkPlain": "Само за тази заявка, {date}",
+  "proofPackSizeWarning": "Този файл е по-голям от {limit}. Много формуляри за качване отказват толкова големи файлове. Върнете се, включете опцията за по-малък файл или оставете някои снимки извън пакета, после създайте пакета отново.",
+  "proofPackLinkButton": "Изпращане като защитена връзка",
+  "proofPackLinkHint": "Връзката работи 24 часа. PDF файлът се пази на нашия сървър дотогава и после се изтрива."
 }

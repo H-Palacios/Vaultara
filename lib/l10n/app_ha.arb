@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "Wurin kula da dabbar gida",
   "proofPackPurposeExpiring": "Zai ƙare nan ba da jimawa ba",
   "proofPackCheckTripPassport": "Dole ne {record} ya yi aiki har zuwa {date} don {trip}",
-  "proofPackCheckNoScan": "Bayanan da ba su da hoto ko sikan: {count}"
+  "proofPackCheckNoScan": "Bayanan da ba su da hoto ko sikan: {count}",
+  "proofPackWatermarkOption": "Alamar ruwa a kowane shafi",
+  "proofPackWatermarkHint": "Yana ƙara layi mai haske a kowane shafi da ke faɗin abin da fakitin yake don shi da kuma ranar. Kwafin zai yi wuya a yi amfani da shi don wani abu dabam.",
+  "proofPackWatermark": "Don {purpose} kawai, {date}",
+  "proofPackWatermarkPlain": "Don wannan buƙata kawai, {date}",
+  "proofPackSizeWarning": "Wannan fayil ya fi {limit} girma. Fom ɗin loda da yawa suna ƙin fayiloli masu girma haka. Koma baya, kunna zaɓin ƙaramin fayil ko ka bar wasu hotuna, sannan ka sake ƙirƙirar fakitin.",
+  "proofPackLinkButton": "Aika a matsayin amintaccen hanyar haɗi",
+  "proofPackLinkHint": "Hanyar haɗin tana aiki na awa 24. Ana ajiye PDF ɗinka a sabar mu har sai lokacin, sannan a goge shi."
 }

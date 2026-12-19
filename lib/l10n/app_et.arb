@@ -4868,5 +4868,12 @@
   "proofPackPurposeBoarding": "Lemmiklooma hoiupaik",
   "proofPackPurposeExpiring": "Aegub peagi",
   "proofPackCheckTripPassport": "{record} peab kehtima kuni {date} reisiks {trip}",
-  "proofPackCheckNoScan": "Kirjed ilma foto või skannita: {count}"
+  "proofPackCheckNoScan": "Kirjed ilma foto või skannita: {count}",
+  "proofPackWatermarkOption": "Vesimärk igal lehel",
+  "proofPackWatermarkHint": "Lisab igale lehele tuhmi rea, mis ütleb, milleks pakett on, ja kuupäeva. Koopiat on raskem millekski muuks kasutada.",
+  "proofPackWatermark": "Ainult {purpose} jaoks, {date}",
+  "proofPackWatermarkPlain": "Ainult selle taotluse jaoks, {date}",
+  "proofPackSizeWarning": "See fail on suurem kui {limit}. Paljud üleslaadimisvormid ei võta nii suuri faile vastu. Minge tagasi, lülitage sisse väiksema faili valik või jätke mõned fotod välja ning looge pakett uuesti.",
+  "proofPackLinkButton": "Saada turvalise lingina",
+  "proofPackLinkHint": "Link töötab 24 tundi. Teie PDF hoitakse selle ajani meie serveris ja kustutatakse seejärel."
 }

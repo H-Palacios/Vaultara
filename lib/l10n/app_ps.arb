@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "د کورني څارویو ساتنځای",
   "proofPackPurposeExpiring": "ژر پای ته رسېږي",
   "proofPackCheckTripPassport": "{record} باید د {trip} لپاره تر {date} پورې اعتبار ولري",
-  "proofPackCheckNoScan": "هغه ریکارډونه چې انځور یا سکین نلري: {count}"
+  "proofPackCheckNoScan": "هغه ریکارډونه چې انځور یا سکین نلري: {count}",
+  "proofPackWatermarkOption": "په هر مخ کې واټرمارک",
+  "proofPackWatermarkHint": "په هر مخ کې یوه کمرنګه کرښه زیاتوي چې وايي کڅوړه د څه لپاره ده او نېټه. کاپي د بل کار لپاره کارول سخت کېږي.",
+  "proofPackWatermark": "یوازې د {purpose} لپاره، {date}",
+  "proofPackWatermarkPlain": "یوازې د دې غوښتنې لپاره، {date}",
+  "proofPackSizeWarning": "دا فایل له {limit} څخه لوی دی. ډېری د پورته کولو فورمې داسې لوی فایلونه نه مني. بېرته لاړ شئ، د کوچني فایل انتخاب چالان کړئ یا ځينې انځورونه پرېږدئ، بیا کڅوړه بیا جوړه کړئ.",
+  "proofPackLinkButton": "د خوندي لینک په توګه استول",
+  "proofPackLinkHint": "لینک ۲۴ ساعته کار کوي. ستاسو PDF تر هغه وخته زموږ په سرور کې ساتل کېږي او بیا ړنګېږي."
 }

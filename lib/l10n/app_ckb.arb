@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "مانەوەی ئاژەڵی ماڵی",
   "proofPackPurposeExpiring": "بەم زووانە بەسەردەچێت",
   "proofPackCheckTripPassport": "{record} دەبێت تا {date} بۆ {trip} بەردەوام بێت",
-  "proofPackCheckNoScan": "تۆمارەکان بێ وێنە یان سکان: {count}"
+  "proofPackCheckNoScan": "تۆمارەکان بێ وێنە یان سکان: {count}",
+  "proofPackWatermarkOption": "واتەرمارک لەسەر هەموو پەڕەیەک",
+  "proofPackWatermarkHint": "هێڵێکی کاڵ لەسەر هەموو پەڕەیەک زیاد دەکات کە دەڵێت پاکێجەکە بۆ چییە و بەروار. کۆپییەکە بۆ شتێکی تر بەکارهێنانی ئەستەمترە.",
+  "proofPackWatermark": "تەنها بۆ {purpose}، {date}",
+  "proofPackWatermarkPlain": "تەنها بۆ ئەم داواکارییە، {date}",
+  "proofPackSizeWarning": "ئەم فایلە لە {limit} گەورەترە. زۆرێک لە فۆرمەکانی بارکردن فایلی ئەوەندە گەورە قبووڵ ناکەن. بگەڕێوە، هەڵبژاردەی فایلی بچووکتر چالاک بکە یان هەندێک وێنە لابدە، پاشان پاکێجەکە دووبارە دروست بکە.",
+  "proofPackLinkButton": "ناردن وەک بەستەری پارێزراو",
+  "proofPackLinkHint": "بەستەرەکە ٢٤ کاتژمێر کار دەکات. PDFەکەت تا ئەو کاتە لەسەر سێرڤەرەکەمان دەمێنێتەوە و پاشان دەسڕدرێتەوە."
 }

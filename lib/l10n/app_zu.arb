@@ -4695,5 +4695,12 @@
   "proofPackPurposeBoarding": "Indawo yokuhlala yezilwane ezifuywayo",
   "proofPackPurposeExpiring": "Iphela maduze",
   "proofPackCheckTripPassport": "{record} kufanele isebenze kuze kube ngu-{date} ye-{trip}",
-  "proofPackCheckNoScan": "Amarekhodi angenazo izithombe noma ukuskena: {count}"
+  "proofPackCheckNoScan": "Amarekhodi angenazo izithombe noma ukuskena: {count}",
+  "proofPackWatermarkOption": "Uphawu lamanzi ekhasini ngalinye",
+  "proofPackWatermarkHint": "Yengeza umugqa ongabonakali kahle ekhasini ngalinye otshela ukuthi iphakheji ilungiselweini kanye nedethi. Ikhophi kunzima kakhulu ukuyisebenzisela okunye.",
+  "proofPackWatermark": "Kuphela i-{purpose}, {date}",
+  "proofPackWatermarkPlain": "Kuphela lesi sicelo, {date}",
+  "proofPackSizeWarning": "Le fayela inkulu kune-{limit}. Amafomu amaningi okulayisha enqaba amafayela amakhulu kangaka. Buyela emuva, vula inketho yefayela elincane noma shiya ezinye izithombe, bese wenza iphakheji futhi.",
+  "proofPackLinkButton": "Thumela njengesixhumanisi esivikelekile",
+  "proofPackLinkHint": "Isixhumanisi sisebenza amahora angu-24. I-PDF yakho igcinwa kuseva yethu kuze kube yileso sikhathi bese isuswa."
 }

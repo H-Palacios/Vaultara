@@ -4717,5 +4717,12 @@
   "proofPackPurposeBoarding": "Pensioni i kafshëve shtëpiake",
   "proofPackPurposeExpiring": "Skadon së shpejti",
   "proofPackCheckTripPassport": "{record} duhet të jetë i vlefshëm deri më {date} për {trip}",
-  "proofPackCheckNoScan": "Regjistrime pa foto ose skanim: {count}"
+  "proofPackCheckNoScan": "Regjistrime pa foto ose skanim: {count}",
+  "proofPackWatermarkOption": "Filigran në çdo faqe",
+  "proofPackWatermarkHint": "Shton një rresht të zbehtë në çdo faqe që thotë për çfarë është paketa dhe datën. Kopja është më e vështirë të përdoret për diçka tjetër.",
+  "proofPackWatermark": "Vetëm për {purpose}, {date}",
+  "proofPackWatermarkPlain": "Vetëm për këtë kërkesë, {date}",
+  "proofPackSizeWarning": "Ky skedar është më i madh se {limit}. Shumë formularë ngarkimi i refuzojnë skedarët kaq të mëdhenj. Kthehuni, aktivizoni opsionin e skedarit më të vogël ose lini jashtë disa foto, pastaj krijoni përsëri paketën.",
+  "proofPackLinkButton": "Dërgo si lidhje e sigurt",
+  "proofPackLinkHint": "Lidhja funksionon për 24 orë. PDF-ja juaj ruhet në serverin tonë deri atëherë dhe pastaj fshihet."
 }

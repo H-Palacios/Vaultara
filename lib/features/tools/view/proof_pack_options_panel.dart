@@ -232,6 +232,25 @@ class ProofPackOptionsPanel extends StatelessWidget {
               ),
             ),
         ],
+        toggle(
+          const Key('pack-watermark'),
+          loc.proofPackWatermarkOption,
+          options.watermark,
+          (v) => onChanged(options.copyWith(watermark: v)),
+          icon: Icons.branding_watermark_outlined,
+        ),
+        Padding(
+          key: const Key('pack-watermark-hint'),
+          padding: const EdgeInsets.fromLTRB(4, 2, 4, 4),
+          child: Text(
+            loc.proofPackWatermarkHint,
+            style: TextStyle(
+              fontSize: 12.5,
+              height: 1.35,
+              color: scheme.onSurfaceVariant,
+            ),
+          ),
+        ),
       ],
     );
   }

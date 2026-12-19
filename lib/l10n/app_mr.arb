@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "पाळीव प्राणी बोर्डिंग",
   "proofPackPurposeExpiring": "लवकरच संपत आहे",
   "proofPackCheckTripPassport": "{trip} साठी {record} {date} पर्यंत वैध असणे आवश्यक आहे",
-  "proofPackCheckNoScan": "फोटो किंवा स्कॅन नसलेल्या नोंदी: {count}"
+  "proofPackCheckNoScan": "फोटो किंवा स्कॅन नसलेल्या नोंदी: {count}",
+  "proofPackWatermarkOption": "प्रत्येक पानावर वॉटरमार्क",
+  "proofPackWatermarkHint": "पॅक कशासाठी आहे आणि तारीख काय आहे ते सांगणारी फिकट ओळ प्रत्येक पानावर जोडते. प्रत दुसऱ्या कामासाठी वापरणे अधिक कठीण होते.",
+  "proofPackWatermark": "फक्त {purpose} साठी, {date}",
+  "proofPackWatermarkPlain": "फक्त या विनंतीसाठी, {date}",
+  "proofPackSizeWarning": "ही फाइल {limit} पेक्षा मोठी आहे. अनेक अपलोड फॉर्म इतक्या मोठ्या फाइल्स नाकारतात. मागे जा, लहान फाइलचा पर्याय चालू करा किंवा काही फोटो वगळा आणि पॅक पुन्हा तयार करा.",
+  "proofPackLinkButton": "सुरक्षित लिंक म्हणून पाठवा",
+  "proofPackLinkHint": "लिंक 24 तास चालते. तुमची PDF तोपर्यंत आमच्या सर्व्हरवर ठेवली जाते आणि नंतर हटवली जाते."
 }

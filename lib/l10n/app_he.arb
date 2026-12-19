@@ -4708,5 +4708,12 @@
   "proofPackPurposeBoarding": "פנסיון לחיות מחמד",
   "proofPackPurposeExpiring": "פג תוקף בקרוב",
   "proofPackCheckTripPassport": "{record} חייב להיות בתוקף עד {date} עבור {trip}",
-  "proofPackCheckNoScan": "רשומות ללא תמונה או סריקה: {count}"
+  "proofPackCheckNoScan": "רשומות ללא תמונה או סריקה: {count}",
+  "proofPackWatermarkOption": "סימן מים בכל עמוד",
+  "proofPackWatermarkHint": "מוסיף שורה דהויה בכל עמוד שאומרת למה החבילה מיועדת ואת התאריך. קשה יותר להשתמש בעותק לדבר אחר.",
+  "proofPackWatermark": "רק עבור {purpose}, {date}",
+  "proofPackWatermarkPlain": "רק עבור בקשה זו, {date}",
+  "proofPackSizeWarning": "הקובץ הזה גדול מ-{limit}. טפסי העלאה רבים דוחים קבצים גדולים כל כך. חזרו אחורה, הפעילו את אפשרות הקובץ הקטן יותר או השמיטו כמה תמונות, ואז צרו את החבילה שוב.",
+  "proofPackLinkButton": "שליחה כקישור מאובטח",
+  "proofPackLinkHint": "הקישור פועל במשך 24 שעות. קובץ ה-PDF נשמר בשרת שלנו עד אז ולאחר מכן נמחק."
 }

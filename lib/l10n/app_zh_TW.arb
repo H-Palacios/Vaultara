@@ -4696,5 +4696,12 @@
   "proofPackPurposeBoarding": "寵物寄宿",
   "proofPackPurposeExpiring": "即將到期",
   "proofPackCheckTripPassport": "為{trip}，{record}必須在{date}前有效",
-  "proofPackCheckNoScan": "沒有相片或掃描檔的記錄：{count}"
+  "proofPackCheckNoScan": "沒有相片或掃描檔的記錄：{count}",
+  "proofPackWatermarkOption": "每頁加上浮水印",
+  "proofPackWatermarkHint": "在每一頁加上一行淡淡的文字，說明這個資料包的用途和日期。副本會更難被用於其他目的。",
+  "proofPackWatermark": "僅用於{purpose}，{date}",
+  "proofPackWatermarkPlain": "僅用於此要求，{date}",
+  "proofPackSizeWarning": "此檔案大於{limit}。許多上傳表單會拒絕這麼大的檔案。請返回，開啟較小檔案選項或略過一些照片，然後重新建立資料包。",
+  "proofPackLinkButton": "以安全連結傳送",
+  "proofPackLinkHint": "連結有效期為24小時。你的PDF在此之前會保存在我們的伺服器上，之後會被刪除。"
 }

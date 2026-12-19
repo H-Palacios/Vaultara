@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Gửi thú cưng",
   "proofPackPurposeExpiring": "Sắp hết hạn",
   "proofPackCheckTripPassport": "{record} phải còn hiệu lực đến {date} cho {trip}",
-  "proofPackCheckNoScan": "Mục không có ảnh hoặc bản quét: {count}"
+  "proofPackCheckNoScan": "Mục không có ảnh hoặc bản quét: {count}",
+  "proofPackWatermarkOption": "Hình mờ trên mọi trang",
+  "proofPackWatermarkHint": "Thêm một dòng mờ trên mỗi trang cho biết gói dùng để làm gì và ngày. Bản sao khó dùng cho việc khác hơn.",
+  "proofPackWatermark": "Chỉ dành cho {purpose}, {date}",
+  "proofPackWatermarkPlain": "Chỉ dành cho yêu cầu này, {date}",
+  "proofPackSizeWarning": "Tệp này lớn hơn {limit}. Nhiều biểu mẫu tải lên từ chối tệp lớn như vậy. Hãy quay lại, bật tùy chọn tệp nhỏ hơn hoặc bỏ bớt một số ảnh, rồi tạo lại gói.",
+  "proofPackLinkButton": "Gửi dưới dạng liên kết an toàn",
+  "proofPackLinkHint": "Liên kết hoạt động trong 24 giờ. PDF của bạn được giữ trên máy chủ của chúng tôi đến lúc đó và sau đó bị xóa."
 }

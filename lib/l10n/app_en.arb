@@ -15273,5 +15273,43 @@
     "placeholders": {
       "count": { "type": "int" }
     }
+  },
+  "proofPackWatermarkOption": "Watermark every page",
+  "@proofPackWatermarkOption": {
+    "description": "Label of the switch in the Document pack options that puts a faint line on every page of the PDF."
+  },
+  "proofPackWatermarkHint": "Adds a faint line across each page that says what the pack is for and the date. A copy is harder to use for something else.",
+  "@proofPackWatermarkHint": {
+    "description": "Short explanation under the watermark switch in the Document pack options."
+  },
+  "proofPackWatermark": "For {purpose} only, {date}",
+  "@proofPackWatermark": {
+    "description": "The watermark line on every page of a Document pack. purpose = the name of the pack, date = the day it was made with the full month name.",
+    "placeholders": {
+      "purpose": { "type": "String" },
+      "date": { "type": "String" }
+    }
+  },
+  "proofPackWatermarkPlain": "For this request only, {date}",
+  "@proofPackWatermarkPlain": {
+    "description": "The watermark line when the pack has no name. date = the day it was made with the full month name.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "proofPackSizeWarning": "This file is larger than {limit}. Many upload forms refuse files this big. Go back, switch on the smaller file option or leave out some photos, then create the pack again.",
+  "@proofPackSizeWarning": {
+    "description": "Warning under the finished Document pack PDF when the file is big. limit = the size above which many upload forms refuse a file, such as 5.0 MB.",
+    "placeholders": {
+      "limit": { "type": "String" }
+    }
+  },
+  "proofPackLinkButton": "Send as a secure link",
+  "@proofPackLinkButton": {
+    "description": "Button on the finished Document pack PDF screen that puts the PDF on the server and shares a link."
+  },
+  "proofPackLinkHint": "The link works for 24 hours. Your PDF is kept on our server until then and is deleted afterwards.",
+  "@proofPackLinkHint": {
+    "description": "Line under the secure link button: how long the link works and what happens to the file."
   }
 }

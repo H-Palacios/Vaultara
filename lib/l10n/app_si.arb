@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "සුරතල් සතුන් නවාතැන්",
   "proofPackPurposeExpiring": "ඉක්මනින් කල් ඉකුත් වේ",
   "proofPackCheckTripPassport": "{trip} සඳහා {record} {date} දක්වා වලංගු විය යුතුය",
-  "proofPackCheckNoScan": "ඡායාරූපයක් හෝ ස්කෑන් එකක් නැති වාර්තා: {count}"
+  "proofPackCheckNoScan": "ඡායාරූපයක් හෝ ස්කෑන් එකක් නැති වාර්තා: {count}",
+  "proofPackWatermarkOption": "සෑම පිටුවකම ජල ලකුණ",
+  "proofPackWatermarkHint": "පැකේජය කුමක් සඳහාද සහ දිනය කුමක්ද යන්න කියන අඳුරු රේඛාවක් සෑම පිටුවකටම එක් කරයි. පිටපත වෙනත් දෙයකට භාවිතා කිරීම වඩා අපහසු වේ.",
+  "proofPackWatermark": "{purpose} සඳහා පමණි, {date}",
+  "proofPackWatermarkPlain": "මෙම ඉල්ලීම සඳහා පමණි, {date}",
+  "proofPackSizeWarning": "මෙම ගොනුව {limit} ට වඩා විශාලයි. බොහෝ උඩුගත කිරීමේ පෝරම මෙතරම් විශාල ගොනු ප්‍රතික්ෂේප කරයි. ආපසු ගොස්, කුඩා ගොනු විකල්පය සක්‍රිය කරන්න හෝ ඡායාරූප කිහිපයක් ඉවත් කර, පැකේජය නැවත සාදන්න.",
+  "proofPackLinkButton": "ආරක්ෂිත සබැඳියක් ලෙස යවන්න",
+  "proofPackLinkHint": "සබැඳිය පැය 24ක් ක්‍රියා කරයි. ඔබේ PDF එතෙක් අපගේ සේවාදායකයේ තබා පසුව මකා දමයි."
 }

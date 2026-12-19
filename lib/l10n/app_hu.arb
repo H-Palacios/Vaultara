@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Kisállat-panzió",
   "proofPackPurposeExpiring": "Hamarosan lejár",
   "proofPackCheckTripPassport": "A(z) {record} legyen érvényes eddig: {date} ehhez: {trip}",
-  "proofPackCheckNoScan": "Fénykép vagy szkennelés nélküli rekordok: {count}"
+  "proofPackCheckNoScan": "Fénykép vagy szkennelés nélküli rekordok: {count}",
+  "proofPackWatermarkOption": "Vízjel minden oldalon",
+  "proofPackWatermarkHint": "Minden oldalra felkerül egy halvány sor, amely megmondja, mire való a csomag, és megadja a dátumot. A másolatot nehezebb másra felhasználni.",
+  "proofPackWatermark": "Csak ehhez: {purpose}, {date}",
+  "proofPackWatermarkPlain": "Csak ehhez a kéréshez, {date}",
+  "proofPackSizeWarning": "Ez a fájl nagyobb, mint {limit}. Sok feltöltési űrlap elutasítja az ilyen nagy fájlokat. Lépjen vissza, kapcsolja be a kisebb fájl lehetőséget, vagy hagyjon ki néhány fotót, majd hozza létre újra a csomagot.",
+  "proofPackLinkButton": "Küldés biztonságos hivatkozásként",
+  "proofPackLinkHint": "A hivatkozás 24 órán át működik. A PDF addig a szerverünkön marad, utána törlődik."
 }

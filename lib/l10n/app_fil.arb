@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "Boarding ng alagang hayop",
   "proofPackPurposeExpiring": "Malapit nang mag-expire",
   "proofPackCheckTripPassport": "Ang {record} ay dapat may bisa hanggang {date} para sa {trip}",
-  "proofPackCheckNoScan": "Mga record na walang larawan o scan: {count}"
+  "proofPackCheckNoScan": "Mga record na walang larawan o scan: {count}",
+  "proofPackWatermarkOption": "Watermark sa bawat pahina",
+  "proofPackWatermarkHint": "Nagdaragdag ng malabong linya sa bawat pahina na nagsasabi kung para saan ang pack at ang petsa. Mas mahirap gamitin ang kopya sa ibang bagay.",
+  "proofPackWatermark": "Para lang sa {purpose}, {date}",
+  "proofPackWatermarkPlain": "Para lang sa kahilingang ito, {date}",
+  "proofPackSizeWarning": "Mas malaki ang file na ito kaysa sa {limit}. Maraming upload form ang tumatanggi sa ganito kalaking file. Bumalik, i-on ang opsyong mas maliit na file o huwag isama ang ilang larawan, pagkatapos ay gawin muli ang pack.",
+  "proofPackLinkButton": "Ipadala bilang secure na link",
+  "proofPackLinkHint": "Gumagana ang link sa loob ng 24 oras. Itinatago ang iyong PDF sa aming server hanggang noon at buburahin pagkatapos."
 }

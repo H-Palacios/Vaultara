@@ -4708,5 +4708,12 @@
   "proofPackPurposeBoarding": "Pensione per animali",
   "proofPackPurposeExpiring": "In scadenza a breve",
   "proofPackCheckTripPassport": "{record} deve essere valido fino al {date} per {trip}",
-  "proofPackCheckNoScan": "Elementi senza foto o scansione: {count}"
+  "proofPackCheckNoScan": "Elementi senza foto o scansione: {count}",
+  "proofPackWatermarkOption": "Filigrana su ogni pagina",
+  "proofPackWatermarkHint": "Aggiunge una riga tenue su ogni pagina che dice a cosa serve il pacchetto e la data. Una copia è più difficile da usare per altro.",
+  "proofPackWatermark": "Solo per {purpose}, {date}",
+  "proofPackWatermarkPlain": "Solo per questa richiesta, {date}",
+  "proofPackSizeWarning": "Questo file è più grande di {limit}. Molti moduli di caricamento rifiutano file così grandi. Torna indietro, attiva l’opzione file più piccolo o lascia fuori alcune foto, poi crea di nuovo il pacchetto.",
+  "proofPackLinkButton": "Invia come link sicuro",
+  "proofPackLinkHint": "Il link funziona per 24 ore. Il tuo PDF resta sul nostro server fino ad allora e poi viene eliminato."
 }

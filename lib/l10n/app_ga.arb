@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "Cóiríocht peataí",
   "proofPackPurposeExpiring": "Éagfaidh go luath",
   "proofPackCheckTripPassport": "Caithfidh {record} a bheith bailí go dtí {date} do {trip}",
-  "proofPackCheckNoScan": "Taifid gan grianghraf ná scanadh: {count}"
+  "proofPackCheckNoScan": "Taifid gan grianghraf ná scanadh: {count}",
+  "proofPackWatermarkOption": "Comhartha uisce ar gach leathanach",
+  "proofPackWatermarkHint": "Cuireann sé líne scáinte ar gach leathanach a deir cad chuige a bhfuil an pacáiste agus an dáta. Is deacra cóip a úsáid le haghaidh rud eile.",
+  "proofPackWatermark": "Le haghaidh {purpose} amháin, {date}",
+  "proofPackWatermarkPlain": "Don iarratas seo amháin, {date}",
+  "proofPackSizeWarning": "Tá an comhad seo níos mó ná {limit}. Diúltaíonn a lán foirmeacha uaslódála do chomhaid chomh mór seo. Téigh ar ais, cas air an rogha comhaid níos lú nó fág roinnt grianghraf amach, agus cruthaigh an pacáiste arís.",
+  "proofPackLinkButton": "Seol mar nasc slán",
+  "proofPackLinkHint": "Oibríonn an nasc ar feadh 24 uair an chloig. Coinnítear do PDF ar ár bhfreastalaí go dtí sin agus scriostar ina dhiaidh é."
 }

@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "پالتو جانوروں کی بورڈنگ",
   "proofPackPurposeExpiring": "جلد ختم ہونے والے",
   "proofPackCheckTripPassport": "{trip} کے لیے {record} کو {date} تک درست ہونا چاہیے",
-  "proofPackCheckNoScan": "بغیر تصویر یا اسکین کے ریکارڈ: {count}"
+  "proofPackCheckNoScan": "بغیر تصویر یا اسکین کے ریکارڈ: {count}",
+  "proofPackWatermarkOption": "ہر صفحے پر واٹر مارک",
+  "proofPackWatermarkHint": "ہر صفحے پر ایک ہلکی لکیر شامل کرتا ہے جو بتاتی ہے کہ پیک کس کے لیے ہے اور تاریخ کیا ہے۔ کاپی کو کسی اور کام کے لیے استعمال کرنا مشکل ہو جاتا ہے۔",
+  "proofPackWatermark": "صرف {purpose} کے لیے، {date}",
+  "proofPackWatermarkPlain": "صرف اس درخواست کے لیے، {date}",
+  "proofPackSizeWarning": "یہ فائل {limit} سے بڑی ہے۔ بہت سے اپ لوڈ فارم اتنی بڑی فائلیں مسترد کر دیتے ہیں۔ واپس جائیں، چھوٹی فائل کا آپشن آن کریں یا کچھ تصاویر چھوڑ دیں، پھر پیک دوبارہ بنائیں۔",
+  "proofPackLinkButton": "محفوظ لنک کے طور پر بھیجیں",
+  "proofPackLinkHint": "لنک 24 گھنٹے کام کرتا ہے۔ آپ کی PDF اس وقت تک ہمارے سرور پر رکھی جاتی ہے اور پھر حذف کر دی جاتی ہے۔"
 }

@@ -4734,5 +4734,12 @@
   "proofPackPurposeBoarding": "Tierpension",
   "proofPackPurposeExpiring": "Läuft bald ab",
   "proofPackCheckTripPassport": "{record} muss für {trip} bis zum {date} gültig sein",
-  "proofPackCheckNoScan": "Einträge ohne Foto oder Scan: {count}"
+  "proofPackCheckNoScan": "Einträge ohne Foto oder Scan: {count}",
+  "proofPackWatermarkOption": "Wasserzeichen auf jeder Seite",
+  "proofPackWatermarkHint": "Fügt auf jeder Seite eine blasse Zeile hinzu, die sagt, wofür das Paket ist, und das Datum. Eine Kopie lässt sich schwerer für etwas anderes verwenden.",
+  "proofPackWatermark": "Nur für {purpose}, {date}",
+  "proofPackWatermarkPlain": "Nur für diese Anfrage, {date}",
+  "proofPackSizeWarning": "Diese Datei ist größer als {limit}. Viele Upload-Formulare lehnen so große Dateien ab. Gehen Sie zurück, schalten Sie die Option kleinere Datei ein oder lassen Sie einige Fotos weg, und erstellen Sie das Paket erneut.",
+  "proofPackLinkButton": "Als sicheren Link senden",
+  "proofPackLinkHint": "Der Link funktioniert 24 Stunden. Ihr PDF wird bis dahin auf unserem Server gespeichert und danach gelöscht."
 }

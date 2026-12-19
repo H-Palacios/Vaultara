@@ -4741,5 +4741,12 @@
   "proofPackPurposeBoarding": "Troeteldierlosies",
   "proofPackPurposeExpiring": "Verval binnekort",
   "proofPackCheckTripPassport": "{record} moet geldig wees tot {date} vir {trip}",
-  "proofPackCheckNoScan": "Rekords sonder foto of skandering: {count}"
+  "proofPackCheckNoScan": "Rekords sonder foto of skandering: {count}",
+  "proofPackWatermarkOption": "Watermerk op elke bladsy",
+  "proofPackWatermarkHint": "Voeg ’n flou lyn oor elke bladsy by wat sê waarvoor die pak is, saam met die datum. ’n Kopie is moeiliker vir iets anders te gebruik.",
+  "proofPackWatermark": "Slegs vir {purpose}, {date}",
+  "proofPackWatermarkPlain": "Slegs vir hierdie versoek, {date}",
+  "proofPackSizeWarning": "Hierdie lêer is groter as {limit}. Baie oplaaivorms weier lêers so groot. Gaan terug, skakel die kleiner-lêer-opsie aan of laat ’n paar foto’s uit, en skep die pak weer.",
+  "proofPackLinkButton": "Stuur as ’n veilige skakel",
+  "proofPackLinkHint": "Die skakel werk 24 uur. Jou PDF word tot dan op ons bediener gehou en daarna uitgevee."
 }

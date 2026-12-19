@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Lemmikin hoitopaikka",
   "proofPackPurposeExpiring": "Vanhenee pian",
   "proofPackCheckTripPassport": "{record} täytyy olla voimassa {date} asti matkalle {trip}",
-  "proofPackCheckNoScan": "Tietueet ilman kuvaa tai skannausta: {count}"
+  "proofPackCheckNoScan": "Tietueet ilman kuvaa tai skannausta: {count}",
+  "proofPackWatermarkOption": "Vesileima jokaiselle sivulle",
+  "proofPackWatermarkHint": "Lisää jokaiselle sivulle himmeän rivin, joka kertoo, mihin paketti on tarkoitettu, ja päivämäärän. Kopiota on vaikeampi käyttää muuhun tarkoitukseen.",
+  "proofPackWatermark": "Vain {purpose}, {date}",
+  "proofPackWatermarkPlain": "Vain tätä pyyntöä varten, {date}",
+  "proofPackSizeWarning": "Tämä tiedosto on suurempi kuin {limit}. Monet lähetyslomakkeet hylkäävät näin suuret tiedostot. Palaa takaisin, ota käyttöön pienemmän tiedoston valinta tai jätä joitakin kuvia pois ja luo paketti uudelleen.",
+  "proofPackLinkButton": "Lähetä suojattuna linkkinä",
+  "proofPackLinkHint": "Linkki toimii 24 tuntia. PDF-tiedostosi säilytetään palvelimellamme siihen asti ja poistetaan sen jälkeen."
 }

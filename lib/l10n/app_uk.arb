@@ -4720,5 +4720,12 @@
   "proofPackPurposeBoarding": "Догляд за улюбленцем",
   "proofPackPurposeExpiring": "Скоро спливає",
   "proofPackCheckTripPassport": "{record} має діяти до {date} для {trip}",
-  "proofPackCheckNoScan": "Записи без фото або скану: {count}"
+  "proofPackCheckNoScan": "Записи без фото або скану: {count}",
+  "proofPackWatermarkOption": "Водяний знак на кожній сторінці",
+  "proofPackWatermarkHint": "Додає на кожну сторінку блідий рядок, який каже, для чого пакет, і дату. Копію важче використати для іншого.",
+  "proofPackWatermark": "Лише для {purpose}, {date}",
+  "proofPackWatermarkPlain": "Лише для цього запиту, {date}",
+  "proofPackSizeWarning": "Цей файл більший за {limit}. Багато форм завантаження відхиляють такі великі файли. Поверніться, увімкніть параметр меншого файлу або приберіть кілька фото й створіть пакет знову.",
+  "proofPackLinkButton": "Надіслати як захищене посилання",
+  "proofPackLinkHint": "Посилання працює 24 години. Ваш PDF зберігається на нашому сервері до цього часу, а потім видаляється."
 }

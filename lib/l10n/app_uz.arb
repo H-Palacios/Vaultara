@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "Uy hayvonlari mehmonxonasi",
   "proofPackPurposeExpiring": "Tez orada tugaydi",
   "proofPackCheckTripPassport": "{record} {trip} uchun {date} gacha amal qilishi kerak",
-  "proofPackCheckNoScan": "Rasmi yoki skaneri yoʻq yozuvlar: {count}"
+  "proofPackCheckNoScan": "Rasmi yoki skaneri yoʻq yozuvlar: {count}",
+  "proofPackWatermarkOption": "Har bir sahifada suv belgisi",
+  "proofPackWatermarkHint": "Har bir sahifaga paket nima uchun ekanini va sanani aytadigan xira qator qo‘shadi. Nusxani boshqa maqsadda ishlatish qiyinroq bo‘ladi.",
+  "proofPackWatermark": "Faqat {purpose} uchun, {date}",
+  "proofPackWatermarkPlain": "Faqat shu so‘rov uchun, {date}",
+  "proofPackSizeWarning": "Bu fayl {limit} dan katta. Ko‘p yuklash shakllari bunday katta fayllarni qabul qilmaydi. Orqaga qayting, kichikroq fayl variantini yoqing yoki bir nechta rasmni olib tashlang va paketni qayta yarating.",
+  "proofPackLinkButton": "Xavfsiz havola sifatida yuborish",
+  "proofPackLinkHint": "Havola 24 soat ishlaydi. PDF faylingiz shu vaqtgacha serverimizda saqlanadi va keyin o‘chiriladi."
 }

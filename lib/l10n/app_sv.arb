@@ -4696,5 +4696,12 @@
   "proofPackPurposeBoarding": "Djurpensionat",
   "proofPackPurposeExpiring": "Går snart ut",
   "proofPackCheckTripPassport": "{record} måste vara giltigt till {date} för {trip}",
-  "proofPackCheckNoScan": "Poster utan foto eller skanning: {count}"
+  "proofPackCheckNoScan": "Poster utan foto eller skanning: {count}",
+  "proofPackWatermarkOption": "Vattenstämpel på varje sida",
+  "proofPackWatermarkHint": "Lägger till en svag rad på varje sida som säger vad paketet är till för och datumet. En kopia är svårare att använda till något annat.",
+  "proofPackWatermark": "Endast för {purpose}, {date}",
+  "proofPackWatermarkPlain": "Endast för denna begäran, {date}",
+  "proofPackSizeWarning": "Den här filen är större än {limit}. Många uppladdningsformulär avvisar så stora filer. Gå tillbaka, slå på alternativet mindre fil eller utelämna några bilder och skapa paketet igen.",
+  "proofPackLinkButton": "Skicka som säker länk",
+  "proofPackLinkHint": "Länken fungerar i 24 timmar. Din PDF sparas på vår server till dess och raderas därefter."
 }

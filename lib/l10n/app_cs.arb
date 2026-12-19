@@ -4734,5 +4734,12 @@
   "proofPackPurposeBoarding": "Hotel pro zvířata",
   "proofPackPurposeExpiring": "Brzy vyprší",
   "proofPackCheckTripPassport": "{record} musí platit do {date} pro cestu {trip}",
-  "proofPackCheckNoScan": "Záznamy bez fotky nebo skenu: {count}"
+  "proofPackCheckNoScan": "Záznamy bez fotky nebo skenu: {count}",
+  "proofPackWatermarkOption": "Vodoznak na každé stránce",
+  "proofPackWatermarkHint": "Přidá na každou stránku nenápadný řádek, který říká, k čemu balíček slouží, a datum. Kopii je těžší použít k něčemu jinému.",
+  "proofPackWatermark": "Pouze pro {purpose}, {date}",
+  "proofPackWatermarkPlain": "Pouze pro tuto žádost, {date}",
+  "proofPackSizeWarning": "Tento soubor je větší než {limit}. Mnoho formulářů pro nahrávání takto velké soubory odmítá. Vraťte se, zapněte volbu menšího souboru nebo vynechte některé fotky a balíček vytvořte znovu.",
+  "proofPackLinkButton": "Odeslat jako zabezpečený odkaz",
+  "proofPackLinkHint": "Odkaz funguje 24 hodin. Váš PDF soubor je do té doby uložen na našem serveru a poté se smaže."
 }

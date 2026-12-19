@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "შინაური ცხოველის სასტუმრო",
   "proofPackPurposeExpiring": "მალე იწურება",
   "proofPackCheckTripPassport": "{record} უნდა მოქმედებდეს {date}-მდე {trip}-ისთვის",
-  "proofPackCheckNoScan": "ჩანაწერები ფოტოს ან სკანის გარეშე: {count}"
+  "proofPackCheckNoScan": "ჩანაწერები ფოტოს ან სკანის გარეშე: {count}",
+  "proofPackWatermarkOption": "წყლის ნიშანი ყველა გვერდზე",
+  "proofPackWatermarkHint": "ყოველ გვერდზე ამატებს ბუნდოვან ხაზს, რომელიც ამბობს, რისთვისაა პაკეტი, და თარიღს. ასლის სხვა მიზნით გამოყენება უფრო რთულია.",
+  "proofPackWatermark": "მხოლოდ {purpose}-სთვის, {date}",
+  "proofPackWatermarkPlain": "მხოლოდ ამ მოთხოვნისთვის, {date}",
+  "proofPackSizeWarning": "ეს ფაილი {limit}-ზე დიდია. ატვირთვის ბევრი ფორმა ასეთ დიდ ფაილებს არ იღებს. დაბრუნდით, ჩართეთ უფრო პატარა ფაილის ვარიანტი ან გამოტოვეთ რამდენიმე ფოტო და პაკეტი თავიდან შექმენით.",
+  "proofPackLinkButton": "გაგზავნა დაცული ბმულით",
+  "proofPackLinkHint": "ბმული 24 საათის განმავლობაში მუშაობს. თქვენი PDF მანამდე ჩვენს სერვერზე ინახება, შემდეგ კი იშლება."
 }

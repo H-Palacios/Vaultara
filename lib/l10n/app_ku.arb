@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Mêvandariya heywanên malê",
   "proofPackPurposeExpiring": "Zû diqede",
   "proofPackCheckTripPassport": "{record} divê ji bo {trip} heta {date} derbasdar be",
-  "proofPackCheckNoScan": "Tomarên bê wêne an skan: {count}"
+  "proofPackCheckNoScan": "Tomarên bê wêne an skan: {count}",
+  "proofPackWatermarkOption": "Nîşana avê li ser her rûpelê",
+  "proofPackWatermarkHint": "Li ser her rûpelê rêzek kêm-reng lê zêde dike ku dibêje pakêt ji bo çi ye û dîrok. Bikaranîna kopiyê ji bo tiştekî din dijwartir dibe.",
+  "proofPackWatermark": "Tenê ji bo {purpose}, {date}",
+  "proofPackWatermarkPlain": "Tenê ji bo vê daxwazê, {date}",
+  "proofPackSizeWarning": "Ev pelê ji {limit} mezintir e. Gelek formên barkirinê pelên bi vî rengî mezin red dikin. Vegerin, vebijarka pelê piçûktir vekin an çend wêneyan derxin, paşê pakêtê dîsa çêkin.",
+  "proofPackLinkButton": "Wekî girêdana ewle bişîne",
+  "proofPackLinkHint": "Girêdan 24 demjimêran dixebite. PDFya we heta wê demê li ser serverê me tê hilanîn û paşê tê jêbirin."
 }

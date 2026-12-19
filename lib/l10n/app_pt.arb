@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Hospedagem de animais",
   "proofPackPurposeExpiring": "Vence em breve",
   "proofPackCheckTripPassport": "{record} tem de ser válido até {date} para {trip}",
-  "proofPackCheckNoScan": "Registos sem foto ou digitalização: {count}"
+  "proofPackCheckNoScan": "Registos sem foto ou digitalização: {count}",
+  "proofPackWatermarkOption": "Marca d’água em cada página",
+  "proofPackWatermarkHint": "Adiciona uma linha discreta em cada página que diz para que serve o pacote e a data. Uma cópia fica mais difícil de usar para outra coisa.",
+  "proofPackWatermark": "Só para {purpose}, {date}",
+  "proofPackWatermarkPlain": "Só para este pedido, {date}",
+  "proofPackSizeWarning": "Este ficheiro é maior do que {limit}. Muitos formulários de carregamento recusam ficheiros tão grandes. Volte atrás, ative a opção de ficheiro mais pequeno ou deixe algumas fotos de fora, e crie o pacote novamente.",
+  "proofPackLinkButton": "Enviar como ligação segura",
+  "proofPackLinkHint": "A ligação funciona durante 24 horas. O seu PDF fica guardado no nosso servidor até lá e depois é eliminado."
 }

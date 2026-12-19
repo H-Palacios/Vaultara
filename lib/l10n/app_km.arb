@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "ផ្ទះសម្រាប់សត្វចិញ្ចឹម",
   "proofPackPurposeExpiring": "ជិតផុតកំណត់",
   "proofPackCheckTripPassport": "{record} ត្រូវមានសុពលភាពរហូតដល់ {date} សម្រាប់ {trip}",
-  "proofPackCheckNoScan": "កំណត់ត្រាដែលគ្មានរូបថត ឬការស្កេន៖ {count}"
+  "proofPackCheckNoScan": "កំណត់ត្រាដែលគ្មានរូបថត ឬការស្កេន៖ {count}",
+  "proofPackWatermarkOption": "ស្លាកទឹកលើគ្រប់ទំព័រ",
+  "proofPackWatermarkHint": "បន្ថែមបន្ទាត់ស្រាលៗលើគ្រប់ទំព័រ ដែលប្រាប់ថាកញ្ចប់នេះសម្រាប់អ្វី និងកាលបរិច្ឆេទ។ ច្បាប់ចម្លងពិបាកយកទៅប្រើសម្រាប់ការផ្សេងជាង។",
+  "proofPackWatermark": "សម្រាប់តែ {purpose} ប៉ុណ្ណោះ, {date}",
+  "proofPackWatermarkPlain": "សម្រាប់តែសំណើនេះប៉ុណ្ណោះ, {date}",
+  "proofPackSizeWarning": "ឯកសារនេះធំជាង {limit}។ ទម្រង់ផ្ទុកឡើងជាច្រើនបដិសេធឯកសារធំបែបនេះ។ ត្រឡប់ក្រោយ បើកជម្រើសឯកសារតូចជាង ឬទុកដាក់រូបថតមួយចំនួនចោល រួចបង្កើតកញ្ចប់ម្ដងទៀត។",
+  "proofPackLinkButton": "ផ្ញើជាតំណសុវត្ថិភាព",
+  "proofPackLinkHint": "តំណដំណើរការរយៈពេល 24 ម៉ោង។ ឯកសារ PDF របស់អ្នកត្រូវបានរក្សាទុកនៅលើម៉ាស៊ីនមេរបស់យើងរហូតដល់ពេលនោះ រួចត្រូវលុប។"
 }

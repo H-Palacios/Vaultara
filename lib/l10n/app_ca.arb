@@ -4734,5 +4734,12 @@
   "proofPackPurposeBoarding": "Allotjament de mascotes",
   "proofPackPurposeExpiring": "Caduca aviat",
   "proofPackCheckTripPassport": "{record} ha de ser vàlid fins al {date} per a {trip}",
-  "proofPackCheckNoScan": "Registres sense foto ni escaneig: {count}"
+  "proofPackCheckNoScan": "Registres sense foto ni escaneig: {count}",
+  "proofPackWatermarkOption": "Marca d’aigua a cada pàgina",
+  "proofPackWatermarkHint": "Afegeix una línia tènue a cada pàgina que diu per a què serveix el paquet i la data. Una còpia és més difícil d’usar per a una altra cosa.",
+  "proofPackWatermark": "Només per a {purpose}, {date}",
+  "proofPackWatermarkPlain": "Només per a aquesta sol·licitud, {date}",
+  "proofPackSizeWarning": "Aquest fitxer és més gran que {limit}. Molts formularis de càrrega rebutgen fitxers tan grans. Torneu enrere, activeu l’opció de fitxer més petit o deixeu fora algunes fotos, i torneu a crear el paquet.",
+  "proofPackLinkButton": "Envia com a enllaç segur",
+  "proofPackLinkHint": "L’enllaç funciona 24 hores. El vostre PDF es guarda al nostre servidor fins llavors i després s’elimina."
 }

@@ -20,6 +20,7 @@ import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_photo_loader.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_record_page.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_table.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_watermark.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// The PDF someone sends to a landlord, an embassy, an employer or an
@@ -71,6 +72,13 @@ class ProofPack {
     final heading = title ?? options.titleOr(loc.proofPackTitle);
     final prepared = loc.proofPackPrepared(dateFormat.format(DateTime.now()));
     final skippedNote = loc.proofPackPdfSkipped;
+    final String? watermark = options.watermark
+        ? PackWatermark.text(
+            loc,
+            options.name,
+            dateFormat.format(DateTime.now()),
+          )
+        : null;
 
     // Group names need the context, so they are read before the first
     // photo is loaded rather than after an await.
@@ -118,10 +126,15 @@ class ProofPack {
     );
     doc.addPage(
       pw.MultiPage(
-        theme: theme,
-        textDirection: rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr,
-        pageFormat: format,
-        margin: const pw.EdgeInsets.fromLTRB(40, 36, 40, 32),
+        pageTheme: pw.PageTheme(
+          theme: theme,
+          textDirection: rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr,
+          pageFormat: format,
+          margin: const pw.EdgeInsets.fromLTRB(40, 36, 40, 32),
+          buildForeground: watermark == null
+              ? null
+              : (ctx) => PackWatermark.layer(watermark),
+        ),
         header: (ctx) => PackFrame.header(ctx, heading, prepared),
         footer: (ctx) =>
             PackFrame.footer(ctx, loc, disclaimer: options.disclaimer),

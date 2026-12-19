@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "Ev heyvanı otelində qalma",
   "proofPackPurposeExpiring": "Tezliklə bitir",
   "proofPackCheckTripPassport": "{record} {trip} üçün {date} tarixinədək etibarlı olmalıdır",
-  "proofPackCheckNoScan": "Foto və ya skanı olmayan qeydlər: {count}"
+  "proofPackCheckNoScan": "Foto və ya skanı olmayan qeydlər: {count}",
+  "proofPackWatermarkOption": "Hər səhifədə su nişanı",
+  "proofPackWatermarkHint": "Hər səhifəyə paketin nə üçün olduğunu və tarixi göstərən solğun sətir əlavə edir. Surəti başqa məqsəd üçün istifadə etmək çətinləşir.",
+  "proofPackWatermark": "Yalnız {purpose} üçün, {date}",
+  "proofPackWatermarkPlain": "Yalnız bu sorğu üçün, {date}",
+  "proofPackSizeWarning": "Bu faylın ölçüsü {limit} həddindən böyükdür. Bir çox yükləmə forması belə böyük faylları qəbul etmir. Geri qayıdın, kiçik fayl seçimini aktiv edin və ya bəzi şəkilləri çıxarın, sonra paketi yenidən yaradın.",
+  "proofPackLinkButton": "Təhlükəsiz keçid kimi göndər",
+  "proofPackLinkHint": "Keçid 24 saat işləyir. PDF faylınız o vaxtadək serverimizdə saxlanılır, sonra silinir."
 }

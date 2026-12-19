@@ -4677,5 +4677,12 @@
   "proofPackPurposeBoarding": "Smeštaj kućnog ljubimca",
   "proofPackPurposeExpiring": "Uskoro ističe",
   "proofPackCheckTripPassport": "{record} mora da važi do {date} za {trip}",
-  "proofPackCheckNoScan": "Zapisi bez fotografije ili skeniranja: {count}"
+  "proofPackCheckNoScan": "Zapisi bez fotografije ili skeniranja: {count}",
+  "proofPackWatermarkOption": "Vodeni žig na svakoj stranici",
+  "proofPackWatermarkHint": "Dodaje blagu liniju na svaku stranicu koja kaže za šta je paket i datum. Kopiju je teže upotrebiti za nešto drugo.",
+  "proofPackWatermark": "Samo za {purpose}, {date}",
+  "proofPackWatermarkPlain": "Samo za ovaj zahtev, {date}",
+  "proofPackSizeWarning": "Ova datoteka je veća od {limit}. Mnogi obrasci za otpremanje odbijaju ovako velike datoteke. Vratite se, uključite opciju manje datoteke ili izostavite neke fotografije, pa ponovo napravite paket.",
+  "proofPackLinkButton": "Pošalji kao bezbednu vezu",
+  "proofPackLinkHint": "Veza radi 24 sata. Vaš PDF se do tada čuva na našem serveru, a zatim se briše."
 }

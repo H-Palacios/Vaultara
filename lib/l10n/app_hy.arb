@@ -4717,5 +4717,12 @@
   "proofPackPurposeBoarding": "Ընտանի կենդանու օթևան",
   "proofPackPurposeExpiring": "Շուտով լրանում է",
   "proofPackCheckTripPassport": "{record}-ը պետք է վավեր լինի մինչև {date}՝ {trip}-ի համար",
-  "proofPackCheckNoScan": "Լուսանկարից կամ սկանից զուրկ գրառումներ՝ {count}"
+  "proofPackCheckNoScan": "Լուսանկարից կամ սկանից զուրկ գրառումներ՝ {count}",
+  "proofPackWatermarkOption": "Ջրանշան յուրաքանչյուր էջում",
+  "proofPackWatermarkHint": "Յուրաքանչյուր էջում ավելացնում է թույլ տող, որն ասում է, թե ինչի համար է փաթեթը, և ամսաթիվը։ Պատճենը ավելի դժվար է օգտագործել այլ նպատակով։",
+  "proofPackWatermark": "Միայն {purpose}-ի համար, {date}",
+  "proofPackWatermarkPlain": "Միայն այս հարցման համար, {date}",
+  "proofPackSizeWarning": "Այս ֆայլը {limit}-ից մեծ է։ Վերբեռնման շատ ձևեր մերժում են այսքան մեծ ֆայլեր։ Վերադարձեք, միացրեք փոքր ֆայլի տարբերակը կամ դուրս թողեք մի քանի լուսանկար, ապա նորից ստեղծեք փաթեթը։",
+  "proofPackLinkButton": "Ուղարկել որպես ապահով հղում",
+  "proofPackLinkHint": "Հղումը աշխատում է 24 ժամ։ Ձեր PDF-ը մինչ այդ պահվում է մեր սերվերում, ապա ջնջվում է։"
 }

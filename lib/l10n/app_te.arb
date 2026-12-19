@@ -4720,5 +4720,12 @@
   "proofPackPurposeBoarding": "పెంపుడు జంతువుల బోర్డింగ్",
   "proofPackPurposeExpiring": "త్వరలో ముగుస్తాయి",
   "proofPackCheckTripPassport": "{trip} కోసం {record} {date} వరకు చెల్లుబాటు కావాలి",
-  "proofPackCheckNoScan": "ఫోటో లేదా స్కాన్ లేని రికార్డులు: {count}"
+  "proofPackCheckNoScan": "ఫోటో లేదా స్కాన్ లేని రికార్డులు: {count}",
+  "proofPackWatermarkOption": "ప్రతి పేజీలో వాటర్‌మార్క్",
+  "proofPackWatermarkHint": "ప్యాక్ దేనికోసమో, తేదీ ఏమిటో చెప్పే మసక గీతను ప్రతి పేజీలో జోడిస్తుంది. కాపీని మరొక పనికి వాడడం కష్టమవుతుంది.",
+  "proofPackWatermark": "కేవలం {purpose} కోసం, {date}",
+  "proofPackWatermarkPlain": "కేవలం ఈ అభ్యర్థన కోసం, {date}",
+  "proofPackSizeWarning": "ఈ ఫైల్ {limit} కంటే పెద్దది. చాలా అప్‌లోడ్ ఫారమ్‌లు ఇంత పెద్ద ఫైళ్లను అంగీకరించవు. వెనక్కి వెళ్లి, చిన్న ఫైల్ ఎంపికను ఆన్ చేయండి లేదా కొన్ని ఫోటోలను వదిలేయండి, తర్వాత ప్యాక్‌ను మళ్లీ సృష్టించండి.",
+  "proofPackLinkButton": "సురక్షిత లింక్‌గా పంపండి",
+  "proofPackLinkHint": "లింక్ 24 గంటలు పనిచేస్తుంది. మీ PDF అప్పటివరకు మా సర్వర్‌లో ఉంచబడి, ఆ తర్వాత తొలగించబడుతుంది."
 }

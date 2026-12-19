@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Үй жануарларын қонақтату",
   "proofPackPurposeExpiring": "Жақында мерзімі бітеді",
   "proofPackCheckTripPassport": "{record} {trip} үшін {date} күніне дейін жарамды болуы керек",
-  "proofPackCheckNoScan": "Фотосы немесе скані жоқ жазбалар: {count}"
+  "proofPackCheckNoScan": "Фотосы немесе скані жоқ жазбалар: {count}",
+  "proofPackWatermarkOption": "Әр бетте су белгісі",
+  "proofPackWatermarkHint": "Әр бетке топтама не үшін екенін және күнін көрсететін бұлдыр жол қосады. Көшірмені басқа мақсатқа пайдалану қиынырақ болады.",
+  "proofPackWatermark": "Тек {purpose} үшін, {date}",
+  "proofPackWatermarkPlain": "Тек осы сұрау үшін, {date}",
+  "proofPackSizeWarning": "Бұл файл {limit} өлшемінен үлкен. Көптеген жүктеу формалары мұндай үлкен файлдарды қабылдамайды. Артқа оралыңыз, кіші файл опциясын қосыңыз немесе бірнеше фотоны алып тастаңыз да, топтаманы қайта жасаңыз.",
+  "proofPackLinkButton": "Қауіпсіз сілтеме ретінде жіберу",
+  "proofPackLinkHint": "Сілтеме 24 сағат жұмыс істейді. PDF файлыңыз сол уақытқа дейін серверімізде сақталып, кейін жойылады."
 }

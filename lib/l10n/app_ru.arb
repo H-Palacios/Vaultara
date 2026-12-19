@@ -4678,5 +4678,12 @@
   "proofPackPurposeBoarding": "Передержка питомца",
   "proofPackPurposeExpiring": "Скоро истекают",
   "proofPackCheckTripPassport": "{record} должен действовать до {date} для поездки {trip}",
-  "proofPackCheckNoScan": "Записи без фото или скана: {count}"
+  "proofPackCheckNoScan": "Записи без фото или скана: {count}",
+  "proofPackWatermarkOption": "Водяной знак на каждой странице",
+  "proofPackWatermarkHint": "Добавляет на каждую страницу бледную строку, которая говорит, для чего пакет, и дату. Копию труднее использовать для другого.",
+  "proofPackWatermark": "Только для {purpose}, {date}",
+  "proofPackWatermarkPlain": "Только для этого запроса, {date}",
+  "proofPackSizeWarning": "Этот файл больше {limit}. Многие формы загрузки отклоняют такие большие файлы. Вернитесь, включите параметр меньшего файла или уберите несколько фото и создайте пакет заново.",
+  "proofPackLinkButton": "Отправить как защищённую ссылку",
+  "proofPackLinkHint": "Ссылка работает 24 часа. Ваш PDF хранится на нашем сервере до этого времени, а затем удаляется."
 }

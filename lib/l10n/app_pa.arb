@@ -4710,5 +4710,12 @@
   "proofPackPurposeBoarding": "ਪਾਲਤੂ ਜਾਨਵਰ ਬੋਰਡਿੰਗ",
   "proofPackPurposeExpiring": "ਜਲਦੀ ਖਤਮ ਹੋਣ ਵਾਲੇ",
   "proofPackCheckTripPassport": "{trip} ਲਈ {record} {date} ਤੱਕ ਵੈਧ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
-  "proofPackCheckNoScan": "ਫੋਟੋ ਜਾਂ ਸਕੈਨ ਤੋਂ ਬਿਨਾਂ ਰਿਕਾਰਡ: {count}"
+  "proofPackCheckNoScan": "ਫੋਟੋ ਜਾਂ ਸਕੈਨ ਤੋਂ ਬਿਨਾਂ ਰਿਕਾਰਡ: {count}",
+  "proofPackWatermarkOption": "ਹਰ ਪੰਨੇ ’ਤੇ ਵਾਟਰਮਾਰਕ",
+  "proofPackWatermarkHint": "ਹਰ ਪੰਨੇ ’ਤੇ ਹਲਕੀ ਲਾਈਨ ਜੋੜਦਾ ਹੈ ਜੋ ਦੱਸਦੀ ਹੈ ਕਿ ਪੈਕ ਕਿਸ ਲਈ ਹੈ ਅਤੇ ਤਾਰੀਖ ਕੀ ਹੈ। ਕਾਪੀ ਨੂੰ ਕਿਸੇ ਹੋਰ ਕੰਮ ਲਈ ਵਰਤਣਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+  "proofPackWatermark": "ਸਿਰਫ਼ {purpose} ਲਈ, {date}",
+  "proofPackWatermarkPlain": "ਸਿਰਫ਼ ਇਸ ਬੇਨਤੀ ਲਈ, {date}",
+  "proofPackSizeWarning": "ਇਹ ਫ਼ਾਈਲ {limit} ਤੋਂ ਵੱਡੀ ਹੈ। ਕਈ ਅੱਪਲੋਡ ਫਾਰਮ ਇੰਨੀਆਂ ਵੱਡੀਆਂ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਮੰਨਦੇ। ਵਾਪਸ ਜਾਓ, ਛੋਟੀ ਫ਼ਾਈਲ ਦਾ ਵਿਕਲਪ ਚਾਲੂ ਕਰੋ ਜਾਂ ਕੁਝ ਫ਼ੋਟੋਆਂ ਛੱਡ ਦਿਓ, ਫਿਰ ਪੈਕ ਦੁਬਾਰਾ ਬਣਾਓ।",
+  "proofPackLinkButton": "ਸੁਰੱਖਿਅਤ ਲਿੰਕ ਵਜੋਂ ਭੇਜੋ",
+  "proofPackLinkHint": "ਲਿੰਕ 24 ਘੰਟੇ ਚੱਲਦਾ ਹੈ। ਤੁਹਾਡੀ PDF ਉਸ ਸਮੇਂ ਤੱਕ ਸਾਡੇ ਸਰਵਰ ’ਤੇ ਰੱਖੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਮਿਟਾ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"
 }

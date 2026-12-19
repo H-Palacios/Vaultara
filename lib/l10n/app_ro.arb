@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Pensiune pentru animale",
   "proofPackPurposeExpiring": "Expiră în curând",
   "proofPackCheckTripPassport": "{record} trebuie să fie valabil până la {date} pentru {trip}",
-  "proofPackCheckNoScan": "Înregistrări fără fotografie sau scanare: {count}"
+  "proofPackCheckNoScan": "Înregistrări fără fotografie sau scanare: {count}",
+  "proofPackWatermarkOption": "Filigran pe fiecare pagină",
+  "proofPackWatermarkHint": "Adaugă pe fiecare pagină un rând șters care spune pentru ce este pachetul și data. O copie este mai greu de folosit pentru altceva.",
+  "proofPackWatermark": "Doar pentru {purpose}, {date}",
+  "proofPackWatermarkPlain": "Doar pentru această solicitare, {date}",
+  "proofPackSizeWarning": "Acest fișier este mai mare de {limit}. Multe formulare de încărcare refuză fișiere atât de mari. Reveniți, activați opțiunea de fișier mai mic sau lăsați deoparte câteva fotografii, apoi creați din nou pachetul.",
+  "proofPackLinkButton": "Trimite ca link securizat",
+  "proofPackLinkHint": "Linkul funcționează 24 de ore. PDF-ul dvs. este păstrat pe serverul nostru până atunci și apoi este șters."
 }

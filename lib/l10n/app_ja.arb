@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "ペットの預かり",
   "proofPackPurposeExpiring": "まもなく期限切れ",
   "proofPackCheckTripPassport": "{trip}のため、{record}は{date}まで有効である必要があります",
-  "proofPackCheckNoScan": "写真またはスキャンのない記録：{count}"
+  "proofPackCheckNoScan": "写真またはスキャンのない記録：{count}",
+  "proofPackWatermarkOption": "すべてのページに透かしを入れる",
+  "proofPackWatermarkHint": "各ページに、パックの用途と日付を示す薄い一行を入れます。コピーを別の目的に使いにくくなります。",
+  "proofPackWatermark": "{purpose}専用、{date}",
+  "proofPackWatermarkPlain": "この依頼専用、{date}",
+  "proofPackSizeWarning": "このファイルは{limit}を超えています。多くのアップロードフォームはこれほど大きなファイルを受け付けません。戻って、ファイルを小さくするオプションをオンにするか、写真を一部外してから、もう一度パックを作成してください。",
+  "proofPackLinkButton": "安全なリンクとして送る",
+  "proofPackLinkHint": "リンクは24時間有効です。PDFはそれまで当社のサーバーに保管され、その後削除されます。"
 }

@@ -4708,5 +4708,12 @@
   "proofPackPurposeBoarding": "Gæludýravistun",
   "proofPackPurposeExpiring": "Rennur bráðum út",
   "proofPackCheckTripPassport": "{record} þarf að gilda til {date} fyrir {trip}",
-  "proofPackCheckNoScan": "Skrár án myndar eða skönnunar: {count}"
+  "proofPackCheckNoScan": "Skrár án myndar eða skönnunar: {count}",
+  "proofPackWatermarkOption": "Vatnsmerki á hverri síðu",
+  "proofPackWatermarkHint": "Bætir daufri línu á hverja síðu sem segir til hvers pakkinn er og hver dagsetningin er. Erfiðara er að nota afritið í annað.",
+  "proofPackWatermark": "Aðeins fyrir {purpose}, {date}",
+  "proofPackWatermarkPlain": "Aðeins fyrir þessa beiðni, {date}",
+  "proofPackSizeWarning": "Þessi skrá er stærri en {limit}. Mörg upphleðslueyðublöð hafna svo stórum skrám. Farðu til baka, kveiktu á valkostinum minni skrá eða slepptu nokkrum myndum og búðu til pakkann aftur.",
+  "proofPackLinkButton": "Senda sem öruggan tengil",
+  "proofPackLinkHint": "Tengillinn virkar í 24 klukkustundir. PDF-skráin þín er geymd á þjóninum okkar þangað til og síðan eytt."
 }

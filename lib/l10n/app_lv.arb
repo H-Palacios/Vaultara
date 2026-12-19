@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Dzīvnieku viesnīca",
   "proofPackPurposeExpiring": "Drīz beigsies",
   "proofPackCheckTripPassport": "{record} jābūt derīgam līdz {date} braucienam {trip}",
-  "proofPackCheckNoScan": "Ieraksti bez fotoattēla vai skenējuma: {count}"
+  "proofPackCheckNoScan": "Ieraksti bez fotoattēla vai skenējuma: {count}",
+  "proofPackWatermarkOption": "Ūdenszīme katrā lapā",
+  "proofPackWatermarkHint": "Katrai lapai pievieno blāvu rindu, kas norāda, kam paredzēta pakotne, un datumu. Kopiju ir grūtāk izmantot kam citam.",
+  "proofPackWatermark": "Tikai {purpose}, {date}",
+  "proofPackWatermarkPlain": "Tikai šim pieprasījumam, {date}",
+  "proofPackSizeWarning": "Šis fails ir lielāks par {limit}. Daudzas augšupielādes veidlapas noraida tik lielus failus. Dodieties atpakaļ, ieslēdziet mazāka faila opciju vai izlaidiet dažas fotogrāfijas un izveidojiet pakotni vēlreiz.",
+  "proofPackLinkButton": "Sūtīt kā drošu saiti",
+  "proofPackLinkHint": "Saite darbojas 24 stundas. Jūsu PDF līdz tam tiek glabāts mūsu serverī un pēc tam izdzēsts."
 }

@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "نگهداری حیوان خانگی",
   "proofPackPurposeExpiring": "به‌زودی منقضی می‌شود",
   "proofPackCheckTripPassport": "{record} باید برای {trip} تا {date} معتبر باشد",
-  "proofPackCheckNoScan": "سوابق بدون عکس یا اسکن: {count}"
+  "proofPackCheckNoScan": "سوابق بدون عکس یا اسکن: {count}",
+  "proofPackWatermarkOption": "واترمارک روی هر صفحه",
+  "proofPackWatermarkHint": "یک خط کم‌رنگ روی هر صفحه اضافه می‌کند که می‌گوید بسته برای چیست و تاریخ. استفاده از نسخه برای کاری دیگر سخت‌تر می‌شود.",
+  "proofPackWatermark": "فقط برای {purpose}، {date}",
+  "proofPackWatermarkPlain": "فقط برای این درخواست، {date}",
+  "proofPackSizeWarning": "حجم این فایل از {limit} بیشتر است. بسیاری از فرم‌های بارگذاری فایل‌هایی به این بزرگی را نمی‌پذیرند. برگردید، گزینه فایل کوچک‌تر را روشن کنید یا چند عکس را کنار بگذارید و بسته را دوباره بسازید.",
+  "proofPackLinkButton": "ارسال به‌صورت پیوند امن",
+  "proofPackLinkHint": "پیوند ۲۴ ساعت کار می‌کند. فایل PDF شما تا آن زمان روی سرور ما نگه داشته می‌شود و بعد حذف می‌شود."
 }

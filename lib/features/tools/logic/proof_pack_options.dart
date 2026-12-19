@@ -29,6 +29,10 @@ class ProofPackOptions {
   /// The line under every page: the details were entered by the holder.
   final bool disclaimer;
 
+  /// A faint line across every page that says what the pack is for and the
+  /// date. Off unless the person switches it on, and never remembered.
+  final bool watermark;
+
   const ProofPackOptions({
     this.name = '',
     this.note = '',
@@ -39,6 +43,7 @@ class ProofPackOptions {
     this.smaller = false,
     this.numbers = PackNumbers.masked,
     this.disclaimer = true,
+    this.watermark = false,
   });
 
   /// What the screen opens with: everything useful, numbers masked, and no
@@ -72,6 +77,7 @@ class ProofPackOptions {
     bool? smaller,
     PackNumbers? numbers,
     bool? disclaimer,
+    bool? watermark,
   }) {
     return ProofPackOptions(
       name: name ?? this.name,
@@ -83,6 +89,7 @@ class ProofPackOptions {
       smaller: smaller ?? this.smaller,
       numbers: numbers ?? this.numbers,
       disclaimer: disclaimer ?? this.disclaimer,
+      watermark: watermark ?? this.watermark,
     );
   }
 
@@ -132,6 +139,7 @@ class ProofPackOptions {
       'notes',
       'photos',
       'smaller',
+      'watermark',
     ]) {
       final value = raw[key];
       if (value is bool) out[key] = value;
@@ -157,6 +165,7 @@ class ProofPackOptions {
       notes: c['notes'] as bool?,
       photos: c['photos'] as bool?,
       smaller: c['smaller'] as bool?,
+      watermark: c['watermark'] as bool?,
       numbers: numbers is String
           ? PackNumbers.values.firstWhere((o) => o.name == numbers)
           : null,

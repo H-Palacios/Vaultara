@@ -4720,5 +4720,12 @@
   "proofPackPurposeBoarding": "ที่พักสัตว์เลี้ยง",
   "proofPackPurposeExpiring": "ใกล้หมดอายุ",
   "proofPackCheckTripPassport": "{record} ต้องมีผลถึง {date} สำหรับ {trip}",
-  "proofPackCheckNoScan": "รายการที่ไม่มีรูปถ่ายหรือการสแกน: {count}"
+  "proofPackCheckNoScan": "รายการที่ไม่มีรูปถ่ายหรือการสแกน: {count}",
+  "proofPackWatermarkOption": "ลายน้ำบนทุกหน้า",
+  "proofPackWatermarkHint": "เพิ่มบรรทัดจาง ๆ บนทุกหน้าที่บอกว่าชุดนี้ใช้เพื่ออะไรและวันที่ใด ทำให้นำสำเนาไปใช้อย่างอื่นได้ยากขึ้น",
+  "proofPackWatermark": "สำหรับ {purpose} เท่านั้น, {date}",
+  "proofPackWatermarkPlain": "สำหรับคำขอนี้เท่านั้น, {date}",
+  "proofPackSizeWarning": "ไฟล์นี้ใหญ่กว่า {limit} แบบฟอร์มอัปโหลดจำนวนมากไม่รับไฟล์ใหญ่ขนาดนี้ ย้อนกลับ เปิดตัวเลือกไฟล์เล็กลง หรือเว้นรูปบางรูปออก แล้วสร้างชุดอีกครั้ง",
+  "proofPackLinkButton": "ส่งเป็นลิงก์ที่ปลอดภัย",
+  "proofPackLinkHint": "ลิงก์ใช้งานได้ 24 ชั่วโมง ไฟล์ PDF ของคุณจะถูกเก็บไว้บนเซิร์ฟเวอร์ของเราจนถึงเวลานั้น แล้วจึงถูกลบ"
 }

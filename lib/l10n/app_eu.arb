@@ -4717,5 +4717,12 @@
   "proofPackPurposeBoarding": "Maskoten ostatua",
   "proofPackPurposeExpiring": "Laster iraungiko da",
   "proofPackCheckTripPassport": "{record} {date} arte baliozkoa izan behar da {trip} bidaiarako",
-  "proofPackCheckNoScan": "Argazkirik edo eskanerrik gabeko erregistroak: {count}"
+  "proofPackCheckNoScan": "Argazkirik edo eskanerrik gabeko erregistroak: {count}",
+  "proofPackWatermarkOption": "Ur-marka orrialde bakoitzean",
+  "proofPackWatermarkHint": "Orrialde bakoitzean lerro apal bat gehitzen du, paketea zertarako den eta data esaten duena. Kopia zailagoa da beste zerbaiterako erabiltzea.",
+  "proofPackWatermark": "{purpose} egiteko bakarrik, {date}",
+  "proofPackWatermarkPlain": "Eskaera honetarako bakarrik, {date}",
+  "proofPackSizeWarning": "Fitxategi hau {limit} baino handiagoa da. Igoera-inprimaki askok ez dituzte hain fitxategi handiak onartzen. Itzuli, aktibatu fitxategi txikiagoaren aukera edo utzi argazki batzuk kanpoan, eta sortu paketea berriro.",
+  "proofPackLinkButton": "Bidali esteka seguru gisa",
+  "proofPackLinkHint": "Estekak 24 orduz funtzionatzen du. Zure PDFa gure zerbitzarian gordetzen da ordura arte eta gero ezabatu egiten da."
 }

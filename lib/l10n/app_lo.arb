@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "ຝາກສັດລ້ຽງ",
   "proofPackPurposeExpiring": "ໃກ້ໝົດອາຍຸ",
   "proofPackCheckTripPassport": "{record} ຕ້ອງໃຊ້ໄດ້ຈົນເຖິງ {date} ສຳລັບ {trip}",
-  "proofPackCheckNoScan": "ລາຍການທີ່ບໍ່ມີຮູບ ຫຼື ການສະແກນ: {count}"
+  "proofPackCheckNoScan": "ລາຍການທີ່ບໍ່ມີຮູບ ຫຼື ການສະແກນ: {count}",
+  "proofPackWatermarkOption": "ລາຍນ້ຳໃນທຸກໜ້າ",
+  "proofPackWatermarkHint": "ເພີ່ມເສັ້ນຈາງໆໃນທຸກໜ້າທີ່ບອກວ່າຊຸດນີ້ເພື່ອຫຍັງ ແລະ ວັນທີ. ສຳເນົາຈະນຳໄປໃຊ້ເພື່ອສິ່ງອື່ນໄດ້ຍາກຂຶ້ນ.",
+  "proofPackWatermark": "ສຳລັບ {purpose} ເທົ່ານັ້ນ, {date}",
+  "proofPackWatermarkPlain": "ສຳລັບຄຳຮ້ອງນີ້ເທົ່ານັ້ນ, {date}",
+  "proofPackSizeWarning": "ໄຟລ໌ນີ້ໃຫຍ່ກວ່າ {limit}. ແບບຟອມອັບໂຫຼດຫຼາຍແບບບໍ່ຮັບໄຟລ໌ໃຫຍ່ປານນີ້. ກັບຄືນ ເປີດຕົວເລືອກໄຟລ໌ນ້ອຍກວ່າ ຫຼື ເອົາຮູບບາງຮູບອອກ ແລ້ວສ້າງຊຸດອີກຄັ້ງ.",
+  "proofPackLinkButton": "ສົ່ງເປັນລິ້ງທີ່ປອດໄພ",
+  "proofPackLinkHint": "ລິ້ງໃຊ້ໄດ້ 24 ຊົ່ວໂມງ. ໄຟລ໌ PDF ຂອງທ່ານຖືກເກັບໄວ້ໃນເຊີບເວີຂອງພວກເຮົາຈົນຮອດເວລານັ້ນ ແລ້ວຈະຖືກລຶບ."
 }

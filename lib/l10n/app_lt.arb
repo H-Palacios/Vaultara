@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Gyvūnų viešbutis",
   "proofPackPurposeExpiring": "Greitai baigs galioti",
   "proofPackCheckTripPassport": "{record} turi galioti iki {date} kelionei {trip}",
-  "proofPackCheckNoScan": "Įrašai be nuotraukos ar skenavimo: {count}"
+  "proofPackCheckNoScan": "Įrašai be nuotraukos ar skenavimo: {count}",
+  "proofPackWatermarkOption": "Vandenženklis kiekviename puslapyje",
+  "proofPackWatermarkHint": "Prideda kiekvienam puslapiui blyškią eilutę, kuri sako, kam skirtas paketas, ir datą. Kopiją sunkiau panaudoti kitam tikslui.",
+  "proofPackWatermark": "Tik {purpose}, {date}",
+  "proofPackWatermarkPlain": "Tik šiam prašymui, {date}",
+  "proofPackSizeWarning": "Šis failas didesnis nei {limit}. Daugelis įkėlimo formų tokių didelių failų nepriima. Grįžkite, įjunkite mažesnio failo parinktį arba praleiskite kelias nuotraukas ir sukurkite paketą iš naujo.",
+  "proofPackLinkButton": "Siųsti kaip saugią nuorodą",
+  "proofPackLinkHint": "Nuoroda veikia 24 valandas. Jūsų PDF iki tol saugomas mūsų serveryje, o paskui ištrinamas."
 }

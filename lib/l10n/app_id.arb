@@ -4708,5 +4708,12 @@
   "proofPackPurposeBoarding": "Penitipan hewan",
   "proofPackPurposeExpiring": "Segera kedaluwarsa",
   "proofPackCheckTripPassport": "{record} harus berlaku hingga {date} untuk {trip}",
-  "proofPackCheckNoScan": "Catatan tanpa foto atau pindaian: {count}"
+  "proofPackCheckNoScan": "Catatan tanpa foto atau pindaian: {count}",
+  "proofPackWatermarkOption": "Tanda air di setiap halaman",
+  "proofPackWatermarkHint": "Menambahkan satu baris samar di setiap halaman yang menyebutkan untuk apa paket ini dan tanggalnya. Salinan lebih sulit dipakai untuk hal lain.",
+  "proofPackWatermark": "Hanya untuk {purpose}, {date}",
+  "proofPackWatermarkPlain": "Hanya untuk permintaan ini, {date}",
+  "proofPackSizeWarning": "File ini lebih besar dari {limit}. Banyak formulir unggah menolak file sebesar ini. Kembali, aktifkan opsi file lebih kecil atau tinggalkan beberapa foto, lalu buat paket lagi.",
+  "proofPackLinkButton": "Kirim sebagai tautan aman",
+  "proofPackLinkHint": "Tautan berfungsi selama 24 jam. PDF Anda disimpan di server kami sampai saat itu lalu dihapus."
 }

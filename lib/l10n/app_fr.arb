@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "Pension pour animaux",
   "proofPackPurposeExpiring": "Expire bientôt",
   "proofPackCheckTripPassport": "{record} doit être valide jusqu’au {date} pour {trip}",
-  "proofPackCheckNoScan": "Éléments sans photo ni scan : {count}"
+  "proofPackCheckNoScan": "Éléments sans photo ni scan : {count}",
+  "proofPackWatermarkOption": "Filigrane sur chaque page",
+  "proofPackWatermarkHint": "Ajoute une ligne discrète sur chaque page qui indique à quoi sert le dossier et la date. Une copie est plus difficile à utiliser pour autre chose.",
+  "proofPackWatermark": "Uniquement pour {purpose}, {date}",
+  "proofPackWatermarkPlain": "Uniquement pour cette demande, {date}",
+  "proofPackSizeWarning": "Ce fichier dépasse {limit}. De nombreux formulaires de dépôt refusent des fichiers aussi volumineux. Revenez en arrière, activez l’option fichier plus léger ou laissez de côté quelques photos, puis créez de nouveau le dossier.",
+  "proofPackLinkButton": "Envoyer sous forme de lien sécurisé",
+  "proofPackLinkHint": "Le lien fonctionne pendant 24 heures. Votre PDF est conservé sur notre serveur jusque-là, puis supprimé."
 }

@@ -4708,5 +4708,12 @@
   "proofPackPurposeBoarding": "Ebe a na-edebe anụ ụlọ",
   "proofPackPurposeExpiring": "Ga-agwụ n'oge na-adịghị anya",
   "proofPackCheckTripPassport": "{record} ga-adị irè ruo {date} maka {trip}",
-  "proofPackCheckNoScan": "Ndekọ na-enweghị foto ma ọ bụ nyocha: {count}"
+  "proofPackCheckNoScan": "Ndekọ na-enweghị foto ma ọ bụ nyocha: {count}",
+  "proofPackWatermarkOption": "Ihe mmiri n’ihuenyo ọ bụla",
+  "proofPackWatermarkHint": "Na-agbakwunye ahịrị dị nwayọọ n’ihuenyo ọ bụla na-ekwu ihe ngwugwu ahụ bụ maka ya na ụbọchị. Ọ na-esiri ike iji nkọwapụta ahụ mee ihe ọzọ.",
+  "proofPackWatermark": "Naanị maka {purpose}, {date}",
+  "proofPackWatermarkPlain": "Naanị maka arịrịọ a, {date}",
+  "proofPackSizeWarning": "Faịlụ a dị ukwuu karịa {limit}. Ọtụtụ ụdị nbulite anaghị anabata faịlụ buru ibu dị otú a. Laghachi, gbanye nhọrọ faịlụ pere mpe ma ọ bụ hapụ ụfọdụ foto, wee mepụta ngwugwu ahụ ọzọ.",
+  "proofPackLinkButton": "Zipu dịka njikọ echekwara",
+  "proofPackLinkHint": "Njikọ ahụ na-arụ ọrụ awa 24. A na-edebe PDF gị na sava anyị ruo mgbe ahụ ma hichapụ ya mgbe ahụ gasịrị."
 }

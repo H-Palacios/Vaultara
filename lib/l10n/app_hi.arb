@@ -4715,5 +4715,12 @@
   "proofPackPurposeBoarding": "पालतू बोर्डिंग",
   "proofPackPurposeExpiring": "जल्द समाप्त हो रहे",
   "proofPackCheckTripPassport": "{trip} के लिए {record} {date} तक वैध होना चाहिए",
-  "proofPackCheckNoScan": "बिना फोटो या स्कैन वाले रिकॉर्ड: {count}"
+  "proofPackCheckNoScan": "बिना फोटो या स्कैन वाले रिकॉर्ड: {count}",
+  "proofPackWatermarkOption": "हर पृष्ठ पर वॉटरमार्क",
+  "proofPackWatermarkHint": "हर पृष्ठ पर एक हल्की पंक्ति जोड़ता है, जो बताती है कि पैक किसलिए है और तारीख क्या है। प्रति को किसी और काम में लेना कठिन हो जाता है।",
+  "proofPackWatermark": "सिर्फ़ {purpose} के लिए, {date}",
+  "proofPackWatermarkPlain": "सिर्फ़ इस अनुरोध के लिए, {date}",
+  "proofPackSizeWarning": "यह फ़ाइल {limit} से बड़ी है। कई अपलोड फ़ॉर्म इतनी बड़ी फ़ाइलें मना कर देते हैं। वापस जाएँ, छोटी फ़ाइल का विकल्प चालू करें या कुछ फ़ोटो छोड़ दें, फिर पैक दोबारा बनाएँ।",
+  "proofPackLinkButton": "सुरक्षित लिंक के रूप में भेजें",
+  "proofPackLinkHint": "लिंक 24 घंटे तक काम करता है। आपकी PDF तब तक हमारे सर्वर पर रखी जाती है और उसके बाद हटा दी जाती है।"
 }

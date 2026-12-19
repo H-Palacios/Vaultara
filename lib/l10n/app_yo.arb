@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Ibùgbé ẹran ọ̀sìn",
   "proofPackPurposeExpiring": "Yóò parí láìpẹ́",
   "proofPackCheckTripPassport": "{record} gbọ́dọ̀ wúlò títí di {date} fún {trip}",
-  "proofPackCheckNoScan": "Àwọn àkọsílẹ̀ tí kò ní fọ́tò tàbí àyẹ̀wò: {count}"
+  "proofPackCheckNoScan": "Àwọn àkọsílẹ̀ tí kò ní fọ́tò tàbí àyẹ̀wò: {count}",
+  "proofPackWatermarkOption": "Àmì omi lórí gbogbo ojú ewé",
+  "proofPackWatermarkHint": "Ó fi ìlà tó rẹ̀dòdò kún gbogbo ojú ewé tó sọ ohun tí àpò náà wà fún àti déètì. Ó túbọ̀ ṣòro láti lo ẹ̀dà náà fún nǹkan mìíràn.",
+  "proofPackWatermark": "Fún {purpose} nìkan, {date}",
+  "proofPackWatermarkPlain": "Fún ìbéèrè yìí nìkan, {date}",
+  "proofPackSizeWarning": "Fáìlì yìí tóbi ju {limit} lọ. Ọ̀pọ̀ fọ́ọ̀mù ìgbésókè kì í gba fáìlì tó tóbi báyìí. Padà sẹ́yìn, tan àṣàyàn fáìlì kékeré tàbí fi àwọn fọ́tò kan sílẹ̀, lẹ́yìn náà ṣẹ̀dá àpò náà lẹ́ẹ̀kan sí i.",
+  "proofPackLinkButton": "Fi ránṣẹ́ bí ìjápọ̀ tó ní ààbò",
+  "proofPackLinkHint": "Ìjápọ̀ náà ń ṣiṣẹ́ fún wákàtí 24. A máa tọ́jú PDF rẹ sórí ẹ̀rọ olùpèsè wa títí di ìgbà náà, a ó sì pa á rẹ́ lẹ́yìn náà."
 }

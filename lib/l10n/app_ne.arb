@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "घरपालुवा जनावर बोर्डिङ",
   "proofPackPurposeExpiring": "छिट्टै समाप्त हुँदै",
   "proofPackCheckTripPassport": "{trip} का लागि {record} {date} सम्म मान्य हुनुपर्छ",
-  "proofPackCheckNoScan": "फोटो वा स्क्यान नभएका रेकर्डहरू: {count}"
+  "proofPackCheckNoScan": "फोटो वा स्क्यान नभएका रेकर्डहरू: {count}",
+  "proofPackWatermarkOption": "हरेक पृष्ठमा वाटरमार्क",
+  "proofPackWatermarkHint": "प्याक केका लागि हो र मिति के हो भन्ने हल्का पङ्क्ति हरेक पृष्ठमा थप्छ। प्रतिलिपिलाई अर्कै काममा प्रयोग गर्न गाह्रो हुन्छ।",
+  "proofPackWatermark": "केवल {purpose} का लागि, {date}",
+  "proofPackWatermarkPlain": "केवल यस अनुरोधका लागि, {date}",
+  "proofPackSizeWarning": "यो फाइल {limit} भन्दा ठूलो छ। धेरै अपलोड फारमले यति ठूला फाइल अस्वीकार गर्छन्। पछाडि जानुहोस्, सानो फाइलको विकल्प खोल्नुहोस् वा केही फोटो छोड्नुहोस्, अनि प्याक फेरि बनाउनुहोस्।",
+  "proofPackLinkButton": "सुरक्षित लिङ्कका रूपमा पठाउनुहोस्",
+  "proofPackLinkHint": "लिङ्कले २४ घण्टा काम गर्छ। तपाईंको PDF त्यतिबेलासम्म हाम्रो सर्भरमा राखिन्छ र त्यसपछि मेटिन्छ।"
 }

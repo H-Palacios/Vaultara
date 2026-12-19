@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Dyrepensjonat",
   "proofPackPurposeExpiring": "Utløper snart",
   "proofPackCheckTripPassport": "{record} må være gyldig til {date} for {trip}",
-  "proofPackCheckNoScan": "Poster uten bilde eller skanning: {count}"
+  "proofPackCheckNoScan": "Poster uten bilde eller skanning: {count}",
+  "proofPackWatermarkOption": "Vannmerke på hver side",
+  "proofPackWatermarkHint": "Legger til en svak linje på hver side som sier hva pakken er til, og datoen. En kopi er vanskeligere å bruke til noe annet.",
+  "proofPackWatermark": "Kun for {purpose}, {date}",
+  "proofPackWatermarkPlain": "Kun for denne forespørselen, {date}",
+  "proofPackSizeWarning": "Denne filen er større enn {limit}. Mange opplastingsskjemaer avviser så store filer. Gå tilbake, slå på alternativet mindre fil eller utelat noen bilder, og opprett pakken på nytt.",
+  "proofPackLinkButton": "Send som sikker lenke",
+  "proofPackLinkHint": "Lenken virker i 24 timer. PDF-en din oppbevares på serveren vår til da og slettes etterpå."
 }

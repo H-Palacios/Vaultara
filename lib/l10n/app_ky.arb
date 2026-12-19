@@ -4721,5 +4721,12 @@
   "proofPackPurposeBoarding": "Үй жаныбарларын коноктотуу",
   "proofPackPurposeExpiring": "Жакында мөөнөтү бүтөт",
   "proofPackCheckTripPassport": "{record} {trip} үчүн {date} күнүнө чейин жарактуу болушу керек",
-  "proofPackCheckNoScan": "Сүрөтү же скану жок жазуулар: {count}"
+  "proofPackCheckNoScan": "Сүрөтү же скану жок жазуулар: {count}",
+  "proofPackWatermarkOption": "Ар бетте суу белгиси",
+  "proofPackWatermarkHint": "Ар бетке топтомдун эмне үчүн экенин жана күндү көрсөткөн бүдөмүк сап кошот. Көчүрмөнү башка максатта колдонуу кыйыныраак болот.",
+  "proofPackWatermark": "Жалаң {purpose} үчүн, {date}",
+  "proofPackWatermarkPlain": "Жалаң ушул суроо үчүн, {date}",
+  "proofPackSizeWarning": "Бул файл {limit} өлчөмүнөн чоң. Көптөгөн жүктөө формалары мындай чоң файлдарды кабыл албайт. Артка кайтып, кичине файл опциясын күйгүзүңүз же бир нече сүрөттү алып салыңыз да, топтомду кайра түзүңүз.",
+  "proofPackLinkButton": "Коопсуз шилтеме катары жөнөтүү",
+  "proofPackLinkHint": "Шилтеме 24 саат иштейт. PDF файлыңыз ошого чейин серверибизде сакталып, кийин өчүрүлөт."
 }

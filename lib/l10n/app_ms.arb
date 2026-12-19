@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Penginapan haiwan peliharaan",
   "proofPackPurposeExpiring": "Hampir tamat tempoh",
   "proofPackCheckTripPassport": "{record} mesti sah sehingga {date} untuk {trip}",
-  "proofPackCheckNoScan": "Rekod tanpa foto atau imbasan: {count}"
+  "proofPackCheckNoScan": "Rekod tanpa foto atau imbasan: {count}",
+  "proofPackWatermarkOption": "Tera air pada setiap halaman",
+  "proofPackWatermarkHint": "Menambah satu baris pudar pada setiap halaman yang menyatakan untuk apa pek ini dan tarikhnya. Salinan lebih sukar digunakan untuk perkara lain.",
+  "proofPackWatermark": "Hanya untuk {purpose}, {date}",
+  "proofPackWatermarkPlain": "Hanya untuk permintaan ini, {date}",
+  "proofPackSizeWarning": "Fail ini lebih besar daripada {limit}. Banyak borang muat naik menolak fail sebesar ini. Kembali, hidupkan pilihan fail lebih kecil atau tinggalkan beberapa foto, kemudian cipta pek semula.",
+  "proofPackLinkButton": "Hantar sebagai pautan selamat",
+  "proofPackLinkHint": "Pautan berfungsi selama 24 jam. PDF anda disimpan di pelayan kami sehingga masa itu dan kemudian dipadam."
 }

@@ -4453,5 +4453,12 @@
   "proofPackPurposeBoarding": "ಸಾಕುಪ್ರಾಣಿ ಬೋರ್ಡಿಂಗ್",
   "proofPackPurposeExpiring": "ಶೀಘ್ರದಲ್ಲೇ ಮುಗಿಯುತ್ತದೆ",
   "proofPackCheckTripPassport": "{trip} ಗಾಗಿ {record} {date} ವರೆಗೆ ಮಾನ್ಯವಾಗಿರಬೇಕು",
-  "proofPackCheckNoScan": "ಫೋಟೋ ಅಥವಾ ಸ್ಕ್ಯಾನ್ ಇಲ್ಲದ ದಾಖಲೆಗಳು: {count}"
+  "proofPackCheckNoScan": "ಫೋಟೋ ಅಥವಾ ಸ್ಕ್ಯಾನ್ ಇಲ್ಲದ ದಾಖಲೆಗಳು: {count}",
+  "proofPackWatermarkOption": "ಪ್ರತಿ ಪುಟದಲ್ಲಿ ವಾಟರ್‌ಮಾರ್ಕ್",
+  "proofPackWatermarkHint": "ಪ್ರತಿ ಪುಟದಲ್ಲಿ ಪ್ಯಾಕ್ ಯಾವುದಕ್ಕಾಗಿ ಮತ್ತು ದಿನಾಂಕ ಏನು ಎಂದು ಹೇಳುವ ಮಸುಕಾದ ಸಾಲನ್ನು ಸೇರಿಸುತ್ತದೆ. ಪ್ರತಿಯನ್ನು ಬೇರೆ ಕೆಲಸಕ್ಕೆ ಬಳಸುವುದು ಕಷ್ಟವಾಗುತ್ತದೆ.",
+  "proofPackWatermark": "{purpose}ಗಾಗಿ ಮಾತ್ರ, {date}",
+  "proofPackWatermarkPlain": "ಈ ವಿನಂತಿಗಾಗಿ ಮಾತ್ರ, {date}",
+  "proofPackSizeWarning": "ಈ ಫೈಲ್ {limit} ಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ. ಅನೇಕ ಅಪ್‌ಲೋಡ್ ಫಾರ್ಮ್‌ಗಳು ಇಷ್ಟು ದೊಡ್ಡ ಫೈಲ್‌ಗಳನ್ನು ನಿರಾಕರಿಸುತ್ತವೆ. ಹಿಂದಕ್ಕೆ ಹೋಗಿ, ಚಿಕ್ಕ ಫೈಲ್ ಆಯ್ಕೆಯನ್ನು ಆನ್ ಮಾಡಿ ಅಥವಾ ಕೆಲವು ಫೋಟೋಗಳನ್ನು ಬಿಡಿ, ನಂತರ ಪ್ಯಾಕ್ ಅನ್ನು ಮತ್ತೆ ರಚಿಸಿ.",
+  "proofPackLinkButton": "ಸುರಕ್ಷಿತ ಲಿಂಕ್ ಆಗಿ ಕಳುಹಿಸಿ",
+  "proofPackLinkHint": "ಲಿಂಕ್ 24 ಗಂಟೆಗಳ ಕಾಲ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ನಿಮ್ಮ PDF ಅಲ್ಲಿಯವರೆಗೆ ನಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿ ಇರುತ್ತದೆ ಮತ್ತು ನಂತರ ಅಳಿಸಲಾಗುತ್ತದೆ."
 }

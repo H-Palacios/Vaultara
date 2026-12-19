@@ -4734,5 +4734,12 @@
   "proofPackPurposeBoarding": "পোষা প্রাণীর বোর্ডিং",
   "proofPackPurposeExpiring": "শীঘ্রই মেয়াদ শেষ",
   "proofPackCheckTripPassport": "{trip}-এর জন্য {record} {date} পর্যন্ত বৈধ থাকতে হবে",
-  "proofPackCheckNoScan": "ছবি বা স্ক্যান ছাড়া রেকর্ড: {count}"
+  "proofPackCheckNoScan": "ছবি বা স্ক্যান ছাড়া রেকর্ড: {count}",
+  "proofPackWatermarkOption": "প্রতিটি পৃষ্ঠায় ওয়াটারমার্ক",
+  "proofPackWatermarkHint": "প্রতিটি পৃষ্ঠায় একটি হালকা লাইন যোগ করে, যাতে প্যাকটি কীসের জন্য এবং তারিখ লেখা থাকে। কপিটি অন্য কাজে ব্যবহার করা কঠিন হয়।",
+  "proofPackWatermark": "শুধু {purpose}-এর জন্য, {date}",
+  "proofPackWatermarkPlain": "শুধু এই অনুরোধের জন্য, {date}",
+  "proofPackSizeWarning": "এই ফাইলটি {limit}-এর চেয়ে বড়। অনেক আপলোড ফর্ম এত বড় ফাইল নেয় না। ফিরে গিয়ে ছোট ফাইল বিকল্প চালু করুন বা কিছু ছবি বাদ দিন, তারপর প্যাকটি আবার তৈরি করুন।",
+  "proofPackLinkButton": "নিরাপদ লিংক হিসেবে পাঠান",
+  "proofPackLinkHint": "লিংকটি ২৪ ঘণ্টা কাজ করে। আপনার PDF ততক্ষণ আমাদের সার্ভারে থাকে, তারপর মুছে যায়।"
 }

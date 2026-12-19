@@ -4741,5 +4741,12 @@
   "proofPackPurposeBoarding": "إيواء الحيوانات الأليفة",
   "proofPackPurposeExpiring": "تنتهي قريبًا",
   "proofPackCheckTripPassport": "يجب أن يكون {record} صالحًا حتى {date} لرحلة {trip}",
-  "proofPackCheckNoScan": "السجلات بلا صورة أو مسح ضوئي: {count}"
+  "proofPackCheckNoScan": "السجلات بلا صورة أو مسح ضوئي: {count}",
+  "proofPackWatermarkOption": "علامة مائية على كل صفحة",
+  "proofPackWatermarkHint": "تضيف سطرًا خافتًا على كل صفحة يوضح الغرض من الحزمة والتاريخ. يصبح استخدام النسخة لغرض آخر أصعب.",
+  "proofPackWatermark": "لـ{purpose} فقط، {date}",
+  "proofPackWatermarkPlain": "لهذا الطلب فقط، {date}",
+  "proofPackSizeWarning": "حجم هذا الملف أكبر من {limit}. كثير من نماذج الرفع ترفض الملفات بهذا الحجم. ارجع وفعّل خيار الملف الأصغر أو استبعد بعض الصور، ثم أنشئ الحزمة مرة أخرى.",
+  "proofPackLinkButton": "إرسال كرابط آمن",
+  "proofPackLinkHint": "يعمل الرابط لمدة 24 ساعة. يُحفظ ملف PDF على خادمنا حتى ذلك الحين ثم يُحذف."
 }

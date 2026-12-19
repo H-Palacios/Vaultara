@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Hotel pre zvieratá",
   "proofPackPurposeExpiring": "Čoskoro vyprší",
   "proofPackCheckTripPassport": "{record} musí platiť do {date} pre cestu {trip}",
-  "proofPackCheckNoScan": "Záznamy bez fotky alebo skenu: {count}"
+  "proofPackCheckNoScan": "Záznamy bez fotky alebo skenu: {count}",
+  "proofPackWatermarkOption": "Vodoznak na každej strane",
+  "proofPackWatermarkHint": "Pridá na každú stranu nenápadný riadok, ktorý hovorí, na čo balík slúži, a dátum. Kópiu je ťažšie použiť na niečo iné.",
+  "proofPackWatermark": "Iba pre {purpose}, {date}",
+  "proofPackWatermarkPlain": "Iba pre túto žiadosť, {date}",
+  "proofPackSizeWarning": "Tento súbor je väčší ako {limit}. Mnohé formuláre na nahrávanie takéto veľké súbory odmietajú. Vráťte sa, zapnite možnosť menšieho súboru alebo vynechajte niektoré fotky a balík vytvorte znova.",
+  "proofPackLinkButton": "Odoslať ako zabezpečený odkaz",
+  "proofPackLinkHint": "Odkaz funguje 24 hodín. Váš PDF súbor je dovtedy uložený na našom serveri a potom sa vymaže."
 }

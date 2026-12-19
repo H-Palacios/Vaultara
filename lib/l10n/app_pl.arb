@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Hotel dla zwierząt",
   "proofPackPurposeExpiring": "Wkrótce wygasają",
   "proofPackCheckTripPassport": "{record} musi być ważny do {date} dla: {trip}",
-  "proofPackCheckNoScan": "Rekordy bez zdjęcia lub skanu: {count}"
+  "proofPackCheckNoScan": "Rekordy bez zdjęcia lub skanu: {count}",
+  "proofPackWatermarkOption": "Znak wodny na każdej stronie",
+  "proofPackWatermarkHint": "Dodaje na każdej stronie blady wiersz, który mówi, do czego służy pakiet, oraz datę. Kopię trudniej wykorzystać do czegoś innego.",
+  "proofPackWatermark": "Tylko dla: {purpose}, {date}",
+  "proofPackWatermarkPlain": "Tylko dla tego wniosku, {date}",
+  "proofPackSizeWarning": "Ten plik jest większy niż {limit}. Wiele formularzy przesyłania odrzuca tak duże pliki. Wróć, włącz opcję mniejszego pliku lub pomiń kilka zdjęć i utwórz pakiet ponownie.",
+  "proofPackLinkButton": "Wyślij jako bezpieczny link",
+  "proofPackLinkHint": "Link działa przez 24 godziny. Twój plik PDF jest do tego czasu przechowywany na naszym serwerze, a potem usuwany."
 }

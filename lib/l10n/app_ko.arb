@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "반려동물 위탁",
   "proofPackPurposeExpiring": "곧 만료",
   "proofPackCheckTripPassport": "{trip}을(를) 위해 {record}은(는) {date}까지 유효해야 합니다",
-  "proofPackCheckNoScan": "사진이나 스캔이 없는 기록: {count}"
+  "proofPackCheckNoScan": "사진이나 스캔이 없는 기록: {count}",
+  "proofPackWatermarkOption": "모든 페이지에 워터마크",
+  "proofPackWatermarkHint": "각 페이지에 팩의 용도와 날짜를 알려 주는 옅은 줄을 넣습니다. 사본을 다른 용도로 쓰기가 더 어려워집니다.",
+  "proofPackWatermark": "{purpose} 전용, {date}",
+  "proofPackWatermarkPlain": "이 요청 전용, {date}",
+  "proofPackSizeWarning": "이 파일은 {limit}보다 큽니다. 많은 업로드 양식이 이렇게 큰 파일을 받지 않습니다. 돌아가서 작은 파일 옵션을 켜거나 사진 몇 장을 빼고 팩을 다시 만드세요.",
+  "proofPackLinkButton": "보안 링크로 보내기",
+  "proofPackLinkHint": "링크는 24시간 동안 작동합니다. PDF는 그때까지 저희 서버에 보관되고 이후 삭제됩니다."
 }

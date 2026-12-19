@@ -4703,5 +4703,12 @@
   "proofPackPurposeBoarding": "Malazi ya wanyama kipenzi",
   "proofPackPurposeExpiring": "Inaisha hivi karibuni",
   "proofPackCheckTripPassport": "{record} lazima iwe halali hadi {date} kwa {trip}",
-  "proofPackCheckNoScan": "Rekodi zisizo na picha au skani: {count}"
+  "proofPackCheckNoScan": "Rekodi zisizo na picha au skani: {count}",
+  "proofPackWatermarkOption": "Alama ya maji kwenye kila ukurasa",
+  "proofPackWatermarkHint": "Huongeza mstari hafifu kwenye kila ukurasa unaosema kifurushi ni cha nini na tarehe. Nakala ni ngumu zaidi kutumia kwa jambo lingine.",
+  "proofPackWatermark": "Kwa {purpose} pekee, {date}",
+  "proofPackWatermarkPlain": "Kwa ombi hili pekee, {date}",
+  "proofPackSizeWarning": "Faili hii ni kubwa kuliko {limit}. Fomu nyingi za kupakia hukataa faili kubwa hivi. Rudi nyuma, washa chaguo la faili ndogo au acha baadhi ya picha, kisha unda kifurushi tena.",
+  "proofPackLinkButton": "Tuma kama kiungo salama",
+  "proofPackLinkHint": "Kiungo kinafanya kazi kwa saa 24. PDF yako huhifadhiwa kwenye seva yetu hadi wakati huo kisha hufutwa."
 }
