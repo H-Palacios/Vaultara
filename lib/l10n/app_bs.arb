@@ -4724,7 +4724,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Zaključaj lozinkom",
   "proofPackLockHelp": "PDF koji spremite ili pošaljete traži ovu lozinku prije otvaranja. Vaultara ne čuva lozinku, pa je dajte primaocu na drugi način.",
-  "proofPackLockRule": "Koristite 6 do 32 slova, brojeva ili simbola. Razmaci i naglasci nisu dozvoljeni.",
+  "proofPackLockRule": "Koristite 10 do 32 slova, brojeva ili simbola. Razmaci i naglasci nisu dozvoljeni.",
   "proofPackLockedNote": "Datoteka koju spremite ili pošaljete traži lozinku. Ovaj pregled nije zaključan.",
   "proofPackCheckTitle": "Provjerite prije slanja",
   "proofPackCheckMissing": "{kind}: nije pronađeno",
@@ -4741,5 +4741,15 @@
   "proofPackWatermarkPlain": "Samo za ovaj zahtjev, {date}",
   "proofPackSizeWarning": "Ova datoteka je veća od {limit}. Mnogi obrasci za otpremanje odbijaju ovako velike datoteke. Vratite se, uključite opciju manje datoteke ili izostavite neke fotografije, pa ponovo napravite paket.",
   "proofPackLinkButton": "Pošalji kao sigurnu vezu",
-  "proofPackLinkHint": "Veza radi 24 sata. Vaš PDF se do tada čuva na našem serveru, a zatim se briše."
+  "proofPackLinkHint": "Veza prestaje raditi nakon vremena koje odaberete. Vaš PDF se do tada čuva na našem serveru, a zatim se briše.",
+  "packHistoryTitle": "Historija paketa",
+  "packHistoryEmpty": "Paketi koje napravite navedeni su ovdje s datumom i zapisima u njima. Na ovom telefonu se čuvaju samo imena, nikada PDF.",
+  "packHistoryLinkActive": "Veza radi do {date}",
+  "packHistoryLinkEnded": "Veza je istekla",
+  "packHistoryStopLink": "Zaustavi vezu",
+  "packHistoryStopAsk": "Zaustaviti ovu vezu? Niko je više neće moći otvoriti, a PDF će biti izbrisan s našeg servera.",
+  "packHistoryClear": "Očisti završene pakete",
+  "proofPackLinkOneHour": "1 sat",
+  "proofPackLinkOneDay": "24 sata",
+  "proofPackLinkThreeDays": "3 dana"
 }

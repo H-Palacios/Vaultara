@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Parolayla kilitle",
   "proofPackLockHelp": "Kaydettiğiniz veya gönderdiğiniz PDF açılmadan önce bu parolayı ister. Vaultara parolayı saklamaz, bu yüzden okuyucuya başka bir yoldan verin.",
-  "proofPackLockRule": "6 ile 32 arasında harf, rakam veya sembol kullanın. Boşluklara ve aksanlara izin verilmez.",
+  "proofPackLockRule": "10 ile 32 arasında harf, rakam veya sembol kullanın. Boşluklara ve aksanlara izin verilmez.",
   "proofPackLockedNote": "Kaydettiğiniz veya gönderdiğiniz dosya parolayı ister. Bu önizleme kilitli değildir.",
   "proofPackCheckTitle": "Göndermeden önce kontrol edin",
   "proofPackCheckMissing": "{kind}: bulunamadı",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Yalnızca bu istek için, {date}",
   "proofPackSizeWarning": "Bu dosya {limit} boyutundan büyük. Birçok yükleme formu bu kadar büyük dosyaları reddeder. Geri dönün, daha küçük dosya seçeneğini açın veya bazı fotoğrafları dışarıda bırakın, sonra paketi yeniden oluşturun.",
   "proofPackLinkButton": "Güvenli bağlantı olarak gönder",
-  "proofPackLinkHint": "Bağlantı 24 saat çalışır. PDF dosyanız o zamana kadar sunucumuzda tutulur ve sonra silinir."
+  "proofPackLinkHint": "Bağlantı, seçtiğiniz süreden sonra çalışmayı durdurur. PDF’niz o zamana kadar sunucumuzda tutulur ve sonra silinir.",
+  "packHistoryTitle": "Paket geçmişi",
+  "packHistoryEmpty": "Oluşturduğunuz paketler, tarihleri ve içlerindeki kayıtlarla burada listelenir. Bu telefonda yalnızca adlar saklanır, PDF asla saklanmaz.",
+  "packHistoryLinkActive": "Bağlantı {date} tarihine kadar çalışır",
+  "packHistoryLinkEnded": "Bağlantı sona erdi",
+  "packHistoryStopLink": "Bağlantıyı durdur",
+  "packHistoryStopAsk": "Bu bağlantı durdurulsun mu? Kimse onu açamayacak ve PDF sunucumuzdan silinecek.",
+  "packHistoryClear": "Tamamlanan paketleri temizle",
+  "proofPackLinkOneHour": "1 saat",
+  "proofPackLinkOneDay": "24 saat",
+  "proofPackLinkThreeDays": "3 gün"
 }

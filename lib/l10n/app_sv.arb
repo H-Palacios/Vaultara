@@ -4686,7 +4686,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Lås med lösenord",
   "proofPackLockHelp": "PDF-filen som du sparar eller skickar frågar efter detta lösenord innan den öppnas. Vaultara sparar inte lösenordet, så ge det till mottagaren på annat sätt.",
-  "proofPackLockRule": "Använd 6 till 32 bokstäver, siffror eller symboler. Mellanslag och accenter är inte tillåtna.",
+  "proofPackLockRule": "Använd 10 till 32 bokstäver, siffror eller symboler. Mellanslag och accenter är inte tillåtna.",
   "proofPackLockedNote": "Filen som du sparar eller skickar frågar efter lösenordet. Den här förhandsvisningen är inte låst.",
   "proofPackCheckTitle": "Kontrollera innan du skickar",
   "proofPackCheckMissing": "{kind}: ingen hittades",
@@ -4703,5 +4703,15 @@
   "proofPackWatermarkPlain": "Endast för denna begäran, {date}",
   "proofPackSizeWarning": "Den här filen är större än {limit}. Många uppladdningsformulär avvisar så stora filer. Gå tillbaka, slå på alternativet mindre fil eller utelämna några bilder och skapa paketet igen.",
   "proofPackLinkButton": "Skicka som säker länk",
-  "proofPackLinkHint": "Länken fungerar i 24 timmar. Din PDF sparas på vår server till dess och raderas därefter."
+  "proofPackLinkHint": "Länken slutar fungera efter den tid du väljer. Din PDF-fil sparas på vår server till dess och raderas sedan.",
+  "packHistoryTitle": "Pakethistorik",
+  "packHistoryEmpty": "Paket som du skapar visas här med datum och de poster de innehåller. Bara namn sparas på den här telefonen, aldrig PDF-filen.",
+  "packHistoryLinkActive": "Länken fungerar till {date}",
+  "packHistoryLinkEnded": "Länken har avslutats",
+  "packHistoryStopLink": "Stoppa länken",
+  "packHistoryStopAsk": "Vill du stoppa den här länken? Ingen kan öppna den längre och PDF-filen raderas från vår server.",
+  "packHistoryClear": "Rensa avslutade paket",
+  "proofPackLinkOneHour": "1 timme",
+  "proofPackLinkOneDay": "24 timmar",
+  "proofPackLinkThreeDays": "3 dagar"
 }

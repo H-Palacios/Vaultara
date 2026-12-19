@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Zablokuj hasłem",
   "proofPackLockHelp": "Plik PDF, który zapisujesz lub wysyłasz, poprosi o to hasło przed otwarciem. Vaultara nie przechowuje hasła, więc przekaż je odbiorcy w inny sposób.",
-  "proofPackLockRule": "Użyj od 6 do 32 liter, cyfr lub symboli. Spacje i znaki diakrytyczne są niedozwolone.",
+  "proofPackLockRule": "Użyj od 10 do 32 liter, cyfr lub symboli. Spacje i znaki diakrytyczne są niedozwolone.",
   "proofPackLockedNote": "Plik, który zapisujesz lub wysyłasz, poprosi o hasło. Ten podgląd nie jest zablokowany.",
   "proofPackCheckTitle": "Sprawdź przed wysłaniem",
   "proofPackCheckMissing": "{kind}: nie znaleziono",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Tylko dla tego wniosku, {date}",
   "proofPackSizeWarning": "Ten plik jest większy niż {limit}. Wiele formularzy przesyłania odrzuca tak duże pliki. Wróć, włącz opcję mniejszego pliku lub pomiń kilka zdjęć i utwórz pakiet ponownie.",
   "proofPackLinkButton": "Wyślij jako bezpieczny link",
-  "proofPackLinkHint": "Link działa przez 24 godziny. Twój plik PDF jest do tego czasu przechowywany na naszym serwerze, a potem usuwany."
+  "proofPackLinkHint": "Link przestaje działać po wybranym przez Ciebie czasie. Plik PDF jest do tego czasu przechowywany na naszym serwerze, a potem usuwany.",
+  "packHistoryTitle": "Historia paczek",
+  "packHistoryEmpty": "Utworzone przez Ciebie paczki są tu wymienione z datą i zawartymi w nich rekordami. Na tym telefonie przechowywane są tylko nazwy, nigdy plik PDF.",
+  "packHistoryLinkActive": "Link działa do {date}",
+  "packHistoryLinkEnded": "Link wygasł",
+  "packHistoryStopLink": "Zatrzymaj link",
+  "packHistoryStopAsk": "Zatrzymać ten link? Nikt nie będzie mógł go otworzyć, a plik PDF zostanie usunięty z naszego serwera.",
+  "packHistoryClear": "Wyczyść zakończone paczki",
+  "proofPackLinkOneHour": "1 godzina",
+  "proofPackLinkOneDay": "24 godziny",
+  "proofPackLinkThreeDays": "3 dni"
 }

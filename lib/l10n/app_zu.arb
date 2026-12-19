@@ -4685,7 +4685,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Khiya ngephasiwedi",
   "proofPackLockHelp": "I-PDF oyigcinayo noma oyithumelayo izocela le phasiwedi ngaphambi kokuthi ivuleke. I-Vaultara ayigcini iphasiwedi, ngakho yinike umfundi ngenye indlela.",
-  "proofPackLockRule": "Sebenzisa oleta, izinombolo noma izimpawu ezingu-6 kuya kwezingu-32. Izikhala nezimpawu zokugcizelela azivunyelwe.",
+  "proofPackLockRule": "Sebenzisa oleta, izinombolo noma izimpawu ezingu-10 kuya kwezingu-32. Izikhala nezimpawu zokugcizelela azivunyelwe.",
   "proofPackLockedNote": "Ifayela oyigcinayo noma oyithumelayo lizocela iphasiwedi. Lokhu kubuka kuqala akukhiyiwe.",
   "proofPackCheckTitle": "Hlola ngaphambi kokuthumela",
   "proofPackCheckMissing": "{kind}: akutholakalanga",
@@ -4702,5 +4702,15 @@
   "proofPackWatermarkPlain": "Kuphela lesi sicelo, {date}",
   "proofPackSizeWarning": "Le fayela inkulu kune-{limit}. Amafomu amaningi okulayisha enqaba amafayela amakhulu kangaka. Buyela emuva, vula inketho yefayela elincane noma shiya ezinye izithombe, bese wenza iphakheji futhi.",
   "proofPackLinkButton": "Thumela njengesixhumanisi esivikelekile",
-  "proofPackLinkHint": "Isixhumanisi sisebenza amahora angu-24. I-PDF yakho igcinwa kuseva yethu kuze kube yileso sikhathi bese isuswa."
+  "proofPackLinkHint": "Isixhumanisi siyayeka ukusebenza ngemva kwesikhathi osikhethayo. I-PDF yakho igcinwa kusiphakeli sethu kuze kube yileso sikhathi, bese isuswa.",
+  "packHistoryTitle": "Umlando wamaphakheji",
+  "packHistoryEmpty": "Amaphakheji owenzayo abhalwe lapha nosuku kanye namarekhodi aphakathi kuwo. Amagama kuphela agcinwa kule foni, ayikaze igcinwe i-PDF.",
+  "packHistoryLinkActive": "Isixhumanisi sisebenza kuze kube yi-{date}",
+  "packHistoryLinkEnded": "Isixhumanisi siphelile",
+  "packHistoryStopLink": "Misa isixhumanisi",
+  "packHistoryStopAsk": "Misa lesi sixhumanisi? Akekho ozokwazi ukusivula, futhi i-PDF izosuswa kusiphakeli sethu.",
+  "packHistoryClear": "Sula amaphakheji aphelile",
+  "proofPackLinkOneHour": "ihora elingu-1",
+  "proofPackLinkOneDay": "amahora angu-24",
+  "proofPackLinkThreeDays": "izinsuku ezi-3"
 }

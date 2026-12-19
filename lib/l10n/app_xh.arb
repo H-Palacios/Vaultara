@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Khiya ngephasiwedi",
   "proofPackLockHelp": "I-PDF oyigcinayo okanye oyithumelayo iya kucela le phasiwedi phambi kokuba ivuleke. I-Vaultara ayiyigcini iphasiwedi, ngoko yinike umfundi ngenye indlela.",
-  "proofPackLockRule": "Sebenzisa oonobumba, amanani okanye iimpawu ezi-6 ukuya kwezingama-32. Izithuba neempawu zoxinzelelo azivumelekanga.",
+  "proofPackLockRule": "Sebenzisa oonobumba, amanani okanye iimpawu ezi-10 ukuya kwezingama-32. Izithuba neempawu zoxinzelelo azivumelekanga.",
   "proofPackLockedNote": "Ifayile oyigcinayo okanye oyithumelayo iya kucela iphasiwedi. Olu khangelo-ngaphambili alukhiyiwe.",
   "proofPackCheckTitle": "Khangela phambi kokuba uthumele",
   "proofPackCheckMissing": "{kind}: akufumanekanga",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Kuphela koku kucelwa, {date}",
   "proofPackSizeWarning": "Le fayile inkulu kune-{limit}. Iifomu ezininzi zokulayisha ziyazala iifayile ezinkulu kangaka. Buya umva, vula ukhetho lwefayile encinci okanye shiya eminye imifanekiso, uze wenze ipakethi kwakhona.",
   "proofPackLinkButton": "Thumela njengesixhumanisi esikhuselekileyo",
-  "proofPackLinkHint": "Isixhumanisi sisebenza iiyure ezingama-24. I-PDF yakho igcinwa kwiseva yethu ukuza kutsho ngelo xesha kwaze kuthi emva koko icinywe."
+  "proofPackLinkHint": "Ikhonkco liyayeka ukusebenza emva kwexesha olikhethayo. I-PDF yakho igcinwa kwiseva yethu kude kube sekuthi, emva koko icinywe.",
+  "packHistoryTitle": "Imbali yamaphakheji",
+  "packHistoryEmpty": "Amaphakheji owenzayo abhalwe apha kunye nomhla kunye neerekhodi eziphakathi kuwo. Amagama kuphela agcinwa kule foni, ayisoze igcinwe i-PDF.",
+  "packHistoryLinkActive": "Ikhonkco lisebenza kude kube yi-{date}",
+  "packHistoryLinkEnded": "Ikhonkco liphelile",
+  "packHistoryStopLink": "Misa ikhonkco",
+  "packHistoryStopAsk": "Ngaba umise eli khonkco? Akukho mntu uya kukwazi ukulivula, kwaye i-PDF iya kucinywa kwiseva yethu.",
+  "packHistoryClear": "Cima amaphakheji aphelileyo",
+  "proofPackLinkOneHour": "iyure e-1",
+  "proofPackLinkOneDay": "iiyure ezi-24",
+  "proofPackLinkThreeDays": "iintsuku ezi-3"
 }

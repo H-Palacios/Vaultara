@@ -4707,7 +4707,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Kyçe me fjalëkalim",
   "proofPackLockHelp": "PDF-ja që ruan ose dërgon kërkon këtë fjalëkalim përpara se të hapet. Vaultara nuk e ruan fjalëkalimin, prandaj jepja lexuesit në një mënyrë tjetër.",
-  "proofPackLockRule": "Përdor 6 deri në 32 shkronja, numra ose simbole. Hapësirat dhe theksat nuk lejohen.",
+  "proofPackLockRule": "Përdor 10 deri në 32 shkronja, numra ose simbole. Hapësirat dhe theksat nuk lejohen.",
   "proofPackLockedNote": "Skedari që ruan ose dërgon kërkon fjalëkalimin. Ky parashikim nuk është i kyçur.",
   "proofPackCheckTitle": "Kontrolloni përpara se të dërgoni",
   "proofPackCheckMissing": "{kind}: nuk u gjet",
@@ -4724,5 +4724,15 @@
   "proofPackWatermarkPlain": "Vetëm për këtë kërkesë, {date}",
   "proofPackSizeWarning": "Ky skedar është më i madh se {limit}. Shumë formularë ngarkimi i refuzojnë skedarët kaq të mëdhenj. Kthehuni, aktivizoni opsionin e skedarit më të vogël ose lini jashtë disa foto, pastaj krijoni përsëri paketën.",
   "proofPackLinkButton": "Dërgo si lidhje e sigurt",
-  "proofPackLinkHint": "Lidhja funksionon për 24 orë. PDF-ja juaj ruhet në serverin tonë deri atëherë dhe pastaj fshihet."
+  "proofPackLinkHint": "Lidhja ndalon së funksionuari pas kohës që zgjidhni. PDF-ja juaj mbahet në serverin tonë deri atëherë dhe pastaj fshihet.",
+  "packHistoryTitle": "Historiku i paketave",
+  "packHistoryEmpty": "Paketat që krijoni renditen këtu me datën dhe regjistrimet që përmbajnë. Në këtë telefon ruhen vetëm emrat, kurrë PDF-ja.",
+  "packHistoryLinkActive": "Lidhja funksionon deri më {date}",
+  "packHistoryLinkEnded": "Lidhja përfundoi",
+  "packHistoryStopLink": "Ndalo lidhjen",
+  "packHistoryStopAsk": "Ta ndalojmë këtë lidhje? Askush nuk do të mund ta hapë më, dhe PDF-ja do të fshihet nga serveri ynë.",
+  "packHistoryClear": "Pastro paketat e përfunduara",
+  "proofPackLinkOneHour": "1 orë",
+  "proofPackLinkOneDay": "24 orë",
+  "proofPackLinkThreeDays": "3 ditë"
 }

@@ -4724,7 +4724,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bloqueja amb una contrasenya",
   "proofPackLockHelp": "El PDF que desis o enviïs demana aquesta contrasenya abans d'obrir-se. Vaultara no guarda la contrasenya, així que dona-la al lector per una altra via.",
-  "proofPackLockRule": "Fes servir de 6 a 32 lletres, números o símbols. No es permeten espais ni accents.",
+  "proofPackLockRule": "Fes servir de 10 a 32 lletres, números o símbols. No es permeten espais ni accents.",
   "proofPackLockedNote": "El fitxer que desis o enviïs demana la contrasenya. Aquesta vista prèvia no està bloquejada.",
   "proofPackCheckTitle": "Comprova-ho abans d'enviar",
   "proofPackCheckMissing": "{kind}: cap resultat",
@@ -4741,5 +4741,15 @@
   "proofPackWatermarkPlain": "Només per a aquesta sol·licitud, {date}",
   "proofPackSizeWarning": "Aquest fitxer és més gran que {limit}. Molts formularis de càrrega rebutgen fitxers tan grans. Torneu enrere, activeu l’opció de fitxer més petit o deixeu fora algunes fotos, i torneu a crear el paquet.",
   "proofPackLinkButton": "Envia com a enllaç segur",
-  "proofPackLinkHint": "L’enllaç funciona 24 hores. El vostre PDF es guarda al nostre servidor fins llavors i després s’elimina."
+  "proofPackLinkHint": "L’enllaç deixa de funcionar passat el temps que trieu. El vostre PDF es conserva al nostre servidor fins aleshores i després s’elimina.",
+  "packHistoryTitle": "Historial de paquets",
+  "packHistoryEmpty": "Els paquets que creeu apareixen aquí amb la data i els registres que contenen. En aquest telèfon només es conserven els noms, mai el PDF.",
+  "packHistoryLinkActive": "L’enllaç funciona fins al {date}",
+  "packHistoryLinkEnded": "L’enllaç ha acabat",
+  "packHistoryStopLink": "Atura l’enllaç",
+  "packHistoryStopAsk": "Voleu aturar aquest enllaç? Ningú no podrà obrir-lo i el PDF s’eliminarà del nostre servidor.",
+  "packHistoryClear": "Esborra els paquets acabats",
+  "proofPackLinkOneHour": "1 hora",
+  "proofPackLinkOneDay": "24 hores",
+  "proofPackLinkThreeDays": "3 dies"
 }

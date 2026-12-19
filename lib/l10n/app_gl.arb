@@ -4705,7 +4705,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bloquear cun contrasinal",
   "proofPackLockHelp": "O PDF que gardes ou envíes pide este contrasinal antes de abrirse. Vaultara non garda o contrasinal, así que dállo ao lector por outra vía.",
-  "proofPackLockRule": "Usa de 6 a 32 letras, números ou símbolos. Non se permiten espazos nin acentos.",
+  "proofPackLockRule": "Usa de 10 a 32 letras, números ou símbolos. Non se permiten espazos nin acentos.",
   "proofPackLockedNote": "O ficheiro que gardes ou envíes pide o contrasinal. Esta vista previa non está bloqueada.",
   "proofPackCheckTitle": "Revisa antes de enviar",
   "proofPackCheckMissing": "{kind}: non se atopou",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "Só para esta solicitude, {date}",
   "proofPackSizeWarning": "Este ficheiro é máis grande ca {limit}. Moitos formularios de carga rexeitan ficheiros tan grandes. Volve atrás, activa a opción de ficheiro máis pequeno ou deixa fóra algunhas fotos, e crea o paquete de novo.",
   "proofPackLinkButton": "Enviar como ligazón segura",
-  "proofPackLinkHint": "A ligazón funciona durante 24 horas. O teu PDF gárdase no noso servidor ata entón e despois elimínase."
+  "proofPackLinkHint": "A ligazón deixa de funcionar despois do tempo que escolla. O seu PDF gárdase no noso servidor ata entón e despois elimínase.",
+  "packHistoryTitle": "Historial de paquetes",
+  "packHistoryEmpty": "Os paquetes que crea aparecen aquí coa data e os rexistros que conteñen. Neste teléfono só se gardan os nomes, nunca o PDF.",
+  "packHistoryLinkActive": "A ligazón funciona ata o {date}",
+  "packHistoryLinkEnded": "A ligazón rematou",
+  "packHistoryStopLink": "Deter ligazón",
+  "packHistoryStopAsk": "Quere deter esta ligazón? Ninguén poderá abrila e o PDF eliminarase do noso servidor.",
+  "packHistoryClear": "Borrar paquetes rematados",
+  "proofPackLinkOneHour": "1 hora",
+  "proofPackLinkOneDay": "24 horas",
+  "proofPackLinkThreeDays": "3 días"
 }

@@ -4698,7 +4698,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Mechie ya na paswọọdụ",
   "proofPackLockHelp": "PDF ị chekwara ma ọ bụ zipụ ga-ajụ paswọọdụ a tupu o meghee. Vaultara anaghị edebe paswọọdụ ahụ, yabụ nye ya onye ga-agụ ya n'ụzọ ọzọ.",
-  "proofPackLockRule": "Jiri mkpụrụedemede, ọnụọgụ ma ọ bụ akara 6 ruo 32. Ohere efu na akara olu anaghị ekwe.",
+  "proofPackLockRule": "Jiri mkpụrụedemede, ọnụọgụ ma ọ bụ akara 10 ruo 32. Ohere efu na akara olu anaghị ekwe.",
   "proofPackLockedNote": "Faịlụ ị chekwara ma ọ bụ zipụ ga-ajụ paswọọdụ ahụ. A anaghị emechi nlele a.",
   "proofPackCheckTitle": "Lelee tupu i zipụ",
   "proofPackCheckMissing": "{kind}: achọtaghị",
@@ -4715,5 +4715,15 @@
   "proofPackWatermarkPlain": "Naanị maka arịrịọ a, {date}",
   "proofPackSizeWarning": "Faịlụ a dị ukwuu karịa {limit}. Ọtụtụ ụdị nbulite anaghị anabata faịlụ buru ibu dị otú a. Laghachi, gbanye nhọrọ faịlụ pere mpe ma ọ bụ hapụ ụfọdụ foto, wee mepụta ngwugwu ahụ ọzọ.",
   "proofPackLinkButton": "Zipu dịka njikọ echekwara",
-  "proofPackLinkHint": "Njikọ ahụ na-arụ ọrụ awa 24. A na-edebe PDF gị na sava anyị ruo mgbe ahụ ma hichapụ ya mgbe ahụ gasịrị."
+  "proofPackLinkHint": "Njikọ na-akwụsị ịrụ ọrụ mgbe oge ị họọrọ gafechara. A na-echekwa PDF gị na sava anyị ruo mgbe ahụ, mgbe ahụ ehichapụ ya.",
+  "packHistoryTitle": "Akụkọ ngwugwu",
+  "packHistoryEmpty": "Ngwugwu ndị ị mepụtara dị n’ebe a yana ụbọchị na ndekọ ndị dị n’ime ha. Aha naanị ka a na-echekwa na ekwentị a, ọ bụghị PDF.",
+  "packHistoryLinkActive": "Njikọ na-arụ ọrụ ruo {date}",
+  "packHistoryLinkEnded": "Njikọ agwụla",
+  "packHistoryStopLink": "Kwụsị njikọ",
+  "packHistoryStopAsk": "Kwụsị njikọ a? Onye ọ bụla agaghị emeghe ya, a ga-ehichapụkwa PDF site na sava anyị.",
+  "packHistoryClear": "Hichapụ ngwugwu ndị gwụrụ",
+  "proofPackLinkOneHour": "awa 1",
+  "proofPackLinkOneDay": "awa 24",
+  "proofPackLinkThreeDays": "ụbọchị 3"
 }

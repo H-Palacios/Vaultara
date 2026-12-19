@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "비밀번호로 잠금",
   "proofPackLockHelp": "저장하거나 보내는 PDF는 열기 전에 이 비밀번호를 요청합니다. Vaultara는 비밀번호를 보관하지 않으므로 받는 사람에게 다른 방법으로 알려 주세요.",
-  "proofPackLockRule": "영문자, 숫자, 기호를 6자에서 32자까지 사용하세요. 공백과 악센트 문자는 사용할 수 없습니다.",
+  "proofPackLockRule": "영문자, 숫자, 기호를 10자에서 32자까지 사용하세요. 공백과 악센트 문자는 사용할 수 없습니다.",
   "proofPackLockedNote": "저장하거나 보내는 파일은 비밀번호를 요청합니다. 이 미리보기는 잠겨 있지 않습니다.",
   "proofPackCheckTitle": "보내기 전에 확인",
   "proofPackCheckMissing": "{kind}: 찾을 수 없음",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "이 요청 전용, {date}",
   "proofPackSizeWarning": "이 파일은 {limit}보다 큽니다. 많은 업로드 양식이 이렇게 큰 파일을 받지 않습니다. 돌아가서 작은 파일 옵션을 켜거나 사진 몇 장을 빼고 팩을 다시 만드세요.",
   "proofPackLinkButton": "보안 링크로 보내기",
-  "proofPackLinkHint": "링크는 24시간 동안 작동합니다. PDF는 그때까지 저희 서버에 보관되고 이후 삭제됩니다."
+  "proofPackLinkHint": "링크는 선택한 시간이 지나면 작동하지 않습니다. PDF는 그때까지 서버에 보관되고 이후에 삭제됩니다.",
+  "packHistoryTitle": "팩 기록",
+  "packHistoryEmpty": "만든 팩이 날짜와 포함된 기록과 함께 여기에 표시됩니다. 이 휴대전화에는 이름만 저장되고 PDF는 저장되지 않습니다.",
+  "packHistoryLinkActive": "링크는 {date}까지 작동합니다",
+  "packHistoryLinkEnded": "링크가 종료되었습니다",
+  "packHistoryStopLink": "링크 중지",
+  "packHistoryStopAsk": "이 링크를 중지할까요? 아무도 열 수 없게 되며 PDF는 서버에서 삭제됩니다.",
+  "packHistoryClear": "완료된 팩 지우기",
+  "proofPackLinkOneHour": "1시간",
+  "proofPackLinkOneDay": "24시간",
+  "proofPackLinkThreeDays": "3일"
 }

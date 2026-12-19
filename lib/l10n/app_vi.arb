@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Khóa bằng mật khẩu",
   "proofPackLockHelp": "Tệp PDF bạn lưu hoặc gửi sẽ hỏi mật khẩu này trước khi mở. Vaultara không lưu mật khẩu, vì vậy hãy đưa nó cho người đọc bằng cách khác.",
-  "proofPackLockRule": "Dùng từ 6 đến 32 chữ cái, chữ số hoặc ký hiệu. Không được dùng dấu cách và dấu phụ.",
+  "proofPackLockRule": "Dùng từ 10 đến 32 chữ cái, chữ số hoặc ký hiệu. Không được dùng dấu cách và dấu phụ.",
   "proofPackLockedNote": "Tệp bạn lưu hoặc gửi sẽ hỏi mật khẩu. Bản xem trước này không bị khóa.",
   "proofPackCheckTitle": "Kiểm tra trước khi gửi",
   "proofPackCheckMissing": "{kind}: không tìm thấy",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Chỉ dành cho yêu cầu này, {date}",
   "proofPackSizeWarning": "Tệp này lớn hơn {limit}. Nhiều biểu mẫu tải lên từ chối tệp lớn như vậy. Hãy quay lại, bật tùy chọn tệp nhỏ hơn hoặc bỏ bớt một số ảnh, rồi tạo lại gói.",
   "proofPackLinkButton": "Gửi dưới dạng liên kết an toàn",
-  "proofPackLinkHint": "Liên kết hoạt động trong 24 giờ. PDF của bạn được giữ trên máy chủ của chúng tôi đến lúc đó và sau đó bị xóa."
+  "proofPackLinkHint": "Liên kết ngừng hoạt động sau khoảng thời gian bạn chọn. Tệp PDF của bạn được giữ trên máy chủ của chúng tôi đến lúc đó rồi bị xóa.",
+  "packHistoryTitle": "Lịch sử gói",
+  "packHistoryEmpty": "Các gói bạn tạo được liệt kê ở đây cùng ngày tạo và các bản ghi trong gói. Điện thoại này chỉ lưu tên, không bao giờ lưu tệp PDF.",
+  "packHistoryLinkActive": "Liên kết hoạt động đến {date}",
+  "packHistoryLinkEnded": "Liên kết đã kết thúc",
+  "packHistoryStopLink": "Dừng liên kết",
+  "packHistoryStopAsk": "Dừng liên kết này? Sẽ không ai mở được nữa và tệp PDF sẽ bị xóa khỏi máy chủ của chúng tôi.",
+  "packHistoryClear": "Xóa các gói đã xong",
+  "proofPackLinkOneHour": "1 giờ",
+  "proofPackLinkOneDay": "24 giờ",
+  "proofPackLinkThreeDays": "3 ngày"
 }

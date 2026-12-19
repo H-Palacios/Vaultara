@@ -4707,7 +4707,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Blokeatu pasahitzarekin",
   "proofPackLockHelp": "Gordetzen edo bidaltzen duzun PDFak pasahitz hau eskatzen du irekitu aurretik. Vaultarak ez du pasahitza gordetzen, beraz eman irakurleari beste bide batetik.",
-  "proofPackLockRule": "Erabili 6tik 32ra letra, zenbaki edo sinbolo. Zuriuneak eta azentuak ez dira onartzen.",
+  "proofPackLockRule": "Erabili 10tik 32ra letra, zenbaki edo sinbolo. Zuriuneak eta azentuak ez dira onartzen.",
   "proofPackLockedNote": "Gordetzen edo bidaltzen duzun fitxategiak pasahitza eskatzen du. Aurrebista hau ez dago blokeatuta.",
   "proofPackCheckTitle": "Egiaztatu bidali aurretik",
   "proofPackCheckMissing": "{kind}: ez da aurkitu",
@@ -4724,5 +4724,15 @@
   "proofPackWatermarkPlain": "Eskaera honetarako bakarrik, {date}",
   "proofPackSizeWarning": "Fitxategi hau {limit} baino handiagoa da. Igoera-inprimaki askok ez dituzte hain fitxategi handiak onartzen. Itzuli, aktibatu fitxategi txikiagoaren aukera edo utzi argazki batzuk kanpoan, eta sortu paketea berriro.",
   "proofPackLinkButton": "Bidali esteka seguru gisa",
-  "proofPackLinkHint": "Estekak 24 orduz funtzionatzen du. Zure PDFa gure zerbitzarian gordetzen da ordura arte eta gero ezabatu egiten da."
+  "proofPackLinkHint": "Esteka aukeratzen duzun denbora igaro ondoren uzten du funtzionatzen. Zure PDFa gure zerbitzarian gordetzen da ordura arte eta gero ezabatzen da.",
+  "packHistoryTitle": "Pakete-historia",
+  "packHistoryEmpty": "Sortzen dituzun paketeak hemen zerrendatzen dira, dataren eta barruko erregistroen berri emanez. Telefono honetan izenak soilik gordetzen dira, inoiz ez PDFa.",
+  "packHistoryLinkActive": "Esteka {date} arte dabil",
+  "packHistoryLinkEnded": "Esteka amaitu da",
+  "packHistoryStopLink": "Gelditu esteka",
+  "packHistoryStopAsk": "Esteka hau gelditu nahi duzu? Inork ezingo du ireki, eta PDFa gure zerbitzaritik ezabatuko da.",
+  "packHistoryClear": "Garbitu amaitutako paketeak",
+  "proofPackLinkOneHour": "ordu 1",
+  "proofPackLinkOneDay": "24 ordu",
+  "proofPackLinkThreeDays": "3 egun"
 }

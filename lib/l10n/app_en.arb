@@ -15215,7 +15215,7 @@
   "@proofPackLockHelp": {
     "description": "Explains the password lock: the PDF asks for the password, and the app does not keep it."
   },
-  "proofPackLockRule": "Use 6 to 32 letters, numbers or symbols. Spaces and accents are not allowed.",
+  "proofPackLockRule": "Use 10 to 32 letters, numbers or symbols. Spaces and accents are not allowed.",
   "@proofPackLockRule": {
     "description": "Rule for the password that locks a Document pack PDF."
   },
@@ -15308,8 +15308,51 @@
   "@proofPackLinkButton": {
     "description": "Button on the finished Document pack PDF screen that puts the PDF on the server and shares a link."
   },
-  "proofPackLinkHint": "The link works for 24 hours. Your PDF is kept on our server until then and is deleted afterwards.",
+  "proofPackLinkHint": "The link stops working after the time you choose. Your PDF is kept on our server until then and is deleted afterwards.",
   "@proofPackLinkHint": {
     "description": "Line under the secure link button: how long the link works and what happens to the file."
+  },
+  "packHistoryTitle": "Pack history",
+  "@packHistoryTitle": {
+    "description": "Title of the screen that lists the Document packs the person made, and the tooltip of the button that opens it."
+  },
+  "packHistoryEmpty": "Packs you create are listed here with the date and the records in them. Only names are kept on this phone, never the PDF.",
+  "@packHistoryEmpty": {
+    "description": "Shown on the pack history screen when no pack has been made yet."
+  },
+  "packHistoryLinkActive": "Link works until {date}",
+  "@packHistoryLinkActive": {
+    "description": "Under a pack in the history whose secure link still works. date = the day and time the link stops working.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "packHistoryLinkEnded": "Link ended",
+  "@packHistoryLinkEnded": {
+    "description": "Under a pack in the history whose secure link has run out or was stopped."
+  },
+  "packHistoryStopLink": "Stop link",
+  "@packHistoryStopLink": {
+    "description": "Button in the pack history that ends a secure link at once, and the label of the button that confirms it."
+  },
+  "packHistoryStopAsk": "Stop this link? Nobody will be able to open it, and the PDF is deleted from our server.",
+  "@packHistoryStopAsk": {
+    "description": "Question that asks the person to confirm stopping a secure link."
+  },
+  "packHistoryClear": "Clear finished packs",
+  "@packHistoryClear": {
+    "description": "Button in the pack history that removes the packs that have no working link."
+  },
+  "proofPackLinkOneHour": "1 hour",
+  "@proofPackLinkOneHour": {
+    "description": "Choice for how long a secure link works: one hour."
+  },
+  "proofPackLinkOneDay": "24 hours",
+  "@proofPackLinkOneDay": {
+    "description": "Choice for how long a secure link works: 24 hours."
+  },
+  "proofPackLinkThreeDays": "3 days",
+  "@proofPackLinkThreeDays": {
+    "description": "Choice for how long a secure link works: three days."
   }
 }

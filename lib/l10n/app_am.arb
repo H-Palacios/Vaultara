@@ -4731,7 +4731,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "በይለፍ ቃል ቆልፍ",
   "proofPackLockHelp": "የሚያስቀምጡት ወይም የሚልኩት ፒዲኤፍ ከመከፈቱ በፊት ይህን የይለፍ ቃል ይጠይቃል። Vaultara የይለፍ ቃሉን አያስቀምጥም፣ ስለዚህ ለአንባቢው በሌላ መንገድ ይስጡት።",
-  "proofPackLockRule": "ከ6 እስከ 32 ፊደላት፣ ቁጥሮች ወይም ምልክቶች ይጠቀሙ። ክፍት ቦታዎች እና የድምፅ ምልክቶች አይፈቀዱም።",
+  "proofPackLockRule": "ከ10 እስከ 32 ፊደላት፣ ቁጥሮች ወይም ምልክቶች ይጠቀሙ። ክፍት ቦታዎች እና የድምፅ ምልክቶች አይፈቀዱም።",
   "proofPackLockedNote": "የሚያስቀምጡት ወይም የሚልኩት ፋይል የይለፍ ቃሉን ይጠይቃል። ይህ ቅድመ እይታ አልተቆለፈም።",
   "proofPackCheckTitle": "ከመላክዎ በፊት ያረጋግጡ",
   "proofPackCheckMissing": "{kind}፡ አልተገኘም",
@@ -4748,5 +4748,15 @@
   "proofPackWatermarkPlain": "ለዚህ ጥያቄ ብቻ፣ {date}",
   "proofPackSizeWarning": "ይህ ፋይል ከ{limit} ይበልጣል። ብዙ የመስቀያ ቅጾች እንዲህ ያሉ ትልልቅ ፋይሎችን አይቀበሉም። ተመልሰው ትንሽ ፋይል አማራጩን ያብሩ ወይም ጥቂት ፎቶዎችን ያስቀሩ፣ ከዚያ ጥቅሉን እንደገና ይፍጠሩ።",
   "proofPackLinkButton": "እንደ ደህንነቱ የተጠበቀ አገናኝ ላክ",
-  "proofPackLinkHint": "አገናኙ ለ24 ሰዓታት ይሠራል። PDFዎ እስከዚያ ድረስ በአገልጋያችን ላይ ተቀምጦ ከዚያ በኋላ ይሰረዛል።"
+  "proofPackLinkHint": "አገናኙ በመረጡት ጊዜ ካለፈ በኋላ መስራት ያቆማል። PDF እስከዚያ ድረስ በአገልጋያችን ላይ ይቆያል፣ ከዚያም ይሰረዛል።",
+  "packHistoryTitle": "የጥቅል ታሪክ",
+  "packHistoryEmpty": "የሚፈጥሯቸው ጥቅሎች ከቀኑ እና በውስጣቸው ካሉ መዝገቦች ጋር እዚህ ተዘርዝረዋል። በዚህ ስልክ ላይ የሚቀመጡት ስሞች ብቻ ናቸው፣ PDF በፍጹም አይቀመጥም።",
+  "packHistoryLinkActive": "አገናኙ እስከ {date} ድረስ ይሰራል",
+  "packHistoryLinkEnded": "አገናኙ አብቅቷል",
+  "packHistoryStopLink": "አገናኙን አቁም",
+  "packHistoryStopAsk": "ይህን አገናኝ ማቆም ይፈልጋሉ? ማንም ሊከፍተው አይችልም፣ እና PDF ከአገልጋያችን ይሰረዛል።",
+  "packHistoryClear": "የተጠናቀቁ ጥቅሎችን አጽዳ",
+  "proofPackLinkOneHour": "1 ሰዓት",
+  "proofPackLinkOneDay": "24 ሰዓት",
+  "proofPackLinkThreeDays": "3 ቀን"
 }

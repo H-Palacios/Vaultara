@@ -4731,7 +4731,7 @@
   "nameListSeparator": "، ",
   "proofPackLockTitle": "القفل بكلمة مرور",
   "proofPackLockHelp": "يطلب ملف PDF الذي تحفظه أو ترسله كلمة المرور هذه قبل أن يُفتح. لا يحتفظ Vaultara بكلمة المرور، لذا أعطها للقارئ بطريقة أخرى.",
-  "proofPackLockRule": "استخدم من 6 إلى 32 حرفًا أو رقمًا أو رمزًا. المسافات والحروف المشكّلة غير مسموح بها.",
+  "proofPackLockRule": "استخدم من 10 إلى 32 حرفًا أو رقمًا أو رمزًا. المسافات والحروف المشكّلة غير مسموح بها.",
   "proofPackLockedNote": "الملف الذي تحفظه أو ترسله يطلب كلمة المرور. هذه المعاينة غير مقفلة.",
   "proofPackCheckTitle": "تحقق قبل الإرسال",
   "proofPackCheckMissing": "{kind}: لم يتم العثور عليه",
@@ -4748,5 +4748,15 @@
   "proofPackWatermarkPlain": "لهذا الطلب فقط، {date}",
   "proofPackSizeWarning": "حجم هذا الملف أكبر من {limit}. كثير من نماذج الرفع ترفض الملفات بهذا الحجم. ارجع وفعّل خيار الملف الأصغر أو استبعد بعض الصور، ثم أنشئ الحزمة مرة أخرى.",
   "proofPackLinkButton": "إرسال كرابط آمن",
-  "proofPackLinkHint": "يعمل الرابط لمدة 24 ساعة. يُحفظ ملف PDF على خادمنا حتى ذلك الحين ثم يُحذف."
+  "proofPackLinkHint": "يتوقف الرابط عن العمل بعد المدة التي تختارها. يُحتفظ بملف PDF على خادمنا حتى ذلك الحين ثم يُحذف.",
+  "packHistoryTitle": "سجل الحزم",
+  "packHistoryEmpty": "تُدرج هنا الحزم التي تنشئها مع التاريخ والسجلات التي تضمنتها. تُحفظ الأسماء فقط على هذا الهاتف، ولا يُحفظ ملف PDF أبدًا.",
+  "packHistoryLinkActive": "الرابط يعمل حتى {date}",
+  "packHistoryLinkEnded": "انتهى الرابط",
+  "packHistoryStopLink": "إيقاف الرابط",
+  "packHistoryStopAsk": "هل تريد إيقاف هذا الرابط؟ لن يتمكن أحد من فتحه، وسيُحذف ملف PDF من خادمنا.",
+  "packHistoryClear": "مسح الحزم المنتهية",
+  "proofPackLinkOneHour": "ساعة واحدة",
+  "proofPackLinkOneDay": "24 ساعة",
+  "proofPackLinkThreeDays": "3 أيام"
 }

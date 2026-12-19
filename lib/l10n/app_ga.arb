@@ -4705,7 +4705,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Cuir pasfhocal air",
   "proofPackLockHelp": "Iarrfaidh an PDF a shábhálann tú nó a sheolann tú an pasfhocal seo sula n-osclaítear é. Ní choinníonn Vaultara an pasfhocal, mar sin tabhair don léitheoir ar bhealach eile é.",
-  "proofPackLockRule": "Úsáid 6 go 32 litir, uimhir nó siombail. Ní cheadaítear spásanna ná accenta.",
+  "proofPackLockRule": "Úsáid 10 go 32 litir, uimhir nó siombail. Ní cheadaítear spásanna ná accenta.",
   "proofPackLockedNote": "Iarrfaidh an comhad a shábhálann tú nó a sheolann tú an pasfhocal. Níl an réamhamharc seo faoi ghlas.",
   "proofPackCheckTitle": "Seiceáil sula seolann tú",
   "proofPackCheckMissing": "{kind}: níor aimsíodh ceann",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "Don iarratas seo amháin, {date}",
   "proofPackSizeWarning": "Tá an comhad seo níos mó ná {limit}. Diúltaíonn a lán foirmeacha uaslódála do chomhaid chomh mór seo. Téigh ar ais, cas air an rogha comhaid níos lú nó fág roinnt grianghraf amach, agus cruthaigh an pacáiste arís.",
   "proofPackLinkButton": "Seol mar nasc slán",
-  "proofPackLinkHint": "Oibríonn an nasc ar feadh 24 uair an chloig. Coinnítear do PDF ar ár bhfreastalaí go dtí sin agus scriostar ina dhiaidh é."
+  "proofPackLinkHint": "Stopann an nasc ag obair tar éis an ama a roghnaíonn tú. Coinnítear do PDF ar ár bhfreastalaí go dtí sin agus scriostar ina dhiaidh sin é.",
+  "packHistoryTitle": "Stair na bpacáistí",
+  "packHistoryEmpty": "Liostaítear anseo na pacáistí a chruthaíonn tú agus an dáta agus na taifid iontu. Ní choimeádtar ach ainmneacha ar an bhfón seo, riamh an PDF.",
+  "packHistoryLinkActive": "Oibríonn an nasc go dtí {date}",
+  "packHistoryLinkEnded": "Tá an nasc críochnaithe",
+  "packHistoryStopLink": "Stop an nasc",
+  "packHistoryStopAsk": "An stopfar an nasc seo? Ní bheidh aon duine in ann é a oscailt, agus scriosfar an PDF as ár bhfreastalaí.",
+  "packHistoryClear": "Glan pacáistí críochnaithe",
+  "proofPackLinkOneHour": "1 uair",
+  "proofPackLinkOneDay": "24 uair",
+  "proofPackLinkThreeDays": "3 lá"
 }

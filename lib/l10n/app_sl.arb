@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Zakleni z geslom",
   "proofPackLockHelp": "PDF, ki ga shranite ali pošljete, pred odpiranjem zahteva to geslo. Vaultara gesla ne hrani, zato ga bralcu posredujte na drug način.",
-  "proofPackLockRule": "Uporabite od 6 do 32 črk, številk ali simbolov. Presledki in naglasi niso dovoljeni.",
+  "proofPackLockRule": "Uporabite od 10 do 32 črk, številk ali simbolov. Presledki in naglasi niso dovoljeni.",
   "proofPackLockedNote": "Datoteka, ki jo shranite ali pošljete, zahteva geslo. Ta predogled ni zaklenjen.",
   "proofPackCheckTitle": "Preverite pred pošiljanjem",
   "proofPackCheckMissing": "{kind}: ni najdeno",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Samo za to zahtevo, {date}",
   "proofPackSizeWarning": "Ta datoteka je večja od {limit}. Številni obrazci za nalaganje takšnih velikih datotek ne sprejmejo. Vrnite se, vklopite možnost manjše datoteke ali izpustite nekaj fotografij in ponovno ustvarite paket.",
   "proofPackLinkButton": "Pošlji kot varno povezavo",
-  "proofPackLinkHint": "Povezava deluje 24 ur. Vaš PDF se do takrat hrani na našem strežniku, nato pa se izbriše."
+  "proofPackLinkHint": "Povezava preneha delovati po času, ki ga izberete. Vaš PDF se do takrat hrani na našem strežniku, nato pa se izbriše.",
+  "packHistoryTitle": "Zgodovina paketov",
+  "packHistoryEmpty": "Paketi, ki jih ustvarite, so tu navedeni z datumom in zapisi v njih. V tem telefonu se hranijo samo imena, nikoli PDF.",
+  "packHistoryLinkActive": "Povezava deluje do {date}",
+  "packHistoryLinkEnded": "Povezava je potekla",
+  "packHistoryStopLink": "Ustavi povezavo",
+  "packHistoryStopAsk": "Želite ustaviti to povezavo? Nihče je ne bo mogel več odpreti, PDF pa bo izbrisan z našega strežnika.",
+  "packHistoryClear": "Počisti dokončane pakete",
+  "proofPackLinkOneHour": "1 ura",
+  "proofPackLinkOneDay": "24 ur",
+  "proofPackLinkThreeDays": "3 dni"
 }

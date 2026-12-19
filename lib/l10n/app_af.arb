@@ -4731,7 +4731,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Sluit met 'n wagwoord",
   "proofPackLockHelp": "Die PDF wat jy stoor of stuur vra hierdie wagwoord voordat dit oopmaak. Vaultara hou nie die wagwoord nie, so gee dit op 'n ander manier aan die leser.",
-  "proofPackLockRule": "Gebruik 6 tot 32 letters, syfers of simbole. Spasies en aksente word nie toegelaat nie.",
+  "proofPackLockRule": "Gebruik 10 tot 32 letters, syfers of simbole. Spasies en aksente word nie toegelaat nie.",
   "proofPackLockedNote": "Die lêer wat jy stoor of stuur vra vir die wagwoord. Hierdie voorskou is nie gesluit nie.",
   "proofPackCheckTitle": "Kontroleer voor jy stuur",
   "proofPackCheckMissing": "{kind}: geen gevind nie",
@@ -4748,5 +4748,15 @@
   "proofPackWatermarkPlain": "Slegs vir hierdie versoek, {date}",
   "proofPackSizeWarning": "Hierdie lêer is groter as {limit}. Baie oplaaivorms weier lêers so groot. Gaan terug, skakel die kleiner-lêer-opsie aan of laat ’n paar foto’s uit, en skep die pak weer.",
   "proofPackLinkButton": "Stuur as ’n veilige skakel",
-  "proofPackLinkHint": "Die skakel werk 24 uur. Jou PDF word tot dan op ons bediener gehou en daarna uitgevee."
+  "proofPackLinkHint": "Die skakel hou op werk na die tyd wat jy kies. Jou PDF word tot dan op ons bediener gehou en daarna uitgevee.",
+  "packHistoryTitle": "Pakgeskiedenis",
+  "packHistoryEmpty": "Pakke wat jy skep, word hier gelys met die datum en die rekords daarin. Net name word op hierdie foon gehou, nooit die PDF nie.",
+  "packHistoryLinkActive": "Skakel werk tot {date}",
+  "packHistoryLinkEnded": "Skakel het geëindig",
+  "packHistoryStopLink": "Stop skakel",
+  "packHistoryStopAsk": "Stop hierdie skakel? Niemand sal dit meer kan oopmaak nie, en die PDF word van ons bediener uitgevee.",
+  "packHistoryClear": "Maak voltooide pakke skoon",
+  "proofPackLinkOneHour": "1 uur",
+  "proofPackLinkOneDay": "24 uur",
+  "proofPackLinkThreeDays": "3 dae"
 }

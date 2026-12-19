@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Fi ọ̀rọ̀ aṣínà tì í",
   "proofPackLockHelp": "PDF tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà yìí kí ó tó ṣí. Vaultara kì í pa ọ̀rọ̀ aṣínà mọ́, nítorí náà fún olùkàwé ní ọ̀nà mìíràn.",
-  "proofPackLockRule": "Lo lẹ́tà, nọ́ńbà tàbí àmì 6 sí 32. A kò gba àlàfo àti àmì ohùn.",
+  "proofPackLockRule": "Lo lẹ́tà, nọ́ńbà tàbí àmì 10 sí 32. A kò gba àlàfo àti àmì ohùn.",
   "proofPackLockedNote": "Fáìlì tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà. A kò tì àyẹ̀wò yìí.",
   "proofPackCheckTitle": "Ṣàyẹ̀wò kí o tó firánṣẹ́",
   "proofPackCheckMissing": "{kind}: a kò rí i",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Fún ìbéèrè yìí nìkan, {date}",
   "proofPackSizeWarning": "Fáìlì yìí tóbi ju {limit} lọ. Ọ̀pọ̀ fọ́ọ̀mù ìgbésókè kì í gba fáìlì tó tóbi báyìí. Padà sẹ́yìn, tan àṣàyàn fáìlì kékeré tàbí fi àwọn fọ́tò kan sílẹ̀, lẹ́yìn náà ṣẹ̀dá àpò náà lẹ́ẹ̀kan sí i.",
   "proofPackLinkButton": "Fi ránṣẹ́ bí ìjápọ̀ tó ní ààbò",
-  "proofPackLinkHint": "Ìjápọ̀ náà ń ṣiṣẹ́ fún wákàtí 24. A máa tọ́jú PDF rẹ sórí ẹ̀rọ olùpèsè wa títí di ìgbà náà, a ó sì pa á rẹ́ lẹ́yìn náà."
+  "proofPackLinkHint": "Ìjápọ̀ máa dáwọ́ ṣíṣẹ́ dúró lẹ́yìn àkókò tí o yàn. A ó pa PDF rẹ mọ́ sórí sáfà wa títí di ìgbà náà, lẹ́yìn náà a ó pa á rẹ́.",
+  "packHistoryTitle": "Itan àwọn àpò",
+  "packHistoryEmpty": "Àwọn àpò tí o ṣẹ̀dá wà níbí pẹ̀lú ọjọ́ àti àwọn àkọsílẹ̀ inú wọn. Orúkọ nìkan ni a ń pamọ́ sórí fóònù yìí, kò sí ìgbà tí a ó pa PDF mọ́.",
+  "packHistoryLinkActive": "Ìjápọ̀ ń ṣiṣẹ́ títí di {date}",
+  "packHistoryLinkEnded": "Ìjápọ̀ ti parí",
+  "packHistoryStopLink": "Dá ìjápọ̀ dúró",
+  "packHistoryStopAsk": "Dá ìjápọ̀ yìí dúró? Kò sí ẹni tó lè ṣí i mọ́, a ó sì pa PDF rẹ́ kúrò lórí sáfà wa.",
+  "packHistoryClear": "Pa àwọn àpò tó ti parí rẹ́",
+  "proofPackLinkOneHour": "wákàtí 1",
+  "proofPackLinkOneDay": "wákàtí 24",
+  "proofPackLinkThreeDays": "ọjọ́ 3"
 }

@@ -4705,7 +4705,7 @@
   "nameListSeparator": "、",
   "proofPackLockTitle": "パスワードでロックする",
   "proofPackLockHelp": "保存または送信するPDFは、開く前にこのパスワードを求めます。Vaultaraはパスワードを保存しないので、読む人には別の方法で伝えてください。",
-  "proofPackLockRule": "6〜32文字の英数字または記号を使ってください。スペースとアクセント記号は使えません。",
+  "proofPackLockRule": "10〜32文字の英数字または記号を使ってください。スペースとアクセント記号は使えません。",
   "proofPackLockedNote": "保存または送信するファイルはパスワードを求めます。このプレビューはロックされていません。",
   "proofPackCheckTitle": "送信前の確認",
   "proofPackCheckMissing": "{kind}：見つかりません",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "この依頼専用、{date}",
   "proofPackSizeWarning": "このファイルは{limit}を超えています。多くのアップロードフォームはこれほど大きなファイルを受け付けません。戻って、ファイルを小さくするオプションをオンにするか、写真を一部外してから、もう一度パックを作成してください。",
   "proofPackLinkButton": "安全なリンクとして送る",
-  "proofPackLinkHint": "リンクは24時間有効です。PDFはそれまで当社のサーバーに保管され、その後削除されます。"
+  "proofPackLinkHint": "リンクは、選んだ時間が過ぎると使えなくなります。PDF はそれまで当社のサーバーに保管され、その後削除されます。",
+  "packHistoryTitle": "パックの履歴",
+  "packHistoryEmpty": "作成したパックは、日付と含まれる記録とともにここに一覧表示されます。この端末には名前だけが保存され、PDF は保存されません。",
+  "packHistoryLinkActive": "リンクは {date} まで有効です",
+  "packHistoryLinkEnded": "リンクは終了しました",
+  "packHistoryStopLink": "リンクを停止",
+  "packHistoryStopAsk": "このリンクを停止しますか？ 誰も開けなくなり、PDF は当社のサーバーから削除されます。",
+  "packHistoryClear": "完了したパックを消去",
+  "proofPackLinkOneHour": "1 時間",
+  "proofPackLinkOneDay": "24 時間",
+  "proofPackLinkThreeDays": "3 日"
 }

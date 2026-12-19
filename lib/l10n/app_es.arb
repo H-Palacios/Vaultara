@@ -4700,7 +4700,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bloquear con contraseña",
   "proofPackLockHelp": "El PDF que guardes o envíes pide esta contraseña antes de abrirse. Vaultara no guarda la contraseña, así que dásela al lector por otro medio.",
-  "proofPackLockRule": "Usa de 6 a 32 letras, números o símbolos. No se permiten espacios ni acentos.",
+  "proofPackLockRule": "Usa de 10 a 32 letras, números o símbolos. No se permiten espacios ni acentos.",
   "proofPackLockedNote": "El archivo que guardes o envíes pide la contraseña. Esta vista previa no está bloqueada.",
   "proofPackCheckTitle": "Revisa antes de enviar",
   "proofPackCheckMissing": "{kind}: no se encontró",
@@ -4717,5 +4717,15 @@
   "proofPackWatermarkPlain": "Solo para esta solicitud, {date}",
   "proofPackSizeWarning": "Este archivo es más grande que {limit}. Muchos formularios de carga rechazan archivos tan grandes. Vuelve atrás, activa la opción de archivo más pequeño o deja fuera algunas fotos, y crea el paquete de nuevo.",
   "proofPackLinkButton": "Enviar como enlace seguro",
-  "proofPackLinkHint": "El enlace funciona durante 24 horas. Tu PDF se guarda en nuestro servidor hasta entonces y después se elimina."
+  "proofPackLinkHint": "El enlace deja de funcionar pasado el tiempo que elija. Su PDF se guarda en nuestro servidor hasta entonces y después se elimina.",
+  "packHistoryTitle": "Historial de paquetes",
+  "packHistoryEmpty": "Los paquetes que crea aparecen aquí con la fecha y los registros que contienen. En este teléfono solo se guardan los nombres, nunca el PDF.",
+  "packHistoryLinkActive": "El enlace funciona hasta el {date}",
+  "packHistoryLinkEnded": "El enlace terminó",
+  "packHistoryStopLink": "Detener enlace",
+  "packHistoryStopAsk": "¿Detener este enlace? Nadie podrá abrirlo y el PDF se eliminará de nuestro servidor.",
+  "packHistoryClear": "Borrar paquetes terminados",
+  "proofPackLinkOneHour": "1 hora",
+  "proofPackLinkOneDay": "24 horas",
+  "proofPackLinkThreeDays": "3 días"
 }

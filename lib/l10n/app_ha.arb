@@ -4705,7 +4705,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Kulle da kalmar sirri",
   "proofPackLockHelp": "PDF din da ka ajiye ko ka aika zai nemi wannan kalmar sirri kafin ya buɗe. Vaultara ba ta ajiye kalmar sirrin ba, don haka ka ba mai karatu ta wata hanya dabam.",
-  "proofPackLockRule": "Yi amfani da haruffa, lambobi ko alamomi 6 zuwa 32. Ba a yarda da sarari da alamomin lafazi ba.",
+  "proofPackLockRule": "Yi amfani da haruffa, lambobi ko alamomi 10 zuwa 32. Ba a yarda da sarari da alamomin lafazi ba.",
   "proofPackLockedNote": "Fayil ɗin da ka ajiye ko ka aika zai nemi kalmar sirri. Wannan samfoti ba a kulle yake ba.",
   "proofPackCheckTitle": "Duba kafin ka aika",
   "proofPackCheckMissing": "{kind}: ba a samu ba",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "Don wannan buƙata kawai, {date}",
   "proofPackSizeWarning": "Wannan fayil ya fi {limit} girma. Fom ɗin loda da yawa suna ƙin fayiloli masu girma haka. Koma baya, kunna zaɓin ƙaramin fayil ko ka bar wasu hotuna, sannan ka sake ƙirƙirar fakitin.",
   "proofPackLinkButton": "Aika a matsayin amintaccen hanyar haɗi",
-  "proofPackLinkHint": "Hanyar haɗin tana aiki na awa 24. Ana ajiye PDF ɗinka a sabar mu har sai lokacin, sannan a goge shi."
+  "proofPackLinkHint": "Hanyar haɗin tana daina aiki bayan lokacin da ka zaɓa. Ana adana PDF ɗinka a sabar mu har sai lokacin, sannan a goge shi.",
+  "packHistoryTitle": "Tarihin fakiti",
+  "packHistoryEmpty": "Fakitin da ka ƙirƙira suna bayyana a nan tare da kwanan wata da bayanan da ke ciki. Sunaye kawai ake adanawa a wannan wayar, ba PDF ba.",
+  "packHistoryLinkActive": "Hanyar haɗin tana aiki har zuwa {date}",
+  "packHistoryLinkEnded": "Hanyar haɗin ta ƙare",
+  "packHistoryStopLink": "Dakatar da hanyar haɗin",
+  "packHistoryStopAsk": "A dakatar da wannan hanyar haɗin? Ba wanda zai iya buɗe ta, kuma za a goge PDF daga sabar mu.",
+  "packHistoryClear": "Share fakitin da suka ƙare",
+  "proofPackLinkOneHour": "awa 1",
+  "proofPackLinkOneDay": "awa 24",
+  "proofPackLinkThreeDays": "kwana 3"
 }

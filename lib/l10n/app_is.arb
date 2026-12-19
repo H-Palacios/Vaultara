@@ -4698,7 +4698,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Læsa með lykilorði",
   "proofPackLockHelp": "PDF-skráin sem þú vistar eða sendir biður um þetta lykilorð áður en hún opnast. Vaultara geymir ekki lykilorðið, svo gefðu lesandanum það á annan hátt.",
-  "proofPackLockRule": "Notaðu 6 til 32 stafi, tölustafi eða tákn. Bil og broddstafir eru ekki leyfðir.",
+  "proofPackLockRule": "Notaðu 10 til 32 stafi, tölustafi eða tákn. Bil og broddstafir eru ekki leyfðir.",
   "proofPackLockedNote": "Skráin sem þú vistar eða sendir biður um lykilorðið. Þessi forskoðun er ekki læst.",
   "proofPackCheckTitle": "Athugaðu áður en þú sendir",
   "proofPackCheckMissing": "{kind}: ekkert fannst",
@@ -4715,5 +4715,15 @@
   "proofPackWatermarkPlain": "Aðeins fyrir þessa beiðni, {date}",
   "proofPackSizeWarning": "Þessi skrá er stærri en {limit}. Mörg upphleðslueyðublöð hafna svo stórum skrám. Farðu til baka, kveiktu á valkostinum minni skrá eða slepptu nokkrum myndum og búðu til pakkann aftur.",
   "proofPackLinkButton": "Senda sem öruggan tengil",
-  "proofPackLinkHint": "Tengillinn virkar í 24 klukkustundir. PDF-skráin þín er geymd á þjóninum okkar þangað til og síðan eytt."
+  "proofPackLinkHint": "Tengillinn hættir að virka eftir þann tíma sem þú velur. PDF-skjalið þitt er geymt á netþjóninum okkar þangað til og því er svo eytt.",
+  "packHistoryTitle": "Pakkasaga",
+  "packHistoryEmpty": "Pakkar sem þú býrð til birtast hér með dagsetningunni og færslunum í þeim. Aðeins nöfn eru vistuð í þessum síma, aldrei PDF-skjalið.",
+  "packHistoryLinkActive": "Tengillinn virkar til {date}",
+  "packHistoryLinkEnded": "Tengillinn er útrunninn",
+  "packHistoryStopLink": "Stöðva tengil",
+  "packHistoryStopAsk": "Stöðva þennan tengil? Enginn getur opnað hann og PDF-skjalið verður eytt af netþjóninum okkar.",
+  "packHistoryClear": "Hreinsa lokna pakka",
+  "proofPackLinkOneHour": "1 klukkustund",
+  "proofPackLinkOneDay": "24 klukkustundir",
+  "proofPackLinkThreeDays": "3 dagar"
 }

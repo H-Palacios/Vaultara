@@ -4443,7 +4443,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Parolla kilidlə",
   "proofPackLockHelp": "Saxladığınız və ya göndərdiyiniz PDF açılmazdan əvvəl bu parolu tələb edir. Vaultara parolu saxlamır, ona görə də onu oxucuya başqa yolla verin.",
-  "proofPackLockRule": "6 ilə 32 arasında hərf, rəqəm və ya simvol istifadə edin. Boşluqlar və vurğu işarələri qəbul edilmir.",
+  "proofPackLockRule": "10 ilə 32 arasında hərf, rəqəm və ya simvol istifadə edin. Boşluqlar və vurğu işarələri qəbul edilmir.",
   "proofPackLockedNote": "Saxladığınız və ya göndərdiyiniz fayl parol tələb edir. Bu önizləmə kilidlənməyib.",
   "proofPackCheckTitle": "Göndərməzdən əvvəl yoxlayın",
   "proofPackCheckMissing": "{kind}: tapılmadı",
@@ -4460,5 +4460,15 @@
   "proofPackWatermarkPlain": "Yalnız bu sorğu üçün, {date}",
   "proofPackSizeWarning": "Bu faylın ölçüsü {limit} həddindən böyükdür. Bir çox yükləmə forması belə böyük faylları qəbul etmir. Geri qayıdın, kiçik fayl seçimini aktiv edin və ya bəzi şəkilləri çıxarın, sonra paketi yenidən yaradın.",
   "proofPackLinkButton": "Təhlükəsiz keçid kimi göndər",
-  "proofPackLinkHint": "Keçid 24 saat işləyir. PDF faylınız o vaxtadək serverimizdə saxlanılır, sonra silinir."
+  "proofPackLinkHint": "Keçid seçdiyiniz müddətdən sonra işləməyi dayandırır. PDF həmin vaxtadək serverimizdə saxlanılır və sonra silinir.",
+  "packHistoryTitle": "Paket tarixçəsi",
+  "packHistoryEmpty": "Yaratdığınız paketlər tarix və içindəki qeydlərlə burada sadalanır. Bu telefonda yalnız adlar saxlanılır, PDF heç vaxt saxlanılmır.",
+  "packHistoryLinkActive": "Keçid {date} tarixinə qədər işləyir",
+  "packHistoryLinkEnded": "Keçidin müddəti bitdi",
+  "packHistoryStopLink": "Keçidi dayandır",
+  "packHistoryStopAsk": "Bu keçid dayandırılsın? Heç kim onu aça bilməyəcək və PDF serverimizdən silinəcək.",
+  "packHistoryClear": "Bitmiş paketləri təmizlə",
+  "proofPackLinkOneHour": "1 saat",
+  "proofPackLinkOneDay": "24 saat",
+  "proofPackLinkThreeDays": "3 gün"
 }

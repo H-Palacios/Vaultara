@@ -4705,7 +4705,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Verrouiller avec un mot de passe",
   "proofPackLockHelp": "Le PDF que tu enregistres ou envoies demande ce mot de passe avant de s'ouvrir. Vaultara ne conserve pas le mot de passe, donne-le donc au lecteur par un autre moyen.",
-  "proofPackLockRule": "Utilise de 6 à 32 lettres, chiffres ou symboles. Les espaces et les accents ne sont pas autorisés.",
+  "proofPackLockRule": "Utilise de 10 à 32 lettres, chiffres ou symboles. Les espaces et les accents ne sont pas autorisés.",
   "proofPackLockedNote": "Le fichier que tu enregistres ou envoies demande le mot de passe. Cet aperçu n'est pas verrouillé.",
   "proofPackCheckTitle": "Vérifiez avant d'envoyer",
   "proofPackCheckMissing": "{kind} : aucun trouvé",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "Uniquement pour cette demande, {date}",
   "proofPackSizeWarning": "Ce fichier dépasse {limit}. De nombreux formulaires de dépôt refusent des fichiers aussi volumineux. Revenez en arrière, activez l’option fichier plus léger ou laissez de côté quelques photos, puis créez de nouveau le dossier.",
   "proofPackLinkButton": "Envoyer sous forme de lien sécurisé",
-  "proofPackLinkHint": "Le lien fonctionne pendant 24 heures. Votre PDF est conservé sur notre serveur jusque-là, puis supprimé."
+  "proofPackLinkHint": "Le lien cesse de fonctionner après la durée que vous choisissez. Votre PDF est conservé sur notre serveur jusque-là, puis supprimé.",
+  "packHistoryTitle": "Historique des paquets",
+  "packHistoryEmpty": "Les paquets que vous créez sont listés ici avec la date et les documents qu’ils contiennent. Seuls les noms sont conservés sur ce téléphone, jamais le PDF.",
+  "packHistoryLinkActive": "Le lien fonctionne jusqu’au {date}",
+  "packHistoryLinkEnded": "Lien terminé",
+  "packHistoryStopLink": "Arrêter le lien",
+  "packHistoryStopAsk": "Arrêter ce lien ? Personne ne pourra plus l’ouvrir et le PDF sera supprimé de notre serveur.",
+  "packHistoryClear": "Effacer les paquets terminés",
+  "proofPackLinkOneHour": "1 heure",
+  "proofPackLinkOneDay": "24 heures",
+  "proofPackLinkThreeDays": "3 jours"
 }

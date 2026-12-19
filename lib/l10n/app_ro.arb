@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Blochează cu parolă",
   "proofPackLockHelp": "PDF-ul pe care îl salvezi sau îl trimiți cere această parolă înainte de a se deschide. Vaultara nu păstrează parola, așa că oferă-o cititorului pe altă cale.",
-  "proofPackLockRule": "Folosește de la 6 la 32 de litere, cifre sau simboluri. Spațiile și accentele nu sunt permise.",
+  "proofPackLockRule": "Folosește de la 10 la 32 de litere, cifre sau simboluri. Spațiile și accentele nu sunt permise.",
   "proofPackLockedNote": "Fișierul pe care îl salvezi sau îl trimiți cere parola. Această previzualizare nu este blocată.",
   "proofPackCheckTitle": "Verifică înainte de a trimite",
   "proofPackCheckMissing": "{kind}: nu s-a găsit",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Doar pentru această solicitare, {date}",
   "proofPackSizeWarning": "Acest fișier este mai mare de {limit}. Multe formulare de încărcare refuză fișiere atât de mari. Reveniți, activați opțiunea de fișier mai mic sau lăsați deoparte câteva fotografii, apoi creați din nou pachetul.",
   "proofPackLinkButton": "Trimite ca link securizat",
-  "proofPackLinkHint": "Linkul funcționează 24 de ore. PDF-ul dvs. este păstrat pe serverul nostru până atunci și apoi este șters."
+  "proofPackLinkHint": "Linkul nu mai funcționează după timpul pe care îl alegeți. PDF-ul dvs. este păstrat pe serverul nostru până atunci și apoi șters.",
+  "packHistoryTitle": "Istoricul pachetelor",
+  "packHistoryEmpty": "Pachetele pe care le creați sunt listate aici cu data și înregistrările din ele. Pe acest telefon se păstrează doar numele, niciodată PDF-ul.",
+  "packHistoryLinkActive": "Linkul funcționează până la {date}",
+  "packHistoryLinkEnded": "Linkul a expirat",
+  "packHistoryStopLink": "Oprește linkul",
+  "packHistoryStopAsk": "Opriți acest link? Nimeni nu îl va mai putea deschide, iar PDF-ul va fi șters de pe serverul nostru.",
+  "packHistoryClear": "Șterge pachetele terminate",
+  "proofPackLinkOneHour": "1 oră",
+  "proofPackLinkOneDay": "24 de ore",
+  "proofPackLinkThreeDays": "3 zile"
 }

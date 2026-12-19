@@ -4686,7 +4686,7 @@
   "nameListSeparator": "、",
   "proofPackLockTitle": "用密碼鎖定",
   "proofPackLockHelp": "你儲存或傳送的 PDF 會在開啟前要求輸入此密碼。Vaultara 不會儲存密碼，所以請用其他方式把密碼告訴閱讀的人。",
-  "proofPackLockRule": "請使用 6 到 32 個字母、數字或符號。不允許使用空格和帶重音的字元。",
+  "proofPackLockRule": "請使用 10 到 32 個字母、數字或符號。不允許使用空格和帶重音的字元。",
   "proofPackLockedNote": "你儲存或傳送的檔案會要求輸入密碼。此預覽沒有鎖定。",
   "proofPackCheckTitle": "傳送前請檢查",
   "proofPackCheckMissing": "{kind}：找不到",
@@ -4703,5 +4703,15 @@
   "proofPackWatermarkPlain": "僅用於此要求，{date}",
   "proofPackSizeWarning": "此檔案大於{limit}。許多上傳表單會拒絕這麼大的檔案。請返回，開啟較小檔案選項或略過一些照片，然後重新建立資料包。",
   "proofPackLinkButton": "以安全連結傳送",
-  "proofPackLinkHint": "連結有效期為24小時。你的PDF在此之前會保存在我們的伺服器上，之後會被刪除。"
+  "proofPackLinkHint": "連結會在你選擇的時間過後失效。你的 PDF 在此之前會保存在我們的伺服器上，之後會被刪除。",
+  "packHistoryTitle": "包記錄",
+  "packHistoryEmpty": "你建立的包會連同日期和其中的記錄一起列在這裡。這支手機上只會儲存名稱，絕不會儲存 PDF。",
+  "packHistoryLinkActive": "連結有效期限至 {date}",
+  "packHistoryLinkEnded": "連結已結束",
+  "packHistoryStopLink": "停止連結",
+  "packHistoryStopAsk": "要停止此連結嗎？任何人都無法再開啟，PDF 也會從我們的伺服器刪除。",
+  "packHistoryClear": "清除已完成的包",
+  "proofPackLinkOneHour": "1 小時",
+  "proofPackLinkOneDay": "24 小時",
+  "proofPackLinkThreeDays": "3 天"
 }

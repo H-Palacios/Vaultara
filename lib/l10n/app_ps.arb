@@ -4693,7 +4693,7 @@
   "nameListSeparator": "، ",
   "proofPackLockTitle": "په پټنوم سره بندول",
   "proofPackLockHelp": "هغه PDF چې تاسو یې ساتئ یا لیږئ، د پرانیستلو مخکې دا پټنوم غواړي. Vaultara پټنوم نه ساتي، نو لوستونکي ته یې په بل ډول ورکړئ.",
-  "proofPackLockRule": "له ۶ څخه تر ۳۲ پورې توري، شمېرې یا سمبولونه وکاروئ. تشې ځایونه او غږیز نښې نه منل کیږي.",
+  "proofPackLockRule": "له ۱۰ څخه تر ۳۲ پورې توري، شمېرې یا سمبولونه وکاروئ. تشې ځایونه او غږیز نښې نه منل کیږي.",
   "proofPackLockedNote": "هغه فایل چې تاسو یې ساتئ یا لیږئ، پټنوم غواړي. دا مخکتنه بنده نه ده.",
   "proofPackCheckTitle": "د لیږلو مخکې وګورئ",
   "proofPackCheckMissing": "{kind}: ونه موندل شو",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "یوازې د دې غوښتنې لپاره، {date}",
   "proofPackSizeWarning": "دا فایل له {limit} څخه لوی دی. ډېری د پورته کولو فورمې داسې لوی فایلونه نه مني. بېرته لاړ شئ، د کوچني فایل انتخاب چالان کړئ یا ځينې انځورونه پرېږدئ، بیا کڅوړه بیا جوړه کړئ.",
   "proofPackLinkButton": "د خوندي لینک په توګه استول",
-  "proofPackLinkHint": "لینک ۲۴ ساعته کار کوي. ستاسو PDF تر هغه وخته زموږ په سرور کې ساتل کېږي او بیا ړنګېږي."
+  "proofPackLinkHint": "لینک ستاسو د ټاکل شوي وخت وروسته کار بندوي. ستاسو PDF تر هغه وخته زموږ په سرور کې ساتل کیږي او بیا ړنګیږي.",
+  "packHistoryTitle": "د کڅوړو تاریخچه",
+  "packHistoryEmpty": "هغه کڅوړې چې تاسو جوړې کړې دلته د نېټې او په کې د شته ثبتونو سره لیست کیږي. په دې تلیفون کې یوازې نومونه ساتل کیږي، PDF هیڅکله نه.",
+  "packHistoryLinkActive": "لینک تر {date} پورې کار کوي",
+  "packHistoryLinkEnded": "لینک پای ته ورسید",
+  "packHistoryStopLink": "لینک ودروئ",
+  "packHistoryStopAsk": "دا لینک ودرول شي؟ هیڅوک به یې نشي خلاصولی، او PDF به زموږ له سرور څخه ړنګ شي.",
+  "packHistoryClear": "بشپړې شوې کڅوړې پاکې کړئ",
+  "proofPackLinkOneHour": "۱ ساعت",
+  "proofPackLinkOneDay": "۲۴ ساعته",
+  "proofPackLinkThreeDays": "۳ ورځې"
 }

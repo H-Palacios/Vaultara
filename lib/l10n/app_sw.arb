@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Funga kwa nenosiri",
   "proofPackLockHelp": "PDF unayohifadhi au kutuma itaomba nenosiri hili kabla ya kufunguka. Vaultara haihifadhi nenosiri, kwa hiyo mpe msomaji kwa njia nyingine.",
-  "proofPackLockRule": "Tumia herufi, namba au alama 6 hadi 32. Nafasi na alama za matamshi haziruhusiwi.",
+  "proofPackLockRule": "Tumia herufi, namba au alama 10 hadi 32. Nafasi na alama za matamshi haziruhusiwi.",
   "proofPackLockedNote": "Faili unayohifadhi au kutuma itaomba nenosiri. Onyesho hili la awali halijafungwa.",
   "proofPackCheckTitle": "Hakiki kabla ya kutuma",
   "proofPackCheckMissing": "{kind}: haijapatikana",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Kwa ombi hili pekee, {date}",
   "proofPackSizeWarning": "Faili hii ni kubwa kuliko {limit}. Fomu nyingi za kupakia hukataa faili kubwa hivi. Rudi nyuma, washa chaguo la faili ndogo au acha baadhi ya picha, kisha unda kifurushi tena.",
   "proofPackLinkButton": "Tuma kama kiungo salama",
-  "proofPackLinkHint": "Kiungo kinafanya kazi kwa saa 24. PDF yako huhifadhiwa kwenye seva yetu hadi wakati huo kisha hufutwa."
+  "proofPackLinkHint": "Kiungo huacha kufanya kazi baada ya muda utakaochagua. PDF yako huhifadhiwa kwenye seva yetu hadi wakati huo kisha hufutwa.",
+  "packHistoryTitle": "Historia ya vifurushi",
+  "packHistoryEmpty": "Vifurushi unavyounda vinaorodheshwa hapa pamoja na tarehe na rekodi zilizomo. Majina pekee ndiyo yanayohifadhiwa kwenye simu hii, kamwe si PDF.",
+  "packHistoryLinkActive": "Kiungo kinafanya kazi hadi {date}",
+  "packHistoryLinkEnded": "Kiungo kimeisha",
+  "packHistoryStopLink": "Simamisha kiungo",
+  "packHistoryStopAsk": "Simamisha kiungo hiki? Hakuna atakayeweza kukifungua, na PDF itafutwa kwenye seva yetu.",
+  "packHistoryClear": "Futa vifurushi vilivyokamilika",
+  "proofPackLinkOneHour": "saa 1",
+  "proofPackLinkOneDay": "saa 24",
+  "proofPackLinkThreeDays": "siku 3"
 }

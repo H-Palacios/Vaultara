@@ -4698,7 +4698,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Blocca con una password",
   "proofPackLockHelp": "Il PDF che salvi o invii chiede questa password prima di aprirsi. Vaultara non conserva la password, quindi dalla al lettore in un altro modo.",
-  "proofPackLockRule": "Usa da 6 a 32 lettere, numeri o simboli. Spazi e accenti non sono consentiti.",
+  "proofPackLockRule": "Usa da 10 a 32 lettere, numeri o simboli. Spazi e accenti non sono consentiti.",
   "proofPackLockedNote": "Il file che salvi o invii chiede la password. Questa anteprima non è bloccata.",
   "proofPackCheckTitle": "Controlla prima di inviare",
   "proofPackCheckMissing": "{kind}: nessuno trovato",
@@ -4715,5 +4715,15 @@
   "proofPackWatermarkPlain": "Solo per questa richiesta, {date}",
   "proofPackSizeWarning": "Questo file è più grande di {limit}. Molti moduli di caricamento rifiutano file così grandi. Torna indietro, attiva l’opzione file più piccolo o lascia fuori alcune foto, poi crea di nuovo il pacchetto.",
   "proofPackLinkButton": "Invia come link sicuro",
-  "proofPackLinkHint": "Il link funziona per 24 ore. Il tuo PDF resta sul nostro server fino ad allora e poi viene eliminato."
+  "proofPackLinkHint": "Il link smette di funzionare dopo il tempo che scegli. Il tuo PDF resta sul nostro server fino ad allora e poi viene eliminato.",
+  "packHistoryTitle": "Cronologia dei pacchetti",
+  "packHistoryEmpty": "I pacchetti che crei sono elencati qui con la data e i documenti che contengono. Su questo telefono vengono conservati solo i nomi, mai il PDF.",
+  "packHistoryLinkActive": "Il link funziona fino al {date}",
+  "packHistoryLinkEnded": "Link terminato",
+  "packHistoryStopLink": "Interrompi link",
+  "packHistoryStopAsk": "Interrompere questo link? Nessuno potrà più aprirlo e il PDF verrà eliminato dal nostro server.",
+  "packHistoryClear": "Cancella i pacchetti completati",
+  "proofPackLinkOneHour": "1 ora",
+  "proofPackLinkOneDay": "24 ore",
+  "proofPackLinkThreeDays": "3 giorni"
 }

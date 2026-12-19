@@ -4443,7 +4443,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Parol bilan qulflash",
   "proofPackLockHelp": "Saqlagan yoki yuborgan PDF faylingiz ochilishidan oldin shu parolni so‘raydi. Vaultara parolni saqlamaydi, shuning uchun uni o‘quvchiga boshqa yo‘l bilan bering.",
-  "proofPackLockRule": "6 dan 32 gacha harf, raqam yoki belgi ishlating. Bo‘sh joy va urg‘u belgilariga ruxsat berilmaydi.",
+  "proofPackLockRule": "10 dan 32 gacha harf, raqam yoki belgi ishlating. Bo‘sh joy va urg‘u belgilariga ruxsat berilmaydi.",
   "proofPackLockedNote": "Saqlagan yoki yuborgan faylingiz parolni so‘raydi. Bu oldindan ko‘rish qulflanmagan.",
   "proofPackCheckTitle": "Yuborishdan oldin tekshiring",
   "proofPackCheckMissing": "{kind}: topilmadi",
@@ -4460,5 +4460,15 @@
   "proofPackWatermarkPlain": "Faqat shu so‘rov uchun, {date}",
   "proofPackSizeWarning": "Bu fayl {limit} dan katta. Ko‘p yuklash shakllari bunday katta fayllarni qabul qilmaydi. Orqaga qayting, kichikroq fayl variantini yoqing yoki bir nechta rasmni olib tashlang va paketni qayta yarating.",
   "proofPackLinkButton": "Xavfsiz havola sifatida yuborish",
-  "proofPackLinkHint": "Havola 24 soat ishlaydi. PDF faylingiz shu vaqtgacha serverimizda saqlanadi va keyin o‘chiriladi."
+  "proofPackLinkHint": "Havola siz tanlagan vaqtdan keyin ishlashni to‘xtatadi. PDF faylingiz shu vaqtgacha serverimizda saqlanadi, keyin o‘chiriladi.",
+  "packHistoryTitle": "Paketlar tarixi",
+  "packHistoryEmpty": "Siz yaratgan paketlar sana va ulardagi yozuvlar bilan shu yerda ko‘rsatiladi. Bu telefonda faqat nomlar saqlanadi, PDF hech qachon saqlanmaydi.",
+  "packHistoryLinkActive": "Havola {date} gacha ishlaydi",
+  "packHistoryLinkEnded": "Havola tugadi",
+  "packHistoryStopLink": "Havolani to‘xtatish",
+  "packHistoryStopAsk": "Bu havola to‘xtatilsinmi? Uni hech kim ocha olmaydi, PDF esa serverimizdan o‘chiriladi.",
+  "packHistoryClear": "Tugagan paketlarni tozalash",
+  "proofPackLinkOneHour": "1 soat",
+  "proofPackLinkOneDay": "24 soat",
+  "proofPackLinkThreeDays": "3 kun"
 }

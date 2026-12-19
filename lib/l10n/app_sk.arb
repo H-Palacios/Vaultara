@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Zamknúť heslom",
   "proofPackLockHelp": "PDF, ktoré uložíte alebo odošlete, si pred otvorením vyžiada toto heslo. Vaultara heslo neukladá, preto ho odovzdajte čitateľovi iným spôsobom.",
-  "proofPackLockRule": "Použite 6 až 32 písmen, číslic alebo symbolov. Medzery a diakritika nie sú povolené.",
+  "proofPackLockRule": "Použite 10 až 32 písmen, číslic alebo symbolov. Medzery a diakritika nie sú povolené.",
   "proofPackLockedNote": "Súbor, ktorý uložíte alebo odošlete, si vyžiada heslo. Tento náhľad nie je zamknutý.",
   "proofPackCheckTitle": "Skontrolujte pred odoslaním",
   "proofPackCheckMissing": "{kind}: nič sa nenašlo",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Iba pre túto žiadosť, {date}",
   "proofPackSizeWarning": "Tento súbor je väčší ako {limit}. Mnohé formuláre na nahrávanie takéto veľké súbory odmietajú. Vráťte sa, zapnite možnosť menšieho súboru alebo vynechajte niektoré fotky a balík vytvorte znova.",
   "proofPackLinkButton": "Odoslať ako zabezpečený odkaz",
-  "proofPackLinkHint": "Odkaz funguje 24 hodín. Váš PDF súbor je dovtedy uložený na našom serveri a potom sa vymaže."
+  "proofPackLinkHint": "Odkaz prestane fungovať po čase, ktorý zvolíte. Vaše PDF sa dovtedy uchováva na našom serveri a potom sa odstráni.",
+  "packHistoryTitle": "História balíkov",
+  "packHistoryEmpty": "Balíky, ktoré vytvoríte, sa tu zobrazujú s dátumom a záznamami, ktoré obsahujú. V tomto telefóne sa uchovávajú len názvy, nikdy PDF.",
+  "packHistoryLinkActive": "Odkaz funguje do {date}",
+  "packHistoryLinkEnded": "Platnosť odkazu skončila",
+  "packHistoryStopLink": "Zastaviť odkaz",
+  "packHistoryStopAsk": "Zastaviť tento odkaz? Nikto ho už nebude môcť otvoriť a PDF sa z nášho servera odstráni.",
+  "packHistoryClear": "Vymazať dokončené balíky",
+  "proofPackLinkOneHour": "1 hodina",
+  "proofPackLinkOneDay": "24 hodín",
+  "proofPackLinkThreeDays": "3 dni"
 }

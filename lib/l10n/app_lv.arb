@@ -4711,7 +4711,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bloķēt ar paroli",
   "proofPackLockHelp": "PDF, ko saglabājat vai sūtāt, pirms atvēršanas prasīs šo paroli. Vaultara paroli neglabā, tāpēc nododiet to lasītājam citā veidā.",
-  "proofPackLockRule": "Izmantojiet no 6 līdz 32 burtiem, cipariem vai simboliem. Atstarpes un diakritiskās zīmes nav atļautas.",
+  "proofPackLockRule": "Izmantojiet no 10 līdz 32 burtiem, cipariem vai simboliem. Atstarpes un diakritiskās zīmes nav atļautas.",
   "proofPackLockedNote": "Fails, ko saglabājat vai sūtāt, prasīs paroli. Šis priekšskatījums nav bloķēts.",
   "proofPackCheckTitle": "Pārbaudiet pirms sūtīšanas",
   "proofPackCheckMissing": "{kind}: nav atrasts",
@@ -4728,5 +4728,15 @@
   "proofPackWatermarkPlain": "Tikai šim pieprasījumam, {date}",
   "proofPackSizeWarning": "Šis fails ir lielāks par {limit}. Daudzas augšupielādes veidlapas noraida tik lielus failus. Dodieties atpakaļ, ieslēdziet mazāka faila opciju vai izlaidiet dažas fotogrāfijas un izveidojiet pakotni vēlreiz.",
   "proofPackLinkButton": "Sūtīt kā drošu saiti",
-  "proofPackLinkHint": "Saite darbojas 24 stundas. Jūsu PDF līdz tam tiek glabāts mūsu serverī un pēc tam izdzēsts."
+  "proofPackLinkHint": "Saite beidz darboties pēc jūsu izvēlētā laika. Jūsu PDF līdz tam tiek glabāts mūsu serverī un pēc tam tiek dzēsts.",
+  "packHistoryTitle": "Paku vēsture",
+  "packHistoryEmpty": "Jūsu izveidotās paketes šeit tiek rādītas ar datumu un tajās esošajiem ierakstiem. Šajā tālrunī tiek glabāti tikai nosaukumi, nekad PDF.",
+  "packHistoryLinkActive": "Saite darbojas līdz {date}",
+  "packHistoryLinkEnded": "Saites derīgums beidzies",
+  "packHistoryStopLink": "Apturēt saiti",
+  "packHistoryStopAsk": "Vai apturēt šo saiti? Neviens to vairs nevarēs atvērt, un PDF tiks dzēsts no mūsu servera.",
+  "packHistoryClear": "Notīrīt pabeigtās paketes",
+  "proofPackLinkOneHour": "1 stunda",
+  "proofPackLinkOneDay": "24 stundas",
+  "proofPackLinkThreeDays": "3 dienas"
 }

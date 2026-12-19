@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bi şîfreyê qefl bike",
   "proofPackLockHelp": "PDFya ku tu tomar dikî an dişînî berî vebûnê vê şîfreyê dipirse. Vaultara şîfreyê naparêze, ji ber vê yekê wê bi rêyeke din bide xwendevan.",
-  "proofPackLockRule": "Ji 6 heta 32 tîp, hejmar an sembolan bi kar bîne. Cih û nîşaneyên dengî nayên qebûlkirin.",
+  "proofPackLockRule": "Ji 10 heta 32 tîp, hejmar an sembolan bi kar bîne. Cih û nîşaneyên dengî nayên qebûlkirin.",
   "proofPackLockedNote": "Pelê ku tu tomar dikî an dişînî şîfreyê dipirse. Ev pêşdîtin ne qeflkirî ye.",
   "proofPackCheckTitle": "Berî şandinê kontrol bike",
   "proofPackCheckMissing": "{kind}: nehat dîtin",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Tenê ji bo vê daxwazê, {date}",
   "proofPackSizeWarning": "Ev pelê ji {limit} mezintir e. Gelek formên barkirinê pelên bi vî rengî mezin red dikin. Vegerin, vebijarka pelê piçûktir vekin an çend wêneyan derxin, paşê pakêtê dîsa çêkin.",
   "proofPackLinkButton": "Wekî girêdana ewle bişîne",
-  "proofPackLinkHint": "Girêdan 24 demjimêran dixebite. PDFya we heta wê demê li ser serverê me tê hilanîn û paşê tê jêbirin."
+  "proofPackLinkHint": "Girêdan piştî wê demê ya ku hûn hildibijêrin dev ji xebatê berdide. PDFya we heta wê demê li ser serverê me tê hilanîn û paşê tê jêbirin.",
+  "packHistoryTitle": "Dîroka pakêtan",
+  "packHistoryEmpty": "Pakêtên ku hûn çêdikin li vir bi tarîx û tomarên tê de têne lîstekirin. Tenê nav li ser vê têlefonê têne hilanîn, tu carî PDF nayê hilanîn.",
+  "packHistoryLinkActive": "Girêdan heta {date} dixebite",
+  "packHistoryLinkEnded": "Girêdan qediya",
+  "packHistoryStopLink": "Girêdanê bisekinîne",
+  "packHistoryStopAsk": "Ev girêdan bê sekinandin? Kes nikare wê veke û PDF ji serverê me tê jêbirin.",
+  "packHistoryClear": "Pakêtên qediyayî paqij bike",
+  "proofPackLinkOneHour": "1 demjimêr",
+  "proofPackLinkOneDay": "24 demjimêr",
+  "proofPackLinkThreeDays": "3 roj"
 }

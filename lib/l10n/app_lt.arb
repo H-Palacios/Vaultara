@@ -4711,7 +4711,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Užrakinti slaptažodžiu",
   "proofPackLockHelp": "Išsaugotas ar išsiųstas PDF prieš atsidarydamas paprašys šio slaptažodžio. Vaultara slaptažodžio nesaugo, todėl perduokite jį skaitytojui kitu būdu.",
-  "proofPackLockRule": "Naudokite nuo 6 iki 32 raidžių, skaitmenų ar simbolių. Tarpai ir diakritiniai ženklai neleidžiami.",
+  "proofPackLockRule": "Naudokite nuo 10 iki 32 raidžių, skaitmenų ar simbolių. Tarpai ir diakritiniai ženklai neleidžiami.",
   "proofPackLockedNote": "Išsaugotas ar išsiųstas failas paprašys slaptažodžio. Ši peržiūra neužrakinta.",
   "proofPackCheckTitle": "Patikrinkite prieš siųsdami",
   "proofPackCheckMissing": "{kind}: nerasta",
@@ -4728,5 +4728,15 @@
   "proofPackWatermarkPlain": "Tik šiam prašymui, {date}",
   "proofPackSizeWarning": "Šis failas didesnis nei {limit}. Daugelis įkėlimo formų tokių didelių failų nepriima. Grįžkite, įjunkite mažesnio failo parinktį arba praleiskite kelias nuotraukas ir sukurkite paketą iš naujo.",
   "proofPackLinkButton": "Siųsti kaip saugią nuorodą",
-  "proofPackLinkHint": "Nuoroda veikia 24 valandas. Jūsų PDF iki tol saugomas mūsų serveryje, o paskui ištrinamas."
+  "proofPackLinkHint": "Nuoroda nustoja veikti praėjus jūsų pasirinktam laikui. Jūsų PDF iki tol saugomas mūsų serveryje, o paskui ištrinamas.",
+  "packHistoryTitle": "Paketų istorija",
+  "packHistoryEmpty": "Jūsų sukurti paketai čia rodomi su data ir juose esančiais įrašais. Šiame telefone saugomi tik pavadinimai, niekada PDF.",
+  "packHistoryLinkActive": "Nuoroda veikia iki {date}",
+  "packHistoryLinkEnded": "Nuoroda baigėsi",
+  "packHistoryStopLink": "Sustabdyti nuorodą",
+  "packHistoryStopAsk": "Sustabdyti šią nuorodą? Niekas nebegalės jos atidaryti, o PDF bus ištrintas iš mūsų serverio.",
+  "packHistoryClear": "Išvalyti baigtus paketus",
+  "proofPackLinkOneHour": "1 valanda",
+  "proofPackLinkOneDay": "24 valandos",
+  "proofPackLinkThreeDays": "3 dienos"
 }

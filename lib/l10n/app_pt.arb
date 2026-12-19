@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Bloquear com palavra-passe",
   "proofPackLockHelp": "O PDF que guarda ou envia pede esta palavra-passe antes de abrir. O Vaultara não guarda a palavra-passe, por isso dê-a ao leitor por outro meio.",
-  "proofPackLockRule": "Use de 6 a 32 letras, números ou símbolos. Não são permitidos espaços nem acentos.",
+  "proofPackLockRule": "Use de 10 a 32 letras, números ou símbolos. Não são permitidos espaços nem acentos.",
   "proofPackLockedNote": "O ficheiro que guarda ou envia pede a palavra-passe. Esta pré-visualização não está bloqueada.",
   "proofPackCheckTitle": "Confira antes de enviar",
   "proofPackCheckMissing": "{kind}: nenhum encontrado",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Só para este pedido, {date}",
   "proofPackSizeWarning": "Este ficheiro é maior do que {limit}. Muitos formulários de carregamento recusam ficheiros tão grandes. Volte atrás, ative a opção de ficheiro mais pequeno ou deixe algumas fotos de fora, e crie o pacote novamente.",
   "proofPackLinkButton": "Enviar como ligação segura",
-  "proofPackLinkHint": "A ligação funciona durante 24 horas. O seu PDF fica guardado no nosso servidor até lá e depois é eliminado."
+  "proofPackLinkHint": "O link deixa de funcionar após o tempo que você escolher. Seu PDF fica no nosso servidor até lá e depois é excluído.",
+  "packHistoryTitle": "Histórico de pacotes",
+  "packHistoryEmpty": "Os pacotes que você cria aparecem aqui com a data e os registros que contêm. Neste telefone são guardados apenas os nomes, nunca o PDF.",
+  "packHistoryLinkActive": "O link funciona até {date}",
+  "packHistoryLinkEnded": "Link encerrado",
+  "packHistoryStopLink": "Parar link",
+  "packHistoryStopAsk": "Parar este link? Ninguém poderá abri-lo e o PDF será excluído do nosso servidor.",
+  "packHistoryClear": "Limpar pacotes concluídos",
+  "proofPackLinkOneHour": "1 hora",
+  "proofPackLinkOneDay": "24 horas",
+  "proofPackLinkThreeDays": "3 dias"
 }

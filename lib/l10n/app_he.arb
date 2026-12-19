@@ -4698,7 +4698,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "נעילה בסיסמה",
   "proofPackLockHelp": "קובץ ה-PDF ששומרים או שולחים יבקש את הסיסמה הזו לפני שייפתח. Vaultara לא שומרת את הסיסמה, ולכן מסרו אותה לקורא בדרך אחרת.",
-  "proofPackLockRule": "השתמשו ב-6 עד 32 אותיות, ספרות או סימנים. רווחים וסימני הגייה אינם מותרים.",
+  "proofPackLockRule": "השתמשו ב-10 עד 32 אותיות, ספרות או סימנים. רווחים וסימני הגייה אינם מותרים.",
   "proofPackLockedNote": "הקובץ ששומרים או שולחים יבקש את הסיסמה. התצוגה המקדימה הזו אינה נעולה.",
   "proofPackCheckTitle": "בדקו לפני השליחה",
   "proofPackCheckMissing": "{kind}: לא נמצא",
@@ -4715,5 +4715,15 @@
   "proofPackWatermarkPlain": "רק עבור בקשה זו, {date}",
   "proofPackSizeWarning": "הקובץ הזה גדול מ-{limit}. טפסי העלאה רבים דוחים קבצים גדולים כל כך. חזרו אחורה, הפעילו את אפשרות הקובץ הקטן יותר או השמיטו כמה תמונות, ואז צרו את החבילה שוב.",
   "proofPackLinkButton": "שליחה כקישור מאובטח",
-  "proofPackLinkHint": "הקישור פועל במשך 24 שעות. קובץ ה-PDF נשמר בשרת שלנו עד אז ולאחר מכן נמחק."
+  "proofPackLinkHint": "הקישור מפסיק לפעול אחרי הזמן שתבחרו. קובץ ה-PDF נשמר בשרת שלנו עד אז ונמחק לאחר מכן.",
+  "packHistoryTitle": "היסטוריית חבילות",
+  "packHistoryEmpty": "חבילות שיצרתם מופיעות כאן עם התאריך והרשומות שבהן. בטלפון הזה נשמרים רק שמות, לעולם לא ה-PDF.",
+  "packHistoryLinkActive": "הקישור פועל עד {date}",
+  "packHistoryLinkEnded": "הקישור הסתיים",
+  "packHistoryStopLink": "עצירת הקישור",
+  "packHistoryStopAsk": "לעצור את הקישור הזה? אף אחד לא יוכל לפתוח אותו, וקובץ ה-PDF יימחק מהשרת שלנו.",
+  "packHistoryClear": "ניקוי חבילות שהסתיימו",
+  "proofPackLinkOneHour": "שעה אחת",
+  "proofPackLinkOneDay": "24 שעות",
+  "proofPackLinkThreeDays": "3 ימים"
 }

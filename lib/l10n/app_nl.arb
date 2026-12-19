@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Vergrendelen met een wachtwoord",
   "proofPackLockHelp": "De pdf die je opslaat of verstuurt vraagt om dit wachtwoord voordat hij opent. Vaultara bewaart het wachtwoord niet, dus geef het op een andere manier aan de lezer.",
-  "proofPackLockRule": "Gebruik 6 tot 32 letters, cijfers of symbolen. Spaties en accenten zijn niet toegestaan.",
+  "proofPackLockRule": "Gebruik 10 tot 32 letters, cijfers of symbolen. Spaties en accenten zijn niet toegestaan.",
   "proofPackLockedNote": "Het bestand dat je opslaat of verstuurt vraagt om het wachtwoord. Deze voorvertoning is niet vergrendeld.",
   "proofPackCheckTitle": "Controleer voor je verstuurt",
   "proofPackCheckMissing": "{kind}: geen gevonden",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Alleen voor dit verzoek, {date}",
   "proofPackSizeWarning": "Dit bestand is groter dan {limit}. Veel uploadformulieren weigeren zulke grote bestanden. Ga terug, zet de optie kleiner bestand aan of laat enkele foto’s weg, en maak het pakket opnieuw.",
   "proofPackLinkButton": "Verzenden als beveiligde link",
-  "proofPackLinkHint": "De link werkt 24 uur. Je pdf wordt tot dan op onze server bewaard en daarna verwijderd."
+  "proofPackLinkHint": "De link werkt niet meer na de tijd die u kiest. Uw pdf wordt tot dan op onze server bewaard en daarna verwijderd.",
+  "packHistoryTitle": "Pakketgeschiedenis",
+  "packHistoryEmpty": "Pakketten die u maakt, staan hier met de datum en de records erin. Op deze telefoon worden alleen namen bewaard, nooit de pdf.",
+  "packHistoryLinkActive": "Link werkt tot {date}",
+  "packHistoryLinkEnded": "Link beëindigd",
+  "packHistoryStopLink": "Link stoppen",
+  "packHistoryStopAsk": "Deze link stoppen? Niemand kan hem dan nog openen en de pdf wordt van onze server verwijderd.",
+  "packHistoryClear": "Voltooide pakketten wissen",
+  "proofPackLinkOneHour": "1 uur",
+  "proofPackLinkOneDay": "24 uur",
+  "proofPackLinkThreeDays": "3 dagen"
 }

@@ -4711,7 +4711,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Lukitse salasanalla",
   "proofPackLockHelp": "Tallentamasi tai lähettämäsi PDF pyytää tätä salasanaa ennen avautumista. Vaultara ei säilytä salasanaa, joten anna se lukijalle toista kautta.",
-  "proofPackLockRule": "Käytä 6–32 kirjainta, numeroa tai merkkiä. Välilyöntejä ja aksentteja ei sallita.",
+  "proofPackLockRule": "Käytä 10–32 kirjainta, numeroa tai merkkiä. Välilyöntejä ja aksentteja ei sallita.",
   "proofPackLockedNote": "Tallentamasi tai lähettämäsi tiedosto pyytää salasanaa. Tämä esikatselu ei ole lukittu.",
   "proofPackCheckTitle": "Tarkista ennen lähettämistä",
   "proofPackCheckMissing": "{kind}: ei löytynyt",
@@ -4728,5 +4728,15 @@
   "proofPackWatermarkPlain": "Vain tätä pyyntöä varten, {date}",
   "proofPackSizeWarning": "Tämä tiedosto on suurempi kuin {limit}. Monet lähetyslomakkeet hylkäävät näin suuret tiedostot. Palaa takaisin, ota käyttöön pienemmän tiedoston valinta tai jätä joitakin kuvia pois ja luo paketti uudelleen.",
   "proofPackLinkButton": "Lähetä suojattuna linkkinä",
-  "proofPackLinkHint": "Linkki toimii 24 tuntia. PDF-tiedostosi säilytetään palvelimellamme siihen asti ja poistetaan sen jälkeen."
+  "proofPackLinkHint": "Linkki lakkaa toimimasta valitsemasi ajan jälkeen. PDF säilytetään palvelimellamme siihen asti ja poistetaan sitten.",
+  "packHistoryTitle": "Pakettien historia",
+  "packHistoryEmpty": "Luomasi paketit näkyvät tässä päivämäärän ja niiden sisältämien tietueiden kanssa. Tähän puhelimeen tallennetaan vain nimet, ei koskaan PDF-tiedostoa.",
+  "packHistoryLinkActive": "Linkki toimii {date} asti",
+  "packHistoryLinkEnded": "Linkki on päättynyt",
+  "packHistoryStopLink": "Pysäytä linkki",
+  "packHistoryStopAsk": "Pysäytetäänkö tämä linkki? Kukaan ei voi enää avata sitä, ja PDF poistetaan palvelimeltamme.",
+  "packHistoryClear": "Tyhjennä valmiit paketit",
+  "proofPackLinkOneHour": "1 tunti",
+  "proofPackLinkOneDay": "24 tuntia",
+  "proofPackLinkThreeDays": "3 päivää"
 }

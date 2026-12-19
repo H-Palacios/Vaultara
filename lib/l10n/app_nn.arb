@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Lås med passord",
   "proofPackLockHelp": "PDF-en du lagrar eller sender bed om dette passordet før han vert opna. Vaultara lagrar ikkje passordet, så gi det til mottakaren på ein annan måte.",
-  "proofPackLockRule": "Bruk 6 til 32 bokstavar, tal eller symbol. Mellomrom og aksentar er ikkje tillatne.",
+  "proofPackLockRule": "Bruk 10 til 32 bokstavar, tal eller symbol. Mellomrom og aksentar er ikkje tillatne.",
   "proofPackLockedNote": "Fila du lagrar eller sender bed om passordet. Denne førehandsvisinga er ikkje låst.",
   "proofPackCheckTitle": "Sjekk før du sender",
   "proofPackCheckMissing": "{kind}: ingen funne",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Berre for denne førespurnaden, {date}",
   "proofPackSizeWarning": "Denne fila er større enn {limit}. Mange opplastingsskjema avviser så store filer. Gå tilbake, slå på alternativet mindre fil eller ta ut nokre bilete, og lag pakken på nytt.",
   "proofPackLinkButton": "Send som trygg lenkje",
-  "proofPackLinkHint": "Lenkja verkar i 24 timar. PDF-en din blir oppbevart på tenaren vår til då og sletta etterpå."
+  "proofPackLinkHint": "Lenkja sluttar å fungere etter tida du vel. PDF-en din blir oppbevart på tenaren vår fram til då og blir deretter sletta.",
+  "packHistoryTitle": "Pakkehistorikk",
+  "packHistoryEmpty": "Pakkar du lagar, blir viste her med datoen og postane dei inneheld. Berre namn blir lagra på denne telefonen, aldri PDF-en.",
+  "packHistoryLinkActive": "Lenkja fungerer til {date}",
+  "packHistoryLinkEnded": "Lenkja er utløpt",
+  "packHistoryStopLink": "Stopp lenkja",
+  "packHistoryStopAsk": "Vil du stoppe denne lenkja? Ingen kan opne henne lenger, og PDF-en blir sletta frå tenaren vår.",
+  "packHistoryClear": "Fjern ferdige pakkar",
+  "proofPackLinkOneHour": "1 time",
+  "proofPackLinkOneDay": "24 timar",
+  "proofPackLinkThreeDays": "3 dagar"
 }

@@ -4698,7 +4698,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Kunci dengan kata sandi",
   "proofPackLockHelp": "PDF yang kamu simpan atau kirim meminta kata sandi ini sebelum terbuka. Vaultara tidak menyimpan kata sandi, jadi berikan kepada pembaca dengan cara lain.",
-  "proofPackLockRule": "Gunakan 6 sampai 32 huruf, angka, atau simbol. Spasi dan aksen tidak diperbolehkan.",
+  "proofPackLockRule": "Gunakan 10 sampai 32 huruf, angka, atau simbol. Spasi dan aksen tidak diperbolehkan.",
   "proofPackLockedNote": "File yang kamu simpan atau kirim meminta kata sandi. Pratinjau ini tidak terkunci.",
   "proofPackCheckTitle": "Periksa sebelum mengirim",
   "proofPackCheckMissing": "{kind}: tidak ditemukan",
@@ -4715,5 +4715,15 @@
   "proofPackWatermarkPlain": "Hanya untuk permintaan ini, {date}",
   "proofPackSizeWarning": "File ini lebih besar dari {limit}. Banyak formulir unggah menolak file sebesar ini. Kembali, aktifkan opsi file lebih kecil atau tinggalkan beberapa foto, lalu buat paket lagi.",
   "proofPackLinkButton": "Kirim sebagai tautan aman",
-  "proofPackLinkHint": "Tautan berfungsi selama 24 jam. PDF Anda disimpan di server kami sampai saat itu lalu dihapus."
+  "proofPackLinkHint": "Tautan berhenti berfungsi setelah waktu yang Anda pilih. PDF Anda disimpan di server kami hingga saat itu, lalu dihapus.",
+  "packHistoryTitle": "Riwayat paket",
+  "packHistoryEmpty": "Paket yang Anda buat tercantum di sini beserta tanggal dan catatan di dalamnya. Hanya nama yang disimpan di ponsel ini, tidak pernah PDF-nya.",
+  "packHistoryLinkActive": "Tautan berlaku hingga {date}",
+  "packHistoryLinkEnded": "Tautan berakhir",
+  "packHistoryStopLink": "Hentikan tautan",
+  "packHistoryStopAsk": "Hentikan tautan ini? Tidak ada yang bisa membukanya lagi, dan PDF akan dihapus dari server kami.",
+  "packHistoryClear": "Hapus paket yang selesai",
+  "proofPackLinkOneHour": "1 jam",
+  "proofPackLinkOneDay": "24 jam",
+  "proofPackLinkThreeDays": "3 hari"
 }

@@ -4693,7 +4693,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Kunci dengan kata laluan",
   "proofPackLockHelp": "PDF yang anda simpan atau hantar meminta kata laluan ini sebelum dibuka. Vaultara tidak menyimpan kata laluan, jadi berikan kepada pembaca dengan cara lain.",
-  "proofPackLockRule": "Gunakan 6 hingga 32 huruf, nombor atau simbol. Ruang kosong dan tanda aksen tidak dibenarkan.",
+  "proofPackLockRule": "Gunakan 10 hingga 32 huruf, nombor atau simbol. Ruang kosong dan tanda aksen tidak dibenarkan.",
   "proofPackLockedNote": "Fail yang anda simpan atau hantar meminta kata laluan. Pratonton ini tidak dikunci.",
   "proofPackCheckTitle": "Semak sebelum menghantar",
   "proofPackCheckMissing": "{kind}: tiada ditemui",
@@ -4710,5 +4710,15 @@
   "proofPackWatermarkPlain": "Hanya untuk permintaan ini, {date}",
   "proofPackSizeWarning": "Fail ini lebih besar daripada {limit}. Banyak borang muat naik menolak fail sebesar ini. Kembali, hidupkan pilihan fail lebih kecil atau tinggalkan beberapa foto, kemudian cipta pek semula.",
   "proofPackLinkButton": "Hantar sebagai pautan selamat",
-  "proofPackLinkHint": "Pautan berfungsi selama 24 jam. PDF anda disimpan di pelayan kami sehingga masa itu dan kemudian dipadam."
+  "proofPackLinkHint": "Pautan berhenti berfungsi selepas masa yang anda pilih. PDF anda disimpan pada pelayan kami sehingga ketika itu dan kemudian dipadamkan.",
+  "packHistoryTitle": "Sejarah pek",
+  "packHistoryEmpty": "Pek yang anda cipta disenaraikan di sini bersama tarikh dan rekod di dalamnya. Hanya nama disimpan pada telefon ini, tidak sekali-kali PDF.",
+  "packHistoryLinkActive": "Pautan berfungsi hingga {date}",
+  "packHistoryLinkEnded": "Pautan telah tamat",
+  "packHistoryStopLink": "Hentikan pautan",
+  "packHistoryStopAsk": "Hentikan pautan ini? Tiada sesiapa dapat membukanya lagi dan PDF akan dipadamkan daripada pelayan kami.",
+  "packHistoryClear": "Kosongkan pek yang selesai",
+  "proofPackLinkOneHour": "1 jam",
+  "proofPackLinkOneDay": "24 jam",
+  "proofPackLinkThreeDays": "3 hari"
 }

@@ -4724,7 +4724,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Lås med en adgangskode",
   "proofPackLockHelp": "Den PDF, du gemmer eller sender, beder om denne adgangskode, før den åbner. Vaultara gemmer ikke adgangskoden, så giv den til modtageren på en anden måde.",
-  "proofPackLockRule": "Brug 6 til 32 bogstaver, tal eller symboler. Mellemrum og accenter er ikke tilladt.",
+  "proofPackLockRule": "Brug 10 til 32 bogstaver, tal eller symboler. Mellemrum og accenter er ikke tilladt.",
   "proofPackLockedNote": "Filen, du gemmer eller sender, beder om adgangskoden. Denne forhåndsvisning er ikke låst.",
   "proofPackCheckTitle": "Tjek før du sender",
   "proofPackCheckMissing": "{kind}: ingen fundet",
@@ -4741,5 +4741,15 @@
   "proofPackWatermarkPlain": "Kun til denne anmodning, {date}",
   "proofPackSizeWarning": "Denne fil er større end {limit}. Mange uploadformularer afviser så store filer. Gå tilbage, slå indstillingen mindre fil til eller udelad nogle billeder, og opret pakken igen.",
   "proofPackLinkButton": "Send som sikkert link",
-  "proofPackLinkHint": "Linket virker i 24 timer. Din PDF opbevares på vores server indtil da og slettes bagefter."
+  "proofPackLinkHint": "Linket holder op med at virke efter den tid, du vælger. Din PDF opbevares på vores server indtil da og slettes derefter.",
+  "packHistoryTitle": "Pakkehistorik",
+  "packHistoryEmpty": "Pakker, du opretter, vises her med datoen og de poster, de indeholder. Kun navne gemmes på denne telefon, aldrig PDF’en.",
+  "packHistoryLinkActive": "Linket virker indtil {date}",
+  "packHistoryLinkEnded": "Linket er udløbet",
+  "packHistoryStopLink": "Stop linket",
+  "packHistoryStopAsk": "Vil du stoppe dette link? Ingen kan åbne det mere, og PDF’en slettes fra vores server.",
+  "packHistoryClear": "Ryd afsluttede pakker",
+  "proofPackLinkOneHour": "1 time",
+  "proofPackLinkOneDay": "24 timer",
+  "proofPackLinkThreeDays": "3 dage"
 }

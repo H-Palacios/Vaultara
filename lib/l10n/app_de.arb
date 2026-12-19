@@ -4724,7 +4724,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Mit einem Passwort sperren",
   "proofPackLockHelp": "Die PDF, die du speicherst oder sendest, fragt dieses Passwort ab, bevor sie sich öffnet. Vaultara speichert das Passwort nicht, gib es dem Empfänger also auf anderem Weg weiter.",
-  "proofPackLockRule": "Verwende 6 bis 32 Buchstaben, Ziffern oder Symbole. Leerzeichen und Akzente sind nicht erlaubt.",
+  "proofPackLockRule": "Verwende 10 bis 32 Buchstaben, Ziffern oder Symbole. Leerzeichen und Akzente sind nicht erlaubt.",
   "proofPackLockedNote": "Die Datei, die du speicherst oder sendest, fragt nach dem Passwort. Diese Vorschau ist nicht gesperrt.",
   "proofPackCheckTitle": "Vor dem Senden prüfen",
   "proofPackCheckMissing": "{kind}: keines gefunden",
@@ -4741,5 +4741,15 @@
   "proofPackWatermarkPlain": "Nur für diese Anfrage, {date}",
   "proofPackSizeWarning": "Diese Datei ist größer als {limit}. Viele Upload-Formulare lehnen so große Dateien ab. Gehen Sie zurück, schalten Sie die Option kleinere Datei ein oder lassen Sie einige Fotos weg, und erstellen Sie das Paket erneut.",
   "proofPackLinkButton": "Als sicheren Link senden",
-  "proofPackLinkHint": "Der Link funktioniert 24 Stunden. Ihr PDF wird bis dahin auf unserem Server gespeichert und danach gelöscht."
+  "proofPackLinkHint": "Der Link funktioniert nach der von Ihnen gewählten Zeit nicht mehr. Ihre PDF wird bis dahin auf unserem Server gespeichert und danach gelöscht.",
+  "packHistoryTitle": "Paketverlauf",
+  "packHistoryEmpty": "Pakete, die Sie erstellen, werden hier mit Datum und den enthaltenen Einträgen aufgelistet. Auf diesem Telefon werden nur Namen gespeichert, nie die PDF.",
+  "packHistoryLinkActive": "Link funktioniert bis {date}",
+  "packHistoryLinkEnded": "Link beendet",
+  "packHistoryStopLink": "Link beenden",
+  "packHistoryStopAsk": "Diesen Link beenden? Niemand kann ihn mehr öffnen, und die PDF wird von unserem Server gelöscht.",
+  "packHistoryClear": "Abgeschlossene Pakete entfernen",
+  "proofPackLinkOneHour": "1 Stunde",
+  "proofPackLinkOneDay": "24 Stunden",
+  "proofPackLinkThreeDays": "3 Tage"
 }

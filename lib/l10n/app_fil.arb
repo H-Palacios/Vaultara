@@ -4705,7 +4705,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "I-lock gamit ang password",
   "proofPackLockHelp": "Hihingin ng PDF na sine-save o ipinapadala mo ang password na ito bago bumukas. Hindi iniimbak ng Vaultara ang password, kaya ibigay ito sa magbabasa sa ibang paraan.",
-  "proofPackLockRule": "Gumamit ng 6 hanggang 32 titik, numero o simbolo. Hindi pinapayagan ang mga espasyo at accent.",
+  "proofPackLockRule": "Gumamit ng 10 hanggang 32 titik, numero o simbolo. Hindi pinapayagan ang mga espasyo at accent.",
   "proofPackLockedNote": "Hihingin ng file na sine-save o ipinapadala mo ang password. Hindi naka-lock ang preview na ito.",
   "proofPackCheckTitle": "Suriin bago ipadala",
   "proofPackCheckMissing": "{kind}: walang nahanap",
@@ -4722,5 +4722,15 @@
   "proofPackWatermarkPlain": "Para lang sa kahilingang ito, {date}",
   "proofPackSizeWarning": "Mas malaki ang file na ito kaysa sa {limit}. Maraming upload form ang tumatanggi sa ganito kalaking file. Bumalik, i-on ang opsyong mas maliit na file o huwag isama ang ilang larawan, pagkatapos ay gawin muli ang pack.",
   "proofPackLinkButton": "Ipadala bilang secure na link",
-  "proofPackLinkHint": "Gumagana ang link sa loob ng 24 oras. Itinatago ang iyong PDF sa aming server hanggang noon at buburahin pagkatapos."
+  "proofPackLinkHint": "Titigil sa paggana ang link pagkatapos ng oras na pipiliin mo. Itatago ang iyong PDF sa aming server hanggang noon at buburahin pagkatapos.",
+  "packHistoryTitle": "Kasaysayan ng pakete",
+  "packHistoryEmpty": "Ang mga paketeng ginagawa mo ay nakalista rito kasama ang petsa at ang mga rekord sa loob nito. Mga pangalan lang ang itinatago sa teleponong ito, hindi kailanman ang PDF.",
+  "packHistoryLinkActive": "Gumagana ang link hanggang {date}",
+  "packHistoryLinkEnded": "Tapos na ang link",
+  "packHistoryStopLink": "Ihinto ang link",
+  "packHistoryStopAsk": "Ihihinto ang link na ito? Walang makakabukas nito at made-delete ang PDF sa aming server.",
+  "packHistoryClear": "I-clear ang mga natapos na pakete",
+  "proofPackLinkOneHour": "1 oras",
+  "proofPackLinkOneDay": "24 oras",
+  "proofPackLinkThreeDays": "3 araw"
 }

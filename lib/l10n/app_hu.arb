@@ -4711,7 +4711,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Zárolás jelszóval",
   "proofPackLockHelp": "A mentett vagy elküldött PDF megnyitás előtt ezt a jelszót kéri. A Vaultara nem őrzi meg a jelszót, ezért más módon add át az olvasónak.",
-  "proofPackLockRule": "Használj 6–32 betűt, számot vagy jelet. Szóköz és ékezet nem megengedett.",
+  "proofPackLockRule": "Használj 10–32 betűt, számot vagy jelet. Szóköz és ékezet nem megengedett.",
   "proofPackLockedNote": "A mentett vagy elküldött fájl kéri a jelszót. Ez az előnézet nincs zárolva.",
   "proofPackCheckTitle": "Ellenőrzés küldés előtt",
   "proofPackCheckMissing": "{kind}: nem található",
@@ -4728,5 +4728,15 @@
   "proofPackWatermarkPlain": "Csak ehhez a kéréshez, {date}",
   "proofPackSizeWarning": "Ez a fájl nagyobb, mint {limit}. Sok feltöltési űrlap elutasítja az ilyen nagy fájlokat. Lépjen vissza, kapcsolja be a kisebb fájl lehetőséget, vagy hagyjon ki néhány fotót, majd hozza létre újra a csomagot.",
   "proofPackLinkButton": "Küldés biztonságos hivatkozásként",
-  "proofPackLinkHint": "A hivatkozás 24 órán át működik. A PDF addig a szerverünkön marad, utána törlődik."
+  "proofPackLinkHint": "A hivatkozás a választott idő után megszűnik működni. A PDF addig a szerverünkön marad, utána törlődik.",
+  "packHistoryTitle": "Csomagelőzmények",
+  "packHistoryEmpty": "A létrehozott csomagok itt jelennek meg a dátummal és a bennük lévő rekordokkal. Ezen a telefonon csak a nevek maradnak meg, a PDF soha.",
+  "packHistoryLinkActive": "A hivatkozás eddig működik: {date}",
+  "packHistoryLinkEnded": "A hivatkozás lejárt",
+  "packHistoryStopLink": "Hivatkozás leállítása",
+  "packHistoryStopAsk": "Leállítja ezt a hivatkozást? Senki nem tudja majd megnyitni, és a PDF törlődik a szerverünkről.",
+  "packHistoryClear": "Befejezett csomagok törlése",
+  "proofPackLinkOneHour": "1 óra",
+  "proofPackLinkOneDay": "24 óra",
+  "proofPackLinkThreeDays": "3 nap"
 }

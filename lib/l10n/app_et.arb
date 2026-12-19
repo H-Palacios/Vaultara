@@ -4858,7 +4858,7 @@
   "nameListSeparator": ", ",
   "proofPackLockTitle": "Lukusta parooliga",
   "proofPackLockHelp": "Salvestatav või saadetav PDF küsib enne avamist seda parooli. Vaultara ei salvesta parooli, seega anna see lugejale muud teed pidi.",
-  "proofPackLockRule": "Kasuta 6 kuni 32 tähte, numbrit või sümbolit. Tühikud ja diakriitikud pole lubatud.",
+  "proofPackLockRule": "Kasuta 10 kuni 32 tähte, numbrit või sümbolit. Tühikud ja diakriitikud pole lubatud.",
   "proofPackLockedNote": "Salvestatav või saadetav fail küsib parooli. See eelvaade ei ole lukus.",
   "proofPackCheckTitle": "Kontrolli enne saatmist",
   "proofPackCheckMissing": "{kind}: ei leitud",
@@ -4875,5 +4875,15 @@
   "proofPackWatermarkPlain": "Ainult selle taotluse jaoks, {date}",
   "proofPackSizeWarning": "See fail on suurem kui {limit}. Paljud üleslaadimisvormid ei võta nii suuri faile vastu. Minge tagasi, lülitage sisse väiksema faili valik või jätke mõned fotod välja ning looge pakett uuesti.",
   "proofPackLinkButton": "Saada turvalise lingina",
-  "proofPackLinkHint": "Link töötab 24 tundi. Teie PDF hoitakse selle ajani meie serveris ja kustutatakse seejärel."
+  "proofPackLinkHint": "Link lakkab töötamast pärast teie valitud aega. Teie PDF hoitakse meie serveris selle ajani ja kustutatakse seejärel.",
+  "packHistoryTitle": "Pakettide ajalugu",
+  "packHistoryEmpty": "Teie loodud paketid on siin loetletud koos kuupäeva ja neis olevate kirjetega. Selles telefonis hoitakse ainult nimesid, mitte kunagi PDF-i.",
+  "packHistoryLinkActive": "Link töötab kuni {date}",
+  "packHistoryLinkEnded": "Link on lõppenud",
+  "packHistoryStopLink": "Peata link",
+  "packHistoryStopAsk": "Kas peatada see link? Keegi ei saa seda enam avada ja PDF kustutatakse meie serverist.",
+  "packHistoryClear": "Tühjenda lõpetatud paketid",
+  "proofPackLinkOneHour": "1 tund",
+  "proofPackLinkOneDay": "24 tundi",
+  "proofPackLinkThreeDays": "3 päeva"
 }
