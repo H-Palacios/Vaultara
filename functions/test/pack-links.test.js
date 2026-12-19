@@ -38,8 +38,18 @@ assert.strictEqual(t.cleanName("  Visa   application \n for Mia "), "Visa applic
 assert.strictEqual(t.cleanName("x".repeat(100)).length, 60);
 assert.strictEqual(t.cleanName(null), "");
 
-// A link lives 24 hours and a missing or past time is expired.
-assert.strictEqual(t.LINK_HOURS, 24);
+// A link lives an hour, a day or three days, a day when nothing is asked, and
+// nothing else is accepted.
+assert.deepStrictEqual(t.ALLOWED_HOURS, [1, 24, 72]);
+assert.strictEqual(t.DEFAULT_HOURS, 24);
+assert.strictEqual(t.linkHours(undefined), 24);
+assert.strictEqual(t.linkHours(null), 24);
+for (const ok of [1, 24, 72]) assert.strictEqual(t.linkHours(ok), ok, `accepts ${ok}`);
+for (const bad of [0, -1, 2, 23, 25, 168, 720, 24.5, "24", "abc", "", NaN, Infinity, [], {}, true]) {
+  assert.strictEqual(t.linkHours(bad), null, `refuses ${JSON.stringify(bad)}`);
+}
+
+// A missing or past time is expired.
 assert.strictEqual(t.isExpired({ expiresAt: Date.now() + 1000 }, Date.now()), false);
 assert.strictEqual(t.isExpired({ expiresAt: Date.now() - 1 }, Date.now()), true);
 assert.strictEqual(t.isExpired({}, Date.now()), true);

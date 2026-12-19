@@ -1,5 +1,6 @@
 // Document pack links: a PDF the person made in the app, kept on our server
-// for 24 hours behind a link nobody can guess, then deleted. The app uploads
+// for an hour, a day or three days behind a link nobody can guess, then
+// deleted. The app uploads
 // the PDF to the person's own folder in Storage, then asks for the link here.
 // Opening the link (getPack) hands out a short-lived download address, and a
 // sweep removes what has expired. Links to single records are in index.js
@@ -16,7 +17,10 @@ const { isPaid } = require("./plans");
 const LINK_BASE = "https://vaultara-f49ab.web.app/pack/";
 const ALLOWED_ORIGINS = ["https://vaultara-f49ab.web.app", "https://vaultara-f49ab.firebaseapp.com"];
 const TOKEN_PATTERN = /^[A-Za-z0-9_-]{32}$/;
-const LINK_HOURS = 24;
+// How long a link works. The app offers these three and nothing else is
+// accepted, so a link can never be made to live for a long time.
+const ALLOWED_HOURS = [1, 24, 72];
+const DEFAULT_HOURS = 24;
 const MAX_BYTES = 10 * 1024 * 1024;
 const MAX_NAME = 60;
 const SIGNED_URL_TTL_MS = 15 * 60 * 1000;
@@ -31,6 +35,13 @@ function pathFor(uid, token) {
 
 function cleanName(value) {
   return String(value || "").replace(/\s+/g, " ").trim().slice(0, MAX_NAME);
+}
+
+// The hours asked for, DEFAULT_HOURS when the app sent none, or null when the
+// number is not one of the allowed ones.
+function linkHours(value) {
+  if (value === undefined || value === null) return DEFAULT_HOURS;
+  return typeof value === "number" && ALLOWED_HOURS.includes(value) ? value : null;
 }
 
 function millis(value) {
@@ -61,6 +72,8 @@ exports.createPackLink = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstanc
   const token = String(request.data?.token || "");
   if (!TOKEN_PATTERN.test(token)) throw new HttpsError("invalid-argument", "Invalid link.");
   const name = cleanName(request.data?.name);
+  const hours = linkHours(request.data?.hours);
+  if (hours === null) throw new HttpsError("invalid-argument", "Invalid time.");
 
   if (!(await consumeRateLimit(`pack:${uid}`, 20, 60 * 60 * 1000))) {
     throw new HttpsError("resource-exhausted", "Too many links.");
@@ -81,7 +94,7 @@ exports.createPackLink = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstanc
   }
 
   const now = Date.now();
-  const expiresAtMs = now + LINK_HOURS * 60 * 60 * 1000;
+  const expiresAtMs = now + hours * 60 * 60 * 1000;
   try {
     await db.collection("packShares").doc(token).create({
       uid,
@@ -172,7 +185,7 @@ exports.revokePackLink = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstanc
   return { revoked: true };
 });
 
-exports.sweepPackLinks = onSchedule({ schedule: "every 2 hours", timeoutSeconds: 300, maxInstances: 1 }, async () => {
+exports.sweepPackLinks = onSchedule({ schedule: "every 60 minutes", timeoutSeconds: 300, maxInstances: 1 }, async () => {
   const snap = await admin
     .firestore()
     .collection("packShares")
@@ -183,4 +196,4 @@ exports.sweepPackLinks = onSchedule({ schedule: "every 2 hours", timeoutSeconds:
   if (snap.size) logger.info("sweepPackLinks removed", { count: snap.size });
 });
 
-exports._test = { pathFor, cleanName, isExpired, TOKEN_PATTERN, LINK_HOURS, MAX_BYTES };
+exports._test = { pathFor, cleanName, isExpired, linkHours, TOKEN_PATTERN, ALLOWED_HOURS, DEFAULT_HOURS, MAX_BYTES };
