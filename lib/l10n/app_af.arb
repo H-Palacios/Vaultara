@@ -4739,5 +4739,7 @@
   "proofPackCheckPassportNote": "Baie lande vra 'n paspoort wat 6 maande of langer geldig is. Kontroleer die reël vir waarheen jy gaan.",
   "proofPackPurposeMedical": "Mediese",
   "proofPackPurposeBoarding": "Troeteldierlosies",
-  "proofPackPurposeExpiring": "Verval binnekort"
+  "proofPackPurposeExpiring": "Verval binnekort",
+  "proofPackCheckTripPassport": "{record} moet geldig wees tot {date} vir {trip}",
+  "proofPackCheckNoScan": "Rekords sonder foto of skandering: {count}"
 }

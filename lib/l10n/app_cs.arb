@@ -4732,5 +4732,7 @@
   "proofPackCheckPassportNote": "Mnoho zemí vyžaduje pas platný 6 měsíců nebo déle. Zjistěte si pravidlo pro zemi, kam cestujete.",
   "proofPackPurposeMedical": "Zdravotní",
   "proofPackPurposeBoarding": "Hotel pro zvířata",
-  "proofPackPurposeExpiring": "Brzy vyprší"
+  "proofPackPurposeExpiring": "Brzy vyprší",
+  "proofPackCheckTripPassport": "{record} musí platit do {date} pro cestu {trip}",
+  "proofPackCheckNoScan": "Záznamy bez fotky nebo skenu: {count}"
 }

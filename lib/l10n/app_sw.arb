@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Nchi nyingi zinahitaji pasipoti inayotumika kwa miezi 6 au zaidi. Angalia sheria ya mahali unapokwenda.",
   "proofPackPurposeMedical": "Matibabu",
   "proofPackPurposeBoarding": "Malazi ya wanyama kipenzi",
-  "proofPackPurposeExpiring": "Inaisha hivi karibuni"
+  "proofPackPurposeExpiring": "Inaisha hivi karibuni",
+  "proofPackCheckTripPassport": "{record} lazima iwe halali hadi {date} kwa {trip}",
+  "proofPackCheckNoScan": "Rekodi zisizo na picha au skani: {count}"
 }

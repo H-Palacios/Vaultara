@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Көп елдер 6 ай не одан ұзақ жарамды төлқұжатты талап етеді. Баратын елдің ережесін тексеріңіз.",
   "proofPackPurposeMedical": "Медициналық",
   "proofPackPurposeBoarding": "Үй жануарларын қонақтату",
-  "proofPackPurposeExpiring": "Жақында мерзімі бітеді"
+  "proofPackPurposeExpiring": "Жақында мерзімі бітеді",
+  "proofPackCheckTripPassport": "{record} {trip} үшін {date} күніне дейін жарамды болуы керек",
+  "proofPackCheckNoScan": "Фотосы немесе скані жоқ жазбалар: {count}"
 }

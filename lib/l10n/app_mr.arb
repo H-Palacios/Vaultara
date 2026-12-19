@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "अनेक देश 6 महिने किंवा अधिक वैध असलेला पासपोर्ट मागतात. तुम्ही जात असलेल्या ठिकाणचा नियम तपासा.",
   "proofPackPurposeMedical": "वैद्यकीय",
   "proofPackPurposeBoarding": "पाळीव प्राणी बोर्डिंग",
-  "proofPackPurposeExpiring": "लवकरच संपत आहे"
+  "proofPackPurposeExpiring": "लवकरच संपत आहे",
+  "proofPackCheckTripPassport": "{trip} साठी {record} {date} पर्यंत वैध असणे आवश्यक आहे",
+  "proofPackCheckNoScan": "फोटो किंवा स्कॅन नसलेल्या नोंदी: {count}"
 }

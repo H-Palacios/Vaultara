@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "多くの国では、有効期間が6か月以上残っているパスポートが求められます。渡航先の規則を確認してください。",
   "proofPackPurposeMedical": "医療",
   "proofPackPurposeBoarding": "ペットの預かり",
-  "proofPackPurposeExpiring": "まもなく期限切れ"
+  "proofPackPurposeExpiring": "まもなく期限切れ",
+  "proofPackCheckTripPassport": "{trip}のため、{record}は{date}まで有効である必要があります",
+  "proofPackCheckNoScan": "写真またはスキャンのない記録：{count}"
 }

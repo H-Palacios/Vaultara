@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "کئی ممالک 6 ماہ یا زیادہ مدت کے لیے درست پاسپورٹ مانگتے ہیں۔ جہاں جا رہے ہیں وہاں کا اصول جانچ لیں۔",
   "proofPackPurposeMedical": "طبی",
   "proofPackPurposeBoarding": "پالتو جانوروں کی بورڈنگ",
-  "proofPackPurposeExpiring": "جلد ختم ہونے والے"
+  "proofPackPurposeExpiring": "جلد ختم ہونے والے",
+  "proofPackCheckTripPassport": "{trip} کے لیے {record} کو {date} تک درست ہونا چاہیے",
+  "proofPackCheckNoScan": "بغیر تصویر یا اسکین کے ریکارڈ: {count}"
 }

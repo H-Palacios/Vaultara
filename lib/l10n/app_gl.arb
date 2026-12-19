@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "Moitos países piden un pasaporte válido durante 6 meses ou máis. Consulta a norma do lugar ao que vas.",
   "proofPackPurposeMedical": "Médico",
   "proofPackPurposeBoarding": "Aloxamento de mascotas",
-  "proofPackPurposeExpiring": "Caduca pronto"
+  "proofPackPurposeExpiring": "Caduca pronto",
+  "proofPackCheckTripPassport": "{record} debe ser válido ata o {date} para {trip}",
+  "proofPackCheckNoScan": "Rexistros sen foto nin escaneado: {count}"
 }

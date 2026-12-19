@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "ઘણા દેશો 6 મહિના કે તેથી વધુ માન્ય પાસપોર્ટ માંગે છે. તમે જ્યાં જઈ રહ્યા છો ત્યાંનો નિયમ તપાસો.",
   "proofPackPurposeMedical": "તબીબી",
   "proofPackPurposeBoarding": "પાલતુ બોર્ડિંગ",
-  "proofPackPurposeExpiring": "જલદી સમાપ્ત થશે"
+  "proofPackPurposeExpiring": "જલદી સમાપ્ત થશે",
+  "proofPackCheckTripPassport": "{trip} માટે {record} {date} સુધી માન્ય હોવું જોઈએ",
+  "proofPackCheckNoScan": "ફોટો અથવા સ્કેન વગરના રેકોર્ડ: {count}"
 }

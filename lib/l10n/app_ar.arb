@@ -4739,5 +4739,7 @@
   "proofPackCheckPassportNote": "تطلب دول كثيرة جواز سفر صالحًا لمدة 6 أشهر أو أكثر. تحقق من القاعدة في البلد الذي ستسافر إليه.",
   "proofPackPurposeMedical": "طبي",
   "proofPackPurposeBoarding": "إيواء الحيوانات الأليفة",
-  "proofPackPurposeExpiring": "تنتهي قريبًا"
+  "proofPackPurposeExpiring": "تنتهي قريبًا",
+  "proofPackCheckTripPassport": "يجب أن يكون {record} صالحًا حتى {date} لرحلة {trip}",
+  "proofPackCheckNoScan": "السجلات بلا صورة أو مسح ضوئي: {count}"
 }

@@ -4706,5 +4706,7 @@
   "proofPackCheckPassportNote": "Mörg lönd krefjast vegabréfs sem gildir í 6 mánuði eða lengur. Athugaðu reglur áfangastaðarins.",
   "proofPackPurposeMedical": "Læknisfræðilegt",
   "proofPackPurposeBoarding": "Gæludýravistun",
-  "proofPackPurposeExpiring": "Rennur bráðum út"
+  "proofPackPurposeExpiring": "Rennur bráðum út",
+  "proofPackCheckTripPassport": "{record} þarf að gilda til {date} fyrir {trip}",
+  "proofPackCheckNoScan": "Skrár án myndar eða skönnunar: {count}"
 }

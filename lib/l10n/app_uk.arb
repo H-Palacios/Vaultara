@@ -4718,5 +4718,7 @@
   "proofPackCheckPassportNote": "Багато країн вимагають паспорт, дійсний 6 місяців або довше. Перевірте правило країни, до якої їдете.",
   "proofPackPurposeMedical": "Медичні",
   "proofPackPurposeBoarding": "Догляд за улюбленцем",
-  "proofPackPurposeExpiring": "Скоро спливає"
+  "proofPackPurposeExpiring": "Скоро спливає",
+  "proofPackCheckTripPassport": "{record} має діяти до {date} для {trip}",
+  "proofPackCheckNoScan": "Записи без фото або скану: {count}"
 }

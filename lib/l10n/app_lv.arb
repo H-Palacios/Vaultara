@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Daudzas valstis pieprasa pasi, kas derīga 6 mēnešus vai ilgāk. Pārbaudiet noteikumu galamērķī.",
   "proofPackPurposeMedical": "Medicīniski",
   "proofPackPurposeBoarding": "Dzīvnieku viesnīca",
-  "proofPackPurposeExpiring": "Drīz beigsies"
+  "proofPackPurposeExpiring": "Drīz beigsies",
+  "proofPackCheckTripPassport": "{record} jābūt derīgam līdz {date} braucienam {trip}",
+  "proofPackCheckNoScan": "Ieraksti bez fotoattēla vai skenējuma: {count}"
 }

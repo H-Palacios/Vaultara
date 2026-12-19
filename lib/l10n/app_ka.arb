@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "ბევრ ქვეყანას სჭირდება პასპორტი, რომელიც 6 თვე ან მეტი ვადით მოქმედებს. შეამოწმეთ დანიშნულების ადგილის წესი.",
   "proofPackPurposeMedical": "სამედიცინო",
   "proofPackPurposeBoarding": "შინაური ცხოველის სასტუმრო",
-  "proofPackPurposeExpiring": "მალე იწურება"
+  "proofPackPurposeExpiring": "მალე იწურება",
+  "proofPackCheckTripPassport": "{record} უნდა მოქმედებდეს {date}-მდე {trip}-ისთვის",
+  "proofPackCheckNoScan": "ჩანაწერები ფოტოს ან სკანის გარეშე: {count}"
 }

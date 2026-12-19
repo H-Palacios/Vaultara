@@ -4732,5 +4732,7 @@
   "proofPackCheckPassportNote": "অনেক দেশ ৬ মাস বা তার বেশি মেয়াদের পাসপোর্ট চায়। আপনি যেখানে যাচ্ছেন সেখানকার নিয়ম দেখে নিন।",
   "proofPackPurposeMedical": "চিকিৎসা",
   "proofPackPurposeBoarding": "পোষা প্রাণীর বোর্ডিং",
-  "proofPackPurposeExpiring": "শীঘ্রই মেয়াদ শেষ"
+  "proofPackPurposeExpiring": "শীঘ্রই মেয়াদ শেষ",
+  "proofPackCheckTripPassport": "{trip}-এর জন্য {record} {date} পর্যন্ত বৈধ থাকতে হবে",
+  "proofPackCheckNoScan": "ছবি বা স্ক্যান ছাড়া রেকর্ড: {count}"
 }

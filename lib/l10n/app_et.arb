@@ -4866,5 +4866,7 @@
   "proofPackCheckPassportNote": "Paljud riigid nõuavad passi, mis kehtib vähemalt 6 kuud. Kontrolli reeglit sihtkohas.",
   "proofPackPurposeMedical": "Meditsiin",
   "proofPackPurposeBoarding": "Lemmiklooma hoiupaik",
-  "proofPackPurposeExpiring": "Aegub peagi"
+  "proofPackPurposeExpiring": "Aegub peagi",
+  "proofPackCheckTripPassport": "{record} peab kehtima kuni {date} reisiks {trip}",
+  "proofPackCheckNoScan": "Kirjed ilma foto või skannita: {count}"
 }

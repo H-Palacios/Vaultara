@@ -4732,5 +4732,7 @@
   "proofPackCheckPassportNote": "Mange lande kræver et pas, der er gyldigt i 6 måneder eller mere. Tjek reglen for det sted, du rejser til.",
   "proofPackPurposeMedical": "Medicinsk",
   "proofPackPurposeBoarding": "Dyrepension",
-  "proofPackPurposeExpiring": "Udløber snart"
+  "proofPackPurposeExpiring": "Udløber snart",
+  "proofPackCheckTripPassport": "{record} skal være gyldig til {date} for {trip}",
+  "proofPackCheckNoScan": "Poster uden foto eller scanning: {count}"
 }

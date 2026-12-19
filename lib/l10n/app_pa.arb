@@ -4708,5 +4708,7 @@
   "proofPackCheckPassportNote": "ਕਈ ਦੇਸ਼ 6 ਮਹੀਨੇ ਜਾਂ ਵੱਧ ਵੈਧ ਪਾਸਪੋਰਟ ਮੰਗਦੇ ਹਨ। ਜਿੱਥੇ ਤੁਸੀਂ ਜਾ ਰਹੇ ਹੋ ਉਸ ਦਾ ਨਿਯਮ ਜਾਂਚੋ।",
   "proofPackPurposeMedical": "ਮੈਡੀਕਲ",
   "proofPackPurposeBoarding": "ਪਾਲਤੂ ਜਾਨਵਰ ਬੋਰਡਿੰਗ",
-  "proofPackPurposeExpiring": "ਜਲਦੀ ਖਤਮ ਹੋਣ ਵਾਲੇ"
+  "proofPackPurposeExpiring": "ਜਲਦੀ ਖਤਮ ਹੋਣ ਵਾਲੇ",
+  "proofPackCheckTripPassport": "{trip} ਲਈ {record} {date} ਤੱਕ ਵੈਧ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
+  "proofPackCheckNoScan": "ਫੋਟੋ ਜਾਂ ਸਕੈਨ ਤੋਂ ਬਿਨਾਂ ਰਿਕਾਰਡ: {count}"
 }

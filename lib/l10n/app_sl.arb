@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Številne države zahtevajo potni list, veljaven 6 mesecev ali dlje. Preverite pravilo za cilj potovanja.",
   "proofPackPurposeMedical": "Zdravstveno",
   "proofPackPurposeBoarding": "Hotel za živali",
-  "proofPackPurposeExpiring": "Kmalu poteče"
+  "proofPackPurposeExpiring": "Kmalu poteče",
+  "proofPackCheckTripPassport": "{record} mora veljati do {date} za {trip}",
+  "proofPackCheckNoScan": "Zapisi brez fotografije ali skeniranja: {count}"
 }

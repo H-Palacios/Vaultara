@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Monet maat vaativat passin, joka on voimassa vähintään 6 kuukautta. Tarkista matkakohteen sääntö.",
   "proofPackPurposeMedical": "Lääketieteellinen",
   "proofPackPurposeBoarding": "Lemmikin hoitopaikka",
-  "proofPackPurposeExpiring": "Vanhenee pian"
+  "proofPackPurposeExpiring": "Vanhenee pian",
+  "proofPackCheckTripPassport": "{record} täytyy olla voimassa {date} asti matkalle {trip}",
+  "proofPackCheckNoScan": "Tietueet ilman kuvaa tai skannausta: {count}"
 }

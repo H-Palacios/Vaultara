@@ -4715,5 +4715,7 @@
   "proofPackCheckPassportNote": "Շատ երկրներ պահանջում են անձնագիր, որը վավեր է 6 ամիս կամ ավելի։ Ստուգեք այն երկրի կանոնը, ուր գնում եք։",
   "proofPackPurposeMedical": "Բժշկական",
   "proofPackPurposeBoarding": "Ընտանի կենդանու օթևան",
-  "proofPackPurposeExpiring": "Շուտով լրանում է"
+  "proofPackPurposeExpiring": "Շուտով լրանում է",
+  "proofPackCheckTripPassport": "{record}-ը պետք է վավեր լինի մինչև {date}՝ {trip}-ի համար",
+  "proofPackCheckNoScan": "Լուսանկարից կամ սկանից զուրկ գրառումներ՝ {count}"
 }

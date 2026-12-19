@@ -4715,5 +4715,7 @@
   "proofPackCheckPassportNote": "Herrialde askok gutxienez 6 hilabetez baliozkoa den pasaportea eskatzen dute. Egiaztatu zoazen lekuko araua.",
   "proofPackPurposeMedical": "Medikuntza",
   "proofPackPurposeBoarding": "Maskoten ostatua",
-  "proofPackPurposeExpiring": "Laster iraungiko da"
+  "proofPackPurposeExpiring": "Laster iraungiko da",
+  "proofPackCheckTripPassport": "{record} {date} arte baliozkoa izan behar da {trip} bidaiarako",
+  "proofPackCheckNoScan": "Argazkirik edo eskanerrik gabeko erregistroak: {count}"
 }

@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Олон улс 6 сар ба түүнээс дээш хугацаагаар хүчинтэй паспорт шаарддаг. Очих газрынхаа дүрмийг шалгана уу.",
   "proofPackPurposeMedical": "Эмнэлгийн",
   "proofPackPurposeBoarding": "Тэжээвэр амьтны буудал",
-  "proofPackPurposeExpiring": "Удахгүй дуусна"
+  "proofPackPurposeExpiring": "Удахгүй дуусна",
+  "proofPackCheckTripPassport": "{record} {trip}-д {date} хүртэл хүчинтэй байх ёстой",
+  "proofPackCheckNoScan": "Зураг эсвэл скангүй бүртгэлүүд: {count}"
 }

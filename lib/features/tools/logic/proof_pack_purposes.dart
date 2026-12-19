@@ -195,6 +195,20 @@ class ProofPackPurposes {
       ? <String>{}
       : idsFor(purpose, records, now: now);
 
+  /// The purpose whose records are exactly what is ticked, or null when the
+  /// ticks are a custom choice.
+  static PackPurpose? activeOf(
+    Iterable<TrackedItem> records,
+    Set<String> selected, {
+    DateTime? now,
+  }) {
+    final list = records.toList();
+    for (final p in available(list, now: now)) {
+      if (isActive(p, list, selected, now: now)) return p;
+    }
+    return null;
+  }
+
   static String label(AppLocalizations loc, PackPurpose purpose) {
     switch (purpose) {
       case PackPurpose.travel:

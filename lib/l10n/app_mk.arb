@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Многу земји бараат пасош валиден 6 или повеќе месеци. Проверете го правилото за местото каде одите.",
   "proofPackPurposeMedical": "Медицински",
   "proofPackPurposeBoarding": "Сместување на миленик",
-  "proofPackPurposeExpiring": "Наскоро истекува"
+  "proofPackPurposeExpiring": "Наскоро истекува",
+  "proofPackCheckTripPassport": "{record} мора да важи до {date} за {trip}",
+  "proofPackCheckNoScan": "Записи без фотографија или скенирање: {count}"
 }

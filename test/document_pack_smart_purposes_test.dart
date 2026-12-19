@@ -6,6 +6,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/models/person.dart';
+import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
@@ -18,6 +19,14 @@ import 'package:vaultara/l10n/app_localizations.dart';
 
 final AppLocalizations en = lookupAppLocalizations(const Locale('en'));
 final DateTime _today = DateTime(2026, 6, 15);
+
+// Every record has a scan, so the check says nothing about photos here.
+final RecordAttachment _scan = RecordAttachment(
+  id: 'a',
+  storagePath: 'x',
+  contentType: 'image/jpeg',
+  addedAt: DateTime(2026),
+);
 
 TrackedItem _rec(
   String id,
@@ -38,6 +47,7 @@ TrackedItem _rec(
   holderId: holderId,
   holderName: holderName,
   locked: locked,
+  attachments: <RecordAttachment>[_scan],
 );
 
 Set<String> _ids(PackPurpose p, List<TrackedItem> r) =>

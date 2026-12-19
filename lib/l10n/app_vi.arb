@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Nhiều quốc gia yêu cầu hộ chiếu còn hiệu lực từ 6 tháng trở lên. Hãy kiểm tra quy định của nơi bạn đến.",
   "proofPackPurposeMedical": "Y tế",
   "proofPackPurposeBoarding": "Gửi thú cưng",
-  "proofPackPurposeExpiring": "Sắp hết hạn"
+  "proofPackPurposeExpiring": "Sắp hết hạn",
+  "proofPackCheckTripPassport": "{record} phải còn hiệu lực đến {date} cho {trip}",
+  "proofPackCheckNoScan": "Mục không có ảnh hoặc bản quét: {count}"
 }

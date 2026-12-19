@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Muitos países exigem um passaporte válido por 6 meses ou mais. Confira a regra do destino.",
   "proofPackPurposeMedical": "Médico",
   "proofPackPurposeBoarding": "Hospedagem de animais",
-  "proofPackPurposeExpiring": "Vence em breve"
+  "proofPackPurposeExpiring": "Vence em breve",
+  "proofPackCheckTripPassport": "{record} tem de ser válido até {date} para {trip}",
+  "proofPackCheckNoScan": "Registos sem foto ou digitalização: {count}"
 }

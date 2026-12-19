@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Ọ̀pọ̀lọpọ̀ orílẹ̀-èdè ń béèrè fún ìwé àṣẹ ìrìnàjò tó wúlò fún oṣù mẹ́fà tàbí jù bẹ́ẹ̀ lọ. Ṣàyẹ̀wò òfin ibi tí ò ń lọ.",
   "proofPackPurposeMedical": "Ìṣègùn",
   "proofPackPurposeBoarding": "Ibùgbé ẹran ọ̀sìn",
-  "proofPackPurposeExpiring": "Yóò parí láìpẹ́"
+  "proofPackPurposeExpiring": "Yóò parí láìpẹ́",
+  "proofPackCheckTripPassport": "{record} gbọ́dọ̀ wúlò títí di {date} fún {trip}",
+  "proofPackCheckNoScan": "Àwọn àkọsílẹ̀ tí kò ní fọ́tò tàbí àyẹ̀wò: {count}"
 }

@@ -4706,5 +4706,7 @@
   "proofPackCheckPassportNote": "מדינות רבות דורשות דרכון בתוקף של 6 חודשים או יותר. בדקו את הכלל ביעד שלכם.",
   "proofPackPurposeMedical": "רפואי",
   "proofPackPurposeBoarding": "פנסיון לחיות מחמד",
-  "proofPackPurposeExpiring": "פג תוקף בקרוב"
+  "proofPackPurposeExpiring": "פג תוקף בקרוב",
+  "proofPackCheckTripPassport": "{record} חייב להיות בתוקף עד {date} עבור {trip}",
+  "proofPackCheckNoScan": "רשומות ללא תמונה או סריקה: {count}"
 }

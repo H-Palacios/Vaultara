@@ -4718,5 +4718,7 @@
   "proofPackCheckPassportNote": "หลายประเทศกำหนดให้หนังสือเดินทางมีอายุ 6 เดือนขึ้นไป ตรวจสอบกฎของที่ที่คุณจะไป",
   "proofPackPurposeMedical": "การแพทย์",
   "proofPackPurposeBoarding": "ที่พักสัตว์เลี้ยง",
-  "proofPackPurposeExpiring": "ใกล้หมดอายุ"
+  "proofPackPurposeExpiring": "ใกล้หมดอายุ",
+  "proofPackCheckTripPassport": "{record} ต้องมีผลถึง {date} สำหรับ {trip}",
+  "proofPackCheckNoScan": "รายการที่ไม่มีรูปถ่ายหรือการสแกน: {count}"
 }

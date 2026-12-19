@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "많은 나라에서 6개월 이상 유효한 여권을 요구합니다. 가려는 곳의 규정을 확인하세요.",
   "proofPackPurposeMedical": "의료",
   "proofPackPurposeBoarding": "반려동물 위탁",
-  "proofPackPurposeExpiring": "곧 만료"
+  "proofPackPurposeExpiring": "곧 만료",
+  "proofPackCheckTripPassport": "{trip}을(를) 위해 {record}은(는) {date}까지 유효해야 합니다",
+  "proofPackCheckNoScan": "사진이나 스캔이 없는 기록: {count}"
 }

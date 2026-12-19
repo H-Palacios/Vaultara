@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "Ko'p davlatlar 6 oy yoki undan uzoq amal qiladigan pasport talab qiladi. Boradigan joyingiz qoidasini tekshiring.",
   "proofPackPurposeMedical": "Tibbiy",
   "proofPackPurposeBoarding": "Uy hayvonlari mehmonxonasi",
-  "proofPackPurposeExpiring": "Tez orada tugaydi"
+  "proofPackPurposeExpiring": "Tez orada tugaydi",
+  "proofPackCheckTripPassport": "{record} {trip} uchun {date} gacha amal qilishi kerak",
+  "proofPackCheckNoScan": "Rasmi yoki skaneri yoʻq yozuvlar: {count}"
 }

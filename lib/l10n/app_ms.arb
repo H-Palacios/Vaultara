@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Banyak negara meminta pasport yang sah selama 6 bulan atau lebih. Semak peraturan di tempat yang anda tuju.",
   "proofPackPurposeMedical": "Perubatan",
   "proofPackPurposeBoarding": "Penginapan haiwan peliharaan",
-  "proofPackPurposeExpiring": "Hampir tamat tempoh"
+  "proofPackPurposeExpiring": "Hampir tamat tempoh",
+  "proofPackCheckTripPassport": "{record} mesti sah sehingga {date} untuk {trip}",
+  "proofPackCheckNoScan": "Rekod tanpa foto atau imbasan: {count}"
 }

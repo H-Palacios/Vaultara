@@ -4676,5 +4676,7 @@
   "proofPackCheckPassportNote": "Многие страны требуют паспорт, действительный 6 месяцев и более. Проверьте правило страны, куда вы едете.",
   "proofPackPurposeMedical": "Медицинские",
   "proofPackPurposeBoarding": "Передержка питомца",
-  "proofPackPurposeExpiring": "Скоро истекают"
+  "proofPackPurposeExpiring": "Скоро истекают",
+  "proofPackCheckTripPassport": "{record} должен действовать до {date} для поездки {trip}",
+  "proofPackCheckNoScan": "Записи без фото или скана: {count}"
 }

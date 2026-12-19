@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "Maraming bansa ang humihingi ng pasaporteng may bisa nang 6 na buwan o higit pa. Suriin ang patakaran sa pupuntahan mo.",
   "proofPackPurposeMedical": "Medikal",
   "proofPackPurposeBoarding": "Boarding ng alagang hayop",
-  "proofPackPurposeExpiring": "Malapit nang mag-expire"
+  "proofPackPurposeExpiring": "Malapit nang mag-expire",
+  "proofPackCheckTripPassport": "Ang {record} ay dapat may bisa hanggang {date} para sa {trip}",
+  "proofPackCheckNoScan": "Mga record na walang larawan o scan: {count}"
 }

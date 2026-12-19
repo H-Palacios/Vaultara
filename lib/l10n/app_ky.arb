@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Көптөгөн өлкөлөр 6 ай же андан узак жарактуу паспортту талап кылат. Бара турган өлкөнүн эрежесин текшериңиз.",
   "proofPackPurposeMedical": "Медициналык",
   "proofPackPurposeBoarding": "Үй жаныбарларын коноктотуу",
-  "proofPackPurposeExpiring": "Жакында мөөнөтү бүтөт"
+  "proofPackPurposeExpiring": "Жакында мөөнөтү бүтөт",
+  "proofPackCheckTripPassport": "{record} {trip} үчүн {date} күнүнө чейин жарактуу болушу керек",
+  "proofPackCheckNoScan": "Сүрөтү же скану жок жазуулар: {count}"
 }

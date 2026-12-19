@@ -4715,5 +4715,7 @@
   "proofPackCheckPassportNote": "Shumë vende kërkojnë pasaportë të vlefshme për 6 muaj ose më shumë. Kontrolloni rregullin e vendit ku po shkoni.",
   "proofPackPurposeMedical": "Mjekësore",
   "proofPackPurposeBoarding": "Pensioni i kafshëve shtëpiake",
-  "proofPackPurposeExpiring": "Skadon së shpejti"
+  "proofPackPurposeExpiring": "Skadon së shpejti",
+  "proofPackCheckTripPassport": "{record} duhet të jetë i vlefshëm deri më {date} për {trip}",
+  "proofPackCheckNoScan": "Regjistrime pa foto ose skanim: {count}"
 }

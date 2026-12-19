@@ -4732,5 +4732,7 @@
   "proofPackCheckPassportNote": "Viele Länder verlangen einen Reisepass, der mindestens 6 Monate gültig ist. Prüfen Sie die Regel für Ihr Reiseziel.",
   "proofPackPurposeMedical": "Medizinisch",
   "proofPackPurposeBoarding": "Tierpension",
-  "proofPackPurposeExpiring": "Läuft bald ab"
+  "proofPackPurposeExpiring": "Läuft bald ab",
+  "proofPackCheckTripPassport": "{record} muss für {trip} bis zum {date} gültig sein",
+  "proofPackCheckNoScan": "Einträge ohne Foto oder Scan: {count}"
 }

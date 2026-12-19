@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "بسیاری از کشورها گذرنامه‌ای می‌خواهند که ۶ ماه یا بیشتر اعتبار داشته باشد. قانون مقصد خود را بررسی کنید.",
   "proofPackPurposeMedical": "پزشکی",
   "proofPackPurposeBoarding": "نگهداری حیوان خانگی",
-  "proofPackPurposeExpiring": "به‌زودی منقضی می‌شود"
+  "proofPackPurposeExpiring": "به‌زودی منقضی می‌شود",
+  "proofPackCheckTripPassport": "{record} باید برای {trip} تا {date} معتبر باشد",
+  "proofPackCheckNoScan": "سوابق بدون عکس یا اسکن: {count}"
 }

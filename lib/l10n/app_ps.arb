@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "ډېر هیوادونه داسې پاسپورټ غواړي چې ۶ میاشتې یا ډېر اعتبار ولري. د هغه ځای قانون وګورئ چېرته چې ځئ.",
   "proofPackPurposeMedical": "طبي",
   "proofPackPurposeBoarding": "د کورني څارویو ساتنځای",
-  "proofPackPurposeExpiring": "ژر پای ته رسېږي"
+  "proofPackPurposeExpiring": "ژر پای ته رسېږي",
+  "proofPackCheckTripPassport": "{record} باید د {trip} لپاره تر {date} پورې اعتبار ولري",
+  "proofPackCheckNoScan": "هغه ریکارډونه چې انځور یا سکین نلري: {count}"
 }

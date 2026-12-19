@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "زۆر وڵات پاسپۆرتێک داوا دەکەن کە ٦ مانگ یان زیاتر بەردەوام بێت. یاسای ئەو شوێنەی دەچیت بپشکنە.",
   "proofPackPurposeMedical": "پزیشکی",
   "proofPackPurposeBoarding": "مانەوەی ئاژەڵی ماڵی",
-  "proofPackPurposeExpiring": "بەم زووانە بەسەردەچێت"
+  "proofPackPurposeExpiring": "بەم زووانە بەسەردەچێت",
+  "proofPackCheckTripPassport": "{record} دەبێت تا {date} بۆ {trip} بەردەوام بێت",
+  "proofPackCheckNoScan": "تۆمارەکان بێ وێنە یان سکان: {count}"
 }

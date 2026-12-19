@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Gelek welat pasaportek dixwazin ku 6 meh an zêdetir derbasdar be. Rêzika cihê ku diçî kontrol bike.",
   "proofPackPurposeMedical": "Bijîşkî",
   "proofPackPurposeBoarding": "Mêvandariya heywanên malê",
-  "proofPackPurposeExpiring": "Zû diqede"
+  "proofPackPurposeExpiring": "Zû diqede",
+  "proofPackCheckTripPassport": "{record} divê ji bo {trip} heta {date} derbasdar be",
+  "proofPackCheckNoScan": "Tomarên bê wêne an skan: {count}"
 }

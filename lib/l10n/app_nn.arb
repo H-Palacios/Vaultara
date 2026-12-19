@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Mange land krev eit pass som er gyldig i 6 månader eller meir. Sjekk regelen for staden du reiser til.",
   "proofPackPurposeMedical": "Medisinsk",
   "proofPackPurposeBoarding": "Dyrepensjonat",
-  "proofPackPurposeExpiring": "Går snart ut"
+  "proofPackPurposeExpiring": "Går snart ut",
+  "proofPackCheckTripPassport": "{record} må vere gyldig til {date} for {trip}",
+  "proofPackCheckNoScan": "Postar utan bilete eller skanning: {count}"
 }

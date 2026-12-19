@@ -4706,5 +4706,7 @@
   "proofPackCheckPassportNote": "Banyak negara meminta paspor yang berlaku 6 bulan atau lebih. Periksa aturan di tempat tujuan Anda.",
   "proofPackPurposeMedical": "Medis",
   "proofPackPurposeBoarding": "Penitipan hewan",
-  "proofPackPurposeExpiring": "Segera kedaluwarsa"
+  "proofPackPurposeExpiring": "Segera kedaluwarsa",
+  "proofPackCheckTripPassport": "{record} harus berlaku hingga {date} untuk {trip}",
+  "proofPackCheckNoScan": "Catatan tanpa foto atau pindaian: {count}"
 }

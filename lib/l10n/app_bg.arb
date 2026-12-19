@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "Много държави изискват паспорт, валиден 6 или повече месеца. Проверете правилото за мястото, до което пътувате.",
   "proofPackPurposeMedical": "Медицински",
   "proofPackPurposeBoarding": "Настаняване на домашен любимец",
-  "proofPackPurposeExpiring": "Изтича скоро"
+  "proofPackPurposeExpiring": "Изтича скоро",
+  "proofPackCheckTripPassport": "{record} трябва да е валиден до {date} за {trip}",
+  "proofPackCheckNoScan": "Записи без снимка или сканиране: {count}"
 }

@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "බොහෝ රටවල් මාස 6ක් හෝ ඊට වැඩි කාලයක් වලංගු ගමන් බලපත්‍රයක් ඉල්ලයි. ඔබ යන රටේ නීතිය පරීක්ෂා කරන්න.",
   "proofPackPurposeMedical": "වෛද්‍ය",
   "proofPackPurposeBoarding": "සුරතල් සතුන් නවාතැන්",
-  "proofPackPurposeExpiring": "ඉක්මනින් කල් ඉකුත් වේ"
+  "proofPackPurposeExpiring": "ඉක්මනින් කල් ඉකුත් වේ",
+  "proofPackCheckTripPassport": "{trip} සඳහා {record} {date} දක්වා වලංගු විය යුතුය",
+  "proofPackCheckNoScan": "ඡායාරූපයක් හෝ ස්කෑන් එකක් නැති වාර්තා: {count}"
 }

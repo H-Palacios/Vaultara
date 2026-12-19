@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Birçok ülke 6 ay veya daha uzun geçerli bir pasaport ister. Gideceğiniz yerin kuralını kontrol edin.",
   "proofPackPurposeMedical": "Tıbbi",
   "proofPackPurposeBoarding": "Evcil hayvan oteli",
-  "proofPackPurposeExpiring": "Yakında bitiyor"
+  "proofPackPurposeExpiring": "Yakında bitiyor",
+  "proofPackCheckTripPassport": "{record}, {trip} için {date} tarihine kadar geçerli olmalı",
+  "proofPackCheckNoScan": "Fotoğrafı veya taraması olmayan kayıtlar: {count}"
 }

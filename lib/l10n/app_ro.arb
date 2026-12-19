@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Multe țări cer un pașaport valabil 6 luni sau mai mult. Verifică regula pentru destinația ta.",
   "proofPackPurposeMedical": "Medical",
   "proofPackPurposeBoarding": "Pensiune pentru animale",
-  "proofPackPurposeExpiring": "Expiră în curând"
+  "proofPackPurposeExpiring": "Expiră în curând",
+  "proofPackCheckTripPassport": "{record} trebuie să fie valabil până la {date} pentru {trip}",
+  "proofPackCheckNoScan": "Înregistrări fără fotografie sau scanare: {count}"
 }

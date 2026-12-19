@@ -15257,5 +15257,21 @@
   "proofPackPurposeExpiring": "Expiring soon",
   "@proofPackPurposeExpiring": {
     "description": "Document pack purpose that ticks every record that has expired or is due within 90 days."
+  },
+  "proofPackCheckTripPassport": "{record} must be valid until {date} for {trip}",
+  "@proofPackCheckTripPassport": {
+    "description": "A line in the check under the Document pack purposes: a passport must be valid until this day for the named trip.",
+    "placeholders": {
+      "record": { "type": "String" },
+      "date": { "type": "String" },
+      "trip": { "type": "String" }
+    }
+  },
+  "proofPackCheckNoScan": "Records without a photo or scan: {count}",
+  "@proofPackCheckNoScan": {
+    "description": "A line in the check under the Document pack purposes: how many of the chosen records have no photo or scan.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
   }
 }

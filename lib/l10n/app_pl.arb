@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Wiele krajów wymaga paszportu ważnego co najmniej 6 miesięcy. Sprawdź zasady kraju, do którego jedziesz.",
   "proofPackPurposeMedical": "Medyczne",
   "proofPackPurposeBoarding": "Hotel dla zwierząt",
-  "proofPackPurposeExpiring": "Wkrótce wygasają"
+  "proofPackPurposeExpiring": "Wkrótce wygasają",
+  "proofPackCheckTripPassport": "{record} musi być ważny do {date} dla: {trip}",
+  "proofPackCheckNoScan": "Rekordy bez zdjęcia lub skanu: {count}"
 }

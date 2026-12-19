@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Sok ország legalább 6 hónapig érvényes útlevelet kér. Nézze meg a célország szabályát.",
   "proofPackPurposeMedical": "Orvosi",
   "proofPackPurposeBoarding": "Kisállat-panzió",
-  "proofPackPurposeExpiring": "Hamarosan lejár"
+  "proofPackPurposeExpiring": "Hamarosan lejár",
+  "proofPackCheckTripPassport": "A(z) {record} legyen érvényes eddig: {date} ehhez: {trip}",
+  "proofPackCheckNoScan": "Fénykép vagy szkennelés nélküli rekordok: {count}"
 }

@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "ಅನೇಕ ದೇಶಗಳು 6 ತಿಂಗಳು ಅಥವಾ ಹೆಚ್ಚು ಮಾನ್ಯವಾಗಿರುವ ಪಾಸ್‌ಪೋರ್ಟ್ ಕೇಳುತ್ತವೆ. ನೀವು ಹೋಗುವ ಸ್ಥಳದ ನಿಯಮವನ್ನು ಪರಿಶೀಲಿಸಿ.",
   "proofPackPurposeMedical": "ವೈದ್ಯಕೀಯ",
   "proofPackPurposeBoarding": "ಸಾಕುಪ್ರಾಣಿ ಬೋರ್ಡಿಂಗ್",
-  "proofPackPurposeExpiring": "ಶೀಘ್ರದಲ್ಲೇ ಮುಗಿಯುತ್ತದೆ"
+  "proofPackPurposeExpiring": "ಶೀಘ್ರದಲ್ಲೇ ಮುಗಿಯುತ್ತದೆ",
+  "proofPackCheckTripPassport": "{trip} ಗಾಗಿ {record} {date} ವರೆಗೆ ಮಾನ್ಯವಾಗಿರಬೇಕು",
+  "proofPackCheckNoScan": "ಫೋಟೋ ಅಥವಾ ಸ್ಕ್ಯಾನ್ ಇಲ್ಲದ ದಾಖಲೆಗಳು: {count}"
 }

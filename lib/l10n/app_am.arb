@@ -4739,5 +4739,7 @@
   "proofPackCheckPassportNote": "ብዙ አገሮች ለ6 ወር ወይም ከዚያ በላይ የሚያገለግል ፓስፖርት ይጠይቃሉ። ወደሚሄዱበት ሀገር ደንቡን ያረጋግጡ።",
   "proofPackPurposeMedical": "የሕክምና",
   "proofPackPurposeBoarding": "የቤት እንስሳ ማረፊያ",
-  "proofPackPurposeExpiring": "በቅርቡ የሚያልቅ"
+  "proofPackPurposeExpiring": "በቅርቡ የሚያልቅ",
+  "proofPackCheckTripPassport": "{record} ለ{trip} እስከ {date} ድረስ የሚያገለግል መሆን አለበት",
+  "proofPackCheckNoScan": "ፎቶ ወይም ስካን የሌላቸው መዝገቦች፡ {count}"
 }

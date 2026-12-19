@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Dalal badan ayaa weydiista baasaboor ansax ah 6 bilood ama ka badan. Hubi xeerka meesha aad u socotid.",
   "proofPackPurposeMedical": "Caafimaad",
   "proofPackPurposeBoarding": "Xerinta xayawaanka guriga",
-  "proofPackPurposeExpiring": "Dhawaan ayuu dhacayaa"
+  "proofPackPurposeExpiring": "Dhawaan ayuu dhacayaa",
+  "proofPackCheckTripPassport": "{record} waa inuu ansax ahaadaa ilaa {date} {trip}",
+  "proofPackCheckNoScan": "Diiwaanno aan sawir ama sawir-qaad lahayn: {count}"
 }

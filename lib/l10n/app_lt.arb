@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "Daugelis šalių reikalauja paso, galiojančio 6 mėnesius ar ilgiau. Patikrinkite kelionės tikslo taisyklę.",
   "proofPackPurposeMedical": "Medicininiai",
   "proofPackPurposeBoarding": "Gyvūnų viešbutis",
-  "proofPackPurposeExpiring": "Greitai baigs galioti"
+  "proofPackPurposeExpiring": "Greitai baigs galioti",
+  "proofPackCheckTripPassport": "{record} turi galioti iki {date} kelionei {trip}",
+  "proofPackCheckNoScan": "Įrašai be nuotraukos ar skenavimo: {count}"
 }

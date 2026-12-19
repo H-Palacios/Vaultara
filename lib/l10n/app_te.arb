@@ -4718,5 +4718,7 @@
   "proofPackCheckPassportNote": "చాలా దేశాలు 6 నెలలు లేదా అంతకంటే ఎక్కువ చెల్లుబాటు అయ్యే పాస్‌పోర్ట్ అడుగుతాయి. మీరు వెళ్లే చోటి నియమాన్ని తనిఖీ చేయండి.",
   "proofPackPurposeMedical": "వైద్య",
   "proofPackPurposeBoarding": "పెంపుడు జంతువుల బోర్డింగ్",
-  "proofPackPurposeExpiring": "త్వరలో ముగుస్తాయి"
+  "proofPackPurposeExpiring": "త్వరలో ముగుస్తాయి",
+  "proofPackCheckTripPassport": "{trip} కోసం {record} {date} వరకు చెల్లుబాటు కావాలి",
+  "proofPackCheckNoScan": "ఫోటో లేదా స్కాన్ లేని రికార్డులు: {count}"
 }

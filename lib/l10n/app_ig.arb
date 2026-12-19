@@ -4706,5 +4706,7 @@
   "proofPackCheckPassportNote": "Ọtụtụ obodo na-arịọ paspọtụ nke dị irè ọnwa 6 ma ọ bụ karịa. Lelee iwu ebe ị na-aga.",
   "proofPackPurposeMedical": "Ahụike",
   "proofPackPurposeBoarding": "Ebe a na-edebe anụ ụlọ",
-  "proofPackPurposeExpiring": "Ga-agwụ n'oge na-adịghị anya"
+  "proofPackPurposeExpiring": "Ga-agwụ n'oge na-adịghị anya",
+  "proofPackCheckTripPassport": "{record} ga-adị irè ruo {date} maka {trip}",
+  "proofPackCheckNoScan": "Ndekọ na-enweghị foto ma ọ bụ nyocha: {count}"
 }

@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "धेरै देशले ६ महिना वा बढी मान्य हुने राहदानी माग्छन्। तपाईं जाने ठाउँको नियम जाँच गर्नुहोस्।",
   "proofPackPurposeMedical": "चिकित्सा",
   "proofPackPurposeBoarding": "घरपालुवा जनावर बोर्डिङ",
-  "proofPackPurposeExpiring": "छिट्टै समाप्त हुँदै"
+  "proofPackPurposeExpiring": "छिट्टै समाप्त हुँदै",
+  "proofPackCheckTripPassport": "{trip} का लागि {record} {date} सम्म मान्य हुनुपर्छ",
+  "proofPackCheckNoScan": "फोटो वा स्क्यान नभएका रेकर्डहरू: {count}"
 }

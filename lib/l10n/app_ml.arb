@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "പല രാജ്യങ്ങളും 6 മാസമോ അതിലധികമോ കാലാവധിയുള്ള പാസ്‌പോർട്ട് ആവശ്യപ്പെടുന്നു. നിങ്ങൾ പോകുന്ന സ്ഥലത്തെ നിയമം പരിശോധിക്കുക.",
   "proofPackPurposeMedical": "മെഡിക്കൽ",
   "proofPackPurposeBoarding": "വളർത്തുമൃഗ ബോർഡിംഗ്",
-  "proofPackPurposeExpiring": "ഉടൻ കാലാവധി തീരും"
+  "proofPackPurposeExpiring": "ഉടൻ കാലാവധി തീരും",
+  "proofPackCheckTripPassport": "{trip}-ന് {record} {date} വരെ സാധുവായിരിക്കണം",
+  "proofPackCheckNoScan": "ഫോട്ടോയോ സ്കാനോ ഇല്ലാത്ത റെക്കോർഡുകൾ: {count}"
 }

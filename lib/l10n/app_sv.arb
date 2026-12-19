@@ -4694,5 +4694,7 @@
   "proofPackCheckPassportNote": "Många länder kräver ett pass som är giltigt i 6 månader eller mer. Kontrollera regeln för dit du ska.",
   "proofPackPurposeMedical": "Medicinskt",
   "proofPackPurposeBoarding": "Djurpensionat",
-  "proofPackPurposeExpiring": "Går snart ut"
+  "proofPackPurposeExpiring": "Går snart ut",
+  "proofPackCheckTripPassport": "{record} måste vara giltigt till {date} för {trip}",
+  "proofPackCheckNoScan": "Poster utan foto eller skanning: {count}"
 }

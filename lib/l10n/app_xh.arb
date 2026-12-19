@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Amazwe amaninzi acela ipasipoti esebenza iinyanga ezi-6 okanye ngaphezulu. Khangela umthetho wendawo oya kuyo.",
   "proofPackPurposeMedical": "Ezonyango",
   "proofPackPurposeBoarding": "Ukulondolozwa kwezilwanyana ezifuyiweyo",
-  "proofPackPurposeExpiring": "Iza kuphela kungekudala"
+  "proofPackPurposeExpiring": "Iza kuphela kungekudala",
+  "proofPackCheckTripPassport": "{record} kufuneka isebenze ukuza kuthi ga {date} ye-{trip}",
+  "proofPackCheckNoScan": "Iirekhodi ezingenaso ifoto okanye iskeni: {count}"
 }

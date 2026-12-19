@@ -4675,5 +4675,7 @@
   "proofPackCheckPassportNote": "Mnoge zemlje traže pasoš koji važi 6 meseci ili duže. Proverite pravilo za odredište.",
   "proofPackPurposeMedical": "Medicinski",
   "proofPackPurposeBoarding": "Smeštaj kućnog ljubimca",
-  "proofPackPurposeExpiring": "Uskoro ističe"
+  "proofPackPurposeExpiring": "Uskoro ističe",
+  "proofPackCheckTripPassport": "{record} mora da važi do {date} za {trip}",
+  "proofPackCheckNoScan": "Zapisi bez fotografije ili skeniranja: {count}"
 }

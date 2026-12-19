@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "许多国家要求护照有效期在6个月以上。请查看你要前往的地方的规定。",
   "proofPackPurposeMedical": "医疗",
   "proofPackPurposeBoarding": "宠物寄养",
-  "proofPackPurposeExpiring": "即将到期"
+  "proofPackPurposeExpiring": "即将到期",
+  "proofPackCheckTripPassport": "为{trip}，{record}必须在{date}前有效",
+  "proofPackCheckNoScan": "没有照片或扫描件的记录：{count}"
 }

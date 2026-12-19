@@ -4719,5 +4719,7 @@
   "proofPackCheckPassportNote": "ຫຼາຍປະເທດຕ້ອງການໜັງສືຜ່ານແດນທີ່ໃຊ້ໄດ້ 6 ເດືອນຂຶ້ນໄປ. ກວດກົດຂອງບ່ອນທີ່ທ່ານຈະໄປ.",
   "proofPackPurposeMedical": "ການແພດ",
   "proofPackPurposeBoarding": "ຝາກສັດລ້ຽງ",
-  "proofPackPurposeExpiring": "ໃກ້ໝົດອາຍຸ"
+  "proofPackPurposeExpiring": "ໃກ້ໝົດອາຍຸ",
+  "proofPackCheckTripPassport": "{record} ຕ້ອງໃຊ້ໄດ້ຈົນເຖິງ {date} ສຳລັບ {trip}",
+  "proofPackCheckNoScan": "ລາຍການທີ່ບໍ່ມີຮູບ ຫຼື ການສະແກນ: {count}"
 }

@@ -4732,5 +4732,7 @@
   "proofPackCheckPassportNote": "Molts països demanen un passaport vàlid durant 6 mesos o més. Comprova la norma del lloc on vas.",
   "proofPackPurposeMedical": "Mèdic",
   "proofPackPurposeBoarding": "Allotjament de mascotes",
-  "proofPackPurposeExpiring": "Caduca aviat"
+  "proofPackPurposeExpiring": "Caduca aviat",
+  "proofPackCheckTripPassport": "{record} ha de ser vàlid fins al {date} per a {trip}",
+  "proofPackCheckNoScan": "Registres sense foto ni escaneig: {count}"
 }

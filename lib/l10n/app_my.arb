@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "နိုင်ငံများစွာသည် ၆ လ သို့မဟုတ် ထို့ထက်ပိုသက်တမ်းရှိသော ပတ်စပို့ကို တောင်းဆိုကြသည်။ သွားမည့်နေရာ၏ စည်းမျဉ်းကို စစ်ဆေးပါ။",
   "proofPackPurposeMedical": "ဆေးဘက်ဆိုင်ရာ",
   "proofPackPurposeBoarding": "အိမ်မွေးတိရစ္ဆာန် အပ်နှံခြင်း",
-  "proofPackPurposeExpiring": "မကြာမီ သက်တမ်းကုန်မည်"
+  "proofPackPurposeExpiring": "မကြာမီ သက်တမ်းကုန်မည်",
+  "proofPackCheckTripPassport": "{trip} အတွက် {record} သည် {date} အထိ သက်တမ်းရှိရမည်",
+  "proofPackCheckNoScan": "ဓာတ်ပုံ သို့မဟုတ် စကင်မပါသော မှတ်တမ်းများ: {count}"
 }

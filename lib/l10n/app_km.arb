@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "ប្រទេសជាច្រើនស្នើសុំលិខិតឆ្លងដែនដែលមានសុពលភាព ៦ ខែ ឬច្រើនជាងនេះ។ សូមពិនិត្យច្បាប់នៃកន្លែងដែលអ្នកទៅ។",
   "proofPackPurposeMedical": "វេជ្ជសាស្ត្រ",
   "proofPackPurposeBoarding": "ផ្ទះសម្រាប់សត្វចិញ្ចឹម",
-  "proofPackPurposeExpiring": "ជិតផុតកំណត់"
+  "proofPackPurposeExpiring": "ជិតផុតកំណត់",
+  "proofPackCheckTripPassport": "{record} ត្រូវមានសុពលភាពរហូតដល់ {date} សម្រាប់ {trip}",
+  "proofPackCheckNoScan": "កំណត់ត្រាដែលគ្មានរូបថត ឬការស្កេន៖ {count}"
 }

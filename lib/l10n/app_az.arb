@@ -4451,5 +4451,7 @@
   "proofPackCheckPassportNote": "Bir çox ölkə 6 ay və ya daha uzun müddət etibarlı olan pasport tələb edir. Getdiyiniz ölkənin qaydasını yoxlayın.",
   "proofPackPurposeMedical": "Tibbi",
   "proofPackPurposeBoarding": "Ev heyvanı otelində qalma",
-  "proofPackPurposeExpiring": "Tezliklə bitir"
+  "proofPackPurposeExpiring": "Tezliklə bitir",
+  "proofPackCheckTripPassport": "{record} {trip} üçün {date} tarixinədək etibarlı olmalıdır",
+  "proofPackCheckNoScan": "Foto və ya skanı olmayan qeydlər: {count}"
 }

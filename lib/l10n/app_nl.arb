@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Veel landen vragen een paspoort dat nog 6 maanden of langer geldig is. Controleer de regel voor je bestemming.",
   "proofPackPurposeMedical": "Medisch",
   "proofPackPurposeBoarding": "Dierenpension",
-  "proofPackPurposeExpiring": "Verloopt binnenkort"
+  "proofPackPurposeExpiring": "Verloopt binnenkort",
+  "proofPackCheckTripPassport": "{record} moet geldig zijn tot {date} voor {trip}",
+  "proofPackCheckNoScan": "Items zonder foto of scan: {count}"
 }

@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "Mnohé krajiny vyžadujú pas platný 6 mesiacov alebo dlhšie. Zistite si pravidlo pre krajinu, do ktorej cestujete.",
   "proofPackPurposeMedical": "Zdravotné",
   "proofPackPurposeBoarding": "Hotel pre zvieratá",
-  "proofPackPurposeExpiring": "Čoskoro vyprší"
+  "proofPackPurposeExpiring": "Čoskoro vyprší",
+  "proofPackCheckTripPassport": "{record} musí platiť do {date} pre cestu {trip}",
+  "proofPackCheckNoScan": "Záznamy bez fotky alebo skenu: {count}"
 }

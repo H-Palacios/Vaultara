@@ -4693,5 +4693,7 @@
   "proofPackCheckPassportNote": "Amazwe amaningi acela iphasiphothi esebenza izinyanga eziyi-6 noma ngaphezulu. Hlola umthetho wendawo oya kuyo.",
   "proofPackPurposeMedical": "Ezokwelapha",
   "proofPackPurposeBoarding": "Indawo yokuhlala yezilwane ezifuywayo",
-  "proofPackPurposeExpiring": "Iphela maduze"
+  "proofPackPurposeExpiring": "Iphela maduze",
+  "proofPackCheckTripPassport": "{record} kufanele isebenze kuze kube ngu-{date} ye-{trip}",
+  "proofPackCheckNoScan": "Amarekhodi angenazo izithombe noma ukuskena: {count}"
 }

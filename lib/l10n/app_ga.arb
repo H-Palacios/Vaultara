@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "Iarrann a lán tíortha pas atá bailí ar feadh 6 mhí nó níos mó. Seiceáil an riail don áit a bhfuil tú ag dul.",
   "proofPackPurposeMedical": "Leighis",
   "proofPackPurposeBoarding": "Cóiríocht peataí",
-  "proofPackPurposeExpiring": "Éagfaidh go luath"
+  "proofPackPurposeExpiring": "Éagfaidh go luath",
+  "proofPackCheckTripPassport": "Caithfidh {record} a bheith bailí go dtí {date} do {trip}",
+  "proofPackCheckNoScan": "Taifid gan grianghraf ná scanadh: {count}"
 }

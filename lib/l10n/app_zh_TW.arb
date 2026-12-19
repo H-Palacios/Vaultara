@@ -4694,5 +4694,7 @@
   "proofPackCheckPassportNote": "許多國家要求護照效期在6個月以上。請查看你要前往地點的規定。",
   "proofPackPurposeMedical": "醫療",
   "proofPackPurposeBoarding": "寵物寄宿",
-  "proofPackPurposeExpiring": "即將到期"
+  "proofPackPurposeExpiring": "即將到期",
+  "proofPackCheckTripPassport": "為{trip}，{record}必須在{date}前有效",
+  "proofPackCheckNoScan": "沒有相片或掃描檔的記錄：{count}"
 }

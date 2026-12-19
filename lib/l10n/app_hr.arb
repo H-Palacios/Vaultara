@@ -4706,5 +4706,7 @@
   "proofPackCheckPassportNote": "Mnoge zemlje traže putovnicu koja vrijedi 6 mjeseci ili dulje. Provjerite pravilo za odredište.",
   "proofPackPurposeMedical": "Medicinski",
   "proofPackPurposeBoarding": "Smještaj kućnog ljubimca",
-  "proofPackPurposeExpiring": "Uskoro istječe"
+  "proofPackPurposeExpiring": "Uskoro istječe",
+  "proofPackCheckTripPassport": "{record} mora vrijediti do {date} za {trip}",
+  "proofPackCheckNoScan": "Zapisi bez fotografije ili skena: {count}"
 }

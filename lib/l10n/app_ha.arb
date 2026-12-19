@@ -4713,5 +4713,7 @@
   "proofPackCheckPassportNote": "Kasashe da yawa suna neman fasfo mai inganci na watanni 6 ko fiye. Duba ƙa'idar wurin da za ka je.",
   "proofPackPurposeMedical": "Lafiya",
   "proofPackPurposeBoarding": "Wurin kula da dabbar gida",
-  "proofPackPurposeExpiring": "Zai ƙare nan ba da jimawa ba"
+  "proofPackPurposeExpiring": "Zai ƙare nan ba da jimawa ba",
+  "proofPackCheckTripPassport": "Dole ne {record} ya yi aiki har zuwa {date} don {trip}",
+  "proofPackCheckNoScan": "Bayanan da ba su da hoto ko sikan: {count}"
 }

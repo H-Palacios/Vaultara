@@ -4701,5 +4701,7 @@
   "proofPackCheckPassportNote": "பல நாடுகள் 6 மாதம் அல்லது அதற்கு மேல் செல்லுபடியாகும் பாஸ்போர்ட்டைக் கேட்கின்றன. நீங்கள் செல்லும் இடத்தின் விதியைச் சரிபாருங்கள்.",
   "proofPackPurposeMedical": "மருத்துவம்",
   "proofPackPurposeBoarding": "செல்லப்பிராணி தங்குமிடம்",
-  "proofPackPurposeExpiring": "விரைவில் காலாவதியாகும்"
+  "proofPackPurposeExpiring": "விரைவில் காலாவதியாகும்",
+  "proofPackCheckTripPassport": "{trip} க்கு {record} {date} வரை செல்லுபடியாக வேண்டும்",
+  "proofPackCheckNoScan": "புகைப்படம் அல்லது ஸ்கேன் இல்லாத பதிவுகள்: {count}"
 }

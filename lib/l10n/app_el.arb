@@ -4708,5 +4708,7 @@
   "proofPackCheckPassportNote": "Πολλές χώρες ζητούν διαβατήριο με ισχύ 6 μήνες ή περισσότερο. Ελέγξτε τον κανόνα για τον προορισμό σας.",
   "proofPackPurposeMedical": "Ιατρικά",
   "proofPackPurposeBoarding": "Φιλοξενία κατοικιδίου",
-  "proofPackPurposeExpiring": "Λήγει σύντομα"
+  "proofPackPurposeExpiring": "Λήγει σύντομα",
+  "proofPackCheckTripPassport": "Το {record} πρέπει να ισχύει έως {date} για {trip}",
+  "proofPackCheckNoScan": "Εγγραφές χωρίς φωτογραφία ή σάρωση: {count}"
 }
