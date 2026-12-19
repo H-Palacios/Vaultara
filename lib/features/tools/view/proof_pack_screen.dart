@@ -11,12 +11,14 @@ import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/logic/pack_history_store.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_auto_name.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purpose_check.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purposes.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_scope.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
+import 'package:vaultara/features/tools/view/pack_history_screen.dart';
 import 'package:vaultara/features/tools/view/proof_pack_lock_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
@@ -220,10 +222,17 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
         ),
       );
       if (!mounted) return;
+      final historyId = await PackHistoryStore.add(
+        name: options.titleOr(loc.proofPackTitle),
+        recordNames: [for (final r in chosen) r.name],
+        locked: password != null,
+      );
+      if (!mounted) return;
       await Navigator.of(context).push<void>(
         MaterialPageRoute<void>(
           builder: (_) => ProofPackPreviewScreen(
             bytes: bytes,
+            historyId: historyId,
             lockedBuilder: password == null
                 ? null
                 : () => ProofPack.build(
@@ -272,6 +281,16 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                     ScreenHeader(
                       title: loc.proofPackTitle,
                       onBack: () => Navigator.of(context).pop(),
+                      trailing: IconButton(
+                        key: const Key('pack-history'),
+                        tooltip: loc.packHistoryTitle,
+                        icon: const Icon(Icons.history_rounded),
+                        onPressed: () => Navigator.of(context).push<void>(
+                          MaterialPageRoute<void>(
+                            builder: (_) => const PackHistoryScreen(),
+                          ),
+                        ),
+                      ),
                     ),
                     const SizedBox(height: 8),
                     // Where there is room, such as on a phone held sideways, this sits
