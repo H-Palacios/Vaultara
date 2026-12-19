@@ -15354,5 +15354,110 @@
   "proofPackLinkThreeDays": "3 days",
   "@proofPackLinkThreeDays": {
     "description": "Choice for how long a secure link works: three days."
+  },
+  "packReqTitle": "Your requirements list",
+  "@packReqTitle": {
+    "description": "Title of the list where the person writes what an office asked for, on the Document pack screen."
+  },
+  "packReqHint": "Write what the office asked for, or paste its list. This is your own list, so the office’s own list comes first.",
+  "@packReqHint": {
+    "description": "Short help under the requirements list title. It says the list is the person's own and the office's own list comes first."
+  },
+  "packReqAddLabel": "Add a requirement",
+  "@packReqAddLabel": {
+    "description": "Label of the field where a requirement is typed."
+  },
+  "packReqPaste": "Paste a list",
+  "@packReqPaste": {
+    "description": "Button that opens a box to paste a whole list. Also the title of that box."
+  },
+  "packReqPasteHint": "Paste the list you were sent. Each line becomes one requirement.",
+  "@packReqPasteHint": {
+    "description": "Help in the paste box: each pasted line becomes one requirement."
+  },
+  "packReqPasteAdd": "Add lines",
+  "@packReqPasteAdd": {
+    "description": "Button in the paste box that adds the pasted lines."
+  },
+  "packReqValid": "Valid until {date}",
+  "@packReqValid": {
+    "description": "Under a requirement whose record is in date. date = the day the record expires.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "packReqExpired": "Expired on {date}",
+  "@packReqExpired": {
+    "description": "Under a requirement whose record has expired. date = the day it expired.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "packReqNone": "No record chosen",
+  "@packReqNone": {
+    "description": "Under a requirement with no record chosen, and the choice that removes the record from a requirement."
+  },
+  "packReqPick": "Choose the record for this requirement",
+  "@packReqPick": {
+    "description": "Title of the list of records to choose from for a requirement."
+  },
+  "packReqWarn": "Some requirements have no valid record in this pack. Create the pack anyway?",
+  "@packReqWarn": {
+    "description": "Question before a pack is made when some requirements have no valid record in it."
+  },
+  "packReqCreateAnyway": "Create anyway",
+  "@packReqCreateAnyway": {
+    "description": "Button that makes the pack although some requirements have a gap."
+  },
+  "packReqNotTicked": "Not ticked in this pack",
+  "@packReqNotTicked": {
+    "description": "Under a requirement whose record is in date but not ticked for the pack."
+  },
+  "packReqTick": "Tick it",
+  "@packReqTick": {
+    "description": "Button that ticks the record of a requirement for the pack."
+  },
+  "packNoteTravel": "Documents for a trip.",
+  "@packNoteTravel": {
+    "description": "Note line the Travel purpose writes: what the pack holds."
+  },
+  "packNoteVisa": "Documents for a visa application.",
+  "@packNoteVisa": {
+    "description": "Note line the Visa purpose writes: what the pack holds."
+  },
+  "packNoteVet": "Pet documents for a vet visit.",
+  "@packNoteVet": {
+    "description": "Note line the Vet purpose writes: what the pack holds."
+  },
+  "packNoteVehicle": "Vehicle and driving documents.",
+  "@packNoteVehicle": {
+    "description": "Note line the Vehicle purpose writes: what the pack holds."
+  },
+  "packNoteMedical": "Medical and insurance documents.",
+  "@packNoteMedical": {
+    "description": "Note line the Medical purpose writes: what the pack holds."
+  },
+  "packNoteBoarding": "Pet documents for boarding.",
+  "@packNoteBoarding": {
+    "description": "Note line the Boarding purpose writes: what the pack holds."
+  },
+  "packNoteExpiring": "Documents that are expired or expire soon.",
+  "@packNoteExpiring": {
+    "description": "Note line the Expiring soon purpose writes: what the pack holds."
+  },
+  "proofPackLanguage": "Language of the PDF",
+  "@proofPackLanguage": {
+    "description": "Title of the choice of the language of the PDF, and of its list."
+  },
+  "proofPackLanguageApp": "Same as the app",
+  "@proofPackLanguageApp": {
+    "description": "The choice that makes the PDF use the language of the app."
+  },
+  "packHistoryOpens": "Times the link was opened: {count}",
+  "@packHistoryOpens": {
+    "description": "Under a secure link in the pack history. count = how many times the link page was loaded.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
   }
 }
