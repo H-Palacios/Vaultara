@@ -6,6 +6,7 @@ import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
 import 'package:vaultara/features/tools/services/proof_pack_delivery.dart';
+import 'package:vaultara/features/tools/services/proof_pack_link_sender.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// The finished Document pack PDF, shown in the app so the person can look at
@@ -31,6 +32,12 @@ class ProofPackPreviewScreen extends StatefulWidget {
   final Future<void> Function(Uint8List bytes)? shareBytes;
   final Widget Function(Uint8List bytes)? previewBuilder;
 
+  /// The pack's name, sent with a secure link. Null uses the default.
+  final String? title;
+
+  /// Sends the pack as a secure link. Null uses the real one.
+  final ProofPackLinkSender? linkSender;
+
   const ProofPackPreviewScreen({
     super.key,
     required this.bytes,
@@ -39,6 +46,8 @@ class ProofPackPreviewScreen extends StatefulWidget {
     this.saveBytes,
     this.shareBytes,
     this.previewBuilder,
+    this.title,
+    this.linkSender,
   });
 
   @override
@@ -116,6 +125,27 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
     }
   }
 
+  /// Puts the pack on the server for a day and shares the link. A locked
+  /// pack sends the locked file.
+  Future<void> _sendLink() async {
+    final loc = AppLocalizations.of(context)!;
+    final Uint8List toSend;
+    try {
+      toSend = await _toSend(context);
+    } catch (_) {
+      if (mounted) {
+        ActionFeedbackSnackbar.showError(context, loc.proofPackError);
+      }
+      return;
+    }
+    if (!mounted) return;
+    await (widget.linkSender ?? const ProofPackLinkSender()).send(
+      context,
+      toSend,
+      name: widget.title ?? loc.proofPackTitle,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
@@ -176,6 +206,37 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
                       ),
                     ),
                   ),
+                  if (ProofPackSize.isLarge(bytes.length))
+                    Padding(
+                      key: const Key('pack-size-warning'),
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Padding(
+                            padding: const EdgeInsets.only(top: 1),
+                            child: Icon(
+                              Icons.warning_amber_rounded,
+                              size: 16,
+                              color: scheme.error,
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          Expanded(
+                            child: Text(
+                              loc.proofPackSizeWarning(
+                                ProofPackSize.format(ProofPackSize.warnAbove),
+                              ),
+                              style: TextStyle(
+                                fontSize: 12.5,
+                                height: 1.35,
+                                color: scheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
                   Row(
                     children: [
                       Expanded(
@@ -202,6 +263,33 @@ class _ProofPackPreviewScreenState extends State<ProofPackPreviewScreen> {
                         ),
                       ),
                     ],
+                  ),
+                  const SizedBox(height: 8),
+                  SizedBox(
+                    width: double.infinity,
+                    child: OutlinedButton.icon(
+                      key: const Key('pack-link'),
+                      onPressed: _sendLink,
+                      icon: const Icon(Icons.link_rounded),
+                      label: Text(
+                        loc.proofPackLinkButton,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.only(top: 6),
+                    child: Text(
+                      loc.proofPackLinkHint,
+                      key: const Key('pack-link-hint'),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontSize: 12,
+                        height: 1.3,
+                        color: scheme.onSurfaceVariant,
+                      ),
+                    ),
                   ),
                 ],
               ),

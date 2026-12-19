@@ -213,6 +213,12 @@ class ProofPackSize {
   static int estimate(int photos, {required bool smaller}) =>
       _base + photos * (smaller ? _smallerPhoto : _normalPhoto);
 
+  /// A file larger than this gets a warning, because many upload forms
+  /// refuse it.
+  static const int warnAbove = 5 * 1024 * 1024;
+
+  static bool isLarge(int bytes) => bytes > warnAbove;
+
   /// "320 KB" or "1.4 MB".
   static String format(int bytes) {
     if (bytes < 1024 * 1024) {
