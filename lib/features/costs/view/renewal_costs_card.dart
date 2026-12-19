@@ -840,7 +840,7 @@ class _LockedBody extends StatelessWidget {
                     borderRadius: BorderRadius.circular(14),
                   ),
                 ),
-                child: Text(loc.costCardSeePremium),
+                child: Text(loc.assistantSeePlans),
               ),
             ],
           ),

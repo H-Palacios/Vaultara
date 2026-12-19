@@ -1213,13 +1213,9 @@
   "@costCardEmpty": {
     "description": "Empty state of the renewal costs card when no upcoming record has a cost"
   },
-  "costCardLockedHint": "See what your renewals will cost over the next year with Premium.",
+  "costCardLockedHint": "See what your renewals will cost over the next year.",
   "@costCardLockedHint": {
     "description": "Text over the blurred preview of the renewal costs card for free users"
-  },
-  "costCardSeePremium": "See Premium",
-  "@costCardSeePremium": {
-    "description": "Button on the locked renewal costs card that opens the plans screen"
   },
   "costRenewSheetCost": "Renewal cost: {amount}",
   "@costRenewSheetCost": {
