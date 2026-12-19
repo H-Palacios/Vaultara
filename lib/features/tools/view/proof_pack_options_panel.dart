@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_language.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/view/pack_language_sheet.dart';
 import 'package:vaultara/features/tools/view/proof_pack_text_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -250,6 +252,29 @@ class ProofPackOptionsPanel extends StatelessWidget {
               color: scheme.onSurfaceVariant,
             ),
           ),
+        ),
+        ListTile(
+          key: const Key('pack-language'),
+          contentPadding: const EdgeInsets.symmetric(horizontal: 4),
+          leading: Icon(Icons.translate_rounded, color: scheme.primary),
+          title: Text(
+            loc.proofPackLanguage,
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+          subtitle: Text(
+            PackLanguage.valid(options.language).isEmpty
+                ? loc.proofPackLanguageApp
+                : PackLanguage.nameOf(options.language),
+          ),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          enabled: enabled,
+          onTap: () async {
+            final picked = await showPackLanguageSheet(
+              context,
+              PackLanguage.valid(options.language),
+            );
+            if (picked != null) onChanged(options.copyWith(language: picked));
+          },
         ),
       ],
     );

@@ -33,6 +33,10 @@ class ProofPackOptions {
   /// date. Off unless the person switches it on, and never remembered.
   final bool watermark;
 
+  /// The language tag the PDF is written in, such as es or zh_TW. Empty means
+  /// the language of the app. Never remembered.
+  final String language;
+
   const ProofPackOptions({
     this.name = '',
     this.note = '',
@@ -44,6 +48,7 @@ class ProofPackOptions {
     this.numbers = PackNumbers.masked,
     this.disclaimer = true,
     this.watermark = false,
+    this.language = '',
   });
 
   /// What the screen opens with: everything useful, numbers masked, and no
@@ -78,6 +83,7 @@ class ProofPackOptions {
     PackNumbers? numbers,
     bool? disclaimer,
     bool? watermark,
+    String? language,
   }) {
     return ProofPackOptions(
       name: name ?? this.name,
@@ -90,6 +96,7 @@ class ProofPackOptions {
       numbers: numbers ?? this.numbers,
       disclaimer: disclaimer ?? this.disclaimer,
       watermark: watermark ?? this.watermark,
+      language: language ?? this.language,
     );
   }
 

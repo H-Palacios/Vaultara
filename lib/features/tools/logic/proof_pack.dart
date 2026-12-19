@@ -11,6 +11,7 @@ import 'package:vaultara/core/data/user_name.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/sharing/pdf_export.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_frame.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_language.dart';
 import 'package:vaultara/features/tools/logic/pdf_password_encryption.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_front.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_model.dart';
@@ -60,11 +61,16 @@ class ProofPack {
     if (password != null && !PackPassword.isValid(password)) {
       throw ArgumentError.value(password, 'password', 'cannot be used');
     }
-    final loc = AppLocalizations.of(context)!;
-    final locale = Localizations.localeOf(context);
-    final rtl =
-        Directionality.of(context) == TextDirection.rtl ||
-        PdfExport.isRtlLanguage(locale.languageCode);
+    // The words of the PDF are in the language chosen for it, which can be
+    // another one than the app's. The text the person wrote is left as it is.
+    final language = PackLanguage.valid(options.language);
+    final loc = PackLanguage.wordsOf(language) ?? AppLocalizations.of(context)!;
+    final locale =
+        PackLanguage.localeOf(language) ?? Localizations.localeOf(context);
+    final rtl = language.isNotEmpty
+        ? PackLanguage.isRtl(language)
+        : Directionality.of(context) == TextDirection.rtl ||
+              PdfExport.isRtlLanguage(locale.languageCode);
     final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
     final format = PackPaper.formatFor(
       PlatformDispatcher.instance.locale.countryCode ?? locale.countryCode,
@@ -80,13 +86,13 @@ class ProofPack {
           )
         : null;
 
-    // Group names need the context, so they are read before the first
-    // photo is loaded rather than after an await.
+    // Group names are read before the first photo is loaded, in the language
+    // of the PDF.
     final groups = <String, String>{
       for (final r in records)
         if (r.subcategoryName.isNotEmpty)
-          r.subcategoryName: PresetCatalog.groupLabel(
-            context,
+          r.subcategoryName: PresetCatalog.groupLabelFor(
+            loc,
             r.subcategoryName,
           ),
     };
