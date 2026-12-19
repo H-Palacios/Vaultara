@@ -108,6 +108,24 @@ class ProofPackLinkService {
     }
   }
 
+  /// For each of [tokens] the server still has, how many times the link page
+  /// was loaded. A token left out is a link that is over. Throws when the
+  /// answer is not a full one, so a failed call is never read as "all over".
+  Future<Map<String, int>> opensOf(List<String> tokens) async {
+    final data = await _call('getPackStatus', <String, dynamic>{
+      'tokens': tokens,
+    });
+    final links = data['links'];
+    if (links is! Map) throw StateError('no-answer');
+    final out = <String, int>{};
+    for (final e in links.entries) {
+      final v = e.value;
+      final n = v is Map ? v['opens'] : null;
+      if (e.key is String && n is num && n >= 0) out[e.key as String] = n.toInt();
+    }
+    return out;
+  }
+
   /// Stops a link before its day is over and deletes the file.
   Future<bool> revoke(String token) async {
     final data = await _call('revokePackLink', <String, dynamic>{

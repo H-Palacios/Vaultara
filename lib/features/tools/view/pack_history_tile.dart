@@ -115,6 +115,15 @@ class PackHistoryTile extends StatelessWidget {
                   ],
                 ),
               ),
+            if (state != PackLinkState.none && entry.linkOpens != null)
+              Padding(
+                padding: const EdgeInsets.only(left: 22),
+                child: Text(
+                  loc.packHistoryOpens(entry.linkOpens!),
+                  key: Key('pack-history-opens-${entry.id}'),
+                  style: subdued,
+                ),
+              ),
           ],
         ),
       ),

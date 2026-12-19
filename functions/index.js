@@ -592,4 +592,5 @@ const packLinks = require("./pack-links");
 exports.createPackLink = packLinks.createPackLink;
 exports.getPack = packLinks.getPack;
 exports.revokePackLink = packLinks.revokePackLink;
+exports.getPackStatus = packLinks.getPackStatus;
 exports.sweepPackLinks = packLinks.sweepPackLinks;

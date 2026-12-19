@@ -91,8 +91,27 @@ for (const file of langs) {
 
 // The functions are exported from index.js.
 const index = fs.readFileSync(path.join(root, "functions", "index.js"), "utf8");
-for (const name of ["createPackLink", "getPack", "revokePackLink", "sweepPackLinks"]) {
+for (const name of ["createPackLink", "getPack", "revokePackLink", "getPackStatus", "sweepPackLinks"]) {
   assert.ok(index.includes(`exports.${name} = packLinks.${name}`), `${name} is exported`);
+}
+
+// What a person is told about their links: the count and the end time, and
+// nothing at all about a link that is not theirs, is over or does not exist.
+{
+  const { statusOf, MAX_STATUS_TOKENS } = require("../pack-links")._test;
+  const now = Date.UTC(2026, 11, 19, 12);
+  const live = { uid: "u1", opens: 3, expiresAt: { toMillis: () => now + 3600000 } };
+  assert.deepStrictEqual(statusOf(live, "u1", now), { opens: 3, expiresAt: new Date(now + 3600000).toISOString() });
+  assert.strictEqual(statusOf(live, "u2", now), null, "not their link");
+  assert.strictEqual(statusOf({ ...live, expiresAt: { toMillis: () => now - 1 } }, "u1", now), null, "over");
+  assert.strictEqual(statusOf({ ...live, expiresAt: { toMillis: () => now } }, "u1", now), null, "ends this moment");
+  assert.strictEqual(statusOf(undefined, "u1", now), null, "nothing there");
+  assert.strictEqual(statusOf({ uid: "u1", expiresAt: live.expiresAt }, "u1", now).opens, 0, "no count yet");
+  for (const bad of ["x", -4, NaN, null, undefined, 2.7]) {
+    const s = statusOf({ ...live, opens: bad }, "u1", now);
+    assert.ok(Number.isInteger(s.opens) && s.opens >= 0, `a count of ${String(bad)} becomes a whole number`);
+  }
+  assert.strictEqual(MAX_STATUS_TOKENS, 50);
 }
 
 console.log("pack-links: ok");

@@ -185,6 +185,45 @@ exports.revokePackLink = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstanc
   return { revoked: true };
 });
 
+const MAX_STATUS_TOKENS = 50;
+
+// What the person is told about one of their links: how many times the link
+// page was loaded and when it stops. Null when the link is not theirs, does
+// not exist or is over, so nothing is revealed about anyone else's link.
+function statusOf(data, uid, now) {
+  if (!data || data.uid !== uid || isExpired(data, now)) return null;
+  const opens = Number(data.opens);
+  return {
+    opens: Number.isFinite(opens) && opens > 0 ? Math.floor(opens) : 0,
+    expiresAt: new Date(millis(data.expiresAt)).toISOString(),
+  };
+}
+
+exports.getPackStatus = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstances: 5 }, async (request) => {
+  const uid = request.auth?.uid;
+  if (!uid) throw new HttpsError("unauthenticated", "Sign in first.");
+  const raw = request.data?.tokens;
+  if (!Array.isArray(raw) || raw.length === 0 || raw.length > MAX_STATUS_TOKENS) {
+    throw new HttpsError("invalid-argument", "Invalid links.");
+  }
+  const tokens = [...new Set(raw.map((t) => String(t)))];
+  if (!tokens.every((t) => TOKEN_PATTERN.test(t))) throw new HttpsError("invalid-argument", "Invalid links.");
+
+  if (!(await consumeRateLimit(`packstatus:${uid}`, 60, 60 * 60 * 1000))) {
+    throw new HttpsError("resource-exhausted", "Too many requests.");
+  }
+
+  const db = admin.firestore();
+  const snaps = await db.getAll(...tokens.map((t) => db.collection("packShares").doc(t)));
+  const now = Date.now();
+  const links = {};
+  snaps.forEach((snap, i) => {
+    const status = snap.exists ? statusOf(snap.data(), uid, now) : null;
+    if (status) links[tokens[i]] = status;
+  });
+  return { links };
+});
+
 exports.sweepPackLinks = onSchedule({ schedule: "every 60 minutes", timeoutSeconds: 300, maxInstances: 1 }, async () => {
   const snap = await admin
     .firestore()
@@ -196,4 +235,4 @@ exports.sweepPackLinks = onSchedule({ schedule: "every 60 minutes", timeoutSecon
   if (snap.size) logger.info("sweepPackLinks removed", { count: snap.size });
 });
 
-exports._test = { pathFor, cleanName, isExpired, linkHours, TOKEN_PATTERN, ALLOWED_HOURS, DEFAULT_HOURS, MAX_BYTES };
+exports._test = { statusOf, MAX_STATUS_TOKENS, pathFor, cleanName, isExpired, linkHours, TOKEN_PATTERN, ALLOWED_HOURS, DEFAULT_HOURS, MAX_BYTES };

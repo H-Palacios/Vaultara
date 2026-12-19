@@ -98,6 +98,29 @@ class PackHistoryStore {
     await _save(entries);
   }
 
+  /// Notes what the server said about the links that still work: for each
+  /// token it knows, how many times the link page was loaded. A working link
+  /// the server does not know any more is over, so it is marked ended. Call
+  /// this only with a complete answer, never after a failed call.
+  static Future<void> noteOpens(
+    Map<String, int> opens, {
+    DateTime? now,
+  }) async {
+    final at = now ?? DateTime.now();
+    final entries = await load();
+    var changed = false;
+    for (var i = 0; i < entries.length; i++) {
+      final token = entries[i].linkToken;
+      if (token == null || !entries[i].hasActiveLink(at)) continue;
+      final count = opens[token];
+      entries[i] = count == null
+          ? entries[i].stopped()
+          : entries[i].withOpens(count);
+      changed = true;
+    }
+    if (changed) await _save(entries);
+  }
+
   /// Notes that the link was stopped.
   static Future<void> markStopped(String id) async {
     final entries = await load();

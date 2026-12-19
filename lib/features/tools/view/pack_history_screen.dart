@@ -31,7 +31,25 @@ class _PackHistoryScreenState extends State<PackHistoryScreen> {
   @override
   void initState() {
     super.initState();
-    _reload();
+    _reload().then((_) => _refreshOpens());
+  }
+
+  /// Asks the server how many times each working link was opened and which
+  /// ones are over. Nothing changes when the server cannot be reached.
+  Future<void> _refreshOpens() async {
+    final tokens = <String>[
+      for (final e in _entries ?? const <PackHistoryEntry>[])
+        if (e.hasActiveLink(_now)) e.linkToken!,
+    ];
+    if (tokens.isEmpty) return;
+    try {
+      final opens = await (widget.linkService ?? ProofPackLinkService())
+          .opensOf(tokens);
+      await PackHistoryStore.noteOpens(opens, now: _now);
+      await _reload();
+    } catch (_) {
+      // The list is still right without the counts.
+    }
   }
 
   Future<void> _reload() async {

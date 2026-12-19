@@ -14,6 +14,10 @@ class PackHistoryEntry {
   final DateTime? linkExpiresAt;
   final bool linkStopped;
 
+  /// How many times the server counted the link page being loaded, or null
+  /// when it has not been asked.
+  final int? linkOpens;
+
   const PackHistoryEntry({
     required this.id,
     required this.createdAt,
@@ -23,6 +27,7 @@ class PackHistoryEntry {
     this.linkToken,
     this.linkExpiresAt,
     this.linkStopped = false,
+    this.linkOpens,
   });
 
   /// No link, a link that still works, or a link that ended by itself or was
@@ -49,6 +54,18 @@ class PackHistoryEntry {
         linkStopped: false,
       );
 
+  PackHistoryEntry withOpens(int opens) => PackHistoryEntry(
+    id: id,
+    createdAt: createdAt,
+    name: name,
+    recordNames: recordNames,
+    locked: locked,
+    linkToken: linkToken,
+    linkExpiresAt: linkExpiresAt,
+    linkStopped: linkStopped,
+    linkOpens: opens,
+  );
+
   PackHistoryEntry stopped() => PackHistoryEntry(
     id: id,
     createdAt: createdAt,
@@ -58,6 +75,7 @@ class PackHistoryEntry {
     linkToken: linkToken,
     linkExpiresAt: linkExpiresAt,
     linkStopped: true,
+    linkOpens: linkOpens,
   );
 
   Map<String, Object?> toJson() => <String, Object?>{
@@ -69,6 +87,7 @@ class PackHistoryEntry {
     if (linkToken != null) 'token': linkToken,
     if (linkExpiresAt != null) 'until': linkExpiresAt!.millisecondsSinceEpoch,
     if (linkStopped) 'stopped': true,
+    if (linkOpens != null) 'opens': linkOpens,
   };
 
   /// Null when [json] is not an entry, so one bad item never hides the rest.
@@ -96,6 +115,9 @@ class PackHistoryEntry {
           ? DateTime.fromMillisecondsSinceEpoch(until)
           : null,
       linkStopped: json['stopped'] == true,
+      linkOpens: json['opens'] is int && (json['opens'] as int) >= 0
+          ? json['opens'] as int
+          : null,
     );
   }
 }
