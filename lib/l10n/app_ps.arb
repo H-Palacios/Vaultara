@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "پر یو کلیک وکړئ چې اړین ریکارډونه نښه شي. وروسته نښې بدلولی شئ.",
   "nameListTwo": "{first} او {second}",
   "nameListLast": "{others} او {last}",
-  "nameListSeparator": "، "
+  "nameListSeparator": "، ",
+  "proofPackLockTitle": "په پټنوم سره بندول",
+  "proofPackLockHelp": "هغه PDF چې تاسو یې ساتئ یا لیږئ، د پرانیستلو مخکې دا پټنوم غواړي. Vaultara پټنوم نه ساتي، نو لوستونکي ته یې په بل ډول ورکړئ.",
+  "proofPackLockRule": "له ۶ څخه تر ۳۲ پورې توري، شمېرې یا سمبولونه وکاروئ. تشې ځایونه او غږیز نښې نه منل کیږي.",
+  "proofPackLockedNote": "هغه فایل چې تاسو یې ساتئ یا لیږئ، پټنوم غواړي. دا مخکتنه بنده نه ده."
 }

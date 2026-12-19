@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "Tapáil ceann chun na taifid atá de dhíth a thiceáil. Is féidir na ticeanna a athrú ina dhiaidh sin.",
   "nameListTwo": "{first} agus {second}",
   "nameListLast": "{others} agus {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Cuir pasfhocal air",
+  "proofPackLockHelp": "Iarrfaidh an PDF a shábhálann tú nó a sheolann tú an pasfhocal seo sula n-osclaítear é. Ní choinníonn Vaultara an pasfhocal, mar sin tabhair don léitheoir ar bhealach eile é.",
+  "proofPackLockRule": "Úsáid 6 go 32 litir, uimhir nó siombail. Ní cheadaítear spásanna ná accenta.",
+  "proofPackLockedNote": "Iarrfaidh an comhad a shábhálann tú nó a sheolann tú an pasfhocal. Níl an réamhamharc seo faoi ghlas."
 }

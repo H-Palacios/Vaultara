@@ -15206,5 +15206,21 @@
   "nameListSeparator": ", ",
   "@nameListSeparator": {
     "description": "What goes between the names in a list of three or more, including the space after it. Example: a comma and a space in English."
+  },
+  "proofPackLockTitle": "Lock with a password",
+  "@proofPackLockTitle": {
+    "description": "Label of the switch on the Document pack screen that locks the PDF with a password."
+  },
+  "proofPackLockHelp": "The PDF you save or send asks for this password before it opens. Vaultara does not keep the password, so give it to the reader another way.",
+  "@proofPackLockHelp": {
+    "description": "Explains the password lock: the PDF asks for the password, and the app does not keep it."
+  },
+  "proofPackLockRule": "Use 6 to 32 letters, numbers or symbols. Spaces and accents are not allowed.",
+  "@proofPackLockRule": {
+    "description": "Rule for the password that locks a Document pack PDF."
+  },
+  "proofPackLockedNote": "The file you save or send asks for the password. This preview is not locked.",
+  "@proofPackLockedNote": {
+    "description": "Shown on the Document pack preview when a password was chosen."
   }
 }

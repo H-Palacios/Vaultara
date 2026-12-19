@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Gereken kayıtları işaretlemek için birine dokunun. İşaretleri sonradan değiştirebilirsiniz.",
   "nameListTwo": "{first} ve {second}",
   "nameListLast": "{others} ve {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Parolayla kilitle",
+  "proofPackLockHelp": "Kaydettiğiniz veya gönderdiğiniz PDF açılmadan önce bu parolayı ister. Vaultara parolayı saklamaz, bu yüzden okuyucuya başka bir yoldan verin.",
+  "proofPackLockRule": "6 ile 32 arasında harf, rakam veya sembol kullanın. Boşluklara ve aksanlara izin verilmez.",
+  "proofPackLockedNote": "Kaydettiğiniz veya gönderdiğiniz dosya parolayı ister. Bu önizleme kilitli değildir."
 }

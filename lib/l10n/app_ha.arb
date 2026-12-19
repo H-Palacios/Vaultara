@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "Taɓa ɗaya don yin alamar bayanan da yake buƙata. Daga baya za ka iya canza alamun.",
   "nameListTwo": "{first} da {second}",
   "nameListLast": "{others} da {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Kulle da kalmar sirri",
+  "proofPackLockHelp": "PDF din da ka ajiye ko ka aika zai nemi wannan kalmar sirri kafin ya buɗe. Vaultara ba ta ajiye kalmar sirrin ba, don haka ka ba mai karatu ta wata hanya dabam.",
+  "proofPackLockRule": "Yi amfani da haruffa, lambobi ko alamomi 6 zuwa 32. Ba a yarda da sarari da alamomin lafazi ba.",
+  "proofPackLockedNote": "Fayil ɗin da ka ajiye ko ka aika zai nemi kalmar sirri. Wannan samfoti ba a kulle yake ba."
 }

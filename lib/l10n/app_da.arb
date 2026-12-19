@@ -4721,5 +4721,9 @@
   "proofPackQuickHint": "Tryk på en for at markere de poster, den kræver. Du kan stadig ændre markeringerne bagefter.",
   "nameListTwo": "{first} og {second}",
   "nameListLast": "{others} og {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Lås med en adgangskode",
+  "proofPackLockHelp": "Den PDF, du gemmer eller sender, beder om denne adgangskode, før den åbner. Vaultara gemmer ikke adgangskoden, så giv den til modtageren på en anden måde.",
+  "proofPackLockRule": "Brug 6 til 32 bogstaver, tal eller symboler. Mellemrum og accenter er ikke tilladt.",
+  "proofPackLockedNote": "Filen, du gemmer eller sender, beder om adgangskoden. Denne forhåndsvisning er ikke låst."
 }

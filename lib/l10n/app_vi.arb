@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Chạm vào một gói để chọn các hồ sơ cần thiết. Bạn vẫn có thể đổi lựa chọn sau đó.",
   "nameListTwo": "{first} và {second}",
   "nameListLast": "{others} và {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Khóa bằng mật khẩu",
+  "proofPackLockHelp": "Tệp PDF bạn lưu hoặc gửi sẽ hỏi mật khẩu này trước khi mở. Vaultara không lưu mật khẩu, vì vậy hãy đưa nó cho người đọc bằng cách khác.",
+  "proofPackLockRule": "Dùng từ 6 đến 32 chữ cái, chữ số hoặc ký hiệu. Không được dùng dấu cách và dấu phụ.",
+  "proofPackLockedNote": "Tệp bạn lưu hoặc gửi sẽ hỏi mật khẩu. Bản xem trước này không bị khóa."
 }

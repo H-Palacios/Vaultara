@@ -4728,5 +4728,9 @@
   "proofPackQuickHint": "አንዱን ይንኩ እና የሚያስፈልጉትን መዝገቦች ምልክት ያድርጉ። ምልክቶቹን በኋላ መቀየር ይችላሉ።",
   "nameListTwo": "{first} እና {second}",
   "nameListLast": "{others} እና {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "በይለፍ ቃል ቆልፍ",
+  "proofPackLockHelp": "የሚያስቀምጡት ወይም የሚልኩት ፒዲኤፍ ከመከፈቱ በፊት ይህን የይለፍ ቃል ይጠይቃል። Vaultara የይለፍ ቃሉን አያስቀምጥም፣ ስለዚህ ለአንባቢው በሌላ መንገድ ይስጡት።",
+  "proofPackLockRule": "ከ6 እስከ 32 ፊደላት፣ ቁጥሮች ወይም ምልክቶች ይጠቀሙ። ክፍት ቦታዎች እና የድምፅ ምልክቶች አይፈቀዱም።",
+  "proofPackLockedNote": "የሚያስቀምጡት ወይም የሚልኩት ፋይል የይለፍ ቃሉን ይጠይቃል። ይህ ቅድመ እይታ አልተቆለፈም።"
 }

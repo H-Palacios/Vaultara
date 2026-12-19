@@ -4721,5 +4721,9 @@
   "proofPackQuickHint": "Tippe auf eines, um die passenden Einträge anzukreuzen. Die Auswahl lässt sich danach ändern.",
   "nameListTwo": "{first} und {second}",
   "nameListLast": "{others} und {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Mit einem Passwort sperren",
+  "proofPackLockHelp": "Die PDF, die du speicherst oder sendest, fragt dieses Passwort ab, bevor sie sich öffnet. Vaultara speichert das Passwort nicht, gib es dem Empfänger also auf anderem Weg weiter.",
+  "proofPackLockRule": "Verwende 6 bis 32 Buchstaben, Ziffern oder Symbole. Leerzeichen und Akzente sind nicht erlaubt.",
+  "proofPackLockedNote": "Die Datei, die du speicherst oder sendest, fragt nach dem Passwort. Diese Vorschau ist nicht gesperrt."
 }

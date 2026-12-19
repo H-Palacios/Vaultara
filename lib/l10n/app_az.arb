@@ -4440,5 +4440,9 @@
   "proofPackQuickHint": "Birinə toxunun, lazım olan qeydlər seçilsin. Sonra seçimləri dəyişə bilərsiniz.",
   "nameListTwo": "{first} və {second}",
   "nameListLast": "{others} və {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Parolla kilidlə",
+  "proofPackLockHelp": "Saxladığınız və ya göndərdiyiniz PDF açılmazdan əvvəl bu parolu tələb edir. Vaultara parolu saxlamır, ona görə də onu oxucuya başqa yolla verin.",
+  "proofPackLockRule": "6 ilə 32 arasında hərf, rəqəm və ya simvol istifadə edin. Boşluqlar və vurğu işarələri qəbul edilmir.",
+  "proofPackLockedNote": "Saxladığınız və ya göndərdiyiniz fayl parol tələb edir. Bu önizləmə kilidlənməyib."
 }

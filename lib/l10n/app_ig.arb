@@ -4695,5 +4695,9 @@
   "proofPackQuickHint": "Pịa otu ka ị kaa akara ndekọ ndị ọ chọrọ. Ị nwere ike ịgbanwe akara ndị ahụ mgbe nke ahụ gasịrị.",
   "nameListTwo": "{first} na {second}",
   "nameListLast": "{others} na {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Mechie ya na paswọọdụ",
+  "proofPackLockHelp": "PDF ị chekwara ma ọ bụ zipụ ga-ajụ paswọọdụ a tupu o meghee. Vaultara anaghị edebe paswọọdụ ahụ, yabụ nye ya onye ga-agụ ya n'ụzọ ọzọ.",
+  "proofPackLockRule": "Jiri mkpụrụedemede, ọnụọgụ ma ọ bụ akara 6 ruo 32. Ohere efu na akara olu anaghị ekwe.",
+  "proofPackLockedNote": "Faịlụ ị chekwara ma ọ bụ zipụ ga-ajụ paswọọdụ ahụ. A anaghị emechi nlele a."
 }

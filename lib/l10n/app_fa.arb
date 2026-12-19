@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "روی یکی بزنید تا سوابق لازم علامت بخورند. بعداً می‌توانید علامت‌ها را تغییر دهید.",
   "nameListTwo": "{first} و {second}",
   "nameListLast": "{others} و {last}",
-  "nameListSeparator": "، "
+  "nameListSeparator": "، ",
+  "proofPackLockTitle": "قفل با گذرواژه",
+  "proofPackLockHelp": "فایل PDF که ذخیره یا ارسال می‌کنید پیش از باز شدن این گذرواژه را می‌خواهد. Vaultara گذرواژه را نگه نمی‌دارد، پس آن را از راه دیگری به گیرنده بدهید.",
+  "proofPackLockRule": "از ۶ تا ۳۲ حرف، عدد یا نماد استفاده کنید. فاصله و علامت‌های تلفظ مجاز نیست.",
+  "proofPackLockedNote": "فایلی که ذخیره یا ارسال می‌کنید گذرواژه را می‌خواهد. این پیش‌نمایش قفل نیست."
 }

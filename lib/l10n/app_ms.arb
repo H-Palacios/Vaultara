@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Ketik satu untuk menanda rekod yang diperlukan. Anda masih boleh menukar tanda selepas itu.",
   "nameListTwo": "{first} dan {second}",
   "nameListLast": "{others} dan {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Kunci dengan kata laluan",
+  "proofPackLockHelp": "PDF yang anda simpan atau hantar meminta kata laluan ini sebelum dibuka. Vaultara tidak menyimpan kata laluan, jadi berikan kepada pembaca dengan cara lain.",
+  "proofPackLockRule": "Gunakan 6 hingga 32 huruf, nombor atau simbol. Ruang kosong dan tanda aksen tidak dibenarkan.",
+  "proofPackLockedNote": "Fail yang anda simpan atau hantar meminta kata laluan. Pratonton ini tidak dikunci."
 }

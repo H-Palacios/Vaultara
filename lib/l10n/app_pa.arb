@@ -4697,5 +4697,9 @@
   "proofPackQuickHint": "ਇੱਕ ਉੱਤੇ ਟੈਪ ਕਰੋ, ਲੋੜੀਂਦੇ ਰਿਕਾਰਡ ਟਿਕ ਹੋ ਜਾਣਗੇ। ਬਾਅਦ ਵਿੱਚ ਟਿਕ ਬਦਲੇ ਜਾ ਸਕਦੇ ਹਨ।",
   "nameListTwo": "{first} ਅਤੇ {second}",
   "nameListLast": "{others} ਅਤੇ {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "ਪਾਸਵਰਡ ਨਾਲ ਲੌਕ ਕਰੋ",
+  "proofPackLockHelp": "ਤੁਹਾਡੀ ਸੰਭਾਲੀ ਜਾਂ ਭੇਜੀ PDF ਖੁੱਲ੍ਹਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਪਾਸਵਰਡ ਮੰਗੇਗੀ। Vaultara ਪਾਸਵਰਡ ਨਹੀਂ ਰੱਖਦਾ, ਇਸ ਲਈ ਇਹ ਪਾਠਕ ਨੂੰ ਕਿਸੇ ਹੋਰ ਤਰੀਕੇ ਨਾਲ ਦਿਓ।",
+  "proofPackLockRule": "6 ਤੋਂ 32 ਅੱਖਰ, ਅੰਕ ਜਾਂ ਚਿੰਨ੍ਹ ਵਰਤੋ। ਖਾਲੀ ਥਾਂ ਅਤੇ ਉਚਾਰਨ ਚਿੰਨ੍ਹਾਂ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।",
+  "proofPackLockedNote": "ਤੁਹਾਡੀ ਸੰਭਾਲੀ ਜਾਂ ਭੇਜੀ ਫ਼ਾਈਲ ਪਾਸਵਰਡ ਮੰਗੇਗੀ। ਇਹ ਪੂਰਵ-ਦਰਸ਼ਨ ਲੌਕ ਨਹੀਂ ਹੈ।"
 }

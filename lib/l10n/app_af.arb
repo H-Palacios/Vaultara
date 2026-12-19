@@ -4728,5 +4728,9 @@
   "proofPackQuickHint": "Tik op een om die rekords te merk wat dit nodig het. Jy kan die merke daarna nog verander.",
   "nameListTwo": "{first} en {second}",
   "nameListLast": "{others} en {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Sluit met 'n wagwoord",
+  "proofPackLockHelp": "Die PDF wat jy stoor of stuur vra hierdie wagwoord voordat dit oopmaak. Vaultara hou nie die wagwoord nie, so gee dit op 'n ander manier aan die leser.",
+  "proofPackLockRule": "Gebruik 6 tot 32 letters, syfers of simbole. Spasies en aksente word nie toegelaat nie.",
+  "proofPackLockedNote": "Die lêer wat jy stoor of stuur vra vir die wagwoord. Hierdie voorskou is nie gesluit nie."
 }

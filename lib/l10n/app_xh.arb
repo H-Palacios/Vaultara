@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Cofa enye ukuze uphawule iirekhodi ezifunekayo. Unokutshintsha iimpawu emva koko.",
   "nameListTwo": "{first} kunye {second}",
   "nameListLast": "{others} kunye {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Khiya ngephasiwedi",
+  "proofPackLockHelp": "I-PDF oyigcinayo okanye oyithumelayo iya kucela le phasiwedi phambi kokuba ivuleke. I-Vaultara ayiyigcini iphasiwedi, ngoko yinike umfundi ngenye indlela.",
+  "proofPackLockRule": "Sebenzisa oonobumba, amanani okanye iimpawu ezi-6 ukuya kwezingama-32. Izithuba neempawu zoxinzelelo azivumelekanga.",
+  "proofPackLockedNote": "Ifayile oyigcinayo okanye oyithumelayo iya kucela iphasiwedi. Olu khangelo-ngaphambili alukhiyiwe."
 }

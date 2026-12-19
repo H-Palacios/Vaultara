@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Trykk på ein for å merke postane han treng. Du kan endre merkinga etterpå.",
   "nameListTwo": "{first} og {second}",
   "nameListLast": "{others} og {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Lås med passord",
+  "proofPackLockHelp": "PDF-en du lagrar eller sender bed om dette passordet før han vert opna. Vaultara lagrar ikkje passordet, så gi det til mottakaren på ein annan måte.",
+  "proofPackLockRule": "Bruk 6 til 32 bokstavar, tal eller symbol. Mellomrom og aksentar er ikkje tillatne.",
+  "proofPackLockedNote": "Fila du lagrar eller sender bed om passordet. Denne førehandsvisinga er ikkje låst."
 }

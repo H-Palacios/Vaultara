@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "අවශ්‍ය වාර්තා සලකුණු කිරීමට එකක් තට්ටු කරන්න. පසුව සලකුණු වෙනස් කළ හැක.",
   "nameListTwo": "{first} සහ {second}",
   "nameListLast": "{others} සහ {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "මුරපදයකින් අගුළු දමන්න",
+  "proofPackLockHelp": "ඔබ සුරකින හෝ යවන PDF එක විවෘත වීමට පෙර මෙම මුරපදය ඉල්ලයි. Vaultara මුරපදය තබා නොගන්නා නිසා එය කියවන්නාට වෙනත් ක්‍රමයකින් දෙන්න.",
+  "proofPackLockRule": "අකුරු, ඉලක්කම් හෝ සංකේත 6 සිට 32 දක්වා භාවිතා කරන්න. හිස්තැන් සහ උච්චාරණ ලකුණු ඉඩ නොදේ.",
+  "proofPackLockedNote": "ඔබ සුරකින හෝ යවන ගොනුව මුරපදය ඉල්ලයි. මෙම පෙරදසුන අගුළු දමා නැත."
 }

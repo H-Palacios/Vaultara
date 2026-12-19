@@ -4721,5 +4721,9 @@
   "proofPackQuickHint": "Toca'n un per marcar els registres que necessita. Després pots canviar les marques.",
   "nameListTwo": "{first} i {second}",
   "nameListLast": "{others} i {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Bloqueja amb una contrasenya",
+  "proofPackLockHelp": "El PDF que desis o enviïs demana aquesta contrasenya abans d'obrir-se. Vaultara no guarda la contrasenya, així que dona-la al lector per una altra via.",
+  "proofPackLockRule": "Fes servir de 6 a 32 lletres, números o símbols. No es permeten espais ni accents.",
+  "proofPackLockedNote": "El fitxer que desis o enviïs demana la contrasenya. Aquesta vista prèvia no està bloquejada."
 }

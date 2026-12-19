@@ -4664,5 +4664,9 @@
   "proofPackQuickHint": "Dodirnite jedan da se označe potrebni zapisi. Oznake možete kasnije promeniti.",
   "nameListTwo": "{first} i {second}",
   "nameListLast": "{others} i {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Zaključaj lozinkom",
+  "proofPackLockHelp": "PDF koji sačuvate ili pošaljete traži ovu lozinku pre otvaranja. Vaultara ne čuva lozinku, pa je dajte primaocu na drugi način.",
+  "proofPackLockRule": "Koristite od 6 do 32 slova, cifara ili simbola. Razmaci i akcenti nisu dozvoljeni.",
+  "proofPackLockedNote": "Datoteka koju sačuvate ili pošaljete traži lozinku. Ovaj pregled nije zaključan."
 }

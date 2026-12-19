@@ -4708,5 +4708,9 @@
   "proofPackQuickHint": "Palieskite vieną, kad pažymėtų reikiamus įrašus. Žymas vėliau galėsite pakeisti.",
   "nameListTwo": "{first} ir {second}",
   "nameListLast": "{others} ir {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Užrakinti slaptažodžiu",
+  "proofPackLockHelp": "Išsaugotas ar išsiųstas PDF prieš atsidarydamas paprašys šio slaptažodžio. Vaultara slaptažodžio nesaugo, todėl perduokite jį skaitytojui kitu būdu.",
+  "proofPackLockRule": "Naudokite nuo 6 iki 32 raidžių, skaitmenų ar simbolių. Tarpai ir diakritiniai ženklai neleidžiami.",
+  "proofPackLockedNote": "Išsaugotas ar išsiųstas failas paprašys slaptažodžio. Ši peržiūra neužrakinta."
 }

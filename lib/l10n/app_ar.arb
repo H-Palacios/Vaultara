@@ -4728,5 +4728,9 @@
   "proofPackQuickHint": "اضغط على واحدة لتحديد السجلات التي تحتاجها. يمكنك تغيير التحديد بعد ذلك.",
   "nameListTwo": "{first} و{second}",
   "nameListLast": "{others} و{last}",
-  "nameListSeparator": "، "
+  "nameListSeparator": "، ",
+  "proofPackLockTitle": "القفل بكلمة مرور",
+  "proofPackLockHelp": "يطلب ملف PDF الذي تحفظه أو ترسله كلمة المرور هذه قبل أن يُفتح. لا يحتفظ Vaultara بكلمة المرور، لذا أعطها للقارئ بطريقة أخرى.",
+  "proofPackLockRule": "استخدم من 6 إلى 32 حرفًا أو رقمًا أو رمزًا. المسافات والحروف المشكّلة غير مسموح بها.",
+  "proofPackLockedNote": "الملف الذي تحفظه أو ترسله يطلب كلمة المرور. هذه المعاينة غير مقفلة."
 }

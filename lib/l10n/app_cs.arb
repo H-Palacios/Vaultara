@@ -4721,5 +4721,9 @@
   "proofPackQuickHint": "Klepněte na jeden a označí se potřebné záznamy. Označení pak můžete změnit.",
   "nameListTwo": "{first} a {second}",
   "nameListLast": "{others} a {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Zamknout heslem",
+  "proofPackLockHelp": "PDF, které uložíte nebo odešlete, si před otevřením vyžádá toto heslo. Vaultara heslo neukládá, proto ho příjemci předejte jinou cestou.",
+  "proofPackLockRule": "Použijte 6 až 32 písmen, číslic nebo symbolů. Mezery a diakritika nejsou povoleny.",
+  "proofPackLockedNote": "Soubor, který uložíte nebo odešlete, si vyžádá heslo. Tento náhled není zamčený."
 }

@@ -4695,5 +4695,9 @@
   "proofPackQuickHint": "הקש על אחת כדי לסמן את הרשומות הנחוצות. אפשר לשנות את הסימון אחר כך.",
   "nameListTwo": "{first} ו-{second}",
   "nameListLast": "{others} ו-{last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "נעילה בסיסמה",
+  "proofPackLockHelp": "קובץ ה-PDF ששומרים או שולחים יבקש את הסיסמה הזו לפני שייפתח. Vaultara לא שומרת את הסיסמה, ולכן מסרו אותה לקורא בדרך אחרת.",
+  "proofPackLockRule": "השתמשו ב-6 עד 32 אותיות, ספרות או סימנים. רווחים וסימני הגייה אינם מותרים.",
+  "proofPackLockedNote": "הקובץ ששומרים או שולחים יבקש את הסיסמה. התצוגה המקדימה הזו אינה נעולה."
 }

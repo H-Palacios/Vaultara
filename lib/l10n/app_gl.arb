@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "Toca un para marcar os rexistros que precisa. Despois podes cambiar as marcas.",
   "nameListTwo": "{first} e {second}",
   "nameListLast": "{others} e {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Bloquear cun contrasinal",
+  "proofPackLockHelp": "O PDF que gardes ou envíes pide este contrasinal antes de abrirse. Vaultara non garda o contrasinal, así que dállo ao lector por outra vía.",
+  "proofPackLockRule": "Usa de 6 a 32 letras, números ou símbolos. Non se permiten espazos nin acentos.",
+  "proofPackLockedNote": "O ficheiro que gardes ou envíes pide o contrasinal. Esta vista previa non está bloqueada."
 }

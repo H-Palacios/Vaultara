@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Li yekê bixe da ku tomarên pêwîst werin nîşankirin. Paşê dikarî nîşanan biguherî.",
   "nameListTwo": "{first} û {second}",
   "nameListLast": "{others} û {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Bi şîfreyê qefl bike",
+  "proofPackLockHelp": "PDFya ku tu tomar dikî an dişînî berî vebûnê vê şîfreyê dipirse. Vaultara şîfreyê naparêze, ji ber vê yekê wê bi rêyeke din bide xwendevan.",
+  "proofPackLockRule": "Ji 6 heta 32 tîp, hejmar an sembolan bi kar bîne. Cih û nîşaneyên dengî nayên qebûlkirin.",
+  "proofPackLockedNote": "Pelê ku tu tomar dikî an dişînî şîfreyê dipirse. Ev pêşdîtin ne qeflkirî ye."
 }

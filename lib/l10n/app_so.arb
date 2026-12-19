@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Taabo mid si loo calaamadeeyo diiwaannada loo baahan yahay. Calaamadaha dib ayaad u beddeli kartaa.",
   "nameListTwo": "{first} iyo {second}",
   "nameListLast": "{others} iyo {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Ku xir erayga sirta",
+  "proofPackLockHelp": "PDF-ka aad kaydiso ama dirto wuxuu weydiin doonaa erayga sirta ah ka hor inta aan la furin. Vaultara ma kaydiso erayga sirta, sidaa darteed u sii akhristaha si kale.",
+  "proofPackLockRule": "Isticmaal 6 ilaa 32 xaraf, nambar ama calaamad. Meelaha banaan iyo calaamadaha lahjadda lama ogola.",
+  "proofPackLockedNote": "Faylka aad kaydiso ama dirto wuxuu weydiin doonaa erayga sirta. Hordhaca tan lama xirin."
 }

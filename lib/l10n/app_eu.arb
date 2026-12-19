@@ -4704,5 +4704,9 @@
   "proofPackQuickHint": "Sakatu bat behar dituen erregistroak markatzeko. Gero markak alda ditzakezu.",
   "nameListTwo": "{first} eta {second}",
   "nameListLast": "{others} eta {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Blokeatu pasahitzarekin",
+  "proofPackLockHelp": "Gordetzen edo bidaltzen duzun PDFak pasahitz hau eskatzen du irekitu aurretik. Vaultarak ez du pasahitza gordetzen, beraz eman irakurleari beste bide batetik.",
+  "proofPackLockRule": "Erabili 6tik 32ra letra, zenbaki edo sinbolo. Zuriuneak eta azentuak ez dira onartzen.",
+  "proofPackLockedNote": "Gordetzen edo bidaltzen duzun fitxategiak pasahitza eskatzen du. Aurrebista hau ez dago blokeatuta."
 }

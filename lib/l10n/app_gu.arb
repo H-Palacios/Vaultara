@@ -4440,5 +4440,9 @@
   "proofPackQuickHint": "એક પર ટેપ કરો, જરૂરી રેકોર્ડ ટિક થઈ જશે. પછી તમે ટિક બદલી શકો છો.",
   "nameListTwo": "{first} અને {second}",
   "nameListLast": "{others} અને {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "પાસવર્ડથી લૉક કરો",
+  "proofPackLockHelp": "તમે સાચવો કે મોકલો તે PDF ખુલતા પહેલાં આ પાસવર્ડ માગશે. Vaultara પાસવર્ડ સાચવતું નથી, તેથી તે વાચકને બીજી રીતે આપો.",
+  "proofPackLockRule": "6 થી 32 અક્ષરો, અંકો કે ચિહ્નોનો ઉપયોગ કરો. ખાલી જગ્યા અને ઉચ્ચાર ચિહ્નોની મંજૂરી નથી.",
+  "proofPackLockedNote": "તમે સાચવો કે મોકલો તે ફાઇલ પાસવર્ડ માગશે. આ પૂર્વાવલોકન લૉક નથી."
 }

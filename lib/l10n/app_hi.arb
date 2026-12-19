@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "किसी एक पर टैप करें, ज़रूरी रिकॉर्ड चुन लिए जाएँगे। बाद में आप चयन बदल सकते हैं।",
   "nameListTwo": "{first} और {second}",
   "nameListLast": "{others} और {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "पासवर्ड से लॉक करें",
+  "proofPackLockHelp": "आप जो PDF सहेजते या भेजते हैं, वह खुलने से पहले यह पासवर्ड मांगेगी। Vaultara पासवर्ड नहीं रखता, इसलिए इसे पढ़ने वाले को किसी और तरीके से दें।",
+  "proofPackLockRule": "6 से 32 अक्षर, अंक या चिह्न इस्तेमाल करें। खाली जगह और उच्चारण चिह्नों की अनुमति नहीं है।",
+  "proofPackLockedNote": "आप जो फ़ाइल सहेजते या भेजते हैं, वह पासवर्ड मांगेगी। यह पूर्वावलोकन लॉक नहीं है।"
 }

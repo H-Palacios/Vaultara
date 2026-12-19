@@ -4704,5 +4704,9 @@
   "proofPackQuickHint": "Prekni një për të shënuar regjistrimet e nevojshme. Shenjat mund t'i ndryshoni më pas.",
   "nameListTwo": "{first} dhe {second}",
   "nameListLast": "{others} dhe {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Kyçe me fjalëkalim",
+  "proofPackLockHelp": "PDF-ja që ruan ose dërgon kërkon këtë fjalëkalim përpara se të hapet. Vaultara nuk e ruan fjalëkalimin, prandaj jepja lexuesit në një mënyrë tjetër.",
+  "proofPackLockRule": "Përdor 6 deri në 32 shkronja, numra ose simbole. Hapësirat dhe theksat nuk lejohen.",
+  "proofPackLockedNote": "Skedari që ruan ose dërgon kërkon fjalëkalimin. Ky parashikim nuk është i kyçur."
 }

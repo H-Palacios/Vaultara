@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "1つタップすると、必要な記録にチェックが入ります。チェックは後から変更できます。",
   "nameListTwo": "{first}と{second}",
   "nameListLast": "{others}と{last}",
-  "nameListSeparator": "、"
+  "nameListSeparator": "、",
+  "proofPackLockTitle": "パスワードでロックする",
+  "proofPackLockHelp": "保存または送信するPDFは、開く前にこのパスワードを求めます。Vaultaraはパスワードを保存しないので、読む人には別の方法で伝えてください。",
+  "proofPackLockRule": "6〜32文字の英数字または記号を使ってください。スペースとアクセント記号は使えません。",
+  "proofPackLockedNote": "保存または送信するファイルはパスワードを求めます。このプレビューはロックされていません。"
 }

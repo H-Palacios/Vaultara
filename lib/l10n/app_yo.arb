@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Fọwọ́ kan ọ̀kan láti yan àwọn àkọsílẹ̀ tí ó nílò. O lè yí àwọn àmì padà lẹ́yìn náà.",
   "nameListTwo": "{first} àti {second}",
   "nameListLast": "{others} àti {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Fi ọ̀rọ̀ aṣínà tì í",
+  "proofPackLockHelp": "PDF tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà yìí kí ó tó ṣí. Vaultara kì í pa ọ̀rọ̀ aṣínà mọ́, nítorí náà fún olùkàwé ní ọ̀nà mìíràn.",
+  "proofPackLockRule": "Lo lẹ́tà, nọ́ńbà tàbí àmì 6 sí 32. A kò gba àlàfo àti àmì ohùn.",
+  "proofPackLockedNote": "Fáìlì tí o fi pamọ́ tàbí tí o fi ránṣẹ́ yóò béèrè ọ̀rọ̀ aṣínà. A kò tì àyẹ̀wò yìí."
 }

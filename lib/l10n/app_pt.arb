@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Toque em um para marcar os registos de que precisa. Depois pode alterar as marcas.",
   "nameListTwo": "{first} e {second}",
   "nameListLast": "{others} e {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Bloquear com palavra-passe",
+  "proofPackLockHelp": "O PDF que guarda ou envia pede esta palavra-passe antes de abrir. O Vaultara não guarda a palavra-passe, por isso dê-a ao leitor por outro meio.",
+  "proofPackLockRule": "Use de 6 a 32 letras, números ou símbolos. Não são permitidos espaços nem acentos.",
+  "proofPackLockedNote": "O ficheiro que guarda ou envia pede a palavra-passe. Esta pré-visualização não está bloqueada."
 }

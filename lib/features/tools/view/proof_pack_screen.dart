@@ -11,7 +11,9 @@ import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/features/tools/logic/proof_pack.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
+import 'package:vaultara/features/tools/logic/proof_pack_password.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_selection.dart';
+import 'package:vaultara/features/tools/view/proof_pack_lock_section.dart';
 import 'package:vaultara/features/tools/view/proof_pack_options_panel.dart';
 import 'package:vaultara/features/tools/view/proof_pack_preview_screen.dart';
 import 'package:vaultara/features/tools/view/proof_pack_purpose_bar.dart';
@@ -41,6 +43,10 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   final Set<String> _selected = <String>{};
   final TextEditingController _name = TextEditingController();
   final TextEditingController _note = TextEditingController();
+  final TextEditingController _lockPassword = TextEditingController();
+
+  /// Whether the PDF will ask for a password. Off each time the screen opens.
+  bool _lock = false;
   ProofPackOptions _options = ProofPackOptions.everything;
   bool _busy = false;
 
@@ -54,7 +60,14 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
     _options = ProofPackOptions.everything.apply(widget.initialChoices);
     _name.text = _options.name;
     _note.text = _options.note;
+    _lockPassword.addListener(_onLockPasswordChanged);
     _loadLastChoices();
+  }
+
+  /// The Create button waits for a usable password, so it has to follow the
+  /// field as the person types.
+  void _onLockPasswordChanged() {
+    if (_lock && mounted) setState(() {});
   }
 
   /// Opens with the switches the person used last time, then puts anything
@@ -73,6 +86,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
   void dispose() {
     _name.dispose();
     _note.dispose();
+    _lockPassword.dispose();
     super.dispose();
   }
 
@@ -90,11 +104,14 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
     });
   }
 
+  bool get _lockReady => !_lock || PackPassword.isValid(_lockPassword.text);
+
   Future<void> _create(List<TrackedItem> all) async {
     final loc = AppLocalizations.of(context)!;
     final chosen = all.where((r) => _selected.contains(r.id)).toList();
-    if (chosen.isEmpty || _busy) return;
+    if (chosen.isEmpty || _busy || !_lockReady) return;
     final options = _options.copyWith(name: _name.text, note: _note.text);
+    final password = _lock ? _lockPassword.text : null;
     setState(() => _busy = true);
     try {
       await ProofPackOptionsStore.save(options);
@@ -114,6 +131,15 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
         MaterialPageRoute<void>(
           builder: (_) => ProofPackPreviewScreen(
             bytes: bytes,
+            lockedBuilder: password == null
+                ? null
+                : () => ProofPack.build(
+                    context,
+                    chosen,
+                    includePhotos: options.photos,
+                    options: options,
+                    password: password,
+                  ),
             fileName: ProofPackOptions.fileNameFor(
               options.titleOr(loc.proofPackTitle),
               fallback: loc.proofPackTitle,
@@ -179,6 +205,12 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                           ),
                           onChanged: (next) => setState(() => _options = next),
                         ),
+                        ProofPackLockSection(
+                          locked: _lock,
+                          controller: _lockPassword,
+                          enabled: !_busy,
+                          onChanged: (on) => setState(() => _lock = on),
+                        ),
                         const SizedBox(height: 4),
                       ],
                       right: [
@@ -228,7 +260,7 @@ class _ProofPackScreenState extends State<ProofPackScreen> {
                 child: SizedBox(
                   width: double.infinity,
                   child: FilledButton.icon(
-                    onPressed: count == 0 || _busy
+                    onPressed: count == 0 || _busy || !_lockReady
                         ? null
                         : () => _create(records),
                     icon: const Icon(Icons.picture_as_pdf_rounded),

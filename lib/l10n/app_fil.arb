@@ -4702,5 +4702,9 @@
   "proofPackQuickHint": "Pindutin ang isa para i-tick ang mga kailangang record. Maaari mo pa ring baguhin ang mga tick.",
   "nameListTwo": "{first} at {second}",
   "nameListLast": "{others} at {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "I-lock gamit ang password",
+  "proofPackLockHelp": "Hihingin ng PDF na sine-save o ipinapadala mo ang password na ito bago bumukas. Hindi iniimbak ng Vaultara ang password, kaya ibigay ito sa magbabasa sa ibang paraan.",
+  "proofPackLockRule": "Gumamit ng 6 hanggang 32 titik, numero o simbolo. Hindi pinapayagan ang mga espasyo at accent.",
+  "proofPackLockedNote": "Hihingin ng file na sine-save o ipinapadala mo ang password. Hindi naka-lock ang preview na ito."
 }

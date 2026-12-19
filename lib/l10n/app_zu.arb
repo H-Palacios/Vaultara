@@ -4682,5 +4682,9 @@
   "proofPackQuickHint": "Thinta eyodwa ukuphawula amarekhodi adingekayo. Ungashintsha izimpawu ngemuva kwalokho.",
   "nameListTwo": "{first} na {second}",
   "nameListLast": "{others} na {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Khiya ngephasiwedi",
+  "proofPackLockHelp": "I-PDF oyigcinayo noma oyithumelayo izocela le phasiwedi ngaphambi kokuthi ivuleke. I-Vaultara ayigcini iphasiwedi, ngakho yinike umfundi ngenye indlela.",
+  "proofPackLockRule": "Sebenzisa oleta, izinombolo noma izimpawu ezingu-6 kuya kwezingu-32. Izikhala nezimpawu zokugcizelela azivunyelwe.",
+  "proofPackLockedNote": "Ifayela oyigcinayo noma oyithumelayo lizocela iphasiwedi. Lokhu kubuka kuqala akukhiyiwe."
 }

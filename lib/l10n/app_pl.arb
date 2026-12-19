@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Dotknij jednego, aby zaznaczyć potrzebne wpisy. Zaznaczenia możesz potem zmienić.",
   "nameListTwo": "{first} i {second}",
   "nameListLast": "{others} i {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Zablokuj hasłem",
+  "proofPackLockHelp": "Plik PDF, który zapisujesz lub wysyłasz, poprosi o to hasło przed otwarciem. Vaultara nie przechowuje hasła, więc przekaż je odbiorcy w inny sposób.",
+  "proofPackLockRule": "Użyj od 6 do 32 liter, cyfr lub symboli. Spacje i znaki diakrytyczne są niedozwolone.",
+  "proofPackLockedNote": "Plik, który zapisujesz lub wysyłasz, poprosi o hasło. Ten podgląd nie jest zablokowany."
 }

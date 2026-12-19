@@ -4855,5 +4855,9 @@
   "proofPackQuickHint": "Puuduta ühte, et märkida vajalikud kirjed. Märkeid saab hiljem muuta.",
   "nameListTwo": "{first} ja {second}",
   "nameListLast": "{others} ja {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Lukusta parooliga",
+  "proofPackLockHelp": "Salvestatav või saadetav PDF küsib enne avamist seda parooli. Vaultara ei salvesta parooli, seega anna see lugejale muud teed pidi.",
+  "proofPackLockRule": "Kasuta 6 kuni 32 tähte, numbrit või sümbolit. Tühikud ja diakriitikud pole lubatud.",
+  "proofPackLockedNote": "Salvestatav või saadetav fail küsib parooli. See eelvaade ei ole lukus."
 }

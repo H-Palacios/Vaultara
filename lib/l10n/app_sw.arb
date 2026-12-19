@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Gusa moja ili kuweka alama kwenye rekodi zinazohitajika. Unaweza kubadilisha alama baadaye.",
   "nameListTwo": "{first} na {second}",
   "nameListLast": "{others} na {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Funga kwa nenosiri",
+  "proofPackLockHelp": "PDF unayohifadhi au kutuma itaomba nenosiri hili kabla ya kufunguka. Vaultara haihifadhi nenosiri, kwa hiyo mpe msomaji kwa njia nyingine.",
+  "proofPackLockRule": "Tumia herufi, namba au alama 6 hadi 32. Nafasi na alama za matamshi haziruhusiwi.",
+  "proofPackLockedNote": "Faili unayohifadhi au kutuma itaomba nenosiri. Onyesho hili la awali halijafungwa."
 }

@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Atinge unul pentru a bifa înregistrările necesare. Poți schimba bifele după aceea.",
   "nameListTwo": "{first} și {second}",
   "nameListLast": "{others} și {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Blochează cu parolă",
+  "proofPackLockHelp": "PDF-ul pe care îl salvezi sau îl trimiți cere această parolă înainte de a se deschide. Vaultara nu păstrează parola, așa că oferă-o cititorului pe altă cale.",
+  "proofPackLockRule": "Folosește de la 6 la 32 de litere, cifre sau simboluri. Spațiile și accentele nu sunt permise.",
+  "proofPackLockedNote": "Fișierul pe care îl salvezi sau îl trimiți cere parola. Această previzualizare nu este blocată."
 }

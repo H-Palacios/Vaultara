@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "하나를 누르면 필요한 기록이 선택됩니다. 선택은 나중에 바꿀 수 있어요.",
   "nameListTwo": "{first} 및 {second}",
   "nameListLast": "{others} 및 {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "비밀번호로 잠금",
+  "proofPackLockHelp": "저장하거나 보내는 PDF는 열기 전에 이 비밀번호를 요청합니다. Vaultara는 비밀번호를 보관하지 않으므로 받는 사람에게 다른 방법으로 알려 주세요.",
+  "proofPackLockRule": "영문자, 숫자, 기호를 6자에서 32자까지 사용하세요. 공백과 악센트 문자는 사용할 수 없습니다.",
+  "proofPackLockedNote": "저장하거나 보내는 파일은 비밀번호를 요청합니다. 이 미리보기는 잠겨 있지 않습니다."
 }

@@ -4695,5 +4695,9 @@
   "proofPackQuickHint": "Tocca uno per spuntare i documenti necessari. Puoi modificare le spunte in seguito.",
   "nameListTwo": "{first} e {second}",
   "nameListLast": "{others} e {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Blocca con una password",
+  "proofPackLockHelp": "Il PDF che salvi o invii chiede questa password prima di aprirsi. Vaultara non conserva la password, quindi dalla al lettore in un altro modo.",
+  "proofPackLockRule": "Usa da 6 a 32 lettere, numeri o simboli. Spazi e accenti non sono consentiti.",
+  "proofPackLockedNote": "Il file che salvi o invii chiede la password. Questa anteprima non è bloccata."
 }

@@ -4683,5 +4683,9 @@
   "proofPackQuickHint": "Tryck på ett för att markera de poster som behövs. Du kan ändra markeringarna efteråt.",
   "nameListTwo": "{first} och {second}",
   "nameListLast": "{others} och {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Lås med lösenord",
+  "proofPackLockHelp": "PDF-filen som du sparar eller skickar frågar efter detta lösenord innan den öppnas. Vaultara sparar inte lösenordet, så ge det till mottagaren på annat sätt.",
+  "proofPackLockRule": "Använd 6 till 32 bokstäver, siffror eller symboler. Mellanslag och accenter är inte tillåtna.",
+  "proofPackLockedNote": "Filen som du sparar eller skickar frågar efter lösenordet. Den här förhandsvisningen är inte låst."
 }

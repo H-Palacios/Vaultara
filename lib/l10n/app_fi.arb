@@ -4708,5 +4708,9 @@
   "proofPackQuickHint": "Napauta yhtä, niin tarvittavat tiedot valitaan. Valintoja voi muuttaa sen jälkeen.",
   "nameListTwo": "{first} ja {second}",
   "nameListLast": "{others} ja {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Lukitse salasanalla",
+  "proofPackLockHelp": "Tallentamasi tai lähettämäsi PDF pyytää tätä salasanaa ennen avautumista. Vaultara ei säilytä salasanaa, joten anna se lukijalle toista kautta.",
+  "proofPackLockRule": "Käytä 6–32 kirjainta, numeroa tai merkkiä. Välilyöntejä ja aksentteja ei sallita.",
+  "proofPackLockedNote": "Tallentamasi tai lähettämäsi tiedosto pyytää salasanaa. Tämä esikatselu ei ole lukittu."
 }

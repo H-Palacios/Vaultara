@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "کسی ایک پر ٹیپ کریں تاکہ ضروری ریکارڈ منتخب ہو جائیں۔ بعد میں آپ انتخاب بدل سکتے ہیں۔",
   "nameListTwo": "{first} اور {second}",
   "nameListLast": "{others} اور {last}",
-  "nameListSeparator": "، "
+  "nameListSeparator": "، ",
+  "proofPackLockTitle": "پاس ورڈ سے لاک کریں",
+  "proofPackLockHelp": "آپ جو PDF محفوظ کرتے یا بھیجتے ہیں وہ کھلنے سے پہلے یہ پاس ورڈ مانگے گی۔ Vaultara پاس ورڈ نہیں رکھتا، اس لیے اسے پڑھنے والے کو کسی اور طریقے سے دیں۔",
+  "proofPackLockRule": "6 سے 32 حروف، ہندسے یا علامات استعمال کریں۔ خالی جگہ اور اعراب کی اجازت نہیں ہے۔",
+  "proofPackLockedNote": "آپ جو فائل محفوظ کرتے یا بھیجتے ہیں وہ پاس ورڈ مانگے گی۔ یہ پیش منظر لاک نہیں ہے۔"
 }

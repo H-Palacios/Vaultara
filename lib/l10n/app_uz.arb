@@ -4440,5 +4440,9 @@
   "proofPackQuickHint": "Kerakli yozuvlarni belgilash uchun birini bosing. Belgilarni keyin o'zgartirishingiz mumkin.",
   "nameListTwo": "{first} va {second}",
   "nameListLast": "{others} va {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Parol bilan qulflash",
+  "proofPackLockHelp": "Saqlagan yoki yuborgan PDF faylingiz ochilishidan oldin shu parolni so‘raydi. Vaultara parolni saqlamaydi, shuning uchun uni o‘quvchiga boshqa yo‘l bilan bering.",
+  "proofPackLockRule": "6 dan 32 gacha harf, raqam yoki belgi ishlating. Bo‘sh joy va urg‘u belgilariga ruxsat berilmaydi.",
+  "proofPackLockedNote": "Saqlagan yoki yuborgan faylingiz parolni so‘raydi. Bu oldindan ko‘rish qulflanmagan."
 }

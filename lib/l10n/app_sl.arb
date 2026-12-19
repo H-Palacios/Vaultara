@@ -4690,5 +4690,9 @@
   "proofPackQuickHint": "Tapnite enega, da se označijo potrebni zapisi. Oznake lahko pozneje spremenite.",
   "nameListTwo": "{first} in {second}",
   "nameListLast": "{others} in {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Zakleni z geslom",
+  "proofPackLockHelp": "PDF, ki ga shranite ali pošljete, pred odpiranjem zahteva to geslo. Vaultara gesla ne hrani, zato ga bralcu posredujte na drug način.",
+  "proofPackLockRule": "Uporabite od 6 do 32 črk, številk ali simbolov. Presledki in naglasi niso dovoljeni.",
+  "proofPackLockedNote": "Datoteka, ki jo shranite ali pošljete, zahteva geslo. Ta predogled ni zaklenjen."
 }

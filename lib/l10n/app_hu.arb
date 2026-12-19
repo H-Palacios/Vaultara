@@ -4708,5 +4708,9 @@
   "proofPackQuickHint": "Koppints az egyikre, és kijelöli a szükséges bejegyzéseket. A jelöléseket utána módosíthatod.",
   "nameListTwo": "{first} és {second}",
   "nameListLast": "{others} és {last}",
-  "nameListSeparator": ", "
+  "nameListSeparator": ", ",
+  "proofPackLockTitle": "Zárolás jelszóval",
+  "proofPackLockHelp": "A mentett vagy elküldött PDF megnyitás előtt ezt a jelszót kéri. A Vaultara nem őrzi meg a jelszót, ezért más módon add át az olvasónak.",
+  "proofPackLockRule": "Használj 6–32 betűt, számot vagy jelet. Szóköz és ékezet nem megengedett.",
+  "proofPackLockedNote": "A mentett vagy elküldött fájl kéri a jelszót. Ez az előnézet nincs zárolva."
 }

@@ -4683,5 +4683,9 @@
   "proofPackQuickHint": "點選其中一個，即可勾選所需的記錄。之後仍可更改勾選。",
   "nameListTwo": "{first}和{second}",
   "nameListLast": "{others}和{last}",
-  "nameListSeparator": "、"
+  "nameListSeparator": "、",
+  "proofPackLockTitle": "用密碼鎖定",
+  "proofPackLockHelp": "你儲存或傳送的 PDF 會在開啟前要求輸入此密碼。Vaultara 不會儲存密碼，所以請用其他方式把密碼告訴閱讀的人。",
+  "proofPackLockRule": "請使用 6 到 32 個字母、數字或符號。不允許使用空格和帶重音的字元。",
+  "proofPackLockedNote": "你儲存或傳送的檔案會要求輸入密碼。此預覽沒有鎖定。"
 }
