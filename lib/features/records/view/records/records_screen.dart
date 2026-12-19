@@ -429,6 +429,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
 
     return RecordCard(
       record: record,
+      showOwner: !PersonFilterChips.narrowsToOne(_person),
       status: RecordStatus.of(record, loc),
       selecting: _selecting,
       selected: id != null && _selected.contains(id),

@@ -65,6 +65,10 @@ class PersonFilterChips extends StatelessWidget {
     return <String>[if (hasMine) me, ...ids];
   }
 
+  /// True when the list is narrowed to one person. Every card then belongs
+  /// to that person, so their name on each card would only repeat the chip.
+  static bool narrowsToOne(String? filter) => filter != null && available;
+
   static bool matches(TrackedItem record, String? filter) {
     // A person chosen before the plan changed no longer hides records.
     if (filter == null || !available) return true;

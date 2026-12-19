@@ -50,6 +50,10 @@ class RecordCard extends StatelessWidget {
   /// Off on the Shared records screen, where every card is shared.
   final bool showSharedBadge;
 
+  /// Off when the list is narrowed to one person, who is then named by the
+  /// chip above the list and not on every card.
+  final bool showOwner;
+
   const RecordCard({
     super.key,
     required this.record,
@@ -67,6 +71,7 @@ class RecordCard extends StatelessWidget {
     this.onLongPress,
     this.onToggleSelect,
     this.showSharedBadge = true,
+    this.showOwner = true,
   });
 
   void _onMenuSelected(_RecordMenuAction action) {
@@ -178,7 +183,7 @@ class RecordCard extends StatelessWidget {
                       const SizedBox(width: 6),
                       const SharedBadge(),
                     ],
-                    RecordOwnerChip(record: record),
+                    if (showOwner) RecordOwnerChip(record: record),
                   ],
                 ),
                 if (record.isShared && record.assigneeUid != null) ...[
