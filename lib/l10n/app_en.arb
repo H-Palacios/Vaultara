@@ -4400,10 +4400,6 @@
   "@csvImportTitle": {
     "description": "Title of the spreadsheet import screen and the template share subject"
   },
-  "csvImportIntroLine1": "Bring in records from Excel, Google Sheets or Numbers. Save your sheet as a CSV file first.",
-  "@csvImportIntroLine1": {
-    "description": "First line explaining the spreadsheet import"
-  },
   "csvImportIntroLine2": "You will see every row and can fix things before anything is added.",
   "@csvImportIntroLine2": {
     "description": "Second line explaining the spreadsheet import"
@@ -4419,10 +4415,6 @@
   "batchScanAction": "Scan several documents",
   "@batchScanAction": {
     "description": "Button on the import screen that scans several photos at once."
-  },
-  "batchScanHint": "Premium: up to 10 photos at once. They are read on your phone, and you check each one before anything is saved.",
-  "@batchScanHint": {
-    "description": "Note under the batch scan button."
   },
   "batchScanReading": "Reading {done} of {total}…",
   "@batchScanReading": {
@@ -4452,10 +4444,6 @@
   "batchScanFailed": "The photos could not be read. Try clearer photos, one document per photo.",
   "@batchScanFailed": {
     "description": "When none of the photos could be read."
-  },
-  "csvImportColumnsTitle": "Columns you can use",
-  "@csvImportColumnsTitle": {
-    "description": "Heading above the list of supported spreadsheet columns"
   },
   "csvImportColumnsHint": "Only Name and Expiry date are needed. The order of the columns does not matter.",
   "@csvImportColumnsHint": {
@@ -4546,14 +4534,6 @@
         "type": "String"
       }
     }
-  },
-  "csvImportRequired": "Needed",
-  "@csvImportRequired": {
-    "description": "Small label next to fields that must be matched"
-  },
-  "csvImportMapNeedRequired": "Choose the columns for Name and Expiry date to continue.",
-  "@csvImportMapNeedRequired": {
-    "description": "Hint shown while required columns are missing"
   },
   "csvImportContinue": "Continue",
   "@csvImportContinue": {
@@ -10532,10 +10512,6 @@
   "@tourImport2Body": {
     "description": "Text of a tutorial step."
   },
-  "tourImportBatchBody": "On Premium, you can scan up to 10 documents at once and check them all before anything is saved.",
-  "@tourImportBatchBody": {
-    "description": "Text of a tutorial step."
-  },
   "tourImport3Title": "Share into Vaultara",
   "@tourImport3Title": {
     "description": "Title of a tutorial step. Short."
@@ -15502,8 +15478,115 @@
   "@tourImportBatchBodyPlans": {
     "description": "Tutorial text for the scan several documents button: it is part of the paid plans."
   },
-  "csvImportErrorNotASheet": "That looks like a photo or another kind of file, not a sheet. For photos, use the scan button on this screen.",
-  "@csvImportErrorNotASheet": {
-    "description": "Message when the chosen file is a photo, a PDF or another kind of file and not a sheet."
+  "csvImportFieldPet": "Pet",
+  "@csvImportFieldPet": {
+    "description": "Label of the Pet column on the column screen and in the template."
+  },
+  "csvImportNotePetNotFound": "No pet called {name} was found, so this record has no pet.",
+  "@csvImportNotePetNotFound": {
+    "description": "Note on a row: the pet named in the file was not found. name = the pet name from the file.",
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "csvImportReasonNotNewer": "You already track this with a later date.",
+  "@csvImportReasonNotNewer": {
+    "description": "Reason a row is left out: the person already tracks this with a later date."
+  },
+  "csvImportReasonCannotChange": "This matches a locked record, or one you cannot change, so it was left alone.",
+  "@csvImportReasonCannotChange": {
+    "description": "Reason a row is left out: it matches a locked record, or one the person cannot change."
+  },
+  "csvImportModeTitle": "When a record already exists",
+  "@csvImportModeTitle": {
+    "description": "Title of the choice on the preview screen for rows that match a record the person already has."
+  },
+  "csvImportModeAdd": "Add as new",
+  "@csvImportModeAdd": {
+    "description": "Choice: add the matching rows as new records."
+  },
+  "csvImportModeRenew": "Renew the old one",
+  "@csvImportModeRenew": {
+    "description": "Choice: renew the old record instead of adding a copy."
+  },
+  "csvImportModeHint": "A row that matches a record you already have, with a later date, renews that record instead of adding a copy. Its cost goes into the renewal history.",
+  "@csvImportModeHint": {
+    "description": "Help under the renew choice. A matching row with a later date renews the record and its cost goes into the renewal history."
+  },
+  "csvImportNoteWillRenew": "Renews the record that expires on {date}.",
+  "@csvImportNoteWillRenew": {
+    "description": "Note on a row that renews a record. date = the date the old record expires.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "csvImportLockTitle": "Lock the new records",
+  "@csvImportLockTitle": {
+    "description": "Switch on the preview screen: lock the records this import adds."
+  },
+  "csvImportNeedsDateCount": "Needs a date: {count}",
+  "@csvImportNeedsDateCount": {
+    "description": "Count of rows that need a date. count = how many.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "csvImportFilterNeedsDate": "Needs a date",
+  "@csvImportFilterNeedsDate": {
+    "description": "Filter chip that shows only the rows that need a date."
+  },
+  "csvImportChooseDate": "Choose a date",
+  "@csvImportChooseDate": {
+    "description": "Button on a row, and title of the date picker, to choose a date for a row that has none."
+  },
+  "csvImportSameDate": "Use one date for all",
+  "@csvImportSameDate": {
+    "description": "Button to choose one date for all the rows that need a date."
+  },
+  "csvImportNeedsDateHint": "These rows have no usable date. Choose a date for each one, or one date for all, and they will be imported.",
+  "@csvImportNeedsDateHint": {
+    "description": "Help above the rows that have no usable date."
+  },
+  "csvImportScanPlans": "Reading photos and PDFs is part of the paid plans.",
+  "@csvImportScanPlans": {
+    "description": "Message for a free user who picks a photo or a PDF as the import file, before the plans open."
+  },
+  "scanFilesAction": "Scan photos and PDFs from your files",
+  "@scanFilesAction": {
+    "description": "Button on the import screen that scans many photos and PDFs picked from the files."
+  },
+  "scanFilesHint": "On the paid plans: pick up to 30 photos or PDFs from your files. They are read on your phone, and you check each one before anything is saved.",
+  "@scanFilesHint": {
+    "description": "Help under the scan files button, paid plans, up to 30 files."
+  },
+  "csvImportUndo": "Undo this import",
+  "@csvImportUndo": {
+    "description": "Button and dialog title to undo the last import."
+  },
+  "csvImportUndoAsk": "Remove the records this import added and put back the records it renewed?",
+  "@csvImportUndoAsk": {
+    "description": "Question in the undo dialog."
+  },
+  "csvImportUndone": "Changes undone: {count}",
+  "@csvImportUndone": {
+    "description": "Line shown after an undo. count = how many changes were undone.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "csvImportDoneRenewed": "Records renewed: {count}",
+  "@csvImportDoneRenewed": {
+    "description": "Line on the finished screen. count = how many records the import renewed.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "csvImportErrorOtherFile": "That file type cannot be read. Use a CSV, Excel, OpenDocument or Word file, a photo or a PDF.",
+  "@csvImportErrorOtherFile": {
+    "description": "Message when the chosen file is not a sheet, a Word file, a photo or a PDF."
+  },
+  "csvImportUndoLast": "Undo the last import",
+  "@csvImportUndoLast": {
+    "description": "Button on the import screen to undo the last import."
   }
 }
