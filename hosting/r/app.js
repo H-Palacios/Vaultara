@@ -7,7 +7,7 @@ var FALLBACK={
 "copied":"Copied",
 "nocode":"This link is missing its code. Ask your friend to send it again.",
 "store":"Get it on Google Play",
-"note":"Install the app and create your account. Then open Profile, tap Invite friends and enter the code within 14 days. You both get one free month of Premium once your email is verified and you add your first record."
+"note":"Install the app and create your account. Then open Profile, tap Invite friends and enter the code within 14 days. You both get one free month of a paid plan once your email is verified and you add your first record."
 };
 var ALIASES={
 "zh-hant":"zh-tw","zh-hk":"zh-tw","zh-mo":"zh-tw",

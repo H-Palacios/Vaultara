@@ -103,7 +103,7 @@ exports.createCalendarLink = onCall(CALLABLE, async (request) => {
 
   const userSnap = await db.collection("users").doc(uid).get();
   if (!isPaid(userSnap.data())) {
-    throw new HttpsError("permission-denied", "Premium required.");
+    throw new HttpsError("permission-denied", "A paid plan is required.");
   }
 
   if (!(await consumeRateLimit(`calendar-link:${uid}`, LINK_CHANGES_PER_DAY, DAY_MS))) {
@@ -423,7 +423,7 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
 
     const userData = userSnap.data() || {};
     if (!isPaid(userData)) {
-      sendStatus(res, 410, "This calendar link needs Vaultara Premium.", { "Cache-Control": "no-store" });
+      sendStatus(res, 410, "This calendar link needs a Vaultara paid plan.", { "Cache-Control": "no-store" });
       return;
     }
 

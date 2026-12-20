@@ -81,7 +81,7 @@ exports.createPackLink = onCall({ enforceAppCheck: ENFORCE_APP_CHECK, maxInstanc
 
   const db = admin.firestore();
   const userSnap = await db.collection("users").doc(uid).get();
-  if (!isPaid(userSnap.data())) throw new HttpsError("permission-denied", "Premium required.");
+  if (!isPaid(userSnap.data())) throw new HttpsError("permission-denied", "A paid plan is required.");
 
   const file = admin.storage().bucket().file(pathFor(uid, token));
   const [exists] = await file.exists();
