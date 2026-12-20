@@ -8,8 +8,8 @@ import 'package:vaultara/features/assistant/logic/assistant_stop_links_action.da
 import 'package:vaultara/features/assistant/logic/assistant_undo_action.dart';
 
 /// Hands each app version 21 card to the class that carries it out.
-class AssistantV21Launcher {
-  const AssistantV21Launcher._();
+class AssistantSafetyLauncher {
+  const AssistantSafetyLauncher._();
 
   static Future<AssistantApplyResult> run(
     BuildContext context,

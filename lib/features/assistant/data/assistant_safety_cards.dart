@@ -2,8 +2,8 @@ import 'package:vaultara/features/assistant/data/assistant_action.dart';
 
 /// The cards Ask Vaultara sends from app version 21, read the same careful
 /// way as the others: anything that does not pass is dropped.
-class AssistantV21Cards {
-  const AssistantV21Cards._();
+class AssistantSafetyCards {
+  const AssistantSafetyCards._();
 
   /// Security check-up items a card can fix: the check-up's own items, and
   /// autoLock for an app that waits too long before locking.

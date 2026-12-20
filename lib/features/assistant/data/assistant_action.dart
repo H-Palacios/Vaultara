@@ -1,8 +1,8 @@
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/features/assistant/data/assistant_pet_details.dart';
-import 'package:vaultara/features/assistant/data/assistant_v20_cards.dart';
-import 'package:vaultara/features/assistant/data/assistant_v21_cards.dart';
-import 'package:vaultara/features/assistant/data/assistant_v22_cards.dart';
+import 'package:vaultara/features/assistant/data/assistant_account_cards.dart';
+import 'package:vaultara/features/assistant/data/assistant_safety_cards.dart';
+import 'package:vaultara/features/assistant/data/assistant_number_fix_cards.dart';
 import 'package:vaultara/features/guides/data/renewal_plan.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
@@ -866,9 +866,9 @@ class AssistantAction {
           );
         }
     }
-    return AssistantV20Cards.parse(raw) ??
-        AssistantV21Cards.parse(raw) ??
-        AssistantV22Cards.parse(raw);
+    return AssistantAccountCards.parse(raw) ??
+        AssistantSafetyCards.parse(raw) ??
+        AssistantNumberFixCards.parse(raw);
   }
 
   static AssistantAction? _fromRenewalPlan(Map<dynamic, dynamic> raw) {
@@ -1201,7 +1201,7 @@ class AssistantAction {
 
   static List<AssistantAction> listFrom(Object? raw) {
     if (raw is! List) return const <AssistantAction>[];
-    final cards = AssistantV20Cards.expand(raw)
+    final cards = AssistantAccountCards.expand(raw)
         .map(AssistantAction.fromMap)
         .whereType<AssistantAction>()
         .toList();

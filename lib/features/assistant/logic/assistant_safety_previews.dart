@@ -12,8 +12,8 @@ import 'package:vaultara/features/security/view/security_privacy_screen.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What the app version 21 cards show before Confirm.
-class AssistantV21Previews {
-  const AssistantV21Previews._();
+class AssistantSafetyPreviews {
+  const AssistantSafetyPreviews._();
 
   static AssistantActionPreview build(
     AppLocalizations loc,

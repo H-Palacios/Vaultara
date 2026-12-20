@@ -4,8 +4,8 @@ import 'package:vaultara/features/assistant/logic/assistant_action_launcher.dart
 import 'package:vaultara/features/assistant/logic/assistant_number_fix_action.dart';
 
 /// Hands each app version 22 card to the class that carries it out.
-class AssistantV22Launcher {
-  const AssistantV22Launcher._();
+class AssistantNumberFixLauncher {
+  const AssistantNumberFixLauncher._();
 
   static Future<AssistantApplyResult> run(
     BuildContext context,

@@ -19,9 +19,9 @@ import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_navigator.dart';
 import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v20_launcher.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v21_launcher.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v22_launcher.dart';
+import 'package:vaultara/features/assistant/logic/assistant_account_launcher.dart';
+import 'package:vaultara/features/assistant/logic/assistant_safety_launcher.dart';
+import 'package:vaultara/features/assistant/logic/assistant_number_fix_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_proof_pack_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_remind_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_remove_action.dart';
@@ -314,19 +314,19 @@ class AssistantActionLauncher {
         case AssistantActionType.signOutOthers:
         case AssistantActionType.calendarAdd:
         case AssistantActionType.sendLink:
-          return await AssistantV20Launcher.run(context, action);
+          return await AssistantAccountLauncher.run(context, action);
         case AssistantActionType.undo:
         case AssistantActionType.securityFix:
         case AssistantActionType.stopLinks:
         case AssistantActionType.renewalGuide:
         case AssistantActionType.chatPrivacy:
-          return await AssistantV21Launcher.run(
+          return await AssistantSafetyLauncher.run(
             context,
             action,
             onUndo: (undo) => slot.undo = undo,
           );
         case AssistantActionType.numberFix:
-          return await AssistantV22Launcher.run(
+          return await AssistantNumberFixLauncher.run(
             context,
             action,
             onUndo: (undo) => slot.undo = undo,

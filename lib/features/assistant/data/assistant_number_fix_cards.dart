@@ -2,8 +2,8 @@ import 'package:vaultara/features/assistant/data/assistant_action.dart';
 
 /// The cards Ask Vaultara sends from app version 22, read the same careful
 /// way as the others: anything that does not pass is dropped.
-class AssistantV22Cards {
-  const AssistantV22Cards._();
+class AssistantNumberFixCards {
+  const AssistantNumberFixCards._();
 
   static const List<String> ops = <String>['insert', 'replace', 'remove', 'swap'];
   static const List<String> kinds = <String>['id', 'passport', 'licence', 'vin'];

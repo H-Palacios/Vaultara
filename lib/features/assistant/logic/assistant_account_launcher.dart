@@ -8,8 +8,8 @@ import 'package:vaultara/features/assistant/logic/assistant_sign_out_action.dart
 import 'package:vaultara/features/assistant/logic/assistant_support_shot_action.dart';
 
 /// Hands each app version 20 card to the class that carries it out.
-class AssistantV20Launcher {
-  const AssistantV20Launcher._();
+class AssistantAccountLauncher {
+  const AssistantAccountLauncher._();
 
   static Future<AssistantApplyResult> run(
     BuildContext context,

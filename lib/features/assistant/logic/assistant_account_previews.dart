@@ -10,8 +10,8 @@ import 'package:vaultara/l10n/app_localizations.dart';
 /// What the app version 20 cards show before Confirm. Built from what the
 /// card carries and, for records, from the record on this phone, so a
 /// locked record never shows its name.
-class AssistantV20Previews {
-  const AssistantV20Previews._();
+class AssistantAccountPreviews {
+  const AssistantAccountPreviews._();
 
   static AssistantActionPreview build(
     AppLocalizations loc,

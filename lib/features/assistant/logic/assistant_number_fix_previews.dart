@@ -7,8 +7,8 @@ import 'package:vaultara/features/records/view/editor/id_number_message.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What the app version 22 cards show before Confirm.
-class AssistantV22Previews {
-  const AssistantV22Previews._();
+class AssistantNumberFixPreviews {
+  const AssistantNumberFixPreviews._();
 
   static String? _masked(String? value) =>
       value == null ? null : TrackedItem.maskReference(value);

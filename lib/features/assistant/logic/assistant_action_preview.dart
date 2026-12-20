@@ -13,9 +13,9 @@ import 'package:vaultara/features/assistant/data/assistant_message.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
 import 'package:vaultara/features/assistant/logic/assistant_settings.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v20_previews.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v21_previews.dart';
-import 'package:vaultara/features/assistant/logic/assistant_v22_previews.dart';
+import 'package:vaultara/features/assistant/logic/assistant_account_previews.dart';
+import 'package:vaultara/features/assistant/logic/assistant_safety_previews.dart';
+import 'package:vaultara/features/assistant/logic/assistant_number_fix_previews.dart';
 import 'package:vaultara/features/records/view/editor/id_number_message.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
@@ -240,15 +240,15 @@ class AssistantActionPreview {
       case AssistantActionType.signOutOthers:
       case AssistantActionType.calendarAdd:
       case AssistantActionType.sendLink:
-        return AssistantV20Previews.build(f.loc, action);
+        return AssistantAccountPreviews.build(f.loc, action);
       case AssistantActionType.undo:
       case AssistantActionType.securityFix:
       case AssistantActionType.stopLinks:
       case AssistantActionType.renewalGuide:
       case AssistantActionType.chatPrivacy:
-        return AssistantV21Previews.build(f.loc, action);
+        return AssistantSafetyPreviews.build(f.loc, action);
       case AssistantActionType.numberFix:
-        return AssistantV22Previews.build(f.loc, action);
+        return AssistantNumberFixPreviews.build(f.loc, action);
       case AssistantActionType.remind:
         return AssistantActionPreview(
           title: f.loc.householdRemindAction(action.person ?? ''),

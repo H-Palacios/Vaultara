@@ -3,8 +3,8 @@ import 'package:vaultara/features/assistant/data/assistant_action.dart';
 /// The cards Ask Vaultara sends from app version 20, read the same careful
 /// way as the others: anything that does not pass is dropped, never shown
 /// half filled in.
-class AssistantV20Cards {
-  const AssistantV20Cards._();
+class AssistantAccountCards {
+  const AssistantAccountCards._();
 
   static const int maxSubject = 120;
   static const int maxMessage = 2000;
