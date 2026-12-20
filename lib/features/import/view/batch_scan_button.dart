@@ -136,7 +136,7 @@ class _BatchScanButtonState extends State<BatchScanButton> {
         ),
         const SizedBox(height: 6),
         Text(
-          loc.batchScanHint,
+          loc.batchScanHintPlans,
           style: TextStyle(
             fontSize: 12.5,
             height: 1.4,

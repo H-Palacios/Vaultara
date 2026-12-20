@@ -206,11 +206,13 @@ class _ImportMappingScreenState extends State<ImportMappingScreen> {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    if (!_canContinue)
+                    if (!_canContinue &&
+                        _mapping.containsKey(ImportField.name) &&
+                        _mapping.containsKey(ImportField.expiry))
                       Padding(
                         padding: const EdgeInsets.only(bottom: 8),
                         child: Text(
-                          loc.csvImportMapNeedRequired,
+                          loc.csvImportErrorEmpty,
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             fontSize: 12.5,
@@ -280,9 +282,9 @@ class _FieldRow extends StatelessWidget {
           dropdownColor: scheme.surface,
           decoration: AppInputDecorations.field(
             context,
-            labelText: required ? '$label · ${loc.csvImportRequired}' : label,
+            labelText: label,
             showLabel: true,
-            errorText: missing ? '' : null,
+            errorText: missing ? loc.csvImportNeedColumn(label) : null,
           ),
           items: [
             DropdownMenuItem<int>(

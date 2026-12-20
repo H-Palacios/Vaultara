@@ -388,7 +388,7 @@ class TutorialStepTexts {
       case TutorialStep.importList:
         return loc.tourImport2Body;
       case TutorialStep.importBatch:
-        return loc.tourImportBatchBody;
+        return loc.tourImportBatchBodyPlans;
       case TutorialStep.importShare:
         return loc.tourImport3Body;
       case TutorialStep.costsCalendar:

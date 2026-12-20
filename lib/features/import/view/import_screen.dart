@@ -1,16 +1,20 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
+import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import '../data/import_template.dart';
-import '../logic/import_columns.dart';
-import '../services/csv_file_picker.dart';
+import '../logic/import_csv_reader.dart';
+import '../services/import_file_picker.dart';
 import 'batch_scan_button.dart';
-import 'import_labels.dart';
 import 'import_mapping_screen.dart';
+import 'import_paste_dialog.dart';
+import 'import_sheet_chooser.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_hint.dart';
@@ -60,35 +64,70 @@ class _ImportScreenState extends State<ImportScreen> {
     );
   }
 
+  Future<void> _openMapping(ImportTable table, String fileName) async {
+    if (!mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ImportMappingScreen(table: table, fileName: fileName),
+      ),
+    );
+  }
+
   Future<void> _chooseFile() async {
     if (_reading) return;
     final loc = AppLocalizations.of(context)!;
     setState(() => _reading = true);
-    final CsvPickResult picked;
+    final ImportPickResult picked;
     try {
-      picked = await CsvFilePicker.pick();
+      picked = await ImportFilePicker.pick();
     } finally {
       if (mounted) setState(() => _reading = false);
     }
     if (!mounted || picked.isCancelled) return;
 
-    final table = picked.table;
-    if (table == null) {
+    final workbook = picked.workbook;
+    if (workbook == null) {
       _showError(switch (picked.error) {
-        CsvPickError.notCsv => loc.csvImportErrorNotCsv,
-        CsvPickError.tooBig => loc.csvImportErrorTooBig,
-        CsvPickError.empty => loc.csvImportErrorEmpty,
+        ImportPickError.notCsv => loc.csvImportErrorNotCsv,
+        ImportPickError.notASheet => loc.csvImportErrorNotASheet,
+        ImportPickError.tooBig => loc.csvImportErrorTooBig,
+        ImportPickError.empty => loc.csvImportErrorEmpty,
         _ => loc.csvImportErrorRead,
       });
       return;
     }
 
-    await Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) =>
-            ImportMappingScreen(table: table, fileName: picked.fileName),
-      ),
-    );
+    if (workbook.needsPlan && !PlanStore.isPaid) {
+      _showError(loc.csvImportWordPlans);
+      await openPlans(context, isPremium: false, initialTier: PlanTier.premium);
+      return;
+    }
+
+    var index = 0;
+    if (workbook.tables.length > 1) {
+      final chosen = await showImportSheetChooser(context, workbook);
+      if (chosen == null) return;
+      index = chosen;
+    }
+    await _openMapping(workbook.tables[index], picked.fileName);
+  }
+
+  Future<void> _paste() async {
+    if (_reading) return;
+    final loc = AppLocalizations.of(context)!;
+    final text = await showImportPasteDialog(context);
+    if (text == null || !mounted) return;
+    if (text.length > ImportCsvReader.maxBytes) {
+      _showError(loc.csvImportErrorTooBig);
+      return;
+    }
+    final table = await compute(ImportCsvReader.parse, text);
+    if (!mounted) return;
+    if (table.isEmpty || table.columnCount == 0) {
+      _showError(loc.csvImportErrorEmpty);
+      return;
+    }
+    await _openMapping(table, loc.csvImportPaste);
   }
 
   Future<void> _shareTemplate(BuildContext anchor) async {
@@ -143,7 +182,7 @@ class _ImportScreenState extends State<ImportScreen> {
                         ),
                         const SizedBox(height: 14),
                         Text(
-                          loc.csvImportIntroLine1,
+                          loc.csvImportIntroFiles,
                           style: const TextStyle(
                             fontSize: 15,
                             fontWeight: FontWeight.w700,
@@ -163,11 +202,14 @@ class _ImportScreenState extends State<ImportScreen> {
                     ),
                   ),
                   const SizedBox(height: 20),
+                ],
+                right: [
                   TutorialTarget(
                     steps: const [TutorialStep.importList],
                     child: SizedBox(
                       height: 52,
                       child: FilledButton.icon(
+                        key: const Key('import-choose-file'),
                         onPressed: _reading ? null : _chooseFile,
                         icon: _reading
                             ? SizedBox(
@@ -184,6 +226,16 @@ class _ImportScreenState extends State<ImportScreen> {
                     ),
                   ),
                   const SizedBox(height: 12),
+                  SizedBox(
+                    height: 52,
+                    child: OutlinedButton.icon(
+                      key: const Key('import-paste'),
+                      onPressed: _reading ? null : _paste,
+                      icon: const Icon(Icons.content_paste_rounded),
+                      label: Text(loc.csvImportPaste),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
                   const TutorialTarget(
                     steps: [TutorialStep.importBatch],
                     child: BatchScanButton(),
@@ -193,6 +245,7 @@ class _ImportScreenState extends State<ImportScreen> {
                     height: 52,
                     child: Builder(
                       builder: (buttonContext) => OutlinedButton.icon(
+                        key: const Key('import-template'),
                         onPressed: _sharing
                             ? null
                             : () => _shareTemplate(buttonContext),
@@ -201,29 +254,7 @@ class _ImportScreenState extends State<ImportScreen> {
                       ),
                     ),
                   ),
-                  const SizedBox(height: 28),
-                ],
-                right: [
-                  Text(
-                    loc.csvImportColumnsTitle,
-                    style: const TextStyle(
-                      fontSize: 13,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final field in ImportField.values)
-                        _FieldChip(
-                          label: ImportLabels.field(loc, field),
-                          required: ImportLabels.isRequired(field),
-                        ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: 6),
                   Text(
                     loc.csvImportColumnsHint,
                     style: TextStyle(
@@ -232,39 +263,11 @@ class _ImportScreenState extends State<ImportScreen> {
                       color: scheme.onSurfaceVariant,
                     ),
                   ),
+                  const SizedBox(height: 28),
                 ],
               ),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _FieldChip extends StatelessWidget {
-  final String label;
-  final bool required;
-
-  const _FieldChip({required this.label, required this.required});
-
-  @override
-  Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
-      decoration: BoxDecoration(
-        color: required
-            ? scheme.primary.withValues(alpha: 0.12)
-            : scheme.surfaceContainerHighest,
-        borderRadius: BorderRadius.circular(999),
-      ),
-      child: Text(
-        label,
-        style: TextStyle(
-          fontSize: 12.5,
-          fontWeight: required ? FontWeight.w800 : FontWeight.w600,
-          color: required ? scheme.primary : scheme.onSurface,
         ),
       ),
     );
