@@ -16,9 +16,19 @@ class ForwardListFlow {
     VoidCallback? onImported,
   }) async {
     if (!item.isList) return;
+    await openEntries(context, item.items, onImported: onImported);
+  }
+
+  /// The records of any list, whether it came by forwarded email or was
+  /// shared into the app.
+  static Future<void> openEntries(
+    BuildContext context,
+    List<ForwardListEntry> entries, {
+    VoidCallback? onImported,
+  }) async {
     final loc = AppLocalizations.of(context)!;
     final rows = ForwardListRows.build(
-      item.items,
+      entries,
       untitled: (number) => loc.batchScanUntitled(number),
     );
     await Navigator.of(context).push(

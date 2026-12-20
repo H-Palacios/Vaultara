@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/assistant/services/share_intake.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
+import 'package:vaultara/features/forward_inbox/view/shared_list_flow.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/import/view/shared_scan_flow.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
@@ -16,6 +19,14 @@ class ShareIntakeHandler {
     ShellState shell,
     SharedPayload payload,
   ) {
+    unawaited(_handle(context, shell, payload));
+  }
+
+  static Future<void> _handle(
+    BuildContext context,
+    ShellState shell,
+    SharedPayload payload,
+  ) async {
     final sheet = payload.sheetPath;
     if (sheet != null) {
       ImportScreen.open(context, sharedPath: sheet);
@@ -32,11 +43,20 @@ class ShareIntakeHandler {
     }
     final path = payload.filePath;
     if (path != null) {
+      // A PDF that is a list of several records opens as a list.
+      if (payload.isPdf &&
+          await SharedListFlow.tryOpen(context, pdfPath: path)) {
+        return;
+      }
+      if (!context.mounted) return;
       openAddRecord(context, shell, sharedFilePath: path);
       return;
     }
     final text = payload.text?.trim();
     if (text == null || text.isEmpty) return;
+    // An email that is a list of several records opens as a list.
+    if (await SharedListFlow.tryOpen(context, text: text)) return;
+    if (!context.mounted) return;
     if (shell.isPremium) {
       openAskVaultara(context, isPremium: true, sharedText: text);
       return;

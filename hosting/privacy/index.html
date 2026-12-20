@@ -20,7 +20,7 @@
       <a href="/terms/">Terms of Service</a>
     </nav>
     <h1 id="top">Privacy Policy</h1>
-    <p class="meta"><span>Version 2026-12-20</span><span>Last updated 20 December 2026</span></p>
+    <p class="meta"><span>Version 2026-12-21</span><span>Last updated 21 December 2026</span></p>
   </div>
 </header>
 
@@ -140,7 +140,7 @@
   <li><strong>Insights you put off:</strong> which insights you chose to see later and until when, so they stay hidden on all your devices for that week.</li>
   <li><strong>Pinned categories:</strong> which categories you pinned to the top of the Categories screen, so that the order is the same on all your devices.</li>
   <li><strong>Tutorial progress:</strong> which tutorials you finished, which chapters of the full tour you skipped and which "New here?" tips you closed, so that they are not shown again on your other devices.</li>
-  <li><strong>Invitations:</strong> if you invite friends, your invite code and which accounts joined with it. If you join with someone's code, the code you used, who invited you and the free Premium months each of you received. To stop the same person claiming the invite reward twice, we also keep a one-way scrambled (hashed) copy of the verified email address that claimed it. It cannot be turned back into your email address.</li>
+  <li><strong>Invitations:</strong> if you invite friends, your invite code and which accounts joined with it. If you join with someone's code, the code you used, who invited you and the free months of a paid plan each of you received. To stop the same person claiming the invite reward twice, we also keep a one-way scrambled (hashed) copy of the verified email address that claimed it. It cannot be turned back into your email address.</li>
   <li><strong>Consent records:</strong> what you agreed to (for example, this policy, the Terms of Service or analytics) and when.</li>
   <li><strong>Analytics and advertising measurement:</strong> information about how the app is used, if analytics is turned on, and on Android your device's advertising ID, if you allow it (see <a href="#analytics">section 14</a>).</li>
   <li><strong>App integrity checks:</strong> Firebase App Check confirms that requests come from a genuine copy of the app on a genuine device. To do this it uses Google Play Integrity on Android and Apple App Attest on iOS, with DeviceCheck used on devices that do not support App Attest.</li>
@@ -165,7 +165,7 @@
 <ul>
   <li><strong>Payment card details.</strong> Google Play and Apple are the merchants of record and process all payments.</li>
   <li><strong>The contents of encrypted photos and document numbers.</strong> If you use end-to-end encryption, we store only the encrypted file or number (and a number's last four characters). We do not have the key.</li>
-  <li><strong>Scan images for text recognition.</strong> Passport, ID and barcode scanning uses Google ML Kit, which runs on your phone. The camera image is processed on the device. Only the details you choose to save are stored in your account. Scanning several documents at once (Premium) works the same way: each photo is read on your phone, nothing is sent online, and nothing is saved until you check the list and add the records; those photos are not attached or kept. If you also attach the photo to a record, it is uploaded like any other attachment. If your phone cannot read a document with certainty and you agree, the text it recognised is sent to Anthropic to be read, without the machine readable code lines and with long numbers hidden. The image itself is never sent (see <a href="#document-reading">section 13.2</a>).</li>
+  <li><strong>Scan images for text recognition.</strong> Passport, ID and barcode scanning uses Google ML Kit, which runs on your phone. The camera image is processed on the device. Only the details you choose to save are stored in your account. Scanning several documents at once (paid plans) works the same way: each photo is read on your phone, nothing is sent online, and nothing is saved until you check the list and add the records; those photos are not attached or kept. If you also attach the photo to a record, it is uploaded like any other attachment. If your phone cannot read a document with certainty and you agree, the text it recognised is sent to Anthropic to be read, without the machine readable code lines and with long numbers hidden. The image itself is never sent (see <a href="#document-reading">section 13.2</a>).</li>
   <li><strong>Precise location or location history.</strong> If you turn on Use my location for trips, only the country you are in is used, and it is not stored (see section 4.3).</li>
   <li><strong>Biometric data.</strong> If you use fingerprint or face unlock for the app lock, your phone's operating system checks it. Vaultara and Vorkalis never receive your fingerprint or face data.</li>
 </ul>
@@ -533,6 +533,7 @@
   <li>To read it, the subject and text of the email, and its first PDF attachment if there is one and it is small enough, are sent through our servers to Anthropic's AI model. It says what the document is, which country issued it and when it expires. Before the text is sent, every long number, such as policy, ID, account and card numbers, is replaced with # characters. A PDF attachment is sent as it is, so that its dates can be read. Do not forward anything you would not want processed by Anthropic.</li>
   <li>If the email or its PDF is a list of several records, for example a schedule of insurance cover or a list of licences, Vaultara reads the list and shows it for you to check as a list. Up to 30 records are read from one email.</li>
   <li>We do not store or log the email itself. We keep only what the app needs to show you: the subject, and the name, type, country and expiry date that were found, and the name of the PDF file. For a list we keep the name, type and expiry date of each record in it. This is deleted automatically after 30 days. A record is added only if you confirm it in the app.</li>
+  <li>You can also share an email, or a PDF, into Vaultara from another app. If the text looks like it could be a list of several records, or the file is a PDF, the app asks you once whether it may read it online. If you agree, the text of the email (with long numbers hidden) or the PDF as it is goes through our servers to Anthropic's AI model to find out whether it is a list. Nothing is stored or logged. If it is not a list, the app carries on as before. This is part of the paid plans, and only a limited number of files per account are read each hour and each day.</li>
   <li>To prevent misuse, only a limited number of emails per account are read each day.</li>
   <li>When you delete your account, your address and anything found in your emails are deleted. The same deletion and training terms apply as for the assistant above.</li>
 </ul>

@@ -121,6 +121,7 @@ exports.saveRuleSource = require("./official-rules").saveRuleSource;
 exports.forgetAssistantWords = require("./assistant").forgetAssistantWords;
 exports.suggestCategoryIcon = require("./icon-suggest").suggestCategoryIcon;
 exports.readDocument = require("./document-read").readDocument;
+exports.readSharedList = require("./shared-list").readSharedList;
 exports.forwardAddressGet = require("./forward-inbox").forwardAddressGet;
 exports.forwardAddressReset = require("./forward-inbox").forwardAddressReset;
 exports.forwardInboxWebhook = require("./forward-inbox").forwardInboxWebhook;
@@ -376,7 +377,7 @@ exports.createShareLink = onCall(CALLABLE, async (request) => {
 
   const userSnap = await db.collection("users").doc(uid).get();
   if (!isPaidPlan(userSnap.data())) {
-    throw new HttpsError("permission-denied", "Premium required.");
+    throw new HttpsError("permission-denied", "A paid plan is required.");
   }
 
   const recordSnap = await db
