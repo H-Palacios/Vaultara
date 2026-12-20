@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
+import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import '../../data/import_catalog_builder.dart';
@@ -12,11 +13,24 @@ class ImportRowTile extends StatelessWidget {
   final ImportRow row;
   final DateFormat dateFormat;
 
+  /// Lets the person choose the date of a row that has none. Null when the
+  /// row does not need one.
+  final VoidCallback? onPickDate;
+
   const ImportRowTile({
     super.key,
     required this.row,
     required this.dateFormat,
+    this.onPickDate,
   });
+
+  static String? _petName(String? id) {
+    if (id == null) return null;
+    for (final pet in PetRepository.pets.value) {
+      if (pet.id == id) return pet.name;
+    }
+    return null;
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -44,6 +58,7 @@ class ImportRowTile extends StatelessWidget {
         break;
     }
 
+    final petName = _petName(row.holderId);
     final expiry = row.expiry;
     final details = <String>[
       if (expiry != null) dateFormat.format(expiry) else if (row.rawExpiry.isNotEmpty) row.rawExpiry,
@@ -121,7 +136,32 @@ class ImportRowTile extends StatelessWidget {
                   ],
                   if (row.holderId != null) ...[
                     const SizedBox(height: 6),
-                    PersonChip(holderId: row.holderId),
+                    if (petName != null)
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.pets_rounded,
+                            size: 16,
+                            color: scheme.onSurfaceVariant,
+                          ),
+                          const SizedBox(width: 5),
+                          Flexible(
+                            child: Text(
+                              petName,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontSize: 12.5,
+                                fontWeight: FontWeight.w700,
+                                color: scheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ),
+                        ],
+                      )
+                    else
+                      PersonChip(holderId: row.holderId),
                   ],
                   if (reason != null) ...[
                     const SizedBox(height: 6),
@@ -134,6 +174,15 @@ class ImportRowTile extends StatelessWidget {
                             ? needsCategoryColour
                             : scheme.error,
                       ),
+                    ),
+                  ],
+                  if (onPickDate != null) ...[
+                    const SizedBox(height: 4),
+                    TextButton.icon(
+                      key: Key('import-pick-date-${row.line}'),
+                      onPressed: onPickDate,
+                      icon: const Icon(Icons.event_rounded, size: 18),
+                      label: Text(loc.csvImportChooseDate),
                     ),
                   ],
                   for (final note in row.messages) ...[

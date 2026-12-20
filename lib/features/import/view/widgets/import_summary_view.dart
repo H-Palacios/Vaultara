@@ -8,6 +8,15 @@ class ImportSummaryView extends StatelessWidget {
   final VoidCallback onSeePlans;
   final VoidCallback onDone;
 
+  /// How many records the import renewed instead of adding.
+  final int renewed;
+
+  /// Takes the import back. Null when there is nothing to take back.
+  final VoidCallback? onUndo;
+
+  /// How many changes were taken back, once the person has done it.
+  final int? undoneCount;
+
   const ImportSummaryView({
     super.key,
     required this.imported,
@@ -15,13 +24,16 @@ class ImportSummaryView extends StatelessWidget {
     required this.hitLimit,
     required this.onSeePlans,
     required this.onDone,
+    this.renewed = 0,
+    this.onUndo,
+    this.undoneCount,
   });
 
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final success = imported > 0;
+    final success = imported + renewed > 0;
 
     return Padding(
       padding: const EdgeInsets.fromLTRB(24, 16, 24, 16),
@@ -59,11 +71,20 @@ class ImportSummaryView extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 18),
-                    _SummaryLine(
-                      icon: Icons.check_circle_rounded,
-                      colour: scheme.primary,
-                      text: loc.csvImportDoneImported(imported),
-                    ),
+                    if (imported > 0 || renewed == 0)
+                      _SummaryLine(
+                        icon: Icons.check_circle_rounded,
+                        colour: scheme.primary,
+                        text: loc.csvImportDoneImported(imported),
+                      ),
+                    if (renewed > 0) ...[
+                      if (imported > 0) const SizedBox(height: 10),
+                      _SummaryLine(
+                        icon: Icons.autorenew_rounded,
+                        colour: scheme.primary,
+                        text: loc.csvImportDoneRenewed(renewed),
+                      ),
+                    ],
                     if (skipped > 0) ...[
                       const SizedBox(height: 10),
                       _SummaryLine(
@@ -94,6 +115,29 @@ class ImportSummaryView extends StatelessWidget {
               ),
             ),
           ),
+          if (undoneCount != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Text(
+                loc.csvImportUndone(undoneCount!),
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w700,
+                  color: scheme.onSurfaceVariant,
+                ),
+              ),
+            )
+          else if (onUndo != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: TextButton.icon(
+                key: const Key('import-undo'),
+                onPressed: onUndo,
+                icon: const Icon(Icons.undo_rounded),
+                label: Text(loc.csvImportUndo),
+              ),
+            ),
           SizedBox(
             width: double.infinity,
             height: 52,

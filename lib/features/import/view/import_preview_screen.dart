@@ -15,6 +15,8 @@ import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
+import 'package:vaultara/features/pets/data/pet_repository.dart';
+import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -23,8 +25,11 @@ import '../logic/import_catalog.dart';
 import '../logic/import_columns.dart';
 import '../logic/import_date_parser.dart';
 import '../logic/import_planner.dart';
+import '../logic/import_undo_entry.dart';
 import '../services/import_runner.dart';
+import '../services/import_undo_store.dart';
 import 'import_screen.dart';
+import 'import_undo_dialog.dart';
 import 'widgets/import_row_tile.dart';
 import 'widgets/import_summary_view.dart';
 
@@ -48,7 +53,7 @@ class ImportPreviewScreen extends StatefulWidget {
 
 enum _Phase { loading, preview, importing, done }
 
-enum _Filter { all, ready, skipped }
+enum _Filter { all, ready, skipped, needsDate }
 
 class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
   static const String _skipValue = '';
@@ -74,6 +79,10 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
   int? _defaultReminder = 7;
   _Filter _filter = _Filter.all;
   int _peopleVersion = 0;
+  bool _renewMode = false;
+  bool _lockNew = false;
+  Map<String, ImportExisting> _existingRecords = <String, ImportExisting>{};
+  final Map<int, DateTime> _chosenDates = <int, DateTime>{};
 
   ImportPlan? _plan;
   String _planKey = '';
@@ -82,17 +91,21 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
   int _total = 0;
   ImportResult? _result;
   int _notImported = 0;
+  ImportUndoEntry? _undo;
+  int? _undoneCount;
 
   @override
   void initState() {
     super.initState();
     PeopleRepository.people.addListener(_onPeopleChanged);
+    PetRepository.pets.addListener(_onPeopleChanged);
     _load();
   }
 
   @override
   void dispose() {
     PeopleRepository.people.removeListener(_onPeopleChanged);
+    PetRepository.pets.removeListener(_onPeopleChanged);
     super.dispose();
   }
 
@@ -107,6 +120,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       await GroupRepository.loadForCurrentUser();
     } catch (_) {}
     PeopleRepository.start();
+    PetRepository.start();
     if (!mounted) return;
 
     final expiryColumn = widget.mapping[ImportField.expiry];
@@ -143,9 +157,28 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       }
     }
 
+    final existingRecords = <String, ImportExisting>{};
+    for (final record in RecordRepository.allActive()) {
+      final id = record.id;
+      if (id == null) continue;
+      final key = ImportPlanner.similarKey(
+        record.name,
+        record.subcategoryName,
+        record.holderId,
+      );
+      final seen = existingRecords[key];
+      if (seen != null && !record.expiryDate.isAfter(seen.expiry)) continue;
+      existingRecords[key] = ImportExisting(
+        id: id,
+        expiry: record.expiryDate,
+        canChange: !record.locked && RecordRepository.canEdit(record),
+      );
+    }
+
     setState(() {
       _catalog = ImportCatalogBuilder.build();
       _existing = existing;
+      _existingRecords = existingRecords;
       _similar = similar;
       _guess = guess;
       _order = guess.order;
@@ -170,6 +203,10 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       _fallbackGroup,
       reminder,
       _peopleVersion,
+      _renewMode,
+      _chosenDates.entries
+          .map((e) => '${e.key}:${e.value.millisecondsSinceEpoch}')
+          .join(','),
     ].join('|');
     final cached = _plan;
     if (cached != null && key == _planKey) return cached;
@@ -185,10 +222,17 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         defaultReminderDays: reminder,
         fallbackCategoryKey: _fallbackCategory,
         fallbackGroupKey: _fallbackGroup,
+        renewExisting: _renewMode,
       ),
       catalog: _catalog!,
       existingKeys: _existing,
       similarRecords: _similar,
+      existing: _existingRecords,
+      chosenDates: _chosenDates,
+      pets: <ImportPerson>[
+        for (final pet in PetRepository.pets.value)
+          ImportPerson(id: pet.id, name: pet.name),
+      ],
       people: <ImportPerson>[
         for (final person in PeopleRepository.people.value)
           ImportPerson(id: person.id, name: person.name),
@@ -215,7 +259,11 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
 
   Future<void> _startImport(ImportPlan plan, bool isPremium, int count) async {
     if (count <= 0 || _phase != _Phase.preview) return;
-    final rows = plan.rows.where((r) => r.isReady).take(count).toList();
+    final renewRows = plan.rows.where((r) => r.isReady && r.renews).toList();
+    final newRows = plan.rows
+        .where((r) => r.isReady && !r.renews)
+        .take(math.max(0, count - renewRows.length));
+    final rows = <ImportRow>[...renewRows, ...newRows];
     final labels = <String, String>{
       for (final key in rows.map((r) => r.categoryKey).whereType<String>())
         key: ImportCatalogBuilder.categoryLabel(context, key),
@@ -235,6 +283,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       isPremium: isPremium,
       categoryLabels: labels,
       notificationsAllowed: allowed,
+      lockNew: _lockNew,
       onProgress: (done, total) {
         if (!mounted) return;
         setState(() {
@@ -248,14 +297,20 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       'csv_import_finished',
       parameters: <String, Object>{
         'imported': result.imported,
+        'renewed': result.renewed,
         'rows': widget.dataRows.length,
       },
     ).ignore();
 
+    await ImportUndoStore.save(result.undo);
     if (!mounted) return;
     setState(() {
       _result = result;
-      _notImported = math.max(0, widget.dataRows.length - result.imported);
+      _undo = result.undo.isEmpty ? null : result.undo;
+      _notImported = math.max(
+        0,
+        widget.dataRows.length - result.imported - result.renewed,
+      );
       _phase = _Phase.done;
     });
 
@@ -265,6 +320,48 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         onOpenSettings: ReminderScheduler.openSystemNotificationSettings,
       );
     }
+  }
+
+  Future<void> _undoImport() async {
+    final entry = _undo;
+    if (entry == null) return;
+    final done = await confirmImportUndo(context, entry);
+    if (done == null || !mounted) return;
+    setState(() => _undoneCount = done);
+  }
+
+  Future<DateTime?> _askDate(AppLocalizations loc, DateTime? initial) {
+    final now = DateTime.now();
+    final first = DateTime(now.year - 1, 1, 1);
+    final last = DateTime(now.year + 30, 12, 31);
+    var start = initial ?? now;
+    if (start.isBefore(first)) start = first;
+    if (start.isAfter(last)) start = last;
+    return showDatePicker(
+      context: context,
+      initialDate: start,
+      firstDate: first,
+      lastDate: last,
+      helpText: loc.csvImportChooseDate,
+    );
+  }
+
+  Future<void> _pickDate(ImportRow row) async {
+    final loc = AppLocalizations.of(context)!;
+    final picked = await _askDate(loc, row.expiry);
+    if (picked == null || !mounted) return;
+    setState(() => _chosenDates[row.line] = picked);
+  }
+
+  Future<void> _pickDateForAll(ImportPlan plan) async {
+    final loc = AppLocalizations.of(context)!;
+    final picked = await _askDate(loc, null);
+    if (picked == null || !mounted) return;
+    setState(() {
+      for (final row in plan.rows) {
+        if (row.needsDate) _chosenDates[row.line] = picked;
+      }
+    });
   }
 
   @override
@@ -306,10 +403,13 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         final result = _result;
         return ImportSummaryView(
           imported: result?.imported ?? 0,
+          renewed: result?.renewed ?? 0,
           skipped: _notImported,
           hitLimit: result?.hitLimit ?? false,
           onSeePlans: () => openPlans(context, isPremium: isPremium),
           onDone: () => ImportScreen.closeFlow(context),
+          undoneCount: _undoneCount,
+          onUndo: _undo == null ? null : _undoImport,
         );
       case _Phase.preview:
         return _preview(context, isPremium);
@@ -321,18 +421,24 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     final scheme = Theme.of(context).colorScheme;
     final plan = _planFor(context, isPremium);
     final ready = plan.readyCount;
-    final room = _room(isPremium, ready);
-    final overLimit = !isPremium && ready > room;
+    final renew = plan.renewCount;
+    final room = _room(isPremium, plan.newReadyCount);
+    final overLimit = !isPremium && plan.newReadyCount > room;
     final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
+    final activeFilter = _filter == _Filter.needsDate && plan.needsDateCount == 0
+        ? _Filter.all
+        : _filter;
     final visible = plan.rows.where((row) {
-      switch (_filter) {
+      switch (activeFilter) {
         case _Filter.all:
           return true;
         case _Filter.ready:
           return row.isReady;
         case _Filter.skipped:
           return !row.isReady;
+        case _Filter.needsDate:
+          return row.needsDate;
       }
     }).toList();
 
@@ -363,6 +469,14 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                 Theme.of(context).brightness,
               ),
             ),
+          if (plan.needsDateCount > 0)
+            _CountPill(
+              text: loc.csvImportNeedsDateCount(plan.needsDateCount),
+              colour: RecordStatusColours.foreground(
+                RecordStatusColours.urgent,
+                Theme.of(context).brightness,
+              ),
+            ),
         ],
       ),
       if (plan.truncated) ...[
@@ -379,18 +493,29 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         const SizedBox(height: 12),
         _dateOrderCard(loc),
       ],
+      if (plan.needsDateCount > 0) ...[
+        const SizedBox(height: 12),
+        _dateQueueCard(loc, plan),
+      ],
+      if (plan.matchCount > 0) ...[
+        const SizedBox(height: 12),
+        _renewCard(loc),
+      ],
       if (plan.unmatchedCount > 0) ...[
         const SizedBox(height: 12),
         _fallbackCard(context, loc, plan),
       ],
       const SizedBox(height: 12),
       _reminderField(context, loc, isPremium),
-      const SizedBox(height: 16),
+      const SizedBox(height: 4),
+      _lockTile(loc),
+      const SizedBox(height: 12),
       Wrap(
         spacing: 8,
         children: [
           for (final filter in _Filter.values)
-            ChoiceChip(
+            if (filter != _Filter.needsDate || plan.needsDateCount > 0)
+              ChoiceChip(
               label: Text(_filterLabel(loc, filter)),
               selected: _filter == filter,
               onSelected: (_) => setState(() => _filter = filter),
@@ -414,12 +539,24 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                 child: ImportRowTile(
                   row: row,
                   dateFormat: dateFormat,
+                  onPickDate: row.needsDate || row.dateChosen
+                      ? () => _pickDate(row)
+                      : null,
                 ),
               );
             },
           ),
         ),
-        _bottomBar(context, loc, isPremium, plan, ready, room, overLimit),
+        _bottomBar(
+          context,
+          loc,
+          isPremium,
+          plan,
+          plan.newReadyCount,
+          room,
+          overLimit,
+          renew,
+        ),
       ],
     );
   }
@@ -432,7 +569,107 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         return loc.csvImportFilterReady;
       case _Filter.skipped:
         return loc.csvImportFilterSkipped;
+      case _Filter.needsDate:
+        return loc.csvImportFilterNeedsDate;
     }
+  }
+
+  Widget _renewCard(AppLocalizations loc) {
+    return _InfoCard(
+      icon: Icons.autorenew_rounded,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            loc.csvImportModeTitle,
+            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            loc.csvImportModeHint,
+            style: const TextStyle(fontSize: 12.5, height: 1.35),
+          ),
+          const SizedBox(height: 10),
+          SizedBox(
+            width: double.infinity,
+            child: SegmentedButton<bool>(
+              key: const Key('import-mode'),
+              showSelectedIcon: false,
+              segments: <ButtonSegment<bool>>[
+                ButtonSegment<bool>(
+                  value: false,
+                  label: Text(
+                    loc.csvImportModeAdd,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+                ButtonSegment<bool>(
+                  value: true,
+                  label: Text(
+                    loc.csvImportModeRenew,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                ),
+              ],
+              selected: <bool>{_renewMode},
+              onSelectionChanged: (selection) {
+                if (selection.isEmpty) return;
+                setState(() => _renewMode = selection.first);
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _dateQueueCard(AppLocalizations loc, ImportPlan plan) {
+    return _InfoCard(
+      icon: Icons.event_busy_rounded,
+      highlight: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            loc.csvImportNeedsDateCount(plan.needsDateCount),
+            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            loc.csvImportNeedsDateHint,
+            style: const TextStyle(fontSize: 12.5, height: 1.35),
+          ),
+          const SizedBox(height: 8),
+          TextButton.icon(
+            key: const Key('import-same-date'),
+            onPressed: () => _pickDateForAll(plan),
+            icon: const Icon(Icons.event_rounded, size: 18),
+            label: Text(loc.csvImportSameDate),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _lockTile(AppLocalizations loc) {
+    return SwitchListTile(
+      key: const Key('import-lock-new'),
+      contentPadding: EdgeInsets.zero,
+      secondary: const Icon(Icons.lock_outline_rounded),
+      title: Text(loc.csvImportLockTitle),
+      subtitle: Text(loc.recordLockSubtitle),
+      value: _lockNew,
+      onChanged: (value) async {
+        if (!value) {
+          setState(() => _lockNew = false);
+          return;
+        }
+        final ok = await RecordLock.confirmDevice(context);
+        if (ok && mounted) setState(() => _lockNew = true);
+      },
+    );
   }
 
   Widget _dateOrderCard(AppLocalizations loc) {
@@ -646,9 +883,11 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     int ready,
     int room,
     bool overLimit,
+    int renew,
   ) {
     final scheme = Theme.of(context).colorScheme;
-    final full = !isPremium && ready > 0 && room == 0;
+    final count = room + renew;
+    final full = !isPremium && ready > 0 && count == 0;
 
     return Material(
       color: scheme.surface,
@@ -691,14 +930,14 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                   child: Align(
                     alignment: Alignment.centerRight,
                     child: FilledButton(
-                      onPressed: room > 0
-                          ? () => _startImport(plan, isPremium, room)
+                      onPressed: count > 0
+                          ? () => _startImport(plan, isPremium, count)
                           : (full
                               ? () => openPlans(context, isPremium: isPremium)
                               : null),
                       child: Text(
-                        room > 0
-                            ? loc.csvImportButton(room)
+                        count > 0
+                            ? loc.csvImportButton(count)
                             : (full
                                 ? loc.csvImportSeePlans
                                 : loc.csvImportNothingReady),
