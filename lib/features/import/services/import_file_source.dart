@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:file_picker/file_picker.dart';
 
 import '../logic/import_csv_reader.dart';
+import '../logic/scan_file_paths.dart';
 
 /// Why a picked file could not be loaded at all.
 enum PickedFileProblem { tooBig, unreadable }
@@ -14,12 +15,17 @@ class PickedImportFile {
   final String name;
   final String extension;
   final Uint8List? bytes;
+
+  /// Where the file is on the phone, when the picker gives it. A photo or a
+  /// PDF is read from there.
+  final String? path;
   final PickedFileProblem? problem;
 
   const PickedImportFile._({
     this.name = '',
     this.extension = '',
     this.bytes,
+    this.path,
     this.problem,
   });
 
@@ -50,7 +56,10 @@ class ImportFileSource {
       final picked = result.files.single;
       name = picked.name;
       extension = (picked.extension ?? '').toLowerCase();
-      if (picked.size > ImportCsvReader.maxBytes) {
+      final limit = ScanFilePaths.isScanExtension(extension)
+          ? ScanFilePaths.maxBytes
+          : ImportCsvReader.maxBytes;
+      if (picked.size > limit) {
         return PickedImportFile._(
           name: name,
           extension: extension,
@@ -69,14 +78,19 @@ class ImportFileSource {
           problem: PickedFileProblem.unreadable,
         );
       }
-      if (bytes.length > ImportCsvReader.maxBytes) {
+      if (bytes.length > limit) {
         return PickedImportFile._(
           name: name,
           extension: extension,
           problem: PickedFileProblem.tooBig,
         );
       }
-      return PickedImportFile._(name: name, extension: extension, bytes: bytes);
+      return PickedImportFile._(
+        name: name,
+        extension: extension,
+        bytes: bytes,
+        path: path,
+      );
     } catch (_) {
       return PickedImportFile._(
         name: name,

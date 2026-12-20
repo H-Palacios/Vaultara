@@ -1,16 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/core/data/preset_catalog.dart';
-import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
-import 'package:vaultara/features/scan/logic/holder_matcher.dart';
 import 'package:vaultara/features/scan/services/document_scanner.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-import '../logic/batch_scan_rows.dart';
 import '../services/batch_scanner.dart';
-import 'import_preview_screen.dart';
+import 'batch_scan_flow.dart';
 
 /// Scan several documents at once (Premium and up). The photos are read on
 /// the phone and land in the import preview, where each one is checked
@@ -61,44 +57,7 @@ class _BatchScanButtonState extends State<BatchScanButton> {
       return;
     }
 
-    final rows = BatchScanRows.build([
-      for (final outcome in read) _find(loc, outcome),
-    ], untitled: loc.batchScanUntitled);
-    await Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => ImportPreviewScreen(
-          dataRows: rows,
-          lineNumbers: [for (var i = 1; i <= rows.length; i++) i],
-          mapping: BatchScanRows.mapping,
-          fileName: loc.batchScanFileName,
-        ),
-      ),
-    );
-  }
-
-  BatchScanFind _find(AppLocalizations loc, ScanOutcome outcome) {
-    final r = outcome.result;
-    final people = PeopleRepository.people.value;
-    final holderId = HolderMatcher.match(
-      <String, String>{for (final p in people) p.id: p.name},
-      surname: r.holderSurname,
-      givenNames: r.holderGivenNames,
-    );
-    String? personName;
-    for (final p in people) {
-      if (p.id == holderId) personName = p.name;
-    }
-    final category = r.categoryKey;
-    final group = r.groupKey;
-    return BatchScanFind(
-      suggestedName: r.suggestedName,
-      expiry: r.expiryDate,
-      categoryLabel: category == null
-          ? ''
-          : PresetCatalog.categoryLabelFor(loc, category),
-      groupLabel: group == null ? '' : PresetCatalog.groupLabelFor(loc, group),
-      personName: personName,
-    );
+    await BatchScanFlow.openPreview(context, read);
   }
 
   @override

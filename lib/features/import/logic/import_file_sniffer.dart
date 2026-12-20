@@ -22,6 +22,10 @@ enum ImportFileKind {
 class ImportFileSniffer {
   const ImportFileSniffer._();
 
+  /// A photo or a PDF: read by the document scanner, not as a table.
+  static bool isScannable(ImportFileKind kind) =>
+      kind == ImportFileKind.image || kind == ImportFileKind.pdf;
+
   static ImportFileKind detect(Uint8List bytes, String extension) {
     if (bytes.isEmpty) return ImportFileKind.text;
     if (_starts(bytes, const [0xFF, 0xD8, 0xFF]) ||
