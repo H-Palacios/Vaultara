@@ -47,7 +47,7 @@ class ImportCsvReader {
     if (bytes.length >= 2 && bytes[0] == 0xFE && bytes[1] == 0xFF) {
       return _utf16(bytes, 2, littleEndian: false);
     }
-    final guess = _utf16Guess(bytes);
+    final guess = utf16Guess(bytes);
     if (guess != null) return _utf16(bytes, 0, littleEndian: guess);
     try {
       return utf8.decode(bytes);
@@ -65,7 +65,7 @@ class ImportCsvReader {
     return String.fromCharCodes(codes);
   }
 
-  static bool? _utf16Guess(Uint8List bytes) {
+  static bool? utf16Guess(Uint8List bytes) {
     final length = bytes.length < 400 ? bytes.length : 400;
     final pairs = length ~/ 2;
     if (pairs < 2) return null;
@@ -118,15 +118,37 @@ class ImportCsvReader {
       allowInvalid: true,
     ).convert(body);
 
+    return build(
+      <List<String>>[
+        for (final row in raw)
+          <String>[for (final cell in row) cell?.toString() ?? ''],
+      ],
+      lineOffset: lineOffset,
+      delimiter: delimiter,
+    );
+  }
+
+  /// A table from rows of cells: it trims each cell, drops the rows that are
+  /// empty and pads the rest to the same width. [sourceLines] gives each
+  /// row its place in the file it came from. Without it the rows are counted
+  /// from 1, after [lineOffset] lines.
+  static ImportTable build(
+    List<List<String>> raw, {
+    List<int>? sourceLines,
+    int lineOffset = 0,
+    required String delimiter,
+  }) {
     final rows = <List<String>>[];
     final lines = <int>[];
     for (var i = 0; i < raw.length; i++) {
-      final cells = raw[i]
-          .map((cell) => (cell?.toString() ?? '').trim())
-          .toList();
+      final cells = raw[i].map((cell) => cell.trim()).toList();
       if (cells.every((c) => c.isEmpty)) continue;
       rows.add(cells);
-      lines.add(i + 1 + lineOffset);
+      lines.add(
+        sourceLines != null && i < sourceLines.length
+            ? sourceLines[i]
+            : i + 1 + lineOffset,
+      );
     }
 
     var width = 0;
