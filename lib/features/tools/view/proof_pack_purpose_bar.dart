@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purpose_check.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_purposes.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
@@ -117,12 +118,19 @@ class _CheckBox extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
+    // The warning uses the amber of the one colour scale for how close a
+    // record is to expiring. The notes beside it are plain, never purple.
+    final warningColour = RecordStatusColours.foreground(
+      RecordStatusColours.expiringSoon,
+      Theme.of(context).brightness,
+    );
     Widget row(
       Key key,
       IconData icon,
       String text, {
       VoidCallback? onAdd,
       Key? addKey,
+      Color? colour,
     }) {
       final content = Padding(
         padding: const EdgeInsets.only(top: 6),
@@ -131,7 +139,11 @@ class _CheckBox extends StatelessWidget {
           children: [
             Padding(
               padding: const EdgeInsets.only(top: 1),
-              child: Icon(icon, size: 16, color: scheme.tertiary),
+              child: Icon(
+                icon,
+                size: 16,
+                color: colour ?? scheme.onSurfaceVariant,
+              ),
             ),
             const SizedBox(width: 8),
             Expanded(
@@ -172,7 +184,7 @@ class _CheckBox extends StatelessWidget {
       margin: const EdgeInsets.only(top: 10),
       padding: const EdgeInsets.fromLTRB(12, 8, 12, 10),
       decoration: BoxDecoration(
-        color: scheme.tertiaryContainer.withValues(alpha: 0.35),
+        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Column(
@@ -195,6 +207,7 @@ class _CheckBox extends StatelessWidget {
                   ? () => onAddMissing!(check.lines[i])
                   : null,
               addKey: Key('pack-check-add-$i'),
+              colour: warningColour,
             ),
           if (check.passportNote)
             row(

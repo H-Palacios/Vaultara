@@ -173,7 +173,7 @@ class _PackRequirementsSectionState extends State<PackRequirementsSection> {
         case RequirementState.notInPack:
           return Text(
             '$name${loc.packReqNotTicked}',
-            style: subdued.copyWith(color: scheme.tertiary),
+            style: subdued,
           );
         case RequirementState.valid:
           return Text(
@@ -225,7 +225,7 @@ class _PackRequirementsSectionState extends State<PackRequirementsSection> {
                     color: status.state == RequirementState.valid
                         ? scheme.primary
                         : status.state == RequirementState.notInPack
-                        ? scheme.tertiary
+                        ? scheme.onSurfaceVariant
                         : scheme.error,
                   ),
                   title: Text(line.text),
