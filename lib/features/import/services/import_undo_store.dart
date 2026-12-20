@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' show DateUtils;
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/errors/error_reporter.dart';
 
@@ -92,6 +93,7 @@ class ImportUndoStore {
       );
       try {
         await RecordRepository.updateRecord(record, restored);
+        await _removeScans(change);
         undone++;
       } catch (error, stack) {
         ErrorReporter.record(error, stack, 'import_undo_renew');
@@ -99,5 +101,26 @@ class ImportUndoStore {
     }
     await clear();
     return undone;
+  }
+
+  /// Takes off the photos and PDFs the import attached to a record it
+  /// renewed. The ones the person added themselves stay.
+  static Future<void> _removeScans(ImportUndoRenewal change) async {
+    if (change.addedAttachmentIds.isEmpty) return;
+    final record = RecordRepository.findById(change.id);
+    if (record == null) return;
+    final added = change.addedAttachmentIds.toSet();
+    try {
+      await RecordRepository.applyAttachments(
+        record,
+        keep: <RecordAttachment>[
+          for (final a in record.attachments)
+            if (!added.contains(a.id)) a,
+        ],
+        newPaths: const <String>[],
+      );
+    } catch (error, stack) {
+      ErrorReporter.record(error, stack, 'import_undo_scans');
+    }
   }
 }

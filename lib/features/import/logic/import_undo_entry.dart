@@ -3,12 +3,18 @@ import 'dart:convert';
 /// A record that the import renewed instead of adding a copy: what it was
 /// before, so the import can be undone.
 class ImportUndoRenewal {
+  /// The most scans one renewal can remember, the most a record holds.
+  static const int maxAttachments = 10;
+
   final String id;
   final DateTime previousExpiry;
   final DateTime newExpiry;
   final double? previousCost;
   final String? previousCurrency;
   final DateTime? previousLastRenewedAt;
+
+  /// The ids of the photos and PDFs the import attached to the record.
+  final List<String> addedAttachmentIds;
 
   const ImportUndoRenewal({
     required this.id,
@@ -17,7 +23,19 @@ class ImportUndoRenewal {
     this.previousCost,
     this.previousCurrency,
     this.previousLastRenewedAt,
+    this.addedAttachmentIds = const <String>[],
   });
+
+  /// The same renewal, with the scans that were attached to the record.
+  ImportUndoRenewal withAttachments(List<String> ids) => ImportUndoRenewal(
+    id: id,
+    previousExpiry: previousExpiry,
+    newExpiry: newExpiry,
+    previousCost: previousCost,
+    previousCurrency: previousCurrency,
+    previousLastRenewedAt: previousLastRenewedAt,
+    addedAttachmentIds: ids,
+  );
 
   Map<String, dynamic> toJson() => <String, dynamic>{
     'id': id,
@@ -27,6 +45,7 @@ class ImportUndoRenewal {
     if (previousCurrency != null) 'previousCurrency': previousCurrency,
     if (previousLastRenewedAt != null)
       'previousLastRenewedAt': previousLastRenewedAt!.toIso8601String(),
+    if (addedAttachmentIds.isNotEmpty) 'addedAttachmentIds': addedAttachmentIds,
   };
 
   static ImportUndoRenewal? fromJson(Object? raw) {
@@ -39,6 +58,7 @@ class ImportUndoRenewal {
     }
     final cost = raw['previousCost'];
     final currency = raw['previousCurrency'];
+    final attached = raw['addedAttachmentIds'];
     return ImportUndoRenewal(
       id: id,
       previousExpiry: previous,
@@ -46,6 +66,11 @@ class ImportUndoRenewal {
       previousCost: cost is num ? cost.toDouble() : null,
       previousCurrency: currency is String ? currency : null,
       previousLastRenewedAt: _date(raw['previousLastRenewedAt']),
+      addedAttachmentIds: <String>[
+        if (attached is List)
+          for (final item in attached)
+            if (item is String && item.isNotEmpty) item,
+      ].take(maxAttachments).toList(),
     );
   }
 

@@ -294,6 +294,8 @@ void main() {
         'Cost',
         'Currency',
         'Reminder days',
+        'Issue date',
+        'File',
       ]);
       expect(result, <ImportField, int>{
         for (final field in ImportField.values) field: field.index,
@@ -317,7 +319,11 @@ void main() {
       );
       expect(
         map(<String>['Issue date', 'Name', 'Expiry date (DD/MM/YYYY)']),
-        <ImportField, int>{ImportField.name: 1, ImportField.expiry: 2},
+        <ImportField, int>{
+          ImportField.issued: 0,
+          ImportField.name: 1,
+          ImportField.expiry: 2,
+        },
       );
       expect(
         map(<String>['Gültig bis', 'Bezeichnung', 'Kategorie', 'Notizen']),
@@ -351,7 +357,11 @@ void main() {
           ],
           columnCount: 3,
         ),
-        <ImportField, int>{ImportField.name: 0, ImportField.expiry: 2},
+        <ImportField, int>{
+          ImportField.name: 0,
+          ImportField.issued: 1,
+          ImportField.expiry: 2,
+        },
       );
       expect(
         ImportColumns.autoMap(

@@ -1,16 +1,21 @@
 import 'package:flutter/material.dart' show DateUtils;
 import 'package:vaultara/core/errors/error_reporter.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/data/repositories/attachment_repository.dart';
 import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 
 import '../logic/import_planner.dart';
 import '../logic/import_undo_entry.dart';
+import '../logic/scan_matcher.dart';
 
 class ImportResult {
   final int imported;
   final int renewed;
+
+  /// How many photos and PDFs were attached to records.
+  final int scansAttached;
   final int notImported;
   final bool hitLimit;
   final bool remindersBlocked;
@@ -25,6 +30,7 @@ class ImportResult {
     required this.remindersBlocked,
     required this.undo,
     this.renewed = 0,
+    this.scansAttached = 0,
   });
 }
 
@@ -51,6 +57,7 @@ class ImportRunner {
     required bool notificationsAllowed,
     required void Function(int done, int total) onProgress,
     bool lockNew = false,
+    PickedScans scans = PickedScans.empty,
   }) async {
     final total = rows.length;
     final createdGroups = <String>{};
@@ -95,6 +102,7 @@ class ImportRunner {
     }
 
     var imported = 0;
+    var scansAttached = 0;
     var hitLimit = false;
     final createdIds = <String>[];
     final renewals = <ImportUndoRenewal>[];
@@ -106,7 +114,13 @@ class ImportRunner {
 
       if (row.renews) {
         final renewal = await _renew(row);
-        if (renewal != null) renewals.add(renewal);
+        if (renewal != null) {
+          final added = await _attach(row, renewal.id, scans, isPremium);
+          scansAttached += added.length;
+          renewals.add(
+            added.isEmpty ? renewal : renewal.withAttachments(added),
+          );
+        }
         onProgress(i + 1, total);
         await Future<void>.delayed(Duration.zero);
         continue;
@@ -152,7 +166,11 @@ class ImportRunner {
         }
         imported++;
         final id = record.id;
-        if (id != null && id.isNotEmpty) createdIds.add(id);
+        if (id != null && id.isNotEmpty) {
+          createdIds.add(id);
+          final added = await _attach(row, id, scans, isPremium);
+          scansAttached += added.length;
+        }
       } catch (error, stack) {
         ErrorReporter.record(error, stack, 'import_record');
       }
@@ -166,6 +184,7 @@ class ImportRunner {
     return ImportResult(
       imported: imported,
       renewed: renewals.length,
+      scansAttached: scansAttached,
       notImported: total - imported - renewals.length,
       hitLimit: hitLimit,
       remindersBlocked: remindersUsed && !notificationsAllowed,
@@ -175,6 +194,45 @@ class ImportRunner {
         renewals: renewals,
       ),
     );
+  }
+
+  /// Attaches the photos and PDFs a row names to its record: the ones the
+  /// person picked, up to what the plan allows on one record. Returns the
+  /// ids of the attachments that were added.
+  static Future<List<String>> _attach(
+    ImportRow row,
+    String recordId,
+    PickedScans scans,
+    bool isPremium,
+  ) async {
+    if (row.files.isEmpty || scans.isEmpty) return const <String>[];
+    final paths = <String>[];
+    for (final name in row.files) {
+      final path = scans.pathFor(name);
+      if (path != null && !paths.contains(path)) paths.add(path);
+    }
+    if (paths.isEmpty) return const <String>[];
+    try {
+      final record = RecordRepository.findById(recordId);
+      if (record == null) return const <String>[];
+      final room =
+          AttachmentRepository.limitFor(isPremium: isPremium) -
+          record.attachments.length;
+      if (room <= 0) return const <String>[];
+      final before = <String>{for (final a in record.attachments) a.id};
+      final updated = await RecordRepository.applyAttachments(
+        record,
+        keep: record.attachments,
+        newPaths: paths.take(room).toList(),
+      );
+      return <String>[
+        for (final a in updated.attachments)
+          if (!before.contains(a.id)) a.id,
+      ];
+    } catch (error, stack) {
+      ErrorReporter.record(error, stack, 'import_attach');
+      return const <String>[];
+    }
   }
 
   /// Renews the record a row matches: its new date, and the cost from the
