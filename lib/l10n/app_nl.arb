@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Documenten die verlopen zijn of binnenkort verlopen.",
   "proofPackLanguage": "Taal van de pdf",
   "proofPackLanguageApp": "Hetzelfde als de app",
-  "packHistoryOpens": "Hoe vaak de link is geopend: {count}"
+  "packHistoryOpens": "Hoe vaak de link is geopend: {count}",
+  "csvImportIntroFiles": "Kies een Excel-, CSV- of Word-bestand, of plak cellen rechtstreeks uit Excel of Google Spreadsheets.",
+  "csvImportPaste": "Plakken uit een spreadsheet",
+  "csvImportPasteHint": "Kopieer de cellen in Excel of Google Spreadsheets, inclusief de rij met de kolomnamen, en plak ze hier.",
+  "csvImportWordPlans": "Het lezen van Word-bestanden hoort bij de betaalde abonnementen.",
+  "csvImportChooseSheet": "Dit bestand heeft meer dan één blad of tabel. Kies het blad met je gegevens.",
+  "csvImportTableNumber": "Tabel {number}",
+  "csvImportNeedColumn": "Kies een kolom voor {field}",
+  "batchScanHintPlans": "In de betaalde abonnementen: tot 10 foto’s tegelijk. Ze worden op je telefoon gelezen en je controleert elke foto voordat er iets wordt opgeslagen.",
+  "tourImportBatchBodyPlans": "In de betaalde abonnementen kun je tot 10 documenten tegelijk scannen en ze allemaal controleren voordat er iets wordt opgeslagen.",
+  "csvImportErrorNotASheet": "Dit lijkt een foto of een ander soort bestand, geen spreadsheet. Gebruik voor foto’s de scanknop op dit scherm."
 }

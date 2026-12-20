@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokument som er gått ut eller snart går ut.",
   "proofPackLanguage": "Språket i PDF-en",
   "proofPackLanguageApp": "Same som appen",
-  "packHistoryOpens": "Kor mange gonger lenka er opna: {count}"
+  "packHistoryOpens": "Kor mange gonger lenka er opna: {count}",
+  "csvImportIntroFiles": "Vel ei Excel-, CSV- eller Word-fil, eller lim inn celler direkte frå Excel eller Google Rekneark.",
+  "csvImportPaste": "Lim inn frå eit rekneark",
+  "csvImportPasteHint": "Kopier cellene i Excel eller Google Rekneark saman med rada med kolonnenamn, og lim dei inn her.",
+  "csvImportWordPlans": "Å lese Word-filer er ein del av dei betalte abonnementa.",
+  "csvImportChooseSheet": "Denne fila har meir enn eitt ark eller éi tabell. Vel den med postane dine.",
+  "csvImportTableNumber": "Tabell {number}",
+  "csvImportNeedColumn": "Vel ei kolonne for {field}",
+  "batchScanHintPlans": "I dei betalte abonnementa: opptil 10 bilete om gongen. Dei blir lesne på telefonen din, og du sjekkar kvart enkelt før noko blir lagra.",
+  "tourImportBatchBodyPlans": "I dei betalte abonnementa kan du skanne opptil 10 dokument om gongen og sjekke dei alle før noko blir lagra.",
+  "csvImportErrorNotASheet": "Dette ser ut som eit bilete eller ein annan type fil, ikkje eit rekneark. Bruk skanneknappen på denne skjermen for bilete."
 }

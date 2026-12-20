@@ -4737,5 +4737,15 @@
   "packNoteExpiring": "Dokument som har gått ut eller snart går ut.",
   "proofPackLanguage": "PDF-filens språk",
   "proofPackLanguageApp": "Samma som appen",
-  "packHistoryOpens": "Hur många gånger länken har öppnats: {count}"
+  "packHistoryOpens": "Hur många gånger länken har öppnats: {count}",
+  "csvImportIntroFiles": "Välj en Excel-, CSV- eller Word-fil, eller klistra in celler direkt från Excel eller Google Kalkylark.",
+  "csvImportPaste": "Klistra in från ett kalkylblad",
+  "csvImportPasteHint": "Kopiera cellerna i Excel eller Google Kalkylark tillsammans med raden med kolumnnamn och klistra in dem här.",
+  "csvImportWordPlans": "Att läsa Word-filer ingår i de betalda abonnemangen.",
+  "csvImportChooseSheet": "Den här filen har fler än ett blad eller en tabell. Välj den som innehåller dina poster.",
+  "csvImportTableNumber": "Tabell {number}",
+  "csvImportNeedColumn": "Välj en kolumn för {field}",
+  "batchScanHintPlans": "I de betalda abonnemangen: upp till 10 foton åt gången. De läses på din telefon, och du kontrollerar varje foto innan något sparas.",
+  "tourImportBatchBodyPlans": "I de betalda abonnemangen kan du skanna upp till 10 dokument åt gången och kontrollera dem alla innan något sparas.",
+  "csvImportErrorNotASheet": "Det här ser ut som ett foto eller en annan sorts fil, inte ett kalkylblad. Använd skanningsknappen på den här skärmen för foton."
 }

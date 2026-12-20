@@ -4761,5 +4761,15 @@
   "packNoteExpiring": "เอกสารที่หมดอายุแล้วหรือกำลังจะหมดอายุ",
   "proofPackLanguage": "ภาษาของ PDF",
   "proofPackLanguageApp": "เหมือนกับแอป",
-  "packHistoryOpens": "จำนวนครั้งที่เปิดลิงก์: {count}"
+  "packHistoryOpens": "จำนวนครั้งที่เปิดลิงก์: {count}",
+  "csvImportIntroFiles": "เลือกไฟล์ Excel, CSV หรือ Word หรือวางเซลล์จาก Excel หรือ Google ชีตโดยตรง",
+  "csvImportPaste": "วางจากสเปรดชีต",
+  "csvImportPasteHint": "คัดลอกเซลล์ใน Excel หรือ Google ชีตพร้อมแถวที่มีชื่อคอลัมน์ แล้ววางที่นี่",
+  "csvImportWordPlans": "การอ่านไฟล์ Word เป็นส่วนหนึ่งของแผนแบบชำระเงิน",
+  "csvImportChooseSheet": "ไฟล์นี้มีมากกว่าหนึ่งชีตหรือตาราง เลือกอันที่มีระเบียนของคุณ",
+  "csvImportTableNumber": "ตาราง {number}",
+  "csvImportNeedColumn": "เลือกคอลัมน์สำหรับ {field}",
+  "batchScanHintPlans": "ในแผนแบบชำระเงิน: ครั้งละไม่เกิน 10 รูป อ่านบนโทรศัพท์ของคุณ และคุณตรวจสอบทีละรูปก่อนที่จะบันทึกอะไร",
+  "tourImportBatchBodyPlans": "ในแผนแบบชำระเงิน คุณสแกนเอกสารได้ครั้งละไม่เกิน 10 ฉบับ และตรวจสอบทั้งหมดก่อนที่จะบันทึกอะไร",
+  "csvImportErrorNotASheet": "ดูเหมือนรูปภาพหรือไฟล์ประเภทอื่น ไม่ใช่สเปรดชีต สำหรับรูปภาพ ให้ใช้ปุ่มสแกนบนหน้าจอนี้"
 }

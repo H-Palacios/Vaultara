@@ -4751,5 +4751,15 @@
   "packNoteExpiring": "Documentos caducados o que caducan pronto.",
   "proofPackLanguage": "Idioma del PDF",
   "proofPackLanguageApp": "Igual que la aplicación",
-  "packHistoryOpens": "Veces que se abrió el enlace: {count}"
+  "packHistoryOpens": "Veces que se abrió el enlace: {count}",
+  "csvImportIntroFiles": "Elige un archivo de Excel, CSV o Word, o pega las celdas directamente desde Excel o Google Sheets.",
+  "csvImportPaste": "Pegar desde una hoja de cálculo",
+  "csvImportPasteHint": "Copia las celdas en Excel o Google Sheets, incluida la fila con los nombres de las columnas, y pégalas aquí.",
+  "csvImportWordPlans": "Leer archivos de Word forma parte de los planes de pago.",
+  "csvImportChooseSheet": "Este archivo tiene más de una hoja o tabla. Elige la que contiene tus registros.",
+  "csvImportTableNumber": "Tabla {number}",
+  "csvImportNeedColumn": "Elige una columna para {field}",
+  "batchScanHintPlans": "En los planes de pago: hasta 10 fotos a la vez. Se leen en tu teléfono y revisas cada una antes de guardar nada.",
+  "tourImportBatchBodyPlans": "En los planes de pago puedes escanear hasta 10 documentos a la vez y revisarlos todos antes de guardar nada.",
+  "csvImportErrorNotASheet": "Parece una foto u otro tipo de archivo, no una hoja de cálculo. Para fotos, usa el botón de escaneo de esta pantalla."
 }

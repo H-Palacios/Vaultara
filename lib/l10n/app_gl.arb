@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "Documentos caducados ou que caducan pronto.",
   "proofPackLanguage": "Idioma do PDF",
   "proofPackLanguageApp": "O mesmo que a aplicación",
-  "packHistoryOpens": "Veces que se abriu a ligazón: {count}"
+  "packHistoryOpens": "Veces que se abriu a ligazón: {count}",
+  "csvImportIntroFiles": "Escolle un ficheiro de Excel, CSV ou Word, ou pega as celas directamente desde Excel ou Google Sheets.",
+  "csvImportPaste": "Pegar desde unha folla de cálculo",
+  "csvImportPasteHint": "Copia as celas en Excel ou Google Sheets, coa fila dos nomes das columnas, e pégaas aquí.",
+  "csvImportWordPlans": "Ler ficheiros de Word forma parte dos plans de pagamento.",
+  "csvImportChooseSheet": "Este ficheiro ten máis dunha folla ou táboa. Escolle a que ten os teus rexistros.",
+  "csvImportTableNumber": "Táboa {number}",
+  "csvImportNeedColumn": "Escolle unha columna para {field}",
+  "batchScanHintPlans": "Nos plans de pagamento: ata 10 fotos á vez. Lense no teu teléfono e revisas cada unha antes de gardar nada.",
+  "tourImportBatchBodyPlans": "Nos plans de pagamento podes dixitalizar ata 10 documentos á vez e revisalos todos antes de gardar nada.",
+  "csvImportErrorNotASheet": "Parece unha foto ou outro tipo de ficheiro, non unha folla de cálculo. Para fotos, usa o botón de dixitalización desta pantalla."
 }

@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "هغه اسناد چې موده یې پای ته رسېدلې یا ډېر ژر پای ته رسېږي.",
   "proofPackLanguage": "د PDF ژبه",
   "proofPackLanguageApp": "د اپ په څېر",
-  "packHistoryOpens": "د لینک د پرانیستلو شمېر: {count}"
+  "packHistoryOpens": "د لینک د پرانیستلو شمېر: {count}",
+  "csvImportIntroFiles": "یو Excel، CSV یا Word فایل وټاکئ، یا حجرې مستقیم له Excel یا Google Sheets څخه پېسټ کړئ.",
+  "csvImportPaste": "له سپریډشیټ څخه پېسټ کړئ",
+  "csvImportPasteHint": "په Excel یا Google Sheets کې حجرې د کالمونو د نومونو له قطار سره کاپي کړئ، بیا یې دلته پېسټ کړئ.",
+  "csvImportWordPlans": "د Word فایلونو لوستل د پیسو لرونکو پلانونو برخه ده.",
+  "csvImportChooseSheet": "دا فایل له یوې پاڼې یا جدول څخه ډېر لري. هغه وټاکئ چې ستاسو ریکارډونه پکې دي.",
+  "csvImportTableNumber": "جدول {number}",
+  "csvImportNeedColumn": "د {field} لپاره یو کالم وټاکئ",
+  "batchScanHintPlans": "په پیسو لرونکو پلانونو کې: په یو وخت کې تر ۱۰ عکسونو پورې. دوی ستاسو په موبایل کې لوستل کېږي، او مخکې له دې چې څه خوندي شي تاسو هر یو ګورئ.",
+  "tourImportBatchBodyPlans": "په پیسو لرونکو پلانونو کې تاسو کولی شئ په یو وخت کې تر ۱۰ سندونو پورې سکین کړئ او مخکې له دې چې څه خوندي شي ټول وګورئ.",
+  "csvImportErrorNotASheet": "دا د سپریډشیټ پر ځای عکس یا بل ډول فایل ښکاري. د عکسونو لپاره په دې پرده کې د سکین تڼۍ وکاروئ."
 }

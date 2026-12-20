@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Documentos expirados ou que expiram em breve.",
   "proofPackLanguage": "Idioma do PDF",
   "proofPackLanguageApp": "Igual ao da aplicação",
-  "packHistoryOpens": "Número de vezes que o link foi aberto: {count}"
+  "packHistoryOpens": "Número de vezes que o link foi aberto: {count}",
+  "csvImportIntroFiles": "Escolha um ficheiro Excel, CSV ou Word, ou cole células diretamente do Excel ou do Google Sheets.",
+  "csvImportPaste": "Colar de uma folha de cálculo",
+  "csvImportPasteHint": "Copie as células no Excel ou no Google Sheets, incluindo a linha com os nomes das colunas, e cole-as aqui.",
+  "csvImportWordPlans": "A leitura de ficheiros Word faz parte dos planos pagos.",
+  "csvImportChooseSheet": "Este ficheiro tem mais de uma folha ou tabela. Escolha a que contém os seus registos.",
+  "csvImportTableNumber": "Tabela {number}",
+  "csvImportNeedColumn": "Escolha uma coluna para {field}",
+  "batchScanHintPlans": "Nos planos pagos: até 10 fotos de uma vez. São lidas no seu telemóvel e você confere cada uma antes de guardar qualquer coisa.",
+  "tourImportBatchBodyPlans": "Nos planos pagos, pode digitalizar até 10 documentos de uma vez e conferir todos antes de guardar qualquer coisa.",
+  "csvImportErrorNotASheet": "Parece uma foto ou outro tipo de ficheiro, não uma folha de cálculo. Para fotos, use o botão de digitalização deste ecrã."
 }

@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "만료되었거나 곧 만료되는 서류.",
   "proofPackLanguage": "PDF 언어",
   "proofPackLanguageApp": "앱과 동일",
-  "packHistoryOpens": "링크가 열린 횟수: {count}"
+  "packHistoryOpens": "링크가 열린 횟수: {count}",
+  "csvImportIntroFiles": "Excel, CSV 또는 Word 파일을 선택하거나 Excel 또는 Google 스프레드시트에서 셀을 바로 붙여넣으세요.",
+  "csvImportPaste": "스프레드시트에서 붙여넣기",
+  "csvImportPasteHint": "Excel 또는 Google 스프레드시트에서 열 이름이 있는 행을 포함해 셀을 복사한 다음 여기에 붙여넣으세요.",
+  "csvImportWordPlans": "Word 파일 읽기는 유료 플랜에 포함되어 있습니다.",
+  "csvImportChooseSheet": "이 파일에는 시트 또는 표가 두 개 이상 있습니다. 기록이 들어 있는 것을 선택하세요.",
+  "csvImportTableNumber": "표 {number}",
+  "csvImportNeedColumn": "{field}에 사용할 열 선택",
+  "batchScanHintPlans": "유료 플랜에서는 한 번에 최대 10장의 사진을 읽을 수 있습니다. 사진은 휴대전화에서 읽으며, 무엇이든 저장되기 전에 하나씩 확인합니다.",
+  "tourImportBatchBodyPlans": "유료 플랜에서는 한 번에 최대 10개의 문서를 스캔하고 무엇이든 저장되기 전에 모두 확인할 수 있습니다.",
+  "csvImportErrorNotASheet": "스프레드시트가 아니라 사진이나 다른 종류의 파일로 보입니다. 사진은 이 화면의 스캔 버튼을 사용하세요."
 }

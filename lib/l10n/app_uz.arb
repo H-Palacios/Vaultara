@@ -4494,5 +4494,15 @@
   "packNoteExpiring": "Muddati tugagan yoki tez orada tugaydigan hujjatlar.",
   "proofPackLanguage": "PDF tili",
   "proofPackLanguageApp": "Ilovadagi kabi",
-  "packHistoryOpens": "Havola necha marta ochilgan: {count}"
+  "packHistoryOpens": "Havola necha marta ochilgan: {count}",
+  "csvImportIntroFiles": "Excel, CSV yoki Word faylini tanlang yoki katakchalarni to‘g‘ridan-to‘g‘ri Excel yoki Google Sheets’dan joylang.",
+  "csvImportPaste": "Jadvaldan joylash",
+  "csvImportPasteHint": "Excel yoki Google Sheets’da katakchalarni ustun nomlari qatori bilan birga nusxalang va bu yerga joylang.",
+  "csvImportWordPlans": "Word fayllarini o‘qish pullik tariflarga kiradi.",
+  "csvImportChooseSheet": "Bu faylda bittadan ortiq varaq yoki jadval bor. Yozuvlaringiz bor birini tanlang.",
+  "csvImportTableNumber": "{number}-jadval",
+  "csvImportNeedColumn": "{field} uchun ustunni tanlang",
+  "batchScanHintPlans": "Pullik tariflarda: bir vaqtda 10 tagacha rasm. Ular telefoningizda o‘qiladi va biror narsa saqlanishidan oldin har birini tekshirasiz.",
+  "tourImportBatchBodyPlans": "Pullik tariflarda bir vaqtda 10 tagacha hujjatni skanerlab, biror narsa saqlanishidan oldin hammasini tekshirishingiz mumkin.",
+  "csvImportErrorNotASheet": "Bu jadvalga emas, rasmga yoki boshqa turdagi faylga o‘xshaydi. Rasmlar uchun shu ekrandagi skanerlash tugmasidan foydalaning."
 }

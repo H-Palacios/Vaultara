@@ -4751,5 +4751,15 @@
   "packNoteExpiring": "ਮਿਆਦ ਪੁੱਗ ਚੁੱਕੇ ਜਾਂ ਜਲਦੀ ਪੁੱਗਣ ਵਾਲੇ ਦਸਤਾਵੇਜ਼।",
   "proofPackLanguage": "PDF ਦੀ ਭਾਸ਼ਾ",
   "proofPackLanguageApp": "ਐਪ ਵਾਂਗ ਹੀ",
-  "packHistoryOpens": "ਲਿੰਕ ਕਿੰਨੀ ਵਾਰ ਖੋਲ੍ਹਿਆ ਗਿਆ: {count}"
+  "packHistoryOpens": "ਲਿੰਕ ਕਿੰਨੀ ਵਾਰ ਖੋਲ੍ਹਿਆ ਗਿਆ: {count}",
+  "csvImportIntroFiles": "Excel, CSV ਜਾਂ Word ਫ਼ਾਈਲ ਚੁਣੋ, ਜਾਂ ਸੈੱਲ ਸਿੱਧੇ Excel ਜਾਂ Google Sheets ਤੋਂ ਪੇਸਟ ਕਰੋ।",
+  "csvImportPaste": "ਸਪ੍ਰੈੱਡਸ਼ੀਟ ਤੋਂ ਪੇਸਟ ਕਰੋ",
+  "csvImportPasteHint": "Excel ਜਾਂ Google Sheets ਵਿੱਚ ਕਾਲਮਾਂ ਦੇ ਨਾਮਾਂ ਵਾਲੀ ਕਤਾਰ ਸਮੇਤ ਸੈੱਲ ਕਾਪੀ ਕਰੋ, ਫਿਰ ਇੱਥੇ ਪੇਸਟ ਕਰੋ।",
+  "csvImportWordPlans": "Word ਫ਼ਾਈਲਾਂ ਪੜ੍ਹਨਾ ਪੇਡ ਪਲਾਨਾਂ ਦਾ ਹਿੱਸਾ ਹੈ।",
+  "csvImportChooseSheet": "ਇਸ ਫ਼ਾਈਲ ਵਿੱਚ ਇੱਕ ਤੋਂ ਵੱਧ ਸ਼ੀਟ ਜਾਂ ਟੇਬਲ ਹਨ। ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਰਿਕਾਰਡ ਹਨ, ਉਹ ਚੁਣੋ।",
+  "csvImportTableNumber": "ਟੇਬਲ {number}",
+  "csvImportNeedColumn": "{field} ਲਈ ਕਾਲਮ ਚੁਣੋ",
+  "batchScanHintPlans": "ਪੇਡ ਪਲਾਨਾਂ ਵਿੱਚ: ਇੱਕ ਵਾਰ ਵਿੱਚ 10 ਫ਼ੋਟੋਆਂ ਤੱਕ। ਉਹ ਤੁਹਾਡੇ ਫ਼ੋਨ ਉੱਤੇ ਪੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਸੀਂ ਹਰ ਇੱਕ ਨੂੰ ਜਾਂਚਦੇ ਹੋ।",
+  "tourImportBatchBodyPlans": "ਪੇਡ ਪਲਾਨਾਂ ਵਿੱਚ ਤੁਸੀਂ ਇੱਕ ਵਾਰ ਵਿੱਚ 10 ਦਸਤਾਵੇਜ਼ਾਂ ਤੱਕ ਸਕੈਨ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਕੁਝ ਵੀ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੇ ਜਾਂਚ ਸਕਦੇ ਹੋ।",
+  "csvImportErrorNotASheet": "ਇਹ ਸਪ੍ਰੈੱਡਸ਼ੀਟ ਨਹੀਂ, ਸਗੋਂ ਫ਼ੋਟੋ ਜਾਂ ਕਿਸੇ ਹੋਰ ਕਿਸਮ ਦੀ ਫ਼ਾਈਲ ਲੱਗਦੀ ਹੈ। ਫ਼ੋਟੋਆਂ ਲਈ ਇਸ ਸਕ੍ਰੀਨ ਦਾ ਸਕੈਨ ਬਟਨ ਵਰਤੋ।"
 }

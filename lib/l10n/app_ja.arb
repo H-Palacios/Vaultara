@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "期限切れまたはまもなく期限が切れる書類。",
   "proofPackLanguage": "PDFの言語",
   "proofPackLanguageApp": "アプリと同じ",
-  "packHistoryOpens": "リンクが開かれた回数：{count}"
+  "packHistoryOpens": "リンクが開かれた回数：{count}",
+  "csvImportIntroFiles": "Excel、CSV、Word のファイルを選ぶか、Excel や Google スプレッドシートからセルをそのまま貼り付けてください。",
+  "csvImportPaste": "スプレッドシートから貼り付け",
+  "csvImportPasteHint": "Excel または Google スプレッドシートで、列名の行を含めてセルをコピーし、ここに貼り付けてください。",
+  "csvImportWordPlans": "Word ファイルの読み込みは有料プランに含まれます。",
+  "csvImportChooseSheet": "このファイルには複数のシートまたは表があります。記録が入っているものを選んでください。",
+  "csvImportTableNumber": "表 {number}",
+  "csvImportNeedColumn": "{field} に使う列を選択",
+  "batchScanHintPlans": "有料プランでは、一度に最大 10 枚の写真を読み取れます。写真はお使いのスマートフォン上で読み取られ、何かが保存される前に 1 枚ずつ確認できます。",
+  "tourImportBatchBodyPlans": "有料プランでは、一度に最大 10 件の書類をスキャンし、何かが保存される前にすべて確認できます。",
+  "csvImportErrorNotASheet": "スプレッドシートではなく、写真または別の種類のファイルのようです。写真にはこの画面のスキャンボタンを使ってください。"
 }

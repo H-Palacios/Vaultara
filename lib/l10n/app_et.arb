@@ -4909,5 +4909,15 @@
   "packNoteExpiring": "Dokumendid, mis on aegunud või aeguvad peagi.",
   "proofPackLanguage": "PDF-i keel",
   "proofPackLanguageApp": "Sama mis rakenduses",
-  "packHistoryOpens": "Mitu korda link avati: {count}"
+  "packHistoryOpens": "Mitu korda link avati: {count}",
+  "csvImportIntroFiles": "Valige Exceli, CSV- või Wordi fail või kleepige lahtrid otse Excelist või Google Sheetsist.",
+  "csvImportPaste": "Kleebi tabelist",
+  "csvImportPasteHint": "Kopeerige lahtrid Excelis või Google Sheetsis koos veergude nimedega reaga ja kleepige need siia.",
+  "csvImportWordPlans": "Wordi failide lugemine kuulub tasuliste pakettide hulka.",
+  "csvImportChooseSheet": "Selles failis on rohkem kui üks leht või tabel. Valige see, kus on teie kirjed.",
+  "csvImportTableNumber": "Tabel {number}",
+  "csvImportNeedColumn": "Valige veerg väljale {field}",
+  "batchScanHintPlans": "Tasulistes pakettides: kuni 10 fotot korraga. Need loetakse teie telefonis ja kontrollite igaühte enne, kui midagi salvestatakse.",
+  "tourImportBatchBodyPlans": "Tasulistes pakettides saate skannida kuni 10 dokumenti korraga ja kontrollida neid kõiki enne, kui midagi salvestatakse.",
+  "csvImportErrorNotASheet": "See näeb välja nagu foto või muu failitüüp, mitte tabel. Fotode jaoks kasutage selle ekraani skannimisnuppu."
 }

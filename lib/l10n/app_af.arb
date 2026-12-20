@@ -4782,5 +4782,15 @@
   "packNoteExpiring": "Dokumente wat verval het of binnekort verval.",
   "proofPackLanguage": "Taal van die PDF",
   "proofPackLanguageApp": "Dieselfde as die toepassing",
-  "packHistoryOpens": "Keer wat die skakel oopgemaak is: {count}"
+  "packHistoryOpens": "Keer wat die skakel oopgemaak is: {count}",
+  "csvImportIntroFiles": "Kies ’n Excel-, CSV- of Word-lêer, of plak selle reguit uit Excel of Google Sheets.",
+  "csvImportPaste": "Plak uit ’n sigblad",
+  "csvImportPasteHint": "Kopieer die selle in Excel of Google Sheets, sluit die ry met die kolomname in, en plak dit dan hier.",
+  "csvImportWordPlans": "Om Word-lêers te lees is deel van die betaalde planne.",
+  "csvImportChooseSheet": "Hierdie lêer het meer as een blad of tabel. Kies die een met jou rekords.",
+  "csvImportTableNumber": "Tabel {number}",
+  "csvImportNeedColumn": "Kies ’n kolom vir {field}",
+  "batchScanHintPlans": "Op die betaalde planne: tot 10 foto’s op een slag. Dit word op jou foon gelees, en jy gaan elkeen na voordat iets gestoor word.",
+  "tourImportBatchBodyPlans": "Op die betaalde planne kan jy tot 10 dokumente op een slag skandeer en almal nagaan voordat iets gestoor word.",
+  "csvImportErrorNotASheet": "Dit lyk soos ’n foto of ’n ander soort lêer, nie ’n sigblad nie. Gebruik die skandeerknoppie op hierdie skerm vir foto’s."
 }

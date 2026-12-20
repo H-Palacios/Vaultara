@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "وہ دستاویزات جن کی میعاد ختم ہو چکی ہے یا جلد ختم ہوگی۔",
   "proofPackLanguage": "PDF کی زبان",
   "proofPackLanguageApp": "ایپ کے جیسی",
-  "packHistoryOpens": "لنک کتنی بار کھولا گیا: {count}"
+  "packHistoryOpens": "لنک کتنی بار کھولا گیا: {count}",
+  "csvImportIntroFiles": "Excel، CSV یا Word فائل منتخب کریں، یا سیل براہِ راست Excel یا Google Sheets سے پیسٹ کریں۔",
+  "csvImportPaste": "اسپریڈشیٹ سے پیسٹ کریں",
+  "csvImportPasteHint": "Excel یا Google Sheets میں کالموں کے ناموں والی قطار سمیت سیل کاپی کریں، پھر انہیں یہاں پیسٹ کریں۔",
+  "csvImportWordPlans": "Word فائلیں پڑھنا ادا شدہ پلانز کا حصہ ہے۔",
+  "csvImportChooseSheet": "اس فائل میں ایک سے زیادہ شیٹ یا ٹیبل ہیں۔ وہ منتخب کریں جس میں آپ کے ریکارڈ ہیں۔",
+  "csvImportTableNumber": "ٹیبل {number}",
+  "csvImportNeedColumn": "{field} کے لیے کالم منتخب کریں",
+  "batchScanHintPlans": "ادا شدہ پلانز میں: ایک وقت میں 10 تک تصاویر۔ وہ آپ کے فون پر پڑھی جاتی ہیں، اور کچھ بھی محفوظ ہونے سے پہلے آپ ہر ایک کو جانچتے ہیں۔",
+  "tourImportBatchBodyPlans": "ادا شدہ پلانز میں آپ ایک وقت میں 10 تک دستاویزات اسکین کر سکتے ہیں اور کچھ بھی محفوظ ہونے سے پہلے سب کو جانچ سکتے ہیں۔",
+  "csvImportErrorNotASheet": "یہ اسپریڈشیٹ کے بجائے تصویر یا کسی اور قسم کی فائل لگتی ہے۔ تصاویر کے لیے اس اسکرین پر اسکین کا بٹن استعمال کریں۔"
 }

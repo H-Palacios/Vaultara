@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokumenty, ktorým vypršala platnosť alebo čoskoro vyprší.",
   "proofPackLanguage": "Jazyk PDF",
   "proofPackLanguageApp": "Rovnaký ako v aplikácii",
-  "packHistoryOpens": "Koľkokrát bol odkaz otvorený: {count}"
+  "packHistoryOpens": "Koľkokrát bol odkaz otvorený: {count}",
+  "csvImportIntroFiles": "Vyberte súbor Excel, CSV alebo Word, alebo vložte bunky priamo z Excelu či Tabuliek Google.",
+  "csvImportPaste": "Vložiť z tabuľky",
+  "csvImportPasteHint": "Skopírujte bunky v Exceli alebo Tabuľkách Google aj s riadkom s názvami stĺpcov a potom ich sem vložte.",
+  "csvImportWordPlans": "Čítanie súborov Word je súčasťou platených tarifov.",
+  "csvImportChooseSheet": "Tento súbor má viac ako jeden hárok alebo tabuľku. Vyberte ten s vašimi záznamami.",
+  "csvImportTableNumber": "Tabuľka {number}",
+  "csvImportNeedColumn": "Vyberte stĺpec pre {field}",
+  "batchScanHintPlans": "V platených tarifách: až 10 fotografií naraz. Čítajú sa vo vašom telefóne a každú si pred uložením skontrolujete.",
+  "tourImportBatchBodyPlans": "V platených tarifách môžete naskenovať až 10 dokumentov naraz a všetky skontrolovať skôr, než sa čokoľvek uloží.",
+  "csvImportErrorNotASheet": "Vyzerá to ako fotografia alebo iný druh súboru, nie tabuľka. Pre fotografie použite tlačidlo skenovania na tejto obrazovke."
 }

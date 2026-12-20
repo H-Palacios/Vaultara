@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "已过期或即将过期的文件。",
   "proofPackLanguage": "PDF 语言",
   "proofPackLanguageApp": "与应用相同",
-  "packHistoryOpens": "链接被打开的次数：{count}"
+  "packHistoryOpens": "链接被打开的次数：{count}",
+  "csvImportIntroFiles": "选择 Excel、CSV 或 Word 文件，或直接从 Excel 或 Google 表格粘贴单元格。",
+  "csvImportPaste": "从表格粘贴",
+  "csvImportPasteHint": "在 Excel 或 Google 表格中复制单元格（包含列名所在的行），然后粘贴到这里。",
+  "csvImportWordPlans": "读取 Word 文件属于付费方案的一部分。",
+  "csvImportChooseSheet": "此文件包含多个工作表或表格。请选择包含您记录的那一个。",
+  "csvImportTableNumber": "表格 {number}",
+  "csvImportNeedColumn": "为{field}选择一列",
+  "batchScanHintPlans": "在付费方案中：一次最多 10 张照片。照片在您的手机上读取，保存任何内容之前，您会逐张检查。",
+  "tourImportBatchBodyPlans": "在付费方案中，您一次最多可扫描 10 份文档，并在保存任何内容之前全部检查。",
+  "csvImportErrorNotASheet": "这看起来像照片或其他类型的文件，而不是表格。照片请使用此屏幕上的扫描按钮。"
 }

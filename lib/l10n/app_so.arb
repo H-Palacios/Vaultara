@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dukumentiyo dhacay ama dhawaan dhacaya.",
   "proofPackLanguage": "Luqadda PDF-ka",
   "proofPackLanguageApp": "La mid ah appka",
-  "packHistoryOpens": "Intee jeer ayaa la furay xiriirka: {count}"
+  "packHistoryOpens": "Intee jeer ayaa la furay xiriirka: {count}",
+  "csvImportIntroFiles": "Dooro faylka Excel, CSV ama Word, ama si toos ah uga dheji unugyada Excel ama Google Sheets.",
+  "csvImportPaste": "Ka dheji xaashi",
+  "csvImportPasteHint": "Ka koobiyee unugyada Excel ama Google Sheets, oo ay la socoto safka magacyada tiirarka, kadibna halkan ku dheji.",
+  "csvImportWordPlans": "Akhrinta faylasha Word waa qayb ka mid ah qorshayaasha lacagta ah.",
+  "csvImportChooseSheet": "Faylkan wuxuu leeyahay in ka badan hal xaashi ama miis. Dooro midka diiwaanadaada ku jira.",
+  "csvImportTableNumber": "Miiska {number}",
+  "csvImportNeedColumn": "Dooro tiir loogu talagalay {field}",
+  "batchScanHintPlans": "Qorshayaasha lacagta ah: ilaa 10 sawir hal mar. Waxaa lagu akhriyaa taleefankaaga, adigana waad hubisaa mid kasta ka hor inta aan wax la kaydin.",
+  "tourImportBatchBodyPlans": "Qorshayaasha lacagta ah waxaad hal mar iskaan gareyn kartaa ilaa 10 dukumeenti oo dhammaan hubin kartaa ka hor inta aan wax la kaydin.",
+  "csvImportErrorNotASheet": "Tani waxay u egtahay sawir ama nooc kale oo fayl ah, ma aha xaashi. Sawirrada, isticmaal badhanka iskaanka ee shaashaddan."
 }

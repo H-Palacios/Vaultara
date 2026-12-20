@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "म्याद सकिएका वा छिट्टै सकिने कागजातहरू।",
   "proofPackLanguage": "PDF को भाषा",
   "proofPackLanguageApp": "एप जस्तै",
-  "packHistoryOpens": "लिङ्क कति पटक खोलियो: {count}"
+  "packHistoryOpens": "लिङ्क कति पटक खोलियो: {count}",
+  "csvImportIntroFiles": "Excel, CSV वा Word फाइल छान्नुहोस्, वा सेलहरू सिधै Excel वा Google Sheets बाट पेस्ट गर्नुहोस्।",
+  "csvImportPaste": "स्प्रेडसिटबाट पेस्ट गर्नुहोस्",
+  "csvImportPasteHint": "Excel वा Google Sheets मा स्तम्भका नाम भएको पङ्क्तिसहित सेलहरू कपी गर्नुहोस्, त्यसपछि यहाँ पेस्ट गर्नुहोस्।",
+  "csvImportWordPlans": "Word फाइलहरू पढ्नु शुल्क लाग्ने योजनाहरूको हिस्सा हो।",
+  "csvImportChooseSheet": "यो फाइलमा एकभन्दा बढी पाना वा तालिका छन्। तपाईंका रेकर्ड भएको छान्नुहोस्।",
+  "csvImportTableNumber": "तालिका {number}",
+  "csvImportNeedColumn": "{field} का लागि स्तम्भ छान्नुहोस्",
+  "batchScanHintPlans": "शुल्क लाग्ने योजनाहरूमा: एकै पटक १० वटासम्म फोटो। तिनलाई तपाईंको फोनमा पढिन्छ, र केही सेभ हुनुअघि तपाईं हरेकलाई जाँच्नुहुन्छ।",
+  "tourImportBatchBodyPlans": "शुल्क लाग्ने योजनाहरूमा तपाईं एकै पटक १० वटासम्म कागजात स्क्यान गर्न सक्नुहुन्छ र केही सेभ हुनुअघि सबै जाँच्न सक्नुहुन्छ।",
+  "csvImportErrorNotASheet": "यो स्प्रेडसिट होइन, फोटो वा अर्को प्रकारको फाइल जस्तो देखिन्छ। फोटोका लागि यस स्क्रिनको स्क्यान बटन प्रयोग गर्नुहोस्।"
 }

@@ -4736,5 +4736,15 @@
   "packNoteExpiring": "Amadokhumenti aphelelwe yisikhathi noma azophelelwa maduze.",
   "proofPackLanguage": "Ulimi lwe-PDF",
   "proofPackLanguageApp": "Okufana nohlelo lokusebenza",
-  "packHistoryOpens": "Izikhathi isixhumanisi esavulwa ngazo: {count}"
+  "packHistoryOpens": "Izikhathi isixhumanisi esavulwa ngazo: {count}",
+  "csvImportIntroFiles": "Khetha ifayela le-Excel, le-CSV noma le-Word, noma unamathisele amaseli ngokuqondile kusuka ku-Excel noma ku-Google Sheets.",
+  "csvImportPaste": "Namathisela kusuka kusiprediyishithi",
+  "csvImportPasteHint": "Kopisha amaseli ku-Excel noma ku-Google Sheets, kubandakanya umugqa onamagama amakholomu, bese uwanamathisela lapha.",
+  "csvImportWordPlans": "Ukufunda amafayela e-Word kuyingxenye yezinhlelo ezikhokhelwayo.",
+  "csvImportChooseSheet": "Leli fayela linamashidi noma amatafula angaphezu kowodwa. Khetha elinamarekhodi akho.",
+  "csvImportTableNumber": "Ithebula {number}",
+  "csvImportNeedColumn": "Khetha ikholomu ye-{field}",
+  "batchScanHintPlans": "Ezinhlelweni ezikhokhelwayo: kuze kufike ezithombeni eziyi-10 ngesikhathi esisodwa. Ziyafundwa efonini yakho, futhi uhlola eyodwa ngayodwa ngaphambi kokuthi kugcinwe noma yini.",
+  "tourImportBatchBodyPlans": "Ezinhlelweni ezikhokhelwayo ungaskena kuze kufike emaphepheni ayi-10 ngesikhathi esisodwa futhi uwahlole wonke ngaphambi kokuthi kugcinwe noma yini.",
+  "csvImportErrorNotASheet": "Lokhu kubukeka njengesithombe noma olunye uhlobo lwefayela, hhayi isiprediyishithi. Ezithombeni, sebenzisa inkinobho yokuskena kule sikrini."
 }

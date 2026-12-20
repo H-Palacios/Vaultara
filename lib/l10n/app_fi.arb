@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Asiakirjat, jotka ovat vanhentuneet tai vanhenevat pian.",
   "proofPackLanguage": "PDF-tiedoston kieli",
   "proofPackLanguageApp": "Sama kuin sovelluksessa",
-  "packHistoryOpens": "Kuinka monta kertaa linkki avattiin: {count}"
+  "packHistoryOpens": "Kuinka monta kertaa linkki avattiin: {count}",
+  "csvImportIntroFiles": "Valitse Excel-, CSV- tai Word-tiedosto tai liitä solut suoraan Excelistä tai Google Sheetsistä.",
+  "csvImportPaste": "Liitä taulukosta",
+  "csvImportPasteHint": "Kopioi solut Excelissä tai Google Sheetsissä sarakkeiden nimet sisältävän rivin kanssa ja liitä ne tähän.",
+  "csvImportWordPlans": "Word-tiedostojen lukeminen kuuluu maksullisiin tilauksiin.",
+  "csvImportChooseSheet": "Tässä tiedostossa on useampi kuin yksi taulukko tai taulu. Valitse se, jossa tietosi ovat.",
+  "csvImportTableNumber": "Taulukko {number}",
+  "csvImportNeedColumn": "Valitse sarake kenttään {field}",
+  "batchScanHintPlans": "Maksullisissa tilauksissa: jopa 10 kuvaa kerralla. Ne luetaan puhelimessasi, ja tarkistat jokaisen ennen kuin mitään tallennetaan.",
+  "tourImportBatchBodyPlans": "Maksullisissa tilauksissa voit skannata jopa 10 asiakirjaa kerralla ja tarkistaa ne kaikki ennen kuin mitään tallennetaan.",
+  "csvImportErrorNotASheet": "Tämä näyttää valokuvalta tai muulta tiedostolta, ei taulukolta. Käytä kuviin tämän näytön skannauspainiketta."
 }

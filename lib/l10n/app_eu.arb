@@ -4758,5 +4758,15 @@
   "packNoteExpiring": "Iraungita dauden edo laster iraungiko diren dokumentuak.",
   "proofPackLanguage": "PDFaren hizkuntza",
   "proofPackLanguageApp": "Aplikazioaren berbera",
-  "packHistoryOpens": "Esteka zenbat aldiz ireki den: {count}"
+  "packHistoryOpens": "Esteka zenbat aldiz ireki den: {count}",
+  "csvImportIntroFiles": "Aukeratu Excel, CSV edo Word fitxategi bat, edo itsatsi gelaxkak zuzenean Excel edo Google Sheets-etik.",
+  "csvImportPaste": "Itsatsi kalkulu-orri batetik",
+  "csvImportPasteHint": "Kopiatu gelaxkak Excel edo Google Sheets-en, zutabeen izenak dituen errenkada barne, eta itsatsi hemen.",
+  "csvImportWordPlans": "Word fitxategiak irakurtzea ordainpeko planen parte da.",
+  "csvImportChooseSheet": "Fitxategi honek orri edo taula bat baino gehiago ditu. Aukeratu zure erregistroak dituena.",
+  "csvImportTableNumber": "{number}. taula",
+  "csvImportNeedColumn": "Aukeratu zutabe bat honetarako: {field}",
+  "batchScanHintPlans": "Ordainpeko planetan: 10 argazki arte aldi berean. Zure telefonoan irakurtzen dira, eta bakoitza egiaztatzen duzu ezer gorde aurretik.",
+  "tourImportBatchBodyPlans": "Ordainpeko planetan 10 dokumentu arte eskaneatu ditzakezu aldi berean eta guztiak egiaztatu ezer gorde aurretik.",
+  "csvImportErrorNotASheet": "Argazki bat edo beste fitxategi mota bat dirudi, ez kalkulu-orri bat. Argazkietarako, erabili pantaila honetako eskaneatzeko botoia."
 }

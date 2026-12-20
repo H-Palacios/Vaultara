@@ -4494,5 +4494,15 @@
   "packNoteExpiring": "Документи, на които е изтекъл срокът или скоро изтича.",
   "proofPackLanguage": "Език на PDF",
   "proofPackLanguageApp": "Като на приложението",
-  "packHistoryOpens": "Брой отваряния на връзката: {count}"
+  "packHistoryOpens": "Брой отваряния на връзката: {count}",
+  "csvImportIntroFiles": "Изберете файл на Excel, CSV или Word или поставете клетките директно от Excel или Google Sheets.",
+  "csvImportPaste": "Поставяне от електронна таблица",
+  "csvImportPasteHint": "Копирайте клетките в Excel или Google Sheets заедно с реда с имената на колоните, после ги поставете тук.",
+  "csvImportWordPlans": "Четенето на файлове на Word е част от платените планове.",
+  "csvImportChooseSheet": "Този файл има повече от един лист или таблица. Изберете тази със записите ви.",
+  "csvImportTableNumber": "Таблица {number}",
+  "csvImportNeedColumn": "Изберете колона за {field}",
+  "batchScanHintPlans": "В платените планове: до 10 снимки наведнъж. Четат се на телефона ви и проверявате всяка, преди да се запази нещо.",
+  "tourImportBatchBodyPlans": "В платените планове можете да сканирате до 10 документа наведнъж и да ги проверите всички, преди да се запази нещо.",
+  "csvImportErrorNotASheet": "Прилича на снимка или друг вид файл, а не на електронна таблица. За снимки използвайте бутона за сканиране на този екран."
 }

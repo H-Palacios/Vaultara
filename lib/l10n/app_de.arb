@@ -4775,5 +4775,15 @@
   "packNoteExpiring": "Dokumente, die abgelaufen sind oder bald ablaufen.",
   "proofPackLanguage": "Sprache der PDF",
   "proofPackLanguageApp": "Wie die App",
-  "packHistoryOpens": "Wie oft der Link geöffnet wurde: {count}"
+  "packHistoryOpens": "Wie oft der Link geöffnet wurde: {count}",
+  "csvImportIntroFiles": "Wählen Sie eine Excel-, CSV- oder Word-Datei aus oder fügen Sie Zellen direkt aus Excel oder Google Sheets ein.",
+  "csvImportPaste": "Aus Tabelle einfügen",
+  "csvImportPasteHint": "Kopieren Sie die Zellen in Excel oder Google Sheets samt der Zeile mit den Spaltennamen und fügen Sie sie hier ein.",
+  "csvImportWordPlans": "Das Lesen von Word-Dateien gehört zu den kostenpflichtigen Tarifen.",
+  "csvImportChooseSheet": "Diese Datei enthält mehr als ein Blatt oder eine Tabelle. Wählen Sie die mit Ihren Einträgen.",
+  "csvImportTableNumber": "Tabelle {number}",
+  "csvImportNeedColumn": "Spalte für {field} wählen",
+  "batchScanHintPlans": "In den kostenpflichtigen Tarifen: bis zu 10 Fotos auf einmal. Sie werden auf Ihrem Handy gelesen, und Sie prüfen jedes einzelne, bevor etwas gespeichert wird.",
+  "tourImportBatchBodyPlans": "In den kostenpflichtigen Tarifen können Sie bis zu 10 Dokumente auf einmal scannen und alle prüfen, bevor etwas gespeichert wird.",
+  "csvImportErrorNotASheet": "Das sieht nach einem Foto oder einer anderen Art von Datei aus, nicht nach einer Tabelle. Für Fotos nutzen Sie die Scan-Schaltfläche auf diesem Bildschirm."
 }

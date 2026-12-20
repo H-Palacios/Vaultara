@@ -4775,5 +4775,15 @@
   "packNoteExpiring": "Documents caducats o que caduquen aviat.",
   "proofPackLanguage": "Idioma del PDF",
   "proofPackLanguageApp": "El mateix que l’aplicació",
-  "packHistoryOpens": "Vegades que s’ha obert l’enllaç: {count}"
+  "packHistoryOpens": "Vegades que s’ha obert l’enllaç: {count}",
+  "csvImportIntroFiles": "Tria un fitxer d’Excel, CSV o Word, o enganxa les cel·les directament des d’Excel o Google Sheets.",
+  "csvImportPaste": "Enganxa des d’un full de càlcul",
+  "csvImportPasteHint": "Copia les cel·les a Excel o Google Sheets, amb la fila dels noms de les columnes, i enganxa-les aquí.",
+  "csvImportWordPlans": "Llegir fitxers de Word forma part dels plans de pagament.",
+  "csvImportChooseSheet": "Aquest fitxer té més d’un full o taula. Tria el que té els teus registres.",
+  "csvImportTableNumber": "Taula {number}",
+  "csvImportNeedColumn": "Tria una columna per a {field}",
+  "batchScanHintPlans": "Als plans de pagament: fins a 10 fotos alhora. Es llegeixen al teu telèfon i revises cadascuna abans que es desi res.",
+  "tourImportBatchBodyPlans": "Als plans de pagament pots escanejar fins a 10 documents alhora i revisar-los tots abans que es desi res.",
+  "csvImportErrorNotASheet": "Sembla una foto o un altre tipus de fitxer, no un full de càlcul. Per a fotos, utilitza el botó d’escaneig d’aquesta pantalla."
 }

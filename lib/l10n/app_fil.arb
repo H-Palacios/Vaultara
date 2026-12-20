@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "Mga dokumentong nag-expire na o malapit nang mag-expire.",
   "proofPackLanguage": "Wika ng PDF",
   "proofPackLanguageApp": "Kapareho ng app",
-  "packHistoryOpens": "Ilang beses binuksan ang link: {count}"
+  "packHistoryOpens": "Ilang beses binuksan ang link: {count}",
+  "csvImportIntroFiles": "Pumili ng Excel, CSV, o Word na file, o i-paste ang mga cell mismo mula sa Excel o Google Sheets.",
+  "csvImportPaste": "I-paste mula sa spreadsheet",
+  "csvImportPasteHint": "Kopyahin ang mga cell sa Excel o Google Sheets, kasama ang hanay ng mga pangalan ng column, at i-paste dito.",
+  "csvImportWordPlans": "Ang pagbabasa ng mga Word file ay bahagi ng mga bayad na plano.",
+  "csvImportChooseSheet": "May higit sa isang sheet o table ang file na ito. Piliin ang may laman ng mga record mo.",
+  "csvImportTableNumber": "Table {number}",
+  "csvImportNeedColumn": "Pumili ng column para sa {field}",
+  "batchScanHintPlans": "Sa mga bayad na plano: hanggang 10 larawan nang sabay. Binabasa ang mga ito sa telepono mo, at sinusuri mo ang bawat isa bago may ma-save.",
+  "tourImportBatchBodyPlans": "Sa mga bayad na plano, makakapag-scan ka ng hanggang 10 dokumento nang sabay at masusuri mo silang lahat bago may ma-save.",
+  "csvImportErrorNotASheet": "Mukhang larawan o ibang uri ng file ito, hindi spreadsheet. Para sa mga larawan, gamitin ang scan button sa screen na ito."
 }

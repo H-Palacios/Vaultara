@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Hati zilizokwisha muda au zitakazokwisha hivi karibuni.",
   "proofPackLanguage": "Lugha ya PDF",
   "proofPackLanguageApp": "Sawa na programu",
-  "packHistoryOpens": "Mara ambazo kiungo kilifunguliwa: {count}"
+  "packHistoryOpens": "Mara ambazo kiungo kilifunguliwa: {count}",
+  "csvImportIntroFiles": "Chagua faili ya Excel, CSV au Word, au bandika seli moja kwa moja kutoka Excel au Google Sheets.",
+  "csvImportPaste": "Bandika kutoka lahajedwali",
+  "csvImportPasteHint": "Nakili seli katika Excel au Google Sheets pamoja na safu mlalo yenye majina ya safu wima, kisha ubandike hapa.",
+  "csvImportWordPlans": "Kusoma faili za Word ni sehemu ya mipango ya kulipia.",
+  "csvImportChooseSheet": "Faili hii ina zaidi ya karatasi au jedwali moja. Chagua lenye rekodi zako.",
+  "csvImportTableNumber": "Jedwali {number}",
+  "csvImportNeedColumn": "Chagua safu wima ya {field}",
+  "batchScanHintPlans": "Katika mipango ya kulipia: hadi picha 10 kwa wakati mmoja. Husomwa kwenye simu yako, na unakagua kila moja kabla ya kitu chochote kuhifadhiwa.",
+  "tourImportBatchBodyPlans": "Katika mipango ya kulipia unaweza kuchanganua hadi hati 10 kwa wakati mmoja na kuzikagua zote kabla ya kitu chochote kuhifadhiwa.",
+  "csvImportErrorNotASheet": "Hii inaonekana kama picha au aina nyingine ya faili, si lahajedwali. Kwa picha, tumia kitufe cha kuchanganua kwenye skrini hii."
 }

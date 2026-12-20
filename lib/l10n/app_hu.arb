@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Lejárt vagy hamarosan lejáró dokumentumok.",
   "proofPackLanguage": "A PDF nyelve",
   "proofPackLanguageApp": "Ugyanaz, mint az alkalmazásé",
-  "packHistoryOpens": "A hivatkozás megnyitásainak száma: {count}"
+  "packHistoryOpens": "A hivatkozás megnyitásainak száma: {count}",
+  "csvImportIntroFiles": "Válasszon Excel-, CSV- vagy Word-fájlt, vagy illessze be a cellákat közvetlenül az Excelből vagy a Google Táblázatokból.",
+  "csvImportPaste": "Beillesztés táblázatból",
+  "csvImportPasteHint": "Másolja ki a cellákat az Excelben vagy a Google Táblázatokban az oszlopneveket tartalmazó sorral együtt, majd illessze be ide.",
+  "csvImportWordPlans": "A Word-fájlok olvasása a fizetős csomagok része.",
+  "csvImportChooseSheet": "Ebben a fájlban több munkalap vagy táblázat van. Válassza azt, amelyik a rekordjait tartalmazza.",
+  "csvImportTableNumber": "{number}. táblázat",
+  "csvImportNeedColumn": "Válasszon oszlopot ehhez: {field}",
+  "batchScanHintPlans": "A fizetős csomagokban: akár 10 fotó egyszerre. A telefonján olvassa be őket, és mindegyiket ellenőrzi, mielőtt bármi mentésre kerülne.",
+  "tourImportBatchBodyPlans": "A fizetős csomagokban akár 10 dokumentumot is beolvashat egyszerre, és mindet ellenőrizheti, mielőtt bármi mentésre kerülne.",
+  "csvImportErrorNotASheet": "Ez fotónak vagy más típusú fájlnak tűnik, nem táblázatnak. Fotókhoz használja a képernyő beolvasás gombját."
 }

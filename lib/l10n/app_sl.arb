@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokumenti, ki so potekli ali bodo kmalu potekli.",
   "proofPackLanguage": "Jezik PDF",
   "proofPackLanguageApp": "Enak kot v aplikaciji",
-  "packHistoryOpens": "Kolikokrat je bila povezava odprta: {count}"
+  "packHistoryOpens": "Kolikokrat je bila povezava odprta: {count}",
+  "csvImportIntroFiles": "Izberite datoteko Excel, CSV ali Word ali prilepite celice neposredno iz Excela ali Google Preglednic.",
+  "csvImportPaste": "Prilepi iz preglednice",
+  "csvImportPasteHint": "Kopirajte celice v Excelu ali Google Preglednicah skupaj z vrstico z imeni stolpcev in jih prilepite sem.",
+  "csvImportWordPlans": "Branje datotek Word je del plačljivih paketov.",
+  "csvImportChooseSheet": "Ta datoteka ima več kot en list ali tabelo. Izberite tisto z vašimi zapisi.",
+  "csvImportTableNumber": "Tabela {number}",
+  "csvImportNeedColumn": "Izberite stolpec za {field}",
+  "batchScanHintPlans": "V plačljivih paketih: do 10 fotografij naenkrat. Preberejo se v vašem telefonu, vsako pa preverite, preden se karkoli shrani.",
+  "tourImportBatchBodyPlans": "V plačljivih paketih lahko skenirate do 10 dokumentov naenkrat in jih vse preverite, preden se karkoli shrani.",
+  "csvImportErrorNotASheet": "To je videti kot fotografija ali druga vrsta datoteke, ne kot preglednica. Za fotografije uporabite gumb za skeniranje na tem zaslonu."
 }

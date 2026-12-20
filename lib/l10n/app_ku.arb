@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Belgeyên ku qediyane an dê di demek nêzîk de biqediyin.",
   "proofPackLanguage": "Zimanê PDF",
   "proofPackLanguageApp": "Wekî sepanê",
-  "packHistoryOpens": "Çend caran girêdan hate vekirin: {count}"
+  "packHistoryOpens": "Çend caran girêdan hate vekirin: {count}",
+  "csvImportIntroFiles": "Pelekî Excel, CSV an Word hilbijêre, an jî şaneyan rasterast ji Excel an Google Sheets bixe vir.",
+  "csvImportPaste": "Ji tabloyê bixe vir",
+  "csvImportPasteHint": "Şaneyan di Excel an Google Sheets de bi rêzika navên stûnan re kopî bike, paşê li vir bixe.",
+  "csvImportWordPlans": "Xwendina pelên Word beşek ji planên bi pere ye.",
+  "csvImportChooseSheet": "Di vî pelî de ji yek rûpelek an tabloyek zêdetir heye. Ya ku tomarên te tê de ne hilbijêre.",
+  "csvImportTableNumber": "Tablo {number}",
+  "csvImportNeedColumn": "Ji bo {field} stûnekê hilbijêre",
+  "batchScanHintPlans": "Di planên bi pere de: heta 10 wêneyan carekê. Ew li ser têlefona te têne xwendin, û berî ku tiştek were tomarkirin tu her yekê kontrol dikî.",
+  "tourImportBatchBodyPlans": "Di planên bi pere de tu dikarî heta 10 belgeyan carekê bişopînî û hemûyan kontrol bikî berî ku tiştek were tomarkirin.",
+  "csvImportErrorNotASheet": "Ev dişibe wêne an celebekî din ê pelê, ne tablo. Ji bo wêneyan bişkoja şopandinê ya li ser vê dîmenderê bi kar bîne."
 }

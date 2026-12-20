@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "بەڵگەنامەی بەسەرچوو یان بەم زووانە بەسەردەچن.",
   "proofPackLanguage": "زمانی PDF",
   "proofPackLanguageApp": "وەک ئەپەکە",
-  "packHistoryOpens": "ژمارەی کردنەوەی بەستەرەکە: {count}"
+  "packHistoryOpens": "ژمارەی کردنەوەی بەستەرەکە: {count}",
+  "csvImportIntroFiles": "فایلێکی Excel، CSV یان Word هەڵبژێرە، یان خانەکان راستەوخۆ لە Excel یان Google Sheets بلکێنە.",
+  "csvImportPaste": "لکاندن لە خشتە",
+  "csvImportPasteHint": "خانەکان لە Excel یان Google Sheets کۆپی بکە لەگەڵ ڕیزی ناوی ستوونەکان، پاشان لێرە بیانلکێنە.",
+  "csvImportWordPlans": "خوێندنەوەی فایلی Word بەشێکە لە پلانە پارەدارەکان.",
+  "csvImportChooseSheet": "ئەم فایلە زیاتر لە یەک وەرەقە یان خشتەی تێدایە. ئەوەی تۆمارەکانتی تێدایە هەڵبژێرە.",
+  "csvImportTableNumber": "خشتەی {number}",
+  "csvImportNeedColumn": "ستوونێک بۆ {field} هەڵبژێرە",
+  "batchScanHintPlans": "لە پلانە پارەدارەکان: تا ١٠ وێنە لە یەک کاتدا. لەسەر مۆبایلەکەت دەخوێنرێنەوە و پێش پاشەکەوتکردنی هەر شتێک هەر یەکێکیان دەپشکنیت.",
+  "tourImportBatchBodyPlans": "لە پلانە پارەدارەکان دەتوانیت تا ١٠ بەڵگەنامە لە یەک کاتدا سکان بکەیت و پێش پاشەکەوتکردنی هەر شتێک هەمووی بپشکنیت.",
+  "csvImportErrorNotASheet": "ئەمە وێنە یان جۆرێکی تری فایل دەچێت، نەک خشتە. بۆ وێنەکان دوگمەی سکانکردن لەم شاشەیە بەکاربهێنە."
 }

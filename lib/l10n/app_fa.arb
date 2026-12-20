@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "مدارکی که منقضی شده‌اند یا به‌زودی منقضی می‌شوند.",
   "proofPackLanguage": "زبان PDF",
   "proofPackLanguageApp": "مانند برنامه",
-  "packHistoryOpens": "تعداد دفعات باز شدن پیوند: {count}"
+  "packHistoryOpens": "تعداد دفعات باز شدن پیوند: {count}",
+  "csvImportIntroFiles": "یک فایل Excel، CSV یا Word انتخاب کنید یا سلول‌ها را مستقیم از Excel یا Google Sheets جای‌گذاری کنید.",
+  "csvImportPaste": "جای‌گذاری از صفحه‌گسترده",
+  "csvImportPasteHint": "سلول‌ها را در Excel یا Google Sheets همراه با ردیف نام ستون‌ها کپی کنید و اینجا جای‌گذاری کنید.",
+  "csvImportWordPlans": "خواندن فایل‌های Word بخشی از طرح‌های پولی است.",
+  "csvImportChooseSheet": "این فایل بیش از یک برگه یا جدول دارد. آنی را که رکوردهای شما در آن است انتخاب کنید.",
+  "csvImportTableNumber": "جدول {number}",
+  "csvImportNeedColumn": "یک ستون برای {field} انتخاب کنید",
+  "batchScanHintPlans": "در طرح‌های پولی: تا ۱۰ عکس هم‌زمان. آن‌ها روی گوشی شما خوانده می‌شوند و پیش از ذخیرهٔ هر چیزی، هر کدام را بررسی می‌کنید.",
+  "tourImportBatchBodyPlans": "در طرح‌های پولی می‌توانید تا ۱۰ سند را هم‌زمان اسکن کنید و پیش از ذخیرهٔ هر چیزی همه را بررسی کنید.",
+  "csvImportErrorNotASheet": "این شبیه عکس یا نوع دیگری از فایل است، نه صفحه‌گسترده. برای عکس‌ها از دکمهٔ اسکن در همین صفحه استفاده کنید."
 }

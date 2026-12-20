@@ -4749,5 +4749,15 @@
   "packNoteExpiring": "Skjöl sem eru útrunnin eða renna bráðum út.",
   "proofPackLanguage": "Tungumál PDF-skjalsins",
   "proofPackLanguageApp": "Sama og í forritinu",
-  "packHistoryOpens": "Hversu oft tengillinn var opnaður: {count}"
+  "packHistoryOpens": "Hversu oft tengillinn var opnaður: {count}",
+  "csvImportIntroFiles": "Veldu Excel-, CSV- eða Word-skrá, eða límdu reiti beint úr Excel eða Google Sheets.",
+  "csvImportPaste": "Líma úr töflureikni",
+  "csvImportPasteHint": "Afritaðu reitina í Excel eða Google Sheets ásamt línunni með heitum dálkanna og límdu þá hér.",
+  "csvImportWordPlans": "Að lesa Word-skrár er hluti af áskriftarleiðum gegn gjaldi.",
+  "csvImportChooseSheet": "Þessi skrá hefur fleiri en eitt blað eða eina töflu. Veldu það sem geymir færslurnar þínar.",
+  "csvImportTableNumber": "Tafla {number}",
+  "csvImportNeedColumn": "Veldu dálk fyrir {field}",
+  "batchScanHintPlans": "Í áskriftarleiðum gegn gjaldi: allt að 10 myndir í einu. Þær eru lesnar í símanum þínum og þú skoðar hverja og eina áður en nokkuð er vistað.",
+  "tourImportBatchBodyPlans": "Í áskriftarleiðum gegn gjaldi geturðu skannað allt að 10 skjöl í einu og skoðað þau öll áður en nokkuð er vistað.",
+  "csvImportErrorNotASheet": "Þetta lítur út eins og mynd eða önnur tegund skráar, ekki töflureiknir. Fyrir myndir skaltu nota skönnunarhnappinn á þessum skjá."
 }

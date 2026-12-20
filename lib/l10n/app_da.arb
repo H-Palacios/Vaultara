@@ -4775,5 +4775,15 @@
   "packNoteExpiring": "Dokumenter, der er udløbet eller snart udløber.",
   "proofPackLanguage": "PDF’ens sprog",
   "proofPackLanguageApp": "Samme som appen",
-  "packHistoryOpens": "Antal gange linket er åbnet: {count}"
+  "packHistoryOpens": "Antal gange linket er åbnet: {count}",
+  "csvImportIntroFiles": "Vælg en Excel-, CSV- eller Word-fil, eller indsæt celler direkte fra Excel eller Google Sheets.",
+  "csvImportPaste": "Indsæt fra et regneark",
+  "csvImportPasteHint": "Kopiér cellerne i Excel eller Google Sheets med rækken med kolonnenavne, og indsæt dem her.",
+  "csvImportWordPlans": "At læse Word-filer er en del af de betalte abonnementer.",
+  "csvImportChooseSheet": "Denne fil har mere end ét ark eller én tabel. Vælg den med dine poster.",
+  "csvImportTableNumber": "Tabel {number}",
+  "csvImportNeedColumn": "Vælg en kolonne til {field}",
+  "batchScanHintPlans": "I de betalte abonnementer: op til 10 fotos ad gangen. De læses på din telefon, og du tjekker hvert enkelt, før noget gemmes.",
+  "tourImportBatchBodyPlans": "I de betalte abonnementer kan du scanne op til 10 dokumenter ad gangen og tjekke dem alle, før noget gemmes.",
+  "csvImportErrorNotASheet": "Det ligner et foto eller en anden slags fil, ikke et regneark. Til fotos skal du bruge scanningsknappen på denne skærm."
 }

@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Süresi dolmuş veya yakında dolacak belgeler.",
   "proofPackLanguage": "PDF dili",
   "proofPackLanguageApp": "Uygulamayla aynı",
-  "packHistoryOpens": "Bağlantının açılma sayısı: {count}"
+  "packHistoryOpens": "Bağlantının açılma sayısı: {count}",
+  "csvImportIntroFiles": "Bir Excel, CSV veya Word dosyası seçin ya da hücreleri doğrudan Excel veya Google E-Tablolar’dan yapıştırın.",
+  "csvImportPaste": "Elektronik tablodan yapıştır",
+  "csvImportPasteHint": "Excel veya Google E-Tablolar’da hücreleri sütun adlarının bulunduğu satırla birlikte kopyalayın, sonra buraya yapıştırın.",
+  "csvImportWordPlans": "Word dosyalarını okumak ücretli planların bir parçasıdır.",
+  "csvImportChooseSheet": "Bu dosyada birden fazla sayfa veya tablo var. Kayıtlarınızın olduğunu seçin.",
+  "csvImportTableNumber": "Tablo {number}",
+  "csvImportNeedColumn": "{field} için bir sütun seçin",
+  "batchScanHintPlans": "Ücretli planlarda: aynı anda 10 fotoğrafa kadar. Telefonunuzda okunur ve herhangi bir şey kaydedilmeden önce her birini kontrol edersiniz.",
+  "tourImportBatchBodyPlans": "Ücretli planlarda aynı anda 10 belgeye kadar tarayabilir ve herhangi bir şey kaydedilmeden önce hepsini kontrol edebilirsiniz.",
+  "csvImportErrorNotASheet": "Bu bir elektronik tablodan çok fotoğrafa veya başka tür bir dosyaya benziyor. Fotoğraflar için bu ekrandaki tarama düğmesini kullanın."
 }

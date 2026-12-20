@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "समाप्त हो चुके या जल्दी समाप्त होने वाले दस्तावेज़।",
   "proofPackLanguage": "PDF की भाषा",
   "proofPackLanguageApp": "ऐप जैसी ही",
-  "packHistoryOpens": "लिंक कितनी बार खोला गया: {count}"
+  "packHistoryOpens": "लिंक कितनी बार खोला गया: {count}",
+  "csvImportIntroFiles": "Excel, CSV या Word फ़ाइल चुनें, या सेल सीधे Excel या Google Sheets से पेस्ट करें।",
+  "csvImportPaste": "स्प्रेडशीट से पेस्ट करें",
+  "csvImportPasteHint": "Excel या Google Sheets में कॉलम के नामों वाली पंक्ति के साथ सेल कॉपी करें, फिर उन्हें यहाँ पेस्ट करें।",
+  "csvImportWordPlans": "Word फ़ाइलें पढ़ना पेड प्लान का हिस्सा है।",
+  "csvImportChooseSheet": "इस फ़ाइल में एक से ज़्यादा शीट या टेबल हैं। जिसमें आपके रिकॉर्ड हैं, उसे चुनें।",
+  "csvImportTableNumber": "टेबल {number}",
+  "csvImportNeedColumn": "{field} के लिए कॉलम चुनें",
+  "batchScanHintPlans": "पेड प्लान में: एक बार में 10 तक फ़ोटो। वे आपके फ़ोन पर पढ़ी जाती हैं, और कुछ भी सेव होने से पहले आप हर एक को जाँचते हैं।",
+  "tourImportBatchBodyPlans": "पेड प्लान में आप एक बार में 10 तक दस्तावेज़ स्कैन कर सकते हैं और कुछ भी सेव होने से पहले सभी को जाँच सकते हैं।",
+  "csvImportErrorNotASheet": "यह स्प्रेडशीट नहीं, बल्कि फ़ोटो या किसी और तरह की फ़ाइल लगती है। फ़ोटो के लिए इस स्क्रीन का स्कैन बटन इस्तेमाल करें।"
 }

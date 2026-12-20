@@ -4749,5 +4749,15 @@
   "packNoteExpiring": "Documenti scaduti o in scadenza a breve.",
   "proofPackLanguage": "Lingua del PDF",
   "proofPackLanguageApp": "Come l’app",
-  "packHistoryOpens": "Quante volte il link è stato aperto: {count}"
+  "packHistoryOpens": "Quante volte il link è stato aperto: {count}",
+  "csvImportIntroFiles": "Scegli un file Excel, CSV o Word, oppure incolla le celle direttamente da Excel o Google Sheets.",
+  "csvImportPaste": "Incolla da un foglio",
+  "csvImportPasteHint": "Copia le celle in Excel o Google Sheets, con la riga dei nomi delle colonne, e incollale qui.",
+  "csvImportWordPlans": "La lettura dei file Word fa parte dei piani a pagamento.",
+  "csvImportChooseSheet": "Questo file contiene più di un foglio o una tabella. Scegli quello con i tuoi record.",
+  "csvImportTableNumber": "Tabella {number}",
+  "csvImportNeedColumn": "Scegli una colonna per {field}",
+  "batchScanHintPlans": "Nei piani a pagamento: fino a 10 foto alla volta. Vengono lette sul telefono e controlli ciascuna prima che venga salvato qualcosa.",
+  "tourImportBatchBodyPlans": "Nei piani a pagamento puoi scansionare fino a 10 documenti alla volta e controllarli tutti prima che venga salvato qualcosa.",
+  "csvImportErrorNotASheet": "Sembra una foto o un altro tipo di file, non un foglio di calcolo. Per le foto usa il pulsante di scansione in questa schermata."
 }

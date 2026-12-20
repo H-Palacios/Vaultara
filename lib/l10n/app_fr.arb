@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "Documents expirés ou qui expirent bientôt.",
   "proofPackLanguage": "Langue du PDF",
   "proofPackLanguageApp": "Comme l’application",
-  "packHistoryOpens": "Nombre d’ouvertures du lien : {count}"
+  "packHistoryOpens": "Nombre d’ouvertures du lien : {count}",
+  "csvImportIntroFiles": "Choisissez un fichier Excel, CSV ou Word, ou collez des cellules directement depuis Excel ou Google Sheets.",
+  "csvImportPaste": "Coller depuis un tableur",
+  "csvImportPasteHint": "Copiez les cellules dans Excel ou Google Sheets, avec la ligne des noms de colonnes, puis collez-les ici.",
+  "csvImportWordPlans": "La lecture des fichiers Word fait partie des abonnements payants.",
+  "csvImportChooseSheet": "Ce fichier contient plusieurs feuilles ou tableaux. Choisissez celui qui contient vos enregistrements.",
+  "csvImportTableNumber": "Tableau {number}",
+  "csvImportNeedColumn": "Choisissez une colonne pour {field}",
+  "batchScanHintPlans": "Avec les abonnements payants : jusqu’à 10 photos à la fois. Elles sont lues sur votre téléphone et vous vérifiez chacune avant que quoi que ce soit soit enregistré.",
+  "tourImportBatchBodyPlans": "Avec les abonnements payants, vous pouvez scanner jusqu’à 10 documents à la fois et tous les vérifier avant que quoi que ce soit soit enregistré.",
+  "csvImportErrorNotASheet": "On dirait une photo ou un autre type de fichier, pas un tableur. Pour les photos, utilisez le bouton de scan de cet écran."
 }

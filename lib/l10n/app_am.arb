@@ -4782,5 +4782,15 @@
   "packNoteExpiring": "ጊዜያቸው ያለፈ ወይም በቅርቡ የሚያልፍ ሰነዶች።",
   "proofPackLanguage": "የPDF ቋንቋ",
   "proofPackLanguageApp": "ከመተግበሪያው ጋር አንድ አይነት",
-  "packHistoryOpens": "አገናኙ የተከፈተበት ጊዜ ብዛት፦ {count}"
+  "packHistoryOpens": "አገናኙ የተከፈተበት ጊዜ ብዛት፦ {count}",
+  "csvImportIntroFiles": "የExcel፣ CSV ወይም Word ፋይል ይምረጡ፣ ወይም ህዋሶችን በቀጥታ ከExcel ወይም Google Sheets ይለጥፉ።",
+  "csvImportPaste": "ከተመን ሉህ ለጥፍ",
+  "csvImportPasteHint": "በExcel ወይም Google Sheets ውስጥ ህዋሶችን ይቅዱ፣ የአምድ ስሞችን የያዘውን ረድፍ ያካትቱ፣ ከዚያ እዚህ ይለጥፉት።",
+  "csvImportWordPlans": "የWord ፋይሎችን ማንበብ የክፍያ ዕቅዶች አካል ነው።",
+  "csvImportChooseSheet": "ይህ ፋይል ከአንድ በላይ ሉህ ወይም ሠንጠረዥ አለው። መዝገቦችዎ ያሉበትን ይምረጡ።",
+  "csvImportTableNumber": "ሠንጠረዥ {number}",
+  "csvImportNeedColumn": "ለ{field} አምድ ይምረጡ",
+  "batchScanHintPlans": "በክፍያ ዕቅዶች፦ በአንድ ጊዜ እስከ 10 ፎቶዎች። በስልክዎ ላይ ይነበባሉ፣ እና ማንኛውም ነገር ከመቀመጡ በፊት እያንዳንዱን ይፈትሻሉ።",
+  "tourImportBatchBodyPlans": "በክፍያ ዕቅዶች እስከ 10 ሰነዶችን በአንድ ጊዜ መቃኘት እና ማንኛውም ነገር ከመቀመጡ በፊት ሁሉንም መፈተሽ ይችላሉ።",
+  "csvImportErrorNotASheet": "ይህ ፎቶ ወይም ሌላ ዓይነት ፋይል ይመስላል፣ የተመን ሉህ አይደለም። ለፎቶዎች በዚህ ማያ ገጽ ላይ ያለውን የመቃኛ አዝራር ይጠቀሙ።"
 }

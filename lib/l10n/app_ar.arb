@@ -4782,5 +4782,15 @@
   "packNoteExpiring": "مستندات منتهية الصلاحية أو ستنتهي قريباً.",
   "proofPackLanguage": "لغة ملف PDF",
   "proofPackLanguageApp": "نفس لغة التطبيق",
-  "packHistoryOpens": "عدد مرات فتح الرابط: {count}"
+  "packHistoryOpens": "عدد مرات فتح الرابط: {count}",
+  "csvImportIntroFiles": "اختر ملف Excel أو CSV أو Word، أو الصق الخلايا مباشرة من Excel أو Google Sheets.",
+  "csvImportPaste": "الصق من جدول بيانات",
+  "csvImportPasteHint": "انسخ الخلايا في Excel أو Google Sheets مع صف أسماء الأعمدة، ثم الصقها هنا.",
+  "csvImportWordPlans": "قراءة ملفات Word جزء من الخطط المدفوعة.",
+  "csvImportChooseSheet": "يحتوي هذا الملف على أكثر من ورقة أو جدول. اختر الذي يضم سجلاتك.",
+  "csvImportTableNumber": "الجدول {number}",
+  "csvImportNeedColumn": "اختر عمودًا لـ {field}",
+  "batchScanHintPlans": "في الخطط المدفوعة: حتى 10 صور دفعة واحدة. تُقرأ على هاتفك، وتراجع كل صورة قبل حفظ أي شيء.",
+  "tourImportBatchBodyPlans": "في الخطط المدفوعة يمكنك مسح ما يصل إلى 10 مستندات دفعة واحدة ومراجعتها كلها قبل حفظ أي شيء.",
+  "csvImportErrorNotASheet": "يبدو هذا صورة أو نوعًا آخر من الملفات، وليس جدول بيانات. للصور استخدم زر المسح في هذه الشاشة."
 }

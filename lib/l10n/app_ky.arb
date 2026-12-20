@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Мөөнөтү өткөн же жакында өтө турган документтер.",
   "proofPackLanguage": "PDF тили",
   "proofPackLanguageApp": "Колдонмодогудай",
-  "packHistoryOpens": "Шилтеме ачылган жолу: {count}"
+  "packHistoryOpens": "Шилтеме ачылган жолу: {count}",
+  "csvImportIntroFiles": "Excel, CSV же Word файлын тандаңыз, же уячаларды түздөн-түз Excel же Google Sheets’тен коюңуз.",
+  "csvImportPaste": "Таблицадан коюу",
+  "csvImportPasteHint": "Excel же Google Sheets’те уячаларды мамыча аттары бар сап менен кошо көчүрүп, бул жерге коюңуз.",
+  "csvImportWordPlans": "Word файлдарын окуу акы төлөнүүчү тарифтердин бир бөлүгү.",
+  "csvImportChooseSheet": "Бул файлда бир нече барак же таблица бар. Жазууларыңыз бар бирөөнү тандаңыз.",
+  "csvImportTableNumber": "{number}-таблица",
+  "csvImportNeedColumn": "{field} үчүн мамычаны тандаңыз",
+  "batchScanHintPlans": "Акы төлөнүүчү тарифтерде: бир убакта 10 сүрөткө чейин. Алар телефонуңузда окулат, жана бир нерсе сакталганга чейин ар бирин текшересиз.",
+  "tourImportBatchBodyPlans": "Акы төлөнүүчү тарифтерде бир убакта 10 документке чейин сканерлеп, бир нерсе сакталганга чейин баарын текшере аласыз.",
+  "csvImportErrorNotASheet": "Бул таблица эмес, сүрөткө же башка түрдөгү файлга окшош. Сүрөттөр үчүн ушул экрандагы сканерлөө баскычын колдонуңуз."
 }

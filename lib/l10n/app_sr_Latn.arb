@@ -4718,5 +4718,15 @@
   "packNoteExpiring": "Dokumenti kojima je istekao rok ili uskoro ističe.",
   "proofPackLanguage": "Jezik PDF-a",
   "proofPackLanguageApp": "Isto kao u aplikaciji",
-  "packHistoryOpens": "Koliko puta je link otvoren: {count}"
+  "packHistoryOpens": "Koliko puta je link otvoren: {count}",
+  "csvImportIntroFiles": "Izaberite Excel, CSV ili Word datoteku ili nalepite ćelije direktno iz Excela ili Google tabela.",
+  "csvImportPaste": "Nalepi iz tabele",
+  "csvImportPasteHint": "Kopirajte ćelije u Excelu ili Google tabelama zajedno sa redom sa nazivima kolona, pa ih nalepite ovde.",
+  "csvImportWordPlans": "Čitanje Word datoteka je deo plaćenih planova.",
+  "csvImportChooseSheet": "Ova datoteka ima više od jednog lista ili tabele. Izaberite onu sa vašim zapisima.",
+  "csvImportTableNumber": "Tabela {number}",
+  "csvImportNeedColumn": "Izaberite kolonu za {field}",
+  "batchScanHintPlans": "U plaćenim planovima: do 10 fotografija odjednom. Čitaju se na vašem telefonu, a svaku proveravate pre nego što se bilo šta sačuva.",
+  "tourImportBatchBodyPlans": "U plaćenim planovima možete skenirati do 10 dokumenata odjednom i sve ih proveriti pre nego što se bilo šta sačuva.",
+  "csvImportErrorNotASheet": "Ovo izgleda kao fotografija ili druga vrsta datoteke, a ne tabela. Za fotografije koristite dugme za skeniranje na ovom ekranu."
 }

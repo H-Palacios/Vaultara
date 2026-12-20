@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Àwọn ìwé tí ó ti parí tàbí tí yóò parí láìpẹ́.",
   "proofPackLanguage": "Èdè PDF",
   "proofPackLanguageApp": "Bí ti àpù",
-  "packHistoryOpens": "Iye ìgbà tí a ṣí ọ̀nà àsopọ̀ náà: {count}"
+  "packHistoryOpens": "Iye ìgbà tí a ṣí ọ̀nà àsopọ̀ náà: {count}",
+  "csvImportIntroFiles": "Yan faili Excel, CSV tàbí Word, tàbí lẹ àwọn sẹ́ẹ̀lì tààrà láti Excel tàbí Google Sheets.",
+  "csvImportPaste": "Lẹ̀ láti ìwé ìṣirò",
+  "csvImportPasteHint": "Daakọ àwọn sẹ́ẹ̀lì nínú Excel tàbí Google Sheets pẹ̀lú ìlà tí ó ní orúkọ àwọn ọ̀wọ́n, lẹ́yìn náà lẹ̀ wọ́n síbí.",
+  "csvImportWordPlans": "Kíkà àwọn faili Word jẹ́ apá kan àwọn ètò ìsanwó.",
+  "csvImportChooseSheet": "Faili yìí ní ju ìwé kan tàbí tábìlì kan lọ. Yan èyí tí ó ní àwọn àkọsílẹ̀ rẹ.",
+  "csvImportTableNumber": "Tábìlì {number}",
+  "csvImportNeedColumn": "Yan ọ̀wọ́n kan fún {field}",
+  "batchScanHintPlans": "Nínú àwọn ètò ìsanwó: tó fọ́tò mẹ́wàá ní àkókò kan. A ń kà wọ́n lórí fóònù rẹ, o sì ń yẹ̀ wọ́n wò ọ̀kọ̀ọ̀kan kí a tó fi ohunkóhun pamọ́.",
+  "tourImportBatchBodyPlans": "Nínú àwọn ètò ìsanwó, o lè ṣàyẹ̀wò tó ìwé mẹ́wàá ní àkókò kan kí o sì yẹ gbogbo wọn wò kí a tó fi ohunkóhun pamọ́.",
+  "csvImportErrorNotASheet": "Èyí dà bí fọ́tò tàbí irú faili mìíràn, kì í ṣe ìwé ìṣirò. Fún àwọn fọ́tò, lo bọ́tìnì àyẹ̀wò lórí ojú ìwé yìí."
 }

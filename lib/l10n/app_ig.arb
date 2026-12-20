@@ -4749,5 +4749,15 @@
   "packNoteExpiring": "Akwụkwọ gwụrụ ma ọ bụ nke ga-agwụ n’oge na-adịghị anya.",
   "proofPackLanguage": "Asụsụ PDF",
   "proofPackLanguageApp": "Dị ka ngwa ahụ",
-  "packHistoryOpens": "Ugboro ole e meghere njikọ ahụ: {count}"
+  "packHistoryOpens": "Ugboro ole e meghere njikọ ahụ: {count}",
+  "csvImportIntroFiles": "Họrọ faịlụ Excel, CSV ma ọ bụ Word, ma ọ bụ kpọtụ sel ozugbo site na Excel ma ọ bụ Google Sheets.",
+  "csvImportPaste": "Kpọtụ site na spreadsheet",
+  "csvImportPasteHint": "Detuo sel ndị ahụ na Excel ma ọ bụ Google Sheets, tinyekwa ahịrị nke nwere aha ogidi, wee kpọtụ ha ebe a.",
+  "csvImportWordPlans": "Ịgụ faịlụ Word bụ akụkụ nke atụmatụ ndị a na-akwụ ụgwọ.",
+  "csvImportChooseSheet": "Faịlụ a nwere karịa otu mpempe akwụkwọ ma ọ bụ tebụl. Họrọ nke nwere ndekọ gị.",
+  "csvImportTableNumber": "Tebụl {number}",
+  "csvImportNeedColumn": "Họrọ ogidi maka {field}",
+  "batchScanHintPlans": "Na atụmatụ ndị a na-akwụ ụgwọ: ruo foto 10 n’otu oge. A na-agụ ha na ekwentị gị, ị na-enyochakwa nke ọ bụla tupu e chekwaa ihe ọ bụla.",
+  "tourImportBatchBodyPlans": "Na atụmatụ ndị a na-akwụ ụgwọ, i nwere ike nyocha ruo akwụkwọ 10 n’otu oge ma lelee ha niile tupu e chekwaa ihe ọ bụla.",
+  "csvImportErrorNotASheet": "Nke a yiri foto ma ọ bụ ụdị faịlụ ọzọ, ọ bụghị spreadsheet. Maka foto, jiri bọtịnụ nyocha dị na ihuenyo a."
 }

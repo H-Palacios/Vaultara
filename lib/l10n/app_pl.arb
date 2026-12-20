@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokumenty, które wygasły lub wkrótce wygasną.",
   "proofPackLanguage": "Język pliku PDF",
   "proofPackLanguageApp": "Taki sam jak w aplikacji",
-  "packHistoryOpens": "Ile razy otwarto link: {count}"
+  "packHistoryOpens": "Ile razy otwarto link: {count}",
+  "csvImportIntroFiles": "Wybierz plik Excel, CSV lub Word albo wklej komórki bezpośrednio z Excela lub Arkuszy Google.",
+  "csvImportPaste": "Wklej z arkusza",
+  "csvImportPasteHint": "Skopiuj komórki w Excelu lub Arkuszach Google razem z wierszem z nazwami kolumn, a potem wklej je tutaj.",
+  "csvImportWordPlans": "Odczyt plików Word jest częścią planów płatnych.",
+  "csvImportChooseSheet": "Ten plik ma więcej niż jeden arkusz lub tabelę. Wybierz tę z Twoimi rekordami.",
+  "csvImportTableNumber": "Tabela {number}",
+  "csvImportNeedColumn": "Wybierz kolumnę dla pola {field}",
+  "batchScanHintPlans": "W planach płatnych: do 10 zdjęć naraz. Są odczytywane na Twoim telefonie, a każde sprawdzasz, zanim cokolwiek zostanie zapisane.",
+  "tourImportBatchBodyPlans": "W planach płatnych możesz zeskanować do 10 dokumentów naraz i sprawdzić je wszystkie, zanim cokolwiek zostanie zapisane.",
+  "csvImportErrorNotASheet": "To wygląda jak zdjęcie lub inny rodzaj pliku, a nie arkusz. Do zdjęć użyj przycisku skanowania na tym ekranie."
 }

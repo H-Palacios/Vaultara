@@ -15459,5 +15459,51 @@
     "placeholders": {
       "count": { "type": "int" }
     }
+  },
+  "csvImportIntroFiles": "Choose an Excel, CSV or Word file, or paste cells straight from Excel or Google Sheets.",
+  "@csvImportIntroFiles": {
+    "description": "First line of help on the import screen: which files can be chosen and that cells can be pasted."
+  },
+  "csvImportPaste": "Paste from a sheet",
+  "@csvImportPaste": {
+    "description": "Button on the import screen that opens the paste box. Also the title of that box."
+  },
+  "csvImportPasteHint": "Copy the cells in Excel or Google Sheets, include the row with the column names, then paste them here.",
+  "@csvImportPasteHint": {
+    "description": "Help in the paste box: copy the cells with the column names row, then paste."
+  },
+  "csvImportWordPlans": "Reading Word files is part of the paid plans.",
+  "@csvImportWordPlans": {
+    "description": "Message shown to a free user who picks a Word file, before the plans open."
+  },
+  "csvImportChooseSheet": "This file has more than one sheet or table. Choose the one with your records.",
+  "@csvImportChooseSheet": {
+    "description": "Text above the list of sheets or tables when a file has more than one."
+  },
+  "csvImportTableNumber": "Table {number}",
+  "@csvImportTableNumber": {
+    "description": "Name of a table in a Word file that has no name. number = its place in the file, starting at 1.",
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "csvImportNeedColumn": "Choose a column for {field}",
+  "@csvImportNeedColumn": {
+    "description": "Message under a required field on the column screen that has no column chosen. field = the field name.",
+    "placeholders": {
+      "field": { "type": "String" }
+    }
+  },
+  "batchScanHintPlans": "On the paid plans: up to 10 photos at once. They are read on your phone, and you check each one before anything is saved.",
+  "@batchScanHintPlans": {
+    "description": "Hint under the scan several documents button: it is part of the paid plans."
+  },
+  "tourImportBatchBodyPlans": "On the paid plans, you can scan up to 10 documents at once and check them all before anything is saved.",
+  "@tourImportBatchBodyPlans": {
+    "description": "Tutorial text for the scan several documents button: it is part of the paid plans."
+  },
+  "csvImportErrorNotASheet": "That looks like a photo or another kind of file, not a sheet. For photos, use the scan button on this screen.",
+  "@csvImportErrorNotASheet": {
+    "description": "Message when the chosen file is a photo, a PDF or another kind of file and not a sheet."
   }
 }

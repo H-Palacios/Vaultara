@@ -4749,5 +4749,15 @@
   "packNoteExpiring": "מסמכים שפג תוקפם או שיפוג בקרוב.",
   "proofPackLanguage": "שפת ה-PDF",
   "proofPackLanguageApp": "כמו באפליקציה",
-  "packHistoryOpens": "מספר הפעמים שהקישור נפתח: {count}"
+  "packHistoryOpens": "מספר הפעמים שהקישור נפתח: {count}",
+  "csvImportIntroFiles": "בחרו קובץ Excel, CSV או Word, או הדביקו תאים ישירות מ-Excel או מ-Google Sheets.",
+  "csvImportPaste": "הדבקה מגיליון אלקטרוני",
+  "csvImportPasteHint": "העתיקו את התאים ב-Excel או ב-Google Sheets כולל השורה עם שמות העמודות, והדביקו אותם כאן.",
+  "csvImportWordPlans": "קריאת קובצי Word כלולה בתוכניות בתשלום.",
+  "csvImportChooseSheet": "בקובץ הזה יש יותר מגיליון או טבלה אחת. בחרו את זו שמכילה את הרשומות שלכם.",
+  "csvImportTableNumber": "טבלה {number}",
+  "csvImportNeedColumn": "בחרו עמודה עבור {field}",
+  "batchScanHintPlans": "בתוכניות בתשלום: עד 10 תמונות בבת אחת. הן נקראות בטלפון שלכם, ואתם בודקים כל אחת לפני שמשהו נשמר.",
+  "tourImportBatchBodyPlans": "בתוכניות בתשלום אפשר לסרוק עד 10 מסמכים בבת אחת ולבדוק את כולם לפני שמשהו נשמר.",
+  "csvImportErrorNotASheet": "זה נראה כמו תמונה או סוג אחר של קובץ, לא גיליון אלקטרוני. לתמונות השתמשו בלחצן הסריקה במסך הזה."
 }

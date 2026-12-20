@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "ເອກະສານທີ່ໝົດອາຍຸແລ້ວ ຫຼື ໃກ້ຈະໝົດອາຍຸ.",
   "proofPackLanguage": "ພາສາຂອງ PDF",
   "proofPackLanguageApp": "ຄືກັບແອັບ",
-  "packHistoryOpens": "ຈຳນວນເທື່ອທີ່ລິ້ງຖືກເປີດ: {count}"
+  "packHistoryOpens": "ຈຳນວນເທື່ອທີ່ລິ້ງຖືກເປີດ: {count}",
+  "csvImportIntroFiles": "ເລືອກໄຟລ໌ Excel, CSV ຫຼື Word ຫຼືວາງເຊວໂດຍກົງຈາກ Excel ຫຼື Google Sheets.",
+  "csvImportPaste": "ວາງຈາກຕາຕະລາງ",
+  "csvImportPasteHint": "ສຳເນົາເຊວໃນ Excel ຫຼື Google Sheets ພ້ອມແຖວທີ່ມີຊື່ຖັນ ແລ້ວວາງທີ່ນີ້.",
+  "csvImportWordPlans": "ການອ່ານໄຟລ໌ Word ເປັນສ່ວນໜຶ່ງຂອງແພັກເກດທີ່ເສຍເງິນ.",
+  "csvImportChooseSheet": "ໄຟລ໌ນີ້ມີຫຼາຍກວ່າໜຶ່ງແຜ່ນງານ ຫຼືຕາຕະລາງ. ເລືອກອັນທີ່ມີບັນທຶກຂອງທ່ານ.",
+  "csvImportTableNumber": "ຕາຕະລາງ {number}",
+  "csvImportNeedColumn": "ເລືອກຖັນສຳລັບ {field}",
+  "batchScanHintPlans": "ໃນແພັກເກດທີ່ເສຍເງິນ: ສູງສຸດ 10 ຮູບພາບພ້ອມກັນ. ຮູບພາບຖືກອ່ານໃນໂທລະສັບຂອງທ່ານ ແລະ ທ່ານກວດແຕ່ລະຮູບກ່ອນບັນທຶກຫຍັງ.",
+  "tourImportBatchBodyPlans": "ໃນແພັກເກດທີ່ເສຍເງິນ ທ່ານສາມາດສະແກນເອກະສານໄດ້ສູງສຸດ 10 ໃບພ້ອມກັນ ແລະ ກວດທັງໝົດກ່ອນບັນທຶກຫຍັງ.",
+  "csvImportErrorNotASheet": "ນີ້ເບິ່ງຄືຮູບພາບ ຫຼືໄຟລ໌ປະເພດອື່ນ, ບໍ່ແມ່ນຕາຕະລາງ. ສຳລັບຮູບພາບ ໃຫ້ໃຊ້ປຸ່ມສະແກນໃນໜ້າຈໍນີ້."
 }

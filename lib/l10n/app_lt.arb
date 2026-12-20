@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Dokumentai, kurių galiojimas baigėsi arba netrukus baigsis.",
   "proofPackLanguage": "PDF kalba",
   "proofPackLanguageApp": "Tokia pati kaip programėlės",
-  "packHistoryOpens": "Kiek kartų nuoroda buvo atidaryta: {count}"
+  "packHistoryOpens": "Kiek kartų nuoroda buvo atidaryta: {count}",
+  "csvImportIntroFiles": "Pasirinkite „Excel“, CSV arba „Word“ failą arba įklijuokite langelius tiesiai iš „Excel“ ar „Google Sheets“.",
+  "csvImportPaste": "Įklijuoti iš skaičiuoklės",
+  "csvImportPasteHint": "Nukopijuokite langelius „Excel“ ar „Google Sheets“ kartu su eilute, kurioje yra stulpelių pavadinimai, ir įklijuokite čia.",
+  "csvImportWordPlans": "„Word“ failų skaitymas yra mokamų planų dalis.",
+  "csvImportChooseSheet": "Šiame faile yra daugiau nei vienas lapas ar lentelė. Pasirinkite tą, kurioje yra jūsų įrašai.",
+  "csvImportTableNumber": "{number} lentelė",
+  "csvImportNeedColumn": "Pasirinkite stulpelį laukui „{field}“",
+  "batchScanHintPlans": "Mokamuose planuose: iki 10 nuotraukų vienu metu. Jos nuskaitomos jūsų telefone, o kiekvieną patikrinate prieš ką nors išsaugant.",
+  "tourImportBatchBodyPlans": "Mokamuose planuose galite nuskaityti iki 10 dokumentų vienu metu ir visus patikrinti prieš ką nors išsaugant.",
+  "csvImportErrorNotASheet": "Atrodo, kad tai nuotrauka ar kitokio tipo failas, o ne skaičiuoklė. Nuotraukoms naudokite šio ekrano nuskaitymo mygtuką."
 }

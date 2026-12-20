@@ -4775,5 +4775,15 @@
   "packNoteExpiring": "মেয়াদ শেষ হয়ে যাওয়া বা শীঘ্রই শেষ হবে এমন নথি।",
   "proofPackLanguage": "PDF-এর ভাষা",
   "proofPackLanguageApp": "অ্যাপের মতোই",
-  "packHistoryOpens": "লিঙ্ক খোলার সংখ্যা: {count}"
+  "packHistoryOpens": "লিঙ্ক খোলার সংখ্যা: {count}",
+  "csvImportIntroFiles": "একটি Excel, CSV বা Word ফাইল বেছে নিন, অথবা সরাসরি Excel বা Google Sheets থেকে সেল পেস্ট করুন।",
+  "csvImportPaste": "স্প্রেডশিট থেকে পেস্ট করুন",
+  "csvImportPasteHint": "Excel বা Google Sheets-এ কলামের নামের সারিসহ সেলগুলো কপি করুন, তারপর এখানে পেস্ট করুন।",
+  "csvImportWordPlans": "Word ফাইল পড়া পেইড প্ল্যানের অংশ।",
+  "csvImportChooseSheet": "এই ফাইলে একাধিক শিট বা টেবিল আছে। আপনার রেকর্ড যেটিতে আছে সেটি বেছে নিন।",
+  "csvImportTableNumber": "টেবিল {number}",
+  "csvImportNeedColumn": "{field}-এর জন্য একটি কলাম বেছে নিন",
+  "batchScanHintPlans": "পেইড প্ল্যানে: একসাথে ১০টি পর্যন্ত ছবি। সেগুলো আপনার ফোনে পড়া হয়, এবং কিছু সংরক্ষণের আগে আপনি প্রতিটি যাচাই করেন।",
+  "tourImportBatchBodyPlans": "পেইড প্ল্যানে আপনি একসাথে ১০টি পর্যন্ত নথি স্ক্যান করতে এবং কিছু সংরক্ষণের আগে সবগুলো যাচাই করতে পারেন।",
+  "csvImportErrorNotASheet": "এটি স্প্রেডশিট নয়, ছবি বা অন্য ধরনের ফাইল বলে মনে হচ্ছে। ছবির জন্য এই স্ক্রিনের স্ক্যান বোতাম ব্যবহার করুন।"
 }

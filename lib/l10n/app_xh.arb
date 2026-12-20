@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Amaxwebhu aphelelwe lixesha okanye aza kuphelelwa kungekudala.",
   "proofPackLanguage": "Ulwimi lwe-PDF",
   "proofPackLanguageApp": "Ofana ne-app",
-  "packHistoryOpens": "Amaxesha ekhonkco livulwe ngawo: {count}"
+  "packHistoryOpens": "Amaxesha ekhonkco livulwe ngawo: {count}",
+  "csvImportIntroFiles": "Khetha ifayile ye-Excel, i-CSV okanye i-Word, okanye namathisela iiseli ngokuthe ngqo kwi-Excel okanye kwi-Google Sheets.",
+  "csvImportPaste": "Namathisela kwisipreyitshithi",
+  "csvImportPasteHint": "Kopa iiseli kwi-Excel okanye kwi-Google Sheets, kuquka umqolo onamagama eekholam, uze ubanamathisele apha.",
+  "csvImportWordPlans": "Ukufunda iifayile ze-Word kuyinxalenye yezicwangciso ezihlawulelwayo.",
+  "csvImportChooseSheet": "Le fayile inamaphepha okanye iitafile ezingaphezu kwesinye. Khetha elinezirekhodi zakho.",
+  "csvImportTableNumber": "Itafile {number}",
+  "csvImportNeedColumn": "Khetha ikholam ye-{field}",
+  "batchScanHintPlans": "Kwizicwangciso ezihlawulelwayo: ukuya kuthi ga kwiifoto ezili-10 ngexesha elinye. Zifundwa kwifowuni yakho, kwaye uhlola nganye phambi kokuba kugcinwe nantoni na.",
+  "tourImportBatchBodyPlans": "Kwizicwangciso ezihlawulelwayo unokuskena ukuya kuthi ga kwamaxwebhu ali-10 ngexesha elinye uze uwahlole onke phambi kokuba kugcinwe nantoni na.",
+  "csvImportErrorNotASheet": "Ibonakala ngathi yifoto okanye olunye uhlobo lwefayile, hayi isipreyitshithi. Kwiifoto, sebenzisa iqhosha lokuskena kule skrini."
 }

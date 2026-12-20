@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "Doiciméid atá imithe in éag nó a rachaidh in éag go luath.",
   "proofPackLanguage": "Teanga an PDF",
   "proofPackLanguageApp": "Mar an gcéanna leis an aip",
-  "packHistoryOpens": "Líon na n-uaireanta a osclaíodh an nasc: {count}"
+  "packHistoryOpens": "Líon na n-uaireanta a osclaíodh an nasc: {count}",
+  "csvImportIntroFiles": "Roghnaigh comhad Excel, CSV nó Word, nó greamaigh cealla go díreach ó Excel nó Google Sheets.",
+  "csvImportPaste": "Greamaigh ó scarbhileog",
+  "csvImportPasteHint": "Cóipeáil na cealla in Excel nó Google Sheets, an rá le hainmneacha na gcolún san áireamh, agus greamaigh anseo iad.",
+  "csvImportWordPlans": "Tá léamh comhad Word mar chuid de na pleananna íoctha.",
+  "csvImportChooseSheet": "Tá níos mó ná leathán nó tábla amháin sa chomhad seo. Roghnaigh an ceann a bhfuil do thaifid ann.",
+  "csvImportTableNumber": "Tábla {number}",
+  "csvImportNeedColumn": "Roghnaigh colún le haghaidh {field}",
+  "batchScanHintPlans": "Sna pleananna íoctha: suas le 10 ngrianghraf ag an am. Léitear iad ar do ghuthán, agus seiceálann tú gach ceann acu sula sábháiltear aon rud.",
+  "tourImportBatchBodyPlans": "Sna pleananna íoctha is féidir leat suas le 10 ndoiciméad a scanadh ag an am agus iad uile a sheiceáil sula sábháiltear aon rud.",
+  "csvImportErrorNotASheet": "Is cosúil le grianghraf nó cineál eile comhaid é seo, ní scarbhileog. Do ghrianghraif, úsáid an cnaipe scanta ar an scáileán seo."
 }

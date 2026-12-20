@@ -4756,5 +4756,15 @@
   "packNoteExpiring": "Takardun da suka ƙare ko za su ƙare nan ba da daɗewa ba.",
   "proofPackLanguage": "Yaren PDF",
   "proofPackLanguageApp": "Kamar manhajar",
-  "packHistoryOpens": "Sau nawa aka buɗe hanyar haɗin: {count}"
+  "packHistoryOpens": "Sau nawa aka buɗe hanyar haɗin: {count}",
+  "csvImportIntroFiles": "Zaɓi fayil na Excel, CSV ko Word, ko ka liƙa ƙwayoyin kai tsaye daga Excel ko Google Sheets.",
+  "csvImportPaste": "Liƙa daga falle",
+  "csvImportPasteHint": "Kwafi ƙwayoyin a Excel ko Google Sheets, tare da jerin da ke da sunayen ginshiƙai, sannan ka liƙa su nan.",
+  "csvImportWordPlans": "Karanta fayilolin Word wani ɓangare ne na tsare-tsaren biya.",
+  "csvImportChooseSheet": "Wannan fayil yana da fiye da shafi ɗaya ko tebur. Zaɓi wanda ke da bayananka.",
+  "csvImportTableNumber": "Tebur {number}",
+  "csvImportNeedColumn": "Zaɓi ginshiƙi don {field}",
+  "batchScanHintPlans": "A cikin tsare-tsaren biya: har zuwa hotuna 10 a lokaci ɗaya. Ana karanta su a wayarka, kuma kana duba kowanne kafin a adana komai.",
+  "tourImportBatchBodyPlans": "A cikin tsare-tsaren biya za ka iya duba takardu har 10 a lokaci ɗaya ka duba su duka kafin a adana komai.",
+  "csvImportErrorNotASheet": "Wannan yana kama da hoto ko wani nau’in fayil, ba falle ba. Don hotuna, yi amfani da maɓallin dubawa a wannan allon."
 }

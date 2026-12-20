@@ -4749,5 +4749,15 @@
   "packNoteExpiring": "Dokumen yang sudah kedaluwarsa atau segera kedaluwarsa.",
   "proofPackLanguage": "Bahasa PDF",
   "proofPackLanguageApp": "Sama dengan aplikasi",
-  "packHistoryOpens": "Berapa kali tautan dibuka: {count}"
+  "packHistoryOpens": "Berapa kali tautan dibuka: {count}",
+  "csvImportIntroFiles": "Pilih file Excel, CSV, atau Word, atau tempel sel langsung dari Excel atau Google Sheets.",
+  "csvImportPaste": "Tempel dari spreadsheet",
+  "csvImportPasteHint": "Salin sel di Excel atau Google Sheets beserta baris nama kolom, lalu tempel di sini.",
+  "csvImportWordPlans": "Membaca file Word termasuk dalam paket berbayar.",
+  "csvImportChooseSheet": "File ini memiliki lebih dari satu lembar atau tabel. Pilih yang berisi catatan Anda.",
+  "csvImportTableNumber": "Tabel {number}",
+  "csvImportNeedColumn": "Pilih kolom untuk {field}",
+  "batchScanHintPlans": "Di paket berbayar: hingga 10 foto sekaligus. Foto dibaca di ponsel Anda, dan Anda memeriksa tiap foto sebelum apa pun disimpan.",
+  "tourImportBatchBodyPlans": "Di paket berbayar, Anda dapat memindai hingga 10 dokumen sekaligus dan memeriksa semuanya sebelum apa pun disimpan.",
+  "csvImportErrorNotASheet": "Ini tampak seperti foto atau jenis file lain, bukan spreadsheet. Untuk foto, gunakan tombol pindai di layar ini."
 }

@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Dokumenti, kuriem beidzies derīgums vai drīz beigsies.",
   "proofPackLanguage": "PDF valoda",
   "proofPackLanguageApp": "Tāda pati kā lietotnē",
-  "packHistoryOpens": "Cik reižu saite ir atvērta: {count}"
+  "packHistoryOpens": "Cik reižu saite ir atvērta: {count}",
+  "csvImportIntroFiles": "Izvēlieties Excel, CSV vai Word failu vai ielīmējiet šūnas tieši no Excel vai Google Sheets.",
+  "csvImportPaste": "Ielīmēt no izklājlapas",
+  "csvImportPasteHint": "Nokopējiet šūnas programmā Excel vai Google Sheets kopā ar rindu ar kolonnu nosaukumiem un ielīmējiet tās šeit.",
+  "csvImportWordPlans": "Word failu lasīšana ir daļa no maksas plāniem.",
+  "csvImportChooseSheet": "Šajā failā ir vairāk nekā viena lapa vai tabula. Izvēlieties to, kurā ir jūsu ieraksti.",
+  "csvImportTableNumber": "{number}. tabula",
+  "csvImportNeedColumn": "Izvēlieties kolonnu laukam {field}",
+  "batchScanHintPlans": "Maksas plānos: līdz 10 fotoattēliem vienlaikus. Tie tiek nolasīti jūsu tālrunī, un katru pārbaudāt, pirms kaut kas tiek saglabāts.",
+  "tourImportBatchBodyPlans": "Maksas plānos varat skenēt līdz 10 dokumentiem vienlaikus un pārbaudīt tos visus, pirms kaut kas tiek saglabāts.",
+  "csvImportErrorNotASheet": "Tas izskatās pēc fotoattēla vai cita veida faila, nevis izklājlapas. Fotoattēliem izmantojiet šī ekrāna skenēšanas pogu."
 }

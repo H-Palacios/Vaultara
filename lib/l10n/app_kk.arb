@@ -4762,5 +4762,15 @@
   "packNoteExpiring": "Мерзімі өткен немесе жақында өтетін құжаттар.",
   "proofPackLanguage": "PDF тілі",
   "proofPackLanguageApp": "Қолданбамен бірдей",
-  "packHistoryOpens": "Сілтеменің ашылу саны: {count}"
+  "packHistoryOpens": "Сілтеменің ашылу саны: {count}",
+  "csvImportIntroFiles": "Excel, CSV немесе Word файлын таңдаңыз немесе ұяшықтарды Excel не Google Sheets-тен тікелей қойыңыз.",
+  "csvImportPaste": "Кестеден қою",
+  "csvImportPasteHint": "Excel не Google Sheets-те ұяшықтарды баған атаулары бар жолмен бірге көшіріп, осында қойыңыз.",
+  "csvImportWordPlans": "Word файлдарын оқу ақылы тарифтердің құрамына кіреді.",
+  "csvImportChooseSheet": "Бұл файлда бірнеше парақ немесе кесте бар. Жазбаларыңыз бар біреуін таңдаңыз.",
+  "csvImportTableNumber": "{number}-кесте",
+  "csvImportNeedColumn": "{field} үшін бағанды таңдаңыз",
+  "batchScanHintPlans": "Ақылы тарифтерде: бір мезгілде 10 фотоға дейін. Олар телефоныңызда оқылады, ал бірдеңе сақталғанға дейін әрқайсысын тексересіз.",
+  "tourImportBatchBodyPlans": "Ақылы тарифтерде бір мезгілде 10 құжатқа дейін сканерлеп, бірдеңе сақталғанға дейін бәрін тексере аласыз.",
+  "csvImportErrorNotASheet": "Бұл кестеге емес, фотоға немесе басқа түрдегі файлға ұқсайды. Фотолар үшін осы экрандағы сканерлеу түймесін пайдаланыңыз."
 }

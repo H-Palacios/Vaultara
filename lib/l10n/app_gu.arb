@@ -4494,5 +4494,15 @@
   "packNoteExpiring": "સમાપ્ત થઈ ગયેલા અથવા જલદી સમાપ્ત થનારા દસ્તાવેજો.",
   "proofPackLanguage": "PDFની ભાષા",
   "proofPackLanguageApp": "એપ જેવી જ",
-  "packHistoryOpens": "લિંક કેટલી વાર ખોલવામાં આવી: {count}"
+  "packHistoryOpens": "લિંક કેટલી વાર ખોલવામાં આવી: {count}",
+  "csvImportIntroFiles": "Excel, CSV અથવા Word ફાઇલ પસંદ કરો, અથવા સેલ સીધા Excel કે Google Sheets માંથી પેસ્ટ કરો.",
+  "csvImportPaste": "સ્પ્રેડશીટમાંથી પેસ્ટ કરો",
+  "csvImportPasteHint": "Excel અથવા Google Sheets માં કૉલમના નામવાળી પંક્તિ સાથે સેલ કૉપિ કરો, પછી અહીં પેસ્ટ કરો.",
+  "csvImportWordPlans": "Word ફાઇલો વાંચવી એ પેઇડ પ્લાનનો ભાગ છે.",
+  "csvImportChooseSheet": "આ ફાઇલમાં એક કરતાં વધુ શીટ અથવા ટેબલ છે. જેમાં તમારા રેકોર્ડ છે તે પસંદ કરો.",
+  "csvImportTableNumber": "ટેબલ {number}",
+  "csvImportNeedColumn": "{field} માટે કૉલમ પસંદ કરો",
+  "batchScanHintPlans": "પેઇડ પ્લાનમાં: એક સાથે 10 ફોટા સુધી. તે તમારા ફોન પર વાંચવામાં આવે છે, અને કંઈ સાચવતા પહેલાં તમે દરેકને તપાસો છો.",
+  "tourImportBatchBodyPlans": "પેઇડ પ્લાનમાં તમે એક સાથે 10 દસ્તાવેજ સુધી સ્કેન કરી શકો છો અને કંઈ સાચવતા પહેલાં બધા તપાસી શકો છો.",
+  "csvImportErrorNotASheet": "આ સ્પ્રેડશીટ નહીં પણ ફોટો અથવા બીજા પ્રકારની ફાઇલ લાગે છે. ફોટા માટે આ સ્ક્રીન પરનું સ્કેન બટન વાપરો."
 }

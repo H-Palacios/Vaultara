@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Giấy tờ đã hết hạn hoặc sắp hết hạn.",
   "proofPackLanguage": "Ngôn ngữ của PDF",
   "proofPackLanguageApp": "Giống với ứng dụng",
-  "packHistoryOpens": "Số lần liên kết đã được mở: {count}"
+  "packHistoryOpens": "Số lần liên kết đã được mở: {count}",
+  "csvImportIntroFiles": "Chọn tệp Excel, CSV hoặc Word, hoặc dán trực tiếp các ô từ Excel hoặc Google Trang tính.",
+  "csvImportPaste": "Dán từ bảng tính",
+  "csvImportPasteHint": "Sao chép các ô trong Excel hoặc Google Trang tính, kèm hàng chứa tên cột, rồi dán vào đây.",
+  "csvImportWordPlans": "Đọc tệp Word nằm trong các gói trả phí.",
+  "csvImportChooseSheet": "Tệp này có nhiều hơn một trang tính hoặc bảng. Hãy chọn cái chứa bản ghi của bạn.",
+  "csvImportTableNumber": "Bảng {number}",
+  "csvImportNeedColumn": "Chọn một cột cho {field}",
+  "batchScanHintPlans": "Trong các gói trả phí: tối đa 10 ảnh cùng lúc. Ảnh được đọc trên điện thoại của bạn và bạn kiểm tra từng ảnh trước khi lưu bất cứ thứ gì.",
+  "tourImportBatchBodyPlans": "Trong các gói trả phí, bạn có thể quét tối đa 10 tài liệu cùng lúc và kiểm tra tất cả trước khi lưu bất cứ thứ gì.",
+  "csvImportErrorNotASheet": "Trông giống ảnh hoặc một loại tệp khác, không phải bảng tính. Với ảnh, hãy dùng nút quét trên màn hình này."
 }

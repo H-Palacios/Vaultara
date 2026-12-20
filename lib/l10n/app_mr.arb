@@ -4494,5 +4494,15 @@
   "packNoteExpiring": "मुदत संपलेली किंवा लवकरच संपणारी कागदपत्रे.",
   "proofPackLanguage": "PDF ची भाषा",
   "proofPackLanguageApp": "अॅपप्रमाणेच",
-  "packHistoryOpens": "लिंक किती वेळा उघडली गेली: {count}"
+  "packHistoryOpens": "लिंक किती वेळा उघडली गेली: {count}",
+  "csvImportIntroFiles": "Excel, CSV किंवा Word फाइल निवडा, किंवा सेल थेट Excel किंवा Google Sheets मधून पेस्ट करा.",
+  "csvImportPaste": "स्प्रेडशीटमधून पेस्ट करा",
+  "csvImportPasteHint": "Excel किंवा Google Sheets मध्ये स्तंभांची नावे असलेल्या ओळीसह सेल कॉपी करा, मग येथे पेस्ट करा.",
+  "csvImportWordPlans": "Word फाइल वाचणे हे सशुल्क प्लॅनचा भाग आहे.",
+  "csvImportChooseSheet": "या फाइलमध्ये एकापेक्षा जास्त शीट किंवा टेबल आहेत. तुमच्या नोंदी असलेली निवडा.",
+  "csvImportTableNumber": "टेबल {number}",
+  "csvImportNeedColumn": "{field} साठी स्तंभ निवडा",
+  "batchScanHintPlans": "सशुल्क प्लॅनमध्ये: एकाच वेळी 10 फोटोंपर्यंत. ते तुमच्या फोनवर वाचले जातात, आणि काहीही सेव्ह होण्यापूर्वी तुम्ही प्रत्येक तपासता.",
+  "tourImportBatchBodyPlans": "सशुल्क प्लॅनमध्ये तुम्ही एकाच वेळी 10 कागदपत्रांपर्यंत स्कॅन करू शकता आणि काहीही सेव्ह होण्यापूर्वी सर्व तपासू शकता.",
+  "csvImportErrorNotASheet": "हे स्प्रेडशीट नसून फोटो किंवा दुसऱ्या प्रकारची फाइल वाटते. फोटोंसाठी या स्क्रीनवरील स्कॅन बटण वापरा."
 }

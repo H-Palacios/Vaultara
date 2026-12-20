@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokumenter som er utløpt eller snart utløper.",
   "proofPackLanguage": "PDF-ens språk",
   "proofPackLanguageApp": "Samme som appen",
-  "packHistoryOpens": "Antall ganger lenken er åpnet: {count}"
+  "packHistoryOpens": "Antall ganger lenken er åpnet: {count}",
+  "csvImportIntroFiles": "Velg en Excel-, CSV- eller Word-fil, eller lim inn celler direkte fra Excel eller Google Regneark.",
+  "csvImportPaste": "Lim inn fra et regneark",
+  "csvImportPasteHint": "Kopier cellene i Excel eller Google Regneark sammen med raden med kolonnenavn, og lim dem inn her.",
+  "csvImportWordPlans": "Å lese Word-filer er en del av de betalte abonnementene.",
+  "csvImportChooseSheet": "Denne filen har mer enn ett ark eller én tabell. Velg den med postene dine.",
+  "csvImportTableNumber": "Tabell {number}",
+  "csvImportNeedColumn": "Velg en kolonne for {field}",
+  "batchScanHintPlans": "I de betalte abonnementene: opptil 10 bilder om gangen. De leses på telefonen din, og du sjekker hvert enkelt før noe lagres.",
+  "tourImportBatchBodyPlans": "I de betalte abonnementene kan du skanne opptil 10 dokumenter om gangen og sjekke dem alle før noe lagres.",
+  "csvImportErrorNotASheet": "Dette ser ut som et bilde eller en annen type fil, ikke et regneark. Bruk skanneknappen på denne skjermen for bilder."
 }

@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Documente expirate sau care expiră în curând.",
   "proofPackLanguage": "Limba PDF-ului",
   "proofPackLanguageApp": "La fel ca aplicația",
-  "packHistoryOpens": "De câte ori a fost deschis linkul: {count}"
+  "packHistoryOpens": "De câte ori a fost deschis linkul: {count}",
+  "csvImportIntroFiles": "Alege un fișier Excel, CSV sau Word sau lipește celulele direct din Excel sau Google Sheets.",
+  "csvImportPaste": "Lipește dintr-o foaie de calcul",
+  "csvImportPasteHint": "Copiază celulele în Excel sau Google Sheets, împreună cu rândul cu numele coloanelor, apoi lipește-le aici.",
+  "csvImportWordPlans": "Citirea fișierelor Word face parte din planurile plătite.",
+  "csvImportChooseSheet": "Acest fișier are mai multe foi sau tabele. Alege-o pe cea cu înregistrările tale.",
+  "csvImportTableNumber": "Tabelul {number}",
+  "csvImportNeedColumn": "Alege o coloană pentru {field}",
+  "batchScanHintPlans": "În planurile plătite: până la 10 fotografii deodată. Sunt citite pe telefonul tău, iar tu verifici fiecare fotografie înainte să se salveze ceva.",
+  "tourImportBatchBodyPlans": "În planurile plătite poți scana până la 10 documente deodată și le poți verifica pe toate înainte să se salveze ceva.",
+  "csvImportErrorNotASheet": "Pare o fotografie sau alt tip de fișier, nu o foaie de calcul. Pentru fotografii, folosește butonul de scanare de pe acest ecran."
 }

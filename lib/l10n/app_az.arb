@@ -4494,5 +4494,15 @@
   "packNoteExpiring": "Müddəti bitmiş və ya tezliklə bitəcək sənədlər.",
   "proofPackLanguage": "PDF-in dili",
   "proofPackLanguageApp": "Tətbiqlə eyni",
-  "packHistoryOpens": "Linkin açılma sayı: {count}"
+  "packHistoryOpens": "Linkin açılma sayı: {count}",
+  "csvImportIntroFiles": "Excel, CSV və ya Word faylı seçin və ya xanaları birbaşa Excel və ya Google Sheets-dən yapışdırın.",
+  "csvImportPaste": "Cədvəldən yapışdır",
+  "csvImportPasteHint": "Excel və ya Google Sheets-də xanaları sütun adları olan sətirlə birlikdə kopyalayın, sonra burada yapışdırın.",
+  "csvImportWordPlans": "Word fayllarının oxunması ödənişli planların bir hissəsidir.",
+  "csvImportChooseSheet": "Bu faylda birdən çox vərəq və ya cədvəl var. Qeydlərinizin olduğunu seçin.",
+  "csvImportTableNumber": "Cədvəl {number}",
+  "csvImportNeedColumn": "{field} üçün sütun seçin",
+  "batchScanHintPlans": "Ödənişli planlarda: eyni anda 10 şəkilə qədər. Onlar telefonunuzda oxunur və heç nə saxlanmazdan əvvəl hər birini yoxlayırsınız.",
+  "tourImportBatchBodyPlans": "Ödənişli planlarda eyni anda 10 sənədə qədər skan edə və heç nə saxlanmazdan əvvəl hamısını yoxlaya bilərsiniz.",
+  "csvImportErrorNotASheet": "Bu, cədvəl deyil, şəkil və ya başqa növ fayla oxşayır. Şəkillər üçün bu ekrandakı skan düyməsindən istifadə edin."
 }

@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "Dokumen yang telah tamat tempoh atau akan tamat tempoh tidak lama lagi.",
   "proofPackLanguage": "Bahasa PDF",
   "proofPackLanguageApp": "Sama seperti aplikasi",
-  "packHistoryOpens": "Berapa kali pautan dibuka: {count}"
+  "packHistoryOpens": "Berapa kali pautan dibuka: {count}",
+  "csvImportIntroFiles": "Pilih fail Excel, CSV atau Word, atau tampal sel terus daripada Excel atau Google Sheets.",
+  "csvImportPaste": "Tampal daripada hamparan",
+  "csvImportPasteHint": "Salin sel dalam Excel atau Google Sheets bersama baris nama lajur, kemudian tampal di sini.",
+  "csvImportWordPlans": "Membaca fail Word ialah sebahagian daripada pelan berbayar.",
+  "csvImportChooseSheet": "Fail ini mempunyai lebih daripada satu helaian atau jadual. Pilih yang mengandungi rekod anda.",
+  "csvImportTableNumber": "Jadual {number}",
+  "csvImportNeedColumn": "Pilih lajur untuk {field}",
+  "batchScanHintPlans": "Dalam pelan berbayar: sehingga 10 foto sekali gus. Foto dibaca pada telefon anda, dan anda menyemak setiap satu sebelum apa-apa disimpan.",
+  "tourImportBatchBodyPlans": "Dalam pelan berbayar, anda boleh mengimbas sehingga 10 dokumen sekali gus dan menyemak semuanya sebelum apa-apa disimpan.",
+  "csvImportErrorNotASheet": "Ini kelihatan seperti foto atau jenis fail lain, bukan hamparan. Untuk foto, gunakan butang imbas pada skrin ini."
 }

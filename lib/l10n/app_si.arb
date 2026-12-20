@@ -4744,5 +4744,15 @@
   "packNoteExpiring": "කල් ඉකුත් වූ හෝ ඉක්මනින් කල් ඉකුත් වන ලේඛන.",
   "proofPackLanguage": "PDF භාෂාව",
   "proofPackLanguageApp": "යෙදුම මෙන්ම",
-  "packHistoryOpens": "සබැඳිය විවෘත කළ වාර ගණන: {count}"
+  "packHistoryOpens": "සබැඳිය විවෘත කළ වාර ගණන: {count}",
+  "csvImportIntroFiles": "Excel, CSV හෝ Word ගොනුවක් තෝරන්න, නැතහොත් සෛල කෙලින්ම Excel හෝ Google Sheets වෙතින් අලවන්න.",
+  "csvImportPaste": "පැතුරුම්පතකින් අලවන්න",
+  "csvImportPasteHint": "Excel හෝ Google Sheets හි තීරු නම් ඇති පේළිය සමඟ සෛල පිටපත් කර, මෙහි අලවන්න.",
+  "csvImportWordPlans": "Word ගොනු කියවීම ගෙවන සැලසුම්වල කොටසකි.",
+  "csvImportChooseSheet": "මෙම ගොනුවේ පත්‍රිකා හෝ වගු එකකට වඩා ඇත. ඔබේ වාර්තා ඇති එක තෝරන්න.",
+  "csvImportTableNumber": "වගුව {number}",
+  "csvImportNeedColumn": "{field} සඳහා තීරුවක් තෝරන්න",
+  "batchScanHintPlans": "ගෙවන සැලසුම්වල: එකවර ඡායාරූප 10ක් දක්වා. ඒවා ඔබේ දුරකථනයේ කියවන අතර, යමක් සුරැකීමට පෙර ඔබ ඒ සෑම එකක්ම පරීක්ෂා කරයි.",
+  "tourImportBatchBodyPlans": "ගෙවන සැලසුම්වල ඔබට එකවර ලේඛන 10ක් දක්වා ස්කෑන් කර, යමක් සුරැකීමට පෙර සියල්ලම පරීක්ෂා කළ හැක.",
+  "csvImportErrorNotASheet": "මෙය පැතුරුම්පතක් නොව ඡායාරූපයක් හෝ වෙනත් වර්ගයේ ගොනුවක් ලෙස පෙනේ. ඡායාරූප සඳහා මෙම තිරයේ ස්කෑන් බොත්තම භාවිතා කරන්න."
 }

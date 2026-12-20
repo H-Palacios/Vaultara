@@ -4758,5 +4758,15 @@
   "packNoteExpiring": "Dokumente që kanë skaduar ose skadojnë së shpejti.",
   "proofPackLanguage": "Gjuha e PDF-së",
   "proofPackLanguageApp": "Si në aplikacion",
-  "packHistoryOpens": "Sa herë është hapur lidhja: {count}"
+  "packHistoryOpens": "Sa herë është hapur lidhja: {count}",
+  "csvImportIntroFiles": "Zgjidhni një skedar Excel, CSV ose Word, ose ngjitni qelizat drejtpërdrejt nga Excel ose Google Sheets.",
+  "csvImportPaste": "Ngjit nga një fletë llogaritëse",
+  "csvImportPasteHint": "Kopjoni qelizat në Excel ose Google Sheets, bashkë me rreshtin me emrat e kolonave, dhe ngjitini këtu.",
+  "csvImportWordPlans": "Leximi i skedarëve Word është pjesë e planeve me pagesë.",
+  "csvImportChooseSheet": "Ky skedar ka më shumë se një fletë ose tabelë. Zgjidhni atë me regjistrimet tuaja.",
+  "csvImportTableNumber": "Tabela {number}",
+  "csvImportNeedColumn": "Zgjidhni një kolonë për {field}",
+  "batchScanHintPlans": "Në planet me pagesë: deri në 10 foto njëherësh. Lexohen në telefonin tuaj dhe i kontrolloni një nga një para se të ruhet ndonjë gjë.",
+  "tourImportBatchBodyPlans": "Në planet me pagesë mund të skanoni deri në 10 dokumente njëherësh dhe t’i kontrolloni të gjitha para se të ruhet ndonjë gjë.",
+  "csvImportErrorNotASheet": "Duket si foto ose lloj tjetër skedari, jo si fletë llogaritëse. Për foto, përdorni butonin e skanimit në këtë ekran."
 }
