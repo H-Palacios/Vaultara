@@ -43,6 +43,7 @@ import 'package:vaultara/features/assistant/logic/share_intake_handler.dart';
 import 'package:vaultara/features/security/services/security_startup.dart';
 import 'package:vaultara/features/travel/services/passport_rule_sync.dart';
 import 'package:vaultara/features/app_update/logic/update_prompt.dart';
+import 'package:vaultara/features/review_prompt/logic/review_prompt.dart';
 
 const String kIsNewUserKey = 'isNewUser';
 const String kUserFirstNameKey = 'userFirstName';
@@ -103,6 +104,7 @@ class ShellState extends State<Shell> {
     _preload();
     _listenToPlan();
     unawaited(_askToUpdate());
+    unawaited(_askForReview());
     TutorialController.instance.addListener(_onTutorialChanged);
     TutorialController.instance.register(TutorialStep.addRecordFab, fabKey);
   }
@@ -206,6 +208,17 @@ class ShellState extends State<Shell> {
     } catch (_) {}
     if (!mounted || tutorialActive) return;
     await UpdatePrompt.maybeShow(context);
+  }
+
+  // A rating box, rarely: after a few days of use and a few saved records,
+  // well after the app has opened and never during a tutorial.
+  Future<void> _askForReview() async {
+    try {
+      await _planKnown.future.timeout(const Duration(seconds: 6));
+    } catch (_) {}
+    await Future<void>.delayed(const Duration(seconds: 30));
+    if (!mounted || tutorialActive) return;
+    await ReviewPrompt.maybeAsk(records: RecordRepository.allActive().length);
   }
 
   final Completer<void> _planKnown = Completer<void>();
