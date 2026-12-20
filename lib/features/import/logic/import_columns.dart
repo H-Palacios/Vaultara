@@ -12,6 +12,13 @@ enum ImportField {
   cost,
   currency,
   reminderDays,
+
+  /// When the document was issued. Only used to check the expiry date;
+  /// nothing is saved from it.
+  issued,
+
+  /// The name of a photo or PDF to attach, such as passport.jpg.
+  file,
 }
 
 class ImportColumns {
@@ -70,6 +77,22 @@ class ImportColumns {
       'companion animal', 'mascota', 'mascotas', 'animal de compagnie',
       'animal de companhia', 'huisdier', 'dier', 'haustier', 'tier',
       'animale', 'husdjur', 'kjaledyr', 'kaeledyr', 'zwierze',
+    ],
+    ImportField.issued: <String>[
+      'issue date', 'issued', 'issued on', 'date issued', 'date of issue',
+      'issue', 'start date', 'valid from', 'effective date', 'fecha de emision',
+      'emision', 'fecha de expedicion', 'date d emission', 'date de delivrance',
+      'delivre le', 'uitgiftedatum', 'afgiftedatum', 'uitgifte', 'ausgestellt am',
+      'ausstellungsdatum', 'data de emissao', 'emitido em', 'data di emissione',
+      'utfardsdatum', 'utstedelsesdato', 'data wydania',
+    ],
+    ImportField.file: <String>[
+      'file', 'files', 'file name', 'filename', 'scan', 'scans', 'scan file',
+      'attachment', 'attachments', 'photo', 'photos', 'picture', 'image',
+      'document file', 'archivo', 'nombre del archivo', 'fichier',
+      'nom du fichier', 'bestand', 'bestandsnaam', 'lêer', 'leer',
+      'dateiname', 'arquivo', 'nome do arquivo', 'nome del file', 'fil',
+      'filnamn', 'filnavn', 'plik',
     ],
     ImportField.notes: <String>[
       'notes', 'note', 'comments', 'comment', 'remarks', 'remark',

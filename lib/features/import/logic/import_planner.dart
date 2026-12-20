@@ -1,9 +1,11 @@
 import 'package:vaultara/core/util/text_normaliser.dart';
 
 import 'import_catalog.dart';
+import 'import_checks.dart';
 import 'import_columns.dart';
 import 'import_date_parser.dart';
 import 'import_text.dart';
+import 'scan_matcher.dart';
 
 enum ImportRowStatus { ready, skipped, needsCategory }
 
@@ -15,6 +17,9 @@ enum ImportSkipReason {
   duplicateInFile,
   notNewer,
   cannotChange,
+
+  /// The change was not ticked, so the record stays as it is.
+  notApproved,
 }
 
 enum ImportNoteKind {
@@ -26,6 +31,36 @@ enum ImportNoteKind {
   alreadyTracked,
   petNotFound,
   willRenew,
+
+  /// The expiry is a long way back or a long way ahead. [value] is the year.
+  dateLongAgo,
+  dateFarAhead,
+
+  /// The expiry is before the issue date. [value] is the issue date.
+  beforeIssued,
+
+  /// The same name and person are on other rows. [value] lists their lines.
+  nameTwice,
+
+  /// A file named in the File column was picked, or has not been picked.
+  willAttach,
+  fileMissing,
+}
+
+extension ImportNoteKindChecks on ImportNoteKind {
+  /// A warning that the row may hold a mistake, as opposed to a plain note.
+  bool get isCheck =>
+      this == ImportNoteKind.dateLongAgo ||
+      this == ImportNoteKind.dateFarAhead ||
+      this == ImportNoteKind.beforeIssued ||
+      this == ImportNoteKind.nameTwice;
+
+  /// A warning about the date itself, which the person can fix by choosing
+  /// another one.
+  bool get isDateCheck =>
+      this == ImportNoteKind.dateLongAgo ||
+      this == ImportNoteKind.dateFarAhead ||
+      this == ImportNoteKind.beforeIssued;
 }
 
 class ImportNote {
@@ -92,6 +127,9 @@ class ImportRow {
 
   /// True when the person chose the date, because the file had none.
   final bool dateChosen;
+
+  /// The names of the photos or PDFs the File column gives this row.
+  final List<String> files;
   final ImportRowStatus status;
   final ImportSkipReason? reason;
   final List<ImportNote> messages;
@@ -115,6 +153,7 @@ class ImportRow {
     this.matchExpiry,
     this.renews = false,
     this.dateChosen = false,
+    this.files = const <String>[],
     this.reason,
     this.messages = const <ImportNote>[],
   });
@@ -125,6 +164,44 @@ class ImportRow {
   bool get needsDate =>
       status == ImportRowStatus.skipped &&
       (reason == ImportSkipReason.noDate || reason == ImportSkipReason.badDate);
+
+  /// True when the row probably holds a mistake: a date with no name, an
+  /// odd date, or a name that is on another row for the same person.
+  bool get needsChecking =>
+      (reason == ImportSkipReason.noName && rawExpiry.isNotEmpty) ||
+      messages.any((n) => n.kind.isCheck);
+
+  /// True when the date is in question, so choosing another one may fix it.
+  bool get hasDateCheck => messages.any((n) => n.kind.isDateCheck);
+
+  /// True when the row makes a change to a record the person already has,
+  /// or would have made one before they unticked it.
+  bool get canApprove => renews || reason == ImportSkipReason.notApproved;
+
+  /// The same row with other notes.
+  ImportRow withMessages(List<ImportNote> next) => ImportRow(
+    line: line,
+    name: name,
+    rawExpiry: rawExpiry,
+    expiry: expiry,
+    categoryKey: categoryKey,
+    groupKey: groupKey,
+    newGroupLabel: newGroupLabel,
+    notes: notes,
+    holderId: holderId,
+    cost: cost,
+    currency: currency,
+    reminderDays: reminderDays,
+    usedFallback: usedFallback,
+    matchId: matchId,
+    matchExpiry: matchExpiry,
+    renews: renews,
+    dateChosen: dateChosen,
+    files: files,
+    status: status,
+    reason: reason,
+    messages: next,
+  );
 }
 
 class ImportPlan {
@@ -147,6 +224,18 @@ class ImportPlan {
   int get newReadyCount => readyCount - renewCount;
   int get matchCount => rows.where((r) => r.matchId != null).length;
   int get needsDateCount => rows.where((r) => r.needsDate).length;
+  int get needsCheckingCount => rows.where((r) => r.needsChecking).length;
+
+  /// Rows that will be imported and name a file to attach.
+  int get fileRowCount =>
+      rows.where((r) => r.isReady && r.files.isNotEmpty).length;
+
+  /// The rows to show: those that need checking first, then the others,
+  /// each group in the order of the file.
+  List<ImportRow> get checksFirst => <ImportRow>[
+    ...rows.where((r) => r.needsChecking),
+    ...rows.where((r) => !r.needsChecking),
+  ];
   int get unmatchedCount => rows
       .where((r) => r.status == ImportRowStatus.needsCategory || r.usedFallback)
       .length;
@@ -235,6 +324,9 @@ class ImportPlanner {
     Map<String, ImportExisting> existing = const <String, ImportExisting>{},
     List<ImportPerson> pets = const <ImportPerson>[],
     Map<int, DateTime> chosenDates = const <int, DateTime>{},
+    Set<int> declinedRenewals = const <int>{},
+    PickedScans scans = PickedScans.empty,
+    DateTime? today,
   }) {
     final truncated = dataRows.length > maxRows;
     final limited = truncated ? dataRows.sublist(0, maxRows) : dataRows;
@@ -243,6 +335,8 @@ class ImportPlanner {
     final rows = <ImportRow>[];
     final renewedIds = <String>{};
     final mapping = options.mapping;
+    final now = today ?? DateTime.now();
+    final day = DateTime(now.year, now.month, now.day);
 
     for (var i = 0; i < limited.length; i++) {
       final row = limited[i];
@@ -300,6 +394,21 @@ class ImportPlanner {
       }
 
       final messages = <ImportNote>[];
+
+      if (chosen == null) {
+        final odd = ImportChecks.date(expiry, day);
+        if (odd != null) messages.add(odd);
+      }
+      final issuedText = _cell(row, mapping, ImportField.issued);
+      if (issuedText.isNotEmpty) {
+        final issued = ImportDateParser.parse(
+          issuedText,
+          order: options.dateOrder,
+        );
+        final before = ImportChecks.beforeIssue(expiry, issued);
+        if (before != null) messages.add(before);
+      }
+      final files = ScanMatcher.namesIn(_cell(row, mapping, ImportField.file));
 
       final categoryText = _cell(row, mapping, ImportField.category);
       final groupText = _cell(row, mapping, ImportField.group);
@@ -385,8 +494,9 @@ class ImportPlanner {
             currency: currency,
             reminderDays: reminder,
             dateChosen: chosen != null,
+            files: files,
             status: ImportRowStatus.needsCategory,
-            messages: messages,
+            messages: <ImportNote>[...messages, ..._fileNotes(files, scans)],
           ),
         );
         continue;
@@ -419,6 +529,8 @@ class ImportPlanner {
               reason = ImportSkipReason.cannotChange;
             } else if (!expiry.isAfter(_dateOnly(found.expiry))) {
               reason = ImportSkipReason.notNewer;
+            } else if (declinedRenewals.contains(line)) {
+              reason = ImportSkipReason.notApproved;
             } else if (!renewedIds.add(found.id)) {
               reason = ImportSkipReason.duplicateInFile;
             } else {
@@ -462,23 +574,58 @@ class ImportPlanner {
           matchExpiry: matchExpiry,
           renews: renews,
           dateChosen: chosen != null,
+          files: files,
           status: reason == null
               ? ImportRowStatus.ready
               : ImportRowStatus.skipped,
           reason: reason,
-          messages: messages,
+          messages: reason == null
+              ? <ImportNote>[...messages, ..._fileNotes(files, scans)]
+              : messages,
         ),
       );
     }
 
+    final repeated = ImportChecks.repeatedNames(<({int line, String name, String? holderId})>[
+      for (final r in rows)
+        if (r.expiry != null && r.name.isNotEmpty)
+          (line: r.line, name: r.name, holderId: r.holderId),
+    ]);
+    final checked = repeated.isEmpty
+        ? rows
+        : <ImportRow>[
+            for (final r in rows)
+              repeated.containsKey(r.line)
+                  ? r.withMessages(<ImportNote>[
+                      ...r.messages,
+                      ImportNote(
+                        ImportNoteKind.nameTwice,
+                        repeated[r.line]!.join(','),
+                      ),
+                    ])
+                  : r,
+          ];
+
     return ImportPlan(
-      rows: rows,
+      rows: checked,
       totalDataRows: dataRows.length,
       truncated: truncated,
     );
   }
 
   static DateTime _dateOnly(DateTime d) => DateTime(d.year, d.month, d.day);
+
+  /// A note for each file a row names: found among the files the person
+  /// picked, or not picked yet.
+  static List<ImportNote> _fileNotes(List<String> files, PickedScans scans) => [
+    for (final file in files)
+      ImportNote(
+        scans.pathFor(file) == null
+            ? ImportNoteKind.fileMissing
+            : ImportNoteKind.willAttach,
+        file,
+      ),
+  ];
 
   static String _isoDay(DateTime d) =>
       '${d.year.toString().padLeft(4, '0')}-'
