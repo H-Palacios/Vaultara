@@ -24,7 +24,7 @@
   "save": "Save",
   "addCategoryTitle": "Add category",
   "categoryNameHint": "Enter category",
-  "categoryLimitReached": "You have reached the Free plan limit of {limit} categories. Upgrade to Premium to create unlimited custom categories.",
+  "categoryLimitReached": "You have reached the Free plan limit of {limit} categories. Upgrade to a paid plan to create unlimited custom categories.",
   "@categoryLimitReached": {
     "placeholders": {
       "limit": {
@@ -37,7 +37,7 @@
   "categoryErrorTooLong": "Category name is too long",
   "categoryErrorSymbols": "Category name cannot contain only symbols",
   "upgradeRequired": "Upgrade required",
-  "viewPremiumBenefits": "View Premium benefits",
+  "viewPremiumBenefits": "See plans",
   "createCategory": "Create",
   "addGroupTitle": "Add group",
   "groupNameLabel": "Group",
@@ -343,7 +343,7 @@
   "globalSearchNoMatches": "No records match your search.",
   "snackNoRecordsToSearch": "There are no records to search. Add a few records and Vaultara will index them automatically.",
   "recoveryCentreSubtitle": "Restore or permanently delete removed records.",
-  "plan_premium": "Premium",
+  "plan_premium": "Individual",
   "plan_free": "Free",
   "profileAppLockTitle": "App lock",
   "profile_biometric_on": "Biometric lock is on for this device.",
@@ -375,7 +375,7 @@
   "@profileBusinessActiveSubtitle": {
     "description": "Profile plan card: what the Business plan includes"
   },
-  "profile_premium_upgrade_title": "Upgrade to Premium",
+  "profile_premium_upgrade_title": "See plans",
   "profile_premium_upgrade_subtitle": "Ivy, travel plans, unlimited records and photos.",
   "profile_manage_cancel_hint": "Manage or cancel anytime in Google Play.",
   "profile_manage_subscription_button": "Manage subscription",
@@ -550,7 +550,7 @@
   "@remindersChooseDates": {
     "description": "Button for Premium users to set their own reminder days."
   },
-  "remindersChooseDatesLocked": "Choose your own dates with Premium",
+  "remindersChooseDatesLocked": "Choose your own dates with a paid plan",
   "@remindersChooseDatesLocked": {
     "description": "Locked row for free users. Opens the plans."
   },
@@ -566,7 +566,7 @@
   "@tutorialRemindersDates": {
     "description": "Tip in a guided tutorial."
   },
-  "tutorialRemindersOwnDatesFree": "With Premium, you can choose your own reminder dates.",
+  "tutorialRemindersOwnDatesFree": "With a paid plan, you can choose your own reminder dates.",
   "@tutorialRemindersOwnDatesFree": {
     "description": "Tip in a guided tutorial, for free users."
   },
@@ -746,7 +746,7 @@
       }
     }
   },
-  "planPremiumName": "Premium",
+  "planPremiumName": "Paid plan",
   "planFeatureCustomGroups": "Custom groups",
   "planFeatureOwnReminderDates": "Choose your own reminder dates",
   "@planFeatureOwnReminderDates": {
@@ -1387,7 +1387,7 @@
   "@familyPlanSwitch": {
     "description": "Button on the Family plan card for current Premium subscribers"
   },
-  "planSwitchToPremium": "Switch to Premium",
+  "planSwitchToPremium": "See plans",
   "@planSwitchToPremium": {
     "description": "Button on the Premium plan card for current Family subscribers"
   },
@@ -2289,7 +2289,7 @@
   "@travelDetailNoLicence": {
     "description": "Result detail when no driving licence record exists"
   },
-  "travelPremiumTitle": "Travel check is part of Premium",
+  "travelPremiumTitle": "Travel check is part of a paid plan",
   "@travelPremiumTitle": {
     "description": "Title shown to free users on the Travel check screen"
   },
@@ -2297,7 +2297,7 @@
   "@travelPremiumBody": {
     "description": "Explanation shown to free users on the Travel check screen"
   },
-  "travelSeePremium": "See Premium",
+  "travelSeePremium": "See plans",
   "@travelSeePremium": {
     "description": "Button that opens the plans screen from the Travel check screen"
   },
@@ -2309,7 +2309,7 @@
   "@travelCardBody": {
     "description": "One line under the Travel check card title on the home screen"
   },
-  "travelPremiumChip": "Premium",
+  "travelPremiumChip": "Paid plan",
   "@travelPremiumChip": {
     "description": "Small chip on the home Travel check card for free users"
   },
@@ -2802,7 +2802,7 @@
   "@vaultLimitTitle": {
     "description": "Title of the dialog shown when tapping the locked add-photo tile; also its tooltip"
   },
-  "vaultLimitFreeBody": "The free plan lets you add {limit, plural, =1{{limit} photo} other{{limit} photos}} to each record. With Premium you can add up to {premiumLimit}.",
+  "vaultLimitFreeBody": "The free plan lets you add {limit, plural, =1{{limit} photo} other{{limit} photos}} to each record. With a paid plan you can add up to {premiumLimit}.",
   "@vaultLimitFreeBody": {
     "description": "Body of the photo limit dialog for free users",
     "placeholders": {
@@ -2823,7 +2823,7 @@
       }
     }
   },
-  "vaultSeePremium": "See Premium",
+  "vaultSeePremium": "See plans",
   "@vaultSeePremium": {
     "description": "Button in the photo limit dialog that opens the Premium plans screen"
   },
@@ -3406,7 +3406,7 @@
   "@planTabBusiness": {
     "description": "Plans screen tab and plan name for the Business plan"
   },
-  "planGetPremium": "Get Premium",
+  "planGetPremium": "See plans",
   "@planGetPremium": {
     "description": "Main button to subscribe to Premium when no free trial is available"
   },
@@ -3854,7 +3854,7 @@
   "@tutorialTravelReadiness": {
     "description": "Travel tutorial message over the travel readiness card."
   },
-  "tutorialTravelLocked": "With Premium you can plan trips and see which documents each traveller needs to renew before leaving.",
+  "tutorialTravelLocked": "With a paid plan you can plan trips and see which documents each traveller needs to renew before leaving.",
   "@tutorialTravelLocked": {
     "description": "Travel tutorial message over the Premium card shown to free users on the Travel check screen."
   },
@@ -4016,7 +4016,7 @@
   "@calendarLinkTryAgain": {
     "description": "Retry button on the calendar link screen."
   },
-  "calendarLinkPremiumTitle": "Live calendar link is a Premium feature",
+  "calendarLinkPremiumTitle": "Live calendar link is part of a paid plan",
   "@calendarLinkPremiumTitle": {
     "description": "Title of the upgrade card on the calendar link screen."
   },
@@ -4786,7 +4786,7 @@
   "@householdTitle": {
     "description": "Heading of the household section on the Family screen"
   },
-  "householdCreateIntro": "{count, plural, one{Invite {count} other Vaultara account to your household.} other{Invite up to {count} other Vaultara accounts to your household.}} Each person gets Premium through your plan and keeps their own private records. You choose which records everyone can see.",
+  "householdCreateIntro": "{count, plural, one{Invite {count} other Vaultara account to your household.} other{Invite up to {count} other Vaultara accounts to your household.}} Each person gets paid features through your plan and keeps their own private records. You choose which records everyone can see.",
   "@householdCreateIntro": {
     "description": "Explains what a household is to a Family or Business plan owner",
     "placeholders": {
@@ -4795,7 +4795,7 @@
       }
     }
   },
-  "householdJoinIntro": "Someone with a Family or Business plan can invite you to their household. You then get Premium through their plan, and you can share records with each other.",
+  "householdJoinIntro": "Someone with a Family or Business plan can invite you to their household. You then get paid features through their plan, and you can share records with each other.",
   "@householdJoinIntro": {
     "description": "Explains joining a household to users who cannot create one"
   },
@@ -4844,7 +4844,7 @@
   "@householdJoinButton": {
     "description": "Button that joins the household"
   },
-  "householdJoinPointPremium": "You get Premium through their plan at no cost to you.",
+  "householdJoinPointPremium": "You get paid features through their plan at no cost to you.",
   "@householdJoinPointPremium": {
     "description": "Join confirmation point"
   },
@@ -4864,7 +4864,7 @@
   "@householdJoinedTitle": {
     "description": "Title after joining a household"
   },
-  "householdJoinedBody": "You joined the household. Premium is now part of your account.",
+  "householdJoinedBody": "You joined the household. Paid features are now part of your account.",
   "@householdJoinedBody": {
     "description": "Body after joining a household"
   },
@@ -4916,7 +4916,7 @@
   "@householdTryAgain": {
     "description": "Retry button"
   },
-  "householdOwnerSummary": "You manage this household. {count} of {limit} places used. Everyone in it has Premium through your plan.",
+  "householdOwnerSummary": "You manage this household. {count} of {limit} places used. Everyone in it has paid features through your plan.",
   "@householdOwnerSummary": {
     "description": "Summary for the household owner",
     "placeholders": {
@@ -4928,7 +4928,7 @@
       }
     }
   },
-  "householdMemberSummary": "You have Premium through {name}'s plan. Your own records stay private unless you share them.",
+  "householdMemberSummary": "You have paid features through {name}'s plan. Your own records stay private unless you share them.",
   "@householdMemberSummary": {
     "description": "Summary for a household member",
     "placeholders": {
@@ -4937,7 +4937,7 @@
       }
     }
   },
-  "householdInactiveOwner": "Your plan no longer covers a household. Members do not have Premium and shared records are read only until you renew your Family or Business plan.",
+  "householdInactiveOwner": "Your plan no longer covers a household. Members do not have paid features and shared records are read only until you renew your Family or Business plan.",
   "@householdInactiveOwner": {
     "description": "Owner notice when the household plan is not active"
   },
@@ -4970,7 +4970,7 @@
       }
     }
   },
-  "householdRemoveBody": "{name} loses Premium from your plan. Records {name} shared move back to their own records.",
+  "householdRemoveBody": "{name} loses paid features from your plan. Records {name} shared move back to their own records.",
   "@householdRemoveBody": {
     "description": "Body of the remove member dialog",
     "placeholders": {
@@ -5078,7 +5078,7 @@
   "@householdLeaveTitle": {
     "description": "Title of the leave dialog"
   },
-  "householdLeaveBody": "You lose Premium from this household. Records you shared move back to your own records, and you no longer see what others shared.",
+  "householdLeaveBody": "You lose paid features from this household. Records you shared move back to your own records, and you no longer see what others shared.",
   "@householdLeaveBody": {
     "description": "Body of the leave dialog"
   },
@@ -5094,7 +5094,7 @@
   "@householdCloseTitle": {
     "description": "Title of the close household dialog"
   },
-  "householdCloseBody": "Everyone leaves the household and loses Premium from your plan. Each shared record moves back to the person who added it.",
+  "householdCloseBody": "Everyone leaves the household and loses paid features from your plan. Each shared record moves back to the person who added it.",
   "@householdCloseBody": {
     "description": "Body of the close household dialog"
   },
@@ -5229,7 +5229,7 @@
   "@inviteFriendsTitle": {
     "description": ""
   },
-  "inviteFriendsTileSubtitle": "Give a friend a free month of Premium and get one too",
+  "inviteFriendsTileSubtitle": "Give a friend a free month of a paid plan and get one too",
   "@inviteFriendsTileSubtitle": {
     "description": ""
   },
@@ -5265,7 +5265,7 @@
   "@inviteStep2": {
     "description": ""
   },
-  "inviteStep3": "Once they verify their email and add a record, you both get 1 free month of Premium.",
+  "inviteStep3": "Once they verify their email and add a record, you both get 1 free month of a paid plan.",
   "@inviteStep3": {
     "description": ""
   },
@@ -5281,7 +5281,7 @@
       }
     }
   },
-  "invitePremiumUntil": "Free Premium until {date}",
+  "invitePremiumUntil": "Free paid plan until {date}",
   "@invitePremiumUntil": {
     "description": "Shown when Premium comes from referrals. date is a formatted date.",
     "placeholders": {
@@ -5311,7 +5311,7 @@
   "@inviteCodeLabel": {
     "description": ""
   },
-  "inviteRedeemGranted": "Code applied. You both have a free month of Premium.",
+  "inviteRedeemGranted": "Code applied. You both have a free month of a paid plan.",
   "@inviteRedeemGranted": {
     "description": ""
   },
@@ -5355,11 +5355,11 @@
   "@inviteRetry": {
     "description": ""
   },
-  "referralShareSubject": "A free month of Vaultara Premium",
+  "referralShareSubject": "A free month of a Vaultara paid plan",
   "@referralShareSubject": {
     "description": ""
   },
-  "referralShareMessage": "I use Vaultara to keep track of my important documents. Join with my code {code} and we both get a free month of Premium: {link}",
+  "referralShareMessage": "I use Vaultara to keep track of my important documents. Join with my code {code} and we both get a free month of a paid plan: {link}",
   "@referralShareMessage": {
     "description": "Share sheet text for a referral invite.",
     "placeholders": {
@@ -5371,7 +5371,7 @@
       }
     }
   },
-  "referralPlanNote": "You have free Premium from invites until {date}.",
+  "referralPlanNote": "You have a free paid plan from invites until {date}.",
   "@referralPlanNote": {
     "description": "Plans screen note when Premium comes from referrals. date is a formatted date.",
     "placeholders": {
@@ -5651,7 +5651,7 @@
   "@assistantRetry": {
     "description": "Button to resend the last question after an error."
   },
-  "assistantPremiumTitle": "Ivy is part of Premium",
+  "assistantPremiumTitle": "Ivy is part of a paid plan",
   "@assistantPremiumTitle": {
     "description": "Title shown to free users on the Ask Vaultara screen."
   },
@@ -10270,7 +10270,7 @@
   "@petsEmptyBody": {
     "description": "Pets: petsEmptyBody"
   },
-  "petsPremium": "Pet profiles are part of Premium.",
+  "petsPremium": "Pet profiles are part of a paid plan.",
   "@petsPremium": {
     "description": "Pets: petsPremium"
   },
@@ -11534,7 +11534,7 @@
       }
     }
   },
-  "groupLimitReached": "You have reached the Free plan limit of {limit} custom groups. Upgrade to Premium to create unlimited groups.",
+  "groupLimitReached": "You have reached the Free plan limit of {limit} custom groups. Upgrade to a paid plan to create unlimited groups.",
   "@groupLimitReached": {
     "description": "Shown when a Free plan user has made all their custom groups.",
     "placeholders": {
@@ -14438,7 +14438,7 @@
   "@familyIntroNoPhone": {
     "description": "Intro at the top of the Family screen on a Family plan: who the people here are, and that they need no phone or account of their own"
   },
-  "householdCreateIntroOwnPhone": "For family members with their own phone. {count, plural, one{Invite {count} other Vaultara account to your household.} other{Invite up to {count} other Vaultara accounts to your household.}} Each person gets Premium through your plan and keeps their own private records. You choose which records everyone can see.",
+  "householdCreateIntroOwnPhone": "For family members with their own phone. {count, plural, one{Invite {count} other Vaultara account to your household.} other{Invite up to {count} other Vaultara accounts to your household.}} Each person gets paid features through your plan and keeps their own private records. You choose which records everyone can see.",
   "@householdCreateIntroOwnPhone": {
     "description": "Household intro on a Family plan, starting with who it is for (family members with their own phone), so it is not mixed up with the people you look after",
     "placeholders": {

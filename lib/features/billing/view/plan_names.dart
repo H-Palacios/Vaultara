@@ -1,11 +1,9 @@
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Premium is the paid tier; Individual, Family and Business are the three
-/// ways to have it. Every screen names a paid plan through here so the
-/// wording stays the same everywhere.
-String planName(AppLocalizations loc, PlanTier tier) =>
-    '${loc.planPremiumName} ${planKind(loc, tier)}';
+/// The paid plans are Individual, Family and Business. Every screen names a
+/// plan through here so the wording stays the same everywhere.
+String planName(AppLocalizations loc, PlanTier tier) => planKind(loc, tier);
 
 /// The short name used on the Plans screen tabs.
 String planKind(AppLocalizations loc, PlanTier tier) {
