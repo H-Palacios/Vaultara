@@ -6,18 +6,25 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 
 import '../logic/import_planner.dart';
+import '../logic/import_undo_entry.dart';
 
 class ImportResult {
   final int imported;
+  final int renewed;
   final int notImported;
   final bool hitLimit;
   final bool remindersBlocked;
+
+  /// What this import changed, so it can be taken back.
+  final ImportUndoEntry undo;
 
   const ImportResult({
     required this.imported,
     required this.notImported,
     required this.hitLimit,
     required this.remindersBlocked,
+    required this.undo,
+    this.renewed = 0,
   });
 }
 
@@ -43,13 +50,14 @@ class ImportRunner {
     required Map<String, String> categoryLabels,
     required bool notificationsAllowed,
     required void Function(int done, int total) onProgress,
+    bool lockNew = false,
   }) async {
     final total = rows.length;
     final createdGroups = <String>{};
     for (final row in rows) {
       final label = row.newGroupLabel;
       final categoryKey = row.categoryKey;
-      if (label == null || categoryKey == null) continue;
+      if (row.renews || label == null || categoryKey == null) continue;
       if (!createdGroups.add('$categoryKey|$label')) continue;
       try {
         await GroupRepository.addGroup(
@@ -88,11 +96,22 @@ class ImportRunner {
 
     var imported = 0;
     var hitLimit = false;
+    final createdIds = <String>[];
+    final renewals = <ImportUndoRenewal>[];
     onProgress(0, total);
 
     for (var i = 0; i < rows.length; i++) {
       final row = rows[i];
       final expiry = row.expiry;
+
+      if (row.renews) {
+        final renewal = await _renew(row);
+        if (renewal != null) renewals.add(renewal);
+        onProgress(i + 1, total);
+        await Future<void>.delayed(Duration.zero);
+        continue;
+      }
+
       final categoryKey = row.categoryKey;
       final groupKey = row.groupKey;
       if (expiry == null || categoryKey == null || groupKey == null) {
@@ -118,6 +137,7 @@ class ImportRunner {
         holderId: row.holderId,
         renewalCost: row.cost,
         costCurrency: row.cost == null ? null : row.currency,
+        locked: lockNew,
         isDeleted: false,
       );
 
@@ -131,6 +151,8 @@ class ImportRunner {
           break;
         }
         imported++;
+        final id = record.id;
+        if (id != null && id.isNotEmpty) createdIds.add(id);
       } catch (error, stack) {
         ErrorReporter.record(error, stack, 'import_record');
       }
@@ -143,9 +165,56 @@ class ImportRunner {
 
     return ImportResult(
       imported: imported,
-      notImported: total - imported,
+      renewed: renewals.length,
+      notImported: total - imported - renewals.length,
       hitLimit: hitLimit,
       remindersBlocked: remindersUsed && !notificationsAllowed,
+      undo: ImportUndoEntry(
+        madeAt: DateTime.now(),
+        createdIds: createdIds,
+        renewals: renewals,
+      ),
+    );
+  }
+
+  /// Renews the record a row matches: its new date, and the cost from the
+  /// file when there is one. The record keeps the old date and cost in its
+  /// renewal history. A record that has been locked, deleted or changed in
+  /// the meantime is left alone.
+  static Future<ImportUndoRenewal?> _renew(ImportRow row) async {
+    final id = row.matchId;
+    final expiry = row.expiry;
+    if (id == null || expiry == null) return null;
+    final old = RecordRepository.findById(id);
+    if (old == null ||
+        old.isDeleted ||
+        old.locked ||
+        !RecordRepository.canEdit(old)) {
+      return null;
+    }
+    final next = DateUtils.dateOnly(expiry);
+    final previous = DateUtils.dateOnly(old.expiryDate);
+    if (!next.isAfter(previous)) return null;
+
+    final cost = row.cost;
+    final updated = old.copyWith(
+      expiryDate: next,
+      renewalCost: cost,
+      costCurrency: cost == null ? null : row.currency,
+    );
+    try {
+      await RecordRepository.updateRecord(old, updated);
+    } catch (error, stack) {
+      ErrorReporter.record(error, stack, 'import_renew');
+      return null;
+    }
+    return ImportUndoRenewal(
+      id: id,
+      previousExpiry: previous,
+      newExpiry: next,
+      previousCost: old.renewalCost,
+      previousCurrency: old.costCurrency,
+      previousLastRenewedAt: old.lastRenewedAt,
     );
   }
 }

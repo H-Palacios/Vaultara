@@ -289,6 +289,7 @@ void main() {
         'Category',
         'Group',
         'Person',
+        'Pet',
         'Notes',
         'Cost',
         'Currency',
@@ -479,8 +480,16 @@ void main() {
       ImportPerson(id: 'p4', name: 'Ana Costa'),
     ];
 
-    final mapping = <ImportField, int>{
-      for (final field in ImportField.values) field: field.index,
+    const mapping = <ImportField, int>{
+      ImportField.name: 0,
+      ImportField.expiry: 1,
+      ImportField.category: 2,
+      ImportField.group: 3,
+      ImportField.person: 4,
+      ImportField.notes: 5,
+      ImportField.cost: 6,
+      ImportField.currency: 7,
+      ImportField.reminderDays: 8,
     };
 
     final rows = <List<String>>[

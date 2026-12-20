@@ -8,13 +8,20 @@ import 'package:vaultara/features/billing/data/repositories/plan_repository.dart
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
+import 'package:vaultara/features/scan/services/document_scanner.dart';
+
 import '../data/import_template.dart';
 import '../logic/import_csv_reader.dart';
+import '../logic/import_undo_entry.dart';
 import '../services/import_file_picker.dart';
+import '../services/import_undo_store.dart';
 import 'batch_scan_button.dart';
+import 'batch_scan_flow.dart';
 import 'import_mapping_screen.dart';
 import 'import_paste_dialog.dart';
 import 'import_sheet_chooser.dart';
+import 'import_undo_dialog.dart';
+import 'scan_files_button.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_hint.dart';
@@ -54,6 +61,53 @@ class ImportScreen extends StatefulWidget {
 class _ImportScreenState extends State<ImportScreen> {
   bool _reading = false;
   bool _sharing = false;
+  ImportUndoEntry? _undo;
+
+  @override
+  void initState() {
+    super.initState();
+    ImportUndoStore.load().then((entry) {
+      if (mounted) setState(() => _undo = entry);
+    });
+  }
+
+  Future<void> _undoLast() async {
+    final entry = _undo;
+    if (entry == null) return;
+    final loc = AppLocalizations.of(context)!;
+    final done = await confirmImportUndo(context, entry);
+    if (done == null || !mounted) return;
+    setState(() => _undo = null);
+    ActionFeedbackSnackbar.showInfo(
+      context,
+      loc.csvImportUndone(done),
+      icon: Icons.undo_rounded,
+    );
+  }
+
+  /// A photo or a PDF chosen in place of a sheet: the document scanner
+  /// reads it, on the paid plans, and the result goes to the preview.
+  Future<void> _scanPicked(String path) async {
+    final loc = AppLocalizations.of(context)!;
+    if (!PlanStore.isPaid) {
+      _showError(loc.csvImportScanPlans);
+      await openPlans(context, isPremium: false, initialTier: PlanTier.premium);
+      return;
+    }
+    setState(() => _reading = true);
+    final ScanOutcome outcome;
+    try {
+      outcome = await DocumentScanner.scanFile(context, path);
+    } finally {
+      if (mounted) setState(() => _reading = false);
+    }
+    if (!mounted) return;
+    if (outcome.failed) {
+      _showError(loc.batchScanFailed);
+      return;
+    }
+    await BatchScanFlow.openPreview(context, <ScanOutcome>[outcome]);
+  }
 
   void _showError(String message) {
     if (!mounted) return;
@@ -85,11 +139,17 @@ class _ImportScreenState extends State<ImportScreen> {
     }
     if (!mounted || picked.isCancelled) return;
 
+    final scanPath = picked.scanPath;
+    if (scanPath != null) {
+      await _scanPicked(scanPath);
+      return;
+    }
+
     final workbook = picked.workbook;
     if (workbook == null) {
       _showError(switch (picked.error) {
         ImportPickError.notCsv => loc.csvImportErrorNotCsv,
-        ImportPickError.notASheet => loc.csvImportErrorNotASheet,
+        ImportPickError.notASheet => loc.csvImportErrorOtherFile,
         ImportPickError.tooBig => loc.csvImportErrorTooBig,
         ImportPickError.empty => loc.csvImportErrorEmpty,
         _ => loc.csvImportErrorRead,
@@ -241,6 +301,8 @@ class _ImportScreenState extends State<ImportScreen> {
                     child: BatchScanButton(),
                   ),
                   const SizedBox(height: 12),
+                  const ScanFilesButton(),
+                  const SizedBox(height: 12),
                   SizedBox(
                     height: 52,
                     child: Builder(
@@ -263,6 +325,15 @@ class _ImportScreenState extends State<ImportScreen> {
                       color: scheme.onSurfaceVariant,
                     ),
                   ),
+                  if (_undo != null) ...[
+                    const SizedBox(height: 16),
+                    TextButton.icon(
+                      key: const Key('import-undo-last'),
+                      onPressed: _undoLast,
+                      icon: const Icon(Icons.undo_rounded),
+                      label: Text(loc.csvImportUndoLast),
+                    ),
+                  ],
                   const SizedBox(height: 28),
                 ],
               ),

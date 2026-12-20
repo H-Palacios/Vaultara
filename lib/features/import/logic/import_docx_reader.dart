@@ -1,12 +1,14 @@
 import 'package:xml/xml.dart';
 
 import 'import_csv_reader.dart';
+import 'import_docx_lines.dart';
 import 'import_file_sniffer.dart';
 import 'import_workbook.dart';
 import 'import_zip.dart';
 
-/// Reads the tables of a Word (.docx) file. Text outside a table is not
-/// read, and a table inside a table is read as part of its cell.
+/// Reads the tables of a Word (.docx) file. A table inside a table is read
+/// as part of its cell. The plain lines outside the tables are read as one
+/// more table, when they look like a list with a date on its lines.
 class ImportDocxReader {
   const ImportDocxReader._();
 
@@ -36,11 +38,39 @@ class ImportDocxReader {
       names.add('');
       tables.add(table);
     }
+    final lines = _readLines(doc);
+    if (lines != null) {
+      names.add('');
+      tables.add(lines);
+    }
     return ImportWorkbook(
       kind: ImportFileKind.docx,
       names: names,
       tables: tables,
     );
+  }
+
+  /// The lines of text that are not in a table, as a table of their own.
+  static ImportTable? _readLines(XmlDocument doc) {
+    final lines = <String>[];
+    for (final paragraph in doc.descendantElements) {
+      if (paragraph.name.local != 'p') continue;
+      final inTable = paragraph.ancestors.whereType<XmlElement>().any(
+        (a) => a.name.local == 'tbl',
+      );
+      if (inTable) continue;
+      lines.add(_paragraphText(paragraph, tab: '\t'));
+      if (lines.length >= maxRows) break;
+    }
+    final rows = ImportDocxLines.rows(lines);
+    if (rows.isEmpty) return null;
+    final width = rows.fold<int>(0, (m, r) => r.length > m ? r.length : m);
+    final capped = width > maxColumns ? maxColumns : width;
+    final table = ImportCsvReader.build(
+      [for (final row in rows) row.take(capped).toList()],
+      delimiter: '',
+    );
+    return table.isEmpty || table.columnCount == 0 ? null : table;
   }
 
   static ImportTable _readTable(XmlElement table) {
@@ -84,18 +114,25 @@ class ImportDocxReader {
     final parts = <String>[];
     for (final paragraph in cell.descendantElements) {
       if (paragraph.name.local != 'p') continue;
-      final line = StringBuffer();
-      for (final node in paragraph.descendantElements) {
-        final name = node.name.local;
-        if (name == 't') {
-          line.write(node.innerText);
-        } else if (name == 'tab' || name == 'br') {
-          line.write(' ');
-        }
-      }
-      final text = line.toString().trim();
+      final text = _paragraphText(paragraph, tab: ' ').trim();
       if (text.isNotEmpty) parts.add(text);
     }
     return parts.join(' ');
+  }
+
+  /// The text of one paragraph. A tab or a line break is written as [tab].
+  static String _paragraphText(XmlElement paragraph, {required String tab}) {
+    final line = StringBuffer();
+    for (final node in paragraph.descendantElements) {
+      final name = node.name.local;
+      if (name == 't') {
+        line.write(node.innerText);
+      } else if (name == 'tab') {
+        line.write(tab);
+      } else if (name == 'br') {
+        line.write(' ');
+      }
+    }
+    return line.toString();
   }
 }
