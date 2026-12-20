@@ -15201,5 +15201,9 @@
   "forwardListFileName": "Forwarded email",
   "@forwardListFileName": {
     "description": "Name shown for the forwarded list on the import preview screen."
+  },
+  "sharedListAskBody": "To check whether this is a list of several records, the email text or the PDF is sent through our servers to an AI model made by Anthropic. Long numbers in text are hidden first, a PDF is sent as it is, and nothing is stored.",
+  "@sharedListAskBody": {
+    "description": "Asked once before an email or PDF that was shared into the app is sent to be read as a list of several records."
   }
 }
