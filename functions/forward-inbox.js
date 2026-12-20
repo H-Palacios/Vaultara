@@ -14,6 +14,8 @@
 //      numbers, reads it and writes only the result to
 //      users/{uid}/inbox/{emailId} for the app. The email itself is never
 //      stored or logged.
+// An email or a PDF that is a list of several records is stored as items:
+// the name, kind and date of each, at most 30.
 // Forwarding is part of the paid plans: each email is read by the model.
 // inboundSeen and users/{uid}/inbox are removed by their expireAt TTL.
 
@@ -266,6 +268,9 @@ exports.onForwardedEmail = onDocumentCreated(
         await inboxRef.set({ ...base, status: "nothing", subject });
         return;
       }
+      // A list of several records: only each name, kind and date is kept.
+      const items = Array.isArray(result.items) ? result.items : [];
+      const unchecked = (result.expiry && !result.checked) || items.some((i) => i.expiry && !i.checked);
       await inboxRef.set({
         ...base,
         status: "ready",
@@ -276,7 +281,8 @@ exports.onForwardedEmail = onDocumentCreated(
         expiry: result.expiry,
         checked: result.checked,
         noExpiry: result.noExpiry,
-        file: result.expiry && !result.checked && pdf ? pdf.filename || null : null,
+        items: items.map((i) => ({ name: i.name, kind: i.kind, expiry: i.expiry, checked: i.checked })),
+        file: unchecked && pdf ? pdf.filename || null : null,
       });
     } catch (err) {
       logger.warn("forwarded email could not be read", { message: err?.message });

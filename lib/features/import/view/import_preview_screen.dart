@@ -41,12 +41,16 @@ class ImportPreviewScreen extends StatefulWidget {
   final Map<ImportField, int> mapping;
   final String fileName;
 
+  /// Runs once the import has saved or renewed at least one record.
+  final VoidCallback? onImported;
+
   const ImportPreviewScreen({
     super.key,
     required this.dataRows,
     required this.lineNumbers,
     required this.mapping,
     required this.fileName,
+    this.onImported,
   });
 
   @override
@@ -316,6 +320,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     ).ignore();
 
     await ImportUndoStore.save(result.undo);
+    if (result.imported + result.renewed > 0) widget.onImported?.call();
     if (!mounted) return;
     setState(() {
       _result = result;

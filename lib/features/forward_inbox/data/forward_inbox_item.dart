@@ -21,6 +21,36 @@ enum ForwardItemStatus {
   unverified,
 }
 
+/// One record of a list that a forwarded email or PDF holds.
+class ForwardListEntry {
+  final String name;
+  final String? kind;
+  final DateTime? expiry;
+
+  /// True when the date was found in the email text itself.
+  final bool checked;
+
+  const ForwardListEntry({
+    required this.name,
+    this.kind,
+    this.expiry,
+    this.checked = false,
+  });
+
+  /// Null for anything that is not a record with a name.
+  static ForwardListEntry? fromMap(Object? raw) {
+    if (raw is! Map) return null;
+    final name = ForwardInboxItem._text(raw['name']);
+    if (name == null) return null;
+    return ForwardListEntry(
+      name: name,
+      kind: ForwardInboxItem._text(raw['kind']),
+      expiry: ForwardInboxItem._day(raw['expiry']),
+      checked: raw['checked'] == true,
+    );
+  }
+}
+
 /// One forwarded email waiting in Forward emails, written only by the
 /// server (functions/forward-inbox.js). The email itself is never kept:
 /// only its subject, with long numbers hidden, and what was found in it.
@@ -41,6 +71,9 @@ class ForwardInboxItem {
   final String? file;
   final DateTime? receivedAt;
 
+  /// The records of a list, when the email or its PDF holds several.
+  final List<ForwardListEntry> items;
+
   const ForwardInboxItem({
     required this.id,
     required this.status,
@@ -51,13 +84,20 @@ class ForwardInboxItem {
     this.checked = false,
     this.file,
     this.receivedAt,
+    this.items = const <ForwardListEntry>[],
   });
+
+  /// More than one record was found, so they are checked as a list.
+  bool get isList => canReview && items.length >= 2;
 
   /// The name to show: the one found, otherwise the email's subject.
   String get title =>
       (name?.trim().isNotEmpty ?? false) ? name!.trim() : subject;
 
   bool get canReview => status == ForwardItemStatus.ready;
+
+  /// The most records the server keeps from one email.
+  static const int maxListItems = 30;
 
   static ForwardItemStatus _status(Object? value) {
     for (final status in ForwardItemStatus.values) {
@@ -80,6 +120,12 @@ class ForwardInboxItem {
 
   factory ForwardInboxItem.fromMap(String id, Map<String, dynamic> data) {
     final received = data['receivedAt'];
+    final list = data['items'];
+    final items = <ForwardListEntry>[
+      if (list is List)
+        for (final raw in list.take(maxListItems))
+          if (ForwardListEntry.fromMap(raw) != null) ForwardListEntry.fromMap(raw)!,
+    ];
     return ForwardInboxItem(
       id: id,
       status: _status(data['status']),
@@ -90,6 +136,7 @@ class ForwardInboxItem {
       checked: data['checked'] == true,
       file: _text(data['file']),
       receivedAt: received is Timestamp ? received.toDate() : null,
+      items: items,
     );
   }
 }

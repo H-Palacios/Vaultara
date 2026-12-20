@@ -20,6 +20,7 @@ class ForwardInboxTile extends StatelessWidget {
   String _status(AppLocalizations loc) {
     switch (item.status) {
       case ForwardItemStatus.ready:
+        if (item.isList) return loc.forwardListFound(item.items.length);
         final expiry = item.expiry;
         if (expiry == null) return item.kind ?? item.subject;
         final date = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
@@ -66,7 +67,7 @@ class ForwardInboxTile extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        item.title,
+                        item.isList ? item.subject : item.title,
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
                         style: const TextStyle(fontWeight: FontWeight.w700),
@@ -102,7 +103,9 @@ class ForwardInboxTile extends StatelessWidget {
                 padding: const EdgeInsets.only(left: 36, top: 4),
                 child: FilledButton.tonal(
                   onPressed: onReview,
-                  child: Text(loc.forwardReview),
+                  child: Text(
+                    item.isList ? loc.forwardListReview : loc.forwardReview,
+                  ),
                 ),
               ),
           ],

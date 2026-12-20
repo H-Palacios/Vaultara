@@ -11,6 +11,7 @@ import 'package:vaultara/features/forward_inbox/logic/forward_from.dart';
 import 'package:vaultara/features/forward_inbox/logic/forward_inbox_prefill.dart';
 import 'package:vaultara/features/forward_inbox/services/forward_address_service.dart';
 import 'package:vaultara/features/forward_inbox/services/forward_sender_service.dart';
+import 'package:vaultara/features/forward_inbox/view/forward_list_flow.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_address_card.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_inbox_tile.dart';
 import 'package:vaultara/features/forward_inbox/view/widgets/forward_sender_dialogs.dart';
@@ -156,6 +157,15 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
 
   void _review(ForwardInboxItem item) {
     if (widget.tour) return;
+    if (item.isList) {
+      // The email is removed once records from its list are saved.
+      ForwardListFlow.open(
+        context,
+        item,
+        onImported: () => ForwardInboxRepository.remove(item.id),
+      );
+      return;
+    }
     final shell = ShellState.current;
     final prefill = ForwardInboxPrefill.from(item);
     if (shell == null || prefill == null) return;
