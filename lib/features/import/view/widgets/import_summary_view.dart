@@ -11,6 +11,9 @@ class ImportSummaryView extends StatelessWidget {
   /// How many records the import renewed instead of adding.
   final int renewed;
 
+  /// How many photos and PDFs were attached to records.
+  final int scansAttached;
+
   /// Takes the import back. Null when there is nothing to take back.
   final VoidCallback? onUndo;
 
@@ -25,6 +28,7 @@ class ImportSummaryView extends StatelessWidget {
     required this.onSeePlans,
     required this.onDone,
     this.renewed = 0,
+    this.scansAttached = 0,
     this.onUndo,
     this.undoneCount,
   });
@@ -83,6 +87,14 @@ class ImportSummaryView extends StatelessWidget {
                         icon: Icons.autorenew_rounded,
                         colour: scheme.primary,
                         text: loc.csvImportDoneRenewed(renewed),
+                      ),
+                    ],
+                    if (scansAttached > 0) ...[
+                      const SizedBox(height: 10),
+                      _SummaryLine(
+                        icon: Icons.attach_file_rounded,
+                        colour: scheme.primary,
+                        text: loc.csvImportDoneScans(scansAttached),
                       ),
                     ],
                     if (skipped > 0) ...[

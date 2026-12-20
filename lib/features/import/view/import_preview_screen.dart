@@ -26,8 +26,10 @@ import '../logic/import_columns.dart';
 import '../logic/import_date_parser.dart';
 import '../logic/import_planner.dart';
 import '../logic/import_undo_entry.dart';
+import '../logic/scan_matcher.dart';
 import '../services/import_runner.dart';
 import '../services/import_undo_store.dart';
+import '../services/scan_attach_picker.dart';
 import 'import_screen.dart';
 import 'import_undo_dialog.dart';
 import 'widgets/import_row_tile.dart';
@@ -53,7 +55,7 @@ class ImportPreviewScreen extends StatefulWidget {
 
 enum _Phase { loading, preview, importing, done }
 
-enum _Filter { all, ready, skipped, needsDate }
+enum _Filter { all, ready, skipped, needsDate, needsChecking }
 
 class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
   static const String _skipValue = '';
@@ -83,6 +85,12 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
   bool _lockNew = false;
   Map<String, ImportExisting> _existingRecords = <String, ImportExisting>{};
   final Map<int, DateTime> _chosenDates = <int, DateTime>{};
+
+  /// The lines whose change the person unticked.
+  final Set<int> _declined = <int>{};
+
+  /// The photos and PDFs the person picked for the File column.
+  PickedScans _scans = PickedScans.empty;
 
   ImportPlan? _plan;
   String _planKey = '';
@@ -204,6 +212,8 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       reminder,
       _peopleVersion,
       _renewMode,
+      (_declined.toList()..sort()).join(','),
+      _scans.signature,
       _chosenDates.entries
           .map((e) => '${e.key}:${e.value.millisecondsSinceEpoch}')
           .join(','),
@@ -229,6 +239,8 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       similarRecords: _similar,
       existing: _existingRecords,
       chosenDates: _chosenDates,
+      declinedRenewals: _declined,
+      scans: _scans,
       pets: <ImportPerson>[
         for (final pet in PetRepository.pets.value)
           ImportPerson(id: pet.id, name: pet.name),
@@ -284,6 +296,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
       categoryLabels: labels,
       notificationsAllowed: allowed,
       lockNew: _lockNew,
+      scans: _scans,
       onProgress: (done, total) {
         if (!mounted) return;
         setState(() {
@@ -353,6 +366,22 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     setState(() => _chosenDates[row.line] = picked);
   }
 
+  Future<void> _pickScans() async {
+    final picked = await ScanAttachPicker.pick();
+    if (picked == null || !mounted) return;
+    setState(() => _scans = PickedScans(picked));
+  }
+
+  void _setApproved(ImportRow row, bool approved) {
+    setState(() {
+      if (approved) {
+        _declined.remove(row.line);
+      } else {
+        _declined.add(row.line);
+      }
+    });
+  }
+
   Future<void> _pickDateForAll(ImportPlan plan) async {
     final loc = AppLocalizations.of(context)!;
     final picked = await _askDate(loc, null);
@@ -404,6 +433,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         return ImportSummaryView(
           imported: result?.imported ?? 0,
           renewed: result?.renewed ?? 0,
+          scansAttached: result?.scansAttached ?? 0,
           skipped: _notImported,
           hitLimit: result?.hitLimit ?? false,
           onSeePlans: () => openPlans(context, isPremium: isPremium),
@@ -426,10 +456,8 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     final overLimit = !isPremium && plan.newReadyCount > room;
     final dateFormat = DateFormat.yMMMMd(SafeLocale.date(loc.localeName));
 
-    final activeFilter = _filter == _Filter.needsDate && plan.needsDateCount == 0
-        ? _Filter.all
-        : _filter;
-    final visible = plan.rows.where((row) {
+    final activeFilter = !_filterShown(_filter, plan) ? _Filter.all : _filter;
+    final visible = plan.checksFirst.where((row) {
       switch (activeFilter) {
         case _Filter.all:
           return true;
@@ -439,6 +467,8 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
           return !row.isReady;
         case _Filter.needsDate:
           return row.needsDate;
+        case _Filter.needsChecking:
+          return row.needsChecking;
       }
     }).toList();
 
@@ -477,6 +507,14 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                 Theme.of(context).brightness,
               ),
             ),
+          if (plan.needsCheckingCount > 0)
+            _CountPill(
+              text: loc.csvImportNeedsCheckingCount(plan.needsCheckingCount),
+              colour: RecordStatusColours.foreground(
+                RecordStatusColours.urgent,
+                Theme.of(context).brightness,
+              ),
+            ),
         ],
       ),
       if (plan.truncated) ...[
@@ -501,6 +539,10 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         const SizedBox(height: 12),
         _renewCard(loc),
       ],
+      if (plan.fileRowCount > 0) ...[
+        const SizedBox(height: 12),
+        _scansCard(loc, plan),
+      ],
       if (plan.unmatchedCount > 0) ...[
         const SizedBox(height: 12),
         _fallbackCard(context, loc, plan),
@@ -514,7 +556,7 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         spacing: 8,
         children: [
           for (final filter in _Filter.values)
-            if (filter != _Filter.needsDate || plan.needsDateCount > 0)
+            if (_filterShown(filter, plan))
               ChoiceChip(
               label: Text(_filterLabel(loc, filter)),
               selected: _filter == filter,
@@ -539,8 +581,12 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                 child: ImportRowTile(
                   row: row,
                   dateFormat: dateFormat,
-                  onPickDate: row.needsDate || row.dateChosen
+                  onPickDate: row.needsDate || row.dateChosen || row.hasDateCheck
                       ? () => _pickDate(row)
+                      : null,
+                  approved: !_declined.contains(row.line),
+                  onApprove: row.canApprove
+                      ? (value) => _setApproved(row, value)
                       : null,
                 ),
               );
@@ -561,6 +607,21 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
     );
   }
 
+  /// The chips for rows that need a date or checking only show when there
+  /// are such rows.
+  bool _filterShown(_Filter filter, ImportPlan plan) {
+    switch (filter) {
+      case _Filter.needsDate:
+        return plan.needsDateCount > 0;
+      case _Filter.needsChecking:
+        return plan.needsCheckingCount > 0;
+      case _Filter.all:
+      case _Filter.ready:
+      case _Filter.skipped:
+        return true;
+    }
+  }
+
   String _filterLabel(AppLocalizations loc, _Filter filter) {
     switch (filter) {
       case _Filter.all:
@@ -571,6 +632,8 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
         return loc.csvImportFilterSkipped;
       case _Filter.needsDate:
         return loc.csvImportFilterNeedsDate;
+      case _Filter.needsChecking:
+        return loc.csvImportFilterNeedsChecking;
     }
   }
 
@@ -619,6 +682,51 @@ class _ImportPreviewScreenState extends State<ImportPreviewScreen> {
                 setState(() => _renewMode = selection.first);
               },
             ),
+          ),
+          if (_renewMode) ...[
+            const SizedBox(height: 10),
+            Text(
+              loc.csvImportApproveHint,
+              style: const TextStyle(fontSize: 12.5, height: 1.35),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _scansCard(AppLocalizations loc, ImportPlan plan) {
+    return _InfoCard(
+      icon: Icons.attach_file_rounded,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            loc.csvImportScansHint,
+            style: const TextStyle(fontSize: 12.5, height: 1.35),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              TextButton.icon(
+                key: const Key('import-pick-scans'),
+                onPressed: _pickScans,
+                icon: const Icon(Icons.folder_open_rounded, size: 18),
+                label: Text(loc.csvImportPickScans),
+              ),
+              if (!_scans.isEmpty) ...[
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    loc.csvImportScansPicked(_scans.count),
+                    style: const TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ),
+              ],
+            ],
           ),
         ],
       ),

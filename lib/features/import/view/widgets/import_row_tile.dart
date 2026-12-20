@@ -17,12 +17,25 @@ class ImportRowTile extends StatelessWidget {
   /// row does not need one.
   final VoidCallback? onPickDate;
 
+  /// Ticks or unticks the change this row makes to a record the person
+  /// already has. Null when the row makes no such change.
+  final ValueChanged<bool>? onApprove;
+
+  /// Whether the change is ticked. Only used with [onApprove].
+  final bool approved;
+
   const ImportRowTile({
     super.key,
     required this.row,
     required this.dateFormat,
     this.onPickDate,
+    this.onApprove,
+    this.approved = true,
   });
+
+  /// The note that the change line replaces on a row with a tick.
+  bool _replacedByChange(ImportNote note) =>
+      onApprove != null && note.kind == ImportNoteKind.willRenew;
 
   static String? _petName(String? id) {
     if (id == null) return null;
@@ -176,6 +189,14 @@ class ImportRowTile extends StatelessWidget {
                       ),
                     ),
                   ],
+                  if (onApprove != null) ...[
+                    const SizedBox(height: 4),
+                    _ChangeLine(
+                      row: row,
+                      approved: approved,
+                      onChanged: onApprove!,
+                    ),
+                  ],
                   if (onPickDate != null) ...[
                     const SizedBox(height: 4),
                     TextButton.icon(
@@ -185,38 +206,106 @@ class ImportRowTile extends StatelessWidget {
                       label: Text(loc.csvImportChooseDate),
                     ),
                   ],
-                  for (final note in row.messages) ...[
-                    const SizedBox(height: 4),
-                    Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.only(top: 1),
-                          child: Icon(
-                            Icons.info_outline_rounded,
-                            size: 14,
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                        const SizedBox(width: 5),
-                        Expanded(
-                          child: Text(
-                            ImportLabels.note(loc, note),
-                            style: TextStyle(
-                              fontSize: 12,
-                              height: 1.3,
-                              color: scheme.onSurfaceVariant,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ],
+                  for (final note in row.messages)
+                    if (!_replacedByChange(note)) ...[
+                      const SizedBox(height: 4),
+                      _NoteLine(note: note, warnColour: needsCategoryColour),
+                    ],
                 ],
               ),
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// One note under a row. A warning that the row may hold a mistake has a
+/// warning sign and the urgent colour; any other note is plain.
+class _NoteLine extends StatelessWidget {
+  final ImportNote note;
+  final Color warnColour;
+
+  const _NoteLine({required this.note, required this.warnColour});
+
+  @override
+  Widget build(BuildContext context) {
+    final loc = AppLocalizations.of(context)!;
+    final scheme = Theme.of(context).colorScheme;
+    final warn = note.kind.isCheck;
+    final colour = warn ? warnColour : scheme.onSurfaceVariant;
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(top: 1),
+          child: Icon(
+            warn ? Icons.warning_amber_rounded : Icons.info_outline_rounded,
+            size: 14,
+            color: colour,
+          ),
+        ),
+        const SizedBox(width: 5),
+        Expanded(
+          child: Text(
+            ImportLabels.note(loc, note),
+            style: TextStyle(
+              fontSize: 12,
+              height: 1.3,
+              fontWeight: warn ? FontWeight.w700 : FontWeight.w400,
+              color: colour,
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// What renewing would change, with a tick to allow it.
+class _ChangeLine extends StatelessWidget {
+  final ImportRow row;
+  final bool approved;
+  final ValueChanged<bool> onChanged;
+
+  const _ChangeLine({
+    required this.row,
+    required this.approved,
+    required this.onChanged,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final loc = AppLocalizations.of(context)!;
+    final text = ImportLabels.change(loc, row) ?? '';
+    return InkWell(
+      onTap: () => onChanged(!approved),
+      borderRadius: BorderRadius.circular(8),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          SizedBox(
+            width: 32,
+            height: 32,
+            child: Checkbox(
+              key: Key('import-approve-${row.line}'),
+              value: approved,
+              onChanged: (value) => onChanged(value ?? false),
+            ),
+          ),
+          const SizedBox(width: 4),
+          Expanded(
+            child: Text(
+              text,
+              style: const TextStyle(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w700,
+                height: 1.3,
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }
