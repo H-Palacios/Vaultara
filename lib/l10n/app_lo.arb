@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "ໝວດໝູ່ສັ້ນເກີນໄປ",
   "categoryErrorTooLong": "ໝວດໝູ່ຍາວເກີນໄປ",
   "categoryErrorSymbols": "ໝວດໝູ່ບໍ່ສາມາດເປັນສັນຍາລັກລ້ວນໆ",
-  "categoryErrorNumbers": "ໝວດໝູ່ບໍ່ສາມາດມີຕົວເລກ",
   "upgradeRequired": "ຕ້ອງອັບເກຣດ",
   "viewPremiumBenefits": "ເບິ່ງສິດ Premium",
   "createCategory": "ສ້າງ",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "ກຸ່ມສັ້ນເກີນໄປ",
   "groupErrorTooLong": "ກຸ່ມຍາວເກີນໄປ",
   "groupErrorSymbols": "ກຸ່ມບໍ່ສາມາດມີສັນຍາລັກ",
-  "groupErrorNumbers": "ກຸ່ມບໍ່ສາມາດມີຕົວເລກ",
   "createGroup": "ສ້າງ",
   "firstNameLabel": "ຊື່",
   "firstNameHint": "ໃສ່ຊື່",
@@ -53,7 +51,6 @@
   "errorLastName": "ຈຳເປັນຕ້ອງໃສ່ນາມສະກຸນ",
   "errorEmailInvalid": "ກະລຸນາໃສ່ອີເມວທີ່ຖືກຕ້ອງ",
   "errorEmailInUse": "ອີເມວນີ້ໄດ້ຖືກ\nເຊື່ອມກັບບັນຊີ Vaultara ແລ້ວ",
-  "errorPasswordLength": "ລະຫັດຜ່ານຕ້ອງມີຢ່າງນ້ອຍ 8 ຕົວອັກສອນ",
   "errorGeneric": "ລົງທະບຽນບໍ່ສຳເລັດ. ກະລຸນາລອງອີກຄັ້ງ",
   "createAccount": "ສ້າງບັນຊີ",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "ເຂົ້າລະບົບ",
   "emailRequired": "ຈຳເປັນຕ້ອງໃສ່ອີເມວ",
   "passwordRequired": "ຈຳເປັນຕ້ອງໃສ່ລະຫັດຜ່ານ",
-  "emailNotFound": "ອີເມວຜິດ. ບໍ່ມີ\nບັນຊີ Vaultara ທີ່ໃຊ້ອີເມວນີ້",
   "incorrectPassword": "ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
   "emailHint": "ໃສ່ອີເມວ",
   "passwordLabel": "ລະຫັດຜ່ານ",
@@ -97,8 +93,6 @@
   "filterAll": "ທັງໝົດ",
   "chipChoicesSearchHint": "ຊອກຫາຊື່",
   "chipChoicesNoMatch": "ບໍ່ມີໃຜກົງກັບຊື່ນັ້ນ.",
-  "filterPreset": "ຕັ້ງໄວ້ລ່ວງໜ້າ",
-  "filterCustom": "ກຳນົດເອງ",
   "noCategoriesFound": "ບໍ່ພົບໝວດໝູ່",
   "searchGroups": "ຄົ້ນຫາກຸ່ມ",
   "filterExpiringWithin": "ໝົດອາຍຸໃນ {days} ມື້",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "ລຶບບັນຊີ",
   "deleteAccountWarning": "ການດຳເນີນການນີ້ຈະລຶບບັນຊີແລະຂໍ້ມູນທັງໝົດຢ່າງຖາວອນ.\nບໍ່ສາມາດກູ້ຄືນໄດ້.",
   "deleteAccountConfirm": "ລຶບບັນຊີຖາວອນ",
-  "supportTitle": "ຝ່າຍຊ່ວຍເຫຼືອ",
-  "supportSubtitle": "ຕິດຕໍ່ພວກເຮົາຖ້າຕ້ອງການຄວາມຊ່ວຍເຫຼືອ.",
   "supportEmailSubject": "ຄຳຮ້ອງຂໍຊ່ວຍເຫຼືອ Vaultara",
   "supportEmailError": "ບໍ່ສາມາດເປີດແອັບອີເມວໄດ້.",
   "passwordResetEmailFailed": "ສົ່ງອີເມວຕັ້ງລະຫັດຜ່ານໃໝ່ບໍ່ສຳເລັດ.",
-  "loggedInPasswordResetBody": "ພວກເຮົາຈະສົ່ງລິ້ງຕັ້ງລະຫັດຜ່ານໃໝ່ໄປທີ່:\n{email}",
   "accountManagementTitle": "ການຈັດການບັນຊີ",
   "changeEmailSubtitle": "ອັບເດດອີເມວທີ່ເຊື່ອມກັບບັນຊີ.",
   "changePasswordTitle": "ປ່ຽນລະຫັດຜ່ານ",
-  "changePasswordSubtitle": "ພວກເຮົາຈະສົ່ງລິ້ງໃຫ້ທ່ານປ່ຽນຢ່າງປອດໄພ.",
   "deleteAccountSubtitle": "ລຶບບັນຊີ Vaultara ຢ່າງຖາວອນ.",
   "biometricAuthReason": "ຢືນຢັນຕົວຕົນເພື່ອເຂົ້າເຖິງບັນຊີ Vaultara.",
-  "verifyEmailTitle": "ຢືນຢັນອີເມວ",
   "verifyEmailSending": "ກຳລັງສົ່ງ...",
   "navHome": "ໜ້າຫຼັກ",
   "navCategories": "ໝວດ",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "ແຈ້ງການສົ່ງອີເມວກູ້ຄືນລະຫັດ",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "ພິມຊື່ບັນທຶກ, ໝວດໝູ່ ຫຼື ກຸ່ມ",
   "globalSearchNoMatches": "ບໍ່ພົບບັນທຶກທີ່ຕົງກັບການຄົ້ນຫາ.",
   "snackNoRecordsToSearch": "ບໍ່ມີບັນທຶກໃຫ້ຄົ້ນຫາ. ເພີ່ມບັນທຶກແລ້ວ Vaultara ຈະຈັດທຳດັດຊະນີໃຫ້ອັດຕະໂນມັດ.",
-  "recoveryCentreTitle": "ສູນກູ້ຄືນ",
   "recoveryCentreSubtitle": "ກູ້ຄືນ ຫຼື ລຶບບັນທຶກທີ່ຖືກລຶບຢ່າງຖາວອນ.",
   "plan_premium": "ພຣີເມຍມ",
   "plan_free": "ຟຣີ",
-  "profile_app_settings_title": "ການຕັ້ງຄ່າແອັບ",
   "profileAppLockTitle": "ລັອກແອັບ",
   "profile_biometric_on": "ເປີດການລັອກດ້ວຍຊີວະມິຕິແລ້ວ",
   "profile_biometric_off": "ປິດການລັອກດ້ວຍຊີວະມິຕິແລ້ວ",
   "profile_biometric_enable_reason": "ຢືນຢັນຕົວຕົນເພື່ອເປີດຊີວະມິຕິ",
-  "profile_biometric_disable_reason": "ຢືນຢັນຕົວຕົນເພື່ອປິດຊີວະມິຕິ",
   "profile_account_management_title": "ການຈັດການບັນຊີ",
-  "profile_premium_active_title": "Premium ເປີດໃຊ້ງານແລ້ວ",
   "profileFamilyActiveTitle": "ແຜນຄອບຄົວເປີດໃຊ້ງານແລ້ວ",
   "profileBusinessActiveTitle": "ແຜນທຸລະກິດເປີດໃຊ້ງານແລ້ວ",
   "profileIndividualActiveTitle": "ແຜນບຸກຄົນເປີດໃຊ້ງານແລ້ວ",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "ທຸກຢ່າງໃນ ບຸກຄົນ ສຳລັບທຸກຄົນໃນຄົວເຮືອນຂອງທ່ານ.",
   "profileBusinessActiveSubtitle": "ທຸກຢ່າງໃນ ບຸກຄົນ ສຳລັບທີມຂອງທ່ານ ພ້ອມບັນທຶກພະນັກງານ ແລະ ລິ້ງລູກຄ້າ.",
   "profile_premium_upgrade_title": "ອັບເກຣດເປັນ Premium",
-  "profile_premium_active_subtitle": "ເປີດໃຊ້ການເຕືອນຂັ້ນສູງແລ້ວ",
   "profile_premium_upgrade_subtitle": "ຖາມ Ivy, ແຜນການເດີນທາງ, ບັນທຶກ ແລະ ຮູບບໍ່ຈຳກັດ.",
   "profile_manage_cancel_hint": "ຈັດການ ຫຼື ຍົກເລີກໄດ້ທຸກເວລາໃນ Google Play",
   "profile_manage_subscription_button": "ຈັດການການສະໝັກ",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "ມີຄວາມພະຍາຍາມຫຼາຍເກີນໄປ. ກະລຸນາລອງໃໝ່ພາຍຫຼັງ.",
   "authErrorSignInFailed": "ການເຂົ້າລະບົບລົ້ມເຫຼວ. ກະລຸນາລອງໃໝ່.",
   "ok": "ຕົກລົງ",
-  "snackPremiumEnabled": "ເປີດໃຊ້ Premium ແລ້ວ",
-  "snackPremiumRestored": "ກູ້ຄືນ Premium ແລ້ວ",
   "snackFamilyEnabled": "ເປີດໃຊ້ແຜນຄອບຄົວແລ້ວ",
   "snackBusinessEnabled": "ເປີດໃຊ້ແຜນທຸລະກິດແລ້ວ",
   "snackIndividualEnabled": "ເປີດໃຊ້ແຜນບຸກຄົນແລ້ວ",
   "snackFamilyRestored": "ກູ້ຄືນແຜນຄອບຄົວແລ້ວ",
   "snackBusinessRestored": "ກູ້ຄືນແຜນທຸລະກິດແລ້ວ",
   "snackIndividualRestored": "ກູ້ຄືນແຜນບຸກຄົນແລ້ວ",
-  "passwordNeedLower": "ຕ້ອງມີຕົວອັກສອນນ້ອຍ",
-  "passwordNeedUpper": "ຕ້ອງມີຕົວອັກສອນໃຫຍ່",
-  "passwordNeedNumber": "ຕ້ອງມີຕົວເລກ",
-  "passwordNeedSymbol": "ຕ້ອງມີສັນຍາລັກ",
   "profile_account_management_subtitle": "ປ່ຽນອີເມວ, ລະຫັດຜ່ານ ຫຼື ລຶບບັນຊີຂອງທ່ານ.",
   "confirmIdentityTitle": "ຢືນຢັນຕົວຕົນ",
   "confirm": "ຢືນຢັນ",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "ອອກຈາກລະບົບບໍ?",
   "profile_sign_out_confirm_body": "ທ່ານຈະຕ້ອງເຂົ້າລະບົບອີກຄັ້ງເພື່ອເຂົ້າເຖິງບັນຊີ.",
   "profile_sign_out_action": "ອອກຈາກລະບົບ",
-  "todayInsightsAudioHint": "ຕ້ອງການຟັງສຽງບໍ? ໃຊ້ໄອຄອນລຳໂພງ.",
   "category2Label": "ໝວດໝູ່",
   "enable2BiometricsBody": "ໃຊ້ການຈຳແນກລາຍນິ້ວມືເພື່ອປົກປ້ອງບັນຊີ Vaultara.",
   "snackNotificationsDisabled": "ການແຈ້ງເຕືອນຖືກປິດຢູ່. ເປີດເພື່ອຮັບການເຕືອນ.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "ຮັບການທ່ຽວຊົມເຕັມ",
   "tutorialsFullTourSubtitle": "ຮຽນຮູ້ Vaultara ຕັ້ງແຕ່ຕົ້ນຈົນຈົບ",
   "tutorialsFullTourButton": "ຫຼິ້ນການທ່ຽວຊົມເຕັມ",
-  "tutorialsIndividualHeader": "ບົດຮຽນສ່ວນບຸກຄົນ",
   "tutorialsAddRecordTitle": "ການເພີ່ມບັນທຶກ",
   "tutorialsAddRecordSubtitle": "ບັນທຶກຂໍ້ມູນພ້ອມກັບລາຍລະອຽດທັງໝົດ",
   "tutorialsInsightsSubtitle": "ເບິ່ງວິທີທີ່ Vaultara ຊີ້ໃຫ້ເຫັນຄວາມສ່ຽງແລະຮູບແບບທີ່ຈະມາເຖິງ",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "ທ່ານສາມາດແຕະ ເລືອກວັນທີຂອງທ່ານເອງ ເພື່ອປ່ຽນການເຕືອນ ຫຼື ເພີ່ມອັນໃໝ່.",
   "smartInsightExpiresTodayHeading": "ໝົດອາຍຸມື້ນີ້",
   "smartInsightSilentRiskHeading": "ຕ້ອງການຄວາມສົນໃຈຈາກທ່ານ",
-  "smartInsightClusterHeading": "ມີຫຼາຍລາຍການໃນໝວດໝູ່ດຽວກັນ",
   "smartInsightQuietPeriodHeading": "ຊ່ວງເວລາທີ່ສະຫງົບຢູ່ຂ້າງໜ້າ",
   "smartInsightAllCaughtUpHeading": "ທຸກຢ່າງໄດ້ຮັບການຄຸ້ມຄອງແລ້ວ",
-  "smartInsightNearlyAllCoveredHeading": "ເກືອບທຸກຢ່າງໄດ້ຮັບການຄຸ້ມຄອງແລ້ວ",
   "smartInsightActionSetReminder": "ຕັ້ງການເຕືອນ",
   "smartInsightNoRecordsHeading": "ເພີ່ມບັນທຶກທຳອິດຂອງທ່ານ",
   "smartInsightNoRecordsBody": "ເລີ່ມຕິດຕາມບັນທຶກຂອງທ່ານ, ແລ້ວ Vaultara ຈະສະແດງຂໍ້ມູນອັດສະລິຍະຢູ່ບ່ອນນີ້.",
   "smartInsightExpiresTodaySingleBody": "{name} ຈະໝົດອາຍຸມື້ນີ້. ຖ້າທ່ານໄດ້ຕໍ່ອາຍຸແລ້ວ, ໃຫ້ອັບເດດວັນທີຢູ່ບ່ອນນີ້.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} ໝົດອາຍຸມື້ນີ້.} =1{{names} ແລະ ອີກ {extra} ລາຍການໝົດອາຍຸມື້ນີ້.} other{{names} ແລະ ອີກ {extra} ລາຍການໝົດອາຍຸມື້ນີ້.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} ຈະໝົດອາຍຸມື້ອື່ນ ແລະ ຍັງບໍ່ໄດ້ຕັ້ງການເຕືອນ. ຕັ້ງຄ່າເລີຍເພື່ອບໍ່ໃຫ້ພາດ.} other{{name} ຈະໝົດອາຍຸໃນວັນທີ {date} ແລະ ຍັງບໍ່ໄດ້ຕັ້ງການເຕືອນ. ຕັ້ງຄ່າເລີຍເພື່ອບໍ່ໃຫ້ພາດ.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} ຈະໝົດອາຍຸວັນທີ {dateA} ແລະ {b} ຈະໝົດອາຍຸວັນທີ {dateB}, ເຊິ່ງເປັນຊ່ວງເວລາໃກ້ຄຽງກັນ. ມັນງ່າຍທີ່ຈະລືມບັນທຶກໃດໜຶ່ງເມື່ອມີສອງບັນທຶກໃກ້ກັນຂະໜາດນີ້.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} ແລະ {c} ທັງໝົດຈະໝົດອາຍຸພາຍໃນວັນທີ {lastDate}, ເຊິ່ງເປັນຊ່ວງເວລາໃກ້ຄຽງກັນ. ມັນງ່າຍທີ່ຈະລືມລາຍການໃດໜຶ່ງເມື່ອມີຫຼາຍລາຍການໃກ້ກັນຂະໜາດນີ້.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} ແລະ ອີກ {extra} ລາຍການຈະໝົດອາຍຸພາຍໃນວັນທີ {lastDate}, ເຊິ່ງເປັນຊ່ວງເວລາໃກ້ຄຽງກັນ. ມັນງ່າຍທີ່ຈະລືມລາຍການໃດໜຶ່ງເມື່ອມີຫຼາຍລາຍການໃກ້ກັນຂະໜາດນີ້.} other{{a}, {b} ແລະ ອີກ {extra} ລາຍການຈະໝົດອາຍຸພາຍໃນວັນທີ {lastDate}, ເຊິ່ງເປັນຊ່ວງເວລາໃກ້ຄຽງກັນ. ມັນງ່າຍທີ່ຈະລືມລາຍການໃດໜຶ່ງເມື່ອມີຫຼາຍລາຍການໃກ້ກັນຂະໜາດນີ້.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{ບໍ່ມີຫຍັງໝົດອາຍຸໃນມື້ຕໍ່ໄປ. ລາຍການຖັດໄປທີ່ຈະໝົດອາຍຸແມ່ນວັນທີ {date}.} other{ບໍ່ມີຫຍັງໝົດອາຍຸໃນ {days} ວັນຂ້າງໜ້າ. ລາຍການຖັດໄປທີ່ຈະໝົດອາຍຸແມ່ນວັນທີ {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{ບັນທຶກໃນໝວດໝູ່ {category} ຈຳນວນ {count} ລາຍການຂອງທ່ານຈະໝົດອາຍຸວັນທີ {date}. ມັນງ່າຍທີ່ຈະເບິ່ງຂ້າມ.} other{ບັນທຶກໃນໝວດໝູ່ {category} ຈຳນວນ {count} ລາຍການຂອງທ່ານຈະໝົດອາຍຸພາຍໃນວັນທີ {date}. ມັນງ່າຍທີ່ຈະລືມລາຍການໃດໜຶ່ງເມື່ອພວກມັນຖືກຈັດກຸ່ມແບບນີ້.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{ການໝົດອາຍຸທີ່ຈະເກີດຂຶ້ນ {count} ລາຍການ ມີການຕັ້ງການເຕືອນໄວ້ແລ້ວ. ບໍ່ມີຫຍັງອື່ນທີ່ຕ້ອງການຄວາມສົນໃຈຈາກທ່ານ.} other{ການໝົດອາຍຸທີ່ຈະເກີດຂຶ້ນ {count} ລາຍການ ມີການຕັ້ງການເຕືອນໄວ້ແລ້ວ. ບໍ່ມີຫຍັງອື່ນທີ່ຕ້ອງການຄວາມສົນໃຈຈາກທ່ານ.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "ທຸກຢ່າງເປັນປັດຈຸບັນແລ້ວ. ບໍ່ມີຫຍັງທີ່ຕ້ອງການຄວາມສົນໃຈຈາກທ່ານໃນເວລານີ້.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{ໃນເວລານີ້ບໍ່ມີຫຍັງຮີບດ່ວນ, ແຕ່ມີ {count} ລາຍການທີ່ກຳລັງຈະເກີດຂຶ້ນເຊິ່ງຍັງບໍ່ໄດ້ຕັ້ງການເຕືອນ.} other{ໃນເວລານີ້ບໍ່ມີຫຍັງຮີບດ່ວນ, ແຕ່ມີ {count} ລາຍການທີ່ກຳລັງຈະເກີດຂຶ້ນເຊິ່ງຍັງບໍ່ໄດ້ຕັ້ງການເຕືອນ.}}",
   "smartInsightCloseExpiriesHeading": "ໝົດອາຍຸພາຍໃນຊ່ວງເວລາໃກ້ຄຽງກັນ",
   "plansHeadline": "ຮັບປະສົບການ Vaultara ແບບເຕັມຮູບແບບ",
-  "plansSubhead": "ບັນທຶກບໍ່ຈຳກັດ, ກຸ່ມສ່ວນຕົວຂອງທ່ານ, ແລະການເຕືອນທີ່ປັບແຕ່ງໄດ້ຕາມໃຈຕ້ອງການ.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ຫຼື {business}. ບັນທຶກບໍ່ຈຳກັດ, ກຸ່ມຂອງທ່ານເອງ ແລະ ການແຈ້ງເຕືອນຕາມທີ່ທ່ານຕ້ອງການ.",
   "planFreeName": "ຟຣີ",
-  "planFreePeriod": "ຕະຫຼອດໄປ",
   "planCurrentFooter": "ທ່ານກຳລັງໃຊ້ແພັກເກດນີ້",
   "planFeatureRecordsLimit": "{count} ບັນທຶກ",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "ກຸ່ມທີ່ຕັ້ງໄວ້ລ່ວງໜ້າເພື່ອຈັດລະບຽບບັນທຶກ",
-  "planFeatureSmartInsights": "ຂໍ້ມູນວິເຄາະອັດສະລິຍະທີ່ຈະແຈ້ງເຕືອນສິ່ງທີ່ຕ້ອງເອົາໃຈໃສ່ກ່ອນ",
-  "planFeatureCalendar": "ປະຕິທິນພາບທີ່ສະແດງທຸກໆວັນໝົດອາຍຸ",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "ກຸ່ມທີ່ກຳນົດເອງ",
   "planFeatureOwnReminderDates": "ເລືອກວັນເຕືອນຂອງທ່ານເອງ",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "ສະແກນເອກະສານສູງສຸດ 10 ອັນພ້ອມກັນ",
   "planFeatureAutoReminders": "ການເຕືອນອັດຕະໂນມັດ",
-  "planTrialThenMonthly": "ຟຣີ {days} ວັນ, ຈາກນັ້ນ {price}/ເດືອນ. ຍົກເລີກໄດ້ຕະຫຼອດເວລາ.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "ຟຣີ {days} ວັນ, ຈາກນັ້ນ {price}/ປີ. ຍົກເລີກໄດ້ຕະຫຼອດເວລາ.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "ກູ້ຄືນລາຍການຊື້",
-  "plansNoChargeToday": "ບໍ່ມີການຊຳລະເງິນໃນຕອນນີ້. ທ່ານຈະໄດ້ຮັບການເຕືອນກ່ອນທີ່ໄລຍະເວລາທົດລອງ {days} ວັນຈະໝົດລົງ.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "ລາຍເດືອນ",
   "planBillingYearly": "ລາຍປີ",
   "planYearlySavePercent": "ປະຢັດ {percent}% ເມື່ອທຽບກັບການຈ່າຍລາຍເດືອນ",
@@ -658,7 +586,6 @@
   "themeModeSystem": "ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ",
   "themeModeLight": "ແຈ້ງ",
   "themeModeDark": "ມືດ",
-  "profileAccountSectionTitle": "ບັນຊີ",
   "profileHelpSectionTitle": "ຊ່ວຍເຫຼືອ",
   "usePassword": "ໃຊ້ລະຫັດຜ່ານ",
   "tourBannerTitle": "ໃຫມ່ຢູ່ທີ່ນີ້ບໍ? ເບິ່ງວິທີການເຮັດວຽກຂອງ Vaultara",
@@ -686,7 +613,6 @@
   "renewAction": "ຕໍ່ອາຍຸ",
   "renewSheetTitle": "ໝາຍວ່າຕໍ່ອາຍຸແລ້ວ",
   "renewSheetNewExpiry": "ວັນໝົດອາຍຸໃໝ່",
-  "renewSheetSuggestion": "ແນະນຳຕາມໄລຍະເວລາທີ່ປະເພດນີ້ມັກມີອາຍຸ. ແຕະວັນທີເພື່ອປ່ຽນ.",
   "renewSheetConfirm": "ບັນທຶກການຕໍ່ອາຍຸ",
   "renewHistoryTitle": "ປະຫວັດການຕໍ່ອາຍຸ",
   "renewHistoryEntry": "{previous} ຫາ {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "ໃສ່ຊື່",
   "familyLimitNote": "{count, plural, =1{ສູງສຸດ {count} ຄົນ} other{ສູງສຸດ {count} ຄົນ}}",
   "familyUpsellTitle": "ຕິດຕາມເອກະສານຂອງຄອບຄົວທ່ານ",
-  "familyBenefitPremium": "ທຸກຢ່າງໃນ ພຣີເມຍມ",
   "familyBenefitPeople": "{count, plural, =1{ເພີ່ມໄດ້ {count} ຄົນ} other{ເພີ່ມໄດ້ສູງສຸດ {count} ຄົນ}}",
   "familyBenefitOwnRecords": "ແຕ່ລະຄົນມີບັນທຶກ ແລະ ການເຕືອນຂອງຕົນເອງ",
   "familyBenefitRenewer": "ເລືອກວ່າໃຜຕໍ່ອາຍຸບັນທຶກທີ່ແບ່ງປັນແຕ່ລະອັນ ແລະ ເຕືອນເຂົາດ້ວຍການແຕະດຽວ",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "ວັນໝົດອາຍຸ: {date}",
   "scanFoundGroup": "ພວກເຮົາຕື່ມກຸ່ມໃຫ້ແລ້ວ. ເພີ່ມວັນໝົດອາຍຸກ່ອນບັນທຶກ.",
   "scanFoundCategory": "ພວກເຮົາຕື່ມໝວດໝູ່ໃຫ້ແລ້ວ. ເລືອກກຸ່ມ ແລະ ເພີ່ມວັນໝົດອາຍຸ.",
-  "scanFoundNumberOnly": "ພວກເຮົາເພີ່ມເລກໃສ່ໝາຍເຫດຂອງທ່ານແລ້ວ. ຕື່ມສ່ວນທີ່ເຫຼືອຂ້າງລຸ່ມ.",
   "scanFoundNothing": "ພວກເຮົາອ່ານຂໍ້ມູນຈາກຮູບນີ້ບໍ່ໄດ້. ກະລຸນາຕື່ມຂ້າງລຸ່ມ.",
-  "scanFoundNumberAdded": "ພວກເຮົາເພີ່ມເລກໃສ່ໝາຍເຫດຂອງທ່ານນຳແລ້ວ.",
   "scanBannerDismiss": "ປິດ",
-  "scanNotesNumber": "ເລກ: {number}",
   "scanFailed": "ພວກເຮົາເປີດກ້ອງ ຫຼື ຮູບບໍ່ໄດ້. ກວດເບິ່ງການອະນຸຍາດກ້ອງ ແລ້ວລອງໃໝ່.",
   "shareLinkCreating": "ກຳລັງສ້າງລິ້ງທີ່ປອດໄພ...",
   "shareLinkError": "ພວກເຮົາສ້າງລິ້ງບໍ່ໄດ້. ລອງໃໝ່.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "ນີ້ແມ່ນລາຍລະອຽດ {name} ຂອງຂ້ອຍ: {url}\nລິ້ງນີ້ໃຊ້ໄດ້ຮອດ {time}.",
   "exportNoRecords": "ທ່ານຍັງບໍ່ມີບັນທຶກທີ່ຈະສົ່ງອອກ.",
   "exportHolderLine": "ເປັນຂອງ {name}",
-  "exportSectionTitle": "ສົ່ງອອກ",
   "exportPdfTitle": "ສົ່ງອອກເປັນ PDF",
   "exportPdfSubtitle": "ລາຍການບັນທຶກທັງໝົດຂອງທ່ານທີ່ພິມໄດ້",
   "exportCalendarTitle": "ເພີ່ມໃສ່ປະຕິທິນ",
@@ -936,9 +857,7 @@
   "travelTitle": "ກວດກ່ອນເດີນທາງ",
   "travelDeparture": "ອອກເດີນທາງ",
   "travelReturn": "ກັບຄືນ",
-  "travelTripLength": "{days, plural, =1{ເດີນທາງ {days} ມື້} other{ເດີນທາງ {days} ມື້}}",
   "travelDriving": "ຂ້ອຍຈະຂັບລົດ",
-  "travelNeedsVisa": "ຂ້ອຍຕ້ອງການວີຊາ",
   "travelWho": "ໃຜເດີນທາງ?",
   "travelMe": "ຂ້ອຍ",
   "travelResultsTitle": "ບັນທຶກຂອງທ່ານສຳລັບການເດີນທາງນີ້",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "ໝົດອາຍຸໃນຂະນະທີ່ທ່ານບໍ່ຢູ່",
   "travelDetailValidUntil": "{name} ໃຊ້ໄດ້ຮອດ {date}.",
   "travelDetailPassportBuffer": "{name} ໝົດອາຍຸ {date}. ຫຼາຍປະເທດຕ້ອງການໃຫ້ເຫຼືອອາຍຸ {months, plural, =1{{months} ເດືອນ} other{{months} ເດືອນ}} ຫຼັງທ່ານກັບຄືນ.",
-  "travelDetailExpiresBeforeLeaving": "{name} ໝົດອາຍຸ {date}, ກ່ອນທ່ານອອກເດີນທາງ.",
   "travelDetailExpiresDuringTrip": "{name} ໝົດອາຍຸ {date}, {days, plural, =0{ໃນມື້ທີ່ທ່ານອອກເດີນທາງ} =1{{days} ມື້ຫຼັງອອກເດີນທາງ} other{{days} ມື້ຫຼັງອອກເດີນທາງ}}.",
   "travelDetailNoPassport": "ເພີ່ມພາສປອດຂອງທ່ານເພື່ອໃຫ້ Vaultara ກວດໄດ້.",
   "travelDetailNoVisa": "ເພີ່ມວີຊາຂອງທ່ານເພື່ອໃຫ້ Vaultara ກວດໄດ້.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "ແກ້ໄຂການເດີນທາງ",
   "travelPlanTrip": "ວາງແຜນການເດີນທາງ",
   "travelTripName": "ຈຸດໝາຍປາຍທາງ",
-  "travelTripNameHint": "ຕົວຢ່າງ ຫຼວງພະບາງ ຫຼື ບາງກອກ",
-  "travelErrorTripName": "ໃສ່ຈຸດໝາຍປາຍທາງ",
   "travelErrorTravellers": "ເລືອກຢ່າງໜ້ອຍໜຶ່ງຄົນ",
   "travelDateChoose": "ເລືອກວັນທີ",
   "travelErrorDates": "ເລືອກທັງວັນເດີນທາງ ແລະ ວັນກັບຄືນ",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "ໃບຢັ້ງຢືນການສັກວັກຊີນ, ຖ້າປະເທດນັ້ນຕ້ອງການ",
   "travelItemBank": "ແຈ້ງທະນາຄານຂອງທ່ານວ່າທ່ານຈະເດີນທາງ",
   "travelItemEmergency": "ຈົດເບີຕິດຕໍ່ສຸກເສີນໄວ້",
-  "travelItemChargers": "ສາຍສາກ ແລະ ປລັກແປງ",
   "travelShareSummary": "ແບ່ງປັນ PDF",
   "travelAddToCalendar": "ເພີ່ມໃສ່ປະຕິທິນ",
   "travelDeleteTrip": "ລຶບການເດີນທາງ",
@@ -1053,7 +968,6 @@
   "recordLockReason": "ປົດລັອກບັນທຶກນີ້",
   "recordLockNoDeviceLock": "ຕັ້ງການລັອກໜ້າຈໍໃນໂທລະສັບຂອງທ່ານກ່ອນ.",
   "repeatLabel": "ເຮັດຊ້ຳ",
-  "repeatHelper": "ສຳລັບການສະໝັກສະມາຊິກ. Vaultara ຈະເລື່ອນວັນທີໄປໜ້າເອງເມື່ອມັນຜ່ານໄປ.",
   "repeatNever": "ບໍ່ເຮັດຊ້ຳ",
   "repeatEveryMonths": "{months, plural, other{ທຸກໆ {months} ເດືອນ}}",
   "repeatEveryMonth": "ທຸກເດືອນ",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, other{{weeks} ອາທິດ}}",
   "leadMonths": "{months, plural, other{{months} ເດືອນ}}",
   "walletTileTitle": "ຢູ່ໃນກະເປົາເງິນຂອງຂ້ອຍ",
-  "walletTileSubtitle": "ຖ້າທ່ານເຮັດກະເປົາເງິນຫາຍ Vaultara ຈະສະແດງສິ່ງທີ່ຕ້ອງປ່ຽນໃໝ່",
   "startRenewingBy": "ເລີ່ມຕໍ່ອາຍຸພາຍໃນ {date}",
   "startRenewingNow": "ເຖິງເວລາເລີ່ມຕໍ່ອາຍຸແລ້ວ",
   "lostWalletTitle": "ເສຍ ຫຼື ຖືກລັກ",
   "lostWalletSubtitle": "ເບິ່ງວ່າມີຫຍັງຢູ່ໃນນັ້ນ ແລະ ຕ້ອງປ່ຽນຫຍັງ",
-  "lostWalletFirstSteps": "ເຮັດສິ່ງເຫຼົ່ານີ້ກ່ອນ",
-  "lostWalletStepCards": "ໂທຫາທະນາຄານຂອງທ່ານເພື່ອລະງັບບັດທະນາຄານທີ່ຢູ່ໃນກະເປົາເງິນ.",
-  "lostWalletStepReport": "ແຈ້ງຄວາມເສຍຫາຍທີ່ສະຖານີຕຳຫຼວດ ແລະ ເກັບເລກທີ່ຄະດີໄວ້. ຫຼາຍຫ້ອງການຈະຖາມຫາມັນເມື່ອທ່ານປ່ຽນເອກະສານ.",
-  "lostWalletStepReplace": "ເຮັດຕາມລາຍການລຸ່ມນີ້ ແລະ ຕິກແຕ່ລະລາຍການເມື່ອທ່ານຍື່ນຂໍອັນໃໝ່ແລ້ວ.",
   "lostWalletEmptyTitle": "ຍັງບໍ່ໄດ້ໝາຍຫຍັງເທື່ອ",
-  "lostWalletEmptyBody": "ເປີດບັນທຶກ, ແຕະ ລາຍລະອຽດເພີ່ມເຕີມ ແລ້ວເປີດ ຢູ່ໃນກະເປົາເງິນຂອງຂ້ອຍ. ເຮັດແບບນີ້ກັບບັດປະຈຳຕົວ, ໃບຂັບຂີ່ ແລະ ບັດຕ່າງໆທີ່ທ່ານພົກ ເພື່ອໃຫ້ລາຍການນີ້ພ້ອມໃຊ້ເມື່ອທ່ານຕ້ອງການ.",
-  "lostWalletProgress": "ປ່ຽນແລ້ວ {done} ຈາກ {total}",
-  "lostWalletStartOver": "ເລີ່ມໃໝ່",
   "lostWalletHowToReplace": "ວິທີປ່ຽນໃໝ່",
   "lifeEventsTitle": "ເຫດການໃນຊີວິດ",
   "lifeEventsSubtitle": "ຍ້າຍເຮືອນ, ຊື່ໃໝ່, ລູກ ຫຼື ລົດໃໝ່? ຮັບແຜນວ່າຕ້ອງອັບເດດຫຍັງ",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "ສົ່ງຄືນ, ຍົກເລີກ ຫຼື ຍ້າຍສິ່ງເຫຼົ່ານີ້ເມື່ອວຽກຂອງທ່ານປ່ຽນ.",
   "lifeEventCountry": "ຂ້ອຍກຳລັງຍ້າຍໄປປະເທດອື່ນ",
   "lifeEventCountryBody": "ກວດແຕ່ລະອັນກ່ອນທ່ານອອກເດີນທາງ ແລະ ກວດອີກຄັ້ງຫຼັງທ່ານໄປຮອດ.",
-  "lifeEventNone": "ບໍ່ມີບັນທຶກໃດທີ່ທ່ານບັນທຶກໄວ້ໄດ້ຮັບຜົນກະທົບຈາກເລື່ອງນີ້.",
   "lifeEventCount": "{count, plural, other{ບັນທຶກຂອງທ່ານ {count} ລາຍການ}}",
   "proofPackTitle": "ຊຸດເອກະສານ",
   "proofPackSubtitle": "ເອົາບັນທຶກທີ່ເລືອກ ແລະ ຮູບຂອງມັນໃສ່ໃນ PDF ດຽວ",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "ເຮັດໄດ້ດີ",
   "smartInsightRenewedBody": "ທ່ານຕໍ່ອາຍຸ {name} ເມື່ອບໍ່ດົນມານີ້ ແລະ ຕອນນີ້ບໍ່ມີຫຍັງຕ້ອງການຄວາມເອົາໃຈໃສ່ຂອງທ່ານ. ອັນຕໍ່ໄປແມ່ນ {next} ໃນວັນທີ {date}.",
   "smartInsightRenewedNoNextBody": "ທ່ານຕໍ່ອາຍຸ {name} ເມື່ອບໍ່ດົນມານີ້ ແລະ ຕອນນີ້ບໍ່ມີຫຍັງຕ້ອງການຄວາມເອົາໃຈໃສ່ຂອງທ່ານ.",
-  "smartInsightMoreHeading": "ສິ່ງອື່ນທີ່ຕ້ອງກວດ",
   "smartInsightMoreCount": "{count, plural, =1{ອີກ 1 ລາຍການຈະສະແດງເມື່ອທ່ານຈັດການເຫຼົ່ານີ້} other{ອີກ {count} ລາຍການຈະສະແດງເມື່ອທ່ານຈັດການເຫຼົ່ານີ້}}",
   "planTabIndividual": "ບຸກຄົນ",
   "planTabBusiness": "ທຸລະກິດ",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "ປ່ຽນເປັນລາຍເດືອນ",
   "planTrialDays": "{count, plural, other{{count} ມື້}}",
   "planTrialMonths": "{count, plural, other{{count} ເດືອນ}}",
-  "planTrialCta": "ທົດລອງຟຣີ {length}",
-  "planTrialThen": "ຟຣີ {length} ຈາກນັ້ນ {price}{period}. ຍົກເລີກໄດ້ຕະຫຼອດເວລາ.",
-  "planTrialNoCharge": "ບໍ່ມີການຊຳລະເງິນໃນຕອນນີ້. ທ່ານຈະໄດ້ຮັບການເຕືອນກ່ອນທີ່ໄລຍະທົດລອງຟຣີຈະໝົດລົງ.",
   "planBilledLine": "{price}{period}. ຍົກເລີກໄດ້ຕະຫຼອດເວລາ.",
-  "businessBenefitFamily": "ທຸກຢ່າງໃນແພັກເກດຄອບຄົວ",
   "businessBenefitStaffVehicles": "ບັນທຶກພະນັກງານ ແລະ ຍານພາຫະນະໃນບ່ອນດຽວ",
   "businessBenefitBulk": "ຂໍການອັບເດດຈາກພະນັກງານພ້ອມກັນ ແລະ ຮັບແຈ້ງເມື່ອເອກະສານໝົດອາຍຸ",
   "businessBenefitRoles": "ກຳນົດເອກະສານທີ່ຕ້ອງການຕາມໜ້າທີ່ ແລະ ເບິ່ງວ່າແຕ່ລະຄົນຂາດຫຍັງ",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "ພາສປອດໃຊ້ໄດ້ 3 ເດືອນຫຼັງທ່ານກັບຄືນ",
   "travelRuleThreeMonthsSchengen": "ພາສປອດໃຊ້ໄດ້ 3 ເດືອນຫຼັງທ່ານອອກຈາກເຂດ Schengen",
   "travelRuleWholeTrip": "ພາສປອດໃຊ້ໄດ້ຕະຫຼອດການເດີນທາງ",
-  "travelRuleAuto": "ອັດຕະໂນມັດ ຕາມຈຸດໝາຍປາຍທາງ",
   "travelRuleReasonNoDestination": "ຍັງບໍ່ໄດ້ເລືອກຈຸດໝາຍປາຍທາງ ດັ່ງນັ້ນ Vaultara ໃຊ້ 6 ເດືອນ ເຊິ່ງຫຼາຍປະເທດຍອມຮັບ.",
   "travelRuleReasonFrom": "ອີງຕາມ {places}.",
   "travelRuleReasonChosen": "ທ່ານເລືອກກົດນີ້ສຳລັບການເດີນທາງນີ້.",
   "travelRuleEmbassy": "ກວດກົດຂອງສະຖານທູດກ່ອນເດີນທາງ.",
-  "travelRuleChange": "ປ່ຽນກົດ",
   "travelItemLicence": "ເກັບໃບຂັບຂີ່ໃສ່ກະເປົາແລ້ວ",
   "travelItemRoute": "ກວດກົດການເຂົ້າເມືອງຂອງແຕ່ລະປະເທດໃນເສັ້ນທາງຂອງທ່ານແລ້ວ",
   "travelItemGroupCopies": "ສຳເນົາພາສປອດຂອງທຸກຄົນໄວ້ໃນບ່ອນດຽວກັນ",
-  "travelItemLongTrip": "ຈັດການໃບບິນ ຈົດໝາຍ ແລະ ຕົ້ນໄມ້ໃນຂະນະທີ່ທ່ານບໍ່ຢູ່",
   "tutorialsTravelTitle": "ກວດກ່ອນເດີນທາງ",
   "tutorialsTravelSubtitle": "ກວດເອກະສານຂອງທ່ານກ່ອນເດີນທາງ",
   "tutorialsSmartToolsTitle": "ການໃຊ້ເຄື່ອງມືອັດສະລິຍະ",
   "tutorialsSmartToolsSubtitle": "ເສຍ ຫຼື ຖືກລັກ, ເຫດການຊີວິດ, ຊຸດເອກະສານ ແລະ ລິ້ງທີ່ແບ່ງປັນ",
   "tutorialsFamilyTitle": "ຄອບຄົວ ແລະ ບຸກຄົນ",
   "tutorialsFamilySubtitle": "ເພີ່ມຄົນ ແລະ ເລືອກວ່າບັນທຶກນັ້ນເປັນຂອງໃຜ",
-  "tutorialsPlansTitle": "ການເລືອກແພັກເກດ",
-  "tutorialsPlansSubtitle": "ປຽບທຽບແພັກເກດ ແລະ ຕົວເລືອກການຊຳລະເງິນ",
   "tutorialsCompletedLabel": "ສຳເລັດແລ້ວ",
-  "tutorialAddRecordMoreDetails": "ລາຍລະອຽດເພີ່ມເຕີມມີສິ່ງເພີ່ມເຕີມ: ໝາຍເຫດ, ເຮັດຊ້ຳ, ເວລາຕໍ່ອາຍຸ, ບັນທຶກນັ້ນເປັນຂອງໃຜ, ການລັອກ, ກະເປົາເງິນ ແລະ ຮູບ. ເປີດເມື່ອຕ້ອງການເທົ່ານັ້ນ.",
-  "tutorialAddRecordProtect": "ລັອກບັນທຶກເພື່ອໃຫ້ຖາມລາຍນິ້ວມືຫຼືການລັອກໜ້າຈໍກ່ອນສະແດງ. ໝາຍບັດວ່າ ຢູ່ໃນກະເປົາເງິນຂອງຂ້ອຍ ແລະ ເພີ່ມຮູບຂອງເອກະສານ.",
   "tutorialTravelReadiness": "ຄວາມພ້ອມໃນການເດີນທາງກວດພາສປອດ ແລະ ໃບຂັບຂີ່ທີ່ບັນທຶກໄວ້ໃນ Vaultara ສຳລັບທ່ານ ແລະ ຄົນທີ່ທ່ານດູແລ.",
   "tutorialTravelLocked": "ດ້ວຍ ພຣີເມຍມ ທ່ານສາມາດວາງແຜນການເດີນທາງ ແລະ ເບິ່ງວ່າຜູ້ເດີນທາງແຕ່ລະຄົນຕ້ອງຕໍ່ອາຍຸເອກະສານໃດກ່ອນອອກເດີນທາງ.",
   "tutorialTravelTripCard": "ແຕ່ລະການເດີນທາງສະແດງວ່າທ່ານອອກເດີນທາງເມື່ອໃດ ແລະ ມີຫຍັງຕ້ອງແກ້ໄຂກ່ອນໄປ. ທ່ານສາມາດແຕະການເດີນທາງເພື່ອເປີດ.",
   "tutorialTravelPlanTrip": "ທ່ານສາມາດແຕະ ວາງແຜນການເດີນທາງ ເພື່ອເພີ່ມບ່ອນທີ່ທ່ານຈະໄປ, ເວລາ ແລະ ໃຜເດີນທາງ.",
   "tutorialTravelTripDocuments": "ພາຍໃນການເດີນທາງ Vaultara ກວດບັນທຶກຂອງຜູ້ເດີນທາງແຕ່ລະຄົນກັບວັນທີຂອງການເດີນທາງ ແລະ ສະແດງວ່າຕ້ອງຕໍ່ອາຍຸຫຍັງ.",
   "tutorialTravelTripChecklist": "ເກັບລາຍການກວດສອບສຳລັບການເດີນທາງ ແລະ ຕິກລາຍການອອກຕາມທີ່ທ່ານກຽມພ້ອມ.",
-  "tutorialSmartLostWallet": "ເຮັດກະເປົາເງິນຫາຍບໍ? ເບິ່ງທຸກບັນທຶກທີ່ທ່ານໝາຍວ່າ ຢູ່ໃນກະເປົາເງິນຂອງຂ້ອຍ ເພື່ອໃຫ້ຮູ້ວ່າຕ້ອງຍົກເລີກ ແລະ ເຮັດໃໝ່ຫຍັງແດ່.",
-  "tutorialSmartLifeEvents": "ກຳລັງຍ້າຍເຮືອນ, ປ່ຽນຊື່ ຫຼື ຊື້ລົດບໍ? ເຫດການໃນຊີວິດ ສະແດງວ່າບັນທຶກໃດຕ້ອງອັບເດດ.",
   "tutorialSmartProofPack": "ຊຸດເອກະສານ ເອົາບັນທຶກທີ່ທ່ານເລືອກ ພ້ອມຮູບຂອງມັນ ໃສ່ໃນ PDF ດຽວທີ່ທ່ານແບ່ງປັນໄດ້.",
   "tutorialSmartSharedLinks": "ລິ້ງທີ່ແບ່ງປັນ ສະແດງລາຍການລິ້ງທີ່ທ່ານໄດ້ແບ່ງປັນທັງໝົດ. ຢຸດລິ້ງໄດ້ທຸກເວລາ ແລ້ວມັນຈະບໍ່ເປີດໄດ້ອີກ.",
   "tutorialFamilyMe": "ນີ້ແມ່ນທ່ານ. ບັນທຶກໃດທີ່ບໍ່ແມ່ນຂອງຄົນອື່ນຈະຢູ່ກັບທ່ານ.",
   "tutorialFamilyAddPerson": "ທ່ານສາມາດແຕະ ເພີ່ມຄົນ ເພື່ອເພີ່ມຄົນທີ່ທ່ານດູແລ ເຊັ່ນ ຄູ່ສົມລົດ, ລູກ ຫຼື ພໍ່ແມ່.",
   "tutorialFamilyAddPersonLocked": "ດ້ວຍແພັກເກດຄອບຄົວ ຫຼື ທຸລະກິດ ທ່ານສາມາດເພີ່ມຄົນທີ່ທ່ານດູແລ ແລະ ເກັບບັນທຶກຂອງເຂົາເຈົ້າໄວ້ບ່ອນນີ້ນຳ.",
   "tutorialFamilyRecordPerson": "ເມື່ອເພີ່ມ ຫຼື ແກ້ໄຂບັນທຶກ ໃຫ້ເປີດ ລາຍລະອຽດເພີ່ມເຕີມ ແລ້ວເລືອກວ່າບັນທຶກນັ້ນເປັນຂອງໃຜ. ຫຼັງຈາກນັ້ນຊື່ຂອງເຂົາເຈົ້າຈະສະແດງຢູ່ເທິງບັນທຶກ ແລະ ການເຕືອນ.",
-  "tutorialPlansTabs": "ສະຫຼັບລະຫວ່າງ ບຸກຄົນ, ຄອບຄົວ ແລະ ທຸລະກິດ ເພື່ອເບິ່ງວ່າແຕ່ລະແພັກເກດມີຫຍັງແດ່.",
-  "tutorialPlansBilling": "ເລືອກຈ່າຍລາຍເດືອນ ຫຼື ລາຍປີ. ການຈ່າຍລາຍປີມັກຈະຖືກກວ່າ.",
   "calendarLinkTitle": "ລິ້ງປະຕິທິນ",
   "calendarLinkTileSubtitle": "ເກັບວັນໝົດອາຍຸຂອງທ່ານໃຫ້ທັນສະໄໝໃນປະຕິທິນ",
   "calendarLinkIntro": "ສະໝັກຄັ້ງດຽວໃນ Google Calendar, Apple Calendar ຫຼື Outlook ແລ້ວວັນໝົດອາຍຸຂອງທ່ານຈະອັບເດດຢູ່ສະເໝີດ້ວຍຕົວເອງ",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "ມັນລະບຸສິ່ງທີ່ໝົດອາຍຸໃນເດືອນນີ້ ແລະ ເດືອນໜ້າ, ສິ່ງທີ່ໝົດອາຍຸແລ້ວ ແລະ ຄ່າຕໍ່ອາຍຸສຳລັບ 3 ເດືອນຂ້າງໜ້າ. ໝາຍເຫດຈະບໍ່ຖືກລວມເຂົ້າມາເດັດຂາດ",
   "monthlySummarySendSample": "ສົ່ງຕົວຢ່າງໃຫ້ຂ້ອຍດຽວນີ້",
   "monthlySummarySampleTo": "ພວກເຮົາສົ່ງໄປທີ່ {email}",
-  "monthlySummarySending": "ກຳລັງສົ່ງຕົວຢ່າງຂອງທ່ານ",
   "monthlySummarySampleSent": "ສົ່ງຕົວຢ່າງໄປທີ່ {email} ແລ້ວ",
   "monthlySummarySampleLimit": "ທ່ານສົ່ງຕົວຢ່າງໄດ້ 3 ຄັ້ງຕໍ່ມື້. ກະລຸນາລອງໃໝ່ມື້ອື່ນ",
   "monthlySummarySampleError": "ສົ່ງຕົວຢ່າງບໍ່ໄດ້. ກະລຸນາລອງໃໝ່",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "ແບ່ງປັນກັບຄົວເຮືອນຂອງທ່ານ",
   "householdMoveFailed": "ພວກເຮົາປ່ຽນວ່າໃຜເຫັນບັນທຶກນີ້ໄດ້ບໍ່ສຳເລັດ. ລອງໃໝ່",
   "householdUnsharedToCreator": "ບັນທຶກນີ້ກັບໄປຫາຄົນທີ່ເພີ່ມມັນແລ້ວ",
-  "householdPlanBanner": "ທ່ານມີພຣີເມຍມຜ່ານຄົວເຮືອນຂອງທ່ານ. ທ່ານບໍ່ຈຳເປັນຕ້ອງມີການສະໝັກຂອງທ່ານເອງ",
-  "householdPlanIncluded": "ລວມຢູ່ໃນຄົວເຮືອນຂອງທ່ານ",
-  "householdPremiumTitle": "ພຣີເມຍມຜ່ານຄົວເຮືອນຂອງທ່ານ",
-  "householdPremiumSubtitle": "ແພັກເກດຄົວເຮືອນຂອງທ່ານຄຸ້ມຄອງທ່ານ. ອອກຈາກຄົວເຮືອນແລ້ວພຣີເມຍມຈະສິ້ນສຸດ",
   "householdProfileTileSubtitle": "ຄົວເຮືອນຂອງທ່ານ ແລະ ຄົນທີ່ທ່ານເບິ່ງແຍງ",
   "profilePhotoTitle": "ຮູບໂປຣໄຟລ໌",
   "profilePhotoChange": "ປ່ຽນຮູບໂປຣໄຟລ໌",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "ລວມຢູ່ໃນແພັກເກດທຸລະກິດຂອງຄົວເຮືອນຂອງທ່ານ",
   "assistantTitle": "ຖາມ Ivy",
   "assistantTileSubtitle": "ຖາມກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ແລະ ການຕັ້ງຄ່າດ້ວຍຄຳເວົ້າງ່າຍໆ",
-  "assistantIntro": "ຖາມຂ້ອຍກ່ຽວກັບບັນທຶກ ແລະ ການຕໍ່ອາຍຸຂອງທ່ານໄດ້. ຂ້ອຍຍັງກຽມບັນທຶກໃໝ່ໃຫ້ທ່ານກວດເບິ່ງໄດ້ນຳ.",
   "assistantHint": "ຖາມກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ຫຼື ແອັບ",
   "assistantSuggestionMonth": "ເດືອນນີ້ມີຫຍັງໝົດອາຍຸແດ່?",
   "assistantSuggestionPassport": "ພາສປອດຂອງຂ້ອຍໝົດອາຍຸເມື່ອໃດ?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "ຂ້ອຍຫາຄຳຕອບບໍ່ພົບ. ລອງຖາມດ້ວຍວິທີອື່ນ.",
   "assistantDraftReady": "ນີ້ແມ່ນລາຍລະອຽດ. ແຕະ ຢືນຢັນ ເພື່ອບັນທຶກ.",
   "assistantNewChat": "ແຊັດໃໝ່",
-  "assistantPrivacyNote": "ຄຳຕອບໃຊ້ AI. ຄຳຖາມຂອງທ່ານ ແລະ ສະເພາະລາຍລະອຽດບັນທຶກທີ່ຈຳເປັນໃນການຕອບຖືກສົ່ງໄປຍັງຜູ້ໃຫ້ບໍລິການ AI ຂອງພວກເຮົາ. ບັນທຶກຍ່ອຍຂອງບັນທຶກທີ່ລັອກຈະບໍ່ຖືກສົ່ງເດັດຂາດ. ຈະບໍ່ມີຫຍັງຖືກບັນທຶກຈົນກວ່າທ່ານຢືນຢັນ.",
   "assistantActionAddTitle": "ບັນທຶກໃໝ່",
-  "assistantActionUpdateTitle": "ວັນໝົດອາຍຸໃໝ່",
   "assistantActionDismiss": "ປິດ",
   "assistantActionNoDate": "ຍັງບໍ່ມີວັນໝົດອາຍຸ",
-  "assistantActionExpires": "ໝົດອາຍຸ {date}",
-  "assistantActionChange": "ຈາກ {from} ເປັນ {to}",
-  "assistantActionFor": "ສຳລັບ {person}",
   "assistantActionOpened": "ເປີດໃຫ້ທ່ານກວດເບິ່ງແລ້ວ",
   "assistantActionOpenAgain": "ເປີດອີກຄັ້ງ",
   "assistantLockedRecord": "ບັນທຶກທີ່ລັອກ",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "ຕົວຢ່າງ thabo@example.com",
   "staffEmailRemindersTitle": "ສົ່ງການເຕືອນທາງອີເມວໃຫ້ຄົນນີ້",
   "staffEmailRemindersSubtitle": "ກ່ອນ 30, 14, 7 ແລະ 1 ມື້ ແລະ ໃນມື້ນັ້ນ",
-  "staffEmailConsent": "ເພີ່ມສະເພາະຄົນທີ່ຍອມຮັບອີເມວຈາກທຸລະກິດຂອງທ່ານ.",
   "staffEmailOnBadge": "ເປີດການເຕືອນທາງອີເມວ",
   "complianceReportTitle": "ລາຍງານການປະຕິບັດຕາມປະຈຳເດືອນທາງອີເມວ",
   "complianceReportSubtitle": "ທຸກວັນທີ 1 ຂອງເດືອນ: ໃຜເອກະສານຍັງໃຊ້ໄດ້, ອັນໃດໃກ້ໝົດອາຍຸ ແລະ ໄຟລ໌ຕາຕະລາງ",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "ມື້ນີ້ທ່ານສົ່ງຄຳຂໍຫຼາຍແລ້ວ. ລອງໃໝ່ມື້ອື່ນ.",
   "requestUpdateNoEmail": "ເພີ່ມທີ່ຢູ່ອີເມວຂອງຄົນນີ້ໃນໜ້າຄອບຄົວກ່ອນ.",
   "dailyDigestSwitchTitle": "ສະຫຼຸບປະຈຳວັນ",
-  "dailyDigestSwitchSubtitle": "ຮັບການແຈ້ງເຕືອນອັນດຽວໃນເວລາເຕືອນຂອງທ່ານ ທີ່ລະບຸທຸກຢ່າງທີ່ຮອດກຳນົດໃນມື້ນັ້ນ.",
   "dailyDigestTurnedOn": "ຕອນນີ້ການເຕືອນຂອງທ່ານມາເປັນສະຫຼຸບລາຍວັນອັນດຽວ.",
   "dailyDigestTurnedOff": "ການເຕືອນແຍກຂອງແຕ່ລະບັນທຶກກັບມາເປີດແລ້ວ.",
   "dailyDigestTitle": "{count, plural, other{{count} ບັນທຶກຕ້ອງການຄວາມສົນໃຈຂອງທ່ານ}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "ເພີ່ມໜັງສືຜ່ານແດນຂອງທ່ານ",
   "visaNeedsYourCountry": "ເພີ່ມໜັງສືຜ່ານແດນຂອງທ່ານເພື່ອກວດວີຊາ.",
   "visaNeedsCountry": "ເພີ່ມໜັງສືຜ່ານແດນຂອງ {name} ເພື່ອກວດວີຊາ.",
-  "visaAutoNote": "ຕັ້ງຈາກກົດລະບຽບວີຊາຂອງພາສປອດຂອງທ່ານ. ແຕະເພື່ອປ່ຽນ.",
   "visaReminderTitle": "ເຖິງເວລາສະໝັກວີຊາຂອງທ່ານ",
   "visaReminderBody": "ມື້ນີ້ແມ່ນມື້ທີ່ແນະນຳໃຫ້ສະໝັກສຳລັບການເດີນທາງ {trip} ຂອງທ່ານ. ກວດກັບສະຖານທູດເພື່ອຮູ້ກົດລະບຽບທີ່ແນ່ນອນ.",
   "visaApplyOfficial": "ສະໝັກຢູ່ເວັບໄຊທາງການ",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "ລະຫັດຜ່ານປັດຈຸບັນ",
   "secNewPassword": "ລະຫັດຜ່ານໃໝ່",
   "secConfirmPassword": "ຢືນຢັນລະຫັດຜ່ານໃໝ່",
-  "secPasswordsDoNotMatch": "ລະຫັດຜ່ານບໍ່ກົງກັນ.",
-  "secPasswordSameAsCurrent": "ເລືອກລະຫັດຜ່ານທີ່ແຕກຕ່າງຈາກລະຫັດຜ່ານປັດຈຸບັນຂອງທ່ານ.",
-  "secPasswordLeaked": "ລະຫັດຜ່ານນີ້ເຄີຍປາກົດໃນການຮົ່ວໄຫຼຂອງຂໍ້ມູນທີ່ຮູ້ຈັກ. ເລືອກລະຫັດຜ່ານອື່ນ.",
   "secPasswordChanged": "ລະຫັດຜ່ານຂອງທ່ານຖືກປ່ຽນແລ້ວ.",
   "secStrengthHint": "ໃຊ້ 12 ຕົວອັກສອນ ຫຼື ຫຼາຍກວ່າ ໂດຍປະສົມຕົວອັກສອນ, ຕົວເລກ ແລະ ສັນຍາລັກ.",
   "secStrengthLabel": "ຄວາມແຂງແຮງຂອງລະຫັດຜ່ານ: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "ລຶບແຊັດແລ້ວ",
   "assistantHistoryEmpty": "ຍັງບໍ່ມີແຊັດທີ່ບັນທຶກໄວ້. ແຊັດຂອງທ່ານກັບ ຖາມ Ivy ຈະສະແດງຢູ່ບ່ອນນີ້.",
   "assistantHistoryLoadError": "ພວກເຮົາບໍ່ສາມາດໂຫຼດແຊັດຂອງທ່ານໄດ້. ກວດເບິ່ງການເຊື່ອມຕໍ່ຂອງທ່ານແລ້ວລອງໃໝ່.",
-  "assistantHistoryNote": "ແຊັດຖືກບັນທຶກໄວ້ໃນບັນຊີຂອງທ່ານ ເພື່ອໃຫ້ທ່ານກັບມາເບິ່ງໄດ້. ແຊັດຈະຖືກລຶບອັດຕະໂນມັດຫຼັງຈາກ 90 ວັນ.",
   "assistantHistoryTitle": "ປະຫວັດແຊັດ",
   "assistantIntroAll": "ຖາມຂ້ອຍກ່ຽວກັບບັນທຶກ, ການເດີນທາງ ແລະ ວິທີທີ່ Vaultara ເຮັດວຽກ. ຂ້ອຍຍັງສາມາດກຽມບັນທຶກໃໝ່ ແລະ ການປ່ຽນແປງ ໃຫ້ທ່ານກວດເບິ່ງ ແລະ ຢືນຢັນໄດ້ອີກດ້ວຍ.",
   "assistantOpen": "ເປີດ",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "ຍົກເລີກ",
   "offlineBanner": "ອອບລາຍ. ການປ່ຽນແປງຈະຊິງຄ໌ເມື່ອທ່ານເຊື່ອມຕໍ່ອີກຄັ້ງ.",
   "reminderHelpTitle": "ການເຕືອນບໍ່ມາຮອດບໍ?",
-  "reminderHelpSubtitle": "ແກ້ການຕັ້ງຄ່າແບັດເຕີຣີທີ່ຂັດຂວາງການເຕືອນ",
   "reminderHelpBody": "ໂທລະສັບບາງລຸ້ນຢຸດແອັບໃນພື້ນຫຼັງເພື່ອປະຫຍັດແບັດເຕີຣີ ເຊິ່ງອາດເຮັດໃຫ້ການເຕືອນຊ້າ ຫຼື ຖືກບລັອກ. ອະນຸຍາດໃຫ້ Vaultara ເຮັດວຽກໂດຍບໍ່ມີຂໍ້ຈຳກັດແບັດເຕີຣີ ແລະ ກວດໃຫ້ແນ່ໃຈວ່າເປີດການແຈ້ງເຕືອນໃນການຕັ້ງຄ່າແອັບແລ້ວ.",
   "reminderHelpOpenBattery": "ເປີດການຕັ້ງຄ່າແບັດເຕີຣີ",
   "reminderHelpOpenApp": "ເປີດການຕັ້ງຄ່າແອັບ",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "ເພື່ອໃຫ້ຮູ້ວ່າຕ້ອງລະງັບ ແລະ ປ່ຽນຫຍັງຖ້າເສຍ",
   "keptInWallet": "ກະເປົາເງິນ",
   "keptInBag": "ກະເປົາ",
-  "keptInPhoneCase": "ເຄສໂທລະສັບ",
   "keptInTravelPouch": "ກະເປົາເດີນທາງນ້ອຍ",
   "keptInCar": "ລົດ",
   "keptInHome": "ຢູ່ເຮືອນ",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "ແພັກເກດແບບເສຍເງິນ",
   "tutorialsInYourPlan": "ຢູ່ໃນແຜນຂອງທ່ານ",
-  "tutorialIncludedIn": "ມີໃນ {plan}",
-  "tutorialsPaidNote": "ທ່ານເບິ່ງສິ່ງນີ້ໄດ້ທຸກແພັກເກດ. ຕົວຄຸນສົມບັດຕ້ອງໃຊ້ແພັກເກດແບບເສຍເງິນ.",
   "tutorialsBack": "ກັບຄືນ",
-  "tutorialsTryIt": "ລອງດຽວນີ້",
   "tutorialHintText": "ມາໃໝ່ບໍ? ເບິ່ງການນຳທ່ຽວສັ້ນໆ",
   "tutorialHintPlay": "ສະແດງໃຫ້ເບິ່ງ",
   "tourChapter": "ບົດທີ {number} ຈາກ {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "ລັອກທັງແອັບ",
   "tourPhotos4Body": "ໃນການຕັ້ງຄ່າຄວາມປອດໄພ, ເປີດລັອກແອັບ ແລະ ເຊື່ອງເນື້ອຫາເມື່ອສະຫຼັບແອັບ.",
   "tourShare1Title": "ແບ່ງປັນລາຍການດຽວ",
-  "tourShare1Body": "ເປີດລາຍການ ແລ້ວແບ່ງປັນລິ້ງທີ່ສະແດງສະເພາະລາຍການນັ້ນ, ບໍ່ມີຫຍັງອື່ນ.",
   "tourShare1BodyMenu": "ໃນບັນທຶກໃດກໍໄດ້, ແຕະ ⋮ ແລ້ວເລືອກ {action}. ລິ້ງຈະສະແດງແຕ່ບັນທຶກນັ້ນເທົ່ານັ້ນ, ບໍ່ມີອັນອື່ນ.",
   "tourShare2Title": "ຊຸດເອກະສານ",
   "tourShare2Body": "ລວມລາຍການທີ່ທ່ານເລືອກພ້ອມຮູບໄວ້ໃນ PDF ດຽວສຳລັບເຈົ້າຂອງເຮືອນ, ທະນາຄານ ຫຼື ຫ້ອງການ.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "ເບີໂທສັດຕະວະແພດ",
   "petDocuments": "ເອກະສານ",
   "petStillToAdd": "ຍັງຕ້ອງເພີ່ມ",
-  "petsNeedsAttention": "ຕ້ອງໄດ້ເອົາໃຈໃສ່",
   "petsComingUp": "ກຳລັງຈະມາ",
   "petBadgeVaccines": "ວັກຊີນ",
   "petBadgeChip": "ຊິບ",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "ເອກະສານສັດລ້ຽງ, ໄມໂຄຣຊິບ ແລະ ກົດລະບຽບການເດີນທາງ",
   "tourPetsListBody": "ສັດລ້ຽງແຕ່ລະໂຕມີໂປຣໄຟລ໌ຂອງຕົນເອງ, ມີໄມໂຄຣຊິບ, ສັດຕະວະແພດ ແລະ ເອກະສານໃນບ່ອນດຽວ. ສັດລ້ຽງບໍ່ນັບເປັນສະມາຊິກຂອງທ່ານ.",
   "tourPetsDocsBody": "ວັກຊີນ, ໃບອະນຸຍາດ ແລະ ປະກັນໄພເປັນຂອງສັດລ້ຽງ, ສະນັ້ນການແຈ້ງເຕືອນບອກວ່າເປັນຂອງໃຜ. ປ້າຍສະແດງສິ່ງທີ່ບັນທຶກໄວ້.",
-  "tourPetsTravelBody": "ເລືອກປະເທດເພື່ອເບິ່ງວ່າສັດລ້ຽງຂອງທ່ານຕ້ອງການຫຍັງເພື່ອເດີນທາງໄປທີ່ນັ້ນ ແລະ ໃຊ້ເວລາດົນປານໃດ.",
   "petTypeLabel": "ປະເພດສັດລ້ຽງ",
   "petTypeHint": "ເລີ່ມພິມ ເຊັ່ນ ກະຕ່າຍ ຫຼື ນົກແກ້ວ",
   "petTypeFerret": "ເຟີເຣັດ",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "ການກວດສຸຂະພາບກັບສັດຕະວະແພດ",
   "subcategoryPetTreatments": "ຢາກຳຈັດເຫັບ, ໝັດ ແລະ ພະຍາດ",
   "tourBusinessHistoryBody": "ເບິ່ງວ່າໃຜເພີ່ມ, ປ່ຽນ ຫຼື ລຶບບັນທຶກທີ່ແບ່ງປັນ ແລະ ສົ່ງອອກເປັນ PDF ສຳລັບການກວດສອບ.",
-  "tourPetsTravelPlanBody": "ກວດເບິ່ງວ່າສັດລ້ຽງຕ້ອງການຫຍັງສຳລັບປະເທດໃດກໍໄດ້ ແລ້ວເລືອກວັນທີເດີນທາງສຳລັບການນັບຖອຍຫຼັງທີ່ທ່ານເພີ່ມໃສ່ການແຈ້ງເຕືອນໄດ້.",
   "tripEntryTitle": "ລາຍລະອຽດການເຂົ້າປະເທດ",
   "petNameHint": "ປ້ອນຊື່ສັດລ້ຽງ",
   "petTypeFieldHint": "ປ້ອນປະເພດສັດລ້ຽງ",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "ການໝົດອາຍຸຕໍ່ໄປ",
   "calendarViewMonth": "ເດືອນ",
   "calendarViewList": "ລາຍຊື່",
-  "calendarLegendExpiry": "ໝົດອາຍຸ",
   "calendarLegendReminder": "ການເຕືອນ",
   "calendarMonthSummary": "{count, plural, =1{{month}: ໝົດອາຍຸ {count}} other{{month}: ໝົດອາຍຸ {count}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "ການແຈ້ງເຕືອນກ່ອນບັນທຶກຂອງທ່ານໝົດອາຍຸ",
   "notifTestTitle": "ການແຈ້ງເຕືອນທົດສອບ",
   "notifTestBody": "ການແຈ້ງເຕືອນຈາກ Vaultara ຈະມາແບບນີ້.",
-  "notifTestAction": "ສົ່ງການແຈ້ງເຕືອນທົດສອບ",
-  "notifTestSubtitle": "ກວດສອບວ່າການແຈ້ງເຕືອນມາຮອດໂທລະສັບນີ້",
-  "notifTestSent": "ສົ່ງການທົດສອບແລ້ວ. ຄວນມາຮອດພາຍໃນບໍ່ເທົ່າໃດວິນາທີ.",
   "notifAfterExpiryTitle": "ຫຼັງໝົດອາຍຸ",
   "notifAfterExpirySubtitle": "ການແຈ້ງເຕືອນ 3 ແລະ 14 ມື້ຫຼັງບັນທຶກໝົດອາຍຸ ຖ້າຍັງບໍ່ໄດ້ຕໍ່",
-  "notifWeeklyTitle": "ສະຫຼຸບວັນຈັນ",
-  "notifWeeklySubtitle": "ຂໍ້ຄວາມເຊົ້າວັນຈັນເມື່ອມີບາງຢ່າງໝົດອາຍຸໃນອາທິດນັ້ນ",
   "notifPushSection": "ຄອບຄົວ",
   "notifHouseholdTitle": "ບັນທຶກທີ່ແບ່ງປັນ",
   "notifHouseholdSubtitle": "ເມື່ອບັນທຶກທີ່ແບ່ງປັນຖືກເພີ່ມ, ໄດ້ວັນໝົດອາຍຸໃໝ່ ຫຼື ຖືກລຶບ, ຫຼື ໃກ້ໝົດອາຍຸແລະບໍ່ມີໃຜຕໍ່ອາຍຸ",
-  "notifUpdatesTitle": "ການອັບເດດທີ່ທ່ານຂໍ",
-  "notifUpdatesSubtitle": "ເມື່ອມີຄົນສົ່ງລາຍລະອຽດໃໝ່ຂອງບັນທຶກ",
   "notifSecurityNote": "ການແຈ້ງເຕືອນການເຂົ້າສູ່ລະບົບໃໝ່ໃນບັນຊີຂອງທ່ານຈະຖືກສົ່ງສະເໝີ.",
   "notifSecurityNoteBusiness": "ການແຈ້ງເຕືອນກ່ຽວກັບການເຂົ້າລະບົບໃໝ່ ແລະ ການອັບເດດທີ່ທ່ານຂໍ ຈະຖືກສົ່ງສະເໝີ.",
   "batteryWarningText": "ການປະຫຍັດແບັດເຕີຣີກຳລັງຈຳກັດ Vaultara ສະນັ້ນການແຈ້ງເຕືອນອາດບໍ່ມາຮອດ.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "ເປີດໜ້າຈໍລັອກ, ສູນການແຈ້ງເຕືອນ ແລະ ແບນເນີ.",
   "notifIosHelpStep3": "ຖ້າທ່ານໃຊ້ໂຟກັສ, ໃຫ້ເພີ່ມ Vaultara ໃສ່ແອັບທີ່ອະນຸຍາດ.",
   "notifIosHelpStep4": "ເປີດ Vaultara ທຸກໆສອງສາມອາທິດ. iPhone ເກັບການແຈ້ງເຕືອນລ່ວງໜ້າໄດ້ຈຳນວນຈຳກັດ, ແລະ ການເປີດແອັບຈະຕັ້ງເວລາອັນຕໍ່ໄປ.",
-  "homeNextUpEmpty": "ບໍ່ມີຫຍັງຈະໝົດອາຍຸໄວໆນີ້. ທຸກຢ່າງພ້ອມແລ້ວ.",
   "homeDueSoonChip": "{count, plural, other{{count} ລາຍການຮອດກຳນົດໃນ 30 ມື້}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "ພາຍຫຼັງ",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{ໝົດອາຍຸໃນ {days} ມື້ຂ້າງໜ້າ: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} ອີກ}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "ທຸກຢ່າງດີຈົນຮອດ {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "ເບິ່ງທັງໝົດ",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "ການຈອງ",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "ປະເທດ",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "ລາກ່ອນ.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "ເວົ້າ ແມ່ນ ເພື່ອຢືນຢັນ, ຫຼື ບໍ່ ເພື່ອຂ້າມ.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "ສຳເລັດແລ້ວ.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "ປະເທດທີ່ອອກໃຫ້. ໃຊ້ສຳລັບຂັ້ນຕອນຕໍ່ອາຍຸທີ່ຖືກຕ້ອງ.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(ທາງເລືອກ)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "ຜູ້ໃຫ້ບໍລິການ",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "ບໍ່ສາມາດຢືນຢັນວ່າອີເມວນີ້ມາຈາກທ່ານ ສະນັ້ນມັນບໍ່ໄດ້ຖືກອ່ານ.",
   "familyIntroNoPhone": "ຕິດຕາມບັນທຶກຂອງຄົນທີ່ທ່ານເບິ່ງແຍງ. ການເຕືອນຂອງພວກເຂົາຈະສະແດງຊື່ ເພື່ອໃຫ້ທ່ານຮູ້ວ່າເປັນບັນທຶກຂອງໃຜ. ພວກເຂົາບໍ່ຕ້ອງມີໂທລະສັບ ຫຼື ບັນຊີຂອງຕົນເອງ.",
   "householdCreateIntroOwnPhone": "ສຳລັບສະມາຊິກຄອບຄົວທີ່ມີໂທລະສັບຂອງຕົນເອງ. {count, plural, other{ເຊີນບັນຊີ Vaultara ອື່ນໄດ້ເຖິງ {count} ບັນຊີເຂົ້າຄົວເຮືອນຂອງທ່ານ.}} ແຕ່ລະຄົນຈະໄດ້ພຣີເມຍມຜ່ານແພັກເກດຂອງທ່ານ ແລະ ເກັບບັນທຶກສ່ວນຕົວຂອງຕົນເອງໄວ້. ທ່ານເລືອກວ່າບັນທຶກໃດທີ່ທຸກຄົນເຫັນໄດ້",
-  "profileVersion": "ເວີຊັນ {version}",
   "assistantDoneAdded": "ເພີ່ມແລ້ວ",
   "assistantDoneUpdated": "ອັບເດດແລ້ວ",
   "assistantDoneRenewed": "ຕໍ່ອາຍຸແລ້ວ",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "ການປ່ຽນແປງທີ່ຍົກເລີກແລ້ວ: {count}",
   "csvImportDoneRenewed": "ບັນທຶກທີ່ຕໍ່ອາຍຸແລ້ວ: {count}",
   "csvImportErrorOtherFile": "ບໍ່ສາມາດອ່ານໄຟລ໌ປະເພດນັ້ນໄດ້. ໃຊ້ໄຟລ໌ CSV, Excel, OpenDocument ຫຼື Word, ຮູບພາບ ຫຼື PDF.",
-  "csvImportUndoLast": "ຍົກເລີກການນຳເຂົ້າຄັ້ງຫຼ້າສຸດ"
+  "csvImportUndoLast": "ຍົກເລີກການນຳເຂົ້າຄັ້ງຫຼ້າສຸດ",
+  "csvImportFieldIssued": "ວັນທີອອກ",
+  "csvImportFieldFile": "ໄຟລ໌",
+  "csvImportCheckLongAgo": "ປີ {year} ດົນນານມາແລ້ວ. ກວດສອບວັນທີ.",
+  "csvImportCheckFarAhead": "ປີ {year} ຢູ່ໄກໃນອະນາຄົດ. ກວດສອບວັນທີ.",
+  "csvImportCheckBeforeIssue": "ໝົດອາຍຸກ່ອນທີ່ຈະອອກໃນວັນທີ {date}. ກວດສອບທັງສອງວັນທີ.",
+  "csvImportCheckNameTwice": "ຊື່ດຽວກັນຂອງຄົນດຽວກັນຍັງມີຢູ່ໃນ: {lines}",
+  "csvImportFilterNeedsChecking": "ຕ້ອງກວດສອບ",
+  "csvImportNeedsCheckingCount": "ຕ້ອງກວດສອບ: {count}",
+  "csvImportApproveHint": "ເອົາເຄື່ອງໝາຍອອກຈາກການປ່ຽນແປງທີ່ທ່ານບໍ່ຕ້ອງການ. ສະເພາະອັນທີ່ໝາຍໄວ້ເທົ່ານັ້ນທີ່ຈະຕໍ່ອາຍຸລາຍການຂອງມັນ.",
+  "csvImportChangeExpiry": "ໝົດອາຍຸ {before} ກາຍເປັນ {after}",
+  "csvImportChangeExpiryCost": "ໝົດອາຍຸ {before} ກາຍເປັນ {after}, ຄ່າໃຊ້ຈ່າຍ {cost}",
+  "csvImportReasonNotApproved": "ບໍ່ໄດ້ໝາຍ, ສະນັ້ນລາຍການນີ້ຈະຄືເກົ່າ.",
+  "csvImportExportAction": "ສົ່ງອອກລາຍການຂອງຂ້ອຍໃນຮູບແບບນີ້",
+  "csvImportExportHint": "ແກ້ໄຂຕາຕະລາງໃນ Excel ແລ້ວນຳເຂົ້າອີກຄັ້ງ. ເມື່ອເລືອກ “ຕໍ່ອາຍຸອັນເກົ່າ” ແຖວທີ່ມີຊື່ ແລະ ຄົນດຽວກັນຈະອັບເດດລາຍການຂອງມັນ.",
+  "csvImportExportEmpty": "ທ່ານຍັງບໍ່ມີລາຍການທີ່ຈະສົ່ງອອກ.",
+  "csvImportExportFailed": "ບໍ່ສາມາດສ້າງຕາຕະລາງໄດ້. ກະລຸນາລອງໃໝ່.",
+  "csvImportPickScans": "ເລືອກການສະແກນ",
+  "csvImportScansHint": "ຖັນໄຟລ໌ລະບຸຊື່ການສະແກນ ເຊັ່ນ passport.jpg. ເລືອກໄຟລ໌ເຫຼົ່ານັ້ນ ແລ້ວແຕ່ລະອັນຈະຖືກແນບກັບລາຍການຂອງມັນ.",
+  "csvImportScansPicked": "ການສະແກນທີ່ເລືອກ: {count}",
+  "csvImportNoteWillAttach": "ຈະແນບ {file}.",
+  "csvImportNoteFileMissing": "ການສະແກນ {file} ຍັງບໍ່ໄດ້ເລືອກ.",
+  "csvImportDoneScans": "ການສະແກນທີ່ແນບແລ້ວ: {count}"
 }

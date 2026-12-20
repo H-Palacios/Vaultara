@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Naziv kategorije je prekratak",
   "categoryErrorTooLong": "Naziv kategorije je predugačak",
   "categoryErrorSymbols": "Naziv ne može sadržavati samo simbole",
-  "categoryErrorNumbers": "Naziv ne može sadržavati brojeve",
   "upgradeRequired": "Potrebna nadogradnja",
   "viewPremiumBenefits": "Pogledaj Premium pogodnosti",
   "createCategory": "Kreiraj",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Naziv grupe je prekratak",
   "groupErrorTooLong": "Naziv grupe je predugačak",
   "groupErrorSymbols": "Naziv grupe ne može sadržavati simbole",
-  "groupErrorNumbers": "Naziv grupe ne može sadržavati brojeve",
   "createGroup": "Kreiraj",
   "firstNameLabel": "Ime",
   "firstNameHint": "Unesite ime",
@@ -52,7 +50,6 @@
   "errorEmailInvalid": "Unesite valjanu e-mail adresu.",
   "errorEmailInUse": "Ova e-mail adresa je već povezana s Vaultara računom.",
   "passwordLabel": "Lozinka",
-  "errorPasswordLength": "Lozinka mora imati najmanje 8 znakova.",
   "errorGeneric": "Registracija nije uspjela. Pokušajte ponovno.",
   "createAccount": "Kreiraj račun",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "registerPasswordHint": "Unesite lozinku",
   "loginPasswordHint": "Unesite svoju lozinku",
   "emailHint": "Unesite svoju e-mail adresu",
-  "emailNotFound": "Pogrešan email.\nNe postoji Vaultara račun s ovom email adresom",
   "incorrectPassword": "Pogrešna lozinka",
   "signIn": "Prijava",
   "categoryPersonalIdentification": "Osobna identifikacija",
@@ -97,8 +93,6 @@
   "filterAll": "Sve",
   "chipChoicesSearchHint": "Pretraži imena",
   "chipChoicesNoMatch": "Nema nikoga s tim imenom.",
-  "filterPreset": "Zadano",
-  "filterCustom": "Prilagođeno",
   "noCategoriesFound": "Nema pronađenih kategorija",
   "searchGroups": "Pretraži grupe",
   "filterExpiringWithin": "Istječe za {days} dana",
@@ -206,27 +200,14 @@
   "deleteAccountTitle": "Izbriši račun",
   "deleteAccountWarning": "Ova radnja trajno briše vaš račun i sve pohranjene podatke.\nNije moguće poništiti.",
   "deleteAccountConfirm": "Trajno izbriši račun",
-  "supportTitle": "Podrška",
-  "supportSubtitle": "Kontaktirajte nas ako vam je potrebna pomoć ili imate pitanja.",
   "supportEmailSubject": "Vaultara zahtjev za podršku",
   "supportEmailError": "Nije moguće otvoriti aplikaciju za e-poštu.",
   "passwordResetEmailFailed": "Nije moguće poslati e-mail za reset lozinke.",
-  "loggedInPasswordResetBody": "Poslat ćemo poveznicu za reset lozinke na:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Upravljanje računom",
   "changeEmailSubtitle": "Ažurirajte e-mail povezan s vašim računom.",
   "changePasswordTitle": "Promijeni lozinku",
-  "changePasswordSubtitle": "Poslat ćemo vam poveznicu putem e-pošte za sigurnu promjenu lozinke.",
   "deleteAccountSubtitle": "Trajno uklonite svoj Vaultara račun.",
   "biometricAuthReason": "Autentificirajte se za pristup svom Vaultara računu",
-  "verifyEmailTitle": "Potvrdite svoju e-poštu",
   "verifyEmailSending": "Slanje...",
   "navHome": "Početna",
   "navCategories": "Kategorije",
@@ -348,19 +329,15 @@
   "globalSearchHint": "Upišite naziv zapisa, kategoriju ili grupu",
   "globalSearchNoMatches": "Nijedan zapis ne odgovara vašem pretraživanju.",
   "snackNoRecordsToSearch": "Nema zapisa za pretraživanje. Dodajte nekoliko zapisa i Vaultara će ih automatski indeksirati.",
-  "recoveryCentreTitle": "Centar za oporavak",
   "recoveryCentreSubtitle": "Vratite ili trajno izbrišite uklonjene zapise.",
   "plan_premium": "Premium",
   "plan_free": "Besplatno",
-  "profile_app_settings_title": "Postavke aplikacije",
   "profileAppLockTitle": "Zaključavanje aplikacije",
   "profile_biometric_on": "Biometrijsko zaključavanje je uključeno na ovom uređaju.",
   "profile_biometric_off": "Biometrijsko zaključavanje je isključeno.",
   "profile_biometric_enable_reason": "Potvrdite identitet kako biste uključili biometrijsko zaključavanje.",
-  "profile_biometric_disable_reason": "Potvrdite identitet kako biste isključili biometrijsko zaključavanje.",
   "profile_account_management_title": "Upravljanje računom",
   "profile_account_management_subtitle": "Promijenite e-poštu, lozinku ili izbrišite račun.",
-  "profile_premium_active_title": "Premium je aktivan",
   "profileFamilyActiveTitle": "Obiteljski plan je aktivan",
   "profileBusinessActiveTitle": "Poslovni plan je aktivan",
   "profileIndividualActiveTitle": "Pojedinačni plan je aktivan",
@@ -368,7 +345,6 @@
   "profileFamilyActiveSubtitle": "Sve što nudi Pojedinačni, za sve u vašem kućanstvu.",
   "profileBusinessActiveSubtitle": "Sve što nudi Pojedinačni, za vaš tim, sa zapisima zaposlenika i poveznicama za klijente.",
   "profile_premium_upgrade_title": "Nadogradite na Premium",
-  "profile_premium_active_subtitle": "Napredni podsjetnici su otključani.",
   "profile_premium_upgrade_subtitle": "Pitajte Ivy, planovi putovanja, neograničeni zapisi i fotografije.",
   "profile_manage_cancel_hint": "Upravljajte ili otkažite u bilo kojem trenutku na Google Playu.",
   "profile_manage_subscription_button": "Upravljanje pretplatom",
@@ -410,25 +386,18 @@
   "authErrorTooManyRequests": "Previše pokušaja. Pokušajte kasnije.",
   "authErrorSignInFailed": "Prijava nije uspjela. Pokušajte ponovno.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium je omogućen",
-  "snackPremiumRestored": "Premium je vraćen",
   "snackFamilyEnabled": "Obiteljski plan je omogućen",
   "snackBusinessEnabled": "Poslovni plan je omogućen",
   "snackIndividualEnabled": "Pojedinačni plan je omogućen",
   "snackFamilyRestored": "Obiteljski plan je vraćen",
   "snackBusinessRestored": "Poslovni plan je vraćen",
   "snackIndividualRestored": "Pojedinačni plan je vraćen",
-  "passwordNeedLower": "Mora sadržavati malo slovo",
-  "passwordNeedUpper": "Mora sadržavati veliko slovo",
-  "passwordNeedNumber": "Mora sadržavati broj",
-  "passwordNeedSymbol": "Mora sadržavati simbol",
   "confirmIdentityTitle": "Potvrdite identitet",
   "confirm": "Potvrdi",
   "profile_sign_out_title": "Odjava",
   "profile_sign_out_confirm_title": "Odjaviti se?",
   "profile_sign_out_confirm_body": "Morat ćete se ponovno prijaviti kako biste pristupili računu.",
   "profile_sign_out_action": "Odjava",
-  "todayInsightsAudioHint": "Dodirnite za slušanje današnjih uvida",
   "category2Label": "Kategorija",
   "enable2BiometricsBody": "Koristite prepoznavanje otiska prsta za zaštitu Vaultara računa.",
   "snackNotificationsDisabled": "Obavijesti su onemogućene. Uključite ih za primanje podsjetnika.",
@@ -464,7 +433,6 @@
   "tutorialsFullTourTitle": "Krenite na cijelu turu",
   "tutorialsFullTourSubtitle": "Prođite kroz Vaultaru od početka do kraja",
   "tutorialsFullTourButton": "Pokreni Cijelu Turu",
-  "tutorialsIndividualHeader": "Pojedinačni Vodiči",
   "tutorialsAddRecordTitle": "Dodavanje Zapisa",
   "tutorialsAddRecordSubtitle": "Spremite zapis sa svim njegovim detaljima",
   "tutorialsInsightsSubtitle": "Pogledajte kako Vaultara ističe nadolazeće rizike i obrasce",
@@ -507,30 +475,23 @@
   "tutorialRemindersOwnDatesPremium": "Možete dodirnuti Odaberite vlastite datume za promjenu podsjetnika ili dodavanje novog.",
   "smartInsightExpiresTodayHeading": "Istječe danas",
   "smartInsightSilentRiskHeading": "Zahtijeva vašu pažnju",
-  "smartInsightClusterHeading": "Nekoliko u istoj kategoriji",
   "smartInsightQuietPeriodHeading": "Slijedi mirno razdoblje",
   "smartInsightAllCaughtUpHeading": "Sve je pokriveno",
-  "smartInsightNearlyAllCoveredHeading": "Gotovo sve je pokriveno",
   "smartInsightActionSetReminder": "Postavi podsjetnik",
   "smartInsightNoRecordsHeading": "Dodajte svoj prvi zapis",
   "smartInsightNoRecordsBody": "Počnite pratiti svoje zapise i Vaultara će ovdje prikazati pametne uvide.",
   "smartInsightExpiresTodaySingleBody": "{name} istječe danas. Ako ste ga već obnovili, ažurirajte datum ovdje.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} istječu danas.} =1{{names} i još {extra} zapis istječu danas.} other{{names} i još {extra} zapisa istječu danas.}}",
   "smartInsightSilentRiskBody": "{days, plural, other{{name} istječe {date} i nema podsjetnik. Postavite ga kako ga ne biste propustili.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} istječe {dateA}, a {b} {dateB}, otprilike u isto vrijeme. Lako je zaboraviti jedan kada su dva zapisa tako blizu.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} i {c} istječu do {lastDate}, otprilike u isto vrijeme. Lako je zaboraviti jedan kada ih je nekoliko tako blizu.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} i još {extra} zapis istječu do {lastDate}, otprilike u isto vrijeme. Lako je zaboraviti jedan kada ih je nekoliko tako blizu.} other{{a}, {b} i još {extra} zapisa istječu do {lastDate}, otprilike u isto vrijeme. Lako je zaboraviti jedan kada ih je nekoliko tako blizu.}}",
   "smartInsightQuietPeriodBody": "{days, plural, other{Ništa ne istječe u narednih {days} dana. Vaš sljedeći rok je {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{Vaš {count} zapis u kategoriji {category} istječe {date}. Lako ga je previdjeti.} other{Vaših {count} zapisa u kategoriji {category} istječe do {date}. Lako je zaboraviti jedan kada su ovako grupirani.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} predstojeći istek pokriven je podsjetnikom. Ništa drugo ne zahtijeva vašu pažnju.} other{{count} predstojećih isteka pokriveno je podsjetnicima. Ništa drugo ne zahtijeva vašu pažnju.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Sve je ažurno. Trenutačno ništa ne zahtijeva vašu pažnju.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Trenutačno ništa nije hitno, ali {count} predstojeći zapis još nema podsjetnik.} other{Trenutačno ništa nije hitno, ali {count} predstojećih zapisa još nema podsjetnik.}}",
   "smartInsightCloseExpiriesHeading": "Istječu otprilike u isto vrijeme",
   "plansHeadline": "Pređite na potpuni Vaultara paket",
-  "plansSubhead": "Neograničen broj zapisa, vlastite grupe i podsjetnici podešeni točno onako kako želite.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ili {business}. Neograničeni zapisi, vlastite grupe i podsjetnici prilagođeni vama.",
   "planFreeName": "Besplatno",
-  "planFreePeriod": "zauvijek",
   "planCurrentFooter": "Koristite ovaj plan",
   "planFeatureRecordsLimit": "{count} zapisa",
   "@planFeatureRecordsLimit": {
@@ -548,9 +509,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Unaprijed postavljene grupe za organizaciju zapisa",
-  "planFeatureSmartInsights": "Pametni uvidi koji ističu ono što prvo zahtijeva pažnju",
-  "planFeatureCalendar": "Vizualni kalendar za svaki datum isteka",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Prilagođene grupe",
   "planFeatureOwnReminderDates": "Odaberite vlastite datume podsjetnika",
@@ -564,28 +522,6 @@
   },
   "planFeatureBatchScan": "Skenirajte do 10 dokumenata odjednom",
   "planFeatureAutoReminders": "Automatski podsjetnici",
-  "planTrialThenMonthly": "Besplatno {days} dana, zatim {price}/mjesečno. Otkažite bilo kada.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Besplatno {days} dana, zatim {price}/godišnje. Otkažite bilo kada.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -594,14 +530,6 @@
     }
   },
   "plansRestore": "Obnovi kupnju",
-  "plansNoChargeToday": "Bez plaćanja danas. Primit ćete podsjetnik prije isteka probnog perioda od {days} dana.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Mjesečno",
   "planBillingYearly": "Godišnje",
   "planYearlySavePercent": "Uštedite {percent}% u usporedbi s mjesečnim plaćanjem",
@@ -645,7 +573,6 @@
   "themeModeSystem": "Zadano sustavom",
   "themeModeLight": "Svijetla",
   "themeModeDark": "Tamna",
-  "profileAccountSectionTitle": "Račun",
   "profileHelpSectionTitle": "Pomoć",
   "usePassword": "Koristi lozinku",
   "tourBannerTitle": "Novi ste ovdje? Pogledajte kako Vaultara radi",
@@ -673,7 +600,6 @@
   "renewAction": "Obnovi",
   "renewSheetTitle": "Označi kao obnovljeno",
   "renewSheetNewExpiry": "Novi datum isteka",
-  "renewSheetSuggestion": "Prijedlog na temelju uobičajenog trajanja ove vrste. Dodirnite datum da biste ga promijenili.",
   "renewSheetConfirm": "Spremi obnovu",
   "renewHistoryTitle": "Povijest obnova",
   "renewHistoryEntry": "Od {previous} do {next}",
@@ -715,7 +641,6 @@
   "familyNameRequired": "Unesite ime",
   "familyLimitNote": "{count, plural, one{Najviše {count} osoba} few{Najviše {count} osobe} other{Najviše {count} osoba}}",
   "familyUpsellTitle": "Pratite dokumente svoje obitelji",
-  "familyBenefitPremium": "Sve što nudi Premium",
   "familyBenefitPeople": "{count, plural, one{Dodajte do {count} osobe} few{Dodajte do {count} osobe} other{Dodajte do {count} osoba}}",
   "familyBenefitOwnRecords": "Svaka osoba ima svoje zapise i podsjetnike",
   "familyBenefitRenewer": "Odaberite tko obnavlja svaki dijeljeni zapis i podsjetite ga jednim dodirom",
@@ -893,11 +818,8 @@
   "scanFoundExpiryOn": "Datum isteka: {date}",
   "scanFoundGroup": "Ispunili smo grupu. Dodajte datum isteka prije spremanja.",
   "scanFoundCategory": "Ispunili smo kategoriju. Odaberite grupu i dodajte datum isteka.",
-  "scanFoundNumberOnly": "Broj smo dodali u vaše bilješke. Ostalo ispunite u nastavku.",
   "scanFoundNothing": "Nismo uspjeli pročitati podatke s ove fotografije. Ispunite ih u nastavku.",
-  "scanFoundNumberAdded": "Broj smo dodali i u vaše bilješke.",
   "scanBannerDismiss": "Odbaci",
-  "scanNotesNumber": "Broj: {number}",
   "scanFailed": "Nismo uspjeli otvoriti kameru ili fotografiju. Provjerite pristup kameri i pokušajte ponovno.",
   "shareLinkCreating": "Izrađujemo sigurnu poveznicu...",
   "shareLinkError": "Nismo uspjeli izraditi poveznicu. Pokušajte ponovno.",
@@ -905,7 +827,6 @@
   "shareLinkMessage": "Evo podataka iz mog zapisa {name}: {url}\nPoveznica vrijedi do {time}.",
   "exportNoRecords": "Još nemate zapisa za izvoz.",
   "exportHolderLine": "Pripada: {name}",
-  "exportSectionTitle": "Izvoz",
   "exportPdfTitle": "Izvezi kao PDF",
   "exportPdfSubtitle": "Popis svih vaših zapisa za ispis",
   "exportCalendarTitle": "Dodaj u kalendar",
@@ -923,9 +844,7 @@
   "travelTitle": "Provjera putovanja",
   "travelDeparture": "Polazak",
   "travelReturn": "Povratak",
-  "travelTripLength": "{days, plural, one{Putovanje od {days} dana} few{Putovanje od {days} dana} other{Putovanje od {days} dana}}",
   "travelDriving": "Vozit ću",
-  "travelNeedsVisa": "Treba mi viza",
   "travelWho": "Tko putuje?",
   "travelMe": "Ja",
   "travelResultsTitle": "Vaši zapisi za ovo putovanje",
@@ -945,7 +864,6 @@
   "travelOtherExpires": "Istječe dok ste odsutni",
   "travelDetailValidUntil": "{name} vrijedi do {date}.",
   "travelDetailPassportBuffer": "{name} istječe {date}. Mnoge države traže da nakon povratka preostane {months, plural, one{{months} mjesec} few{{months} mjeseca} other{{months} mjeseci}} valjanosti.",
-  "travelDetailExpiresBeforeLeaving": "{name} istječe {date}, prije polaska.",
   "travelDetailExpiresDuringTrip": "{name} istječe {date}, {days, plural, =0{na dan polaska} one{{days} dan nakon polaska} few{{days} dana nakon polaska} other{{days} dana nakon polaska}}.",
   "travelDetailNoPassport": "Dodajte putovnicu kako bi je Vaultara mogla provjeriti.",
   "travelDetailNoVisa": "Dodajte vizu kako bi je Vaultara mogla provjeriti.",
@@ -964,8 +882,6 @@
   "travelEditTrip": "Uredi putovanje",
   "travelPlanTrip": "Planiraj putovanje",
   "travelTripName": "Odredište",
-  "travelTripNameHint": "Na primjer Italija ili Beč",
-  "travelErrorTripName": "Unesite odredište",
   "travelErrorTravellers": "Odaberite barem jednu osobu",
   "travelDateChoose": "Odaberi datum",
   "travelErrorDates": "Odaberite datum polaska i datum povratka",
@@ -1024,7 +940,6 @@
   "travelItemVaccination": "Potvrda o cijepljenju, ako je zemlja traži",
   "travelItemBank": "Obavijestite banku da putujete",
   "travelItemEmergency": "Zapisani kontakti za hitne slučajeve",
-  "travelItemChargers": "Punjači i adapter za utičnicu",
   "travelShareSummary": "Podijeli PDF",
   "travelAddToCalendar": "Dodaj u kalendar",
   "travelDeleteTrip": "Izbriši putovanje",
@@ -1040,7 +955,6 @@
   "recordLockReason": "Otključajte ovaj zapis",
   "recordLockNoDeviceLock": "Najprije postavite zaključavanje zaslona na telefonu.",
   "repeatLabel": "Ponavljanje",
-  "repeatHelper": "Za pretplate. Vaultara sama pomiče datum unaprijed kad prođe.",
   "repeatNever": "Ne ponavlja se",
   "repeatEveryMonths": "{months, plural, one{Svaki {months} mjesec} few{Svaka {months} mjeseca} other{Svakih {months} mjeseci}}",
   "repeatEveryMonth": "Svaki mjesec",
@@ -1096,19 +1010,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} tjedan} few{{weeks} tjedna} other{{weeks} tjedana}}",
   "leadMonths": "{months, plural, one{{months} mjesec} few{{months} mjeseca} other{{months} mjeseci}}",
   "walletTileTitle": "U mom novčaniku",
-  "walletTileSubtitle": "Ako izgubite novčanik, Vaultara prikazuje što treba zamijeniti",
   "startRenewingBy": "Počnite obnovu do {date}",
   "startRenewingNow": "Vrijeme je za početak obnove",
   "lostWalletTitle": "Izgubljeno ili ukradeno",
   "lostWalletSubtitle": "Pogledajte što je bilo u njemu i što treba zamijeniti",
-  "lostWalletFirstSteps": "Prvo učinite ovo",
-  "lostWalletStepCards": "Nazovite banku i blokirajte sve bankovne kartice koje su bile u novčaniku.",
-  "lostWalletStepReport": "Prijavite gubitak na policiji i sačuvajte broj predmeta. Mnogi uredi traže ga kada zamjenjujete dokument.",
-  "lostWalletStepReplace": "Prođite kroz popis ispod i označite svaku stavku kad zatražite novu.",
   "lostWalletEmptyTitle": "Još ništa nije označeno",
-  "lostWalletEmptyBody": "Otvorite zapis, dodirnite Više pojedinosti i uključite U mom novčaniku. Učinite to za osobnu iskaznicu, vozačku dozvolu i sve kartice koje nosite, da vam popis bude spreman ako ikad zatreba.",
-  "lostWalletProgress": "{done} od {total} zamijenjeno",
-  "lostWalletStartOver": "Počni ispočetka",
   "lostWalletHowToReplace": "Kako zamijeniti",
   "lifeEventsTitle": "Životni događaji",
   "lifeEventsSubtitle": "Selidba, novo ime, beba ili novi auto? Dobijte plan što ažurirati",
@@ -1123,7 +1029,6 @@
   "lifeEventJobBody": "Vratite, otkažite ili prenesite ove stavke kad se posao promijeni.",
   "lifeEventCountry": "Selim u drugu zemlju",
   "lifeEventCountryBody": "Provjerite svaku prije odlaska i ponovno nakon dolaska.",
-  "lifeEventNone": "Ovo ne utječe ni na jedan od vaših spremljenih zapisa.",
   "lifeEventCount": "{count, plural, one{{count} vaš zapis} few{{count} vaša zapisa} other{{count} vaših zapisa}}",
   "proofPackTitle": "Paket dokumenata",
   "proofPackSubtitle": "Stavite odabrane zapise i njihove fotografije u jedan PDF",
@@ -1165,7 +1070,6 @@
   "smartInsightRenewedHeading": "Dobro obavljeno",
   "smartInsightRenewedBody": "Nedavno ste obnovili zapis {name} i trenutačno ništa ne traži vašu pažnju. Sljedeći je {next}, {date}.",
   "smartInsightRenewedNoNextBody": "Nedavno ste obnovili zapis {name} i trenutačno ništa ne traži vašu pažnju.",
-  "smartInsightMoreHeading": "Još za provjeriti",
   "smartInsightMoreCount": "{count, plural, =1{Još 1 prikazat će se kad riješite ove} other{Još {count} prikazat će se kad riješite ove}}",
   "planTabIndividual": "Pojedinačni",
   "planTabBusiness": "Poslovni",
@@ -1178,11 +1082,7 @@
   "planSwitchToMonthly": "Prijeđi na mjesečno plaćanje",
   "planTrialDays": "{count, plural, one{{count} dan} few{{count} dana} other{{count} dana}}",
   "planTrialMonths": "{count, plural, one{{count} mjesec} few{{count} mjeseca} other{{count} mjeseci}}",
-  "planTrialCta": "Isprobaj {length} besplatno",
-  "planTrialThen": "Besplatno {length}, zatim {price}{period}. Otkažite bilo kada.",
-  "planTrialNoCharge": "Sada nema plaćanja. Podsjetit ćemo vas prije završetka besplatnog probnog razdoblja.",
   "planBilledLine": "{price}{period}. Otkažite bilo kada.",
-  "businessBenefitFamily": "Sve iz obiteljskog plana",
   "businessBenefitStaffVehicles": "Zapisi o zaposlenicima i vozilima na jednom mjestu",
   "businessBenefitBulk": "Tražite ažuriranja od zaposlenika odjednom i saznajte kada dokument istekne",
   "businessBenefitRoles": "Postavite obavezne dokumente po ulozi i vidite što kome nedostaje",
@@ -1244,43 +1144,32 @@
   "travelRuleThreeMonths": "Putovnica vrijedi 3 mjeseca nakon povratka",
   "travelRuleThreeMonthsSchengen": "Putovnica vrijedi 3 mjeseca nakon izlaska iz Schengen prostora",
   "travelRuleWholeTrip": "Putovnica vrijedi cijelo putovanje",
-  "travelRuleAuto": "Automatski, prema odredištu",
   "travelRuleReasonNoDestination": "Odredište nije odabrano, pa Vaultara koristi 6 mjeseci, što prihvaća većina zemalja.",
   "travelRuleReasonFrom": "Na temelju: {places}.",
   "travelRuleReasonChosen": "Sami ste odabrali ovo pravilo za ovo putovanje.",
   "travelRuleEmbassy": "Prije putovanja provjerite pravila veleposlanstva.",
-  "travelRuleChange": "Promijeni pravilo",
   "travelItemLicence": "Vozačka dozvola spakirana",
   "travelItemRoute": "Pravila ulaska provjerena za svaku zemlju na vašoj ruti",
   "travelItemGroupCopies": "Preslike svih putovnica na jednom zajedničkom mjestu",
-  "travelItemLongTrip": "Računi, pošta i biljke sređeni dok ste odsutni",
   "tutorialsTravelTitle": "Provjera putovanja",
   "tutorialsTravelSubtitle": "Provjerite dokumente prije putovanja",
   "tutorialsSmartToolsTitle": "Korištenje pametnih alata",
   "tutorialsSmartToolsSubtitle": "Izgubljeno ili ukradeno, životni događaji, paketi dokumenata i dijeljene poveznice",
   "tutorialsFamilyTitle": "Obitelj i osobe",
   "tutorialsFamilySubtitle": "Dodajte osobe i odaberite čiji je zapis",
-  "tutorialsPlansTitle": "Odabir plana",
-  "tutorialsPlansSubtitle": "Usporedite planove i opcije naplate",
   "tutorialsCompletedLabel": "Dovršeno",
-  "tutorialAddRecordMoreDetails": "Više pojedinosti sadrži dodatke: bilješke, ponavljanje, vrijeme obnove, čiji je zapis, zaključavanje, novčanik i fotografije. Otvorite ga samo kad vam zatreba.",
-  "tutorialAddRecordProtect": "Zaključajte zapis da se prije prikaza traži otisak prsta ili zaključavanje zaslona. Kartice označite kao U mom novčaniku i dodajte fotografije dokumenta.",
   "tutorialTravelReadiness": "Spremnost za putovanje provjerava putovnice i vozačke dozvole spremljene u Vaultari, za vas i osobe o kojima se brinete.",
   "tutorialTravelLocked": "S Premiumom možete planirati putovanja i vidjeti koje dokumente svaki putnik mora obnoviti prije polaska.",
   "tutorialTravelTripCard": "Svako putovanje prikazuje kada polazite i sve što treba riješiti prije polaska. Možete dodirnuti putovanje da ga otvorite.",
   "tutorialTravelPlanTrip": "Možete dodirnuti Planiraj putovanje da dodate kamo idete, kada i tko putuje.",
   "tutorialTravelTripDocuments": "Unutar putovanja Vaultara provjerava zapise svakog putnika prema datumima putovanja i prikazuje što treba obnoviti.",
   "tutorialTravelTripChecklist": "Vodite popis za putovanje i označavajte stavke dok se pripremate.",
-  "tutorialSmartLostWallet": "Izgubili ste novčanik? Pogledajte svaki zapis koji ste označili kao U mom novčaniku, da znate što otkazati i zamijeniti.",
-  "tutorialSmartLifeEvents": "Selite se, mijenjate ime ili kupujete auto? Životni događaji prikazuju koje zapise treba ažurirati.",
   "tutorialSmartProofPack": "Paket dokumenata stavlja zapise koje odaberete, s njihovim fotografijama, u jedan PDF koji možete podijeliti.",
   "tutorialSmartSharedLinks": "Podijeljene poveznice prikazuju svaku poveznicu koju ste podijelili. Zaustavite poveznicu bilo kada i više se neće otvarati.",
   "tutorialFamilyMe": "Ovo ste vi. Svaki zapis koji ne pripada nekom drugom ostaje kod vas.",
   "tutorialFamilyAddPerson": "Možete dodirnuti Dodaj osobu da dodate nekoga o kome brinete, poput partnera, djeteta ili roditelja.",
   "tutorialFamilyAddPersonLocked": "S obiteljskim ili poslovnim planom možete dodati osobe o kojima brinete i čuvati i njihove zapise ovdje.",
   "tutorialFamilyRecordPerson": "Kad dodajete ili uređujete zapis, otvorite Više pojedinosti i odaberite čiji je zapis. Njihovo se ime zatim prikazuje na zapisu i njegovim podsjetnicima.",
-  "tutorialPlansTabs": "Prebacujte se između pojedinačnog, obiteljskog i poslovnog plana da vidite što svaki uključuje.",
-  "tutorialPlansBilling": "Odaberite plaćate li mjesečno ili godišnje. Godišnje plaćanje obično je jeftinije.",
   "calendarLinkTitle": "Poveznica kalendara",
   "calendarLinkTileSubtitle": "Neka vaši datumi isteka u kalendaru uvijek budu ažurni",
   "calendarLinkIntro": "Pretplatite se jednom u Google Calendar, Apple Calendar ili Outlook i vaši datumi isteka ostat će ažurni sami od sebe.",
@@ -1316,7 +1205,6 @@
   "monthlySummaryContents": "Navodi što ističe ovaj i sljedeći mjesec, sve što je već isteklo i troškove obnove za sljedeća 3 mjeseca. Bilješke se nikada ne uključuju.",
   "monthlySummarySendSample": "Pošalji mi probni sažetak sada",
   "monthlySummarySampleTo": "Šaljemo ga na {email}",
-  "monthlySummarySending": "Šaljemo vaš probni sažetak",
   "monthlySummarySampleSent": "Probni sažetak poslan na {email}",
   "monthlySummarySampleLimit": "Možete poslati 3 probna sažetka dnevno. Pokušajte ponovo sutra.",
   "monthlySummarySampleError": "Nismo mogli poslati probni sažetak. Pokušajte ponovo.",
@@ -1544,10 +1432,6 @@
   "householdSharedTooltip": "Podijeljeno s vašim kućanstvom",
   "householdMoveFailed": "Nismo mogli promijeniti tko može vidjeti ovaj zapis. Pokušajte ponovo.",
   "householdUnsharedToCreator": "Ovaj zapis vraćen je osobi koja ga je dodala.",
-  "householdPlanBanner": "Imate Premium putem svog kućanstva. Ne trebate vlastitu pretplatu.",
-  "householdPlanIncluded": "Uključeno u vaše kućanstvo",
-  "householdPremiumTitle": "Premium putem vašeg kućanstva",
-  "householdPremiumSubtitle": "Plan vašeg kućanstva vas pokriva. Napustite kućanstvo i Premium završava.",
   "householdProfileTileSubtitle": "Vaše kućanstvo i osobe o kojima se brinete",
   "profilePhotoTitle": "Profilna fotografija",
   "profilePhotoChange": "Promijeni profilnu fotografiju",
@@ -1640,7 +1524,6 @@
   "householdIncludedBusinessNoName": "Uključeno u plan Poslovni vašeg kućanstva",
   "assistantTitle": "Pitajte Ivy",
   "assistantTileSubtitle": "Pitajte o zapisima, putovanjima i postavkama običnim riječima",
-  "assistantIntro": "Pitajte me o svojim zapisima i obnovama. Mogu i pripremiti nove zapise da ih provjerite.",
   "assistantHint": "Pitajte o zapisima, putovanjima ili aplikaciji",
   "assistantSuggestionMonth": "Što istječe ovaj mjesec?",
   "assistantSuggestionPassport": "Kada istječe moja putovnica?",
@@ -1661,14 +1544,9 @@
   "assistantEmptyReply": "Odgovor nije pronađen. Pokušajte pitati na drugi način.",
   "assistantDraftReady": "Evo pojedinosti. Dodirnite Potvrdi da ih spremite.",
   "assistantNewChat": "Novi razgovor",
-  "assistantPrivacyNote": "Odgovori koriste umjetnu inteligenciju. Vaše pitanje i samo podaci o zapisima potrebni za odgovor šalju se našem pružatelju umjetne inteligencije. Bilješke zaključanih zapisa nikada se ne šalju. Ništa se ne sprema dok ne potvrdite.",
   "assistantActionAddTitle": "Novi zapis",
-  "assistantActionUpdateTitle": "Novi datum isteka",
   "assistantActionDismiss": "Odbaci",
   "assistantActionNoDate": "Još nema datuma isteka",
-  "assistantActionExpires": "Istječe {date}",
-  "assistantActionChange": "Od {from} do {to}",
-  "assistantActionFor": "Za: {person}",
   "assistantActionOpened": "Otvoreno za pregled",
   "assistantActionOpenAgain": "Otvori ponovo",
   "assistantLockedRecord": "Zaključan zapis",
@@ -1688,7 +1566,6 @@
   "staffEmailHint": "Na primjer, thabo@example.com",
   "staffEmailRemindersTitle": "Šalji ovoj osobi podsjetnike e-poštom",
   "staffEmailRemindersSubtitle": "30, 14, 7 i 1 dan prije te na dan isteka",
-  "staffEmailConsent": "Dodajte samo osobe koje su pristale primati e-poštu vaše tvrtke.",
   "staffEmailOnBadge": "E-poštni podsjetnici uključeni",
   "complianceReportTitle": "Mjesečno izvješće o usklađenosti e-poštom",
   "complianceReportSubtitle": "Prvog u mjesecu: tko je ažuran, što uskoro istječe i datoteka s tablicom",
@@ -1740,7 +1617,6 @@
   "requestUpdateLimit": "Danas ste poslali mnogo zahtjeva. Pokušajte ponovo sutra.",
   "requestUpdateNoEmail": "Prvo dodajte e-adresu ove osobe na zaslonu Obitelj.",
   "dailyDigestSwitchTitle": "Dnevni sažetak",
-  "dailyDigestSwitchSubtitle": "Primajte jednu obavijest u vrijeme podsjetnika sa svime što istječe tog dana.",
   "dailyDigestTurnedOn": "Vaši podsjetnici sada stižu kao jedan dnevni sažetak.",
   "dailyDigestTurnedOff": "Zasebni podsjetnici za svaki zapis ponovo su uključeni.",
   "dailyDigestTitle": "{count, plural, one{{count} zapis traži vašu pozornost} few{{count} zapisa traže vašu pozornost} other{{count} zapisa traži vašu pozornost}}",
@@ -1816,7 +1692,6 @@
   "visaAddYourPassportCountry": "Dodajte svoju putovnicu",
   "visaNeedsYourCountry": "Dodajte svoju putovnicu za provjeru viza.",
   "visaNeedsCountry": "Dodajte putovnicu osobe {name} za provjeru viza.",
-  "visaAutoNote": "Postavljeno prema pravilima o vizama za vaše putovnice. Dodirnite za promjenu.",
   "visaReminderTitle": "Vrijeme je da zatražite vize",
   "visaReminderBody": "Danas je predloženi dan za podnošenje zahtjeva za vaše putovanje {trip}. Provjerite točna pravila u veleposlanstvu.",
   "visaApplyOfficial": "Podnesite zahtjev na službenoj stranici",
@@ -1881,9 +1756,6 @@
   "secCurrentPassword": "Trenutačna lozinka",
   "secNewPassword": "Nova lozinka",
   "secConfirmPassword": "Potvrdite novu lozinku",
-  "secPasswordsDoNotMatch": "Lozinke se ne podudaraju.",
-  "secPasswordSameAsCurrent": "Odaberite lozinku koja se razlikuje od trenutačne.",
-  "secPasswordLeaked": "Ova se lozinka pojavila u poznatom curenju podataka. Odaberite drugu.",
   "secPasswordChanged": "Vaša lozinka je promijenjena.",
   "secStrengthHint": "Upotrijebite 12 ili više znakova s kombinacijom slova, brojeva i simbola.",
   "secStrengthLabel": "Jačina lozinke: {level}",
@@ -2000,7 +1872,6 @@
   "assistantHistoryDeleted": "Razgovor je izbrisan",
   "assistantHistoryEmpty": "Još nema spremljenih razgovora. Ovdje će se prikazati vaši razgovori s Pitajte Ivy.",
   "assistantHistoryLoadError": "Nismo mogli učitati vaše razgovore. Provjerite vezu i pokušajte ponovo.",
-  "assistantHistoryNote": "Razgovori se spremaju na vaš račun kako biste im se mogli vratiti. Automatski se brišu nakon 90 dana.",
   "assistantHistoryTitle": "Povijest razgovora",
   "assistantIntroAll": "Pitajte me o svojim zapisima, putovanjima i tome kako Vaultara radi. Mogu vam pripremiti i nove zapise i promjene koje zatim provjerite i potvrdite.",
   "assistantOpen": "Otvori",
@@ -2112,7 +1983,6 @@
   "discardChangesDiscard": "Odbaci",
   "offlineBanner": "Niste na mreži. Promjene će se sinkronizirati kad se ponovno povežete.",
   "reminderHelpTitle": "Podsjetnici ne stižu?",
-  "reminderHelpSubtitle": "Popravite postavke baterije koje blokiraju podsjetnike",
   "reminderHelpBody": "Neki telefoni zaustavljaju aplikacije u pozadini radi uštede baterije, što može odgoditi ili blokirati podsjetnike. Dopustite aplikaciji Vaultara rad bez ograničenja baterije i provjerite jesu li obavijesti uključene u postavkama aplikacije.",
   "reminderHelpOpenBattery": "Otvori postavke baterije",
   "reminderHelpOpenApp": "Otvori postavke aplikacije",
@@ -2437,7 +2307,6 @@
   "keptInSubtitle": "Da znate što blokirati i zamijeniti ako se izgubi",
   "keptInWallet": "Novčanik",
   "keptInBag": "Torba",
-  "keptInPhoneCase": "Futrola za mobitel",
   "keptInTravelPouch": "Putna torbica",
   "keptInCar": "Auto",
   "keptInHome": "Kod kuće",
@@ -2649,12 +2518,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Plaćeni paketi",
   "tutorialsInYourPlan": "U vašem planu",
-  "tutorialIncludedIn": "Uključeno u {plan}",
-  "tutorialsPaidNote": "Ovo možete pogledati s bilo kojim paketom. Za samu značajku potreban je plaćeni paket.",
   "tutorialsBack": "Natrag",
-  "tutorialsTryIt": "Isprobaj sada",
   "tutorialHintText": "Novi ste? Pogledajte kratki obilazak",
   "tutorialHintPlay": "Pokaži mi",
   "tourChapter": "Poglavlje {number} od {total}",
@@ -2734,7 +2599,6 @@
   "tourPhotos4Title": "Zaključajte cijelu aplikaciju",
   "tourPhotos4Body": "U sigurnosnim postavkama uključite zaključavanje aplikacije i sakrijte sadržaj pri prebacivanju.",
   "tourShare1Title": "Podijelite jedan zapis",
-  "tourShare1Body": "Otvorite zapis i podijelite poveznicu koja prikazuje samo taj zapis, ništa drugo.",
   "tourShare1BodyMenu": "Na bilo kojem zapisu dodirnite ⋮ i odaberite {action}. Poveznica prikazuje samo taj zapis, ništa drugo.",
   "tourShare2Title": "Paket dokumenata",
   "tourShare2Body": "Odabrane zapise s fotografijama spojite u jedan PDF za najmodavca, banku ili ured.",
@@ -2811,7 +2675,6 @@
   "petVetPhone": "Telefon veterinara",
   "petDocuments": "Dokumenti",
   "petStillToAdd": "Još za dodati",
-  "petsNeedsAttention": "Treba pažnju",
   "petsComingUp": "Uskoro",
   "petBadgeVaccines": "Cjepiva",
   "petBadgeChip": "Čip",
@@ -2851,7 +2714,6 @@
   "tutorialsSubPets": "Dokumenti ljubimaca, mikročip i pravila putovanja",
   "tourPetsListBody": "Svaki ljubimac ima svoj profil, s mikročipom, veterinarom i dokumentima na jednom mjestu. Ljubimci se ne broje u vaše članove.",
   "tourPetsDocsBody": "Cjepiva, dozvola i osiguranje pripadaju ljubimcu, pa podsjetnici kažu čiji su. Oznake pokazuju što je spremljeno.",
-  "tourPetsTravelBody": "Odaberite zemlju da vidite što vašem ljubimcu treba za putovanje onamo i koliko to traje.",
   "petTypeLabel": "Vrsta ljubimca",
   "petTypeHint": "Počnite tipkati, npr. Zec ili Papiga",
   "petTypeFerret": "Tvor",
@@ -2974,7 +2836,6 @@
   "subcategoryPetCheckups": "Veterinarski pregledi",
   "subcategoryPetTreatments": "Tretmani protiv buha, krpelja i glista",
   "tourBusinessHistoryBody": "Pogledajte tko je dodao, promijenio ili izbrisao dijeljene zapise i izvezite to u PDF za reviziju.",
-  "tourPetsTravelPlanBody": "Provjerite što ljubimcu treba za bilo koju zemlju, a zatim odaberite datum putovanja za odbrojavanje koje možete dodati u podsjetnike.",
   "tripEntryTitle": "Podaci o ulasku",
   "petNameHint": "Unesite ime ljubimca",
   "petTypeFieldHint": "Unesite vrstu ljubimca",
@@ -3225,7 +3086,6 @@
   "calendarNextExpiry": "Sljedeći istek",
   "calendarViewMonth": "Mjesec",
   "calendarViewList": "Popis",
-  "calendarLegendExpiry": "Istječe",
   "calendarLegendReminder": "Podsjetnik",
   "calendarMonthSummary": "{count, plural, =1{{month}: istječe {count}} other{{month}: istječe {count}}}",
   "@calendarMonthSummary": {
@@ -3488,18 +3348,11 @@
   "notifChannelDescription": "Podsjetnici prije nego što vaši zapisi isteknu",
   "notifTestTitle": "Probna obavijest",
   "notifTestBody": "Ovako stižu podsjetnici iz Vaultare.",
-  "notifTestAction": "Pošalji probnu obavijest",
-  "notifTestSubtitle": "Provjerite stižu li podsjetnici na ovaj telefon",
-  "notifTestSent": "Proba poslana. Trebala bi stići za nekoliko sekundi.",
   "notifAfterExpiryTitle": "Nakon isteka",
   "notifAfterExpirySubtitle": "Podsjetnici 3 i 14 dana nakon isteka zapisa, ako nije obnovljen",
-  "notifWeeklyTitle": "Ponedjeljkom sažetak",
-  "notifWeeklySubtitle": "Poruka u ponedjeljak ujutro kada nešto istječe tog tjedna",
   "notifPushSection": "Kućanstvo",
   "notifHouseholdTitle": "Podijeljeni zapisi",
   "notifHouseholdSubtitle": "Kad se zajednički zapis doda, dobije novi datum isteka ili se izbriše, ili uskoro istječe, a nitko ga nije obnovio",
-  "notifUpdatesTitle": "Ažuriranja koja ste tražili",
-  "notifUpdatesSubtitle": "Kada netko pošalje nove podatke zapisa",
   "notifSecurityNote": "Upozorenja o novim prijavama na vaš račun uvijek se šalju.",
   "notifSecurityNoteBusiness": "Upozorenja o novim prijavama i ažuriranjima koja ste tražili uvijek se šalju.",
   "batteryWarningText": "Ušteda baterije ograničava Vaultaru, pa podsjetnici možda neće stići.",
@@ -3511,7 +3364,6 @@
   "notifIosHelpStep2": "Uključite Zaključan zaslon, Centar obavijesti i Natpise.",
   "notifIosHelpStep3": "Ako koristite fokus, dodajte Vaultaru među dopuštene aplikacije.",
   "notifIosHelpStep4": "Otvorite Vaultaru svakih nekoliko tjedana. iPhone čuva samo ograničen broj budućih podsjetnika, a otvaranje aplikacije planira sljedeće.",
-  "homeNextUpEmpty": "Ništa uskoro ne istječe. Sve je spremno.",
   "homeDueSoonChip": "{count, plural, one{{count} istječe u 30 dana} few{{count} istječu u 30 dana} other{{count} istječe u 30 dana}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3682,36 +3534,6 @@
   "legendLater": "Kasnije",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Istječe u sljedećih {days} dana: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} još}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Sve je u redu do {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Prikaži sve",
   "@comingUpSeeAll": {
@@ -3984,10 +3806,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Rezervacija",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Država",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4077,10 +3895,6 @@
   "talkBye": "Doviđenja.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Recite da za potvrdu ili ne za preskakanje.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Gotovo.",
   "@talkDone": {
@@ -4266,10 +4080,6 @@
   "detailsIssuedByHelper": "Država koja ga je izdala. Koristi se za ispravne korake obnove.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(neobavezno)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Pružatelj",
   "@detailsProvider": {
@@ -4645,7 +4455,6 @@
   "forwardUnverified": "Nije moguće potvrditi da je ova e-pošta od vas, pa nije pročitana.",
   "familyIntroNoPhone": "Pratite zapise osoba o kojima brinete. Njihovi podsjetnici prikazuju njihovo ime pa znate čiji je zapis. Ne trebaju vlastiti mobitel ni račun.",
   "householdCreateIntroOwnPhone": "Za članove obitelji s vlastitim mobitelom. {count, plural, one{Pozovite još {count} račun za Vaultara u svoje kućanstvo.} few{Pozovite do {count} druga računa za Vaultara u svoje kućanstvo.} other{Pozovite do {count} drugih računa za Vaultara u svoje kućanstvo.}} Svatko dobiva Premium putem vašeg plana i zadržava vlastite privatne zapise. Vi birate koje zapise svi mogu vidjeti.",
-  "profileVersion": "Verzija {version}",
   "assistantDoneAdded": "Dodano",
   "assistantDoneUpdated": "Ažurirano",
   "assistantDoneRenewed": "Obnovljeno",
@@ -4776,5 +4585,27 @@
   "csvImportUndone": "Poništene promjene: {count}",
   "csvImportDoneRenewed": "Obnovljeni zapisi: {count}",
   "csvImportErrorOtherFile": "Ova vrsta datoteke ne može se pročitati. Koristite CSV, Excel, OpenDocument ili Word datoteku, fotografiju ili PDF.",
-  "csvImportUndoLast": "Poništi zadnji uvoz"
+  "csvImportUndoLast": "Poništi zadnji uvoz",
+  "csvImportFieldIssued": "Datum izdavanja",
+  "csvImportFieldFile": "Datoteka",
+  "csvImportCheckLongAgo": "Godina {year} je davno prošla. Provjerite datum.",
+  "csvImportCheckFarAhead": "Godina {year} je daleko u budućnosti. Provjerite datum.",
+  "csvImportCheckBeforeIssue": "Istječe prije nego što je izdano {date}. Provjerite oba datuma.",
+  "csvImportCheckNameTwice": "Isto ime za istu osobu nalazi se i u: {lines}",
+  "csvImportFilterNeedsChecking": "Treba provjeriti",
+  "csvImportNeedsCheckingCount": "Treba provjeriti: {count}",
+  "csvImportApproveHint": "Uklonite oznaku s promjena koje ne želite. Samo označene obnavljaju svoj zapis.",
+  "csvImportChangeExpiry": "Istek {before} postaje {after}",
+  "csvImportChangeExpiryCost": "Istek {before} postaje {after}, trošak {cost}",
+  "csvImportReasonNotApproved": "Nije označeno, pa ovaj zapis ostaje kakav jest.",
+  "csvImportExportAction": "Izvezi moje zapise u ovom rasporedu",
+  "csvImportExportHint": "Uredite tablicu u Excelu i ponovno je uvezite. Uz odabrano “Obnovi stari” retci s istim imenom i osobom ažuriraju svoje zapise.",
+  "csvImportExportEmpty": "Još nemate zapisa za izvoz.",
+  "csvImportExportFailed": "Tablica se nije mogla napraviti. Pokušajte ponovno.",
+  "csvImportPickScans": "Odaberite skenove",
+  "csvImportScansHint": "Stupac Datoteka navodi skenove poput passport.jpg. Odaberite te datoteke i svaka se prilaže svom zapisu.",
+  "csvImportScansPicked": "Odabrano skenova: {count}",
+  "csvImportNoteWillAttach": "Priložit će {file}.",
+  "csvImportNoteFileMissing": "Sken {file} nije odabran.",
+  "csvImportDoneScans": "Priloženo skenova: {count}"
 }

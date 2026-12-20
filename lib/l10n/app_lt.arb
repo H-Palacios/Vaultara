@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Kategorija per trumpa",
   "categoryErrorTooLong": "Kategorija per ilga",
   "categoryErrorSymbols": "Kategorija negali būti tik simboliai",
-  "categoryErrorNumbers": "Kategorija negali turėti skaičių",
   "upgradeRequired": "Reikalingas atnaujinimas",
   "viewPremiumBenefits": "Peržiūrėti Premium privalumus",
   "createCategory": "Sukurti",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Grupė per trumpa",
   "groupErrorTooLong": "Grupė per ilga",
   "groupErrorSymbols": "Grupė negali turėti simbolių",
-  "groupErrorNumbers": "Grupė negali turėti skaičių",
   "createGroup": "Sukurti",
   "firstNameLabel": "Vardas",
   "firstNameHint": "Įveskite vardą",
@@ -53,7 +51,6 @@
   "errorLastName": "Pavardė yra privaloma",
   "errorEmailInvalid": "Įveskite galiojantį el. pašto adresą",
   "errorEmailInUse": "Šis el. pašto adresas jau\nsusietas su Vaultara paskyra",
-  "errorPasswordLength": "Slaptažodis turi būti bent aštuonių simbolių ilgio",
   "errorGeneric": "Registracija nepavyko. Bandykite dar kartą",
   "createAccount": "Sukurti paskyrą",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Prisijungti",
   "emailRequired": "El. pašto adresas yra privalomas",
   "passwordRequired": "Slaptažodis yra privalomas",
-  "emailNotFound": "Neteisingas el. paštas. Nėra\nVaultara paskyros su šiuo el. paštu",
   "incorrectPassword": "Neteisingas slaptažodis",
   "emailHint": "Įveskite el. paštą",
   "passwordLabel": "Slaptažodis",
@@ -97,8 +93,6 @@
   "filterAll": "Visi",
   "chipChoicesSearchHint": "Ieškoti vardų",
   "chipChoicesNoMatch": "Niekas neatitinka šio vardo.",
-  "filterPreset": "Iš anksto nustatytos",
-  "filterCustom": "Individualios",
   "noCategoriesFound": "Kategorijų nerasta",
   "searchGroups": "Ieškoti grupių",
   "filterExpiringWithin": "Baigia galioti per {days} d.",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Ištrinti paskyrą",
   "deleteAccountWarning": "Šis veiksmas negrįžtamai ištrins jūsų paskyrą ir visus duomenis.\nJo negalima atšaukti.",
   "deleteAccountConfirm": "Ištrinti paskyrą visam laikui",
-  "supportTitle": "Pagalba",
-  "supportSubtitle": "Susisiekite su mumis, jei reikia pagalbos.",
   "supportEmailSubject": "Vaultara pagalbos užklausa",
   "supportEmailError": "Nepavyko atidaryti el. pašto programos.",
   "passwordResetEmailFailed": "Nepavyko išsiųsti slaptažodžio atkūrimo laiško.",
-  "loggedInPasswordResetBody": "Slaptažodžio atkūrimo nuoroda bus išsiųsta į:\n{email}",
   "accountManagementTitle": "Paskyros valdymas",
   "changeEmailSubtitle": "Atnaujinkite su paskyra susietą el. paštą.",
   "changePasswordTitle": "Keisti slaptažodį",
-  "changePasswordSubtitle": "Išsiųsime jums nuorodą saugiam pakeitimui.",
   "deleteAccountSubtitle": "Negrįžtamai pašalinti Vaultara paskyrą.",
   "biometricAuthReason": "Patvirtinkite tapatybę, kad pasiektumėte Vaultara paskyrą.",
-  "verifyEmailTitle": "Patvirtinkite el. paštą",
   "verifyEmailSending": "Siunčiama...",
   "navHome": "Pradžia",
   "navCategories": "Kategorijos",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Informuoja apie slaptažodžio atkūrimo laiško siuntimą",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Įveskite įrašo pavadinimą, kategoriją arba grupę",
   "globalSearchNoMatches": "Nėra įrašų, atitinkančių jūsų paiešką.",
   "snackNoRecordsToSearch": "Nėra įrašų paieškai. Pridėkite kelis įrašus ir Vaultara juos automatiškai indeksuos.",
-  "recoveryCentreTitle": "Atkūrimo centras",
   "recoveryCentreSubtitle": "Atkurkite arba visam laikui ištrinkite pašalintus įrašus.",
   "plan_premium": "Premium",
   "plan_free": "Nemokamas",
-  "profile_app_settings_title": "Programėlės nustatymai",
   "profileAppLockTitle": "Programos užraktas",
   "profile_biometric_on": "Biometrinis užraktas įjungtas šiame įrenginyje.",
   "profile_biometric_off": "Biometrinis užraktas išjungtas.",
   "profile_biometric_enable_reason": "Patvirtinkite tapatybę, kad įjungtumėte biometrinį užraktą.",
-  "profile_biometric_disable_reason": "Patvirtinkite tapatybę, kad išjungtumėte biometrinį užraktą.",
   "profile_account_management_title": "Paskyros valdymas",
-  "profile_premium_active_title": "Premium aktyvus",
   "profileFamilyActiveTitle": "Šeimos planas aktyvus",
   "profileBusinessActiveTitle": "Verslo planas aktyvus",
   "profileIndividualActiveTitle": "Asmeninis planas aktyvus",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Viskas, kas yra Asmeninis, visiems jūsų namų ūkio nariams.",
   "profileBusinessActiveSubtitle": "Viskas, kas yra Asmeninis, jūsų komandai, su darbuotojų įrašais ir nuorodomis klientams.",
   "profile_premium_upgrade_title": "Atnaujinti į Premium",
-  "profile_premium_active_subtitle": "Išplėstiniai priminimai atrakinti.",
   "profile_premium_upgrade_subtitle": "Klauskite Ivy, kelionių planai, neriboti įrašai ir nuotraukos.",
   "profile_manage_cancel_hint": "Valdykite arba atšaukite bet kada per Google Play.",
   "profile_manage_subscription_button": "Tvarkyti prenumeratą",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Per daug bandymų. Bandykite vėliau.",
   "authErrorSignInFailed": "Prisijungti nepavyko. Bandykite dar kartą.",
   "ok": "Gerai",
-  "snackPremiumEnabled": "Premium įjungtas",
-  "snackPremiumRestored": "Premium atkurtas",
   "snackFamilyEnabled": "Šeimos planas įjungtas",
   "snackBusinessEnabled": "Verslo planas įjungtas",
   "snackIndividualEnabled": "Asmeninis planas įjungtas",
   "snackFamilyRestored": "Šeimos planas atkurtas",
   "snackBusinessRestored": "Verslo planas atkurtas",
   "snackIndividualRestored": "Asmeninis planas atkurtas",
-  "passwordNeedLower": "Turi būti mažoji raidė",
-  "passwordNeedUpper": "Turi būti didžioji raidė",
-  "passwordNeedNumber": "Turi būti skaičius",
-  "passwordNeedSymbol": "Turi būti simbolis",
   "profile_account_management_subtitle": "Keiskite el. paštą, slaptažodį arba ištrinkite paskyrą.",
   "confirmIdentityTitle": "Patvirtinti tapatybę",
   "confirm": "Patvirtinti",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Atsijungti?",
   "profile_sign_out_confirm_body": "Norėdami pasiekti paskyrą, turėsite vėl prisijungti.",
   "profile_sign_out_action": "Atsijungti",
-  "todayInsightsAudioHint": "Mėgstate garsą? Naudokite garsiakalbio piktogramą.",
   "category2Label": "Kategorija",
   "enable2BiometricsBody": "Naudokite piršto atspaudo atpažinimą, kad apsaugotumėte savo Vaultara paskyrą.",
   "snackNotificationsDisabled": "Pranešimai išjungti. Įjunkite juos, kad gautumėte priminimus.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Atlikti Visą Kelionę",
   "tutorialsFullTourSubtitle": "Susipažinkite su Vaultara nuo pradžios iki pabaigos",
   "tutorialsFullTourButton": "Paleisti Visą Kelionę",
-  "tutorialsIndividualHeader": "Atskiros Pamokos",
   "tutorialsAddRecordTitle": "Įrašų Pridėjimas",
   "tutorialsAddRecordSubtitle": "Išsaugokite įrašą su visomis jo detalėmis",
   "tutorialsInsightsSubtitle": "Pažiūrėkite, kaip Vaultara išryškina artėjančias rizikas ir modelius",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Galite bakstelėti Pasirinkite savo datas, kad pakeistumėte priminimą arba pridėtumėte naują.",
   "smartInsightExpiresTodayHeading": "Baigiasi Šiandien",
   "smartInsightSilentRiskHeading": "Reikalauja Jūsų Dėmesio",
-  "smartInsightClusterHeading": "Keletas Toje Pačioje Kategorijoje",
   "smartInsightQuietPeriodHeading": "Ateityje Ramus Laikotarpis",
   "smartInsightAllCaughtUpHeading": "Viskas Yra Apsaugota",
-  "smartInsightNearlyAllCoveredHeading": "Beveik Viskas Yra Apsaugota",
   "smartInsightActionSetReminder": "Nustatyti Priminimą",
   "smartInsightNoRecordsHeading": "Pridėkite Savo Pirmąjį Įrašą",
   "smartInsightNoRecordsBody": "Pradėkite sekti savo įrašus, ir „Vaultara“ čia parodys išmaniąsias įžvalgas.",
   "smartInsightExpiresTodaySingleBody": "{name} galiojimas baigiasi šiandien. Jei jį jau atnaujinote, pakeiskite datą čia.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} baigiasi šiandien.} =1{{names} ir dar {extra} baigiasi šiandien.} other{{names} ir dar {extra} baigiasi šiandien.}}",
   "smartInsightSilentRiskBody": "{days, plural, other{{name} baigiasi {date} ir neturi priminimo. Nustatykite jį, kad nepraleistumėte.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} baigiasi {dateA}, o {b} – {dateB}, maždaug tuo pačiu metu. Lengva vieną pamiršti, kai du įrašai yra taip arti vienas kito.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} ir {c} visi baigiasi iki {lastDate}, maždaug tuo pačiu metu. Lengva vieną pamiršti, kai keletas įrašų yra taip arti vienas kito.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} ir dar {extra} įrašas baigiasi iki {lastDate}, maždaug tuo pačiu metu. Lengva vieną pamiršti, kai keletas įrašų yra taip arti vienas kito.} other{{a}, {b} ir dar {extra} įrašai baigiasi iki {lastDate}, maždaug tuo pačiu metu. Lengva vieną pamiršti, kai keletas įrašų yra taip arti vienas kito.}}",
   "smartInsightQuietPeriodBody": "{days, plural, one{Per ateinančią {days} dieną niekas nesibaigia. Kitas jūsų terminas yra {date}.} few{Per ateinančias {days} dienas niekas nesibaigia. Kitas jūsų terminas yra {date}.} other{Per ateinančias {days} dienų niekas nesibaigia. Kitas jūsų terminas yra {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} iš jūsų įrašų kategorijoje {category} baigiasi {date}. Jį lengva nepastebėti.} other{{count} iš jūsų įrašų kategorijoje {category} baigiasi iki {date}. Lengva vieną pamiršti, kai jie sugrupuoti taip.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} būsimas terminas yra apsaugotas priminimu. Daugiau niekas nereikalauja jūsų dėmesio.} other{{count} būsimi terminai yra apsaugoti priminimais. Daugiau niekas nereikalauja jūsų dėmesio.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Viskas atnaujinta. Šiuo metu niekas nereikalauja jūsų dėmesio.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Šiuo metu nieko skubaus nėra, tačiau {count} būsimas įrašas dar neturi priminimo.} other{Šiuo metu nieko skubaus nėra, tačiau {count} būsimi įrašai dar neturi priminimų.}}",
   "smartInsightCloseExpiriesHeading": "Baigiasi Maždaug Tuo Pačiu Metu",
   "plansHeadline": "Gaukite visą Vaultara funkcionalumą",
-  "plansSubhead": "Neriboti įrašai, jūsų asmeninės grupės ir priminimai, suderinti tiksliai taip, kaip norite.",
   "plansSubheadTiers": "{premium}: {individual}, {family} arba {business}. Neriboti įrašai, jūsų pačių grupės ir priminimai taip, kaip norite.",
   "planFreeName": "Nemokamas",
-  "planFreePeriod": "visada",
   "planCurrentFooter": "Naudojatės šiuo planu",
   "planFeatureRecordsLimit": "{count} įrašų",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Iš anksto nustatytos grupės įrašams tvarkyti",
-  "planFeatureSmartInsights": "Išmaniosios įžvalgos, kurios pirmiausia pažymi tai, kam reikia dėmesio",
-  "planFeatureCalendar": "Vizualus kiekvienos galiojimo pabaigos datos kalendorius",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Pasirinktinės grupės",
   "planFeatureOwnReminderDates": "Pasirinkite savo priminimų datas",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Nuskaitykite iki 10 dokumentų vienu metu",
   "planFeatureAutoReminders": "Automatiniai priminimai",
-  "planTrialThenMonthly": "Nemokamai {days} d., vėliau {price}/mėn. Atšaukite bet kada.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Nemokamai {days} d., vėliau {price}/metams. Atšaukite bet kada.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Atkurti pirkinį",
-  "plansNoChargeToday": "Dabar mokėti nereikia. Jums bus priminta prieš pasibaigiant jūsų {days} d. bandomajam laikotarpiui.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Kas mėnesį",
   "planBillingYearly": "Kas metus",
   "planYearlySavePercent": "Sutaupykite {percent}%, palyginti su mokėjimu kas mėnesį",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Sistemos numatytoji",
   "themeModeLight": "Šviesi",
   "themeModeDark": "Tamsi",
-  "profileAccountSectionTitle": "Paskyra",
   "profileHelpSectionTitle": "Pagalba",
   "usePassword": "Naudoti slaptažodį",
   "tourBannerTitle": "Esate čia naujokas? Sužinokite, kaip veikia „Vaultara“",
@@ -686,7 +613,6 @@
   "renewAction": "Atnaujinti",
   "renewSheetTitle": "Pažymėti kaip atnaujintą",
   "renewSheetNewExpiry": "Nauja galiojimo data",
-  "renewSheetSuggestion": "Pasiūlyta pagal tai, kiek paprastai galioja šio tipo įrašas. Bakstelėkite datą, kad ją pakeistumėte.",
   "renewSheetConfirm": "Išsaugoti atnaujinimą",
   "renewHistoryTitle": "Atnaujinimų istorija",
   "renewHistoryEntry": "{previous} – {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Įveskite vardą",
   "familyLimitNote": "{count, plural, one{Iki {count} asmens} few{Iki {count} asmenų} many{Iki {count} asmens} other{Iki {count} asmenų}}",
   "familyUpsellTitle": "Sekite visos šeimos dokumentus",
-  "familyBenefitPremium": "Viskas, kas yra Premium",
   "familyBenefitPeople": "{count, plural, one{Pridėkite iki {count} asmens} few{Pridėkite iki {count} asmenų} many{Pridėkite iki {count} asmens} other{Pridėkite iki {count} asmenų}}",
   "familyBenefitOwnRecords": "Kiekvienas asmuo turi savo įrašus ir priminimus",
   "familyBenefitRenewer": "Pasirinkite, kas atnaujina kiekvieną bendrą įrašą, ir priminkite vienu palietimu",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Galiojimo data: {date}",
   "scanFoundGroup": "Užpildėme grupę. Prieš išsaugodami pridėkite galiojimo datą.",
   "scanFoundCategory": "Užpildėme kategoriją. Pasirinkite grupę ir pridėkite galiojimo datą.",
-  "scanFoundNumberOnly": "Numerį pridėjome į pastabas. Kitus laukus užpildykite žemiau.",
   "scanFoundNothing": "Iš šios nuotraukos nepavyko nuskaityti duomenų. Užpildykite juos žemiau.",
-  "scanFoundNumberAdded": "Numerį taip pat pridėjome į pastabas.",
   "scanBannerDismiss": "Uždaryti",
-  "scanNotesNumber": "Numeris: {number}",
   "scanFailed": "Nepavyko atidaryti kameros ar nuotraukos. Patikrinkite prieigą prie kameros ir bandykite dar kartą.",
   "shareLinkCreating": "Kuriama saugi nuoroda...",
   "shareLinkError": "Nepavyko sukurti nuorodos. Bandykite dar kartą.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Štai mano „{name}“ duomenys: {url}\nNuoroda veikia iki {time}.",
   "exportNoRecords": "Kol kas neturite įrašų, kuriuos galėtumėte eksportuoti.",
   "exportHolderLine": "Priklauso: {name}",
-  "exportSectionTitle": "Eksportas",
   "exportPdfTitle": "Eksportuoti kaip PDF",
   "exportPdfSubtitle": "Visų jūsų įrašų sąrašas spausdinimui",
   "exportCalendarTitle": "Pridėti į kalendorių",
@@ -936,9 +857,7 @@
   "travelTitle": "Kelionės patikra",
   "travelDeparture": "Išvykimas",
   "travelReturn": "Grįžimas",
-  "travelTripLength": "{days, plural, one{{days} dienos kelionė} few{{days} dienų kelionė} many{{days} dienos kelionė} other{{days} dienų kelionė}}",
   "travelDriving": "Vairuosiu",
-  "travelNeedsVisa": "Man reikia vizos",
   "travelWho": "Kas keliauja?",
   "travelMe": "Aš",
   "travelResultsTitle": "Jūsų įrašai šiai kelionei",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Galiojimas baigiasi jums išvykus",
   "travelDetailValidUntil": "{name} galioja iki {date}.",
   "travelDetailPassportBuffer": "{name} galiojimas baigiasi {date}. Daug šalių reikalauja, kad grįžus liktų dar {months, plural, one{{months} mėnuo} few{{months} mėnesiai} many{{months} mėnesio} other{{months} mėnesių}} galiojimo.",
-  "travelDetailExpiresBeforeLeaving": "{name} galiojimas baigiasi {date}, dar prieš išvykimą.",
   "travelDetailExpiresDuringTrip": "{name} galiojimas baigiasi {date}, {days, plural, =0{išvykimo dieną} one{praėjus {days} dienai nuo išvykimo} few{praėjus {days} dienoms nuo išvykimo} many{praėjus {days} dienos nuo išvykimo} other{praėjus {days} dienų nuo išvykimo}}.",
   "travelDetailNoPassport": "Pridėkite pasą, kad Vaultara galėtų jį patikrinti.",
   "travelDetailNoVisa": "Pridėkite vizą, kad Vaultara galėtų ją patikrinti.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Redaguoti kelionę",
   "travelPlanTrip": "Planuoti kelionę",
   "travelTripName": "Kelionės tikslas",
-  "travelTripNameHint": "Pavyzdžiui, Ispanija arba Roma",
-  "travelErrorTripName": "Įveskite kelionės tikslą",
   "travelErrorTravellers": "Pasirinkite bent vieną asmenį",
   "travelDateChoose": "Pasirinkite datą",
   "travelErrorDates": "Pasirinkite išvykimo ir grįžimo datas",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Skiepijimo pažymėjimas, jei šalis jo reikalauja",
   "travelItemBank": "Praneškite bankui, kad keliaujate",
   "travelItemEmergency": "Užsirašyti pagalbos kontaktai",
-  "travelItemChargers": "Įkrovikliai ir kištukų adapteris",
   "travelShareSummary": "Bendrinti PDF",
   "travelAddToCalendar": "Pridėti į kalendorių",
   "travelDeleteTrip": "Ištrinti kelionę",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Atrakinti šį įrašą",
   "recordLockNoDeviceLock": "Pirmiausia telefone nustatykite ekrano užraktą.",
   "repeatLabel": "Kartojimas",
-  "repeatHelper": "Prenumeratoms. Kai data praeina, Vaultara pati ją perkelia į priekį.",
   "repeatNever": "Nesikartoja",
   "repeatEveryMonths": "{months, plural, one{Kas {months} mėnesį} few{Kas {months} mėnesius} many{Kas {months} mėnesio} other{Kas {months} mėnesių}}",
   "repeatEveryMonth": "Kas mėnesį",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} savaitė} few{{weeks} savaitės} many{{weeks} savaitės} other{{weeks} savaičių}}",
   "leadMonths": "{months, plural, one{{months} mėnuo} few{{months} mėnesiai} many{{months} mėnesio} other{{months} mėnesių}}",
   "walletTileTitle": "Mano piniginėje",
-  "walletTileSubtitle": "Jei pamestumėte piniginę, Vaultara parodys, ką reikia pakeisti",
   "startRenewingBy": "Pradėkite atnaujinti iki {date}",
   "startRenewingNow": "Metas pradėti atnaujinti",
   "lostWalletTitle": "Pamesta ar pavogta",
   "lostWalletSubtitle": "Pažiūrėkite, kas joje buvo ir ką reikia pakeisti",
-  "lostWalletFirstSteps": "Pirmiausia padarykite tai",
-  "lostWalletStepCards": "Paskambinkite į savo banką ir užblokuokite visas piniginėje buvusias banko korteles.",
-  "lostWalletStepReport": "Praneškite apie praradimą policijos nuovadoje ir išsaugokite bylos numerį. Daug įstaigų jo prašo, kai keičiate dokumentą.",
-  "lostWalletStepReplace": "Eikite per sąrašą žemiau ir pažymėkite kiekvieną punktą, kai pateiksite prašymą naujam.",
   "lostWalletEmptyTitle": "Dar nieko nepažymėta",
-  "lostWalletEmptyBody": "Atidarykite įrašą, palieskite Daugiau informacijos ir įjunkite Mano piniginėje. Taip padarykite su savo asmens tapatybės kortele, vairuotojo pažymėjimu ir visomis nešiojamomis kortelėmis, kad šis sąrašas būtų paruoštas, jei kada prireiktų.",
-  "lostWalletProgress": "Pakeista {done} iš {total}",
-  "lostWalletStartOver": "Pradėti iš naujo",
   "lostWalletHowToReplace": "Kaip tai pakeisti",
   "lifeEventsTitle": "Gyvenimo įvykiai",
   "lifeEventsSubtitle": "Persikraustymas, nauja pavardė, kūdikis ar naujas automobilis? Gaukite planą, ką atnaujinti",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Grąžinkite, atšaukite ar perkelkite šiuos dalykus, kai keičiasi jūsų darbas.",
   "lifeEventCountry": "Keliuosi į kitą šalį",
   "lifeEventCountryBody": "Patikrinkite kiekvieną iš jų prieš išvykstant ir dar kartą atvykus.",
-  "lifeEventNone": "Tai neturi įtakos jokiems jūsų išsaugotiems įrašams.",
   "lifeEventCount": "{count, plural, one{{count} jūsų įrašas} few{{count} jūsų įrašai} many{{count} jūsų įrašo} other{{count} jūsų įrašų}}",
   "proofPackTitle": "Dokumentų paketas",
   "proofPackSubtitle": "Sudėkite pasirinktus įrašus ir jų nuotraukas į vieną PDF",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Puikiai padaryta",
   "smartInsightRenewedBody": "Neseniai atnaujinote {name}, ir šiuo metu nieko nereikia daryti. Kitas yra {next}, {date}.",
   "smartInsightRenewedNoNextBody": "Neseniai atnaujinote {name}, ir šiuo metu nieko nereikia daryti.",
-  "smartInsightMoreHeading": "Daugiau ką patikrinti",
   "smartInsightMoreCount": "{count, plural, =1{Dar 1 pasirodys, kai sutvarkysite šiuos} other{Dar {count} pasirodys, kai sutvarkysite šiuos}}",
   "planTabIndividual": "Asmeninis",
   "planTabBusiness": "Verslo",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Pereiti prie mėnesinio",
   "planTrialDays": "{count, plural, one{{count} diena} few{{count} dienos} many{{count} dienos} other{{count} dienų}}",
   "planTrialMonths": "{count, plural, one{{count} mėnuo} few{{count} mėnesiai} many{{count} mėnesio} other{{count} mėnesių}}",
-  "planTrialCta": "Išbandyti nemokamai: {length}",
-  "planTrialThen": "Nemokamai {length}, vėliau {price}{period}. Atšaukite bet kada.",
-  "planTrialNoCharge": "Dabar nieko nemokate. Prieš pasibaigiant nemokamam laikotarpiui, jums priminsime.",
   "planBilledLine": "{price}{period}. Atšaukite bet kada.",
-  "businessBenefitFamily": "Viskas, kas yra Šeimos plane",
   "businessBenefitStaffVehicles": "Darbuotojų ir transporto priemonių įrašai vienoje vietoje",
   "businessBenefitBulk": "Prašykite darbuotojų atnaujinimų vienu kartu ir sužinokite, kai dokumentas nebegalioja",
   "businessBenefitRoles": "Nustatykite būtinus dokumentus pagal pareigas ir matykite, ko kam trūksta",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Pasas galioja 3 mėnesius po grįžimo",
   "travelRuleThreeMonthsSchengen": "Pasas galioja 3 mėnesius po išvykimo iš Šengeno erdvės",
   "travelRuleWholeTrip": "Pasas galioja visą kelionę",
-  "travelRuleAuto": "Automatiškai, pagal kelionės tikslą",
   "travelRuleReasonNoDestination": "Kelionės tikslas nepasirinktas, todėl Vaultara naudoja 6 mėnesius, kuriuos priima dauguma šalių.",
   "travelRuleReasonFrom": "Pagal: {places}.",
   "travelRuleReasonChosen": "Šią taisyklę šiai kelionei pasirinkote jūs.",
   "travelRuleEmbassy": "Prieš keliaudami pasitikrinkite ambasados taisykles.",
-  "travelRuleChange": "Pakeisti taisyklę",
   "travelItemLicence": "Vairuotojo pažymėjimas susidėtas",
   "travelItemRoute": "Įvažiavimo taisyklės patikrintos kiekvienai jūsų maršruto šaliai",
   "travelItemGroupCopies": "Visų pasų kopijos vienoje bendroje vietoje",
-  "travelItemLongTrip": "Sąskaitos, paštas ir augalai sutvarkyti, kol jūsų nėra",
   "tutorialsTravelTitle": "Kelionės patikra",
   "tutorialsTravelSubtitle": "Patikrinkite dokumentus prieš kelionę",
   "tutorialsSmartToolsTitle": "Išmaniųjų įrankių naudojimas",
   "tutorialsSmartToolsSubtitle": "Pamesta ar pavogta, gyvenimo įvykiai, dokumentų paketai ir bendrinamos nuorodos",
   "tutorialsFamilyTitle": "Šeima ir asmenys",
   "tutorialsFamilySubtitle": "Pridėkite asmenis ir pasirinkite, kieno tai įrašas",
-  "tutorialsPlansTitle": "Plano pasirinkimas",
-  "tutorialsPlansSubtitle": "Palyginkite planus ir apmokėjimo parinktis",
   "tutorialsCompletedLabel": "Baigta",
-  "tutorialAddRecordMoreDetails": "Skiltyje Daugiau informacijos rasite papildomus laukus: pastabas, kartojimą, atnaujinimo laiką, kieno tai įrašas, užraktą, piniginę ir nuotraukas. Atidarykite ją tik prireikus.",
-  "tutorialAddRecordProtect": "Užrakinkite įrašą, kad prieš jį parodant būtų paprašyta piršto antspaudo arba ekrano užrakto. Pažymėkite korteles kaip Mano piniginėje ir pridėkite dokumento nuotraukas.",
   "tutorialTravelReadiness": "Pasirengimas kelionei tikrina Vaultara išsaugotus pasus ir vairuotojo pažymėjimus jums ir žmonėms, kuriais rūpinatės.",
   "tutorialTravelLocked": "Su Premium galite planuoti keliones ir matyti, kuriuos dokumentus kiekvienam keliautojui reikia atnaujinti prieš išvykstant.",
   "tutorialTravelTripCard": "Kiekviena kelionė rodo, kada išvykstate ir ką reikia sutvarkyti prieš kelionę. Galite paliesti kelionę, kad ją atidarytumėte.",
   "tutorialTravelPlanTrip": "Galite paliesti Planuoti kelionę, kad pridėtumėte, kur vykstate, kada ir kas keliauja.",
   "tutorialTravelTripDocuments": "Kelionės viduje Vaultara tikrina kiekvieno keliautojo įrašus pagal kelionės datas ir parodo, ką reikia atnaujinti.",
   "tutorialTravelTripChecklist": "Sudarykite kelionės sąrašą ir žymėkite punktus, kai ruošiatės.",
-  "tutorialSmartLostWallet": "Pametėte piniginę? Pamatykite kiekvieną įrašą, kurį pažymėjote kaip Mano piniginėje, kad žinotumėte, ką atšaukti ir pakeisti.",
-  "tutorialSmartLifeEvents": "Keliatės į kitą būstą, keičiate vardą ar perkate automobilį? Gyvenimo įvykiai parodo, kuriuos įrašus reikia atnaujinti.",
   "tutorialSmartProofPack": "Dokumentų paketas sudeda jūsų pasirinktus įrašus su jų nuotraukomis į vieną PDF, kuriuo galite pasidalinti.",
   "tutorialSmartSharedLinks": "Pasidalintos nuorodos parodo kiekvieną nuorodą, kuria pasidalinote. Sustabdykite nuorodą bet kada, ir ji nebeatsidarys.",
   "tutorialFamilyMe": "Tai esate jūs. Kiekvienas įrašas, kuris nepriklauso kitam asmeniui, lieka pas jus.",
   "tutorialFamilyAddPerson": "Galite paliesti Pridėti asmenį, kad pridėtumėte žmogų, kuriuo rūpinatės, pavyzdžiui, partnerį, vaiką ar tėvus.",
   "tutorialFamilyAddPersonLocked": "Su Šeimos arba Verslo planu galite pridėti žmones, kuriais rūpinatės, ir čia saugoti jų įrašus.",
   "tutorialFamilyRecordPerson": "Pridėdami ar redaguodami įrašą, atidarykite Daugiau informacijos ir pasirinkite, kieno tai įrašas. Tada jų vardas bus rodomas įraše ir jo priminimuose.",
-  "tutorialPlansTabs": "Perjunkite tarp Asmeninio, Šeimos ir Verslo planų, kad pamatytumėte, ką įtraukia kiekvienas.",
-  "tutorialPlansBilling": "Pasirinkite mokėti kas mėnesį arba kas metus. Mokant kas metus paprastai kainuoja mažiau.",
   "calendarLinkTitle": "Kalendoriaus nuoroda",
   "calendarLinkTileSubtitle": "Laikykite galiojimo datas kalendoriuje atnaujintas",
   "calendarLinkIntro": "Užsiprenumeruokite vieną kartą Google Calendar, Apple Calendar arba Outlook, ir jūsų galiojimo datos atsinaujins savaime.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Joje nurodoma, kas baigs galioti šį ir kitą mėnesį, kas jau nebegalioja, ir atnaujinimo išlaidos artimiausiems 3 mėnesiams. Pastabos niekada neįtraukiamos.",
   "monthlySummarySendSample": "Atsiųsti pavyzdį dabar",
   "monthlySummarySampleTo": "Siunčiame jį adresu {email}",
-  "monthlySummarySending": "Siunčiamas pavyzdys",
   "monthlySummarySampleSent": "Pavyzdys išsiųstas adresu {email}",
   "monthlySummarySampleLimit": "Per dieną galite išsiųsti 3 pavyzdžius. Bandykite dar kartą rytoj.",
   "monthlySummarySampleError": "Nepavyko išsiųsti pavyzdžio. Bandykite dar kartą.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Bendrinama su jūsų namų ūkiu",
   "householdMoveFailed": "Nepavyko pakeisti, kas gali matyti šį įrašą. Bandykite dar kartą.",
   "householdUnsharedToCreator": "Šis įrašas grįžo asmeniui, kuris jį pridėjo.",
-  "householdPlanBanner": "Premium turite per savo namų ūkį. Savo prenumeratos jums nereikia.",
-  "householdPlanIncluded": "Įtraukta į jūsų namų ūkį",
-  "householdPremiumTitle": "Premium per jūsų namų ūkį",
-  "householdPremiumSubtitle": "Jus apima jūsų namų ūkio planas. Palikus namų ūkį, Premium baigiasi.",
   "householdProfileTileSubtitle": "Jūsų namų ūkis ir žmonės, kuriais rūpinatės",
   "profilePhotoTitle": "Profilio nuotrauka",
   "profilePhotoChange": "Keisti profilio nuotrauką",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Įtraukta į jūsų namų ūkio Verslo planą",
   "assistantTitle": "Klauskite Ivy",
   "assistantTileSubtitle": "Klauskite apie įrašus, keliones ir nustatymus paprastais žodžiais",
-  "assistantIntro": "Klauskite manęs apie savo įrašus ir atnaujinimus. Taip pat galiu paruošti naujus įrašus, kad juos patikrintumėte.",
   "assistantHint": "Klauskite apie įrašus, keliones ar programėlę",
   "assistantSuggestionMonth": "Kas baigia galioti šį mėnesį?",
   "assistantSuggestionPassport": "Kada baigia galioti mano pasas?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Neradau atsakymo. Pabandykite paklausti kitaip.",
   "assistantDraftReady": "Štai informacija. Bakstelėkite Patvirtinti, kad išsaugotumėte.",
   "assistantNewChat": "Naujas pokalbis",
-  "assistantPrivacyNote": "Atsakymai naudoja dirbtinį intelektą. Jūsų klausimas ir tik atsakymui reikalinga įrašų informacija siunčiami mūsų DI paslaugų teikėjui. Užrakintų įrašų pastabos niekada nesiunčiamos. Nieko neišsaugome, kol nepatvirtinate.",
   "assistantActionAddTitle": "Naujas įrašas",
-  "assistantActionUpdateTitle": "Nauja galiojimo data",
   "assistantActionDismiss": "Atmesti",
   "assistantActionNoDate": "Galiojimo datos dar nėra",
-  "assistantActionExpires": "Galioja iki {date}",
-  "assistantActionChange": "Nuo {from} iki {to}",
-  "assistantActionFor": "Asmeniui: {person}",
   "assistantActionOpened": "Atidaryta jūsų peržiūrai",
   "assistantActionOpenAgain": "Atidaryti dar kartą",
   "assistantLockedRecord": "Užrakintas įrašas",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Pavyzdžiui, thabo@example.com",
   "staffEmailRemindersTitle": "Siųsti šiam asmeniui priminimus el. paštu",
   "staffEmailRemindersSubtitle": "Prieš 30, 14, 7 ir 1 dieną bei pačią dieną",
-  "staffEmailConsent": "Pridėkite tik tuos žmones, kurie sutiko gauti el. laiškus iš jūsų įmonės.",
   "staffEmailOnBadge": "Priminimai el. paštu įjungti",
   "complianceReportTitle": "Mėnesinė atitikties ataskaita el. paštu",
   "complianceReportSubtitle": "Kiekvieno mėnesio 1 dieną: kas tvarkoje, kas netrukus baigs galioti, ir skaičiuoklės failas",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Šiandien išsiuntėte daug prašymų. Bandykite rytoj.",
   "requestUpdateNoEmail": "Pirmiausia pridėkite šio asmens el. pašto adresą ekrane Šeima.",
   "dailyDigestSwitchTitle": "Dienos suvestinė",
-  "dailyDigestSwitchSubtitle": "Gaukite vieną pranešimą priminimo metu su viskuo, kas tą dieną baigia galioti.",
   "dailyDigestTurnedOn": "Jūsų priminimai dabar ateina viena dienos santrauka.",
   "dailyDigestTurnedOff": "Atskiri kiekvieno įrašo priminimai vėl įjungti.",
   "dailyDigestTitle": "{count, plural, one{Dėmesio reikia {count} įrašui} few{Dėmesio reikia {count} įrašams} many{Dėmesio reikia {count} įrašo} other{Dėmesio reikia {count} įrašų}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Pridėkite savo pasą",
   "visaNeedsYourCountry": "Pridėkite savo pasą, kad patikrintumėte vizas.",
   "visaNeedsCountry": "Pridėkite asmens {name} pasą, kad patikrintumėte vizas.",
-  "visaAutoNote": "Nustatyta pagal jūsų pasų vizų taisykles. Palieskite, kad pakeistumėte.",
   "visaReminderTitle": "Metas prašyti vizų",
   "visaReminderBody": "Šiandien siūloma diena prašyti vizos kelionei: {trip}. Tikslias taisykles pasitikslinkite ambasadoje.",
   "visaApplyOfficial": "Pateikti prašymą oficialioje svetainėje",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Dabartinis slaptažodis",
   "secNewPassword": "Naujas slaptažodis",
   "secConfirmPassword": "Patvirtinkite naują slaptažodį",
-  "secPasswordsDoNotMatch": "Slaptažodžiai nesutampa.",
-  "secPasswordSameAsCurrent": "Pasirinkite slaptažodį, kuris skiriasi nuo dabartinio.",
-  "secPasswordLeaked": "Šis slaptažodis rastas žinomame duomenų nutekėjime. Pasirinkite kitą.",
   "secPasswordChanged": "Jūsų slaptažodis pakeistas.",
   "secStrengthHint": "Naudokite 12 ar daugiau simbolių, derindami raides, skaičius ir simbolius.",
   "secStrengthLabel": "Slaptažodžio stiprumas: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Pokalbis ištrintas",
   "assistantHistoryEmpty": "Išsaugotų pokalbių dar nėra. Čia bus rodomi jūsų pokalbiai su Klauskite Ivy.",
   "assistantHistoryLoadError": "Nepavyko įkelti jūsų pokalbių. Patikrinkite ryšį ir bandykite dar kartą.",
-  "assistantHistoryNote": "Pokalbiai išsaugomi jūsų paskyroje, kad galėtumėte prie jų grįžti. Po 90 dienų jie ištrinami automatiškai.",
   "assistantHistoryTitle": "Pokalbių istorija",
   "assistantIntroAll": "Klauskite manęs apie savo įrašus, keliones ir tai, kaip veikia Vaultara. Taip pat galiu paruošti naujus įrašus ir pakeitimus, kuriuos patikrinsite ir patvirtinsite.",
   "assistantOpen": "Atidaryti",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Atmesti",
   "offlineBanner": "Neprisijungta. Pakeitimai bus sinchronizuoti vėl prisijungus.",
   "reminderHelpTitle": "Priminimai neateina?",
-  "reminderHelpSubtitle": "Pataisykite akumuliatoriaus nustatymus, blokuojančius priminimus",
   "reminderHelpBody": "Kai kurie telefonai sustabdo programas fone, kad taupytų akumuliatorių, todėl priminimai gali vėluoti arba būti užblokuoti. Leiskite „Vaultara“ veikti be akumuliatoriaus apribojimų ir įsitikinkite, kad pranešimai įjungti programos nustatymuose.",
   "reminderHelpOpenBattery": "Atidaryti akumuliatoriaus nustatymus",
   "reminderHelpOpenApp": "Atidaryti programos nustatymus",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Kad žinotumėte, ką blokuoti ir pakeisti, jei pradings",
   "keptInWallet": "Piniginė",
   "keptInBag": "Krepšys",
-  "keptInPhoneCase": "Telefono dėklas",
   "keptInTravelPouch": "Kelioninis krepšelis",
   "keptInCar": "Automobilis",
   "keptInHome": "Namuose",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Mokami planai",
   "tutorialsInYourPlan": "Jūsų plane",
-  "tutorialIncludedIn": "Įtraukta į {plan}",
-  "tutorialsPaidNote": "Tai galite peržiūrėti su bet kuriuo planu. Pačiai funkcijai reikia mokamo plano.",
   "tutorialsBack": "Atgal",
-  "tutorialsTryIt": "Išbandyti",
   "tutorialHintText": "Esate čia naujas? Peržiūrėkite trumpą turą",
   "tutorialHintPlay": "Rodyti",
   "tourChapter": "{number} skyrius iš {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Užrakinkite visą programą",
   "tourPhotos4Body": "Saugos nustatymuose įjunkite programos užraktą ir slėpkite turinį perjungdami programas.",
   "tourShare1Title": "Bendrinkite vieną įrašą",
-  "tourShare1Body": "Atidarykite įrašą ir bendrinkite nuorodą, kuri rodo tik tą įrašą ir nieko daugiau.",
   "tourShare1BodyMenu": "Bet kuriame įraše bakstelėkite ⋮ ir pasirinkite {action}. Nuoroda rodo tik tą įrašą, nieko daugiau.",
   "tourShare2Title": "Dokumentų paketas",
   "tourShare2Body": "Sudėkite pasirinktus įrašus su nuotraukomis į vieną PDF nuomotojui, bankui ar įstaigai.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Veterinaro telefonas",
   "petDocuments": "Dokumentai",
   "petStillToAdd": "Dar reikia pridėti",
-  "petsNeedsAttention": "Reikia dėmesio",
   "petsComingUp": "Artėja",
   "petBadgeVaccines": "Skiepai",
   "petBadgeChip": "Mikroschema",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Augintinių dokumentai, mikroschema ir kelionių taisyklės",
   "tourPetsListBody": "Kiekvienas augintinis turi savo profilį, kuriame mikroschema, veterinaras ir dokumentai vienoje vietoje. Augintiniai nepriskaičiuojami prie jūsų narių.",
   "tourPetsDocsBody": "Skiepai, licencija ir draudimas priklauso augintiniui, todėl priminimuose nurodyta, kieno jie. Ženkleliai rodo, kas išsaugota.",
-  "tourPetsTravelBody": "Pasirinkite šalį ir pamatysite, ko augintiniui reikia keliauti ten ir kiek tai užtrunka.",
   "petTypeLabel": "Augintinio rūšis",
   "petTypeHint": "Pradėkite rašyti, pvz., Triušis arba Papūga",
   "petTypeFerret": "Šeškas",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Veterinarinės apžiūros",
   "subcategoryPetTreatments": "Gydymas nuo blusų, erkių ir kirmėlių",
   "tourBusinessHistoryBody": "Pažiūrėkite, kas pridėjo, pakeitė ar ištrynė bendrinamus įrašus, ir eksportuokite tai į PDF auditui.",
-  "tourPetsTravelPlanBody": "Patikrinkite, ko augintiniui reikia bet kuriai šaliai, tada pasirinkite kelionės datą atgaliniam skaičiavimui, kurį galite pridėti prie priminimų.",
   "tripEntryTitle": "Atvykimo informacija",
   "petNameHint": "Įveskite augintinio vardą",
   "petTypeFieldHint": "Įveskite augintinio rūšį",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Artimiausia pabaiga",
   "calendarViewMonth": "Mėnuo",
   "calendarViewList": "Sąrašas",
-  "calendarLegendExpiry": "Baigia galioti",
   "calendarLegendReminder": "Priminimas",
   "calendarMonthSummary": "{count, plural, =1{{month}: baigia galioti {count}} other{{month}: baigia galioti {count}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Priminimai prieš pasibaigiant jūsų įrašų galiojimui",
   "notifTestTitle": "Bandomasis pranešimas",
   "notifTestBody": "Taip atrodo Vaultara priminimai.",
-  "notifTestAction": "Siųsti bandomąjį pranešimą",
-  "notifTestSubtitle": "Patikrinkite, ar priminimai pasiekia šį telefoną",
-  "notifTestSent": "Bandymas išsiųstas. Jis turėtų ateiti po kelių sekundžių.",
   "notifAfterExpiryTitle": "Pasibaigus galiojimui",
   "notifAfterExpirySubtitle": "Priminimai praėjus 3 ir 14 dienų po įrašo galiojimo pabaigos, jei jis neatnaujintas",
-  "notifWeeklyTitle": "Pirmadienio santrauka",
-  "notifWeeklySubtitle": "Žinutė pirmadienio rytą, kai tą savaitę kas nors baigiasi",
   "notifPushSection": "Namų ūkis",
   "notifHouseholdTitle": "Bendrinami įrašai",
   "notifHouseholdSubtitle": "Kai bendrinamas įrašas pridedamas, gauna naują galiojimo datą ar yra ištrinamas, arba greitai baigia galioti ir niekas jo neatnaujino",
-  "notifUpdatesTitle": "Jūsų prašyti atnaujinimai",
-  "notifUpdatesSubtitle": "Kai kas nors atsiunčia naujus įrašo duomenis",
   "notifSecurityNote": "Įspėjimai apie naujus prisijungimus prie jūsų paskyros siunčiami visada.",
   "notifSecurityNoteBusiness": "Įspėjimai apie naujus prisijungimus ir jūsų prašytus atnaujinimus siunčiami visada.",
   "batteryWarningText": "Akumuliatoriaus taupymas riboja Vaultara, todėl priminimai gali neateiti.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Įjunkite Užrakinimo ekraną, Pranešimų centrą ir Reklamjuostes.",
   "notifIosHelpStep3": "Jei naudojate Fokusavimą, pridėkite Vaultara prie leidžiamų programų.",
   "notifIosHelpStep4": "Atidarykite Vaultara kas kelias savaites. iPhone saugo tik ribotą būsimų priminimų skaičių, o atidarius programėlę suplanuojami kiti.",
-  "homeNextUpEmpty": "Netrukus niekas nesibaigia. Viskas tvarkoje.",
   "homeDueSoonChip": "{count, plural, one{{count} baigiasi per 30 dienų} few{{count} baigiasi per 30 dienų} other{{count} baigiasi per 30 dienų}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Vėliau",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Baigiasi per artimiausias {days} dienų: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} daugiau}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Viskas gerai iki {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Rodyti viską",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Registracija",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Šalis",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Viso gero.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sakykite taip, kad patvirtintumėte, arba ne, kad praleistumėte.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Atlikta.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Šalis, kuri jį išdavė. Naudojama tinkamiems atnaujinimo žingsniams.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(nebūtina)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Teikėjas",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Nepavyko patvirtinti, kad šis laiškas iš jūsų, todėl jis nebuvo perskaitytas.",
   "familyIntroNoPhone": "Sekite įrašus žmonių, kuriais rūpinatės. Jų priminimuose rodomas vardas, todėl žinosite, kieno tai įrašas. Jiems nereikia savo telefono ar paskyros.",
   "householdCreateIntroOwnPhone": "Šeimos nariams, turintiems savo telefoną. {count, plural, one{Pakvieskite {count} kitą Vaultara paskyrą į savo namų ūkį.} few{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} many{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.} other{Pakvieskite iki {count} kitų Vaultara paskyrų į savo namų ūkį.}} Kiekvienas asmuo gauna Premium per jūsų planą ir išsaugo savo įrašus privačius. Jūs pasirenkate, kuriuos įrašus mato visi.",
-  "profileVersion": "Versija {version}",
   "assistantDoneAdded": "Pridėta",
   "assistantDoneUpdated": "Atnaujinta",
   "assistantDoneRenewed": "Atnaujinta",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Atšaukti pakeitimai: {count}",
   "csvImportDoneRenewed": "Atnaujinti įrašai: {count}",
   "csvImportErrorOtherFile": "Šio tipo failo perskaityti negalima. Naudokite CSV, „Excel“, „OpenDocument“ ar „Word“ failą, nuotrauką arba PDF.",
-  "csvImportUndoLast": "Atšaukti paskutinį importą"
+  "csvImportUndoLast": "Atšaukti paskutinį importą",
+  "csvImportFieldIssued": "Išdavimo data",
+  "csvImportFieldFile": "Failas",
+  "csvImportCheckLongAgo": "{year} metai yra labai seniai. Patikrinkite datą.",
+  "csvImportCheckFarAhead": "{year} metai yra labai toli ateityje. Patikrinkite datą.",
+  "csvImportCheckBeforeIssue": "Galiojimas baigiasi anksčiau, nei buvo išduota {date}. Patikrinkite abi datas.",
+  "csvImportCheckNameTwice": "Tas pats pavadinimas tam pačiam asmeniui yra ir čia: {lines}",
+  "csvImportFilterNeedsChecking": "Reikia patikrinti",
+  "csvImportNeedsCheckingCount": "Reikia patikrinti: {count}",
+  "csvImportApproveHint": "Nuimkite pažymėjimą nuo pakeitimų, kurių nenorite. Tik pažymėtieji atnaujina savo įrašą.",
+  "csvImportChangeExpiry": "Galiojimas {before} tampa {after}",
+  "csvImportChangeExpiryCost": "Galiojimas {before} tampa {after}, kaina {cost}",
+  "csvImportReasonNotApproved": "Nepažymėta, todėl šis įrašas lieka toks, koks yra.",
+  "csvImportExportAction": "Eksportuoti mano įrašus šiuo išdėstymu",
+  "csvImportExportHint": "Redaguokite lentelę „Excel“ ir importuokite ją iš naujo. Pasirinkus „Atnaujinti seną“, eilutės su tuo pačiu pavadinimu ir asmeniu atnaujina savo įrašus.",
+  "csvImportExportEmpty": "Dar neturite įrašų eksportuoti.",
+  "csvImportExportFailed": "Lentelės sukurti nepavyko. Bandykite dar kartą.",
+  "csvImportPickScans": "Pasirinkite nuskaitymus",
+  "csvImportScansHint": "Stulpelyje Failas nurodomi nuskaitymai, pavyzdžiui, passport.jpg. Pasirinkite tuos failus ir kiekvienas bus pridėtas prie savo įrašo.",
+  "csvImportScansPicked": "Pasirinkta nuskaitymų: {count}",
+  "csvImportNoteWillAttach": "Pridės {file}.",
+  "csvImportNoteFileMissing": "Nuskaitymas {file} nepasirinktas.",
+  "csvImportDoneScans": "Pridėta nuskaitymų: {count}"
 }

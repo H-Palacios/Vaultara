@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Категорія занадто коротка",
   "categoryErrorTooLong": "Категорія занадто довга",
   "categoryErrorSymbols": "Назва категорії не може містити лише символи",
-  "categoryErrorNumbers": "Назва категорії не може містити цифр",
   "upgradeRequired": "Потрібне оновлення",
   "viewPremiumBenefits": "Переглянути переваги Premium",
   "createCategory": "Створити",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Група занадто коротка",
   "groupErrorTooLong": "Група занадто довга",
   "groupErrorSymbols": "Назва групи не може містити символів",
-  "groupErrorNumbers": "Назва групи не може містити цифр",
   "createGroup": "Створити",
   "firstNameLabel": "Ім’я",
   "firstNameHint": "Введіть ім’я",
@@ -53,7 +51,6 @@
   "errorLastName": "Прізвище обов’язкове",
   "errorEmailInvalid": "Введіть дійсну електронну адресу",
   "errorEmailInUse": "Ця електронна адреса вже\nпов’язана з обліковим записом Vaultara",
-  "errorPasswordLength": "Пароль повинен містити щонайменше вісім символів",
   "errorGeneric": "Реєстрація не вдалася. Спробуйте ще раз",
   "createAccount": "Створити обліковий запис",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Увійти",
   "emailRequired": "Електронна адреса обов’язкова",
   "passwordRequired": "Пароль обов’язковий",
-  "emailNotFound": "Неправильна електронна адреса. Немає\nоблікового запису Vaultara з цією адресою",
   "incorrectPassword": "Неправильний пароль",
   "emailHint": "Введіть електронну адресу",
   "passwordLabel": "Пароль",
@@ -97,8 +93,6 @@
   "filterAll": "Усі",
   "chipChoicesSearchHint": "Пошук за іменем",
   "chipChoicesNoMatch": "Нікого з таким іменем немає.",
-  "filterPreset": "Попередньо встановлені",
-  "filterCustom": "Користувацькі",
   "noCategoriesFound": "Категорії не знайдено",
   "searchGroups": "Пошук груп",
   "filterExpiringWithin": "Закінчується протягом {days} днів",
@@ -199,19 +193,14 @@
   "deleteAccountTitle": "Видалити акаунт",
   "deleteAccountWarning": "Ця дія назавжди видалить ваш акаунт і всі дані.\nЇї неможливо скасувати.",
   "deleteAccountConfirm": "Видалити акаунт назавжди",
-  "supportTitle": "Підтримка",
-  "supportSubtitle": "Звʼяжіться з нами, якщо вам потрібна допомога.",
   "supportEmailSubject": "Запит до підтримки Vaultara",
   "supportEmailError": "Не вдалося відкрити поштовий застосунок.",
   "passwordResetEmailFailed": "Не вдалося надіслати лист для скидання пароля.",
-  "loggedInPasswordResetBody": "Ми надішлемо посилання для скидання пароля на:\n{email}",
   "accountManagementTitle": "Керування акаунтом",
   "changeEmailSubtitle": "Оновіть електронну пошту, повʼязану з акаунтом.",
   "changePasswordTitle": "Змінити пароль",
-  "changePasswordSubtitle": "Ми надішлемо посилання для безпечної зміни.",
   "deleteAccountSubtitle": "Назавжди видалити акаунт Vaultara.",
   "biometricAuthReason": "Пройдіть автентифікацію для доступу до акаунта Vaultara.",
-  "verifyEmailTitle": "Підтвердьте електронну пошту",
   "verifyEmailSending": "Надсилання...",
   "navHome": "Головна",
   "navCategories": "Категорії",
@@ -237,14 +226,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Повідомляє про надсилання листа для скидання пароля",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -365,18 +346,14 @@
   "globalSearchHint": "Введіть назву запису, категорію або групу",
   "globalSearchNoMatches": "Жоден запис не відповідає вашому пошуку.",
   "snackNoRecordsToSearch": "Немає записів для пошуку. Додайте кілька записів, і Vaultara автоматично їх проіндексує.",
-  "recoveryCentreTitle": "Центр відновлення",
   "recoveryCentreSubtitle": "Відновлюйте або остаточно видаляйте вилучені записи.",
   "plan_premium": "Преміум",
   "plan_free": "Безкоштовний",
-  "profile_app_settings_title": "Налаштування застосунку",
   "profileAppLockTitle": "Блокування застосунку",
   "profile_biometric_on": "Біометричне блокування увімкнено на цьому пристрої.",
   "profile_biometric_off": "Біометричне блокування вимкнено.",
   "profile_biometric_enable_reason": "Підтвердьте свою особу, щоб увімкнути біометричне блокування.",
-  "profile_biometric_disable_reason": "Підтвердьте свою особу, щоб вимкнути біометричне блокування.",
   "profile_account_management_title": "Керування обліковим записом",
-  "profile_premium_active_title": "Premium активний",
   "profileFamilyActiveTitle": "Сімейний план активний",
   "profileBusinessActiveTitle": "Бізнес-план активний",
   "profileIndividualActiveTitle": "Індивідуальний план активний",
@@ -384,7 +361,6 @@
   "profileFamilyActiveSubtitle": "Усе, що є в Індивідуальному, для всіх у вашій родині.",
   "profileBusinessActiveSubtitle": "Усе, що є в Індивідуальному, для вашої команди, із записами працівників і посиланнями для клієнтів.",
   "profile_premium_upgrade_title": "Оновити до Premium",
-  "profile_premium_active_subtitle": "Розширені нагадування розблоковано.",
   "profile_premium_upgrade_subtitle": "Запитати Ivy, плани подорожей, необмежені записи й фото.",
   "profile_manage_cancel_hint": "Керуйте або скасовуйте будь-коли через Google Play.",
   "profile_manage_subscription_button": "Керувати підпискою",
@@ -421,18 +397,12 @@
   "authErrorTooManyRequests": "Забагато спроб. Спробуйте пізніше.",
   "authErrorSignInFailed": "Не вдалося увійти. Спробуйте ще раз.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium увімкнено",
-  "snackPremiumRestored": "Premium відновлено",
   "snackFamilyEnabled": "Сімейний план увімкнено",
   "snackBusinessEnabled": "Бізнес-план увімкнено",
   "snackIndividualEnabled": "Індивідуальний план увімкнено",
   "snackFamilyRestored": "Сімейний план відновлено",
   "snackBusinessRestored": "Бізнес-план відновлено",
   "snackIndividualRestored": "Індивідуальний план відновлено",
-  "passwordNeedLower": "Потрібна мала літера",
-  "passwordNeedUpper": "Потрібна велика літера",
-  "passwordNeedNumber": "Потрібна цифра",
-  "passwordNeedSymbol": "Потрібен символ",
   "profile_account_management_subtitle": "Змінити email, пароль або видалити акаунт.",
   "confirmIdentityTitle": "Підтвердити особу",
   "confirm": "Підтвердити",
@@ -440,7 +410,6 @@
   "profile_sign_out_confirm_title": "Вийти?",
   "profile_sign_out_confirm_body": "Щоб отримати доступ до облікового запису, вам потрібно буде увійти знову.",
   "profile_sign_out_action": "Вийти",
-  "todayInsightsAudioHint": "Надаєте перевагу аудіо? Використайте значок динаміка.",
   "category2Label": "Категорія",
   "enable2BiometricsBody": "Використовуйте розпізнавання відбитка пальця, щоб захистити ваш обліковий запис Vaultara.",
   "snackNotificationsDisabled": "Сповіщення вимкнено. Увімкніть їх, щоб отримувати нагадування.",
@@ -476,7 +445,6 @@
   "tutorialsFullTourTitle": "Пройдіть Повний Тур",
   "tutorialsFullTourSubtitle": "Ознайомтеся з Vaultara від початку до кінця",
   "tutorialsFullTourButton": "Відтворити Повний Тур",
-  "tutorialsIndividualHeader": "Окремі Посібники",
   "tutorialsAddRecordTitle": "Додавання Записів",
   "tutorialsAddRecordSubtitle": "Збережіть запис з усіма його деталями",
   "tutorialsInsightsSubtitle": "Подивіться, як Vaultara виділяє майбутні ризики та закономірності",
@@ -523,26 +491,19 @@
   "tutorialRemindersOwnDatesPremium": "Можна натиснути Вибрати свої дати, щоб змінити нагадування або додати нове.",
   "smartInsightExpiresTodayHeading": "Термін дії закінчується сьогодні",
   "smartInsightSilentRiskHeading": "Вимагає вашої уваги",
-  "smartInsightClusterHeading": "Кілька в одній категорії",
   "smartInsightQuietPeriodHeading": "Попереду спокійний період",
   "smartInsightAllCaughtUpHeading": "Усе під контролем",
-  "smartInsightNearlyAllCoveredHeading": "Майже все під контролем",
   "smartInsightActionSetReminder": "Встановити нагадування",
   "smartInsightNoRecordsHeading": "Додайте свій перший запис",
   "smartInsightNoRecordsBody": "Почніть відстежувати свої записи, і Vaultara покаже тут розумні підказки.",
   "smartInsightExpiresTodaySingleBody": "Термін дії {name} закінчується сьогодні. Якщо ви вже продовжили його, оновіть дату тут.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} закінчуються сьогодні.} =1{{names} та ще {extra} запис закінчуються сьогодні.} other{{names} та ще {extra} записів закінчуються сьогодні.}}",
   "smartInsightSilentRiskBody": "{days, plural, other{Термін дії {name} закінчується {date}, а нагадування не встановлено. Налаштуйте його, щоб нічого не пропустити.}}",
   "smartInsightQuietPeriodBody": "{days, plural, one{Нічого не закінчується в найближчий {days} день. Ваш наступний термін — {date}.} few{Нічого не закінчується в найближчі {days} дні. Ваш наступний термін — {date}.} many{Нічого не закінчується в найближчі {days} днів. Ваш наступний термін — {date}.} other{Нічого не закінчується в найближчі {days} дня. Ваш наступний термін — {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{Термін дії вашого {count} запису в категорії {category} закінчується {date}. Його легко пропустити.} other{Термін дії ваших {count} записів у категорії {category} закінчується до {date}. Легко забути про один, коли вони згруповані таким чином.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} майбутній термін покритий нагадуванням. Більше нічого не вимагає вашої уваги.} other{{count} майбутніх термінів покриті нагадуваннями. Більше нічого не вимагає вашої уваги.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Усе оновлено. Наразі нічого не вимагає вашої уваги.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Зараз немає нічого термінового, але для {count} майбутнього запису ще не встановлено нагадування.} other{Зараз немає нічого термінового, але для {count} майбутніх записів ще не встановлено нагадування.}}",
   "plansHeadline": "Отримайте повну версію Vaultara",
-  "plansSubhead": "Безлімітні записи, власні групи та нагадування, налаштовані саме так, як вам потрібно.",
   "plansSubheadTiers": "{premium}: {individual}, {family} або {business}. Необмежена кількість записів, власні групи та нагадування так, як вам зручно.",
   "planFreeName": "Безкоштовно",
-  "planFreePeriod": "назавжди",
   "planCurrentFooter": "Ви на цьому тарифі",
   "planFeatureRecordsLimit": "Записи: {count}",
   "@planFeatureRecordsLimit": {
@@ -560,9 +521,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Попередньо встановлені групи для організації записів",
-  "planFeatureSmartInsights": "Розумна аналітика, яка підкаже, що потребує уваги в першу чергу",
-  "planFeatureCalendar": "Наочний календар для всіх дат закінчення терміну дії",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Власні групи",
   "planFeatureOwnReminderDates": "Власні дати нагадувань",
@@ -576,28 +534,6 @@
   },
   "planFeatureBatchScan": "Сканування до 10 документів за раз",
   "planFeatureAutoReminders": "Автоматичні нагадування",
-  "planTrialThenMonthly": "Безкоштовно на {days} днів, потім {price}/міс. Скасування в будь-який час.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Безкоштовно на {days} днів, потім {price}/рік. Скасування в будь-який час.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -606,14 +542,6 @@
     }
   },
   "plansRestore": "Відновити покупку",
-  "plansNoChargeToday": "Сьогодні без оплати. Ми нагадаємо вам до закінчення {days}-денного пробного періоду.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Щомісячно",
   "planBillingYearly": "Щорічно",
   "planYearlySavePercent": "Заощаджуйте {percent}% порівняно з щомісячною оплатою",
@@ -657,7 +585,6 @@
   "themeModeSystem": "Системні налаштування",
   "themeModeLight": "Світла",
   "themeModeDark": "Темна",
-  "profileAccountSectionTitle": "Обліковий запис",
   "profileHelpSectionTitle": "Допомога",
   "usePassword": "Використовувати пароль",
   "tourBannerTitle": "Уперше тут? Дізнайтеся, як працює Vaultara",
@@ -685,7 +612,6 @@
   "renewAction": "Продовжити",
   "renewSheetTitle": "Позначити продовження",
   "renewSheetNewExpiry": "Нова дата закінчення терміну дії",
-  "renewSheetSuggestion": "Запропоновано з огляду на те, скільки зазвичай діє запис такого типу. Торкніться дати, щоб змінити її.",
   "renewSheetConfirm": "Зберегти продовження",
   "renewHistoryTitle": "Історія продовжень",
   "renewHistoryEntry": "Було {previous}, стало {next}",
@@ -727,7 +653,6 @@
   "familyNameRequired": "Введіть ім'я",
   "familyLimitNote": "{count, plural, one{До {count} людини} few{До {count} людей} many{До {count} людей} other{До {count} людини}}",
   "familyUpsellTitle": "Стежте за документами родини",
-  "familyBenefitPremium": "Усе, що є в Premium",
   "familyBenefitPeople": "{count, plural, one{Додайте до {count} людини} few{Додайте до {count} людей} many{Додайте до {count} людей} other{Додайте до {count} людини}}",
   "familyBenefitOwnRecords": "Кожна людина має власні записи й нагадування",
   "familyBenefitRenewer": "Оберіть, хто поновлює кожен спільний запис, і нагадуйте одним дотиком",
@@ -905,11 +830,8 @@
   "scanFoundExpiryOn": "Дата закінчення терміну дії: {date}",
   "scanFoundGroup": "Ми заповнили групу. Додайте дату закінчення перед збереженням.",
   "scanFoundCategory": "Ми заповнили категорію. Виберіть групу та додайте дату закінчення.",
-  "scanFoundNumberOnly": "Ми додали номер до нотаток. Заповніть решту нижче.",
   "scanFoundNothing": "Не вдалося прочитати дані з цього фото. Заповніть їх нижче.",
-  "scanFoundNumberAdded": "Ми також додали номер до нотаток.",
   "scanBannerDismiss": "Закрити",
-  "scanNotesNumber": "Номер: {number}",
   "scanFailed": "Не вдалося відкрити камеру чи фото. Перевірте доступ до камери та спробуйте ще раз.",
   "shareLinkCreating": "Створюємо захищене посилання...",
   "shareLinkError": "Не вдалося створити посилання. Спробуйте ще раз.",
@@ -917,7 +839,6 @@
   "shareLinkMessage": "Ось дані мого запису «{name}»: {url}\nПосилання діє до {time}.",
   "exportNoRecords": "У вас ще немає записів для експорту.",
   "exportHolderLine": "Належить: {name}",
-  "exportSectionTitle": "Експорт",
   "exportPdfTitle": "Експорт у PDF",
   "exportPdfSubtitle": "Список усіх ваших записів для друку",
   "exportCalendarTitle": "Додати в календар",
@@ -935,9 +856,7 @@
   "travelTitle": "Перевірка перед поїздкою",
   "travelDeparture": "Від'їзд",
   "travelReturn": "Повернення",
-  "travelTripLength": "{days, plural, one{Поїздка на {days} день} few{Поїздка на {days} дні} many{Поїздка на {days} днів} other{Поїздка на {days} дня}}",
   "travelDriving": "Я керуватиму авто",
-  "travelNeedsVisa": "Мені потрібна віза",
   "travelWho": "Хто подорожує?",
   "travelMe": "Я",
   "travelResultsTitle": "Ваші записи для цієї поїздки",
@@ -957,7 +876,6 @@
   "travelOtherExpires": "Закінчується, поки вас не буде",
   "travelDetailValidUntil": "{name} діє до {date}.",
   "travelDetailPassportBuffer": "Термін дії {name} закінчується {date}. Багато країн вимагають, щоб після повернення лишалося {months, plural, one{{months} місяць} few{{months} місяці} many{{months} місяців} other{{months} місяця}}.",
-  "travelDetailExpiresBeforeLeaving": "Термін дії {name} закінчується {date}, до від'їзду.",
   "travelDetailExpiresDuringTrip": "Термін дії {name} закінчується {date}, {days, plural, =0{у день від'їзду} one{на {days}-й день поїздки} few{на {days}-й день поїздки} many{на {days}-й день поїздки} other{на {days}-й день поїздки}}.",
   "travelDetailNoPassport": "Додайте паспорт, щоб перевірити його у Vaultara.",
   "travelDetailNoVisa": "Додайте візу, щоб перевірити її у Vaultara.",
@@ -976,8 +894,6 @@
   "travelEditTrip": "Редагувати поїздку",
   "travelPlanTrip": "Спланувати поїздку",
   "travelTripName": "Пункт призначення",
-  "travelTripNameHint": "Наприклад, Іспанія або Кейптаун",
-  "travelErrorTripName": "Вкажіть пункт призначення",
   "travelErrorTravellers": "Виберіть принаймні одну людину",
   "travelDateChoose": "Виберіть дату",
   "travelErrorDates": "Виберіть дату виїзду та дату повернення",
@@ -1036,7 +952,6 @@
   "travelItemVaccination": "Сертифікат про щеплення, якщо він потрібен у країні",
   "travelItemBank": "Повідомте банк про поїздку",
   "travelItemEmergency": "Екстрені контакти записано",
-  "travelItemChargers": "Зарядні пристрої та перехідник для розетки",
   "travelShareSummary": "Поділитися PDF",
   "travelAddToCalendar": "Додати в календар",
   "travelDeleteTrip": "Видалити поїздку",
@@ -1052,7 +967,6 @@
   "recordLockReason": "Розблокуйте цей запис",
   "recordLockNoDeviceLock": "Спершу налаштуйте блокування екрана на телефоні.",
   "repeatLabel": "Повторення",
-  "repeatHelper": "Для підписок. Vaultara сама переносить дату вперед, коли вона минає.",
   "repeatNever": "Не повторюється",
   "repeatEveryMonths": "{months, plural, one{Кожен {months} місяць} few{Кожні {months} місяці} many{Кожні {months} місяців} other{Кожні {months} місяця}}",
   "repeatEveryMonth": "Кожного місяця",
@@ -1108,19 +1022,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} тиждень} few{{weeks} тижні} many{{weeks} тижнів} other{{weeks} тижня}}",
   "leadMonths": "{months, plural, one{{months} місяць} few{{months} місяці} many{{months} місяців} other{{months} місяця}}",
   "walletTileTitle": "У моєму гаманці",
-  "walletTileSubtitle": "Якщо ви загубите гаманець, Vaultara покаже, що потрібно замінити",
   "startRenewingBy": "Почніть продовження до {date}",
   "startRenewingNow": "Час починати продовження",
   "lostWalletTitle": "Загублено або вкрадено",
   "lostWalletSubtitle": "Перегляньте, що в ньому було і що потрібно замінити",
-  "lostWalletFirstSteps": "Зробіть це насамперед",
-  "lostWalletStepCards": "Зателефонуйте до банку, щоб заблокувати банківські картки, які були в гаманці.",
-  "lostWalletStepReport": "Повідомте про втрату в поліцію й збережіть номер справи. Багато установ просять його, коли ви замінюєте документ.",
-  "lostWalletStepReplace": "Пройдіть список нижче й позначайте кожен пункт, щойно подасте заяву на новий.",
   "lostWalletEmptyTitle": "Поки що нічого не позначено",
-  "lostWalletEmptyBody": "Відкрийте запис, торкніться Більше деталей і ввімкніть У моєму гаманці. Зробіть це для посвідчення особи, водійського посвідчення та карток, які ви носите з собою, щоб цей список був готовий, якщо він колись знадобиться.",
-  "lostWalletProgress": "Замінено {done} із {total}",
-  "lostWalletStartOver": "Почати спочатку",
   "lostWalletHowToReplace": "Як замінити",
   "lifeEventsTitle": "Життєві події",
   "lifeEventsSubtitle": "Переїзд, нове прізвище, дитина чи нове авто? Отримайте план, що потрібно оновити",
@@ -1135,7 +1041,6 @@
   "lifeEventJobBody": "Поверніть, скасуйте або перенесіть це, коли змінюється ваша робота.",
   "lifeEventCountry": "Я переїжджаю до іншої країни",
   "lifeEventCountryBody": "Перевірте кожен із них перед від’їздом і ще раз після приїзду.",
-  "lifeEventNone": "Це не стосується жодного з ваших збережених записів.",
   "lifeEventCount": "{count, plural, one{{count} із ваших записів} few{{count} із ваших записів} many{{count} із ваших записів} other{{count} із ваших записів}}",
   "proofPackTitle": "Пакет документів",
   "proofPackSubtitle": "Зберіть вибрані записи та їхні фото в один PDF",
@@ -1177,7 +1082,6 @@
   "smartInsightRenewedHeading": "Чудова робота",
   "smartInsightRenewedBody": "Ви нещодавно продовжили {name}, і зараз нічого не потребує вашої уваги. Далі {next}, {date}.",
   "smartInsightRenewedNoNextBody": "Ви нещодавно продовжили {name}, і зараз нічого не потребує вашої уваги.",
-  "smartInsightMoreHeading": "Ще є що перевірити",
   "smartInsightMoreCount": "{count, plural, =1{Ще 1 з'явиться, коли ви розв'яжете ці} other{Ще {count} з'являться, коли ви розв'яжете ці}}",
   "planTabIndividual": "Індивідуальний",
   "planTabBusiness": "Бізнес",
@@ -1190,11 +1094,7 @@
   "planSwitchToMonthly": "Перейти на місячну оплату",
   "planTrialDays": "{count, plural, one{{count} день} few{{count} дні} many{{count} днів} other{{count} дня}}",
   "planTrialMonths": "{count, plural, one{{count} місяць} few{{count} місяці} many{{count} місяців} other{{count} місяця}}",
-  "planTrialCta": "Спробувати безкоштовно: {length}",
-  "planTrialThen": "Безкоштовно: {length}, потім {price}{period}. Скасувати можна будь-коли.",
-  "planTrialNoCharge": "Зараз платити не потрібно. Ми нагадаємо вам до завершення безкоштовного періоду.",
   "planBilledLine": "{price}{period}. Скасувати можна будь-коли.",
-  "businessBenefitFamily": "Усе, що є в Сім'я",
   "businessBenefitStaffVehicles": "Записи про працівників і транспорт в одному місці",
   "businessBenefitBulk": "Запитуйте оновлення в працівників одразу в усіх і дізнавайтеся, коли документ сплив",
   "businessBenefitRoles": "Задайте обов'язкові документи для посад і бачте, чого кому бракує",
@@ -1256,43 +1156,32 @@
   "travelRuleThreeMonths": "Паспорт чинний 3 місяці після повернення",
   "travelRuleThreeMonthsSchengen": "Паспорт чинний 3 місяці після виїзду з Шенгенської зони",
   "travelRuleWholeTrip": "Паспорт чинний протягом усієї поїздки",
-  "travelRuleAuto": "Автоматично, залежно від пункту призначення",
   "travelRuleReasonNoDestination": "Пункт призначення не вибрано, тому Vaultara використовує 6 місяців, що приймає більшість країн.",
   "travelRuleReasonFrom": "На основі: {places}.",
   "travelRuleReasonChosen": "Ви вибрали це правило для цієї поїздки.",
   "travelRuleEmbassy": "Перед поїздкою перевірте правила посольства.",
-  "travelRuleChange": "Змінити правило",
   "travelItemLicence": "Водійське посвідчення складено",
   "travelItemRoute": "Правила в'їзду перевірено для кожної країни на вашому маршруті",
   "travelItemGroupCopies": "Копії паспортів усіх подорожніх в одному спільному місці",
-  "travelItemLongTrip": "Рахунки, пошта й рослини влаштовані на час вашої відсутності",
   "tutorialsTravelTitle": "Перевірка перед поїздкою",
   "tutorialsTravelSubtitle": "Перевірте свої документи перед поїздкою",
   "tutorialsSmartToolsTitle": "Використання розумних інструментів",
   "tutorialsSmartToolsSubtitle": "Загублено або вкрадено, життєві події, пакети документів і спільні посилання",
   "tutorialsFamilyTitle": "Сім'я і люди",
   "tutorialsFamilySubtitle": "Додайте людей і виберіть, чий це запис",
-  "tutorialsPlansTitle": "Вибір тарифу",
-  "tutorialsPlansSubtitle": "Порівняйте тарифи та варіанти оплати",
   "tutorialsCompletedLabel": "Завершено",
-  "tutorialAddRecordMoreDetails": "У розділі Більше деталей зібрано додаткове: нотатки, повторення, час продовження, чий це запис, блокування, гаманець і фото. Відкривайте його, лише коли потрібно.",
-  "tutorialAddRecordProtect": "Заблокуйте запис, щоб перед показом він запитував відбиток пальця або блокування екрана. Позначайте картки як У моєму гаманці й додавайте фото документа.",
   "tutorialTravelReadiness": "Готовність до поїздки перевіряє паспорти й водійські посвідчення, збережені у Vaultara, для вас і для людей, про яких ви дбаєте.",
   "tutorialTravelLocked": "З Premium ви можете планувати поїздки та бачити, які документи кожному мандрівникові треба продовжити перед від'їздом.",
   "tutorialTravelTripCard": "Кожна поїздка показує, коли ви їдете і що треба виправити перед від'їздом. Можна торкнутися поїздки, щоб відкрити її.",
   "tutorialTravelPlanTrip": "Можна торкнутися Спланувати поїздку, щоб додати, куди, коли і хто їде.",
   "tutorialTravelTripDocuments": "Усередині поїздки Vaultara перевіряє записи кожного мандрівника за датами поїздки й показує, що треба продовжити.",
   "tutorialTravelTripChecklist": "Ведіть контрольний список для поїздки й відзначайте пункти, поки готуєтеся.",
-  "tutorialSmartLostWallet": "Загубили гаманець? Перегляньте всі записи, які ви позначили як У моєму гаманці, щоб знати, що скасувати й замінити.",
-  "tutorialSmartLifeEvents": "Переїжджаєте, змінюєте прізвище чи купуєте авто? Життєві події покажуть, які записи треба оновити.",
   "tutorialSmartProofPack": "Пакет документів збирає вибрані вами записи разом із фото в один PDF, яким можна поділитися.",
   "tutorialSmartSharedLinks": "Спільні посилання показують усі посилання, якими ви поділилися. Зупиніть посилання будь-коли, і воно більше не відкриватиметься.",
   "tutorialFamilyMe": "Це ви. Кожен запис, що не належить комусь іншому, залишається у вас.",
   "tutorialFamilyAddPerson": "Можна торкнутися Додати людину, щоб додати того, про кого ви дбаєте, наприклад партнера, дитину чи батька або матір.",
   "tutorialFamilyAddPersonLocked": "З тарифом Сім'я або Бізнес ви можете додавати людей, про яких дбаєте, і зберігати їхні записи тут.",
   "tutorialFamilyRecordPerson": "Коли ви додаєте або редагуєте запис, відкрийте Більше деталей і виберіть, чий він. Ім'я цієї людини з'явиться на записі та в його нагадуваннях.",
-  "tutorialPlansTabs": "Перемикайтеся між Індивідуальний, Сім'я та Бізнес, щоб побачити, що входить у кожен тариф.",
-  "tutorialPlansBilling": "Виберіть місячну або річну оплату. Річна оплата зазвичай дешевша.",
   "calendarLinkTitle": "Посилання на календар",
   "calendarLinkTileSubtitle": "Тримайте дати закінчення терміну актуальними у своєму календарі",
   "calendarLinkIntro": "Підпишіться один раз у Google Calendar, Apple Calendar або Outlook, і дати закінчення терміну оновлюватимуться самі.",
@@ -1328,7 +1217,6 @@
   "monthlySummaryContents": "У ньому перелічено, що закінчується цього й наступного місяця, що вже прострочено, та вартість поновлень на найближчі 3 місяці. Нотатки ніколи не додаються.",
   "monthlySummarySendSample": "Надіслати мені приклад зараз",
   "monthlySummarySampleTo": "Ми надішлемо його на {email}",
-  "monthlySummarySending": "Надсилаємо ваш приклад",
   "monthlySummarySampleSent": "Приклад надіслано на {email}",
   "monthlySummarySampleLimit": "Можна надіслати 3 приклади на день. Спробуйте завтра.",
   "monthlySummarySampleError": "Не вдалося надіслати приклад. Спробуйте ще раз.",
@@ -1556,10 +1444,6 @@
   "householdSharedTooltip": "Спільний доступ для вашого домогосподарства",
   "householdMoveFailed": "Не вдалося змінити, хто може бачити цей запис. Спробуйте ще раз.",
   "householdUnsharedToCreator": "Цей запис повернуто тому, хто його додав.",
-  "householdPlanBanner": "Ви маєте Premium через своє домогосподарство. Власна підписка вам не потрібна.",
-  "householdPlanIncluded": "Входить до вашого домогосподарства",
-  "householdPremiumTitle": "Premium через ваше домогосподарство",
-  "householdPremiumSubtitle": "Тариф вашого домогосподарства покриває вас. Якщо вийти з домогосподарства, Premium закінчиться.",
   "householdProfileTileSubtitle": "Ваше домогосподарство та люди, про яких ви дбаєте",
   "profilePhotoTitle": "Фото профілю",
   "profilePhotoChange": "Змінити фото профілю",
@@ -1652,7 +1536,6 @@
   "householdIncludedBusinessNoName": "Входить до тарифу «Бізнес» вашого домогосподарства",
   "assistantTitle": "Запитати Ivy",
   "assistantTileSubtitle": "Запитуйте про записи, поїздки та налаштування простими словами",
-  "assistantIntro": "Запитуйте про ваші записи та продовження. Нові записи я також можу підготувати, щоб ви їх перевірили.",
   "assistantHint": "Запитуйте про записи, поїздки або застосунок",
   "assistantSuggestionMonth": "Що закінчується цього місяця?",
   "assistantSuggestionPassport": "Коли закінчується термін дії мого паспорта?",
@@ -1673,14 +1556,9 @@
   "assistantEmptyReply": "Відповіді не знайдено. Спробуйте запитати інакше.",
   "assistantDraftReady": "Ось дані. Торкніться Підтвердити, щоб зберегти.",
   "assistantNewChat": "Новий чат",
-  "assistantPrivacyNote": "Відповіді створює ШІ. Нашому постачальнику ШІ надсилається лише ваше запитання та ті дані записів, які потрібні для відповіді. Нотатки заблокованих записів не надсилаються ніколи. Нічого не зберігається, доки ви не підтвердите.",
   "assistantActionAddTitle": "Новий запис",
-  "assistantActionUpdateTitle": "Нова дата закінчення терміну дії",
   "assistantActionDismiss": "Закрити",
   "assistantActionNoDate": "Дати закінчення поки немає",
-  "assistantActionExpires": "Закінчується {date}",
-  "assistantActionChange": "З {from} на {to}",
-  "assistantActionFor": "Для: {person}",
   "assistantActionOpened": "Відкрито для вашої перевірки",
   "assistantActionOpenAgain": "Відкрити знову",
   "assistantLockedRecord": "Заблокований запис",
@@ -1700,7 +1578,6 @@
   "staffEmailHint": "Наприклад, thabo@example.com",
   "staffEmailRemindersTitle": "Надсилати цій людині нагадування електронною поштою",
   "staffEmailRemindersSubtitle": "За 30, 14, 7 і 1 день до закінчення та в день закінчення",
-  "staffEmailConsent": "Додавайте лише тих людей, які погодилися отримувати листи від вашого бізнесу.",
   "staffEmailOnBadge": "Нагадування поштою ввімкнено",
   "complianceReportTitle": "Щомісячний звіт про відповідність електронною поштою",
   "complianceReportSubtitle": "1-го числа щомісяця: у кого все актуально, що скоро закінчиться, і файл електронної таблиці",
@@ -1752,7 +1629,6 @@
   "requestUpdateLimit": "Ви надіслали сьогодні багато запитів. Спробуйте завтра.",
   "requestUpdateNoEmail": "Спершу додайте адресу електронної пошти цієї людини на екрані Сім'я.",
   "dailyDigestSwitchTitle": "Щоденне зведення",
-  "dailyDigestSwitchSubtitle": "Отримуйте одне сповіщення в час нагадування зі списком усього, що настає цього дня.",
   "dailyDigestTurnedOn": "Тепер нагадування надходять одним щоденним зведенням.",
   "dailyDigestTurnedOff": "Окремі нагадування для кожного запису знову ввімкнено.",
   "dailyDigestTitle": "{count, plural, one{{count} запис потребує вашої уваги} few{{count} записи потребують вашої уваги} many{{count} записів потребують вашої уваги} other{{count} запису потребують вашої уваги}}",
@@ -1828,7 +1704,6 @@
   "visaAddYourPassportCountry": "Додайте свій паспорт",
   "visaNeedsYourCountry": "Додайте свій паспорт, щоб перевірити візи.",
   "visaNeedsCountry": "Додайте паспорт {name}, щоб перевірити візи.",
-  "visaAutoNote": "Встановлено за візовими правилами для ваших паспортів. Торкніться, щоб змінити.",
   "visaReminderTitle": "Час подавати заявки на візи",
   "visaReminderBody": "Сьогодні рекомендований день, щоб подати заявку для поїздки {trip}. Точні правила уточніть у посольстві.",
   "visaApplyOfficial": "Подати заявку на офіційному сайті",
@@ -1893,9 +1768,6 @@
   "secCurrentPassword": "Поточний пароль",
   "secNewPassword": "Новий пароль",
   "secConfirmPassword": "Підтвердьте новий пароль",
-  "secPasswordsDoNotMatch": "Паролі не збігаються.",
-  "secPasswordSameAsCurrent": "Виберіть пароль, який відрізняється від поточного.",
-  "secPasswordLeaked": "Цей пароль з'явився у відомому витоку даних. Виберіть інший.",
   "secPasswordChanged": "Ваш пароль змінено.",
   "secStrengthHint": "Використовуйте 12 або більше символів, поєднуючи літери, цифри та символи.",
   "secStrengthLabel": "Надійність пароля: {level}",
@@ -2012,7 +1884,6 @@
   "assistantHistoryDeleted": "Чат видалено",
   "assistantHistoryEmpty": "Збережених чатів поки немає. Ваші чати із Запитати Ivy з’являться тут.",
   "assistantHistoryLoadError": "Не вдалося завантажити ваші чати. Перевірте з’єднання й спробуйте ще раз.",
-  "assistantHistoryNote": "Чати зберігаються у вашому обліковому записі, щоб ви могли до них повернутися. Вони автоматично видаляються через 90 днів.",
   "assistantHistoryTitle": "Історія чатів",
   "assistantIntroAll": "Запитуйте про ваші записи, поїздки та про те, як працює Vaultara. Я також можу підготувати нові записи й зміни, щоб ви їх перевірили та підтвердили.",
   "assistantOpen": "Відкрити",
@@ -2124,7 +1995,6 @@
   "discardChangesDiscard": "Скасувати",
   "offlineBanner": "Немає мережі. Зміни синхронізуються після повторного підключення.",
   "reminderHelpTitle": "Нагадування не надходять?",
-  "reminderHelpSubtitle": "Виправте налаштування батареї, які блокують нагадування",
   "reminderHelpBody": "Деякі телефони зупиняють застосунки у фоновому режимі, щоб економити заряд, через що нагадування можуть затримуватися або блокуватися. Дозвольте Vaultara працювати без обмежень батареї та переконайтеся, що сповіщення ввімкнено в налаштуваннях застосунку.",
   "reminderHelpOpenBattery": "Відкрити налаштування батареї",
   "reminderHelpOpenApp": "Відкрити налаштування застосунку",
@@ -2449,7 +2319,6 @@
   "keptInSubtitle": "Щоб знати, що блокувати й замінювати, якщо це зникне",
   "keptInWallet": "Гаманець",
   "keptInBag": "Сумка",
-  "keptInPhoneCase": "Чохол телефона",
   "keptInTravelPouch": "Дорожній гаманець",
   "keptInCar": "Авто",
   "keptInHome": "Вдома",
@@ -2661,12 +2530,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Платні тарифи",
   "tutorialsInYourPlan": "Входить у ваш план",
-  "tutorialIncludedIn": "Входить у {plan}",
-  "tutorialsPaidNote": "Переглянути можна на будь-якому тарифі. Для самої функції потрібен платний тариф.",
   "tutorialsBack": "Назад",
-  "tutorialsTryIt": "Спробувати",
   "tutorialHintText": "Ви тут уперше? Пройдіть короткий тур",
   "tutorialHintPlay": "Показати",
   "tourChapter": "Розділ {number} з {total}",
@@ -2746,7 +2611,6 @@
   "tourPhotos4Title": "Блокуйте весь застосунок",
   "tourPhotos4Body": "У налаштуваннях безпеки увімкніть блокування застосунку та приховуйте вміст під час перемикання.",
   "tourShare1Title": "Поділіться одним записом",
-  "tourShare1Body": "Відкрийте запис і поділіться посиланням, яке показує лише цей запис і нічого більше.",
   "tourShare1BodyMenu": "У будь-якому записі натисніть ⋮ і виберіть «{action}». Посилання показує лише цей запис і нічого більше.",
   "tourShare2Title": "Пакет документів",
   "tourShare2Body": "Зберіть вибрані записи з фото в один PDF для орендодавця, банку чи установи.",
@@ -2823,7 +2687,6 @@
   "petVetPhone": "Телефон ветеринара",
   "petDocuments": "Документи",
   "petStillToAdd": "Ще додати",
-  "petsNeedsAttention": "Потребує уваги",
   "petsComingUp": "Незабаром",
   "petBadgeVaccines": "Щеплення",
   "petBadgeChip": "Чип",
@@ -2863,7 +2726,6 @@
   "tutorialsSubPets": "Документи улюбленців, мікрочип і правила подорожей",
   "tourPetsListBody": "Кожен улюбленець має свій профіль: мікрочип, ветеринар і документи в одному місці. Улюбленці не враховуються у ваших учасниках.",
   "tourPetsDocsBody": "Щеплення, ліцензія й страховка належать улюбленцю, тож у нагадуваннях видно, чиї вони. Значки показують, що збережено.",
-  "tourPetsTravelBody": "Виберіть країну, щоб побачити, що потрібно улюбленцю для поїздки туди і скільки часу це займає.",
   "petTypeLabel": "Вид улюбленця",
   "petTypeHint": "Почніть вводити, наприклад Кролик або Папуга",
   "petTypeFerret": "Тхір",
@@ -2986,7 +2848,6 @@
   "subcategoryPetCheckups": "Огляди у ветеринара",
   "subcategoryPetTreatments": "Обробка від бліх, кліщів і глистів",
   "tourBusinessHistoryBody": "Дивіться, хто додавав, змінював або видаляв спільні записи, і експортуйте це в PDF для аудиту.",
-  "tourPetsTravelPlanBody": "Дізнайтеся, що потрібно улюбленцю для будь-якої країни, і виберіть дату подорожі для зворотного відліку, який можна додати до нагадувань.",
   "tripEntryTitle": "Відомості про в'їзд",
   "petNameHint": "Введіть кличку улюбленця",
   "petTypeFieldHint": "Введіть вид улюбленця",
@@ -3237,7 +3098,6 @@
   "calendarNextExpiry": "Найближчий термін",
   "calendarViewMonth": "Місяць",
   "calendarViewList": "Список",
-  "calendarLegendExpiry": "Спливає",
   "calendarLegendReminder": "Нагадування",
   "calendarMonthSummary": "{count, plural, =1{{month}: спливає {count}} other{{month}: спливає {count}}}",
   "@calendarMonthSummary": {
@@ -3500,18 +3360,11 @@
   "notifChannelDescription": "Нагадування до закінчення терміну ваших записів",
   "notifTestTitle": "Тестове сповіщення",
   "notifTestBody": "Так виглядають нагадування Vaultara.",
-  "notifTestAction": "Надіслати тестове сповіщення",
-  "notifTestSubtitle": "Перевірте, що нагадування надходять на цей телефон",
-  "notifTestSent": "Тест надіслано. Він надійде за кілька секунд.",
   "notifAfterExpiryTitle": "Після завершення терміну",
   "notifAfterExpirySubtitle": "Нагадування через 3 і 14 днів після завершення терміну запису, якщо його не поновили",
-  "notifWeeklyTitle": "Підсумок у понеділок",
-  "notifWeeklySubtitle": "Повідомлення в понеділок зранку, якщо цього тижня щось закінчується",
   "notifPushSection": "Родина",
   "notifHouseholdTitle": "Спільні записи",
   "notifHouseholdSubtitle": "Коли спільний запис додано, він отримав нову дату завершення або його видалено, або він скоро спливає і ніхто його не поновив",
-  "notifUpdatesTitle": "Запитані оновлення",
-  "notifUpdatesSubtitle": "Коли хтось надсилає нові дані запису",
   "notifSecurityNote": "Сповіщення про нові входи у ваш обліковий запис надсилаються завжди.",
   "notifSecurityNoteBusiness": "Сповіщення про нові входи та запитані вами оновлення надсилаються завжди.",
   "batteryWarningText": "Економія заряду обмежує Vaultara, тому нагадування можуть не надходити.",
@@ -3523,7 +3376,6 @@
   "notifIosHelpStep2": "Увімкніть «Замкнений екран», «Центр сповіщень» і «Банери».",
   "notifIosHelpStep3": "Якщо ви використовуєте режим зосередження, додайте Vaultara до дозволених програм.",
   "notifIosHelpStep4": "Відкривайте Vaultara раз на кілька тижнів. iPhone зберігає обмежену кількість майбутніх нагадувань, а під час відкриття програма планує наступні.",
-  "homeNextUpEmpty": "Найближчим часом нічого не закінчується. Усе гаразд.",
   "homeDueSoonChip": "{count, plural, one{{count} закінчується протягом 30 днів} few{{count} закінчуються протягом 30 днів} many{{count} закінчуються протягом 30 днів} other{{count} закінчуються протягом 30 днів}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3694,36 +3546,6 @@
   "legendLater": "Пізніше",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Спливає в найближчі {days} днів: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{Ще {count}}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Усе гаразд до {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Показати всі",
   "@comingUpSeeAll": {
@@ -3996,10 +3818,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Запис",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Країна",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4089,10 +3907,6 @@
   "talkBye": "До побачення.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Скажіть так, щоб підтвердити, або ні, щоб пропустити.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Готово.",
   "@talkDone": {
@@ -4278,10 +4092,6 @@
   "detailsIssuedByHelper": "Країна, яка його видала. Потрібна для правильних кроків поновлення.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(необов'язково)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Постачальник",
   "@detailsProvider": {
@@ -4657,7 +4467,6 @@
   "forwardUnverified": "Не вдалося підтвердити, що цей лист від вас, тому його не прочитано.",
   "familyIntroNoPhone": "Стежте за записами людей, про яких ви дбаєте. Їхні нагадування показують ім'я, тож ви знаєте, чий це запис. Їм не потрібен власний телефон чи обліковий запис.",
   "householdCreateIntroOwnPhone": "Для членів родини з власним телефоном. {count, plural, one{Запросіть до {count} іншого облікового запису Vaultara до свого домогосподарства.} few{Запросіть до {count} інших облікових записів Vaultara до свого домогосподарства.} many{Запросіть до {count} інших облікових записів Vaultara до свого домогосподарства.} other{Запросіть до {count} інших облікових записів Vaultara до свого домогосподарства.}} Кожен отримує Premium через ваш тариф і зберігає свої записи приватними. Ви вирішуєте, які записи можуть бачити всі.",
-  "profileVersion": "Версія {version}",
   "assistantDoneAdded": "Додано",
   "assistantDoneUpdated": "Оновлено",
   "assistantDoneRenewed": "Продовжено",
@@ -4788,5 +4597,27 @@
   "csvImportUndone": "Скасовано змін: {count}",
   "csvImportDoneRenewed": "Продовжено записів: {count}",
   "csvImportErrorOtherFile": "Цей тип файлу прочитати неможливо. Використайте файл CSV, Excel, OpenDocument або Word, фото чи PDF.",
-  "csvImportUndoLast": "Скасувати останній імпорт"
+  "csvImportUndoLast": "Скасувати останній імпорт",
+  "csvImportFieldIssued": "Дата видачі",
+  "csvImportFieldFile": "Файл",
+  "csvImportCheckLongAgo": "{year} рік був дуже давно. Перевірте дату.",
+  "csvImportCheckFarAhead": "{year} рік дуже далеко в майбутньому. Перевірте дату.",
+  "csvImportCheckBeforeIssue": "Строк спливає до видачі {date}. Перевірте обидві дати.",
+  "csvImportCheckNameTwice": "Така сама назва для тієї ж особи є також у рядках: {lines}",
+  "csvImportFilterNeedsChecking": "Потрібна перевірка",
+  "csvImportNeedsCheckingCount": "Потрібна перевірка: {count}",
+  "csvImportApproveHint": "Зніміть позначку зі змін, яких ви не хочете. Лише позначені продовжать свій запис.",
+  "csvImportChangeExpiry": "Строк {before} стає {after}",
+  "csvImportChangeExpiryCost": "Строк {before} стає {after}, вартість {cost}",
+  "csvImportReasonNotApproved": "Не позначено, тому цей запис залишається як є.",
+  "csvImportExportAction": "Експортувати мої записи в цьому форматі",
+  "csvImportExportHint": "Відредагуйте таблицю в Excel і імпортуйте її знову. Коли вибрано «Продовжити старий», рядки з тією самою назвою та особою оновлюють свої записи.",
+  "csvImportExportEmpty": "У вас ще немає записів для експорту.",
+  "csvImportExportFailed": "Не вдалося створити таблицю. Спробуйте ще раз.",
+  "csvImportPickScans": "Виберіть скани",
+  "csvImportScansHint": "Стовпець «Файл» називає скани, наприклад passport.jpg. Виберіть ці файли, і кожен буде прикріплений до свого запису.",
+  "csvImportScansPicked": "Вибрано сканів: {count}",
+  "csvImportNoteWillAttach": "Прикріпить {file}.",
+  "csvImportNoteFileMissing": "Скан {file} не вибрано.",
+  "csvImportDoneScans": "Прикріплено сканів: {count}"
 }

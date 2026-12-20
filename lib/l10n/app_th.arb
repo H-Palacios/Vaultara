@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "หมวดหมู่สั้นเกินไป",
   "categoryErrorTooLong": "หมวดหมู่ยาวเกินไป",
   "categoryErrorSymbols": "ไม่สามารถเป็นสัญลักษณ์ล้วนได้",
-  "categoryErrorNumbers": "ไม่สามารถเป็นตัวเลขล้วนได้",
   "upgradeRequired": "ต้องอัปเกรด",
   "viewPremiumBenefits": "ดูสิทธิประโยชน์ Premium",
   "createCategory": "สร้าง",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "กลุ่มสั้นเกินไป",
   "groupErrorTooLong": "กลุ่มยาวเกินไป",
   "groupErrorSymbols": "ไม่สามารถมีสัญลักษณ์ได้",
-  "groupErrorNumbers": "ไม่สามารถมีตัวเลขได้",
   "createGroup": "สร้าง",
   "firstNameLabel": "ชื่อ",
   "firstNameHint": "กรอกชื่อ",
@@ -53,7 +51,6 @@
   "errorLastName": "ต้องระบุนามสกุล",
   "errorEmailInvalid": "กรุณากรอกอีเมลที่ถูกต้อง",
   "errorEmailInUse": "อีเมลนี้ถูก\nเชื่อมโยงกับบัญชี Vaultara แล้ว",
-  "errorPasswordLength": "รหัสผ่านต้องมีอย่างน้อยแปดตัวอักษร",
   "errorGeneric": "การลงทะเบียนล้มเหลว กรุณาลองอีกครั้ง",
   "createAccount": "สร้างบัญชี",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "เข้าสู่ระบบ",
   "emailRequired": "ต้องระบุอีเมล",
   "passwordRequired": "ต้องระบุรหัสผ่าน",
-  "emailNotFound": "อีเมลไม่ถูกต้อง ไม่มี\nบัญชี Vaultara ที่ใช้อีเมลนี้",
   "incorrectPassword": "รหัสผ่านไม่ถูกต้อง",
   "emailHint": "กรอกอีเมล",
   "passwordLabel": "รหัสผ่าน",
@@ -97,8 +93,6 @@
   "filterAll": "ทั้งหมด",
   "chipChoicesSearchHint": "ค้นหาชื่อ",
   "chipChoicesNoMatch": "ไม่มีใครตรงกับชื่อนั้น",
-  "filterPreset": "ตั้งไว้ล่วงหน้า",
-  "filterCustom": "กำหนดเอง",
   "noCategoriesFound": "ไม่พบหมวดหมู่",
   "searchGroups": "ค้นหากลุ่ม",
   "filterExpiringWithin": "หมดอายุภายใน {days} วัน",
@@ -199,19 +193,14 @@
   "deleteAccountTitle": "ลบบัญชี",
   "deleteAccountWarning": "การดำเนินการนี้จะลบบัญชีและข้อมูลทั้งหมดอย่างถาวร\nไม่สามารถย้อนกลับได้",
   "deleteAccountConfirm": "ลบบัญชีถาวร",
-  "supportTitle": "ฝ่ายสนับสนุน",
-  "supportSubtitle": "ติดต่อเราหากต้องการความช่วยเหลือหรือมีคำถาม",
   "supportEmailSubject": "คำขอสนับสนุน Vaultara",
   "supportEmailError": "ไม่สามารถเปิดแอปอีเมลได้",
   "passwordResetEmailFailed": "ไม่สามารถส่งอีเมลรีเซ็ตรหัสผ่านได้",
-  "loggedInPasswordResetBody": "เราจะส่งลิงก์รีเซ็ตรหัสผ่านไปที่:\n{email}",
   "accountManagementTitle": "การจัดการบัญชี",
   "changeEmailSubtitle": "อัปเดตอีเมลที่เชื่อมโยงกับบัญชีของคุณ",
   "changePasswordTitle": "เปลี่ยนรหัสผ่าน",
-  "changePasswordSubtitle": "เราจะส่งลิงก์เพื่อเปลี่ยนรหัสผ่านอย่างปลอดภัย",
   "deleteAccountSubtitle": "ลบบัญชี Vaultara อย่างถาวร",
   "biometricAuthReason": "ยืนยันตัวตนเพื่อเข้าถึงบัญชี Vaultara",
-  "verifyEmailTitle": "ยืนยันอีเมล",
   "verifyEmailSending": "กำลังส่ง...",
   "navHome": "หน้าหลัก",
   "navCategories": "หมวด",
@@ -237,14 +226,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "แจ้งการส่งอีเมลรีเซ็ตรหัสผ่าน",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -365,18 +346,14 @@
   "globalSearchHint": "พิมพ์ชื่อรายการ หมวดหมู่ หรือกลุ่ม",
   "globalSearchNoMatches": "ไม่มีรายการที่ตรงกับการค้นหา",
   "snackNoRecordsToSearch": "ไม่มีรายการให้ค้นหา เพิ่มรายการสักเล็กน้อยแล้ว Vaultara จะจัดทำดัชนีให้อัตโนมัติ",
-  "recoveryCentreTitle": "ศูนย์กู้คืน",
   "recoveryCentreSubtitle": "กู้คืนหรือลบถาวรรายการที่ถูกลบ",
   "plan_premium": "พรีเมียม",
   "plan_free": "ฟรี",
-  "profile_app_settings_title": "การตั้งค่าแอป",
   "profileAppLockTitle": "ล็อกแอป",
   "profile_biometric_on": "เปิดการล็อกด้วยไบโอเมตริกบนอุปกรณ์นี้แล้ว",
   "profile_biometric_off": "ปิดการล็อกด้วยไบโอเมตริกแล้ว",
   "profile_biometric_enable_reason": "ยืนยันตัวตนเพื่อเปิดใช้งานการล็อกด้วยไบโอเมตริก",
-  "profile_biometric_disable_reason": "ยืนยันตัวตนเพื่อปิดการล็อกด้วยไบโอเมตริก",
   "profile_account_management_title": "การจัดการบัญชี",
-  "profile_premium_active_title": "Premium เปิดใช้งานแล้ว",
   "profileFamilyActiveTitle": "แผนครอบครัวเปิดใช้งานแล้ว",
   "profileBusinessActiveTitle": "แผนธุรกิจเปิดใช้งานแล้ว",
   "profileIndividualActiveTitle": "แผนรายบุคคลเปิดใช้งานแล้ว",
@@ -384,7 +361,6 @@
   "profileFamilyActiveSubtitle": "ทุกอย่างในแผนรายบุคคล สำหรับทุกคนในบ้านของคุณ",
   "profileBusinessActiveSubtitle": "ทุกอย่างในแผนรายบุคคล สำหรับทีมของคุณ พร้อมบันทึกพนักงานและลิงก์สำหรับลูกค้า",
   "profile_premium_upgrade_title": "อัปเกรดเป็น Premium",
-  "profile_premium_active_subtitle": "ปลดล็อกการแจ้งเตือนขั้นสูงแล้ว",
   "profile_premium_upgrade_subtitle": "ถาม Ivy แผนการเดินทาง บันทึกและรูปภาพไม่จำกัด",
   "profile_manage_cancel_hint": "จัดการหรือยกเลิกได้ตลอดเวลาผ่าน Google Play",
   "profile_manage_subscription_button": "จัดการการสมัครสมาชิก",
@@ -421,18 +397,12 @@
   "authErrorTooManyRequests": "พยายามมากเกินไป กรุณาลองใหม่ภายหลัง",
   "authErrorSignInFailed": "เข้าสู่ระบบไม่สำเร็จ กรุณาลองใหม่",
   "ok": "ตกลง",
-  "snackPremiumEnabled": "เปิดใช้งาน Premium แล้ว",
-  "snackPremiumRestored": "กู้คืน Premium แล้ว",
   "snackFamilyEnabled": "เปิดใช้งานแผนครอบครัวแล้ว",
   "snackBusinessEnabled": "เปิดใช้งานแผนธุรกิจแล้ว",
   "snackIndividualEnabled": "เปิดใช้งานแผนรายบุคคลแล้ว",
   "snackFamilyRestored": "กู้คืนแผนครอบครัวแล้ว",
   "snackBusinessRestored": "กู้คืนแผนธุรกิจแล้ว",
   "snackIndividualRestored": "กู้คืนแผนรายบุคคลแล้ว",
-  "passwordNeedLower": "ต้องมีตัวอักษรพิมพ์เล็ก",
-  "passwordNeedUpper": "ต้องมีตัวอักษรพิมพ์ใหญ่",
-  "passwordNeedNumber": "ต้องมีตัวเลข",
-  "passwordNeedSymbol": "ต้องมีสัญลักษณ์",
   "profile_account_management_subtitle": "เปลี่ยนอีเมล รหัสผ่าน หรือ ลบบัญชี",
   "confirmIdentityTitle": "ยืนยันตัวตน",
   "confirm": "ยืนยัน",
@@ -440,7 +410,6 @@
   "profile_sign_out_confirm_title": "ออกจากระบบหรือไม่?",
   "profile_sign_out_confirm_body": "คุณจะต้องเข้าสู่ระบบอีกครั้งเพื่อเข้าถึงบัญชีของคุณ",
   "profile_sign_out_action": "ออกจากระบบ",
-  "todayInsightsAudioHint": "ชอบฟังมากกว่าไหม? ใช้ไอคอนลำโพง",
   "category2Label": "หมวดหมู่",
   "enable2BiometricsBody": "ใช้การยืนยันด้วยลายนิ้วมือเพื่อปกป้องบัญชี Vaultara ของคุณ",
   "snackNotificationsDisabled": "การแจ้งเตือนถูกปิดอยู่ เปิดเพื่อรับการแจ้งเตือน",
@@ -476,7 +445,6 @@
   "tutorialsFullTourTitle": "รับทัวร์เต็มรูปแบบ",
   "tutorialsFullTourSubtitle": "รู้จัก Vaultara ตั้งแต่ต้นจนจบ",
   "tutorialsFullTourButton": "เล่นทัวร์เต็มรูปแบบ",
-  "tutorialsIndividualHeader": "บทเรียนแบบเดี่ยว",
   "tutorialsAddRecordTitle": "การเพิ่มรายการ",
   "tutorialsAddRecordSubtitle": "บันทึกรายการพร้อมรายละเอียดทั้งหมด",
   "tutorialsInsightsSubtitle": "ดูว่า Vaultara เน้นความเสี่ยงและรูปแบบที่จะเกิดขึ้นอย่างไร",
@@ -519,30 +487,23 @@
   "tutorialRemindersOwnDatesPremium": "คุณแตะ เลือกวันเอง เพื่อเปลี่ยนหรือเพิ่มการแจ้งเตือนได้",
   "smartInsightExpiresTodayHeading": "หมดอายุวันนี้",
   "smartInsightSilentRiskHeading": "ต้องได้รับการดูแลจากคุณ",
-  "smartInsightClusterHeading": "มีหลายรายการในหมวดหมู่เดียวกัน",
   "smartInsightQuietPeriodHeading": "ช่วงเวลาดำเนินไปอย่างราบรื่น",
   "smartInsightAllCaughtUpHeading": "ครอบคลุมครบถ้วนแล้ว",
-  "smartInsightNearlyAllCoveredHeading": "ครอบคลุมเกือบทั้งหมดแล้ว",
   "smartInsightActionSetReminder": "ตั้งการแจ้งเตือน",
   "smartInsightNoRecordsHeading": "เพิ่มรายการแรกของคุณ",
   "smartInsightNoRecordsBody": "เริ่มติดตามรายการของคุณ แล้ว Vaultara จะแสดงข้อมูลเชิงลึกอัจฉริยะที่นี่",
   "smartInsightExpiresTodaySingleBody": "{name} จะหมดอายุวันนี้ หากคุณต่ออายุเรียบร้อยแล้ว สามารถอัปเดตวันที่ได้ที่นี่",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} หมดอายุวันนี้} =1{{names} และอีก {extra} รายการหมดอายุวันนี้} other{{names} และอีก {extra} รายการหมดอายุวันนี้}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} จะหมดอายุพรุ่งนี้และยังไม่ได้ตั้งการแจ้งเตือน ตั้งค่าเลยเพื่อไม่ให้พลาด} other{{name} จะหมดอายุในวันที่ {date} และยังไม่ได้ตั้งการแจ้งเตือน ตั้งค่าเลยเพื่อไม่ให้พลาด}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} จะหมดอายุวันที่ {dateA} และ {b} จะหมดอายุวันที่ {dateB} ซึ่งเป็นช่วงเวลาใกล้เคียงกัน อาจทำให้ลืมรายการใดรายการหนึ่งได้ง่ายเมื่อมีสองรายการใกล้กันขนาดนี้",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} และ {c} ทั้งหมดจะหมดอายุภายในวันที่ {lastDate} ซึ่งเป็นช่วงเวลาใกล้เคียงกัน อาจทำให้ลืมรายการใดรายการหนึ่งได้ง่ายเมื่อมีหลายรายการใกล้กันขนาดนี้",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} และอีก {extra} รายการจะหมดอายุภายในวันที่ {lastDate} ซึ่งเป็นช่วงเวลาใกล้เคียงกัน อาจทำให้ลืมรายการใดรายการหนึ่งได้ง่ายเมื่อมีหลายรายการใกล้กันขนาดนี้} other{{a}, {b} และอีก {extra} รายการจะหมดอายุภายในวันที่ {lastDate} ซึ่งเป็นช่วงเวลาใกล้เคียงกัน อาจทำให้ลืมรายการใดรายการหนึ่งได้ง่ายเมื่อมีหลายรายการใกล้กันขนาดนี้}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{ไม่มีรายการใดหมดอายุในวันพรุ่งนี้ รายการถัดไปของคุณจะหมดอายุวันที่ {date}} other{ไม่มีรายการใดหมดอายุในอีก {days} วันข้างหน้า รายการถัดไปของคุณคือวันที่ {date}}}",
-  "smartInsightClusterBody": "{count, plural, =1{รายการในหมวดหมู่ {category} จำนวน {count} รายการของคุณจะหมดอายุวันที่ {date} ซึ่งอาจถูกมองข้ามได้ง่าย} other{รายการในหมวดหมู่ {category} จำนวน {count} รายการของคุณจะหมดอายุภายในวันที่ {date} อาจทำให้ลืมรายการใดรายการหนึ่งได้ง่ายเมื่อรวมกลุ่มกันแบบนี้}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{การหมดอายุที่จะเกิดขึ้น {count} รายการ มีการตั้งแจ้งเตือนไว้แล้ว ไม่มีรายการอื่นที่ต้องดูแลเพิ่มเติม} other{การหมดอายุที่จะเกิดขึ้น {count} รายการ มีการตั้งแจ้งเตือนไว้แล้ว ไม่มีรายการอื่นที่ต้องดูแลเพิ่มเติม}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "ทุกอย่างเป็นปัจจุบันแล้ว ไม่มีรายการใดที่ต้องดูแลในขณะนี้",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{ขณะนี้ไม่มีรายการเร่งด่วน แต่มี {count} รายการที่กำลังจะเกิดขึ้นซึ่งยังไม่ได้ตั้งการแจ้งเตือน} other{ขณะนี้ไม่มีรายการเร่งด่วน แต่มี {count} รายการที่กำลังจะเกิดขึ้นซึ่งยังไม่ได้ตั้งการแจ้งเตือน}}",
   "smartInsightCloseExpiriesHeading": "หมดอายุในช่วงเวลาใกล้เคียงกัน",
   "plansHeadline": "รับประสบการณ์ Vaultara แบบเต็มรูปแบบ",
-  "plansSubhead": "เพิ่มรายการได้ไม่จำกัด สร้างกลุ่มของคุณเอง และตั้งค่าการแจ้งเตือนได้ตามที่คุณต้องการ",
   "plansSubheadTiers": "{premium}: {individual}, {family} หรือ {business} บันทึกได้ไม่จำกัด กลุ่มของคุณเอง และการแจ้งเตือนตามที่คุณต้องการ",
   "planFreeName": "ฟรี",
-  "planFreePeriod": "ตลอดชีพ",
   "planCurrentFooter": "คุณกำลังใช้แผนบริการนี้",
   "planFeatureRecordsLimit": "{count} รายการ",
   "@planFeatureRecordsLimit": {
@@ -560,9 +521,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "กลุ่มที่ตั้งค่าไว้ล่วงหน้าเพื่อจัดระเบียบรายการ",
-  "planFeatureSmartInsights": "ข้อมูลเชิงลึกอัจฉริยะที่ช่วยทำเครื่องหมายสิ่งที่ต้องจัดการก่อน",
-  "planFeatureCalendar": "ปฏิทินที่แสดงวันหมดอายุทั้งหมดอย่างชัดเจน",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "กลุ่มที่กำหนดเอง",
   "planFeatureOwnReminderDates": "เลือกวันแจ้งเตือนเอง",
@@ -576,28 +534,6 @@
   },
   "planFeatureBatchScan": "สแกนเอกสารสูงสุด 10 รายการพร้อมกัน",
   "planFeatureAutoReminders": "การแจ้งเตือนอัตโนมัติ",
-  "planTrialThenMonthly": "ฟรี {days} วัน จากนั้น {price}/เดือน ยกเลิกได้ตลอดเวลา",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "ฟรี {days} วัน จากนั้น {price}/ปี ยกเลิกได้ตลอดเวลา",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -606,14 +542,6 @@
     }
   },
   "plansRestore": "กู้คืนการซื้อ",
-  "plansNoChargeToday": "ยังไม่มีการเรียกเก็บเงินตอนนี้ คุณจะได้รับการแจ้งเตือนก่อนระยะเวลาทดลองใช้งาน {days} วันจะสิ้นสุดลง",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "รายเดือน",
   "planBillingYearly": "รายปี",
   "planYearlySavePercent": "ประหยัด {percent}% เมื่อเทียบกับการจ่ายรายเดือน",
@@ -657,7 +585,6 @@
   "themeModeSystem": "ค่าเริ่มต้นของระบบ",
   "themeModeLight": "สว่าง",
   "themeModeDark": "มืด",
-  "profileAccountSectionTitle": "บัญชี",
   "profileHelpSectionTitle": "ความช่วยเหลือ",
   "usePassword": "ใช้รหัสผ่าน",
   "tourBannerTitle": "เพิ่งเคยมาที่นี่ใช่ไหม? ดูวิธีใช้งาน Vaultara",
@@ -685,7 +612,6 @@
   "renewAction": "ต่ออายุ",
   "renewSheetTitle": "ทำเครื่องหมายว่าต่ออายุแล้ว",
   "renewSheetNewExpiry": "วันหมดอายุใหม่",
-  "renewSheetSuggestion": "แนะนำตามระยะเวลาที่เอกสารประเภทนี้มักมีอายุ แตะที่วันที่เพื่อเปลี่ยน",
   "renewSheetConfirm": "บันทึกการต่ออายุ",
   "renewHistoryTitle": "ประวัติการต่ออายุ",
   "renewHistoryEntry": "จาก {previous} เป็น {next}",
@@ -727,7 +653,6 @@
   "familyNameRequired": "ป้อนชื่อ",
   "familyLimitNote": "{count, plural, =1{สูงสุด {count} คน} other{สูงสุด {count} คน}}",
   "familyUpsellTitle": "ติดตามเอกสารของครอบครัวคุณ",
-  "familyBenefitPremium": "ทุกอย่างใน Premium",
   "familyBenefitPeople": "{count, plural, =1{เพิ่มได้ {count} คน} other{เพิ่มได้สูงสุด {count} คน}}",
   "familyBenefitOwnRecords": "แต่ละคนมีรายการและการเตือนของตัวเอง",
   "familyBenefitRenewer": "เลือกว่าใครต่ออายุบันทึกที่แชร์แต่ละรายการ และเตือนได้ด้วยการแตะครั้งเดียว",
@@ -905,11 +830,8 @@
   "scanFoundExpiryOn": "วันหมดอายุ: {date}",
   "scanFoundGroup": "เรากรอกกลุ่มให้แล้ว เพิ่มวันหมดอายุก่อนบันทึก",
   "scanFoundCategory": "เรากรอกหมวดหมู่ให้แล้ว เลือกกลุ่มและเพิ่มวันหมดอายุ",
-  "scanFoundNumberOnly": "เราเพิ่มหมายเลขลงในบันทึกของคุณแล้ว กรอกส่วนที่เหลือด้านล่าง",
   "scanFoundNothing": "เราอ่านข้อมูลจากรูปนี้ไม่ได้ กรอกข้อมูลด้านล่าง",
-  "scanFoundNumberAdded": "เราเพิ่มหมายเลขลงในบันทึกของคุณด้วย",
   "scanBannerDismiss": "ปิด",
-  "scanNotesNumber": "หมายเลข: {number}",
   "scanFailed": "เราเปิดกล้องหรือรูปภาพไม่ได้ ตรวจสอบสิทธิ์เข้าถึงกล้องแล้วลองอีกครั้ง",
   "shareLinkCreating": "กำลังสร้างลิงก์ที่ปลอดภัย...",
   "shareLinkError": "เราสร้างลิงก์ไม่ได้ ลองอีกครั้ง",
@@ -917,7 +839,6 @@
   "shareLinkMessage": "นี่คือรายละเอียด {name} ของฉัน: {url}\nลิงก์ใช้งานได้ถึง {time}",
   "exportNoRecords": "คุณยังไม่มีรายการให้ส่งออก",
   "exportHolderLine": "เป็นของ {name}",
-  "exportSectionTitle": "ส่งออก",
   "exportPdfTitle": "ส่งออกเป็น PDF",
   "exportPdfSubtitle": "รายการทั้งหมดของคุณในรูปแบบที่พิมพ์ได้",
   "exportCalendarTitle": "เพิ่มลงในปฏิทิน",
@@ -935,9 +856,7 @@
   "travelTitle": "ตรวจสอบก่อนเดินทาง",
   "travelDeparture": "วันออกเดินทาง",
   "travelReturn": "วันกลับ",
-  "travelTripLength": "{days, plural, =1{ทริป {days} วัน} other{ทริป {days} วัน}}",
   "travelDriving": "ฉันจะขับรถ",
-  "travelNeedsVisa": "ฉันต้องใช้วีซ่า",
   "travelWho": "ใครเดินทาง",
   "travelMe": "ฉัน",
   "travelResultsTitle": "รายการของคุณสำหรับทริปนี้",
@@ -957,7 +876,6 @@
   "travelOtherExpires": "หมดอายุระหว่างที่คุณไม่อยู่",
   "travelDetailValidUntil": "{name} ใช้ได้ถึง {date}",
   "travelDetailPassportBuffer": "{name} หมดอายุ {date} หลายประเทศต้องการให้เหลืออายุ {months, plural, =1{{months} เดือน} other{{months} เดือน}} หลังคุณกลับ",
-  "travelDetailExpiresBeforeLeaving": "{name} หมดอายุ {date} ก่อนคุณออกเดินทาง",
   "travelDetailExpiresDuringTrip": "{name} หมดอายุ {date} {days, plural, =0{ในวันที่คุณออกเดินทาง} =1{หลังออกเดินทาง {days} วัน} other{หลังออกเดินทาง {days} วัน}}",
   "travelDetailNoPassport": "เพิ่มพาสปอร์ตเพื่อให้ Vaultara ตรวจสอบได้",
   "travelDetailNoVisa": "เพิ่มวีซ่าเพื่อให้ Vaultara ตรวจสอบได้",
@@ -976,8 +894,6 @@
   "travelEditTrip": "แก้ไขทริป",
   "travelPlanTrip": "วางแผนทริป",
   "travelTripName": "จุดหมายปลายทาง",
-  "travelTripNameHint": "ตัวอย่างเช่น ญี่ปุ่น หรือ เชียงใหม่",
-  "travelErrorTripName": "ระบุจุดหมายปลายทาง",
   "travelErrorTravellers": "เลือกอย่างน้อยหนึ่งคน",
   "travelDateChoose": "เลือกวันที่",
   "travelErrorDates": "เลือกทั้งวันออกเดินทางและวันกลับ",
@@ -1036,7 +952,6 @@
   "travelItemVaccination": "ใบรับรองการฉีดวัคซีน หากประเทศนั้นกำหนด",
   "travelItemBank": "แจ้งธนาคารว่าคุณจะเดินทาง",
   "travelItemEmergency": "จดรายชื่อผู้ติดต่อฉุกเฉินไว้",
-  "travelItemChargers": "ที่ชาร์จและปลั๊กแปลง",
   "travelShareSummary": "แชร์ PDF",
   "travelAddToCalendar": "เพิ่มลงในปฏิทิน",
   "travelDeleteTrip": "ลบทริป",
@@ -1052,7 +967,6 @@
   "recordLockReason": "ปลดล็อกรายการนี้",
   "recordLockNoDeviceLock": "ตั้งค่าการล็อกหน้าจอบนโทรศัพท์ของคุณก่อน",
   "repeatLabel": "ทำซ้ำ",
-  "repeatHelper": "สำหรับการสมัครสมาชิก Vaultara จะเลื่อนวันที่ไปข้างหน้าให้เองเมื่อวันที่ผ่านไปแล้ว",
   "repeatNever": "ไม่ทำซ้ำ",
   "repeatEveryMonths": "{months, plural, other{ทุก {months} เดือน}}",
   "repeatEveryMonth": "ทุกเดือน",
@@ -1108,19 +1022,11 @@
   "leadWeeks": "{weeks, plural, other{{weeks} สัปดาห์}}",
   "leadMonths": "{months, plural, other{{months} เดือน}}",
   "walletTileTitle": "ในกระเป๋าสตางค์ของฉัน",
-  "walletTileSubtitle": "หากกระเป๋าสตางค์หาย Vaultara จะแสดงสิ่งที่ต้องทำใหม่",
   "startRenewingBy": "เริ่มต่ออายุภายใน {date}",
   "startRenewingNow": "ถึงเวลาเริ่มต่ออายุ",
   "lostWalletTitle": "หายหรือถูกขโมย",
   "lostWalletSubtitle": "ดูว่ามีอะไรอยู่ในนั้นและต้องทำใหม่อะไรบ้าง",
-  "lostWalletFirstSteps": "ทำสิ่งเหล่านี้ก่อน",
-  "lostWalletStepCards": "โทรหาธนาคารเพื่ออายัดบัตรธนาคารที่อยู่ในกระเป๋าสตางค์",
-  "lostWalletStepReport": "แจ้งความของหายที่สถานีตำรวจและเก็บเลขคดีไว้ หลายหน่วยงานขอเลขนี้เมื่อทำเอกสารใหม่",
-  "lostWalletStepReplace": "ทำตามรายการด้านล่าง และติ๊กแต่ละรายการเมื่อคุณยื่นขอทำใหม่แล้ว",
   "lostWalletEmptyTitle": "ยังไม่ได้เลือกอะไร",
-  "lostWalletEmptyBody": "เปิดรายการหนึ่ง แตะ “รายละเอียดเพิ่มเติม” แล้วเปิด “ในกระเป๋าสตางค์ของฉัน” ทำแบบนี้กับบัตรประชาชน ใบขับขี่ และบัตรที่คุณพกติดตัว เพื่อให้รายการนี้พร้อมใช้ถ้าวันหนึ่งคุณต้องใช้",
-  "lostWalletProgress": "ทำใหม่แล้ว {done} จาก {total}",
-  "lostWalletStartOver": "เริ่มใหม่",
   "lostWalletHowToReplace": "วิธีทำใหม่",
   "lifeEventsTitle": "เหตุการณ์ในชีวิต",
   "lifeEventsSubtitle": "ย้ายบ้าน เปลี่ยนชื่อ มีลูก หรือรถคันใหม่? รับแผนว่าต้องอัปเดตอะไรบ้าง",
@@ -1135,7 +1041,6 @@
   "lifeEventJobBody": "คืน ยกเลิก หรือย้ายรายการเหล่านี้เมื่อคุณเปลี่ยนงาน",
   "lifeEventCountry": "ฉันกำลังย้ายไปอยู่อีกประเทศ",
   "lifeEventCountryBody": "ตรวจสอบทีละรายการก่อนไป และตรวจอีกครั้งหลังไปถึง",
-  "lifeEventNone": "รายการที่คุณบันทึกไว้ไม่ได้รับผลกระทบจากเรื่องนี้",
   "lifeEventCount": "{count, plural, other{{count} รายการของคุณ}}",
   "proofPackTitle": "ชุดเอกสาร",
   "proofPackSubtitle": "รวมรายการที่เลือกและรูปภาพไว้ใน PDF เดียว",
@@ -1177,7 +1082,6 @@
   "smartInsightRenewedHeading": "ทำได้ดีมาก",
   "smartInsightRenewedBody": "คุณเพิ่งต่ออายุ {name} และตอนนี้ไม่มีอะไรที่ต้องดูแล รายการถัดไปคือ {next} ในวันที่ {date}",
   "smartInsightRenewedNoNextBody": "คุณเพิ่งต่ออายุ {name} และตอนนี้ไม่มีอะไรที่ต้องดูแล",
-  "smartInsightMoreHeading": "สิ่งอื่นที่ควรตรวจสอบ",
   "smartInsightMoreCount": "{count, plural, =1{จะแสดงอีก 1 รายการเมื่อคุณจัดการรายการเหล่านี้} other{จะแสดงอีก {count} รายการเมื่อคุณจัดการรายการเหล่านี้}}",
   "planTabIndividual": "รายบุคคล",
   "planTabBusiness": "ธุรกิจ",
@@ -1190,11 +1094,7 @@
   "planSwitchToMonthly": "เปลี่ยนเป็นรายเดือน",
   "planTrialDays": "{count, plural, other{{count} วัน}}",
   "planTrialMonths": "{count, plural, other{{count} เดือน}}",
-  "planTrialCta": "ลองใช้ฟรี {length}",
-  "planTrialThen": "ฟรี {length} จากนั้น {price}{period} ยกเลิกได้ทุกเมื่อ",
-  "planTrialNoCharge": "ไม่ต้องชำระเงินตอนนี้ เราจะแจ้งเตือนคุณก่อนช่วงทดลองใช้ฟรีสิ้นสุด",
   "planBilledLine": "{price}{period} ยกเลิกได้ทุกเมื่อ",
-  "businessBenefitFamily": "ทุกอย่างในแผนครอบครัว",
   "businessBenefitStaffVehicles": "ข้อมูลพนักงานและยานพาหนะรวมไว้ในที่เดียว",
   "businessBenefitBulk": "ขอการอัปเดตจากพนักงานพร้อมกัน และรับแจ้งเมื่อเอกสารหมดอายุ",
   "businessBenefitRoles": "กำหนดเอกสารที่ต้องมีตามตำแหน่ง และดูว่าแต่ละคนขาดอะไร",
@@ -1256,43 +1156,32 @@
   "travelRuleThreeMonths": "พาสปอร์ตใช้ได้ 3 เดือนหลังกลับ",
   "travelRuleThreeMonthsSchengen": "พาสปอร์ตใช้ได้ 3 เดือนหลังออกจากเขตเชงเงน",
   "travelRuleWholeTrip": "พาสปอร์ตใช้ได้ตลอดทริป",
-  "travelRuleAuto": "อัตโนมัติ ตามจุดหมายปลายทาง",
   "travelRuleReasonNoDestination": "ยังไม่ได้เลือกจุดหมายปลายทาง Vaultara จึงใช้ 6 เดือน ซึ่งหลายประเทศยอมรับ",
   "travelRuleReasonFrom": "อ้างอิงจาก {places}",
   "travelRuleReasonChosen": "คุณเลือกกฎนี้สำหรับทริปนี้",
   "travelRuleEmbassy": "ตรวจสอบกฎของสถานทูตก่อนเดินทาง",
-  "travelRuleChange": "เปลี่ยนกฎ",
   "travelItemLicence": "เตรียมใบขับขี่แล้ว",
   "travelItemRoute": "ตรวจสอบกฎการเข้าประเทศของทุกประเทศในเส้นทางของคุณแล้ว",
   "travelItemGroupCopies": "สำเนาพาสปอร์ตของทุกคนอยู่ในที่เดียวกัน",
-  "travelItemLongTrip": "จัดการบิล จดหมาย และต้นไม้เรียบร้อยระหว่างที่คุณไม่อยู่",
   "tutorialsTravelTitle": "ตรวจสอบก่อนเดินทาง",
   "tutorialsTravelSubtitle": "ตรวจสอบเอกสารของคุณก่อนเดินทาง",
   "tutorialsSmartToolsTitle": "การใช้เครื่องมืออัจฉริยะ",
   "tutorialsSmartToolsSubtitle": "หายหรือถูกขโมย เหตุการณ์ในชีวิต ชุดเอกสาร และลิงก์ที่แชร์",
   "tutorialsFamilyTitle": "ครอบครัวและบุคคล",
   "tutorialsFamilySubtitle": "เพิ่มบุคคลและเลือกว่ารายการเป็นของใคร",
-  "tutorialsPlansTitle": "การเลือกแผน",
-  "tutorialsPlansSubtitle": "เปรียบเทียบแผนและตัวเลือกการเรียกเก็บเงิน",
   "tutorialsCompletedLabel": "เสร็จสิ้น",
-  "tutorialAddRecordMoreDetails": "“รายละเอียดเพิ่มเติม” มีส่วนเสริม ได้แก่ บันทึก ทำซ้ำ เวลาต่ออายุ รายการเป็นของใคร ล็อก กระเป๋าสตางค์ และรูปภาพ เปิดเมื่อจำเป็นเท่านั้น",
-  "tutorialAddRecordProtect": "ล็อกรายการเพื่อให้ขอลายนิ้วมือหรือการล็อกหน้าจอก่อนแสดง ทำเครื่องหมายบัตรเป็น “ในกระเป๋าสตางค์ของฉัน” และเพิ่มรูปภาพของเอกสาร",
   "tutorialTravelReadiness": "ความพร้อมในการเดินทางจะตรวจสอบพาสปอร์ตและใบขับขี่ที่บันทึกไว้ใน Vaultara สำหรับคุณและคนที่คุณดูแล",
   "tutorialTravelLocked": "ด้วย Premium คุณวางแผนทริปได้ และดูได้ว่าผู้เดินทางแต่ละคนต้องต่ออายุเอกสารใดก่อนออกเดินทาง",
   "tutorialTravelTripCard": "แต่ละทริปจะแสดงวันออกเดินทางและสิ่งที่ต้องแก้ไขก่อนไป คุณแตะทริปเพื่อเปิดได้",
   "tutorialTravelPlanTrip": "คุณแตะ “วางแผนทริป” เพื่อเพิ่มว่าคุณจะไปที่ไหน เมื่อไร และใครเดินทางบ้างได้",
   "tutorialTravelTripDocuments": "ภายในทริป Vaultara จะตรวจสอบรายการของผู้เดินทางแต่ละคนเทียบกับวันที่ของทริป และแสดงสิ่งที่ต้องต่ออายุ",
   "tutorialTravelTripChecklist": "จัดทำรายการตรวจสอบสำหรับทริป แล้วติ๊กรายการออกเมื่อเตรียมเสร็จ",
-  "tutorialSmartLostWallet": "กระเป๋าสตางค์หายใช่ไหม ดูทุกรายการที่คุณทำเครื่องหมายเป็น “ในกระเป๋าสตางค์ของฉัน” จะได้รู้ว่าต้องยกเลิกและขอใหม่อะไรบ้าง",
-  "tutorialSmartLifeEvents": "กำลังย้ายบ้าน เปลี่ยนชื่อ หรือซื้อรถ “เหตุการณ์ในชีวิต” จะแสดงว่าควรอัปเดตรายการใด",
   "tutorialSmartProofPack": "“ชุดเอกสาร” รวมรายการที่คุณเลือกพร้อมรูปภาพไว้ใน PDF ไฟล์เดียวที่แชร์ได้",
   "tutorialSmartSharedLinks": "“ลิงก์ที่แชร์” แสดงรายการลิงก์ทั้งหมดที่คุณแชร์ไว้ หยุดลิงก์เมื่อไรก็ได้ แล้วลิงก์จะเปิดไม่ได้อีก",
   "tutorialFamilyMe": "นี่คือตัวคุณ รายการใดที่ไม่ใช่ของคนอื่นจะอยู่กับคุณ",
   "tutorialFamilyAddPerson": "คุณแตะ “เพิ่มบุคคล” เพื่อเพิ่มคนที่คุณดูแลได้ เช่น คู่ครอง ลูก หรือพ่อแม่",
   "tutorialFamilyAddPersonLocked": "ด้วยแผนครอบครัวหรือแผนธุรกิจ คุณเพิ่มคนที่คุณดูแลและเก็บรายการของพวกเขาไว้ที่นี่ได้ด้วย",
   "tutorialFamilyRecordPerson": "เมื่อเพิ่มหรือแก้ไขรายการ ให้เปิด “รายละเอียดเพิ่มเติม” แล้วเลือกว่ารายการเป็นของใคร ชื่อของคนนั้นจะแสดงบนรายการและการแจ้งเตือน",
-  "tutorialPlansTabs": "สลับระหว่างรายบุคคล ครอบครัว และธุรกิจ เพื่อดูว่าแต่ละแผนมีอะไรบ้าง",
-  "tutorialPlansBilling": "เลือกชำระรายเดือนหรือรายปี การชำระรายปีมักจ่ายถูกกว่า",
   "calendarLinkTitle": "ลิงก์ปฏิทิน",
   "calendarLinkTileSubtitle": "ให้วันหมดอายุของคุณอัปเดตอยู่เสมอในปฏิทิน",
   "calendarLinkIntro": "สมัครรับครั้งเดียวใน Google Calendar, Apple Calendar หรือ Outlook แล้ววันหมดอายุของคุณจะอัปเดตเองโดยอัตโนมัติ",
@@ -1328,7 +1217,6 @@
   "monthlySummaryContents": "สรุปสิ่งที่จะหมดอายุในเดือนนี้และเดือนหน้า สิ่งที่หมดอายุไปแล้ว และค่าใช้จ่ายในการต่ออายุของ 3 เดือนข้างหน้า จะไม่รวมบันทึกย่อ",
   "monthlySummarySendSample": "ส่งตัวอย่างให้ฉันตอนนี้",
   "monthlySummarySampleTo": "เราจะส่งไปที่ {email}",
-  "monthlySummarySending": "กำลังส่งตัวอย่างของคุณ",
   "monthlySummarySampleSent": "ส่งตัวอย่างไปที่ {email} แล้ว",
   "monthlySummarySampleLimit": "คุณส่งตัวอย่างได้ 3 ครั้งต่อวัน กรุณาลองใหม่พรุ่งนี้",
   "monthlySummarySampleError": "ส่งตัวอย่างไม่ได้ กรุณาลองใหม่",
@@ -1556,10 +1444,6 @@
   "householdSharedTooltip": "แชร์กับครัวเรือนของคุณ",
   "householdMoveFailed": "เราเปลี่ยนผู้ที่เห็นรายการนี้ไม่ได้ ลองอีกครั้ง",
   "householdUnsharedToCreator": "รายการนี้กลับไปที่ผู้ที่เพิ่มรายการแล้ว",
-  "householdPlanBanner": "คุณได้ใช้ Premium ผ่านครัวเรือนของคุณ คุณไม่ต้องมีค่าสมาชิกของตัวเอง",
-  "householdPlanIncluded": "รวมอยู่ในครัวเรือนของคุณ",
-  "householdPremiumTitle": "Premium ผ่านครัวเรือนของคุณ",
-  "householdPremiumSubtitle": "แผนครัวเรือนครอบคลุมคุณ หากคุณออกจากครัวเรือน Premium จะสิ้นสุดลง",
   "householdProfileTileSubtitle": "ครัวเรือนของคุณและคนที่คุณดูแล",
   "profilePhotoTitle": "รูปโปรไฟล์",
   "profilePhotoChange": "เปลี่ยนรูปโปรไฟล์",
@@ -1652,7 +1536,6 @@
   "householdIncludedBusinessNoName": "รวมอยู่ในแผนธุรกิจของครัวเรือนของคุณ",
   "assistantTitle": "ถาม Ivy",
   "assistantTileSubtitle": "ถามเรื่องรายการ ทริป และการตั้งค่าด้วยภาษาง่าย ๆ",
-  "assistantIntro": "ถามฉันเกี่ยวกับรายการและการต่ออายุของคุณได้เลย ฉันยังเตรียมรายการใหม่ไว้ให้คุณตรวจสอบได้ด้วย",
   "assistantHint": "ถามเรื่องรายการ ทริป หรือแอป",
   "assistantSuggestionMonth": "เดือนนี้อะไรจะหมดอายุบ้าง",
   "assistantSuggestionPassport": "พาสปอร์ตของฉันหมดอายุเมื่อไร",
@@ -1673,14 +1556,9 @@
   "assistantEmptyReply": "ฉันหาคำตอบไม่พบ ลองถามด้วยวิธีอื่น",
   "assistantDraftReady": "นี่คือรายละเอียด แตะยืนยันเพื่อบันทึก",
   "assistantNewChat": "แชตใหม่",
-  "assistantPrivacyNote": "คำตอบใช้ AI คำถามของคุณและเฉพาะรายละเอียดของรายการที่จำเป็นต่อการตอบจะถูกส่งไปยังผู้ให้บริการ AI ของเรา บันทึกของรายการที่ล็อกจะไม่ถูกส่งเลย จะไม่มีการบันทึกอะไรจนกว่าคุณจะยืนยัน",
   "assistantActionAddTitle": "รายการใหม่",
-  "assistantActionUpdateTitle": "วันหมดอายุใหม่",
   "assistantActionDismiss": "ปิด",
   "assistantActionNoDate": "ยังไม่มีวันหมดอายุ",
-  "assistantActionExpires": "หมดอายุ {date}",
-  "assistantActionChange": "จาก {from} เป็น {to}",
-  "assistantActionFor": "สำหรับ {person}",
   "assistantActionOpened": "เปิดให้คุณตรวจสอบแล้ว",
   "assistantActionOpenAgain": "เปิดอีกครั้ง",
   "assistantLockedRecord": "รายการที่ล็อก",
@@ -1700,7 +1578,6 @@
   "staffEmailHint": "เช่น thabo@example.com",
   "staffEmailRemindersTitle": "ส่งการเตือนทางอีเมลให้บุคคลนี้",
   "staffEmailRemindersSubtitle": "ล่วงหน้า 30, 14, 7 และ 1 วัน และในวันที่หมดอายุ",
-  "staffEmailConsent": "เพิ่มเฉพาะคนที่ตกลงรับอีเมลจากธุรกิจของคุณ",
   "staffEmailOnBadge": "เปิดการเตือนทางอีเมลอยู่",
   "complianceReportTitle": "รายงานการปฏิบัติตามข้อกำหนดรายเดือนทางอีเมล",
   "complianceReportSubtitle": "ทุกวันที่ 1 ของเดือน: ใครเอกสารเรียบร้อยแล้ว อะไรใกล้หมดอายุ และไฟล์สเปรดชีต",
@@ -1752,7 +1629,6 @@
   "requestUpdateLimit": "วันนี้คุณส่งคำขอไปหลายรายการแล้ว ลองอีกครั้งพรุ่งนี้",
   "requestUpdateNoEmail": "ไปที่หน้าครอบครัวเพื่อเพิ่มที่อยู่อีเมลของบุคคลนี้ก่อน",
   "dailyDigestSwitchTitle": "สรุปรายวัน",
-  "dailyDigestSwitchSubtitle": "รับการแจ้งเตือนหนึ่งครั้งในเวลาเตือนของคุณ โดยแสดงทุกอย่างที่ครบกำหนดในวันนั้น",
   "dailyDigestTurnedOn": "ตอนนี้การเตือนของคุณจะมาเป็นสรุปรายวันหนึ่งครั้ง",
   "dailyDigestTurnedOff": "เปิดการเตือนแยกของแต่ละรายการอีกครั้งแล้ว",
   "dailyDigestTitle": "{count, plural, other{{count} รายการต้องการความสนใจจากคุณ}}",
@@ -1828,7 +1704,6 @@
   "visaAddYourPassportCountry": "เพิ่มหนังสือเดินทางของคุณ",
   "visaNeedsYourCountry": "เพิ่มหนังสือเดินทางของคุณเพื่อตรวจสอบวีซ่า",
   "visaNeedsCountry": "เพิ่มหนังสือเดินทางของ {name} เพื่อตรวจสอบวีซ่า",
-  "visaAutoNote": "ตั้งค่าจากกฎวีซ่าของพาสปอร์ตของคุณ แตะเพื่อเปลี่ยน",
   "visaReminderTitle": "ถึงเวลายื่นขอวีซ่าของคุณแล้ว",
   "visaReminderBody": "วันนี้เป็นวันที่แนะนำให้ยื่นขอวีซ่าสำหรับทริป {trip} ตรวจสอบกฎที่แน่นอนกับสถานทูต",
   "visaApplyOfficial": "ยื่นขอบนเว็บไซต์ทางการ",
@@ -1893,9 +1768,6 @@
   "secCurrentPassword": "รหัสผ่านปัจจุบัน",
   "secNewPassword": "รหัสผ่านใหม่",
   "secConfirmPassword": "ยืนยันรหัสผ่านใหม่",
-  "secPasswordsDoNotMatch": "รหัสผ่านไม่ตรงกัน",
-  "secPasswordSameAsCurrent": "เลือกรหัสผ่านที่ไม่ซ้ำกับรหัสผ่านปัจจุบันของคุณ",
-  "secPasswordLeaked": "รหัสผ่านนี้เคยปรากฏในเหตุข้อมูลรั่วไหลที่ทราบกัน เลือกรหัสผ่านอื่น",
   "secPasswordChanged": "เปลี่ยนรหัสผ่านของคุณแล้ว",
   "secStrengthHint": "ใช้อักขระ 12 ตัวขึ้นไป โดยผสมตัวอักษร ตัวเลข และสัญลักษณ์",
   "secStrengthLabel": "ความรัดกุมของรหัสผ่าน: {level}",
@@ -2012,7 +1884,6 @@
   "assistantHistoryDeleted": "ลบแชตแล้ว",
   "assistantHistoryEmpty": "ยังไม่มีแชตที่บันทึกไว้ แชตของคุณกับถาม Ivy จะแสดงที่นี่",
   "assistantHistoryLoadError": "เราโหลดแชตของคุณไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
-  "assistantHistoryNote": "แชตจะบันทึกไว้ในบัญชีของคุณเพื่อให้กลับมาดูได้ และจะถูกลบโดยอัตโนมัติหลังจาก 90 วัน",
   "assistantHistoryTitle": "ประวัติแชต",
   "assistantIntroAll": "ถามฉันเกี่ยวกับรายการ ทริป และวิธีใช้งาน Vaultara ได้เลย ฉันยังเตรียมรายการใหม่และการเปลี่ยนแปลงไว้ให้คุณตรวจสอบและยืนยันได้ด้วย",
   "assistantOpen": "เปิด",
@@ -2124,7 +1995,6 @@
   "discardChangesDiscard": "ละทิ้ง",
   "offlineBanner": "ออฟไลน์ การเปลี่ยนแปลงจะซิงก์เมื่อคุณเชื่อมต่ออีกครั้ง",
   "reminderHelpTitle": "การเตือนไม่มาใช่ไหม",
-  "reminderHelpSubtitle": "แก้การตั้งค่าแบตเตอรี่ที่บล็อกการเตือน",
   "reminderHelpBody": "โทรศัพท์บางรุ่นหยุดแอปที่ทำงานเบื้องหลังเพื่อประหยัดแบตเตอรี่ ซึ่งอาจทำให้การเตือนล่าช้าหรือถูกบล็อก อนุญาตให้ Vaultara ทำงานโดยไม่มีข้อจำกัดแบตเตอรี่ และตรวจสอบว่าเปิดการแจ้งเตือนไว้ในการตั้งค่าแอป",
   "reminderHelpOpenBattery": "เปิดการตั้งค่าแบตเตอรี่",
   "reminderHelpOpenApp": "เปิดการตั้งค่าแอป",
@@ -2449,7 +2319,6 @@
   "keptInSubtitle": "เพื่อให้รู้ว่าต้องอายัดและเปลี่ยนอะไรหากหาย",
   "keptInWallet": "กระเป๋าสตางค์",
   "keptInBag": "กระเป๋า",
-  "keptInPhoneCase": "เคสโทรศัพท์",
   "keptInTravelPouch": "กระเป๋าเดินทางใบเล็ก",
   "keptInCar": "รถยนต์",
   "keptInHome": "ที่บ้าน",
@@ -2661,12 +2530,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "แพ็กเกจแบบชำระเงิน",
   "tutorialsInYourPlan": "อยู่ในแพ็กเกจของคุณ",
-  "tutorialIncludedIn": "มีใน {plan}",
-  "tutorialsPaidNote": "คุณดูสิ่งนี้ได้ในทุกแพ็กเกจ ตัวฟีเจอร์ต้องใช้แพ็กเกจแบบชำระเงิน",
   "tutorialsBack": "ย้อนกลับ",
-  "tutorialsTryIt": "ลองเลย",
   "tutorialHintText": "มาใหม่ใช่ไหม ดูทัวร์สั้น ๆ",
   "tutorialHintPlay": "แสดงให้ดู",
   "tourChapter": "บทที่ {number} จาก {total}",
@@ -2746,7 +2611,6 @@
   "tourPhotos4Title": "ล็อกทั้งแอป",
   "tourPhotos4Body": "ในการตั้งค่าความปลอดภัย เปิดล็อกแอปและซ่อนเนื้อหาเมื่อสลับแอป",
   "tourShare1Title": "แชร์รายการเดียว",
-  "tourShare1Body": "เปิดรายการแล้วแชร์ลิงก์ที่แสดงเฉพาะรายการนั้น ไม่มีอย่างอื่น",
   "tourShare1BodyMenu": "ในบันทึกใดก็ได้ แตะ ⋮ แล้วเลือก {action} ลิงก์จะแสดงเฉพาะบันทึกนั้น ไม่มีอย่างอื่น",
   "tourShare2Title": "ชุดเอกสาร",
   "tourShare2Body": "รวมรายการที่คุณเลือกพร้อมรูปไว้ใน PDF เดียวสำหรับเจ้าของที่พัก ธนาคาร หรือหน่วยงาน",
@@ -2823,7 +2687,6 @@
   "petVetPhone": "โทรศัพท์สัตวแพทย์",
   "petDocuments": "เอกสาร",
   "petStillToAdd": "ยังต้องเพิ่ม",
-  "petsNeedsAttention": "ต้องดำเนินการ",
   "petsComingUp": "กำลังจะมาถึง",
   "petBadgeVaccines": "วัคซีน",
   "petBadgeChip": "ชิป",
@@ -2863,7 +2726,6 @@
   "tutorialsSubPets": "เอกสารสัตว์เลี้ยง ไมโครชิป และกฎการเดินทาง",
   "tourPetsListBody": "สัตว์เลี้ยงแต่ละตัวมีโปรไฟล์ของตัวเอง มีไมโครชิป สัตวแพทย์ และเอกสารในที่เดียว สัตว์เลี้ยงไม่นับเป็นสมาชิกของคุณ",
   "tourPetsDocsBody": "วัคซีน ใบอนุญาต และประกันเป็นของสัตว์เลี้ยง การแจ้งเตือนจึงบอกได้ว่าเป็นของใคร ป้ายแสดงสิ่งที่บันทึกไว้",
-  "tourPetsTravelBody": "เลือกประเทศเพื่อดูว่าสัตว์เลี้ยงต้องใช้อะไรในการเดินทางไปที่นั่น และใช้เวลานานเท่าไร",
   "petTypeLabel": "ประเภทสัตว์เลี้ยง",
   "petTypeHint": "เริ่มพิมพ์ เช่น กระต่าย หรือ นกแก้ว",
   "petTypeFerret": "เฟอร์เร็ต",
@@ -2986,7 +2848,6 @@
   "subcategoryPetCheckups": "การตรวจสุขภาพกับสัตวแพทย์",
   "subcategoryPetTreatments": "ป้องกันหมัด เห็บ และพยาธิ",
   "tourBusinessHistoryBody": "ดูว่าใครเพิ่ม เปลี่ยน หรือลบบันทึกที่แชร์ และส่งออกเป็น PDF สำหรับการตรวจสอบ",
-  "tourPetsTravelPlanBody": "ตรวจดูว่าสัตว์เลี้ยงต้องการอะไรสำหรับประเทศใดก็ได้ แล้วเลือกวันเดินทางเพื่อนับถอยหลังที่คุณเพิ่มในการแจ้งเตือนได้",
   "tripEntryTitle": "รายละเอียดการเข้าประเทศ",
   "petNameHint": "ป้อนชื่อสัตว์เลี้ยง",
   "petTypeFieldHint": "ป้อนประเภทสัตว์เลี้ยง",
@@ -3237,7 +3098,6 @@
   "calendarNextExpiry": "หมดอายุถัดไป",
   "calendarViewMonth": "เดือน",
   "calendarViewList": "รายการ",
-  "calendarLegendExpiry": "หมดอายุ",
   "calendarLegendReminder": "การเตือน",
   "calendarMonthSummary": "{count, plural, =1{{count} รายการหมดอายุใน{month}} other{{count} รายการหมดอายุใน{month}}}",
   "@calendarMonthSummary": {
@@ -3500,18 +3360,11 @@
   "notifChannelDescription": "การแจ้งเตือนก่อนรายการของคุณหมดอายุ",
   "notifTestTitle": "การแจ้งเตือนทดสอบ",
   "notifTestBody": "การแจ้งเตือนจาก Vaultara จะมาแบบนี้",
-  "notifTestAction": "ส่งการแจ้งเตือนทดสอบ",
-  "notifTestSubtitle": "ตรวจสอบว่าการแจ้งเตือนมาถึงโทรศัพท์เครื่องนี้",
-  "notifTestSent": "ส่งการทดสอบแล้ว ควรมาถึงภายในไม่กี่วินาที",
   "notifAfterExpiryTitle": "หลังหมดอายุ",
   "notifAfterExpirySubtitle": "การแจ้งเตือน 3 และ 14 วันหลังรายการหมดอายุ หากยังไม่ได้ต่ออายุ",
-  "notifWeeklyTitle": "สรุปวันจันทร์",
-  "notifWeeklySubtitle": "ข้อความเช้าวันจันทร์เมื่อมีบางอย่างหมดอายุในสัปดาห์นั้น",
   "notifPushSection": "บ้าน",
   "notifHouseholdTitle": "รายการที่แชร์",
   "notifHouseholdSubtitle": "เมื่อมีการเพิ่มรายการที่แชร์ ได้วันหมดอายุใหม่ หรือถูกลบ หรือใกล้หมดอายุและยังไม่มีใครต่ออายุ",
-  "notifUpdatesTitle": "การอัปเดตที่คุณขอ",
-  "notifUpdatesSubtitle": "เมื่อมีคนส่งรายละเอียดใหม่ของรายการ",
   "notifSecurityNote": "การแจ้งเตือนการลงชื่อเข้าใช้ใหม่ในบัญชีของคุณจะถูกส่งเสมอ",
   "notifSecurityNoteBusiness": "การแจ้งเตือนเกี่ยวกับการลงชื่อเข้าใช้ใหม่และการอัปเดตที่คุณขอจะถูกส่งเสมอ",
   "batteryWarningText": "การประหยัดแบตเตอรี่กำลังจำกัด Vaultara การแจ้งเตือนจึงอาจไม่มาถึง",
@@ -3523,7 +3376,6 @@
   "notifIosHelpStep2": "เปิดหน้าจอล็อก ศูนย์การแจ้งเตือน และแบนเนอร์",
   "notifIosHelpStep3": "หากคุณใช้โฟกัส ให้เพิ่ม Vaultara ในแอปที่อนุญาต",
   "notifIosHelpStep4": "เปิด Vaultara ทุกๆ สองสามสัปดาห์ iPhone เก็บการแจ้งเตือนล่วงหน้าได้จำนวนจำกัด และการเปิดแอปจะตั้งเวลาการแจ้งเตือนถัดไป",
-  "homeNextUpEmpty": "ไม่มีอะไรจะหมดอายุเร็วๆ นี้ ทุกอย่างเรียบร้อย",
   "homeDueSoonChip": "{count, plural, other{{count} รายการครบกำหนดใน 30 วัน}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3694,36 +3546,6 @@
   "legendLater": "ภายหลัง",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{{count} รายการหมดอายุใน {days} วันข้างหน้า}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{อีก {count} รายการ}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "ทุกอย่างเรียบร้อยถึง {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "ดูทั้งหมด",
   "@comingUpSeeAll": {
@@ -3996,10 +3818,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "การจอง",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "ประเทศ",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4089,10 +3907,6 @@
   "talkBye": "ลาก่อน",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "พูดว่าใช่เพื่อยืนยัน หรือไม่เพื่อข้าม",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "เรียบร้อย",
   "@talkDone": {
@@ -4278,10 +4092,6 @@
   "detailsIssuedByHelper": "ประเทศที่ออกให้ ใช้สำหรับขั้นตอนต่ออายุที่ถูกต้อง",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(ไม่บังคับ)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "ผู้ให้บริการ",
   "@detailsProvider": {
@@ -4657,7 +4467,6 @@
   "forwardUnverified": "ยืนยันไม่ได้ว่าอีเมลนี้มาจากคุณ จึงไม่ได้อ่าน",
   "familyIntroNoPhone": "ติดตามรายการของคนที่คุณดูแล การเตือนจะแสดงชื่อของพวกเขา เพื่อให้คุณรู้ว่าเป็นรายการของใคร พวกเขาไม่จำเป็นต้องมีโทรศัพท์หรือบัญชีของตัวเอง",
   "householdCreateIntroOwnPhone": "สำหรับสมาชิกในครอบครัวที่มีโทรศัพท์ของตัวเอง {count, plural, other{เชิญบัญชี Vaultara อื่นได้สูงสุด {count} บัญชีเข้าร่วมครัวเรือนของคุณ}} ทุกคนจะได้ใช้ Premium ผ่านแผนของคุณ และเก็บรายการของตัวเองเป็นส่วนตัว คุณเลือกได้ว่าทุกคนจะเห็นรายการใดบ้าง",
-  "profileVersion": "เวอร์ชัน {version}",
   "assistantDoneAdded": "เพิ่มแล้ว",
   "assistantDoneUpdated": "อัปเดตแล้ว",
   "assistantDoneRenewed": "ต่ออายุแล้ว",
@@ -4788,5 +4597,27 @@
   "csvImportUndone": "การเปลี่ยนแปลงที่เลิกทำแล้ว: {count}",
   "csvImportDoneRenewed": "ระเบียนที่ต่ออายุแล้ว: {count}",
   "csvImportErrorOtherFile": "ไม่สามารถอ่านไฟล์ประเภทนั้นได้ ใช้ไฟล์ CSV, Excel, OpenDocument หรือ Word รูปภาพ หรือ PDF",
-  "csvImportUndoLast": "เลิกทำการนำเข้าครั้งล่าสุด"
+  "csvImportUndoLast": "เลิกทำการนำเข้าครั้งล่าสุด",
+  "csvImportFieldIssued": "วันที่ออก",
+  "csvImportFieldFile": "ไฟล์",
+  "csvImportCheckLongAgo": "ปี {year} นานมากแล้ว ตรวจสอบวันที่",
+  "csvImportCheckFarAhead": "ปี {year} ไกลมากในอนาคต ตรวจสอบวันที่",
+  "csvImportCheckBeforeIssue": "รายการนี้หมดอายุก่อนที่จะออกเมื่อ {date} ตรวจสอบทั้งสองวันที่",
+  "csvImportCheckNameTwice": "ชื่อเดียวกันของคนเดียวกันยังอยู่ที่: {lines}",
+  "csvImportFilterNeedsChecking": "ต้องตรวจสอบ",
+  "csvImportNeedsCheckingCount": "ต้องตรวจสอบ: {count}",
+  "csvImportApproveHint": "เอาเครื่องหมายถูกออกจากการเปลี่ยนแปลงที่ไม่ต้องการ เฉพาะรายการที่ติ๊กไว้เท่านั้นที่จะต่ออายุรายการของมัน",
+  "csvImportChangeExpiry": "วันหมดอายุ {before} เปลี่ยนเป็น {after}",
+  "csvImportChangeExpiryCost": "วันหมดอายุ {before} เปลี่ยนเป็น {after} ค่าใช้จ่าย {cost}",
+  "csvImportReasonNotApproved": "ไม่ได้ติ๊ก ดังนั้นรายการนี้จะคงเดิม",
+  "csvImportExportAction": "ส่งออกรายการของฉันในรูปแบบนี้",
+  "csvImportExportHint": "แก้ไขชีตใน Excel แล้วนำเข้าอีกครั้ง เมื่อเลือก “ต่ออายุรายการเดิม” แถวที่มีชื่อและบุคคลเดียวกันจะอัปเดตรายการของตน",
+  "csvImportExportEmpty": "คุณยังไม่มีรายการให้ส่งออก",
+  "csvImportExportFailed": "ไม่สามารถสร้างชีตได้ โปรดลองอีกครั้ง",
+  "csvImportPickScans": "เลือกไฟล์สแกน",
+  "csvImportScansHint": "คอลัมน์ไฟล์ระบุชื่อไฟล์สแกน เช่น passport.jpg เลือกไฟล์เหล่านั้นแล้วแต่ละไฟล์จะแนบกับรายการของตน",
+  "csvImportScansPicked": "ไฟล์สแกนที่เลือก: {count}",
+  "csvImportNoteWillAttach": "จะแนบ {file}",
+  "csvImportNoteFileMissing": "ยังไม่ได้เลือกไฟล์สแกน {file}",
+  "csvImportDoneScans": "ไฟล์สแกนที่แนบแล้ว: {count}"
 }

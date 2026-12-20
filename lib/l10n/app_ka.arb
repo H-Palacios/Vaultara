@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "ძალიან მოკლეა",
   "categoryErrorTooLong": "ძალიან გრძელია",
   "categoryErrorSymbols": "არ შეიძლება იყოს მხოლოდ სიმბოლოები",
-  "categoryErrorNumbers": "არ შეიძლება შეიცავდეს ციფრებს",
   "upgradeRequired": "განახლება საჭიროა",
   "viewPremiumBenefits": "Premium უპირატესობების ნახვა",
   "createCategory": "შექმნა",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "ძალიან მოკლეა",
   "groupErrorTooLong": "ძალიან გრძელია",
   "groupErrorSymbols": "არ შეიძლება შეიცავდეს სიმბოლოებს",
-  "groupErrorNumbers": "არ შეიძლება შეიცავდეს ციფრებს",
   "createGroup": "შექმნა",
   "firstNameLabel": "სახელი",
   "firstNameHint": "შეიყვანეთ სახელი",
@@ -53,7 +51,6 @@
   "errorLastName": "გვარი სავალდებულოა",
   "errorEmailInvalid": "შეიყვანეთ სწორი ელფოსტა",
   "errorEmailInUse": "ეს ელფოსტა უკვე\nდაკავშირებულია Vaultara ანგარიშთან",
-  "errorPasswordLength": "პაროლი უნდა იყოს მინიმუმ რვა სიმბოლო",
   "errorGeneric": "რეგისტრაცია ვერ მოხერხდა. სცადეთ ხელახლა",
   "createAccount": "ანგარიშის შექმნა",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "შესვლა",
   "emailRequired": "ელფოსტა სავალდებულოა",
   "passwordRequired": "პაროლი სავალდებულოა",
-  "emailNotFound": "არასწორი ელფოსტა. ამ მისამართით\nVaultara ანგარიში არ არსებობს",
   "incorrectPassword": "არასწორი პაროლი",
   "emailHint": "შეიყვანეთ ელფოსტა",
   "passwordLabel": "პაროლი",
@@ -97,8 +93,6 @@
   "filterAll": "ყველა",
   "chipChoicesSearchHint": "სახელების ძებნა",
   "chipChoicesNoMatch": "ამ სახელით არავინ მოიძებნა.",
-  "filterPreset": "წინასწარ დაყენებული",
-  "filterCustom": "მორგებული",
   "noCategoriesFound": "კატეგორიები ვერ მოიძებნა",
   "searchGroups": "ჯგუფების ძიება",
   "filterExpiringWithin": "ვადის გასვლა {days} დღეში",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "ანგარიშის წაშლა",
   "deleteAccountWarning": "ეს ქმედება სამუდამოდ წაშლის თქვენს ანგარიშსა და ყველა მონაცემს.\nამის გაუქმება შეუძლებელია.",
   "deleteAccountConfirm": "ანგარიშის სამუდამოდ წაშლა",
-  "supportTitle": "მხარდაჭერა",
-  "supportSubtitle": "დაგვიკავშირდით, თუ დახმარება გჭირდებათ ან გაქვთ კითხვები.",
   "supportEmailSubject": "Vaultara მხარდაჭერის მოთხოვნა",
   "supportEmailError": "ელფოსტის აპის გახსნა ვერ მოხერხდა.",
   "passwordResetEmailFailed": "პაროლის აღდგენის ელფოსტის გაგზავნა ვერ მოხერხდა.",
-  "loggedInPasswordResetBody": "პაროლის აღდგენის ბმულს გავაგზავნით შემდეგ მისამართზე:\n{email}",
   "accountManagementTitle": "ანგარიშის მართვა",
   "changeEmailSubtitle": "განაახლეთ თქვენს ანგარიშთან დაკავშირებული ელფოსტა.",
   "changePasswordTitle": "პაროლის შეცვლა",
-  "changePasswordSubtitle": "გამოგიგზავნით ბმულს პაროლის უსაფრთხოდ შეცვლისთვის.",
   "deleteAccountSubtitle": "Vaultara ანგარიშის სამუდამოდ წაშლა.",
   "biometricAuthReason": "ავტორიზაცია Vaultara ანგარიშზე წვდომისთვის.",
-  "verifyEmailTitle": "დაადასტურეთ ელფოსტა",
   "verifyEmailSending": "იგზავნება...",
   "navHome": "მთავარი",
   "navCategories": "კატეგორია",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "აცნობებს პაროლის აღდგენის ელფოსტის გაგზავნას",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "შეიყვანეთ ჩანაწერის სახელი, კატეგორია ან ჯგუფი",
   "globalSearchNoMatches": "თქვენს ძიებას შესაბამისი ჩანაწერები არ მოიძებნა.",
   "snackNoRecordsToSearch": "ძიებისთვის ჩანაწერები არ არის. დაამატეთ რამდენიმე ჩანაწერი და Vaultara ავტომატურად დააინდექსებს მათ.",
-  "recoveryCentreTitle": "აღდგენის ცენტრი",
   "recoveryCentreSubtitle": "აღადგინეთ ან სამუდამოდ წაშალეთ წაშლილი ჩანაწერები.",
   "plan_premium": "პრემიუმი",
   "plan_free": "უფასო",
-  "profile_app_settings_title": "აპის პარამეტრები",
   "profileAppLockTitle": "აპის დაბლოკვა",
   "profile_biometric_on": "ბიომეტრიული დაბლოკვა ჩართულია.",
   "profile_biometric_off": "ბიომეტრიული დაბლოკვა გამორთულია.",
   "profile_biometric_enable_reason": "დაადასტურეთ პირადობა ბიომეტრიული დაბლოკვის ჩასართავად.",
-  "profile_biometric_disable_reason": "დაადასტურეთ პირადობა ბიომეტრიული დაბლოკვის გამოსართავად.",
   "profile_account_management_title": "ანგარიშის მართვა",
-  "profile_premium_active_title": "პრემიუმი აქტიურია",
   "profileFamilyActiveTitle": "საოჯახო გეგმა აქტიურია",
   "profileBusinessActiveTitle": "ბიზნეს გეგმა აქტიურია",
   "profileIndividualActiveTitle": "ინდივიდუალური გეგმა აქტიურია",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "ყველაფერი, რაც ინდივიდუალურშია, თქვენი ოჯახის ყველა წევრისთვის.",
   "profileBusinessActiveSubtitle": "ყველაფერი, რაც ინდივიდუალურშია, თქვენი გუნდისთვის, თანამშრომლების ჩანაწერებითა და კლიენტის ბმულებით.",
   "profile_premium_upgrade_title": "განახლება პრემიუმზე",
-  "profile_premium_active_subtitle": "გაუმჯობესებული შეხსენებები ჩართულია.",
   "profile_premium_upgrade_subtitle": "ჰკითხეთ Ivy-ს, მოგზაურობის გეგმები, შეუზღუდავი ჩანაწერები და ფოტოები.",
   "profile_manage_cancel_hint": "მართეთ ან გააუქმეთ ნებისმიერ დროს Google Play-ში.",
   "profile_manage_subscription_button": "გამოწერის მართვა",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "ძალიან ბევრი მცდელობა. სცადეთ მოგვიანებით.",
   "authErrorSignInFailed": "შესვლა ვერ მოხერხდა. სცადეთ ხელახლა.",
   "ok": "კარგი",
-  "snackPremiumEnabled": "Premium გააქტიურდა",
-  "snackPremiumRestored": "Premium აღდგა",
   "snackFamilyEnabled": "საოჯახო გეგმა გააქტიურდა",
   "snackBusinessEnabled": "ბიზნეს გეგმა გააქტიურდა",
   "snackIndividualEnabled": "ინდივიდუალური გეგმა გააქტიურდა",
   "snackFamilyRestored": "საოჯახო გეგმა აღდგა",
   "snackBusinessRestored": "ბიზნეს გეგმა აღდგა",
   "snackIndividualRestored": "ინდივიდუალური გეგმა აღდგა",
-  "passwordNeedLower": "უნდა შეიცავდეს პატარა ასოს",
-  "passwordNeedUpper": "უნდა შეიცავდეს დიდ ასოს",
-  "passwordNeedNumber": "უნდა შეიცავდეს ციფრს",
-  "passwordNeedSymbol": "უნდა შეიცავდეს სიმბოლოს",
   "profile_account_management_subtitle": "ელფოსტის, პაროლის შეცვლა ან ანგარიშის წაშლა.",
   "confirmIdentityTitle": "იდენტობის დადასტურება",
   "confirm": "დადასტურება",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "გსურთ გამოსვლა?",
   "profile_sign_out_confirm_body": "ანგარიშზე წვდომისთვის ხელახლა უნდა შეხვიდეთ.",
   "profile_sign_out_action": "გამოსვლა",
-  "todayInsightsAudioHint": "გირჩევნიათ აუდიო? გამოიყენეთ დინამიკის ხატულა.",
   "category2Label": "კატეგორია",
   "enable2BiometricsBody": "გამოიყენეთ თითის ანაბეჭდის ამოცნობა Vaultara ანგარიშის დასაცავად.",
   "snackNotificationsDisabled": "შეტყობინებები გამორთულია. ჩართეთ ისინი შეხსენებების მისაღებად.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "სრული ტური გაიარეთ",
   "tutorialsFullTourSubtitle": "გაეცანით Vaultara-ს დასაწყისიდან ბოლომდე",
   "tutorialsFullTourButton": "სრული ტურის ჩართვა",
-  "tutorialsIndividualHeader": "ინდივიდუალური სახელმძღვანელოები",
   "tutorialsAddRecordTitle": "ჩანაწერების დამატება",
   "tutorialsAddRecordSubtitle": "შეინახეთ ჩანაწერი მისი ყველა დეტალით",
   "tutorialsInsightsSubtitle": "იხილეთ, როგორ წარმოაჩენს Vaultara მოახლოებულ რისკებსა და შაბლონებს",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "შეგიძლიათ შეეხოთ აირჩიეთ საკუთარი თარიღები, რომ შეცვალოთ შეხსენება ან დაამატოთ ახალი.",
   "smartInsightExpiresTodayHeading": "ვადა იწურება დღეს",
   "smartInsightSilentRiskHeading": "საჭიროებს თქვენს ყურადღებას",
-  "smartInsightClusterHeading": "რამდენიმე ერთსა და იმავე კატეგორიაში",
   "smartInsightQuietPeriodHeading": "წინ მშვიდი პერიოდია",
   "smartInsightAllCaughtUpHeading": "ყველაფერი დაცულია",
-  "smartInsightNearlyAllCoveredHeading": "თითქმის ყველაფერი დაცულია",
   "smartInsightActionSetReminder": "შეხსენების დაყენება",
   "smartInsightNoRecordsHeading": "დაამატეთ თქვენი პირველი ჩანაწერი",
   "smartInsightNoRecordsBody": "დაიწყეთ თქვენი ჩანაწერების თვალყურის დევნება და Vaultara აქ აჩვენებს ჭკვიანურ ანალიტიკას.",
   "smartInsightExpiresTodaySingleBody": "{name}-ს ვადა დღეს იწურება. თუ ის უკვე განაახლეთ, შეცვალეთ თარიღი აქ.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} იწურება დღეს.} =1{{names} და კიდევ {extra} ჩანაწერი იწურება დღეს.} other{{names} და კიდევ {extra} ჩანაწერი იწურება დღეს.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name}-ს ვადა ხვალ იწურება და შეხსენება არ აქვს. დააყენეთ შეხსენება, რომ არ გამოგრჩეთ.} other{{name}-ს ვადა იწურება {date}-ში და შეხსენება არ აქვს. დააყენეთ შეხსენება, რომ არ გამოგრჩეთ.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} იწურება {dateA}-ში, ხოლო {b} — {dateB}-ში, დაახლოებით ერთსა და იმავე დროს. ადვილია ერთ-ერთის გამოტოვება, როდესაც ორი ჩანაწერი ასე ახლოსაა ერთმანეთთან.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} და {c} ყველას ვადა იწურება {lastDate}-მდე, დაახლოებით ერთსა და იმავე დროს. ადვილია ერთ-ერთის გამოტოვება, როდესაც რამდენიმე ჩანაწერი ასე ახლოსაა ერთმანეთთან.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} და კიდევ {extra} ჩანაწერი იწურება {lastDate}-მდე, დაახლოებით ერთსა და იმავე დროს. ადვილია ერთ-ერთის გამოტოვება, როდესაც რამდენიმე ჩანაწერი ასე ახლოსაა ერთმანეთთან.} other{{a}, {b} და კიდევ {extra} ჩანაწერი იწურება {lastDate}-მდე, დაახლოებით ერთსა და იმავე დროს. ადვილია ერთ-ერთის გამოტოვება, როდესაც რამდენიმე ჩანაწერი ასე ახლოსაა ერთმანეთთან.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{მომდევნო დღეს არაფერი იწურება. თქვენი შემდეგი ვადაა {date}.} other{მომდევნო {days} დღის განმავლობაში არაფერი იწურება. თქვენი შემდეგი ვადაა {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{თქვენი {count} ჩანაწერი კატეგორიაში {category} იწურება {date}-ში. მისი გამოტოვება ადვილია.} other{თქვენი {count} ჩანაწერი კატეგორიაში {category} იწურება {date}-მდე. ადვილია ერთ-ერთის გამოტოვება, როდესაც ისინი ასეა დაჯგუფებული.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} მომავალი ვადა დაფარულია შეხსენებით. სხვა არაფერი საჭიროებს თქვენს ყურადღებას.} other{{count} მომავალი ვადა დაფარულია შეხსენებებით. სხვა არაფერი საჭიროებს თქვენს ყურადღებას.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "ყველაფერი განახლებულია. ამჟამად არაფერი საჭიროებს თქვენს ყურადღებას.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{ამჟამად გადაუდებელი არაფერია, მაგრამ {count} მომავალ ჩანაწერს ჯერ არ აქვს შეხსენება.} other{ამჟამად გადაუდებელი არაფერია, მაგრამ {count} მომავალ ჩანაწერს ჯერ არ აქვს შეხსენება.}}",
   "smartInsightCloseExpiriesHeading": "ვადა დაახლოებით ერთსა და იმავე დროს იწურება",
   "plansHeadline": "მიიღეთ Vaultara სრულად",
-  "plansSubhead": "ულიმიტო ჩანაწერები, თქვენი საკუთარი ჯგუფები და ზუსტად თქვენს სურვილზე მორგებული შეხსენებები.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ან {business}. შეუზღუდავი ჩანაწერები, საკუთარი ჯგუფები და შეხსენებები თქვენი სურვილისამებრ.",
   "planFreeName": "უფასო",
-  "planFreePeriod": "სამუდამოდ",
   "planCurrentFooter": "თქვენ ხართ ამ გეგმაზე",
   "planFeatureRecordsLimit": "{count} ჩანაწერი",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "წინასწარ შექმნილი ჯგუფები ჩანაწერების ორგანიზებისთვის",
-  "planFeatureSmartInsights": "სმარტ ანალიტიკა, რომელიც მიგითითებთ თუ რა საჭიროებს ყურადღებას პირველ რიგში",
-  "planFeatureCalendar": "ყოველი ვადის ამოწურვის თარიღის ვიზუალური კალენდარი",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "მორგებული ჯგუფები",
   "planFeatureOwnReminderDates": "აირჩიეთ საკუთარი შეხსენების თარიღები",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "ერთდროულად 10 დოკუმენტამდე სკანირება",
   "planFeatureAutoReminders": "ავტომატური შეხსენებები",
-  "planTrialThenMonthly": "უფასო {days} დღით, შემდეგ {price}/თვეში. გააუქმეთ ნებისმიერ დროს.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "უფასო {days} დღით, შემდეგ {price}/წელიწადში. გააუქმეთ ნებისმიერ დროს.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "შენაძენის აღდგენა",
-  "plansNoChargeToday": "ახლა გადახდა არ არის საჭირო. თქვენ მიიღებთ შეხსენებას თქვენი {days}-დღიანი საცდელი პერიოდის დასრულებამდე.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "ყოველთვიური",
   "planBillingYearly": "ყოველწლიური",
   "planYearlySavePercent": "დაზოგეთ {percent}% ყოველთვიურ გადახდასთან შედარებით",
@@ -658,7 +586,6 @@
   "themeModeSystem": "სისტემის ნაგულისხმევი",
   "themeModeLight": "ღია",
   "themeModeDark": "მუქი",
-  "profileAccountSectionTitle": "ანგარიში",
   "profileHelpSectionTitle": "დახმარება",
   "usePassword": "პაროლის გამოყენება",
   "tourBannerTitle": "ახალი ხართ აქ? ნახეთ როგორ მუშაობს Vaultara",
@@ -686,7 +613,6 @@
   "renewAction": "განახლება",
   "renewSheetTitle": "განახლებულად მონიშვნა",
   "renewSheetNewExpiry": "ვადის გასვლის ახალი თარიღი",
-  "renewSheetSuggestion": "შემოთავაზებულია ამ კატეგორიის ჩვეული მოქმედების ვადის მიხედვით. თარიღის შესაცვლელად შეეხეთ მას.",
   "renewSheetConfirm": "განახლების შენახვა",
   "renewHistoryTitle": "განახლების ისტორია",
   "renewHistoryEntry": "იყო {previous}, ახლა {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "შეიყვანეთ სახელი",
   "familyLimitNote": "{count, plural, one{მაქსიმუმ {count} პირი} other{მაქსიმუმ {count} პირი}}",
   "familyUpsellTitle": "თვალი ადევნეთ ოჯახის დოკუმენტებს",
-  "familyBenefitPremium": "ყველაფერი, რაც პრემიუმშია",
   "familyBenefitPeople": "{count, plural, one{დაამატეთ {count}-მდე პირი} other{დაამატეთ {count}-მდე პირი}}",
   "familyBenefitOwnRecords": "თითოეულ პირს საკუთარი ჩანაწერები და შეხსენებები აქვს",
   "familyBenefitRenewer": "აირჩიეთ, ვინ განაახლებს თითოეულ საერთო ჩანაწერს და შეახსენეთ ერთი შეხებით",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "ვადის გასვლის თარიღი: {date}",
   "scanFoundGroup": "შევავსეთ ჯგუფი. შენახვამდე დაამატეთ ვადის გასვლის თარიღი.",
   "scanFoundCategory": "შევავსეთ კატეგორია. აირჩიეთ ჯგუფი და დაამატეთ ვადის გასვლის თარიღი.",
-  "scanFoundNumberOnly": "ნომერი თქვენს შენიშვნებს დავამატეთ. დანარჩენი ქვემოთ შეავსეთ.",
   "scanFoundNothing": "ამ ფოტოდან მონაცემების წაკითხვა ვერ მოხერხდა. შეავსეთ ისინი ქვემოთ.",
-  "scanFoundNumberAdded": "ნომერიც დავამატეთ თქვენს შენიშვნებს.",
   "scanBannerDismiss": "დახურვა",
-  "scanNotesNumber": "ნომერი: {number}",
   "scanFailed": "კამერის ან ფოტოს გახსნა ვერ მოხერხდა. შეამოწმეთ კამერაზე წვდომა და სცადეთ ხელახლა.",
   "shareLinkCreating": "იქმნება დაცული ბმული...",
   "shareLinkError": "ბმულის შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "აქ არის ჩემი {name}-ის მონაცემები: {url}\nბმული მოქმედებს {time}-მდე.",
   "exportNoRecords": "ექსპორტისთვის ჯერ ჩანაწერები არ გაქვთ.",
   "exportHolderLine": "ეკუთვნის: {name}",
-  "exportSectionTitle": "ექსპორტი",
   "exportPdfTitle": "ექსპორტი PDF-ად",
   "exportPdfSubtitle": "თქვენი ყველა ჩანაწერის დასაბეჭდი სია",
   "exportCalendarTitle": "კალენდარში დამატება",
@@ -936,9 +857,7 @@
   "travelTitle": "მოგზაურობის შემოწმება",
   "travelDeparture": "გამგზავრება",
   "travelReturn": "დაბრუნება",
-  "travelTripLength": "{days, plural, one{{days}-დღიანი მოგზაურობა} other{{days}-დღიანი მოგზაურობა}}",
   "travelDriving": "მანქანას ვმართავ",
-  "travelNeedsVisa": "ვიზა მჭირდება",
   "travelWho": "ვინ მოგზაურობს?",
   "travelMe": "მე",
   "travelResultsTitle": "თქვენი ჩანაწერები ამ მოგზაურობისთვის",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "ვადა იწურება თქვენი არყოფნისას",
   "travelDetailValidUntil": "{name} მოქმედებს {date}-მდე.",
   "travelDetailPassportBuffer": "{name}-ს ვადა იწურება {date}. ბევრი ქვეყანა მოითხოვს, რომ დაბრუნების შემდეგ დარჩეს {months, plural, one{{months} თვე} other{{months} თვე}}.",
-  "travelDetailExpiresBeforeLeaving": "{name}-ს ვადა იწურება {date}, გამგზავრებამდე.",
   "travelDetailExpiresDuringTrip": "{name}-ს ვადა იწურება {date}, {days, plural, =0{გამგზავრების დღეს} one{მოგზაურობის დაწყებიდან {days} დღეში} other{მოგზაურობის დაწყებიდან {days} დღეში}}.",
   "travelDetailNoPassport": "დაამატეთ პასპორტი, რომ Vaultara-მ შეძლოს მისი შემოწმება.",
   "travelDetailNoVisa": "დაამატეთ ვიზა, რომ Vaultara-მ შეძლოს მისი შემოწმება.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "მოგზაურობის რედაქტირება",
   "travelPlanTrip": "მოგზაურობის დაგეგმვა",
   "travelTripName": "დანიშნულების ადგილი",
-  "travelTripNameHint": "მაგალითად, ესპანეთი ან სტამბოლი",
-  "travelErrorTripName": "შეიყვანეთ დანიშნულების ადგილი",
   "travelErrorTravellers": "აირჩიეთ ერთი პირი მაინც",
   "travelDateChoose": "აირჩიეთ თარიღი",
   "travelErrorDates": "აირჩიეთ გამგზავრებისა და დაბრუნების თარიღები",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "ვაქცინაციის სერტიფიკატი, თუ ქვეყანა ამას ითხოვს",
   "travelItemBank": "აცნობეთ ბანკს, რომ მოგზაურობთ",
   "travelItemEmergency": "საგანგებო კონტაქტები ჩაწერილია",
-  "travelItemChargers": "დამტენები და როზეტის ადაპტერი",
   "travelShareSummary": "PDF-ის გაზიარება",
   "travelAddToCalendar": "კალენდარში დამატება",
   "travelDeleteTrip": "მოგზაურობის წაშლა",
@@ -1053,7 +968,6 @@
   "recordLockReason": "ამ ჩანაწერის განბლოკვა",
   "recordLockNoDeviceLock": "ჯერ დააყენეთ ეკრანის დაბლოკვა თქვენს ტელეფონზე.",
   "repeatLabel": "გამეორება",
-  "repeatHelper": "გამოწერებისთვის. Vaultara თარიღს თავად გადაწევს წინ, როცა ის გავა.",
   "repeatNever": "არ მეორდება",
   "repeatEveryMonths": "{months, plural, one{ყოველ {months} თვეში} other{ყოველ {months} თვეში}}",
   "repeatEveryMonth": "ყოველ თვე",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} კვირა} other{{weeks} კვირა}}",
   "leadMonths": "{months, plural, one{{months} თვე} other{{months} თვე}}",
   "walletTileTitle": "ჩემს საფულეში",
-  "walletTileSubtitle": "თუ საფულეს დაკარგავთ, Vaultara აჩვენებს, რა უნდა შეიცვალოს",
   "startRenewingBy": "განახლება დაიწყეთ {date}-მდე",
   "startRenewingNow": "დროა განახლება დაიწყოთ",
   "lostWalletTitle": "დაკარგული ან მოპარული",
   "lostWalletSubtitle": "ნახეთ, რა იყო მასში და რა უნდა შეიცვალოს",
-  "lostWalletFirstSteps": "ჯერ ეს გააკეთეთ",
-  "lostWalletStepCards": "დაურეკეთ ბანკს და დაბლოკეთ საფულეში მყოფი ყველა საბანკო ბარათი.",
-  "lostWalletStepReport": "დანაკარგის შესახებ განაცხადეთ პოლიციაში და შეინახეთ საქმის ნომერი. ბევრი ოფისი მას ითხოვს დოკუმენტის შეცვლისას.",
-  "lostWalletStepReplace": "გადაიარეთ ქვემოთ მოცემული სია და თითოეულს მონიშნეთ, როცა ახალზე განაცხადს შეიტანთ.",
   "lostWalletEmptyTitle": "ჯერ არაფერია მონიშნული",
-  "lostWalletEmptyBody": "გახსენით ჩანაწერი, შეეხეთ დამატებით დეტალებს და ჩართეთ ჩემს საფულეში. გააკეთეთ ეს პირადობის მოწმობისთვის, მართვის მოწმობისთვის და ბარათებისთვის, რომლებსაც თან ატარებთ, რომ ეს სია მზად იყოს, თუ ოდესმე დაგჭირდებათ.",
-  "lostWalletProgress": "{total}-დან შეიცვალა {done}",
-  "lostWalletStartOver": "თავიდან დაწყება",
   "lostWalletHowToReplace": "როგორ შევცვალოთ",
   "lifeEventsTitle": "ცხოვრებისეული მოვლენები",
   "lifeEventsSubtitle": "გადასვლა, ახალი სახელი, ბავშვი თუ ახალი მანქანა? მიიღეთ გეგმა, რა უნდა განაახლოთ",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "სამსახურის შეცვლისას დააბრუნეთ, გააუქმეთ ან გადაიტანეთ ეს ჩანაწერები.",
   "lifeEventCountry": "სხვა ქვეყანაში გადავდივარ",
   "lifeEventCountryBody": "შეამოწმეთ თითოეული წასვლამდე და ისევ ჩასვლის შემდეგ.",
-  "lifeEventNone": "ეს თქვენს შენახულ ჩანაწერებზე არ მოქმედებს.",
   "lifeEventCount": "{count, plural, one{თქვენი {count} ჩანაწერი} other{თქვენი {count} ჩანაწერი}}",
   "proofPackTitle": "დოკუმენტების ნაკრები",
   "proofPackSubtitle": "ჩასვით არჩეული ჩანაწერები და მათი ფოტოები ერთ PDF-ში",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "კარგად გააკეთეთ",
   "smartInsightRenewedBody": "{name} ცოტა ხნის წინ განაახლეთ და ახლა არაფერი საჭიროებს თქვენს ყურადღებას. შემდეგი არის {next}, {date}-ს.",
   "smartInsightRenewedNoNextBody": "{name} ცოტა ხნის წინ განაახლეთ და ახლა არაფერი საჭიროებს თქვენს ყურადღებას.",
-  "smartInsightMoreHeading": "კიდევ შესამოწმებელი",
   "smartInsightMoreCount": "{count, plural, =1{ამათ მოგვარების შემდეგ კიდევ 1 გამოჩნდება} other{ამათ მოგვარების შემდეგ კიდევ {count} გამოჩნდება}}",
   "planTabIndividual": "ინდივიდუალური",
   "planTabBusiness": "ბიზნესი",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "ყოველთვიურზე გადასვლა",
   "planTrialDays": "{count, plural, one{{count} დღე} other{{count} დღე}}",
   "planTrialMonths": "{count, plural, one{{count} თვე} other{{count} თვე}}",
-  "planTrialCta": "სცადეთ უფასოდ: {length}",
-  "planTrialThen": "უფასოა {length}, შემდეგ {price}{period}. გააუქმეთ ნებისმიერ დროს.",
-  "planTrialNoCharge": "ახლა გადახდა არ გჭირდებათ. უფასო საცდელი პერიოდის დასრულებამდე შეგახსენებთ.",
   "planBilledLine": "{price}{period}. გააუქმეთ ნებისმიერ დროს.",
-  "businessBenefitFamily": "ყველაფერი, რაც საოჯახოშია",
   "businessBenefitStaffVehicles": "თანამშრომლებისა და ავტომობილების ჩანაწერები ერთ ადგილას",
   "businessBenefitBulk": "მოითხოვეთ თანამშრომლებისგან განახლებები ერთდროულად და გაიგეთ, როცა დოკუმენტს ვადა გაუვა",
   "businessBenefitRoles": "დააყენეთ საჭირო დოკუმენტები როლის მიხედვით და ნახეთ, ვის რა აკლია",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "პასპორტი მოქმედებს დაბრუნებიდან 3 თვის შემდეგაც",
   "travelRuleThreeMonthsSchengen": "პასპორტი მოქმედებს შენგენის ზონიდან გასვლიდან 3 თვის შემდეგაც",
   "travelRuleWholeTrip": "პასპორტი მოქმედებს მთელი მოგზაურობის განმავლობაში",
-  "travelRuleAuto": "ავტომატურად, დანიშნულების ადგილის მიხედვით",
   "travelRuleReasonNoDestination": "დანიშნულების ადგილი არჩეული არ არის, ამიტომ Vaultara იყენებს 6 თვეს, რასაც ქვეყნების უმეტესობა იღებს.",
   "travelRuleReasonFrom": "ეფუძნება: {places}.",
   "travelRuleReasonChosen": "თქვენ აირჩიეთ ეს წესი ამ მოგზაურობისთვის.",
   "travelRuleEmbassy": "მოგზაურობამდე შეამოწმეთ საელჩოს წესები.",
-  "travelRuleChange": "წესის შეცვლა",
   "travelItemLicence": "მართვის მოწმობა ჩალაგებულია",
   "travelItemRoute": "თქვენი მარშრუტის თითოეული ქვეყნის შესვლის წესები შემოწმებულია",
   "travelItemGroupCopies": "ყველას პასპორტის ასლები ერთ საერთო ადგილას",
-  "travelItemLongTrip": "გადასახადები, ფოსტა და მცენარეები მოგვარებულია თქვენი არყოფნის დროისთვის",
   "tutorialsTravelTitle": "მოგზაურობის შემოწმება",
   "tutorialsTravelSubtitle": "შეამოწმეთ თქვენი დოკუმენტები მოგზაურობამდე",
   "tutorialsSmartToolsTitle": "ჭკვიანი ინსტრუმენტების გამოყენება",
   "tutorialsSmartToolsSubtitle": "დაკარგული ან მოპარული, ცხოვრებისეული მოვლენები, დოკუმენტების ნაკრებები და გაზიარებული ბმულები",
   "tutorialsFamilyTitle": "ოჯახი და ადამიანები",
   "tutorialsFamilySubtitle": "დაამატეთ ადამიანები და აირჩიეთ, ვის ეკუთვნის ჩანაწერი",
-  "tutorialsPlansTitle": "გეგმის არჩევა",
-  "tutorialsPlansSubtitle": "შეადარეთ გეგმები და გადახდის ვარიანტები",
   "tutorialsCompletedLabel": "დასრულებული",
-  "tutorialAddRecordMoreDetails": "დამატებითი დეტალები შეიცავს დამატებით ველებს: შენიშვნები, გამეორება, განახლების დრო, ვის ეკუთვნის ჩანაწერი, დაბლოკვა, საფულე და ფოტოები. გახსენით მხოლოდ საჭიროების შემთხვევაში.",
-  "tutorialAddRecordProtect": "დაბლოკეთ ჩანაწერი, რომ ჩვენებამდე მოგთხოვოთ თითის ანაბეჭდი ან ეკრანის დაბლოკვა. მონიშნეთ ბარათები როგორც ჩემს საფულეში და დაამატეთ დოკუმენტის ფოტოები.",
   "tutorialTravelReadiness": "მოგზაურობისთვის მზადყოფნა ამოწმებს Vaultara-ში შენახულ პასპორტებსა და მართვის მოწმობებს, თქვენთვის და იმ ადამიანებისთვის, ვისზეც ზრუნავთ.",
   "tutorialTravelLocked": "პრემიუმით შეგიძლიათ მოგზაურობების დაგეგმვა და ნახვა, რომელი დოკუმენტები უნდა განაახლოს თითოეულმა მოგზაურმა წასვლამდე.",
   "tutorialTravelTripCard": "თითოეული მოგზაურობა გაჩვენებთ, როდის მიდიხართ და რა უნდა მოგვარდეს წასვლამდე. შეგიძლიათ შეეხოთ მოგზაურობას მის გასახსნელად.",
   "tutorialTravelPlanTrip": "შეგიძლიათ შეეხოთ მოგზაურობის დაგეგმვას, რომ დაამატოთ, საით მიდიხართ, როდის და ვინ მოგზაურობს.",
   "tutorialTravelTripDocuments": "მოგზაურობის შიგნით Vaultara ამოწმებს თითოეული მოგზაურის ჩანაწერებს მოგზაურობის თარიღებთან და გაჩვენებთ, რა უნდა განახლდეს.",
   "tutorialTravelTripChecklist": "შეადგინეთ მოგზაურობის საკონტროლო სია და მონიშნეთ პუნქტები მომზადებისას.",
-  "tutorialSmartLostWallet": "საფულე დაკარგეთ? ნახეთ ყველა ჩანაწერი, რომელიც მონიშნული გაქვთ როგორც ჩემს საფულეში, რომ იცოდეთ, რა უნდა გააუქმოთ და ჩაანაცვლოთ.",
-  "tutorialSmartLifeEvents": "საცხოვრებელს იცვლით, სახელს ცვლით თუ მანქანას ყიდულობთ? ცხოვრებისეული მოვლენები გაჩვენებთ, რომელი ჩანაწერები უნდა განაახლოთ.",
   "tutorialSmartProofPack": "დოკუმენტების ნაკრები თქვენ მიერ არჩეულ ჩანაწერებს მათი ფოტოებით აერთიანებს ერთ PDF-ში, რომლის გაზიარებაც შეგიძლიათ.",
   "tutorialSmartSharedLinks": "გაზიარებული ბმულები ჩამოთვლის ყველა ბმულს, რომელიც გააზიარეთ. გააჩერეთ ბმული ნებისმიერ დროს და ის აღარ გაიხსნება.",
   "tutorialFamilyMe": "ეს თქვენ ხართ. ყველა ჩანაწერი, რომელიც სხვას არ ეკუთვნის, თქვენთანვე რჩება.",
   "tutorialFamilyAddPerson": "შეგიძლიათ შეეხოთ პირის დამატებას, რომ დაამატოთ ადამიანი, ვისზეც ზრუნავთ, მაგალითად მეუღლე, შვილი ან მშობელი.",
   "tutorialFamilyAddPersonLocked": "საოჯახო ან ბიზნეს გეგმით შეგიძლიათ დაამატოთ ადამიანები, ვისზეც ზრუნავთ, და მათი ჩანაწერებიც აქვე შეინახოთ.",
   "tutorialFamilyRecordPerson": "ჩანაწერის დამატებისას ან რედაქტირებისას გახსენით დამატებითი დეტალები და აირჩიეთ, ვის ეკუთვნის ჩანაწერი. მისი სახელი შემდეგ გამოჩნდება ჩანაწერსა და მის შეხსენებებზე.",
-  "tutorialPlansTabs": "გადართეთ ინდივიდუალურს, საოჯახოსა და ბიზნესს შორის, რომ ნახოთ, რას მოიცავს თითოეული გეგმა.",
-  "tutorialPlansBilling": "აირჩიეთ ყოველთვიური ან წლიური გადახდა. წლიური გადახდა ჩვეულებრივ უფრო იაფია.",
   "calendarLinkTitle": "კალენდრის ბმული",
   "calendarLinkTileSubtitle": "შეინარჩუნეთ ვადის გასვლის თარიღები თქვენს კალენდარში განახლებული",
   "calendarLinkIntro": "გამოიწერეთ ერთხელ Google Calendar-ში, Apple Calendar-ში ან Outlook-ში და თქვენი ვადის გასვლის თარიღები თავისით განახლდება.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "მასში ჩამოთვლილია ჩანაწერები, რომლებიც ამ და მომავალ თვეში იწურება, ყველაფერი, რაც უკვე ამოიწურა, და განახლების ხარჯები მომდევნო 3 თვის განმავლობაში. შენიშვნები არასოდეს შედის.",
   "monthlySummarySendSample": "გამომიგზავნეთ ნიმუში ახლა",
   "monthlySummarySampleTo": "გავგზავნით მისამართზე {email}",
-  "monthlySummarySending": "თქვენი ნიმუში იგზავნება",
   "monthlySummarySampleSent": "ნიმუში გაიგზავნა მისამართზე {email}",
   "monthlySummarySampleLimit": "დღეში 3 ნიმუშის გაგზავნა შეგიძლიათ. სცადეთ ხვალ.",
   "monthlySummarySampleError": "ნიმუშის გაგზავნა ვერ მოხერხდა. სცადეთ ხელახლა.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "გაზიარებულია თქვენს შინამეურნეობასთან",
   "householdMoveFailed": "იმის შეცვლა, ვის შეუძლია ამ ჩანაწერის ნახვა, ვერ მოვახერხეთ. სცადეთ ხელახლა.",
   "householdUnsharedToCreator": "ეს ჩანაწერი დამამატებელ პირს დაუბრუნდა.",
-  "householdPlanBanner": "პრემიუმი გაქვთ თქვენი შინამეურნეობით. საკუთარი გამოწერა არ გჭირდებათ.",
-  "householdPlanIncluded": "შედის თქვენს შინამეურნეობაში",
-  "householdPremiumTitle": "პრემიუმი თქვენი შინამეურნეობით",
-  "householdPremiumSubtitle": "თქვენ გფარავთ თქვენი შინამეურნეობის გეგმა. თუ შინამეურნეობას დატოვებთ, პრემიუმი დასრულდება.",
   "householdProfileTileSubtitle": "თქვენი შინამეურნეობა და ადამიანები, რომლებზეც ზრუნავთ",
   "profilePhotoTitle": "პროფილის ფოტო",
   "profilePhotoChange": "პროფილის ფოტოს შეცვლა",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "შედის თქვენი შინამეურნეობის ბიზნესის გეგმაში",
   "assistantTitle": "ჰკითხეთ Ivy-ს",
   "assistantTileSubtitle": "ჰკითხეთ ჩანაწერებზე, მოგზაურობებზე და პარამეტრებზე მარტივი სიტყვებით",
-  "assistantIntro": "ჰკითხეთ ჩემთან თქვენი ჩანაწერებისა და განახლებების შესახებ. ასევე შემიძლია ახალი ჩანაწერები მოვამზადო, რომ თქვენ შეამოწმოთ.",
   "assistantHint": "ჰკითხეთ ჩანაწერებზე, მოგზაურობებზე ან აპზე",
   "assistantSuggestionMonth": "რის ვადა იწურება ამ თვეში?",
   "assistantSuggestionPassport": "როდის იწურება ჩემი პასპორტის ვადა?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "პასუხი ვერ ვიპოვე. სცადეთ სხვანაირად ჰკითხოთ.",
   "assistantDraftReady": "აი დეტალები. შესანახად შეეხეთ დადასტურებას.",
   "assistantNewChat": "ახალი ჩატი",
-  "assistantPrivacyNote": "პასუხები ხელოვნურ ინტელექტს იყენებს. თქვენი შეკითხვა და მხოლოდ პასუხისთვის საჭირო ჩანაწერის დეტალები იგზავნება ჩვენს ხელოვნური ინტელექტის პროვაიდერთან. ჩაკეტილი ჩანაწერების შენიშვნები არასდროს იგზავნება. არაფერი ინახება, სანამ არ დაადასტურებთ.",
   "assistantActionAddTitle": "ახალი ჩანაწერი",
-  "assistantActionUpdateTitle": "ვადის ახალი თარიღი",
   "assistantActionDismiss": "დახურვა",
   "assistantActionNoDate": "ვადის თარიღი ჯერ არ არის",
-  "assistantActionExpires": "ვადა იწურება {date}",
-  "assistantActionChange": "{from}-დან {to}-მდე",
-  "assistantActionFor": "ვისთვის: {person}",
   "assistantActionOpened": "გახსნილია შესამოწმებლად",
   "assistantActionOpenAgain": "ხელახლა გახსნა",
   "assistantLockedRecord": "ჩაკეტილი ჩანაწერი",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "მაგალითად, thabo@example.com",
   "staffEmailRemindersTitle": "ამ პირისთვის შეხსენებების ელფოსტით გაგზავნა",
   "staffEmailRemindersSubtitle": "30, 14, 7 და 1 დღით ადრე, ასევე ვადის დღეს",
-  "staffEmailConsent": "დაამატეთ მხოლოდ ისინი, ვინც დათანხმდნენ თქვენი ბიზნესისგან ელფოსტის მიღებას.",
   "staffEmailOnBadge": "ელფოსტით შეხსენებები ჩართულია",
   "complianceReportTitle": "ყოველთვიური შესაბამისობის ანგარიში ელფოსტით",
   "complianceReportSubtitle": "ყოველი თვის 1 რიცხვში: ვინ არის წესრიგში, რას ეწურება ვადა მალე და ცხრილის ფაილი",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "დღეს ბევრი მოთხოვნა გააგზავნეთ. სცადეთ ხვალ.",
   "requestUpdateNoEmail": "ჯერ ამ პირისთვის დაამატეთ ელფოსტის მისამართი ოჯახის ეკრანზე.",
   "dailyDigestSwitchTitle": "დღის შეჯამება",
-  "dailyDigestSwitchSubtitle": "მიიღეთ ერთი შეტყობინება შეხსენების დროს, სადაც ჩამოთვლილია იმ დღის ყველა საქმე.",
   "dailyDigestTurnedOn": "თქვენი შეხსენებები ახლა ერთ ყოველდღიურ შეჯამებად მოდის.",
   "dailyDigestTurnedOff": "თითოეული ჩანაწერის ცალკე შეხსენებები ისევ ჩართულია.",
   "dailyDigestTitle": "{count, plural, one{{count} ჩანაწერს თქვენი ყურადღება სჭირდება} other{{count} ჩანაწერს თქვენი ყურადღება სჭირდება}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "დაამატეთ თქვენი პასპორტი",
   "visaNeedsYourCountry": "ვიზების შესამოწმებლად დაამატეთ თქვენი პასპორტი.",
   "visaNeedsCountry": "ვიზების შესამოწმებლად დაამატეთ {name}-ის პასპორტი.",
-  "visaAutoNote": "დაყენებულია თქვენი პასპორტების ვიზის წესებით. შესაცვლელად შეეხეთ.",
   "visaReminderTitle": "დროა მიმართოთ ვიზებზე",
   "visaReminderBody": "დღეს რეკომენდებული დღეა ვიზაზე მოსამართად თქვენი მოგზაურობისთვის: {trip}. ზუსტი წესები საელჩოში შეამოწმეთ.",
   "visaApplyOfficial": "მიმართეთ ოფიციალურ საიტზე",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "მიმდინარე პაროლი",
   "secNewPassword": "ახალი პაროლი",
   "secConfirmPassword": "დაადასტურეთ ახალი პაროლი",
-  "secPasswordsDoNotMatch": "პაროლები არ ემთხვევა.",
-  "secPasswordSameAsCurrent": "აირჩიეთ პაროლი, რომელიც განსხვავდება მიმდინარისგან.",
-  "secPasswordLeaked": "ეს პაროლი ცნობილ მონაცემთა გაჟონვაში გამოჩნდა. აირჩიეთ სხვა.",
   "secPasswordChanged": "თქვენი პაროლი შეიცვალა.",
   "secStrengthHint": "გამოიყენეთ 12 ან მეტი სიმბოლო ასოების, ციფრებისა და ნიშნების კომბინაციით.",
   "secStrengthLabel": "პაროლის სიძლიერე: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "ჩატი წაიშალა",
   "assistantHistoryEmpty": "შენახული ჩატები ჯერ არ არის. Ivy-სთან თქვენი ჩატები აქ გამოჩნდება.",
   "assistantHistoryLoadError": "ჩატების ჩატვირთვა ვერ მოხერხდა. შეამოწმეთ კავშირი და სცადეთ ხელახლა.",
-  "assistantHistoryNote": "ჩატები ინახება თქვენს ანგარიშში, რომ მათ დაუბრუნდეთ. ისინი ავტომატურად იშლება 90 დღის შემდეგ.",
   "assistantHistoryTitle": "ჩატების ისტორია",
   "assistantIntroAll": "მკითხეთ თქვენი ჩანაწერების, მოგზაურობების და Vaultara-ს მუშაობის შესახებ. ასევე შემიძლია მოვამზადო ახალი ჩანაწერები და ცვლილებები, რომლებსაც თქვენ შეამოწმებთ და დაადასტურებთ.",
   "assistantOpen": "გახსნა",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "გაუქმება",
   "offlineBanner": "ოფლაინ. ცვლილებები სინქრონიზდება, როცა კავშირი აღდგება.",
   "reminderHelpTitle": "შეხსენებები არ მოდის?",
-  "reminderHelpSubtitle": "გაასწორეთ ბატარეის პარამეტრები, რომლებიც შეხსენებებს ბლოკავს",
   "reminderHelpBody": "ზოგი ტელეფონი ბატარეის დასაზოგად ფონურ აპებს აჩერებს, რამაც შეიძლება შეხსენებები დააგვიანოს ან დაბლოკოს. ნება დართეთ Vaultara-ს იმუშაოს ბატარეის შეზღუდვის გარეშე და დარწმუნდით, რომ შეტყობინებები ჩართულია აპის პარამეტრებში.",
   "reminderHelpOpenBattery": "ბატარეის პარამეტრების გახსნა",
   "reminderHelpOpenApp": "აპის პარამეტრების გახსნა",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "რომ იცოდეთ, დაკარგვისას რა დაბლოკოთ და რა შეცვალოთ",
   "keptInWallet": "საფულე",
   "keptInBag": "ჩანთა",
-  "keptInPhoneCase": "ტელეფონის ქეისი",
   "keptInTravelPouch": "სამგზავრო ჩანთა",
   "keptInCar": "მანქანა",
   "keptInHome": "სახლში",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "ფასიანი გეგმები",
   "tutorialsInYourPlan": "თქვენს გეგმაშია",
-  "tutorialIncludedIn": "შედის {plan}-ში",
-  "tutorialsPaidNote": "ამის ნახვა ნებისმიერი გეგმით შეგიძლიათ. თავად ფუნქციას ფასიანი გეგმა სჭირდება.",
   "tutorialsBack": "უკან",
-  "tutorialsTryIt": "სცადეთ ახლა",
   "tutorialHintText": "ახალი ხართ? ნახეთ მოკლე ტური",
   "tutorialHintPlay": "მაჩვენე",
   "tourChapter": "თავი {number} / {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "ჩაკეტეთ მთელი აპი",
   "tourPhotos4Body": "უსაფრთხოების პარამეტრებში ჩართეთ აპის საკეტი და დამალეთ შიგთავსი აპების გადართვისას.",
   "tourShare1Title": "გააზიარეთ ერთი ჩანაწერი",
-  "tourShare1Body": "გახსენით ჩანაწერი და გააზიარეთ ბმული, რომელიც მხოლოდ ამ ჩანაწერს აჩვენებს, სხვას არაფერს.",
   "tourShare1BodyMenu": "ნებისმიერ ჩანაწერზე შეეხეთ ⋮-ს და აირჩიეთ {action}. ბმული აჩვენებს მხოლოდ ამ ჩანაწერს, სხვას არაფერს.",
   "tourShare2Title": "დოკუმენტების ნაკრები",
   "tourShare2Body": "შეკრიბეთ არჩეული ჩანაწერები ფოტოებით ერთ PDF-ში მეპატრონისთვის, ბანკისთვის ან დაწესებულებისთვის.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "ვეტერინარის ტელეფონი",
   "petDocuments": "დოკუმენტები",
   "petStillToAdd": "ჯერ კიდევ დასამატებელი",
-  "petsNeedsAttention": "საჭიროებს ყურადღებას",
   "petsComingUp": "მოახლოებული",
   "petBadgeVaccines": "ვაქცინები",
   "petBadgeChip": "ჩიპი",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "ცხოველების დოკუმენტები, მიკროჩიპი და მოგზაურობის წესები",
   "tourPetsListBody": "თითოეულ ცხოველს აქვს საკუთარი პროფილი, მიკროჩიპით, ვეტერინარით და დოკუმენტებით ერთ ადგილას. შინაური ცხოველები არ ითვლება თქვენს წევრებში.",
   "tourPetsDocsBody": "აცრები, ლიცენზია და დაზღვევა ცხოველს ეკუთვნის, ამიტომ შეხსენებები ამბობს, ვისია. ნიშნები აჩვენებს, რა არის შენახული.",
-  "tourPetsTravelBody": "აირჩიეთ ქვეყანა, რომ ნახოთ, რა სჭირდება თქვენს ცხოველს იქ სამოგზაუროდ და რამდენ ხანს გრძელდება.",
   "petTypeLabel": "შინაური ცხოველის სახეობა",
   "petTypeHint": "დაიწყეთ აკრეფა, მაგალითად კურდღელი ან თუთიყუში",
   "petTypeFerret": "ფრეტკა",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "ვეტერინარული შემოწმებები",
   "subcategoryPetTreatments": "რწყილის, ტკიპისა და ჭიების საწინააღმდეგო მკურნალობა",
   "tourBusinessHistoryBody": "ნახეთ, ვინ დაამატა, შეცვალა ან წაშალა გაზიარებული ჩანაწერები და ექსპორტით გაიტანეთ PDF-ად აუდიტისთვის.",
-  "tourPetsTravelPlanBody": "შეამოწმეთ, რა სჭირდება ცხოველს ნებისმიერი ქვეყნისთვის, შემდეგ აირჩიეთ მოგზაურობის თარიღი უკუთვლისთვის, რომელსაც შეხსენებებში დაამატებთ.",
   "tripEntryTitle": "შესვლის დეტალები",
   "petNameHint": "შეიყვანეთ შინაური ცხოველის სახელი",
   "petTypeFieldHint": "შეიყვანეთ შინაური ცხოველის სახეობა",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "შემდეგი ვადა",
   "calendarViewMonth": "თვე",
   "calendarViewList": "სია",
-  "calendarLegendExpiry": "იწურება",
   "calendarLegendReminder": "შეხსენება",
   "calendarMonthSummary": "{count, plural, =1{{month}: იწურება {count}} other{{month}: იწურება {count}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "შეხსენებები თქვენი ჩანაწერების ვადის ამოწურვამდე",
   "notifTestTitle": "სატესტო შეტყობინება",
   "notifTestBody": "Vaultara-ს შეხსენებები ასე მოდის.",
-  "notifTestAction": "სატესტო შეტყობინების გაგზავნა",
-  "notifTestSubtitle": "შეამოწმეთ, აღწევს თუ არა შეხსენებები ამ ტელეფონამდე",
-  "notifTestSent": "ტესტი გაიგზავნა. რამდენიმე წამში უნდა მოვიდეს.",
   "notifAfterExpiryTitle": "ვადის გასვლის შემდეგ",
   "notifAfterExpirySubtitle": "შეხსენებები ჩანაწერის ვადის გასვლიდან 3 და 14 დღეში, თუ არ განახლებულა",
-  "notifWeeklyTitle": "ორშაბათის შეჯამება",
-  "notifWeeklySubtitle": "შეტყობინება ორშაბათს დილით, როცა იმ კვირაში რაიმეს ვადა იწურება",
   "notifPushSection": "ოჯახი",
   "notifHouseholdTitle": "გაზიარებული ჩანაწერები",
   "notifHouseholdSubtitle": "როცა საერთო ჩანაწერი ემატება, ახალ ვადას იღებს ან იშლება, ან მალე იწურება და არავის განუახლებია",
-  "notifUpdatesTitle": "თქვენ მიერ მოთხოვნილი განახლებები",
-  "notifUpdatesSubtitle": "როცა ვინმე ჩანაწერის ახალ მონაცემებს გამოგზავნის",
   "notifSecurityNote": "გაფრთხილებები თქვენს ანგარიშზე ახალი შესვლების შესახებ ყოველთვის იგზავნება.",
   "notifSecurityNoteBusiness": "შეტყობინებები ახალ შესვლებსა და თქვენ მიერ მოთხოვნილ განახლებებზე ყოველთვის იგზავნება.",
   "batteryWarningText": "ბატარეის დაზოგვა ზღუდავს Vaultara-ს, ამიტომ შეხსენებები შეიძლება არ მოვიდეს.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "ჩართეთ დაბლოკილი ეკრანი, შეტყობინებების ცენტრი და ბანერები.",
   "notifIosHelpStep3": "თუ ფოკუსს იყენებთ, დაამატეთ Vaultara დაშვებულ აპებში.",
   "notifIosHelpStep4": "გახსენით Vaultara ყოველ რამდენიმე კვირაში. iPhone წინასწარ მხოლოდ შეზღუდული რაოდენობის შეხსენებას ინახავს და აპის გახსნა შემდეგებს გეგმავს.",
-  "homeNextUpEmpty": "მალე არაფრის ვადა არ იწურება. ყველაფერი რიგზეა.",
   "homeDueSoonChip": "{count, plural, one{{count} იწურება 30 დღეში} other{{count} იწურება 30 დღეში}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "მოგვიანებით",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{ვადა გასდის მომდევნო {days} დღეში: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} კიდევ}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "ყველაფერი რიგზეა {date}-მდე",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "ყველას ნახვა",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "ჯავშანი",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "ქვეყანა",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "ნახვამდის.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "თქვით კი დასადასტურებლად, ან არა გამოსატოვებლად.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "მზადაა.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "ქვეყანა, რომელმაც გასცა. გამოიყენება სწორი განახლების ნაბიჯებისთვის.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(არასავალდებულო)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "მომწოდებელი",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "ვერ დადასტურდა, რომ ეს წერილი თქვენგანაა, ამიტომ არ წაიკითხა.",
   "familyIntroNoPhone": "თვალი ადევნეთ იმ ადამიანების ჩანაწერებს, ვისზეც ზრუნავთ. მათ შეხსენებებში მათი სახელი ჩანს, რომ იცოდეთ, ვისი ჩანაწერია. მათ საკუთარი ტელეფონი ან ანგარიში არ სჭირდებათ.",
   "householdCreateIntroOwnPhone": "ოჯახის წევრებისთვის, ვისაც საკუთარი ტელეფონი აქვს. {count, plural, one{მოიწვიეთ კიდევ {count} Vaultara-ს ანგარიში თქვენს შინამეურნეობაში.} other{მოიწვიეთ თქვენს შინამეურნეობაში {count}-მდე სხვა Vaultara-ს ანგარიში.}} თითოეული მათგანი პრემიუმს თქვენი გეგმით იღებს და საკუთარ პირად ჩანაწერებს ინახავს. თქვენ ირჩევთ, რომელი ჩანაწერები ჩანს ყველასთვის.",
-  "profileVersion": "ვერსია {version}",
   "assistantDoneAdded": "დაემატა",
   "assistantDoneUpdated": "განახლდა",
   "assistantDoneRenewed": "განახლდა",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "გაუქმებული ცვლილებები: {count}",
   "csvImportDoneRenewed": "განახლებული ჩანაწერები: {count}",
   "csvImportErrorOtherFile": "ამ ტიპის ფაილის წაკითხვა შეუძლებელია. გამოიყენეთ CSV, Excel, OpenDocument ან Word ფაილი, ფოტო ან PDF.",
-  "csvImportUndoLast": "ბოლო იმპორტის გაუქმება"
+  "csvImportUndoLast": "ბოლო იმპორტის გაუქმება",
+  "csvImportFieldIssued": "გაცემის თარიღი",
+  "csvImportFieldFile": "ფაილი",
+  "csvImportCheckLongAgo": "{year} წელი ძალიან დიდი ხნის წინაა. შეამოწმეთ თარიღი.",
+  "csvImportCheckFarAhead": "{year} წელი ძალიან შორეულ მომავალშია. შეამოწმეთ თარიღი.",
+  "csvImportCheckBeforeIssue": "ვადა იწურება გაცემამდე, {date}. შეამოწმეთ ორივე თარიღი.",
+  "csvImportCheckNameTwice": "იგივე სახელი იმავე პირისთვის ასევე არის აქ: {lines}",
+  "csvImportFilterNeedsChecking": "საჭიროებს შემოწმებას",
+  "csvImportNeedsCheckingCount": "საჭიროებს შემოწმებას: {count}",
+  "csvImportApproveHint": "მოხსენით ნიშანი ცვლილებებს, რომლებიც არ გინდათ. მხოლოდ მონიშნულები განაახლებენ თავიანთ ჩანაწერს.",
+  "csvImportChangeExpiry": "ვადა {before} ხდება {after}",
+  "csvImportChangeExpiryCost": "ვადა {before} ხდება {after}, ღირებულება {cost}",
+  "csvImportReasonNotApproved": "მონიშნული არ არის, ამიტომ ეს ჩანაწერი უცვლელი რჩება.",
+  "csvImportExportAction": "ჩემი ჩანაწერების ექსპორტი ამ განლაგებით",
+  "csvImportExportHint": "შეცვალეთ ცხრილი Excel-ში და ისევ შემოიტანეთ. როცა არჩეულია „ძველის განახლება“, ერთნაირი სახელისა და პირის მქონე რიგები განაახლებენ თავიანთ ჩანაწერებს.",
+  "csvImportExportEmpty": "ექსპორტისთვის ჩანაწერები ჯერ არ გაქვთ.",
+  "csvImportExportFailed": "ცხრილის შექმნა ვერ მოხერხდა. სცადეთ ხელახლა.",
+  "csvImportPickScans": "აირჩიეთ სკანები",
+  "csvImportScansHint": "ფაილის სვეტი ასახელებს სკანებს, მაგალითად passport.jpg. აირჩიეთ ეს ფაილები და თითოეული მიემაგრება თავის ჩანაწერს.",
+  "csvImportScansPicked": "არჩეული სკანები: {count}",
+  "csvImportNoteWillAttach": "მიამაგრებს {file}-ს.",
+  "csvImportNoteFileMissing": "სკანი {file} არჩეული არ არის.",
+  "csvImportDoneScans": "მიმაგრებული სკანები: {count}"
 }

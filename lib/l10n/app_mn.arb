@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Ангилал хэт богино",
   "categoryErrorTooLong": "Ангилал хэт урт",
   "categoryErrorSymbols": "Ангилал зөвхөн тэмдэгт байж болохгүй",
-  "categoryErrorNumbers": "Ангилал тоо агуулж болохгүй",
   "upgradeRequired": "Шинэчлэлт шаардлагатай",
   "viewPremiumBenefits": "Premium давуу талыг харах",
   "createCategory": "Үүсгэх",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Бүлэг хэт богино",
   "groupErrorTooLong": "Бүлэг хэт урт",
   "groupErrorSymbols": "Бүлэг тэмдэгт агуулж болохгүй",
-  "groupErrorNumbers": "Бүлэг тоо агуулж болохгүй",
   "createGroup": "Үүсгэх",
   "firstNameLabel": "Нэр",
   "firstNameHint": "Нэр оруулна уу",
@@ -53,7 +51,6 @@
   "errorLastName": "Овог заавал шаардлагатай",
   "errorEmailInvalid": "Зөв имэйл хаяг оруулна уу",
   "errorEmailInUse": "Энэ имэйл хаяг аль хэдийн\nVaultara бүртгэлтэй холбоотой байна",
-  "errorPasswordLength": "Нууц үг дор хаяж найман тэмдэгттэй байх ёстой",
   "errorGeneric": "Бүртгэл амжилтгүй боллоо. Дахин оролдоно уу",
   "createAccount": "Бүртгэл үүсгэх",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Нэвтрэх",
   "emailRequired": "Имэйл хаяг шаардлагатай",
   "passwordRequired": "Нууц үг шаардлагатай",
-  "emailNotFound": "Буруу имэйл. Энэ имэйлээр\nVaultara бүртгэл байхгүй",
   "incorrectPassword": "Буруу нууц үг",
   "emailHint": "Имэйлээ оруулна уу",
   "passwordLabel": "Нууц үг",
@@ -97,8 +93,6 @@
   "filterAll": "Бүгд",
   "chipChoicesSearchHint": "Нэр хайх",
   "chipChoicesNoMatch": "Энэ нэртэй хүн алга.",
-  "filterPreset": "Урьдчилан тохируулсан",
-  "filterCustom": "Тохируулсан",
   "noCategoriesFound": "Ангилал олдсонгүй",
   "searchGroups": "Бүлэг хайх",
   "filterExpiringWithin": "{days} хоногийн дотор дуусах",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Бүртгэл устгах",
   "deleteAccountWarning": "Энэ үйлдэл таны бүртгэл болон бүх өгөгдлийг бүрмөсөн устгана.\nБуцаах боломжгүй.",
   "deleteAccountConfirm": "Бүртгэлийг бүрмөсөн устгах",
-  "supportTitle": "Дэмжлэг",
-  "supportSubtitle": "Тусламж хэрэгтэй бол бидэнтэй холбоо барина уу.",
   "supportEmailSubject": "Vaultara дэмжлэгийн хүсэлт",
   "supportEmailError": "Имэйл апп нээх боломжгүй.",
   "passwordResetEmailFailed": "Нууц үг сэргээх имэйл илгээж чадсангүй.",
-  "loggedInPasswordResetBody": "Сэргээх холбоосыг дараах хаяг руу илгээнэ:\n{email}",
   "accountManagementTitle": "Бүртгэлийн удирдлага",
   "changeEmailSubtitle": "Бүртгэлтэй холбоотой имэйлийг шинэчилнэ үү.",
   "changePasswordTitle": "Нууц үг солих",
-  "changePasswordSubtitle": "Аюулгүй солих холбоос илгээнэ.",
   "deleteAccountSubtitle": "Vaultara бүртгэлийг бүрмөсөн устгах.",
   "biometricAuthReason": "Vaultara бүртгэлд нэвтрэхийн тулд баталгаажуулна уу.",
-  "verifyEmailTitle": "Имэйл баталгаажуулах",
   "verifyEmailSending": "Илгээж байна...",
   "navHome": "Нүүр",
   "navCategories": "Ангилал",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Нууц үг сэргээх имэйл илгээгдэхийг мэдээлнэ",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Бичлэгийн нэр, ангилал эсвэл бүлгийг оруулна уу",
   "globalSearchNoMatches": "Таны хайлтад тохирох бичлэг олдсонгүй.",
   "snackNoRecordsToSearch": "Хайх бичлэг алга. Хэдэн бичлэг нэмбэл Vaultara автоматаар индексжүүлнэ.",
-  "recoveryCentreTitle": "Сэргээх төв",
   "recoveryCentreSubtitle": "Устгасан бичлэгүүдийг сэргээх эсвэл бүрмөсөн устгах.",
   "plan_premium": "Premium",
   "plan_free": "Үнэгүй",
-  "profile_app_settings_title": "Аппын тохиргоо",
   "profileAppLockTitle": "Аппын түгжээ",
   "profile_biometric_on": "Биометр түгжээ энэ төхөөрөмж дээр идэвхтэй байна.",
   "profile_biometric_off": "Биометр түгжээ идэвхгүй байна.",
   "profile_biometric_enable_reason": "Биометр түгжээг идэвхжүүлэхийн тулд өөрийгөө баталгаажуулна уу.",
-  "profile_biometric_disable_reason": "Биометр түгжээг унтраахын тулд өөрийгөө баталгаажуулна уу.",
   "profile_account_management_title": "Бүртгэлийн удирдлага",
-  "profile_premium_active_title": "Premium идэвхтэй",
   "profileFamilyActiveTitle": "Гэр бүлийн багц идэвхтэй",
   "profileBusinessActiveTitle": "Бизнес багц идэвхтэй",
   "profileIndividualActiveTitle": "Хувь хүн багц идэвхтэй",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Хувь хүн багцын бүх боломж, гэр бүлийн бүх гишүүнд.",
   "profileBusinessActiveSubtitle": "Хувь хүн багцын бүх боломж, танай багт, ажилтны бүртгэл ба үйлчлүүлэгчийн холбоостой.",
   "profile_premium_upgrade_title": "Premium руу шинэчлэх",
-  "profile_premium_active_subtitle": "Дэвшилтэт сануулгууд нээгдсэн.",
   "profile_premium_upgrade_subtitle": "Ivy-аас асуух, аяллын төлөвлөгөө, хязгааргүй бүртгэл ба зураг.",
   "profile_manage_cancel_hint": "Google Play-ээр дамжуулан хүссэн үедээ удирдах эсвэл цуцлах боломжтой.",
   "profile_manage_subscription_button": "Захиалгыг удирдах",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Хэт олон оролдлого. Дараа дахин оролдоно уу.",
   "authErrorSignInFailed": "Нэвтрэх амжилтгүй боллоо. Дахин оролдоно уу.",
   "ok": "За",
-  "snackPremiumEnabled": "Premium идэвхжсэн",
-  "snackPremiumRestored": "Premium сэргээгдсэн",
   "snackFamilyEnabled": "Гэр бүлийн багц идэвхжсэн",
   "snackBusinessEnabled": "Бизнес багц идэвхжсэн",
   "snackIndividualEnabled": "Хувь хүн багц идэвхжсэн",
   "snackFamilyRestored": "Гэр бүлийн багц сэргээгдсэн",
   "snackBusinessRestored": "Бизнес багц сэргээгдсэн",
   "snackIndividualRestored": "Хувь хүн багц сэргээгдсэн",
-  "passwordNeedLower": "Жижиг үсэг агуулсан байх ёстой",
-  "passwordNeedUpper": "Том үсэг агуулсан байх ёстой",
-  "passwordNeedNumber": "Тоо агуулсан байх ёстой",
-  "passwordNeedSymbol": "Тэмдэгт агуулсан байх ёстой",
   "profile_account_management_subtitle": "Имэйл, нууц үг солих эсвэл бүртгэл устгах.",
   "confirmIdentityTitle": "Өөрийгөө баталгаажуулах",
   "confirm": "Баталгаажуулах",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Гарах уу?",
   "profile_sign_out_confirm_body": "Бүртгэлдээ нэвтрэхийн тулд дахин нэвтрэх шаардлагатай.",
   "profile_sign_out_action": "Гарах",
-  "todayInsightsAudioHint": "Аудио илүү таалагдаж байна уу? Чанга яригчийн дүрсийг ашиглана уу.",
   "category2Label": "Ангилал",
   "enable2BiometricsBody": "Vaultara бүртгэлээ хамгаалахын тулд хурууны хээ танилтыг ашиглана уу.",
   "snackNotificationsDisabled": "Мэдэгдлүүд идэвхгүй байна. Сануулга авахын тулд асаана уу.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Бүрэн Аяллыг Хийх",
   "tutorialsFullTourSubtitle": "Vaultara-г эхнээс дуустал танилцах",
   "tutorialsFullTourButton": "Бүрэн Аяллыг Тоглуулах",
-  "tutorialsIndividualHeader": "Тусдаа Хичээлүүд",
   "tutorialsAddRecordTitle": "Бичлэг Нэмэх",
   "tutorialsAddRecordSubtitle": "Бүх мэдээллийн хамт бичлэгийг хадгалах",
   "tutorialsInsightsSubtitle": "Vaultara ирээдүйн эрсдэл болон загваруудыг хэрхэн харуулдгийг үзээрэй",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Сануулгыг өөрчлөх эсвэл нэмэхийн тулд Өөрийн огноог сонгох дээр дарж болно.",
   "smartInsightExpiresTodayHeading": "Өнөөдөр хугацаа дуусна",
   "smartInsightSilentRiskHeading": "Анхаарал хандуулах шаардлагатай",
-  "smartInsightClusterHeading": "Нэг ангилалд хэд хэдэн бичлэг байна",
   "smartInsightQuietPeriodHeading": "Тайван үе ирж байна",
   "smartInsightAllCaughtUpHeading": "Бүгдийг шийдвэрлэсэн",
-  "smartInsightNearlyAllCoveredHeading": "Бараг бүгдийг шийдвэрлэсэн",
   "smartInsightActionSetReminder": "Сануулга тохируулах",
   "smartInsightNoRecordsHeading": "Эхний бичлэгээ нэмнэ үү",
   "smartInsightNoRecordsBody": "Бичлэгээ хөтөлж эхэлснээр Vaultara ухаалаг мэдээллийг энд харуулах болно.",
   "smartInsightExpiresTodaySingleBody": "{name}-ийн хугацаа өнөөдөр дуусна. Хэрэв та аль хэдийн сунгасан бол огноог энд шинэчилнэ үү.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} өнөөдөр дуусна.} =1{{names} болон дахин {extra} бичлэг өнөөдөр дуусна.} other{{names} болон дахин {extra} бичлэг өнөөдөр дуусна.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} маргааш дуусах бөгөөд сануулга тохируулаагүй байна. Мартахгүйн тулд сануулга тохируулна уу.} other{{name} {date}-нд дуусах бөгөөд сануулга тохируулаагүй байна. Мартахгүйн тулд сануулга тохируулна уу.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} нь {dateA}-нд, харин {b} нь {dateB}-нд буюу бараг ижил хугацаанд дуусна. Хоёр бичлэг ийм ойрхон байхад нэгийг нь мартах амархан байдаг.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} болон {c} бүгд {lastDate} гэхэд буюу бараг ижил хугацаанд дуусна. Хэд хэдэн бичлэг ийм ойрхон байхад нэгийг нь мартах амархан байдаг.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} болон дахин {extra} бичлэг {lastDate} гэхэд буюу бараг ижил хугацаанд дуусна. Хэд хэдэн бичлэг ийм ойрхон байхад нэгийг нь мартах амархан байдаг.} other{{a}, {b} болон дахин {extra} бичлэг {lastDate} гэхэд буюу бараг ижил хугацаанд дуусна. Хэд хэдэн бичлэг ийм ойрхон байхад нэгийг нь мартах амархан байдаг.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Дараагийн өдөр хугацаа нь дуусах зүйл алга. Таны дараагийн эцсийн хугацаа {date} байна.} other{Ойрын {days} хоногт хугацаа нь дуусах зүйл алга. Таны дараагийн эцсийн хугацаа {date} байна.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{category} ангилал дахь таны {count} бичлэг {date}-нд дуусна. Үүнийг анзааралгүй өнгөрөөх амархан.} other{{category} ангилал дахь таны {count} бичлэг {date} гэхэд дуусна. Эдгээрийг ингэж багцалсан үед нэгийг нь мартах амархан байдаг.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Удахгүй хугацаа нь дуусах {count} зүйлд сануулга тохируулсан байна. Таны анхаарал хандуулах өөр зүйл алга.} other{Удахгүй хугацаа нь дуусах {count} зүйлд сануулга тохируулсан байна. Таны анхаарал хандуулах өөр зүйл алга.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Бүх зүйл шинэчлэгдсэн байна. Одоогоор таны анхаарал хандуулах зүйл алга.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Одоогоор яаралтай зүйл байхгүй ч удахгүй хугацаа нь дуусах {count} бичлэгт сануулга хараахан тохируулаагүй байна.} other{Одоогоор яаралтай зүйл байхгүй ч удахгүй хугацаа нь дуусах {count} бичлэгт сануулга хараахан тохируулаагүй байна.}}",
   "smartInsightCloseExpiriesHeading": "Бараг ижил хугацаанд дуусна",
   "plansHeadline": "Vaultara-г бүрэн эхээр нь аваарай",
-  "plansSubhead": "Хязгааргүй бичлэг, өөрийн гэсэн бүлгүүд, таны хүссэнээр нарийн тохируулсан сануулгууд.",
   "plansSubheadTiers": "{premium}: {individual}, {family} эсвэл {business}. Хязгааргүй бичлэг, өөрийн бүлгүүд, хүссэнээрээ тохируулсан сануулга.",
   "planFreeName": "Үнэгүй",
-  "planFreePeriod": "үүрд",
   "planCurrentFooter": "Та энэ багцыг ашиглаж байна",
   "planFeatureRecordsLimit": "{count} бичлэг",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Бичлэгийг цэгцлэх урьдчилан тохируулсан бүлгүүд",
-  "planFeatureSmartInsights": "Юунд хамгийн түрүүнд анхаарал хандуулах шаардлагатайг зааж өгөх ухаалаг тойм",
-  "planFeatureCalendar": "Дуусах хугацаа бүрийг харуулах хуанли",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Өөрчилсөн бүлгүүд",
   "planFeatureOwnReminderDates": "Сануулах огноогоо өөрөө сонгох",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Нэг дор 10 хүртэл баримт скан хийх",
   "planFeatureAutoReminders": "Автомат сануулга",
-  "planTrialThenMonthly": "{days} хоног үнэгүй, дараа нь {price}/сард. Хэзээ ч цуцлах боломжтой.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "{days} хоног үнэгүй, дараа нь {price}/жилд. Хэзээ ч цуцлах боломжтой.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Худалдан авалтыг сэргээх",
-  "plansNoChargeToday": "Одоо төлбөр төлөхгүй. Таны {days} хоногийн туршилтын хугацаа дуусахаас өмнө сануулах болно.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Сараар",
   "planBillingYearly": "Жилээр",
   "planYearlySavePercent": "Сараар төлснөөс {percent}% хэмнэнэ",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Системийн үндсэн тохиргоо",
   "themeModeLight": "Цайвар",
   "themeModeDark": "Бараан",
-  "profileAccountSectionTitle": "Бүртгэл",
   "profileHelpSectionTitle": "Тусламж",
   "usePassword": "Нууц үг ашиглах",
   "tourBannerTitle": "Энд шинээр ирсэн үү? Vaultara хэрхэн ажилладгийг үзээрэй",
@@ -686,7 +613,6 @@
   "renewAction": "Сунгах",
   "renewSheetTitle": "Сунгасан гэж тэмдэглэх",
   "renewSheetNewExpiry": "Шинэ дуусах огноо",
-  "renewSheetSuggestion": "Энэ төрөл ихэвчлэн хэр удаан хүчинтэй байдгаас хамаарч санал болгосон. Өөрчлөхийн тулд огноон дээр дарна уу.",
   "renewSheetConfirm": "Сунгалтыг хадгалах",
   "renewHistoryTitle": "Сунгалтын түүх",
   "renewHistoryEntry": "{previous} өдрөөс {next} хүртэл",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Нэр оруулна уу",
   "familyLimitNote": "{count, plural, one{Дээд тал нь {count} хүн} other{Дээд тал нь {count} хүн}}",
   "familyUpsellTitle": "Гэр бүлийнхээ бичиг баримтыг хянаарай",
-  "familyBenefitPremium": "Premium-ийн бүх боломж",
   "familyBenefitPeople": "{count, plural, one{{count} хүртэл хүн нэмэх} other{{count} хүртэл хүн нэмэх}}",
   "familyBenefitOwnRecords": "Хүн бүр өөрийн бичлэг, сануулгатай",
   "familyBenefitRenewer": "Хуваалцсан бүртгэл бүрийг хэн шинэчлэхийг сонгож, нэг товшилтоор сануулаарай",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Дуусах огноо: {date}",
   "scanFoundGroup": "Бид бүлгийг бөглөлөө. Хадгалахаасаа өмнө дуусах огноо нэмнэ үү.",
   "scanFoundCategory": "Бид ангиллыг бөглөлөө. Бүлэг сонгоод дуусах огноо нэмнэ үү.",
-  "scanFoundNumberOnly": "Бид дугаарыг таны тэмдэглэлд нэмлээ. Үлдсэнийг доор бөглөнө үү.",
   "scanFoundNothing": "Энэ зургаас мэдээлэл уншиж чадсангүй. Доор бөглөнө үү.",
-  "scanFoundNumberAdded": "Бид мөн дугаарыг таны тэмдэглэлд нэмлээ.",
   "scanBannerDismiss": "Хаах",
-  "scanNotesNumber": "Дугаар: {number}",
   "scanFailed": "Камер эсвэл зургийг нээж чадсангүй. Камерын зөвшөөрлөө шалгаад дахин оролдоно уу.",
   "shareLinkCreating": "Аюулгүй холбоос үүсгэж байна...",
   "shareLinkError": "Холбоос үүсгэж чадсангүй. Дахин оролдоно уу.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Миний {name}-ийн мэдээлэл энд байна: {url}\nХолбоос {time} хүртэл ажиллана.",
   "exportNoRecords": "Танд экспортлох бичлэг хараахан алга.",
   "exportHolderLine": "Эзэмшигч: {name}",
-  "exportSectionTitle": "Экспорт",
   "exportPdfTitle": "PDF болгон экспортлох",
   "exportPdfSubtitle": "Бүх бичлэгийнхээ хэвлэх боломжтой жагсаалт",
   "exportCalendarTitle": "Календарьт нэмэх",
@@ -936,9 +857,7 @@
   "travelTitle": "Аяллын шалгалт",
   "travelDeparture": "Явах",
   "travelReturn": "Буцах",
-  "travelTripLength": "{days, plural, one{{days} өдрийн аялал} other{{days} өдрийн аялал}}",
   "travelDriving": "Би машин жолоодно",
-  "travelNeedsVisa": "Надад виз хэрэгтэй",
   "travelWho": "Хэн аялах вэ?",
   "travelMe": "Би",
   "travelResultsTitle": "Энэ аялалд зориулсан таны бичлэгүүд",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Таныг аялж байх үед дуусна",
   "travelDetailValidUntil": "{name} {date} хүртэл хүчинтэй.",
   "travelDetailPassportBuffer": "{name}-ийн хугацаа {date} өдөр дуусна. Олон улс буцаж ирсний дараа {months, plural, one{{months} сарын} other{{months} сарын}} хүчинтэй хугацаа үлдсэн байхыг шаарддаг.",
-  "travelDetailExpiresBeforeLeaving": "{name}-ийн хугацаа {date} өдөр, таныг явахаас өмнө дуусна.",
   "travelDetailExpiresDuringTrip": "{name}-ийн хугацаа {date} өдөр, {days, plural, =0{таныг явах өдөр} one{аялал эхэлснээс хойш {days} хоногийн дараа} other{аялал эхэлснээс хойш {days} хоногийн дараа}} дуусна.",
   "travelDetailNoPassport": "Vaultara шалгаж чадахын тулд паспортоо нэмнэ үү.",
   "travelDetailNoVisa": "Vaultara шалгаж чадахын тулд визээ нэмнэ үү.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Аялал засах",
   "travelPlanTrip": "Аялал төлөвлөх",
   "travelTripName": "Очих газар",
-  "travelTripNameHint": "Жишээ нь Сөүл эсвэл Бээжин",
-  "travelErrorTripName": "Очих газраа оруулна уу",
   "travelErrorTravellers": "Дор хаяж нэг хүн сонгоно уу",
   "travelDateChoose": "Огноо сонгох",
   "travelErrorDates": "Явах болон буцах огноог хоёуланг нь сонгоно уу",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Вакцинжуулалтын гэрчилгээ, тухайн улс шаарддаг бол",
   "travelItemBank": "Аялах гэж буйгаа банкандаа мэдэгдэх",
   "travelItemEmergency": "Яаралтай үед холбоо барих хүмүүсийг бичиж авсан",
-  "travelItemChargers": "Цэнэглэгч болон залгуурын адаптер",
   "travelShareSummary": "PDF хуваалцах",
   "travelAddToCalendar": "Календарьт нэмэх",
   "travelDeleteTrip": "Аялал устгах",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Энэ бичлэгийн түгжээг тайлах",
   "recordLockNoDeviceLock": "Эхлээд утсандаа дэлгэцийн түгжээ тохируулна уу.",
   "repeatLabel": "Давталт",
-  "repeatHelper": "Захиалгад зориулсан. Огноо өнгөрөхөд Vaultara түүнийг өөрөө урагшлуулна.",
   "repeatNever": "Давтахгүй",
   "repeatEveryMonths": "{months, plural, one{{months} сар тутам} other{{months} сар тутам}}",
   "repeatEveryMonth": "Сар бүр",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} долоо хоног} other{{weeks} долоо хоног}}",
   "leadMonths": "{months, plural, one{{months} сар} other{{months} сар}}",
   "walletTileTitle": "Миний түрийвчинд",
-  "walletTileSubtitle": "Түрийвчээ гээвэл Vaultara юуг солих ёстойг харуулна",
   "startRenewingBy": "Сунгалтаа {date}-ны өмнө эхлүүлээрэй",
   "startRenewingNow": "Сунгалтаа эхлэх цаг боллоо",
   "lostWalletTitle": "Алдагдсан эсвэл хулгайлагдсан",
   "lostWalletSubtitle": "Түүнд юу байсан, юуг солих ёстойг харна уу",
-  "lostWalletFirstSteps": "Эхлээд үүнийг хийгээрэй",
-  "lostWalletStepCards": "Банкруугаа залгаж, түрийвчинд байсан бүх банкны картыг блоклуулаарай.",
-  "lostWalletStepReport": "Гээгдсэнээ цагдаагийн газарт мэдэгдэж, хэргийн дугаараа хадгалаарай. Баримт бичиг солих үед олон газар үүнийг асуудаг.",
-  "lostWalletStepReplace": "Доорх жагсаалтаар дараалан явж, шинийг нь авахаар өргөдөл өгсний дараа тус бүрийг тэмдэглээрэй.",
   "lostWalletEmptyTitle": "Одоогоор юу ч тэмдэглээгүй байна",
-  "lostWalletEmptyBody": "Бичлэг нээгээд Дэлгэрэнгүй дээр дарж, Миний түрийвчинд сонголтыг асаагаарай. Үүнийг иргэний үнэмлэх, жолооны үнэмлэх болон авч явдаг картуудынхаа хувьд хийвэл хэрэг болсон үед энэ жагсаалт бэлэн байна.",
-  "lostWalletProgress": "{total}-аас {done} солигдсон",
-  "lostWalletStartOver": "Дахин эхлэх",
   "lostWalletHowToReplace": "Хэрхэн солих вэ",
   "lifeEventsTitle": "Амьдралын үйл явдлууд",
   "lifeEventsSubtitle": "Нүүх, шинэ нэр, хүүхэд эсвэл шинэ машин уу? Юуг шинэчлэх тухай төлөвлөгөө аваарай",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Ажил солигдох үед эдгээрийг буцааж өгөх, цуцлах эсвэл шилжүүлээрэй.",
   "lifeEventCountry": "Би өөр улс руу нүүж байна",
   "lifeEventCountryBody": "Явахаасаа өмнө тус бүрийг шалгаад, очсоныхоо дараа дахин шалгаарай.",
-  "lifeEventNone": "Таны хадгалсан бичлэгүүдийн аль нь ч үүнд нөлөөлөхгүй.",
   "lifeEventCount": "{count, plural, one{Таны {count} бичлэг} other{Таны {count} бичлэг}}",
   "proofPackTitle": "Баримт бичгийн багц",
   "proofPackSubtitle": "Сонгосон бичлэгүүд болон тэдгээрийн зургийг нэг PDF-д оруулна",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Сайн хийлээ",
   "smartInsightRenewedBody": "Та саяхан {name}-ийг сунгасан бөгөөд одоогоор анхаарах зүйл алга. Дараагийнх нь {date}-нд {next}.",
   "smartInsightRenewedNoNextBody": "Та саяхан {name}-ийг сунгасан бөгөөд одоогоор анхаарах зүйл алга.",
-  "smartInsightMoreHeading": "Шалгах өөр зүйлс",
   "smartInsightMoreCount": "{count, plural, =1{Эдгээрийг шийдвэл дахиад 1 гарч ирнэ} other{Эдгээрийг шийдвэл дахиад {count} гарч ирнэ}}",
   "planTabIndividual": "Хувь хүн",
   "planTabBusiness": "Бизнес",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Сараар төлөх рүү шилжих",
   "planTrialDays": "{count, plural, one{{count} хоног} other{{count} хоног}}",
   "planTrialMonths": "{count, plural, one{{count} сар} other{{count} сар}}",
-  "planTrialCta": "{length} үнэгүй турших",
-  "planTrialThen": "{length} үнэгүй, дараа нь {price}{period}. Хүссэн үедээ цуцлаарай.",
-  "planTrialNoCharge": "Одоо төлбөр байхгүй. Үнэгүй туршилт дуусахын өмнө танд сануулна.",
   "planBilledLine": "{price}{period}. Хүссэн үедээ цуцлаарай.",
-  "businessBenefitFamily": "Гэр бүл багцын бүх боломж",
   "businessBenefitStaffVehicles": "Ажилтан, тээврийн хэрэгслийн бичлэгүүд нэг дор",
   "businessBenefitBulk": "Ажилтнуудаас шинэчлэлийг нэг дор хүсэж, баримтын хугацаа дуусахад мэдэгдэл аваарай",
   "businessBenefitRoles": "Албан тушаал бүрт шаардлагатай баримтыг тогтоож, хэнд юу дутуу байгааг хараарай",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Буцаж ирснээс хойш 3 сар паспорт хүчинтэй",
   "travelRuleThreeMonthsSchengen": "Шенгений бүсээс гарснаас хойш 3 сар паспорт хүчинтэй",
   "travelRuleWholeTrip": "Бүх аяллын турш паспорт хүчинтэй",
-  "travelRuleAuto": "Автомат, очих газраас хамаарна",
   "travelRuleReasonNoDestination": "Очих газар сонгоогүй тул Vaultara ихэнх улсын хүлээн зөвшөөрдөг 6 сарыг ашиглана.",
   "travelRuleReasonFrom": "{places}-д үндэслэв.",
   "travelRuleReasonChosen": "Та энэ аялалд зориулж энэ дүрмийг сонгосон.",
   "travelRuleEmbassy": "Аялахын өмнө элчин сайдын яамны дүрмийг шалгана уу.",
-  "travelRuleChange": "Дүрэм солих",
   "travelItemLicence": "Жолооны үнэмлэхээ авлаа",
   "travelItemRoute": "Таны замын улс бүрийн нэвтрэх дүрмийг шалгасан",
   "travelItemGroupCopies": "Бүгдийн паспортын хуулбар нэг нийтийн газарт",
-  "travelItemLongTrip": "Таныг эзгүй байх хугацаанд тооцоо, шуудан, ургамлаа зохицуулсан",
   "tutorialsTravelTitle": "Аяллын шалгалт",
   "tutorialsTravelSubtitle": "Аяллын өмнө баримтуудаа шалгаарай",
   "tutorialsSmartToolsTitle": "Ухаалаг хэрэгслүүдийг ашиглах",
   "tutorialsSmartToolsSubtitle": "Алдагдсан эсвэл хулгайлагдсан, амьдралын үйл явдал, баримт бичгийн багц, хуваалцсан холбоос",
   "tutorialsFamilyTitle": "Гэр бүл ба хүмүүс",
   "tutorialsFamilySubtitle": "Хүмүүсийг нэмж, бичлэг хэнных болохыг сонгоорой",
-  "tutorialsPlansTitle": "Багц сонгох",
-  "tutorialsPlansSubtitle": "Багцууд болон төлбөрийн сонголтыг харьцуулаарай",
   "tutorialsCompletedLabel": "Дууссан",
-  "tutorialAddRecordMoreDetails": "Дэлгэрэнгүй хэсэгт нэмэлт зүйлс байна: тэмдэглэл, давталт, сунгах хугацаа, бичлэг хэнных, түгжээ, түрийвч, зураг. Хэрэгтэй үедээ л нээгээрэй.",
-  "tutorialAddRecordProtect": "Бичлэгийг түгжвэл харуулахын өмнө хурууны хээ эсвэл дэлгэцийн түгжээ асууна. Картуудыг Миний түрийвчинд гэж тэмдэглэж, баримтын зургийг нэмээрэй.",
   "tutorialTravelReadiness": "Аяллын бэлэн байдал нь Vaultara-д хадгалсан паспорт, жолооны үнэмлэхийг таны болон таны асардаг хүмүүсийн хувьд шалгана.",
   "tutorialTravelLocked": "Premium-ээр аялал төлөвлөж, аялагч бүрийн ямар баримтыг явахын өмнө сунгах хэрэгтэйг харж болно.",
   "tutorialTravelTripCard": "Аялал бүр хэзээ явахыг болон явахаасаа өмнө юуг засахыг харуулна. Аяллыг нээхийн тулд товшиж болно.",
   "tutorialTravelPlanTrip": "Аялал төлөвлөх дээр товшоод хаашаа, хэзээ, хэн явахыг нэмж болно.",
   "tutorialTravelTripDocuments": "Аяллын дотор Vaultara аялагч бүрийн бичлэгийг аяллын огнооны эсрэг шалгаж, юуг сунгахыг харуулна.",
   "tutorialTravelTripChecklist": "Аяллын жагсаалт хөтөлж, бэлдэх явцдаа зүйлсийг тэмдэглээрэй.",
-  "tutorialSmartLostWallet": "Түрийвчээ гээсэн үү? Миний түрийвчинд гэж тэмдэглэсэн бүх бичлэгээ харвал юуг цуцалж, солих хэрэгтэйг мэдэж болно.",
-  "tutorialSmartLifeEvents": "Нүүх, нэрээ солих эсвэл машин авах гэж байна уу? Амьдралын үйл явдлууд нь ямар бичлэгийг шинэчлэхийг харуулна.",
   "tutorialSmartProofPack": "Баримт бичгийн багц нь таны сонгосон бичлэгүүдийг зурагтай нь хамт хуваалцаж болох нэг PDF болгоно.",
   "tutorialSmartSharedLinks": "Хуваалцсан холбоосууд нь таны хуваалцсан холбоос бүрийг жагсаана. Холбоосыг хэзээ ч зогсоож болох бөгөөд дараа нь нээгдэхгүй.",
   "tutorialFamilyMe": "Энэ бол та. Өөр хүнийх биш бичлэг бүр таньд үлдэнэ.",
   "tutorialFamilyAddPerson": "Хүн нэмэх дээр товшоод таны асардаг хүнийг, жишээ нь хань, хүүхэд эсвэл эцэг эхийг нэмж болно.",
   "tutorialFamilyAddPersonLocked": "Гэр бүл эсвэл Бизнес багцаар таны асардаг хүмүүсийг нэмж, тэдний бичлэгийг ч энд хадгалж болно.",
   "tutorialFamilyRecordPerson": "Бичлэг нэмэх эсвэл засахдаа Дэлгэрэнгүйг нээж, бичлэг хэнных болохыг сонгоорой. Дараа нь тэдний нэр бичлэг болон сануулга дээр харагдана.",
-  "tutorialPlansTabs": "Хувь хүн, Гэр бүл, Бизнес хооронд шилжиж, багц бүр юу агуулдгийг хараарай.",
-  "tutorialPlansBilling": "Сараар эсвэл жилээр төлөхөө сонгоорой. Жилээр төлөх нь ихэвчлэн хямд байдаг.",
   "calendarLinkTitle": "Календарийн холбоос",
   "calendarLinkTileSubtitle": "Дуусах огноогоо календартаа үргэлж шинэ байлгаарай",
   "calendarLinkIntro": "Google Calendar, Apple Calendar эсвэл Outlook-д нэг удаа бүртгүүлбэл таны дуусах огноонууд өөрөө шинэчлэгдсээр байна.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Энэ сар болон дараа сард дуусах зүйлс, аль хэдийн дууссан зүйлс, мөн дараагийн 3 сарын сунгалтын зардлыг жагсаана. Тэмдэглэл хэзээ ч орохгүй.",
   "monthlySummarySendSample": "Одоо надад жишээ илгээх",
   "monthlySummarySampleTo": "Бид үүнийг {email} хаяг руу илгээнэ",
-  "monthlySummarySending": "Таны жишээг илгээж байна",
   "monthlySummarySampleSent": "Жишээг {email} хаяг руу илгээлээ",
   "monthlySummarySampleLimit": "Та өдөрт 3 жишээ илгээж болно. Маргааш дахин оролдоно уу.",
   "monthlySummarySampleError": "Жишээг илгээж чадсангүй. Дахин оролдоно уу.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Таны өрхтэй хуваалцсан",
   "householdMoveFailed": "Энэ бичлэгийг хэн харахыг өөрчилж чадсангүй. Дахин оролдоно уу.",
   "householdUnsharedToCreator": "Энэ бичлэг нэмсэн хүн рүү нь буцлаа.",
-  "householdPlanBanner": "Та өрхөөрөө дамжуулан Premium-тэй. Танд өөрийн захиалга хэрэггүй.",
-  "householdPlanIncluded": "Таны өрхөд багтсан",
-  "householdPremiumTitle": "Өрхөөрөө дамжуулан Premium",
-  "householdPremiumSubtitle": "Таны өрхийн багц таныг хамарна. Өрхөөс гарвал Premium дуусна.",
   "householdProfileTileSubtitle": "Таны өрх болон таны халамжилдаг хүмүүс",
   "profilePhotoTitle": "Профайл зураг",
   "profilePhotoChange": "Профайл зураг солих",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Таны өрхийн Бизнес багцад багтсан",
   "assistantTitle": "Ivy-аас асуух",
   "assistantTileSubtitle": "Бичлэг, аялал, тохиргооны талаар энгийн үгээр асуугаарай",
-  "assistantIntro": "Бичлэг болон сунгалтынхаа талаар надаас асуугаарай. Мөн таны шалгахаар шинэ бичлэг бэлдэж өгч чадна.",
   "assistantHint": "Бичлэг, аялал эсвэл аппын талаар асуугаарай",
   "assistantSuggestionMonth": "Энэ сард юуны хугацаа дуусах вэ?",
   "assistantSuggestionPassport": "Миний паспортын хугацаа хэзээ дуусах вэ?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Хариулт олдсонгүй. Өөрөөр асуугаад үзээрэй.",
   "assistantDraftReady": "Дэлгэрэнгүй мэдээлэл энд байна. Хадгалахын тулд Баталгаажуулах дээр дарна уу.",
   "assistantNewChat": "Шинэ чат",
-  "assistantPrivacyNote": "Хариулт AI ашигладаг. Таны асуулт болон хариулахад шаардлагатай бичлэгийн мэдээллийг л манай AI үйлчилгээ үзүүлэгч рүү илгээнэ. Түгжигдсэн бичлэгийн тэмдэглэлийг хэзээ ч илгээдэггүй. Та баталгаажуулах хүртэл юу ч хадгалагдахгүй.",
   "assistantActionAddTitle": "Шинэ бичлэг",
-  "assistantActionUpdateTitle": "Шинэ дуусах огноо",
   "assistantActionDismiss": "Хаах",
   "assistantActionNoDate": "Дуусах огноо хараахан алга",
-  "assistantActionExpires": "Дуусах огноо: {date}",
-  "assistantActionChange": "{from}-аас {to} болгох",
-  "assistantActionFor": "Хэнд: {person}",
   "assistantActionOpened": "Шалгахаар нээгдлээ",
   "assistantActionOpenAgain": "Дахин нээх",
   "assistantLockedRecord": "Түгжигдсэн бичлэг",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Жишээ нь thabo@example.com",
   "staffEmailRemindersTitle": "Энэ хүнд и-мэйлээр сануулга илгээх",
   "staffEmailRemindersSubtitle": "30, 14, 7, 1 өдрийн өмнө болон дуусах өдөр",
-  "staffEmailConsent": "Таны бизнесээс и-мэйл авахыг зөвшөөрсөн хүмүүсийг л нэмнэ үү.",
   "staffEmailOnBadge": "И-мэйл сануулга асаалттай",
   "complianceReportTitle": "Сар бүрийн нийцлийн тайланг и-мэйлээр авах",
   "complianceReportSubtitle": "Сар бүрийн 1-нд: хэн бэлэн, юу удахгүй дуусах, мөн хүснэгт файл",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Та өнөөдөр маш олон хүсэлт илгээсэн байна. Маргааш дахин оролдоно уу.",
   "requestUpdateNoEmail": "Эхлээд Гэр бүл дэлгэц дээр энэ хүний и-мэйл хаягийг нэмнэ үү.",
   "dailyDigestSwitchTitle": "Өдрийн хураангуй",
-  "dailyDigestSwitchSubtitle": "Сануулгын цагт тухайн өдөр дуусах бүхнийг жагсаасан нэг мэдэгдэл аваарай.",
   "dailyDigestTurnedOn": "Таны сануулгууд одоо өдөр бүр нэг хураангуй болж ирнэ.",
   "dailyDigestTurnedOff": "Бичлэг бүрийн тусдаа сануулга дахин асалаа.",
   "dailyDigestTitle": "{count, plural, other{{count} бичлэг таны анхаарлыг шаардаж байна}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Паспортоо нэмнэ үү",
   "visaNeedsYourCountry": "Виз шалгахын тулд паспортоо нэмнэ үү.",
   "visaNeedsCountry": "Виз шалгахын тулд {name}-ийн паспортыг нэмнэ үү.",
-  "visaAutoNote": "Таны паспортын визний дүрмээс тохируулсан. Өөрчлөхийн тулд дарна уу.",
   "visaReminderTitle": "Визээ мэдүүлэх цаг боллоо",
   "visaReminderBody": "Өнөөдөр таны {trip} аяллын өргөдөл өгөхөөр санал болгосон өдөр байна. Нарийн дүрмийг элчин сайдын яамнаас лавлаарай.",
   "visaApplyOfficial": "Албан ёсны сайтад өргөдөл өгөх",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Одоогийн нууц үг",
   "secNewPassword": "Шинэ нууц үг",
   "secConfirmPassword": "Шинэ нууц үгээ баталгаажуулна уу",
-  "secPasswordsDoNotMatch": "Нууц үгнүүд таарахгүй байна.",
-  "secPasswordSameAsCurrent": "Одоогийн нууц үгнээс өөр нууц үг сонгоно уу.",
-  "secPasswordLeaked": "Энэ нууц үг өгөгдөл алдагдсан мэдэгдэж буй тохиолдолд илэрсэн байна. Өөр нууц үг сонгоно уу.",
   "secPasswordChanged": "Таны нууц үг солигдлоо.",
   "secStrengthHint": "Үсэг, тоо, тэмдэгт холилдсон 12 ба түүнээс дээш тэмдэгт ашиглана уу.",
   "secStrengthLabel": "Нууц үгийн хүч: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Чатыг устгалаа",
   "assistantHistoryEmpty": "Хадгалсан чат одоогоор алга. Ivy-аас асуух дээрх таны чатууд энд харагдана.",
   "assistantHistoryLoadError": "Бид таны чатуудыг ачаалж чадсангүй. Холболтоо шалгаад дахин оролдоно уу.",
-  "assistantHistoryNote": "Чатууд таны бүртгэлд хадгалагддаг тул та тэдгээр рүү буцаж орох боломжтой. 90 хоногийн дараа автоматаар устгагдана.",
   "assistantHistoryTitle": "Чатын түүх",
   "assistantIntroAll": "Өөрийн бичлэгүүд, аялал болон Vaultara хэрхэн ажилладаг талаар надаас асуугаарай. Би мөн таны шалгаж баталгаажуулах шинэ бичлэг, өөрчлөлтийг бэлдэж чадна.",
   "assistantOpen": "Нээх",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Устгах",
   "offlineBanner": "Офлайн. Дахин холбогдоход өөрчлөлтүүд синк хийгдэнэ.",
   "reminderHelpTitle": "Сануулга ирэхгүй байна уу?",
-  "reminderHelpSubtitle": "Сануулгыг хориглосон батерейны тохиргоог засах",
   "reminderHelpBody": "Зарим утас батерей хэмнэхийн тулд арын дэвсгэр дэх аппуудыг зогсоодог бөгөөд энэ нь сануулгыг удаашруулж эсвэл хаах боломжтой. Vaultara-г батерейны хязгааргүй ажиллуулахыг зөвшөөрч, аппын тохиргоонд мэдэгдэл асаалттай эсэхийг шалгана уу.",
   "reminderHelpOpenBattery": "Батерейны тохиргоог нээх",
   "reminderHelpOpenApp": "Аппын тохиргоог нээх",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Алдвал юуг хааж, юуг солихоо мэдэхийн тулд",
   "keptInWallet": "Түрийвч",
   "keptInBag": "Цүнх",
-  "keptInPhoneCase": "Утасны гэр",
   "keptInTravelPouch": "Аяллын уут",
   "keptInCar": "Машин",
   "keptInHome": "Гэртээ",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Төлбөртэй багцууд",
   "tutorialsInYourPlan": "Таны багцад багтсан",
-  "tutorialIncludedIn": "{plan} багцад багтсан",
-  "tutorialsPaidNote": "Үүнийг ямар ч багцаар үзэж болно. Боломжийг ашиглахад төлбөртэй багц шаардлагатай.",
   "tutorialsBack": "Буцах",
-  "tutorialsTryIt": "Одоо туршиж үзэх",
   "tutorialHintText": "Шинэ үү? Богино аяллыг үзээрэй",
   "tutorialHintPlay": "Үзүүлэх",
   "tourChapter": "{total}-ээс {number}-р бүлэг",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Бүх аппыг түгж",
   "tourPhotos4Body": "Аюулгүй байдлын тохиргоонд аппын түгжээг асааж, апп солих үед агуулгыг нууна уу.",
   "tourShare1Title": "Нэг бүртгэл хуваалц",
-  "tourShare1Body": "Бүртгэлийг нээж, зөвхөн тэр бүртгэлийг харуулах холбоос хуваалцана уу, өөр юу ч биш.",
   "tourShare1BodyMenu": "Аль ч бүртгэл дээр ⋮ дарж {action} сонгоно уу. Холбоос зөвхөн тэр бүртгэлийг харуулна, өөр юу ч биш.",
   "tourShare2Title": "Баримт бичгийн багц",
   "tourShare2Body": "Сонгосон бүртгэлүүдийг зурагтай нь хамт байрны эзэн, банк эсвэл албанд зориулан нэг PDF болгоно уу.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Малын эмчийн утас",
   "petDocuments": "Бичиг баримт",
   "petStillToAdd": "Нэмэх шаардлагатай",
-  "petsNeedsAttention": "Анхаарал шаардлагатай",
   "petsComingUp": "Удахгүй",
   "petBadgeVaccines": "Вакцин",
   "petBadgeChip": "Чип",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Тэжээвэр амьтны бичиг баримт, микрочип, аяллын дүрэм",
   "tourPetsListBody": "Тэжээвэр амьтан бүр өөрийн профайлтай, микрочип, малын эмч, бичиг баримт нь нэг дор. Тэжээвэр амьтдыг таны гишүүдэд тооцохгүй.",
   "tourPetsDocsBody": "Вакцин, зөвшөөрөл, даатгал нь тэжээвэр амьтных тул сануулга хэнийх болохыг хэлнэ. Тэмдгүүд юу хадгалагдсаныг харуулна.",
-  "tourPetsTravelBody": "Тэжээвэр амьтанд тань тийшээ аялахад юу хэрэгтэй, хэр удах вэ гэдгийг харахын тулд улс сонгоорой.",
   "petTypeLabel": "Тэжээвэр амьтны төрөл",
   "petTypeHint": "Бичиж эхлээрэй, жишээ нь Туулай эсвэл Тоть",
   "petTypeFerret": "Хүрэн",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Малын эмчийн үзлэг",
   "subcategoryPetTreatments": "Бөөс, хачиг, хорхойн эмчилгээ",
   "tourBusinessHistoryBody": "Хуваалцсан бүртгэлийг хэн нэмсэн, өөрчилсөн эсвэл устгасныг харж, аудитад зориулж PDF болгон экспортлоорой.",
-  "tourPetsTravelPlanBody": "Тэжээвэр амьтанд аль ч оронд юу хэрэгтэйг шалгаад, сануулгадаа нэмж болох тоололд зориулж аяллын огноогоо сонгоорой.",
   "tripEntryTitle": "Нэвтрэх мэдээлэл",
   "petNameHint": "Тэжээвэр амьтны нэрийг оруулна уу",
   "petTypeFieldHint": "Тэжээвэр амьтны төрлийг оруулна уу",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Дараагийн дуусах",
   "calendarViewMonth": "Сар",
   "calendarViewList": "Жагсаалт",
-  "calendarLegendExpiry": "Дуусна",
   "calendarLegendReminder": "Сануулга",
   "calendarMonthSummary": "{count, plural, =1{{month}: {count} дуусна} other{{month}: {count} дуусна}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Таны бичлэгүүдийн хугацаа дуусахаас өмнөх сануулга",
   "notifTestTitle": "Туршилтын мэдэгдэл",
   "notifTestBody": "Vaultara-гийн сануулга ингэж ирнэ.",
-  "notifTestAction": "Туршилтын мэдэгдэл илгээх",
-  "notifTestSubtitle": "Сануулга энэ утсанд ирж байгааг шалгана уу",
-  "notifTestSent": "Туршилт илгээгдлээ. Хэдхэн секундэд ирэх ёстой.",
   "notifAfterExpiryTitle": "Хугацаа дууссаны дараа",
   "notifAfterExpirySubtitle": "Бичлэгийн хугацаа дууссанаас хойш 3 ба 14 хоногийн дараах сануулга, сунгаагүй бол",
-  "notifWeeklyTitle": "Даваа гарагийн тойм",
-  "notifWeeklySubtitle": "Тэр долоо хоногт ямар нэг зүйлийн хугацаа дуусах бол даваа гарагийн өглөө мэдэгдэл",
   "notifPushSection": "Гэр бүл",
   "notifHouseholdTitle": "Хуваалцсан бичлэгүүд",
   "notifHouseholdSubtitle": "Хуваалцсан бичлэг нэмэгдэх, шинэ дуусах огноо авах, устгагдах, эсвэл удахгүй дуусах ба хэн ч сунгаагүй үед",
-  "notifUpdatesTitle": "Таны хүссэн шинэчлэлүүд",
-  "notifUpdatesSubtitle": "Хэн нэгэн бичлэгийн шинэ мэдээллийг илгээх үед",
   "notifSecurityNote": "Таны бүртгэлд шинээр нэвтэрсэн тухай сэрэмжлүүлэг үргэлж илгээгдэнэ.",
   "notifSecurityNoteBusiness": "Шинэ нэвтрэлт болон таны хүссэн шинэчлэлийн мэдэгдлийг үргэлж илгээнэ.",
   "batteryWarningText": "Батарей хэмнэлт Vaultara-г хязгаарлаж байгаа тул сануулга ирэхгүй байж магадгүй.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Түгжээний дэлгэц, Мэдэгдлийн төв болон Баннеруудыг асаана уу.",
   "notifIosHelpStep3": "Хэрэв Фокус ашигладаг бол Vaultara-г зөвшөөрөгдсөн аппуудад нэмнэ үү.",
   "notifIosHelpStep4": "Vaultara-г хэдэн долоо хоног тутам нээгээрэй. iPhone урьдчилан цөөн тооны сануулга л хадгалдаг бөгөөд аппыг нээхэд дараагийнх нь төлөвлөгдөнө.",
-  "homeNextUpEmpty": "Ойрын хугацаанд юу ч дуусахгүй. Бүх зүйл бэлэн.",
   "homeDueSoonChip": "{count, plural, one{30 хоногт {count} дуусна} other{30 хоногт {count} дуусна}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Дараа нь",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Дараагийн {days} хоногт хугацаа дуусна: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} бусад}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "{date} хүртэл бүх зүйл хэвийн",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Бүгдийг харах",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Захиалга",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Улс",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Баяртай.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Батлахын тулд тийм, алгасахын тулд үгүй гэж хэлнэ үү.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Боллоо.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Үүнийг олгосон улс. Зөв сунгалтын алхмуудад ашиглана.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(заавал биш)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Үйлчилгээ үзүүлэгч",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Энэ имэйл танаас ирсэн гэдгийг баталгаажуулж чадсангүй, тиймээс уншаагүй.",
   "familyIntroNoPhone": "Таны асран халамжилдаг хүмүүсийн бичлэгийг хянаарай. Тэдний сануулгад нэр нь харагдах тул хэний бичлэг болохыг мэдэх болно. Тэдэнд өөрийн утас, бүртгэл хэрэггүй.",
   "householdCreateIntroOwnPhone": "Өөрийн утастай гэр бүлийн гишүүдэд. {count, plural, one{Өөрийн өрхөд өөр {count} Vaultara бүртгэлийг урина уу.} other{Өөрийн өрхөд өөр {count} хүртэлх Vaultara бүртгэлийг урина уу.}} Хүн бүр таны багцаар Premium авч, өөрийн хувийн бичлэгээ хадгална. Хэн ямар бичлэгийг харахыг та сонгоно.",
-  "profileVersion": "Хувилбар {version}",
   "assistantDoneAdded": "Нэмэгдлээ",
   "assistantDoneUpdated": "Шинэчилсэн",
   "assistantDoneRenewed": "Сунгасан",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Буцаасан өөрчлөлт: {count}",
   "csvImportDoneRenewed": "Сунгасан бичлэг: {count}",
   "csvImportErrorOtherFile": "Энэ төрлийн файлыг унших боломжгүй. CSV, Excel, OpenDocument эсвэл Word файл, зураг эсвэл PDF ашиглана уу.",
-  "csvImportUndoLast": "Сүүлийн импортыг буцаах"
+  "csvImportUndoLast": "Сүүлийн импортыг буцаах",
+  "csvImportFieldIssued": "Олгосон огноо",
+  "csvImportFieldFile": "Файл",
+  "csvImportCheckLongAgo": "{year} он маш эрт байна. Огноог шалгана уу.",
+  "csvImportCheckFarAhead": "{year} он маш хол ирээдүйд байна. Огноог шалгана уу.",
+  "csvImportCheckBeforeIssue": "Энэ нь {date}-нд олгогдохоос өмнө дуусна. Хоёр огноог шалгана уу.",
+  "csvImportCheckNameTwice": "Нэг хүний нэг нэр энд бас байна: {lines}",
+  "csvImportFilterNeedsChecking": "Шалгах шаардлагатай",
+  "csvImportNeedsCheckingCount": "Шалгах шаардлагатай: {count}",
+  "csvImportApproveHint": "Хүсээгүй өөрчлөлтийнхөө тэмдгийг арилгана уу. Зөвхөн тэмдэглэгдсэнүүд л бүртгэлээ сунгана.",
+  "csvImportChangeExpiry": "Дуусах огноо {before} нь {after} болно",
+  "csvImportChangeExpiryCost": "Дуусах огноо {before} нь {after} болно, зардал {cost}",
+  "csvImportReasonNotApproved": "Тэмдэглээгүй тул энэ бүртгэл хэвээр үлдэнэ.",
+  "csvImportExportAction": "Миний бүртгэлийг энэ загвараар экспортлох",
+  "csvImportExportHint": "Хүснэгтийг Excel дээр засаад дахин импортлоно уу. “Хуучныг сунгах” сонгосон үед нэр, хүн нь ижил мөрүүд бүртгэлээ шинэчилнэ.",
+  "csvImportExportEmpty": "Экспортлох бүртгэл танд хараахан алга.",
+  "csvImportExportFailed": "Хүснэгтийг үүсгэж чадсангүй. Дахин оролдоно уу.",
+  "csvImportPickScans": "Сканнуудыг сонгох",
+  "csvImportScansHint": "Файл багана passport.jpg шиг скан нэрсийг заана. Тэдгээр файлыг сонговол тус бүр нь өөрийн бүртгэлд хавсрагдана.",
+  "csvImportScansPicked": "Сонгосон скан: {count}",
+  "csvImportNoteWillAttach": "{file}-г хавсаргана.",
+  "csvImportNoteFileMissing": "{file} скан сонгогдоогүй байна.",
+  "csvImportDoneScans": "Хавсаргасан скан: {count}"
 }

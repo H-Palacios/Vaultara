@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "El nom de la categoria és massa curt",
   "categoryErrorTooLong": "El nom de la categoria és massa llarg",
   "categoryErrorSymbols": "El nom no pot contenir símbols",
-  "categoryErrorNumbers": "El nom no pot contenir números",
   "upgradeRequired": "Actualització necessària",
   "viewPremiumBenefits": "Veure avantatges Premium",
   "createCategory": "Crear",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "El nom del grup és massa curt",
   "groupErrorTooLong": "El nom del grup és massa llarg",
   "groupErrorSymbols": "El nom no pot contenir símbols",
-  "groupErrorNumbers": "El nom no pot contenir números",
   "createGroup": "Crear",
   "firstNameLabel": "Nom",
   "firstNameHint": "Introdueix el nom",
@@ -59,7 +57,6 @@
   "errorEmailInvalid": "Introdueix un correu electrònic vàlid.",
   "errorEmailInUse": "Aquest correu electrònic ja està vinculat a un compte Vaultara.",
   "passwordLabel": "Contrasenya",
-  "errorPasswordLength": "La contrasenya ha de tenir com a mínim 8 caràcters.",
   "errorGeneric": "No s’ha pogut registrar. Torna-ho a provar.",
   "createAccount": "Crear compte",
   "appName": "Vaultara",
@@ -70,7 +67,6 @@
   "registerPasswordHint": "Introdueix la contrasenya",
   "loginPasswordHint": "Introdueix la teva contrasenya",
   "emailHint": "Introdueix la teva adreça de correu electrònic",
-  "emailNotFound": "Correu incorrecte.\nNo existeix cap compte Vaultara amb aquest correu",
   "incorrectPassword": "Contrasenya incorrecta",
   "signIn": "Inicia sessió",
   "categoryPersonalIdentification": "Identificació personal",
@@ -104,8 +100,6 @@
   "filterAll": "Tots",
   "chipChoicesSearchHint": "Cerca noms",
   "chipChoicesNoMatch": "Ningú no coincideix amb aquest nom.",
-  "filterPreset": "Predefinides",
-  "filterCustom": "Personalitzades",
   "noCategoriesFound": "No s'han trobat categories",
   "searchGroups": "Cerca grups",
   "filterExpiringWithin": "Caduca en {days} dies",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "Suprimeix el compte",
   "deleteAccountWarning": "Aquesta acció suprimirà permanentment el teu compte i totes les dades desades.\nNo es pot desfer.",
   "deleteAccountConfirm": "Suprimeix el compte definitivament",
-  "supportTitle": "Assistència",
-  "supportSubtitle": "Contacta amb nosaltres si necessites ajuda o tens preguntes.",
   "supportEmailSubject": "Sol·licitud de suport de Vaultara",
   "supportEmailError": "No s'ha pogut obrir l'aplicació de correu.",
   "passwordResetEmailFailed": "No s'ha pogut enviar el correu de restabliment de contrasenya.",
-  "loggedInPasswordResetBody": "Enviarem un enllaç per restablir la contrasenya a:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Gestió del compte",
   "changeEmailSubtitle": "Actualitza el correu electrònic associat al teu compte.",
   "changePasswordTitle": "Canvia la contrasenya",
-  "changePasswordSubtitle": "T’enviarem un enllaç per correu per canviar la contrasenya de manera segura.",
   "deleteAccountSubtitle": "Elimina permanentment el teu compte Vaultara.",
   "biometricAuthReason": "Autentica't per accedir al teu compte de Vaultara.",
-  "verifyEmailTitle": "Verifica el teu correu electrònic",
   "verifyEmailSending": "Enviant...",
   "navHome": "Inici",
   "navCategories": "Categories",
@@ -355,19 +336,15 @@
   "globalSearchHint": "Escriu el nom del registre, categoria o grup",
   "globalSearchNoMatches": "Cap registre coincideix amb la teva cerca.",
   "snackNoRecordsToSearch": "No hi ha registres per cercar. Afegeix alguns registres i Vaultara els indexarà automàticament.",
-  "recoveryCentreTitle": "Centre de recuperació",
   "recoveryCentreSubtitle": "Restaura o elimina permanentment els registres eliminats.",
   "plan_premium": "Premium",
   "plan_free": "Gratuït",
-  "profile_app_settings_title": "Configuració de l’aplicació",
   "profileAppLockTitle": "Bloqueig de l'aplicació",
   "profile_biometric_on": "El bloqueig biomètric està activat en aquest dispositiu.",
   "profile_biometric_off": "El bloqueig biomètric està desactivat.",
   "profile_biometric_enable_reason": "Confirma la teva identitat per activar el bloqueig biomètric.",
-  "profile_biometric_disable_reason": "Confirma la teva identitat per desactivar el bloqueig biomètric.",
   "profile_account_management_title": "Gestió del compte",
   "profile_account_management_subtitle": "Canvia el correu, la contrasenya o suprimeix el compte.",
-  "profile_premium_active_title": "Premium actiu",
   "profileFamilyActiveTitle": "Pla Family actiu",
   "profileBusinessActiveTitle": "Pla Business actiu",
   "profileIndividualActiveTitle": "Pla Particular actiu",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "Tot el que inclou Particular, per a tothom de la teva llar.",
   "profileBusinessActiveSubtitle": "Tot el que inclou Particular, per al teu equip, amb fitxes del personal i enllaços per a clients.",
   "profile_premium_upgrade_title": "Actualitza a Premium",
-  "profile_premium_active_subtitle": "Recordatoris avançats activats.",
   "profile_premium_upgrade_subtitle": "Pregunta a Ivy, plans de viatge, registres i fotos il·limitats.",
   "profile_manage_cancel_hint": "Gestiona o cancel·la en qualsevol moment a Google Play.",
   "profile_manage_subscription_button": "Gestionar subscripció",
@@ -412,25 +388,18 @@
   "authErrorTooManyRequests": "Massa intents. Torna-ho a provar més tard.",
   "authErrorSignInFailed": "L'inici de sessió ha fallat. Torna-ho a provar.",
   "ok": "D'acord",
-  "snackPremiumEnabled": "Premium activat",
-  "snackPremiumRestored": "Premium restaurat",
   "snackFamilyEnabled": "Pla Family activat",
   "snackBusinessEnabled": "Pla Business activat",
   "snackIndividualEnabled": "Pla Particular activat",
   "snackFamilyRestored": "Pla Family restaurat",
   "snackBusinessRestored": "Pla Business restaurat",
   "snackIndividualRestored": "Pla Particular restaurat",
-  "passwordNeedLower": "Ha de contenir una lletra minúscula",
-  "passwordNeedUpper": "Ha de contenir una lletra majúscula",
-  "passwordNeedNumber": "Ha de contenir un número",
-  "passwordNeedSymbol": "Ha de contenir un símbol",
   "confirmIdentityTitle": "Confirma la identitat",
   "confirm": "Confirma",
   "profile_sign_out_title": "Tanca la sessió",
   "profile_sign_out_confirm_title": "Vols tancar la sessió?",
   "profile_sign_out_confirm_body": "Hauràs de tornar a iniciar sessió per accedir al teu compte.",
   "profile_sign_out_action": "Tanca la sessió",
-  "todayInsightsAudioHint": "Prefereixes l'àudio? Utilitza la icona de l'altaveu.",
   "category2Label": "Categoria",
   "enable2BiometricsBody": "Utilitza el reconeixement d'empremta digital per protegir el teu compte Vaultara.",
   "snackNotificationsDisabled": "Les notificacions estan desactivades. Activa-les per rebre recordatoris.",
@@ -466,7 +435,6 @@
   "tutorialsFullTourTitle": "Fes el Recorregut Complet",
   "tutorialsFullTourSubtitle": "Recorre Vaultara de principi a fi",
   "tutorialsFullTourButton": "Reprodueix el Recorregut Complet",
-  "tutorialsIndividualHeader": "Tutorials Individuals",
   "tutorialsAddRecordTitle": "Afegir Registres",
   "tutorialsAddRecordSubtitle": "Desa un registre amb tots els seus detalls",
   "tutorialsInsightsSubtitle": "Mira com Vaultara destaca els riscos i patrons propers",
@@ -509,30 +477,23 @@
   "tutorialRemindersOwnDatesPremium": "Pots tocar Tria les teves dates per canviar un recordatori o afegir-ne un.",
   "smartInsightExpiresTodayHeading": "Venç avui",
   "smartInsightSilentRiskHeading": "Requereix la teva atenció",
-  "smartInsightClusterHeading": "Diversos en la mateixa categoria",
   "smartInsightQuietPeriodHeading": "Període de tranquil·litat de cara al futur",
   "smartInsightAllCaughtUpHeading": "Tot està cobert",
-  "smartInsightNearlyAllCoveredHeading": "Gairebé tot està cobert",
   "smartInsightActionSetReminder": "Configurar recordatori",
   "smartInsightNoRecordsHeading": "Afegeix el teu primer registre",
   "smartInsightNoRecordsBody": "Comença a realitzar el seguiment dels teus registres i Vaultara mostrarà informació intel·ligent aquí.",
   "smartInsightExpiresTodaySingleBody": "{name} venç avui. Si ja l'has renovat, actualitza la data aquí.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} vencen avui.} =1{{names} i {extra} més vencen avui.} other{{names} i {extra} més vencen avui.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} venç demà i no té recordatori. Configura'n un per no oblidar-lo.} other{{name} venç el {date} i no té recordatori. Configura'n un per no oblidar-lo.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} venç el {dateA} i {b} el {dateB}, aproximadament al mateix temps. És fàcil oblidar-ne un quan dos registres estan tan junts.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} i {c} vencen abans del {lastDate}, aproximadament al mateix temps. És fàcil oblidar-ne un quan diversos estan tan junts.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} i {extra} més vencen abans del {lastDate}, aproximadament al mateix temps. És fàcil oblidar-ne un quan diversos estan tan junts.} other{{a}, {b} i {extra} més vencen abans del {lastDate}, aproximadament al mateix temps. És fàcil oblidar-ne un quan diversos estan tan junts.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Res no venç en el pròxim dia. El teu pròxim venciment és el {date}.} other{Res no venç en els pròxims {days} dies. El teu pròxim venciment és el {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} dels teus registres de {category} venç el {date}. És fàcil de passar per alt.} other{{count} dels teus registres de {category} vencen abans del {date}. És fàcil oblidar-ne un quan estan agrupats d'aquesta manera.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} pròxim venciment està cobert per un recordatori. Res més requereix la teva atenció.} other{{count} pròxims venciments estan coberts per recordatoris. Res més requereix la teva atenció.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Tot està al dia. Res requereix la teva atenció en aquest moment.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Res és urgent en aquest moment, però {count} pròxim registre encara no té recordatori.} other{Res és urgent en aquest moment, però {count} pròxims registres encara no tenen recordatori.}}",
   "smartInsightCloseExpiriesHeading": "Vencen aproximadament al mateix temps",
   "plansHeadline": "Aconsegueix tot el Vaultara",
-  "plansSubhead": "Registres il·limitats, els teus propis grups i recordatoris configurats exactament com tu vulguis.",
   "plansSubheadTiers": "{premium}: {individual}, {family} o {business}. Registres il·limitats, els teus propis grups i recordatoris al teu gust.",
   "planFreeName": "Gratuït",
-  "planFreePeriod": "per sempre",
   "planCurrentFooter": "Estàs en aquest pla",
   "planFeatureRecordsLimit": "{count} registres",
   "@planFeatureRecordsLimit": {
@@ -550,9 +511,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Grups predefinits per organitzar registres",
-  "planFeatureSmartInsights": "Informació intel·ligent que detecta què necessita atenció primer",
-  "planFeatureCalendar": "Un calendari visual de cada data de caducitat",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Grups personalitzats",
   "planFeatureOwnReminderDates": "Tria les teves dates de recordatori",
@@ -566,28 +524,6 @@
   },
   "planFeatureBatchScan": "Escaneja fins a 10 documents alhora",
   "planFeatureAutoReminders": "Recordatoris automàtics",
-  "planTrialThenMonthly": "Gratis durant {days} dies, després {price}/mes. Cancel·la quan vulguis.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Gratis durant {days} dies, després {price}/any. Cancel·la quan vulguis.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -596,14 +532,6 @@
     }
   },
   "plansRestore": "Restaurar compra",
-  "plansNoChargeToday": "Sense pagaments ara. Se't recordarà abans que acabi la teva prova de {days} dies.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Mensual",
   "planBillingYearly": "Anual",
   "planYearlySavePercent": "Estalvia un {percent}% en comparació amb el pagament mensual",
@@ -671,7 +599,6 @@
   "themeModeSystem": "Predeterminat del sistema",
   "themeModeLight": "Clar",
   "themeModeDark": "Fosc",
-  "profileAccountSectionTitle": "Compte",
   "profileHelpSectionTitle": "Ajuda",
   "usePassword": "Utilitza la contrasenya",
   "tourBannerTitle": "Nou per aquí? Mira com funciona Vaultara",
@@ -699,7 +626,6 @@
   "renewAction": "Renova",
   "renewSheetTitle": "Marca com a renovat",
   "renewSheetNewExpiry": "Nova data de caducitat",
-  "renewSheetSuggestion": "Suggerida segons el temps que sol durar aquest tipus de registre. Toca la data per canviar-la.",
   "renewSheetConfirm": "Desa la renovació",
   "renewHistoryTitle": "Historial de renovacions",
   "renewHistoryEntry": "De {previous} a {next}",
@@ -741,7 +667,6 @@
   "familyNameRequired": "Introdueix un nom",
   "familyLimitNote": "{count, plural, one{Fins a {count} persona} other{Fins a {count} persones}}",
   "familyUpsellTitle": "Fes el seguiment dels documents de la teva família",
-  "familyBenefitPremium": "Tot el que inclou Premium",
   "familyBenefitPeople": "{count, plural, one{Afegeix fins a {count} persona} other{Afegeix fins a {count} persones}}",
   "familyBenefitOwnRecords": "Cada persona té els seus propis registres i recordatoris",
   "familyBenefitRenewer": "Tria qui renova cada registre compartit i recorda-li-ho amb un toc",
@@ -919,11 +844,8 @@
   "scanFoundExpiryOn": "Data de caducitat: {date}",
   "scanFoundGroup": "Hem omplert el grup. Afegeix la data de caducitat abans de desar.",
   "scanFoundCategory": "Hem omplert la categoria. Tria un grup i afegeix la data de caducitat.",
-  "scanFoundNumberOnly": "Hem afegit el número a les notes. Omple la resta a continuació.",
   "scanFoundNothing": "No hem pogut llegir les dades d'aquesta foto. Omple-les a continuació.",
-  "scanFoundNumberAdded": "També hem afegit el número a les notes.",
   "scanBannerDismiss": "Descarta",
-  "scanNotesNumber": "Número: {number}",
   "scanFailed": "No hem pogut obrir la càmera o la foto. Comprova l'accés a la càmera i torna-ho a provar.",
   "shareLinkCreating": "S'està creant un enllaç segur...",
   "shareLinkError": "No hem pogut crear l'enllaç. Torna-ho a provar.",
@@ -931,7 +853,6 @@
   "shareLinkMessage": "Aquí tens les dades del meu {name}: {url}\nL'enllaç funciona fins al {time}.",
   "exportNoRecords": "Encara no tens registres per exportar.",
   "exportHolderLine": "Pertany a {name}",
-  "exportSectionTitle": "Exporta",
   "exportPdfTitle": "Exporta en PDF",
   "exportPdfSubtitle": "Una llista imprimible de tots els teus registres",
   "exportCalendarTitle": "Afegeix al calendari",
@@ -949,9 +870,7 @@
   "travelTitle": "Comprovació de viatge",
   "travelDeparture": "Sortida",
   "travelReturn": "Tornada",
-  "travelTripLength": "{days, plural, one{Viatge de {days} dia} other{Viatge de {days} dies}}",
   "travelDriving": "Conduiré",
-  "travelNeedsVisa": "Necessito visat",
   "travelWho": "Qui viatja?",
   "travelMe": "Jo",
   "travelResultsTitle": "Els teus registres per a aquest viatge",
@@ -971,7 +890,6 @@
   "travelOtherExpires": "Caduca mentre ets fora",
   "travelDetailValidUntil": "{name} és vàlid fins al {date}.",
   "travelDetailPassportBuffer": "{name} caduca el {date}. Molts països demanen {months, plural, one{{months} mes} other{{months} mesos}} de validesa després de tornar.",
-  "travelDetailExpiresBeforeLeaving": "{name} caduca el {date}, abans que marxis.",
   "travelDetailExpiresDuringTrip": "{name} caduca el {date}, {days, plural, =0{el dia que marxes} one{{days} dia després de marxar} other{{days} dies després de marxar}}.",
   "travelDetailNoPassport": "Afegeix el passaport perquè Vaultara el pugui comprovar.",
   "travelDetailNoVisa": "Afegeix el visat perquè Vaultara el pugui comprovar.",
@@ -990,8 +908,6 @@
   "travelEditTrip": "Edita el viatge",
   "travelPlanTrip": "Planifica un viatge",
   "travelTripName": "Destinació",
-  "travelTripNameHint": "Per exemple Roma o Lisboa",
-  "travelErrorTripName": "Introdueix una destinació",
   "travelErrorTravellers": "Tria almenys una persona",
   "travelDateChoose": "Selecciona la data",
   "travelErrorDates": "Tria tant la data de sortida com la de tornada",
@@ -1050,7 +966,6 @@
   "travelItemVaccination": "Certificat de vacunació, si el país el demana",
   "travelItemBank": "Avisa el banc que viatges",
   "travelItemEmergency": "Contactes d'emergència anotats",
-  "travelItemChargers": "Carregadors i adaptador d'endoll",
   "travelShareSummary": "Comparteix el PDF",
   "travelAddToCalendar": "Afegeix al calendari",
   "travelDeleteTrip": "Suprimeix el viatge",
@@ -1066,7 +981,6 @@
   "recordLockReason": "Desbloqueja aquest registre",
   "recordLockNoDeviceLock": "Primer configura un bloqueig de pantalla al telèfon.",
   "repeatLabel": "Es repeteix",
-  "repeatHelper": "Per a subscripcions. Vaultara avança la data automàticament quan passa.",
   "repeatNever": "No es repeteix",
   "repeatEveryMonths": "{months, plural, one{Cada {months} mes} other{Cada {months} mesos}}",
   "repeatEveryMonth": "Cada mes",
@@ -1122,19 +1036,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} setmana} other{{weeks} setmanes}}",
   "leadMonths": "{months, plural, one{{months} mes} other{{months} mesos}}",
   "walletTileTitle": "A la meva cartera",
-  "walletTileSubtitle": "Si perds la cartera, Vaultara et mostra què cal substituir",
   "startRenewingBy": "Comença a renovar abans del {date}",
   "startRenewingNow": "És hora de començar a renovar",
   "lostWalletTitle": "Perdut o robat",
   "lostWalletSubtitle": "Consulta què hi havia i què cal substituir",
-  "lostWalletFirstSteps": "Fes això primer",
-  "lostWalletStepCards": "Truca al teu banc per bloquejar les targetes bancàries que hi havia a la cartera.",
-  "lostWalletStepReport": "Denuncia la pèrdua en una comissaria i guarda el número del cas. Moltes oficines el demanen quan substitueixes un document.",
-  "lostWalletStepReplace": "Segueix la llista de sota i marca cada element quan n'hagis sol·licitat un de nou.",
   "lostWalletEmptyTitle": "Encara no hi ha res marcat",
-  "lostWalletEmptyBody": "Obre un registre, toca Més detalls i activa A la meva cartera. Fes-ho amb el teu DNI, el permís de conduir i les targetes que portes, perquè aquesta llista estigui a punt si alguna vegada la necessites.",
-  "lostWalletProgress": "{done} de {total} substituïts",
-  "lostWalletStartOver": "Torna a començar",
   "lostWalletHowToReplace": "Com substituir-ho",
   "lifeEventsTitle": "Esdeveniments vitals",
   "lifeEventsSubtitle": "Mudança, un nom nou, un nadó o un cotxe nou? Obtén un pla del que has d'actualitzar",
@@ -1149,7 +1055,6 @@
   "lifeEventJobBody": "Retorna, cancel·la o canvia això quan canviï la teva feina.",
   "lifeEventCountry": "Me'n vaig a viure a un altre país",
   "lifeEventCountryBody": "Revisa cadascun abans de marxar i un altre cop quan arribis.",
-  "lifeEventNone": "Cap dels teus registres desats no es veu afectat.",
   "lifeEventCount": "{count, plural, one{{count} dels teus registres} other{{count} dels teus registres}}",
   "proofPackTitle": "Paquet de documents",
   "proofPackSubtitle": "Posa registres triats i les seves fotos en un sol PDF",
@@ -1191,7 +1096,6 @@
   "smartInsightRenewedHeading": "Molt ben fet",
   "smartInsightRenewedBody": "Fa poc vas renovar {name}, i ara mateix no cal que atenguis res. El següent és {next}, el {date}.",
   "smartInsightRenewedNoNextBody": "Fa poc vas renovar {name}, i ara mateix no cal que atenguis res.",
-  "smartInsightMoreHeading": "Més coses per revisar",
   "smartInsightMoreCount": "{count, plural, =1{N'apareixerà 1 més quan resolguis aquests} other{N'apareixeran {count} més quan resolguis aquests}}",
   "planTabIndividual": "Particular",
   "planTabBusiness": "Business",
@@ -1204,11 +1108,7 @@
   "planSwitchToMonthly": "Passa a mensual",
   "planTrialDays": "{count, plural, one{{count} dia} other{{count} dies}}",
   "planTrialMonths": "{count, plural, one{{count} mes} other{{count} mesos}}",
-  "planTrialCta": "Prova-ho gratis durant {length}",
-  "planTrialThen": "Gratis durant {length}, després {price}{period}. Cancel·la quan vulguis.",
-  "planTrialNoCharge": "Cap pagament ara. Et recordarem abans que acabi la prova gratuïta.",
   "planBilledLine": "{price}{period}. Cancel·la quan vulguis.",
-  "businessBenefitFamily": "Tot el que inclou Family",
   "businessBenefitStaffVehicles": "Registres de personal i vehicles en un sol lloc",
   "businessBenefitBulk": "Demana actualitzacions al personal de cop i rep un avís quan caduqui un document",
   "businessBenefitRoles": "Defineix els documents necessaris per rol i mira què li falta a cadascú",
@@ -1270,43 +1170,32 @@
   "travelRuleThreeMonths": "Passaport vàlid 3 mesos després de tornar",
   "travelRuleThreeMonthsSchengen": "Passaport vàlid 3 mesos després de sortir de l'espai Schengen",
   "travelRuleWholeTrip": "Passaport vàlid durant tot el viatge",
-  "travelRuleAuto": "Automàtica, segons la destinació",
   "travelRuleReasonNoDestination": "No has triat cap destinació, així que Vaultara fa servir 6 mesos, que és el que accepten la majoria de països.",
   "travelRuleReasonFrom": "Segons {places}.",
   "travelRuleReasonChosen": "Has triat aquesta norma per a aquest viatge.",
   "travelRuleEmbassy": "Consulta les normes de l'ambaixada abans de viatjar.",
-  "travelRuleChange": "Canvia la norma",
   "travelItemLicence": "Permís de conduir a la maleta",
   "travelItemRoute": "Normes d'entrada comprovades per a cada país de la teva ruta",
   "travelItemGroupCopies": "Còpies dels passaports de tothom en un lloc compartit",
-  "travelItemLongTrip": "Factures, correu i plantes resolts mentre estàs fora",
   "tutorialsTravelTitle": "Comprovació de viatge",
   "tutorialsTravelSubtitle": "Comprova els teus documents abans d'un viatge",
   "tutorialsSmartToolsTitle": "Com fer servir les eines intel·ligents",
   "tutorialsSmartToolsSubtitle": "Perdut o robat, esdeveniments vitals, paquets de documents i enllaços compartits",
   "tutorialsFamilyTitle": "Família i persones",
   "tutorialsFamilySubtitle": "Afegeix persones i tria de qui és cada registre",
-  "tutorialsPlansTitle": "Triar un pla",
-  "tutorialsPlansSubtitle": "Compara plans i opcions de facturació",
   "tutorialsCompletedLabel": "Completat",
-  "tutorialAddRecordMoreDetails": "Més detalls conté els extres: notes, repetició, temps de renovació, de qui és el registre, bloqueig, cartera i fotos. Obre'l només quan el necessitis.",
-  "tutorialAddRecordProtect": "Bloqueja un registre perquè et demani l'empremta digital o el bloqueig de pantalla abans de mostrar-lo. Marca les targetes com A la meva cartera i afegeix fotos del document.",
   "tutorialTravelReadiness": "La preparació del viatge comprova els passaports i els permisos de conduir desats a Vaultara, per a tu i per a les persones a qui cuides.",
   "tutorialTravelLocked": "Amb Premium pots planificar viatges i veure quins documents ha de renovar cada viatger abans de marxar.",
   "tutorialTravelTripCard": "Cada viatge mostra quan surts i tot el que cal arreglar abans de marxar. Pots tocar un viatge per obrir-lo.",
   "tutorialTravelPlanTrip": "Pots tocar Planifica un viatge per afegir on vas, quan i qui hi viatja.",
   "tutorialTravelTripDocuments": "Dins d'un viatge, Vaultara comprova els registres de cada viatger amb les dates del viatge i mostra què cal renovar.",
   "tutorialTravelTripChecklist": "Fes una llista de comprovació del viatge i ves marcant les coses a mesura que et prepares.",
-  "tutorialSmartLostWallet": "Has perdut la cartera? Mira tots els registres que has marcat com A la meva cartera, així sabràs què has de cancel·lar i substituir.",
-  "tutorialSmartLifeEvents": "Et mudes, canvies de nom o compres un cotxe? Esdeveniments vitals mostra quins registres has d'actualitzar.",
   "tutorialSmartProofPack": "Paquet de documents posa els registres que triïs, amb les seves fotos, en un sol PDF que pots compartir.",
   "tutorialSmartSharedLinks": "Enllaços compartits llista tots els enllaços que has compartit. Atura un enllaç en qualsevol moment i ja no s'obrirà.",
   "tutorialFamilyMe": "Aquest ets tu. Qualsevol registre que no pertanyi a una altra persona es queda amb tu.",
   "tutorialFamilyAddPerson": "Pots tocar Afegeix persona per afegir algú a qui cuides, com una parella, un fill o un pare.",
   "tutorialFamilyAddPersonLocked": "Amb un pla Family o Business pots afegir les persones a qui cuides i tenir aquí també els seus registres.",
   "tutorialFamilyRecordPerson": "Quan afegeixes o edites un registre, obre Més detalls i tria de qui és. El seu nom apareixerà al registre i als seus recordatoris.",
-  "tutorialPlansTabs": "Canvia entre Particular, Family i Business per veure què inclou cada pla.",
-  "tutorialPlansBilling": "Tria si vols pagar cada mes o cada any. Pagar cada any sol costar menys.",
   "calendarLinkTitle": "Enllaç del calendari",
   "calendarLinkTileSubtitle": "Mantén les dates de caducitat al dia al teu calendari",
   "calendarLinkIntro": "Subscriu-te una vegada a Google Calendar, Apple Calendar o Outlook i les dates de caducitat s’actualitzaran soles.",
@@ -1342,7 +1231,6 @@
   "monthlySummaryContents": "Hi trobaràs el que caduca aquest mes i el següent, el que ja ha caducat i els costos de renovació dels propers 3 mesos. Les notes no s’inclouen mai.",
   "monthlySummarySendSample": "Envia’m una mostra ara",
   "monthlySummarySampleTo": "L’enviem a {email}",
-  "monthlySummarySending": "Enviant la teva mostra",
   "monthlySummarySampleSent": "Mostra enviada a {email}",
   "monthlySummarySampleLimit": "Pots enviar 3 mostres al dia. Torna-ho a provar demà.",
   "monthlySummarySampleError": "No s’ha pogut enviar la mostra. Torna-ho a provar.",
@@ -1570,10 +1458,6 @@
   "householdSharedTooltip": "Compartit amb la teva llar",
   "householdMoveFailed": "No hem pogut canviar qui pot veure aquest registre. Torna-ho a provar.",
   "householdUnsharedToCreator": "Aquest registre ha tornat a la persona que l’ha afegit.",
-  "householdPlanBanner": "Tens Premium amb la teva llar. No necessites una subscripció pròpia.",
-  "householdPlanIncluded": "Inclòs amb la teva llar",
-  "householdPremiumTitle": "Premium amb la teva llar",
-  "householdPremiumSubtitle": "El pla de la teva llar et cobreix. Si surts de la llar, Premium s’acaba.",
   "householdProfileTileSubtitle": "La teva llar i les persones que tens a càrrec",
   "profilePhotoTitle": "Foto de perfil",
   "profilePhotoChange": "Canvia la foto de perfil",
@@ -1666,7 +1550,6 @@
   "householdIncludedBusinessNoName": "Inclòs al pla Business de la teva llar",
   "assistantTitle": "Pregunta a Ivy",
   "assistantTileSubtitle": "Pregunta sobre registres, viatges i configuració amb paraules senzilles",
-  "assistantIntro": "Pregunta’m sobre els teus registres i renovacions. També puc preparar registres nous perquè els revisis.",
   "assistantHint": "Pregunta sobre registres, viatges o l'app",
   "assistantSuggestionMonth": "Què caduca aquest mes?",
   "assistantSuggestionPassport": "Quan caduca el meu passaport?",
@@ -1687,14 +1570,9 @@
   "assistantEmptyReply": "No he trobat cap resposta. Prova de preguntar-ho d’una altra manera.",
   "assistantDraftReady": "Aquí tens els detalls. Toca Confirma per desar-los.",
   "assistantNewChat": "Xat nou",
-  "assistantPrivacyNote": "Les respostes fan servir IA. La teva pregunta i només els detalls dels registres necessaris per respondre s’envien al nostre proveïdor d’IA. Les notes dels registres bloquejats mai no s’envien. No es desa res fins que ho confirmis.",
   "assistantActionAddTitle": "Registre nou",
-  "assistantActionUpdateTitle": "Nova data de caducitat",
   "assistantActionDismiss": "Descarta",
   "assistantActionNoDate": "Encara no hi ha data de caducitat",
-  "assistantActionExpires": "Caduca el {date}",
-  "assistantActionChange": "De {from} a {to}",
-  "assistantActionFor": "Per a {person}",
   "assistantActionOpened": "Obert perquè el revisis",
   "assistantActionOpenAgain": "Obre de nou",
   "assistantLockedRecord": "Registre bloquejat",
@@ -1714,7 +1592,6 @@
   "staffEmailHint": "Per exemple, thabo@example.com",
   "staffEmailRemindersTitle": "Envia recordatoris per correu a aquesta persona",
   "staffEmailRemindersSubtitle": "30, 14, 7 i 1 dia abans, i el mateix dia",
-  "staffEmailConsent": "Afegeix només persones que hagin acceptat rebre correus de la teva empresa.",
   "staffEmailOnBadge": "Recordatoris per correu activats",
   "complianceReportTitle": "Informe mensual de compliment per correu",
   "complianceReportSubtitle": "L’1 de cada mes: qui està al dia, què caduca aviat i un fitxer de full de càlcul",
@@ -1766,7 +1643,6 @@
   "requestUpdateLimit": "Avui has enviat moltes sol·licituds. Torna-ho a provar demà.",
   "requestUpdateNoEmail": "Primer afegeix una adreça electrònica per a aquesta persona a la pantalla Família.",
   "dailyDigestSwitchTitle": "Resum diari",
-  "dailyDigestSwitchSubtitle": "Rep una notificació a l’hora del recordatori amb tot el que venç aquell dia.",
   "dailyDigestTurnedOn": "Els teus recordatoris ara arriben com un resum diari.",
   "dailyDigestTurnedOff": "Els recordatoris separats de cada registre tornen a estar activats.",
   "dailyDigestTitle": "{count, plural, one{{count} registre necessita la teva atenció} other{{count} registres necessiten la teva atenció}}",
@@ -1842,7 +1718,6 @@
   "visaAddYourPassportCountry": "Afegeix el teu passaport",
   "visaNeedsYourCountry": "Afegeix el teu passaport per comprovar els visats.",
   "visaNeedsCountry": "Afegeix el passaport de {name} per comprovar els visats.",
-  "visaAutoNote": "Establert segons les normes de visat dels teus passaports. Toca per canviar-ho.",
   "visaReminderTitle": "Hora de sol·licitar els teus visats",
   "visaReminderBody": "Avui és el dia suggerit per sol·licitar el visat del viatge {trip}. Consulta l’ambaixada per saber les normes exactes.",
   "visaApplyOfficial": "Sol·licita-ho al web oficial",
@@ -1907,9 +1782,6 @@
   "secCurrentPassword": "Contrasenya actual",
   "secNewPassword": "Contrasenya nova",
   "secConfirmPassword": "Confirma la contrasenya nova",
-  "secPasswordsDoNotMatch": "Les contrasenyes no coincideixen.",
-  "secPasswordSameAsCurrent": "Tria una contrasenya diferent de l'actual.",
-  "secPasswordLeaked": "Aquesta contrasenya ha aparegut en una filtració de dades coneguda. Tria'n una altra.",
   "secPasswordChanged": "La teva contrasenya s'ha canviat.",
   "secStrengthHint": "Fes servir 12 caràcters o més, amb una barreja de lletres, números i símbols.",
   "secStrengthLabel": "Seguretat de la contrasenya: {level}",
@@ -2026,7 +1898,6 @@
   "assistantHistoryDeleted": "S’ha suprimit el xat",
   "assistantHistoryEmpty": "Encara no hi ha cap xat desat. Els teus xats amb Pregunta a Ivy apareixeran aquí.",
   "assistantHistoryLoadError": "No hem pogut carregar els teus xats. Comprova la connexió i torna-ho a provar.",
-  "assistantHistoryNote": "Els xats es desen al teu compte perquè hi puguis tornar. S’esborren automàticament al cap de 90 dies.",
   "assistantHistoryTitle": "Historial de xats",
   "assistantIntroAll": "Pregunta’m sobre els teus registres, els teus viatges i com funciona Vaultara. També puc preparar registres nous i canvis perquè els revisis i els confirmis.",
   "assistantOpen": "Obre",
@@ -2138,7 +2009,6 @@
   "discardChangesDiscard": "Descarta",
   "offlineBanner": "Sense connexió. Els canvis se sincronitzaran quan et tornis a connectar.",
   "reminderHelpTitle": "No et arriben els recordatoris?",
-  "reminderHelpSubtitle": "Soluciona la configuració de la bateria que bloqueja els recordatoris",
   "reminderHelpBody": "Alguns telèfons aturen les aplicacions en segon pla per estalviar bateria, cosa que pot retardar o bloquejar els recordatoris. Permet que Vaultara funcioni sense límits de bateria i comprova que les notificacions estiguin activades a la configuració de l’aplicació.",
   "reminderHelpOpenBattery": "Obre la configuració de la bateria",
   "reminderHelpOpenApp": "Obre la configuració de l’aplicació",
@@ -2463,7 +2333,6 @@
   "keptInSubtitle": "Per saber què bloquejar i substituir si es perd",
   "keptInWallet": "Cartera",
   "keptInBag": "Bossa",
-  "keptInPhoneCase": "Funda del mòbil",
   "keptInTravelPouch": "Bossa de viatge",
   "keptInCar": "Cotxe",
   "keptInHome": "A casa",
@@ -2675,12 +2544,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Plans de pagament",
   "tutorialsInYourPlan": "Al teu pla",
-  "tutorialIncludedIn": "Inclòs a {plan}",
-  "tutorialsPaidNote": "Pots veure-ho amb qualsevol pla. Fer servir la funció requereix un pla de pagament.",
   "tutorialsBack": "Enrere",
-  "tutorialsTryIt": "Prova-ho ara",
   "tutorialHintText": "Ets nou? Fes el recorregut ràpid",
   "tutorialHintPlay": "Mostra-m'ho",
   "tourChapter": "Capítol {number} de {total}",
@@ -2760,7 +2625,6 @@
   "tourPhotos4Title": "Bloqueja tota l'app",
   "tourPhotos4Body": "A la configuració de seguretat, activa el bloqueig de l'app i amaga'n el contingut en canviar d'app.",
   "tourShare1Title": "Comparteix un registre",
-  "tourShare1Body": "Obre un registre i comparteix un enllaç que només mostra aquest registre, res més.",
   "tourShare1BodyMenu": "En qualsevol registre, toca ⋮ i tria {action}. L'enllaç només mostra aquell registre, res més.",
   "tourShare2Title": "Paquet de documents",
   "tourShare2Body": "Posa els registres que triïs, amb les fotos, en un sol PDF per a un propietari, un banc o una oficina.",
@@ -2837,7 +2701,6 @@
   "petVetPhone": "Telèfon del veterinari",
   "petDocuments": "Documents",
   "petStillToAdd": "Encara per afegir",
-  "petsNeedsAttention": "Cal atenció",
   "petsComingUp": "Properament",
   "petBadgeVaccines": "Vacunes",
   "petBadgeChip": "Xip",
@@ -2877,7 +2740,6 @@
   "tutorialsSubPets": "Documents de mascotes, microxip i normes de viatge",
   "tourPetsListBody": "Cada mascota té el seu perfil, amb el microxip, el veterinari i els documents en un sol lloc. Les mascotes no compten com a membres.",
   "tourPetsDocsBody": "Les vacunes, la llicència i l'assegurança són de la mascota, així els recordatoris diuen de qui són. Les insígnies mostren què hi ha desat.",
-  "tourPetsTravelBody": "Tria un país per veure què necessita la teva mascota per viatjar-hi i quant temps es triga.",
   "petTypeLabel": "Tipus de mascota",
   "petTypeHint": "Comença a escriure, per exemple Conill o Lloro",
   "petTypeFerret": "Fura",
@@ -3000,7 +2862,6 @@
   "subcategoryPetCheckups": "Revisions veterinàries",
   "subcategoryPetTreatments": "Tractaments contra puces, paparres i cucs",
   "tourBusinessHistoryBody": "Mira qui ha afegit, canviat o suprimit registres compartits i exporta-ho en PDF per a una auditoria.",
-  "tourPetsTravelPlanBody": "Comprova què necessita una mascota per a qualsevol país i tria la data del viatge per a un compte enrere que pots afegir als recordatoris.",
   "tripEntryTitle": "Dades d'entrada",
   "petNameHint": "Introdueix el nom de la mascota",
   "petTypeFieldHint": "Introdueix el tipus de mascota",
@@ -3251,7 +3112,6 @@
   "calendarNextExpiry": "Propera caducitat",
   "calendarViewMonth": "Mes",
   "calendarViewList": "Llista",
-  "calendarLegendExpiry": "Caduca",
   "calendarLegendReminder": "Recordatori",
   "calendarMonthSummary": "{count, plural, =1{{count} caduca el {month}} other{{count} caduquen el {month}}}",
   "@calendarMonthSummary": {
@@ -3514,18 +3374,11 @@
   "notifChannelDescription": "Recordatoris abans que els teus registres vencin",
   "notifTestTitle": "Notificació de prova",
   "notifTestBody": "Els recordatoris de Vaultara arriben així.",
-  "notifTestAction": "Envia una notificació de prova",
-  "notifTestSubtitle": "Comprova que els recordatoris arriben a aquest telèfon",
-  "notifTestSent": "Prova enviada. Hauria d'arribar en uns segons.",
   "notifAfterExpiryTitle": "Després del venciment",
   "notifAfterExpirySubtitle": "Recordatoris 3 i 14 dies després que venci un registre, si no s’ha renovat",
-  "notifWeeklyTitle": "Resum del dilluns",
-  "notifWeeklySubtitle": "Un avís el dilluns al matí quan alguna cosa venç aquella setmana",
   "notifPushSection": "Llar",
   "notifHouseholdTitle": "Registres compartits",
   "notifHouseholdSubtitle": "Quan un registre compartit s’afegeix, té una nova data de venciment o s’elimina, o venç aviat i ningú no l’ha renovat",
-  "notifUpdatesTitle": "Actualitzacions que has demanat",
-  "notifUpdatesSubtitle": "Quan algú envia les dades noves d'un registre",
   "notifSecurityNote": "Els avisos de nous inicis de sessió al teu compte s'envien sempre.",
   "notifSecurityNoteBusiness": "Les alertes de nous inicis de sessió i de les actualitzacions que has demanat s’envien sempre.",
   "batteryWarningText": "L’estalvi de bateria limita Vaultara, i és possible que els recordatoris no arribin.",
@@ -3537,7 +3390,6 @@
   "notifIosHelpStep2": "Activa Pantalla bloquejada, Centre de notificacions i Bàners.",
   "notifIosHelpStep3": "Si fas servir un mode de concentració, afegeix Vaultara a les apps permeses.",
   "notifIosHelpStep4": "Obre Vaultara cada poques setmanes. L'iPhone només guarda un nombre limitat de recordatoris futurs, i en obrir l'app es programen els següents.",
-  "homeNextUpEmpty": "No venç res aviat. Tot és al dia.",
   "homeDueSoonChip": "{count, plural, one{{count} venç en 30 dies} other{{count} vencen en 30 dies}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3708,36 +3560,6 @@
   "legendLater": "Més endavant",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} caduca en els propers {days} dies} other{{count} caduquen en els propers {days} dies}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} més}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Tot en ordre fins al {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Mostra-ho tot",
   "@comingUpSeeAll": {
@@ -4010,10 +3832,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Reserva",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "País",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4103,10 +3921,6 @@
   "talkBye": "Adéu.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Digues sí per confirmar o no per ometre.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Fet.",
   "@talkDone": {
@@ -4292,10 +4106,6 @@
   "detailsIssuedByHelper": "El país que l'ha emès. Serveix per als passos de renovació correctes.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(opcional)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Proveïdor",
   "@detailsProvider": {
@@ -4671,7 +4481,6 @@
   "forwardUnverified": "No s'ha pogut confirmar que aquest correu sigui teu, així que no s'ha llegit.",
   "familyIntroNoPhone": "Fes el seguiment dels registres de les persones que tens a càrrec. Els seus recordatoris mostren el seu nom perquè sàpigues de qui és cada registre. No necessiten un telèfon ni un compte propis.",
   "householdCreateIntroOwnPhone": "Per als membres de la família amb telèfon propi. {count, plural, one{Convida {count} altre compte de Vaultara a la teva llar.} other{Convida fins a {count} altres comptes de Vaultara a la teva llar.}} Cada persona obté Premium amb el teu pla i conserva els seus registres privats. Tu tries quins registres pot veure tothom.",
-  "profileVersion": "Versió {version}",
   "assistantDoneAdded": "Afegit",
   "assistantDoneUpdated": "Actualitzat",
   "assistantDoneRenewed": "Renovat",
@@ -4802,5 +4611,27 @@
   "csvImportUndone": "Canvis desfets: {count}",
   "csvImportDoneRenewed": "Registres renovats: {count}",
   "csvImportErrorOtherFile": "Aquest tipus de fitxer no es pot llegir. Fes servir un fitxer CSV, Excel, OpenDocument o Word, una foto o un PDF.",
-  "csvImportUndoLast": "Desfés l’última importació"
+  "csvImportUndoLast": "Desfés l’última importació",
+  "csvImportFieldIssued": "Data d’emissió",
+  "csvImportFieldFile": "Fitxer",
+  "csvImportCheckLongAgo": "L’any {year} és molt llunyà en el passat. Comprova la data.",
+  "csvImportCheckFarAhead": "L’any {year} és molt llunyà en el futur. Comprova la data.",
+  "csvImportCheckBeforeIssue": "Caduca abans de ser emès el {date}. Comprova les dues dates.",
+  "csvImportCheckNameTwice": "El mateix nom per a la mateixa persona també és a: {lines}",
+  "csvImportFilterNeedsChecking": "Cal revisar",
+  "csvImportNeedsCheckingCount": "Cal revisar: {count}",
+  "csvImportApproveHint": "Desmarca els canvis que no vulguis. Només els marcats renoven el seu registre.",
+  "csvImportChangeExpiry": "Caducitat {before} passa a {after}",
+  "csvImportChangeExpiryCost": "Caducitat {before} passa a {after}, cost {cost}",
+  "csvImportReasonNotApproved": "No està marcat, així que aquest registre es queda com està.",
+  "csvImportExportAction": "Exporta els meus registres amb aquest format",
+  "csvImportExportHint": "Edita el full a Excel i torna’l a importar. Amb “Renova l’antic” triat, les files amb el mateix nom i persona actualitzen els seus registres.",
+  "csvImportExportEmpty": "Encara no tens registres per exportar.",
+  "csvImportExportFailed": "No s’ha pogut crear el full. Torna-ho a provar.",
+  "csvImportPickScans": "Tria els escanejos",
+  "csvImportScansHint": "La columna Fitxer anomena escanejos com passport.jpg. Tria aquests fitxers i cadascun s’adjunta al seu registre.",
+  "csvImportScansPicked": "Escanejos triats: {count}",
+  "csvImportNoteWillAttach": "Adjuntarà {file}.",
+  "csvImportNoteFileMissing": "L’escaneig {file} no s’ha triat.",
+  "csvImportDoneScans": "Escanejos adjuntats: {count}"
 }

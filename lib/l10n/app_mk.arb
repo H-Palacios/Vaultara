@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Категоријата е премногу кратка",
   "categoryErrorTooLong": "Категоријата е премногу долга",
   "categoryErrorSymbols": "Категоријата не може да содржи само симболи",
-  "categoryErrorNumbers": "Категоријата не може да содржи броеви",
   "upgradeRequired": "Потребна е надградба",
   "viewPremiumBenefits": "Погледни Premium придобивки",
   "createCategory": "Креирај",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Групата е премногу кратка",
   "groupErrorTooLong": "Групата е премногу долга",
   "groupErrorSymbols": "Групата не може да содржи симболи",
-  "groupErrorNumbers": "Групата не може да содржи броеви",
   "createGroup": "Креирај",
   "firstNameLabel": "Име",
   "firstNameHint": "Внесете име",
@@ -53,7 +51,6 @@
   "errorLastName": "Презимето е задолжително",
   "errorEmailInvalid": "Внесете валидна е-пошта",
   "errorEmailInUse": "Оваа е-пошта е веќе\nповрзана со Vaultara сметка",
-  "errorPasswordLength": "Лозинката мора да има најмалку осум знаци",
   "errorGeneric": "Регистрацијата не успеа. Обидете се повторно",
   "createAccount": "Креирај сметка",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Најави се",
   "emailRequired": "Е-поштата е задолжителна",
   "passwordRequired": "Лозинката е задолжителна",
-  "emailNotFound": "Погрешна е-пошта. Нема\nVaultara сметка со оваа е-пошта",
   "incorrectPassword": "Погрешна лозинка",
   "emailHint": "Внесете е-пошта",
   "passwordLabel": "Лозинка",
@@ -97,8 +93,6 @@
   "filterAll": "Сите",
   "chipChoicesSearchHint": "Пребарај имиња",
   "chipChoicesNoMatch": "Никој не одговара на тоа име.",
-  "filterPreset": "Претходно поставени",
-  "filterCustom": "Прилагодени",
   "noCategoriesFound": "Не се пронајдени категории",
   "searchGroups": "Пребарај групи",
   "filterExpiringWithin": "Истекува во рок од {days} дена",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Избриши сметка",
   "deleteAccountWarning": "Ова дејство трајно ќе ја избрише вашата сметка и сите податоци.\nНе може да се врати.",
   "deleteAccountConfirm": "Трајно избриши сметка",
-  "supportTitle": "Поддршка",
-  "supportSubtitle": "Контактирајте нè ако ви е потребна помош.",
   "supportEmailSubject": "Vaultara барање за поддршка",
   "supportEmailError": "Не може да се отвори апликацијата за е-пошта.",
   "passwordResetEmailFailed": "Не успеавме да ја испратиме е-поштата за ресетирање на лозинката.",
-  "loggedInPasswordResetBody": "Ќе испратиме линк за ресетирање на:\n{email}",
   "accountManagementTitle": "Управување со сметка",
   "changeEmailSubtitle": "Ажурирајте ја е-поштата поврзана со вашата сметка.",
   "changePasswordTitle": "Промени лозинка",
-  "changePasswordSubtitle": "Ќе ви испратиме линк за безбедна промена.",
   "deleteAccountSubtitle": "Трајно отстранете ја вашата Vaultara сметка.",
   "biometricAuthReason": "Автентификација за пристап до вашата Vaultara сметка.",
-  "verifyEmailTitle": "Потврдете ја е-поштата",
   "verifyEmailSending": "Се испраќа...",
   "navHome": "Почетна",
   "navCategories": "Категории",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Известува за испраќање е-пошта за ресетирање лозинка",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Внесете име на запис, категорија или група",
   "globalSearchNoMatches": "Нема записи што одговараат на пребарувањето.",
   "snackNoRecordsToSearch": "Нема записи за пребарување. Додајте неколку записи и Vaultara автоматски ќе ги индексира.",
-  "recoveryCentreTitle": "Центар за обновување",
   "recoveryCentreSubtitle": "Вратете или трајно избришете отстранети записи.",
   "plan_premium": "Премиум",
   "plan_free": "Бесплатен",
-  "profile_app_settings_title": "Поставки на апликацијата",
   "profileAppLockTitle": "Заклучување на апликацијата",
   "profile_biometric_on": "Биометриското заклучување е вклучено на овој уред.",
   "profile_biometric_off": "Биометриското заклучување е исклучено.",
   "profile_biometric_enable_reason": "Потврдете го идентитетот за да го вклучите биометриското заклучување.",
-  "profile_biometric_disable_reason": "Потврдете го идентитетот за да го исклучите биометриското заклучување.",
   "profile_account_management_title": "Управување со сметка",
-  "profile_premium_active_title": "Премиум е активен",
   "profileFamilyActiveTitle": "Семејниот план е активен",
   "profileBusinessActiveTitle": "Бизнис планот е активен",
   "profileIndividualActiveTitle": "Поединечниот план е активен",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Сè од Поединечен, за сите во вашето домаќинство.",
   "profileBusinessActiveSubtitle": "Сè од Поединечен, за вашиот тим, со записи за вработени и врски за клиенти.",
   "profile_premium_upgrade_title": "Надгради на Премиум",
-  "profile_premium_active_subtitle": "Напредните потсетници се отклучени.",
   "profile_premium_upgrade_subtitle": "Прашајте го Ivy, планови за патување, неограничени записи и фотографии.",
   "profile_manage_cancel_hint": "Управувајте или откажете во секое време преку Google Play.",
   "profile_manage_subscription_button": "Управување со претплата",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Премногу обиди. Обидете се подоцна.",
   "authErrorSignInFailed": "Најавувањето не успеа. Обидете се повторно.",
   "ok": "Во ред",
-  "snackPremiumEnabled": "Premium е активиран",
-  "snackPremiumRestored": "Premium е вратен",
   "snackFamilyEnabled": "Семејниот план е активиран",
   "snackBusinessEnabled": "Бизнис планот е активиран",
   "snackIndividualEnabled": "Поединечниот план е активиран",
   "snackFamilyRestored": "Семејниот план е вратен",
   "snackBusinessRestored": "Бизнис планот е вратен",
   "snackIndividualRestored": "Поединечниот план е вратен",
-  "passwordNeedLower": "Мора да содржи мала буква",
-  "passwordNeedUpper": "Мора да содржи голема буква",
-  "passwordNeedNumber": "Мора да содржи број",
-  "passwordNeedSymbol": "Мора да содржи симбол",
   "profile_account_management_subtitle": "Промена на е-пошта, лозинка или бришење на сметката.",
   "confirmIdentityTitle": "Потврди идентитет",
   "confirm": "Потврди",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Одјавување?",
   "profile_sign_out_confirm_body": "Ќе треба повторно да се најавите за да пристапите до сметката.",
   "profile_sign_out_action": "Одјави се",
-  "todayInsightsAudioHint": "Претпочитате аудио? Користете ја иконата за звучник.",
   "category2Label": "Категорија",
   "enable2BiometricsBody": "Користете препознавање на отпечаток од прст за да ја заштитите вашата Vaultara сметка.",
   "snackNotificationsDisabled": "Известувањата се исклучени. Вклучете ги за да добивате потсетници.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Направете ја целата тура",
   "tutorialsFullTourSubtitle": "Запознајте се со Vaultara од почеток до крај",
   "tutorialsFullTourButton": "Пушти ја целата тура",
-  "tutorialsIndividualHeader": "Поединечни упатства",
   "tutorialsAddRecordTitle": "Додавање записи",
   "tutorialsAddRecordSubtitle": "Зачувајте запис со сите негови детали",
   "tutorialsInsightsSubtitle": "Погледнете како Vaultara ги истакнува претстојните ризици и обрасци",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Можете да допрете Изберете свои датуми за да промените потсетник или да додадете нов.",
   "smartInsightExpiresTodayHeading": "Истекува денес",
   "smartInsightSilentRiskHeading": "Потребно е вашето внимание",
-  "smartInsightClusterHeading": "Неколку во иста категорија",
   "smartInsightQuietPeriodHeading": "Следи мирен период",
   "smartInsightAllCaughtUpHeading": "Сè е покриено",
-  "smartInsightNearlyAllCoveredHeading": "Речиси сè е покриено",
   "smartInsightActionSetReminder": "Постави потсетник",
   "smartInsightNoRecordsHeading": "Додајте го вашиот прв запис",
   "smartInsightNoRecordsBody": "Почнете да ги следите вашите записи и Vaultara овде ќе прикаже паметни увиди.",
   "smartInsightExpiresTodaySingleBody": "{name} истекува денес. Ако веќе сте го обновиле, ажурирајте го датумот овде.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} истекуваат денес.} =1{{names} и уште {extra} запис истекуваат денес.} other{{names} и уште {extra} записи истекуваат денес.}}",
   "smartInsightSilentRiskBody": "{days, plural, other{{name} истекува на {date} и нема потсетник. Поставете го за да не го пропуштите.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} истекува на {dateA}, а {b} на {dateB}, во приближно исто време. Лесно е да се заборави еден кога два записа се толку блиску.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} и {c} истекуваат до {lastDate}, во приближно исто време. Лесно е да се заборави еден кога неколку записи се толку блиску.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} и уште {extra} запис истекуваат до {lastDate}, во приближно исто време. Лесно е да се заборави еден кога неколку записи се толку блиску.} other{{a}, {b} и уште {extra} записи истекуваат до {lastDate}, во приближно исто време. Лесно е да се заборави еден кога неколку записи се толку блиску.}}",
   "smartInsightQuietPeriodBody": "{days, plural, other{Ништо не истекува во следните {days} дена. Вашиот следен рок е на {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{Вашиот {count} запис во категоријата {category} истекува на {date}. Лесно може да се превиди.} other{Вашите {count} записи во категоријата {category} истекуваат до {date}. Лесно е да се заборави еден кога се вака групирани.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} претстоен истек е покриен со потсетник. Ништо друго не го бара вашето внимание.} other{{count} претстојни истеци се покриени со потсетници. Ништо друго не го бара вашето внимание.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Сè е ажурирано. Моментално ништо не го бара вашето внимание.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Моментално ништо не е итно, но {count} претстоен запис сè уште нема потсетник.} other{Моментално ништо не е итно, но {count} претстојни записи сè уште немаат потсетник.}}",
   "smartInsightCloseExpiriesHeading": "Истекуваат во приближно исто време",
   "plansHeadline": "Добијте го целосниот Vaultara",
-  "plansSubhead": "Неограничени записи, ваши сопствени групи и потсетници прилагодени точно како што сакате.",
   "plansSubheadTiers": "{premium}: {individual}, {family} или {business}. Неограничени записи, ваши сопствени групи и потсетници поставени по ваша желба.",
   "planFreeName": "Бесплатно",
-  "planFreePeriod": "засекогаш",
   "planCurrentFooter": "Вие сте на овој план",
   "planFeatureRecordsLimit": "{count} записи",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Преднаместени групи за организирање на записите",
-  "planFeatureSmartInsights": "Паметни увиди кои означуваат на што прво му треба внимание",
-  "planFeatureCalendar": "Визуелен календар за секој датум на истекување",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Прилагодени групи",
   "planFeatureOwnReminderDates": "Изберете свои датуми за потсетување",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Скенирајте до 10 документи одеднаш",
   "planFeatureAutoReminders": "Автоматски потсетници",
-  "planTrialThenMonthly": "Бесплатно {days} дена, потоа {price}/месечно. Откажете во секое време.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Бесплатно {days} дена, потоа {price}/годишно. Откажете во секое време.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Врати го купувањето",
-  "plansNoChargeToday": "Без плаќање сега. Ќе бидете потсетени пред да заврши вашиот {days}-дневен пробен период.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Месечно",
   "planBillingYearly": "Годишно",
   "planYearlySavePercent": "Заштедете {percent}% во споредба со месечно плаќање",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Системски стандард",
   "themeModeLight": "Светла",
   "themeModeDark": "Темна",
-  "profileAccountSectionTitle": "Сметка",
   "profileHelpSectionTitle": "Помош",
   "usePassword": "Користи лозинка",
   "tourBannerTitle": "Нови сте овде? Видете како функционира Vaultara",
@@ -686,7 +613,6 @@
   "renewAction": "Обнови",
   "renewSheetTitle": "Означи како обновено",
   "renewSheetNewExpiry": "Нов датум на истекување",
-  "renewSheetSuggestion": "Предложено според вообичаеното траење на оваа категорија. Допрете го датумот за да го промените.",
   "renewSheetConfirm": "Зачувај обновување",
   "renewHistoryTitle": "Историја на обновувања",
   "renewHistoryEntry": "Од {previous} на {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Внесете име",
   "familyLimitNote": "{count, plural, one{До {count} лице} other{До {count} лица}}",
   "familyUpsellTitle": "Следете ги документите на семејството",
-  "familyBenefitPremium": "Сè од Премиум",
   "familyBenefitPeople": "{count, plural, one{Додајте до {count} лице} other{Додајте до {count} лица}}",
   "familyBenefitOwnRecords": "Секое лице има свои записи и потсетници",
   "familyBenefitRenewer": "Изберете кој го обновува секој споделен запис и потсетете го со еден допир",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Датум на истекување: {date}",
   "scanFoundGroup": "Ја пополнивме групата. Додајте датум на истекување пред да зачувате.",
   "scanFoundCategory": "Ја пополнивме категоријата. Изберете група и додајте датум на истекување.",
-  "scanFoundNumberOnly": "Го додадовме бројот во белешките. Пополнете го останатото подолу.",
   "scanFoundNothing": "Не успеавме да ги прочитаме податоците од оваа фотографија. Пополнете ги подолу.",
-  "scanFoundNumberAdded": "Го додадовме и бројот во белешките.",
   "scanBannerDismiss": "Затвори",
-  "scanNotesNumber": "Број: {number}",
   "scanFailed": "Не успеавме да ја отвориме камерата или фотографијата. Проверете го пристапот до камерата и обидете се повторно.",
   "shareLinkCreating": "Се создава безбеден линк...",
   "shareLinkError": "Не успеавме да го создадеме линкот. Обидете се повторно.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Еве ги податоците за мојот документ {name}: {url}\nЛинкот работи до {time}.",
   "exportNoRecords": "Сè уште немате записи за извоз.",
   "exportHolderLine": "Припаѓа на {name}",
-  "exportSectionTitle": "Извоз",
   "exportPdfTitle": "Извези како PDF",
   "exportPdfSubtitle": "Листа на сите ваши записи за печатење",
   "exportCalendarTitle": "Додај во календар",
@@ -936,9 +857,7 @@
   "travelTitle": "Проверка за патување",
   "travelDeparture": "Заминување",
   "travelReturn": "Враќање",
-  "travelTripLength": "{days, plural, one{Патување од {days} ден} other{Патување од {days} дена}}",
   "travelDriving": "Ќе возам",
-  "travelNeedsVisa": "Ми треба виза",
   "travelWho": "Кој патува?",
   "travelMe": "Јас",
   "travelResultsTitle": "Вашите записи за ова патување",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Истекува додека сте на пат",
   "travelDetailValidUntil": "{name} важи до {date}.",
   "travelDetailPassportBuffer": "{name} истекува на {date}. Многу држави бараат да останат {months, plural, one{{months} месец} other{{months} месеци}} по враќањето.",
-  "travelDetailExpiresBeforeLeaving": "{name} истекува на {date}, пред да заминете.",
   "travelDetailExpiresDuringTrip": "{name} истекува на {date}, {days, plural, =0{на денот на заминување} one{{days} ден по почетокот на патувањето} other{{days} дена по почетокот на патувањето}}.",
   "travelDetailNoPassport": "Додајте го пасошот за Vaultara да може да го провери.",
   "travelDetailNoVisa": "Додајте ја визата за Vaultara да може да ја провери.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Уреди патување",
   "travelPlanTrip": "Испланирај патување",
   "travelTripName": "Дестинација",
-  "travelTripNameHint": "На пример Охрид или Солун",
-  "travelErrorTripName": "Внесете дестинација",
   "travelErrorTravellers": "Изберете барем едно лице",
   "travelDateChoose": "Изберете датум",
   "travelErrorDates": "Изберете датум на заминување и датум на враќање",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Потврда за вакцинација, ако земјата бара",
   "travelItemBank": "Известете ја банката дека патувате",
   "travelItemEmergency": "Запишани контакти за итни случаи",
-  "travelItemChargers": "Полначи и адаптер за приклучок",
   "travelShareSummary": "Сподели PDF",
   "travelAddToCalendar": "Додај во календар",
   "travelDeleteTrip": "Избриши патување",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Отклучи го овој запис",
   "recordLockNoDeviceLock": "Прво поставете заклучување на екранот на телефонот.",
   "repeatLabel": "Повторување",
-  "repeatHelper": "За претплати. Vaultara сама го поместува датумот нанапред кога ќе помине.",
   "repeatNever": "Не се повторува",
   "repeatEveryMonths": "{months, plural, one{На секој {months} месец} other{На секои {months} месеци}}",
   "repeatEveryMonth": "Секој месец",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} недела} other{{weeks} недели}}",
   "leadMonths": "{months, plural, one{{months} месец} other{{months} месеци}}",
   "walletTileTitle": "Во мојот паричник",
-  "walletTileSubtitle": "Ако го изгубите паричникот, Vaultara покажува што треба да се замени",
   "startRenewingBy": "Почнете со обновување до {date}",
   "startRenewingNow": "Време е да почнете со обновување",
   "lostWalletTitle": "Изгубено или украдено",
   "lostWalletSubtitle": "Погледнете што имало во него и што треба да се замени",
-  "lostWalletFirstSteps": "Најпрво направете го ова",
-  "lostWalletStepCards": "Јавете се во банката и блокирајте ги банкарските картички што биле во паричникот.",
-  "lostWalletStepReport": "Пријавете ја загубата во полиција и зачувајте го бројот на предметот. Многу институции го бараат при замена на документ.",
-  "lostWalletStepReplace": "Поминете низ списокот подолу и штиклирајте ја секоја ставка кога ќе побарате нова.",
   "lostWalletEmptyTitle": "Сè уште ништо не е означено",
-  "lostWalletEmptyBody": "Отворете запис, допрете Повеќе детали и вклучете Во мојот паричник. Направете го тоа за личната карта, возачката дозвола и картичките што ги носите, за списокот да биде подготвен ако некогаш ви затреба.",
-  "lostWalletProgress": "{done} од {total} заменети",
-  "lostWalletStartOver": "Почни одново",
   "lostWalletHowToReplace": "Како да се замени",
   "lifeEventsTitle": "Животни настани",
   "lifeEventsSubtitle": "Преселба, ново име, бебе или нов автомобил? Добијте план што да ажурирате",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Вратете, откажете или преместете ги овие ставки кога ќе ви се смени работата.",
   "lifeEventCountry": "Се селам во друга земја",
   "lifeEventCountryBody": "Проверете ја секоја пред да заминете и повторно откако ќе пристигнете.",
-  "lifeEventNone": "Ова не влијае на ниеден од вашите зачувани записи.",
   "lifeEventCount": "{count, plural, one{{count} ваш запис} other{{count} ваши записи}}",
   "proofPackTitle": "Пакет со документи",
   "proofPackSubtitle": "Ставете ги избраните записи и нивните фотографии во еден PDF",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Одлично",
   "smartInsightRenewedBody": "Неодамна го обновивте записот {name} и во моментов ништо не бара внимание. Следен е {next} на {date}.",
   "smartInsightRenewedNoNextBody": "Неодамна го обновивте записот {name} и во моментов ништо не бара внимание.",
-  "smartInsightMoreHeading": "Уште за проверка",
   "smartInsightMoreCount": "{count, plural, =1{Уште 1 ќе се појави кога ќе ги решите овие} other{Уште {count} ќе се појават кога ќе ги решите овие}}",
   "planTabIndividual": "Поединечен",
   "planTabBusiness": "Бизнис",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Префрли се на месечно плаќање",
   "planTrialDays": "{count, plural, one{{count} ден} other{{count} дена}}",
   "planTrialMonths": "{count, plural, one{{count} месец} other{{count} месеци}}",
-  "planTrialCta": "Пробај {length} бесплатно",
-  "planTrialThen": "Бесплатно {length}, потоа {price}{period}. Откажете кога сакате.",
-  "planTrialNoCharge": "Сега нема плаќање. Ќе ве потсетиме пред да заврши бесплатниот пробен период.",
   "planBilledLine": "{price}{period}. Откажете кога сакате.",
-  "businessBenefitFamily": "Сè од Семеен",
   "businessBenefitStaffVehicles": "Записи за вработени и возила на едно место",
   "businessBenefitBulk": "Барајте ажурирања од вработените одеднаш и бидете известени кога документ ќе истече",
   "businessBenefitRoles": "Поставете задолжителни документи по улога и видете што недостасува кај секого",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Пасошот важи 3 месеци по враќањето",
   "travelRuleThreeMonthsSchengen": "Пасошот важи 3 месеци по излегувањето од Schengen областа",
   "travelRuleWholeTrip": "Пасошот важи за целото патување",
-  "travelRuleAuto": "Автоматски, според дестинацијата",
   "travelRuleReasonNoDestination": "Не е избрана дестинација, па Vaultara користи 6 месеци, што го прифаќаат повеќето земји.",
   "travelRuleReasonFrom": "Врз основа на {places}.",
   "travelRuleReasonChosen": "Вие го избравте ова правило за ова патување.",
   "travelRuleEmbassy": "Проверете ги правилата на амбасадата пред патување.",
-  "travelRuleChange": "Промени правило",
   "travelItemLicence": "Возачката дозвола е спакувана",
   "travelItemRoute": "Правилата за влез се проверени за секоја земја на вашата рута",
   "travelItemGroupCopies": "Копии од пасошите на сите на едно заедничко место",
-  "travelItemLongTrip": "Сметките, поштата и цвеќињата се средени додека сте отсутни",
   "tutorialsTravelTitle": "Проверка за патување",
   "tutorialsTravelSubtitle": "Проверете ги документите пред патување",
   "tutorialsSmartToolsTitle": "Користење на паметните алатки",
   "tutorialsSmartToolsSubtitle": "Изгубено или украдено, животни настани, пакети со документи и споделени врски",
   "tutorialsFamilyTitle": "Семејство и луѓе",
   "tutorialsFamilySubtitle": "Додајте луѓе и изберете чиј е записот",
-  "tutorialsPlansTitle": "Избор на план",
-  "tutorialsPlansSubtitle": "Споредете ги плановите и опциите за наплата",
   "tutorialsCompletedLabel": "Завршено",
-  "tutorialAddRecordMoreDetails": "Повеќе детали ги содржи додатоците: белешки, повторување, време за обновување, чиј е записот, заклучување, паричник и фотографии. Отворете го само кога ви треба.",
-  "tutorialAddRecordProtect": "Заклучете запис за да бара отпечаток или заклучување на екранот пред да се прикаже. Означете ги картичките како Во мојот паричник и додајте фотографии од документот.",
   "tutorialTravelReadiness": "Подготвеност за патување ги проверува пасошите и возачките дозволи зачувани во Vaultara, за вас и за луѓето за кои се грижите.",
   "tutorialTravelLocked": "Со Премиум можете да планирате патувања и да видите кои документи секој патник мора да ги обнови пред заминување.",
   "tutorialTravelTripCard": "Секое патување покажува кога заминувате и што треба да се среди пред да одите. Можете да допрете патување за да го отворите.",
   "tutorialTravelPlanTrip": "Можете да допрете Испланирај патување за да додадете каде одите, кога и кој патува.",
   "tutorialTravelTripDocuments": "Внатре во патувањето, Vaultara ги проверува записите на секој патник според датумите на патувањето и покажува што да се обнови.",
   "tutorialTravelTripChecklist": "Водете список за патувањето и штиклирајте ги ставките додека се подготвувате.",
-  "tutorialSmartLostWallet": "Го изгубивте паричникот? Погледнете го секој запис што сте го означиле како Во мојот паричник, за да знаете што да откажете и замените.",
-  "tutorialSmartLifeEvents": "Се селите, го менувате името или купувате автомобил? Животни настани покажува кои записи да се ажурираат.",
   "tutorialSmartProofPack": "Пакет со документи ги става записите што ги изберете, со нивните фотографии, во еден PDF што можете да го споделите.",
   "tutorialSmartSharedLinks": "Споделени линкови го прикажува секој линк што сте го споделиле. Запрете линк во секое време и повеќе нема да се отвора.",
   "tutorialFamilyMe": "Ова сте вие. Секој запис што не припаѓа на некој друг останува кај вас.",
   "tutorialFamilyAddPerson": "Можете да допрете Додај лице за да додадете некого за кого се грижите, како партнер, дете или родител.",
   "tutorialFamilyAddPersonLocked": "Со план Семеен или Бизнис можете да додадете луѓе за кои се грижите и да ги чувате и нивните записи овде.",
   "tutorialFamilyRecordPerson": "Кога додавате или уредувате запис, отворете Повеќе детали и изберете чиј е записот. Нивното име потоа се прикажува на записот и неговите потсетници.",
-  "tutorialPlansTabs": "Префрлувајте се меѓу Поединечен, Семеен и Бизнис за да видите што вклучува секој план.",
-  "tutorialPlansBilling": "Изберете дали плаќате месечно или годишно. Годишното плаќање обично чини помалку.",
   "calendarLinkTitle": "Линк до календар",
   "calendarLinkTileSubtitle": "Чувајте ги датумите на истекување ажурирани во вашиот календар",
   "calendarLinkIntro": "Претплатете се еднаш во Google Calendar, Apple Calendar или Outlook и вашите датуми на истекување ќе се ажурираат сами.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Ги наведува записите што истекуваат овој и следниот месец, сè што веќе е истечено и трошоците за обновување во следните 3 месеци. Белешките никогаш не се вклучуваат.",
   "monthlySummarySendSample": "Испрати ми примерок сега",
   "monthlySummarySampleTo": "Го испраќаме на {email}",
-  "monthlySummarySending": "Се испраќа вашиот примерок",
   "monthlySummarySampleSent": "Примерокот е испратен на {email}",
   "monthlySummarySampleLimit": "Можете да испратите 3 примероци дневно. Обидете се повторно утре.",
   "monthlySummarySampleError": "Не успеавме да го испратиме примерокот. Обидете се повторно.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Споделено со вашето домаќинство",
   "householdMoveFailed": "Не успеавме да промениме кој може да го гледа овој запис. Обидете се повторно.",
   "householdUnsharedToCreator": "Овој запис се врати кај лицето што го додало.",
-  "householdPlanBanner": "Имате Премиум преку вашето домаќинство. Не ви треба своја претплата.",
-  "householdPlanIncluded": "Вклучено во вашето домаќинство",
-  "householdPremiumTitle": "Премиум преку вашето домаќинство",
-  "householdPremiumSubtitle": "Ве покрива планот на вашето домаќинство. Ако го напуштите домаќинството, Премиумот завршува.",
   "householdProfileTileSubtitle": "Вашето домаќинство и луѓето за кои се грижите",
   "profilePhotoTitle": "Профилна фотографија",
   "profilePhotoChange": "Промени профилна фотографија",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Вклучено во Бизнис планот на вашето домаќинство",
   "assistantTitle": "Прашајте го Ivy",
   "assistantTileSubtitle": "Прашувајте за записи, патувања и поставки со едноставни зборови",
-  "assistantIntro": "Прашајте ме за вашите записи и обновувања. Можам да подготвам и нови записи за вас да ги проверите.",
   "assistantHint": "Прашувајте за записи, патувања или апликацијата",
   "assistantSuggestionMonth": "Што истекува овој месец?",
   "assistantSuggestionPassport": "Кога истекува мојот пасош?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Не најдов одговор. Обидете се да прашате на поинаков начин.",
   "assistantDraftReady": "Еве ги деталите. Допрете Потврди за да ги зачувате.",
   "assistantNewChat": "Нов разговор",
-  "assistantPrivacyNote": "Одговорите користат вештачка интелигенција. Вашето прашање и само деталите за записите потребни за одговорот се испраќаат до нашиот давател на вештачка интелигенција. Белешките на заклучените записи никогаш не се испраќаат. Ништо не се зачувува додека не потврдите.",
   "assistantActionAddTitle": "Нов запис",
-  "assistantActionUpdateTitle": "Нов датум на истекување",
   "assistantActionDismiss": "Отфрли",
   "assistantActionNoDate": "Сè уште нема датум на истекување",
-  "assistantActionExpires": "Истекува на {date}",
-  "assistantActionChange": "Од {from} до {to}",
-  "assistantActionFor": "За {person}",
   "assistantActionOpened": "Отворено за проверка",
   "assistantActionOpenAgain": "Отвори повторно",
   "assistantLockedRecord": "Заклучен запис",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "На пример, thabo@example.com",
   "staffEmailRemindersTitle": "Испраќај потсетници до ова лице по е-пошта",
   "staffEmailRemindersSubtitle": "30, 14, 7 и 1 ден пред истекот и на денот на истекот",
-  "staffEmailConsent": "Додавајте само луѓе што се согласиле да добиваат е-пошта од вашиот бизнис.",
   "staffEmailOnBadge": "Потсетниците по е-пошта се вклучени",
   "complianceReportTitle": "Месечен извештај за усогласеност по е-пошта",
   "complianceReportSubtitle": "На 1-ви во секој месец: кој е во ред, што наскоро истекува и датотека со табела",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Денес испративте многу барања. Обидете се повторно утре.",
   "requestUpdateNoEmail": "Прво додајте адреса на е-пошта за ова лице на екранот Семејство.",
   "dailyDigestSwitchTitle": "Дневен преглед",
-  "dailyDigestSwitchSubtitle": "Добивајте едно известување во времето на потсетникот што наведува сè за тој ден.",
   "dailyDigestTurnedOn": "Вашите потсетници сега доаѓаат како еден дневен преглед.",
   "dailyDigestTurnedOff": "Одделните потсетници за секој запис се повторно вклучени.",
   "dailyDigestTitle": "{count, plural, one{{count} запис бара вашето внимание} other{{count} записи бараат вашето внимание}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Додајте го вашиот пасош",
   "visaNeedsYourCountry": "Додајте го вашиот пасош за да проверите визи.",
   "visaNeedsCountry": "Додајте го пасошот на {name} за да проверите визи.",
-  "visaAutoNote": "Поставено според визните правила за вашите пасоши. Допрете за да го промените.",
   "visaReminderTitle": "Време е да аплицирате за визи",
   "visaReminderBody": "Денес е препорачаниот ден за аплицирање за вашето патување {trip}. Проверете во амбасадата за точните правила.",
   "visaApplyOfficial": "Аплицирај на официјалната страница",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Тековна лозинка",
   "secNewPassword": "Нова лозинка",
   "secConfirmPassword": "Потврдете ја новата лозинка",
-  "secPasswordsDoNotMatch": "Лозинките не се совпаѓаат.",
-  "secPasswordSameAsCurrent": "Изберете лозинка што е различна од тековната.",
-  "secPasswordLeaked": "Оваа лозинка се појавила во познато протекување на податоци. Изберете друга.",
   "secPasswordChanged": "Вашата лозинка е променета.",
   "secStrengthHint": "Користете 12 или повеќе знаци со комбинација од букви, бројки и симболи.",
   "secStrengthLabel": "Јачина на лозинката: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Разговорот е избришан",
   "assistantHistoryEmpty": "Сè уште нема зачувани разговори. Вашите разговори со Прашајте го Ivy ќе се појават тука.",
   "assistantHistoryLoadError": "Не можевме да ги вчитаме вашите разговори. Проверете ја врската и обидете се повторно.",
-  "assistantHistoryNote": "Разговорите се зачувуваат во вашата сметка за да можете да се вратите на нив. Автоматски се бришат по 90 дена.",
   "assistantHistoryTitle": "Историја на разговори",
   "assistantIntroAll": "Прашајте ме за вашите записи, патувања и како работи Vaultara. Можам и да подготвам нови записи и промени што вие ќе ги проверите и потврдите.",
   "assistantOpen": "Отвори",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Отфрли",
   "offlineBanner": "Без интернет. Промените ќе се синхронизираат кога повторно ќе се поврзете.",
   "reminderHelpTitle": "Потсетниците не пристигнуваат?",
-  "reminderHelpSubtitle": "Поправете ги поставките за батеријата што ги блокираат потсетниците",
   "reminderHelpBody": "Некои телефони ги запираат апликациите во заднина за да штедат батерија, што може да ги одложи или блокира потсетниците. Дозволете Vaultara да работи без ограничувања на батеријата и проверете дали известувањата се вклучени во поставките на апликацијата.",
   "reminderHelpOpenBattery": "Отвори ги поставките за батеријата",
   "reminderHelpOpenApp": "Отвори ги поставките на апликацијата",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "За да знаете што да блокирате и замените ако се изгуби",
   "keptInWallet": "Паричник",
   "keptInBag": "Торба",
-  "keptInPhoneCase": "Футрола за телефон",
   "keptInTravelPouch": "Патна торбичка",
   "keptInCar": "Автомобил",
   "keptInHome": "Дома",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Платени пакети",
   "tutorialsInYourPlan": "Во вашиот план",
-  "tutorialIncludedIn": "Вклучено во {plan}",
-  "tutorialsPaidNote": "Ова можете да го погледнете со секој пакет. За самата функција е потребен платен пакет.",
   "tutorialsBack": "Назад",
-  "tutorialsTryIt": "Пробај сега",
   "tutorialHintText": "Нови сте? Погледнете ја кратката тура",
   "tutorialHintPlay": "Покажи ми",
   "tourChapter": "Поглавје {number} од {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Заклучете ја целата апликација",
   "tourPhotos4Body": "Во безбедносните поставки вклучете заклучување на апликацијата и скријте ја содржината при менување.",
   "tourShare1Title": "Споделете еден запис",
-  "tourShare1Body": "Отворете запис и споделете врска што го прикажува само тој запис, ништо друго.",
   "tourShare1BodyMenu": "На кој било запис допрете ⋮ и изберете {action}. Линкот го прикажува само тој запис, ништо друго.",
   "tourShare2Title": "Пакет со документи",
   "tourShare2Body": "Ставете ги избраните записи со фотографии во еден PDF за сопственик на стан, банка или канцеларија.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Телефон на ветеринарот",
   "petDocuments": "Документи",
   "petStillToAdd": "Уште за додавање",
-  "petsNeedsAttention": "Бара внимание",
   "petsComingUp": "Наскоро",
   "petBadgeVaccines": "Вакцини",
   "petBadgeChip": "Чип",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Документи на миленици, микрочип и правила за патување",
   "tourPetsListBody": "Секој миленик има свој профил, со микрочипот, ветеринарот и документите на едно место. Милениците не се бројат во вашите членови.",
   "tourPetsDocsBody": "Вакцините, дозволата и осигурувањето му припаѓаат на миленикот, па потсетниците кажуваат чии се. Значките покажуваат што е зачувано.",
-  "tourPetsTravelBody": "Изберете земја за да видите што му треба на вашиот миленик за да патува таму и колку трае тоа.",
   "petTypeLabel": "Вид миленик",
   "petTypeHint": "Почнете да пишувате, на пр. Зајак или Папагал",
   "petTypeFerret": "Твор",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Ветеринарски прегледи",
   "subcategoryPetTreatments": "Третмани против болви, крлежи и глисти",
   "tourBusinessHistoryBody": "Видете кој додал, променил или избришал споделени записи и извезете го во PDF за ревизија.",
-  "tourPetsTravelPlanBody": "Проверете што му треба на миленикот за која било земја, па изберете датум на патување за одбројување што можете да го додадете во потсетниците.",
   "tripEntryTitle": "Податоци за влез",
   "petNameHint": "Внесете го името на миленикот",
   "petTypeFieldHint": "Внесете го видот на миленикот",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Следно истекување",
   "calendarViewMonth": "Месец",
   "calendarViewList": "Листа",
-  "calendarLegendExpiry": "Истекува",
   "calendarLegendReminder": "Потсетник",
   "calendarMonthSummary": "{count, plural, =1{{count} истекува во {month}} other{{count} истекуваат во {month}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Потсетници пред вашите записи да истечат",
   "notifTestTitle": "Пробно известување",
   "notifTestBody": "Вака пристигнуваат потсетниците од Vaultara.",
-  "notifTestAction": "Испрати пробно известување",
-  "notifTestSubtitle": "Проверете дали потсетниците стигнуваат на овој телефон",
-  "notifTestSent": "Пробата е испратена. Треба да стигне за неколку секунди.",
   "notifAfterExpiryTitle": "По истекувањето",
   "notifAfterExpirySubtitle": "Потсетници 3 и 14 дена по истекувањето на записот, ако не е обновен",
-  "notifWeeklyTitle": "Преглед во понеделник",
-  "notifWeeklySubtitle": "Порака во понеделник наутро кога нешто истекува таа недела",
   "notifPushSection": "Домаќинство",
   "notifHouseholdTitle": "Споделени записи",
   "notifHouseholdSubtitle": "Кога заеднички запис ќе се додаде, ќе добие нов датум на истекување или ќе се избрише, или наскоро истекува а никој не го обновил",
-  "notifUpdatesTitle": "Ажурирања што ги побаравте",
-  "notifUpdatesSubtitle": "Кога некој ќе ги испрати новите податоци на запис",
   "notifSecurityNote": "Предупредувањата за нови најавувања на вашата сметка секогаш се испраќаат.",
   "notifSecurityNoteBusiness": "Предупредувањата за нови најавувања и за ажурирањата што ги побаравте секогаш се испраќаат.",
   "batteryWarningText": "Штедењето батерија ја ограничува Vaultara, па потсетниците можеби нема да стигнат.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Вклучете Заклучен екран, Центар за известувања и Банери.",
   "notifIosHelpStep3": "Ако користите фокус, додајте ја Vaultara меѓу дозволените апликации.",
   "notifIosHelpStep4": "Отворајте ја Vaultara на секои неколку недели. iPhone чува само ограничен број идни потсетници, а отворањето на апликацијата ги планира следните.",
-  "homeNextUpEmpty": "Ништо не истекува наскоро. Сè е подготвено.",
   "homeDueSoonChip": "{count, plural, one{{count} истекува за 30 дена} other{{count} истекуваат за 30 дена}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Подоцна",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} истекува во следните {days} дена} other{{count} истекуваат во следните {days} дена}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} уште}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Сè е во ред до {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Види ги сите",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Закажување",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Држава",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Довидување.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Кажете да за потврда или не за прескокнување.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Готово.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Државата што го издала. Се користи за правилните чекори за обнова.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(незадолжително)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Давател",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Не може да се потврди дека оваа е-пошта е од вас, па не беше прочитана.",
   "familyIntroNoPhone": "Следете ги записите на луѓето за кои се грижите. Во нивните потсетници стои нивното име, за да знаете чиј е записот. Не им треба сопствен телефон ниту сметка.",
   "householdCreateIntroOwnPhone": "За членови на семејството со сопствен телефон. {count, plural, one{Поканете уште {count} сметка на Vaultara во вашето домаќинство.} other{Поканете до {count} други сметки на Vaultara во вашето домаќинство.}} Секој добива Премиум преку вашиот план и ги задржува своите приватни записи. Вие избирате кои записи можат да ги гледаат сите.",
-  "profileVersion": "Верзија {version}",
   "assistantDoneAdded": "Додадено",
   "assistantDoneUpdated": "Ажурирано",
   "assistantDoneRenewed": "Обновено",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Поништени промени: {count}",
   "csvImportDoneRenewed": "Обновени записи: {count}",
   "csvImportErrorOtherFile": "Овој вид датотека не може да се прочита. Користете CSV, Excel, OpenDocument или Word датотека, фотографија или PDF.",
-  "csvImportUndoLast": "Поништи го последниот увоз"
+  "csvImportUndoLast": "Поништи го последниот увоз",
+  "csvImportFieldIssued": "Датум на издавање",
+  "csvImportFieldFile": "Датотека",
+  "csvImportCheckLongAgo": "Годината {year} е многу одамна. Проверете го датумот.",
+  "csvImportCheckFarAhead": "Годината {year} е многу далеку во иднината. Проверете го датумот.",
+  "csvImportCheckBeforeIssue": "Истекува пред да биде издадено на {date}. Проверете ги двата датуми.",
+  "csvImportCheckNameTwice": "Истото име за истото лице се наоѓа и во: {lines}",
+  "csvImportFilterNeedsChecking": "Треба проверка",
+  "csvImportNeedsCheckingCount": "Треба проверка: {count}",
+  "csvImportApproveHint": "Тргнете ја ознаката од промените што не ги сакате. Само означените го обновуваат својот запис.",
+  "csvImportChangeExpiry": "Истекот {before} станува {after}",
+  "csvImportChangeExpiryCost": "Истекот {before} станува {after}, трошок {cost}",
+  "csvImportReasonNotApproved": "Не е означено, па овој запис останува каков што е.",
+  "csvImportExportAction": "Извези ги моите записи во овој распоред",
+  "csvImportExportHint": "Уредете ја табелата во Excel и увезете ја повторно. Со избрано „Обнови го старото“, редовите со исто име и лице ги ажурираат своите записи.",
+  "csvImportExportEmpty": "Сè уште немате записи за извоз.",
+  "csvImportExportFailed": "Табелата не можеше да се направи. Обидете се повторно.",
+  "csvImportPickScans": "Изберете скенови",
+  "csvImportScansHint": "Колоната Датотека именува скенови, како passport.jpg. Изберете ги тие датотеки и секоја се прикачува на својот запис.",
+  "csvImportScansPicked": "Избрани скенови: {count}",
+  "csvImportNoteWillAttach": "Ќе прикачи {file}.",
+  "csvImportNoteFileMissing": "Скенот {file} не е избран.",
+  "csvImportDoneScans": "Прикачени скенови: {count}"
 }

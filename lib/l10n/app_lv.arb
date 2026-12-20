@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Kategorija ir pārāk īsa",
   "categoryErrorTooLong": "Kategorija ir pārāk gara",
   "categoryErrorSymbols": "Kategorija nevar būt tikai simboli",
-  "categoryErrorNumbers": "Kategorija nevar saturēt skaitļus",
   "upgradeRequired": "Nepieciešams jauninājums",
   "viewPremiumBenefits": "Skatīt Premium priekšrocības",
   "createCategory": "Izveidot",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Grupa ir pārāk īsa",
   "groupErrorTooLong": "Grupa ir pārāk gara",
   "groupErrorSymbols": "Grupa nevar saturēt simbolus",
-  "groupErrorNumbers": "Grupa nevar saturēt skaitļus",
   "createGroup": "Izveidot",
   "firstNameLabel": "Vārds",
   "firstNameHint": "Ievadiet vārdu",
@@ -53,7 +51,6 @@
   "errorLastName": "Uzvārds ir obligāts",
   "errorEmailInvalid": "Ievadiet derīgu e-pasta adresi",
   "errorEmailInUse": "Šī e-pasta adrese jau\nir saistīta ar Vaultara kontu",
-  "errorPasswordLength": "Parolei jābūt vismaz astoņas rakstzīmes garai",
   "errorGeneric": "Reģistrācija neizdevās. Lūdzu, mēģiniet vēlreiz",
   "createAccount": "Izveidot kontu",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Pieteikties",
   "emailRequired": "E-pasta adrese ir obligāta",
   "passwordRequired": "Parole ir obligāta",
-  "emailNotFound": "Nepareizs e-pasts. Nav\nVaultara konta ar šo e-pastu",
   "incorrectPassword": "Nepareiza parole",
   "emailHint": "Ievadiet e-pastu",
   "passwordLabel": "Parole",
@@ -97,8 +93,6 @@
   "filterAll": "Visi",
   "chipChoicesSearchHint": "Meklēt vārdus",
   "chipChoicesNoMatch": "Neviens neatbilst šim vārdam.",
-  "filterPreset": "Iepriekš iestatītās",
-  "filterCustom": "Pielāgotās",
   "noCategoriesFound": "Kategorijas nav atrastas",
   "searchGroups": "Meklēt grupas",
   "filterExpiringWithin": "Beigsies pēc {days} dienām",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Dzēst kontu",
   "deleteAccountWarning": "Šī darbība neatgriezeniski dzēsīs jūsu kontu un visus datus.\nTo nevar atcelt.",
   "deleteAccountConfirm": "Dzēst kontu neatgriezeniski",
-  "supportTitle": "Atbalsts",
-  "supportSubtitle": "Sazinieties ar mums, ja nepieciešama palīdzība.",
   "supportEmailSubject": "Vaultara atbalsta pieprasījums",
   "supportEmailError": "Neizdevās atvērt e-pasta lietotni.",
   "passwordResetEmailFailed": "Neizdevās nosūtīt paroles atiestatīšanas e-pastu.",
-  "loggedInPasswordResetBody": "Paroles atiestatīšanas saite tiks nosūtīta uz:\n{email}",
   "accountManagementTitle": "Konta pārvaldība",
   "changeEmailSubtitle": "Atjauniniet ar kontu saistīto e-pastu.",
   "changePasswordTitle": "Mainīt paroli",
-  "changePasswordSubtitle": "Nosūtīsim saiti drošai paroles maiņai.",
   "deleteAccountSubtitle": "Neatgriezeniski dzēst Vaultara kontu.",
   "biometricAuthReason": "Autentificējieties, lai piekļūtu Vaultara kontam.",
-  "verifyEmailTitle": "Apstipriniet e-pastu",
   "verifyEmailSending": "Sūta...",
   "navHome": "Sākums",
   "navCategories": "Kategorijas",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Informē par paroles atiestatīšanas e-pasta nosūtīšanu",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Ievadiet ieraksta nosaukumu, kategoriju vai grupu",
   "globalSearchNoMatches": "Nav ierakstu, kas atbilst jūsu meklēšanai.",
   "snackNoRecordsToSearch": "Nav ierakstu meklēšanai. Pievienojiet dažus ierakstus, un Vaultara tos automātiski indeksēs.",
-  "recoveryCentreTitle": "Atkopšanas centrs",
   "recoveryCentreSubtitle": "Atjaunojiet vai neatgriezeniski dzēsiet noņemtos ierakstus.",
   "plan_premium": "Premium",
   "plan_free": "Bezmaksas",
-  "profile_app_settings_title": "Lietotnes iestatījumi",
   "profileAppLockTitle": "Lietotnes bloķēšana",
   "profile_biometric_on": "Biometriskā bloķēšana ir ieslēgta šajā ierīcē.",
   "profile_biometric_off": "Biometriskā bloķēšana ir izslēgta.",
   "profile_biometric_enable_reason": "Apstipriniet identitāti, lai ieslēgtu biometrisko bloķēšanu.",
-  "profile_biometric_disable_reason": "Apstipriniet identitāti, lai izslēgtu biometrisko bloķēšanu.",
   "profile_account_management_title": "Konta pārvaldība",
-  "profile_premium_active_title": "Premium ir aktīvs",
   "profileFamilyActiveTitle": "Ģimenes plāns ir aktīvs",
   "profileBusinessActiveTitle": "Uzņēmumu plāns ir aktīvs",
   "profileIndividualActiveTitle": "Individuālais plāns ir aktīvs",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Viss, kas ir Individuālajā, visiem jūsu mājsaimniecībā.",
   "profileBusinessActiveSubtitle": "Viss, kas ir Individuālajā, jūsu komandai, ar darbinieku ierakstiem un klientu saitēm.",
   "profile_premium_upgrade_title": "Jaunināt uz Premium",
-  "profile_premium_active_subtitle": "Paplašinātie atgādinājumi ir aktivizēti.",
   "profile_premium_upgrade_subtitle": "Jautāt Ivy, ceļojumu plāni, neierobežoti ieraksti un foto.",
   "profile_manage_cancel_hint": "Pārvaldiet vai atceliet jebkurā laikā Google Play.",
   "profile_manage_subscription_button": "Pārvaldīt abonementu",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Pārāk daudz mēģinājumu. Lūdzu, mēģiniet vēlāk.",
   "authErrorSignInFailed": "Neizdevās pieteikties. Lūdzu, mēģiniet vēlreiz.",
   "ok": "Labi",
-  "snackPremiumEnabled": "Premium aktivizēts",
-  "snackPremiumRestored": "Premium atjaunots",
   "snackFamilyEnabled": "Ģimenes plāns aktivizēts",
   "snackBusinessEnabled": "Uzņēmumu plāns aktivizēts",
   "snackIndividualEnabled": "Individuālais plāns aktivizēts",
   "snackFamilyRestored": "Ģimenes plāns atjaunots",
   "snackBusinessRestored": "Uzņēmumu plāns atjaunots",
   "snackIndividualRestored": "Individuālais plāns atjaunots",
-  "passwordNeedLower": "Jāietver mazais burts",
-  "passwordNeedUpper": "Jāietver lielais burts",
-  "passwordNeedNumber": "Jāietver skaitlis",
-  "passwordNeedSymbol": "Jāietver simbols",
   "profile_account_management_subtitle": "Mainīt e-pastu, paroli vai dzēst kontu.",
   "confirmIdentityTitle": "Apstiprināt identitāti",
   "confirm": "Apstiprināt",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Izrakstīties?",
   "profile_sign_out_confirm_body": "Lai piekļūtu kontam, jums būs jāpiesakās vēlreiz.",
   "profile_sign_out_action": "Izrakstīties",
-  "todayInsightsAudioHint": "Vēlaties audio? Izmantojiet skaļruņa ikonu.",
   "category2Label": "Kategorija",
   "enable2BiometricsBody": "Izmantojiet pirksta nospieduma atpazīšanu, lai aizsargātu savu Vaultara kontu.",
   "snackNotificationsDisabled": "Paziņojumi ir izslēgti. Ieslēdziet tos, lai saņemtu atgādinājumus.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Veikt Pilnu Ekskursiju",
   "tutorialsFullTourSubtitle": "Iepazīstiet Vaultara no sākuma līdz beigām",
   "tutorialsFullTourButton": "Atskaņot Pilnu Ekskursiju",
-  "tutorialsIndividualHeader": "Individuālās Pamācības",
   "tutorialsAddRecordTitle": "Ierakstu Pievienošana",
   "tutorialsAddRecordSubtitle": "Saglabājiet ierakstu ar visām tā detaļām",
   "tutorialsInsightsSubtitle": "Skatiet, kā Vaultara izceļ tuvojošos riskus un modeļus",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Varat pieskarties Izvēlēties savus datumus, lai mainītu atgādinājumu vai pievienotu jaunu.",
   "smartInsightExpiresTodayHeading": "Termiņš beidzas šodien",
   "smartInsightSilentRiskHeading": "Nepieciešama jūsu uzmanība",
-  "smartInsightClusterHeading": "Vairāki vienā kategorijā",
   "smartInsightQuietPeriodHeading": "Priekšā mierīgs periods",
   "smartInsightAllCaughtUpHeading": "Viss ir nokārtots",
-  "smartInsightNearlyAllCoveredHeading": "Gandrīz viss ir nokārtots",
   "smartInsightActionSetReminder": "Iestatīt atgādinājumu",
   "smartInsightNoRecordsHeading": "Pievienojiet savu pirmo ierakstu",
   "smartInsightNoRecordsBody": "Sāciet sekot saviem ierakstiem, un Vaultara šeit parādīs viedos ieskatus.",
   "smartInsightExpiresTodaySingleBody": "{name} termiņš beidzas šodien. Ja jau esat to atjaunojis, atjauniniet datumu šeit.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} un vēl {extra} ieraksti beidzas šodien.} =1{{names} un vēl {extra} ieraksts beidzas šodien.} other{{names} un vēl {extra} ieraksti beidzas šodien.}}",
   "smartInsightSilentRiskBody": "{days, plural, other{{name} termiņš beidzas {date}, un tam nav atgādinājuma. Iestatiet to, lai nepalaistu garām.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} termiņš beidzas {dateA} un {b} beidzas {dateB}, aptuveni tajā pašā laikā. Ir viegli aizmirst vienu, ja divi ieraksti ir tik tuvu.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} un {c} termiņš beidzas līdz {lastDate}, aptuveni tajā pašā laikā. Ir viegli aizmirst vienu, ja vairāki ieraksti ir tik tuvu.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} un vēl {extra} ieraksts beidzas līdz {lastDate}, aptuveni tajā pašā laikā. Ir viegli aizmirst vienu, ja vairāki ieraksti ir tik tuvu.} other{{a}, {b} un vēl {extra} ieraksti beidzas līdz {lastDate}, aptuveni tajā pašā laikā. Ir viegli aizmirst vienu, ja vairāki ieraksti ir tik tuvu.}}",
   "smartInsightQuietPeriodBody": "{days, plural, one{Tuvākajā {days} dienā nekas nebeidzas. Jūsu nākamais termiņš ir {date}.} other{Tuvākajās {days} dienās nekas nebeidzas. Jūsu nākamais termiņš ir {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{Jūsu {count} ieraksta termiņš kategorijā {category} beidzas {date}. To ir viegli palaist garām.} other{Jūsu {count} ierakstu termiņš kategorijā {category} beidzas līdz {date}. Ir viegli aizmirst vienu, ja tie ir šādi grupēti.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} gaidāmais termiņš ir segts ar atgādinājumu. Nekas cits neprasa jūsu uzmanību.} other{{count} gaidāmie termiņi ir segti ar atgādinājumiem. Nekas cits neprasa jūsu uzmanību.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Viss ir atjaunināts. Pašlaik nekas neprasa jūsu uzmanību.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Pašlaik nekas nav steidzams, taču {count} gaidāmajam ierakstam vēl nav atgādinājuma.} other{Pašlaik nekas nav steidzams, taču {count} gaidāmajiem ierakstiem vēl nav atgādinājumu.}}",
   "smartInsightCloseExpiriesHeading": "Termiņš beidzas aptuveni tajā pašā laikā",
   "plansHeadline": "Iegūstiet pilnu Vaultara",
-  "plansSubhead": "Neierobežots ierakstu skaits, jūsu grupas un atgādinājumi, kas pielāgoti tieši tā, kā vēlaties.",
   "plansSubheadTiers": "{premium}: {individual}, {family} vai {business}. Neierobežoti ieraksti, jūsu pašu grupas un atgādinājumi, kā vēlaties.",
   "planFreeName": "Bezmaksas",
-  "planFreePeriod": "uz mūžu",
   "planCurrentFooter": "Jūs izmantojat šo plānu",
   "planFeatureRecordsLimit": "{count} ieraksti",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Iepriekš iestatītas grupas ierakstu organizēšanai",
-  "planFeatureSmartInsights": "Viedie ieskati, kas izceļ to, kam vispirms jāpievērš uzmanība",
-  "planFeatureCalendar": "Vizuāls kalendārs katram derīguma termiņam",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Pielāgotas grupas",
   "planFeatureOwnReminderDates": "Izvēlieties savus atgādinājumu datumus",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Skenē līdz 10 dokumentiem vienlaikus",
   "planFeatureAutoReminders": "Automātiski atgādinājumi",
-  "planTrialThenMonthly": "Bezmaksas {days} dienas, pēc tam {price}/mēn. Atceliet jebkurā laikā.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Bezmaksas {days} dienas, pēc tam {price}/gadā. Atceliet jebkurā laikā.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Atjaunot pirkumu",
-  "plansNoChargeToday": "Šodien nav jāmaksā. Saņemsiet atgādinājumu pirms {days} dienu izmēģinājuma beigām.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Mēneša",
   "planBillingYearly": "Gada",
   "planYearlySavePercent": "Ietaupiet {percent}%, salīdzinot ar mēneša maksājumu",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Sistēmas noklusējums",
   "themeModeLight": "Gaišs",
   "themeModeDark": "Tumšs",
-  "profileAccountSectionTitle": "Konts",
   "profileHelpSectionTitle": "Palīdzība",
   "usePassword": "Izmantot paroli",
   "tourBannerTitle": "Esat šeit jauns? Uzziniet, kā darbojas Vaultara",
@@ -686,7 +613,6 @@
   "renewAction": "Atjaunot",
   "renewSheetTitle": "Atzīmēt kā atjaunotu",
   "renewSheetNewExpiry": "Jauns derīguma termiņš",
-  "renewSheetSuggestion": "Ieteikts, ņemot vērā, cik ilgi šis veids parasti ir derīgs. Pieskarieties datumam, lai to mainītu.",
   "renewSheetConfirm": "Saglabāt atjaunošanu",
   "renewHistoryTitle": "Atjaunošanas vēsture",
   "renewHistoryEntry": "{previous} → {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Ievadiet vārdu",
   "familyLimitNote": "{count, plural, zero{Līdz {count} personām} one{Līdz {count} personai} other{Līdz {count} personām}}",
   "familyUpsellTitle": "Sekojiet savas ģimenes dokumentiem",
-  "familyBenefitPremium": "Viss, kas ir Premium",
   "familyBenefitPeople": "{count, plural, zero{Pievienojiet līdz {count} personām} one{Pievienojiet līdz {count} personai} other{Pievienojiet līdz {count} personām}}",
   "familyBenefitOwnRecords": "Katrai personai savi ieraksti un atgādinājumi",
   "familyBenefitRenewer": "Izvēlies, kas atjauno katru kopīgo ierakstu, un atgādini ar vienu pieskārienu",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Derīguma termiņš: {date}",
   "scanFoundGroup": "Aizpildījām grupu. Pirms saglabāšanas pievienojiet derīguma termiņu.",
   "scanFoundCategory": "Aizpildījām kategoriju. Izvēlieties grupu un pievienojiet derīguma termiņu.",
-  "scanFoundNumberOnly": "Numuru pievienojām jūsu piezīmēm. Pārējo aizpildiet zemāk.",
   "scanFoundNothing": "No šī foto neizdevās nolasīt datus. Aizpildiet tos zemāk.",
-  "scanFoundNumberAdded": "Numuru pievienojām arī jūsu piezīmēm.",
   "scanBannerDismiss": "Noraidīt",
-  "scanNotesNumber": "Numurs: {number}",
   "scanFailed": "Neizdevās atvērt kameru vai foto. Pārbaudiet piekļuvi kamerai un mēģiniet vēlreiz.",
   "shareLinkCreating": "Veido drošu saiti...",
   "shareLinkError": "Neizdevās izveidot saiti. Mēģiniet vēlreiz.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Mana dokumenta “{name}” dati: {url}\nSaite darbojas līdz {time}.",
   "exportNoRecords": "Jums vēl nav ierakstu, ko eksportēt.",
   "exportHolderLine": "Pieder: {name}",
-  "exportSectionTitle": "Eksports",
   "exportPdfTitle": "Eksportēt kā PDF",
   "exportPdfSubtitle": "Visu jūsu ierakstu saraksts drukāšanai",
   "exportCalendarTitle": "Pievienot kalendāram",
@@ -936,9 +857,7 @@
   "travelTitle": "Ceļojuma pārbaude",
   "travelDeparture": "Izbraukšana",
   "travelReturn": "Atgriešanās",
-  "travelTripLength": "{days, plural, zero{{days} dienu ceļojums} one{{days} dienas ceļojums} other{{days} dienu ceļojums}}",
   "travelDriving": "Es vadīšu auto",
-  "travelNeedsVisa": "Man vajag vīzu",
   "travelWho": "Kas ceļo?",
   "travelMe": "Es",
   "travelResultsTitle": "Jūsu ieraksti šim ceļojumam",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Termiņš beidzas, kamēr esat prom",
   "travelDetailValidUntil": "{name} ir derīgs līdz {date}.",
   "travelDetailPassportBuffer": "{name} termiņš beidzas {date}. Daudzas valstis prasa, lai pēc atgriešanās paliktu {months, plural, zero{{months} mēneši} one{{months} mēnesis} other{{months} mēneši}}.",
-  "travelDetailExpiresBeforeLeaving": "{name} termiņš beidzas {date}, pirms jūs izbraucat.",
   "travelDetailExpiresDuringTrip": "{name} termiņš beidzas {date}, {days, plural, zero{{days} dienas pēc izbraukšanas} one{{days} dienu pēc izbraukšanas} other{{days} dienas pēc izbraukšanas}}.",
   "travelDetailNoPassport": "Pievienojiet pasi, lai Vaultara to varētu pārbaudīt.",
   "travelDetailNoVisa": "Pievienojiet vīzu, lai Vaultara to varētu pārbaudīt.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Rediģēt ceļojumu",
   "travelPlanTrip": "Plānot ceļojumu",
   "travelTripName": "Galamērķis",
-  "travelTripNameHint": "Piemēram, Spānija vai Roma",
-  "travelErrorTripName": "Ievadiet galamērķi",
   "travelErrorTravellers": "Izvēlieties vismaz vienu personu",
   "travelDateChoose": "Izvēlieties datumu",
   "travelErrorDates": "Izvēlieties gan izbraukšanas, gan atgriešanās datumu",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Vakcinācijas sertifikāts, ja valsts to prasa",
   "travelItemBank": "Paziņojiet bankai, ka ceļojat",
   "travelItemEmergency": "Ārkārtas kontakti pierakstīti",
-  "travelItemChargers": "Lādētāji un kontaktdakšas adapteris",
   "travelShareSummary": "Kopīgot PDF",
   "travelAddToCalendar": "Pievienot kalendāram",
   "travelDeleteTrip": "Dzēst ceļojumu",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Atbloķēt šo ierakstu",
   "recordLockNoDeviceLock": "Vispirms iestatiet ekrāna bloķēšanu tālrunī.",
   "repeatLabel": "Atkārtošana",
-  "repeatHelper": "Abonementiem. Kad datums ir pagājis, Vaultara pati to pārceļ uz priekšu.",
   "repeatNever": "Neatkārtojas",
   "repeatEveryMonths": "{months, plural, zero{Ik pēc {months} mēnešiem} one{Ik pēc {months} mēneša} other{Ik pēc {months} mēnešiem}}",
   "repeatEveryMonth": "Katru mēnesi",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, zero{{weeks} nedēļas} one{{weeks} nedēļa} other{{weeks} nedēļas}}",
   "leadMonths": "{months, plural, zero{{months} mēneši} one{{months} mēnesis} other{{months} mēneši}}",
   "walletTileTitle": "Manā makā",
-  "walletTileSubtitle": "Ja pazaudējat maku, Vaultara parāda, kas jāaizstāj",
   "startRenewingBy": "Sāciet atjaunošanu līdz {date}",
   "startRenewingNow": "Laiks sākt atjaunošanu",
   "lostWalletTitle": "Pazaudēts vai nozagts",
   "lostWalletSubtitle": "Skatiet, kas tajā bija un kas jāaizstāj",
-  "lostWalletFirstSteps": "Dariet to vispirms",
-  "lostWalletStepCards": "Zvaniet savai bankai, lai bloķētu visas maka bankas kartes.",
-  "lostWalletStepReport": "Ziņojiet par zaudējumu policijas iecirknī un saglabājiet lietas numuru. Daudzas iestādes to prasa, aizstājot dokumentu.",
-  "lostWalletStepReplace": "Izejiet cauri sarakstam zemāk un atzīmējiet katru vienumu, kad esat pieteikuši jaunu.",
   "lostWalletEmptyTitle": "Vēl nekas nav atzīmēts",
-  "lostWalletEmptyBody": "Atveriet ierakstu, pieskarieties Vairāk informācijas un ieslēdziet Manā makā. Dariet to ar savu personas apliecinošo dokumentu, vadītāja apliecību un kartēm, ko nēsājat, lai šis saraksts ir gatavs, ja kādreiz tas būs vajadzīgs.",
-  "lostWalletProgress": "Aizstāti {done} no {total}",
-  "lostWalletStartOver": "Sākt no sākuma",
   "lostWalletHowToReplace": "Kā to aizstāt",
   "lifeEventsTitle": "Dzīves notikumi",
   "lifeEventsSubtitle": "Pārvākšanās, jauns vārds, mazulis vai jauns auto? Saņemiet plānu, ko atjaunināt",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Atdodiet, atceliet vai pārceliet šos, kad mainās jūsu darbs.",
   "lifeEventCountry": "Es pārceļos uz citu valsti",
   "lifeEventCountryBody": "Pārbaudiet katru no tiem pirms aizbraukšanas un vēlreiz pēc ierašanās.",
-  "lifeEventNone": "Šis neietekmē nevienu jūsu saglabāto ierakstu.",
   "lifeEventCount": "{count, plural, zero{{count} jūsu ieraksti} one{{count} jūsu ieraksts} other{{count} jūsu ieraksti}}",
   "proofPackTitle": "Dokumentu komplekts",
   "proofPackSubtitle": "Ievietojiet izvēlētos ierakstus un to foto vienā PDF",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Labi padarīts",
   "smartInsightRenewedBody": "Nesen atjaunojāt {name}, un pašlaik nekas neprasa jūsu uzmanību. Nākamais ir {next} {date}.",
   "smartInsightRenewedNoNextBody": "Nesen atjaunojāt {name}, un pašlaik nekas neprasa jūsu uzmanību.",
-  "smartInsightMoreHeading": "Vēl ko pārbaudīt",
   "smartInsightMoreCount": "{count, plural, =1{Vēl 1 parādīsies, kad tiksiet galā ar šiem} other{Vēl {count} parādīsies, kad tiksiet galā ar šiem}}",
   "planTabIndividual": "Individuālais",
   "planTabBusiness": "Uzņēmumiem",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Pāriet uz mēneša plānu",
   "planTrialDays": "{count, plural, zero{{count} dienas} one{{count} diena} other{{count} dienas}}",
   "planTrialMonths": "{count, plural, zero{{count} mēneši} one{{count} mēnesis} other{{count} mēneši}}",
-  "planTrialCta": "Izmēģināt bez maksas {length}",
-  "planTrialThen": "Bez maksas {length}, pēc tam {price}{period}. Atcelt var jebkurā laikā.",
-  "planTrialNoCharge": "Šobrīd maksājums nav jāveic. Pirms bezmaksas izmēģinājuma beigām jūs atgādināsim.",
   "planBilledLine": "{price}{period}. Atcelt var jebkurā laikā.",
-  "businessBenefitFamily": "Viss, kas ir ģimenes plānā",
   "businessBenefitStaffVehicles": "Darbinieku un transportlīdzekļu ieraksti vienuviet",
   "businessBenefitBulk": "Pieprasi atjauninājumus no darbiniekiem uzreiz un uzzini, kad dokumenta termiņš beidzas",
   "businessBenefitRoles": "Nosaki obligātos dokumentus katram amatam un redzi, kas kuram trūkst",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Pase derīga 3 mēnešus pēc atgriešanās",
   "travelRuleThreeMonthsSchengen": "Pase derīga 3 mēnešus pēc izbraukšanas no Šengenas zonas",
   "travelRuleWholeTrip": "Pase derīga visam ceļojumam",
-  "travelRuleAuto": "Automātiski, pēc galamērķa",
   "travelRuleReasonNoDestination": "Galamērķis nav izvēlēts, tāpēc Vaultara izmanto 6 mēnešus, ko pieņem lielākā daļa valstu.",
   "travelRuleReasonFrom": "Pamatojoties uz: {places}.",
   "travelRuleReasonChosen": "Šo noteikumu jūs izvēlējāties šim ceļojumam.",
   "travelRuleEmbassy": "Pirms ceļojuma pārbaudiet vēstniecības noteikumus.",
-  "travelRuleChange": "Mainīt noteikumu",
   "travelItemLicence": "Vadītāja apliecība sapakota",
   "travelItemRoute": "Iebraukšanas noteikumi pārbaudīti katrai jūsu maršruta valstij",
   "travelItemGroupCopies": "Visu pases kopijas vienā kopīgā vietā",
-  "travelItemLongTrip": "Rēķini, pasts un augi sakārtoti, kamēr esat prom",
   "tutorialsTravelTitle": "Ceļojuma pārbaude",
   "tutorialsTravelSubtitle": "Pārbaudiet dokumentus pirms ceļojuma",
   "tutorialsSmartToolsTitle": "Viedo rīku izmantošana",
   "tutorialsSmartToolsSubtitle": "Pazaudēts vai nozagts, dzīves notikumi, dokumentu komplekti un kopīgotās saites",
   "tutorialsFamilyTitle": "Ģimene un cilvēki",
   "tutorialsFamilySubtitle": "Pievienojiet cilvēkus un izvēlieties, kam ieraksts pieder",
-  "tutorialsPlansTitle": "Plāna izvēle",
-  "tutorialsPlansSubtitle": "Salīdziniet plānus un norēķinu iespējas",
   "tutorialsCompletedLabel": "Pabeigts",
-  "tutorialAddRecordMoreDetails": "Vairāk informācijas satur papildu iespējas: piezīmes, atkārtošanu, atjaunošanas laiku, kam ieraksts pieder, bloķēšanu, maku un foto. Atveriet to tikai tad, kad tas nepieciešams.",
-  "tutorialAddRecordProtect": "Bloķējiet ierakstu, lai pirms tā parādīšanas tiktu prasīts pirksta nospiedums vai ekrāna bloķēšana. Atzīmējiet kartes kā Manā makā un pievienojiet dokumenta foto.",
   "tutorialTravelReadiness": "Ceļojuma gatavība pārbauda Vaultara saglabātās pases un vadītāja apliecības jums un cilvēkiem, par kuriem rūpējaties.",
   "tutorialTravelLocked": "Ar Premium varat plānot ceļojumus un redzēt, kuri dokumenti katram ceļotājam jāatjauno pirms došanās ceļā.",
   "tutorialTravelTripCard": "Katrs ceļojums rāda, kad izbraucat un kas jānokārto pirms došanās ceļā. Varat pieskarties ceļojumam, lai to atvērtu.",
   "tutorialTravelPlanTrip": "Varat pieskarties Plānot ceļojumu, lai pievienotu, kurp dodaties, kad un kas ceļo.",
   "tutorialTravelTripDocuments": "Ceļojuma iekšienē Vaultara pārbauda katra ceļotāja ierakstus pret ceļojuma datumiem un parāda, kas jāatjauno.",
   "tutorialTravelTripChecklist": "Veidojiet ceļojuma kontrolsarakstu un atzīmējiet punktus, gatavojoties ceļam.",
-  "tutorialSmartLostWallet": "Pazaudējāt maku? Skatiet visus ierakstus, ko atzīmējāt kā Manā makā, lai zinātu, kas jāatceļ un jāaizstāj.",
-  "tutorialSmartLifeEvents": "Pārceļaties, mainat vārdu vai pērkat automašīnu? Dzīves notikumi parāda, kuri ieraksti jāatjaunina.",
   "tutorialSmartProofPack": "Dokumentu komplekts ievieto jūsu izvēlētos ierakstus ar to foto vienā PDF, ko varat kopīgot.",
   "tutorialSmartSharedLinks": "Kopīgotās saites parāda visas saites, ko esat kopīgojis. Apturiet saiti jebkurā laikā, un tā vairs neatvērsies.",
   "tutorialFamilyMe": "Šis esat jūs. Jebkurš ieraksts, kas nepieder citam, paliek pie jums.",
   "tutorialFamilyAddPerson": "Varat pieskarties Pievienot personu, lai pievienotu kādu, par ko rūpējaties, piemēram, partneri, bērnu vai vecāku.",
   "tutorialFamilyAddPersonLocked": "Ar ģimenes vai uzņēmumu plānu varat pievienot cilvēkus, par kuriem rūpējaties, un glabāt arī viņu ierakstus šeit.",
   "tutorialFamilyRecordPerson": "Pievienojot vai rediģējot ierakstu, atveriet Vairāk informācijas un izvēlieties, kam ieraksts pieder. Tad viņa vārds parādās ierakstā un tā atgādinājumos.",
-  "tutorialPlansTabs": "Pārslēdzieties starp individuālo, ģimenes un uzņēmumu plānu, lai redzētu, ko iekļauj katrs plāns.",
-  "tutorialPlansBilling": "Izvēlieties maksāt ik mēnesi vai ik gadu. Maksājot ik gadu, parasti izmaksā mazāk.",
   "calendarLinkTitle": "Kalendāra saite",
   "calendarLinkTileSubtitle": "Uzturiet derīguma termiņus savā kalendārā aktuālus",
   "calendarLinkIntro": "Pierakstieties vienreiz Google Calendar, Apple Calendar vai Outlook, un jūsu derīguma termiņi paši paliks aktuāli.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Tajā ir norādīts, kas beidzas šomēnes un nākamajā mēnesī, kas jau ir beidzies, un atjaunošanas izmaksas nākamajiem 3 mēnešiem. Piezīmes nekad netiek iekļautas.",
   "monthlySummarySendSample": "Nosūtīt man paraugu tagad",
   "monthlySummarySampleTo": "Mēs to nosūtām uz {email}",
-  "monthlySummarySending": "Jūsu paraugs tiek sūtīts",
   "monthlySummarySampleSent": "Paraugs nosūtīts uz {email}",
   "monthlySummarySampleLimit": "Dienā var nosūtīt 3 paraugus. Lūdzu, mēģiniet vēlreiz rīt.",
   "monthlySummarySampleError": "Neizdevās nosūtīt paraugu. Lūdzu, mēģiniet vēlreiz.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Kopīgots ar jūsu mājsaimniecību",
   "householdMoveFailed": "Neizdevās mainīt, kas var redzēt šo ierakstu. Mēģiniet vēlreiz.",
   "householdUnsharedToCreator": "Šis ieraksts atgriezās personai, kas to pievienoja.",
-  "householdPlanBanner": "Jums ir Premium ar jūsu mājsaimniecību. Jums nevajag savu abonementu.",
-  "householdPlanIncluded": "Iekļauts jūsu mājsaimniecībā",
-  "householdPremiumTitle": "Premium ar jūsu mājsaimniecību",
-  "householdPremiumSubtitle": "Jūsu mājsaimniecības plāns jūs sedz. Ja izstāsieties no mājsaimniecības, Premium beigsies.",
   "householdProfileTileSubtitle": "Jūsu mājsaimniecība un cilvēki, par kuriem rūpējaties",
   "profilePhotoTitle": "Profila foto",
   "profilePhotoChange": "Mainīt profila foto",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Iekļauts jūsu mājsaimniecības plānā Uzņēmumiem",
   "assistantTitle": "Jautāt Ivy",
   "assistantTileSubtitle": "Jautājiet par ierakstiem, ceļojumiem un iestatījumiem vienkāršiem vārdiem",
-  "assistantIntro": "Jautājiet man par saviem ierakstiem un atjaunošanu. Varu arī sagatavot jaunus ierakstus, lai jūs tos pārbaudītu.",
   "assistantHint": "Jautājiet par ierakstiem, ceļojumiem vai lietotni",
   "assistantSuggestionMonth": "Kam šomēnes beidzas termiņš?",
   "assistantSuggestionPassport": "Kad beidzas manas pases termiņš?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Neizdevās atrast atbildi. Pamēģiniet jautāt citādi.",
   "assistantDraftReady": "Lūk, informācija. Pieskarieties Apstiprināt, lai to saglabātu.",
   "assistantNewChat": "Jauna saruna",
-  "assistantPrivacyNote": "Atbildēs tiek izmantots mākslīgais intelekts. Mūsu MI pakalpojumu sniedzējam tiek nosūtīts jūsu jautājums un tikai tās ieraksta detaļas, kas vajadzīgas atbildei. Bloķēto ierakstu piezīmes netiek sūtītas nekad. Nekas netiek saglabāts, kamēr jūs to neapstiprināsiet.",
   "assistantActionAddTitle": "Jauns ieraksts",
-  "assistantActionUpdateTitle": "Jauns derīguma termiņš",
   "assistantActionDismiss": "Noraidīt",
   "assistantActionNoDate": "Derīguma termiņa vēl nav",
-  "assistantActionExpires": "Derīgs līdz {date}",
-  "assistantActionChange": "No {from} uz {to}",
-  "assistantActionFor": "Personai: {person}",
   "assistantActionOpened": "Atvērts, lai jūs to pārbaudītu",
   "assistantActionOpenAgain": "Atvērt vēlreiz",
   "assistantLockedRecord": "Bloķēts ieraksts",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Piemēram, thabo@example.com",
   "staffEmailRemindersTitle": "Sūtīt šai personai atgādinājumus pa e-pastu",
   "staffEmailRemindersSubtitle": "30, 14, 7 un 1 dienu iepriekš, kā arī pašā dienā",
-  "staffEmailConsent": "Pievienojiet tikai tos cilvēkus, kuri piekrita saņemt e-pastus no jūsu uzņēmuma.",
   "staffEmailOnBadge": "E-pasta atgādinājumi ieslēgti",
   "complianceReportTitle": "Ikmēneša atbilstības pārskats pa e-pastu",
   "complianceReportSubtitle": "Katra mēneša 1. datumā: kam viss kārtībā, kam drīz beigsies termiņš, un izklājlapas fails",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Šodien nosūtījāt daudz pieprasījumu. Mēģiniet vēlreiz rīt.",
   "requestUpdateNoEmail": "Vispirms ekrānā Ģimene pievienojiet šai personai e-pasta adresi.",
   "dailyDigestSwitchTitle": "Dienas kopsavilkums",
-  "dailyDigestSwitchSubtitle": "Saņemiet vienu paziņojumu atgādinājuma laikā ar visu, kam termiņš iestājas tajā dienā.",
   "dailyDigestTurnedOn": "Jūsu atgādinājumi tagad tiek sūtīti kā viens dienas kopsavilkums.",
   "dailyDigestTurnedOff": "Atsevišķi atgādinājumi katram ierakstam atkal ir ieslēgti.",
   "dailyDigestTitle": "{count, plural, zero{{count} ierakstiem nepieciešama jūsu uzmanība} one{{count} ierakstam nepieciešama jūsu uzmanība} other{{count} ierakstiem nepieciešama jūsu uzmanība}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Pievienojiet savu pasi",
   "visaNeedsYourCountry": "Pievienojiet savu pasi, lai pārbaudītu vīzas.",
   "visaNeedsCountry": "Pievienojiet personas {name} pasi, lai pārbaudītu vīzas.",
-  "visaAutoNote": "Iestatīts pēc jūsu pasu vīzu noteikumiem. Pieskarieties, lai mainītu.",
   "visaReminderTitle": "Laiks pieteikties vīzām",
   "visaReminderBody": "Šodien ir ieteicamā diena, kad pieteikties vīzai jūsu ceļojumam {trip}. Precīzus noteikumus noskaidrojiet vēstniecībā.",
   "visaApplyOfficial": "Pieteikties oficiālajā vietnē",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Pašreizējā parole",
   "secNewPassword": "Jaunā parole",
   "secConfirmPassword": "Apstipriniet jauno paroli",
-  "secPasswordsDoNotMatch": "Paroles nesakrīt.",
-  "secPasswordSameAsCurrent": "Izvēlieties paroli, kas atšķiras no pašreizējās.",
-  "secPasswordLeaked": "Šī parole ir atrasta zināmā datu noplūdē. Izvēlieties citu.",
   "secPasswordChanged": "Jūsu parole ir nomainīta.",
   "secStrengthHint": "Izmantojiet 12 vai vairāk rakstzīmes, apvienojot burtus, ciparus un simbolus.",
   "secStrengthLabel": "Paroles stiprums: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Saruna izdzēsta",
   "assistantHistoryEmpty": "Saglabātu sarunu vēl nav. Šeit būs redzamas jūsu sarunas ar Jautāt Ivy.",
   "assistantHistoryLoadError": "Mēs nevarējām ielādēt jūsu sarunas. Pārbaudiet savienojumu un mēģiniet vēlreiz.",
-  "assistantHistoryNote": "Sarunas tiek saglabātas jūsu kontā, lai jūs pie tām varētu atgriezties. Pēc 90 dienām tās tiek automātiski izdzēstas.",
   "assistantHistoryTitle": "Sarunu vēsture",
   "assistantIntroAll": "Jautājiet man par saviem ierakstiem, ceļojumiem un to, kā darbojas Vaultara. Es varu arī sagatavot jaunus ierakstus un izmaiņas, ko jūs pārbaudīsiet un apstiprināsiet.",
   "assistantOpen": "Atvērt",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Atmest",
   "offlineBanner": "Bezsaistē. Izmaiņas tiks sinhronizētas, kad atkal izveidosiet savienojumu.",
   "reminderHelpTitle": "Atgādinājumi nesasniedz?",
-  "reminderHelpSubtitle": "Labojiet akumulatora iestatījumus, kas bloķē atgādinājumus",
   "reminderHelpBody": "Daži tālruņi aptur lietotnes fonā, lai taupītu akumulatoru, un tas var aizkavēt vai bloķēt atgādinājumus. Atļaujiet lietotnei Vaultara darboties bez akumulatora ierobežojumiem un pārliecinieties, ka paziņojumi ir ieslēgti lietotnes iestatījumos.",
   "reminderHelpOpenBattery": "Atvērt akumulatora iestatījumus",
   "reminderHelpOpenApp": "Atvērt lietotnes iestatījumus",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Lai zinātu, ko bloķēt un aizstāt, ja tas pazūd",
   "keptInWallet": "Maks",
   "keptInBag": "Soma",
-  "keptInPhoneCase": "Telefona vāciņš",
   "keptInTravelPouch": "Ceļojuma somiņa",
   "keptInCar": "Auto",
   "keptInHome": "Mājās",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Maksas plāni",
   "tutorialsInYourPlan": "Tavā plānā",
-  "tutorialIncludedIn": "Iekļauts plānā {plan}",
-  "tutorialsPaidNote": "To var apskatīt ar jebkuru plānu. Pašai funkcijai vajadzīgs maksas plāns.",
   "tutorialsBack": "Atpakaļ",
-  "tutorialsTryIt": "Izmēģināt",
   "tutorialHintText": "Esat šeit jauns? Apskatiet īso ekskursiju",
   "tutorialHintPlay": "Parādīt",
   "tourChapter": "{number}. nodaļa no {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Bloķējiet visu lietotni",
   "tourPhotos4Body": "Drošības iestatījumos ieslēdziet lietotnes bloķēšanu un paslēpiet saturu, pārslēdzot lietotnes.",
   "tourShare1Title": "Kopīgo vienu ierakstu",
-  "tourShare1Body": "Atveriet ierakstu un kopīgojiet saiti, kas rāda tikai šo ierakstu un neko citu.",
   "tourShare1BodyMenu": "Jebkurā ierakstā pieskarieties ⋮ un izvēlieties {action}. Saite rāda tikai šo ierakstu, neko citu.",
   "tourShare2Title": "Dokumentu komplekts",
   "tourShare2Body": "Salieciet izvēlētos ierakstus ar fotoattēliem vienā PDF izīrētājam, bankai vai iestādei.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Veterinārārsta tālrunis",
   "petDocuments": "Dokumenti",
   "petStillToAdd": "Vēl jāpievieno",
-  "petsNeedsAttention": "Nepieciešama uzmanība",
   "petsComingUp": "Gaidāmie",
   "petBadgeVaccines": "Vakcīnas",
   "petBadgeChip": "Čips",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Mājdzīvnieku dokumenti, mikročips un ceļošanas noteikumi",
   "tourPetsListBody": "Katram mājdzīvniekam ir savs profils ar mikročipu, veterinārārstu un dokumentiem vienuviet. Mājdzīvnieki netiek skaitīti pie jūsu dalībniekiem.",
   "tourPetsDocsBody": "Vakcīnas, licence un apdrošināšana pieder mājdzīvniekam, tāpēc atgādinājumi pasaka, kam tie pieder. Nozīmītes rāda, kas saglabāts.",
-  "tourPetsTravelBody": "Izvēlieties valsti, lai redzētu, kas mājdzīvniekam vajadzīgs, lai tur ceļotu, un cik ilgi tas aizņem.",
   "petTypeLabel": "Mājdzīvnieka suga",
   "petTypeHint": "Sāciet rakstīt, piemēram, Trusis vai Papagailis",
   "petTypeFerret": "Sesks",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Veterinārās pārbaudes",
   "subcategoryPetTreatments": "Ārstēšana pret blusām, ērcēm un tārpiem",
   "tourBusinessHistoryBody": "Skatiet, kas pievienoja, mainīja vai izdzēsa kopīgotos ierakstus, un eksportējiet to PDF formātā auditam.",
-  "tourPetsTravelPlanBody": "Pārbaudiet, kas mājdzīvniekam vajadzīgs jebkurai valstij, un izvēlieties ceļojuma datumu atpakaļskaitīšanai, ko varat pievienot atgādinājumiem.",
   "tripEntryTitle": "Ieceļošanas informācija",
   "petNameHint": "Ievadiet mājdzīvnieka vārdu",
   "petTypeFieldHint": "Ievadiet mājdzīvnieka sugu",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Nākamais termiņš",
   "calendarViewMonth": "Mēnesis",
   "calendarViewList": "Saraksts",
-  "calendarLegendExpiry": "Beidzas",
   "calendarLegendReminder": "Atgādinājums",
   "calendarMonthSummary": "{count, plural, =1{{month}: beidzas {count}} other{{month}: beidzas {count}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Atgādinājumi, pirms jūsu ierakstu termiņš beidzas",
   "notifTestTitle": "Testa paziņojums",
   "notifTestBody": "Tā pienāk Vaultara atgādinājumi.",
-  "notifTestAction": "Sūtīt testa paziņojumu",
-  "notifTestSubtitle": "Pārbaudiet, vai atgādinājumi pienāk šajā tālrunī",
-  "notifTestSent": "Tests nosūtīts. Tam vajadzētu pienākt pēc dažām sekundēm.",
   "notifAfterExpiryTitle": "Pēc termiņa beigām",
   "notifAfterExpirySubtitle": "Atgādinājumi 3 un 14 dienas pēc ieraksta termiņa beigām, ja tas nav atjaunots",
-  "notifWeeklyTitle": "Pirmdienas kopsavilkums",
-  "notifWeeklySubtitle": "Ziņa pirmdienas rītā, ja tajā nedēļā kaut kam beidzas termiņš",
   "notifPushSection": "Mājsaimniecība",
   "notifHouseholdTitle": "Kopīgotie ieraksti",
   "notifHouseholdSubtitle": "Kad kopīgots ieraksts tiek pievienots, saņem jaunu derīguma termiņu vai tiek dzēsts, vai drīz beidzas un neviens to nav atjaunojis",
-  "notifUpdatesTitle": "Jūsu pieprasītie atjauninājumi",
-  "notifUpdatesSubtitle": "Kad kāds nosūta ieraksta jaunos datus",
   "notifSecurityNote": "Brīdinājumi par jauniem pieteikumiem jūsu kontā tiek sūtīti vienmēr.",
   "notifSecurityNoteBusiness": "Brīdinājumi par jaunām pierakstīšanās reizēm un jūsu pieprasītajiem atjauninājumiem tiek sūtīti vienmēr.",
   "batteryWarningText": "Akumulatora taupīšana ierobežo Vaultara, tāpēc atgādinājumi var nepienākt.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Ieslēdziet Bloķēšanas ekrānu, Paziņojumu centru un Reklāmkarogus.",
   "notifIosHelpStep3": "Ja izmantojat fokusu, pievienojiet Vaultara atļautajām lietotnēm.",
   "notifIosHelpStep4": "Atveriet Vaultara ik pēc dažām nedēļām. iPhone glabā tikai ierobežotu skaitu nākamo atgādinājumu, un lietotnes atvēršana ieplāno nākamos.",
-  "homeNextUpEmpty": "Drīzumā nekam nebeidzas termiņš. Viss kārtībā.",
   "homeDueSoonChip": "{count, plural, zero{{count} jāatjauno 30 dienu laikā} one{{count} jāatjauno 30 dienu laikā} other{{count} jāatjauno 30 dienu laikā}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Vēlāk",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Beidzas nākamo {days} dienu laikā: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} vēl}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Viss kārtībā līdz {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Skatīt visu",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Pieteikšanās",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Valsts",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Uz redzēšanos.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sakiet jā, lai apstiprinātu, vai nē, lai izlaistu.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Gatavs.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Valsts, kas to izdeva. Tiek izmantota pareiziem atjaunošanas soļiem.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(neobligāti)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Pakalpojumu sniedzējs",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Neizdevās apstiprināt, ka šis e-pasts ir no jums, tāpēc tas netika lasīts.",
   "familyIntroNoPhone": "Sekojiet to cilvēku ierakstiem, par kuriem rūpējaties. Viņu atgādinājumos redzams vārds, lai zinātu, kura ieraksts tas ir. Viņiem nav vajadzīgs savs tālrunis vai konts.",
   "householdCreateIntroOwnPhone": "Ģimenes locekļiem ar savu tālruni. {count, plural, zero{Uzaiciniet līdz {count} citiem Vaultara kontiem savā mājsaimniecībā.} one{Uzaiciniet {count} citu Vaultara kontu savā mājsaimniecībā.} other{Uzaiciniet līdz {count} citiem Vaultara kontiem savā mājsaimniecībā.}} Katrs saņem Premium ar jūsu plānu un saglabā savus ierakstus privātus. Jūs izvēlaties, kurus ierakstus var redzēt visi.",
-  "profileVersion": "Versija {version}",
   "assistantDoneAdded": "Pievienots",
   "assistantDoneUpdated": "Atjaunināts",
   "assistantDoneRenewed": "Atjaunots",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Atsauktās izmaiņas: {count}",
   "csvImportDoneRenewed": "Atjaunotie ieraksti: {count}",
   "csvImportErrorOtherFile": "Šāda veida failu nevar nolasīt. Izmantojiet CSV, Excel, OpenDocument vai Word failu, fotoattēlu vai PDF.",
-  "csvImportUndoLast": "Atsaukt pēdējo importu"
+  "csvImportUndoLast": "Atsaukt pēdējo importu",
+  "csvImportFieldIssued": "Izdošanas datums",
+  "csvImportFieldFile": "Fails",
+  "csvImportCheckLongAgo": "Gads {year} ir ļoti sen. Pārbaudiet datumu.",
+  "csvImportCheckFarAhead": "Gads {year} ir ļoti tālu nākotnē. Pārbaudiet datumu.",
+  "csvImportCheckBeforeIssue": "Derīgums beidzas, pirms izdots {date}. Pārbaudiet abus datumus.",
+  "csvImportCheckNameTwice": "Tas pats nosaukums tai pašai personai ir arī šeit: {lines}",
+  "csvImportFilterNeedsChecking": "Jāpārbauda",
+  "csvImportNeedsCheckingCount": "Jāpārbauda: {count}",
+  "csvImportApproveHint": "Noņemiet atzīmi izmaiņām, kuras nevēlaties. Tikai atzīmētās atjauno savu ierakstu.",
+  "csvImportChangeExpiry": "Derīgums {before} kļūst par {after}",
+  "csvImportChangeExpiryCost": "Derīgums {before} kļūst par {after}, izmaksas {cost}",
+  "csvImportReasonNotApproved": "Nav atzīmēts, tāpēc šis ieraksts paliek, kāds ir.",
+  "csvImportExportAction": "Eksportēt manus ierakstus šādā izkārtojumā",
+  "csvImportExportHint": "Rediģējiet tabulu programmā Excel un importējiet to vēlreiz. Ja izvēlēts “Atjaunot veco”, rindas ar to pašu nosaukumu un personu atjauno savus ierakstus.",
+  "csvImportExportEmpty": "Jums vēl nav ierakstu, ko eksportēt.",
+  "csvImportExportFailed": "Tabulu neizdevās izveidot. Mēģiniet vēlreiz.",
+  "csvImportPickScans": "Izvēlieties skenējumus",
+  "csvImportScansHint": "Kolonna Fails norāda skenējumus, piemēram, passport.jpg. Izvēlieties šos failus, un katrs tiks pievienots savam ierakstam.",
+  "csvImportScansPicked": "Izvēlētie skenējumi: {count}",
+  "csvImportNoteWillAttach": "Pievienos {file}.",
+  "csvImportNoteFileMissing": "Skenējums {file} nav izvēlēts.",
+  "csvImportDoneScans": "Pievienotie skenējumi: {count}"
 }

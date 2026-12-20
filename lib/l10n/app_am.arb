@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "የምድብ ስም በጣም አጭር ነው",
   "categoryErrorTooLong": "የምድብ ስም በጣም ረጅም ነው",
   "categoryErrorSymbols": "የምድብ ስም ምልክቶችን ብቻ መያዝ አይችልም",
-  "categoryErrorNumbers": "የምድብ ስም ቁጥሮችን መያዝ አይችልም",
   "upgradeRequired": "ማሻሻል ያስፈልጋል",
   "viewPremiumBenefits": "የፕሪሚየም ጥቅሞችን ይመልከቱ",
   "createCategory": "ፍጠር",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "የቡድን ስም በጣም አጭር ነው",
   "groupErrorTooLong": "የቡድን ስም በጣም ረጅም ነው",
   "groupErrorSymbols": "የቡድን ስም ምልክቶችን መያዝ አይችልም",
-  "groupErrorNumbers": "የቡድን ስም ቁጥሮችን መያዝ አይችልም",
   "createGroup": "ፍጠር",
   "firstNameLabel": "ስም",
   "firstNameHint": "ስም ያስገቡ",
@@ -55,7 +53,6 @@
   "errorLastName": "የአባት ስም ያስፈልጋል",
   "errorEmailInvalid": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
   "errorEmailInUse": "ይህ የኢሜይል አድራሻ አስቀድሞ\nከVaultara መለያ ጋር ተገናኝቷል",
-  "errorPasswordLength": "የይለፍ ቃል ቢያንስ ስምንት ቁምፊዎች ርዝመት ሊኖረው ይገባል",
   "errorGeneric": "ምዝገባ አልተሳካም። እባክዎ እንደገና ይሞክሩ",
   "createAccount": "መለያ ፍጠር",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "ግባ",
   "emailRequired": "የኢሜይል አድራሻዎ ያስፈልጋል",
   "passwordRequired": "የይለፍ ቃልዎ ያስፈልጋል",
-  "emailNotFound": "የተሳሳተ ኢሜይል። በዚህ ኢሜይል\nየVaultara መለያ የለም",
   "incorrectPassword": "የተሳሳተ የይለፍ ቃል",
   "emailLabel": "የኢሜይል አድራሻ",
   "emailHint": "ኢሜይልዎን ያስገቡ",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "የኪራይ ውሎች",
   "subcategoryAccessCardsAndTags": "የመግቢያ ካርዶች እና ታጎች",
   "searchCategories": "ምድቦችን ፈልግ",
-  "filterPreset": "አስቀድሞ የተዘጋጀ",
-  "filterCustom": "ብጁ",
   "addCategoryTitle": "ምድብ አክል",
   "noCategoriesFound": "ምንም ምድቦች አልተገኙም",
   "searchGroups": "ቡድኖችን ፈልግ",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "የማረጋገጫ ኢሜይል ላክ",
   "deleteAccountWarning": "ይህ እርምጃ መለያዎን እና ሁሉንም የተከማቸ ውሂብ በቋሚነት ይሰርዛል.\nይህ ሊቀለበስ አይችልም.",
   "deleteAccountConfirm": "መለያ በቋሚነት ሰርዝ",
-  "supportTitle": "ድጋፍ",
-  "supportSubtitle": "እርዳታ ከፈለጉ ወይም ጥያቄዎች ካሉዎት ያግኙን.",
   "supportEmailSubject": "የVaultara ድጋፍ ጥያቄ",
   "supportEmailError": "የኢሜይል መተግበሪያ መክፈት አልተቻለም.",
   "passwordResetEmailFailed": "የይለፍ ቃል ዳግም ማስጀመሪያ ኢሜይል መላክ አልተቻለም.",
-  "loggedInPasswordResetBody": "የይለፍ ቃል ዳግም ማስጀመሪያ አገናኝ ወደሚከተለው እንልካለን፦\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "የመለያ አስተዳደር",
   "changeEmailTitle": "የኢሜይል አድራሻ ቀይር",
   "changeEmailSubtitle": "ከመለያዎ ጋር የተገናኘውን ኢሜይል ያዘምኑ.",
   "changePasswordTitle": "የይለፍ ቃል ቀይር",
-  "changePasswordSubtitle": "የይለፍ ቃልዎን በደህንነት ለመቀየር አገናኝ በኢሜይል እንልክልዎታለን.",
   "deleteAccountTitle": "መለያ ሰርዝ",
   "deleteAccountSubtitle": "የVaultara መለያዎን በቋሚነት ያስወግዱ.",
   "biometricAuthReason": "የVaultara መለያዎን ለመድረስ ማንነትዎን ያረጋግጡ.",
-  "verifyEmailTitle": "ኢሜይልዎን ያረጋግጡ",
   "verifyEmailSending": "በመላክ ላይ...",
   "navHome": "መነሻ",
   "navCategories": "ምድቦች",
@@ -353,19 +334,15 @@
   "globalSearchHint": "የመዝገብ ስም፣ ምድብ ወይም ቡድን ይተይቡ",
   "globalSearchNoMatches": "ከፍለጋዎ ጋር የሚዛመዱ መዝገቦች የሉም.",
   "snackNoRecordsToSearch": "ለፍለጋ የሚሆኑ መዝገቦች የሉም. ጥቂት መዝገቦችን ያክሉ እና Vaultara በራስ-ሰር ይመዘግባቸዋል.",
-  "recoveryCentreTitle": "የመልሶ ማግኛ ማዕከል",
   "recoveryCentreSubtitle": "የተወገዱ መዝገቦችን ወደነበሩበት ይመልሱ ወይም በቋሚነት ይሰርዙ.",
   "plan_premium": "ፕሪሚየም",
   "plan_free": "ነጻ",
-  "profile_app_settings_title": "የመተግበሪያ ቅንብሮች",
   "profileAppLockTitle": "የመተግበሪያ መቆለፊያ",
   "profile_biometric_on": "የባዮሜትሪክ ቁልፍ ለዚህ መሣሪያ በርቷል.",
   "profile_biometric_off": "የባዮሜትሪክ ቁልፍ ጠፍቷል.",
   "profile_biometric_enable_reason": "የባዮሜትሪክ ቁልፍን ለማንቃት ማንነትዎን ያረጋግጡ.",
-  "profile_biometric_disable_reason": "የባዮሜትሪክ ቁልፍን ለማጥፋት ማንነትዎን ያረጋግጡ.",
   "profile_account_management_title": "የመለያ አስተዳደር",
   "profile_account_management_subtitle": "ኢሜይል፣ የይለፍ ቃል ይቀይሩ ወይም መለያዎን ይሰርዙ.",
-  "profile_premium_active_title": "ፕሪሚየም ንቁ ነው",
   "profileFamilyActiveTitle": "የቤተሰብ ዕቅድ ንቁ ነው",
   "profileBusinessActiveTitle": "የንግድ ዕቅድ ንቁ ነው",
   "profileIndividualActiveTitle": "የግለሰብ ዕቅድ ንቁ ነው",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "በግለሰብ ያለው ሁሉ፣ በቤተሰብዎ ውስጥ ላሉ ሁሉ።",
   "profileBusinessActiveSubtitle": "በግለሰብ ያለው ሁሉ፣ ለቡድንዎ፣ ከሠራተኛ መዝገቦች እና ከደንበኛ አገናኞች ጋር።",
   "profile_premium_upgrade_title": "ወደ ፕሪሚየም ያሻሽሉ",
-  "profile_premium_active_subtitle": "የላቁ አስታዋሾች ተከፍተዋል.",
   "profile_premium_upgrade_subtitle": "Ivyን ይጠይቁ፣ የጉዞ ዕቅዶች፣ ያልተገደቡ መዝገቦች እና ፎቶዎች።",
   "profile_manage_cancel_hint": "በGoogle Play በማንኛውም ጊዜ ያስተዳድሩ ወይም ይሰርዙ.",
   "profile_manage_subscription_button": "የደንበኝነት ምዝገባ አስተዳድር",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "በጣም ብዙ ሙከራዎች. እባክዎ ቆይተው እንደገና ይሞክሩ.",
   "authErrorSignInFailed": "መግባት አልተሳካም. እባክዎ እንደገና ይሞክሩ.",
   "ok": "እሺ",
-  "snackPremiumEnabled": "ፕሪሚየም ነቅቷል",
-  "snackPremiumRestored": "ፕሪሚየም ተመልሷል",
   "snackFamilyEnabled": "የቤተሰብ ዕቅድ ነቅቷል",
   "snackBusinessEnabled": "የንግድ ዕቅድ ነቅቷል",
   "snackIndividualEnabled": "የግለሰብ ዕቅድ ነቅቷል",
   "snackFamilyRestored": "የቤተሰብ ዕቅድ ተመልሷል",
   "snackBusinessRestored": "የንግድ ዕቅድ ተመልሷል",
   "snackIndividualRestored": "የግለሰብ ዕቅድ ተመልሷል",
-  "passwordNeedLower": "ትንሽ ፊደል መያዝ አለበት",
-  "passwordNeedUpper": "አቢይ ፊደል መያዝ አለበት",
-  "passwordNeedNumber": "ቁጥር መያዝ አለበት",
-  "passwordNeedSymbol": "ምልክት መያዝ አለበት",
   "confirmIdentityTitle": "ማንነት አረጋግጥ",
   "confirm": "አረጋግጥ",
   "profile_sign_out_title": "ውጣ",
   "profile_sign_out_confirm_title": "ይውጡ?",
   "profile_sign_out_confirm_body": "መለያዎን ለመድረስ እንደገና መግባት ያስፈልግዎታል.",
   "profile_sign_out_action": "ውጣ",
-  "todayInsightsAudioHint": "ድምጽ ይመርጣሉ? የድምጽ ማጉያ አዶውን ይጠቀሙ.",
   "category2Label": "ምድብ",
   "enable2BiometricsBody": "የVaultara መለያዎን ለመጠበቅ የጣት አሻራ ለይቶ ማወቅን ይጠቀሙ.",
   "snackNotificationsDisabled": "ማሳወቂያዎች ተሰናክለዋል. አስታዋሾችን ለመቀበል ያብሯቸው.",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "ሙሉ ጉብኝቱን ይውሰዱ",
   "tutorialsFullTourSubtitle": "Vaultaraን ከመጀመሪያ እስከ መጨረሻ ይጎብኙ",
   "tutorialsFullTourButton": "ሙሉ ጉብኝት አጫውት",
-  "tutorialsIndividualHeader": "የተናጠል አጋዥ ስልጠናዎች",
   "tutorialsAddRecordTitle": "መዝገቦችን ማከል",
   "tutorialsAddRecordSubtitle": "መዝገብን ከሁሉም ዝርዝሮቹ ጋር ያስቀምጡ",
   "tutorialsInsightsSubtitle": "Vaultara መጪ ስጋቶችን እና ቅጦችን እንዴት እንደሚያሳይ ይረዱ",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "አስታዋሽ ለመቀየር ወይም ለመጨመር የራስዎን ቀኖች ይምረጡ የሚለውን መንካት ይችላሉ።",
   "smartInsightExpiresTodayHeading": "ዛሬ ያበቃል",
   "smartInsightSilentRiskHeading": "የእርስዎን ትኩረት ይፈልጋል",
-  "smartInsightClusterHeading": "በተመሳሳይ ምድብ ውስጥ ያሉ ጥቂት መዝገቦች",
   "smartInsightQuietPeriodHeading": "የተረጋጋ ጊዜ ከፊት አለ",
   "smartInsightAllCaughtUpHeading": "ሁሉም ተሸፍኗል",
-  "smartInsightNearlyAllCoveredHeading": "ሁሉም ማለት ይቻላል ተሸፍኗል",
   "smartInsightActionSetReminder": "አስታዋሽ ያዘጋጁ",
   "smartInsightNoRecordsHeading": "የመጀመሪያ መዝገብዎን ያክሉ",
   "smartInsightNoRecordsBody": "መዝገቦችዎን መከታተል ይጀምሩ፣ እና Vaultara እዚህ ላይ ብልጥ የሆኑ ግንዛቤዎችን ያሳያል።",
   "smartInsightExpiresTodaySingleBody": "{name} ዛሬ ያበቃል። አስቀድመው ካደሱት፣ ቀኑን እዚህ ያዘምኑ።",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} ዛሬ ያበቃሉ።} =1{{names} እና ሌላ {extra} መዝገብ ዛሬ ያበቃሉ።} other{{names} እና ሌላ {extra} መዝገቦች ዛሬ ያበቃሉ።}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} ነገ ያበቃል ነገር ግን ምንም አስታዋሽ የለውም። እንዳያመልጥዎት አስታዋሽ ያዘጋጁ።} other{{name} በ {date} ያበቃል ነገር ግን ምንም አስታዋሽ የለውም። እንዳያመልጥዎት አስታዋሽ ያዘጋጁ።}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} በ {dateA} እና {b} በ {dateB} አካባቢ በተመሳሳይ ጊዜ ያበቃሉ። ሁለት መዝገቦች በዚህ መልኩ ሲቀራረቡ አንዱን መርሳት ቀላል ነው።",
   "smartInsightCloseExpiriesBodyThree": "{a}፣ {b} እና {c} ሁሉም በ {lastDate} አካባቢ በተመሳሳይ ጊዜ ያበቃሉ። ጥቂት መዝገቦች በዚህ መልኩ ሲቀራረቡ አንዱን መርሳት ቀላል ነው።",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}፣ {b} እና ሌላ {extra} መዝገብ በ {lastDate} አካባቢ በተመሳሳይ ጊዜ ያበቃሉ። ጥቂት መዝገቦች በዚህ መልኩ ሲቀራረቡ አንዱን መርሳት ቀላል ነው።} other{{a}፣ {b} እና ሌላ {extra} መዝገቦች በ {lastDate} አካባቢ በተመሳሳይ ጊዜ ያበቃሉ። ጥቂት መዝገቦች በዚህ መልኩ ሲቀራረቡ አንዱን መርሳት ቀላል ነው።}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{በሚቀጥለው ቀን ምንም የሚያበቃ ነገር የለም። የሚቀጥለው ማብቂያዎ በ {date} ነው።} other{በሚቀጥሉት {days} ቀናት ውስጥ ምንም የሚያበቃ ነገር የለም። የሚቀጥለው ማብቂያዎ በ {date} ነው።}}",
-  "smartInsightClusterBody": "{count, plural, =1{በምድብ {category} ውስጥ ካሉት መዝገቦችዎ {count} መዝገብ በ {date} ያበቃል። ይህንን በቀላሉ መዘንጋት ይቻላል።} other{በምድብ {category} ውስጥ ካሉት መዝገቦችዎ {count} መዝገቦች በ {date} ያበቃሉ። በዚህ መልኩ ሲደራጁ አንዱን መርሳት ቀላል ነው።}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} የሚመጣ ማብቂያ በአስታዋሽ ተሸፍኗል። ሌላ የእርስዎን ትኩረት የሚፈልግ ነገር የለም።} other{{count} የሚመጡ ማብቂያዎች በአስታዋሽ ተሸፍነዋል። ሌላ የእርስዎን ትኩረት የሚፈልግ ነገር የለም።}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "ሁሉም ነገር የተዘመነ ነው። በአሁኑ ጊዜ የእርስዎን ትኩረት የሚፈልግ ምንም ነገር የለም።",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{በአሁኑ ጊዜ ምንም አስቸኳይ ነገር የለም፣ ነገር ግን {count} የሚመጣ መዝገብ ገና አስታዋሽ አልተዘጋጀለትም።} other{በአሁኑ ጊዜ ምንም አስቸኳይ ነገር የለም፣ ነገር ግን {count} የሚመጡ መዝገቦች ገና አስታዋሽ አልተዘጋጀላቸውም።}}",
   "smartInsightCloseExpiriesHeading": "በተመሳሳይ ጊዜ አካባቢ ያበቃሉ",
   "plansHeadline": "ሙሉውን Vaultara ያግኙ",
-  "plansSubhead": "ያልተገደቡ መዝገቦች፣ የእርስዎ የግል ቡድኖች እና በትክክል የሚፈልጉት ዓይነት አስታዋሾች።",
   "plansSubheadTiers": "{premium}: {individual}፣ {family} ወይም {business}። ያልተገደቡ መዝገቦች፣ የራስዎ ቡድኖች እና እንደፈለጉ የሚያስተካክሏቸው አስታዋሾች።",
   "planFreeName": "ነፃ",
-  "planFreePeriod": "ለዘላለም",
   "planCurrentFooter": "በዚህ ዕቅድ ላይ ነዎት",
   "planFeatureRecordsLimit": "{count} መዝገቦች",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "መዝገቦችን ለማደራጀት አስቀድመው የተዘጋጁ ቡድኖች",
-  "planFeatureSmartInsights": "ቅድሚያ ትኩረት የሚሻውን የሚጠቁሙ ብልጥ መረጃዎች",
-  "planFeatureCalendar": "የእያንዳንዱ ማብቂያ ቀን ምስላዊ የቀን መቁጠሪያ",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "ብጁ ቡድኖች",
   "planFeatureOwnReminderDates": "የራስዎን የአስታዋሽ ቀኖች ይምረጡ",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "እስከ 10 ሰነዶችን በአንድ ጊዜ ይቃኙ",
   "planFeatureAutoReminders": "ራስ-ሰር አስታዋሾች",
-  "planTrialThenMonthly": "ለ{days} ቀናት በነፃ፣ ከዚያ {price}/በወር። በማንኛውም ጊዜ መሰረዝ ይቻላል።",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "ለ{days} ቀናት በነፃ፣ ከዚያ {price}/በዓመት። በማንኛውም ጊዜ መሰረዝ ይቻላል።",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "ግዢን ወደ ነበረበት መልስ",
-  "plansNoChargeToday": "አሁን ምንም ክፍያ የለም። የ{days}-ቀን የሙከራ ጊዜዎ ከመጠናቀቁ በፊት አስታዋሽ ይደርስዎታል።",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "ወርሃዊ",
   "planBillingYearly": "ዓመታዊ",
   "planYearlySavePercent": "ከወርሃዊ ክፍያ ጋር ሲነፃፀር {percent}% ይቆጥቡ",
@@ -678,7 +606,6 @@
   "themeModeSystem": "የስርዓቱ ነባሪ",
   "themeModeLight": "ብሩህ",
   "themeModeDark": "ጨለማ",
-  "profileAccountSectionTitle": "መለያ",
   "profileHelpSectionTitle": "እርዳታ",
   "usePassword": "የይለፍ ቃል ተጠቀም",
   "tourBannerTitle": "እዚህ አዲስ ነዎት? Vaultara እንዴት እንደሚሰራ ይመልከቱ",
@@ -706,7 +633,6 @@
   "renewAction": "አድስ",
   "renewSheetTitle": "እንደታደሰ ምልክት ያድርጉ",
   "renewSheetNewExpiry": "አዲስ የማብቂያ ቀን",
-  "renewSheetSuggestion": "ይህ ዓይነት በተለምዶ ከሚቆይበት ጊዜ ተመስርቶ የተጠቆመ። ለመቀየር ቀኑን መታ ያድርጉ።",
   "renewSheetConfirm": "እድሳቱን አስቀምጥ",
   "renewHistoryTitle": "የእድሳት ታሪክ",
   "renewHistoryEntry": "ከ{previous} እስከ {next}",
@@ -748,7 +674,6 @@
   "familyNameRequired": "ስም ያስገቡ",
   "familyLimitNote": "{count, plural, =1{እስከ {count} ሰው} other{እስከ {count} ሰዎች}}",
   "familyUpsellTitle": "የቤተሰብዎን ሰነዶች ይከታተሉ",
-  "familyBenefitPremium": "በፕሪሚየም ያለው ሁሉ",
   "familyBenefitPeople": "{count, plural, =1{{count} ሰው ያክሉ} other{እስከ {count} ሰዎች ያክሉ}}",
   "familyBenefitOwnRecords": "እያንዳንዱ ሰው የራሱ መዝገቦች እና አስታዋሾች አሉት",
   "familyBenefitRenewer": "እያንዳንዱን የተጋራ መዝገብ ማን እንደሚያድሰው ይምረጡ፣ በአንድ ንክኪም ያስታውሷቸው",
@@ -926,11 +851,8 @@
   "scanFoundExpiryOn": "የማብቂያ ቀን: {date}",
   "scanFoundGroup": "ቡድኑን ሞልተናል። ከማስቀመጥዎ በፊት የማብቂያ ቀኑን ያክሉ።",
   "scanFoundCategory": "ምድቡን ሞልተናል። ቡድን ይምረጡ እና የማብቂያ ቀኑን ያክሉ።",
-  "scanFoundNumberOnly": "ቁጥሩን ወደ ማስታወሻዎችዎ አክለናል። ቀሪውን ከታች ይሙሉ።",
   "scanFoundNothing": "ከዚህ ፎቶ መረጃውን ማንበብ አልቻልንም። ከታች ይሙሏቸው።",
-  "scanFoundNumberAdded": "ቁጥሩንም ወደ ማስታወሻዎችዎ አክለናል።",
   "scanBannerDismiss": "ዝጋ",
-  "scanNotesNumber": "ቁጥር፦ {number}",
   "scanFailed": "ካሜራውን ወይም ፎቶውን መክፈት አልቻልንም። የካሜራ ፈቃድን ያረጋግጡ እና እንደገና ይሞክሩ።",
   "shareLinkCreating": "ደህንነቱ የተጠበቀ ሊንክ በመፍጠር ላይ...",
   "shareLinkError": "ሊንኩን መፍጠር አልቻልንም። እንደገና ይሞክሩ።",
@@ -938,7 +860,6 @@
   "shareLinkMessage": "የእኔ {name} ዝርዝሮች እነሆ፦ {url}\nሊንኩ እስከ {time} ድረስ ይሰራል።",
   "exportNoRecords": "ለመላክ እስካሁን ምንም መዝገብ የለዎትም።",
   "exportHolderLine": "የ{name} ነው",
-  "exportSectionTitle": "ላክ",
   "exportPdfTitle": "እንደ PDF ላክ",
   "exportPdfSubtitle": "የሁሉም መዝገቦችዎ ሊታተም የሚችል ዝርዝር",
   "exportCalendarTitle": "ወደ የቀን መቁጠሪያ አክል",
@@ -956,9 +877,7 @@
   "travelTitle": "የጉዞ ፍተሻ",
   "travelDeparture": "መነሻ",
   "travelReturn": "መመለሻ",
-  "travelTripLength": "{days, plural, =1{የ1 ቀን ጉዞ} other{የ{days} ቀን ጉዞ}}",
   "travelDriving": "አሽከረክራለሁ",
-  "travelNeedsVisa": "ቪዛ ያስፈልገኛል",
   "travelWho": "ማን ይጓዛል?",
   "travelMe": "እኔ",
   "travelResultsTitle": "ለዚህ ጉዞ የእርስዎ መዝገቦች",
@@ -978,7 +897,6 @@
   "travelOtherExpires": "እርስዎ በሌሉበት ጊዜ ያበቃል",
   "travelDetailValidUntil": "{name} እስከ {date} ድረስ ጸንቷል።",
   "travelDetailPassportBuffer": "{name} በ{date} ያበቃል። ብዙ አገሮች ከተመለሱ በኋላ {months, plural, =1{{months} ወር} other{{months} ወራት}} እንዲቀር ይፈልጋሉ።",
-  "travelDetailExpiresBeforeLeaving": "{name} በ{date} ያበቃል፣ ከመነሳትዎ በፊት።",
   "travelDetailExpiresDuringTrip": "{name} በ{date} ያበቃል፣ {days, plural, =0{በሚነሱበት ቀን} =1{ጉዞ ከጀመሩ በ1 ቀን} other{ጉዞ ከጀመሩ በ{days} ቀናት}}።",
   "travelDetailNoPassport": "Vaultara እንዲያረጋግጠው ፓስፖርትዎን ያክሉ።",
   "travelDetailNoVisa": "Vaultara እንዲያረጋግጠው ቪዛዎን ያክሉ።",
@@ -997,8 +915,6 @@
   "travelEditTrip": "ጉዞ አስተካክል",
   "travelPlanTrip": "ጉዞ ያቅዱ",
   "travelTripName": "መድረሻ",
-  "travelTripNameHint": "ለምሳሌ ዱባይ ወይም ናይሮቢ",
-  "travelErrorTripName": "መድረሻ ያስገቡ",
   "travelErrorTravellers": "ቢያንስ አንድ ሰው ይምረጡ",
   "travelDateChoose": "ቀን ይምረጡ",
   "travelErrorDates": "የመነሻ እና የመመለሻ ቀኖችን ሁለቱንም ይምረጡ",
@@ -1057,7 +973,6 @@
   "travelItemVaccination": "የክትባት ሰርተፊኬት፣ አገሪቱ የምትፈልገው ከሆነ",
   "travelItemBank": "እንደሚጓዙ ለባንክዎ ያሳውቁ",
   "travelItemEmergency": "የአደጋ ጊዜ እውቂያዎች ተጽፈዋል",
-  "travelItemChargers": "ቻርጀሮች እና የሶኬት አስማሚ",
   "travelShareSummary": "PDF አጋራ",
   "travelAddToCalendar": "ወደ ቀን መቁጠሪያ አክል",
   "travelDeleteTrip": "ጉዞ ሰርዝ",
@@ -1073,7 +988,6 @@
   "recordLockReason": "ይህን መዝገብ ይክፈቱ",
   "recordLockNoDeviceLock": "መጀመሪያ በስልክዎ ላይ የማያ ገጽ መቆለፊያ ያዘጋጁ።",
   "repeatLabel": "ይደገማል",
-  "repeatHelper": "ለደንበኝነት ምዝገባዎች። ቀኑ ሲያልፍ Vaultara ራሱ ወደፊት ያንቀሳቅሰዋል።",
   "repeatNever": "አይደገምም",
   "repeatEveryMonths": "{months, plural, one{በየ{months} ወሩ} other{በየ{months} ወሩ}}",
   "repeatEveryMonth": "በየወሩ አንድ ጊዜ",
@@ -1129,19 +1043,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} ሳምንት} other{{weeks} ሳምንታት}}",
   "leadMonths": "{months, plural, one{{months} ወር} other{{months} ወራት}}",
   "walletTileTitle": "በኪስ ቦርሳዬ ውስጥ",
-  "walletTileSubtitle": "የኪስ ቦርሳዎን ካጡ Vaultara ምን መተካት እንዳለብዎ ያሳያል",
   "startRenewingBy": "ከ{date} በፊት ማደስ ይጀምሩ",
   "startRenewingNow": "ማደስ የሚጀመርበት ጊዜ ነው",
   "lostWalletTitle": "የጠፋ ወይም የተሰረቀ",
   "lostWalletSubtitle": "ምን እንደነበረበት እና ምን መተካት እንዳለበት ይመልከቱ",
-  "lostWalletFirstSteps": "መጀመሪያ እነዚህን ያድርጉ",
-  "lostWalletStepCards": "በኪስ ቦርሳው ውስጥ የነበሩ የባንክ ካርዶችን ለማገድ ባንክዎን ይደውሉ።",
-  "lostWalletStepReport": "ጠፍቶ መሆኑን በፖሊስ ጣቢያ ያሳውቁ እና የጉዳዩን ቁጥር ያስቀምጡ። ብዙ ቢሮዎች ሰነድ ሲተኩ ይጠይቃሉ።",
-  "lostWalletStepReplace": "ከታች ያለውን ዝርዝር ይከተሉ እና አዲስ ለማግኘት ካመለከቱ በኋላ እያንዳንዱን ምልክት ያድርጉበት።",
   "lostWalletEmptyTitle": "ገና ምንም አልተመረጠም",
-  "lostWalletEmptyBody": "መዝገብ ይክፈቱ፣ “ተጨማሪ ዝርዝሮች”ን መታ ያድርጉ እና “በኪስ ቦርሳዬ ውስጥ”ን ያብሩ። ለመታወቂያዎ፣ ለመንጃ ፈቃድዎ እና ለሚይዟቸው ካርዶች ይህንን ያድርጉ፣ ይህ ዝርዝር መቼም ቢያስፈልግዎ ዝግጁ እንዲሆን።",
-  "lostWalletProgress": "{done} ከ{total} ተተክተዋል",
-  "lostWalletStartOver": "እንደገና ጀምር",
   "lostWalletHowToReplace": "እንዴት እንደሚተካ",
   "lifeEventsTitle": "የሕይወት ክስተቶች",
   "lifeEventsSubtitle": "መዛወር፣ አዲስ ስም፣ ልጅ ወይም አዲስ መኪና? ምን ማዘመን እንዳለብዎ እቅድ ያግኙ",
@@ -1156,7 +1062,6 @@
   "lifeEventJobBody": "ሥራዎ ሲቀየር እነዚህን ይመልሱ፣ ይሰርዙ ወይም ያዛውሩ።",
   "lifeEventCountry": "ወደ ሌላ አገር እየሄድኩ ነው",
   "lifeEventCountryBody": "ከመሄድዎ በፊት እያንዳንዱን ይፈትሹ እና ከደረሱ በኋላ እንደገና ይፈትሹ።",
-  "lifeEventNone": "ከተቀመጡት መዝገቦችዎ ውስጥ በዚህ የሚነካ የለም።",
   "lifeEventCount": "{count, plural, one{{count} ከመዝገቦችዎ} other{{count} ከመዝገቦችዎ}}",
   "proofPackTitle": "የሰነድ ጥቅል",
   "proofPackSubtitle": "የተመረጡ መዝገቦችን እና ፎቶዎቻቸውን በአንድ PDF ውስጥ ያስገቡ",
@@ -1198,7 +1103,6 @@
   "smartInsightRenewedHeading": "በጣም ጥሩ",
   "smartInsightRenewedBody": "በቅርቡ {name}ን አድሰዋል፣ እና አሁን ትኩረትዎን የሚፈልግ ምንም ነገር የለም። ቀጣዩ በ{date} {next} ነው።",
   "smartInsightRenewedNoNextBody": "በቅርቡ {name}ን አድሰዋል፣ እና አሁን ትኩረትዎን የሚፈልግ ምንም ነገር የለም።",
-  "smartInsightMoreHeading": "ሊመለከቷቸው የሚገቡ ተጨማሪ ነገሮች",
   "smartInsightMoreCount": "{count, plural, =1{እነዚህን ሲጨርሱ 1 ተጨማሪ ይታያል} other{እነዚህን ሲጨርሱ {count} ተጨማሪ ይታያሉ}}",
   "planTabIndividual": "ግለሰብ",
   "planTabBusiness": "ንግድ",
@@ -1211,11 +1115,7 @@
   "planSwitchToMonthly": "ወደ ወርሃዊ ይቀይሩ",
   "planTrialDays": "{count, plural, one{{count} ቀን} other{{count} ቀናት}}",
   "planTrialMonths": "{count, plural, one{{count} ወር} other{{count} ወራት}}",
-  "planTrialCta": "ለ{length} በነፃ ይሞክሩ",
-  "planTrialThen": "ለ{length} ነፃ፣ ከዚያ {price}{period}። በማንኛውም ጊዜ ይሰርዙ።",
-  "planTrialNoCharge": "አሁን ምንም ክፍያ የለም። የነፃ ሙከራዎ ከማብቃቱ በፊት ማሳሰቢያ ይደርስዎታል።",
   "planBilledLine": "{price}{period}። በማንኛውም ጊዜ ይሰርዙ።",
-  "businessBenefitFamily": "በቤተሰብ ያለው ሁሉ",
   "businessBenefitStaffVehicles": "የሠራተኞች እና የተሽከርካሪ መዝገቦች በአንድ ቦታ",
   "businessBenefitBulk": "የሠራተኞችን ዝማኔዎች በጅምላ ይጠይቁ፣ ሰነድ ሲያበቃም ይነገርዎታል",
   "businessBenefitRoles": "በሚና የሚያስፈልጉ ሰነዶችን ያዘጋጁ እና እያንዳንዱ ሰው የጎደለውን ይመልከቱ",
@@ -1277,43 +1177,32 @@
   "travelRuleThreeMonths": "ፓስፖርቱ ከተመለሱ በኋላ 3 ወር ጸንቶ ይቆያል",
   "travelRuleThreeMonthsSchengen": "ፓስፖርቱ የሸንገን አካባቢን ከለቀቁ በኋላ 3 ወር ጸንቶ ይቆያል",
   "travelRuleWholeTrip": "ፓስፖርቱ ለጠቅላላው ጉዞ ጸንቶ ይቆያል",
-  "travelRuleAuto": "በራስ-ሰር፣ በመድረሻው መሠረት",
   "travelRuleReasonNoDestination": "መድረሻ አልተመረጠም፣ ስለዚህ Vaultara አብዛኞቹ አገሮች የሚቀበሉትን 6 ወር ይጠቀማል።",
   "travelRuleReasonFrom": "በ{places} ላይ የተመሠረተ።",
   "travelRuleReasonChosen": "ይህን ደንብ ለዚህ ጉዞ መርጠዋል።",
   "travelRuleEmbassy": "ከመጓዝዎ በፊት የኤምባሲውን ደንቦች ያረጋግጡ።",
-  "travelRuleChange": "ደንቡን ቀይር",
   "travelItemLicence": "መንጃ ፈቃድ ተይዟል",
   "travelItemRoute": "በመንገድዎ ላይ ላለው ለእያንዳንዱ አገር የመግቢያ ደንቦች ተረጋግጠዋል",
   "travelItemGroupCopies": "የሁሉም ሰው ፓስፖርቶች ቅጂዎች በአንድ የጋራ ቦታ",
-  "travelItemLongTrip": "በሚርቁበት ጊዜ ሂሳቦች፣ ደብዳቤዎች እና ተክሎች ተስተካክለዋል",
   "tutorialsTravelTitle": "የጉዞ ፍተሻ",
   "tutorialsTravelSubtitle": "ከጉዞ በፊት ሰነዶችዎን ያረጋግጡ",
   "tutorialsSmartToolsTitle": "ብልህ መሳሪያዎችን መጠቀም",
   "tutorialsSmartToolsSubtitle": "የጠፋ ወይም የተሰረቀ፣ የሕይወት ክስተቶች፣ የሰነድ ጥቅሎች እና የተጋሩ አገናኞች",
   "tutorialsFamilyTitle": "ቤተሰብ እና ሰዎች",
   "tutorialsFamilySubtitle": "ሰዎችን ያክሉ እና የማን መዝገብ እንደሆነ ይምረጡ",
-  "tutorialsPlansTitle": "ዕቅድ መምረጥ",
-  "tutorialsPlansSubtitle": "ዕቅዶችን እና የክፍያ አማራጮችን ያወዳድሩ",
   "tutorialsCompletedLabel": "ተጠናቋል",
-  "tutorialAddRecordMoreDetails": "“ተጨማሪ ዝርዝሮች” ተጨማሪዎቹን ይይዛል፡ ማስታወሻዎች፣ መደጋገም፣ የእድሳት ጊዜ፣ የማን መዝገብ እንደሆነ፣ መቆለፊያ፣ የኪስ ቦርሳ እና ፎቶዎች። ሲፈልጉ ብቻ ይክፈቱት።",
-  "tutorialAddRecordProtect": "መዝገብን ከማሳየትዎ በፊት የጣት አሻራዎን ወይም የማያ ገጽ መቆለፊያዎን እንዲጠይቅ ይቆልፉት። ካርዶችን “በኪስ ቦርሳዬ ውስጥ” ብለው ምልክት ያድርጉ፣ እና የሰነዱን ፎቶዎች ያክሉ።",
   "tutorialTravelReadiness": "የጉዞ ዝግጁነት በVaultara ውስጥ የተቀመጡ ፓስፖርቶችን እና መንጃ ፈቃዶችን ለእርስዎ እና ለሚንከባከቧቸው ሰዎች ይፈትሻል።",
   "tutorialTravelLocked": "በPremium ጉዞዎችን ማቀድ እና እያንዳንዱ ተጓዥ ከመሄዱ በፊት የትኞቹን ሰነዶች ማደስ እንዳለበት ማየት ይችላሉ።",
   "tutorialTravelTripCard": "እያንዳንዱ ጉዞ መቼ እንደሚነሱ እና ከመሄድዎ በፊት የሚስተካከል ነገር ካለ ያሳያል። ለመክፈት ጉዞውን መታ ማድረግ ይችላሉ።",
   "tutorialTravelPlanTrip": "የት እንደሚሄዱ፣ መቼ እና ማን እንደሚጓዝ ለማከል “ጉዞ ያቅዱ”ን መታ ማድረግ ይችላሉ።",
   "tutorialTravelTripDocuments": "በጉዞ ውስጥ Vaultara የእያንዳንዱን ተጓዥ መዝገቦች ከጉዞው ቀናት ጋር ያነጻጽራል እና ምን ማደስ እንዳለበት ያሳያል።",
   "tutorialTravelTripChecklist": "ለጉዞው የማረጋገጫ ዝርዝር ያስቀምጡ እና ሲዘጋጁ ንጥሎችን ምልክት ያድርጉ።",
-  "tutorialSmartLostWallet": "የኪስ ቦርሳዎ ጠፍቶ ነው? ምን መሰረዝ እና መተካት እንዳለብዎት እንዲያውቁ “በኪስ ቦርሳዬ ውስጥ” ብለው ምልክት ያደረጉባቸውን መዝገቦች በሙሉ ይመልከቱ።",
-  "tutorialSmartLifeEvents": "ቤት እየቀየሩ፣ ስምዎን እየለወጡ ወይም መኪና እየገዙ ነው? የሕይወት ክስተቶች የትኞቹን መዝገቦች ማዘመን እንዳለብዎት ያሳያል።",
   "tutorialSmartProofPack": "የሰነድ ጥቅል የመረጧቸውን መዝገቦች ከፎቶዎቻቸው ጋር ማጋራት በሚችሉት አንድ PDF ውስጥ ያስቀምጣል።",
   "tutorialSmartSharedLinks": "የተጋሩ ሊንኮች ያጋሯቸውን ሊንኮች ሁሉ ይዘረዝራል። ሊንክን በማንኛውም ጊዜ ያቁሙ፣ ከዚያ በኋላ አይከፈትም።",
   "tutorialFamilyMe": "ይህ እርስዎ ነዎት። የሌላ ሰው ያልሆነ ማንኛውም መዝገብ ከእርስዎ ጋር ይቆያል።",
   "tutorialFamilyAddPerson": "እንደ አጋር፣ ልጅ ወይም ወላጅ ያሉ የሚንከባከቡትን ሰው ለማከል “ሰው አክል”ን መታ ማድረግ ይችላሉ።",
   "tutorialFamilyAddPersonLocked": "በቤተሰብ ወይም በንግድ ዕቅድ የሚንከባከቧቸውን ሰዎች አክለው መዝገቦቻቸውንም እዚህ ማስቀመጥ ይችላሉ።",
   "tutorialFamilyRecordPerson": "መዝገብ ሲያክሉ ወይም ሲያርሙ “ተጨማሪ ዝርዝሮች”ን ይክፈቱ እና የማን መዝገብ እንደሆነ ይምረጡ። ከዚያ ስማቸው በመዝገቡ እና በአስታዋሾቹ ላይ ይታያል።",
-  "tutorialPlansTabs": "የትኛው ዕቅድ ምን እንደሚያካትት ለማየት በግለሰብ፣ በቤተሰብ እና በንግድ መካከል ይቀያይሩ።",
-  "tutorialPlansBilling": "በወር ወይም በዓመት መክፈልን ይምረጡ። በዓመት መክፈል ብዙውን ጊዜ ያነሰ ያስወጣል።",
   "calendarLinkTitle": "የቀን መቁጠሪያ ሊንክ",
   "calendarLinkTileSubtitle": "የማብቂያ ቀኖችዎን በቀን መቁጠሪያዎ ውስጥ ወቅታዊ ያድርጉ",
   "calendarLinkIntro": "በGoogle Calendar፣ Apple Calendar ወይም Outlook አንድ ጊዜ ይመዝገቡ፤ የማብቂያ ቀኖችዎ በራሳቸው ወቅታዊ ሆነው ይቆያሉ።",
@@ -1349,7 +1238,6 @@
   "monthlySummaryContents": "በዚህ ወርና በሚቀጥለው ወር የሚያበቁትን፣ ቀድሞ ያበቁትን እና ለሚቀጥሉት 3 ወራት የእድሳት ወጪዎችን ይዘረዝራል። ማስታወሻዎች ፈጽሞ አይካተቱም።",
   "monthlySummarySendSample": "አሁን ናሙና ላክልኝ",
   "monthlySummarySampleTo": "ወደ {email} እንልከዋለን",
-  "monthlySummarySending": "ናሙናዎን በመላክ ላይ",
   "monthlySummarySampleSent": "ናሙና ወደ {email} ተልኳል",
   "monthlySummarySampleLimit": "በቀን 3 ናሙናዎችን መላክ ይችላሉ። እባክዎ ነገ እንደገና ይሞክሩ።",
   "monthlySummarySampleError": "ናሙናውን መላክ አልተቻለም። እባክዎ እንደገና ይሞክሩ።",
@@ -1577,10 +1465,6 @@
   "householdSharedTooltip": "ከየቤት ቡድንዎ ጋር ተጋርቷል",
   "householdMoveFailed": "ይህን መዝገብ ማን ማየት እንደሚችል መቀየር አልቻልንም። እንደገና ይሞክሩ።",
   "householdUnsharedToCreator": "ይህ መዝገብ ወደጨመረው ሰው ተመልሷል።",
-  "householdPlanBanner": "በየቤት ቡድንዎ በኩል ፕሪሚየም አለዎት። የራስዎ የደንበኝነት ምዝገባ አያስፈልግዎትም።",
-  "householdPlanIncluded": "ከየቤት ቡድንዎ ጋር ተካቷል",
-  "householdPremiumTitle": "በየቤት ቡድንዎ በኩል ፕሪሚየም",
-  "householdPremiumSubtitle": "የየቤት ቡድንዎ ዕቅድ እርስዎን ይሸፍናል። ከየቤት ቡድኑ ከወጡ ፕሪሚየም ያበቃል።",
   "householdProfileTileSubtitle": "የቤት ቡድንዎ እና የሚንከባከቧቸው ሰዎች",
   "profilePhotoTitle": "የመገለጫ ፎቶ",
   "profilePhotoChange": "የመገለጫ ፎቶ ቀይር",
@@ -1673,7 +1557,6 @@
   "householdIncludedBusinessNoName": "በየቤት ቡድንዎ የንግድ ዕቅድ ውስጥ ተካቷል",
   "assistantTitle": "Ivyን ይጠይቁ",
   "assistantTileSubtitle": "ስለ መዝገቦች፣ ጉዞዎች እና ቅንብሮች በቀላል ቃላት ይጠይቁ",
-  "assistantIntro": "ስለ መዝገቦችዎ እና እድሳቶችዎ ይጠይቁኝ። እርስዎ እንዲያረጋግጡ አዲስ መዝገቦችንም ማዘጋጀት እችላለሁ።",
   "assistantHint": "ስለ መዝገቦች፣ ጉዞዎች ወይም መተግበሪያው ይጠይቁ",
   "assistantSuggestionMonth": "በዚህ ወር ምን ያበቃል?",
   "assistantSuggestionPassport": "ፓስፖርቴ መቼ ያበቃል?",
@@ -1694,14 +1577,9 @@
   "assistantEmptyReply": "መልስ ማግኘት አልቻልኩም። በሌላ መንገድ ለመጠየቅ ይሞክሩ።",
   "assistantDraftReady": "ዝርዝሩ ይኸውና። ለማስቀመጥ አረጋግጥን ይንኩ።",
   "assistantNewChat": "አዲስ ውይይት",
-  "assistantPrivacyNote": "መልሶች AI ይጠቀማሉ። ጥያቄዎ እና ለመመለስ የሚያስፈልጉ የመዝገብ ዝርዝሮች ብቻ ወደ AI አቅራቢያችን ይላካሉ። የተቆለፉ መዝገቦች ማስታወሻዎች በፍጹም አይላኩም። እስኪያረጋግጡ ድረስ ምንም አይቀመጥም።",
   "assistantActionAddTitle": "አዲስ መዝገብ",
-  "assistantActionUpdateTitle": "አዲስ የማብቂያ ቀን",
   "assistantActionDismiss": "ዝጋ",
   "assistantActionNoDate": "ገና የማብቂያ ቀን የለም",
-  "assistantActionExpires": "{date} ያበቃል",
-  "assistantActionChange": "ከ{from} ወደ {to}",
-  "assistantActionFor": "ለ{person}",
   "assistantActionOpened": "እንዲያረጋግጡ ተከፍቷል",
   "assistantActionOpenAgain": "እንደገና ክፈት",
   "assistantLockedRecord": "የተቆለፈ መዝገብ",
@@ -1721,7 +1599,6 @@
   "staffEmailHint": "ለምሳሌ፦ thabo@example.com",
   "staffEmailRemindersTitle": "ለዚህ ሰው አስታዋሾችን በኢሜይል ላክ",
   "staffEmailRemindersSubtitle": "ከ30፣ 14፣ 7 እና 1 ቀን በፊት፣ እና በዕለቱ",
-  "staffEmailConsent": "ከንግድዎ ኢሜይል ለመቀበል የተስማሙ ሰዎችን ብቻ ያክሉ።",
   "staffEmailOnBadge": "የኢሜይል አስታዋሾች በርተዋል",
   "complianceReportTitle": "ወርሃዊ የተጣጣምነት ሪፖርት በኢሜይል",
   "complianceReportSubtitle": "በየወሩ በ1ኛው ቀን፦ ማን ወቅታዊ እንደሆነ፣ ምን በቅርቡ እንደሚያበቃ፣ እና የተመን ሉህ ፋይል",
@@ -1773,7 +1650,6 @@
   "requestUpdateLimit": "ዛሬ ብዙ ጥያቄዎችን ልከዋል። ነገ እንደገና ይሞክሩ።",
   "requestUpdateNoEmail": "መጀመሪያ በቤተሰብ ማያ ገጽ ላይ ለዚህ ሰው የኢሜይል አድራሻ ያክሉ።",
   "dailyDigestSwitchTitle": "ዕለታዊ ማጠቃለያ",
-  "dailyDigestSwitchSubtitle": "በአስታዋሽ ሰዓትዎ በዚያ ቀን የሚደርሱትን ሁሉ የሚዘረዝር አንድ ማሳወቂያ ያግኙ።",
   "dailyDigestTurnedOn": "አስታዋሾችዎ አሁን እንደ አንድ ዕለታዊ ማጠቃለያ ይመጣሉ።",
   "dailyDigestTurnedOff": "ለእያንዳንዱ መዝገብ የተለያዩ አስታዋሾች እንደገና በርተዋል።",
   "dailyDigestTitle": "{count, plural, one{{count} መዝገብ ትኩረትዎን ይፈልጋል} other{{count} መዝገቦች ትኩረትዎን ይፈልጋሉ}}",
@@ -1849,7 +1725,6 @@
   "visaAddYourPassportCountry": "ፓስፖርትዎን ያክሉ",
   "visaNeedsYourCountry": "ቪዛ ለመፈተሽ ፓስፖርትዎን ያክሉ።",
   "visaNeedsCountry": "ቪዛ ለመፈተሽ የ{name}ን ፓስፖርት ያክሉ።",
-  "visaAutoNote": "በፓስፖርቶችዎ የቪዛ ደንቦች መሠረት ተቀምጧል። ለመቀየር ይንኩ።",
   "visaReminderTitle": "ለቪዛዎችዎ የሚያመለክቱበት ጊዜ ነው",
   "visaReminderBody": "ዛሬ ለጉዞዎ {trip} ለማመልከት የተመከረው ቀን ነው። ትክክለኛ ደንቦችን ኤምባሲውን ይጠይቁ።",
   "visaApplyOfficial": "በይፋዊው ድረ-ገጽ ላይ ያመልክቱ",
@@ -1914,9 +1789,6 @@
   "secCurrentPassword": "የአሁኑ የይለፍ ቃል",
   "secNewPassword": "አዲስ የይለፍ ቃል",
   "secConfirmPassword": "አዲሱን የይለፍ ቃል ያረጋግጡ",
-  "secPasswordsDoNotMatch": "የይለፍ ቃላቱ አይዛመዱም።",
-  "secPasswordSameAsCurrent": "ከአሁኑ የይለፍ ቃልዎ የተለየ የይለፍ ቃል ይምረጡ።",
-  "secPasswordLeaked": "ይህ የይለፍ ቃል በሚታወቅ የውሂብ ጥሰት ውስጥ ታይቷል። ሌላ ይምረጡ።",
   "secPasswordChanged": "የይለፍ ቃልዎ ተቀይሯል።",
   "secStrengthHint": "ፊደላትን፣ ቁጥሮችን እና ምልክቶችን የቀላቀሉ 12 ወይም ከዚያ በላይ ቁምፊዎችን ይጠቀሙ።",
   "secStrengthLabel": "የይለፍ ቃል ጥንካሬ: {level}",
@@ -2033,7 +1905,6 @@
   "assistantHistoryDeleted": "ውይይት ተሰርዟል",
   "assistantHistoryEmpty": "እስካሁን የተቀመጡ ውይይቶች የሉም። ከIvy ጋር የሚያደርጓቸው ውይይቶች እዚህ ይታያሉ።",
   "assistantHistoryLoadError": "ውይይቶችዎን መጫን አልቻልንም። ግንኙነትዎን ያረጋግጡ እና እንደገና ይሞክሩ።",
-  "assistantHistoryNote": "ውይይቶች ተመልሰው እንዲያገኟቸው በመለያዎ ውስጥ ይቀመጣሉ። ከ90 ቀናት በኋላ በራስ-ሰር ይሰረዛሉ።",
   "assistantHistoryTitle": "የውይይት ታሪክ",
   "assistantIntroAll": "ስለ መዝገቦችዎ፣ ጉዞዎችዎ እና Vaultara እንዴት እንደሚሰራ ይጠይቁኝ። እርስዎ እንዲያረጋግጡ እና እንዲያጸድቁ አዲስ መዝገቦችን እና ለውጦችን ማዘጋጀትም እችላለሁ።",
   "assistantOpen": "ክፈት",
@@ -2145,7 +2016,6 @@
   "discardChangesDiscard": "አስወግድ",
   "offlineBanner": "ከመስመር ውጭ። ሲገናኙ ለውጦች ይመሳሰላሉ።",
   "reminderHelpTitle": "አስታዋሾች አይደርሱም?",
-  "reminderHelpSubtitle": "አስታዋሾችን የሚያግዱ የባትሪ ቅንብሮችን ያስተካክሉ",
   "reminderHelpBody": "አንዳንድ ስልኮች ባትሪ ለመቆጠብ መተግበሪያዎችን ከበስተጀርባ ያቆማሉ፣ ይህም አስታዋሾችን ሊያዘገይ ወይም ሊያግድ ይችላል። Vaultara ያለ ባትሪ ገደብ እንዲሰራ ይፍቀዱ፣ እንዲሁም በመተግበሪያ ቅንብሮች ውስጥ ማሳወቂያዎች መብራታቸውን ያረጋግጡ።",
   "reminderHelpOpenBattery": "የባትሪ ቅንብሮችን ክፈት",
   "reminderHelpOpenApp": "የመተግበሪያ ቅንብሮችን ክፈት",
@@ -2470,7 +2340,6 @@
   "keptInSubtitle": "ቢጠፋ ምን መዝጋት እና ምን መተካት እንዳለብዎ እንዲያውቁ",
   "keptInWallet": "ቦርሳ",
   "keptInBag": "ቦርሳ (የእጅ)",
-  "keptInPhoneCase": "የስልክ ሽፋን",
   "keptInTravelPouch": "የጉዞ ኪስ",
   "keptInCar": "መኪና",
   "keptInHome": "ቤት ውስጥ",
@@ -2682,12 +2551,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "የሚከፈልባቸው ዕቅዶች",
   "tutorialsInYourPlan": "በዕቅድዎ ውስጥ",
-  "tutorialIncludedIn": "በ{plan} ውስጥ ተካትቷል",
-  "tutorialsPaidNote": "ይህን በማንኛውም ዕቅድ ማየት ይችላሉ። ባህሪው ራሱ የሚከፈልበት ዕቅድ ይፈልጋል።",
   "tutorialsBack": "ተመለስ",
-  "tutorialsTryIt": "አሁን ይሞክሩ",
   "tutorialHintText": "እዚህ አዲስ ነዎት? አጭሩን ጉብኝት ይመልከቱ",
   "tutorialHintPlay": "አሳየኝ",
   "tourChapter": "ምዕራፍ {number} ከ{total}",
@@ -2767,7 +2632,6 @@
   "tourPhotos4Title": "መላውን መተግበሪያ ይቆልፉ",
   "tourPhotos4Body": "በደህንነት ቅንብሮች ውስጥ የመተግበሪያ መቆለፊያን ያብሩ እና መተግበሪያ ሲቀይሩ ይዘትን ይደብቁ።",
   "tourShare1Title": "አንድ መዝገብ ያጋሩ",
-  "tourShare1Body": "መዝገብ ይክፈቱ እና ያንን መዝገብ ብቻ የሚያሳይ አገናኝ ያጋሩ፣ ሌላ ምንም።",
   "tourShare1BodyMenu": "በማንኛውም መዝገብ ላይ ⋮ ን ይንኩ እና {action} ን ይምረጡ። ሊንኩ ያንን መዝገብ ብቻ ያሳያል፣ ሌላ ምንም አያሳይም።",
   "tourShare2Title": "የሰነድ ጥቅል",
   "tourShare2Body": "የሚመርጧቸውን መዝገቦች ከፎቶዎቻቸው ጋር ለአከራይ፣ ለባንክ ወይም ለቢሮ በአንድ PDF ውስጥ ያስቀምጡ።",
@@ -2844,7 +2708,6 @@
   "petVetPhone": "የእንስሳት ሐኪም ስልክ",
   "petDocuments": "ሰነዶች",
   "petStillToAdd": "ገና የሚጨመሩ",
-  "petsNeedsAttention": "ትኩረት ያስፈልጋል",
   "petsComingUp": "በቅርቡ",
   "petBadgeVaccines": "ክትባቶች",
   "petBadgeChip": "ቺፕ",
@@ -2884,7 +2747,6 @@
   "tutorialsSubPets": "የቤት እንስሳት ሰነዶች፣ ማይክሮቺፕ እና የጉዞ ደንቦች",
   "tourPetsListBody": "እያንዳንዱ የቤት እንስሳ የራሱ መገለጫ አለው፣ ማይክሮቺፕ፣ የእንስሳት ሐኪም እና ሰነዶች በአንድ ቦታ። የቤት እንስሳት በአባላትዎ ውስጥ አይቆጠሩም።",
   "tourPetsDocsBody": "ክትባቶች፣ ፈቃድ እና ኢንሹራንስ የቤት እንስሳው ናቸው፣ ስለዚህ ማስታወሻዎች የማን እንደሆኑ ይናገራሉ። ምልክቶቹ የተቀመጠውን ያሳያሉ።",
-  "tourPetsTravelBody": "የቤት እንስሳዎ ወደዚያ ለመጓዝ ምን እንደሚያስፈልገው እና ምን ያህል ጊዜ እንደሚወስድ ለማየት ሀገር ይምረጡ።",
   "petTypeLabel": "የቤት እንስሳ አይነት",
   "petTypeHint": "መተየብ ይጀምሩ፣ ለምሳሌ ጥንቸል ወይም በቀቀን",
   "petTypeFerret": "ፌሬት",
@@ -3007,7 +2869,6 @@
   "subcategoryPetCheckups": "የእንስሳት ሐኪም ምርመራዎች",
   "subcategoryPetTreatments": "የቁንጫ፣ የመዥገር እና የትል ሕክምናዎች",
   "tourBusinessHistoryBody": "የተጋሩ መዝገቦችን ማን እንዳከለ፣ እንደቀየረ ወይም እንደሰረዘ ይመልከቱ፣ እና ለኦዲት በPDF ያውጡት።",
-  "tourPetsTravelPlanBody": "የቤት እንስሳ ለማንኛውም ሀገር ምን እንደሚያስፈልገው ይመልከቱ፣ ከዚያ ወደ ማስታወሻዎችዎ ሊያክሉት ለሚችሉት ቆጠራ የጉዞ ቀንዎን ይምረጡ።",
   "tripEntryTitle": "የመግቢያ ዝርዝሮች",
   "petNameHint": "የቤት እንስሳውን ስም ያስገቡ",
   "petTypeFieldHint": "የቤት እንስሳውን አይነት ያስገቡ",
@@ -3258,7 +3119,6 @@
   "calendarNextExpiry": "ቀጣይ ማብቂያ",
   "calendarViewMonth": "ወር",
   "calendarViewList": "ዝርዝር",
-  "calendarLegendExpiry": "ያበቃል",
   "calendarLegendReminder": "አስታዋሽ",
   "calendarMonthSummary": "{count, plural, =1{በ{month} {count} ያበቃል} other{በ{month} {count} ያበቃሉ}}",
   "@calendarMonthSummary": {
@@ -3521,18 +3381,11 @@
   "notifChannelDescription": "መዝገቦችዎ ከማብቃታቸው በፊት አስታዋሾች",
   "notifTestTitle": "የሙከራ ማሳወቂያ",
   "notifTestBody": "የVaultara አስታዋሾች እንዲህ ይደርሳሉ።",
-  "notifTestAction": "የሙከራ ማሳወቂያ ይላኩ",
-  "notifTestSubtitle": "አስታዋሾች ወደዚህ ስልክ እንደሚደርሱ ያረጋግጡ",
-  "notifTestSent": "ሙከራው ተልኳል። በጥቂት ሰከንዶች ውስጥ መድረስ አለበት።",
   "notifAfterExpiryTitle": "ካበቃ በኋላ",
   "notifAfterExpirySubtitle": "መዝገብ ካበቃ በኋላ በ3 እና በ14 ቀናት ማስታወሻዎች፣ ካልታደሰ",
-  "notifWeeklyTitle": "የሰኞ ማጠቃለያ",
-  "notifWeeklySubtitle": "በዚያ ሳምንት የሚያበቃ ነገር ሲኖር ሰኞ ጠዋት መልዕክት",
   "notifPushSection": "ቤተሰብ",
   "notifHouseholdTitle": "የተጋሩ መዝገቦች",
   "notifHouseholdSubtitle": "የተጋራ መዝገብ ሲታከል፣ አዲስ የማብቂያ ቀን ሲያገኝ ወይም ሲሰረዝ፣ ወይም በቅርቡ ሲያበቃ እና ማንም ሳያድሰው",
-  "notifUpdatesTitle": "የጠየቋቸው ዝማኔዎች",
-  "notifUpdatesSubtitle": "አንድ ሰው የመዝገብን አዲስ ዝርዝሮች ሲልክ",
   "notifSecurityNote": "ወደ መለያዎ ስለሚደረጉ አዲስ መግቢያዎች የሚላኩ ማንቂያዎች ሁልጊዜ ይላካሉ።",
   "notifSecurityNoteBusiness": "ስለ አዲስ መግቢያዎች እና ስለጠየቁት ዝማኔ ማንቂያዎች ሁልጊዜ ይላካሉ።",
   "batteryWarningText": "የባትሪ ቁጠባ Vaultaraን እየገደበ ነው፣ ስለዚህ ማስታወሻዎች ላይደርሱ ይችላሉ።",
@@ -3544,7 +3397,6 @@
   "notifIosHelpStep2": "Lock Screen፣ Notification Centre እና Bannersን ያብሩ።",
   "notifIosHelpStep3": "Focus ከተጠቀሙ፣ Vaultaraን በተፈቀዱ መተግበሪያዎች ውስጥ ያክሉ።",
   "notifIosHelpStep4": "በጥቂት ሳምንታት አንዴ Vaultaraን ይክፈቱ። iPhone የሚያስቀምጠው የተወሰነ ቁጥር ያላቸውን የወደፊት አስታዋሾች ብቻ ነው፣ መተግበሪያውን መክፈት ቀጣዮቹን ያቅዳል።",
-  "homeNextUpEmpty": "በቅርቡ የሚያበቃ ነገር የለም። ሁሉም ዝግጁ ነው።",
   "homeDueSoonChip": "{count, plural, one{በ30 ቀናት ውስጥ {count}} other{በ30 ቀናት ውስጥ {count}}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3715,36 +3567,6 @@
   "legendLater": "በኋላ",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{በሚቀጥሉት {days} ቀናት የሚያበቃ: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} ተጨማሪ}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "እስከ {date} ሁሉም ደህና ነው",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "ሁሉንም ይመልከቱ",
   "@comingUpSeeAll": {
@@ -4017,10 +3839,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "ቀጠሮ ማስያዝ",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "አገር",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4110,10 +3928,6 @@
   "talkBye": "ደህና ሁን።",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "ለማረጋገጥ አዎ፣ ለመዝለል አይ ይበሉ።",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "ተጠናቋል።",
   "@talkDone": {
@@ -4299,10 +4113,6 @@
   "detailsIssuedByHelper": "የሰጠው አገር። ለትክክለኛ የእድሳት ደረጃዎች ያገለግላል።",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(አማራጭ)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "አቅራቢ",
   "@detailsProvider": {
@@ -4678,7 +4488,6 @@
   "forwardUnverified": "ይህ ኢሜይል ከእርስዎ እንደመጣ ሊረጋገጥ አልቻለም፣ ስለዚህ አልተነበበም።",
   "familyIntroNoPhone": "የሚንከባከቧቸውን ሰዎች መዝገቦች ይከታተሉ። አስታዋሾቻቸው ስማቸውን ስለሚያሳዩ መዝገቡ የማን እንደሆነ ያውቃሉ። የራሳቸው ስልክ ወይም መለያ አያስፈልጋቸውም።",
   "householdCreateIntroOwnPhone": "የራሳቸው ስልክ ላላቸው የቤተሰብ አባላት። {count, plural, one{ወደ የቤት ቡድንዎ {count} ሌላ የVaultara መለያ ይጋብዙ።} other{ወደ የቤት ቡድንዎ እስከ {count} ሌሎች የVaultara መለያዎችን ይጋብዙ።}} እያንዳንዱ ሰው በእርስዎ ዕቅድ በኩል ፕሪሚየም ያገኛል፤ የራሱን የግል መዝገቦችም ይይዛል። ሁሉም ሰው ማየት የሚችላቸውን መዝገቦች እርስዎ ይመርጣሉ።",
-  "profileVersion": "ስሪት {version}",
   "assistantDoneAdded": "ተጨምሯል",
   "assistantDoneUpdated": "ተዘምኗል",
   "assistantDoneRenewed": "ታድሷል",
@@ -4809,5 +4618,27 @@
   "csvImportUndone": "የተቀለበሱ ለውጦች፦ {count}",
   "csvImportDoneRenewed": "የታደሱ መዝገቦች፦ {count}",
   "csvImportErrorOtherFile": "ያ የፋይል ዓይነት ሊነበብ አይችልም። CSV፣ Excel፣ OpenDocument ወይም Word ፋይል፣ ፎቶ ወይም PDF ይጠቀሙ።",
-  "csvImportUndoLast": "የመጨረሻውን ማስመጣት ቀልብስ"
+  "csvImportUndoLast": "የመጨረሻውን ማስመጣት ቀልብስ",
+  "csvImportFieldIssued": "የተሰጠበት ቀን",
+  "csvImportFieldFile": "ፋይል",
+  "csvImportCheckLongAgo": "ዓመቱ {year} ከብዙ ጊዜ በፊት ነው። ቀኑን ያረጋግጡ።",
+  "csvImportCheckFarAhead": "ዓመቱ {year} በጣም ሩቅ ነው። ቀኑን ያረጋግጡ።",
+  "csvImportCheckBeforeIssue": "ይህ በ{date} ከተሰጠበት በፊት ያልቃል። ሁለቱንም ቀኖች ያረጋግጡ።",
+  "csvImportCheckNameTwice": "ለተመሳሳይ ሰው ተመሳሳይ ስም በዚህም አለ፦ {lines}",
+  "csvImportFilterNeedsChecking": "መፈተሽ ያስፈልገዋል",
+  "csvImportNeedsCheckingCount": "መፈተሽ ያስፈልገዋል፦ {count}",
+  "csvImportApproveHint": "የማይፈልጓቸውን ለውጦች ምልክት ያንሱ። ምልክት የተደረገባቸው ብቻ መዝገባቸውን ያድሳሉ።",
+  "csvImportChangeExpiry": "ማብቂያ {before} ወደ {after} ይሆናል",
+  "csvImportChangeExpiryCost": "ማብቂያ {before} ወደ {after} ይሆናል፣ ወጪ {cost}",
+  "csvImportReasonNotApproved": "ምልክት አልተደረገም፣ ስለዚህ ይህ መዝገብ እንዳለ ይቆያል።",
+  "csvImportExportAction": "መዝገቦቼን በዚህ አቀማመጥ ላክ",
+  "csvImportExportHint": "ሉሁን በExcel ያርትዑና እንደገና ያስገቡት። “አሮጌውን አድስ” ሲመረጥ፣ ተመሳሳይ ስምና ሰው ያላቸው ረድፎች መዝገባቸውን ያሻሽላሉ።",
+  "csvImportExportEmpty": "ለመላክ እስካሁን ምንም መዝገብ የለዎትም።",
+  "csvImportExportFailed": "ሉሁ ሊሠራ አልቻለም። እባክዎ እንደገና ይሞክሩ።",
+  "csvImportPickScans": "ስካኖቹን ይምረጡ",
+  "csvImportScansHint": "የፋይል አምድ እንደ passport.jpg ያሉ ስካኖችን ይሰይማል። እነዚህን ፋይሎች ይምረጡና እያንዳንዱ ከመዝገቡ ጋር ይያያዛል።",
+  "csvImportScansPicked": "የተመረጡ ስካኖች፦ {count}",
+  "csvImportNoteWillAttach": "{file} ያያይዛል።",
+  "csvImportNoteFileMissing": "ስካኑ {file} አልተመረጠም።",
+  "csvImportDoneScans": "የተያያዙ ስካኖች፦ {count}"
 }

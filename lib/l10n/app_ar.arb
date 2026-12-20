@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "اسم الفئة قصير جدا",
   "categoryErrorTooLong": "اسم الفئة طويل جدا",
   "categoryErrorSymbols": "اسم الفئة لا يمكن أن يحتوي على رموز فقط",
-  "categoryErrorNumbers": "اسم الفئة لا يمكن أن يحتوي على أرقام",
   "upgradeRequired": "الترقية مطلوبة",
   "viewPremiumBenefits": "عرض مزايا Premium",
   "createCategory": "إنشاء",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "اسم المجموعة قصير جدا",
   "groupErrorTooLong": "اسم المجموعة طويل جداً",
   "groupErrorSymbols": "لا يمكن أن يحتوي اسم المجموعة على رموز",
-  "groupErrorNumbers": "لا يمكن أن يحتوي اسم المجموعة على أرقام",
   "createGroup": "إنشاء",
   "firstNameLabel": "الاسم الأول",
   "firstNameHint": "أدخل الاسم الأول",
@@ -55,7 +53,6 @@
   "errorLastName": "اسم العائلة مطلوب",
   "errorEmailInvalid": "أدخل عنوان بريد إلكتروني صالح",
   "errorEmailInUse": "عنوان البريد الإلكتروني هذا\nمرتبط بالفعل بحساب Vaultara",
-  "errorPasswordLength": "يجب أن تتكون كلمة المرور من ثمانية أحرف على الأقل",
   "errorGeneric": "فشل التسجيل. الرجاء المحاولة مرة أخرى",
   "createAccount": "إنشاء حساب",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "تسجيل الدخول",
   "emailRequired": "عنوان بريدك الإلكتروني مطلوب",
   "passwordRequired": "كلمة المرور الخاصة بك مطلوبة",
-  "emailNotFound": "البريد الإلكتروني خاطئ. لا يوجد\nحساب Vaultara بهذا البريد الإلكتروني",
   "incorrectPassword": "كلمة المرور غير صحيحة",
   "emailLabel": "عنوان البريد الإلكتروني",
   "emailHint": "أدخل بريدك الإلكتروني",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "اتفاقات الإيجار",
   "subcategoryAccessCardsAndTags": "بطاقات الوصول والعلامات",
   "searchCategories": "البحث عن الفئات",
-  "filterPreset": "محددة مسبقًا",
-  "filterCustom": "مخصص",
   "addCategoryTitle": "إضافة فئة",
   "noCategoriesFound": "لم يتم العثور على فئات",
   "searchGroups": "البحث في المجموعات",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "إرسال البريد الإلكتروني للتحقق",
   "deleteAccountWarning": "سيؤدي هذا الإجراء إلى حذف حسابك وجميع البيانات المخزنة نهائيًا.\nلا يمكن التراجع عن هذا الإجراء.",
   "deleteAccountConfirm": "حذف الحساب بشكل دائم",
-  "supportTitle": "الدعم",
-  "supportSubtitle": "اتصل بنا إذا كنت بحاجة إلى مساعدة أو لديك أسئلة.",
   "supportEmailSubject": "طلب دعم Vaultara",
   "supportEmailError": "تعذر فتح تطبيق البريد الإلكتروني.",
   "passwordResetEmailFailed": "غير قادر على إرسال البريد الإلكتروني لإعادة تعيين كلمة المرور.",
-  "loggedInPasswordResetBody": "سوف نرسل رابط إعادة تعيين كلمة المرور إلى:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "إدارة الحساب",
   "changeEmailTitle": "تغيير عنوان البريد الإلكتروني",
   "changeEmailSubtitle": "تحديث البريد الإلكتروني المرتبط بحسابك.",
   "changePasswordTitle": "تغيير كلمة المرور",
-  "changePasswordSubtitle": "سوف نرسل لك رابط لتغيير كلمة المرور بشكل آمن.",
   "deleteAccountTitle": "حذف الحساب",
   "deleteAccountSubtitle": "قم بإزالة حسابك في Vaultara بشكل دائم.",
   "biometricAuthReason": "قم بالمصادقة للوصول إلى حسابك في Vaultara.",
-  "verifyEmailTitle": "تحقق من بريدك الإلكتروني",
   "verifyEmailSending": "جارٍ الإرسال...",
   "navHome": "الرئيسية",
   "navCategories": "الفئات",
@@ -353,19 +334,15 @@
   "globalSearchHint": "اكتب اسم السجل أو الفئة أو المجموعة",
   "globalSearchNoMatches": "لا توجد سجلات تطابق بحثك.",
   "snackNoRecordsToSearch": "لا توجد سجلات للبحث. أضف بعض السجلات وسيفهرسها Vaultara تلقائيًا.",
-  "recoveryCentreTitle": "مركز الاستعادة",
   "recoveryCentreSubtitle": "استعادة أو حذف السجلات المحذوفة نهائياً.",
   "plan_premium": "Premium",
   "plan_free": "مجاني",
-  "profile_app_settings_title": "إعدادات التطبيق",
   "profileAppLockTitle": "قفل التطبيق",
   "profile_biometric_on": "القفل البيومتري مفعّل على هذا الجهاز.",
   "profile_biometric_off": "القفل البيومتري غير مفعّل.",
   "profile_biometric_enable_reason": "أكّد هويتك لتفعيل القفل البيومتري.",
-  "profile_biometric_disable_reason": "أكّد هويتك لتعطيل القفل البيومتري.",
   "profile_account_management_title": "إدارة الحساب",
   "profile_account_management_subtitle": "تغيير البريد الإلكتروني، كلمة المرور، أو حذف حسابك.",
-  "profile_premium_active_title": "Premium مفعّل",
   "profileFamilyActiveTitle": "خطة العائلة مفعّلة",
   "profileBusinessActiveTitle": "خطة الأعمال مفعّلة",
   "profileIndividualActiveTitle": "الخطة الفردية مفعّلة",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "كل مزايا الخطة الفردية، لكل من في أسرتك.",
   "profileBusinessActiveSubtitle": "كل مزايا الخطة الفردية، لفريقك، مع سجلات الموظفين وروابط العملاء.",
   "profile_premium_upgrade_title": "الترقية إلى Premium",
-  "profile_premium_active_subtitle": "تم فتح التذكيرات المتقدمة.",
   "profile_premium_upgrade_subtitle": "اسأل Ivy، خطط السفر، سجلات وصور بلا حدود.",
   "profile_manage_cancel_hint": "إدارة أو إلغاء في أي وقت في Google Play.",
   "profile_manage_subscription_button": "إدارة الاشتراك",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "محاولات كثيرة جداً. الرجاء المحاولة مرة أخرى لاحقاً.",
   "authErrorSignInFailed": "فشل تسجيل الدخول. الرجاء المحاولة مرة أخرى.",
   "ok": "حسناً",
-  "snackPremiumEnabled": "تم تفعيل Premium",
-  "snackPremiumRestored": "تمت استعادة Premium",
   "snackFamilyEnabled": "تم تفعيل خطة العائلة",
   "snackBusinessEnabled": "تم تفعيل خطة الأعمال",
   "snackIndividualEnabled": "تم تفعيل الخطة الفردية",
   "snackFamilyRestored": "تمت استعادة خطة العائلة",
   "snackBusinessRestored": "تمت استعادة خطة الأعمال",
   "snackIndividualRestored": "تمت استعادة الخطة الفردية",
-  "passwordNeedLower": "يجب أن يحتوي على حرف صغير",
-  "passwordNeedUpper": "يجب أن يحتوي على حرف كبير",
-  "passwordNeedNumber": "يجب أن يحتوي على رقم",
-  "passwordNeedSymbol": "يجب أن يحتوي على رمز",
   "confirmIdentityTitle": "تأكيد الهوية",
   "confirm": "تأكيد",
   "profile_sign_out_title": "تسجيل الخروج",
   "profile_sign_out_confirm_title": "تسجيل الخروج؟",
   "profile_sign_out_confirm_body": "سوف تحتاج إلى تسجيل الدخول مرة أخرى للوصول إلى حسابك.",
   "profile_sign_out_action": "تسجيل الخروج",
-  "todayInsightsAudioHint": "تفضّل الصوت؟ استخدم أيقونة السماعة.",
   "category2Label": "الفئة",
   "enable2BiometricsBody": "استخدم التعرف على بصمة الإصبع لحماية حسابك في Vaultara.",
   "snackNotificationsDisabled": "تم تعطيل الإشعارات. قم بتشغيلها لتلقي التذكيرات.",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "القيام بالجولة الكاملة",
   "tutorialsFullTourSubtitle": "تعرّف على Vaultara من البداية إلى النهاية",
   "tutorialsFullTourButton": "تشغيل الجولة الكاملة",
-  "tutorialsIndividualHeader": "دروس فردية",
   "tutorialsAddRecordTitle": "إضافة سجلات",
   "tutorialsAddRecordSubtitle": "حفظ سجل بكل تفاصيله",
   "tutorialsInsightsSubtitle": "افهم كيف يُبرز Vaultara المخاطر والأنماط القادمة",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "يمكنك الضغط على اختر تواريخك بنفسك لتغيير تذكير أو إضافة تذكير.",
   "smartInsightExpiresTodayHeading": "تنتهي صلاحيته اليوم",
   "smartInsightSilentRiskHeading": "يتطلب انتباهك",
-  "smartInsightClusterHeading": "عدة سجلات في نفس الفئة",
   "smartInsightQuietPeriodHeading": "فترة هدوء قادمة",
   "smartInsightAllCaughtUpHeading": "كل شيء مغطى",
-  "smartInsightNearlyAllCoveredHeading": "كل شيء مغطى تقريبًا",
   "smartInsightActionSetReminder": "ضبط تذكير",
   "smartInsightNoRecordsHeading": "أضف سجلك الأول",
   "smartInsightNoRecordsBody": "ابدأ في تتبع سجلاتك، وسيعرض Vaultara رؤى ذكية هنا.",
   "smartInsightExpiresTodaySingleBody": "تنتهي صلاحية {name} اليوم. إذا قمت بتجديده بالفعل، فقم بتحديث التاريخ هنا.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{تنتهي صلاحية {names} اليوم.} =1{تنتهي صلاحية {names} وسجل آخر اليوم.} other{تنتهي صلاحية {names} و{extra} سجلات أخرى اليوم.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{تنتهي صلاحية {name} غدًا ولا يوجد تذكير له. اضبط تذكيرًا حتى لا تفوته.} other{تنتهي صلاحية {name} في {date} ولا يوجد تذكير له. اضبط تذكيرًا حتى لا تفوته.}}",
   "smartInsightCloseExpiriesBodyTwo": "تنتهي صلاحية {a} في {dateA} و{b} في {dateB}، في نفس الوقت تقريبًا. من السهل نسيان أحدهما عندما يكون تاريخا السجلين قريبين جدًا.",
   "smartInsightCloseExpiriesBodyThree": "تنتهي صلاحية {a} و{b} و{c} بحلول {lastDate}، في نفس الوقت تقريبًا. من السهل نسيان أحدها عندما تكون تواريخ السجلات قريبة جدًا.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{تنتهي صلاحية {a} و{b} وسجل آخر بحلول {lastDate}، في نفس الوقت تقريبًا. من السهل نسيان أحدها عندما تكون التواريخ قريبة جدًا.} other{تنتهي صلاحية {a} و{b} و{extra} سجلات أخرى بحلول {lastDate}، في نفس الوقت تقريبًا. من السهل نسيان أحدها عندما تكون التواريخ قريبة جدًا.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{لا شيء تنتهي صلاحيته في اليوم التالي. موعدك القادم في {date}.} other{لا شيء تنتهي صلاحيته في غضون الـ {days} يومًا القادمة. موعدك القادم في {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{تنتهي صلاحية سجل واحد من سجلاتك في فئة {category} في {date}. من السهل التغافل عنه.} other{تنتهي صلاحية {count} من سجلاتك في فئة {category} بحلول {date}. من السهل نسيان أحدها عندما تكون مجمعة بهذا الشكل.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{هناك موعد انتهاء صلاحية قادم مغطى بتذكير. لا شيء آخر يتطلب انتباهك.} other{هناك {count} مواعيد انتهاء صلاحية قادمة مغطاة بتذكيرات. لا شيء آخر يتطلب انتباهك.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "كل شيء محدث. لا يوجد شيء يتطلب انتباهك في الوقت الحالي.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{لا يوجد شيء عاجل حاليًا، ولكن هناك سجل قادم واحد لم يتم ضبط تذكير له بعد.} other{لا يوجد شيء عاجل حاليًا، ولكن هناك {count} سجلات قادمة لم يتم ضبط تذكيرات لها بعد.}}",
   "smartInsightCloseExpiriesHeading": "تنتهي صلاحيتها في نفس الوقت تقريبًا",
   "plansHeadline": "احصل على تجربة Vaultara الكاملة",
-  "plansSubhead": "سجلات غير محدودة، ومجموعات خاصة بك، وتذكيرات مضبوطة تمامًا كما تحب.",
   "plansSubheadTiers": "{premium}: {individual} أو {family} أو {business}. سجلات غير محدودة ومجموعاتك الخاصة وتذكيرات مضبوطة كما تريد.",
   "planFreeName": "مجاني",
-  "planFreePeriod": "مدى الحياة",
   "planCurrentFooter": "أنت مشترك في هذه الخطة حاليًا",
   "planFeatureRecordsLimit": "{count} من السجلات",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "مجموعات جاهزة لتنظيم السجلات",
-  "planFeatureSmartInsights": "رؤى ذكية تبرز ما يحتاج إلى اهتمامك أولاً",
-  "planFeatureCalendar": "تقويم مرئي يعرض كافة تواريخ الانتهاء",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "مجموعات مخصصة",
   "planFeatureOwnReminderDates": "اختر تواريخ التذكير بنفسك",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "مسح حتى 10 مستندات دفعة واحدة",
   "planFeatureAutoReminders": "تذكيرات تلقائية",
-  "planTrialThenMonthly": "مجانًا لمدة {days} أيام، ثم {price}/شهريًا. يمكنك الإلغاء في أي وقت.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "مجانًا لمدة {days} أيام، ثم {price}/سنويًا. يمكنك الإلغاء في أي وقت.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "استعادة المشتريات",
-  "plansNoChargeToday": "لا توجد مبالغ مستحقة الآن. سيتم تذكيرك قبل انتهاء فترة تجربتك البالغة {days} أيام.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "شهري",
   "planBillingYearly": "سنوي",
   "planYearlySavePercent": "وفر {percent}% مقارنة بالدفع الشهري",
@@ -678,7 +606,6 @@
   "themeModeSystem": "افتراضي النظام",
   "themeModeLight": "فاتح",
   "themeModeDark": "داكن",
-  "profileAccountSectionTitle": "الحساب",
   "profileHelpSectionTitle": "المساعدة",
   "usePassword": "استخدام كلمة المرور",
   "tourBannerTitle": "جديد هنا؟ تعرّف على كيفية عمل Vaultara",
@@ -706,7 +633,6 @@
   "renewAction": "تجديد",
   "renewSheetTitle": "تحديد كمُجدَّد",
   "renewSheetNewExpiry": "تاريخ الانتهاء الجديد",
-  "renewSheetSuggestion": "مقترح بناءً على المدة المعتادة لصلاحية هذا النوع. اضغط على التاريخ لتغييره.",
   "renewSheetConfirm": "حفظ التجديد",
   "renewHistoryTitle": "سجل التجديد",
   "renewHistoryEntry": "من {previous} إلى {next}",
@@ -748,7 +674,6 @@
   "familyNameRequired": "أدخل اسمًا",
   "familyLimitNote": "{count, plural, zero{حتى {count} شخص} one{حتى شخص واحد} two{حتى شخصين} few{حتى {count} أشخاص} many{حتى {count} شخصًا} other{حتى {count} شخص}}",
   "familyUpsellTitle": "تابع مستندات عائلتك",
-  "familyBenefitPremium": "كل مزايا Premium",
   "familyBenefitPeople": "{count, plural, zero{أضف حتى {count} شخص} one{أضف شخصًا واحدًا} two{أضف حتى شخصين} few{أضف حتى {count} أشخاص} many{أضف حتى {count} شخصًا} other{أضف حتى {count} شخص}}",
   "familyBenefitOwnRecords": "لكل شخص سجلاته وتذكيراته الخاصة",
   "familyBenefitRenewer": "اختر من يجدد كل سجل مشترك، وذكّره بنقرة واحدة",
@@ -926,11 +851,8 @@
   "scanFoundExpiryOn": "تاريخ انتهاء الصلاحية: {date}",
   "scanFoundGroup": "ملأنا المجموعة. أضف تاريخ انتهاء الصلاحية قبل الحفظ.",
   "scanFoundCategory": "ملأنا الفئة. اختر مجموعة وأضف تاريخ انتهاء الصلاحية.",
-  "scanFoundNumberOnly": "أضفنا الرقم إلى ملاحظاتك. املأ الباقي أدناه.",
   "scanFoundNothing": "تعذّرت قراءة البيانات من هذه الصورة. املأها أدناه.",
-  "scanFoundNumberAdded": "أضفنا الرقم أيضًا إلى ملاحظاتك.",
   "scanBannerDismiss": "إغلاق",
-  "scanNotesNumber": "الرقم: {number}",
   "scanFailed": "تعذّر فتح الكاميرا أو الصورة. تحقق من إذن الوصول إلى الكاميرا وحاول مرة أخرى.",
   "shareLinkCreating": "جارٍ إنشاء رابط آمن...",
   "shareLinkError": "تعذّر إنشاء الرابط. حاول مرة أخرى.",
@@ -938,7 +860,6 @@
   "shareLinkMessage": "إليك تفاصيل {name} الخاص بي: {url}\nيعمل الرابط حتى {time}.",
   "exportNoRecords": "ليس لديك سجلات لتصديرها بعد.",
   "exportHolderLine": "يخص {name}",
-  "exportSectionTitle": "التصدير",
   "exportPdfTitle": "تصدير بصيغة PDF",
   "exportPdfSubtitle": "قائمة قابلة للطباعة بجميع سجلاتك",
   "exportCalendarTitle": "إضافة إلى التقويم",
@@ -956,9 +877,7 @@
   "travelTitle": "فحص السفر",
   "travelDeparture": "المغادرة",
   "travelReturn": "العودة",
-  "travelTripLength": "{days, plural, zero{رحلة لـ {days} يوم} one{رحلة ليوم واحد} two{رحلة ليومين} few{رحلة لـ {days} أيام} many{رحلة لـ {days} يومًا} other{رحلة لـ {days} يوم}}",
   "travelDriving": "سأقود",
-  "travelNeedsVisa": "أحتاج إلى تأشيرة",
   "travelWho": "من المسافر؟",
   "travelMe": "أنا",
   "travelResultsTitle": "سجلاتك لهذه الرحلة",
@@ -978,7 +897,6 @@
   "travelOtherExpires": "تنتهي صلاحيته أثناء غيابك",
   "travelDetailValidUntil": "{name} ساري حتى {date}.",
   "travelDetailPassportBuffer": "تنتهي صلاحية {name} في {date}. تشترط دول كثيرة بقاء {months, plural, zero{{months} شهر} one{شهر واحد} two{شهرين} few{{months} أشهر} many{{months} شهرًا} other{{months} شهر}} من الصلاحية بعد عودتك.",
-  "travelDetailExpiresBeforeLeaving": "تنتهي صلاحية {name} في {date}، قبل مغادرتك.",
   "travelDetailExpiresDuringTrip": "تنتهي صلاحية {name} في {date}، {days, plural, zero{بعد {days} يوم من بدء رحلتك} one{بعد يوم واحد من بدء رحلتك} two{بعد يومين من بدء رحلتك} few{بعد {days} أيام من بدء رحلتك} many{بعد {days} يومًا من بدء رحلتك} other{بعد {days} يوم من بدء رحلتك}}.",
   "travelDetailNoPassport": "أضف جواز سفرك ليتمكن Vaultara من التحقق منه.",
   "travelDetailNoVisa": "أضف تأشيرتك ليتمكن Vaultara من التحقق منها.",
@@ -997,8 +915,6 @@
   "travelEditTrip": "تعديل الرحلة",
   "travelPlanTrip": "التخطيط لرحلة",
   "travelTripName": "الوجهة",
-  "travelTripNameHint": "على سبيل المثال دبي أو القاهرة",
-  "travelErrorTripName": "أدخل وجهة",
   "travelErrorTravellers": "اختر شخصًا واحدًا على الأقل",
   "travelDateChoose": "اختر التاريخ",
   "travelErrorDates": "اختر تاريخ المغادرة وتاريخ العودة",
@@ -1057,7 +973,6 @@
   "travelItemVaccination": "شهادة التطعيم، إذا كانت الدولة تطلبها",
   "travelItemBank": "أبلغ البنك بأنك مسافر",
   "travelItemEmergency": "جهات اتصال الطوارئ مكتوبة",
-  "travelItemChargers": "الشواحن ومحوّل القابس",
   "travelShareSummary": "مشاركة PDF",
   "travelAddToCalendar": "إضافة إلى التقويم",
   "travelDeleteTrip": "حذف الرحلة",
@@ -1073,7 +988,6 @@
   "recordLockReason": "افتح قفل هذا السجل",
   "recordLockNoDeviceLock": "أعدّ قفل الشاشة على هاتفك أولًا.",
   "repeatLabel": "التكرار",
-  "repeatHelper": "للاشتراكات. ينقل Vaultara التاريخ إلى الأمام تلقائيًا عند مروره.",
   "repeatNever": "لا يتكرر",
   "repeatEveryMonths": "{months, plural, zero{كل {months} شهر} one{كل {months} شهر} two{كل شهرين} few{كل {months} أشهر} many{كل {months} شهرًا} other{كل {months} شهر}}",
   "repeatEveryMonth": "كل شهر",
@@ -1129,19 +1043,11 @@
   "leadWeeks": "{weeks, plural, zero{{weeks} أسبوع} one{{weeks} أسبوع} two{{weeks} أسبوعان} few{{weeks} أسابيع} many{{weeks} أسبوعًا} other{{weeks} أسبوع}}",
   "leadMonths": "{months, plural, zero{{months} شهر} one{{months} شهر} two{{months} شهران} few{{months} أشهر} many{{months} شهرًا} other{{months} شهر}}",
   "walletTileTitle": "في محفظتي",
-  "walletTileSubtitle": "إذا فقدت محفظتك، يعرض Vaultara ما يجب استبداله",
   "startRenewingBy": "ابدأ التجديد بحلول {date}",
   "startRenewingNow": "حان وقت بدء التجديد",
   "lostWalletTitle": "مفقود أو مسروق",
   "lostWalletSubtitle": "اطّلع على ما كان فيها وما يجب استبداله",
-  "lostWalletFirstSteps": "افعل هذا أولًا",
-  "lostWalletStepCards": "اتصل بالبنك لإيقاف أي بطاقات مصرفية كانت في المحفظة.",
-  "lostWalletStepReport": "أبلغ عن الفقدان في مركز الشرطة واحتفظ برقم البلاغ. تطلبه مكاتب كثيرة عند استبدال مستند.",
-  "lostWalletStepReplace": "تابع القائمة أدناه وضع علامة على كل عنصر بعد تقديم طلب بديل له.",
   "lostWalletEmptyTitle": "لا شيء محدد بعد",
-  "lostWalletEmptyBody": "افتح سجلًا، واضغط على مزيد من التفاصيل، ثم شغّل في محفظتي. افعل ذلك لهويتك ورخصة القيادة وأي بطاقات تحملها، لتكون هذه القائمة جاهزة إذا احتجت إليها يومًا.",
-  "lostWalletProgress": "تم استبدال {done} من {total}",
-  "lostWalletStartOver": "ابدأ من جديد",
   "lostWalletHowToReplace": "كيف أستبدله",
   "lifeEventsTitle": "أحداث الحياة",
   "lifeEventsSubtitle": "انتقال أو اسم جديد أو مولود أو سيارة جديدة؟ احصل على خطة لما يجب تحديثه",
@@ -1156,7 +1062,6 @@
   "lifeEventJobBody": "أعد هذه العناصر أو ألغها أو انقلها عندما تتغير وظيفتك.",
   "lifeEventCountry": "أنتقل إلى بلد آخر",
   "lifeEventCountryBody": "تحقق من كل منها قبل أن تغادر ومرة أخرى بعد وصولك.",
-  "lifeEventNone": "لا يتأثر أي من سجلاتك المحفوظة بهذا.",
   "lifeEventCount": "{count, plural, zero{{count} سجل من سجلاتك} one{{count} سجل من سجلاتك} two{{count} سجلان من سجلاتك} few{{count} سجلات من سجلاتك} many{{count} سجلًا من سجلاتك} other{{count} سجل من سجلاتك}}",
   "proofPackTitle": "حزمة المستندات",
   "proofPackSubtitle": "ضع السجلات المختارة وصورها في ملف PDF واحد",
@@ -1198,7 +1103,6 @@
   "smartInsightRenewedHeading": "أحسنت",
   "smartInsightRenewedBody": "جدّدت {name} مؤخرًا، ولا شيء يحتاج إلى انتباهك الآن. التالي هو {next} في {date}.",
   "smartInsightRenewedNoNextBody": "جدّدت {name} مؤخرًا، ولا شيء يحتاج إلى انتباهك الآن.",
-  "smartInsightMoreHeading": "أمور أخرى للتحقق منها",
   "smartInsightMoreCount": "{count, plural, =1{سيظهر عنصر آخر عند إنهاء هذه} other{ستظهر {count} عناصر أخرى عند إنهاء هذه}}",
   "planTabIndividual": "فردي",
   "planTabBusiness": "الأعمال",
@@ -1211,11 +1115,7 @@
   "planSwitchToMonthly": "التحويل إلى الدفع الشهري",
   "planTrialDays": "{count, plural, one{{count} يوم} two{{count} يوم} few{{count} أيام} many{{count} يومًا} other{{count} يومًا}}",
   "planTrialMonths": "{count, plural, one{{count} شهر} two{{count} شهر} few{{count} أشهر} many{{count} شهرًا} other{{count} شهرًا}}",
-  "planTrialCta": "جرّب {length} مجانًا",
-  "planTrialThen": "مجانًا لمدة {length}، ثم {price}{period}. يمكنك الإلغاء في أي وقت.",
-  "planTrialNoCharge": "لا دفع الآن. سنذكّرك قبل انتهاء تجربتك المجانية.",
   "planBilledLine": "{price}{period}. يمكنك الإلغاء في أي وقت.",
-  "businessBenefitFamily": "كل ما في خطة العائلة",
   "businessBenefitStaffVehicles": "سجلات الموظفين والمركبات في مكان واحد",
   "businessBenefitBulk": "اطلب تحديثات الموظفين دفعة واحدة، واعرف عند انتهاء أي مستند",
   "businessBenefitRoles": "حدد المستندات المطلوبة لكل دور واعرف ما ينقص كل شخص",
@@ -1277,43 +1177,32 @@
   "travelRuleThreeMonths": "جواز سفر ساري 3 أشهر بعد عودتك",
   "travelRuleThreeMonthsSchengen": "جواز سفر ساري 3 أشهر بعد مغادرتك منطقة Schengen",
   "travelRuleWholeTrip": "جواز سفر ساري طوال الرحلة",
-  "travelRuleAuto": "تلقائي، بحسب الوجهة",
   "travelRuleReasonNoDestination": "لم تُختر وجهة، لذا يستخدم Vaultara مدة 6 أشهر، وهي مقبولة في معظم الدول.",
   "travelRuleReasonFrom": "استنادًا إلى {places}.",
   "travelRuleReasonChosen": "اخترت هذه القاعدة لهذه الرحلة.",
   "travelRuleEmbassy": "راجع قواعد السفارة قبل السفر.",
-  "travelRuleChange": "تغيير القاعدة",
   "travelItemLicence": "رخصة القيادة في الحقيبة",
   "travelItemRoute": "تمت مراجعة قواعد الدخول لكل دولة في مسارك",
   "travelItemGroupCopies": "نسخ من جوازات سفر الجميع في مكان واحد مشترك",
-  "travelItemLongTrip": "الفواتير والبريد والنباتات مرتبة أثناء غيابك",
   "tutorialsTravelTitle": "فحص السفر",
   "tutorialsTravelSubtitle": "افحص مستنداتك قبل الرحلة",
   "tutorialsSmartToolsTitle": "استخدام الأدوات الذكية",
   "tutorialsSmartToolsSubtitle": "مفقود أو مسروق، أحداث الحياة، حزم المستندات والروابط المشتركة",
   "tutorialsFamilyTitle": "العائلة والأشخاص",
   "tutorialsFamilySubtitle": "أضف أشخاصًا واختر لمن هذا السجل",
-  "tutorialsPlansTitle": "اختيار خطة",
-  "tutorialsPlansSubtitle": "قارن بين الخطط وخيارات الدفع",
   "tutorialsCompletedLabel": "مكتمل",
-  "tutorialAddRecordMoreDetails": "مزيد من التفاصيل فيه الإضافات: الملاحظات والتكرار ووقت التجديد ولمن هذا السجل والقفل والمحفظة والصور. افتحه عند الحاجة فقط.",
-  "tutorialAddRecordProtect": "استخدم قفل هذا السجل لطلب بصمتك أو قفل الشاشة قبل عرض السجل. علّم البطاقات بخيار في محفظتي، وأضف صورًا للمستند.",
   "tutorialTravelReadiness": "الجاهزية للسفر تفحص جوازات السفر ورخص القيادة المحفوظة في Vaultara، لك وللأشخاص الذين ترعاهم.",
   "tutorialTravelLocked": "مع Premium يمكنك التخطيط للرحلات ومعرفة المستندات التي يجب على كل مسافر تجديدها قبل المغادرة.",
   "tutorialTravelTripCard": "تعرض كل رحلة موعد مغادرتك وأي شيء يجب إصلاحه قبل السفر. يمكنك الضغط على رحلة لفتحها.",
   "tutorialTravelPlanTrip": "يمكنك الضغط على التخطيط لرحلة لإضافة وجهتك وموعدك ومن سيسافر.",
   "tutorialTravelTripDocuments": "داخل الرحلة، يفحص Vaultara سجلات كل مسافر مقابل تواريخ الرحلة ويعرض ما يجب تجديده.",
   "tutorialTravelTripChecklist": "احتفظ بقائمة تحقق للرحلة وضع علامة على العناصر وأنت تستعد.",
-  "tutorialSmartLostWallet": "فقدت محفظتك؟ شاهد كل سجل علّمته بخيار في محفظتي، لتعرف ما يجب إلغاؤه واستبداله.",
-  "tutorialSmartLifeEvents": "ستنتقل إلى منزل جديد أو تغيّر اسمك أو تشتري سيارة؟ تعرض أحداث الحياة السجلات التي يجب تحديثها.",
   "tutorialSmartProofPack": "تضع حزمة المستندات السجلات التي تختارها مع صورها في ملف PDF واحد يمكنك مشاركته.",
   "tutorialSmartSharedLinks": "تعرض الروابط المشاركة كل رابط شاركته. أوقف أي رابط في أي وقت ولن يُفتح بعد ذلك.",
   "tutorialFamilyMe": "هذا أنت. أي سجل لا يخص شخصًا آخر يبقى معك.",
   "tutorialFamilyAddPerson": "يمكنك الضغط على إضافة شخص لإضافة من ترعاه، مثل الشريك أو الطفل أو الوالد.",
   "tutorialFamilyAddPersonLocked": "مع خطة العائلة أو الأعمال يمكنك إضافة من ترعاهم وحفظ سجلاتهم هنا أيضًا.",
   "tutorialFamilyRecordPerson": "عند إضافة سجل أو تعديله، افتح مزيد من التفاصيل واختر لمن هذا السجل. يظهر اسمه بعدها على السجل وتذكيراته.",
-  "tutorialPlansTabs": "بدّل بين فردي والعائلة والأعمال لترى ما تتضمنه كل خطة.",
-  "tutorialPlansBilling": "اختر الدفع شهريًا أو سنويًا. الدفع السنوي يكلّف عادة أقل.",
   "calendarLinkTitle": "رابط التقويم",
   "calendarLinkTileSubtitle": "أبقِ تواريخ الانتهاء محدّثة في تقويمك",
   "calendarLinkIntro": "اشترك مرة واحدة في Google Calendar أو Apple Calendar أو Outlook وستبقى تواريخ الانتهاء محدّثة من تلقاء نفسها.",
@@ -1349,7 +1238,6 @@
   "monthlySummaryContents": "يعرض ما ينتهي هذا الشهر والشهر القادم، وما انتهى بالفعل، وتكاليف التجديد للأشهر الثلاثة القادمة. لا تُضاف الملاحظات أبدًا.",
   "monthlySummarySendSample": "أرسل لي نموذجًا الآن",
   "monthlySummarySampleTo": "سنرسله إلى {email}",
-  "monthlySummarySending": "جارٍ إرسال النموذج",
   "monthlySummarySampleSent": "تم إرسال النموذج إلى {email}",
   "monthlySummarySampleLimit": "يمكنك إرسال 3 نماذج في اليوم. حاول مرة أخرى غدًا.",
   "monthlySummarySampleError": "تعذّر إرسال النموذج. حاول مرة أخرى.",
@@ -1577,10 +1465,6 @@
   "householdSharedTooltip": "مشترك مع أسرتك",
   "householdMoveFailed": "تعذّر تغيير من يستطيع رؤية هذا السجل. حاول مرة أخرى.",
   "householdUnsharedToCreator": "عاد هذا السجل إلى الشخص الذي أضافه.",
-  "householdPlanBanner": "لديك Premium عبر أسرتك. لا تحتاج إلى اشتراك خاص بك.",
-  "householdPlanIncluded": "مشمول مع أسرتك",
-  "householdPremiumTitle": "Premium عبر أسرتك",
-  "householdPremiumSubtitle": "خطة أسرتك تغطيك. إذا غادرت الأسرة ينتهي Premium.",
   "householdProfileTileSubtitle": "أسرتك والأشخاص الذين ترعاهم",
   "profilePhotoTitle": "صورة الملف الشخصي",
   "profilePhotoChange": "تغيير صورة الملف الشخصي",
@@ -1673,7 +1557,6 @@
   "householdIncludedBusinessNoName": "مشمول في خطة الأعمال الخاصة بأسرتك",
   "assistantTitle": "اسأل Ivy",
   "assistantTileSubtitle": "اسأل عن السجلات والرحلات والإعدادات بكلمات بسيطة",
-  "assistantIntro": "اسألني عن سجلاتك وتجديداتك. يمكنني أيضًا تجهيز سجلات جديدة لتراجعها.",
   "assistantHint": "اسأل عن السجلات أو الرحلات أو التطبيق",
   "assistantSuggestionMonth": "ما الذي تنتهي صلاحيته هذا الشهر؟",
   "assistantSuggestionPassport": "متى تنتهي صلاحية جواز سفري؟",
@@ -1694,14 +1577,9 @@
   "assistantEmptyReply": "لم أجد إجابة. حاول السؤال بطريقة مختلفة.",
   "assistantDraftReady": "هذه هي التفاصيل. اضغط تأكيد لحفظها.",
   "assistantNewChat": "محادثة جديدة",
-  "assistantPrivacyNote": "تعتمد الإجابات على الذكاء الاصطناعي. يُرسَل سؤالك وتفاصيل السجلات اللازمة للإجابة فقط إلى مزوّد الذكاء الاصطناعي لدينا. لا تُرسَل أبدًا ملاحظات السجلات المقفلة. لا يُحفظ شيء حتى تؤكد.",
   "assistantActionAddTitle": "سجل جديد",
-  "assistantActionUpdateTitle": "تاريخ انتهاء جديد",
   "assistantActionDismiss": "تجاهل",
   "assistantActionNoDate": "لا يوجد تاريخ انتهاء بعد",
-  "assistantActionExpires": "ينتهي في {date}",
-  "assistantActionChange": "من {from} إلى {to}",
-  "assistantActionFor": "لـ {person}",
   "assistantActionOpened": "تم الفتح لتراجعه",
   "assistantActionOpenAgain": "فتح مرة أخرى",
   "assistantLockedRecord": "سجل مقفل",
@@ -1721,7 +1599,6 @@
   "staffEmailHint": "مثال: thabo@example.com",
   "staffEmailRemindersTitle": "إرسال تذكيرات بالبريد الإلكتروني إلى هذا الشخص",
   "staffEmailRemindersSubtitle": "قبل 30 و14 و7 أيام ويوم واحد، وفي اليوم نفسه",
-  "staffEmailConsent": "أضف فقط الأشخاص الذين وافقوا على تلقي رسائل بريد إلكتروني من عملك.",
   "staffEmailOnBadge": "تذكيرات البريد الإلكتروني مفعّلة",
   "complianceReportTitle": "تقرير الامتثال الشهري بالبريد الإلكتروني",
   "complianceReportSubtitle": "في الأول من كل شهر: من هو محدّث، وما الذي ينتهي قريبًا، وملف جدول بيانات",
@@ -1773,7 +1650,6 @@
   "requestUpdateLimit": "أرسلت طلبات كثيرة اليوم. حاول مرة أخرى غدًا.",
   "requestUpdateNoEmail": "أضف أولًا عنوان بريد إلكتروني لهذا الشخص في شاشة العائلة.",
   "dailyDigestSwitchTitle": "ملخص يومي",
-  "dailyDigestSwitchSubtitle": "احصل على إشعار واحد في وقت التذكير يعرض كل ما يستحق في ذلك اليوم.",
   "dailyDigestTurnedOn": "تصلك تذكيراتك الآن في ملخص يومي واحد.",
   "dailyDigestTurnedOff": "عادت التذكيرات المنفصلة لكل سجل.",
   "dailyDigestTitle": "{count, plural, zero{لا توجد سجلات تحتاج إلى انتباهك} one{سجل واحد يحتاج إلى انتباهك} two{سجلان يحتاجان إلى انتباهك} few{{count} سجلات تحتاج إلى انتباهك} many{{count} سجلًا يحتاج إلى انتباهك} other{{count} سجل يحتاج إلى انتباهك}}",
@@ -1849,7 +1725,6 @@
   "visaAddYourPassportCountry": "أضف جواز سفرك",
   "visaNeedsYourCountry": "أضف جواز سفرك للتحقق من التأشيرات.",
   "visaNeedsCountry": "أضف جواز سفر {name} للتحقق من التأشيرات.",
-  "visaAutoNote": "تم التعيين من قواعد التأشيرة الخاصة بجوازات سفرك. اضغط لتغييره.",
   "visaReminderTitle": "حان وقت التقديم على تأشيراتك",
   "visaReminderBody": "اليوم هو اليوم المقترح للتقديم على التأشيرة لرحلتك {trip}. تحقق من السفارة لمعرفة القواعد الدقيقة.",
   "visaApplyOfficial": "قدّم الطلب على الموقع الرسمي",
@@ -1914,9 +1789,6 @@
   "secCurrentPassword": "كلمة المرور الحالية",
   "secNewPassword": "كلمة المرور الجديدة",
   "secConfirmPassword": "تأكيد كلمة المرور الجديدة",
-  "secPasswordsDoNotMatch": "كلمتا المرور غير متطابقتين.",
-  "secPasswordSameAsCurrent": "اختر كلمة مرور مختلفة عن كلمة المرور الحالية.",
-  "secPasswordLeaked": "ظهرت كلمة المرور هذه في تسريب بيانات معروف. اختر كلمة مرور أخرى.",
   "secPasswordChanged": "تم تغيير كلمة المرور.",
   "secStrengthHint": "استخدم 12 حرفًا أو أكثر تجمع بين الحروف والأرقام والرموز.",
   "secStrengthLabel": "قوة كلمة المرور: {level}",
@@ -2033,7 +1905,6 @@
   "assistantHistoryDeleted": "حُذفت المحادثة",
   "assistantHistoryEmpty": "لا توجد محادثات محفوظة بعد. ستظهر هنا محادثاتك مع اسأل Ivy.",
   "assistantHistoryLoadError": "تعذّر علينا تحميل محادثاتك. تحقق من اتصالك وحاول مرة أخرى.",
-  "assistantHistoryNote": "تُحفظ المحادثات في حسابك لتتمكن من العودة إليها. وتُحذف تلقائيًا بعد 90 يومًا.",
   "assistantHistoryTitle": "سجل المحادثات",
   "assistantIntroAll": "اسألني عن سجلاتك ورحلاتك وطريقة عمل Vaultara. يمكنني أيضًا تجهيز سجلات جديدة وتغييرات لتراجعها وتؤكدها.",
   "assistantOpen": "فتح",
@@ -2145,7 +2016,6 @@
   "discardChangesDiscard": "تجاهل",
   "offlineBanner": "غير متصل. ستتم مزامنة التغييرات عند إعادة الاتصال.",
   "reminderHelpTitle": "التذكيرات لا تصل؟",
-  "reminderHelpSubtitle": "أصلح إعدادات البطارية التي تمنع التذكيرات",
   "reminderHelpBody": "توقف بعض الهواتف التطبيقات في الخلفية لتوفير البطارية، وقد يؤدي ذلك إلى تأخير التذكيرات أو منعها. اسمح لـ Vaultara بالعمل دون قيود البطارية، وتأكد من تفعيل الإشعارات في إعدادات التطبيق.",
   "reminderHelpOpenBattery": "فتح إعدادات البطارية",
   "reminderHelpOpenApp": "فتح إعدادات التطبيق",
@@ -2470,7 +2340,6 @@
   "keptInSubtitle": "لتعرف ما يجب إيقافه واستبداله إذا ضاع",
   "keptInWallet": "المحفظة",
   "keptInBag": "الحقيبة",
-  "keptInPhoneCase": "غطاء الهاتف",
   "keptInTravelPouch": "حقيبة السفر الصغيرة",
   "keptInCar": "السيارة",
   "keptInHome": "في المنزل",
@@ -2682,12 +2551,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "الخطط المدفوعة",
   "tutorialsInYourPlan": "ضمن خطتك",
-  "tutorialIncludedIn": "متوفر في {plan}",
-  "tutorialsPaidNote": "يمكنك مشاهدة هذا مع أي خطة. أما الميزة نفسها فتتطلب خطة مدفوعة.",
   "tutorialsBack": "رجوع",
-  "tutorialsTryIt": "جرّبها الآن",
   "tutorialHintText": "جديد هنا؟ خذ الجولة السريعة",
   "tutorialHintPlay": "أرني",
   "tourChapter": "الفصل {number} من {total}",
@@ -2767,7 +2632,6 @@
   "tourPhotos4Title": "اقفل التطبيق بالكامل",
   "tourPhotos4Body": "في إعدادات الأمان، فعّل قفل التطبيق وأخفِ المحتوى عند التبديل بين التطبيقات.",
   "tourShare1Title": "شارك سجلاً واحداً",
-  "tourShare1Body": "افتح سجلاً وشارك رابطاً يعرض هذا السجل فقط ولا شيء غيره.",
   "tourShare1BodyMenu": "في أي سجل، اضغط ⋮ واختر {action}. يعرض الرابط ذلك السجل فقط، ولا شيء غيره.",
   "tourShare2Title": "حزمة المستندات",
   "tourShare2Body": "ضع السجلات التي تختارها مع صورها في ملف PDF واحد لمالك العقار أو البنك أو الجهة الرسمية.",
@@ -2844,7 +2708,6 @@
   "petVetPhone": "هاتف الطبيب البيطري",
   "petDocuments": "المستندات",
   "petStillToAdd": "لم تُضف بعد",
-  "petsNeedsAttention": "يحتاج إلى انتباه",
   "petsComingUp": "قريبًا",
   "petBadgeVaccines": "اللقاحات",
   "petBadgeChip": "الشريحة",
@@ -2884,7 +2747,6 @@
   "tutorialsSubPets": "مستندات الحيوانات الأليفة والشريحة وقواعد السفر",
   "tourPetsListBody": "لكل حيوان أليف ملفه الخاص، مع الشريحة والطبيب البيطري والمستندات في مكان واحد. لا تُحتسب الحيوانات الأليفة ضمن أعضائك.",
   "tourPetsDocsBody": "التطعيمات والترخيص والتأمين تخص الحيوان، لذا تذكر التذكيرات لمن هي. توضح الشارات ما تم حفظه.",
-  "tourPetsTravelBody": "اختر بلدًا لترى ما يحتاجه حيوانك للسفر إليه، وكم يستغرق ذلك.",
   "petTypeLabel": "نوع الحيوان الأليف",
   "petTypeHint": "ابدأ الكتابة، مثل أرنب أو ببغاء",
   "petTypeFerret": "نمس",
@@ -3007,7 +2869,6 @@
   "subcategoryPetCheckups": "الفحوصات البيطرية",
   "subcategoryPetTreatments": "علاجات البراغيث والقراد والديدان",
   "tourBusinessHistoryBody": "اعرف من أضاف السجلات المشتركة أو غيّرها أو حذفها، وصدّر ذلك كملف PDF للتدقيق.",
-  "tourPetsTravelPlanBody": "تحقق مما يحتاجه حيوانك الأليف لأي بلد، ثم اختر تاريخ سفرك لعدّ تنازلي يمكنك إضافته إلى تذكيراتك.",
   "tripEntryTitle": "تفاصيل الدخول",
   "petNameHint": "أدخل اسم الحيوان الأليف",
   "petTypeFieldHint": "أدخل نوع الحيوان الأليف",
@@ -3258,7 +3119,6 @@
   "calendarNextExpiry": "أقرب انتهاء",
   "calendarViewMonth": "شهر",
   "calendarViewList": "قائمة",
-  "calendarLegendExpiry": "ينتهي",
   "calendarLegendReminder": "تذكير",
   "calendarMonthSummary": "{count, plural, =1{{month}: ينتهي {count}} other{{month}: ينتهي {count}}}",
   "@calendarMonthSummary": {
@@ -3521,18 +3381,11 @@
   "notifChannelDescription": "تذكيرات قبل انتهاء سجلاتك",
   "notifTestTitle": "إشعار تجريبي",
   "notifTestBody": "هكذا تصل تذكيرات Vaultara.",
-  "notifTestAction": "إرسال إشعار تجريبي",
-  "notifTestSubtitle": "تحقق من وصول التذكيرات إلى هذا الهاتف",
-  "notifTestSent": "تم إرسال التجربة. يجب أن تصل خلال ثوانٍ.",
   "notifAfterExpiryTitle": "بعد الانتهاء",
   "notifAfterExpirySubtitle": "تذكيرات بعد 3 و14 يومًا من انتهاء السجل إذا لم يُجدَّد",
-  "notifWeeklyTitle": "ملخص يوم الاثنين",
-  "notifWeeklySubtitle": "رسالة صباح الاثنين عندما ينتهي شيء في ذلك الأسبوع",
   "notifPushSection": "الأسرة",
   "notifHouseholdTitle": "السجلات المشتركة",
   "notifHouseholdSubtitle": "عند إضافة سجل مشترك أو تغيير تاريخ انتهائه أو حذفه، أو عندما يقترب انتهاؤه ولم يجدده أحد",
-  "notifUpdatesTitle": "التحديثات التي طلبتها",
-  "notifUpdatesSubtitle": "عندما يرسل شخص البيانات الجديدة لسجل",
   "notifSecurityNote": "تُرسل دائمًا تنبيهات تسجيلات الدخول الجديدة إلى حسابك.",
   "notifSecurityNoteBusiness": "تُرسل دائمًا التنبيهات عن تسجيلات الدخول الجديدة والتحديثات التي طلبتها.",
   "batteryWarningText": "توفير البطارية يقيّد Vaultara، لذا قد لا تصل التذكيرات.",
@@ -3544,7 +3397,6 @@
   "notifIosHelpStep2": "فعّل شاشة القفل ومركز الإشعارات واللافتات.",
   "notifIosHelpStep3": "إذا كنت تستخدم وضع التركيز، فأضف Vaultara إلى التطبيقات المسموح بها.",
   "notifIosHelpStep4": "افتح Vaultara كل بضعة أسابيع. يحتفظ iPhone بعدد محدود فقط من التذكيرات المقبلة، وفتح التطبيق يجدول التذكيرات التالية.",
-  "homeNextUpEmpty": "لا شيء ينتهي قريبًا. كل شيء جاهز.",
   "homeDueSoonChip": "{count, plural, zero{{count} مستحقة خلال 30 يومًا} one{{count} مستحق خلال 30 يومًا} two{{count} مستحقان خلال 30 يومًا} few{{count} مستحقة خلال 30 يومًا} many{{count} مستحقًا خلال 30 يومًا} other{{count} مستحق خلال 30 يومًا}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3715,36 +3567,6 @@
   "legendLater": "لاحقًا",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{تنتهي خلال الأيام الـ{days} القادمة: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} أخرى}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "كل شيء على ما يرام حتى {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "عرض الكل",
   "@comingUpSeeAll": {
@@ -4017,10 +3839,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "الحجز",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "البلد",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4110,10 +3928,6 @@
   "talkBye": "مع السلامة.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "قل نعم للتأكيد، أو لا للتخطي.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "تم.",
   "@talkDone": {
@@ -4299,10 +4113,6 @@
   "detailsIssuedByHelper": "الدولة التي أصدرته. يُستخدم لخطوات التجديد الصحيحة.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(اختياري)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "مقدّم الخدمة",
   "@detailsProvider": {
@@ -4678,7 +4488,6 @@
   "forwardUnverified": "تعذر التأكد من أن هذا البريد مرسل منك، لذلك لم تتم قراءته.",
   "familyIntroNoPhone": "تابع سجلات الأشخاص الذين ترعاهم. تُظهر تذكيراتهم أسماءهم حتى تعرف لمن يعود السجل. لا يحتاجون إلى هاتف أو حساب خاص بهم.",
   "householdCreateIntroOwnPhone": "لأفراد العائلة الذين لديهم هاتف خاص بهم. {count, plural, zero{ادعُ حتى {count} حسابات Vaultara أخرى إلى أسرتك.} one{ادعُ حساب Vaultara آخر واحدًا إلى أسرتك.} two{ادعُ حتى {count} حسابين آخرين من Vaultara إلى أسرتك.} few{ادعُ حتى {count} حسابات Vaultara أخرى إلى أسرتك.} many{ادعُ حتى {count} حسابًا آخر من Vaultara إلى أسرتك.} other{ادعُ حتى {count} حساب Vaultara آخر إلى أسرتك.}} يحصل كل شخص على Premium عبر خطتك ويحتفظ بسجلاته الخاصة. أنت تختار السجلات التي يراها الجميع.",
-  "profileVersion": "الإصدار {version}",
   "assistantDoneAdded": "تمت الإضافة",
   "assistantDoneUpdated": "تم التحديث",
   "assistantDoneRenewed": "تم التجديد",
@@ -4809,5 +4618,27 @@
   "csvImportUndone": "التغييرات التي تم التراجع عنها: {count}",
   "csvImportDoneRenewed": "السجلات المجدَّدة: {count}",
   "csvImportErrorOtherFile": "لا يمكن قراءة نوع الملف هذا. استخدم ملف CSV أو Excel أو OpenDocument أو Word، أو صورة أو ملف PDF.",
-  "csvImportUndoLast": "تراجع عن آخر استيراد"
+  "csvImportUndoLast": "تراجع عن آخر استيراد",
+  "csvImportFieldIssued": "تاريخ الإصدار",
+  "csvImportFieldFile": "الملف",
+  "csvImportCheckLongAgo": "السنة {year} بعيدة في الماضي. تحقق من التاريخ.",
+  "csvImportCheckFarAhead": "السنة {year} بعيدة جدًا في المستقبل. تحقق من التاريخ.",
+  "csvImportCheckBeforeIssue": "ينتهي هذا قبل إصداره في {date}. تحقق من التاريخين.",
+  "csvImportCheckNameTwice": "الاسم نفسه للشخص نفسه موجود أيضًا في: {lines}",
+  "csvImportFilterNeedsChecking": "يحتاج إلى مراجعة",
+  "csvImportNeedsCheckingCount": "يحتاج إلى مراجعة: {count}",
+  "csvImportApproveHint": "أزل العلامة عن التغييرات التي لا تريدها. فقط المعلَّمة منها تجدّد سجلاتها.",
+  "csvImportChangeExpiry": "ينتهي {before} ويصبح {after}",
+  "csvImportChangeExpiryCost": "ينتهي {before} ويصبح {after}، التكلفة {cost}",
+  "csvImportReasonNotApproved": "لم يُعلَّم، لذلك يبقى هذا السجل كما هو.",
+  "csvImportExportAction": "تصدير سجلاتي بهذا التخطيط",
+  "csvImportExportHint": "عدّل الجدول في Excel ثم استورده مرة أخرى. عند اختيار “جدّد السجل القديم”، تحدّث الصفوف ذات الاسم والشخص نفسيهما سجلاتها.",
+  "csvImportExportEmpty": "ليس لديك سجلات لتصديرها بعد.",
+  "csvImportExportFailed": "تعذّر إنشاء الجدول. حاول مرة أخرى.",
+  "csvImportPickScans": "اختر المسوحات",
+  "csvImportScansHint": "يذكر عمود الملف مسوحات مثل passport.jpg. اختر هذه الملفات ليُرفق كل واحد بسجله.",
+  "csvImportScansPicked": "المسوحات المختارة: {count}",
+  "csvImportNoteWillAttach": "سيتم إرفاق {file}.",
+  "csvImportNoteFileMissing": "لم يتم اختيار المسح {file}.",
+  "csvImportDoneScans": "المسوحات المرفقة: {count}"
 }

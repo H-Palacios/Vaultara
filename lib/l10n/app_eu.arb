@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "Kategoriaren izena laburregia da",
   "categoryErrorTooLong": "Kategoriaren izena luzeegia da",
   "categoryErrorSymbols": "Kategoriaren izenak ezin ditu ikurrak soilik izan",
-  "categoryErrorNumbers": "Kategoriaren izenak ezin du zenbakirik izan",
   "upgradeRequired": "Eguneratzea beharrezkoa da",
   "viewPremiumBenefits": "Ikusi Premium abantailak",
   "createCategory": "Sortu",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "Taldearen izena laburregia da",
   "groupErrorTooLong": "Taldearen izena luzeegia da",
   "groupErrorSymbols": "Taldearen izenak ezin du ikurrik izan",
-  "groupErrorNumbers": "Taldearen izenak ezin du zenbakirik izan",
   "createGroup": "Sortu",
   "firstNameLabel": "Izena",
   "firstNameHint": "Idatzi izena",
@@ -55,7 +53,6 @@
   "errorLastName": "Abizena beharrezkoa da",
   "errorEmailInvalid": "Idatzi baliozko helbide elektroniko bat",
   "errorEmailInUse": "Helbide elektroniko hau dagoeneko\nVaultara kontu bati lotuta dago",
-  "errorPasswordLength": "Pasahitzak gutxienez zortzi karaktere izan behar ditu",
   "errorGeneric": "Erregistroak huts egin du. Saiatu berriro",
   "createAccount": "Sortu kontua",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "Hasi saioa",
   "emailRequired": "Zure helbide elektronikoa beharrezkoa da",
   "passwordRequired": "Zure pasahitza beharrezkoa da",
-  "emailNotFound": "Helbide elektroniko okerra. Ez dago\nhelbide honekin Vaultara konturik",
   "incorrectPassword": "Pasahitz okerra",
   "emailLabel": "Helbide elektronikoa",
   "emailHint": "Idatzi zure helbide elektronikoa",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "Alokairu-kontratuak",
   "subcategoryAccessCardsAndTags": "Sarbide-txartelak eta -etiketak",
   "searchCategories": "Bilatu kategoriak",
-  "filterPreset": "Aurrez ezarriak",
-  "filterCustom": "Pertsonalizatuak",
   "addCategoryTitle": "Gehitu kategoria",
   "noCategoriesFound": "Ez da kategoriarik aurkitu",
   "searchGroups": "Bilatu taldeak",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "Bidali egiaztapen-mezua",
   "deleteAccountWarning": "Ekintza honek zure kontua eta gordetako datu guztiak betiko ezabatuko ditu.\nHau ezin da desegin.",
   "deleteAccountConfirm": "Ezabatu kontua betiko",
-  "supportTitle": "Laguntza",
-  "supportSubtitle": "Jarri gurekin harremanetan laguntza behar baduzu edo galderak badituzu.",
   "supportEmailSubject": "Vaultara laguntza-eskaera",
   "supportEmailError": "Ezin da posta elektronikoko aplikazioa ireki.",
   "passwordResetEmailFailed": "Ezin da pasahitza berrezartzeko mezua bidali.",
-  "loggedInPasswordResetBody": "Pasahitza berrezartzeko esteka helbide honetara bidaliko dugu:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Kontuaren kudeaketa",
   "changeEmailTitle": "Aldatu helbide elektronikoa",
   "changeEmailSubtitle": "Eguneratu zure kontuari lotutako helbide elektronikoa.",
   "changePasswordTitle": "Aldatu pasahitza",
-  "changePasswordSubtitle": "Pasahitza modu seguruan aldatzeko esteka bat bidaliko dizugu posta elektronikoz.",
   "deleteAccountTitle": "Ezabatu kontua",
   "deleteAccountSubtitle": "Kendu betiko zure Vaultara kontua.",
   "biometricAuthReason": "Autentifikatu zure Vaultara kontura sartzeko.",
-  "verifyEmailTitle": "Egiaztatu zure helbide elektronikoa",
   "verifyEmailSending": "Bidaltzen...",
   "navHome": "Hasiera",
   "navCategories": "Kategoriak",
@@ -353,19 +334,15 @@
   "globalSearchHint": "Idatzi erregistroaren izena, kategoria edo taldea",
   "globalSearchNoMatches": "Ez dago zure bilaketarekin bat datorren erregistrorik.",
   "snackNoRecordsToSearch": "Ez dago bilatzeko erregistrorik. Gehitu erregistro batzuk eta Vaultarak automatikoki indexatuko ditu.",
-  "recoveryCentreTitle": "Berreskuratze-zentroa",
   "recoveryCentreSubtitle": "Leheneratu edo ezabatu betiko kendutako erregistroak.",
   "plan_premium": "Premium",
   "plan_free": "Doakoa",
-  "profile_app_settings_title": "Aplikazioaren ezarpenak",
   "profileAppLockTitle": "Aplikazioaren blokeoa",
   "profile_biometric_on": "Blokeo biometrikoa aktibatuta dago gailu honetan.",
   "profile_biometric_off": "Blokeo biometrikoa desaktibatuta dago.",
   "profile_biometric_enable_reason": "Berretsi zure identitatea blokeo biometrikoa gaitzeko.",
-  "profile_biometric_disable_reason": "Berretsi zure identitatea blokeo biometrikoa desgaitzeko.",
   "profile_account_management_title": "Kontuaren kudeaketa",
   "profile_account_management_subtitle": "Aldatu helbide elektronikoa edo pasahitza, edo ezabatu zure kontua.",
-  "profile_premium_active_title": "Premium aktibo dago",
   "profileFamilyActiveTitle": "Familia plana aktibo dago",
   "profileBusinessActiveTitle": "Enpresa plana aktibo dago",
   "profileIndividualActiveTitle": "Banakakoa plana aktibo dago",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "Banakakoa planeko guztia, zure etxeko guztientzat.",
   "profileBusinessActiveSubtitle": "Banakakoa planeko guztia, zure taldearentzat, langileen erregistroekin eta bezeroentzako estekekin.",
   "profile_premium_upgrade_title": "Eguneratu Premium-era",
-  "profile_premium_active_subtitle": "Gogorarazle aurreratuak desblokeatuta.",
   "profile_premium_upgrade_subtitle": "Galdetu Ivyri, bidaia-planak, erregistro eta argazki mugagabeak.",
   "profile_manage_cancel_hint": "Kudeatu edo utzi noiznahi Google Play-n.",
   "profile_manage_subscription_button": "Kudeatu harpidetza",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "Saiakera gehiegi. Saiatu berriro geroago.",
   "authErrorSignInFailed": "Saio-hasierak huts egin du. Saiatu berriro.",
   "ok": "Ados",
-  "snackPremiumEnabled": "Premium gaituta",
-  "snackPremiumRestored": "Premium leheneratuta",
   "snackFamilyEnabled": "Familia plana gaituta",
   "snackBusinessEnabled": "Enpresa plana gaituta",
   "snackIndividualEnabled": "Banakakoa plana gaituta",
   "snackFamilyRestored": "Familia plana leheneratuta",
   "snackBusinessRestored": "Enpresa plana leheneratuta",
   "snackIndividualRestored": "Banakakoa plana leheneratuta",
-  "passwordNeedLower": "Letra xehe bat izan behar du",
-  "passwordNeedUpper": "Letra larri bat izan behar du",
-  "passwordNeedNumber": "Zenbaki bat izan behar du",
-  "passwordNeedSymbol": "Ikur bat izan behar du",
   "confirmIdentityTitle": "Berretsi identitatea",
   "confirm": "Berretsi",
   "profile_sign_out_title": "Amaitu saioa",
   "profile_sign_out_confirm_title": "Saioa amaitu?",
   "profile_sign_out_confirm_body": "Berriro hasi beharko duzu saioa zure kontura sartzeko.",
   "profile_sign_out_action": "Amaitu saioa",
-  "todayInsightsAudioHint": "Nahiago duzu audioa? Erabili bozgorailuaren ikonoa.",
   "category2Label": "Kategoria",
   "enable2BiometricsBody": "Erabili hatz-marka bidezko ezagutza zure Vaultara kontua babesteko.",
   "snackNotificationsDisabled": "Jakinarazpenak desgaituta daude. Aktibatu gogorarazleak jasotzeko.",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "Egin bisita osoa",
   "tutorialsFullTourSubtitle": "Ezagutu Vaultara hasieratik amaierara",
   "tutorialsFullTourButton": "Erreproduzitu bisita osoa",
-  "tutorialsIndividualHeader": "Banakako tutorialak",
   "tutorialsAddRecordTitle": "Erregistroak gehitzea",
   "tutorialsAddRecordSubtitle": "Gorde erregistro bat bere xehetasun guztiekin",
   "tutorialsInsightsSubtitle": "Ulertu Vaultarak nola azaleratzen dituen datozen arriskuak eta ereduak",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "Aukeratu zure datak saka dezakezu gogorarazle bat aldatzeko edo beste bat gehitzeko.",
   "smartInsightExpiresTodayHeading": "Gaur iraungitzen da",
   "smartInsightSilentRiskHeading": "Zure arreta eskatzen du",
-  "smartInsightClusterHeading": "Hainbat kategoria berean",
   "smartInsightQuietPeriodHeading": "Epe lasaia aurretik",
   "smartInsightAllCaughtUpHeading": "Dena estalita dago",
-  "smartInsightNearlyAllCoveredHeading": "Ia dena estalita dago",
   "smartInsightActionSetReminder": "Ezarri gogorarazlea",
   "smartInsightNoRecordsHeading": "Gehitu zure lehen erregistroa",
   "smartInsightNoRecordsBody": "Hasi zure erregistroen jarraipena egiten, eta Vaultarak azterketa adimendunak erakutsiko ditu hemen.",
   "smartInsightExpiresTodaySingleBody": "{name} gaur iraungitzen da. Dagoeneko berritu baduzu, eguneratu data hemen.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} gaur iraungitzen dira.} =1{{names} eta beste erregistro {extra} gaur iraungitzen dira.} other{{names} eta beste {extra} erregistro gaur iraungitzen dira.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} bihar iraungitzen da eta ez du gogorarazlerik. Ezarri bat ez ahazteko.} other{{name} {date}(e)an iraungitzen da eta ez du gogorarazlerik. Ezarri bat ez ahazteko.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} {dateA}(e)an iraungitzen da eta {b} {dateB}(e)an, antzeko garaian. Erraza da bat ahaztea bi erregistro hain hurbil daudenean.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} eta {c} {lastDate} baino lehen iraungitzen dira, antzeko garaian. Erraza da bat ahaztea hainbat erregistro hain hurbil daudenean.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} eta beste erregistro {extra} {lastDate} baino lehen iraungitzen dira, antzeko garaian. Erraza da bat ahaztea hainbat erregistro hain hurbil daudenean.} other{{a}, {b} eta beste {extra} erregistro {lastDate} baino lehen iraungitzen dira, antzeko garaian. Erraza da bat ahaztea hainbat erregistro hain hurbil daudenean.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Ez da ezer iraungitzen hurrengo egunean. Zure hurrengo epea {date} da.} other{Ez da ezer iraungitzen hurrengo {days} egunetan. Zure hurrengo epea {date} da.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{category} kategoriako zure erregistro {count} {date}(e)an iraungitzen da. Erraza da oharkabean pasatzea.} other{{category} kategoriako zure {count} erregistro {date} baino lehen iraungitzen dira. Erraza da bat ahaztea horrela taldekatuta daudenean.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Datorren iraungitze-data {count} gogorarazle batekin estalita dago. Ez dago zure arreta eskatzen duen beste ezer.} other{Datozen {count} iraungitze-data gogorarazleekin estalita daude. Ez dago zure arreta eskatzen duen beste ezer.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Dena egunean dago. Une honetan ez dago zure arreta eskatzen duen ezer.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Une honetan ez dago ezer urgenterik, baina datozen erregistroetako 1ek ez du gogorarazlerik oraindik.} other{Une honetan ez dago ezer urgenterik, baina datozen erregistroetako {count}(e)k ez dute gogorarazlerik oraindik.}}",
   "smartInsightCloseExpiriesHeading": "Antzeko garaian iraungitzen dira",
   "plansHeadline": "Lortu Vaultara osoa",
-  "plansSubhead": "Erregistro mugagabeak, zure talde propioak eta gogorarazleak nahi duzun bezala doituta.",
   "plansSubheadTiers": "{premium}: {individual}, {family} edo {business}. Erregistro mugagabeak, zure taldeak eta zure gustura doitutako oroigarriak.",
   "planFreeName": "Doan",
-  "planFreePeriod": "betiko",
   "planCurrentFooter": "Plan honetan zaude",
   "planFeatureRecordsLimit": "{count} erregistro",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Erregistroak antolatzeko aurrez ezarritako taldeak",
-  "planFeatureSmartInsights": "Lehenik zeri jarri behar zaion arreta adierazten duten analisi adimendunak",
-  "planFeatureCalendar": "Iraungitze-data bakoitzaren egutegi bisual bat",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Talde pertsonalizatuak",
   "planFeatureOwnReminderDates": "Aukeratu zure gogorarazpen-datak",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "Eskaneatu 10 dokumentu arte batera",
   "planFeatureAutoReminders": "Gogorarazle automatikoak",
-  "planTrialThenMonthly": "Doan {days} egunez, ondoren {price}/hilean. Utzi edonoiz.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Doan {days} egunez, ondoren {price}/urtean. Utzi edonoiz.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "Leheneratu erosketa",
-  "plansNoChargeToday": "Gaur ez da ordainketarik egingo. Zure {days} eguneko proba amaitu baino lehen gogoraraziko zaizu.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Hilero",
   "planBillingYearly": "Urtero",
   "planYearlySavePercent": "Aurreztu %{percent} hilero ordaintzearen aldean",
@@ -654,7 +582,6 @@
   "themeModeSystem": "Sistemaren lehenetsia",
   "themeModeLight": "Argia",
   "themeModeDark": "Iluna",
-  "profileAccountSectionTitle": "Kontua",
   "profileHelpSectionTitle": "Laguntza",
   "usePassword": "Erabili pasahitza",
   "tourBannerTitle": "Berria zara hemen? Ikusi nola dabilen Vaultara",
@@ -682,7 +609,6 @@
   "renewAction": "Berritu",
   "renewSheetTitle": "Markatu berritu gisa",
   "renewSheetNewExpiry": "Iraungitze-data berria",
-  "renewSheetSuggestion": "Mota honek normalean irauten duen denboran oinarritutako iradokizuna. Sakatu data aldatzeko.",
   "renewSheetConfirm": "Gorde berritzea",
   "renewHistoryTitle": "Berritzeen historia",
   "renewHistoryEntry": "{previous} datatik {next} datara",
@@ -724,7 +650,6 @@
   "familyNameRequired": "Idatzi izen bat",
   "familyLimitNote": "{count, plural, one{Gehienez {count} pertsona} other{Gehienez {count} pertsona}}",
   "familyUpsellTitle": "Jarraitu zure familiaren dokumentuei",
-  "familyBenefitPremium": "Premium-eko guztia",
   "familyBenefitPeople": "{count, plural, one{Gehitu gehienez {count} pertsona} other{Gehitu gehienez {count} pertsona}}",
   "familyBenefitOwnRecords": "Pertsona bakoitzak bere erregistroak eta gogorarazleak ditu",
   "familyBenefitRenewer": "Aukeratu nork berritzen duen partekatutako erregistro bakoitza, eta gogorarazi ukitu batekin",
@@ -902,11 +827,8 @@
   "scanFoundExpiryOn": "Iraungitze-data: {date}",
   "scanFoundGroup": "Taldea bete dugu. Gehitu iraungitze-data gorde aurretik.",
   "scanFoundCategory": "Kategoria bete dugu. Aukeratu talde bat eta gehitu iraungitze-data.",
-  "scanFoundNumberOnly": "Zenbakia zure oharretan gehitu dugu. Bete gainerakoa behean.",
   "scanFoundNothing": "Ezin izan ditugu argazki honetako datuak irakurri. Bete itzazu behean.",
-  "scanFoundNumberAdded": "Zenbakia ere zure oharretan gehitu dugu.",
   "scanBannerDismiss": "Baztertu",
-  "scanNotesNumber": "Zenbakia: {number}",
   "scanFailed": "Ezin izan dugu kamera edo argazkia ireki. Egiaztatu kamerarako sarbidea eta saiatu berriro.",
   "shareLinkCreating": "Esteka segurua sortzen...",
   "shareLinkError": "Ezin izan dugu esteka sortu. Saiatu berriro.",
@@ -914,7 +836,6 @@
   "shareLinkMessage": "Hona hemen nire {name} erregistroaren datuak: {url}\nEstekak {time} arte balio du.",
   "exportNoRecords": "Oraindik ez duzu esportatzeko erregistrorik.",
   "exportHolderLine": "Jabea: {name}",
-  "exportSectionTitle": "Esportatu",
   "exportPdfTitle": "Esportatu PDF gisa",
   "exportPdfSubtitle": "Zure erregistro guztien zerrenda inprimagarria",
   "exportCalendarTitle": "Gehitu egutegira",
@@ -932,9 +853,7 @@
   "travelTitle": "Bidaia-egiaztapena",
   "travelDeparture": "Irteera",
   "travelReturn": "Itzulera",
-  "travelTripLength": "{days, plural, one{{days} eguneko bidaia} other{{days} eguneko bidaia}}",
   "travelDriving": "Gidatuko dut",
-  "travelNeedsVisa": "Bisa behar dut",
   "travelWho": "Nor doa bidaian?",
   "travelMe": "Ni",
   "travelResultsTitle": "Bidaia honetarako zure erregistroak",
@@ -954,7 +873,6 @@
   "travelOtherExpires": "Kanpoan zaudela iraungitzen da",
   "travelDetailValidUntil": "{name} {date} arte da baliozkoa.",
   "travelDetailPassportBuffer": "{name} {date}(e)an iraungitzen da. Herrialde askok {months, plural, one{{months} hilabete} other{{months} hilabete}} eskatzen dute itzuli ondoren.",
-  "travelDetailExpiresBeforeLeaving": "{name} {date}(e)an iraungitzen da, joan aurretik.",
   "travelDetailExpiresDuringTrip": "{name} {date}(e)an iraungitzen da, {days, plural, =0{joaten zaren egunean} one{bidaiaren {days}. egunean} other{bidaiaren {days}. egunean}}.",
   "travelDetailNoPassport": "Gehitu zure pasaportea Vaultarak egiazta dezan.",
   "travelDetailNoVisa": "Gehitu zure bisa Vaultarak egiazta dezan.",
@@ -973,8 +891,6 @@
   "travelEditTrip": "Editatu bidaia",
   "travelPlanTrip": "Planifikatu bidaia bat",
   "travelTripName": "Helmuga",
-  "travelTripNameHint": "Adibidez Paris edo Lisboa",
-  "travelErrorTripName": "Idatzi helmuga bat",
   "travelErrorTravellers": "Aukeratu pertsona bat gutxienez",
   "travelDateChoose": "Aukeratu data",
   "travelErrorDates": "Aukeratu irteera-data eta itzulera-data",
@@ -1033,7 +949,6 @@
   "travelItemVaccination": "Txertaketa-ziurtagiria, herrialdeak eskatzen badu",
   "travelItemBank": "Jakinarazi bankuari bidaiatzen ari zarela",
   "travelItemEmergency": "Larrialdi-kontaktuak idatzita",
-  "travelItemChargers": "Kargagailuak eta entxufe-egokigailua",
   "travelShareSummary": "Partekatu PDFa",
   "travelAddToCalendar": "Gehitu egutegian",
   "travelDeleteTrip": "Ezabatu bidaia",
@@ -1049,7 +964,6 @@
   "recordLockReason": "Desblokeatu erregistro hau",
   "recordLockNoDeviceLock": "Konfiguratu lehenik pantailaren blokeoa zure telefonoan.",
   "repeatLabel": "Errepikapena",
-  "repeatHelper": "Harpidetzetarako. Data igarotzean, Vaultarak berak aurrera eramaten du.",
   "repeatNever": "Ez da errepikatzen",
   "repeatEveryMonths": "{months, plural, one{{months} hilabetez behin} other{{months} hilabetez behin}}",
   "repeatEveryMonth": "Hilean behin",
@@ -1105,19 +1019,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} aste} other{{weeks} aste}}",
   "leadMonths": "{months, plural, one{{months} hilabete} other{{months} hilabete}}",
   "walletTileTitle": "Nire zorroan",
-  "walletTileSubtitle": "Zorroa galtzen baduzu, Vaultarak zer ordezkatu behar duzun erakusten dizu",
   "startRenewingBy": "Hasi berritzen {date} baino lehen",
   "startRenewingNow": "Berritzen hasteko ordua da",
   "lostWalletTitle": "Galdua edo lapurtua",
   "lostWalletSubtitle": "Ikusi zer zegoen barruan eta zer ordezkatu behar den",
-  "lostWalletFirstSteps": "Egin hauek lehenengo",
-  "lostWalletStepCards": "Deitu zure bankura, zorroan zeuden banku-txartelak blokeatzeko.",
-  "lostWalletStepReport": "Salatu galera polizia-etxean eta gorde auziaren zenbakia. Bulego askok eskatzen dute dokumentu bat ordezkatzean.",
-  "lostWalletStepReplace": "Egin beheko zerrenda eta markatu elementu bakoitza berria eskatu duzunean.",
   "lostWalletEmptyTitle": "Oraindik ez da ezer markatu",
-  "lostWalletEmptyBody": "Ireki erregistro bat, ukitu Xehetasun gehiago eta aktibatu Nire zorroan. Egin hau zure NANarekin, gidabaimenarekin eta eramaten dituzun txartelekin, zerrenda hau prest egon dadin behar baduzu.",
-  "lostWalletProgress": "{total} elementutik {done} ordezkatuta",
-  "lostWalletStartOver": "Hasi berriro",
   "lostWalletHowToReplace": "Nola ordezkatu",
   "lifeEventsTitle": "Bizitzako gertaerak",
   "lifeEventsSubtitle": "Etxe-aldaketa, izen berria, haurra edo auto berria? Lortu eguneratu beharrekoen plana",
@@ -1132,7 +1038,6 @@
   "lifeEventJobBody": "Itzuli, bertan behera utzi edo aldatu hauek zure lana aldatzen denean.",
   "lifeEventCountry": "Beste herrialde batera aldatzen ari naiz",
   "lifeEventCountryBody": "Egiaztatu hauetako bakoitza joan aurretik eta berriro iritsi ondoren.",
-  "lifeEventNone": "Gordetako zure erregistroetako bat ere ez da honek ukitzen.",
   "lifeEventCount": "{count, plural, one{Zure erregistroetatik {count}} other{Zure erregistroetatik {count}}}",
   "proofPackTitle": "Dokumentu-paketea",
   "proofPackSubtitle": "Sartu hautatutako erregistroak eta haien argazkiak PDF bakar batean",
@@ -1174,7 +1079,6 @@
   "smartInsightRenewedHeading": "Oso ondo",
   "smartInsightRenewedBody": "{name} duela gutxi berritu zenuen, eta ez dago orain arreta behar duen ezer. Hurrengoa {next} da, {date}(e)an.",
   "smartInsightRenewedNoNextBody": "{name} duela gutxi berritu zenuen, eta ez dago orain arreta behar duen ezer.",
-  "smartInsightMoreHeading": "Egiaztatzeko gauza gehiago",
   "smartInsightMoreCount": "{count, plural, =1{Beste 1 agertuko da hauek konpontzean} other{Beste {count} agertuko dira hauek konpontzean}}",
   "planTabIndividual": "Banakakoa",
   "planTabBusiness": "Enpresa",
@@ -1187,11 +1091,7 @@
   "planSwitchToMonthly": "Aldatu hilekora",
   "planTrialDays": "{count, plural, one{{count} egun} other{{count} egun}}",
   "planTrialMonths": "{count, plural, one{{count} hilabete} other{{count} hilabete}}",
-  "planTrialCta": "Probatu {length} doan",
-  "planTrialThen": "{length} doan, gero {price}{period}. Ezeztatu edonoiz.",
-  "planTrialNoCharge": "Orain ez duzu ezer ordaindu behar. Doako proba amaitu aurretik gogoraraziko dizugu.",
   "planBilledLine": "{price}{period}. Ezeztatu edonoiz.",
-  "businessBenefitFamily": "Familia planeko guztia",
   "businessBenefitStaffVehicles": "Langileen eta ibilgailuen erregistroak toki batean",
   "businessBenefitBulk": "Eskatu langileei eguneratzeak batera, eta jakin dokumentu bat iraungitzen denean",
   "businessBenefitRoles": "Ezarri beharrezko dokumentuak rol bakoitzeko eta ikusi zer falta zaion bakoitzari",
@@ -1253,43 +1153,32 @@
   "travelRuleThreeMonths": "Pasaportea itzuli eta 3 hilabetera arte baliozkoa",
   "travelRuleThreeMonthsSchengen": "Pasaportea Schengen eremutik atera eta 3 hilabetera arte baliozkoa",
   "travelRuleWholeTrip": "Pasaportea bidaia osoan baliozkoa",
-  "travelRuleAuto": "Automatikoa, helmugaren arabera",
   "travelRuleReasonNoDestination": "Ez da helmugarik aukeratu, beraz Vaultarak 6 hilabete erabiltzen ditu, herrialde gehienek onartzen dutena.",
   "travelRuleReasonFrom": "Hauetan oinarrituta: {places}.",
   "travelRuleReasonChosen": "Arau hau aukeratu duzu bidaia honetarako.",
   "travelRuleEmbassy": "Bidaiatu aurretik, egiaztatu enbaxadaren arauak.",
-  "travelRuleChange": "Aldatu araua",
   "travelItemLicence": "Gidabaimena maletan",
   "travelItemRoute": "Ibilbideko herrialde bakoitzeko sarrera-arauak egiaztatuta",
   "travelItemGroupCopies": "Guztien pasaporteen kopiak toki partekatu batean",
-  "travelItemLongTrip": "Fakturak, posta eta landareak antolatuta kanpoan zaudenerako",
   "tutorialsTravelTitle": "Bidaia-egiaztapena",
   "tutorialsTravelSubtitle": "Egiaztatu zure dokumentuak bidaia baino lehen",
   "tutorialsSmartToolsTitle": "Tresna adimentsuak erabiltzen",
   "tutorialsSmartToolsSubtitle": "Galdua edo lapurtua, bizitzako gertaerak, dokumentu-paketeak eta partekatutako estekak",
   "tutorialsFamilyTitle": "Familia eta jendea",
   "tutorialsFamilySubtitle": "Gehitu jendea eta aukeratu norena den erregistroa",
-  "tutorialsPlansTitle": "Plan bat aukeratzen",
-  "tutorialsPlansSubtitle": "Alderatu planak eta fakturazio aukerak",
   "tutorialsCompletedLabel": "Osatuta",
-  "tutorialAddRecordMoreDetails": "Xehetasun gehiago atalean gainerakoak daude: oharrak, errepikapena, berritzeko denbora, norena den erregistroa, blokeoa, zorroa eta argazkiak. Ireki behar duzunean bakarrik.",
-  "tutorialAddRecordProtect": "Blokeatu erregistro bat erakutsi aurretik hatz-marka edo pantailaren blokeoa eskatzeko. Markatu txartelak Nire zorroan gisa, eta gehitu dokumentuaren argazkiak.",
   "tutorialTravelReadiness": "Bidaia-prestasunak Vaultaran gordetako pasaporteak eta gidabaimenak egiaztatzen ditu, zuretzat eta zaintzen dituzun pertsonentzat.",
   "tutorialTravelLocked": "Premiumekin bidaiak planifikatu ditzakezu eta bidaiari bakoitzak joan aurretik zein dokumentu berritu behar dituen ikusi.",
   "tutorialTravelTripCard": "Bidaia bakoitzak noiz irteten zaren eta joan aurretik zer konpondu behar den erakusten du. Bidaia bat ukitu dezakezu irekitzeko.",
   "tutorialTravelPlanTrip": "Planifikatu bidaia bat ukitu dezakezu, nora, noiz eta nor bidaiatzen duen gehitzeko.",
   "tutorialTravelTripDocuments": "Bidaia baten barruan, Vaultarak bidaiari bakoitzaren erregistroak bidaiaren datekin alderatzen ditu eta zer berritu behar den erakusten du.",
   "tutorialTravelTripChecklist": "Eduki bidaiarako egiaztapen-zerrenda bat eta markatu elementuak prestatu ahala.",
-  "tutorialSmartLostWallet": "Zorroa galdu duzu? Ikusi Nire zorroan gisa markatu dituzun erregistro guztiak, zer ezeztatu eta ordezkatu behar duzun jakiteko.",
-  "tutorialSmartLifeEvents": "Etxez aldatzen, izena aldatzen edo auto bat erosten? Bizitzako gertaerak atalak zein erregistro eguneratu behar diren erakusten du.",
   "tutorialSmartProofPack": "Dokumentu-paketeak aukeratzen dituzun erregistroak, haien argazkiekin, PDF bakarrean jartzen ditu, partekatzeko.",
   "tutorialSmartSharedLinks": "Partekatutako estekak atalak partekatu dituzun esteka guztiak zerrendatzen ditu. Gelditu esteka bat edonoiz eta ez da gehiago irekiko.",
   "tutorialFamilyMe": "Hau zu zara. Beste norbaiti dagokion ez den erregistro orok zurekin jarraitzen du.",
   "tutorialFamilyAddPerson": "Gehitu pertsona ukitu dezakezu zaintzen duzun norbait gehitzeko, esaterako bikotekidea, semea edo alaba, edo gurasoa.",
   "tutorialFamilyAddPersonLocked": "Familia edo Enpresa planarekin zaintzen dituzun pertsonak gehitu ditzakezu eta haien erregistroak hemen ere gorde.",
   "tutorialFamilyRecordPerson": "Erregistro bat gehitzean edo editatzean, ireki Xehetasun gehiago eta aukeratu norena den. Haren izena erregistroan eta gogorarazleetan agertuko da.",
-  "tutorialPlansTabs": "Aldatu Banakakoa, Familia eta Enpresa artean, plan bakoitzak zer duen ikusteko.",
-  "tutorialPlansBilling": "Aukeratu hilero edo urtero ordaintzea. Urtero ordaintzea merkeagoa izan ohi da.",
   "calendarLinkTitle": "Egutegiaren esteka",
   "calendarLinkTileSubtitle": "Mantendu iraungitze-datak egunean zure egutegian",
   "calendarLinkIntro": "Harpidetu behin Google Calendar, Apple Calendar edo Outlook-en, eta zure iraungitze-datak beren kabuz egunean egongo dira.",
@@ -1325,7 +1214,6 @@
   "monthlySummaryContents": "Hilabete honetan eta hurrengoan iraungiko dena, jada iraungi dena eta hurrengo 3 hilabeteetako berritzeen kostua zerrendatzen ditu. Oharrak ez dira inoiz sartzen.",
   "monthlySummarySendSample": "Bidali lagin bat orain",
   "monthlySummarySampleTo": "{email} helbidera bidaltzen dugu",
-  "monthlySummarySending": "Zure lagina bidaltzen",
   "monthlySummarySampleSent": "Lagina {email} helbidera bidali da",
   "monthlySummarySampleLimit": "Egunean 3 lagin bidal ditzakezu. Saiatu berriro bihar.",
   "monthlySummarySampleError": "Ezin izan da lagina bidali. Saiatu berriro.",
@@ -1553,10 +1441,6 @@
   "householdSharedTooltip": "Zure etxeko taldearekin partekatuta",
   "householdMoveFailed": "Ezin izan dugu aldatu nork ikus dezakeen erregistro hau. Saiatu berriro.",
   "householdUnsharedToCreator": "Erregistro hau gehitu zuen pertsonarengana itzuli da.",
-  "householdPlanBanner": "Premium duzu zure etxeko taldearen bidez. Ez duzu zure harpidetza propiorik behar.",
-  "householdPlanIncluded": "Zure etxeko taldearekin sartuta",
-  "householdPremiumTitle": "Premium zure etxeko taldearen bidez",
-  "householdPremiumSubtitle": "Zure etxeko taldearen planak estaltzen zaitu. Taldea utziz gero, Premium amaitzen da.",
   "householdProfileTileSubtitle": "Zure etxeko taldea eta zaintzen dituzun pertsonak",
   "profilePhotoTitle": "Profileko argazkia",
   "profilePhotoChange": "Aldatu profileko argazkia",
@@ -1649,7 +1533,6 @@
   "householdIncludedBusinessNoName": "Zure etxeko taldearen Enpresa planean sartuta",
   "assistantTitle": "Galdetu Ivyri",
   "assistantTileSubtitle": "Galdetu erregistroei, bidaiei eta ezarpenei buruz hitz xumeetan",
-  "assistantIntro": "Galdetu niri zure erregistroei eta berritzeei buruz. Erregistro berriak ere prestatu ditzaket, zuk egiazta ditzazun.",
   "assistantHint": "Galdetu erregistroei, bidaiei edo aplikazioari buruz",
   "assistantSuggestionMonth": "Zer iraungitzen da hilabete honetan?",
   "assistantSuggestionPassport": "Noiz iraungitzen da nire pasaportea?",
@@ -1670,14 +1553,9 @@
   "assistantEmptyReply": "Ez dut erantzunik aurkitu. Saiatu beste modu batean galdetzen.",
   "assistantDraftReady": "Hona hemen xehetasunak. Sakatu Berretsi gordetzeko.",
   "assistantNewChat": "Txat berria",
-  "assistantPrivacyNote": "Erantzunak AA bidez sortzen dira. Zure galdera eta erantzuteko behar diren erregistro-xehetasunak bakarrik bidaltzen zaizkio gure AA hornitzaileari. Blokeatutako erregistroen oharrak ez dira inoiz bidaltzen. Ez da ezer gordetzen zuk berretsi arte.",
   "assistantActionAddTitle": "Erregistro berria",
-  "assistantActionUpdateTitle": "Iraungitze-data berria",
   "assistantActionDismiss": "Baztertu",
   "assistantActionNoDate": "Oraindik iraungitze-datarik ez",
-  "assistantActionExpires": "Iraungitzen da: {date}",
-  "assistantActionChange": "{from} datatik {to} datara",
-  "assistantActionFor": "{person} pertsonarentzat",
   "assistantActionOpened": "Zuk berrikusteko ireki da",
   "assistantActionOpenAgain": "Ireki berriro",
   "assistantLockedRecord": "Erregistro blokeatua",
@@ -1697,7 +1575,6 @@
   "staffEmailHint": "Adibidez, thabo@example.com",
   "staffEmailRemindersTitle": "Bidali pertsona honi gogorarazleak posta elektronikoz",
   "staffEmailRemindersSubtitle": "Iraungitzeko 30, 14, 7 eta 1 egun lehenago, eta egun berean",
-  "staffEmailConsent": "Gehitu zure enpresaren mezu elektronikoak jasotzea onartu duten pertsonak bakarrik.",
   "staffEmailOnBadge": "Posta bidezko gogorarazleak aktibo",
   "complianceReportTitle": "Hileroko betetze-txostena posta elektronikoz",
   "complianceReportSubtitle": "Hilabete bakoitzaren 1ean: nor dagoen egunean, zer iraungiko den laster, eta kalkulu-orriaren fitxategi bat",
@@ -1749,7 +1626,6 @@
   "requestUpdateLimit": "Eskaera asko bidali dituzu gaur. Saiatu berriro bihar.",
   "requestUpdateNoEmail": "Gehitu lehenik pertsona honen posta elektronikoko helbidea Familia pantailan.",
   "dailyDigestSwitchTitle": "Eguneko laburpena",
-  "dailyDigestSwitchSubtitle": "Jaso jakinarazpen bakarra zure gogorarazlearen orduan, egun horretako guztia zerrendatuta.",
   "dailyDigestTurnedOn": "Zure gogorarazleak eguneko laburpen bakar gisa iritsiko dira orain.",
   "dailyDigestTurnedOff": "Erregistro bakoitzaren gogorarazle bereiziak berriro aktibo daude.",
   "dailyDigestTitle": "{count, plural, one{Erregistro batek zure arreta behar du} other{{count} erregistrok zure arreta behar dute}}",
@@ -1825,7 +1701,6 @@
   "visaAddYourPassportCountry": "Gehitu zure pasaportea",
   "visaNeedsYourCountry": "Gehitu zure pasaportea bisak egiaztatzeko.",
   "visaNeedsCountry": "Gehitu {name}(r)en pasaportea bisak egiaztatzeko.",
-  "visaAutoNote": "Zure pasaporteen bisa-arauen arabera ezarri da. Sakatu aldatzeko.",
   "visaReminderTitle": "Bisak eskatzeko garaia",
   "visaReminderBody": "Gaur da {trip} bidaiarako eskatzeko iradokitako eguna. Galdetu enbaxadan arau zehatzak jakiteko.",
   "visaApplyOfficial": "Eskatu webgune ofizialean",
@@ -1890,9 +1765,6 @@
   "secCurrentPassword": "Uneko pasahitza",
   "secNewPassword": "Pasahitz berria",
   "secConfirmPassword": "Berretsi pasahitz berria",
-  "secPasswordsDoNotMatch": "Pasahitzak ez datoz bat.",
-  "secPasswordSameAsCurrent": "Aukeratu unekoaren desberdina den pasahitz bat.",
-  "secPasswordLeaked": "Pasahitz hau datu-ihes ezagun batean agertu da. Aukeratu beste bat.",
   "secPasswordChanged": "Zure pasahitza aldatu da.",
   "secStrengthHint": "Erabili 12 karaktere edo gehiago, letrak, zenbakiak eta ikurrak nahastuta.",
   "secStrengthLabel": "Pasahitzaren sendotasuna: {level}",
@@ -2009,7 +1881,6 @@
   "assistantHistoryDeleted": "Txata ezabatu da",
   "assistantHistoryEmpty": "Oraindik ez dago gordetako txatik. Galdetu Ivyri tresnarekin dituzun txatak hemen agertuko dira.",
   "assistantHistoryLoadError": "Ezin izan ditugu zure txatak kargatu. Egiaztatu konexioa eta saiatu berriro.",
-  "assistantHistoryNote": "Txatak zure kontuan gordetzen dira, haietara itzuli ahal izateko. 90 egunen ondoren automatikoki ezabatzen dira.",
   "assistantHistoryTitle": "Txaten historia",
   "assistantIntroAll": "Galdetu niri zure erregistroei, bidaiei eta Vaultarak nola funtzionatzen duen buruz. Erregistro berriak eta aldaketak ere prestatu ditzaket, zuk egiaztatu eta berretsi ditzazun.",
   "assistantOpen": "Ireki",
@@ -2121,7 +1992,6 @@
   "discardChangesDiscard": "Baztertu",
   "offlineBanner": "Lineaz kanpo. Aldaketak sinkronizatuko dira berriro konektatzen zarenean.",
   "reminderHelpTitle": "Gogorarazpenak ez dira iristen?",
-  "reminderHelpSubtitle": "Konpondu gogorarazpenak blokeatzen dituzten bateria-ezarpenak",
   "reminderHelpBody": "Telefono batzuek atzeko planoko aplikazioak gelditzen dituzte bateria aurrezteko, eta horrek gogorarazpenak atzeratu edo blokeatu ditzake. Utzi Vaultara bateria-mugarik gabe exekutatzen eta ziurtatu jakinarazpenak aktibatuta daudela aplikazioaren ezarpenetan.",
   "reminderHelpOpenBattery": "Ireki bateria-ezarpenak",
   "reminderHelpOpenApp": "Ireki aplikazioaren ezarpenak",
@@ -2446,7 +2316,6 @@
   "keptInSubtitle": "Galtzen bada, zer blokeatu eta zer ordeztu jakiteko",
   "keptInWallet": "Zorroa",
   "keptInBag": "Poltsa",
-  "keptInPhoneCase": "Mugikorraren zorroa",
   "keptInTravelPouch": "Bidaia-poltsa",
   "keptInCar": "Autoa",
   "keptInHome": "Etxean",
@@ -2658,12 +2527,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Ordainpeko planak",
   "tutorialsInYourPlan": "Zure planean",
-  "tutorialIncludedIn": "{plan} planean barne",
-  "tutorialsPaidNote": "Edozein planarekin ikus dezakezu. Funtzioa erabiltzeko ordainpeko plana behar da.",
   "tutorialsBack": "Atzera",
-  "tutorialsTryIt": "Probatu orain",
   "tutorialHintText": "Berria zara? Egin bisita laburra",
   "tutorialHintPlay": "Erakutsi",
   "tourChapter": "{total}(e)tik {number}. kapitulua",
@@ -2743,7 +2608,6 @@
   "tourPhotos4Title": "Blokeatu aplikazio osoa",
   "tourPhotos4Body": "Segurtasun-ezarpenetan, aktibatu aplikazioaren blokeoa eta ezkutatu edukia aplikazioz aldatzean.",
   "tourShare1Title": "Partekatu erregistro bat",
-  "tourShare1Body": "Ireki erregistro bat eta partekatu erregistro hori bakarrik erakusten duen esteka bat.",
   "tourShare1BodyMenu": "Edozein erregistrotan, sakatu ⋮ eta aukeratu {action}. Estekak erregistro hori bakarrik erakusten du, besterik ez.",
   "tourShare2Title": "Dokumentu-paketea",
   "tourShare2Body": "Bildu aukeratzen dituzun erregistroak, argazkiekin, PDF bakarrean jabe, banku edo bulego baterako.",
@@ -2820,7 +2684,6 @@
   "petVetPhone": "Albaitariaren telefonoa",
   "petDocuments": "Dokumentuak",
   "petStillToAdd": "Gehitzeko falta dira",
-  "petsNeedsAttention": "Arreta behar du",
   "petsComingUp": "Laster",
   "petBadgeVaccines": "Txertoak",
   "petBadgeChip": "Txipa",
@@ -2860,7 +2723,6 @@
   "tutorialsSubPets": "Maskoten dokumentuak, mikrotxipa eta bidaia-arauak",
   "tourPetsListBody": "Maskota bakoitzak bere profila du, mikrotxipa, albaitaria eta dokumentuak leku bakarrean. Maskotak ez dira kide gisa zenbatzen.",
   "tourPetsDocsBody": "Txertoak, lizentzia eta asegurua maskotarenak dira; beraz, oroigarriek esaten dute norenak diren. Ikurrek erakusten dute zer dagoen gordeta.",
-  "tourPetsTravelBody": "Aukeratu herrialde bat zure maskotak hara bidaiatzeko zer behar duen eta zenbat denbora behar den ikusteko.",
   "petTypeLabel": "Maskota mota",
   "petTypeHint": "Hasi idazten, adibidez Untxia edo Loroa",
   "petTypeFerret": "Hudoa",
@@ -2983,7 +2845,6 @@
   "subcategoryPetCheckups": "Albaitari-azterketak",
   "subcategoryPetTreatments": "Arkakuso, akain eta zizare aurkako tratamenduak",
   "tourBusinessHistoryBody": "Ikusi nork gehitu, aldatu edo ezabatu dituen partekatutako erregistroak, eta esportatu PDF gisa ikuskaritza baterako.",
-  "tourPetsTravelPlanBody": "Begiratu maskota batek edozein herrialdetarako zer behar duen, eta aukeratu bidaiaren data oroigarrietan gehi dezakezun atzerako kontaketa baterako.",
   "tripEntryTitle": "Sarrera-xehetasunak",
   "petNameHint": "Idatzi maskotaren izena",
   "petTypeFieldHint": "Idatzi maskota mota",
@@ -3234,7 +3095,6 @@
   "calendarNextExpiry": "Hurrengo iraungitzea",
   "calendarViewMonth": "Hilabetea",
   "calendarViewList": "Zerrenda",
-  "calendarLegendExpiry": "Iraungitzen da",
   "calendarLegendReminder": "Abisua",
   "calendarMonthSummary": "{count, plural, =1{{month}: {count} iraungitzen da} other{{month}: {count} iraungitzen dira}}",
   "@calendarMonthSummary": {
@@ -3497,18 +3357,11 @@
   "notifChannelDescription": "Zure erregistroak iraungi aurreko oroigarriak",
   "notifTestTitle": "Proba-jakinarazpena",
   "notifTestBody": "Vaultararen oroigarriak horrela iristen dira.",
-  "notifTestAction": "Bidali proba-jakinarazpen bat",
-  "notifTestSubtitle": "Egiaztatu oroigarriak telefono honetara iristen direla",
-  "notifTestSent": "Proba bidali da. Segundo batzuetan iritsi beharko litzateke.",
   "notifAfterExpiryTitle": "Iraungi ondoren",
   "notifAfterExpirySubtitle": "Oroigarriak erregistro bat iraungi eta 3 eta 14 egunera, berritu ez bada",
-  "notifWeeklyTitle": "Asteleheneko laburpena",
-  "notifWeeklySubtitle": "Mezu bat astelehen goizean aste horretan zerbait iraungitzen denean",
   "notifPushSection": "Etxea",
   "notifHouseholdTitle": "Partekatutako erregistroak",
   "notifHouseholdSubtitle": "Partekatutako erregistro bat gehitzen denean, iraungitze-data berria duenean edo ezabatzen denean, edo laster iraungitzen denean eta inork berritu ez duenean",
-  "notifUpdatesTitle": "Eskatu dituzun eguneraketak",
-  "notifUpdatesSubtitle": "Norbaitek erregistro baten datu berriak bidaltzen dituenean",
   "notifSecurityNote": "Zure kontuan saio-hasiera berriei buruzko alertak beti bidaltzen dira.",
   "notifSecurityNoteBusiness": "Saio-hasiera berriei eta eskatu dituzun eguneratzeei buruzko alertak beti bidaltzen dira.",
   "batteryWarningText": "Bateria aurrezteak Vaultara mugatzen du, eta baliteke oroigarriak ez iristea.",
@@ -3520,7 +3373,6 @@
   "notifIosHelpStep2": "Aktibatu Pantaila blokeatua, Jakinarazpen-zentroa eta Bannerrak.",
   "notifIosHelpStep3": "Kontzentrazio modu bat erabiltzen baduzu, gehitu Vaultara baimendutako aplikazioetara.",
   "notifIosHelpStep4": "Ireki Vaultara aste gutxiro. iPhoneak etorkizuneko oroigarri kopuru mugatua soilik gordetzen du, eta aplikazioa irekitzean hurrengoak programatzen dira.",
-  "homeNextUpEmpty": "Ez da ezer iraungiko laster. Dena prest dago.",
   "homeDueSoonChip": "{count, plural, one{{count} 30 egunean iraungitzen da} other{{count} 30 egunean iraungitzen dira}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3691,36 +3543,6 @@
   "legendLater": "Geroago",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} iraungiko da hurrengo {days} egunetan} other{{count} iraungiko dira hurrengo {days} egunetan}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} gehiago}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Dena ondo {date} arte",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Ikusi guztiak",
   "@comingUpSeeAll": {
@@ -3993,10 +3815,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Hitzordua hartzea",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Herrialdea",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4086,10 +3904,6 @@
   "talkBye": "Agur.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Esan bai baieztatzeko edo ez saltatzeko.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Eginda.",
   "@talkDone": {
@@ -4275,10 +4089,6 @@
   "detailsIssuedByHelper": "Igorri duen herrialdea. Berritzeko urrats zuzenetarako erabiltzen da.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(aukerakoa)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Hornitzailea",
   "@detailsProvider": {
@@ -4654,7 +4464,6 @@
   "forwardUnverified": "Ezin izan da baieztatu mezu hau zuregandik datorrela, beraz ez da irakurri.",
   "familyIntroNoPhone": "Jarraitu zaintzen dituzun pertsonen erregistroei. Haien gogorarazleek izena erakusten dute, norena den jakin dezazun. Ez dute telefono edo kontu propiorik behar.",
   "householdCreateIntroOwnPhone": "Telefono propioa duten familiakideentzat. {count, plural, one{Gonbidatu beste Vaultara kontu {count} zure etxeko taldera.} other{Gonbidatu gehienez beste {count} Vaultara kontu zure etxeko taldera.}} Bakoitzak Premium jasotzen du zure planaren bidez eta bere erregistro pribatuak mantentzen ditu. Zuk erabakitzen duzu zein erregistro ikus ditzakeen jende guztiak.",
-  "profileVersion": "{version} bertsioa",
   "assistantDoneAdded": "Gehituta",
   "assistantDoneUpdated": "Eguneratuta",
   "assistantDoneRenewed": "Berrituta",
@@ -4785,5 +4594,27 @@
   "csvImportUndone": "Desegindako aldaketak: {count}",
   "csvImportDoneRenewed": "Berritutako erregistroak: {count}",
   "csvImportErrorOtherFile": "Fitxategi mota hori ezin da irakurri. Erabili CSV, Excel, OpenDocument edo Word fitxategi bat, argazki bat edo PDF bat.",
-  "csvImportUndoLast": "Desegin azken inportazioa"
+  "csvImportUndoLast": "Desegin azken inportazioa",
+  "csvImportFieldIssued": "Igorpen-data",
+  "csvImportFieldFile": "Fitxategia",
+  "csvImportCheckLongAgo": "{year}. urtea oso aspaldikoa da. Egiaztatu data.",
+  "csvImportCheckFarAhead": "{year}. urtea oso urrun dago etorkizunean. Egiaztatu data.",
+  "csvImportCheckBeforeIssue": "Igorri baino lehen iraungitzen da, {date} egunean. Egiaztatu bi datak.",
+  "csvImportCheckNameTwice": "Pertsona berarentzako izen bera hemen ere badago: {lines}",
+  "csvImportFilterNeedsChecking": "Egiaztatu behar da",
+  "csvImportNeedsCheckingCount": "Egiaztatu behar dira: {count}",
+  "csvImportApproveHint": "Kendu marka nahi ez dituzun aldaketei. Markatutakoek soilik berritzen dute beren erregistroa.",
+  "csvImportChangeExpiry": "{before} iraungitze-data {after} bihurtzen da",
+  "csvImportChangeExpiryCost": "{before} iraungitze-data {after} bihurtzen da, kostua {cost}",
+  "csvImportReasonNotApproved": "Ez dago markatuta, beraz erregistro hau dagoen bezala geratzen da.",
+  "csvImportExportAction": "Esportatu nire erregistroak diseinu honetan",
+  "csvImportExportHint": "Editatu orria Excel-en eta inportatu berriro. “Berritu zaharra” hautatuta, izen eta pertsona bera duten errenkadek beren erregistroak eguneratzen dituzte.",
+  "csvImportExportEmpty": "Oraindik ez duzu esportatzeko erregistrorik.",
+  "csvImportExportFailed": "Ezin izan da orria sortu. Saiatu berriro.",
+  "csvImportPickScans": "Aukeratu eskaneatzeak",
+  "csvImportScansHint": "Fitxategia zutabeak eskaneatzeen izenak ematen ditu, passport.jpg bezala. Aukeratu fitxategi horiek eta bakoitza bere erregistroari erantsiko zaio.",
+  "csvImportScansPicked": "Aukeratutako eskaneatzeak: {count}",
+  "csvImportNoteWillAttach": "{file} erantsiko du.",
+  "csvImportNoteFileMissing": "{file} eskaneatzea ez da aukeratu.",
+  "csvImportDoneScans": "Erantsitako eskaneatzeak: {count}"
 }

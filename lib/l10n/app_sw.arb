@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Jina la kategoria ni fupi sana",
   "categoryErrorTooLong": "Jina la kategoria ni refu sana",
   "categoryErrorSymbols": "Jina la kategoria haliwezi kuwa alama pekee",
-  "categoryErrorNumbers": "Jina la kategoria haliwezi kuwa na nambari",
   "upgradeRequired": "Inahitaji kuboreshwa",
   "viewPremiumBenefits": "Tazama faida za Premium",
   "createCategory": "Unda",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Jina la kikundi ni fupi sana",
   "groupErrorTooLong": "Jina la kikundi ni refu sana",
   "groupErrorSymbols": "Jina la kikundi haliwezi kuwa alama",
-  "groupErrorNumbers": "Jina la kikundi haliwezi kuwa na nambari",
   "createGroup": "Unda",
   "firstNameLabel": "Jina la kwanza",
   "firstNameHint": "Weka jina la kwanza",
@@ -59,7 +57,6 @@
   "errorLastName": "Jina la mwisho linahitajika",
   "errorEmailInvalid": "Weka barua pepe sahihi",
   "errorEmailInUse": "Barua pepe hii tayari imeunganishwa\nna akaunti ya Vaultara",
-  "errorPasswordLength": "Nenosiri lazima liwe na angalau herufi 8",
   "errorGeneric": "Usajili umeshindikana. Tafadhali jaribu tena",
   "emailRequired": "Barua pepe yako inahitajika",
   "passwordRequired": "Nenosiri lako linahitajika",
@@ -70,7 +67,6 @@
   "appName": "Vaultara",
   "authTagline": "Usiwahi kukosa tarehe ya kuisha muda",
   "tabSignIn": "Ingia",
-  "emailNotFound": "Barua pepe si sahihi.\nHakuna akaunti ya Vaultara yenye barua pepe hii",
   "incorrectPassword": "Nenosiri si sahihi",
   "signIn": "Ingia",
   "categoryPersonalIdentification": "Utambulisho wa kibinafsi",
@@ -104,8 +100,6 @@
   "filterAll": "Vyote",
   "chipChoicesSearchHint": "Tafuta majina",
   "chipChoicesNoMatch": "Hakuna anayelingana na jina hilo.",
-  "filterPreset": "Zilizowekwa",
-  "filterCustom": "Binafsi",
   "noCategoriesFound": "Hakuna kategoria zilizopatikana",
   "searchGroups": "Tafuta vikundi",
   "filterExpiringWithin": "Inaisha baada ya siku {days}",
@@ -206,27 +200,14 @@
   "deleteAccountTitle": "Futa akaunti",
   "deleteAccountWarning": "Hatua hii itafuta akaunti yako na data zote zilizohifadhiwa kabisa.\nHatua hii haiwezi kutenduliwa.",
   "deleteAccountConfirm": "Futa akaunti kabisa",
-  "supportTitle": "Msaada",
-  "supportSubtitle": "Wasiliana nasi ikiwa unahitaji msaada au una maswali.",
   "supportEmailSubject": "Ombi la msaada la Vaultara",
   "supportEmailError": "Haiwezi kufungua programu ya barua pepe.",
   "passwordResetEmailFailed": "Imeshindikana kutuma barua pepe ya kuweka upya nenosiri.",
-  "loggedInPasswordResetBody": "Tutatuma kiungo cha kuweka upya nenosiri kwa:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Usimamizi wa akaunti",
   "changeEmailSubtitle": "Sasisha barua pepe inayohusishwa na akaunti yako.",
   "changePasswordTitle": "Badilisha nenosiri",
-  "changePasswordSubtitle": "Tutakutumia barua pepe yenye kiungo cha kubadilisha nenosiri kwa usalama.",
   "deleteAccountSubtitle": "Futa akaunti yako ya Vaultara kabisa.",
   "biometricAuthReason": "Thibitisha ili kufikia akaunti yako",
-  "verifyEmailTitle": "Thibitisha barua pepe yako",
   "verifyEmailSending": "Inatuma...",
   "navHome": "Mwanzo",
   "navCategories": "Kategoria",
@@ -348,19 +329,15 @@
   "globalSearchHint": "Andika jina, kategoria au kikundi",
   "globalSearchNoMatches": "Hakuna rekodi zinazolingana na utafutaji wako.",
   "snackNoRecordsToSearch": "Hakuna rekodi za kutafuta. Ongeza rekodi chache na Vaultara itaziweka kwenye faharasa kiotomatiki.",
-  "recoveryCentreTitle": "Kituo cha kurejesha",
   "recoveryCentreSubtitle": "Rejesha au futa rekodi zilizofutwa kabisa.",
   "plan_premium": "Premium",
   "plan_free": "Bure",
-  "profile_app_settings_title": "Mipangilio ya programu",
   "profileAppLockTitle": "Kufuli ya programu",
   "profile_biometric_on": "Kufuli ya kibayometriki imewashwa kwenye kifaa hiki.",
   "profile_biometric_off": "Kufuli ya kibayometriki imezimwa.",
   "profile_biometric_enable_reason": "Thibitisha utambulisho wako ili kuwasha kufuli ya kibayometriki.",
-  "profile_biometric_disable_reason": "Thibitisha utambulisho wako ili kuzima kufuli ya kibayometriki.",
   "profile_account_management_title": "Usimamizi wa akaunti",
   "profile_account_management_subtitle": "Badilisha barua pepe, nenosiri au futa akaunti.",
-  "profile_premium_active_title": "Premium imewashwa",
   "profileFamilyActiveTitle": "Mpango wa Familia umewashwa",
   "profileBusinessActiveTitle": "Mpango wa Biashara umewashwa",
   "profileIndividualActiveTitle": "Mpango wa Binafsi umewashwa",
@@ -368,7 +345,6 @@
   "profileFamilyActiveSubtitle": "Kila kitu kilicho kwenye Binafsi, kwa kila mtu nyumbani kwako.",
   "profileBusinessActiveSubtitle": "Kila kitu kilicho kwenye Binafsi, kwa timu yako, pamoja na rekodi za wafanyakazi na viungo vya wateja.",
   "profile_premium_upgrade_title": "Boresha hadi Premium",
-  "profile_premium_active_subtitle": "Vikumbusho vya hali ya juu vimefunguliwa.",
   "profile_premium_upgrade_subtitle": "Uliza Ivy, mipango ya safari, rekodi na picha bila kikomo.",
   "profile_manage_cancel_hint": "Dhibiti au ghairi wakati wowote kupitia Google Play.",
   "profile_manage_subscription_button": "Dhibiti usajili",
@@ -405,25 +381,18 @@
   "authErrorTooManyRequests": "Majaribio mengi. Jaribu baadaye.",
   "authErrorSignInFailed": "Kuingia kumeshindikana. Jaribu tena.",
   "ok": "Sawa",
-  "snackPremiumEnabled": "Premium imewezeshwa",
-  "snackPremiumRestored": "Premium imerejeshwa",
   "snackFamilyEnabled": "Mpango wa Familia umewezeshwa",
   "snackBusinessEnabled": "Mpango wa Biashara umewezeshwa",
   "snackIndividualEnabled": "Mpango wa Binafsi umewezeshwa",
   "snackFamilyRestored": "Mpango wa Familia umerejeshwa",
   "snackBusinessRestored": "Mpango wa Biashara umerejeshwa",
   "snackIndividualRestored": "Mpango wa Binafsi umerejeshwa",
-  "passwordNeedLower": "Lazima iwe na herufi ndogo",
-  "passwordNeedUpper": "Lazima iwe na herufi kubwa",
-  "passwordNeedNumber": "Lazima iwe na nambari",
-  "passwordNeedSymbol": "Lazima iwe na alama",
   "confirmIdentityTitle": "Thibitisha utambulisho",
   "confirm": "Thibitisha",
   "profile_sign_out_title": "Ondoka",
   "profile_sign_out_confirm_title": "Unataka kuondoka?",
   "profile_sign_out_confirm_body": "Utahitaji kuingia tena ili kufikia akaunti yako.",
   "profile_sign_out_action": "Ondoka",
-  "todayInsightsAudioHint": "Unapendelea sauti? Tumia ikoni ya spika.",
   "category2Label": "Kategoria",
   "enable2BiometricsBody": "Tumia utambuzi wa alama ya kidole kulinda akaunti yako ya Vaultara.",
   "snackNotificationsDisabled": "Arifa zimezimwa. Ziwashe ili upokee vikumbusho.",
@@ -459,7 +428,6 @@
   "tutorialsFullTourTitle": "Chukua Ziara Kamili",
   "tutorialsFullTourSubtitle": "Fahamu Vaultara kutoka mwanzo hadi mwisho",
   "tutorialsFullTourButton": "Cheza Ziara Kamili",
-  "tutorialsIndividualHeader": "Mafunzo Binafsi",
   "tutorialsAddRecordTitle": "Kuongeza Rekodi",
   "tutorialsAddRecordSubtitle": "Hifadhi rekodi na maelezo yake yote",
   "tutorialsInsightsSubtitle": "Ona jinsi Vaultara inavyoangazia hatari na mifumo inayokuja",
@@ -502,30 +470,23 @@
   "tutorialRemindersOwnDatesPremium": "Unaweza kugusa Chagua tarehe zako ili kubadilisha kikumbusho au kuongeza kimoja.",
   "smartInsightExpiresTodayHeading": "Inamalizika Leo",
   "smartInsightSilentRiskHeading": "Inahitaji Makini Yako",
-  "smartInsightClusterHeading": "Nyingi katika Kategoria Moja",
   "smartInsightQuietPeriodHeading": "Kipindi Tulivu Kijacho",
   "smartInsightAllCaughtUpHeading": "Kila Kitu Kiko Sawa",
-  "smartInsightNearlyAllCoveredHeading": "Karibu Kila Kitu Kiko Sawa",
   "smartInsightActionSetReminder": "Weka Kikumbusho",
   "smartInsightNoRecordsHeading": "Ongeza Rekodi Yako Ya Kwanza",
   "smartInsightNoRecordsBody": "Anza kufuatilia rekodi zako, na Vaultara itaonyesha maarifa mahiri hapa.",
   "smartInsightExpiresTodaySingleBody": "{name} inamalizika leo. Kama tayari umeifanya upya, sasisha tarehe hapa.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} zinamalizika leo.} =1{{names} na {extra} zaidi zinamalizika leo.} other{{names} na {extra} zaidi zinamalizika leo.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} inamalizika kesho na haina kikumbusho. Weka kimoja ili usiikose.} other{{name} inamalizika mnamo {date} na haina kikumbusho. Weka kimoja ili usiikose.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} inamalizika mnamo {dateA} na {b} mnamo {dateB}, karibu wakati mmoja. Ni rahisi kusahau moja wakati rekodi mbili ziko karibu hivi.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b}, na {c} zote zinamalizika kabla ya {lastDate}, karibu wakati mmoja. Ni rahisi kusahau moja wakati rekodi kadhaa ziko karibu hivi.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b}, na rekodi {extra} zaidi zinamalizika kabla ya {lastDate}, karibu wakati mmoja. Ni rahisi kusahau moja wakati rekodi kadhaa ziko karibu hivi.} other{{a}, {b}, na rekodi {extra} zaidi zinamalizika kabla ya {lastDate}, karibu wakati mmoja. Ni rahisi kusahau moja wakati rekodi kadhaa ziko karibu hivi.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Hakuna kinachomalizika siku inayofuata. Tarehe yako ijayo ni mnamo {date}.} other{Hakuna kinachomalizika katika siku {days} zijazo. Tarehe yako ijayo ni mnamo {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} ya rekodi zako katika kategoria ya {category} inamalizika mnamo {date}. Ni rahisi kuisahau.} other{{count} ya rekodi zako katika kategoria ya {category} zinamalizika kabla ya {date}. Ni rahisi kusahau moja zinapowekwa pamoja hivi.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Muda {count} ujao wa kumalizika umewekewa kikumbusho. Hakuna kitu kingine kinachohitaji makini yako.} other{Muda {count} ujao wa kumalizika umewekewa vikumbusho. Hakuna kitu kingine kinachohitaji makini yako.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Kila kitu kimesasishwa. Hakuna kinachohitaji makini yako kwa sasa.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Hakuna jambo la dharura kwa sasa, lakini rekodi {count} ijayo bado haina kikumbusho.} other{Hakuna jambo la dharura kwa sasa, lakini rekodi {count} zijazo bado hazina vikumbusho.}}",
   "smartInsightCloseExpiriesHeading": "Zinamalizika Muda Unaoingiliana",
   "plansHeadline": "Pata toleo kamili la Vaultara",
-  "plansSubhead": "Rekodi zisizo na kikomo, vikundi vyako wenyewe, na vikumbusho vilivyorekebishwa jinsi unavyotaka.",
   "plansSubheadTiers": "{premium}: {individual}, {family} au {business}. Rekodi bila kikomo, vikundi vyako mwenyewe na vikumbusho unavyopenda.",
   "planFreeName": "Bila Malipo",
-  "planFreePeriod": "milele",
   "planCurrentFooter": "Uko kwenye kifurushi hiki",
   "planFeatureRecordsLimit": "Rekodi {count}",
   "@planFeatureRecordsLimit": {
@@ -543,9 +504,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Vikundi vilivyowekwa mapema ili kupanga rekodi",
-  "planFeatureSmartInsights": "Maarifa mahiri yanayoonyesha kinachohitaji kuangaziwa kwanza",
-  "planFeatureCalendar": "Kalenda inayoonekana ya kila tarehe ya kuisha muda",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Vikundi maalum",
   "planFeatureOwnReminderDates": "Chagua tarehe zako za kukumbusha",
@@ -559,28 +517,6 @@
   },
   "planFeatureBatchScan": "Changanua hadi hati 10 kwa wakati mmoja",
   "planFeatureAutoReminders": "Vikumbusho vya kiotomatiki",
-  "planTrialThenMonthly": "Bila malipo kwa siku {days}, kisha {price}/mwezi. Ghairi wakati wowote.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Bila malipo kwa siku {days}, kisha {price}/mwaka. Ghairi wakati wowote.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -589,14 +525,6 @@
     }
   },
   "plansRestore": "Rejesha ununuzi",
-  "plansNoChargeToday": "Hakuna malipo sasa. Utakumbushwa kabla ya jaribio lako la siku {days} kwisha.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Kila mwezi",
   "planBillingYearly": "Kila mwaka",
   "planYearlySavePercent": "Okoa {percent}% ikilinganishwa na kulipa kila mwezi",
@@ -640,7 +568,6 @@
   "themeModeSystem": "Chaguomsingi cha mfumo",
   "themeModeLight": "Angavu",
   "themeModeDark": "Giza",
-  "profileAccountSectionTitle": "Akaunti",
   "profileHelpSectionTitle": "Usaidizi",
   "usePassword": "Tumia nenosiri",
   "tourBannerTitle": "Mgeni hapa? Tazama jinsi Vaultara inavyofanya kazi",
@@ -668,7 +595,6 @@
   "renewAction": "Huisha",
   "renewSheetTitle": "Weka alama kuwa imehuishwa",
   "renewSheetNewExpiry": "Tarehe mpya ya kuisha muda",
-  "renewSheetSuggestion": "Imependekezwa kulingana na muda ambao aina hii hudumu kwa kawaida. Gusa tarehe ili kuibadilisha.",
   "renewSheetConfirm": "Hifadhi uhuishaji",
   "renewHistoryTitle": "Historia ya uhuishaji",
   "renewHistoryEntry": "{previous} hadi {next}",
@@ -710,7 +636,6 @@
   "familyNameRequired": "Weka jina",
   "familyLimitNote": "{count, plural, one{Hadi mtu {count}} other{Hadi watu {count}}}",
   "familyUpsellTitle": "Fuatilia hati za familia yako",
-  "familyBenefitPremium": "Kila kitu kilicho kwenye Premium",
   "familyBenefitPeople": "{count, plural, one{Ongeza hadi mtu {count}} other{Ongeza hadi watu {count}}}",
   "familyBenefitOwnRecords": "Kila mtu ana rekodi na vikumbusho vyake",
   "familyBenefitRenewer": "Chagua nani anasasisha kila rekodi inayoshirikiwa, na umkumbushe kwa mguso mmoja",
@@ -888,11 +813,8 @@
   "scanFoundExpiryOn": "Tarehe ya kuisha muda: {date}",
   "scanFoundGroup": "Tumejaza kikundi. Ongeza tarehe ya kuisha muda kabla ya kuhifadhi.",
   "scanFoundCategory": "Tumejaza kategoria. Chagua kikundi na uongeze tarehe ya kuisha muda.",
-  "scanFoundNumberOnly": "Tumeongeza nambari kwenye madokezo yako. Jaza vilivyobaki hapa chini.",
   "scanFoundNothing": "Hatukuweza kusoma maelezo kutoka kwa picha hii. Yajaze hapa chini.",
-  "scanFoundNumberAdded": "Pia tumeongeza nambari kwenye madokezo yako.",
   "scanBannerDismiss": "Funga",
-  "scanNotesNumber": "Nambari: {number}",
   "scanFailed": "Hatukuweza kufungua kamera au picha. Angalia ruhusa ya kamera na ujaribu tena.",
   "shareLinkCreating": "Tunaunda kiungo salama...",
   "shareLinkError": "Hatukuweza kuunda kiungo. Jaribu tena.",
@@ -900,7 +822,6 @@
   "shareLinkMessage": "Haya ni maelezo ya {name} yangu: {url}\nKiungo kitafanya kazi hadi {time}.",
   "exportNoRecords": "Bado huna rekodi za kuhamisha.",
   "exportHolderLine": "Ni ya {name}",
-  "exportSectionTitle": "Hamisha",
   "exportPdfTitle": "Hamisha kama PDF",
   "exportPdfSubtitle": "Orodha ya rekodi zako zote inayoweza kuchapishwa",
   "exportCalendarTitle": "Ongeza kwenye kalenda",
@@ -918,9 +839,7 @@
   "travelTitle": "Ukaguzi wa safari",
   "travelDeparture": "Kuondoka",
   "travelReturn": "Kurudi",
-  "travelTripLength": "{days, plural, one{Safari ya siku {days}} other{Safari ya siku {days}}}",
   "travelDriving": "Nitaendesha gari",
-  "travelNeedsVisa": "Ninahitaji viza",
   "travelWho": "Nani anasafiri?",
   "travelMe": "Mimi",
   "travelResultsTitle": "Rekodi zako za safari hii",
@@ -940,7 +859,6 @@
   "travelOtherExpires": "Inaisha muda ukiwa safarini",
   "travelDetailValidUntil": "{name} ni halali hadi {date}.",
   "travelDetailPassportBuffer": "{name} inaisha muda {date}. Nchi nyingi zinataka ibaki na {months, plural, one{mwezi {months}} other{miezi {months}}} baada ya kurudi.",
-  "travelDetailExpiresBeforeLeaving": "{name} inaisha muda {date}, kabla hujaondoka.",
   "travelDetailExpiresDuringTrip": "{name} inaisha muda {date}, {days, plural, =0{siku unayoondoka} one{siku {days} baada ya kuanza safari} other{siku {days} baada ya kuanza safari}}.",
   "travelDetailNoPassport": "Ongeza pasipoti yako ili Vaultara iweze kuiangalia.",
   "travelDetailNoVisa": "Ongeza viza yako ili Vaultara iweze kuiangalia.",
@@ -959,8 +877,6 @@
   "travelEditTrip": "Hariri safari",
   "travelPlanTrip": "Panga safari",
   "travelTripName": "Unakoenda",
-  "travelTripNameHint": "Kwa mfano Zanzibar au Cape Town",
-  "travelErrorTripName": "Weka unakoenda",
   "travelErrorTravellers": "Chagua angalau mtu mmoja",
   "travelDateChoose": "Chagua tarehe",
   "travelErrorDates": "Chagua tarehe ya kuondoka na tarehe ya kurudi",
@@ -1019,7 +935,6 @@
   "travelItemVaccination": "Cheti cha chanjo, ikiwa nchi inakihitaji",
   "travelItemBank": "Iarifu benki yako kuwa unasafiri",
   "travelItemEmergency": "Anwani za dharura zimeandikwa",
-  "travelItemChargers": "Chaja na adapta ya plagi",
   "travelShareSummary": "Shiriki PDF",
   "travelAddToCalendar": "Ongeza kwenye kalenda",
   "travelDeleteTrip": "Futa safari",
@@ -1035,7 +950,6 @@
   "recordLockReason": "Fungua rekodi hii",
   "recordLockNoDeviceLock": "Weka kufuli ya skrini kwenye simu yako kwanza.",
   "repeatLabel": "Inajirudia",
-  "repeatHelper": "Kwa usajili. Vaultara husogeza tarehe mbele yenyewe inapopita.",
   "repeatNever": "Hairudii",
   "repeatEveryMonths": "{months, plural, one{Kila mwezi {months}} other{Kila miezi {months}}}",
   "repeatEveryMonth": "Kila mwezi",
@@ -1091,19 +1005,11 @@
   "leadWeeks": "{weeks, plural, one{Wiki {weeks}} other{Wiki {weeks}}}",
   "leadMonths": "{months, plural, one{Mwezi {months}} other{Miezi {months}}}",
   "walletTileTitle": "Kwenye pochi yangu",
-  "walletTileSubtitle": "Ukipoteza pochi yako, Vaultara huonyesha cha kubadilisha",
   "startRenewingBy": "Anza kuhuisha kabla ya {date}",
   "startRenewingNow": "Ni wakati wa kuanza kuhuisha",
   "lostWalletTitle": "Imepotea au imeibiwa",
   "lostWalletSubtitle": "Ona kilichokuwa ndani yake na cha kubadilisha",
-  "lostWalletFirstSteps": "Fanya haya kwanza",
-  "lostWalletStepCards": "Piga simu benki yako ili izuie kadi zozote za benki zilizokuwa kwenye pochi.",
-  "lostWalletStepReport": "Ripoti upotevu kwenye kituo cha polisi na uhifadhi nambari ya kesi. Ofisi nyingi huiomba unapobadilisha hati.",
-  "lostWalletStepReplace": "Pitia orodha iliyo hapa chini na weka alama kwenye kila kitu baada ya kuomba kipya.",
   "lostWalletEmptyTitle": "Hakuna kilichowekwa alama bado",
-  "lostWalletEmptyBody": "Fungua rekodi, gusa Maelezo zaidi, kisha washa Kwenye pochi yangu. Fanya hivi kwa kitambulisho chako, leseni na kadi unazobeba, ili orodha hii iwe tayari ukiihitaji siku yoyote.",
-  "lostWalletProgress": "{done} kati ya {total} vimebadilishwa",
-  "lostWalletStartOver": "Anza upya",
   "lostWalletHowToReplace": "Jinsi ya kubadilisha",
   "lifeEventsTitle": "Matukio ya maisha",
   "lifeEventsSubtitle": "Kuhama, jina jipya, mtoto au gari jipya? Pata mpango wa unachopaswa kusasisha",
@@ -1118,7 +1024,6 @@
   "lifeEventJobBody": "Rudisha, ghairi au hamisha hizi kazi yako inapobadilika.",
   "lifeEventCountry": "Ninahamia nchi nyingine",
   "lifeEventCountryBody": "Angalia kila moja kabla ya kuondoka na tena baada ya kufika.",
-  "lifeEventNone": "Hakuna rekodi zako zilizohifadhiwa zinazoathiriwa na hili.",
   "lifeEventCount": "{count, plural, one{Rekodi {count} kati ya zako} other{Rekodi {count} kati ya zako}}",
   "proofPackTitle": "Kifurushi cha hati",
   "proofPackSubtitle": "Weka rekodi zilizochaguliwa na picha zake kwenye PDF moja",
@@ -1160,7 +1065,6 @@
   "smartInsightRenewedHeading": "Umefanya vizuri",
   "smartInsightRenewedBody": "Umehuisha {name} hivi karibuni, na hakuna kinachohitaji uangalizi wako sasa. Kinachofuata ni {next} tarehe {date}.",
   "smartInsightRenewedNoNextBody": "Umehuisha {name} hivi karibuni, na hakuna kinachohitaji uangalizi wako sasa.",
-  "smartInsightMoreHeading": "Mambo zaidi ya kuangalia",
   "smartInsightMoreCount": "{count, plural, =1{1 zaidi itaonekana ukimaliza hizi} other{{count} zaidi zitaonekana ukimaliza hizi}}",
   "planTabIndividual": "Binafsi",
   "planTabBusiness": "Biashara",
@@ -1173,11 +1077,7 @@
   "planSwitchToMonthly": "Hamia ya kila mwezi",
   "planTrialDays": "{count, plural, one{siku {count}} other{siku {count}}}",
   "planTrialMonths": "{count, plural, one{mwezi {count}} other{miezi {count}}}",
-  "planTrialCta": "Jaribu bila malipo kwa {length}",
-  "planTrialThen": "Bila malipo kwa {length}, kisha {price}{period}. Ghairi wakati wowote.",
-  "planTrialNoCharge": "Hakuna malipo sasa. Utakumbushwa kabla jaribio lako lisilolipiwa halijaisha.",
   "planBilledLine": "{price}{period}. Ghairi wakati wowote.",
-  "businessBenefitFamily": "Kila kitu kilicho kwenye Familia",
   "businessBenefitStaffVehicles": "Rekodi za wafanyakazi na magari mahali pamoja",
   "businessBenefitBulk": "Omba masasisho kutoka kwa wafanyakazi kwa pamoja, na upate taarifa hati inapoisha",
   "businessBenefitRoles": "Weka hati zinazohitajika kwa kila wadhifa na uone kinachokosekana kwa kila mtu",
@@ -1239,43 +1139,32 @@
   "travelRuleThreeMonths": "Pasipoti halali miezi 3 baada ya kurudi",
   "travelRuleThreeMonthsSchengen": "Pasipoti halali miezi 3 baada ya kuondoka eneo la Schengen",
   "travelRuleWholeTrip": "Pasipoti halali kwa safari nzima",
-  "travelRuleAuto": "Kiotomatiki, kulingana na unakoenda",
   "travelRuleReasonNoDestination": "Hakuna mahali pa kwenda palipochaguliwa, kwa hiyo Vaultara hutumia miezi 6, ambayo nchi nyingi hukubali.",
   "travelRuleReasonFrom": "Kulingana na {places}.",
   "travelRuleReasonChosen": "Umechagua kanuni hii kwa safari hii.",
   "travelRuleEmbassy": "Angalia kanuni za ubalozi kabla ya kusafiri.",
-  "travelRuleChange": "Badilisha kanuni",
   "travelItemLicence": "Leseni ya kuendesha imepakiwa",
   "travelItemRoute": "Kanuni za kuingia zimeangaliwa kwa kila nchi kwenye njia yako",
   "travelItemGroupCopies": "Nakala za pasipoti za kila mtu mahali pamoja pa pamoja",
-  "travelItemLongTrip": "Bili, barua na mimea vimepangwa ukiwa mbali",
   "tutorialsTravelTitle": "Ukaguzi wa safari",
   "tutorialsTravelSubtitle": "Angalia hati zako kabla ya safari",
   "tutorialsSmartToolsTitle": "Kutumia Zana mahiri",
   "tutorialsSmartToolsSubtitle": "Imepotea au imeibiwa, matukio ya maisha, vifurushi vya hati na viungo vilivyoshirikiwa",
   "tutorialsFamilyTitle": "Familia na watu",
   "tutorialsFamilySubtitle": "Ongeza watu na uchague rekodi ni ya nani",
-  "tutorialsPlansTitle": "Kuchagua kifurushi",
-  "tutorialsPlansSubtitle": "Linganisha vifurushi na chaguo za malipo",
   "tutorialsCompletedLabel": "Imekamilika",
-  "tutorialAddRecordMoreDetails": "Maelezo zaidi yana mambo ya ziada: vidokezo, inajirudia, muda wa kuhuisha, rekodi ni ya nani, kufunga, pochi na picha. Yafungue unapoyahitaji tu.",
-  "tutorialAddRecordProtect": "Funga rekodi ili iombe alama ya kidole au kufuli ya skrini kabla ya kuionyesha. Weka alama kwenye kadi kama Kwenye pochi yangu, na ongeza picha za hati.",
   "tutorialTravelReadiness": "Utayari wa safari hukagua pasipoti na leseni za kuendesha zilizohifadhiwa kwenye Vaultara, kwa ajili yako na watu unaowajali.",
   "tutorialTravelLocked": "Ukiwa na Premium unaweza kupanga safari na kuona hati za kila msafiri zinazohitaji kuhuishwa kabla ya kuondoka.",
   "tutorialTravelTripCard": "Kila safari inaonyesha unapoondoka na chochote cha kurekebisha kabla hujaondoka. Unaweza kugusa safari ili kuifungua.",
   "tutorialTravelPlanTrip": "Unaweza kugusa Panga safari ili kuongeza unakoenda, lini, na nani anasafiri.",
   "tutorialTravelTripDocuments": "Ndani ya safari, Vaultara hukagua rekodi za kila msafiri dhidi ya tarehe za safari na kuonyesha cha kuhuisha.",
   "tutorialTravelTripChecklist": "Weka orodha ya hatua za safari na weka alama kwenye vitu unapojiandaa.",
-  "tutorialSmartLostWallet": "Umepoteza pochi yako? Ona kila rekodi uliyoiwekea alama Kwenye pochi yangu, ili ujue cha kusitisha na kubadilisha.",
-  "tutorialSmartLifeEvents": "Unahama nyumba, kubadilisha jina au kununua gari? Matukio ya maisha huonyesha rekodi za kusasisha.",
   "tutorialSmartProofPack": "Kifurushi cha hati huweka rekodi unazochagua, pamoja na picha zake, kwenye PDF moja unayoweza kushiriki.",
   "tutorialSmartSharedLinks": "Viungo vilivyoshirikiwa huorodhesha kila kiungo ulichoshiriki. Simamisha kiungo wakati wowote na hakifunguki tena.",
   "tutorialFamilyMe": "Huyu ni wewe. Rekodi yoyote isiyomhusu mtu mwingine hubaki kwako.",
   "tutorialFamilyAddPerson": "Unaweza kugusa Ongeza mtu ili kumwongeza unayemjali, kama mwenzi, mtoto au mzazi.",
   "tutorialFamilyAddPersonLocked": "Ukiwa na kifurushi cha Familia au Biashara unaweza kuongeza watu unaowajali na kuhifadhi rekodi zao hapa pia.",
   "tutorialFamilyRecordPerson": "Unapoongeza au kuhariri rekodi, fungua Maelezo zaidi na uchague rekodi ni ya nani. Jina lake huonekana kwenye rekodi na vikumbusho vyake.",
-  "tutorialPlansTabs": "Badilisha kati ya Binafsi, Familia na Biashara ili kuona kila kifurushi kinajumuisha nini.",
-  "tutorialPlansBilling": "Chagua kulipa kila mwezi au kila mwaka. Kulipa kila mwaka kwa kawaida ni nafuu zaidi.",
   "calendarLinkTitle": "Kiungo cha kalenda",
   "calendarLinkTileSubtitle": "Weka tarehe zako za mwisho wa muda zikiwa mpya kwenye kalenda yako",
   "calendarLinkIntro": "Jisajili mara moja kwenye Google Calendar, Apple Calendar au Outlook, na tarehe zako za mwisho wa muda zitajisasisha zenyewe.",
@@ -1311,7 +1200,6 @@
   "monthlySummaryContents": "Unaorodhesha kinachoisha muda mwezi huu na mwezi ujao, chochote ambacho muda wake tayari umeisha, na gharama za kusasisha kwa miezi 3 ijayo. Madokezo hayajumuishwi kamwe.",
   "monthlySummarySendSample": "Nitumie sampuli sasa",
   "monthlySummarySampleTo": "Tunaituma kwa {email}",
-  "monthlySummarySending": "Tunatuma sampuli yako",
   "monthlySummarySampleSent": "Sampuli imetumwa kwa {email}",
   "monthlySummarySampleLimit": "Unaweza kutuma sampuli 3 kwa siku. Tafadhali jaribu tena kesho.",
   "monthlySummarySampleError": "Sampuli haikuweza kutumwa. Tafadhali jaribu tena.",
@@ -1539,10 +1427,6 @@
   "householdSharedTooltip": "Imeshirikiwa na kaya yako",
   "householdMoveFailed": "Hatukuweza kubadilisha nani anaweza kuona rekodi hii. Jaribu tena.",
   "householdUnsharedToCreator": "Rekodi hii imerudi kwa mtu aliyeiongeza.",
-  "householdPlanBanner": "Una Premium kupitia kaya yako. Huhitaji usajili wako mwenyewe.",
-  "householdPlanIncluded": "Imejumuishwa kwenye kaya yako",
-  "householdPremiumTitle": "Premium kupitia kaya yako",
-  "householdPremiumSubtitle": "Mpango wa kaya yako unakuhudumia. Ukiacha kaya, Premium inaisha.",
   "householdProfileTileSubtitle": "Kaya yako na watu unaowatunza",
   "profilePhotoTitle": "Picha ya wasifu",
   "profilePhotoChange": "Badilisha picha ya wasifu",
@@ -1635,7 +1519,6 @@
   "householdIncludedBusinessNoName": "Imejumuishwa kwenye mpango wa Biashara wa kaya yako",
   "assistantTitle": "Uliza Ivy",
   "assistantTileSubtitle": "Uliza kuhusu rekodi, safari na mipangilio kwa maneno rahisi",
-  "assistantIntro": "Niulize kuhusu rekodi zako na usasishaji. Pia naweza kuandaa rekodi mpya ili uzikague.",
   "assistantHint": "Uliza kuhusu rekodi, safari au programu",
   "assistantSuggestionMonth": "Nini kinaisha muda mwezi huu?",
   "assistantSuggestionPassport": "Pasipoti yangu inaisha muda lini?",
@@ -1656,14 +1539,9 @@
   "assistantEmptyReply": "Sikupata jibu. Jaribu kuuliza kwa njia nyingine.",
   "assistantDraftReady": "Haya ndiyo maelezo. Gusa Thibitisha ili kuyahifadhi.",
   "assistantNewChat": "Mazungumzo mapya",
-  "assistantPrivacyNote": "Majibu hutumia AI. Swali lako na maelezo ya rekodi yanayohitajika tu kujibu hutumwa kwa mtoa huduma wetu wa AI. Maelezo ya rekodi zilizofungwa hayatumwi kamwe. Hakuna kitu kinachohifadhiwa hadi uthibitishe.",
   "assistantActionAddTitle": "Rekodi mpya",
-  "assistantActionUpdateTitle": "Tarehe mpya ya kuisha muda",
   "assistantActionDismiss": "Ondoa",
   "assistantActionNoDate": "Bado hakuna tarehe ya kuisha muda",
-  "assistantActionExpires": "Inaisha muda {date}",
-  "assistantActionChange": "Kutoka {from} hadi {to}",
-  "assistantActionFor": "Kwa {person}",
   "assistantActionOpened": "Imefunguliwa ili uikague",
   "assistantActionOpenAgain": "Fungua tena",
   "assistantLockedRecord": "Rekodi iliyofungwa",
@@ -1683,7 +1561,6 @@
   "staffEmailHint": "Kwa mfano, thabo@example.com",
   "staffEmailRemindersTitle": "Mtumie mtu huyu vikumbusho kwa barua pepe",
   "staffEmailRemindersSubtitle": "Siku 30, 14, 7 na 1 kabla, na siku yenyewe",
-  "staffEmailConsent": "Ongeza tu watu waliokubali kupokea barua pepe kutoka kwa biashara yako.",
   "staffEmailOnBadge": "Vikumbusho vya barua pepe vimewashwa",
   "complianceReportTitle": "Ripoti ya kila mwezi ya uzingatiaji kwa barua pepe",
   "complianceReportSubtitle": "Siku ya 1 ya kila mwezi: nani yuko sawa, nini kitaisha muda hivi karibuni, na faili ya lahajedwali",
@@ -1735,7 +1612,6 @@
   "requestUpdateLimit": "Umetuma maombi mengi leo. Jaribu tena kesho.",
   "requestUpdateNoEmail": "Kwanza ongeza anwani ya barua pepe ya mtu huyu kwenye skrini ya Familia.",
   "dailyDigestSwitchTitle": "Muhtasari wa kila siku",
-  "dailyDigestSwitchSubtitle": "Pata arifa moja wakati wa ukumbusho wako inayoorodhesha kila kitu kinachofaa kushughulikiwa siku hiyo.",
   "dailyDigestTurnedOn": "Vikumbusho vyako sasa vinakuja kama muhtasari mmoja wa kila siku.",
   "dailyDigestTurnedOff": "Vikumbusho tofauti kwa kila rekodi vimewashwa tena.",
   "dailyDigestTitle": "{count, plural, one{Rekodi {count} inahitaji umakini wako} other{Rekodi {count} zinahitaji umakini wako}}",
@@ -1811,7 +1687,6 @@
   "visaAddYourPassportCountry": "Ongeza pasipoti yako",
   "visaNeedsYourCountry": "Ongeza pasipoti yako ili kukagua visa.",
   "visaNeedsCountry": "Ongeza pasipoti ya {name} ili kukagua visa.",
-  "visaAutoNote": "Imewekwa kutokana na masharti ya viza kwa pasipoti zako. Gusa ili kubadilisha.",
   "visaReminderTitle": "Ni wakati wa kuomba viza zako",
   "visaReminderBody": "Leo ni siku inayopendekezwa ya kuomba kwa safari yako {trip}. Wasiliana na ubalozi kwa masharti kamili.",
   "visaApplyOfficial": "Omba kwenye tovuti rasmi",
@@ -1876,9 +1751,6 @@
   "secCurrentPassword": "Nenosiri la sasa",
   "secNewPassword": "Nenosiri jipya",
   "secConfirmPassword": "Thibitisha nenosiri jipya",
-  "secPasswordsDoNotMatch": "Manenosiri hayalingani.",
-  "secPasswordSameAsCurrent": "Chagua nenosiri tofauti na lako la sasa.",
-  "secPasswordLeaked": "Nenosiri hili limeonekana katika uvujaji wa data unaojulikana. Chagua jingine.",
   "secPasswordChanged": "Nenosiri lako limebadilishwa.",
   "secStrengthHint": "Tumia herufi 12 au zaidi, ukichanganya herufi, nambari na alama.",
   "secStrengthLabel": "Uthabiti wa nenosiri: {level}",
@@ -1995,7 +1867,6 @@
   "assistantHistoryDeleted": "Mazungumzo yamefutwa",
   "assistantHistoryEmpty": "Bado hakuna mazungumzo yaliyohifadhiwa. Mazungumzo yako na Uliza Ivy yataonekana hapa.",
   "assistantHistoryLoadError": "Hatukuweza kupakia mazungumzo yako. Angalia muunganisho wako kisha ujaribu tena.",
-  "assistantHistoryNote": "Mazungumzo huhifadhiwa kwenye akaunti yako ili uweze kurudi kwayo. Hufutwa kiotomatiki baada ya siku 90.",
   "assistantHistoryTitle": "Historia ya mazungumzo",
   "assistantIntroAll": "Niulize kuhusu rekodi zako, safari zako na jinsi Vaultara inavyofanya kazi. Pia naweza kuandaa rekodi mpya na mabadiliko ili uyakague na kuyathibitisha.",
   "assistantOpen": "Fungua",
@@ -2107,7 +1978,6 @@
   "discardChangesDiscard": "Tupa",
   "offlineBanner": "Nje ya mtandao. Mabadiliko yatasawazishwa utakapounganishwa tena.",
   "reminderHelpTitle": "Vikumbusho havifiki?",
-  "reminderHelpSubtitle": "Rekebisha mipangilio ya betri inayozuia vikumbusho",
   "reminderHelpBody": "Baadhi ya simu husimamisha programu zilizo chinichini ili kuokoa betri, jambo linaloweza kuchelewesha au kuzuia vikumbusho. Ruhusu Vaultara ifanye kazi bila vikwazo vya betri, na hakikisha arifa zimewashwa kwenye mipangilio ya programu.",
   "reminderHelpOpenBattery": "Fungua mipangilio ya betri",
   "reminderHelpOpenApp": "Fungua mipangilio ya programu",
@@ -2432,7 +2302,6 @@
   "keptInSubtitle": "Ili ujue cha kuzuia na kubadilisha kikipotea",
   "keptInWallet": "Pochi",
   "keptInBag": "Mkoba",
-  "keptInPhoneCase": "Kava ya simu",
   "keptInTravelPouch": "Mfuko wa safari",
   "keptInCar": "Gari",
   "keptInHome": "Nyumbani",
@@ -2644,12 +2513,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Mipango ya kulipia",
   "tutorialsInYourPlan": "Katika mpango wako",
-  "tutorialIncludedIn": "Imejumuishwa katika {plan}",
-  "tutorialsPaidNote": "Unaweza kutazama hili kwa mpango wowote. Kipengele chenyewe kinahitaji mpango wa kulipia.",
   "tutorialsBack": "Nyuma",
-  "tutorialsTryIt": "Jaribu sasa",
   "tutorialHintText": "Mgeni hapa? Tazama ziara fupi",
   "tutorialHintPlay": "Nionyeshe",
   "tourChapter": "Sura {number} kati ya {total}",
@@ -2729,7 +2594,6 @@
   "tourPhotos4Title": "Funga programu nzima",
   "tourPhotos4Body": "Katika mipangilio ya usalama, washa kufuli ya programu na ufiche maudhui unapobadilisha programu.",
   "tourShare1Title": "Shiriki rekodi moja",
-  "tourShare1Body": "Fungua rekodi na ushiriki kiungo kinachoonyesha rekodi hiyo pekee, si kingine.",
   "tourShare1BodyMenu": "Kwenye rekodi yoyote, gusa ⋮ kisha uchague {action}. Kiungo kinaonyesha rekodi hiyo tu, si kingine.",
   "tourShare2Title": "Kifurushi cha hati",
   "tourShare2Body": "Weka rekodi unazochagua, pamoja na picha zake, katika PDF moja kwa mwenye nyumba, benki au ofisi.",
@@ -2806,7 +2670,6 @@
   "petVetPhone": "Simu ya daktari wa mifugo",
   "petDocuments": "Nyaraka",
   "petStillToAdd": "Bado kuongeza",
-  "petsNeedsAttention": "Inahitaji kushughulikiwa",
   "petsComingUp": "Yanayokuja",
   "petBadgeVaccines": "Chanjo",
   "petBadgeChip": "Chipu",
@@ -2846,7 +2709,6 @@
   "tutorialsSubPets": "Nyaraka za wanyama, microchip na kanuni za usafiri",
   "tourPetsListBody": "Kila mnyama ana wasifu wake, na microchip, daktari wa mifugo na nyaraka mahali pamoja. Wanyama vipenzi hawahesabiwi kama wanachama wako.",
   "tourPetsDocsBody": "Chanjo, leseni na bima ni za mnyama, kwa hivyo vikumbusho vinasema ni za nani. Beji zinaonyesha kilichohifadhiwa.",
-  "tourPetsTravelBody": "Chagua nchi ili kuona mnyama wako anahitaji nini ili kusafiri huko, na inachukua muda gani.",
   "petTypeLabel": "Aina ya mnyama kipenzi",
   "petTypeHint": "Anza kuandika, kwa mfano Sungura au Kasuku",
   "petTypeFerret": "Ferret",
@@ -2969,7 +2831,6 @@
   "subcategoryPetCheckups": "Uchunguzi wa daktari wa mifugo",
   "subcategoryPetTreatments": "Tiba ya viroboto, kupe na minyoo",
   "tourBusinessHistoryBody": "Ona nani aliongeza, alibadilisha au alifuta rekodi zilizoshirikiwa, na uhamishe kama PDF kwa ukaguzi.",
-  "tourPetsTravelPlanBody": "Angalia mnyama anahitaji nini kwa nchi yoyote, kisha chagua tarehe ya safari kwa hesabu unayoweza kuongeza kwenye vikumbusho.",
   "tripEntryTitle": "Maelezo ya kuingia",
   "petNameHint": "Weka jina la mnyama",
   "petTypeFieldHint": "Weka aina ya mnyama",
@@ -3220,7 +3081,6 @@
   "calendarNextExpiry": "Muda unaofuata kuisha",
   "calendarViewMonth": "Mwezi",
   "calendarViewList": "Orodha",
-  "calendarLegendExpiry": "Inaisha",
   "calendarLegendReminder": "Kikumbusho",
   "calendarMonthSummary": "{count, plural, =1{{count} inaisha {month}} other{{count} zinaisha {month}}}",
   "@calendarMonthSummary": {
@@ -3483,18 +3343,11 @@
   "notifChannelDescription": "Vikumbusho kabla rekodi zako hazijaisha muda",
   "notifTestTitle": "Arifa ya majaribio",
   "notifTestBody": "Vikumbusho vya Vaultara huja hivi.",
-  "notifTestAction": "Tuma arifa ya majaribio",
-  "notifTestSubtitle": "Hakikisha vikumbusho vinafika kwenye simu hii",
-  "notifTestSent": "Jaribio limetumwa. Linapaswa kufika baada ya sekunde chache.",
   "notifAfterExpiryTitle": "Baada ya kuisha",
   "notifAfterExpirySubtitle": "Vikumbusho siku 3 na 14 baada ya rekodi kuisha, kama haijasasishwa",
-  "notifWeeklyTitle": "Muhtasari wa Jumatatu",
-  "notifWeeklySubtitle": "Ujumbe Jumatatu asubuhi kitu kinapoisha muda wiki hiyo",
   "notifPushSection": "Kaya",
   "notifHouseholdTitle": "Rekodi zilizoshirikiwa",
   "notifHouseholdSubtitle": "Rekodi inayoshirikiwa inapoongezwa, inapopata tarehe mpya ya kuisha au kufutwa, au inapokaribia kuisha na hakuna aliyeisasisha",
-  "notifUpdatesTitle": "Masasisho uliyoomba",
-  "notifUpdatesSubtitle": "Mtu anapotuma taarifa mpya za rekodi",
   "notifSecurityNote": "Tahadhari kuhusu kuingia upya kwenye akaunti yako hutumwa kila wakati.",
   "notifSecurityNoteBusiness": "Arifa kuhusu kuingia upya na masasisho uliyoomba hutumwa kila wakati.",
   "batteryWarningText": "Kiokoa betri kinaizuia Vaultara, kwa hiyo vikumbusho huenda visifike.",
@@ -3506,7 +3359,6 @@
   "notifIosHelpStep2": "Washa Skrini Iliyofungwa, Kituo cha Arifa na Mabango.",
   "notifIosHelpStep3": "Ukitumia Focus, ongeza Vaultara kwenye programu zinazoruhusiwa.",
   "notifIosHelpStep4": "Fungua Vaultara kila baada ya wiki chache. iPhone huhifadhi idadi ndogo tu ya vikumbusho vya mbele, na kufungua programu hupanga vinavyofuata.",
-  "homeNextUpEmpty": "Hakuna kinachoisha muda hivi karibuni. Kila kitu kiko tayari.",
   "homeDueSoonChip": "{count, plural, one{{count} inadaiwa ndani ya siku 30} other{{count} zinadaiwa ndani ya siku 30}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3677,36 +3529,6 @@
   "legendLater": "Baadaye",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Zinaisha ndani ya siku {days} zijazo: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} zaidi}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Kila kitu kiko sawa hadi {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Tazama zote",
   "@comingUpSeeAll": {
@@ -3979,10 +3801,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Kuweka miadi",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Nchi",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4072,10 +3890,6 @@
   "talkBye": "Kwaheri.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sema ndiyo kuthibitisha, au hapana kuruka.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Imekamilika.",
   "@talkDone": {
@@ -4261,10 +4075,6 @@
   "detailsIssuedByHelper": "Nchi iliyoitoa. Inatumika kwa hatua sahihi za kuhuisha.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(si lazima)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Mtoa huduma",
   "@detailsProvider": {
@@ -4640,7 +4450,6 @@
   "forwardUnverified": "Haikuweza kuthibitishwa kuwa barua pepe hii imetoka kwako, kwa hivyo haikusomwa.",
   "familyIntroNoPhone": "Fuatilia rekodi za watu unaowahudumia. Vikumbusho vyao vinaonyesha jina lao ili ujue ni rekodi ya nani. Hawahitaji simu wala akaunti yao wenyewe.",
   "householdCreateIntroOwnPhone": "Kwa wanafamilia walio na simu yao wenyewe. {count, plural, one{Alika akaunti {count} nyingine ya Vaultara kwenye kaya yako.} other{Alika hadi akaunti {count} nyingine za Vaultara kwenye kaya yako.}} Kila mtu anapata Premium kupitia mpango wako na anaweka rekodi zake za faragha. Wewe ndiye unayechagua rekodi ambazo kila mtu anaweza kuona.",
-  "profileVersion": "Toleo {version}",
   "assistantDoneAdded": "Imeongezwa",
   "assistantDoneUpdated": "Imesasishwa",
   "assistantDoneRenewed": "Imehuishwa",
@@ -4771,5 +4580,27 @@
   "csvImportUndone": "Mabadiliko yaliyotenduliwa: {count}",
   "csvImportDoneRenewed": "Rekodi zilizofanywa upya: {count}",
   "csvImportErrorOtherFile": "Aina hiyo ya faili haiwezi kusomwa. Tumia faili ya CSV, Excel, OpenDocument au Word, picha au PDF.",
-  "csvImportUndoLast": "Tendua uingizaji wa mwisho"
+  "csvImportUndoLast": "Tendua uingizaji wa mwisho",
+  "csvImportFieldIssued": "Tarehe ya kutolewa",
+  "csvImportFieldFile": "Faili",
+  "csvImportCheckLongAgo": "Mwaka {year} ni zamani sana. Angalia tarehe.",
+  "csvImportCheckFarAhead": "Mwaka {year} uko mbali sana siku zijazo. Angalia tarehe.",
+  "csvImportCheckBeforeIssue": "Hii inaisha kabla ya kutolewa tarehe {date}. Angalia tarehe zote mbili.",
+  "csvImportCheckNameTwice": "Jina lilelile la mtu yuleyule pia liko kwenye: {lines}",
+  "csvImportFilterNeedsChecking": "Inahitaji kukaguliwa",
+  "csvImportNeedsCheckingCount": "Inahitaji kukaguliwa: {count}",
+  "csvImportApproveHint": "Ondoa tiki kwenye mabadiliko usiyoyataka. Yale yenye tiki tu ndiyo yatafanya upya rekodi yake.",
+  "csvImportChangeExpiry": "Kuisha {before} kunakuwa {after}",
+  "csvImportChangeExpiryCost": "Kuisha {before} kunakuwa {after}, gharama {cost}",
+  "csvImportReasonNotApproved": "Haina tiki, kwa hiyo rekodi hii inabaki kama ilivyo.",
+  "csvImportExportAction": "Hamisha rekodi zangu kwa mpangilio huu",
+  "csvImportExportHint": "Hariri laha kwenye Excel kisha iingize tena. Ukichagua “Fanya upya ya zamani”, safu zenye jina na mtu yuleyule husasisha rekodi zao.",
+  "csvImportExportEmpty": "Bado huna rekodi za kuhamisha.",
+  "csvImportExportFailed": "Laha haikuweza kutengenezwa. Tafadhali jaribu tena.",
+  "csvImportPickScans": "Chagua uchanganuzi",
+  "csvImportScansHint": "Safu wima ya Faili hutaja uchanganuzi, kama passport.jpg. Chagua faili hizo na kila moja itaambatishwa kwenye rekodi yake.",
+  "csvImportScansPicked": "Uchanganuzi uliochaguliwa: {count}",
+  "csvImportNoteWillAttach": "Itaambatisha {file}.",
+  "csvImportNoteFileMissing": "Uchanganuzi {file} haujachaguliwa.",
+  "csvImportDoneScans": "Uchanganuzi ulioambatishwa: {count}"
 }

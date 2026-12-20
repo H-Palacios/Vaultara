@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Category name is too short",
   "categoryErrorTooLong": "Category name is too long",
   "categoryErrorSymbols": "Category name cannot contain only symbols",
-  "categoryErrorNumbers": "Category name cannot contain numbers",
   "upgradeRequired": "Upgrade required",
   "viewPremiumBenefits": "View Premium benefits",
   "createCategory": "Create",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Group name is too short",
   "groupErrorTooLong": "Group name is too long",
   "groupErrorSymbols": "Group name cannot contain symbols",
-  "groupErrorNumbers": "Group name cannot contain numbers",
   "createGroup": "Create",
   "firstNameLabel": "First name",
   "firstNameHint": "Enter first name",
@@ -60,7 +58,6 @@
   "errorLastName": "Last name is required",
   "errorEmailInvalid": "Enter a valid email address",
   "errorEmailInUse": "This email address is already\nlinked to a Vaultara account",
-  "errorPasswordLength": "Password must be at least eight characters long",
   "errorGeneric": "Registration failed. Please try again",
   "createAccount": "Create account",
   "appName": "Vaultara",
@@ -68,7 +65,6 @@
   "tabSignIn": "Sign in",
   "emailRequired": "Your email address is required",
   "passwordRequired": "Your password is required",
-  "emailNotFound": "Wrong email. There is no\nVaultara account with this email",
   "incorrectPassword": "Incorrect password",
   "emailHint": "Enter your email",
   "passwordLabel": "Password",
@@ -110,8 +106,6 @@
   "@chipChoicesNoMatch": {
     "description": "Shown in that list when the search finds no one"
   },
-  "filterPreset": "Pre-set",
-  "filterCustom": "Custom",
   "noCategoriesFound": "No categories found",
   "searchGroups": "Search groups",
   "filterExpiringWithin": "Expiring within {days} days",
@@ -219,27 +213,14 @@
   "deleteAccountTitle": "Delete account",
   "deleteAccountWarning": "This action will permanently delete your account and all stored data.\nThis cannot be undone.",
   "deleteAccountConfirm": "Delete account permanently",
-  "supportTitle": "Support",
-  "supportSubtitle": "Contact us if you need help or have questions.",
   "supportEmailSubject": "Vaultara Support Request",
   "supportEmailError": "Unable to open email app.",
   "passwordResetEmailFailed": "Unable to send password reset email.",
-  "loggedInPasswordResetBody": "We will send a password reset link to:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Account management",
   "changeEmailSubtitle": "Update the email linked to your account.",
   "changePasswordTitle": "Change password",
-  "changePasswordSubtitle": "We will email you a link to securely change your password.",
   "deleteAccountSubtitle": "Permanently remove your Vaultara account.",
   "biometricAuthReason": "Authenticate to access your Vaultara account.",
-  "verifyEmailTitle": "Verify your email",
   "verifyEmailSending": "Sending...",
   "navHome": "Home",
   "navCategories": "Categories",
@@ -361,19 +342,15 @@
   "globalSearchHint": "Type record name, category or group",
   "globalSearchNoMatches": "No records match your search.",
   "snackNoRecordsToSearch": "There are no records to search. Add a few records and Vaultara will index them automatically.",
-  "recoveryCentreTitle": "Recovery Centre",
   "recoveryCentreSubtitle": "Restore or permanently delete removed records.",
   "plan_premium": "Premium",
   "plan_free": "Free",
-  "profile_app_settings_title": "App settings",
   "profileAppLockTitle": "App lock",
   "profile_biometric_on": "Biometric lock is on for this device.",
   "profile_biometric_off": "Biometric lock is off.",
   "profile_biometric_enable_reason": "Confirm your identity to enable biometric lock.",
-  "profile_biometric_disable_reason": "Confirm your identity to disable biometric lock.",
   "profile_account_management_title": "Account management",
   "profile_account_management_subtitle": "Change email, password, or delete your account.",
-  "profile_premium_active_title": "Premium is active",
   "profileFamilyActiveTitle": "Family plan is active",
   "@profileFamilyActiveTitle": {
     "description": "Profile plan card title when the Family plan is active"
@@ -399,7 +376,6 @@
     "description": "Profile plan card: what the Business plan includes"
   },
   "profile_premium_upgrade_title": "Upgrade to Premium",
-  "profile_premium_active_subtitle": "Advanced reminders unlocked.",
   "profile_premium_upgrade_subtitle": "Ivy, travel plans, unlimited records and photos.",
   "profile_manage_cancel_hint": "Manage or cancel anytime in Google Play.",
   "profile_manage_subscription_button": "Manage subscription",
@@ -436,8 +412,6 @@
   "authErrorTooManyRequests": "Too many attempts. Please try again later.",
   "authErrorSignInFailed": "Sign in failed. Please try again.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium enabled",
-  "snackPremiumRestored": "Premium restored",
   "snackFamilyEnabled": "Family plan enabled",
   "@snackFamilyEnabled": {
     "description": "Shown after buying the Family plan."
@@ -462,17 +436,12 @@
   "@snackIndividualRestored": {
     "description": "Snackbar after Restore purchases brings back the Individual plan"
   },
-  "passwordNeedLower": "Must contain a lowercase letter",
-  "passwordNeedUpper": "Must contain an uppercase letter",
-  "passwordNeedNumber": "Must contain a number",
-  "passwordNeedSymbol": "Must contain a symbol",
   "confirmIdentityTitle": "Confirm identity",
   "confirm": "Confirm",
   "profile_sign_out_title": "Sign out",
   "profile_sign_out_confirm_title": "Sign out?",
   "profile_sign_out_confirm_body": "You will need to sign in again to access your account.",
   "profile_sign_out_action": "Sign out",
-  "todayInsightsAudioHint": "Prefer audio? Use the speaker icon.",
   "category2Label": "Category",
   "enable2BiometricsBody": "Use fingerprint recognition to protect your Vaultara account.",
   "snackNotificationsDisabled": "Notifications are disabled. Turn them on to receive reminders.",
@@ -511,7 +480,6 @@
   "tutorialsFullTourTitle": "Take the Full Tour",
   "tutorialsFullTourSubtitle": "Walk through Vaultara from start to finish",
   "tutorialsFullTourButton": "Play Full Tour",
-  "tutorialsIndividualHeader": "Individual Tutorials",
   "tutorialsAddRecordTitle": "Adding Records",
   "tutorialsAddRecordSubtitle": "Save a record with all its details",
   "tutorialsInsightsSubtitle": "Understand how Vaultara surfaces upcoming risks and patterns",
@@ -614,10 +582,6 @@
   "@smartInsightSilentRiskHeading": {
     "description": "Heading for the insight shown when a record is expiring soon but has no reminder set."
   },
-  "smartInsightClusterHeading": "Several in the Same Category",
-  "@smartInsightClusterHeading": {
-    "description": "Heading for the insight shown when three or more records in one category expire within a short window."
-  },
   "smartInsightQuietPeriodHeading": "A Quiet Period Ahead",
   "@smartInsightQuietPeriodHeading": {
     "description": "Heading for the insight shown when nothing expires for a long stretch starting today."
@@ -625,10 +589,6 @@
   "smartInsightAllCaughtUpHeading": "Everything Is Covered",
   "@smartInsightAllCaughtUpHeading": {
     "description": "Heading for the all-caught-up insight when nothing needs attention and everything upcoming is covered by a reminder."
-  },
-  "smartInsightNearlyAllCoveredHeading": "Almost Everything Is Covered",
-  "@smartInsightNearlyAllCoveredHeading": {
-    "description": "Heading for the all-caught-up state when almost everything has a reminder set."
   },
   "smartInsightActionSetReminder": "Set a Reminder",
   "@smartInsightActionSetReminder": {
@@ -648,18 +608,6 @@
     "placeholders": {
       "name": {
         "type": "String"
-      }
-    }
-  },
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} expire today.} =1{{names} and {extra} more expire today.} other{{names} and {extra} more expire today.}}",
-  "@smartInsightExpiresTodayMultiBody": {
-    "description": "Body for the expires-today insight when several records expire today. {names} lists up to two names; {extra} is how many more beyond those.",
-    "placeholders": {
-      "names": {
-        "type": "String"
-      },
-      "extra": {
-        "type": "int"
       }
     }
   },
@@ -744,21 +692,6 @@
       }
     }
   },
-  "smartInsightClusterBody": "{count, plural, =1{{count} of your records in the {category} category expires on {date}. It is easy to overlook.} other{{count} of your records in the {category} category expire before {date}. It is easy to forget one when they are grouped like this.}}",
-  "@smartInsightClusterBody": {
-    "description": "Body for the cluster insight. {count} is how many records, {category} is the category label, {date} is the last expiry date in the group.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "category": {
-        "type": "String"
-      },
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} upcoming expiration is covered by a reminder. Nothing else requires your attention.} other{{count} upcoming expirations are covered by reminders. Nothing else requires your attention.}}",
   "@smartInsightAllCaughtUpBody": {
     "description": "Body for the all-caught-up insight when there are upcoming records within 90 days and all of them have reminders.",
@@ -772,21 +705,11 @@
   "@smartInsightAllCaughtUpNoUpcomingBody": {
     "description": "Body used when nothing needs attention and nothing is upcoming (all-caught-up and quiet-period empty cases)."
   },
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Nothing is urgent at the moment, but {count} upcoming record does not have a reminder yet.} other{Nothing is urgent at the moment, but {count} upcoming records do not have a reminder yet.}}",
-  "@smartInsightAllCaughtUpUnremindedBody": {
-    "description": "Body for the all-caught-up state when some upcoming records have no reminder. {count} is how many upcoming records lack a reminder.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "smartInsightCloseExpiriesHeading": "Expiring Around the Same Time",
   "@smartInsightCloseExpiriesHeading": {
     "description": "Heading for the insight shown when multiple records across categories expire within a short window of each other."
   },
   "plansHeadline": "Get the full Vaultara",
-  "plansSubhead": "Unlimited records, your own groups, and reminders tuned exactly how you want them.",
   "plansSubheadTiers": "{premium}: {individual}, {family} or {business}. Unlimited records, your own groups and reminders set your way.",
   "@plansSubheadTiers": {
     "description": "Plans screen line under the headline. premium is the paid tier name; individual, family and business are the three ways to have it.",
@@ -806,7 +729,6 @@
     }
   },
   "planFreeName": "Free",
-  "planFreePeriod": "forever",
   "planCurrentFooter": "You are on this plan",
   "planFeatureRecordsLimit": "{count} records",
   "@planFeatureRecordsLimit": {
@@ -824,9 +746,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Preset groups to organise records",
-  "planFeatureSmartInsights": "Smart Insights that flag what needs attention first",
-  "planFeatureCalendar": "A visual calendar of every expiry date",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Custom groups",
   "planFeatureOwnReminderDates": "Choose your own reminder dates",
@@ -850,28 +769,6 @@
   "@planFeatureAutoReminders": {
     "description": "Free plan feature on the plans screen. Keep it short."
   },
-  "planTrialThenMonthly": "Free for {days} days, then {price}/month. Cancel anytime.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Free for {days} days, then {price}/year. Cancel anytime.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -880,14 +777,6 @@
     }
   },
   "plansRestore": "Restore purchase",
-  "plansNoChargeToday": "No payment now. You will be reminded before your {days}-day trial ends.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Monthly",
   "planBillingYearly": "Yearly",
   "planYearlySavePercent": "Save {percent}% versus paying monthly",
@@ -1072,10 +961,6 @@
   "@themeModeDark": {
     "description": "Theme option forcing the dark theme"
   },
-  "profileAccountSectionTitle": "Account",
-  "@profileAccountSectionTitle": {
-    "description": "Section header on the profile screen above account management and the recovery centre"
-  },
   "profileHelpSectionTitle": "Help",
   "@profileHelpSectionTitle": {
     "description": "Section header on the profile screen above support and tutorials"
@@ -1119,7 +1004,6 @@
   "renewAction": "Renew",
   "renewSheetTitle": "Mark as renewed",
   "renewSheetNewExpiry": "New expiry date",
-  "renewSheetSuggestion": "Suggested from how long this type usually lasts. Tap the date to change it.",
   "renewSheetConfirm": "Save renewal",
   "renewHistoryTitle": "Renewal history",
   "renewHistoryEntry": "{previous} to {next}",
@@ -1336,10 +1220,6 @@
   "familyUpsellTitle": "Track your family's documents",
   "@familyUpsellTitle": {
     "description": "Title of the Family plan upsell card on the Family screen"
-  },
-  "familyBenefitPremium": "Everything in Premium",
-  "@familyBenefitPremium": {
-    "description": "Family plan benefit, on the upsell card and the plans screen"
   },
   "familyBenefitPeople": "{count, plural, =1{Add {count} person} other{Add up to {count} people}}",
   "@familyBenefitPeople": {
@@ -2129,30 +2009,13 @@
   "@scanFoundCategory": {
     "description": "Banner on the add-record form after a photo was read and only the category was filled in"
   },
-  "scanFoundNumberOnly": "We added the number to your notes. Fill in the rest below.",
-  "@scanFoundNumberOnly": {
-    "description": "Banner on the add-record form when only a document number was read from the photo"
-  },
   "scanFoundNothing": "We could not read the details from this photo. Fill them in below.",
   "@scanFoundNothing": {
     "description": "Banner on the add-record form when nothing useful was read from the photo"
   },
-  "scanFoundNumberAdded": "We also added the number to your notes.",
-  "@scanFoundNumberAdded": {
-    "description": "Second line of the banner on the add-record form when a document number was read and put into the notes"
-  },
   "scanBannerDismiss": "Dismiss",
   "@scanBannerDismiss": {
     "description": "Tooltip on the close button of the 'we filled in' banner on the add-record form"
-  },
-  "scanNotesNumber": "Number: {number}",
-  "@scanNotesNumber": {
-    "description": "Line added to a record's notes with the document or card number read from a photo (card numbers are masked, e.g. '•••• 1234')",
-    "placeholders": {
-      "number": {
-        "type": "String"
-      }
-    }
   },
   "scanFailed": "We could not open the camera or the photo. Check camera access and try again.",
   "@scanFailed": {
@@ -2202,10 +2065,6 @@
         "type": "String"
       }
     }
-  },
-  "exportSectionTitle": "Export",
-  "@exportSectionTitle": {
-    "description": "Section header on the Profile screen above the export options"
   },
   "exportPdfTitle": "Export as PDF",
   "@exportPdfTitle": {
@@ -2300,22 +2159,9 @@
   "@travelReturn": {
     "description": "Label of the return date field"
   },
-  "travelTripLength": "{days, plural, =1{{days} day trip} other{{days} day trip}}",
-  "@travelTripLength": {
-    "description": "Trip length shown under the date fields, counting both the departure and return day",
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "travelDriving": "I will drive",
   "@travelDriving": {
     "description": "Switch label: the user will drive on the trip, so the driving licence is checked"
-  },
-  "travelNeedsVisa": "I need a visa",
-  "@travelNeedsVisa": {
-    "description": "Switch label: the trip needs a visa, so visas are checked"
   },
   "travelWho": "Who is travelling?",
   "@travelWho": {
@@ -2412,18 +2258,6 @@
       }
     }
   },
-  "travelDetailExpiresBeforeLeaving": "{name} expires {date}, before you leave.",
-  "@travelDetailExpiresBeforeLeaving": {
-    "description": "Result detail: the record expires before the departure date",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      },
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "travelDetailExpiresDuringTrip": "{name} expires {date}, {days, plural, =0{the day you leave} =1{{days} day into your trip} other{{days} days into your trip}}.",
   "@travelDetailExpiresDuringTrip": {
     "description": "Result detail: the record expires during the trip; days is how many days after departure",
@@ -2506,14 +2340,6 @@
   "travelTripName": "Destination",
   "@travelTripName": {
     "description": "Label of the trip destination field"
-  },
-  "travelTripNameHint": "For example Spain or Cape Town",
-  "@travelTripNameHint": {
-    "description": "Hint in the destination field"
-  },
-  "travelErrorTripName": "Enter a destination",
-  "@travelErrorTripName": {
-    "description": "Error when the destination is empty"
   },
   "travelErrorTravellers": "Choose at least one person",
   "@travelErrorTravellers": {
@@ -2799,10 +2625,6 @@
   "@travelItemEmergency": {
     "description": "Default trip checklist item"
   },
-  "travelItemChargers": "Chargers and plug adapter",
-  "@travelItemChargers": {
-    "description": "Default trip checklist item"
-  },
   "travelShareSummary": "Share PDF",
   "@travelShareSummary": {
     "description": "Button that shares a one-page trip summary as a PDF"
@@ -2890,10 +2712,6 @@
   "repeatLabel": "Repeats",
   "@repeatLabel": {
     "description": "Label of the repeat field in the record form"
-  },
-  "repeatHelper": "For subscriptions. Vaultara moves the date forward by itself when it passes.",
-  "@repeatHelper": {
-    "description": "Helper text under the repeat field"
   },
   "repeatNever": "Does not repeat",
   "@repeatNever": {
@@ -3194,10 +3012,6 @@
   "@walletTileTitle": {
     "description": "Switch title: this card or document is kept in my wallet"
   },
-  "walletTileSubtitle": "If you lose your wallet, Vaultara shows what to replace",
-  "@walletTileSubtitle": {
-    "description": "Switch subtitle"
-  },
   "startRenewingBy": "Start renewing by {date}",
   "@startRenewingBy": {
     "description": "Line on a record card. date is a formatted date",
@@ -3219,45 +3033,9 @@
   "@lostWalletSubtitle": {
     "description": "Settings tile subtitle"
   },
-  "lostWalletFirstSteps": "Do these first",
-  "@lostWalletFirstSteps": {
-    "description": "Heading above urgent steps"
-  },
-  "lostWalletStepCards": "Call your bank to block any bank cards that were in the wallet.",
-  "@lostWalletStepCards": {
-    "description": "Step"
-  },
-  "lostWalletStepReport": "Report the loss at a police station and keep the case number. Many offices ask for it when you replace a document.",
-  "@lostWalletStepReport": {
-    "description": "Step"
-  },
-  "lostWalletStepReplace": "Work through the list below and tick each item once you have applied for a new one.",
-  "@lostWalletStepReplace": {
-    "description": "Step"
-  },
   "lostWalletEmptyTitle": "Nothing marked yet",
   "@lostWalletEmptyTitle": {
     "description": "Empty state title"
-  },
-  "lostWalletEmptyBody": "Open a record, tap More details and turn on In my wallet. Do this for your ID, licence and any cards you carry, so this list is ready if you ever need it.",
-  "@lostWalletEmptyBody": {
-    "description": "Empty state body. \"More details\" and \"In my wallet\" are names of items in the app: reuse the translation of editorMoreDetails if it exists and of walletTileTitle"
-  },
-  "lostWalletProgress": "{done} of {total} replaced",
-  "@lostWalletProgress": {
-    "description": "Progress, for example 2 of 5 replaced",
-    "placeholders": {
-      "done": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "lostWalletStartOver": "Start over",
-  "@lostWalletStartOver": {
-    "description": "Button that clears all ticks"
   },
   "lostWalletHowToReplace": "How to replace it",
   "@lostWalletHowToReplace": {
@@ -3314,10 +3092,6 @@
   "lifeEventCountryBody": "Check each of these before you leave and again after you arrive.",
   "@lifeEventCountryBody": {
     "description": "Explanation"
-  },
-  "lifeEventNone": "None of your saved records are affected by this.",
-  "@lifeEventNone": {
-    "description": "Empty state"
   },
   "lifeEventCount": "{count, plural, one{{count} of your records} other{{count} of your records}}",
   "@lifeEventCount": {
@@ -3615,10 +3389,6 @@
       }
     }
   },
-  "smartInsightMoreHeading": "More things to check",
-  "@smartInsightMoreHeading": {
-    "description": ""
-  },
   "smartInsightMoreCount": "{count, plural, =1{1 more will show as you clear these} other{{count} more will show as you clear these}}",
   "@smartInsightMoreCount": {
     "description": "Under the Smart insights card when there are more insights than the card shows. They appear as the shown ones are dealt with or put off.",
@@ -3682,34 +3452,6 @@
       }
     }
   },
-  "planTrialCta": "Try {length} free",
-  "@planTrialCta": {
-    "description": "Main button that starts a free trial. length is for example '7 days'",
-    "placeholders": {
-      "length": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThen": "Free for {length}, then {price}{period}. Cancel anytime.",
-  "@planTrialThen": {
-    "description": "Line under the trial button. period is '/month' or '/year'",
-    "placeholders": {
-      "length": {
-        "type": "String"
-      },
-      "price": {
-        "type": "String"
-      },
-      "period": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialNoCharge": "No payment now. You will be reminded before your free trial ends.",
-  "@planTrialNoCharge": {
-    "description": "Reassurance shown when a free trial is offered"
-  },
   "planBilledLine": "{price}{period}. Cancel anytime.",
   "@planBilledLine": {
     "description": "Line under the subscribe button when there is no trial. period is '/month' or '/year'",
@@ -3721,10 +3463,6 @@
         "type": "String"
       }
     }
-  },
-  "businessBenefitFamily": "Everything in Family",
-  "@businessBenefitFamily": {
-    "description": "Business plan benefit"
   },
   "businessBenefitStaffVehicles": "Staff and vehicle records in one place",
   "@businessBenefitStaffVehicles": {
@@ -4051,10 +3789,6 @@
   "@travelRuleWholeTrip": {
     "description": "Passport validity rule for countries that accept validity for the stay"
   },
-  "travelRuleAuto": "Automatic, based on the destination",
-  "@travelRuleAuto": {
-    "description": "Option to let Vaultara choose the passport rule from the destination"
-  },
   "travelRuleReasonNoDestination": "No destination chosen, so Vaultara uses 6 months, which most countries accept.",
   "@travelRuleReasonNoDestination": {
     "description": "Why this passport rule is used"
@@ -4076,10 +3810,6 @@
   "@travelRuleEmbassy": {
     "description": "Short note under the passport rule"
   },
-  "travelRuleChange": "Change rule",
-  "@travelRuleChange": {
-    "description": "Button to change the passport rule for a trip"
-  },
   "travelItemLicence": "Driving licence packed",
   "@travelItemLicence": {
     "description": "Trip checklist item when driving"
@@ -4091,10 +3821,6 @@
   "travelItemGroupCopies": "Copies of everyone's passports in one shared place",
   "@travelItemGroupCopies": {
     "description": "Trip checklist item when more than one person travels"
-  },
-  "travelItemLongTrip": "Bills, mail and plants sorted while you are away",
-  "@travelItemLongTrip": {
-    "description": "Trip checklist item for long trips"
   },
   "tutorialsTravelTitle": "Travel Check",
   "@tutorialsTravelTitle": {
@@ -4120,25 +3846,9 @@
   "@tutorialsFamilySubtitle": {
     "description": "Short description of the Family and people tutorial card."
   },
-  "tutorialsPlansTitle": "Choosing a Plan",
-  "@tutorialsPlansTitle": {
-    "description": "Title of the Plans tutorial card on the Tutorials screen."
-  },
-  "tutorialsPlansSubtitle": "Compare plans and billing options",
-  "@tutorialsPlansSubtitle": {
-    "description": "Short description of the Plans tutorial card."
-  },
   "tutorialsCompletedLabel": "Completed",
   "@tutorialsCompletedLabel": {
     "description": "Screen reader label for the tick shown on a tutorial card the user has finished."
-  },
-  "tutorialAddRecordMoreDetails": "More details holds the extras: notes, repeat, renewal time, whose record it is, lock, wallet and photos. Open it only when you need it.",
-  "@tutorialAddRecordMoreDetails": {
-    "description": "Tutorial message over the More details header in the add record form."
-  },
-  "tutorialAddRecordProtect": "Lock a record to ask for your fingerprint or screen lock before showing it. Mark cards as In my wallet, and add photos of the document.",
-  "@tutorialAddRecordProtect": {
-    "description": "Tutorial message over the Lock this record, In my wallet and photos area in the add record form."
   },
   "tutorialTravelReadiness": "Travel readiness checks the passports and licences saved in Vaultara, for you and the people you look after.",
   "@tutorialTravelReadiness": {
@@ -4164,14 +3874,6 @@
   "@tutorialTravelTripChecklist": {
     "description": "Travel tutorial message over the trip checklist."
   },
-  "tutorialSmartLostWallet": "Lost your wallet? See every record you marked as In my wallet, so you know what to cancel and replace.",
-  "@tutorialSmartLostWallet": {
-    "description": "Smart tools tutorial message over the Lost my wallet tile on the Profile screen."
-  },
-  "tutorialSmartLifeEvents": "Moving house, changing your name or buying a car? Life events shows which records to update.",
-  "@tutorialSmartLifeEvents": {
-    "description": "Smart tools tutorial message over the Life events tile."
-  },
   "tutorialSmartProofPack": "Document pack puts the records you choose, with their photos, into one PDF you can share.",
   "@tutorialSmartProofPack": {
     "description": "Smart tools tutorial message over the Proof pack tile."
@@ -4195,14 +3897,6 @@
   "tutorialFamilyRecordPerson": "When you add or edit a record, open More details and choose whose record it is. Their name then shows on the record and its reminders.",
   "@tutorialFamilyRecordPerson": {
     "description": "Family tutorial message shown in the centre of the screen, explaining how to choose a person on a record."
-  },
-  "tutorialPlansTabs": "Switch between Individual, Family and Business to see what each plan includes.",
-  "@tutorialPlansTabs": {
-    "description": "Plans tutorial message over the plan tabs."
-  },
-  "tutorialPlansBilling": "Choose to pay monthly or yearly. Paying yearly usually costs less.",
-  "@tutorialPlansBilling": {
-    "description": "Plans tutorial message over the Monthly and Yearly toggle."
   },
   "calendarLinkTitle": "Calendar link",
   "@calendarLinkTitle": {
@@ -4358,10 +4052,6 @@
         "type": "String"
       }
     }
-  },
-  "monthlySummarySending": "Sending your sample",
-  "@monthlySummarySending": {
-    "description": "Progress text while the sample email is sent."
   },
   "monthlySummarySampleSent": "Sample sent to {email}",
   "@monthlySummarySampleSent": {
@@ -5491,22 +5181,6 @@
   "@householdUnsharedToCreator": {
     "description": "Shown after unsharing a record someone else added"
   },
-  "householdPlanBanner": "You have Premium through your household. You do not need your own subscription.",
-  "@householdPlanBanner": {
-    "description": "Banner on the Plans screen for household members"
-  },
-  "householdPlanIncluded": "Included with your household",
-  "@householdPlanIncluded": {
-    "description": "Footer on the Premium plan for household members"
-  },
-  "householdPremiumTitle": "Premium through your household",
-  "@householdPremiumTitle": {
-    "description": "Profile premium card title for household members"
-  },
-  "householdPremiumSubtitle": "Your household plan covers you. Leave the household and Premium ends.",
-  "@householdPremiumSubtitle": {
-    "description": "Profile premium card subtitle for household members"
-  },
   "householdProfileTileSubtitle": "Your household and the people you look after",
   "@householdProfileTileSubtitle": {
     "description": "Profile Family tile subtitle when in a household"
@@ -5921,10 +5595,6 @@
   "@assistantTileSubtitle": {
     "description": "Subtitle of the Ask Vaultara tile in Profile, Smart tools."
   },
-  "assistantIntro": "Ask me about your records and renewals. I can also prepare new records for you to check.",
-  "@assistantIntro": {
-    "description": "Intro text on the empty Ask Vaultara screen."
-  },
   "assistantHint": "Ask about records, trips or the app",
   "@assistantHint": {
     "description": "Hint in the Ask Vaultara message field."
@@ -6005,17 +5675,9 @@
   "@assistantNewChat": {
     "description": "Tooltip of the button that clears the conversation."
   },
-  "assistantPrivacyNote": "Answers use AI. Your question and only the record details needed to answer it are sent to our AI provider. Notes of locked records are never sent. Nothing is saved until you confirm.",
-  "@assistantPrivacyNote": {
-    "description": "Privacy note on the empty Ask Vaultara screen."
-  },
   "assistantActionAddTitle": "New record",
   "@assistantActionAddTitle": {
     "description": "Label on a card with a record the assistant prepared."
-  },
-  "assistantActionUpdateTitle": "New expiry date",
-  "@assistantActionUpdateTitle": {
-    "description": "Label on a card with an expiry date change the assistant prepared."
   },
   "assistantActionDismiss": "Dismiss",
   "@assistantActionDismiss": {
@@ -6024,36 +5686,6 @@
   "assistantActionNoDate": "No expiry date yet",
   "@assistantActionNoDate": {
     "description": "Shown on a draft record card when no date was given."
-  },
-  "assistantActionExpires": "Expires {date}",
-  "@assistantActionExpires": {
-    "description": "Expiry date line on a draft card.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "assistantActionChange": "From {from} to {to}",
-  "@assistantActionChange": {
-    "description": "Old and new expiry date on an update card.",
-    "placeholders": {
-      "from": {
-        "type": "String"
-      },
-      "to": {
-        "type": "String"
-      }
-    }
-  },
-  "assistantActionFor": "For {person}",
-  "@assistantActionFor": {
-    "description": "Who the draft record belongs to.",
-    "placeholders": {
-      "person": {
-        "type": "String"
-      }
-    }
   },
   "assistantActionOpened": "Opened for you to review",
   "@assistantActionOpened": {
@@ -6134,10 +5766,6 @@
   },
   "staffEmailRemindersSubtitle": "30, 14, 7 and 1 day before, and on the day",
   "@staffEmailRemindersSubtitle": {
-    "description": ""
-  },
-  "staffEmailConsent": "Only add people who agreed to get emails from your business.",
-  "@staffEmailConsent": {
     "description": ""
   },
   "staffEmailOnBadge": "Email reminders on",
@@ -6427,10 +6055,6 @@
   "dailyDigestSwitchTitle": "Daily summary",
   "@dailyDigestSwitchTitle": {
     "description": "Notification settings: title of the switch that replaces separate record reminders with one daily summary notification"
-  },
-  "dailyDigestSwitchSubtitle": "Get one notification at your reminder time that lists everything due that day.",
-  "@dailyDigestSwitchSubtitle": {
-    "description": "Notification settings: subtitle under the daily summary switch"
   },
   "dailyDigestTurnedOn": "Your reminders now come as one daily summary.",
   "@dailyDigestTurnedOn": {
@@ -6903,10 +6527,6 @@
       }
     }
   },
-  "visaAutoNote": "Set from the visa rules for your passports. Tap to change it.",
-  "@visaAutoNote": {
-    "description": "Small note under the 'I need a visa' chip in the trip editor when it was set automatically."
-  },
   "visaReminderTitle": "Time to apply for your visas",
   "@visaReminderTitle": {
     "description": "Notification title on the suggested apply-by day when several visa applications are due."
@@ -7293,18 +6913,6 @@
   "secConfirmPassword": "Confirm new password",
   "@secConfirmPassword": {
     "description": "Label of the field where the user types the new password again."
-  },
-  "secPasswordsDoNotMatch": "The passwords do not match.",
-  "@secPasswordsDoNotMatch": {
-    "description": "Error under the confirm password field."
-  },
-  "secPasswordSameAsCurrent": "Choose a password that is different from your current one.",
-  "@secPasswordSameAsCurrent": {
-    "description": "Error when the new password is the same as the current password."
-  },
-  "secPasswordLeaked": "This password has appeared in a known data breach. Choose a different one.",
-  "@secPasswordLeaked": {
-    "description": "Error when the chosen password was found in a public list of leaked passwords. Shown on sign-up and when changing the password."
   },
   "secPasswordChanged": "Your password has been changed.",
   "@secPasswordChanged": {
@@ -7832,10 +7440,6 @@
   "assistantHistoryLoadError": "We could not load your chats. Check your connection and try again.",
   "@assistantHistoryLoadError": {
     "description": "Error shown when the saved assistant chats could not be loaded."
-  },
-  "assistantHistoryNote": "Chats are saved to your account so you can come back to them. They are deleted automatically after 90 days.",
-  "@assistantHistoryNote": {
-    "description": "Short note at the top of the assistant chat history screen."
   },
   "assistantHistoryTitle": "Chat history",
   "@assistantHistoryTitle": {
@@ -8405,7 +8009,6 @@
   "discardChangesDiscard": "Discard",
   "offlineBanner": "Offline. Changes sync when you reconnect.",
   "reminderHelpTitle": "Reminders not arriving?",
-  "reminderHelpSubtitle": "Fix battery settings that block reminders",
   "reminderHelpBody": "Some phones stop apps in the background to save battery, which can delay or block reminders. Allow Vaultara to run without battery limits, and make sure notifications are turned on in the app settings.",
   "reminderHelpOpenBattery": "Open battery settings",
   "reminderHelpOpenApp": "Open app settings",
@@ -9465,10 +9068,6 @@
   "@keptInBag": {
     "description": "A place where the user keeps a card or document."
   },
-  "keptInPhoneCase": "Phone case",
-  "@keptInPhoneCase": {
-    "description": "A place where the user keeps a card or document."
-  },
   "keptInTravelPouch": "Travel pouch",
   "@keptInTravelPouch": {
     "description": "A place where the user keeps a card or document."
@@ -10118,34 +9717,13 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Paid plans",
-  "@tutorialsPaidBadge": {
-    "description": "Badge on a tutorial for a paid feature."
-  },
   "tutorialsInYourPlan": "In your plan",
   "@tutorialsInYourPlan": {
     "description": "Chip on a tutorial whose feature the user's plan already includes. Short."
   },
-  "tutorialIncludedIn": "Included in {plan}",
-  "@tutorialIncludedIn": {
-    "description": "Last step of a tutorial for a paid feature the user does not have. {plan} is the plan name, such as Premium, Family or Business.",
-    "placeholders": {
-      "plan": {
-        "type": "String"
-      }
-    }
-  },
-  "tutorialsPaidNote": "You can watch this on any plan. Using the feature needs a paid plan.",
-  "@tutorialsPaidNote": {
-    "description": "Note at the end of a tutorial for a paid feature."
-  },
   "tutorialsBack": "Back",
   "@tutorialsBack": {
     "description": "Button that goes to the previous tutorial step."
-  },
-  "tutorialsTryIt": "Try it now",
-  "@tutorialsTryIt": {
-    "description": "Button that opens the feature after a tutorial."
   },
   "tutorialHintText": "New here? Take the quick tour",
   "@tutorialHintText": {
@@ -10438,10 +10016,6 @@
   "tourShare1Title": "Share one record",
   "@tourShare1Title": {
     "description": "Title of a tutorial step. Short."
-  },
-  "tourShare1Body": "Open a record and share a link that shows only that record, nothing else.",
-  "@tourShare1Body": {
-    "description": "Text of a tutorial step."
   },
   "tourShare1BodyMenu": "On any record, tap ⋮ and choose {action}. The link shows only that record, nothing else.",
   "@tourShare1BodyMenu": {
@@ -10757,10 +10331,6 @@
   "@petStillToAdd": {
     "description": "Pets: petStillToAdd"
   },
-  "petsNeedsAttention": "Needs attention",
-  "@petsNeedsAttention": {
-    "description": "Pets screen: heading over the pet documents that have expired or expire within 30 days."
-  },
   "petsComingUp": "Coming up",
   "@petsComingUp": {
     "description": "Pets screen heading above the care and documents due soon, for every pet"
@@ -10936,10 +10506,6 @@
   "tourPetsDocsBody": "Vaccinations, licence and insurance belong to the pet, so reminders say whose they are. The badges show what's saved.",
   "@tourPetsDocsBody": {
     "description": "Pets: tourPetsDocsBody"
-  },
-  "tourPetsTravelBody": "Pick a country to see what your pet needs to travel there, and how long it takes.",
-  "@tourPetsTravelBody": {
-    "description": "Pets: tourPetsTravelBody"
   },
   "petTypeLabel": "Type of pet",
   "@petTypeLabel": {
@@ -11567,10 +11133,6 @@
   "tourBusinessHistoryBody": "See who added, changed or deleted shared records, and export it as a PDF for an audit.",
   "@tourBusinessHistoryBody": {
     "description": "Pets, calendar, costs and change history: tourBusinessHistoryBody"
-  },
-  "tourPetsTravelPlanBody": "Check what a pet needs for any country, then pick your travel date for a countdown you can add to your reminders.",
-  "@tourPetsTravelPlanBody": {
-    "description": "Pets, calendar, costs and change history: tourPetsTravelPlanBody"
   },
   "tripEntryTitle": "Entry details",
   "@tripEntryTitle": {
@@ -12223,10 +11785,6 @@
   "@calendarViewList": {
     "description": "Calendar view switch: list of upcoming dates."
   },
-  "calendarLegendExpiry": "Expires",
-  "@calendarLegendExpiry": {
-    "description": "Legend under the calendar for the coloured dots."
-  },
   "calendarLegendReminder": "Reminder",
   "@calendarLegendReminder": {
     "description": "Legend under the calendar for the ring around a day."
@@ -12561,18 +12119,6 @@
   "@notifTestBody": {
     "description": "Text of the test notification."
   },
-  "notifTestAction": "Send a test notification",
-  "@notifTestAction": {
-    "description": "Settings row that sends a test notification."
-  },
-  "notifTestSubtitle": "Check that reminders reach this phone",
-  "@notifTestSubtitle": {
-    "description": "Subtitle of the test notification row."
-  },
-  "notifTestSent": "Test sent. It should arrive in a few seconds.",
-  "@notifTestSent": {
-    "description": "Shown after sending a test notification."
-  },
   "notifAfterExpiryTitle": "After expiry",
   "@notifAfterExpiryTitle": {
     "description": "Switch for reminders after the expiry date."
@@ -12580,14 +12126,6 @@
   "notifAfterExpirySubtitle": "Reminders 3 and 14 days after a record expires, if it has not been renewed",
   "@notifAfterExpirySubtitle": {
     "description": "Subtitle of the after expiry switch."
-  },
-  "notifWeeklyTitle": "Monday summary",
-  "@notifWeeklyTitle": {
-    "description": "Switch for the Monday summary notification."
-  },
-  "notifWeeklySubtitle": "A note on Monday morning when something expires that week",
-  "@notifWeeklySubtitle": {
-    "description": "Subtitle of the Monday summary switch."
   },
   "notifPushSection": "Household",
   "@notifPushSection": {
@@ -12600,14 +12138,6 @@
   "notifHouseholdSubtitle": "When a shared record is added, gets a new expiry date or is deleted, or expires soon and nobody has renewed it",
   "@notifHouseholdSubtitle": {
     "description": "Subtitle of the shared records switch."
-  },
-  "notifUpdatesTitle": "Updates you asked for",
-  "@notifUpdatesTitle": {
-    "description": "Switch for notifications when someone sends an update that was requested."
-  },
-  "notifUpdatesSubtitle": "When someone sends the new details of a record",
-  "@notifUpdatesSubtitle": {
-    "description": "Subtitle of the updates switch."
   },
   "notifSecurityNote": "Alerts about new sign-ins to your account are always sent.",
   "@notifSecurityNote": {
@@ -12652,10 +12182,6 @@
   "notifIosHelpStep4": "Open Vaultara every few weeks. iPhones only keep a limited number of reminders ahead, and opening the app plans the next ones.",
   "@notifIosHelpStep4": {
     "description": "Fourth step of the iPhone reminder help."
-  },
-  "homeNextUpEmpty": "Nothing expires soon. You are all set.",
-  "@homeNextUpEmpty": {
-    "description": "Shown on Home when no record is coming up."
   },
   "homeDueSoonChip": "{count, plural, one{{count} due in 30 days} other{{count} due in 30 days}}",
   "@homeDueSoonChip": {
@@ -13062,36 +12588,6 @@
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
   },
-  "comingUpCount": "{count, plural, =1{{count} expires in the next {days} days} other{{count} expire in the next {days} days}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} more}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "All clear until {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "comingUpSeeAll": "See all",
   "@comingUpSeeAll": {
     "description": "Button beside the Coming up heading that opens the records expiring in the next 30 days."
@@ -13463,10 +12959,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Booking",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Country",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -13556,10 +13048,6 @@
   "talkBye": "Goodbye.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Say yes to confirm, or no to skip.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Done.",
   "@talkDone": {
@@ -13857,10 +13345,6 @@
   "detailsIssuedByHelper": "The country that issued it. Used for the right renewal steps.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(optional)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Provider",
   "@detailsProvider": {
@@ -14963,16 +14447,6 @@
       }
     }
   },
-  "profileVersion": "Version {version}",
-  "@profileVersion": {
-    "description": "Last line on Profile: the app version and build number, for example Version 0.9.0 (57)",
-    "placeholders": {
-      "version": {
-        "type": "String",
-        "example": "0.9.0 (57)"
-      }
-    }
-  },
   "assistantDoneAdded": "Added",
   "@assistantDoneAdded": {
     "description": "Status on an assistant card after a record, person, pet or trip was added."
@@ -15588,5 +15062,129 @@
   "csvImportUndoLast": "Undo the last import",
   "@csvImportUndoLast": {
     "description": "Button on the import screen to undo the last import."
+  },
+  "csvImportFieldIssued": "Issue date",
+  "@csvImportFieldIssued": {
+    "description": "Label of the Issue date column on the column screen. The date is only used to check the expiry date."
+  },
+  "csvImportFieldFile": "File",
+  "@csvImportFieldFile": {
+    "description": "Label of the File column on the column screen. It names the scan to attach to the row."
+  },
+  "csvImportCheckLongAgo": "The year {year} is a long time ago. Check the date.",
+  "@csvImportCheckLongAgo": {
+    "description": "Warning on a row: the expiry year is very far in the past. year = the year.",
+    "placeholders": {
+      "year": { "type": "String" }
+    }
+  },
+  "csvImportCheckFarAhead": "The year {year} is a long way ahead. Check the date.",
+  "@csvImportCheckFarAhead": {
+    "description": "Warning on a row: the expiry year is very far ahead. year = the year.",
+    "placeholders": {
+      "year": { "type": "String" }
+    }
+  },
+  "csvImportCheckBeforeIssue": "This expires before it was issued on {date}. Check both dates.",
+  "@csvImportCheckBeforeIssue": {
+    "description": "Warning on a row: the expiry date is before the issue date. date = the issue date.",
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "csvImportCheckNameTwice": "The same name for the same person is also on: {lines}",
+  "@csvImportCheckNameTwice": {
+    "description": "Warning on a row: the same name for the same person is also on other rows. lines = the row numbers.",
+    "placeholders": {
+      "lines": { "type": "String" }
+    }
+  },
+  "csvImportFilterNeedsChecking": "Needs checking",
+  "@csvImportFilterNeedsChecking": {
+    "description": "Filter chip that shows only the rows that need checking."
+  },
+  "csvImportNeedsCheckingCount": "Needs checking: {count}",
+  "@csvImportNeedsCheckingCount": {
+    "description": "Count of rows that need checking. count = how many.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "csvImportApproveHint": "Untick the changes you do not want. Only the ticked ones renew their record.",
+  "@csvImportApproveHint": {
+    "description": "Help above the rows in renew mode: untick a change to keep that record as it is."
+  },
+  "csvImportChangeExpiry": "Expiry {before} becomes {after}",
+  "@csvImportChangeExpiry": {
+    "description": "Line on a renewing row. before = the old expiry date, after = the new expiry date.",
+    "placeholders": {
+      "before": { "type": "String" },
+      "after": { "type": "String" }
+    }
+  },
+  "csvImportChangeExpiryCost": "Expiry {before} becomes {after}, cost {cost}",
+  "@csvImportChangeExpiryCost": {
+    "description": "Line on a renewing row with a cost. before = the old expiry date, after = the new expiry date, cost = the cost with its currency.",
+    "placeholders": {
+      "before": { "type": "String" },
+      "after": { "type": "String" },
+      "cost": { "type": "String" }
+    }
+  },
+  "csvImportReasonNotApproved": "Not ticked, so this record stays as it is.",
+  "@csvImportReasonNotApproved": {
+    "description": "Reason a row is left out: the person did not tick its change."
+  },
+  "csvImportExportAction": "Export my records in this layout",
+  "@csvImportExportAction": {
+    "description": "Button on the import screen that exports the records in the import layout."
+  },
+  "csvImportExportHint": "Edit the sheet in Excel and import it again. With “Renew the old one” chosen, rows with the same name and person update their records.",
+  "@csvImportExportHint": {
+    "description": "Help under the export button. The quoted words are the Renew the old one choice."
+  },
+  "csvImportExportEmpty": "You have no records to export yet.",
+  "@csvImportExportEmpty": {
+    "description": "Message when there are no records to export."
+  },
+  "csvImportExportFailed": "The sheet could not be made. Please try again.",
+  "@csvImportExportFailed": {
+    "description": "Message when the exported sheet could not be made."
+  },
+  "csvImportPickScans": "Pick the scans",
+  "@csvImportPickScans": {
+    "description": "Button on the preview screen to pick the scan files named in the File column."
+  },
+  "csvImportScansHint": "The File column names scans, such as passport.jpg. Pick those files and each one is attached to its record.",
+  "@csvImportScansHint": {
+    "description": "Help on the preview screen about the File column and picking the scans."
+  },
+  "csvImportScansPicked": "Scans picked: {count}",
+  "@csvImportScansPicked": {
+    "description": "Count of picked scans. count = how many.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "csvImportNoteWillAttach": "Will attach {file}.",
+  "@csvImportNoteWillAttach": {
+    "description": "Note on a row: this scan will be attached. file = the file name.",
+    "placeholders": {
+      "file": { "type": "String" }
+    }
+  },
+  "csvImportNoteFileMissing": "The scan {file} has not been picked.",
+  "@csvImportNoteFileMissing": {
+    "description": "Note on a row: the scan named in the File column was not picked. file = the file name.",
+    "placeholders": {
+      "file": { "type": "String" }
+    }
+  },
+  "csvImportDoneScans": "Scans attached: {count}",
+  "@csvImportDoneScans": {
+    "description": "Line on the finished screen. count = how many scans were attached.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
   }
 }

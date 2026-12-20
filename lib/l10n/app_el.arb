@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Το όνομα κατηγορίας είναι πολύ μικρό",
   "categoryErrorTooLong": "Το όνομα κατηγορίας είναι πολύ μεγάλο",
   "categoryErrorSymbols": "Το όνομα κατηγορίας δεν μπορεί να περιέχει μόνο σύμβολα",
-  "categoryErrorNumbers": "Το όνομα κατηγορίας δεν μπορεί να περιέχει αριθμούς",
   "upgradeRequired": "Απαιτείται αναβάθμιση",
   "viewPremiumBenefits": "Δείτε τα οφέλη Premium",
   "createCategory": "Δημιουργία",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Το όνομα ομάδας είναι πολύ μικρό",
   "groupErrorTooLong": "Το όνομα ομάδας είναι πολύ μεγάλο",
   "groupErrorSymbols": "Το όνομα ομάδας δεν μπορεί να περιέχει σύμβολα",
-  "groupErrorNumbers": "Το όνομα ομάδας δεν μπορεί να περιέχει αριθμούς",
   "createGroup": "Δημιουργία",
   "firstNameLabel": "Όνομα",
   "firstNameHint": "Εισαγάγετε όνομα",
@@ -60,7 +58,6 @@
   "errorLastName": "Το επώνυμο είναι υποχρεωτικό",
   "errorEmailInvalid": "Εισαγάγετε έγκυρη διεύθυνση email",
   "errorEmailInUse": "Αυτή η διεύθυνση email είναι ήδη\nσυνδεδεμένη με λογαριασμό Vaultara",
-  "errorPasswordLength": "Ο κωδικός πρέπει να έχει τουλάχιστον 8 χαρακτήρες",
   "errorGeneric": "Η εγγραφή απέτυχε. Παρακαλώ δοκιμάστε ξανά",
   "createAccount": "Δημιουργία λογαριασμού",
   "appName": "Vaultara",
@@ -68,7 +65,6 @@
   "tabSignIn": "Σύνδεση",
   "emailRequired": "Η διεύθυνση email σας είναι υποχρεωτική",
   "passwordRequired": "Ο κωδικός σας είναι υποχρεωτικός",
-  "emailNotFound": "Λάθος email. Δεν υπάρχει\nλογαριασμός Vaultara με αυτό το email",
   "incorrectPassword": "Λάθος κωδικός",
   "emailHint": "Εισαγάγετε το email σας",
   "passwordLabel": "Κωδικός",
@@ -104,8 +100,6 @@
   "filterAll": "Όλα",
   "chipChoicesSearchHint": "Αναζήτηση ονομάτων",
   "chipChoicesNoMatch": "Κανείς δεν ταιριάζει με αυτό το όνομα.",
-  "filterPreset": "Προκαθορισμένα",
-  "filterCustom": "Προσαρμοσμένα",
   "noCategoriesFound": "Δεν βρέθηκαν κατηγορίες",
   "searchGroups": "Αναζήτηση ομάδων",
   "filterExpiringWithin": "Λήγουν μέσα σε {days} ημέρες",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "Διαγραφή λογαριασμού",
   "deleteAccountWarning": "Αυτή η ενέργεια θα διαγράψει οριστικά τον λογαριασμό σας και όλα τα αποθηκευμένα δεδομένα.\nΔεν μπορεί να αναιρεθεί.",
   "deleteAccountConfirm": "Οριστική διαγραφή λογαριασμού",
-  "supportTitle": "Υποστήριξη",
-  "supportSubtitle": "Επικοινωνήστε μαζί μας αν χρειάζεστε βοήθεια ή έχετε απορίες.",
   "supportEmailSubject": "Αίτημα υποστήριξης Vaultara",
   "supportEmailError": "Δεν ήταν δυνατό το άνοιγμα της εφαρμογής email.",
   "passwordResetEmailFailed": "Δεν ήταν δυνατή η αποστολή email επαναφοράς κωδικού.",
-  "loggedInPasswordResetBody": "Θα στείλουμε σύνδεσμο επαναφοράς κωδικού στο:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Ενημερώνει τον χρήστη ότι θα σταλεί email επαναφοράς κωδικού",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Διαχείριση λογαριασμού",
   "changeEmailSubtitle": "Ενημερώστε το email που είναι συνδεδεμένο με τον λογαριασμό σας.",
   "changePasswordTitle": "Αλλαγή κωδικού",
-  "changePasswordSubtitle": "Θα σας στείλουμε με email έναν σύνδεσμο για ασφαλή αλλαγή κωδικού.",
   "deleteAccountSubtitle": "Κατάργηση του λογαριασμού Vaultara οριστικά.",
   "biometricAuthReason": "Ταυτοποιηθείτε για πρόσβαση στον λογαριασμό Vaultara.",
-  "verifyEmailTitle": "Επαλήθευση email",
   "verifyEmailSending": "Αποστολή...",
   "navHome": "Αρχική",
   "navCategories": "Κατηγορίες",
@@ -355,19 +336,15 @@
   "globalSearchHint": "Πληκτρολογήστε όνομα εγγραφής, κατηγορία ή ομάδα",
   "globalSearchNoMatches": "Καμία εγγραφή δεν ταιριάζει με την αναζήτησή σας.",
   "snackNoRecordsToSearch": "Δεν υπάρχουν εγγραφές για αναζήτηση. Προσθέστε μερικές εγγραφές και το Vaultara θα τις ευρετηριάσει αυτόματα.",
-  "recoveryCentreTitle": "Κέντρο ανάκτησης",
   "recoveryCentreSubtitle": "Επαναφέρετε ή διαγράψτε οριστικά τις αφαιρεμένες εγγραφές.",
   "plan_premium": "Premium",
   "plan_free": "Δωρεάν",
-  "profile_app_settings_title": "Ρυθμίσεις εφαρμογής",
   "profileAppLockTitle": "Κλείδωμα εφαρμογής",
   "profile_biometric_on": "Το βιομετρικό κλείδωμα είναι ενεργό σε αυτή τη συσκευή.",
   "profile_biometric_off": "Το βιομετρικό κλείδωμα είναι ανενεργό.",
   "profile_biometric_enable_reason": "Επιβεβαιώστε την ταυτότητά σας για να ενεργοποιήσετε το βιομετρικό κλείδωμα.",
-  "profile_biometric_disable_reason": "Επιβεβαιώστε την ταυτότητά σας για να απενεργοποιήσετε το βιομετρικό κλείδωμα.",
   "profile_account_management_title": "Διαχείριση λογαριασμού",
   "profile_account_management_subtitle": "Αλλάξτε email, κωδικό ή διαγράψτε τον λογαριασμό σας.",
-  "profile_premium_active_title": "Το Premium είναι ενεργό",
   "profileFamilyActiveTitle": "Το Οικογενειακό πρόγραμμα είναι ενεργό",
   "profileBusinessActiveTitle": "Το Επαγγελματικό πρόγραμμα είναι ενεργό",
   "profileIndividualActiveTitle": "Το Ατομικό πρόγραμμα είναι ενεργό",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "Όλα όσα περιλαμβάνει το Ατομικό, για όλους στο νοικοκυριό σας.",
   "profileBusinessActiveSubtitle": "Όλα όσα περιλαμβάνει το Ατομικό, για την ομάδα σας, με εγγραφές προσωπικού και συνδέσμους πελατών.",
   "profile_premium_upgrade_title": "Αναβάθμιση σε Premium",
-  "profile_premium_active_subtitle": "Οι προηγμένες υπενθυμίσεις είναι διαθέσιμες.",
   "profile_premium_upgrade_subtitle": "Ρωτήστε το Ivy, σχέδια ταξιδιού, απεριόριστες εγγραφές και φωτογραφίες.",
   "profile_manage_cancel_hint": "Διαχείριση ή ακύρωση οποιαδήποτε στιγμή στο Google Play.",
   "profile_manage_subscription_button": "Διαχείριση συνδρομής",
@@ -412,25 +388,18 @@
   "authErrorTooManyRequests": "Πάρα πολλές προσπάθειες. Παρακαλώ δοκιμάστε αργότερα.",
   "authErrorSignInFailed": "Η σύνδεση απέτυχε. Παρακαλώ δοκιμάστε ξανά.",
   "ok": "OK",
-  "snackPremiumEnabled": "Το Premium ενεργοποιήθηκε",
-  "snackPremiumRestored": "Το Premium επαναφέρθηκε",
   "snackFamilyEnabled": "Το Οικογενειακό πρόγραμμα ενεργοποιήθηκε",
   "snackBusinessEnabled": "Το Επαγγελματικό πρόγραμμα ενεργοποιήθηκε",
   "snackIndividualEnabled": "Το Ατομικό πρόγραμμα ενεργοποιήθηκε",
   "snackFamilyRestored": "Το Οικογενειακό πρόγραμμα επαναφέρθηκε",
   "snackBusinessRestored": "Το Επαγγελματικό πρόγραμμα επαναφέρθηκε",
   "snackIndividualRestored": "Το Ατομικό πρόγραμμα επαναφέρθηκε",
-  "passwordNeedLower": "Πρέπει να περιέχει πεζό γράμμα",
-  "passwordNeedUpper": "Πρέπει να περιέχει κεφαλαίο γράμμα",
-  "passwordNeedNumber": "Πρέπει να περιέχει αριθμό",
-  "passwordNeedSymbol": "Πρέπει να περιέχει σύμβολο",
   "confirmIdentityTitle": "Επιβεβαίωση ταυτότητας",
   "confirm": "Επιβεβαίωση",
   "profile_sign_out_title": "Αποσύνδεση",
   "profile_sign_out_confirm_title": "Αποσύνδεση;",
   "profile_sign_out_confirm_body": "Θα χρειαστεί να συνδεθείτε ξανά για να αποκτήσετε πρόσβαση στον λογαριασμό σας.",
   "profile_sign_out_action": "Αποσύνδεση",
-  "todayInsightsAudioHint": "Προτιμάτε ήχο; Χρησιμοποιήστε το εικονίδιο του ηχείου.",
   "category2Label": "Κατηγορία",
   "enable2BiometricsBody": "Χρησιμοποιήστε αναγνώριση δακτυλικού αποτυπώματος για να προστατεύσετε τον λογαριασμό σας στο Vaultara.",
   "snackNotificationsDisabled": "Οι ειδοποιήσεις είναι απενεργοποιημένες. Ενεργοποιήστε τις για να λαμβάνετε υπενθυμίσεις.",
@@ -466,7 +435,6 @@
   "tutorialsFullTourTitle": "Κάντε την Πλήρη Περιήγηση",
   "tutorialsFullTourSubtitle": "Περιηγηθείτε στο Vaultara από την αρχή μέχρι το τέλος",
   "tutorialsFullTourButton": "Αναπαραγωγή Πλήρους Περιήγησης",
-  "tutorialsIndividualHeader": "Επιμέρους Οδηγοί",
   "tutorialsAddRecordTitle": "Προσθήκη Εγγραφών",
   "tutorialsAddRecordSubtitle": "Αποθηκεύστε μια εγγραφή με όλες τις λεπτομέρειές της",
   "tutorialsInsightsSubtitle": "Δείτε πώς το Vaultara αναδεικνύει επερχόμενους κινδύνους και μοτίβα",
@@ -509,30 +477,23 @@
   "tutorialRemindersOwnDatesPremium": "Μπορείτε να πατήσετε Επιλέξτε δικές σας ημερομηνίες για να αλλάξετε μια υπενθύμιση ή να προσθέσετε μία.",
   "smartInsightExpiresTodayHeading": "Λήγει σήμερα",
   "smartInsightSilentRiskHeading": "Απαιτείται η προσοχή σας",
-  "smartInsightClusterHeading": "Αρκετά στην ίδια κατηγορία",
   "smartInsightQuietPeriodHeading": "Ακολουθεί ήσυχη περίοδος",
   "smartInsightAllCaughtUpHeading": "Όλα είναι καλυμμένα",
-  "smartInsightNearlyAllCoveredHeading": "Σχεδόν όλα είναι καλυμμένα",
   "smartInsightActionSetReminder": "Ορισμός υπενθύμισης",
   "smartInsightNoRecordsHeading": "Προσθέστε την πρώτη σας εγγραφή",
   "smartInsightNoRecordsBody": "Ξεκινήστε την παρακολούθηση των εγγραφών σας και το Vaultara θα εμφανίσει έξυπνες πληροφορίες εδώ.",
   "smartInsightExpiresTodaySingleBody": "Το στοιχείο {name} λήγει σήμερα. Αν το έχετε ήδη ανανεώσει, ενημερώστε την ημερομηνία εδώ.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{Τα στοιχεία {names} λήγουν σήμερα.} =1{Τα στοιχεία {names} και {extra} ακόμη λήγουν σήμερα.} other{Τα στοιχεία {names} και {extra} ακόμη λήγουν σήμερα.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{Το στοιχείο {name} λήγει αύριο και δεν έχει υπενθύμιση. Ορίστε μία για να μην το ξεχάσετε.} other{Το στοιχείο {name} λήγει στις {date} και δεν έχει υπενθύμιση. Ορίστε μία για να μην το ξεχάσετε.}}",
   "smartInsightCloseExpiriesBodyTwo": "Το στοιχείο {a} λήγει στις {dateA} και το {b} στις {dateB}, περίπου την ίδια χρονική περίοδο. Είναι εύκολο να ξεχάσετε το ένα όταν δύο εγγραφές είναι τόσο κοντά.",
   "smartInsightCloseExpiriesBodyThree": "Τα στοιχεία {a}, {b} και {c} λήγουν έως τις {lastDate}, περίπου την ίδια χρονική περίοδο. Είναι εύκολο να ξεχάσετε το ένα όταν αρκετές εγγραφές είναι τόσο κοντά.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{Τα στοιχεία {a}, {b} και {extra} ακόμη εγγραφή λήγουν έως τις {lastDate}, περίπου την ίδια χρονική περίοδο. Είναι εύκολο να ξεχάσετε το ένα όταν αρκετές εγγραφές είναι τόσο κοντά.} other{Τα στοιχεία {a}, {b} και {extra} ακόμη εγγραφές λήγουν έως τις {lastDate}, περίπου την ίδια χρονική περίοδο. Είναι εύκολο να ξεχάσετε το ένα όταν αρκετές εγγραφές είναι τόσο κοντά.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Τίποτα δεν λήγει την επόμενη ημέρα. Η επόμενη προθεσμία σας είναι στις {date}.} other{Τίποτα δεν λήγει τις επόμενες {days} ημέρες. Η επόμενη προθεσμία σας είναι στις {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} από τις εγγραφές σας στην κατηγορία {category} λήγει στις {date}. Είναι εύκολο να παραβλεφθεί.} other{{count} από τις εγγραφές σας στην κατηγορία {category} λήγουν έως τις {date}. Είναι εύκολο να ξεχάσετε μία όταν είναι ομαδοποιημένες έτσι.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} επόμενη λήξη καλύπτεται από υπενθύμιση. Τίποτα άλλο δεν απαιτεί την προσοχή σας.} other{{count} επόμενες λήξεις καλύπτονται από υπενθυμίσεις. Τίποτα άλλο δεν απαιτεί την προσοχή σας.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Όλα είναι ενημερωμένα. Δεν υπάρχει κάτι που να απαιτεί την προσοχή σας αυτή τη στιγμή.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Δεν υπάρχει κάτι επείγον αυτή τη στιγμή, αλλά {count} επόμενη εγγραφή δεν έχει ακόμη υπενθύμιση.} other{Δεν υπάρχει κάτι επείγον αυτή τη στιγμή, αλλά {count} επόμενες εγγραφές δεν έχουν ακόμη υπενθύμιση.}}",
   "smartInsightCloseExpiriesHeading": "Λήγουν περίπου την ίδια χρονική περίοδο",
   "plansHeadline": "Αποκτήστε την πλήρη εμπειρία του Vaultara",
-  "plansSubhead": "Απεριόριστες εγγραφές, δικές σας ομάδες και υπενθυμίσεις ρυθμισμένες ακριβώς όπως θέλετε.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ή {business}. Απεριόριστες εγγραφές, δικές σας ομάδες και υπενθυμίσεις όπως τις θέλετε.",
   "planFreeName": "Δωρεάν",
-  "planFreePeriod": "για πάντα",
   "planCurrentFooter": "Βρίσκεστε σε αυτό το πρόγραμμα",
   "planFeatureRecordsLimit": "{count} εγγραφές",
   "@planFeatureRecordsLimit": {
@@ -550,9 +511,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Προκαθορισμένες ομάδες για την οργάνωση εγγραφών",
-  "planFeatureSmartInsights": "Έξυπνες αναλύσεις που επισημαίνουν τι χρειάζεται προσοχή πρώτα",
-  "planFeatureCalendar": "Ένα οπτικό ημερολόγιο για κάθε ημερομηνία λήξης",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Προσαρμοσμένες ομάδες",
   "planFeatureOwnReminderDates": "Δικές σας ημερομηνίες υπενθύμισης",
@@ -566,28 +524,6 @@
   },
   "planFeatureBatchScan": "Σάρωση έως 10 εγγράφων μαζί",
   "planFeatureAutoReminders": "Αυτόματες υπενθυμίσεις",
-  "planTrialThenMonthly": "Δωρεάν για {days} ημέρες, μετά {price}/μήνα. Ακύρωση ανά πάσα στιγμή.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Δωρεάν για {days} ημέρες, μετά {price}/έτος. Ακύρωση ανά πάσα στιγμή.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -596,14 +532,6 @@
     }
   },
   "plansRestore": "Ανάκτηση αγοράς",
-  "plansNoChargeToday": "Καμία πληρωμή τώρα. Θα λάβετε υπενθύμιση πριν λήξει η δοκιμαστική περίοδος των {days} ημερών.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Μηνιαία",
   "planBillingYearly": "Ετήσια",
   "planYearlySavePercent": "Εξοικονομήστε {percent}% σε σύγκριση με τη μηνιαία συνδρομή",
@@ -647,7 +575,6 @@
   "themeModeSystem": "Προεπιλογή συστήματος",
   "themeModeLight": "Φωτεινό",
   "themeModeDark": "Σκούρο",
-  "profileAccountSectionTitle": "Λογαριασμός",
   "profileHelpSectionTitle": "Βοήθεια",
   "usePassword": "Χρήση κωδικού πρόσβασης",
   "tourBannerTitle": "Νέος εδώ; Δείτε πώς λειτουργεί το Vaultara",
@@ -675,7 +602,6 @@
   "renewAction": "Ανανέωση",
   "renewSheetTitle": "Σήμανση ως ανανεωμένο",
   "renewSheetNewExpiry": "Νέα ημερομηνία λήξης",
-  "renewSheetSuggestion": "Προτείνεται με βάση το πόσο διαρκεί συνήθως αυτός ο τύπος. Πατήστε την ημερομηνία για να την αλλάξετε.",
   "renewSheetConfirm": "Αποθήκευση ανανέωσης",
   "renewHistoryTitle": "Ιστορικό ανανεώσεων",
   "renewHistoryEntry": "{previous} έως {next}",
@@ -717,7 +643,6 @@
   "familyNameRequired": "Εισαγάγετε ένα όνομα",
   "familyLimitNote": "{count, plural, one{Έως {count} άτομο} other{Έως {count} άτομα}}",
   "familyUpsellTitle": "Παρακολουθήστε τα έγγραφα της οικογένειάς σας",
-  "familyBenefitPremium": "Όλα όσα περιλαμβάνει το Premium",
   "familyBenefitPeople": "{count, plural, one{Προσθέστε έως {count} άτομο} other{Προσθέστε έως {count} άτομα}}",
   "familyBenefitOwnRecords": "Κάθε άτομο έχει τις δικές του εγγραφές και υπενθυμίσεις",
   "familyBenefitRenewer": "Επιλέξτε ποιος ανανεώνει κάθε κοινόχρηστη εγγραφή και υπενθυμίστε του με ένα πάτημα",
@@ -895,11 +820,8 @@
   "scanFoundExpiryOn": "Ημερομηνία λήξης: {date}",
   "scanFoundGroup": "Συμπληρώσαμε την ομάδα. Προσθέστε την ημερομηνία λήξης πριν την αποθήκευση.",
   "scanFoundCategory": "Συμπληρώσαμε την κατηγορία. Επιλέξτε ομάδα και προσθέστε την ημερομηνία λήξης.",
-  "scanFoundNumberOnly": "Προσθέσαμε τον αριθμό στις σημειώσεις σας. Συμπληρώστε τα υπόλοιπα παρακάτω.",
   "scanFoundNothing": "Δεν μπορέσαμε να διαβάσουμε στοιχεία από αυτή τη φωτογραφία. Συμπληρώστε τα παρακάτω.",
-  "scanFoundNumberAdded": "Προσθέσαμε επίσης τον αριθμό στις σημειώσεις σας.",
   "scanBannerDismiss": "Απόρριψη",
-  "scanNotesNumber": "Αριθμός: {number}",
   "scanFailed": "Δεν ήταν δυνατό να ανοίξει η κάμερα ή η φωτογραφία. Ελέγξτε την πρόσβαση στην κάμερα και δοκιμάστε ξανά.",
   "shareLinkCreating": "Δημιουργία ασφαλούς συνδέσμου...",
   "shareLinkError": "Δεν ήταν δυνατή η δημιουργία του συνδέσμου. Δοκιμάστε ξανά.",
@@ -907,7 +829,6 @@
   "shareLinkMessage": "Ορίστε τα στοιχεία μου για «{name}»: {url}\nΟ σύνδεσμος λειτουργεί έως {time}.",
   "exportNoRecords": "Δεν έχετε ακόμη εγγραφές για εξαγωγή.",
   "exportHolderLine": "Ανήκει σε: {name}",
-  "exportSectionTitle": "Εξαγωγή",
   "exportPdfTitle": "Εξαγωγή σε PDF",
   "exportPdfSubtitle": "Μια εκτυπώσιμη λίστα με όλες τις εγγραφές σας",
   "exportCalendarTitle": "Προσθήκη στο ημερολόγιο",
@@ -925,9 +846,7 @@
   "travelTitle": "Έλεγχος ταξιδιού",
   "travelDeparture": "Αναχώρηση",
   "travelReturn": "Επιστροφή",
-  "travelTripLength": "{days, plural, one{Ταξίδι {days} ημέρας} other{Ταξίδι {days} ημερών}}",
   "travelDriving": "Θα οδηγήσω",
-  "travelNeedsVisa": "Χρειάζομαι βίζα",
   "travelWho": "Ποιος ταξιδεύει;",
   "travelMe": "Εγώ",
   "travelResultsTitle": "Οι εγγραφές σας για αυτό το ταξίδι",
@@ -947,7 +866,6 @@
   "travelOtherExpires": "Λήγει όσο λείπετε",
   "travelDetailValidUntil": "Το στοιχείο {name} ισχύει έως {date}.",
   "travelDetailPassportBuffer": "Το στοιχείο {name} λήγει στις {date}. Πολλές χώρες ζητούν ισχύ τουλάχιστον {months, plural, one{{months} μήνα} other{{months} μηνών}} μετά την επιστροφή.",
-  "travelDetailExpiresBeforeLeaving": "Το στοιχείο {name} λήγει στις {date}, πριν φύγετε.",
   "travelDetailExpiresDuringTrip": "Το στοιχείο {name} λήγει στις {date}, {days, plural, =0{την ημέρα της αναχώρησης} one{{days} ημέρα μετά την αναχώρηση} other{{days} ημέρες μετά την αναχώρηση}}.",
   "travelDetailNoPassport": "Προσθέστε το διαβατήριό σας για να το ελέγξει το Vaultara.",
   "travelDetailNoVisa": "Προσθέστε τη βίζα σας για να την ελέγξει το Vaultara.",
@@ -966,8 +884,6 @@
   "travelEditTrip": "Επεξεργασία ταξιδιού",
   "travelPlanTrip": "Σχεδιασμός ταξιδιού",
   "travelTripName": "Προορισμός",
-  "travelTripNameHint": "Για παράδειγμα Κρήτη ή Παρίσι",
-  "travelErrorTripName": "Εισαγάγετε προορισμό",
   "travelErrorTravellers": "Επιλέξτε τουλάχιστον ένα άτομο",
   "travelDateChoose": "Επιλογή ημερομηνίας",
   "travelErrorDates": "Επιλέξτε ημερομηνία αναχώρησης και επιστροφής",
@@ -1026,7 +942,6 @@
   "travelItemVaccination": "Πιστοποιητικό εμβολιασμού, αν το απαιτεί η χώρα",
   "travelItemBank": "Ενημερώστε την τράπεζά σας ότι ταξιδεύετε",
   "travelItemEmergency": "Επαφές έκτακτης ανάγκης σημειωμένες",
-  "travelItemChargers": "Φορτιστές και αντάπτορας πρίζας",
   "travelShareSummary": "Κοινοποίηση PDF",
   "travelAddToCalendar": "Προσθήκη στο ημερολόγιο",
   "travelDeleteTrip": "Διαγραφή ταξιδιού",
@@ -1042,7 +957,6 @@
   "recordLockReason": "Ξεκλειδώστε αυτή την εγγραφή",
   "recordLockNoDeviceLock": "Ρυθμίστε πρώτα ένα κλείδωμα οθόνης στο τηλέφωνό σας.",
   "repeatLabel": "Επανάληψη",
-  "repeatHelper": "Για συνδρομές. Το Vaultara μεταφέρει μόνο του την ημερομηνία μπροστά όταν περάσει.",
   "repeatNever": "Δεν επαναλαμβάνεται",
   "repeatEveryMonths": "{months, plural, one{Κάθε {months} μήνα} other{Κάθε {months} μήνες}}",
   "repeatEveryMonth": "Κάθε μήνα",
@@ -1098,19 +1012,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} εβδομάδα} other{{weeks} εβδομάδες}}",
   "leadMonths": "{months, plural, one{{months} μήνας} other{{months} μήνες}}",
   "walletTileTitle": "Στο πορτοφόλι μου",
-  "walletTileSubtitle": "Αν χάσετε το πορτοφόλι σας, το Vaultara δείχνει τι πρέπει να αντικαταστήσετε",
   "startRenewingBy": "Ξεκινήστε την ανανέωση έως {date}",
   "startRenewingNow": "Ώρα να ξεκινήσει η ανανέωση",
   "lostWalletTitle": "Χαμένο ή κλεμμένο",
   "lostWalletSubtitle": "Δείτε τι είχε μέσα και τι να αντικαταστήσετε",
-  "lostWalletFirstSteps": "Κάντε πρώτα αυτά",
-  "lostWalletStepCards": "Καλέστε την τράπεζά σας για να μπλοκάρετε όποιες τραπεζικές κάρτες υπήρχαν στο πορτοφόλι.",
-  "lostWalletStepReport": "Δηλώστε την απώλεια σε αστυνομικό τμήμα και κρατήστε τον αριθμό της υπόθεσης. Πολλές υπηρεσίες τον ζητούν όταν αντικαθιστάτε ένα έγγραφο.",
-  "lostWalletStepReplace": "Δείτε τη λίστα παρακάτω και τσεκάρετε κάθε στοιχείο μόλις κάνετε αίτηση για καινούργιο.",
   "lostWalletEmptyTitle": "Δεν έχει σημειωθεί τίποτα ακόμη",
-  "lostWalletEmptyBody": "Ανοίξτε μια εγγραφή, πατήστε Περισσότερες λεπτομέρειες και ενεργοποιήστε το Στο πορτοφόλι μου. Κάντε το για την ταυτότητά σας, το δίπλωμα και τις κάρτες που κουβαλάτε, ώστε η λίστα να είναι έτοιμη αν τη χρειαστείτε ποτέ.",
-  "lostWalletProgress": "Αντικαταστάθηκαν {done} από {total}",
-  "lostWalletStartOver": "Ξεκινήστε από την αρχή",
   "lostWalletHowToReplace": "Πώς να το αντικαταστήσετε",
   "lifeEventsTitle": "Γεγονότα ζωής",
   "lifeEventsSubtitle": "Μετακόμιση, νέο όνομα, μωρό ή νέο αυτοκίνητο; Πάρτε ένα πλάνο για το τι να ενημερώσετε",
@@ -1125,7 +1031,6 @@
   "lifeEventJobBody": "Επιστρέψτε, ακυρώστε ή μεταφέρετε αυτά όταν αλλάζει η δουλειά σας.",
   "lifeEventCountry": "Μετακομίζω σε άλλη χώρα",
   "lifeEventCountryBody": "Ελέγξτε το καθένα από αυτά πριν φύγετε και ξανά αφού φτάσετε.",
-  "lifeEventNone": "Καμία από τις αποθηκευμένες εγγραφές σας δεν επηρεάζεται.",
   "lifeEventCount": "{count, plural, one{{count} από τις εγγραφές σας} other{{count} από τις εγγραφές σας}}",
   "proofPackTitle": "Φάκελος εγγράφων",
   "proofPackSubtitle": "Βάλτε επιλεγμένες εγγραφές και τις φωτογραφίες τους σε ένα PDF",
@@ -1167,7 +1072,6 @@
   "smartInsightRenewedHeading": "Μπράβο",
   "smartInsightRenewedBody": "Ανανεώσατε πρόσφατα το {name} και τίποτα δεν χρειάζεται την προσοχή σας αυτή τη στιγμή. Επόμενο είναι το {next} στις {date}.",
   "smartInsightRenewedNoNextBody": "Ανανεώσατε πρόσφατα το {name} και τίποτα δεν χρειάζεται την προσοχή σας αυτή τη στιγμή.",
-  "smartInsightMoreHeading": "Περισσότερα προς έλεγχο",
   "smartInsightMoreCount": "{count, plural, =1{Άλλο 1 θα εμφανιστεί όταν ολοκληρώσετε αυτά} other{Άλλα {count} θα εμφανιστούν όταν ολοκληρώσετε αυτά}}",
   "planTabIndividual": "Ατομικό",
   "planTabBusiness": "Επαγγελματικό",
@@ -1180,11 +1084,7 @@
   "planSwitchToMonthly": "Αλλαγή σε μηνιαία χρέωση",
   "planTrialDays": "{count, plural, one{{count} ημέρα} other{{count} ημέρες}}",
   "planTrialMonths": "{count, plural, one{{count} μήνας} other{{count} μήνες}}",
-  "planTrialCta": "Δοκιμάστε δωρεάν για {length}",
-  "planTrialThen": "Δωρεάν για {length}, μετά {price}{period}. Ακύρωση ανά πάσα στιγμή.",
-  "planTrialNoCharge": "Καμία πληρωμή τώρα. Θα σας υπενθυμίσουμε πριν λήξει η δωρεάν δοκιμή.",
   "planBilledLine": "{price}{period}. Ακύρωση ανά πάσα στιγμή.",
-  "businessBenefitFamily": "Όλα όσα περιλαμβάνει το Οικογενειακό",
   "businessBenefitStaffVehicles": "Εγγραφές προσωπικού και οχημάτων σε ένα μέρος",
   "businessBenefitBulk": "Ζητήστε ενημερώσεις από το προσωπικό μαζικά και ενημερωθείτε όταν λήγει ένα έγγραφο",
   "businessBenefitRoles": "Ορίστε απαιτούμενα έγγραφα ανά ρόλο και δείτε τι λείπει από τον καθένα",
@@ -1246,43 +1146,32 @@
   "travelRuleThreeMonths": "Διαβατήριο σε ισχύ 3 μήνες μετά την επιστροφή",
   "travelRuleThreeMonthsSchengen": "Διαβατήριο σε ισχύ 3 μήνες μετά την αναχώρηση από τη ζώνη Σένγκεν",
   "travelRuleWholeTrip": "Διαβατήριο σε ισχύ για όλο το ταξίδι",
-  "travelRuleAuto": "Αυτόματα, ανάλογα με τον προορισμό",
   "travelRuleReasonNoDestination": "Δεν έχει επιλεγεί προορισμός, γι' αυτό το Vaultara χρησιμοποιεί 6 μήνες, που δέχονται οι περισσότερες χώρες.",
   "travelRuleReasonFrom": "Με βάση: {places}.",
   "travelRuleReasonChosen": "Επιλέξατε εσείς αυτόν τον κανόνα για αυτό το ταξίδι.",
   "travelRuleEmbassy": "Ελέγξτε τους κανόνες της πρεσβείας πριν ταξιδέψετε.",
-  "travelRuleChange": "Αλλαγή κανόνα",
   "travelItemLicence": "Το δίπλωμα οδήγησης μπήκε στις βαλίτσες",
   "travelItemRoute": "Έλεγχος των κανόνων εισόδου για κάθε χώρα της διαδρομής σας",
   "travelItemGroupCopies": "Αντίγραφα των διαβατηρίων όλων σε ένα κοινό μέρος",
-  "travelItemLongTrip": "Λογαριασμοί, αλληλογραφία και φυτά τακτοποιημένα όσο λείπετε",
   "tutorialsTravelTitle": "Έλεγχος ταξιδιού",
   "tutorialsTravelSubtitle": "Ελέγξτε τα έγγραφά σας πριν από ένα ταξίδι",
   "tutorialsSmartToolsTitle": "Χρήση έξυπνων εργαλείων",
   "tutorialsSmartToolsSubtitle": "Χαμένο ή κλεμμένο, γεγονότα ζωής, πακέτα εγγράφων και κοινόχρηστοι σύνδεσμοι",
   "tutorialsFamilyTitle": "Οικογένεια και άτομα",
   "tutorialsFamilySubtitle": "Προσθέστε άτομα και επιλέξτε σε ποιον ανήκει η εγγραφή",
-  "tutorialsPlansTitle": "Επιλογή προγράμματος",
-  "tutorialsPlansSubtitle": "Συγκρίνετε προγράμματα και επιλογές χρέωσης",
   "tutorialsCompletedLabel": "Ολοκληρώθηκε",
-  "tutorialAddRecordMoreDetails": "Οι Περισσότερες λεπτομέρειες περιέχουν τα πρόσθετα: σημειώσεις, επανάληψη, χρόνο ανανέωσης, σε ποιον ανήκει η εγγραφή, κλείδωμα, πορτοφόλι και φωτογραφίες. Ανοίξτε τες μόνο όταν τις χρειάζεστε.",
-  "tutorialAddRecordProtect": "Κλειδώστε μια εγγραφή ώστε να ζητά το δακτυλικό σας αποτύπωμα ή το κλείδωμα οθόνης πριν εμφανιστεί. Σημειώστε τις κάρτες ως Στο πορτοφόλι μου και προσθέστε φωτογραφίες του εγγράφου.",
   "tutorialTravelReadiness": "Η ετοιμότητα ταξιδιού ελέγχει τα διαβατήρια και τα διπλώματα οδήγησης που έχετε αποθηκεύσει στο Vaultara, για εσάς και τα άτομα που φροντίζετε.",
   "tutorialTravelLocked": "Με το Premium μπορείτε να σχεδιάζετε ταξίδια και να βλέπετε ποια έγγραφα πρέπει να ανανεώσει κάθε ταξιδιώτης πριν φύγει.",
   "tutorialTravelTripCard": "Κάθε ταξίδι δείχνει πότε φεύγετε και τι χρειάζεται διόρθωση πριν φύγετε. Μπορείτε να πατήσετε ένα ταξίδι για να το ανοίξετε.",
   "tutorialTravelPlanTrip": "Μπορείτε να πατήσετε Σχεδιασμός ταξιδιού για να προσθέσετε πού πηγαίνετε, πότε και ποιοι ταξιδεύουν.",
   "tutorialTravelTripDocuments": "Μέσα σε ένα ταξίδι, το Vaultara ελέγχει τις εγγραφές κάθε ταξιδιώτη με βάση τις ημερομηνίες του ταξιδιού και δείχνει τι πρέπει να ανανεωθεί.",
   "tutorialTravelTripChecklist": "Κρατήστε μια λίστα για το ταξίδι και τσεκάρετε τα στοιχεία καθώς ετοιμάζεστε.",
-  "tutorialSmartLostWallet": "Χάσατε το πορτοφόλι σας; Δείτε κάθε εγγραφή που έχετε σημειώσει ως Στο πορτοφόλι μου, ώστε να ξέρετε τι να ακυρώσετε και να αντικαταστήσετε.",
-  "tutorialSmartLifeEvents": "Μετακομίζετε, αλλάζετε όνομα ή αγοράζετε αυτοκίνητο; Τα Γεγονότα ζωής δείχνουν ποιες εγγραφές πρέπει να ενημερώσετε.",
   "tutorialSmartProofPack": "Ο Φάκελος εγγράφων βάζει τις εγγραφές που επιλέγετε, με τις φωτογραφίες τους, σε ένα PDF που μπορείτε να μοιραστείτε.",
   "tutorialSmartSharedLinks": "Οι Σύνδεσμοι κοινοποίησης εμφανίζουν κάθε σύνδεσμο που έχετε μοιραστεί. Διακόψτε έναν σύνδεσμο όποτε θέλετε και δεν ανοίγει πια.",
   "tutorialFamilyMe": "Αυτός είστε εσείς. Κάθε εγγραφή που δεν ανήκει σε άλλο άτομο μένει σε εσάς.",
   "tutorialFamilyAddPerson": "Μπορείτε να πατήσετε Προσθήκη ατόμου για να προσθέσετε κάποιον που φροντίζετε, όπως σύντροφο, παιδί ή γονέα.",
   "tutorialFamilyAddPersonLocked": "Με ένα Οικογενειακό ή Επαγγελματικό πρόγραμμα μπορείτε να προσθέσετε τα άτομα που φροντίζετε και να κρατάτε εδώ και τις δικές τους εγγραφές.",
   "tutorialFamilyRecordPerson": "Όταν προσθέτετε ή επεξεργάζεστε μια εγγραφή, ανοίξτε τις Περισσότερες λεπτομέρειες και επιλέξτε σε ποιον ανήκει. Το όνομά του εμφανίζεται τότε στην εγγραφή και στις υπενθυμίσεις της.",
-  "tutorialPlansTabs": "Εναλλάξτε μεταξύ Ατομικού, Οικογενειακού και Επαγγελματικού για να δείτε τι περιλαμβάνει κάθε πρόγραμμα.",
-  "tutorialPlansBilling": "Επιλέξτε αν θα πληρώνετε μηνιαία ή ετήσια. Η ετήσια πληρωμή συνήθως κοστίζει λιγότερο.",
   "calendarLinkTitle": "Σύνδεσμος ημερολογίου",
   "calendarLinkTileSubtitle": "Κρατήστε τις ημερομηνίες λήξης ενημερωμένες στο ημερολόγιό σας",
   "calendarLinkIntro": "Εγγραφείτε μία φορά στο Google Calendar, στο Apple Calendar ή στο Outlook και οι ημερομηνίες λήξης σας θα παραμένουν ενημερωμένες από μόνες τους.",
@@ -1318,7 +1207,6 @@
   "monthlySummaryContents": "Περιλαμβάνει τι λήγει αυτόν και τον επόμενο μήνα, ό,τι έχει ήδη λήξει και το κόστος ανανέωσης για τους επόμενους 3 μήνες. Οι σημειώσεις δεν περιλαμβάνονται ποτέ.",
   "monthlySummarySendSample": "Αποστολή δείγματος τώρα",
   "monthlySummarySampleTo": "Το στέλνουμε στο {email}",
-  "monthlySummarySending": "Αποστολή του δείγματος",
   "monthlySummarySampleSent": "Το δείγμα στάλθηκε στο {email}",
   "monthlySummarySampleLimit": "Μπορείτε να στείλετε 3 δείγματα την ημέρα. Δοκιμάστε ξανά αύριο.",
   "monthlySummarySampleError": "Δεν ήταν δυνατή η αποστολή του δείγματος. Δοκιμάστε ξανά.",
@@ -1546,10 +1434,6 @@
   "householdSharedTooltip": "Κοινή με το νοικοκυριό σας",
   "householdMoveFailed": "Δεν ήταν δυνατή η αλλαγή του ποιος βλέπει αυτή την εγγραφή. Δοκιμάστε ξανά.",
   "householdUnsharedToCreator": "Αυτή η εγγραφή επέστρεψε στο άτομο που την πρόσθεσε.",
-  "householdPlanBanner": "Έχετε Premium μέσω του νοικοκυριού σας. Δεν χρειάζεστε δική σας συνδρομή.",
-  "householdPlanIncluded": "Περιλαμβάνεται στο νοικοκυριό σας",
-  "householdPremiumTitle": "Premium μέσω του νοικοκυριού σας",
-  "householdPremiumSubtitle": "Το πρόγραμμα του νοικοκυριού σας σας καλύπτει. Αν αποχωρήσετε από το νοικοκυριό, το Premium τελειώνει.",
   "householdProfileTileSubtitle": "Το νοικοκυριό σας και τα άτομα που φροντίζετε",
   "profilePhotoTitle": "Φωτογραφία προφίλ",
   "profilePhotoChange": "Αλλαγή φωτογραφίας προφίλ",
@@ -1642,7 +1526,6 @@
   "householdIncludedBusinessNoName": "Περιλαμβάνεται στο Επαγγελματικό πρόγραμμα του νοικοκυριού σας",
   "assistantTitle": "Ρωτήστε το Ivy",
   "assistantTileSubtitle": "Ρωτήστε για εγγραφές, ταξίδια και ρυθμίσεις με απλά λόγια",
-  "assistantIntro": "Ρωτήστε με για τις εγγραφές και τις ανανεώσεις σας. Μπορώ επίσης να ετοιμάσω νέες εγγραφές για να τις ελέγξετε.",
   "assistantHint": "Ρωτήστε για εγγραφές, ταξίδια ή την εφαρμογή",
   "assistantSuggestionMonth": "Τι λήγει αυτόν τον μήνα;",
   "assistantSuggestionPassport": "Πότε λήγει το διαβατήριό μου;",
@@ -1663,14 +1546,9 @@
   "assistantEmptyReply": "Δεν βρήκα απάντηση. Δοκιμάστε να ρωτήσετε με άλλον τρόπο.",
   "assistantDraftReady": "Ορίστε τα στοιχεία. Πατήστε Επιβεβαίωση για αποθήκευση.",
   "assistantNewChat": "Νέα συνομιλία",
-  "assistantPrivacyNote": "Οι απαντήσεις χρησιμοποιούν τεχνητή νοημοσύνη. Η ερώτησή σας και μόνο οι λεπτομέρειες εγγραφών που χρειάζονται για την απάντηση στέλνονται στον πάροχο τεχνητής νοημοσύνης μας. Οι σημειώσεις των κλειδωμένων εγγραφών δεν στέλνονται ποτέ. Τίποτα δεν αποθηκεύεται μέχρι να επιβεβαιώσετε.",
   "assistantActionAddTitle": "Νέα εγγραφή",
-  "assistantActionUpdateTitle": "Νέα ημερομηνία λήξης",
   "assistantActionDismiss": "Απόρριψη",
   "assistantActionNoDate": "Χωρίς ημερομηνία λήξης ακόμη",
-  "assistantActionExpires": "Λήγει στις {date}",
-  "assistantActionChange": "Από {from} σε {to}",
-  "assistantActionFor": "Για: {person}",
   "assistantActionOpened": "Ανοίχθηκε για να το ελέγξετε",
   "assistantActionOpenAgain": "Άνοιγμα ξανά",
   "assistantLockedRecord": "Κλειδωμένη εγγραφή",
@@ -1690,7 +1568,6 @@
   "staffEmailHint": "Για παράδειγμα, thabo@example.com",
   "staffEmailRemindersTitle": "Αποστολή υπενθυμίσεων με email σε αυτό το άτομο",
   "staffEmailRemindersSubtitle": "30, 14, 7 και 1 ημέρα πριν, και την ίδια την ημέρα",
-  "staffEmailConsent": "Προσθέστε μόνο άτομα που συμφώνησαν να λαμβάνουν email από την επιχείρησή σας.",
   "staffEmailOnBadge": "Υπενθυμίσεις με email ενεργές",
   "complianceReportTitle": "Μηνιαία αναφορά συμμόρφωσης με email",
   "complianceReportSubtitle": "Την 1η κάθε μήνα: ποιοι είναι εντάξει, τι λήγει σύντομα και ένα αρχείο υπολογιστικού φύλλου",
@@ -1742,7 +1619,6 @@
   "requestUpdateLimit": "Στείλατε πολλά αιτήματα σήμερα. Δοκιμάστε ξανά αύριο.",
   "requestUpdateNoEmail": "Προσθέστε πρώτα μια διεύθυνση email για αυτό το άτομο στην οθόνη Οικογένεια.",
   "dailyDigestSwitchTitle": "Ημερήσια σύνοψη",
-  "dailyDigestSwitchSubtitle": "Λάβετε μία ειδοποίηση την ώρα της υπενθύμισής σας με ό,τι λήγει εκείνη την ημέρα.",
   "dailyDigestTurnedOn": "Οι υπενθυμίσεις σας έρχονται πλέον ως μία ημερήσια σύνοψη.",
   "dailyDigestTurnedOff": "Οι ξεχωριστές υπενθυμίσεις για κάθε εγγραφή είναι ξανά ενεργές.",
   "dailyDigestTitle": "{count, plural, one{{count} εγγραφή χρειάζεται την προσοχή σας} other{{count} εγγραφές χρειάζονται την προσοχή σας}}",
@@ -1818,7 +1694,6 @@
   "visaAddYourPassportCountry": "Προσθέστε το διαβατήριό σας",
   "visaNeedsYourCountry": "Προσθέστε το διαβατήριό σας για έλεγχο βίζας.",
   "visaNeedsCountry": "Προσθέστε το διαβατήριο του/της {name} για έλεγχο βίζας.",
-  "visaAutoNote": "Ορίστηκε από τους κανόνες βίζας για τα διαβατήριά σας. Πατήστε για αλλαγή.",
   "visaReminderTitle": "Ώρα να κάνετε αίτηση για τις βίζες σας",
   "visaReminderBody": "Σήμερα είναι η προτεινόμενη ημέρα για αίτηση βίζας για το ταξίδι σας {trip}. Ελέγξτε τους ακριβείς κανόνες στην πρεσβεία.",
   "visaApplyOfficial": "Αίτηση στον επίσημο ιστότοπο",
@@ -1883,9 +1758,6 @@
   "secCurrentPassword": "Τρέχων κωδικός",
   "secNewPassword": "Νέος κωδικός",
   "secConfirmPassword": "Επιβεβαίωση νέου κωδικού",
-  "secPasswordsDoNotMatch": "Οι κωδικοί δεν ταιριάζουν.",
-  "secPasswordSameAsCurrent": "Επιλέξτε κωδικό διαφορετικό από τον τρέχοντα.",
-  "secPasswordLeaked": "Αυτός ο κωδικός έχει εμφανιστεί σε γνωστή διαρροή δεδομένων. Επιλέξτε άλλον.",
   "secPasswordChanged": "Ο κωδικός σας άλλαξε.",
   "secStrengthHint": "Χρησιμοποιήστε 12 ή περισσότερους χαρακτήρες με γράμματα, αριθμούς και σύμβολα.",
   "secStrengthLabel": "Ισχύς κωδικού: {level}",
@@ -2002,7 +1874,6 @@
   "assistantHistoryDeleted": "Η συνομιλία διαγράφηκε",
   "assistantHistoryEmpty": "Δεν υπάρχουν ακόμα αποθηκευμένες συνομιλίες. Οι συνομιλίες σας με το Ρωτήστε το Ivy θα εμφανίζονται εδώ.",
   "assistantHistoryLoadError": "Δεν μπορέσαμε να φορτώσουμε τις συνομιλίες σας. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
-  "assistantHistoryNote": "Οι συνομιλίες αποθηκεύονται στον λογαριασμό σας για να μπορείτε να επιστρέψετε σε αυτές. Διαγράφονται αυτόματα μετά από 90 ημέρες.",
   "assistantHistoryTitle": "Ιστορικό συνομιλιών",
   "assistantIntroAll": "Ρωτήστε με για τις εγγραφές σας, τα ταξίδια σας και για το πώς λειτουργεί το Vaultara. Μπορώ επίσης να ετοιμάσω νέες εγγραφές και αλλαγές για να τις ελέγξετε και να τις επιβεβαιώσετε.",
   "assistantOpen": "Άνοιγμα",
@@ -2114,7 +1985,6 @@
   "discardChangesDiscard": "Απόρριψη",
   "offlineBanner": "Εκτός σύνδεσης. Οι αλλαγές θα συγχρονιστούν όταν επανασυνδεθείτε.",
   "reminderHelpTitle": "Δεν φτάνουν οι υπενθυμίσεις;",
-  "reminderHelpSubtitle": "Διορθώστε τις ρυθμίσεις μπαταρίας που μπλοκάρουν τις υπενθυμίσεις",
   "reminderHelpBody": "Ορισμένα τηλέφωνα σταματούν τις εφαρμογές στο παρασκήνιο για εξοικονόμηση μπαταρίας, κάτι που μπορεί να καθυστερήσει ή να μπλοκάρει τις υπενθυμίσεις. Επιτρέψτε στο Vaultara να λειτουργεί χωρίς περιορισμούς μπαταρίας και βεβαιωθείτε ότι οι ειδοποιήσεις είναι ενεργοποιημένες στις ρυθμίσεις της εφαρμογής.",
   "reminderHelpOpenBattery": "Άνοιγμα ρυθμίσεων μπαταρίας",
   "reminderHelpOpenApp": "Άνοιγμα ρυθμίσεων εφαρμογής",
@@ -2439,7 +2309,6 @@
   "keptInSubtitle": "Για να ξέρετε τι να μπλοκάρετε και να αντικαταστήσετε αν χαθεί",
   "keptInWallet": "Πορτοφόλι",
   "keptInBag": "Τσάντα",
-  "keptInPhoneCase": "Θήκη κινητού",
   "keptInTravelPouch": "Τσαντάκι ταξιδιού",
   "keptInCar": "Αυτοκίνητο",
   "keptInHome": "Στο σπίτι",
@@ -2651,12 +2520,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Επί πληρωμή προγράμματα",
   "tutorialsInYourPlan": "Στο πρόγραμμά σας",
-  "tutorialIncludedIn": "Περιλαμβάνεται στο {plan}",
-  "tutorialsPaidNote": "Μπορείτε να το δείτε με οποιοδήποτε πρόγραμμα. Η ίδια η λειτουργία απαιτεί πρόγραμμα επί πληρωμή.",
   "tutorialsBack": "Πίσω",
-  "tutorialsTryIt": "Δοκιμάστε το",
   "tutorialHintText": "Νέος εδώ; Δείτε τη σύντομη περιήγηση",
   "tutorialHintPlay": "Δείξε μου",
   "tourChapter": "Κεφάλαιο {number} από {total}",
@@ -2736,7 +2601,6 @@
   "tourPhotos4Title": "Κλειδώστε όλη την εφαρμογή",
   "tourPhotos4Body": "Στις ρυθμίσεις ασφαλείας, ενεργοποιήστε το κλείδωμα εφαρμογής και κρύψτε το περιεχόμενο κατά την εναλλαγή.",
   "tourShare1Title": "Μοιραστείτε μία εγγραφή",
-  "tourShare1Body": "Ανοίξτε μια εγγραφή και μοιραστείτε σύνδεσμο που δείχνει μόνο αυτήν, τίποτε άλλο.",
   "tourShare1BodyMenu": "Σε οποιαδήποτε εγγραφή, πατήστε ⋮ και επιλέξτε {action}. Ο σύνδεσμος δείχνει μόνο αυτή την εγγραφή, τίποτα άλλο.",
   "tourShare2Title": "Φάκελος εγγράφων",
   "tourShare2Body": "Βάλτε τις εγγραφές που επιλέγετε, με τις φωτογραφίες τους, σε ένα PDF για ιδιοκτήτη, τράπεζα ή υπηρεσία.",
@@ -2813,7 +2677,6 @@
   "petVetPhone": "Τηλέφωνο κτηνιάτρου",
   "petDocuments": "Έγγραφα",
   "petStillToAdd": "Μένει να προστεθούν",
-  "petsNeedsAttention": "Χρειάζεται προσοχή",
   "petsComingUp": "Επερχόμενα",
   "petBadgeVaccines": "Εμβόλια",
   "petBadgeChip": "Τσιπ",
@@ -2853,7 +2716,6 @@
   "tutorialsSubPets": "Έγγραφα κατοικιδίων, μικροτσίπ και κανόνες ταξιδιού",
   "tourPetsListBody": "Κάθε κατοικίδιο έχει δικό του προφίλ, με μικροτσίπ, κτηνίατρο και έγγραφα σε ένα σημείο. Τα κατοικίδια δεν μετράνε στα μέλη σας.",
   "tourPetsDocsBody": "Τα εμβόλια, η άδεια και η ασφάλεια ανήκουν στο κατοικίδιο, έτσι οι υπενθυμίσεις λένε σε ποιον ανήκουν. Τα σήματα δείχνουν τι έχει αποθηκευτεί.",
-  "tourPetsTravelBody": "Διαλέξτε χώρα για να δείτε τι χρειάζεται το κατοικίδιό σας για να ταξιδέψει εκεί και πόσο χρόνο παίρνει.",
   "petTypeLabel": "Είδος κατοικιδίου",
   "petTypeHint": "Ξεκινήστε να πληκτρολογείτε, π.χ. Κουνέλι ή Παπαγάλος",
   "petTypeFerret": "Κουνάβι",
@@ -2976,7 +2838,6 @@
   "subcategoryPetCheckups": "Κτηνιατρικοί έλεγχοι",
   "subcategoryPetTreatments": "Θεραπείες για ψύλλους, τσιμπούρια και σκουλήκια",
   "tourBusinessHistoryBody": "Δείτε ποιος πρόσθεσε, άλλαξε ή διέγραψε κοινόχρηστες εγγραφές και εξαγάγετέ το σε PDF για έλεγχο.",
-  "tourPetsTravelPlanBody": "Δείτε τι χρειάζεται ένα κατοικίδιο για οποιαδήποτε χώρα και επιλέξτε ημερομηνία ταξιδιού για αντίστροφη μέτρηση που μπορείτε να προσθέσετε στις υπενθυμίσεις.",
   "tripEntryTitle": "Στοιχεία εισόδου",
   "petNameHint": "Εισαγάγετε το όνομα του κατοικιδίου",
   "petTypeFieldHint": "Εισαγάγετε το είδος του κατοικιδίου",
@@ -3227,7 +3088,6 @@
   "calendarNextExpiry": "Επόμενη λήξη",
   "calendarViewMonth": "Μήνας",
   "calendarViewList": "Λίστα",
-  "calendarLegendExpiry": "Λήγει",
   "calendarLegendReminder": "Υπενθύμιση",
   "calendarMonthSummary": "{count, plural, =1{{count} λήγει τον {month}} other{{count} λήγουν τον {month}}}",
   "@calendarMonthSummary": {
@@ -3490,18 +3350,11 @@
   "notifChannelDescription": "Υπενθυμίσεις πριν λήξουν οι εγγραφές σας",
   "notifTestTitle": "Δοκιμαστική ειδοποίηση",
   "notifTestBody": "Έτσι φτάνουν οι υπενθυμίσεις του Vaultara.",
-  "notifTestAction": "Αποστολή δοκιμαστικής ειδοποίησης",
-  "notifTestSubtitle": "Ελέγξτε ότι οι υπενθυμίσεις φτάνουν σε αυτό το τηλέφωνο",
-  "notifTestSent": "Η δοκιμή στάλθηκε. Θα φτάσει σε λίγα δευτερόλεπτα.",
   "notifAfterExpiryTitle": "Μετά τη λήξη",
   "notifAfterExpirySubtitle": "Υπενθυμίσεις 3 και 14 ημέρες μετά τη λήξη μιας εγγραφής, αν δεν ανανεώθηκε",
-  "notifWeeklyTitle": "Σύνοψη Δευτέρας",
-  "notifWeeklySubtitle": "Ένα μήνυμα τη Δευτέρα το πρωί όταν κάτι λήγει εκείνη την εβδομάδα",
   "notifPushSection": "Νοικοκυριό",
   "notifHouseholdTitle": "Κοινόχρηστες εγγραφές",
   "notifHouseholdSubtitle": "Όταν μια κοινόχρηστη εγγραφή προστίθεται, παίρνει νέα ημερομηνία λήξης ή διαγράφεται, ή λήγει σύντομα και κανείς δεν την ανανέωσε",
-  "notifUpdatesTitle": "Ενημερώσεις που ζητήσατε",
-  "notifUpdatesSubtitle": "Όταν κάποιος στέλνει τα νέα στοιχεία μιας εγγραφής",
   "notifSecurityNote": "Οι ειδοποιήσεις για νέες συνδέσεις στον λογαριασμό σας στέλνονται πάντα.",
   "notifSecurityNoteBusiness": "Οι ειδοποιήσεις για νέες συνδέσεις και για ενημερώσεις που ζητήσατε στέλνονται πάντα.",
   "batteryWarningText": "Η εξοικονόμηση μπαταρίας περιορίζει το Vaultara, οπότε οι υπενθυμίσεις μπορεί να μη φτάνουν.",
@@ -3513,7 +3366,6 @@
   "notifIosHelpStep2": "Ενεργοποιήστε Οθόνη κλειδώματος, Κέντρο γνωστοποιήσεων και Πλαίσια.",
   "notifIosHelpStep3": "Αν χρησιμοποιείτε Εστίαση, προσθέστε το Vaultara στις επιτρεπόμενες εφαρμογές.",
   "notifIosHelpStep4": "Ανοίγετε το Vaultara κάθε λίγες εβδομάδες. Το iPhone κρατά μόνο περιορισμένο αριθμό μελλοντικών υπενθυμίσεων και το άνοιγμα της εφαρμογής προγραμματίζει τις επόμενες.",
-  "homeNextUpEmpty": "Τίποτα δεν λήγει σύντομα. Όλα είναι εντάξει.",
   "homeDueSoonChip": "{count, plural, one{{count} λήγει σε 30 ημέρες} other{{count} λήγουν σε 30 ημέρες}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3684,36 +3536,6 @@
   "legendLater": "Αργότερα",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} λήγει τις επόμενες {days} ημέρες} other{{count} λήγουν τις επόμενες {days} ημέρες}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} ακόμη}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Όλα εντάξει έως {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Προβολή όλων",
   "@comingUpSeeAll": {
@@ -3986,10 +3808,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Κράτηση",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Χώρα",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4079,10 +3897,6 @@
   "talkBye": "Αντίο.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Πείτε ναι για επιβεβαίωση ή όχι για παράλειψη.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Έγινε.",
   "@talkDone": {
@@ -4268,10 +4082,6 @@
   "detailsIssuedByHelper": "Η χώρα που το εξέδωσε. Χρησιμοποιείται για τα σωστά βήματα ανανέωσης.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(προαιρετικό)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Πάροχος",
   "@detailsProvider": {
@@ -4647,7 +4457,6 @@
   "forwardUnverified": "Δεν ήταν δυνατό να επιβεβαιωθεί ότι αυτό το email είναι από εσάς, οπότε δεν διαβάστηκε.",
   "familyIntroNoPhone": "Παρακολουθήστε τις εγγραφές των ατόμων που φροντίζετε. Οι υπενθυμίσεις τους δείχνουν το όνομά τους, ώστε να ξέρετε σε ποιον ανήκει η εγγραφή. Δεν χρειάζονται δικό τους κινητό ή λογαριασμό.",
   "householdCreateIntroOwnPhone": "Για μέλη της οικογένειας με δικό τους κινητό. {count, plural, one{Προσκαλέστε {count} ακόμη λογαριασμό Vaultara στο νοικοκυριό σας.} other{Προσκαλέστε έως και {count} ακόμη λογαριασμούς Vaultara στο νοικοκυριό σας.}} Κάθε άτομο παίρνει Premium μέσω του προγράμματός σας και κρατά τις δικές του εγγραφές ιδιωτικές. Εσείς επιλέγετε ποιες εγγραφές βλέπουν όλοι.",
-  "profileVersion": "Έκδοση {version}",
   "assistantDoneAdded": "Προστέθηκε",
   "assistantDoneUpdated": "Ενημερώθηκε",
   "assistantDoneRenewed": "Ανανεώθηκε",
@@ -4778,5 +4587,27 @@
   "csvImportUndone": "Αναιρέθηκαν αλλαγές: {count}",
   "csvImportDoneRenewed": "Ανανεωμένες εγγραφές: {count}",
   "csvImportErrorOtherFile": "Αυτός ο τύπος αρχείου δεν μπορεί να διαβαστεί. Χρησιμοποιήστε αρχείο CSV, Excel, OpenDocument ή Word, φωτογραφία ή PDF.",
-  "csvImportUndoLast": "Αναίρεση της τελευταίας εισαγωγής"
+  "csvImportUndoLast": "Αναίρεση της τελευταίας εισαγωγής",
+  "csvImportFieldIssued": "Ημερομηνία έκδοσης",
+  "csvImportFieldFile": "Αρχείο",
+  "csvImportCheckLongAgo": "Το έτος {year} είναι πολύ παλιό. Ελέγξτε την ημερομηνία.",
+  "csvImportCheckFarAhead": "Το έτος {year} είναι πολύ μακριά στο μέλλον. Ελέγξτε την ημερομηνία.",
+  "csvImportCheckBeforeIssue": "Λήγει πριν εκδοθεί στις {date}. Ελέγξτε και τις δύο ημερομηνίες.",
+  "csvImportCheckNameTwice": "Το ίδιο όνομα για το ίδιο άτομο υπάρχει και σε: {lines}",
+  "csvImportFilterNeedsChecking": "Χρειάζεται έλεγχο",
+  "csvImportNeedsCheckingCount": "Χρειάζονται έλεγχο: {count}",
+  "csvImportApproveHint": "Αποεπιλέξτε τις αλλαγές που δεν θέλετε. Μόνο οι επιλεγμένες ανανεώνουν την εγγραφή τους.",
+  "csvImportChangeExpiry": "Η λήξη {before} γίνεται {after}",
+  "csvImportChangeExpiryCost": "Η λήξη {before} γίνεται {after}, κόστος {cost}",
+  "csvImportReasonNotApproved": "Δεν έχει επιλεγεί, οπότε αυτή η εγγραφή μένει όπως είναι.",
+  "csvImportExportAction": "Εξαγωγή των εγγραφών μου σε αυτή τη διάταξη",
+  "csvImportExportHint": "Επεξεργαστείτε το φύλλο στο Excel και εισαγάγετέ το ξανά. Με επιλεγμένο το “Ανανέωση της παλιάς”, οι γραμμές με το ίδιο όνομα και άτομο ενημερώνουν τις εγγραφές τους.",
+  "csvImportExportEmpty": "Δεν έχετε ακόμη εγγραφές για εξαγωγή.",
+  "csvImportExportFailed": "Δεν ήταν δυνατή η δημιουργία του φύλλου. Δοκιμάστε ξανά.",
+  "csvImportPickScans": "Επιλέξτε τις σαρώσεις",
+  "csvImportScansHint": "Η στήλη Αρχείο αναφέρει σαρώσεις όπως passport.jpg. Επιλέξτε αυτά τα αρχεία και το καθένα επισυνάπτεται στην εγγραφή του.",
+  "csvImportScansPicked": "Επιλεγμένες σαρώσεις: {count}",
+  "csvImportNoteWillAttach": "Θα επισυνάψει το {file}.",
+  "csvImportNoteFileMissing": "Η σάρωση {file} δεν έχει επιλεγεί.",
+  "csvImportDoneScans": "Επισυναπτόμενες σαρώσεις: {count}"
 }

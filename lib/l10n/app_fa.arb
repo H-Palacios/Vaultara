@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "نام دسته‌بندی بسیار کوتاه است",
   "categoryErrorTooLong": "نام دسته‌بندی بسیار طولانی است",
   "categoryErrorSymbols": "نام نمی‌تواند شامل نماد باشد",
-  "categoryErrorNumbers": "نام نمی‌تواند شامل عدد باشد",
   "upgradeRequired": "نیاز به ارتقا",
   "viewPremiumBenefits": "مشاهده مزایای Premium",
   "createCategory": "ایجاد",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "نام گروه بسیار کوتاه است",
   "groupErrorTooLong": "نام گروه بسیار طولانی است",
   "groupErrorSymbols": "نام نمی‌تواند شامل نماد باشد",
-  "groupErrorNumbers": "نام نمی‌تواند شامل عدد باشد",
   "createGroup": "ایجاد",
   "firstNameLabel": "نام",
   "firstNameHint": "نام خود را وارد کنید",
@@ -64,13 +62,11 @@
   "registerPasswordHint": "رمز عبور را وارد کنید",
   "loginPasswordHint": "رمز عبور خود را وارد کنید",
   "emailHint": "آدرس ایمیل خود را وارد کنید",
-  "errorPasswordLength": "رمز عبور باید حداقل ۸ کاراکتر باشد.",
   "errorGeneric": "ثبت‌نام ناموفق بود. دوباره تلاش کنید.",
   "createAccount": "ایجاد حساب",
   "appName": "Vaultara",
   "authTagline": "هرگز تاریخ انقضا را از دست ندهید",
   "tabSignIn": "ورود",
-  "emailNotFound": "ایمیل نادرست است.\nهیچ حساب Vaultara با این ایمیل وجود ندارد",
   "incorrectPassword": "رمز عبور نادرست است",
   "signIn": "ورود",
   "categoryPersonalIdentification": "هویت شخصی",
@@ -104,8 +100,6 @@
   "filterAll": "همه",
   "chipChoicesSearchHint": "جستجوی نام‌ها",
   "chipChoicesNoMatch": "کسی با این نام نیست.",
-  "filterPreset": "از پیش تعیین‌شده",
-  "filterCustom": "سفارشی",
   "noCategoriesFound": "هیچ دسته‌بندی‌ای یافت نشد",
   "searchGroups": "جستجوی گروه‌ها",
   "filterExpiringWithin": "انقضا تا {days} روز دیگر",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "حذف حساب",
   "deleteAccountWarning": "این اقدام حساب شما و تمام داده‌های ذخیره‌شده را به‌صورت دائمی حذف می‌کند.\nاین عمل قابل بازگشت نیست.",
   "deleteAccountConfirm": "حذف دائمی حساب",
-  "supportTitle": "پشتیبانی",
-  "supportSubtitle": "اگر به کمک نیاز دارید یا سوالی دارید با ما تماس بگیرید.",
   "supportEmailSubject": "درخواست پشتیبانی Vaultara",
   "supportEmailError": "امکان باز کردن برنامه ایمیل وجود ندارد.",
   "passwordResetEmailFailed": "ارسال ایمیل بازنشانی رمز عبور ناموفق بود.",
-  "loggedInPasswordResetBody": "لینک بازنشانی رمز عبور را به:\n{email} ارسال می‌کنیم",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "مدیریت حساب",
   "changeEmailSubtitle": "ایمیل مرتبط با حساب خود را به‌روزرسانی کنید.",
   "changePasswordTitle": "تغییر رمز عبور",
-  "changePasswordSubtitle": "برای تغییر امن رمز عبور، یک لینک ایمیل برای شما ارسال می‌کنیم.",
   "deleteAccountSubtitle": "حساب Vaultara خود را برای همیشه حذف کنید.",
   "biometricAuthReason": "برای دسترسی به حساب Vaultara خود احراز هویت کنید",
-  "verifyEmailTitle": "ایمیل خود را تأیید کنید",
   "verifyEmailSending": "در حال ارسال...",
   "navHome": "خانه",
   "navCategories": "دسته‌ها",
@@ -355,19 +336,15 @@
   "globalSearchHint": "نام رکورد، دسته یا گروه را وارد کنید",
   "globalSearchNoMatches": "هیچ رکوردی با جستجوی شما مطابقت ندارد.",
   "snackNoRecordsToSearch": "هیچ رکوردی برای جستجو وجود ندارد. چند رکورد اضافه کنید تا Vaultara آن‌ها را به‌صورت خودکار فهرست کند.",
-  "recoveryCentreTitle": "مرکز بازیابی",
   "recoveryCentreSubtitle": "رکوردهای حذف‌شده را بازیابی کنید یا برای همیشه حذف کنید.",
   "plan_premium": "پریمیوم",
   "plan_free": "رایگان",
-  "profile_app_settings_title": "تنظیمات برنامه",
   "profileAppLockTitle": "قفل برنامه",
   "profile_biometric_on": "قفل بیومتریک در این دستگاه فعال است.",
   "profile_biometric_off": "قفل بیومتریک غیرفعال است.",
   "profile_biometric_enable_reason": "برای فعال‌سازی قفل بیومتریک هویت خود را تأیید کنید.",
-  "profile_biometric_disable_reason": "برای غیرفعال‌سازی قفل بیومتریک هویت خود را تأیید کنید.",
   "profile_account_management_title": "مدیریت حساب",
   "profile_account_management_subtitle": "تغییر ایمیل، رمز عبور یا حذف حساب.",
-  "profile_premium_active_title": "پریمیوم فعال است",
   "profileFamilyActiveTitle": "طرح خانواده فعال است",
   "profileBusinessActiveTitle": "طرح کسب‌وکار فعال است",
   "profileIndividualActiveTitle": "طرح فردی فعال است",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "همه امکانات طرح فردی، برای همه اعضای خانواده‌تان.",
   "profileBusinessActiveSubtitle": "همه امکانات طرح فردی، برای تیم شما، با سوابق کارکنان و پیوندهای مشتری.",
   "profile_premium_upgrade_title": "ارتقا به پریمیوم",
-  "profile_premium_active_subtitle": "یادآورهای پیشرفته فعال شده‌اند.",
   "profile_premium_upgrade_subtitle": "از Ivy بپرسید، برنامه‌های سفر، سوابق و عکس‌های نامحدود.",
   "profile_manage_cancel_hint": "در هر زمان از طریق Google Play مدیریت یا لغو کنید.",
   "profile_manage_subscription_button": "مدیریت اشتراک",
@@ -417,25 +393,18 @@
   "authErrorTooManyRequests": "تلاش‌های زیاد. بعداً دوباره امتحان کنید.",
   "authErrorSignInFailed": "ورود ناموفق بود. دوباره تلاش کنید.",
   "ok": "باشه",
-  "snackPremiumEnabled": "پریمیوم فعال شد",
-  "snackPremiumRestored": "پریمیوم بازیابی شد",
   "snackFamilyEnabled": "طرح خانواده فعال شد",
   "snackBusinessEnabled": "طرح کسب‌وکار فعال شد",
   "snackIndividualEnabled": "طرح فردی فعال شد",
   "snackFamilyRestored": "طرح خانواده بازیابی شد",
   "snackBusinessRestored": "طرح کسب‌وکار بازیابی شد",
   "snackIndividualRestored": "طرح فردی بازیابی شد",
-  "passwordNeedLower": "باید شامل حرف کوچک باشد",
-  "passwordNeedUpper": "باید شامل حرف بزرگ باشد",
-  "passwordNeedNumber": "باید شامل عدد باشد",
-  "passwordNeedSymbol": "باید شامل نماد باشد",
   "confirmIdentityTitle": "تأیید هویت",
   "confirm": "تأیید",
   "profile_sign_out_title": "خروج از حساب",
   "profile_sign_out_confirm_title": "خارج می‌شوید؟",
   "profile_sign_out_confirm_body": "برای دسترسی به حساب خود باید دوباره وارد شوید.",
   "profile_sign_out_action": "خروج",
-  "todayInsightsAudioHint": "برای شنیدن نکات امروز ضربه بزنید",
   "category2Label": "دسته‌بندی",
   "enable2BiometricsBody": "برای محافظت از حساب Vaultara خود از اثر انگشت استفاده کنید.",
   "snackNotificationsDisabled": "اعلان‌ها غیرفعال هستند. برای دریافت یادآورها آن‌ها را فعال کنید.",
@@ -471,7 +440,6 @@
   "tutorialsFullTourTitle": "تور کامل را انجام دهید",
   "tutorialsFullTourSubtitle": "از ابتدا تا انتها با Vaultara آشنا شوید",
   "tutorialsFullTourButton": "پخش تور کامل",
-  "tutorialsIndividualHeader": "آموزش‌های جداگانه",
   "tutorialsAddRecordTitle": "افزودن رکوردها",
   "tutorialsAddRecordSubtitle": "رکوردی را با تمام جزئیات آن ذخیره کنید",
   "tutorialsInsightsSubtitle": "ببینید Vaultara چگونه خطرات و الگوهای آینده را برجسته می‌کند",
@@ -517,27 +485,20 @@
   "smartInsightNoRecordsBody": "افزودن رکوردهای خود را شروع کنید تا Vaultara نکات هوشمند را اینجا نشان دهد.",
   "smartInsightExpiresTodayHeading": "امروز منقضی می‌شود",
   "smartInsightExpiresTodaySingleBody": "{name} امروز منقضی می‌شود. اگر آن را قبلاً تمدید کرده‌اید، تاریخ را اینجا به‌روز کنید.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} امروز منقضی می‌شوند.} =1{{names} و {extra} مورد دیگر امروز منقضی می‌شوند.} other{{names} و {extra} مورد دیگر امروز منقضی می‌شوند.}}",
   "smartInsightSilentRiskHeading": "به توجه شما نیاز دارد",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} فردا منقضی می‌شود و یادآوری ندارد. یکی تنظیم کنید تا از دستتان نرود.} other{{name} در {date} منقضی می‌شود و یادآوری ندارد. یکی تنظیم کنید تا از دستتان نرود.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} در {dateA} و {b} در {dateB} منقضی می‌شوند، تقریباً هم‌زمان. وقتی این‌قدر نزدیک باشند، فراموش‌کردن یکی آسان است.",
   "smartInsightCloseExpiriesBodyThree": "{a}، {b} و {c} همگی تا {lastDate} منقضی می‌شوند، تقریباً هم‌زمان. وقتی چند مورد این‌قدر نزدیک باشند، فراموش‌کردن یکی آسان است.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}، {b} و {extra} رکورد دیگر تا {lastDate} منقضی می‌شوند، تقریباً هم‌زمان. فراموش‌کردن یکی آسان است.} other{{a}، {b} و {extra} رکورد دیگر تا {lastDate} منقضی می‌شوند، تقریباً هم‌زمان. فراموش‌کردن یکی آسان است.}}",
-  "smartInsightClusterHeading": "چند مورد در یک دسته",
-  "smartInsightClusterBody": "{count, plural, =1{{count} مورد از رکوردهای {category} شما در {date} منقضی می‌شود. نادیده‌گرفتنش آسان است.} other{{count} مورد از رکوردهای {category} شما تا {date} منقضی می‌شوند. وقتی این‌طور کنار هم باشند، فراموش‌کردن یکی آسان است.}}",
   "smartInsightQuietPeriodHeading": "دوره‌ای آرام در پیش است",
   "smartInsightQuietPeriodBody": "{days, plural, =1{در روز آینده چیزی منقضی نمی‌شود. مورد بعدی در {date} است.} other{در {days} روز آینده چیزی منقضی نمی‌شود. مورد بعدی در {date} است.}}",
   "smartInsightAllCaughtUpHeading": "همه چیز پوشش داده شده",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} انقضای پیش‌رو یادآور دارد. چیز دیگری به توجه شما نیاز ندارد.} other{{count} انقضای پیش‌رو یادآور دارند. چیز دیگری به توجه شما نیاز ندارد.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "همه چیز به‌روز است. در حال حاضر چیزی به توجه شما نیاز ندارد.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{در حال حاضر چیز فوری‌ای نیست، اما {count} رکورد پیش‌رو هنوز یادآور ندارد.} other{در حال حاضر چیز فوری‌ای نیست، اما {count} رکورد پیش‌رو هنوز یادآور ندارند.}}",
   "smartInsightCloseExpiriesHeading": "تقریباً در یک زمان منقضی می‌شوند",
-  "smartInsightNearlyAllCoveredHeading": "تقریباً همه چیز پوشش داده شده",
   "plansHeadline": "دریافت نسخه کامل Vaultara",
-  "plansSubhead": "رکوردهای نامحدود، گروه‌های اختصاصی خودتان و یادآورهایی که دقیقاً مطابق میل شما تنظیم شده‌اند.",
   "plansSubheadTiers": "{premium}: {individual}، {family} یا {business}. سوابق نامحدود، گروه‌های خودتان و یادآورهایی که به دلخواه تنظیم می‌کنید.",
   "planFreeName": "رایگان",
-  "planFreePeriod": "برای همیشه",
   "planCurrentFooter": "شما از این طرح استفاده می‌کنید",
   "planFeatureRecordsLimit": "{count} رکورد",
   "@planFeatureRecordsLimit": {
@@ -555,9 +516,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "گروه‌های از پیش تنظیم‌شده برای سازماندهی رکوردها",
-  "planFeatureSmartInsights": "بینش‌های هوشمند که موارد نیازمند توجه فوری را مشخص می‌کنند",
-  "planFeatureCalendar": "یک تقویم تصویری از تمام تاریخ‌های انقضا",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "گروه‌های سفارشی",
   "planFeatureOwnReminderDates": "تاریخ‌های یادآوری را خودتان انتخاب کنید",
@@ -571,28 +529,6 @@
   },
   "planFeatureBatchScan": "اسکن تا ۱۰ سند با هم",
   "planFeatureAutoReminders": "یادآوری‌های خودکار",
-  "planTrialThenMonthly": "رایگان برای {days} روز، سپس {price}/ماهانه. لغو در هر زمان.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "رایگان برای {days} روز، سپس {price}/سالانه. لغو در هر زمان.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -601,14 +537,6 @@
     }
   },
   "plansRestore": "بازیابی خرید",
-  "plansNoChargeToday": "اکنون نیازی به پرداخت نیست. قبل از پایان دوره آزمایشی {days} روزه به شما یادآوری خواهد شد.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "ماهانه",
   "planBillingYearly": "سالانه",
   "planYearlySavePercent": "صرفه‌جویی {percent}% نسبت به پرداخت ماهانه",
@@ -652,7 +580,6 @@
   "themeModeSystem": "پیش‌فرض سیستم",
   "themeModeLight": "روشن",
   "themeModeDark": "تیره",
-  "profileAccountSectionTitle": "حساب",
   "profileHelpSectionTitle": "راهنما",
   "usePassword": "استفاده از رمز عبور",
   "tourBannerTitle": "جدید هستید؟ ببینید Vaultara چگونه کار می‌کند",
@@ -680,7 +607,6 @@
   "renewAction": "تمدید",
   "renewSheetTitle": "علامت‌گذاری به‌عنوان تمدیدشده",
   "renewSheetNewExpiry": "تاریخ انقضای جدید",
-  "renewSheetSuggestion": "پیشنهاد بر اساس مدت اعتبار معمول این نوع. برای تغییر، روی تاریخ ضربه بزنید.",
   "renewSheetConfirm": "ذخیره تمدید",
   "renewHistoryTitle": "سابقه تمدید",
   "renewHistoryEntry": "{previous} تا {next}",
@@ -722,7 +648,6 @@
   "familyNameRequired": "یک نام وارد کنید",
   "familyLimitNote": "{count, plural, one{حداکثر {count} نفر} other{حداکثر {count} نفر}}",
   "familyUpsellTitle": "مدارک خانواده‌تان را پیگیری کنید",
-  "familyBenefitPremium": "همه امکانات پریمیوم",
   "familyBenefitPeople": "{count, plural, one{افزودن تا {count} نفر} other{افزودن تا {count} نفر}}",
   "familyBenefitOwnRecords": "هر فرد رکوردها و یادآوری‌های خودش را دارد",
   "familyBenefitRenewer": "انتخاب کنید چه کسی هر سابقه مشترک را تمدید کند و با یک ضربه به او یادآوری کنید",
@@ -900,11 +825,8 @@
   "scanFoundExpiryOn": "تاریخ انقضا: {date}",
   "scanFoundGroup": "گروه را پر کردیم. پیش از ذخیره تاریخ انقضا را اضافه کنید.",
   "scanFoundCategory": "دسته‌بندی را پر کردیم. یک گروه انتخاب کنید و تاریخ انقضا را اضافه کنید.",
-  "scanFoundNumberOnly": "شماره را به یادداشت‌های شما اضافه کردیم. بقیه را در پایین پر کنید.",
   "scanFoundNothing": "نتوانستیم اطلاعات این عکس را بخوانیم. آن‌ها را در پایین پر کنید.",
-  "scanFoundNumberAdded": "شماره را هم به یادداشت‌های شما اضافه کردیم.",
   "scanBannerDismiss": "بستن",
-  "scanNotesNumber": "شماره: {number}",
   "scanFailed": "نتوانستیم دوربین یا عکس را باز کنیم. دسترسی به دوربین را بررسی کنید و دوباره تلاش کنید.",
   "shareLinkCreating": "در حال ایجاد پیوند امن...",
   "shareLinkError": "نتوانستیم پیوند را ایجاد کنیم. دوباره تلاش کنید.",
@@ -912,7 +834,6 @@
   "shareLinkMessage": "جزئیات {name} من اینجاست: {url}\nاین پیوند تا {time} کار می‌کند.",
   "exportNoRecords": "هنوز رکوردی برای خروجی گرفتن ندارید.",
   "exportHolderLine": "متعلق به {name}",
-  "exportSectionTitle": "خروجی",
   "exportPdfTitle": "خروجی PDF",
   "exportPdfSubtitle": "فهرست قابل چاپ همه رکوردهای شما",
   "exportCalendarTitle": "افزودن به تقویم",
@@ -930,9 +851,7 @@
   "travelTitle": "بررسی سفر",
   "travelDeparture": "رفت",
   "travelReturn": "برگشت",
-  "travelTripLength": "{days, plural, one{سفر {days} روزه} other{سفر {days} روزه}}",
   "travelDriving": "رانندگی می‌کنم",
-  "travelNeedsVisa": "به ویزا نیاز دارم",
   "travelWho": "چه کسی سفر می‌کند؟",
   "travelMe": "من",
   "travelResultsTitle": "رکوردهای شما برای این سفر",
@@ -952,7 +871,6 @@
   "travelOtherExpires": "در زمان سفر منقضی می‌شود",
   "travelDetailValidUntil": "{name} تا {date} معتبر است.",
   "travelDetailPassportBuffer": "{name} در {date} منقضی می‌شود. بسیاری از کشورها می‌خواهند پس از بازگشت {months, plural, one{{months} ماه} other{{months} ماه}} اعتبار باقی مانده باشد.",
-  "travelDetailExpiresBeforeLeaving": "{name} در {date}، پیش از حرکت شما، منقضی می‌شود.",
   "travelDetailExpiresDuringTrip": "{name} در {date} منقضی می‌شود، {days, plural, =0{در روز حرکت} one{{days} روز پس از شروع سفر} other{{days} روز پس از شروع سفر}}.",
   "travelDetailNoPassport": "گذرنامه خود را اضافه کنید تا Vaultara آن را بررسی کند.",
   "travelDetailNoVisa": "ویزای خود را اضافه کنید تا Vaultara آن را بررسی کند.",
@@ -971,8 +889,6 @@
   "travelEditTrip": "ویرایش سفر",
   "travelPlanTrip": "برنامه‌ریزی سفر",
   "travelTripName": "مقصد",
-  "travelTripNameHint": "برای مثال استانبول یا شیراز",
-  "travelErrorTripName": "مقصد را وارد کنید",
   "travelErrorTravellers": "دست‌کم یک نفر را انتخاب کنید",
   "travelDateChoose": "انتخاب تاریخ",
   "travelErrorDates": "هم تاریخ رفت و هم تاریخ برگشت را انتخاب کنید",
@@ -1031,7 +947,6 @@
   "travelItemVaccination": "کارت واکسن، اگر کشور مقصد بخواهد",
   "travelItemBank": "به بانک خود اطلاع دهید که در سفر هستید",
   "travelItemEmergency": "مخاطبان اضطراری یادداشت شده",
-  "travelItemChargers": "شارژرها و تبدیل دوشاخه",
   "travelShareSummary": "اشتراک‌گذاری PDF",
   "travelAddToCalendar": "افزودن به تقویم",
   "travelDeleteTrip": "حذف سفر",
@@ -1047,7 +962,6 @@
   "recordLockReason": "قفل این رکورد را باز کنید",
   "recordLockNoDeviceLock": "ابتدا یک قفل صفحه روی گوشی خود تنظیم کنید.",
   "repeatLabel": "تکرار",
-  "repeatHelper": "برای اشتراک‌ها. وقتی تاریخ بگذرد، Vaultara خودش آن را جلو می‌برد.",
   "repeatNever": "تکرار نمی‌شود",
   "repeatEveryMonths": "{months, plural, one{هر {months} ماه یک‌بار} other{هر {months} ماه یک‌بار}}",
   "repeatEveryMonth": "هر ماه",
@@ -1103,19 +1017,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} هفته} other{{weeks} هفته}}",
   "leadMonths": "{months, plural, one{{months} ماه} other{{months} ماه}}",
   "walletTileTitle": "در کیف پول من",
-  "walletTileSubtitle": "اگر کیف پولتان گم شود، Vaultara نشان می‌دهد چه چیزهایی را باید جایگزین کنید",
   "startRenewingBy": "تمدید را تا {date} شروع کنید",
   "startRenewingNow": "وقت شروع تمدید است",
   "lostWalletTitle": "گم‌شده یا دزدیده‌شده",
   "lostWalletSubtitle": "ببینید چه چیزی در آن بود و چه چیزی را باید جایگزین کنید",
-  "lostWalletFirstSteps": "اول این کارها را انجام دهید",
-  "lostWalletStepCards": "با بانک خود تماس بگیرید و کارت‌های بانکی داخل کیف پول را مسدود کنید.",
-  "lostWalletStepReport": "گم شدن را در کلانتری گزارش دهید و شماره پرونده را نگه دارید. بسیاری از ادارات هنگام صدور المثنی مدارک آن را می‌خواهند.",
-  "lostWalletStepReplace": "فهرست زیر را مرور کنید و هر مورد را پس از درخواست برای نسخه جدید علامت بزنید.",
   "lostWalletEmptyTitle": "هنوز چیزی علامت نخورده",
-  "lostWalletEmptyBody": "یک رکورد را باز کنید، روی جزئیات بیشتر بزنید و در کیف پول من را روشن کنید. این کار را برای کارت شناسایی، گواهینامه و کارت‌هایی که همراه دارید انجام دهید تا اگر روزی لازم شد، این فهرست آماده باشد.",
-  "lostWalletProgress": "{done} از {total} جایگزین شد",
-  "lostWalletStartOver": "شروع دوباره",
   "lostWalletHowToReplace": "چگونه جایگزین کنیم",
   "lifeEventsTitle": "رویدادهای زندگی",
   "lifeEventsSubtitle": "اسباب‌کشی، نام جدید، نوزاد یا خودروی جدید؟ برنامه‌ای بگیرید که چه چیزی را به‌روز کنید",
@@ -1130,7 +1036,6 @@
   "lifeEventJobBody": "هنگام تغییر شغل این موارد را تحویل دهید، لغو کنید یا منتقل کنید.",
   "lifeEventCountry": "دارم به کشور دیگری می‌روم",
   "lifeEventCountryBody": "پیش از رفتن هر کدام را بررسی کنید و بعد از رسیدن دوباره بررسی کنید.",
-  "lifeEventNone": "هیچ‌یک از رکوردهای ذخیره‌شده شما تحت‌تأثیر این مورد نیست.",
   "lifeEventCount": "{count, plural, one{{count} مورد از رکوردهای شما} other{{count} مورد از رکوردهای شما}}",
   "proofPackTitle": "بسته اسناد",
   "proofPackSubtitle": "رکوردهای انتخابی و عکس‌های آن‌ها را در یک PDF بگذارید",
@@ -1172,7 +1077,6 @@
   "smartInsightRenewedHeading": "آفرین",
   "smartInsightRenewedBody": "به‌تازگی {name} را تمدید کرده‌اید و اکنون چیزی به توجه شما نیاز ندارد. مورد بعدی {next} در {date} است.",
   "smartInsightRenewedNoNextBody": "به‌تازگی {name} را تمدید کرده‌اید و اکنون چیزی به توجه شما نیاز ندارد.",
-  "smartInsightMoreHeading": "موارد بیشتر برای بررسی",
   "smartInsightMoreCount": "{count, plural, =1{با انجام این‌ها ۱ مورد دیگر نشان داده می‌شود} other{با انجام این‌ها {count} مورد دیگر نشان داده می‌شود}}",
   "planTabIndividual": "فردی",
   "planTabBusiness": "کسب‌وکار",
@@ -1185,11 +1089,7 @@
   "planSwitchToMonthly": "تغییر به ماهانه",
   "planTrialDays": "{count, plural, one{{count} روز} other{{count} روز}}",
   "planTrialMonths": "{count, plural, one{{count} ماه} other{{count} ماه}}",
-  "planTrialCta": "{length} رایگان امتحان کنید",
-  "planTrialThen": "{length} رایگان، سپس {price}{period}. هر زمان لغو کنید.",
-  "planTrialNoCharge": "الان پرداختی لازم نیست. پیش از پایان دوره آزمایشی رایگان به شما یادآوری می‌کنیم.",
   "planBilledLine": "{price}{period}. هر زمان لغو کنید.",
-  "businessBenefitFamily": "همه امکانات خانواده",
   "businessBenefitStaffVehicles": "رکوردهای کارکنان و خودروها در یک جا",
   "businessBenefitBulk": "از کارکنان یکجا درخواست به‌روزرسانی کنید و از انقضای مدارک باخبر شوید",
   "businessBenefitRoles": "مدارک لازم هر نقش را تعیین کنید و ببینید هر نفر چه چیزی کم دارد",
@@ -1251,43 +1151,32 @@
   "travelRuleThreeMonths": "گذرنامه تا ۳ ماه پس از بازگشت معتبر باشد",
   "travelRuleThreeMonthsSchengen": "گذرنامه تا ۳ ماه پس از خروج از منطقه شنگن معتبر باشد",
   "travelRuleWholeTrip": "گذرنامه برای کل سفر معتبر باشد",
-  "travelRuleAuto": "خودکار، بر اساس مقصد",
   "travelRuleReasonNoDestination": "مقصدی انتخاب نشده، بنابراین Vaultara ۶ ماه را به کار می‌برد که بیشتر کشورها می‌پذیرند.",
   "travelRuleReasonFrom": "بر اساس {places}.",
   "travelRuleReasonChosen": "شما این قانون را برای این سفر انتخاب کردید.",
   "travelRuleEmbassy": "پیش از سفر قوانین سفارت را بررسی کنید.",
-  "travelRuleChange": "تغییر قانون",
   "travelItemLicence": "گواهینامه رانندگی در چمدان است",
   "travelItemRoute": "قوانین ورود برای هر کشور در مسیر شما بررسی شده است",
   "travelItemGroupCopies": "رونوشت گذرنامه همه در یک جای مشترک",
-  "travelItemLongTrip": "قبض‌ها، نامه‌ها و گیاهان تا زمان نبودن شما سر و سامان گرفته‌اند",
   "tutorialsTravelTitle": "بررسی سفر",
   "tutorialsTravelSubtitle": "پیش از سفر مدارک خود را بررسی کنید",
   "tutorialsSmartToolsTitle": "استفاده از ابزارهای هوشمند",
   "tutorialsSmartToolsSubtitle": "گم‌شده یا دزدیده‌شده، رویدادهای زندگی، بسته‌های اسناد و پیوندهای اشتراکی",
   "tutorialsFamilyTitle": "خانواده و افراد",
   "tutorialsFamilySubtitle": "افراد را اضافه کنید و مشخص کنید رکورد مال چه کسی است",
-  "tutorialsPlansTitle": "انتخاب طرح",
-  "tutorialsPlansSubtitle": "طرح‌ها و گزینه‌های پرداخت را مقایسه کنید",
   "tutorialsCompletedLabel": "کامل‌شده",
-  "tutorialAddRecordMoreDetails": "جزئیات بیشتر شامل موارد اضافی است: یادداشت‌ها، تکرار، زمان تمدید، رکورد مال چه کسی است، قفل، کیف پول و عکس‌ها. فقط وقتی لازم دارید بازش کنید.",
-  "tutorialAddRecordProtect": "یک رکورد را قفل کنید تا پیش از نمایش، اثر انگشت یا قفل صفحه شما را بخواهد. کارت‌ها را به‌صورت در کیف پول من علامت بزنید و از مدرک عکس اضافه کنید.",
   "tutorialTravelReadiness": "آمادگی سفر گذرنامه‌ها و گواهینامه‌های رانندگی ذخیره‌شده در Vaultara را برای شما و کسانی که از آن‌ها مراقبت می‌کنید بررسی می‌کند.",
   "tutorialTravelLocked": "با پریمیوم می‌توانید سفرها را برنامه‌ریزی کنید و ببینید مدارک هر مسافر پیش از رفتن باید چه چیزهایی تمدید شود.",
   "tutorialTravelTripCard": "هر سفر نشان می‌دهد چه زمانی می‌روید و پیش از رفتن چه چیزی باید رفع شود. می‌توانید روی یک سفر بزنید تا باز شود.",
   "tutorialTravelPlanTrip": "می‌توانید روی برنامه‌ریزی سفر بزنید تا مقصد، زمان و مسافران را اضافه کنید.",
   "tutorialTravelTripDocuments": "در داخل یک سفر، Vaultara رکوردهای هر مسافر را با تاریخ‌های سفر مقایسه می‌کند و نشان می‌دهد چه چیزی باید تمدید شود.",
   "tutorialTravelTripChecklist": "یک فهرست کارها برای سفر نگه دارید و هر چه آماده شد تیک بزنید.",
-  "tutorialSmartLostWallet": "کیف پولتان را گم کرده‌اید؟ همه رکوردهایی را که به‌صورت در کیف پول من علامت زده‌اید ببینید تا بدانید چه چیزی را باید باطل و جایگزین کنید.",
-  "tutorialSmartLifeEvents": "در حال اسباب‌کشی، تغییر نام یا خرید خودرو هستید؟ رویدادهای زندگی نشان می‌دهد کدام رکوردها را باید به‌روز کنید.",
   "tutorialSmartProofPack": "بسته اسناد رکوردهایی را که انتخاب می‌کنید، همراه با عکس‌هایشان، در یک PDF قابل اشتراک می‌گذارد.",
   "tutorialSmartSharedLinks": "پیوندهای اشتراکی همه پیوندهایی را که به اشتراک گذاشته‌اید فهرست می‌کند. هر زمان پیوندی را متوقف کنید، دیگر باز نمی‌شود.",
   "tutorialFamilyMe": "این خود شما هستید. هر رکوردی که مال دیگری نباشد نزد شما می‌ماند.",
   "tutorialFamilyAddPerson": "می‌توانید روی افزودن فرد بزنید تا کسی را که از او مراقبت می‌کنید اضافه کنید، مثل همسر، فرزند یا والدین.",
   "tutorialFamilyAddPersonLocked": "با طرح خانواده یا کسب‌وکار می‌توانید افرادی را که از آن‌ها مراقبت می‌کنید اضافه کنید و رکوردهایشان را هم اینجا نگه دارید.",
   "tutorialFamilyRecordPerson": "هنگام افزودن یا ویرایش رکورد، جزئیات بیشتر را باز کنید و مشخص کنید رکورد مال چه کسی است. نام او سپس روی رکورد و یادآوری‌هایش نشان داده می‌شود.",
-  "tutorialPlansTabs": "بین فردی، خانواده و کسب‌وکار جابه‌جا شوید تا ببینید هر طرح چه چیزی دارد.",
-  "tutorialPlansBilling": "پرداخت ماهانه یا سالانه را انتخاب کنید. پرداخت سالانه معمولاً ارزان‌تر است.",
   "calendarLinkTitle": "پیوند تقویم",
   "calendarLinkTileSubtitle": "تاریخ‌های انقضای خود را در تقویم همیشه به‌روز نگه دارید",
   "calendarLinkIntro": "یک بار در Google Calendar، Apple Calendar یا Outlook مشترک شوید تا تاریخ‌های انقضای شما خودکار به‌روز بمانند.",
@@ -1323,7 +1212,6 @@
   "monthlySummaryContents": "فهرست مواردی که در این ماه و ماه بعد منقضی می‌شوند، مواردی که قبلاً منقضی شده‌اند و هزینه‌های تمدید برای ۳ ماه آینده را نشان می‌دهد. یادداشت‌ها هرگز گنجانده نمی‌شوند.",
   "monthlySummarySendSample": "همین حالا یک نمونه برایم بفرست",
   "monthlySummarySampleTo": "آن را به {email} می‌فرستیم",
-  "monthlySummarySending": "در حال ارسال نمونه شما",
   "monthlySummarySampleSent": "نمونه به {email} ارسال شد",
   "monthlySummarySampleLimit": "می‌توانید روزانه ۳ نمونه ارسال کنید. لطفاً فردا دوباره تلاش کنید.",
   "monthlySummarySampleError": "ارسال نمونه ممکن نشد. لطفاً دوباره تلاش کنید.",
@@ -1551,10 +1439,6 @@
   "householdSharedTooltip": "با خانوار شما به اشتراک گذاشته شده",
   "householdMoveFailed": "نتوانستیم تغییر دهیم چه کسی این رکورد را می‌بیند. دوباره تلاش کنید.",
   "householdUnsharedToCreator": "این رکورد به فردی که آن را اضافه کرده بود برگشت.",
-  "householdPlanBanner": "از طریق خانوار خود Premium دارید. به اشتراک جداگانه نیاز ندارید.",
-  "householdPlanIncluded": "شامل خانوار شما",
-  "householdPremiumTitle": "Premium از طریق خانوار شما",
-  "householdPremiumSubtitle": "طرح خانوار شما را پوشش می‌دهد. اگر از خانوار خارج شوید، Premium تمام می‌شود.",
   "householdProfileTileSubtitle": "خانوار شما و افرادی که از آن‌ها مراقبت می‌کنید",
   "profilePhotoTitle": "عکس نمایه",
   "profilePhotoChange": "تغییر عکس نمایه",
@@ -1647,7 +1531,6 @@
   "householdIncludedBusinessNoName": "شامل طرح کسب‌وکار خانوار شما",
   "assistantTitle": "از Ivy بپرسید",
   "assistantTileSubtitle": "با کلمات ساده درباره رکوردها، سفرها و تنظیمات بپرسید",
-  "assistantIntro": "درباره رکوردها و تمدیدهایتان از من بپرسید. می‌توانم رکوردهای جدید هم برای بررسی شما آماده کنم.",
   "assistantHint": "درباره رکوردها، سفرها یا برنامه بپرسید",
   "assistantSuggestionMonth": "چه چیزی این ماه منقضی می‌شود؟",
   "assistantSuggestionPassport": "گذرنامه من کی منقضی می‌شود؟",
@@ -1668,14 +1551,9 @@
   "assistantEmptyReply": "پاسخی پیدا نشد. سؤال را به شکل دیگری بپرسید.",
   "assistantDraftReady": "این هم جزئیات. برای ذخیره، تأیید را بزنید.",
   "assistantNewChat": "گفتگوی جدید",
-  "assistantPrivacyNote": "پاسخ‌ها از هوش مصنوعی استفاده می‌کنند. سؤال شما و فقط جزئیات رکوردهای لازم برای پاسخ به ارائه‌دهنده هوش مصنوعی ما ارسال می‌شود. یادداشت‌های رکوردهای قفل‌شده هرگز ارسال نمی‌شوند. تا تأیید نکنید چیزی ذخیره نمی‌شود.",
   "assistantActionAddTitle": "رکورد جدید",
-  "assistantActionUpdateTitle": "تاریخ انقضای جدید",
   "assistantActionDismiss": "رد کردن",
   "assistantActionNoDate": "هنوز تاریخ انقضا ندارد",
-  "assistantActionExpires": "انقضا: {date}",
-  "assistantActionChange": "از {from} به {to}",
-  "assistantActionFor": "برای {person}",
   "assistantActionOpened": "برای بررسی باز شد",
   "assistantActionOpenAgain": "باز کردن دوباره",
   "assistantLockedRecord": "رکورد قفل‌شده",
@@ -1695,7 +1573,6 @@
   "staffEmailHint": "برای مثال thabo@example.com",
   "staffEmailRemindersTitle": "ارسال یادآوری با ایمیل برای این فرد",
   "staffEmailRemindersSubtitle": "30، 14، 7 و 1 روز قبل و در روز انقضا",
-  "staffEmailConsent": "فقط افرادی را اضافه کنید که با دریافت ایمیل از کسب‌وکار شما موافقت کرده‌اند.",
   "staffEmailOnBadge": "یادآوری ایمیلی روشن است",
   "complianceReportTitle": "گزارش ماهانه انطباق با ایمیل",
   "complianceReportSubtitle": "در روز اول هر ماه: چه کسی به‌روز است، چه چیزی به‌زودی منقضی می‌شود و یک فایل صفحه‌گسترده",
@@ -1747,7 +1624,6 @@
   "requestUpdateLimit": "امروز درخواست‌های زیادی فرستاده‌اید. فردا دوباره تلاش کنید.",
   "requestUpdateNoEmail": "ابتدا در صفحه خانواده یک نشانی ایمیل برای این فرد اضافه کنید.",
   "dailyDigestSwitchTitle": "خلاصه روزانه",
-  "dailyDigestSwitchSubtitle": "در زمان یادآوری یک اعلان دریافت کنید که هر چه در آن روز سررسید دارد را فهرست می‌کند.",
   "dailyDigestTurnedOn": "یادآوری‌های شما اکنون به‌صورت یک خلاصه روزانه می‌رسند.",
   "dailyDigestTurnedOff": "یادآوری‌های جداگانه برای هر رکورد دوباره روشن شد.",
   "dailyDigestTitle": "{count, plural, one{{count} رکورد به توجه شما نیاز دارد} other{{count} رکورد به توجه شما نیاز دارند}}",
@@ -1823,7 +1699,6 @@
   "visaAddYourPassportCountry": "گذرنامه خود را اضافه کنید",
   "visaNeedsYourCountry": "برای بررسی ویزا گذرنامه خود را اضافه کنید.",
   "visaNeedsCountry": "برای بررسی ویزا گذرنامه {name} را اضافه کنید.",
-  "visaAutoNote": "بر اساس قوانین ویزای گذرنامه‌های شما تنظیم شد. برای تغییر بزنید.",
   "visaReminderTitle": "زمان درخواست ویزاهای شماست",
   "visaReminderBody": "امروز روز پیشنهادی برای درخواست ویزای سفر {trip} است. قوانین دقیق را از سفارت بپرسید.",
   "visaApplyOfficial": "درخواست در سایت رسمی",
@@ -1888,9 +1763,6 @@
   "secCurrentPassword": "رمز عبور فعلی",
   "secNewPassword": "رمز عبور جدید",
   "secConfirmPassword": "تأیید رمز عبور جدید",
-  "secPasswordsDoNotMatch": "رمزهای عبور یکسان نیستند.",
-  "secPasswordSameAsCurrent": "رمز عبوری متفاوت با رمز عبور فعلی خود انتخاب کنید.",
-  "secPasswordLeaked": "این رمز عبور در یک نشت داده شناخته‌شده دیده شده است. رمز عبور دیگری انتخاب کنید.",
   "secPasswordChanged": "رمز عبور شما تغییر کرد.",
   "secStrengthHint": "از 12 نویسه یا بیشتر، ترکیبی از حروف، اعداد و نمادها استفاده کنید.",
   "secStrengthLabel": "قدرت رمز عبور: {level}",
@@ -2007,7 +1879,6 @@
   "assistantHistoryDeleted": "گفتگو حذف شد",
   "assistantHistoryEmpty": "هنوز گفتگوی ذخیره‌شده‌ای ندارید. گفتگوهای شما با از Ivy بپرسید اینجا نشان داده می‌شوند.",
   "assistantHistoryLoadError": "نتوانستیم گفتگوهای شما را بارگیری کنیم. اتصال خود را بررسی کنید و دوباره تلاش کنید.",
-  "assistantHistoryNote": "گفتگوها در حساب شما ذخیره می‌شوند تا بتوانید به آن‌ها برگردید. پس از ۹۰ روز به‌طور خودکار حذف می‌شوند.",
   "assistantHistoryTitle": "سابقه گفتگو",
   "assistantIntroAll": "درباره رکوردها، سفرهایتان و نحوه کار Vaultara از من بپرسید. می‌توانم رکوردهای جدید و تغییرات را هم آماده کنم تا آن‌ها را بررسی و تأیید کنید.",
   "assistantOpen": "باز کردن",
@@ -2119,7 +1990,6 @@
   "discardChangesDiscard": "نادیده گرفتن",
   "offlineBanner": "آفلاین. تغییرات پس از اتصال دوباره همگام‌سازی می‌شوند.",
   "reminderHelpTitle": "یادآورها نمی‌رسند؟",
-  "reminderHelpSubtitle": "تنظیمات باتری را که یادآورها را مسدود می‌کند اصلاح کنید",
   "reminderHelpBody": "برخی گوشی‌ها برای صرفه‌جویی در باتری، برنامه‌ها را در پس‌زمینه متوقف می‌کنند و این ممکن است یادآورها را به تأخیر بیندازد یا مسدود کند. به Vaultara اجازه دهید بدون محدودیت باتری اجرا شود و مطمئن شوید اعلان‌ها در تنظیمات برنامه روشن هستند.",
   "reminderHelpOpenBattery": "باز کردن تنظیمات باتری",
   "reminderHelpOpenApp": "باز کردن تنظیمات برنامه",
@@ -2444,7 +2314,6 @@
   "keptInSubtitle": "تا بدانید اگر گم شد چه چیزی را مسدود و جایگزین کنید",
   "keptInWallet": "کیف پول",
   "keptInBag": "کیف",
-  "keptInPhoneCase": "قاب گوشی",
   "keptInTravelPouch": "کیف کوچک سفر",
   "keptInCar": "خودرو",
   "keptInHome": "در خانه",
@@ -2656,12 +2525,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "طرح‌های پولی",
   "tutorialsInYourPlan": "در طرح شما",
-  "tutorialIncludedIn": "در {plan} موجود است",
-  "tutorialsPaidNote": "این را با هر طرحی می‌توانید ببینید. خود قابلیت به طرح پولی نیاز دارد.",
   "tutorialsBack": "بازگشت",
-  "tutorialsTryIt": "امتحان کنید",
   "tutorialHintText": "تازه‌وارد هستید؟ تور کوتاه را ببینید",
   "tutorialHintPlay": "نشانم بده",
   "tourChapter": "فصل {number} از {total}",
@@ -2741,7 +2606,6 @@
   "tourPhotos4Title": "کل برنامه را قفل کنید",
   "tourPhotos4Body": "در تنظیمات امنیتی، قفل برنامه را روشن کنید و هنگام جابه‌جایی محتوا را پنهان کنید.",
   "tourShare1Title": "یک مورد را به اشتراک بگذارید",
-  "tourShare1Body": "یک مورد را باز کنید و پیوندی بفرستید که فقط همان را نشان می‌دهد، نه چیز دیگری.",
   "tourShare1BodyMenu": "در هر سابقه، روی ⋮ بزنید و {action} را انتخاب کنید. پیوند فقط همان سابقه را نشان می‌دهد، نه چیز دیگری.",
   "tourShare2Title": "بسته اسناد",
   "tourShare2Body": "مواردی را که انتخاب می‌کنید با عکس‌هایشان در یک PDF برای صاحبخانه، بانک یا اداره جمع کنید.",
@@ -2818,7 +2682,6 @@
   "petVetPhone": "تلفن دامپزشک",
   "petDocuments": "مدارک",
   "petStillToAdd": "هنوز باید افزوده شود",
-  "petsNeedsAttention": "نیاز به توجه دارد",
   "petsComingUp": "به‌زودی",
   "petBadgeVaccines": "واکسن‌ها",
   "petBadgeChip": "تراشه",
@@ -2858,7 +2721,6 @@
   "tutorialsSubPets": "مدارک حیوانات خانگی، میکروچیپ و قوانین سفر",
   "tourPetsListBody": "هر حیوان خانگی پروفایل خودش را دارد، با میکروچیپ، دامپزشک و مدارک در یک جا. حیوانات خانگی جزو اعضای شما حساب نمی‌شوند.",
   "tourPetsDocsBody": "واکسن‌ها، مجوز و بیمه متعلق به حیوان است، پس یادآوری‌ها می‌گویند مال کیست. نشان‌ها نشان می‌دهند چه چیزی ذخیره شده.",
-  "tourPetsTravelBody": "کشوری را انتخاب کنید تا ببینید حیوانتان برای سفر به آنجا چه نیاز دارد و چقدر طول می‌کشد.",
   "petTypeLabel": "نوع حیوان خانگی",
   "petTypeHint": "شروع به تایپ کنید، مثلاً خرگوش یا طوطی",
   "petTypeFerret": "راسو",
@@ -2981,7 +2843,6 @@
   "subcategoryPetCheckups": "معاینه‌های دامپزشکی",
   "subcategoryPetTreatments": "درمان‌های کک، کنه و کرم",
   "tourBusinessHistoryBody": "ببینید چه کسی سوابق مشترک را افزود، تغییر داد یا حذف کرد، و آن را برای حسابرسی به PDF خروجی بگیرید.",
-  "tourPetsTravelPlanBody": "ببینید حیوان خانگی برای هر کشوری چه نیاز دارد، سپس تاریخ سفر را برای شمارش معکوسی که می‌توانید به یادآوری‌ها اضافه کنید انتخاب کنید.",
   "tripEntryTitle": "جزئیات ورود",
   "petNameHint": "نام حیوان خانگی را وارد کنید",
   "petTypeFieldHint": "نوع حیوان خانگی را وارد کنید",
@@ -3232,7 +3093,6 @@
   "calendarNextExpiry": "انقضای بعدی",
   "calendarViewMonth": "ماه",
   "calendarViewList": "فهرست",
-  "calendarLegendExpiry": "منقضی می‌شود",
   "calendarLegendReminder": "یادآور",
   "calendarMonthSummary": "{count, plural, =1{{count} مورد در {month} منقضی می‌شود} other{{count} مورد در {month} منقضی می‌شود}}",
   "@calendarMonthSummary": {
@@ -3495,18 +3355,11 @@
   "notifChannelDescription": "یادآوری‌ها قبل از انقضای رکوردهای شما",
   "notifTestTitle": "اعلان آزمایشی",
   "notifTestBody": "یادآوری‌های Vaultara این‌طور می‌رسند.",
-  "notifTestAction": "ارسال اعلان آزمایشی",
-  "notifTestSubtitle": "بررسی کنید یادآوری‌ها به این تلفن می‌رسند",
-  "notifTestSent": "آزمایش ارسال شد. باید ظرف چند ثانیه برسد.",
   "notifAfterExpiryTitle": "پس از انقضا",
   "notifAfterExpirySubtitle": "یادآورها ۳ و ۱۴ روز پس از انقضای مورد، اگر تمدید نشده باشد",
-  "notifWeeklyTitle": "خلاصهٔ دوشنبه",
-  "notifWeeklySubtitle": "یک پیام صبح دوشنبه وقتی چیزی در آن هفته منقضی می‌شود",
   "notifPushSection": "خانواده",
   "notifHouseholdTitle": "رکوردهای مشترک",
   "notifHouseholdSubtitle": "وقتی مورد مشترکی افزوده می‌شود، تاریخ انقضای جدید می‌گیرد یا حذف می‌شود، یا به‌زودی منقضی می‌شود و کسی آن را تمدید نکرده است",
-  "notifUpdatesTitle": "به‌روزرسانی‌هایی که خواستید",
-  "notifUpdatesSubtitle": "وقتی کسی اطلاعات جدید یک رکورد را می‌فرستد",
   "notifSecurityNote": "هشدارهای ورود جدید به حساب شما همیشه ارسال می‌شوند.",
   "notifSecurityNoteBusiness": "هشدارهای ورودهای جدید و به‌روزرسانی‌هایی که خواسته‌اید همیشه ارسال می‌شوند.",
   "batteryWarningText": "صرفه‌جویی باتری Vaultara را محدود کرده است، پس ممکن است یادآورها نرسند.",
@@ -3518,7 +3371,6 @@
   "notifIosHelpStep2": "صفحهٔ قفل، مرکز اعلان و بنرها را روشن کنید.",
   "notifIosHelpStep3": "اگر از حالت تمرکز استفاده می‌کنید، Vaultara را به برنامه‌های مجاز اضافه کنید.",
   "notifIosHelpStep4": "هر چند هفته یک بار Vaultara را باز کنید. iPhone فقط تعداد محدودی یادآوری آینده نگه می‌دارد و باز کردن برنامه یادآوری‌های بعدی را برنامه‌ریزی می‌کند.",
-  "homeNextUpEmpty": "به‌زودی چیزی منقضی نمی‌شود. همه چیز آماده است.",
   "homeDueSoonChip": "{count, plural, one{{count} مورد تا ۳۰ روز} other{{count} مورد تا ۳۰ روز}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3689,36 +3541,6 @@
   "legendLater": "بعداً",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{{count} مورد در {days} روز آینده منقضی می‌شود}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} مورد دیگر}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "همه‌چیز تا {date} مرتب است",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "مشاهده همه",
   "@comingUpSeeAll": {
@@ -3991,10 +3813,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "رزرو",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "کشور",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4084,10 +3902,6 @@
   "talkBye": "خداحافظ.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "برای تأیید بگویید بله، یا برای رد شدن بگویید نه.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "انجام شد.",
   "@talkDone": {
@@ -4273,10 +4087,6 @@
   "detailsIssuedByHelper": "کشوری که آن را صادر کرده. برای مراحل درست تمدید استفاده می‌شود.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(اختیاری)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "ارائه‌دهنده",
   "@detailsProvider": {
@@ -4652,7 +4462,6 @@
   "forwardUnverified": "تأیید نشد که این ایمیل از طرف شماست، پس خوانده نشد.",
   "familyIntroNoPhone": "رکوردهای افرادی را که از آن‌ها مراقبت می‌کنید پیگیری کنید. یادآوری‌هایشان نام آن‌ها را نشان می‌دهد تا بدانید رکورد متعلق به کیست. به گوشی یا حساب شخصی نیاز ندارند.",
   "householdCreateIntroOwnPhone": "برای اعضای خانواده که گوشی خودشان را دارند. {count, plural, one{{count} حساب Vaultara دیگر را به خانوار خود دعوت کنید.} other{تا {count} حساب Vaultara دیگر را به خانوار خود دعوت کنید.}} هر نفر از طریق طرح شما Premium می‌گیرد و رکوردهای خصوصی خودش را نگه می‌دارد. شما انتخاب می‌کنید که همه کدام رکوردها را ببینند.",
-  "profileVersion": "نسخهٔ {version}",
   "assistantDoneAdded": "افزوده شد",
   "assistantDoneUpdated": "به‌روز شد",
   "assistantDoneRenewed": "تمدید شد",
@@ -4783,5 +4592,27 @@
   "csvImportUndone": "تغییرات واگردشده: {count}",
   "csvImportDoneRenewed": "رکوردهای تمدیدشده: {count}",
   "csvImportErrorOtherFile": "این نوع فایل قابل خواندن نیست. از فایل CSV، Excel، OpenDocument یا Word، یک عکس یا یک PDF استفاده کنید.",
-  "csvImportUndoLast": "واگرد آخرین وارد کردن"
+  "csvImportUndoLast": "واگرد آخرین وارد کردن",
+  "csvImportFieldIssued": "تاریخ صدور",
+  "csvImportFieldFile": "فایل",
+  "csvImportCheckLongAgo": "سال {year} خیلی قدیمی است. تاریخ را بررسی کنید.",
+  "csvImportCheckFarAhead": "سال {year} خیلی دور در آینده است. تاریخ را بررسی کنید.",
+  "csvImportCheckBeforeIssue": "این رکورد پیش از صدور در {date} منقضی می‌شود. هر دو تاریخ را بررسی کنید.",
+  "csvImportCheckNameTwice": "همین نام برای همین فرد در این موارد هم هست: {lines}",
+  "csvImportFilterNeedsChecking": "نیاز به بررسی دارد",
+  "csvImportNeedsCheckingCount": "نیاز به بررسی: {count}",
+  "csvImportApproveHint": "علامت تغییراتی را که نمی‌خواهید بردارید. فقط تغییرهای علامت‌دار رکورد خود را تمدید می‌کنند.",
+  "csvImportChangeExpiry": "انقضای {before} به {after} تبدیل می‌شود",
+  "csvImportChangeExpiryCost": "انقضای {before} به {after} تبدیل می‌شود، هزینه {cost}",
+  "csvImportReasonNotApproved": "علامت نخورده است، پس این رکورد همان‌طور که هست می‌ماند.",
+  "csvImportExportAction": "خروجی گرفتن از رکوردهای من با این چیدمان",
+  "csvImportExportHint": "جدول را در Excel ویرایش کنید و دوباره وارد کنید. وقتی «تمدید رکورد قدیمی» انتخاب شده باشد، ردیف‌هایی با همین نام و فرد، رکوردهایشان را به‌روز می‌کنند.",
+  "csvImportExportEmpty": "هنوز رکوردی برای خروجی گرفتن ندارید.",
+  "csvImportExportFailed": "ساخت جدول ممکن نشد. دوباره تلاش کنید.",
+  "csvImportPickScans": "انتخاب اسکن‌ها",
+  "csvImportScansHint": "ستون فایل نام اسکن‌هایی مانند passport.jpg را می‌آورد. این فایل‌ها را انتخاب کنید و هر کدام به رکورد خود پیوست می‌شود.",
+  "csvImportScansPicked": "اسکن‌های انتخاب‌شده: {count}",
+  "csvImportNoteWillAttach": "{file} پیوست خواهد شد.",
+  "csvImportNoteFileMissing": "اسکن {file} انتخاب نشده است.",
+  "csvImportDoneScans": "اسکن‌های پیوست‌شده: {count}"
 }

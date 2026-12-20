@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Категориянын аталышы өтө кыска",
   "categoryErrorTooLong": "Категориянын аталышы өтө узун",
   "categoryErrorSymbols": "Категориянын аталышы символдордон гана турбашы керек",
-  "categoryErrorNumbers": "Категориянын аталышында сандар болбошу керек",
   "upgradeRequired": "Жаңыртуу керек",
   "viewPremiumBenefits": "Premium артыкчылыктарын көрүү",
   "createCategory": "Түзүү",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Топтун аталышы өтө кыска",
   "groupErrorTooLong": "Топтун аталышы өтө узун",
   "groupErrorSymbols": "Топтун аталышында символдор болбошу керек",
-  "groupErrorNumbers": "Топтун аталышында сандар болбошу керек",
   "createGroup": "Түзүү",
   "firstNameLabel": "Аты",
   "firstNameHint": "Атын жазыңыз",
@@ -53,7 +51,6 @@
   "errorLastName": "Фамилиясы милдеттүү",
   "errorEmailInvalid": "Туура электрондук почта дарегин жазыңыз",
   "errorEmailInUse": "Бул электрондук почта дареги буга чейин\nVaultara аккаунтуна байланыштырылган",
-  "errorPasswordLength": "Сырсөз кеминде сегиз белгиден турушу керек",
   "errorGeneric": "Катталуу ишке ашкан жок. Кайра аракет кылыңыз",
   "createAccount": "Аккаунт түзүү",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Кирүү",
   "emailRequired": "Электрондук почта дареги милдеттүү",
   "passwordRequired": "Сырсөз милдеттүү",
-  "emailNotFound": "Туура эмес электрондук почта. Бул дарек менен\nVaultara аккаунту жок",
   "incorrectPassword": "Туура эмес сырсөз",
   "emailHint": "Электрондук почтаны жазыңыз",
   "passwordLabel": "Сырсөз",
@@ -97,8 +93,6 @@
   "filterAll": "Баары",
   "chipChoicesSearchHint": "Аттарды издөө",
   "chipChoicesNoMatch": "Бул атка дал келген эч ким жок.",
-  "filterPreset": "Алдын ала коюлган",
-  "filterCustom": "Жеке",
   "noCategoriesFound": "Категориялар табылган жок",
   "searchGroups": "Топторду издөө",
   "filterExpiringWithin": "{days} күндүн ичинде мөөнөтү бүтөт",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Каттоо эсебин өчүрүү",
   "deleteAccountWarning": "Бул аракет каттоо эсебиңизди жана бардык маалыматтарды түбөлүк өчүрөт.\nАны кайтаруу мүмкүн эмес.",
   "deleteAccountConfirm": "Каттоо эсебин түбөлүк өчүрүү",
-  "supportTitle": "Колдоо",
-  "supportSubtitle": "Жардам керек болсо же суроолоруңуз болсо, биз менен байланышыңыз.",
   "supportEmailSubject": "Vaultara колдоо суроосу",
   "supportEmailError": "Эл. почта колдонмосун ачуу мүмкүн болгон жок.",
   "passwordResetEmailFailed": "Сырсөздү калыбына келтирүү катын жөнөтүү мүмкүн болгон жок.",
-  "loggedInPasswordResetBody": "Сырсөздү калыбына келтирүү шилтемеси төмөнкү дарекке жөнөтүлөт:\n{email}",
   "accountManagementTitle": "Каттоо эсебин башкаруу",
   "changeEmailSubtitle": "Каттоо эсебиңизге байланышкан эл. почтаны жаңыртыңыз.",
   "changePasswordTitle": "Сырсөздү өзгөртүү",
-  "changePasswordSubtitle": "Коопсуз өзгөртүү үчүн шилтеме жөнөтөбүз.",
   "deleteAccountSubtitle": "Vaultara каттоо эсебин түбөлүк өчүрүү.",
   "biometricAuthReason": "Vaultara каттоо эсебине кирүү үчүн аутентификация.",
-  "verifyEmailTitle": "Эл. почтаны ырастаңыз",
   "verifyEmailSending": "Жөнөтүлүүдө...",
   "navHome": "Башкы",
   "navCategories": "Категориялар",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Сырсөздү калыбына келтирүү каты жөнөтүлөрүн билдирет",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Жазуунун атын, категорияны же топту киргизиңиз",
   "globalSearchNoMatches": "Издөөгө ылайык келген жазуулар табылган жок.",
   "snackNoRecordsToSearch": "Издөө үчүн жазуулар жок. Бир нече жазуу кошсоңуз, Vaultara аларды автоматтык түрдө индекстейт.",
-  "recoveryCentreTitle": "Калыбына келтирүү борбору",
   "recoveryCentreSubtitle": "Өчүрүлгөн жазууларды калыбына келтириңиз же түбөлүк өчүрүңүз.",
   "plan_premium": "Premium",
   "plan_free": "Акысыз",
-  "profile_app_settings_title": "Колдонмо жөндөөлөрү",
   "profileAppLockTitle": "Колдонмо кулпусу",
   "profile_biometric_on": "Бул түзмөктө биометрикалык кулпу күйгүзүлгөн.",
   "profile_biometric_off": "Бул түзмөктө биометрикалык кулпу өчүрүлгөн.",
   "profile_biometric_enable_reason": "Биометрикалык кулпуну күйгүзүү үчүн өздүгүңүздү тастыктаңыз.",
-  "profile_biometric_disable_reason": "Биометрикалык кулпуну өчүрүү үчүн өздүгүңүздү тастыктаңыз.",
   "profile_account_management_title": "Каттоо эсебин башкаруу",
-  "profile_premium_active_title": "Premium активдүү",
   "profileFamilyActiveTitle": "Үй-бүлө планы активдүү",
   "profileBusinessActiveTitle": "Бизнес планы активдүү",
   "profileIndividualActiveTitle": "Жеке тариф активдүү",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Жеке тарифиндеги баары, үй-бүлөңүздөгү бардыгы үчүн.",
   "profileBusinessActiveSubtitle": "Жеке тарифиндеги баары, командаңыз үчүн, кызматкер жазуулары жана кардар шилтемелери менен.",
   "profile_premium_upgrade_title": "Premiumга жаңыртуу",
-  "profile_premium_active_subtitle": "Өркүндөтүлгөн эскертүүлөр ачылды.",
   "profile_premium_upgrade_subtitle": "Ivy'дан сураңыз, саякат пландары, чексиз жазуулар жана сүрөттөр.",
   "profile_manage_cancel_hint": "Google Play аркылуу каалаган убакта башкарууга же жокко чыгарууга болот.",
   "profile_manage_subscription_button": "Жазылууну башкаруу",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Өтө көп аракет. Кийинчерээк кайра көрүңүз.",
   "authErrorSignInFailed": "Кирүү ишке ашкан жок. Кайра аракет кылыңыз.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium иштетилди",
-  "snackPremiumRestored": "Premium калыбына келтирилди",
   "snackFamilyEnabled": "Үй-бүлө планы иштетилди",
   "snackBusinessEnabled": "Бизнес планы иштетилди",
   "snackIndividualEnabled": "Жеке тариф иштетилди",
   "snackFamilyRestored": "Үй-бүлө планы калыбына келтирилди",
   "snackBusinessRestored": "Бизнес планы калыбына келтирилди",
   "snackIndividualRestored": "Жеке тариф калыбына келтирилди",
-  "passwordNeedLower": "Кичине тамга болушу керек",
-  "passwordNeedUpper": "Чоң тамга болушу керек",
-  "passwordNeedNumber": "Сан болушу керек",
-  "passwordNeedSymbol": "Белги болушу керек",
   "profile_account_management_subtitle": "Эл. почтаны, сырсөздү өзгөртүңүз же аккаунтуңузду өчүрүңүз.",
   "confirmIdentityTitle": "Өздүгүн тастыктоо",
   "confirm": "Тастыктоо",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Чыгасызбы?",
   "profile_sign_out_confirm_body": "Каттоо эсебиңизге кирүү үчүн кайра киришиңиз керек болот.",
   "profile_sign_out_action": "Чыгуу",
-  "todayInsightsAudioHint": "Үн каалайсызбы? Динамик белгисин колдонуңуз.",
   "category2Label": "Категория",
   "enable2BiometricsBody": "Vaultara аккаунтуңузду коргоо үчүн манжа изин колдонуңуз.",
   "snackNotificationsDisabled": "Билдирмелер өчүрүлгөн. Эскертмелерди алуу үчүн күйгүзүңүз.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Толук Саякат Жасаңыз",
   "tutorialsFullTourSubtitle": "Vaultara менен баштан аягына чейин таанышыңыз",
   "tutorialsFullTourButton": "Толук Саякатты Ойнотуу",
-  "tutorialsIndividualHeader": "Жеке Окуу Куралдары",
   "tutorialsAddRecordTitle": "Жазууларды Кошуу",
   "tutorialsAddRecordSubtitle": "Бардык чоо-жайы менен жазууну сактаңыз",
   "tutorialsInsightsSubtitle": "Vaultara алдыдагы коркунучтарды жана үлгүлөрдү кантип белгилээрин көрүңүз",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Эскертүүнү өзгөртүү же кошуу үчүн Өз күндөрүңүздү тандаңыз баскычын бассаңыз болот.",
   "smartInsightExpiresTodayHeading": "Бүгүн мөөнөтү бүтөт",
   "smartInsightSilentRiskHeading": "Сиздин көңүл бурууңузду талап кылат",
-  "smartInsightClusterHeading": "Бир эле категорияда бир нече жазуу",
   "smartInsightQuietPeriodHeading": "Алдыда тынч мезгил",
   "smartInsightAllCaughtUpHeading": "Баары корголгон",
-  "smartInsightNearlyAllCoveredHeading": "Дээрлик баары корголгон",
   "smartInsightActionSetReminder": "Эскертүү коюу",
   "smartInsightNoRecordsHeading": "Биринчи жазууңузду кошуңуз",
   "smartInsightNoRecordsBody": "Жазууларыңызды көзөмөлдөп баштаңыз, Vaultara бул жерде акылдуу маалыматтарды көрсөтөт.",
   "smartInsightExpiresTodaySingleBody": "{name} бүгүн мөөнөтү бүтөт. Эгер сиз аны буга чейин узарткан болсоңуз, күндү бул жерден жаңыртыңыз.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} бүгүн мөөнөтү бүтөт.} =1{{names} жана дагы {extra} жазуу бүгүн бүтөт.} other{{names} жана дагы {extra} жазуу бүгүн бүтөт.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} эртең мөөнөтү бүтөт жана эскертүүсү жок. Өткөрүп жибербөө үчүн эскертүү коюңуз.} other{{name} {date} күнү мөөнөтү бүтөт жана эскертүүсү жок. Өткөрүп жибербөө үчүн эскертүү коюңуз.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} {dateA} күнү, ал эми {b} {dateB} күнү, болжол менен бир убакта бүтөт. Эки жазуу бири-бирине ушунчалык жакын болгондо, бирөөнү унутуп калуу оңой.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} жана {c} баары {lastDate} күнүнө чейин, болжол менен бир убакта бүтөт. Бир нече жазуу бири-бирине ушунчалык жакын болгондо, бирөөнү унутуп калуу оңой.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} жана дагы {extra} жазуу {lastDate} күнүнө чейин, болжол менен бир убакта бүтөт. Бир нече жазуу бири-бирине ушунчалык жакын болгондо, бирөөнү унутуп калуу оңой.} other{{a}, {b} жана дагы {extra} жазуу {lastDate} күнүнө чейин, болжол менен бир убакта бүтөт. Бир нече жазуу бири-бирине ушунчалык жакын болгондо, бирөөнү унутуп калуу оңой.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Кийинки күнү эч нерсе бүтпөйт. Сиздин кийинки мөөнөтүңүз {date} күнү.} other{Жакынкы {days} күндүн ичинде эч нерсе бүтпөйт. Сиздин кийинки мөөнөтүңүз {date} күнү.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{category} категориясындагы сиздин {count} жазууңуз {date} күнү бүтөт. Аны байкабай калуу оңой.} other{{category} категориясындагы сиздин {count} жазууңуз {date} күнүнө чейин бүтөт. Алар ушундайча топтолгондо, бирөөнү унутуп калуу оңой.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Убактысы жакындап калган {count} мөөнөт эскертүү менен корголгон. Сиздин көңүл бурууңузду талап кылган башка эч нерсе жок.} other{Убактысы жакындап калган {count} мөөнөт эскертүүлөр менен корголгон. Сиздин көңүл бурууңузду талап кылган башка эч нерсе жок.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Баары жаңыртылган. Учурда сиздин көңүл бурууңузду талап кылган эч нерсе жок.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Учурда эч нерсе шашылыш эмес, бирок алдыдагы {count} жазуунун эскертүүсү азырынча жок.} other{Учурда эч нерсе шашылыш эмес, бирок алдыдагы {count} жазуунун эскертүүсү азырынча жок.}}",
   "smartInsightCloseExpiriesHeading": "Болжол менен бир убакта бүтөт",
   "plansHeadline": "Vaultara мүмкүнчүлүктөрүн толук алыңыз",
-  "plansSubhead": "Чектөөсүз жазуулар, өзүңүздүн топторуңуз жана сиз каалагандай так жөндөлгөн эскертүүлөр.",
   "plansSubheadTiers": "{premium}: {individual}, {family} же {business}. Чексиз жазуулар, өз топторуңуз жана каалагандай жөндөлгөн эскертмелер.",
   "planFreeName": "Акысыз",
-  "planFreePeriod": "түбөлүккө",
   "planCurrentFooter": "Сиз бул тарифтесиз",
   "planFeatureRecordsLimit": "{count} жазуу",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Жазууларды уюштуруу үчүн алдын ала коюлган топтор",
-  "planFeatureSmartInsights": "Биринчи кезекте эмнеге көңүл буруу керектигин көрсөткөн акылдуу талдоо",
-  "planFeatureCalendar": "Ар бир мөөнөттүн аяктоо күнүн көрсөткөн көрүнүктүү календарь",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Ыңгайлаштырылган топтор",
   "planFeatureOwnReminderDates": "Эскертүү күндөрүн өзүңүз тандаңыз",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Бир учурда 10 документке чейин сканерлөө",
   "planFeatureAutoReminders": "Автоматтык эскертүүлөр",
-  "planTrialThenMonthly": "{days} күн акысыз, андан кийин {price}/айына. Каалаган убакта баш тартууга болот.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "{days} күн акысыз, андан кийин {price}/жылына. Каалаган убакта баш тартууга болот.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Сатып алууларды калыбына келтирүү",
-  "plansNoChargeToday": "Азыр төлөм алынбайт. {days} күндүк сыноо мөөнөтүңүз аяктаганга чейин сизге эскертилет.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Ай сайын",
   "planBillingYearly": "Жыл сайын",
   "planYearlySavePercent": "Ай сайын төлөгөнгө салыштырмалуу {percent}% үнөмдөңүз",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Системанын демейкиси",
   "themeModeLight": "Ачык",
   "themeModeDark": "Караңгы",
-  "profileAccountSectionTitle": "Аккаунт",
   "profileHelpSectionTitle": "Жардам",
   "usePassword": "Сырсөздү колдонуу",
   "tourBannerTitle": "Бул жерде жаңысызбы? Vaultara кандай иштээрин көрүңүз",
@@ -686,7 +613,6 @@
   "renewAction": "Жаңылоо",
   "renewSheetTitle": "Жаңыланды деп белгилөө",
   "renewSheetNewExpiry": "Жаңы мөөнөт күнү",
-  "renewSheetSuggestion": "Бул түрдүн адатта канча убакыт жарактуу болушуна жараша сунушталды. Өзгөртүү үчүн күндү басыңыз.",
   "renewSheetConfirm": "Жаңылоону сактоо",
   "renewHistoryTitle": "Жаңылоо тарыхы",
   "renewHistoryEntry": "{previous} күнүнөн {next} күнүнө",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Ат киргизиңиз",
   "familyLimitNote": "{count, plural, one{{count} адамга чейин} other{{count} адамга чейин}}",
   "familyUpsellTitle": "Үй-бүлөңүздүн документтерин көзөмөлдөңүз",
-  "familyBenefitPremium": "Premium тарифиндеги баары",
   "familyBenefitPeople": "{count, plural, one{{count} адамга чейин кошуу} other{{count} адамга чейин кошуу}}",
   "familyBenefitOwnRecords": "Ар бир адамдын өз жазуулары жана эскертүүлөрү бар",
   "familyBenefitRenewer": "Ар бир жалпы жазууну ким жаңыларын тандап, бир басуу менен эскертиңиз",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Мөөнөт күнү: {date}",
   "scanFoundGroup": "Топту толтурдук. Сактоодон мурун мөөнөт күнүн кошуңуз.",
   "scanFoundCategory": "Категорияны толтурдук. Топ тандап, мөөнөт күнүн кошуңуз.",
-  "scanFoundNumberOnly": "Номерди эскертмелериңизге коштук. Калганын төмөндө толтуруңуз.",
   "scanFoundNothing": "Бул сүрөттөн маалыматты окуй алган жокпуз. Аларды төмөндө толтуруңуз.",
-  "scanFoundNumberAdded": "Номерди эскертмелериңизге да коштук.",
   "scanBannerDismiss": "Жабуу",
-  "scanNotesNumber": "Номер: {number}",
   "scanFailed": "Камераны же сүрөттү ача алган жокпуз. Камерага уруксатты текшерип, кайра аракет кылыңыз.",
   "shareLinkCreating": "Коопсуз шилтеме түзүлүүдө...",
   "shareLinkError": "Шилтемени түзө алган жокпуз. Кайра аракет кылыңыз.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Менин {name} боюнча маалыматтарым: {url}\nШилтеме {time} чейин иштейт.",
   "exportNoRecords": "Экспорттоого азырынча жазууларыңыз жок.",
   "exportHolderLine": "Ээси: {name}",
-  "exportSectionTitle": "Экспорт",
   "exportPdfTitle": "PDF катары экспорттоо",
   "exportPdfSubtitle": "Бардык жазууларыңыздын басып чыгарууга ылайык тизмеси",
   "exportCalendarTitle": "Жылнаамага кошуу",
@@ -936,9 +857,7 @@
   "travelTitle": "Сапарды текшерүү",
   "travelDeparture": "Жөнөө",
   "travelReturn": "Кайтуу",
-  "travelTripLength": "{days, plural, one{{days} күндүк сапар} other{{days} күндүк сапар}}",
   "travelDriving": "Унаа айдайм",
-  "travelNeedsVisa": "Мага виза керек",
   "travelWho": "Ким сапарга чыгат?",
   "travelMe": "Мен",
   "travelResultsTitle": "Бул сапар үчүн жазууларыңыз",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Сиз жокто мөөнөтү бүтөт",
   "travelDetailValidUntil": "{name} {date} чейин жарактуу.",
   "travelDetailPassportBuffer": "{name} мөөнөтү {date} бүтөт. Көп өлкөлөр кайткандан кийин {months, plural, one{{months} ай} other{{months} ай}} калышын талап кылат.",
-  "travelDetailExpiresBeforeLeaving": "{name} мөөнөтү {date} бүтөт, жөнөгөнүңүзгө чейин.",
   "travelDetailExpiresDuringTrip": "{name} мөөнөтү {date} бүтөт, {days, plural, =0{жөнөгөн күнү} one{сапардын {days}-күнү} other{сапардын {days}-күнү}}.",
   "travelDetailNoPassport": "Vaultara текшере алышы үчүн паспортуңузду кошуңуз.",
   "travelDetailNoVisa": "Vaultara текшере алышы үчүн визаңызды кошуңуз.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Сапарды оңдоо",
   "travelPlanTrip": "Сапар пландоо",
   "travelTripName": "Бара турган жер",
-  "travelTripNameHint": "Мисалы, Ысык-Көл же Стамбул",
-  "travelErrorTripName": "Бара турган жерди киргизиңиз",
   "travelErrorTravellers": "Жок дегенде бир адамды тандаңыз",
   "travelDateChoose": "Күндү тандаңыз",
   "travelErrorDates": "Кетүү жана кайтуу күндөрүн тандаңыз",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Эмдөө сертификаты, эгер өлкө талап кылса",
   "travelItemBank": "Банкыңызга сапарга чыкканыңызды билдириңиз",
   "travelItemEmergency": "Шашылыш байланыштар жазылып алынган",
-  "travelItemChargers": "Кубаттагычтар жана розетка адаптери",
   "travelShareSummary": "PDF бөлүшүү",
   "travelAddToCalendar": "Жылнаамага кошуу",
   "travelDeleteTrip": "Сапарды өчүрүү",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Бул жазуунун кулпусун ачуу",
   "recordLockNoDeviceLock": "Адегенде телефонуңузга экран кулпусун коюңуз.",
   "repeatLabel": "Кайталоо",
-  "repeatHelper": "Жазылуулар үчүн. Дата өтүп кеткенде Vaultara аны өзү алдыга жылдырат.",
   "repeatNever": "Кайталанбайт",
   "repeatEveryMonths": "{months, plural, one{Ар {months} айда} other{Ар {months} айда}}",
   "repeatEveryMonth": "Ай сайын",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} жума} other{{weeks} жума}}",
   "leadMonths": "{months, plural, one{{months} ай} other{{months} ай}}",
   "walletTileTitle": "Капчыгымда",
-  "walletTileSubtitle": "Капчыгыңызды жоготсоңуз, Vaultara эмнени алмаштыруу керек экенин көрсөтөт",
   "startRenewingBy": "Жаңылоону {date} чейин баштаңыз",
   "startRenewingNow": "Жаңылоону баштоо убагы келди",
   "lostWalletTitle": "Жоголгон же уурдалган",
   "lostWalletSubtitle": "Анда эмне болгонун жана эмнени алмаштыруу керектигин көрүңүз",
-  "lostWalletFirstSteps": "Алгач муну аткарыңыз",
-  "lostWalletStepCards": "Банкыңызга чалып, капчыктагы бардык банк карталарын бөгөттөтүңүз.",
-  "lostWalletStepReport": "Жоготкондугу тууралуу полицияга билдирип, иштин номерин сактап коюңуз. Документти алмаштырганда көп мекемелер аны сурайт.",
-  "lostWalletStepReplace": "Төмөнкү тизмени карап чыгып, жаңысына арыз бергенден кийин ар бир пунктту белгилеңиз.",
   "lostWalletEmptyTitle": "Азырынча эч нерсе белгиленген жок",
-  "lostWalletEmptyBody": "Жазууну ачып, Кошумча маалымат дегенге тийип, Капчыгымда дегенди күйгүзүңүз. Муну жеке күбөлүгүңүз, айдоочулук күбөлүгүңүз жана алып жүргөн карталарыңыз үчүн жасаңыз, ошондо керек болгондо бул тизме даяр турат.",
-  "lostWalletProgress": "{total} ичинен {done} алмаштырылды",
-  "lostWalletStartOver": "Кайра баштоо",
   "lostWalletHowToReplace": "Кантип алмаштыруу керек",
   "lifeEventsTitle": "Жашоодогу окуялар",
   "lifeEventsSubtitle": "Көчүү, жаңы ысым, бөбөк же жаңы унаа? Эмнени жаңыртуу керектиги боюнча план алыңыз",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Жумушуңуз өзгөргөндө булардын ордун алмаштырыңыз, кайтарыңыз же жокко чыгарыңыз.",
   "lifeEventCountry": "Башка өлкөгө көчүп жатам",
   "lifeEventCountryBody": "Чыгып кетпей туруп ар бирин текшериңиз, келгенден кийин дагы бир жолу текшериңиз.",
-  "lifeEventNone": "Сакталган жазууларыңыздын бири да бул окуядан таасир алган жок.",
   "lifeEventCount": "{count, plural, one{Жазууларыңыздын {count}} other{Жазууларыңыздын {count}}}",
   "proofPackTitle": "Документтер топтому",
   "proofPackSubtitle": "Тандалган жазууларды жана алардын сүрөттөрүн бир PDF файлга салыңыз",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Жакшы иш болду",
   "smartInsightRenewedBody": "Жакында {name} жаңыладыңыз, азыр көңүл бурууну талап кылган эч нерсе жок. Кийинкиси: {next}, {date} күнү.",
   "smartInsightRenewedNoNextBody": "Жакында {name} жаңыладыңыз, азыр көңүл бурууну талап кылган эч нерсе жок.",
-  "smartInsightMoreHeading": "Дагы текшере турган нерселер",
   "smartInsightMoreCount": "{count, plural, =1{Буларды бүтүргөндө дагы 1 көрүнөт} other{Буларды бүтүргөндө дагы {count} көрүнөт}}",
   "planTabIndividual": "Жеке",
   "planTabBusiness": "Бизнес",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Айлык төлөмгө өтүү",
   "planTrialDays": "{count, plural, one{{count} күн} other{{count} күн}}",
   "planTrialMonths": "{count, plural, one{{count} ай} other{{count} ай}}",
-  "planTrialCta": "{length} акысыз сынап көрүү",
-  "planTrialThen": "{length} акысыз, андан кийин {price}{period}. Каалаган убакта жокко чыгарыңыз.",
-  "planTrialNoCharge": "Азыр төлөм жок. Акысыз сыноо мөөнөтү бүтөөрдөн мурун сизге эскертебиз.",
   "planBilledLine": "{price}{period}. Каалаган убакта жокко чыгарыңыз.",
-  "businessBenefitFamily": "Үй-бүлө тарифиндеги баары",
   "businessBenefitStaffVehicles": "Кызматкерлердин жана унаалардын жазуулары бир жерде",
   "businessBenefitBulk": "Кызматкерлерден жаңыртууларды бир убакта сураңыз жана документтин мөөнөтү бүткөндө билиңиз",
   "businessBenefitRoles": "Ар бир кызмат орду үчүн керектүү документтерди белгилеп, кимде эмне жок экенин көрүңүз",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Паспорт кайтып келгенден кийин 3 ай жарактуу болсун",
   "travelRuleThreeMonthsSchengen": "Паспорт Шенген аймагынан чыккандан кийин 3 ай жарактуу болсун",
   "travelRuleWholeTrip": "Паспорт бүтүндөй сапар бою жарактуу болсун",
-  "travelRuleAuto": "Автоматтык, бара турган жерге жараша",
   "travelRuleReasonNoDestination": "Бара турган жер тандалган жок, ошондуктан Vaultara көпчүлүк өлкөлөр кабыл алган 6 айды колдонот.",
   "travelRuleReasonFrom": "{places} негизинде.",
   "travelRuleReasonChosen": "Бул сапар үчүн ушул эрежени тандадыңыз.",
   "travelRuleEmbassy": "Сапар алдында элчиликтин эрежелерин текшериңиз.",
-  "travelRuleChange": "Эрежени өзгөртүү",
   "travelItemLicence": "Айдоочулук күбөлүк салынды",
   "travelItemRoute": "Маршрутуңуздагы ар бир өлкөнүн кирүү эрежелери текшерилди",
   "travelItemGroupCopies": "Бардыгынын паспорттун көчүрмөлөрү бир жалпы жерде",
-  "travelItemLongTrip": "Сиз жокто эсептер, почта жана өсүмдүктөр тууралуу маселелер чечилди",
   "tutorialsTravelTitle": "Сапарды текшерүү",
   "tutorialsTravelSubtitle": "Сапар алдында документтериңизди текшериңиз",
   "tutorialsSmartToolsTitle": "Акылдуу куралдарды колдонуу",
   "tutorialsSmartToolsSubtitle": "Жоголгон же уурдалган, турмуш окуялары, документтер топтомдору жана бөлүшүлгөн шилтемелер",
   "tutorialsFamilyTitle": "Үй-бүлө жана адамдар",
   "tutorialsFamilySubtitle": "Адамдарды кошуп, жазуу кимдики экенин тандаңыз",
-  "tutorialsPlansTitle": "Тарифти тандоо",
-  "tutorialsPlansSubtitle": "Тарифтерди жана төлөм жолдорун салыштырыңыз",
   "tutorialsCompletedLabel": "Бүттү",
-  "tutorialAddRecordMoreDetails": "Кошумча маалымат кошумча нерселерди камтыйт: эскертмелер, кайталоо, жаңылоо убактысы, жазуу кимдики экени, кулпу, капчык жана сүрөттөр. Аны керек болгондо гана ачыңыз.",
-  "tutorialAddRecordProtect": "Жазууну кулпулаңыз, ошондо ал көрсөтүлөрдөн мурун манжа изиңиз же экран кулпуңуз суралат. Карталарды Капчыгымда деп белгилеп, документтин сүрөттөрүн кошуңуз.",
   "tutorialTravelReadiness": "Сапарга даярдык Vaultara колдонмосунда сакталган паспорттор менен айдоочулук күбөлүктөрдү текшерет, өзүңүз жана кам көргөн адамдар үчүн.",
   "tutorialTravelLocked": "Premium менен сапарларды пландап, ар бир жолоочунун кайсы документтерин жөнөөрдөн мурун жаңылоо керек экенин көрө аласыз.",
   "tutorialTravelTripCard": "Ар бир сапар качан жөнөй турганыңызды жана жөнөөрдөн мурун эмнени оңдоо керектигин көрсөтөт. Ачуу үчүн сапарды таптасаңыз болот.",
   "tutorialTravelPlanTrip": "Сапар пландоо баскычын таптап, кайда, качан жана ким барарын кошо аласыз.",
   "tutorialTravelTripDocuments": "Сапардын ичинде Vaultara ар бир жолоочунун жазууларын сапардын күндөрү менен салыштырып текшерет жана эмнени жаңылоо керектигин көрсөтөт.",
   "tutorialTravelTripChecklist": "Сапар үчүн текшерүү тизмесин сактап, даярданып жатканда нерселерди белгилеп барыңыз.",
-  "tutorialSmartLostWallet": "Капчыгыңызды жоготтуңузбу? Капчыгымда деп белгилеген бардык жазууларыңызды көрүңүз, ошондо эмнени бөгөттөп, алмаштыруу керектигин билесиз.",
-  "tutorialSmartLifeEvents": "Үй которуп, атыңызды өзгөртүп же унаа сатып алып жатасызбы? Жашоодогу окуялар кайсы жазууларды жаңыртуу керектигин көрсөтөт.",
   "tutorialSmartProofPack": "Документтер топтому сиз тандаган жазууларды сүрөттөрү менен бирге бөлүшө турган бир PDF файлына жыйнайт.",
   "tutorialSmartSharedLinks": "Бөлүшүлгөн шилтемелер сиз бөлүшкөн ар бир шилтемени көрсөтөт. Каалаган убакта шилтемени токтотуңуз, ал мындан ары ачылбайт.",
   "tutorialFamilyMe": "Бул сиз. Башкага таандык болбогон ар бир жазуу сизде калат.",
   "tutorialFamilyAddPerson": "Адам кошуу баскычын таптап, өзүңүз кам көргөн адамды кошо аласыз, мисалы жубайыңызды, баланы же ата-энеңизди.",
   "tutorialFamilyAddPersonLocked": "Үй-бүлө же Бизнес тарифи менен кам көргөн адамдарыңызды кошуп, алардын жазууларын да ушул жерде сактай аласыз.",
   "tutorialFamilyRecordPerson": "Жазуу кошкондо же оңдогондо Кошумча маалыматты ачып, жазуу кимдики экенин тандаңыз. Анын аты жазууда жана анын эскертүүлөрүндө көрүнөт.",
-  "tutorialPlansTabs": "Ар бир тариф эмнелерди камтыганын көрүү үчүн Жеке, Үй-бүлө жана Бизнес ортосунда которулуңуз.",
-  "tutorialPlansBilling": "Айлык же жылдык төлөмдү тандаңыз. Жылдык төлөм адатта арзаныраак.",
   "calendarLinkTitle": "Календарь шилтемеси",
   "calendarLinkTileSubtitle": "Мөөнөт күндөрүңүздү календарыңызда жаңыланган абалда кармаңыз",
   "calendarLinkIntro": "Google Calendar, Apple Calendar же Outlook'ка бир жолу жазылыңыз, мөөнөт күндөрүңүз өзү жаңырып турат.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Анда ушул жана кийинки айда мөөнөтү бүткөндөр, мурунтан мөөнөтү бүткөндөр жана кийинки 3 айдагы жаңылоо чыгымдары көрсөтүлөт. Эскертмелер эч качан кошулбайт.",
   "monthlySummarySendSample": "Азыр мага үлгү жөнөтүү",
   "monthlySummarySampleTo": "Аны {email} дарегине жөнөтөбүз",
-  "monthlySummarySending": "Үлгүңүз жөнөтүлүүдө",
   "monthlySummarySampleSent": "Үлгү {email} дарегине жөнөтүлдү",
   "monthlySummarySampleLimit": "Бир күндө 3 үлгү жөнөтө аласыз. Эртең кайра аракет кылыңыз.",
   "monthlySummarySampleError": "Үлгүнү жөнөтүү мүмкүн болгон жок. Кайра аракет кылыңыз.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Үй чарбаңыз менен бөлүшүлгөн",
   "householdMoveFailed": "Бул жазууну кимдер көрө аларын өзгөртө алган жокпуз. Кайра аракет кылыңыз.",
   "householdUnsharedToCreator": "Бул жазуу аны кошкон адамга кайтарылды.",
-  "householdPlanBanner": "Сизде Premium үй чарбаңыз аркылуу. Өзүнчө жазылуу керек эмес.",
-  "householdPlanIncluded": "Үй чарбаңыздын тарифине кирет",
-  "householdPremiumTitle": "Үй чарбаңыз аркылуу Premium",
-  "householdPremiumSubtitle": "Үй чарбаңыздын тарифи сизди камтыйт. Үй чарбасынан чыксаңыз, Premium бүтөт.",
   "householdProfileTileSubtitle": "Үй чарбаңыз жана кам көргөн адамдарыңыз",
   "profilePhotoTitle": "Профиль сүрөтү",
   "profilePhotoChange": "Профиль сүрөтүн өзгөртүү",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Үй чарбаңыздын Бизнес тарифине кирет",
   "assistantTitle": "Ivy'дан сураңыз",
   "assistantTileSubtitle": "Жазуулар, сапарлар жана жөндөөлөр тууралуу жөнөкөй сөздөр менен сураңыз",
-  "assistantIntro": "Жазууларыңыз жана узартуулар тууралуу менден сураңыз. Мен ошондой эле жаңы жазууларды даярдап берем, сиз текшересиз.",
   "assistantHint": "Жазуулар, сапарлар же колдонмо тууралуу сураңыз",
   "assistantSuggestionMonth": "Бул айда эмненин мөөнөтү бүтөт?",
   "assistantSuggestionPassport": "Паспортумдун мөөнөтү качан бүтөт?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Жооп табылган жок. Башкача сурап көрүңүз.",
   "assistantDraftReady": "Мына маалыматтар. Сактоо үчүн Тастыктоо баскычын басыңыз.",
   "assistantNewChat": "Жаңы чат",
-  "assistantPrivacyNote": "Жооптор жасалма интеллект менен түзүлөт. Сурооңуз жана жооп берүү үчүн зарыл болгон жазуулардын маалыматы гана биздин жасалма интеллект камсыздоочусуна жөнөтүлөт. Кулпуланган жазуулардын эскертмелери эч качан жөнөтүлбөйт. Сиз ырастамайынча эч нерсе сакталбайт.",
   "assistantActionAddTitle": "Жаңы жазуу",
-  "assistantActionUpdateTitle": "Жаңы мөөнөт датасы",
   "assistantActionDismiss": "Жабуу",
   "assistantActionNoDate": "Мөөнөт датасы азырынча жок",
-  "assistantActionExpires": "Мөөнөтү: {date}",
-  "assistantActionChange": "{from} күнүнөн {to} күнүнө",
-  "assistantActionFor": "Ким үчүн: {person}",
   "assistantActionOpened": "Текшерүү үчүн ачылды",
   "assistantActionOpenAgain": "Кайра ачуу",
   "assistantLockedRecord": "Кулпуланган жазуу",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Мисалы, thabo@example.com",
   "staffEmailRemindersTitle": "Бул адамга электрондук почта аркылуу эскертүүлөрдү жөнөтүү",
   "staffEmailRemindersSubtitle": "30, 14, 7 жана 1 күн мурун жана ошол күнү",
-  "staffEmailConsent": "Бизнесиңизден электрондук каттарды алууга макул болгон адамдарды гана кошуңуз.",
   "staffEmailOnBadge": "Электрондук почта эскертүүлөрү күйгүзүлгөн",
   "complianceReportTitle": "Электрондук почта аркылуу ай сайын шайкештик отчету",
   "complianceReportSubtitle": "Ар айдын 1инде: кимдики өз убагында, эмненин мөөнөтү жакында бүтөт жана таблица файлы",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Бүгүн көп суроо-талап жөнөттүңүз. Эртең кайра аракет кылыңыз.",
   "requestUpdateNoEmail": "Адегенде бул адам үчүн Үй-бүлө экранында электрондук почта дарегин кошуңуз.",
   "dailyDigestSwitchTitle": "Күндүк жыйынтык",
-  "dailyDigestSwitchSubtitle": "Эскертүү убактыңызда ошол күнү аткарылууга тийиш бардык нерселердин тизмеси менен бир билдирме алыңыз.",
   "dailyDigestTurnedOn": "Эскертүүлөрүңүз эми күнүнө бир жыйынтык болуп келет.",
   "dailyDigestTurnedOff": "Ар бир жазуу үчүн өзүнчө эскертүүлөр кайра күйгүзүлдү.",
   "dailyDigestTitle": "{count, plural, one{{count} жазуу сиздин көңүлүңүздү талап кылат} other{{count} жазуу сиздин көңүлүңүздү талап кылат}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Паспортуңузду кошуңуз",
   "visaNeedsYourCountry": "Визаларды текшерүү үчүн паспортуңузду кошуңуз.",
   "visaNeedsCountry": "Визаларды текшерүү үчүн {name} паспортун кошуңуз.",
-  "visaAutoNote": "Паспортторуңуздун виза эрежелери боюнча коюлду. Өзгөртүү үчүн басыңыз.",
   "visaReminderTitle": "Визаларга өтүнмө берүүнүн убагы келди",
   "visaReminderBody": "Бүгүн {trip} сапарыңыз үчүн өтүнмө берүүгө сунушталган күн. Так эрежелерди элчиликтен текшериңиз.",
   "visaApplyOfficial": "Расмий сайтта өтүнмө берүү",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Учурдагы сырсөз",
   "secNewPassword": "Жаңы сырсөз",
   "secConfirmPassword": "Жаңы сырсөздү ырастаңыз",
-  "secPasswordsDoNotMatch": "Сырсөздөр дал келбейт.",
-  "secPasswordSameAsCurrent": "Учурдагы сырсөзүңүздөн айырмаланган сырсөз тандаңыз.",
-  "secPasswordLeaked": "Бул сырсөз белгилүү маалымат агып чыгууда табылган. Башкасын тандаңыз.",
   "secPasswordChanged": "Сырсөзүңүз өзгөртүлдү.",
   "secStrengthHint": "Тамгаларды, сандарды жана белгилерди аралаштырып, 12 же андан көп белги колдонуңуз.",
   "secStrengthLabel": "Сырсөздүн күчү: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Чат өчүрүлдү",
   "assistantHistoryEmpty": "Азырынча сакталган чаттар жок. Ivy'дан сураңыз бөлүмүндөгү чаттарыңыз ушул жерде көрүнөт.",
   "assistantHistoryLoadError": "Чаттарыңызды жүктөй алган жокпуз. Байланышты текшерип, кайра аракет кылыңыз.",
-  "assistantHistoryNote": "Чаттар кийин аларга кайтып келишиңиз үчүн аккаунтуңузда сакталат. Алар 90 күндөн кийин автоматтык түрдө өчүрүлөт.",
   "assistantHistoryTitle": "Чат тарыхы",
   "assistantIntroAll": "Менден жазууларыңыз, сапарларыңыз жана Vaultara кантип иштээри тууралуу сураңыз. Ошондой эле сиз текшерип, тастыктай турган жаңы жазууларды жана өзгөртүүлөрдү даярдай алам.",
   "assistantOpen": "Ачуу",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Жокко чыгаруу",
   "offlineBanner": "Тармакта эмес. Кайра туташканда өзгөртүүлөр шайкештирилет.",
   "reminderHelpTitle": "Эскертмелер келбей жатабы?",
-  "reminderHelpSubtitle": "Эскертмелерди тоскон батарея жөндөөлөрүн оңдоңуз",
   "reminderHelpBody": "Кээ бир телефондор батареяны үнөмдөө үчүн фондогу колдонмолорду токтотот, бул эскертмелерди кечиктириши же бөгөттөшү мүмкүн. Vaultara колдонмосуна батарея чектөөсүз иштөөгө уруксат бериңиз жана колдонмонун жөндөөлөрүндө билдирмелер күйүк экенин текшериңиз.",
   "reminderHelpOpenBattery": "Батарея жөндөөлөрүн ачуу",
   "reminderHelpOpenApp": "Колдонмонун жөндөөлөрүн ачуу",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Жоголсо эмнени бөгөттөп, эмнени алмаштырышты билүү үчүн",
   "keptInWallet": "Капчык",
   "keptInBag": "Сумка",
-  "keptInPhoneCase": "Телефон кабы",
   "keptInTravelPouch": "Жол баштыгы",
   "keptInCar": "Унаа",
   "keptInHome": "Үйдө",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Акы төлөнүүчү пландар",
   "tutorialsInYourPlan": "Планыңызда бар",
-  "tutorialIncludedIn": "{plan} планына кирет",
-  "tutorialsPaidNote": "Муну каалаган план менен көрө аласыз. Функциянын өзү акы төлөнүүчү планды талап кылат.",
   "tutorialsBack": "Артка",
-  "tutorialsTryIt": "Азыр сынап көрүү",
   "tutorialHintText": "Бул жерде жаңысызбы? Кыска турду көрүңүз",
   "tutorialHintPlay": "Көрсөтүү",
   "tourChapter": "{total} ичинен {number}-бөлүм",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Бүт колдонмону кулпулаңыз",
   "tourPhotos4Body": "Коопсуздук жөндөөлөрүндө колдонмо кулпусун күйгүзүп, колдонмо которгондо мазмунду жашырыңыз.",
   "tourShare1Title": "Бир жазуу менен бөлүшүңүз",
-  "tourShare1Body": "Жазууну ачып, ошол жазууну гана көрсөткөн шилтеме менен бөлүшүңүз, башка эч нерсе жок.",
   "tourShare1BodyMenu": "Каалаган жазуудан ⋮ басып, {action} тандаңыз. Шилтеме ошол жазууну гана көрсөтөт, башка эч нерсени эмес.",
   "tourShare2Title": "Документтер топтому",
   "tourShare2Body": "Тандалган жазууларды сүрөттөрү менен кошо үй ээси, банк же мекеме үчүн бир PDF'ке чогултуңуз.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Ветеринардын телефону",
   "petDocuments": "Документтер",
   "petStillToAdd": "Дагы кошула элек",
-  "petsNeedsAttention": "Көңүл бурууну талап кылат",
   "petsComingUp": "Алдыда",
   "petBadgeVaccines": "Эмдөөлөр",
   "petBadgeChip": "Чип",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Жаныбар документтери, микрочип жана саякат эрежелери",
   "tourPetsListBody": "Ар бир жаныбардын өз профили бар: микрочип, ветеринар жана документтер бир жерде. Үй жаныбарлары мүчөлөрүңүзгө кошулбайт.",
   "tourPetsDocsBody": "Эмдөөлөр, лицензия жана камсыздандыруу жаныбарга таандык, ошондуктан эскертмелер кимдики экенин айтат. Белгилер эмне сакталганын көрсөтөт.",
-  "tourPetsTravelBody": "Жаныбарыңызга ал жакка саякатка эмне керек экенин жана канча убакыт кетерин көрүү үчүн өлкө тандаңыз.",
   "petTypeLabel": "Үй жаныбарынын түрү",
   "petTypeHint": "Терип баштаңыз, мисалы Коён же Тоту куш",
   "petTypeFerret": "Күзөн",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Ветеринардык текшерүүлөр",
   "subcategoryPetTreatments": "Бүргө, кене жана куртка каршы дарылоо",
   "tourBusinessHistoryBody": "Бөлүшүлгөн жазууларды ким кошкон, өзгөрткөн же өчүргөнүн көрүп, аудит үчүн PDF катары экспорттоңуз.",
-  "tourPetsTravelPlanBody": "Жаныбарга каалаган өлкө үчүн эмне керек экенин текшерип, эскертмелерге кошо турган тескери эсеп үчүн сапар күнүн тандаңыз.",
   "tripEntryTitle": "Кирүү маалыматтары",
   "petNameHint": "Жаныбардын атын киргизиңиз",
   "petTypeFieldHint": "Жаныбардын түрүн киргизиңиз",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Кийинки мөөнөт",
   "calendarViewMonth": "Ай",
   "calendarViewList": "Тизме",
-  "calendarLegendExpiry": "Мөөнөтү бүтөт",
   "calendarLegendReminder": "Эскертүү",
   "calendarMonthSummary": "{count, plural, =1{{month}: {count} мөөнөтү бүтөт} other{{month}: {count} мөөнөтү бүтөт}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Жазууларыңыздын мөөнөтү бүткөнгө чейин эскертүүлөр",
   "notifTestTitle": "Сыноо билдирмеси",
   "notifTestBody": "Vaultara эскертүүлөрү ушундай келет.",
-  "notifTestAction": "Сыноо билдирмесин жөнөтүү",
-  "notifTestSubtitle": "Эскертүүлөр ушул телефонго жетип жатканын текшериңиз",
-  "notifTestSent": "Сыноо жөнөтүлдү. Бир нече секундда келиши керек.",
   "notifAfterExpiryTitle": "Мөөнөтү бүткөндөн кийин",
   "notifAfterExpirySubtitle": "Жазуунун мөөнөтү бүткөндөн 3 жана 14 күн өткөндө эскертүүлөр, эгер жаңыланбаса",
-  "notifWeeklyTitle": "Дүйшөмбү сереби",
-  "notifWeeklySubtitle": "Ошол жумада бир нерсенин мөөнөтү бүтсө, дүйшөмбү эртең менен кабар",
   "notifPushSection": "Үй-бүлө",
   "notifHouseholdTitle": "Бөлүшүлгөн жазуулар",
   "notifHouseholdSubtitle": "Жалпы жазуу кошулганда, жаңы мөөнөт алганда же өчүрүлгөндө, же мөөнөтү жакында бүтүп, аны эч ким жаңыртпаганда",
-  "notifUpdatesTitle": "Сиз сураган жаңыртуулар",
-  "notifUpdatesSubtitle": "Кимдир бирөө жазуунун жаңы маалыматын жөнөткөндө",
   "notifSecurityNote": "Аккаунтуңузга жаңы кирүүлөр тууралуу эскертүүлөр дайыма жөнөтүлөт.",
   "notifSecurityNoteBusiness": "Жаңы кирүүлөр жана сиз сураган жаңыртуулар тууралуу эскертмелер ар дайым жөнөтүлөт.",
   "batteryWarningText": "Батареяны үнөмдөө Vaultara’ны чектеп жатат, ошондуктан эскертүүлөр келбей калышы мүмкүн.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Кулпу экранын, Билдирмелер борборун жана Баннерлерди күйгүзүңүз.",
   "notifIosHelpStep3": "Фокус колдонсоңуз, Vaultara'ны уруксат берилген колдонмолорго кошуңуз.",
   "notifIosHelpStep4": "Vaultara'ны бир нече жумада бир ачып туруңуз. iPhone алдыдагы эскертүүлөрдүн чектелген санын гана сактайт, ал эми колдонмону ачуу кийинкилерин пландайт.",
-  "homeNextUpEmpty": "Жакында эч нерсенин мөөнөтү бүтпөйт. Баары даяр.",
   "homeDueSoonChip": "{count, plural, one{30 күндө {count} мөөнөтү бүтөт} other{30 күндө {count} мөөнөтү бүтөт}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Кийинчерээк",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Кийинки {days} күндө мөөнөтү бүтөт: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} дагы}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "{date} чейин баары жакшы",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Баарын көрүү",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Жазылуу",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Өлкө",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Кош болуңуз.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Ырастоо үчүн ооба, өткөрүп жиберүү үчүн жок деңиз.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Даяр.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Аны берген өлкө. Туура жаңыртуу кадамдары үчүн колдонулат.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(милдеттүү эмес)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Камсыздоочу",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Бул кат сизден келгени тастыкталган жок, ошондуктан ал окулган жок.",
   "familyIntroNoPhone": "Сиз кам көргөн адамдардын жазууларын көзөмөлдөңүз. Алардын эскертүүлөрүндө аты көрсөтүлөт, ошондуктан жазуу кимдики экенин билесиз. Аларга жеке телефон же аккаунт кереги жок.",
   "householdCreateIntroOwnPhone": "Жеке телефону бар үй-бүлө мүчөлөрү үчүн. {count, plural, one{Үй чарбаңызга башка {count} Vaultara аккаунтун чакырыңыз.} other{Үй чарбаңызга башка {count} Vaultara аккаунтка чейин чакырыңыз.}} Ар бир адам Premium'ду сиздин тарифиңиз аркылуу алат жана өз жеке жазууларын сактайт. Кайсы жазууларды баары көрө аларын сиз тандайсыз.",
-  "profileVersion": "Версия {version}",
   "assistantDoneAdded": "Кошулду",
   "assistantDoneUpdated": "Жаңыртылды",
   "assistantDoneRenewed": "Жаңыланды",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Кайтарылган өзгөрүүлөр: {count}",
   "csvImportDoneRenewed": "Жаңыланган жазуулар: {count}",
   "csvImportErrorOtherFile": "Бул файл түрүн окуу мүмкүн эмес. CSV, Excel, OpenDocument же Word файлын, сүрөт же PDF колдонуңуз.",
-  "csvImportUndoLast": "Акыркы импортту кайтаруу"
+  "csvImportUndoLast": "Акыркы импортту кайтаруу",
+  "csvImportFieldIssued": "Берилген күнү",
+  "csvImportFieldFile": "Файл",
+  "csvImportCheckLongAgo": "{year}-жыл өтө эрте болгон. Күндү текшериңиз.",
+  "csvImportCheckFarAhead": "{year}-жыл өтө алыс келечекте. Күндү текшериңиз.",
+  "csvImportCheckBeforeIssue": "Бул {date} күнү берилгенге чейин эле мөөнөтү бүтөт. Эки күндү тең текшериңиз.",
+  "csvImportCheckNameTwice": "Ошол эле адам үчүн ошол эле аталыш бул жерде да бар: {lines}",
+  "csvImportFilterNeedsChecking": "Текшерүү керек",
+  "csvImportNeedsCheckingCount": "Текшерүү керек: {count}",
+  "csvImportApproveHint": "Каалабаган өзгөртүүлөрүңүздүн белгисин алып салыңыз. Белгиленгендер гана жазуусун жаңылайт.",
+  "csvImportChangeExpiry": "Мөөнөтү {before} күнү {after} болот",
+  "csvImportChangeExpiryCost": "Мөөнөтү {before} күнү {after} болот, баасы {cost}",
+  "csvImportReasonNotApproved": "Белгиленген эмес, ошондуктан бул жазуу ошол бойдон калат.",
+  "csvImportExportAction": "Жазууларымды ушул форматта экспорттоо",
+  "csvImportExportHint": "Таблицаны Excel программасында түзөтүп, кайра импорттоңуз. “Эскисин жаңылоо” тандалганда аты жана адамы бирдей саптар өз жазууларын жаңылайт.",
+  "csvImportExportEmpty": "Экспорттой турган жазууңуз азырынча жок.",
+  "csvImportExportFailed": "Таблицаны түзүү мүмкүн болгон жок. Кайра аракет кылыңыз.",
+  "csvImportPickScans": "Сканерлөөлөрдү тандоо",
+  "csvImportScansHint": "Файл мамычасы passport.jpg сыяктуу сканерлөөлөрдү атайт. Ошол файлдарды тандаңыз, ар бири өз жазуусуна тиркелет.",
+  "csvImportScansPicked": "Тандалган сканерлөөлөр: {count}",
+  "csvImportNoteWillAttach": "{file} тиркейт.",
+  "csvImportNoteFileMissing": "{file} сканерлөөсү тандалган жок.",
+  "csvImportDoneScans": "Тиркелген сканерлөөлөр: {count}"
 }

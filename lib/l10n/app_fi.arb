@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "Kategoria on liian lyhyt",
   "categoryErrorTooLong": "Kategoria on liian pitkä",
   "categoryErrorSymbols": "Kategoria ei voi sisältää vain symboleja",
-  "categoryErrorNumbers": "Kategoria ei voi sisältää numeroita",
   "upgradeRequired": "Päivitys vaaditaan",
   "viewPremiumBenefits": "Näytä Premium-edut",
   "createCategory": "Luo",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "Ryhmä on liian lyhyt",
   "groupErrorTooLong": "Ryhmä on liian pitkä",
   "groupErrorSymbols": "Ryhmä ei voi sisältää symboleja",
-  "groupErrorNumbers": "Ryhmä ei voi sisältää numeroita",
   "createGroup": "Luo",
   "firstNameLabel": "Etunimi",
   "firstNameHint": "Syötä etunimi",
@@ -53,7 +51,6 @@
   "errorLastName": "Sukunimi vaaditaan",
   "errorEmailInvalid": "Syötä kelvollinen sähköpostiosoite",
   "errorEmailInUse": "Tämä sähköpostiosoite on jo\nliitetty Vaultara-tiliin",
-  "errorPasswordLength": "Salasanan tulee olla vähintään kahdeksan merkkiä",
   "errorGeneric": "Rekisteröinti epäonnistui. Yritä uudelleen",
   "createAccount": "Luo tili",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Kirjaudu sisään",
   "emailRequired": "Sähköpostiosoite vaaditaan",
   "passwordRequired": "Salasana vaaditaan",
-  "emailNotFound": "Väärä sähköposti. Tällä osoitteella ei ole\nVaultara-tiliä",
   "incorrectPassword": "Väärä salasana",
   "emailHint": "Syötä sähköpostiosoite",
   "passwordLabel": "Salasana",
@@ -97,8 +93,6 @@
   "filterAll": "Kaikki",
   "chipChoicesSearchHint": "Hae nimiä",
   "chipChoicesNoMatch": "Kukaan ei vastaa tätä nimeä.",
-  "filterPreset": "Esiasetetut",
-  "filterCustom": "Mukautetut",
   "noCategoriesFound": "Kategorioita ei löytynyt",
   "searchGroups": "Hae ryhmiä",
   "filterExpiringWithin": "Vanhenee {days} päivän sisällä",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Poista tili",
   "deleteAccountWarning": "Tämä toiminto poistaa tilisi ja kaikki tallennetut tiedot pysyvästi.\nTätä ei voi perua.",
   "deleteAccountConfirm": "Poista tili pysyvästi",
-  "supportTitle": "Tuki",
-  "supportSubtitle": "Ota yhteyttä, jos tarvitset apua tai sinulla on kysyttävää.",
   "supportEmailSubject": "Vaultara tukipyyntö",
   "supportEmailError": "Sähköpostisovellusta ei voitu avata.",
   "passwordResetEmailFailed": "Salasanan nollausviestiä ei voitu lähettää.",
-  "loggedInPasswordResetBody": "Lähetämme salasanan nollauslinkin osoitteeseen:\n{email}",
   "accountManagementTitle": "Tilin hallinta",
   "changeEmailSubtitle": "Päivitä tiliisi liitetty sähköpostiosoite.",
   "changePasswordTitle": "Vaihda salasana",
-  "changePasswordSubtitle": "Lähetämme sinulle linkin salasanan turvalliseen vaihtamiseen.",
   "deleteAccountSubtitle": "Poista Vaultara-tilisi pysyvästi.",
   "biometricAuthReason": "Tunnistaudu käyttääksesi Vaultara-tiliäsi.",
-  "verifyEmailTitle": "Vahvista sähköpostisi",
   "verifyEmailSending": "Lähetetään...",
   "navHome": "Etusivu",
   "navCategories": "Kategoriat",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Ilmoittaa salasanan palautussähköpostin lähettämisestä",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Kirjoita tietueen nimi, kategoria tai ryhmä",
   "globalSearchNoMatches": "Hakusi ei vastaa yhtään tietuetta.",
   "snackNoRecordsToSearch": "Ei tietueita haettavaksi. Lisää muutama tietue ja Vaultara indeksoi ne automaattisesti.",
-  "recoveryCentreTitle": "Palautuskeskus",
   "recoveryCentreSubtitle": "Palauta tai poista pysyvästi poistetut tietueet.",
   "plan_premium": "Premium",
   "plan_free": "Ilmainen",
-  "profile_app_settings_title": "Sovelluksen asetukset",
   "profileAppLockTitle": "Sovelluksen lukitus",
   "profile_biometric_on": "Biometrinen lukitus on käytössä tällä laitteella.",
   "profile_biometric_off": "Biometrinen lukitus on pois käytöstä.",
   "profile_biometric_enable_reason": "Vahvista henkilöllisyytesi ottaaksesi biometrisen lukituksen käyttöön.",
-  "profile_biometric_disable_reason": "Vahvista henkilöllisyytesi poistaaksesi biometrisen lukituksen.",
   "profile_account_management_title": "Tilinhallinta",
-  "profile_premium_active_title": "Premium on aktiivinen",
   "profileFamilyActiveTitle": "Family-tilaus on aktiivinen",
   "profileBusinessActiveTitle": "Business-tilaus on aktiivinen",
   "profileIndividualActiveTitle": "Yksittäinen-tilaus on aktiivinen",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Kaikki Yksittäinen-tilauksen ominaisuudet koko taloudellesi.",
   "profileBusinessActiveSubtitle": "Kaikki Yksittäinen-tilauksen ominaisuudet tiimillesi, työntekijätietueineen ja asiakaslinkkeineen.",
   "profile_premium_upgrade_title": "Päivitä Premiumiin",
-  "profile_premium_active_subtitle": "Edistyneet muistutukset käytössä.",
   "profile_premium_upgrade_subtitle": "Kysy Ivylta, matkasuunnitelmat, rajattomasti tietueita ja kuvia.",
   "profile_manage_cancel_hint": "Hallitse tai peru milloin tahansa Google Playssa.",
   "profile_manage_subscription_button": "Hallitse tilausta",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Liikaa yrityksiä. Yritä myöhemmin uudelleen.",
   "authErrorSignInFailed": "Kirjautuminen epäonnistui. Yritä uudelleen.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium otettu käyttöön",
-  "snackPremiumRestored": "Premium palautettu",
   "snackFamilyEnabled": "Family-tilaus otettu käyttöön",
   "snackBusinessEnabled": "Business-tilaus otettu käyttöön",
   "snackIndividualEnabled": "Yksittäinen-tilaus otettu käyttöön",
   "snackFamilyRestored": "Family-tilaus palautettu",
   "snackBusinessRestored": "Business-tilaus palautettu",
   "snackIndividualRestored": "Yksittäinen-tilaus palautettu",
-  "passwordNeedLower": "Täytyy sisältää pienen kirjaimen",
-  "passwordNeedUpper": "Täytyy sisältää ison kirjaimen",
-  "passwordNeedNumber": "Täytyy sisältää numeron",
-  "passwordNeedSymbol": "Täytyy sisältää symbolin",
   "profile_account_management_subtitle": "Vaihda sähköpostiosoite, salasana tai poista tilisi.",
   "confirmIdentityTitle": "Vahvista henkilöllisyys",
   "confirm": "Vahvista",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Kirjaudutaanko ulos?",
   "profile_sign_out_confirm_body": "Sinun täytyy kirjautua uudelleen sisään käyttääksesi tiliäsi.",
   "profile_sign_out_action": "Kirjaudu ulos",
-  "todayInsightsAudioHint": "Kuunteletko mieluummin? Käytä kaiutinkuvaketta.",
   "category2Label": "Kategoria",
   "enable2BiometricsBody": "Käytä sormenjälkitunnistusta Vaultara-tilisi suojaamiseen.",
   "snackNotificationsDisabled": "Ilmoitukset on poistettu käytöstä. Ota ne käyttöön saadaksesi muistutuksia.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Suorita Täydellinen Kierros",
   "tutorialsFullTourSubtitle": "Käy läpi Vaultara alusta loppuun",
   "tutorialsFullTourButton": "Toista Täydellinen Kierros",
-  "tutorialsIndividualHeader": "Yksittäiset Oppaat",
   "tutorialsAddRecordTitle": "Tietueiden Lisääminen",
   "tutorialsAddRecordSubtitle": "Tallenna tietue kaikkine tietoineen",
   "tutorialsInsightsSubtitle": "Katso, miten Vaultara nostaa esiin tulevat riskit ja mallit",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "Voit napauttaa Valitse omat päivät muuttaaksesi muistutusta tai lisätäksesi uuden.",
   "smartInsightExpiresTodayHeading": "Vanhenee tänään",
   "smartInsightSilentRiskHeading": "Vaatii huomiotasi",
-  "smartInsightClusterHeading": "Useita samassa kategoriassa",
   "smartInsightQuietPeriodHeading": "Edessä rauhallinen jakso",
   "smartInsightAllCaughtUpHeading": "Kaikki hallinnassa",
-  "smartInsightNearlyAllCoveredHeading": "Melkein kaikki hallinnassa",
   "smartInsightActionSetReminder": "Aseta muistutus",
   "smartInsightNoRecordsHeading": "Lisää ensimmäinen tietueesi",
   "smartInsightNoRecordsBody": "Aloita tietueidesi seuranta, niin Vaultara näyttää älykkäät oivallukset täällä.",
   "smartInsightExpiresTodaySingleBody": "{name} vanhenee tänään. Jos olet jo uusinut sen, päivitä päivämäärä tästä.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} vanhenevat tänään.} =1{{names} ja {extra} muu vanhenevat tänään.} other{{names} ja {extra} muuta vanhenevat tänään.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} vanhenee huomenna eikä sillä ole muistutusta. Aseta muistutus, jotta et unohda sitä.} other{{name} vanhenee {date} eikä sillä ole muistutusta. Aseta muistutus, jotta et unohda sitä.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} vanhenee {dateA} ja {b} {dateB} suurin piirtein samaan aikaan. Toinen on helppo unohtaa, kun kaksi tietuetta ovat näin lähekkäin.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} ja {c} vanhenevat {lastDate} mennessä, suurin piirtein samaan aikaan. Yksi on helppo unohtaa, kun useampi tietue on näin lähekkäin.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} ja {extra} muu tietue vanhenevat {lastDate} mennessä, suurin piirtein samaan aikaan. Yksi on helppo unohtaa, kun useampi tietue on näin lähekkäin.} other{{a}, {b} ja {extra} muuta tietuetta vanhenevat {lastDate} mennessä, suurin piirtein samaan aikaan. Yksi on helppo unohtaa, kun useampi tietue on näin lähekkäin.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Mitään ei vanhene seuraavan päivän aikana. Seuraava vanhentuminen on {date}.} other{Mitään ei vanhene seuraavien {days} päivän aikana. Seuraava vanhentuminen on {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} tietueistasi kategoriassa {category} vanhenee {date}. Se on helppo jättää huomaamatta.} other{{count} tietueistasi kategoriassa {category} vanhenevat {date} mennessä. Yksi on helppo unohtaa, kun ne on ryhmitelty näin.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} tulevalle vanhentumiselle on asetettu muistutus. Mikään muu ei vaadi huomiotasi.} other{{count} tulevalle vanhentumiselle on asetettu muistutukset. Mikään muu ei vaadi huomiotasi.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Kaikki on ajan tasalla. Mikään ei vaadi huomiotasi tällä hetkellä.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Mikään ei ole kiireellistä juuri nyt, mutta {count} tulevasta tietueesta puuttuu vielä muistutus.} other{Mikään ei ole kiireellistä juuri nyt, mutta {count} tulevasta tietueesta puuttuu vielä muistutus.}}",
   "smartInsightCloseExpiriesHeading": "Vanhenevat suurin piirtein samaan aikaan",
   "plansHeadline": "Hanki täysi Vaultara käyttöösi",
-  "plansSubhead": "Rajoittamattomat tietueet, omat ryhmät ja juuri haluamallasi tavalla hienosäädetyt muistutukset.",
   "plansSubheadTiers": "{premium}: {individual}, {family} tai {business}. Rajattomasti tietueita, omat ryhmät ja muistutukset juuri niin kuin haluat.",
   "planFreeName": "Maksuton",
-  "planFreePeriod": "Ikuisesti",
   "planCurrentFooter": "Käytät tätä tilausta",
   "planFeatureRecordsLimit": "{count} tietuetta",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Valmiit ryhmät tietueiden järjestämiseen",
-  "planFeatureSmartInsights": "Älykkäät oivallukset, jotka korostavat ensin huomiota vaativat asiat",
-  "planFeatureCalendar": "Visuaalinen kalenteri jokaisesta vanhentumispäivästä",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Mukautetut ryhmät",
   "planFeatureOwnReminderDates": "Valitse omat muistutuspäivät",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Skannaa jopa 10 asiakirjaa kerralla",
   "planFeatureAutoReminders": "Automaattiset muistutukset",
-  "planTrialThenMonthly": "Maksutta {days} päivää, sen jälkeen {price}/kk. Peruuta milloin vain.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Maksutta {days} päivää, sen jälkeen {price}/vuosi. Peruuta milloin vain.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Palauta osto",
-  "plansNoChargeToday": "Ei maksua nyt. Saat muistutuksen ennen kuin {days} päivän kokeilujaksosi päättyy.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Kuukausittain",
   "planBillingYearly": "Vuosittain",
   "planYearlySavePercent": "Säästä {percent} % verrattuna kuukausittaiseen maksuun",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Järjestelmän oletus",
   "themeModeLight": "Vaalea",
   "themeModeDark": "Tumma",
-  "profileAccountSectionTitle": "Tili",
   "profileHelpSectionTitle": "Ohje",
   "usePassword": "Käytä salasanaa",
   "tourBannerTitle": "Uusi täällä? Katso, miten Vaultara toimii",
@@ -686,7 +613,6 @@
   "renewAction": "Uusiminen",
   "renewSheetTitle": "Merkitse uusituksi",
   "renewSheetNewExpiry": "Uusi vanhentumispäivä",
-  "renewSheetSuggestion": "Ehdotettu sen perusteella, kuinka kauan tämäntyyppinen kohde yleensä on voimassa. Muuta päivämäärää napauttamalla sitä.",
   "renewSheetConfirm": "Tallenna uusiminen",
   "renewHistoryTitle": "Uusimishistoria",
   "renewHistoryEntry": "{previous} – {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Anna nimi",
   "familyLimitNote": "{count, plural, one{Enintään {count} henkilö} other{Enintään {count} henkilöä}}",
   "familyUpsellTitle": "Seuraa perheesi asiakirjoja",
-  "familyBenefitPremium": "Kaikki Premiumin ominaisuudet",
   "familyBenefitPeople": "{count, plural, one{Lisää enintään {count} henkilö} other{Lisää enintään {count} henkilöä}}",
   "familyBenefitOwnRecords": "Jokaisella on omat tietueet ja muistutukset",
   "familyBenefitRenewer": "Valitse, kuka uusii kunkin jaetun tietueen, ja muistuta yhdellä napautuksella",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Vanhentumispäivä: {date}",
   "scanFoundGroup": "Täytimme ryhmän. Lisää vanhentumispäivä ennen tallennusta.",
   "scanFoundCategory": "Täytimme kategorian. Valitse ryhmä ja lisää vanhentumispäivä.",
-  "scanFoundNumberOnly": "Lisäsimme numeron muistiinpanoihisi. Täytä loput alla.",
   "scanFoundNothing": "Emme saaneet luettua tietoja tästä kuvasta. Täytä ne alla.",
-  "scanFoundNumberAdded": "Lisäsimme myös numeron muistiinpanoihisi.",
   "scanBannerDismiss": "Hylkää",
-  "scanNotesNumber": "Numero: {number}",
   "scanFailed": "Kameraa tai kuvaa ei voitu avata. Tarkista kameran käyttöoikeus ja yritä uudelleen.",
   "shareLinkCreating": "Luodaan suojattua linkkiä...",
   "shareLinkError": "Linkkiä ei voitu luoda. Yritä uudelleen.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Tässä tiedot kohteesta {name}: {url}\nLinkki toimii {time} asti.",
   "exportNoRecords": "Sinulla ei ole vielä vietäviä tietueita.",
   "exportHolderLine": "Omistaja: {name}",
-  "exportSectionTitle": "Vienti",
   "exportPdfTitle": "Vie PDF-tiedostoksi",
   "exportPdfSubtitle": "Tulostettava luettelo kaikista tietueistasi",
   "exportCalendarTitle": "Lisää kalenteriin",
@@ -936,9 +857,7 @@
   "travelTitle": "Matkatarkistus",
   "travelDeparture": "Lähtö",
   "travelReturn": "Paluu",
-  "travelTripLength": "{days, plural, one{{days} päivän matka} other{{days} päivän matka}}",
   "travelDriving": "Ajan autoa",
-  "travelNeedsVisa": "Tarvitsen viisumin",
   "travelWho": "Kuka matkustaa?",
   "travelMe": "Minä",
   "travelResultsTitle": "Tietueesi tätä matkaa varten",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Vanhenee matkasi aikana",
   "travelDetailValidUntil": "{name} on voimassa {date} asti.",
   "travelDetailPassportBuffer": "{name} vanhenee {date}. Moni maa vaatii voimassaoloa vielä {months, plural, one{{months} kuukauden} other{{months} kuukautta}} paluun jälkeen.",
-  "travelDetailExpiresBeforeLeaving": "{name} vanhenee {date}, ennen lähtöäsi.",
   "travelDetailExpiresDuringTrip": "{name} vanhenee {date}, {days, plural, =0{lähtöpäivänäsi} one{{days} päivä lähdön jälkeen} other{{days} päivää lähdön jälkeen}}.",
   "travelDetailNoPassport": "Lisää passisi, niin Vaultara voi tarkistaa sen.",
   "travelDetailNoVisa": "Lisää viisumisi, niin Vaultara voi tarkistaa sen.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Muokkaa matkaa",
   "travelPlanTrip": "Suunnittele matka",
   "travelTripName": "Kohde",
-  "travelTripNameHint": "Esimerkiksi Tukholma tai Kanariansaaret",
-  "travelErrorTripName": "Anna kohde",
   "travelErrorTravellers": "Valitse vähintään yksi henkilö",
   "travelDateChoose": "Valitse päivämäärä",
   "travelErrorDates": "Valitse sekä lähtö- että paluupäivä",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Rokotustodistus, jos maa vaatii sen",
   "travelItemBank": "Kerro pankillesi, että matkustat",
   "travelItemEmergency": "Hätäyhteystiedot kirjattuna ylös",
-  "travelItemChargers": "Laturit ja pistokeadapteri",
   "travelShareSummary": "Jaa PDF",
   "travelAddToCalendar": "Lisää kalenteriin",
   "travelDeleteTrip": "Poista matka",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Avaa tämän tietueen lukitus",
   "recordLockNoDeviceLock": "Ota ensin näytön lukitus käyttöön puhelimessasi.",
   "repeatLabel": "Toistuu",
-  "repeatHelper": "Tilauksille. Vaultara siirtää päivämäärää itse eteenpäin, kun se menee ohi.",
   "repeatNever": "Ei toistu",
   "repeatEveryMonths": "{months, plural, one{{months} kuukauden välein} other{{months} kuukauden välein}}",
   "repeatEveryMonth": "Joka kuukausi",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} viikko} other{{weeks} viikkoa}}",
   "leadMonths": "{months, plural, one{{months} kuukausi} other{{months} kuukautta}}",
   "walletTileTitle": "Lompakossani",
-  "walletTileSubtitle": "Jos kadotat lompakkosi, Vaultara näyttää, mitä pitää korvata",
   "startRenewingBy": "Aloita uusiminen viimeistään {date}",
   "startRenewingNow": "Aika aloittaa uusiminen",
   "lostWalletTitle": "Kadonnut tai varastettu",
   "lostWalletSubtitle": "Katso, mitä siinä oli ja mitä pitää korvata",
-  "lostWalletFirstSteps": "Tee nämä ensin",
-  "lostWalletStepCards": "Soita pankkiisi ja sulje kaikki lompakossa olleet pankkikortit.",
-  "lostWalletStepReport": "Ilmoita katoaminen poliisille ja säilytä tapausnumero. Monet virastot pyytävät sitä, kun korvaat asiakirjan.",
-  "lostWalletStepReplace": "Käy alla oleva lista läpi ja merkitse jokainen kohta, kun olet hakenut uutta.",
   "lostWalletEmptyTitle": "Mitään ei ole vielä merkitty",
-  "lostWalletEmptyBody": "Avaa tietue, napauta Lisätiedot ja ota käyttöön Lompakossani. Tee näin henkilöllisyystodistukselle, ajokortille ja mukanasi kulkeville korteille, niin tämä lista on valmiina, jos sitä joskus tarvitset.",
-  "lostWalletProgress": "{done} / {total} korvattu",
-  "lostWalletStartOver": "Aloita alusta",
   "lostWalletHowToReplace": "Näin korvaat sen",
   "lifeEventsTitle": "Elämäntapahtumat",
   "lifeEventsSubtitle": "Muutto, uusi nimi, vauva tai uusi auto? Saat suunnitelman siitä, mitä päivittää",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Palauta, peruuta tai siirrä nämä, kun työsi vaihtuu.",
   "lifeEventCountry": "Muutan toiseen maahan",
   "lifeEventCountryBody": "Tarkista jokainen näistä ennen lähtöä ja uudelleen perille tultuasi.",
-  "lifeEventNone": "Tämä ei vaikuta mihinkään tallentamaasi tietueeseen.",
   "lifeEventCount": "{count, plural, one{{count} tietueestasi} other{{count} tietueestasi}}",
   "proofPackTitle": "Asiakirjapaketti",
   "proofPackSubtitle": "Kokoa valitut tietueet ja niiden kuvat yhteen PDF-tiedostoon",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Hyvin tehty",
   "smartInsightRenewedBody": "Uusit äskettäin kohteen {name}, eikä mikään vaadi huomiotasi juuri nyt. Seuraavana on {next} {date}.",
   "smartInsightRenewedNoNextBody": "Uusit äskettäin kohteen {name}, eikä mikään vaadi huomiotasi juuri nyt.",
-  "smartInsightMoreHeading": "Lisää tarkistettavaa",
   "smartInsightMoreCount": "{count, plural, =1{Vielä 1 näkyy, kun hoidat nämä} other{Vielä {count} näkyy, kun hoidat nämä}}",
   "planTabIndividual": "Yksittäinen",
   "planTabBusiness": "Business",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Vaihda kuukausittaiseen",
   "planTrialDays": "{count, plural, one{{count} päivä} other{{count} päivää}}",
   "planTrialMonths": "{count, plural, one{{count} kuukausi} other{{count} kuukautta}}",
-  "planTrialCta": "Kokeile {length} maksutta",
-  "planTrialThen": "Maksutta {length}, sen jälkeen {price}{period}. Peruuta milloin vain.",
-  "planTrialNoCharge": "Ei maksua nyt. Saat muistutuksen ennen kuin maksuton kokeilujaksosi päättyy.",
   "planBilledLine": "{price}{period}. Peruuta milloin vain.",
-  "businessBenefitFamily": "Kaikki Familyn ominaisuudet",
   "businessBenefitStaffVehicles": "Henkilöstön ja ajoneuvojen tietueet samassa paikassa",
   "businessBenefitBulk": "Pyydä henkilöstöltä päivitykset kerralla ja saat tiedon, kun asiakirja vanhenee",
   "businessBenefitRoles": "Määritä vaaditut asiakirjat rooleittain ja näe, mitä keneltäkin puuttuu",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Passi voimassa 3 kuukautta paluun jälkeen",
   "travelRuleThreeMonthsSchengen": "Passi voimassa 3 kuukautta Schengen-alueelta lähdön jälkeen",
   "travelRuleWholeTrip": "Passi voimassa koko matkan ajan",
-  "travelRuleAuto": "Automaattinen, kohteen mukaan",
   "travelRuleReasonNoDestination": "Kohdetta ei ole valittu, joten Vaultara käyttää 6 kuukautta, minkä useimmat maat hyväksyvät.",
   "travelRuleReasonFrom": "Perustuu: {places}.",
   "travelRuleReasonChosen": "Valitsit tämän säännön tälle matkalle.",
   "travelRuleEmbassy": "Tarkista suurlähetystön säännöt ennen matkaa.",
-  "travelRuleChange": "Vaihda sääntö",
   "travelItemLicence": "Ajokortti pakattu",
   "travelItemRoute": "Maahantulosäännöt tarkistettu jokaiselle reitin maalle",
   "travelItemGroupCopies": "Kaikkien passien kopiot yhdessä yhteisessä paikassa",
-  "travelItemLongTrip": "Laskut, posti ja kasvit hoidettu poissaolosi ajaksi",
   "tutorialsTravelTitle": "Matkatarkistus",
   "tutorialsTravelSubtitle": "Tarkista asiakirjasi ennen matkaa",
   "tutorialsSmartToolsTitle": "Älykkäiden työkalujen käyttö",
   "tutorialsSmartToolsSubtitle": "Kadonnut tai varastettu, elämäntapahtumat, asiakirjapaketit ja jaetut linkit",
   "tutorialsFamilyTitle": "Perhe ja henkilöt",
   "tutorialsFamilySubtitle": "Lisää henkilöitä ja valitse, kenen tietue on kyseessä",
-  "tutorialsPlansTitle": "Tilauksen valinta",
-  "tutorialsPlansSubtitle": "Vertaa tilauksia ja laskutusvaihtoehtoja",
   "tutorialsCompletedLabel": "Suoritettu",
-  "tutorialAddRecordMoreDetails": "Lisätiedot sisältää lisäasetukset: muistiinpanot, toistuvuuden, uusimisajan, kenen tietue on kyseessä, lukituksen, lompakon ja kuvat. Avaa se vain, kun tarvitset sitä.",
-  "tutorialAddRecordProtect": "Lukitse tietue, niin sormenjälkeäsi tai näytön lukitusta kysytään ennen sen näyttämistä. Merkitse kortit kohtaan Lompakossani ja lisää asiakirjasta kuvia.",
   "tutorialTravelReadiness": "Matkavalmius tarkistaa Vaultaraan tallennetut passit ja ajokortit, sinun ja läheistesi osalta.",
   "tutorialTravelLocked": "Premiumilla voit suunnitella matkoja ja nähdä, mitkä asiakirjat kunkin matkustajan pitää uusia ennen lähtöä.",
   "tutorialTravelTripCard": "Jokaisesta matkasta näkyy lähtöaika ja kaikki ennen lähtöä korjattava. Voit avata matkan napauttamalla sitä.",
   "tutorialTravelPlanTrip": "Voit napauttaa Suunnittele matka ja lisätä, minne olet menossa, milloin ja ketkä matkustavat.",
   "tutorialTravelTripDocuments": "Matkan sisällä Vaultara tarkistaa jokaisen matkustajan tietueet matkan päivämääriin nähden ja näyttää, mitä pitää uusia.",
   "tutorialTravelTripChecklist": "Pidä matkalle tarkistuslistaa ja ruksaa kohtia valmistautuessasi.",
-  "tutorialSmartLostWallet": "Kadotitko lompakkosi? Näet kaikki tietueet, jotka olet merkinnyt kohtaan Lompakossani, joten tiedät, mitä peruuttaa ja korvata.",
-  "tutorialSmartLifeEvents": "Muutatko, vaihdatko nimeä tai ostatko auton? Elämäntapahtumat näyttää, mitkä tietueet pitää päivittää.",
   "tutorialSmartProofPack": "Asiakirjapaketti kokoaa valitsemasi tietueet kuvineen yhteen PDF-tiedostoon, jonka voit jakaa.",
   "tutorialSmartSharedLinks": "Jaetut linkit listaa kaikki jakamasi linkit. Lopeta linkki milloin tahansa, niin se ei enää aukea.",
   "tutorialFamilyMe": "Tämä olet sinä. Kaikki tietueet, jotka eivät kuulu kenellekään muulle, pysyvät sinulla.",
   "tutorialFamilyAddPerson": "Voit napauttaa Lisää henkilö ja lisätä jonkun, josta huolehdit, kuten puolison, lapsen tai vanhemman.",
   "tutorialFamilyAddPersonLocked": "Family- tai Business-tilauksella voit lisätä läheisesi ja pitää myös heidän tietueensa täällä.",
   "tutorialFamilyRecordPerson": "Kun lisäät tai muokkaat tietuetta, avaa Lisätiedot ja valitse, kenen tietue on kyseessä. Hänen nimensä näkyy sitten tietueessa ja sen muistutuksissa.",
-  "tutorialPlansTabs": "Vaihda Yksittäisen, Familyn ja Businessin välillä nähdäksesi, mitä kukin tilaus sisältää.",
-  "tutorialPlansBilling": "Valitse maksu kuukausittain tai vuosittain. Vuosimaksu on yleensä edullisempi.",
   "calendarLinkTitle": "Kalenterilinkki",
   "calendarLinkTileSubtitle": "Pidä vanhentumispäivät ajan tasalla kalenterissasi",
   "calendarLinkIntro": "Tilaa linkki kerran Google Calendarissa, Apple Calendarissa tai Outlookissa, niin vanhentumispäivät pysyvät ajan tasalla itsestään.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Siinä luetellaan, mikä vanhenee tässä ja ensi kuussa, mikä on jo vanhentunut ja mitä uusiminen maksaa seuraavien 3 kuukauden aikana. Muistiinpanoja ei koskaan sisällytetä.",
   "monthlySummarySendSample": "Lähetä minulle esimerkki nyt",
   "monthlySummarySampleTo": "Lähetämme sen osoitteeseen {email}",
-  "monthlySummarySending": "Esimerkkiä lähetetään",
   "monthlySummarySampleSent": "Esimerkki lähetetty osoitteeseen {email}",
   "monthlySummarySampleLimit": "Voit lähettää 3 esimerkkiä päivässä. Yritä uudelleen huomenna.",
   "monthlySummarySampleError": "Esimerkin lähettäminen ei onnistunut. Yritä uudelleen.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Jaettu kotitaloutesi kanssa",
   "householdMoveFailed": "Sen muuttaminen, kuka näkee tämän tietueen, ei onnistunut. Yritä uudelleen.",
   "householdUnsharedToCreator": "Tämä tietue siirtyi takaisin sen lisänneelle henkilölle.",
-  "householdPlanBanner": "Sinulla on Premium kotitaloutesi kautta. Et tarvitse omaa tilausta.",
-  "householdPlanIncluded": "Sisältyy kotitalouteesi",
-  "householdPremiumTitle": "Premium kotitaloutesi kautta",
-  "householdPremiumSubtitle": "Kotitaloutesi tilaus kattaa sinut. Jos poistut kotitaloudesta, Premium päättyy.",
   "householdProfileTileSubtitle": "Kotitaloutesi ja ihmiset, joista huolehdit",
   "profilePhotoTitle": "Profiilikuva",
   "profilePhotoChange": "Vaihda profiilikuva",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "Sisältyy kotitaloutesi Business-tilaukseen",
   "assistantTitle": "Kysy Ivylta",
   "assistantTileSubtitle": "Kysy tietueista, matkoista ja asetuksista tavallisin sanoin",
-  "assistantIntro": "Kysy minulta tietueistasi ja uusimisista. Voin myös valmistella uusia tietueita tarkistettavaksesi.",
   "assistantHint": "Kysy tietueista, matkoista tai sovelluksesta",
   "assistantSuggestionMonth": "Mikä vanhenee tässä kuussa?",
   "assistantSuggestionPassport": "Milloin passini vanhenee?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "En löytänyt vastausta. Yritä kysyä toisella tavalla.",
   "assistantDraftReady": "Tässä tiedot. Tallenna napauttamalla Vahvista.",
   "assistantNewChat": "Uusi keskustelu",
-  "assistantPrivacyNote": "Vastaukset käyttävät tekoälyä. Kysymyksesi ja vain vastaamiseen tarvittavat tietueen tiedot lähetetään tekoälypalveluntarjoajallemme. Lukittujen tietueiden muistiinpanoja ei koskaan lähetetä. Mitään ei tallenneta, ennen kuin vahvistat.",
   "assistantActionAddTitle": "Uusi tietue",
-  "assistantActionUpdateTitle": "Uusi vanhentumispäivä",
   "assistantActionDismiss": "Hylkää",
   "assistantActionNoDate": "Ei vielä vanhentumispäivää",
-  "assistantActionExpires": "Vanhenee {date}",
-  "assistantActionChange": "Aiemmin {from}, nyt {to}",
-  "assistantActionFor": "Henkilö: {person}",
   "assistantActionOpened": "Avattu tarkistettavaksesi",
   "assistantActionOpenAgain": "Avaa uudelleen",
   "assistantLockedRecord": "Lukittu tietue",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Esimerkiksi thabo@example.com",
   "staffEmailRemindersTitle": "Lähetä tälle henkilölle muistutukset sähköpostilla",
   "staffEmailRemindersSubtitle": "30, 14, 7 ja 1 päivää ennen sekä samana päivänä",
-  "staffEmailConsent": "Lisää vain henkilöitä, jotka ovat suostuneet saamaan sähköposteja yritykseltäsi.",
   "staffEmailOnBadge": "Sähköpostimuistutukset käytössä",
   "complianceReportTitle": "Kuukausittainen vaatimustenmukaisuusraportti sähköpostilla",
   "complianceReportSubtitle": "Kunkin kuun 1. päivänä: ketkä ovat ajan tasalla, mikä vanhenee pian ja taulukkotiedosto",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Lähetit tänään paljon pyyntöjä. Yritä huomenna uudelleen.",
   "requestUpdateNoEmail": "Lisää ensin tälle henkilölle sähköpostiosoite Perhe-näytössä.",
   "dailyDigestSwitchTitle": "Päivän yhteenveto",
-  "dailyDigestSwitchSubtitle": "Saat yhden ilmoituksen muistutusaikanasi, ja siinä on kaikki sinä päivänä erääntyvä.",
   "dailyDigestTurnedOn": "Muistutuksesi tulevat nyt yhtenä päivittäisenä yhteenvetona.",
   "dailyDigestTurnedOff": "Kunkin tietueen erilliset muistutukset ovat taas käytössä.",
   "dailyDigestTitle": "{count, plural, one{{count} tietue vaatii huomiotasi} other{{count} tietuetta vaatii huomiotasi}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Lisää passisi",
   "visaNeedsYourCountry": "Lisää passisi viisumien tarkistamiseksi.",
   "visaNeedsCountry": "Lisää henkilön {name} passi viisumien tarkistamiseksi.",
-  "visaAutoNote": "Asetettu passiesi viisumisääntöjen mukaan. Muuta napauttamalla.",
   "visaReminderTitle": "Aika hakea viisumit",
   "visaReminderBody": "Tänään on ehdotettu päivä hakea viisumia matkalle {trip}. Tarkista tarkat säännöt suurlähetystöstä.",
   "visaApplyOfficial": "Hae virallisella sivustolla",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Nykyinen salasana",
   "secNewPassword": "Uusi salasana",
   "secConfirmPassword": "Vahvista uusi salasana",
-  "secPasswordsDoNotMatch": "Salasanat eivät täsmää.",
-  "secPasswordSameAsCurrent": "Valitse salasana, joka on eri kuin nykyinen.",
-  "secPasswordLeaked": "Tämä salasana on ollut mukana tunnetussa tietovuodossa. Valitse toinen.",
   "secPasswordChanged": "Salasanasi on vaihdettu.",
   "secStrengthHint": "Käytä vähintään 12 merkkiä ja sekoita kirjaimia, numeroita ja symboleja.",
   "secStrengthLabel": "Salasanan vahvuus: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Keskustelu poistettu",
   "assistantHistoryEmpty": "Ei vielä tallennettuja keskusteluja. Kysy Ivylta -keskustelusi näkyvät täällä.",
   "assistantHistoryLoadError": "Emme voineet ladata keskustelujasi. Tarkista yhteys ja yritä uudelleen.",
-  "assistantHistoryNote": "Keskustelut tallennetaan tilillesi, jotta voit palata niihin. Ne poistetaan automaattisesti 90 päivän kuluttua.",
   "assistantHistoryTitle": "Keskusteluhistoria",
   "assistantIntroAll": "Kysy minulta tietueistasi, matkoistasi ja siitä, miten Vaultara toimii. Voin myös valmistella uusia tietueita ja muutoksia, jotka voit tarkistaa ja vahvistaa.",
   "assistantOpen": "Avaa",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Hylkää",
   "offlineBanner": "Ei yhteyttä. Muutokset synkronoidaan, kun yhteys palaa.",
   "reminderHelpTitle": "Eivätkö muistutukset saavu perille?",
-  "reminderHelpSubtitle": "Korjaa akkuasetukset, jotka estävät muistutukset",
   "reminderHelpBody": "Jotkin puhelimet pysäyttävät taustasovelluksia akun säästämiseksi, mikä voi viivästyttää tai estää muistutuksia. Salli Vaultaran toimia ilman akkurajoituksia ja varmista, että ilmoitukset ovat päällä sovelluksen asetuksissa.",
   "reminderHelpOpenBattery": "Avaa akkuasetukset",
   "reminderHelpOpenApp": "Avaa sovelluksen asetukset",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Jotta tiedät, mitä estää ja korvata, jos se katoaa",
   "keptInWallet": "Lompakko",
   "keptInBag": "Laukku",
-  "keptInPhoneCase": "Puhelimen kuori",
   "keptInTravelPouch": "Matkapussi",
   "keptInCar": "Auto",
   "keptInHome": "Kotona",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Maksulliset tilaukset",
   "tutorialsInYourPlan": "Tilauksessasi",
-  "tutorialIncludedIn": "Sisältyy tilaukseen {plan}",
-  "tutorialsPaidNote": "Voit katsoa tämän millä tahansa tilauksella. Itse ominaisuus vaatii maksullisen tilauksen.",
   "tutorialsBack": "Takaisin",
-  "tutorialsTryIt": "Kokeile nyt",
   "tutorialHintText": "Uusi täällä? Katso pikaesittely",
   "tutorialHintPlay": "Näytä",
   "tourChapter": "Luku {number}/{total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Lukitse koko sovellus",
   "tourPhotos4Body": "Kytke sovelluslukitus päälle turvallisuusasetuksista ja piilota sisältö sovellusta vaihtaessa.",
   "tourShare1Title": "Jaa yksi tietue",
-  "tourShare1Body": "Avaa tietue ja jaa linkki, joka näyttää vain sen tietueen, ei mitään muuta.",
   "tourShare1BodyMenu": "Napauta missä tahansa tietueessa ⋮ ja valitse {action}. Linkki näyttää vain sen tietueen, ei mitään muuta.",
   "tourShare2Title": "Asiakirjapaketti",
   "tourShare2Body": "Kokoa valitsemasi tietueet kuvineen yhteen PDF:ään vuokranantajalle, pankille tai virastolle.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Eläinlääkärin puhelin",
   "petDocuments": "Asiakirjat",
   "petStillToAdd": "Vielä lisättävää",
-  "petsNeedsAttention": "Vaatii huomiota",
   "petsComingUp": "Tulossa",
   "petBadgeVaccines": "Rokotteet",
   "petBadgeChip": "Siru",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Lemmikkien asiakirjat, mikrosiru ja matkustussäännöt",
   "tourPetsListBody": "Jokaisella lemmikillä on oma profiili, jossa mikrosiru, eläinlääkäri ja asiakirjat ovat yhdessä paikassa. Lemmikkejä ei lasketa jäseniisi.",
   "tourPetsDocsBody": "Rokotukset, lupa ja vakuutus kuuluvat lemmikille, joten muistutukset kertovat kenen ne ovat. Merkit näyttävät, mitä on tallennettu.",
-  "tourPetsTravelBody": "Valitse maa nähdäksesi, mitä lemmikkisi tarvitsee matkustaakseen sinne ja kuinka kauan se kestää.",
   "petTypeLabel": "Lemmikin laji",
   "petTypeHint": "Ala kirjoittaa, esimerkiksi Kani tai Papukaija",
   "petTypeFerret": "Fretti",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Eläinlääkärintarkastukset",
   "subcategoryPetTreatments": "Kirppu-, punkki- ja matohoidot",
   "tourBusinessHistoryBody": "Katso, kuka lisäsi, muutti tai poisti jaettuja tietueita, ja vie se PDF-muodossa tarkastusta varten.",
-  "tourPetsTravelPlanBody": "Katso, mitä lemmikki tarvitsee mihin tahansa maahan, ja valitse matkapäivä lähtölaskentaa varten, jonka voit lisätä muistutuksiin.",
   "tripEntryTitle": "Maahantulon tiedot",
   "petNameHint": "Anna lemmikin nimi",
   "petTypeFieldHint": "Anna lemmikin laji",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Seuraava vanheneminen",
   "calendarViewMonth": "Kuukausi",
   "calendarViewList": "Luettelo",
-  "calendarLegendExpiry": "Vanhenee",
   "calendarLegendReminder": "Muistutus",
   "calendarMonthSummary": "{count, plural, =1{{month}: vanhenee {count}} other{{month}: vanhenee {count}}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Muistutukset ennen kuin tietueesi vanhenevat",
   "notifTestTitle": "Testi-ilmoitus",
   "notifTestBody": "Vaultaran muistutukset näyttävät tältä.",
-  "notifTestAction": "Lähetä testi-ilmoitus",
-  "notifTestSubtitle": "Tarkista, että muistutukset tulevat tähän puhelimeen",
-  "notifTestSent": "Testi lähetetty. Sen pitäisi tulla muutamassa sekunnissa.",
   "notifAfterExpiryTitle": "Vanhenemisen jälkeen",
   "notifAfterExpirySubtitle": "Muistutukset 3 ja 14 päivää tietueen vanhenemisen jälkeen, jos sitä ei ole uusittu",
-  "notifWeeklyTitle": "Maanantain yhteenveto",
-  "notifWeeklySubtitle": "Viesti maanantaiaamuna, kun jotain vanhenee sillä viikolla",
   "notifPushSection": "Kotitalous",
   "notifHouseholdTitle": "Jaetut tietueet",
   "notifHouseholdSubtitle": "Kun jaettu tietue lisätään, saa uuden vanhenemispäivän tai poistetaan, tai vanhenee pian eikä kukaan ole uusinut sitä",
-  "notifUpdatesTitle": "Pyytämäsi päivitykset",
-  "notifUpdatesSubtitle": "Kun joku lähettää tietueen uudet tiedot",
   "notifSecurityNote": "Ilmoitukset uusista kirjautumisista tilillesi lähetetään aina.",
   "notifSecurityNoteBusiness": "Ilmoitukset uusista kirjautumisista ja pyytämistäsi päivityksistä lähetetään aina.",
   "batteryWarningText": "Virransäästö rajoittaa Vaultaraa, joten muistutukset eivät ehkä tule perille.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Laita päälle Lukitusnäyttö, Ilmoituskeskus ja Bannerit.",
   "notifIosHelpStep3": "Jos käytät keskittymistilaa, lisää Vaultara sen sallimiin appeihin.",
   "notifIosHelpStep4": "Avaa Vaultara muutaman viikon välein. iPhone säilyttää vain rajallisen määrän tulevia muistutuksia, ja apin avaaminen ajastaa seuraavat.",
-  "homeNextUpEmpty": "Mikään ei vanhene pian. Kaikki on kunnossa.",
   "homeDueSoonChip": "{count, plural, one{{count} erääntyy 30 päivän sisällä} other{{count} erääntyy 30 päivän sisällä}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Myöhemmin",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Vanhenee seuraavien {days} päivän aikana: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} lisää}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Kaikki kunnossa {date} asti",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Näytä kaikki",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Varaus",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Maa",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Näkemiin.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sano kyllä vahvistaaksesi tai ei ohittaaksesi.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Valmis.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Maa, joka sen myönsi. Käytetään oikeisiin uusimisvaiheisiin.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(valinnainen)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Palveluntarjoaja",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Ei voitu vahvistaa, että tämä viesti on sinulta, joten sitä ei luettu.",
   "familyIntroNoPhone": "Seuraa läheistesi tietueita. Heidän muistutuksissaan näkyy heidän nimensä, joten tiedät, kenen tietue on kyseessä. He eivät tarvitse omaa puhelinta tai tiliä.",
   "householdCreateIntroOwnPhone": "Perheenjäsenille, joilla on oma puhelin. {count, plural, one{Kutsu {count} toinen Vaultara-tili kotitalouteesi.} other{Kutsu enintään {count} muuta Vaultara-tiliä kotitalouteesi.}} Jokainen saa Premiumin sinun tilauksesi kautta ja pitää omat tietueensa yksityisinä. Sinä päätät, mitkä tietueet kaikki näkevät.",
-  "profileVersion": "Versio {version}",
   "assistantDoneAdded": "Lisätty",
   "assistantDoneUpdated": "Päivitetty",
   "assistantDoneRenewed": "Uusittu",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Kumotut muutokset: {count}",
   "csvImportDoneRenewed": "Uusitut tietueet: {count}",
   "csvImportErrorOtherFile": "Tämän tyyppistä tiedostoa ei voi lukea. Käytä CSV-, Excel-, OpenDocument- tai Word-tiedostoa, kuvaa tai PDF-tiedostoa.",
-  "csvImportUndoLast": "Kumoa viimeisin tuonti"
+  "csvImportUndoLast": "Kumoa viimeisin tuonti",
+  "csvImportFieldIssued": "Myöntämispäivä",
+  "csvImportFieldFile": "Tiedosto",
+  "csvImportCheckLongAgo": "Vuosi {year} on kaukana menneisyydessä. Tarkista päivämäärä.",
+  "csvImportCheckFarAhead": "Vuosi {year} on kaukana tulevaisuudessa. Tarkista päivämäärä.",
+  "csvImportCheckBeforeIssue": "Tämä vanhenee ennen kuin se on myönnetty {date}. Tarkista molemmat päivämäärät.",
+  "csvImportCheckNameTwice": "Sama nimi samalle henkilölle on myös riveillä: {lines}",
+  "csvImportFilterNeedsChecking": "Tarkistettava",
+  "csvImportNeedsCheckingCount": "Tarkistettavia: {count}",
+  "csvImportApproveHint": "Poista valinta muutoksista, joita et halua. Vain valitut uusivat tietueensa.",
+  "csvImportChangeExpiry": "Voimassaolo {before} muuttuu muotoon {after}",
+  "csvImportChangeExpiryCost": "Voimassaolo {before} muuttuu muotoon {after}, hinta {cost}",
+  "csvImportReasonNotApproved": "Ei valittu, joten tämä tietue pysyy ennallaan.",
+  "csvImportExportAction": "Vie tietueeni tässä asettelussa",
+  "csvImportExportHint": "Muokkaa taulukkoa Excelissä ja tuo se uudelleen. Kun “Uusi vanha” on valittu, rivit, joilla on sama nimi ja henkilö, päivittävät tietueensa.",
+  "csvImportExportEmpty": "Sinulla ei ole vielä vietäviä tietueita.",
+  "csvImportExportFailed": "Taulukkoa ei voitu tehdä. Yritä uudelleen.",
+  "csvImportPickScans": "Valitse skannaukset",
+  "csvImportScansHint": "Tiedosto-sarake nimeää skannauksia, esimerkiksi passport.jpg. Valitse nämä tiedostot, ja jokainen liitetään omaan tietueeseensa.",
+  "csvImportScansPicked": "Valittuja skannauksia: {count}",
+  "csvImportNoteWillAttach": "Liittää tiedoston {file}.",
+  "csvImportNoteFileMissing": "Skannausta {file} ei ole valittu.",
+  "csvImportDoneScans": "Liitettyjä skannauksia: {count}"
 }

@@ -29,7 +29,6 @@
   "categoryErrorTooShort": "A kategória túl rövid",
   "categoryErrorTooLong": "A kategória túl hosszú",
   "categoryErrorSymbols": "A kategória nem állhat csak szimbólumokból",
-  "categoryErrorNumbers": "A kategória nem tartalmazhat számokat",
   "upgradeRequired": "Frissítés szükséges",
   "viewPremiumBenefits": "Premium előnyök megtekintése",
   "createCategory": "Létrehozás",
@@ -40,7 +39,6 @@
   "groupErrorTooShort": "A csoport túl rövid",
   "groupErrorTooLong": "A csoport túl hosszú",
   "groupErrorSymbols": "A csoport nem tartalmazhat szimbólumokat",
-  "groupErrorNumbers": "A csoport nem tartalmazhat számokat",
   "createGroup": "Létrehozás",
   "firstNameLabel": "Keresztnév",
   "firstNameHint": "Adja meg a keresztnevet",
@@ -53,7 +51,6 @@
   "errorLastName": "A vezetéknév kötelező",
   "errorEmailInvalid": "Adjon meg egy érvényes e-mail címet",
   "errorEmailInUse": "Ez az email cím már\nVaultara fiókhoz van társítva",
-  "errorPasswordLength": "A jelszónak legalább nyolc karakter hosszúnak kell lennie",
   "errorGeneric": "A regisztráció sikertelen. Próbálja újra",
   "createAccount": "Fiók létrehozása",
   "appName": "Vaultara",
@@ -61,7 +58,6 @@
   "tabSignIn": "Bejelentkezés",
   "emailRequired": "Email cím szükséges",
   "passwordRequired": "Jelszó szükséges",
-  "emailNotFound": "Hibás email. Nincs Vaultara fiók\nilyen címmel",
   "incorrectPassword": "Hibás jelszó",
   "emailHint": "Adja meg az e-mail címét",
   "passwordLabel": "Jelszó",
@@ -97,8 +93,6 @@
   "filterAll": "Összes",
   "chipChoicesSearchHint": "Nevek keresése",
   "chipChoicesNoMatch": "Senki sem felel meg ennek a névnek.",
-  "filterPreset": "Előre beállított",
-  "filterCustom": "Egyéni",
   "noCategoriesFound": "Nem találhatók kategóriák",
   "searchGroups": "Csoportok keresése",
   "filterExpiringWithin": "{days} napon belül lejárók",
@@ -206,19 +200,14 @@
   "deleteAccountTitle": "Fiók törlése",
   "deleteAccountWarning": "Ez a művelet véglegesen törli a fiókját és az összes adatot.\nEz nem vonható vissza.",
   "deleteAccountConfirm": "Fiók végleges törlése",
-  "supportTitle": "Támogatás",
-  "supportSubtitle": "Vegye fel velünk a kapcsolatot, ha segítségre van szüksége.",
   "supportEmailSubject": "Vaultara támogatási kérés",
   "supportEmailError": "Nem sikerült megnyitni az e-mail alkalmazást.",
   "passwordResetEmailFailed": "Nem sikerült elküldeni a jelszó-visszaállító e-mailt.",
-  "loggedInPasswordResetBody": "Jelszó-visszaállító linket küldünk ide:\n{email}",
   "accountManagementTitle": "Fiókkezelés",
   "changeEmailSubtitle": "Frissítse a fiókjához tartozó e-mail címet.",
   "changePasswordTitle": "Jelszó módosítása",
-  "changePasswordSubtitle": "E-mailben küldünk egy biztonságos módosító linket.",
   "deleteAccountSubtitle": "Vaultara-fiók végleges törlése.",
   "biometricAuthReason": "Hitelesítse magát a Vaultara fiók eléréséhez.",
-  "verifyEmailTitle": "E-mail megerősítése",
   "verifyEmailSending": "Küldés...",
   "navHome": "Kezdőlap",
   "navCategories": "Kategóriák",
@@ -244,14 +233,6 @@
     "placeholders": {
       "count": {
         "type": "num"
-      }
-    }
-  },
-  "@loggedInPasswordResetBody": {
-    "description": "Jelzi a jelszó-visszaállító email küldését",
-    "placeholders": {
-      "email": {
-        "type": "String"
       }
     }
   },
@@ -366,18 +347,14 @@
   "globalSearchHint": "Írja be a bejegyzés nevét, kategóriát vagy csoportot",
   "globalSearchNoMatches": "Nincs a keresésnek megfelelő bejegyzés.",
   "snackNoRecordsToSearch": "Nincs kereshető bejegyzés. Adjon hozzá néhány bejegyzést, és a Vaultara automatikusan indexeli őket.",
-  "recoveryCentreTitle": "Helyreállítási központ",
   "recoveryCentreSubtitle": "Törölt bejegyzések visszaállítása vagy végleges törlése.",
   "plan_premium": "Premium",
   "plan_free": "Ingyenes",
-  "profile_app_settings_title": "Alkalmazás beállításai",
   "profileAppLockTitle": "Alkalmazászár",
   "profile_biometric_on": "A biometrikus zárolás be van kapcsolva ezen az eszközön.",
   "profile_biometric_off": "A biometrikus zárolás ki van kapcsolva.",
   "profile_biometric_enable_reason": "Erősítse meg személyazonosságát a biometrikus zárolás engedélyezéséhez.",
-  "profile_biometric_disable_reason": "Erősítse meg személyazonosságát a biometrikus zárolás letiltásához.",
   "profile_account_management_title": "Fiókkezelés",
-  "profile_premium_active_title": "A Premium aktív",
   "profileFamilyActiveTitle": "A Family csomag aktív",
   "profileBusinessActiveTitle": "Az Üzleti csomag aktív",
   "profileIndividualActiveTitle": "Az Egyéni csomag aktív",
@@ -385,7 +362,6 @@
   "profileFamilyActiveSubtitle": "Minden, ami az Egyéni csomagban van, a háztartás minden tagjának.",
   "profileBusinessActiveSubtitle": "Minden, ami az Egyéni csomagban van, a csapatának, munkatársi bejegyzésekkel és ügyfélhivatkozásokkal.",
   "profile_premium_upgrade_title": "Frissítés Premiumra",
-  "profile_premium_active_subtitle": "Speciális emlékeztetők feloldva.",
   "profile_premium_upgrade_subtitle": "Ivy, utazási tervek, korlátlan bejegyzés és fotó.",
   "profile_manage_cancel_hint": "Kezelje vagy mondja le bármikor a Google Playen.",
   "profile_manage_subscription_button": "Előfizetés kezelése",
@@ -422,18 +398,12 @@
   "authErrorTooManyRequests": "Túl sok próbálkozás. Kérjük, próbálja később.",
   "authErrorSignInFailed": "A bejelentkezés sikertelen. Kérjük, próbálja újra.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium engedélyezve",
-  "snackPremiumRestored": "Premium visszaállítva",
   "snackFamilyEnabled": "Family csomag engedélyezve",
   "snackBusinessEnabled": "Üzleti csomag engedélyezve",
   "snackIndividualEnabled": "Egyéni csomag engedélyezve",
   "snackFamilyRestored": "Family csomag visszaállítva",
   "snackBusinessRestored": "Üzleti csomag visszaállítva",
   "snackIndividualRestored": "Egyéni csomag visszaállítva",
-  "passwordNeedLower": "Kisbetűt kell tartalmaznia",
-  "passwordNeedUpper": "Nagybetűt kell tartalmaznia",
-  "passwordNeedNumber": "Számot kell tartalmaznia",
-  "passwordNeedSymbol": "Szimbólumot kell tartalmaznia",
   "profile_account_management_subtitle": "E-mail, jelszó módosítása vagy a fiók törlése.",
   "confirmIdentityTitle": "Személyazonosság megerősítése",
   "confirm": "Megerősítés",
@@ -441,7 +411,6 @@
   "profile_sign_out_confirm_title": "Kijelentkezik?",
   "profile_sign_out_confirm_body": "A fiókja eléréséhez újra be kell jelentkeznie.",
   "profile_sign_out_action": "Kijelentkezés",
-  "todayInsightsAudioHint": "Inkább hallgatná? Használja a hangszóró ikont.",
   "category2Label": "Kategória",
   "enable2BiometricsBody": "Használja az ujjlenyomat-felismerést Vaultara-fiókja védelméhez.",
   "snackNotificationsDisabled": "Az értesítések ki vannak kapcsolva. Kapcsolja be őket az emlékeztetőkhöz.",
@@ -477,7 +446,6 @@
   "tutorialsFullTourTitle": "Vegyen Részt a Teljes Túrán",
   "tutorialsFullTourSubtitle": "Járja be a Vaultarát elejétől végéig",
   "tutorialsFullTourButton": "Teljes Túra Lejátszása",
-  "tutorialsIndividualHeader": "Egyedi Oktatóanyagok",
   "tutorialsAddRecordTitle": "Bejegyzések Hozzáadása",
   "tutorialsAddRecordSubtitle": "Mentsen egy bejegyzést az összes részletével",
   "tutorialsInsightsSubtitle": "Nézze meg, hogyan emeli ki a Vaultara a közelgő kockázatokat és mintákat",
@@ -520,30 +488,23 @@
   "tutorialRemindersOwnDatesPremium": "A Saját dátumok választása gombra koppintva módosíthat vagy hozzáadhat egy emlékeztetőt.",
   "smartInsightExpiresTodayHeading": "Ma jár le",
   "smartInsightSilentRiskHeading": "Figyelmet igényel",
-  "smartInsightClusterHeading": "Több tétel ugyanabban a kategóriában",
   "smartInsightQuietPeriodHeading": "Eseménytelen időszak következik",
   "smartInsightAllCaughtUpHeading": "Minden le van fedve",
-  "smartInsightNearlyAllCoveredHeading": "Majdnem minden le van fedve",
   "smartInsightActionSetReminder": "Emlékeztető beállítása",
   "smartInsightNoRecordsHeading": "Adja hozzá az első bejegyzését",
   "smartInsightNoRecordsBody": "Kezdje el követni a bejegyzéseit, és a Vaultara itt fogja megjeleníteni az intelligens elemzéseket.",
   "smartInsightExpiresTodaySingleBody": "A(z) {name} ma jár le. Ha már megújította, frissítse a dátumot itt.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{A(z) {names} ma jár le.} =1{A(z) {names} és még {extra} tétel ma jár le.} other{A(z) {names} és még {extra} tétel ma jár le.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{A(z) {name} holnap jár le, és nincs hozzá emlékeztető beállítva. Állítson be egyet, hogy ne mulassza el.} other{A(z) {name} {date} napon jár le, és nincs hozzá emlékeztető beállítva. Állítson be egyet, hogy ne mulassza el.}}",
   "smartInsightCloseExpiriesBodyTwo": "A(z) {a} {dateA} napon, a(z) {b} pedig {dateB} napon jár le, körülbelül azonos időben. Könnyű megfeledkezni az egyikről, amikor két bejegyzés ennyire közel van egymáshoz.",
   "smartInsightCloseExpiriesBodyThree": "A(z) {a}, {b} és {c} mindegyike lejár {lastDate} napig, körülbelül azonos időben. Könnyű megfeledkezni az egyikről, amikor több bejegyzés ennyire közel van egymáshoz.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{A(z) {a}, {b} és még {extra} bejegyzés lejár {lastDate} napig, körülbelül azonos időben. Könnyű megfeledkezni az egyikről, amikor több bejegyzés ennyire közel van egymáshoz.} other{A(z) {a}, {b} és még {extra} bejegyzés lejár {lastDate} napig, körülbelül azonos időben. Könnyű megfeledkezni az egyikről, amikor több bejegyzés ennyire közel van egymáshoz.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{A következő napon semmi sem jár le. A következő határidő: {date}.} other{A következő {days} napban semmi sem jár le. A következő határidő: {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{A(z) {category} kategóriában lévő {count} bejegyzése {date} napon jár le. Könnyű figyelmen kívül hagyni.} other{A(z) {category} kategóriában lévő {count} bejegyzése lejár {date} napig. Könnyű megfeledkezni az egyikről, ha így csoportosítva vannak.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} közelgő lejárathoz van emlékeztető beállítva. Semmi más nem igényel figyelmet.} other{{count} közelgő lejárathoz van emlékeztető beállítva. Semmi más nem igényel figyelmet.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Minden naprakész. Jelenleg semmi sem igényel figyelmet.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Jelenleg semmi sem sürgős, de {count} közelgő bejegyzéshez még nincs emlékeztető beállítva.} other{Jelenleg semmi sem sürgős, de {count} közelgő bejegyzéshez még nincs emlékeztető beállítva.}}",
   "smartInsightCloseExpiriesHeading": "Körülbelül azonos időben járnak le",
   "plansHeadline": "Szerezze meg a teljes Vaultara élményt",
-  "plansSubhead": "Korlátlan bejegyzés, saját csoportok és pontosan úgy beállított emlékeztetők, ahogy szeretné.",
   "plansSubheadTiers": "{premium}: {individual}, {family} vagy {business}. Korlátlan bejegyzés, saját csoportok és kedved szerint beállított emlékeztetők.",
   "planFreeName": "Ingyenes",
-  "planFreePeriod": "örökké",
   "planCurrentFooter": "Ezt a csomagot használja",
   "planFeatureRecordsLimit": "{count} bejegyzés",
   "@planFeatureRecordsLimit": {
@@ -561,9 +522,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Előre beállított csoportok a bejegyzések rendszerezéséhez",
-  "planFeatureSmartInsights": "Intelligens elemzések, amelyek kiemelik, mi igényel először figyelmet",
-  "planFeatureCalendar": "Vizuális naptár minden egyes lejárati dátumról",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Egyedi csoportok",
   "planFeatureOwnReminderDates": "Saját emlékeztető dátumok",
@@ -577,28 +535,6 @@
   },
   "planFeatureBatchScan": "Egyszerre legfeljebb 10 dokumentum beolvasása",
   "planFeatureAutoReminders": "Automatikus emlékeztetők",
-  "planTrialThenMonthly": "Ingyenes {days} napig, utána {price}/hónap. Bármikor lemondható.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Ingyenes {days} napig, utána {price}/év. Bármikor lemondható.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -607,14 +543,6 @@
     }
   },
   "plansRestore": "Vásárlás visszaállítása",
-  "plansNoChargeToday": "Most nincs fizetés. Értesítést kap a(z) {days} napos próbaidőszak lejárta előtt.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Havi",
   "planBillingYearly": "Éves",
   "planYearlySavePercent": "Spóroljon {percent}%-ot a havi fizetéshez képest",
@@ -658,7 +586,6 @@
   "themeModeSystem": "Rendszer alapértelmezése",
   "themeModeLight": "Világos",
   "themeModeDark": "Sötét",
-  "profileAccountSectionTitle": "Fiók",
   "profileHelpSectionTitle": "Súgó",
   "usePassword": "Jelszó használata",
   "tourBannerTitle": "Új itt? Nézze meg, hogyan működik a Vaultara",
@@ -686,7 +613,6 @@
   "renewAction": "Megújítás",
   "renewSheetTitle": "Megjelölés megújítottként",
   "renewSheetNewExpiry": "Új lejárati dátum",
-  "renewSheetSuggestion": "Az ilyen típus szokásos érvényességi ideje alapján javasolt. A módosításhoz koppintson a dátumra.",
   "renewSheetConfirm": "Megújítás mentése",
   "renewHistoryTitle": "Megújítási előzmények",
   "renewHistoryEntry": "{previous} – {next}",
@@ -728,7 +654,6 @@
   "familyNameRequired": "Adjon meg egy nevet",
   "familyLimitNote": "{count, plural, one{Legfeljebb {count} személy} other{Legfeljebb {count} személy}}",
   "familyUpsellTitle": "Kövesse nyomon családja dokumentumait",
-  "familyBenefitPremium": "Minden, ami a Premiumban van",
   "familyBenefitPeople": "{count, plural, one{Legfeljebb {count} személy hozzáadása} other{Legfeljebb {count} személy hozzáadása}}",
   "familyBenefitOwnRecords": "Mindenkinek saját bejegyzései és emlékeztetői vannak",
   "familyBenefitRenewer": "Válaszd ki, ki újítja meg az egyes megosztott bejegyzéseket, és emlékeztesd egy koppintással",
@@ -906,11 +831,8 @@
   "scanFoundExpiryOn": "Lejárati dátum: {date}",
   "scanFoundGroup": "Kitöltöttük a csoportot. Mentés előtt adja meg a lejárati dátumot.",
   "scanFoundCategory": "Kitöltöttük a kategóriát. Válasszon csoportot, és adja meg a lejárati dátumot.",
-  "scanFoundNumberOnly": "A számot hozzáadtuk a jegyzeteihez. Lent töltse ki a többit.",
   "scanFoundNothing": "Nem sikerült beolvasni az adatokat erről a fotóról. Lent töltse ki őket.",
-  "scanFoundNumberAdded": "A számot is hozzáadtuk a jegyzeteihez.",
   "scanBannerDismiss": "Elutasítás",
-  "scanNotesNumber": "Szám: {number}",
   "scanFailed": "Nem sikerült megnyitni a kamerát vagy a fotót. Ellenőrizze a kamera-hozzáférést, és próbálja újra.",
   "shareLinkCreating": "Biztonságos link létrehozása...",
   "shareLinkError": "Nem sikerült létrehozni a linket. Próbálja újra.",
@@ -918,7 +840,6 @@
   "shareLinkMessage": "Itt vannak a(z) {name} adatai: {url}\nA link eddig működik: {time}.",
   "exportNoRecords": "Még nincs exportálható bejegyzése.",
   "exportHolderLine": "Tulajdonos: {name}",
-  "exportSectionTitle": "Exportálás",
   "exportPdfTitle": "Exportálás PDF-be",
   "exportPdfSubtitle": "Nyomtatható lista az összes bejegyzéséről",
   "exportCalendarTitle": "Hozzáadás a naptárhoz",
@@ -936,9 +857,7 @@
   "travelTitle": "Utazási ellenőrzés",
   "travelDeparture": "Indulás",
   "travelReturn": "Visszaérkezés",
-  "travelTripLength": "{days, plural, one{{days} napos út} other{{days} napos út}}",
   "travelDriving": "Vezetni fogok",
-  "travelNeedsVisa": "Vízumra van szükségem",
   "travelWho": "Ki utazik?",
   "travelMe": "Én",
   "travelResultsTitle": "Bejegyzései ehhez az utazáshoz",
@@ -958,7 +877,6 @@
   "travelOtherExpires": "Lejár, amíg távol van",
   "travelDetailValidUntil": "A(z) {name} eddig érvényes: {date}.",
   "travelDetailPassportBuffer": "A(z) {name} lejár: {date}. Sok ország {months, plural, one{{months} hónap} other{{months} hónap}} érvényességet kér a hazaérkezés után.",
-  "travelDetailExpiresBeforeLeaving": "A(z) {name} lejár: {date}, még az indulás előtt.",
   "travelDetailExpiresDuringTrip": "A(z) {name} lejár: {date}, {days, plural, =0{az indulás napján} one{az utazás {days}. napján} other{az utazás {days}. napján}}.",
   "travelDetailNoPassport": "Adja hozzá az útlevelét, hogy a Vaultara ellenőrizhesse.",
   "travelDetailNoVisa": "Adja hozzá a vízumát, hogy a Vaultara ellenőrizhesse.",
@@ -977,8 +895,6 @@
   "travelEditTrip": "Utazás szerkesztése",
   "travelPlanTrip": "Utazás tervezése",
   "travelTripName": "Úti cél",
-  "travelTripNameHint": "Például Bécs vagy Horvátország",
-  "travelErrorTripName": "Adja meg az úti célt",
   "travelErrorTravellers": "Válasszon ki legalább egy személyt",
   "travelDateChoose": "Dátum kiválasztása",
   "travelErrorDates": "Válaszd ki az indulás és a visszaérkezés dátumát is",
@@ -1037,7 +953,6 @@
   "travelItemVaccination": "Oltási igazolás, ha az ország előírja",
   "travelItemBank": "Szóljon a bankjának, hogy utazik",
   "travelItemEmergency": "Vészhelyzeti kontaktok felírva",
-  "travelItemChargers": "Töltők és csatlakozóadapter",
   "travelShareSummary": "PDF megosztása",
   "travelAddToCalendar": "Hozzáadás a naptárhoz",
   "travelDeleteTrip": "Utazás törlése",
@@ -1053,7 +968,6 @@
   "recordLockReason": "Oldja fel ezt a bejegyzést",
   "recordLockNoDeviceLock": "Előbb állítson be képernyőzárat a telefonján.",
   "repeatLabel": "Ismétlődés",
-  "repeatHelper": "Előfizetésekhez. A Vaultara magától előre teszi a dátumot, amikor az elmúlik.",
   "repeatNever": "Nem ismétlődik",
   "repeatEveryMonths": "{months, plural, one{{months} havonta} other{{months} havonta}}",
   "repeatEveryMonth": "Minden hónapban",
@@ -1109,19 +1023,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} hét} other{{weeks} hét}}",
   "leadMonths": "{months, plural, one{{months} hónap} other{{months} hónap}}",
   "walletTileTitle": "A pénztárcámban van",
-  "walletTileSubtitle": "Ha elveszíti a pénztárcáját, a Vaultara megmutatja, mit kell pótolni",
   "startRenewingBy": "Kezdje el a megújítást eddig: {date}",
   "startRenewingNow": "Ideje elkezdeni a megújítást",
   "lostWalletTitle": "Elveszett vagy ellopták",
   "lostWalletSubtitle": "Nézze meg, mi volt benne, és mit kell pótolni",
-  "lostWalletFirstSteps": "Ezeket tegye meg először",
-  "lostWalletStepCards": "Hívja fel a bankját, és tiltassa le a pénztárcában lévő bankkártyákat.",
-  "lostWalletStepReport": "Jelentse be az elvesztést a rendőrségen, és őrizze meg az ügyszámot. Sok hivatal kéri, amikor dokumentumot pótol.",
-  "lostWalletStepReplace": "Haladjon végig az alábbi listán, és pipálja ki az elemeket, amint kérvényezte az újat.",
   "lostWalletEmptyTitle": "Még nincs semmi megjelölve",
-  "lostWalletEmptyBody": "Nyisson meg egy bejegyzést, koppintson a További részletek lehetőségre, és kapcsolja be az A pénztárcámban van opciót. Tegye ezt meg a személyi igazolványával, a jogosítványával és a nála lévő kártyákkal, hogy ez a lista kéznél legyen, ha valaha szüksége lenne rá.",
-  "lostWalletProgress": "{done} / {total} pótolva",
-  "lostWalletStartOver": "Újrakezdés",
   "lostWalletHowToReplace": "Hogyan pótolható",
   "lifeEventsTitle": "Életesemények",
   "lifeEventsSubtitle": "Költözés, új név, baba vagy új autó? Kapj tervet arról, mit kell frissíteni",
@@ -1136,7 +1042,6 @@
   "lifeEventJobBody": "Ezeket adja vissza, mondja le vagy vigye át, ha változik a munkahelye.",
   "lifeEventCountry": "Másik országba költözöm",
   "lifeEventCountryBody": "Ezek mindegyikét ellenőrizze indulás előtt, és újra megérkezés után.",
-  "lifeEventNone": "A mentett bejegyzései közül egyiket sem érinti ez.",
   "lifeEventCount": "{count, plural, one{{count} bejegyzése} other{{count} bejegyzése}}",
   "proofPackTitle": "Dokumentumcsomag",
   "proofPackSubtitle": "Tegye a kiválasztott bejegyzéseket és fotóikat egyetlen PDF-be",
@@ -1178,7 +1083,6 @@
   "smartInsightRenewedHeading": "Szép munka",
   "smartInsightRenewedBody": "Nemrég megújította ezt: {name}, és most semmi sem igényel figyelmet. Következő: {next}, ekkor: {date}.",
   "smartInsightRenewedNoNextBody": "Nemrég megújította ezt: {name}, és most semmi sem igényel figyelmet.",
-  "smartInsightMoreHeading": "További ellenőrizendő dolgok",
   "smartInsightMoreCount": "{count, plural, =1{Még 1 megjelenik, ha ezeket elintézi} other{Még {count} megjelenik, ha ezeket elintézi}}",
   "planTabIndividual": "Egyéni",
   "planTabBusiness": "Üzleti",
@@ -1191,11 +1095,7 @@
   "planSwitchToMonthly": "Váltás havi fizetésre",
   "planTrialDays": "{count, plural, one{{count} nap} other{{count} nap}}",
   "planTrialMonths": "{count, plural, one{{count} hónap} other{{count} hónap}}",
-  "planTrialCta": "{length} ingyenes kipróbálás",
-  "planTrialThen": "{length} ingyen, utána {price}{period}. Bármikor lemondható.",
-  "planTrialNoCharge": "Most nem kell fizetnie. Az ingyenes időszak vége előtt emlékeztetjük.",
   "planBilledLine": "{price}{period}. Bármikor lemondható.",
-  "businessBenefitFamily": "Minden, ami a Családban van",
   "businessBenefitStaffVehicles": "Munkatársak és járművek bejegyzései egy helyen",
   "businessBenefitBulk": "Kérj frissítéseket a munkatársaktól egyszerre, és kapj értesítést, ha egy dokumentum lejár",
   "businessBenefitRoles": "Állítsd be munkakörönként a kötelező dokumentumokat, és lásd, kinek mi hiányzik",
@@ -1257,43 +1157,32 @@
   "travelRuleThreeMonths": "Az útlevél hazatérés után 3 hónapig érvényes",
   "travelRuleThreeMonthsSchengen": "Az útlevél a schengeni övezet elhagyása után 3 hónapig érvényes",
   "travelRuleWholeTrip": "Az útlevél az egész utazás alatt érvényes",
-  "travelRuleAuto": "Automatikus, az úti cél alapján",
   "travelRuleReasonNoDestination": "Nincs úti cél kiválasztva, ezért a Vaultara 6 hónapot használ, amit a legtöbb ország elfogad.",
   "travelRuleReasonFrom": "Ez alapján: {places}.",
   "travelRuleReasonChosen": "Ezt a szabályt Ön választotta ehhez az utazáshoz.",
   "travelRuleEmbassy": "Utazás előtt ellenőrizze a nagykövetség szabályait.",
-  "travelRuleChange": "Szabály módosítása",
   "travelItemLicence": "A jogosítvány bepakolva",
   "travelItemRoute": "A belépési szabályok ellenőrizve az útvonal minden országára",
   "travelItemGroupCopies": "Mindenki útlevelének másolata egy közös helyen",
-  "travelItemLongTrip": "A számlák, a posta és a növények rendben, amíg távol van",
   "tutorialsTravelTitle": "Utazási ellenőrzés",
   "tutorialsTravelSubtitle": "Ellenőrizze a dokumentumait utazás előtt",
   "tutorialsSmartToolsTitle": "Az okos eszközök használata",
   "tutorialsSmartToolsSubtitle": "Elveszett vagy ellopták, életesemények, dokumentumcsomagok és megosztott linkek",
   "tutorialsFamilyTitle": "Család és személyek",
   "tutorialsFamilySubtitle": "Adjon hozzá személyeket, és válassza ki, kié a bejegyzés",
-  "tutorialsPlansTitle": "Csomag kiválasztása",
-  "tutorialsPlansSubtitle": "Hasonlítsa össze a csomagokat és a fizetési lehetőségeket",
   "tutorialsCompletedLabel": "Befejezve",
-  "tutorialAddRecordMoreDetails": "A További részletek alatt vannak az extrák: jegyzetek, ismétlődés, megújítási idő, kié a bejegyzés, zár, pénztárca és fotók. Csak akkor nyissa meg, ha szüksége van rájuk.",
-  "tutorialAddRecordProtect": "Zárolja a bejegyzést, hogy megjelenítés előtt ujjlenyomatot vagy képernyőzárat kérjen. Jelölje meg a kártyákat A pénztárcámban van, és adjon hozzá fotókat a dokumentumról.",
   "tutorialTravelReadiness": "Az utazási készenlét a Vaultarában mentett útleveleket és jogosítványokat ellenőrzi, Önnek és azoknak, akikről gondoskodik.",
   "tutorialTravelLocked": "A Premiummal utazásokat tervezhet, és láthatja, hogy az egyes utazóknak indulás előtt mely dokumentumokat kell megújítaniuk.",
   "tutorialTravelTripCard": "Minden utazás mutatja az indulás idejét és az indulás előtt javítandó dolgokat. Egy utazásra koppintva megnyithatja.",
   "tutorialTravelPlanTrip": "Az Utazás tervezése gombra koppintva megadhatja, hová, mikor és kik utaznak.",
   "tutorialTravelTripDocuments": "Egy utazáson belül a Vaultara az egyes utazók bejegyzéseit az utazás dátumaihoz hasonlítja, és megmutatja, mit kell megújítani.",
   "tutorialTravelTripChecklist": "Vezessen ellenőrzőlistát az utazáshoz, és pipálja ki a tételeket, ahogy készülődik.",
-  "tutorialSmartLostWallet": "Elvesztette a pénztárcáját? Nézze meg az összes bejegyzést, amelyet A pénztárcámban van jelzéssel látott el, hogy tudja, mit kell letiltani és pótolni.",
-  "tutorialSmartLifeEvents": "Költözik, nevet változtat vagy autót vesz? Az Életesemények megmutatják, mely bejegyzéseket kell frissíteni.",
   "tutorialSmartProofPack": "A dokumentumcsomag a kiválasztott bejegyzéseket a fotóikkal együtt egyetlen PDF-be teszi, amelyet megoszthat.",
   "tutorialSmartSharedLinks": "A Megosztott linkek felsorolja az összes megosztott linket. Bármikor leállíthat egy linket, és az többé nem nyílik meg.",
   "tutorialFamilyMe": "Ez Ön. Minden bejegyzés, amely nem tartozik másra, Önnél marad.",
   "tutorialFamilyAddPerson": "A Személy hozzáadása gombra koppintva hozzáadhat valakit, akiről gondoskodik, például a párját, gyermekét vagy szülőjét.",
   "tutorialFamilyAddPersonLocked": "Család vagy Üzleti csomaggal hozzáadhatja azokat, akikről gondoskodik, és az ő bejegyzéseiket is itt tarthatja.",
   "tutorialFamilyRecordPerson": "Bejegyzés hozzáadásakor vagy szerkesztésekor nyissa meg a További részletek részt, és válassza ki, kié. A neve ezután megjelenik a bejegyzésen és az emlékeztetőin.",
-  "tutorialPlansTabs": "Váltson az Egyéni, a Család és az Üzleti között, hogy lássa, mit tartalmaz az egyes csomagok.",
-  "tutorialPlansBilling": "Válassza a havi vagy az éves fizetést. Az éves fizetés általában olcsóbb.",
   "calendarLinkTitle": "Naptárlink",
   "calendarLinkTileSubtitle": "Tartsa naprakészen a lejárati dátumokat a naptárában",
   "calendarLinkIntro": "Iratkozzon fel egyszer a Google Calendarban, az Apple Calendarban vagy az Outlookban, és a lejárati dátumok maguktól naprakészek maradnak.",
@@ -1329,7 +1218,6 @@
   "monthlySummaryContents": "Felsorolja, mi jár le ebben és a következő hónapban, mi járt már le, és mennyibe kerül a megújítás a következő 3 hónapban. A jegyzetek soha nem szerepelnek benne.",
   "monthlySummarySendSample": "Mintaküldés most",
   "monthlySummarySampleTo": "Ide küldjük: {email}",
-  "monthlySummarySending": "A minta küldése folyamatban",
   "monthlySummarySampleSent": "A minta elküldve ide: {email}",
   "monthlySummarySampleLimit": "Naponta 3 mintát küldhet. Kérjük, próbálja újra holnap.",
   "monthlySummarySampleError": "A mintát nem sikerült elküldeni. Kérjük, próbálja újra.",
@@ -1557,10 +1445,6 @@
   "householdSharedTooltip": "Megosztva a háztartásával",
   "householdMoveFailed": "Nem tudtuk módosítani, ki láthatja ezt a bejegyzést. Próbálja újra.",
   "householdUnsharedToCreator": "Ez a bejegyzés visszakerült ahhoz, aki hozzáadta.",
-  "householdPlanBanner": "Premiumot kap a háztartásán keresztül. Nincs szüksége saját előfizetésre.",
-  "householdPlanIncluded": "A háztartása tartalmazza",
-  "householdPremiumTitle": "Premium a háztartásán keresztül",
-  "householdPremiumSubtitle": "A háztartása csomagja fedezi Önt. Ha kilép a háztartásból, a Premium megszűnik.",
   "householdProfileTileSubtitle": "A háztartása és azok, akikről gondoskodik",
   "profilePhotoTitle": "Profilkép",
   "profilePhotoChange": "Profilkép módosítása",
@@ -1653,7 +1537,6 @@
   "householdIncludedBusinessNoName": "A háztartása Üzleti csomagja tartalmazza",
   "assistantTitle": "Kérdezze Ivyt",
   "assistantTileSubtitle": "Kérdezzen bejegyzésekről, utazásokról és beállításokról egyszerű szavakkal",
-  "assistantIntro": "Kérdezzen a bejegyzéseiről és a megújításokról. Új bejegyzéseket is elő tudok készíteni, hogy Ön ellenőrizhesse őket.",
   "assistantHint": "Kérdezzen bejegyzésekről, utazásokról vagy az appról",
   "assistantSuggestionMonth": "Mi jár le ebben a hónapban?",
   "assistantSuggestionPassport": "Mikor jár le az útlevelem?",
@@ -1674,14 +1557,9 @@
   "assistantEmptyReply": "Nem találtam választ. Próbálja meg másképp megfogalmazni a kérdést.",
   "assistantDraftReady": "Itt vannak a részletek. Mentéshez koppints a Megerősítés gombra.",
   "assistantNewChat": "Új csevegés",
-  "assistantPrivacyNote": "A válaszok mesterséges intelligenciát használnak. A kérdése és csak a válaszhoz szükséges bejegyzésadatok kerülnek elküldésre az MI-szolgáltatónknak. A zárolt bejegyzések jegyzeteit soha nem küldjük el. Semmi nem kerül mentésre, amíg Ön meg nem erősíti.",
   "assistantActionAddTitle": "Új bejegyzés",
-  "assistantActionUpdateTitle": "Új lejárati dátum",
   "assistantActionDismiss": "Elvetés",
   "assistantActionNoDate": "Még nincs lejárati dátum",
-  "assistantActionExpires": "Lejár: {date}",
-  "assistantActionChange": "{from} helyett {to}",
-  "assistantActionFor": "Kinek: {person}",
   "assistantActionOpened": "Megnyitva az áttekintéshez",
   "assistantActionOpenAgain": "Megnyitás újra",
   "assistantLockedRecord": "Zárolt bejegyzés",
@@ -1701,7 +1579,6 @@
   "staffEmailHint": "Például thabo@example.com",
   "staffEmailRemindersTitle": "Emlékeztetők küldése e-mailben ennek a személynek",
   "staffEmailRemindersSubtitle": "30, 14, 7 és 1 nappal előtte, valamint a lejárat napján",
-  "staffEmailConsent": "Csak olyan személyeket adjon hozzá, akik beleegyeztek, hogy e-maileket kapjanak a vállalkozásától.",
   "staffEmailOnBadge": "E-mailes emlékeztetők bekapcsolva",
   "complianceReportTitle": "Havi megfelelőségi jelentés e-mailben",
   "complianceReportSubtitle": "Minden hónap 1-jén: ki van naprakész, mi jár le hamarosan, és egy táblázatfájl",
@@ -1753,7 +1630,6 @@
   "requestUpdateLimit": "Ma sok kérést küldött. Próbálja újra holnap.",
   "requestUpdateNoEmail": "Először adjon meg egy e-mail-címet ehhez a személyhez a Család képernyőn.",
   "dailyDigestSwitchTitle": "Napi összefoglaló",
-  "dailyDigestSwitchSubtitle": "Egyetlen értesítést kap az emlékeztető idejében, amely felsorol mindent, ami aznap esedékes.",
   "dailyDigestTurnedOn": "Az emlékeztetői mostantól egy napi összefoglalóként érkeznek.",
   "dailyDigestTurnedOff": "A bejegyzésenkénti külön emlékeztetők újra be vannak kapcsolva.",
   "dailyDigestTitle": "{count, plural, one{{count} bejegyzés figyelmet igényel} other{{count} bejegyzés figyelmet igényel}}",
@@ -1829,7 +1705,6 @@
   "visaAddYourPassportCountry": "Adja hozzá az útlevelét",
   "visaNeedsYourCountry": "Adja hozzá az útlevelét a vízumok ellenőrzéséhez.",
   "visaNeedsCountry": "Adja hozzá {name} útlevelét a vízumok ellenőrzéséhez.",
-  "visaAutoNote": "Az útlevelei vízumszabályai alapján beállítva. Koppintson a módosításhoz.",
   "visaReminderTitle": "Ideje igényelni a vízumokat",
   "visaReminderBody": "Ma van a javasolt nap a(z) {trip} utazás vízumának igénylésére. A pontos szabályokról érdeklődjön a nagykövetségen.",
   "visaApplyOfficial": "Igénylés a hivatalos oldalon",
@@ -1894,9 +1769,6 @@
   "secCurrentPassword": "Jelenlegi jelszó",
   "secNewPassword": "Új jelszó",
   "secConfirmPassword": "Új jelszó megerősítése",
-  "secPasswordsDoNotMatch": "A jelszavak nem egyeznek.",
-  "secPasswordSameAsCurrent": "Olyan jelszót válasszon, amely eltér a jelenlegitől.",
-  "secPasswordLeaked": "Ez a jelszó szerepelt egy ismert adatszivárgásban. Válasszon másikat.",
   "secPasswordChanged": "A jelszava megváltozott.",
   "secStrengthHint": "Használjon legalább 12 karaktert, betűk, számok és szimbólumok keverékével.",
   "secStrengthLabel": "Jelszó erőssége: {level}",
@@ -2013,7 +1885,6 @@
   "assistantHistoryDeleted": "Csevegés törölve",
   "assistantHistoryEmpty": "Még nincsenek mentett csevegések. Az Ivyval folytatott csevegései itt jelennek meg.",
   "assistantHistoryLoadError": "Nem sikerült betölteni a csevegéseit. Ellenőrizze a kapcsolatot, és próbálja újra.",
-  "assistantHistoryNote": "A csevegések a fiókjába mentődnek, így később visszatérhet hozzájuk. 90 nap után automatikusan törlődnek.",
   "assistantHistoryTitle": "Csevegési előzmények",
   "assistantIntroAll": "Kérdezzen a bejegyzéseiről, az utazásairól és arról, hogyan működik a Vaultara. Új bejegyzéseket és módosításokat is előkészíthetek, amelyeket Ön ellenőriz és megerősít.",
   "assistantOpen": "Megnyitás",
@@ -2125,7 +1996,6 @@
   "discardChangesDiscard": "Elvetés",
   "offlineBanner": "Offline. A módosítások szinkronizálása újracsatlakozáskor történik.",
   "reminderHelpTitle": "Nem érkeznek meg az emlékeztetők?",
-  "reminderHelpSubtitle": "Javítsa az emlékeztetőket blokkoló akkumulátorbeállításokat",
   "reminderHelpBody": "Egyes telefonok az akkumulátor kímélése érdekében leállítják a háttérben futó alkalmazásokat, ami késleltetheti vagy blokkolhatja az emlékeztetőket. Engedélyezze, hogy a Vaultara akkumulátorkorlátozás nélkül fusson, és ellenőrizze, hogy az értesítések be vannak kapcsolva az alkalmazás beállításaiban.",
   "reminderHelpOpenBattery": "Akkumulátorbeállítások megnyitása",
   "reminderHelpOpenApp": "Alkalmazásbeállítások megnyitása",
@@ -2450,7 +2320,6 @@
   "keptInSubtitle": "Hogy tudd, mit kell letiltani és pótolni, ha elveszik",
   "keptInWallet": "Pénztárca",
   "keptInBag": "Táska",
-  "keptInPhoneCase": "Telefontok",
   "keptInTravelPouch": "Úti tárca",
   "keptInCar": "Autó",
   "keptInHome": "Otthon",
@@ -2662,12 +2531,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Fizetős csomagok",
   "tutorialsInYourPlan": "Benne van a csomagodban",
-  "tutorialIncludedIn": "A(z) {plan} csomag része",
-  "tutorialsPaidNote": "Ezt bármelyik csomaggal megnézheted. Magához a funkcióhoz fizetős csomag kell.",
   "tutorialsBack": "Vissza",
-  "tutorialsTryIt": "Kipróbálom",
   "tutorialHintText": "Új vagy itt? Nézd meg a rövid bemutatót",
   "tutorialHintPlay": "Mutasd",
   "tourChapter": "{number}. fejezet / {total}",
@@ -2747,7 +2612,6 @@
   "tourPhotos4Title": "Zárold az egész alkalmazást",
   "tourPhotos4Body": "A biztonsági beállításokban kapcsold be az alkalmazászárat, és rejtsd el a tartalmat alkalmazásváltáskor.",
   "tourShare1Title": "Egy tétel megosztása",
-  "tourShare1Body": "Nyiss meg egy tételt, és ossz meg egy hivatkozást, amely csak azt a tételt mutatja, semmi mást.",
   "tourShare1BodyMenu": "Bármelyik bejegyzésnél koppints a ⋮ ikonra, és válaszd ezt: {action}. A link csak azt a bejegyzést mutatja, semmi mást.",
   "tourShare2Title": "Dokumentumcsomag",
   "tourShare2Body": "Tedd a kiválasztott tételeket fotóikkal együtt egyetlen PDF-be egy bérbeadónak, banknak vagy hivatalnak.",
@@ -2824,7 +2688,6 @@
   "petVetPhone": "Állatorvos telefonszáma",
   "petDocuments": "Dokumentumok",
   "petStillToAdd": "Még hozzáadandó",
-  "petsNeedsAttention": "Figyelmet igényel",
   "petsComingUp": "Hamarosan",
   "petBadgeVaccines": "Oltások",
   "petBadgeChip": "Chip",
@@ -2864,7 +2727,6 @@
   "tutorialsSubPets": "Kisállat-dokumentumok, mikrochip és utazási szabályok",
   "tourPetsListBody": "Minden kisállatnak saját profilja van, a mikrochip, az állatorvos és a dokumentumok egy helyen. A kisállatok nem számítanak a tagjaid közé.",
   "tourPetsDocsBody": "Az oltások, az engedély és a biztosítás a kisállathoz tartoznak, így az emlékeztetők megmondják, kié. A jelvények mutatják, mi van mentve.",
-  "tourPetsTravelBody": "Válassz országot, hogy lásd, mi kell a kisállatodnak az odautazáshoz, és mennyi ideig tart.",
   "petTypeLabel": "Kisállat fajtája",
   "petTypeHint": "Kezdjen el gépelni, például Nyúl vagy Papagáj",
   "petTypeFerret": "Görény",
@@ -2987,7 +2849,6 @@
   "subcategoryPetCheckups": "Állatorvosi vizsgálatok",
   "subcategoryPetTreatments": "Bolha-, kullancs- és féregkezelések",
   "tourBusinessHistoryBody": "Nézze meg, ki adott hozzá, módosított vagy törölt megosztott tételeket, és exportálja PDF-be egy audithoz.",
-  "tourPetsTravelPlanBody": "Nézze meg, mire van szüksége egy kisállatnak bármely országba, majd válassza ki az utazás dátumát egy visszaszámláláshoz, amelyet az emlékeztetőihez adhat.",
   "tripEntryTitle": "Beutazási adatok",
   "petNameHint": "Add meg a kisállat nevét",
   "petTypeFieldHint": "Add meg a kisállat fajtáját",
@@ -3238,7 +3099,6 @@
   "calendarNextExpiry": "Következő lejárat",
   "calendarViewMonth": "Hónap",
   "calendarViewList": "Lista",
-  "calendarLegendExpiry": "Lejár",
   "calendarLegendReminder": "Emlékeztető",
   "calendarMonthSummary": "{count, plural, =1{{month}: {count} lejár} other{{month}: {count} lejár}}",
   "@calendarMonthSummary": {
@@ -3501,18 +3361,11 @@
   "notifChannelDescription": "Emlékeztetők, mielőtt a bejegyzései lejárnak",
   "notifTestTitle": "Tesztértesítés",
   "notifTestBody": "Így érkeznek a Vaultara emlékeztetői.",
-  "notifTestAction": "Tesztértesítés küldése",
-  "notifTestSubtitle": "Ellenőrizze, hogy az emlékeztetők megérkeznek-e erre a telefonra",
-  "notifTestSent": "Teszt elküldve. Néhány másodpercen belül meg kell érkeznie.",
   "notifAfterExpiryTitle": "Lejárat után",
   "notifAfterExpirySubtitle": "Emlékeztetők a lejárat után 3 és 14 nappal, ha nem újítottad meg",
-  "notifWeeklyTitle": "Hétfői összefoglaló",
-  "notifWeeklySubtitle": "Üzenet hétfő reggel, ha azon a héten valami lejár",
   "notifPushSection": "Háztartás",
   "notifHouseholdTitle": "Megosztott bejegyzések",
   "notifHouseholdSubtitle": "Amikor egy megosztott bejegyzés bekerül, új lejárati dátumot kap vagy törlődik, illetve hamarosan lejár, és senki nem újította meg",
-  "notifUpdatesTitle": "Kért frissítések",
-  "notifUpdatesSubtitle": "Ha valaki elküldi egy bejegyzés új adatait",
   "notifSecurityNote": "Az új bejelentkezésekről szóló figyelmeztetéseket mindig elküldjük.",
   "notifSecurityNoteBusiness": "Az új bejelentkezésekről és a kért frissítésekről mindig küldünk értesítést.",
   "batteryWarningText": "Az akkumulátorkímélő korlátozza a Vaultarát, ezért előfordulhat, hogy az emlékeztetők nem érkeznek meg.",
@@ -3524,7 +3377,6 @@
   "notifIosHelpStep2": "Kapcsolja be a Zárolási képernyőt, az Értesítési központot és a Szalagokat.",
   "notifIosHelpStep3": "Ha Fókuszt használ, adja hozzá a Vaultarát az engedélyezett appokhoz.",
   "notifIosHelpStep4": "Nyissa meg a Vaultarát néhány hetente. Az iPhone csak korlátozott számú jövőbeli emlékeztetőt tárol, és az app megnyitása beütemezi a következőket.",
-  "homeNextUpEmpty": "Hamarosan semmi sem jár le. Minden rendben.",
   "homeDueSoonChip": "{count, plural, one{{count} esedékes 30 napon belül} other{{count} esedékes 30 napon belül}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3695,36 +3547,6 @@
   "legendLater": "Később",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{{count} lejár a következő {days} napban}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} további}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Minden rendben {date}-ig",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Összes megtekintése",
   "@comingUpSeeAll": {
@@ -3997,10 +3819,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Foglalás",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Ország",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4090,10 +3908,6 @@
   "talkBye": "Viszlát.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Mondja, hogy igen a megerősítéshez, vagy nem a kihagyáshoz.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Kész.",
   "@talkDone": {
@@ -4279,10 +4093,6 @@
   "detailsIssuedByHelper": "Az ország, amely kiállította. A megfelelő megújítási lépésekhez kell.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(nem kötelező)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Szolgáltató",
   "@detailsProvider": {
@@ -4658,7 +4468,6 @@
   "forwardUnverified": "Nem sikerült megerősíteni, hogy ez az e-mail tőled jött, ezért nem olvastuk el.",
   "familyIntroNoPhone": "Kövesse nyomon azoknak a bejegyzéseit, akikről gondoskodik. Az emlékeztetőikben a nevük is szerepel, így tudja, kié a bejegyzés. Nincs szükségük saját telefonra vagy fiókra.",
   "householdCreateIntroOwnPhone": "Saját telefonnal rendelkező családtagoknak. {count, plural, one{Hívjon meg {count} másik Vaultara-fiókot a háztartásába.} other{Hívjon meg legfeljebb {count} másik Vaultara-fiókot a háztartásába.}} Mindenki Premiumot kap az Ön csomagján keresztül, és a saját bejegyzései privátak maradnak. Ön dönti el, mely bejegyzéseket láthatja mindenki.",
-  "profileVersion": "Verzió: {version}",
   "assistantDoneAdded": "Hozzáadva",
   "assistantDoneUpdated": "Frissítve",
   "assistantDoneRenewed": "Megújítva",
@@ -4789,5 +4598,27 @@
   "csvImportUndone": "Visszavont módosítások: {count}",
   "csvImportDoneRenewed": "Megújított rekordok: {count}",
   "csvImportErrorOtherFile": "Ez a fájltípus nem olvasható. Használjon CSV-, Excel-, OpenDocument- vagy Word-fájlt, fényképet vagy PDF-et.",
-  "csvImportUndoLast": "Az utolsó import visszavonása"
+  "csvImportUndoLast": "Az utolsó import visszavonása",
+  "csvImportFieldIssued": "Kiállítás dátuma",
+  "csvImportFieldFile": "Fájl",
+  "csvImportCheckLongAgo": "A(z) {year}. év nagyon régen volt. Ellenőrizze a dátumot.",
+  "csvImportCheckFarAhead": "A(z) {year}. év nagyon messze van a jövőben. Ellenőrizze a dátumot.",
+  "csvImportCheckBeforeIssue": "Lejár, mielőtt kiállították volna ({date}). Ellenőrizze mindkét dátumot.",
+  "csvImportCheckNameTwice": "Ugyanaz a név ugyanahhoz a személyhez itt is szerepel: {lines}",
+  "csvImportFilterNeedsChecking": "Ellenőrizni kell",
+  "csvImportNeedsCheckingCount": "Ellenőrizni kell: {count}",
+  "csvImportApproveHint": "Szüntesse meg a nem kívánt módosítások kijelölését. Csak a kijelöltek újítják meg a rekordjukat.",
+  "csvImportChangeExpiry": "A lejárat ({before}) erre változik: {after}",
+  "csvImportChangeExpiryCost": "A lejárat ({before}) erre változik: {after}, költség {cost}",
+  "csvImportReasonNotApproved": "Nincs kijelölve, ezért ez a rekord úgy marad, ahogy van.",
+  "csvImportExportAction": "Rekordjaim exportálása ebben az elrendezésben",
+  "csvImportExportHint": "Szerkessze a táblázatot Excelben, és importálja újra. Ha az “A régi megújítása” van kiválasztva, az azonos nevű és személyű sorok frissítik a rekordjaikat.",
+  "csvImportExportEmpty": "Még nincs exportálható rekordja.",
+  "csvImportExportFailed": "A táblázatot nem sikerült elkészíteni. Próbálja újra.",
+  "csvImportPickScans": "Beolvasások kiválasztása",
+  "csvImportScansHint": "A Fájl oszlop beolvasásokat nevez meg, például passport.jpg. Válassza ki ezeket a fájlokat, és mindegyik a saját rekordjához kerül.",
+  "csvImportScansPicked": "Kiválasztott beolvasások: {count}",
+  "csvImportNoteWillAttach": "Csatolja: {file}.",
+  "csvImportNoteFileMissing": "A(z) {file} beolvasás nincs kiválasztva.",
+  "csvImportDoneScans": "Csatolt beolvasások: {count}"
 }

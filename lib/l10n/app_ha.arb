@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Sunan ya yi gajarta",
   "categoryErrorTooLong": "Sunan ya yi tsawo",
   "categoryErrorSymbols": "Ba a yarda da alamu ba",
-  "categoryErrorNumbers": "Ba a yarda da lambobi ba",
   "upgradeRequired": "Ana buƙatar haɓakawa",
   "viewPremiumBenefits": "Duba fa’idodin Premium",
   "createCategory": "Ƙirƙiri",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Sunan ya yi gajarta",
   "groupErrorTooLong": "Sunan ya yi tsawo",
   "groupErrorSymbols": "Ba a yarda da alamu ba",
-  "groupErrorNumbers": "Ba a yarda da lambobi ba",
   "createGroup": "Ƙirƙiri",
   "firstNameLabel": "Suna",
   "firstNameHint": "Shigar da suna",
@@ -59,7 +57,6 @@
   "errorEmailInvalid": "Shigar da ingantaccen imel.",
   "errorEmailInUse": "Wannan imel yana da alaƙa da asusun Vaultara.",
   "passwordLabel": "Kalmar sirri",
-  "errorPasswordLength": "Kalmar sirri dole ta ƙunshi aƙalla haruffa 8.",
   "errorGeneric": "Rajista ta gaza. Da fatan a sake gwadawa.",
   "createAccount": "Ƙirƙiri asusu",
   "appName": "Vaultara",
@@ -70,7 +67,6 @@
   "registerPasswordHint": "Shigar da kalmar sirri",
   "loginPasswordHint": "Shigar da kalmar sirrinka",
   "emailHint": "Shigar da adireshin imel ɗinka",
-  "emailNotFound": "Imel ba daidai ba.\nBabu asusun Vaultara da wannan imel",
   "incorrectPassword": "Kalmar sirri ba daidai ba",
   "signIn": "Shiga",
   "categoryPersonalIdentification": "Shaidar kai",
@@ -104,8 +100,6 @@
   "filterAll": "Duka",
   "chipChoicesSearchHint": "Nemi sunaye",
   "chipChoicesNoMatch": "Babu wanda ya dace da wannan sunan.",
-  "filterPreset": "Na asali",
-  "filterCustom": "Na musamman",
   "noCategoriesFound": "Ba a sami rukuni ba",
   "searchGroups": "Bincika ƙungiyoyi",
   "filterExpiringWithin": "Yana karewa cikin kwanaki {days}",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "Share asusu",
   "deleteAccountWarning": "Wannan aikin zai share asusunka da duk bayanan da aka adana gaba ɗaya.\nBa za a iya mayar da shi ba.",
   "deleteAccountConfirm": "Share asusu gaba ɗaya",
-  "supportTitle": "Tallafi",
-  "supportSubtitle": "Tuntube mu idan kana buƙatar taimako ko kana da tambayoyi.",
   "supportEmailSubject": "Buƙatar tallafin Vaultara",
   "supportEmailError": "Ba a iya buɗe manhajar imel ba.",
   "passwordResetEmailFailed": "An kasa aika imel ɗin sake saita kalmar sirri.",
-  "loggedInPasswordResetBody": "Za mu aika da hanyar sake saita kalmar sirri zuwa:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Gudanar da Asusun",
   "changeEmailSubtitle": "Sabunta imel ɗin da ke da alaƙa da asusunka.",
   "changePasswordTitle": "Canza kalmar sirri",
-  "changePasswordSubtitle": "Za mu aiko maka da imel mai ɗauke da hanyar canza kalmar sirri cikin aminci.",
   "deleteAccountSubtitle": "Goge asusun Vaultara ɗinka gaba ɗaya.",
   "biometricAuthReason": "Tabbatar da shaida don shiga asusun Vaultara naka",
-  "verifyEmailTitle": "Tabbatar da imel ɗinka",
   "verifyEmailSending": "Ana aikawa...",
   "navHome": "Gida",
   "navCategories": "Rukunoni",
@@ -355,19 +336,15 @@
   "globalSearchHint": "Rubuta sunan rikodi, rukuni ko ƙungiya",
   "globalSearchNoMatches": "Babu rikodin da ya dace da bincikenka.",
   "snackNoRecordsToSearch": "Babu rikodi don nema. Ƙara wasu rikodi kuma Vaultara zai tsara su don bincike ta atomatik.",
-  "recoveryCentreTitle": "Cibiyar Mayarwa",
   "recoveryCentreSubtitle": "Maido ko share rikodin da aka cire har abada.",
   "plan_premium": "Premium",
   "plan_free": "Kyauta",
-  "profile_app_settings_title": "Saitunan manhaja",
   "profileAppLockTitle": "Kulle manhaja",
   "profile_biometric_on": "An kunna kulle na biometrics a wannan na’ura.",
   "profile_biometric_off": "An kashe kulle na biometrics.",
   "profile_biometric_enable_reason": "Tabbatar da shaidarka don kunna kulle na biometrics.",
-  "profile_biometric_disable_reason": "Tabbatar da shaidarka don kashe kulle na biometrics.",
   "profile_account_management_title": "Gudanar da asusu",
   "profile_account_management_subtitle": "Canza imel, kalmar sirri ko goge asusu.",
-  "profile_premium_active_title": "Premium yana aiki",
   "profileFamilyActiveTitle": "Tsarin Iyali yana aiki",
   "profileBusinessActiveTitle": "Tsarin Kasuwanci yana aiki",
   "profileIndividualActiveTitle": "Tsarin Na mutum ɗaya yana aiki",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "Duk abin da ke cikin Na mutum ɗaya, ga kowa a gidanka.",
   "profileBusinessActiveSubtitle": "Duk abin da ke cikin Na mutum ɗaya, ga ƙungiyarka, tare da bayanan ma'aikata da hanyoyin abokan ciniki.",
   "profile_premium_upgrade_title": "Haɓaka zuwa Premium",
-  "profile_premium_active_subtitle": "An buɗe tunatarwa masu ci gaba.",
   "profile_premium_upgrade_subtitle": "Tambayi Ivy, tsare-tsaren tafiya, bayanai da hotuna marasa iyaka.",
   "profile_manage_cancel_hint": "Gudanar ko soke a kowane lokaci ta Google Play.",
   "profile_manage_subscription_button": "Gudanar da biyan kuɗi",
@@ -417,25 +393,18 @@
   "authErrorTooManyRequests": "An yi ƙoƙari da yawa. Gwada daga baya.",
   "authErrorSignInFailed": "Shiga bai yi nasara ba. Sake gwadawa.",
   "ok": "OK",
-  "snackPremiumEnabled": "An kunna Premium",
-  "snackPremiumRestored": "An dawo da Premium",
   "snackFamilyEnabled": "An kunna tsarin Iyali",
   "snackBusinessEnabled": "An kunna tsarin Kasuwanci",
   "snackIndividualEnabled": "An kunna tsarin Na mutum ɗaya",
   "snackFamilyRestored": "An dawo da tsarin Iyali",
   "snackBusinessRestored": "An dawo da tsarin Kasuwanci",
   "snackIndividualRestored": "An dawo da tsarin Na mutum ɗaya",
-  "passwordNeedLower": "Dole ne ya ƙunshi ƙaramin harafi",
-  "passwordNeedUpper": "Dole ne ya ƙunshi babban harafi",
-  "passwordNeedNumber": "Dole ne ya ƙunshi lamba",
-  "passwordNeedSymbol": "Dole ne ya ƙunshi alama",
   "confirmIdentityTitle": "Tabbatar da ainihi",
   "confirm": "Tabbatar",
   "profile_sign_out_title": "Fita",
   "profile_sign_out_confirm_title": "Za ka fita?",
   "profile_sign_out_confirm_body": "Za ka bukaci shiga asusu kuma don samun damar shiga.",
   "profile_sign_out_action": "Fita",
-  "todayInsightsAudioHint": "Danna don jin bayanan yau",
   "category2Label": "Rukuni",
   "enable2BiometricsBody": "Yi amfani da tantance yatsa don kare asusun Vaultara.",
   "snackNotificationsDisabled": "An kashe sanarwa. Kunna su don karɓar tunatarwa.",
@@ -471,7 +440,6 @@
   "tutorialsFullTourTitle": "Yi Cikakken Yawon Shakatawa",
   "tutorialsFullTourSubtitle": "Bi Vaultara daga farko zuwa karshe",
   "tutorialsFullTourButton": "Kunna Cikakken Yawon Shakatawa",
-  "tutorialsIndividualHeader": "Darussan Kowanne Da Kanshi",
   "tutorialsAddRecordTitle": "Ƙara Rikodi",
   "tutorialsAddRecordSubtitle": "Ajiye rikodi tare da duk cikakkun bayanansa",
   "tutorialsInsightsSubtitle": "Duba yadda Vaultara ke nuna hadari da tsare-tsaren gaba",
@@ -514,30 +482,23 @@
   "tutorialRemindersOwnDatesPremium": "Kana iya taɓa Zaɓi ranakunka don canza tunatarwa ko ƙara wata.",
   "smartInsightExpiresTodayHeading": "Yana karewa yau",
   "smartInsightSilentRiskHeading": "Yana bukatar kulawa",
-  "smartInsightClusterHeading": "Da dama a rukuninsu guda",
   "smartInsightQuietPeriodHeading": "Lokacin kwanciyar hankali na nan tafe",
   "smartInsightAllCaughtUpHeading": "An magance komai",
-  "smartInsightNearlyAllCoveredHeading": "An kusa magance komai",
   "smartInsightActionSetReminder": "Sanya tunatarwa",
   "smartInsightNoRecordsHeading": "Ƙara rikodinka na farko",
   "smartInsightNoRecordsBody": "Fara bin diddigin rikodinka, kuma Vaultara zai nuna maka nazari mai basira anan.",
   "smartInsightExpiresTodaySingleBody": "{name} yana karewa yau. Idan ka riga ka sabunta shi, canza kwanan watan anan.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} suna karewa yau.} =1{{names} da ƙarin guda {extra} suna karewa yau.} other{{names} da ƙarin {extra} suna karewa yau.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} zai kare gobe kuma babu tunatarwa. Sanya guda ɗaya don kada ka manta.} other{{name} zai kare a ranar {date} kuma babu tunatarwa. Sanya guda ɗaya don kada ka manta.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} zai kare ranar {dateA} kuma {b} ranar {dateB}, kusan a lokaci guda. Abu ne mai sauƙi ka manta guda ɗaya idan kwanakin rikodi biyu sun kusa haka.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} da {c} duka zasu kare nan da {lastDate}, kusan a lokaci guda. Abu ne mai sauƙi ka manta guda ɗaya idan rikodi da dama sun kusa haka.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} da ƙarin rikodi guda {extra} zasu kare nan da {lastDate}, kusan a lokaci guda. Abu ne mai sauƙi ka manta guda ɗaya idan rikodin sun kusa haka.} other{{a}, {b} da ƙarin rikodi {extra} zasu kare nan da {lastDate}, kusan a lokaci guda. Abu ne mai sauƙi ka manta guda ɗaya idan rikodin sun kusa haka.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Babu abin da zai kare a rana mai zuwa. Na gaba zai kare ranar {date}.} other{Babu abin da zai kare a cikin kwanaki {days} masu zuwa. Na gaba zai kare ranar {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{Guda {count} daga cikin rikodinka na rukunin {category} zai kare ranar {date}. Abu ne mai sauƙi a manta da shi.} other{Guda {count} daga cikin rikodinka na rukunin {category} zasu kare nan da {date}. Abu ne mai sauƙi ka manta guda ɗaya idan aka jera su waje ɗaya haka.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Kwanan wata {count} na nan gaba yana da tunatarwa. Babu wani abu da ke bukatar kulawar ka.} other{Kwanan watanni {count} na nan gaba suna da tunatarwa. Babu wani abu da ke bukatar kulawar ka.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Komai yana cikin tsari. Babu abin da ke bukatar kulawarka a yanzu.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Babu wani abu mai gaggawa a yanzu, amma akwai rikodi guda {count} na nan gaba da babu tunatarwa.} other{Babu wani abu mai gaggawa a yanzu, amma akwai rikodi {count} na nan gaba da babu tunatarwa.}}",
   "smartInsightCloseExpiriesHeading": "Suna karewa kusan a lokaci guda",
   "plansHeadline": "Sami cikakken Vaultara",
-  "plansSubhead": "Rikodi marasa iyaka, ƙungiyoyinka na kanka, da tunatarwa da aka daidaita daidai yadda kake so.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ko {business}. Bayanai marasa iyaka, ƙungiyoyinka na kanka da tunatarwa yadda kake so.",
   "planFreeName": "Kyauta",
-  "planFreePeriod": "har abada",
   "planCurrentFooter": "Kana kan wannan tsarin",
   "planFeatureRecordsLimit": "Rikodi {count}",
   "@planFeatureRecordsLimit": {
@@ -555,9 +516,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Ƙungiyoyin da aka riga aka saita don tsara rikodi",
-  "planFeatureSmartInsights": "Nazari mai basira wanda ke nuna abin da ke buƙatar kulawa da farko",
-  "planFeatureCalendar": "Kalandar gani na kowace ranar karewa",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Ƙungiyoyi na musamman",
   "planFeatureOwnReminderDates": "Zaɓi ranakun tunatarwarka",
@@ -571,28 +529,6 @@
   },
   "planFeatureBatchScan": "Duba takardu har 10 a lokaci ɗaya",
   "planFeatureAutoReminders": "Tunatarwa ta atomatik",
-  "planTrialThenMonthly": "Kyauta na kwanaki {days}, sannan {price}/wata. Soke kowane lokaci.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Kyauta na kwanaki {days}, sannan {price}/shekara. Soke kowane lokaci.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -601,14 +537,6 @@
     }
   },
   "plansRestore": "Maido da siye",
-  "plansNoChargeToday": "Babu biya yanzu. Za a tunatar da kai kafin lokacin gwajinka na kwanaki {days} ya ƙare.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Na kowane wata",
   "planBillingYearly": "Na kowace shekara",
   "planYearlySavePercent": "Ajiye {percent}% idan aka kwatanta da biyan kowane wata",
@@ -652,7 +580,6 @@
   "themeModeSystem": "Tsohuwar saitin na'ura",
   "themeModeLight": "Haske",
   "themeModeDark": "Duhu",
-  "profileAccountSectionTitle": "Asusu",
   "profileHelpSectionTitle": "Taimako",
   "usePassword": "Yi amfani da kalmar sirri",
   "tourBannerTitle": "Sabuwa ne a nan? Duba yadda Vaultara ke aiki",
@@ -680,7 +607,6 @@
   "renewAction": "Sabunta",
   "renewSheetTitle": "Yi alama an sabunta",
   "renewSheetNewExpiry": "Sabuwar ranar karewa",
-  "renewSheetSuggestion": "An ba da shawara bisa yadda irin wannan yakan daɗe. Taɓa ranar don canza ta.",
   "renewSheetConfirm": "Ajiye sabuntawa",
   "renewHistoryTitle": "Tarihin sabuntawa",
   "renewHistoryEntry": "Daga {previous} zuwa {next}",
@@ -722,7 +648,6 @@
   "familyNameRequired": "Shigar da suna",
   "familyLimitNote": "{count, plural, one{Har zuwa mutum {count}} other{Har zuwa mutane {count}}}",
   "familyUpsellTitle": "Bibiyi takardun iyalinka",
-  "familyBenefitPremium": "Duk abin da ke cikin Premium",
   "familyBenefitPeople": "{count, plural, one{Ƙara har zuwa mutum {count}} other{Ƙara har zuwa mutane {count}}}",
   "familyBenefitOwnRecords": "Kowane mutum yana da nasa rikodi da tunatarwa",
   "familyBenefitRenewer": "Zaɓi wanda zai sabunta kowane bayanin da aka raba, ka tunatar da shi da taɓawa ɗaya",
@@ -900,11 +825,8 @@
   "scanFoundExpiryOn": "Ranar karewa: {date}",
   "scanFoundGroup": "Mun cika ƙungiya. Ƙara ranar karewa kafin ka ajiye.",
   "scanFoundCategory": "Mun cika rukuni. Zaɓi ƙungiya kuma ƙara ranar karewa.",
-  "scanFoundNumberOnly": "Mun ƙara lambar a bayanan kula naka. Cika sauran a ƙasa.",
   "scanFoundNothing": "Ba mu iya karanta bayanan daga wannan hoton ba. Cika su a ƙasa.",
-  "scanFoundNumberAdded": "Mun kuma ƙara lambar a bayanan kula naka.",
   "scanBannerDismiss": "Watsi da shi",
-  "scanNotesNumber": "Lamba: {number}",
   "scanFailed": "Ba mu iya buɗe kyamara ko hoton ba. Duba izinin kyamara kuma sake gwadawa.",
   "shareLinkCreating": "Ana ƙirƙirar amintaccen hanyar haɗi...",
   "shareLinkError": "Ba mu iya ƙirƙirar hanyar haɗin ba. Sake gwadawa.",
@@ -912,7 +834,6 @@
   "shareLinkMessage": "Ga bayanan {name} nawa: {url}\nHanyar haɗin tana aiki har zuwa {time}.",
   "exportNoRecords": "Ba ka da rikodin da za a fitar tukuna.",
   "exportHolderLine": "Na {name} ne",
-  "exportSectionTitle": "Fitarwa",
   "exportPdfTitle": "Fitar a matsayin PDF",
   "exportPdfSubtitle": "Jerin dukan rikodinka da za a iya bugawa",
   "exportCalendarTitle": "Ƙara zuwa kalanda",
@@ -930,9 +851,7 @@
   "travelTitle": "Binciken tafiya",
   "travelDeparture": "Tashi",
   "travelReturn": "Dawowa",
-  "travelTripLength": "{days, plural, one{Tafiyar kwana {days}} other{Tafiyar kwanaki {days}}}",
   "travelDriving": "Zan yi tuƙi",
-  "travelNeedsVisa": "Ina buƙatar biza",
   "travelWho": "Wa ke tafiya?",
   "travelMe": "Ni",
   "travelResultsTitle": "Rikodinka don wannan tafiya",
@@ -952,7 +871,6 @@
   "travelOtherExpires": "Zai ƙare yayin da ba ka nan",
   "travelDetailValidUntil": "{name} yana da inganci har zuwa {date}.",
   "travelDetailPassportBuffer": "{name} zai ƙare a {date}. Ƙasashe da yawa suna son ya rage {months, plural, one{wata {months}} other{watanni {months}}} bayan ka dawo.",
-  "travelDetailExpiresBeforeLeaving": "{name} zai ƙare a {date}, kafin ka tashi.",
   "travelDetailExpiresDuringTrip": "{name} zai ƙare a {date}, {days, plural, =0{ranar da ka tashi} one{kwana {days} cikin tafiyarka} other{kwanaki {days} cikin tafiyarka}}.",
   "travelDetailNoPassport": "Ƙara fasfonka don Vaultara ya duba shi.",
   "travelDetailNoVisa": "Ƙara bizarka don Vaultara ya duba ta.",
@@ -971,8 +889,6 @@
   "travelEditTrip": "Gyara tafiya",
   "travelPlanTrip": "Shirya tafiya",
   "travelTripName": "Inda za a je",
-  "travelTripNameHint": "Misali Kano ko Dubai",
-  "travelErrorTripName": "Shigar da inda za a je",
   "travelErrorTravellers": "Zaɓi aƙalla mutum ɗaya",
   "travelDateChoose": "Zaɓi kwanan wata",
   "travelErrorDates": "Zaɓi ranar tashi da ranar dawowa",
@@ -1031,7 +947,6 @@
   "travelItemVaccination": "Takardar shaidar allurar rigakafi, idan ƙasar na buƙata",
   "travelItemBank": "Sanar da bankinka cewa za ka yi tafiya",
   "travelItemEmergency": "An rubuta lambobin gaggawa",
-  "travelItemChargers": "Cajoji da adaftar soket",
   "travelShareSummary": "Raba PDF",
   "travelAddToCalendar": "Ƙara zuwa kalanda",
   "travelDeleteTrip": "Share tafiya",
@@ -1047,7 +962,6 @@
   "recordLockReason": "Buɗe wannan rikodi",
   "recordLockNoDeviceLock": "Fara saita kullen allo a wayarka tukuna.",
   "repeatLabel": "Maimaitawa",
-  "repeatHelper": "Don biyan kuɗi. Vaultara tana matsar da ranar gaba da kanta idan ta wuce.",
   "repeatNever": "Ba ya maimaituwa",
   "repeatEveryMonths": "{months, plural, one{Kowane wata {months}} other{Kowane wata {months}}}",
   "repeatEveryMonth": "Kowane wata",
@@ -1103,19 +1017,11 @@
   "leadWeeks": "{weeks, plural, one{Mako {weeks}} other{Makonni {weeks}}}",
   "leadMonths": "{months, plural, one{Wata {months}} other{Watanni {months}}}",
   "walletTileTitle": "A jakar kuɗina",
-  "walletTileSubtitle": "Idan ka rasa jakar kuɗinka, Vaultara za ta nuna abin da za ka maye gurbinsa",
   "startRenewingBy": "Fara sabuntawa kafin {date}",
   "startRenewingNow": "Lokaci ya yi da za a fara sabuntawa",
   "lostWalletTitle": "Ya ɓace ko an sace",
   "lostWalletSubtitle": "Duba abin da ke cikinta da abin da za ka maye gurbinsa",
-  "lostWalletFirstSteps": "Yi waɗannan da farko",
-  "lostWalletStepCards": "Kira bankinka ka rufe duk katunan banki da ke cikin jakar kuɗin.",
-  "lostWalletStepReport": "Kai rahoton asarar a ofishin ’yan sanda ka riƙe lambar shari’ar. Ofisoshi da yawa suna tambayarta idan ka maye gurbin takarda.",
-  "lostWalletStepReplace": "Bi jerin da ke ƙasa ka yi alamar kowanne bayan ka nemi sabo.",
   "lostWalletEmptyTitle": "Ba a yi wa komai alama ba tukuna",
-  "lostWalletEmptyBody": "Buɗe rikodi, ka taɓa Ƙarin bayani, ka kunna A jakar kuɗina. Yi haka ga katin shaidarka, lasin ɗinka da duk katunan da kake ɗauka, domin wannan jerin ya kasance a shirye idan ka taɓa buƙatarsa.",
-  "lostWalletProgress": "An maye gurbin {done} cikin {total}",
-  "lostWalletStartOver": "Fara daga farko",
   "lostWalletHowToReplace": "Yadda ake maye gurbinsa",
   "lifeEventsTitle": "Abubuwan rayuwa",
   "lifeEventsSubtitle": "Ƙaura, sabon suna, jariri ko sabuwar mota? Sami tsarin abin da za a sabunta",
@@ -1130,7 +1036,6 @@
   "lifeEventJobBody": "Dawo da, soke ko mayar da waɗannan lokacin da aikinka ya canza.",
   "lifeEventCountry": "Ina ƙaura zuwa wata ƙasa",
   "lifeEventCountryBody": "Duba kowanne daga cikin waɗannan kafin ka tafi da kuma bayan ka isa.",
-  "lifeEventNone": "Babu ɗaya daga cikin rikodin da ka adana da wannan ya shafa.",
   "lifeEventCount": "{count, plural, one{Rikodinka {count}} other{Rikodinka {count}}}",
   "proofPackTitle": "Fakitin takardu",
   "proofPackSubtitle": "Saka zaɓaɓɓun rikodi da hotunansu a cikin PDF ɗaya",
@@ -1172,7 +1077,6 @@
   "smartInsightRenewedHeading": "Ka yi kyau",
   "smartInsightRenewedBody": "Ka sabunta {name} kwanan nan, kuma babu abin da ke buƙatar kulawarka a yanzu. Na gaba shi ne {next} a {date}.",
   "smartInsightRenewedNoNextBody": "Ka sabunta {name} kwanan nan, kuma babu abin da ke buƙatar kulawarka a yanzu.",
-  "smartInsightMoreHeading": "Ƙarin abubuwan dubawa",
   "smartInsightMoreCount": "{count, plural, =1{Ƙarin 1 zai bayyana idan ka gama waɗannan} other{Ƙarin {count} za su bayyana idan ka gama waɗannan}}",
   "planTabIndividual": "Na mutum ɗaya",
   "planTabBusiness": "Kasuwanci",
@@ -1185,11 +1089,7 @@
   "planSwitchToMonthly": "Koma na kowane wata",
   "planTrialDays": "{count, plural, one{kwana {count}} other{kwanaki {count}}}",
   "planTrialMonths": "{count, plural, one{wata {count}} other{watanni {count}}}",
-  "planTrialCta": "Gwada kyauta na {length}",
-  "planTrialThen": "Kyauta na {length}, sannan {price}{period}. Soke kowane lokaci.",
-  "planTrialNoCharge": "Babu biya yanzu. Za a tunatar da kai kafin lokacin gwajinka na kyauta ya ƙare.",
   "planBilledLine": "{price}{period}. Soke kowane lokaci.",
-  "businessBenefitFamily": "Duk abin da ke cikin Iyali",
   "businessBenefitStaffVehicles": "Rikodin ma'aikata da motoci a wuri ɗaya",
   "businessBenefitBulk": "Nemi sabuntawa daga ma'aikata gaba ɗaya, kuma a sanar da kai idan takarda ta ƙare",
   "businessBenefitRoles": "Saita takardun da ake buƙata ga kowane matsayi ka ga abin da kowa ya rasa",
@@ -1251,43 +1151,32 @@
   "travelRuleThreeMonths": "Fasfo mai inganci watanni 3 bayan ka dawo",
   "travelRuleThreeMonthsSchengen": "Fasfo mai inganci watanni 3 bayan ka bar yankin Schengen",
   "travelRuleWholeTrip": "Fasfo mai inganci a duk tsawon tafiyar",
-  "travelRuleAuto": "Ta atomatik, bisa inda za a je",
   "travelRuleReasonNoDestination": "Ba a zaɓi inda za a je ba, don haka Vaultara yana amfani da watanni 6, wanda yawancin ƙasashe ke karɓa.",
   "travelRuleReasonFrom": "Bisa ga {places}.",
   "travelRuleReasonChosen": "Ka zaɓi wannan doka don wannan tafiya.",
   "travelRuleEmbassy": "Duba dokokin ofishin jakadanci kafin ka yi tafiya.",
-  "travelRuleChange": "Canja doka",
   "travelItemLicence": "An ɗauki lasin tuƙi",
   "travelItemRoute": "An duba dokokin shiga na kowace ƙasa a hanyarka",
   "travelItemGroupCopies": "Kwafin fasfo na kowa a wuri ɗaya na tare",
-  "travelItemLongTrip": "An shirya takardun kuɗi, wasiƙu da tsire-tsire a lokacin da ba ka nan",
   "tutorialsTravelTitle": "Binciken tafiya",
   "tutorialsTravelSubtitle": "Duba takardunka kafin tafiya",
   "tutorialsSmartToolsTitle": "Amfani da kayan aiki masu wayo",
   "tutorialsSmartToolsSubtitle": "Ya ɓace ko an sace, abubuwan rayuwa, fakitin takardu da hanyoyin haɗin da aka raba",
   "tutorialsFamilyTitle": "Iyali da mutane",
   "tutorialsFamilySubtitle": "Ƙara mutane ka zaɓi rikodin wane ne",
-  "tutorialsPlansTitle": "Zaɓar tsari",
-  "tutorialsPlansSubtitle": "Kwatanta tsare-tsare da zaɓuɓɓukan biyan kuɗi",
   "tutorialsCompletedLabel": "An kammala",
-  "tutorialAddRecordMoreDetails": "Ƙarin bayani yana ɗauke da ƙarin abubuwa: bayanan kula, maimaitawa, lokacin sabuntawa, rikodin wane ne, kulle, jakar kuɗi da hotuna. Buɗe shi kawai idan kana buƙata.",
-  "tutorialAddRecordProtect": "Kulle rikodi don a nemi yatsan hannunka ko kulle allo kafin a nuna shi. Yi wa katuna alama da A jakar kuɗina, ka ƙara hotunan takardar.",
   "tutorialTravelReadiness": "Shirin tafiya yana duba fasfo da lasin tuƙi da aka adana a Vaultara, naka da na mutanen da kake kulawa da su.",
   "tutorialTravelLocked": "Da Premium za ka iya shirya tafiye-tafiye ka ga takardun da kowane matafiyi ke buƙatar sabuntawa kafin tafiya.",
   "tutorialTravelTripCard": "Kowace tafiya tana nuna lokacin da za ka tashi da duk abin da za a gyara kafin ka tafi. Kana iya taɓa tafiya don buɗe ta.",
   "tutorialTravelPlanTrip": "Kana iya taɓa Shirya tafiya don ƙara inda za ka je, lokacin, da waɗanda ke tafiya.",
   "tutorialTravelTripDocuments": "A cikin tafiya, Vaultara yana duba rikodin kowane matafiyi da kwanakin tafiyar kuma yana nuna abin da ake buƙatar sabuntawa.",
   "tutorialTravelTripChecklist": "Ka riƙe jerin abubuwan yi na tafiya ka yi musu alama yayin da kake shiryawa.",
-  "tutorialSmartLostWallet": "Ka yi asarar jakar kuɗinka? Duba kowane rikodi da ka yi wa alama da A jakar kuɗina, don ka san abin da za ka soke ka maye gurbinsa.",
-  "tutorialSmartLifeEvents": "Za ka ƙaura, ka canza suna ko ka sayi mota? Abubuwan rayuwa suna nuna rikodin da ya kamata a sabunta.",
   "tutorialSmartProofPack": "Fakitin takardu yana sanya rikodin da ka zaɓa, tare da hotunansu, a cikin PDF ɗaya da za ka iya rabawa.",
   "tutorialSmartSharedLinks": "Hanyoyin haɗin da aka raba yana lissafa kowace hanyar haɗi da ka raba. Dakatar da hanyar haɗi kowane lokaci kuma ba za ta ƙara buɗewa ba.",
   "tutorialFamilyMe": "Wannan kai ne. Duk rikodin da ba na wani ba yana zama tare da kai.",
   "tutorialFamilyAddPerson": "Kana iya taɓa Ƙara mutum don ƙara wanda kake kulawa da shi, kamar abokin aure, yaro ko iyaye.",
   "tutorialFamilyAddPersonLocked": "Da tsarin Iyali ko Kasuwanci za ka iya ƙara mutanen da kake kulawa da su ka ajiye rikodinsu a nan ma.",
   "tutorialFamilyRecordPerson": "Idan ka ƙara ko ka gyara rikodi, buɗe Ƙarin bayani ka zaɓi rikodin wane ne. Sunansa zai nuna a rikodin da tunatarwarsa.",
-  "tutorialPlansTabs": "Canja tsakanin Na mutum ɗaya, Iyali da Kasuwanci don ganin abin da kowane tsari ya ƙunsa.",
-  "tutorialPlansBilling": "Zaɓi biya kowane wata ko kowace shekara. Biyan shekara yawanci yana da rahusa.",
   "calendarLinkTitle": "Hanyar haɗin kalanda",
   "calendarLinkTileSubtitle": "Ka riƙa ganin ranakun karewarka a kalandarka a koyaushe",
   "calendarLinkIntro": "Yi rajista sau ɗaya a Google Calendar, Apple Calendar ko Outlook, kuma ranakun karewarka za su riƙa sabuntawa da kansu.",
@@ -1323,7 +1212,6 @@
   "monthlySummaryContents": "Yana lissafa abin da zai ƙare a wannan watan da na gaba, duk abin da ya riga ya ƙare, da kuɗin sabunta na watanni 3 masu zuwa. Ba a taɓa saka bayanin kula ba.",
   "monthlySummarySendSample": "Aiko mini samfuri yanzu",
   "monthlySummarySampleTo": "Muna aika shi zuwa {email}",
-  "monthlySummarySending": "Ana aika samfurinka",
   "monthlySummarySampleSent": "An aika samfuri zuwa {email}",
   "monthlySummarySampleLimit": "Za ka iya aika samfura 3 a rana. Da fatan za a sake gwadawa gobe.",
   "monthlySummarySampleError": "Ba a iya aika samfurin ba. Da fatan za a sake gwadawa.",
@@ -1551,10 +1439,6 @@
   "householdSharedTooltip": "An raba da gidanka",
   "householdMoveFailed": "Ba mu iya canza wanda zai iya ganin wannan rikodin ba. Sake gwadawa.",
   "householdUnsharedToCreator": "Wannan rikodin ya koma ga wanda ya ƙara shi.",
-  "householdPlanBanner": "Kana da Premium ta gidanka. Ba kwa buƙatar rajistarka ta kanka.",
-  "householdPlanIncluded": "Yana cikin gidanka",
-  "householdPremiumTitle": "Premium ta gidanka",
-  "householdPremiumSubtitle": "Tsarin gidanka yana rufe ka. Idan ka bar gidan, Premium zai ƙare.",
   "householdProfileTileSubtitle": "Gidanka da mutanen da kake kula da su",
   "profilePhotoTitle": "Hoton bayanan martaba",
   "profilePhotoChange": "Canza hoton bayanan martaba",
@@ -1647,7 +1531,6 @@
   "householdIncludedBusinessNoName": "Yana cikin tsarin Kasuwanci na gidanka",
   "assistantTitle": "Tambayi Ivy",
   "assistantTileSubtitle": "Ka tambaya game da rikodi, tafiye-tafiye da saituna da kalmomi masu sauƙi",
-  "assistantIntro": "Ka tambaye ni game da rikodinka da sabuntawa. Zan iya kuma shirya sababbin rikodi don ka duba.",
   "assistantHint": "Ka tambaya game da rikodi, tafiye-tafiye ko manhajar",
   "assistantSuggestionMonth": "Me zai ƙare a wannan watan?",
   "assistantSuggestionPassport": "Yaushe fasfona zai ƙare?",
@@ -1668,14 +1551,9 @@
   "assistantEmptyReply": "Ban sami amsa ba. Gwada yin tambayar ta wata hanya dabam.",
   "assistantDraftReady": "Ga bayanan. Matsa Tabbatar don adana su.",
   "assistantNewChat": "Sabuwar hira",
-  "assistantPrivacyNote": "Amsoshi suna amfani da AI. Ana aika tambayarka da bayanan rikodin da ake buƙata kawai don amsawa zuwa ga mai ba mu AI. Ba a taɓa aika bayanan kula na rikodi masu kullewa ba. Ba a adana komai sai ka tabbatar.",
   "assistantActionAddTitle": "Sabon rikodi",
-  "assistantActionUpdateTitle": "Sabuwar ranar karewa",
   "assistantActionDismiss": "Watsi da shi",
   "assistantActionNoDate": "Babu ranar karewa tukuna",
-  "assistantActionExpires": "Yana ƙarewa {date}",
-  "assistantActionChange": "Daga {from} zuwa {to}",
-  "assistantActionFor": "Na {person}",
   "assistantActionOpened": "An buɗe don ka duba",
   "assistantActionOpenAgain": "Buɗe kuma",
   "assistantLockedRecord": "Rikodi mai kullewa",
@@ -1695,7 +1573,6 @@
   "staffEmailHint": "Misali, thabo@example.com",
   "staffEmailRemindersTitle": "Aika wa wannan mutumin tunatarwa ta imel",
   "staffEmailRemindersSubtitle": "Kwana 30, 14, 7 da 1 kafin, da kuma a ranar",
-  "staffEmailConsent": "Ƙara mutanen da suka amince su karɓi imel daga kasuwancinka kawai.",
   "staffEmailOnBadge": "Tunatarwar imel a kunne",
   "complianceReportTitle": "Rahoton bin ƙa'ida na wata-wata ta imel",
   "complianceReportSubtitle": "A ranar 1 ga kowane wata: wane ne ya cika, me zai ƙare nan ba da jimawa ba, da fayil ɗin falle",
@@ -1747,7 +1624,6 @@
   "requestUpdateLimit": "Ka aika buƙatu da yawa yau. Sake gwadawa gobe.",
   "requestUpdateNoEmail": "Da farko ƙara adireshin imel na wannan mutumin a shafin Iyali.",
   "dailyDigestSwitchTitle": "Takaitaccen yau da kullum",
-  "dailyDigestSwitchSubtitle": "Karɓi sanarwa ɗaya a lokacin tunatarwarka da ke lissafa duk abin da lokacinsa ya yi a ranar.",
   "dailyDigestTurnedOn": "Tunatarwarka yanzu tana zuwa a matsayin taƙaitaccen bayani na kowace rana.",
   "dailyDigestTurnedOff": "Tunatarwa daban-daban na kowane rikodi sun dawo.",
   "dailyDigestTitle": "{count, plural, one{Rikodi {count} yana buƙatar hankalinka} other{Rikodi {count} suna buƙatar hankalinka}}",
@@ -1823,7 +1699,6 @@
   "visaAddYourPassportCountry": "Ƙara fasfo ɗinka",
   "visaNeedsYourCountry": "Ƙara fasfo ɗinka don duba biza.",
   "visaNeedsCountry": "Ƙara fasfo ɗin {name} don duba biza.",
-  "visaAutoNote": "An saita daga ƙa'idojin biza na fasfonka. Taɓa don canzawa.",
   "visaReminderTitle": "Lokaci ya yi da za ka nemi bizarka",
   "visaReminderBody": "Yau ce ranar da aka ba da shawarar neman biza don tafiyarka {trip}. Tuntuɓi ofishin jakadanci don sanin ainihin ƙa'idoji.",
   "visaApplyOfficial": "Nema a shafin hukuma",
@@ -1888,9 +1763,6 @@
   "secCurrentPassword": "Kalmar sirri ta yanzu",
   "secNewPassword": "Sabuwar kalmar sirri",
   "secConfirmPassword": "Tabbatar da sabuwar kalmar sirri",
-  "secPasswordsDoNotMatch": "Kalmomin sirrin ba su yi daidai ba.",
-  "secPasswordSameAsCurrent": "Zaɓi kalmar sirri da ta bambanta da ta yanzu.",
-  "secPasswordLeaked": "Wannan kalmar sirri ta bayyana a cikin sanannen ɓarkewar bayanai. Zaɓi wata daban.",
   "secPasswordChanged": "An canza kalmar sirrinka.",
   "secStrengthHint": "Yi amfani da haruffa 12 ko fiye, gauraye da baƙaƙe, lambobi da alamomi.",
   "secStrengthLabel": "Ƙarfin kalmar sirri: {level}",
@@ -2007,7 +1879,6 @@
   "assistantHistoryDeleted": "An share hira",
   "assistantHistoryEmpty": "Babu hirarraki da aka adana tukuna. Hirarrakinka da Tambayi Ivy za su bayyana a nan.",
   "assistantHistoryLoadError": "Ba mu iya loda hirarrakinka ba. Duba haɗin intanet ɗinka ka sake gwadawa.",
-  "assistantHistoryNote": "Ana adana hirarraki a asusunka domin ka iya komawa gare su. Ana share su kai tsaye bayan kwanaki 90.",
   "assistantHistoryTitle": "Tarihin hira",
   "assistantIntroAll": "Tambaye ni game da rikodinka, tafiye-tafiyenka da yadda Vaultara ke aiki. Zan iya kuma shirya maka sababbin rikodi da canje-canje domin ka duba ka tabbatar.",
   "assistantOpen": "Buɗe",
@@ -2119,7 +1990,6 @@
   "discardChangesDiscard": "Watsar",
   "offlineBanner": "Babu intanet. Za a daidaita canje-canje idan ka sake haɗawa.",
   "reminderHelpTitle": "Tunatarwa ba sa isowa?",
-  "reminderHelpSubtitle": "Gyara saitunan baturi da ke toshe tunatarwa",
   "reminderHelpBody": "Wasu wayoyi suna dakatar da manhajoji a bango don adana baturi, wanda zai iya jinkirta ko toshe tunatarwa. Bar Vaultara ta yi aiki ba tare da iyakar baturi ba, kuma ka tabbatar an kunna sanarwa a saitunan manhajar.",
   "reminderHelpOpenBattery": "Buɗe saitunan baturi",
   "reminderHelpOpenApp": "Buɗe saitunan manhaja",
@@ -2444,7 +2314,6 @@
   "keptInSubtitle": "Don ka san abin da za ka toshe da maye gurbinsa idan ya ɓace",
   "keptInWallet": "Walat",
   "keptInBag": "Jaka",
-  "keptInPhoneCase": "Murfin waya",
   "keptInTravelPouch": "Jakar tafiya",
   "keptInCar": "Mota",
   "keptInHome": "A gida",
@@ -2656,12 +2525,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Tsare-tsaren biya",
   "tutorialsInYourPlan": "A cikin tsarinka",
-  "tutorialIncludedIn": "Yana cikin {plan}",
-  "tutorialsPaidNote": "Kana iya kallon wannan da kowane tsari. Fasalin kansa yana buƙatar tsarin biya.",
   "tutorialsBack": "Baya",
-  "tutorialsTryIt": "Gwada yanzu",
   "tutorialHintText": "Sabo a nan? Kalli gajeren rangadi",
   "tutorialHintPlay": "Nuna mini",
   "tourChapter": "Babi {number} cikin {total}",
@@ -2741,7 +2606,6 @@
   "tourPhotos4Title": "Kulle dukan manhajar",
   "tourPhotos4Body": "A saitunan tsaro, kunna kullin manhaja kuma ɓoye abun ciki lokacin da kake sauya manhaja.",
   "tourShare1Title": "Raba bayani ɗaya",
-  "tourShare1Body": "Buɗe bayani ka raba hanyar haɗi da ke nuna wannan bayanin kawai, babu wani abu.",
   "tourShare1BodyMenu": "A kowane bayani, matsa ⋮ ka zaɓi {action}. Hanyar haɗin tana nuna wannan bayanin kawai, ba komai ba.",
   "tourShare2Title": "Fakitin takardu",
   "tourShare2Body": "Saka bayanan da ka zaɓa, tare da hotunansu, cikin PDF ɗaya don mai gida, banki ko ofis.",
@@ -2818,7 +2682,6 @@
   "petVetPhone": "Wayar likitan dabbobi",
   "petDocuments": "Takardu",
   "petStillToAdd": "Har yanzu za a ƙara",
-  "petsNeedsAttention": "Yana bukatar kulawa",
   "petsComingUp": "Masu zuwa",
   "petBadgeVaccines": "Alluran rigakafi",
   "petBadgeChip": "Chip",
@@ -2858,7 +2721,6 @@
   "tutorialsSubPets": "Takardun dabbobi, microchip da dokokin tafiya",
   "tourPetsListBody": "Kowace dabba tana da nata bayanin, da microchip, likitan dabbobi da takardu a wuri ɗaya. Ba a ƙidaya dabbobin gida cikin membobinka.",
   "tourPetsDocsBody": "Allurar rigakafi, lasisi da inshora na dabbar ne, don haka tunatarwa suna faɗin na wane ne. Alamun suna nuna abin da aka ajiye.",
-  "tourPetsTravelBody": "Zaɓi ƙasa don ganin abin da dabbarka ke buƙata don tafiya can, da tsawon lokacin da yake ɗauka.",
   "petTypeLabel": "Nau'in dabbar gida",
   "petTypeHint": "Fara rubutu, misali Zomo ko Aku",
   "petTypeFerret": "Ferret",
@@ -2981,7 +2843,6 @@
   "subcategoryPetCheckups": "Duba likitan dabbobi",
   "subcategoryPetTreatments": "Maganin ƙuma, kaska da tsutsa",
   "tourBusinessHistoryBody": "Duba wanda ya ƙara, ya canza ko ya goge bayanan da aka raba, kuma ka fitar da shi a PDF don bincike.",
-  "tourPetsTravelPlanBody": "Duba abin da dabba ke buƙata don kowace ƙasa, sannan ka zaɓi ranar tafiya don ƙidayar da za ka iya ƙarawa cikin tunatarwarka.",
   "tripEntryTitle": "Bayanan shiga",
   "petNameHint": "Shigar da sunan dabbar gida",
   "petTypeFieldHint": "Shigar da nau'in dabbar gida",
@@ -3232,7 +3093,6 @@
   "calendarNextExpiry": "Ƙarewa ta gaba",
   "calendarViewMonth": "Wata",
   "calendarViewList": "Jeri",
-  "calendarLegendExpiry": "Yana ƙarewa",
   "calendarLegendReminder": "Tunatarwa",
   "calendarMonthSummary": "{count, plural, =1{{month}: {count} zai ƙare} other{{month}: {count} za su ƙare}}",
   "@calendarMonthSummary": {
@@ -3495,18 +3355,11 @@
   "notifChannelDescription": "Tunatarwa kafin rikodinka su ƙare",
   "notifTestTitle": "Sanarwar gwaji",
   "notifTestBody": "Tunatarwar Vaultara tana zuwa haka.",
-  "notifTestAction": "Aika sanarwar gwaji",
-  "notifTestSubtitle": "Duba ko tunatarwa tana isa wannan wayar",
-  "notifTestSent": "An aika gwaji. Ya kamata ya iso cikin ɗan daƙiƙa.",
   "notifAfterExpiryTitle": "Bayan ƙarewa",
   "notifAfterExpirySubtitle": "Tunatarwa kwanaki 3 da 14 bayan rikodi ya ƙare, idan ba a sabunta shi ba",
-  "notifWeeklyTitle": "Taƙaitawar Litinin",
-  "notifWeeklySubtitle": "Saƙo da safiyar Litinin idan wani abu zai ƙare a wannan makon",
   "notifPushSection": "Gida",
   "notifHouseholdTitle": "Rikodin da aka raba",
   "notifHouseholdSubtitle": "Idan aka ƙara rikodin da aka raba, aka canza ranar ƙarewarsa ko aka goge shi, ko zai ƙare nan ba da jimawa ba kuma babu wanda ya sabunta shi",
-  "notifUpdatesTitle": "Sabuntawar da ka nema",
-  "notifUpdatesSubtitle": "Idan wani ya aiko sababbin bayanan rikodi",
   "notifSecurityNote": "Ana aika faɗakarwa game da sabbin shiga cikin asusunka koyaushe.",
   "notifSecurityNoteBusiness": "Ana aika sanarwar sabbin shiga da sabuntawar da ka nema koyaushe.",
   "batteryWarningText": "Ajiye batir yana takura Vaultara, don haka tunatarwa ba za su iya zuwa ba.",
@@ -3518,7 +3371,6 @@
   "notifIosHelpStep2": "Kunna Lock Screen, Notification Centre da Banners.",
   "notifIosHelpStep3": "Idan kana amfani da Focus, ƙara Vaultara cikin manhajojin da aka yarda da su.",
   "notifIosHelpStep4": "Buɗe Vaultara bayan 'yan makonni. iPhone yana adana ƙayyadadden adadin tunatarwa na gaba ne kawai, kuma buɗe manhajar yana tsara na gaba.",
-  "homeNextUpEmpty": "Babu abin da zai ƙare nan ba da daɗewa ba. Komai ya shirya.",
   "homeDueSoonChip": "{count, plural, one{{count} cikin kwana 30} other{{count} cikin kwana 30}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3689,36 +3541,6 @@
   "legendLater": "Daga baya",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Za su ƙare cikin kwanaki {days} masu zuwa: {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} ƙari}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Komai lafiya har zuwa {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Duba duka",
   "@comingUpSeeAll": {
@@ -3991,10 +3813,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Rajista",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Ƙasa",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4084,10 +3902,6 @@
   "talkBye": "Sai anjima.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Ka ce eh don tabbatarwa, ko a'a don tsallakewa.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "An gama.",
   "@talkDone": {
@@ -4273,10 +4087,6 @@
   "detailsIssuedByHelper": "Ƙasar da ta bayar. Ana amfani da ita don matakan sabuntawa daidai.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(na zaɓi)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Mai bayarwa",
   "@detailsProvider": {
@@ -4652,7 +4462,6 @@
   "forwardUnverified": "Ba a iya tabbatar da cewa wannan imel daga gare ka ya fito ba, don haka ba a karanta shi ba.",
   "familyIntroNoPhone": "Bibiyi rikodin mutanen da kake kula da su. Tunatarwarsu tana nuna sunansu don ka san rikodin wane ne. Ba sa bukatar wayarsu ko asusunsu na kansu.",
   "householdCreateIntroOwnPhone": "Don ’yan uwa masu wayarsu ta kansu. {count, plural, one{Gayyaci asusun Vaultara {count} zuwa gidanka.} other{Gayyaci har asusun Vaultara {count} zuwa gidanka.}} Kowane mutum yana samun Premium ta tsarinka kuma yana riƙe da rikodinsa a sirri. Kai ne ke zaɓar rikodin da kowa zai iya gani.",
-  "profileVersion": "Sigar {version}",
   "assistantDoneAdded": "An ƙara",
   "assistantDoneUpdated": "An sabunta",
   "assistantDoneRenewed": "An sabunta",
@@ -4783,5 +4592,27 @@
   "csvImportUndone": "Canje-canjen da aka warware: {count}",
   "csvImportDoneRenewed": "Rikodin da aka sabunta: {count}",
   "csvImportErrorOtherFile": "Ba za a iya karanta wannan nau’in fayil ba. Yi amfani da fayil na CSV, Excel, OpenDocument ko Word, hoto ko PDF.",
-  "csvImportUndoLast": "Warware shigowar ƙarshe"
+  "csvImportUndoLast": "Warware shigowar ƙarshe",
+  "csvImportFieldIssued": "Ranar bayarwa",
+  "csvImportFieldFile": "Fayil",
+  "csvImportCheckLongAgo": "Shekarar {year} ta daɗe sosai. Duba ranar.",
+  "csvImportCheckFarAhead": "Shekarar {year} tana nesa sosai a gaba. Duba ranar.",
+  "csvImportCheckBeforeIssue": "Wannan zai ƙare kafin a bayar da shi a {date}. Duba ranakun biyu.",
+  "csvImportCheckNameTwice": "Suna ɗaya na mutum ɗaya yana kuma a: {lines}",
+  "csvImportFilterNeedsChecking": "Yana buƙatar dubawa",
+  "csvImportNeedsCheckingCount": "Ana buƙatar dubawa: {count}",
+  "csvImportApproveHint": "Cire alamar sauye-sauyen da ba ka so. Waɗanda aka yi wa alama kawai ne za su sabunta rikodinsu.",
+  "csvImportChangeExpiry": "Ƙarewa {before} ta koma {after}",
+  "csvImportChangeExpiryCost": "Ƙarewa {before} ta koma {after}, kuɗi {cost}",
+  "csvImportReasonNotApproved": "Ba a yi alama ba, don haka wannan rikodin zai kasance yadda yake.",
+  "csvImportExportAction": "Fitar da rikodina a wannan tsari",
+  "csvImportExportHint": "Gyara takardar a Excel sannan ka shigo da ita sake. Idan an zaɓi “Sabunta tsohon”, layukan da suke da suna da mutum iri ɗaya suna sabunta rikodinsu.",
+  "csvImportExportEmpty": "Ba ka da rikodin da za a fitar tukuna.",
+  "csvImportExportFailed": "Ba a iya ƙirƙirar takardar ba. Sake gwadawa.",
+  "csvImportPickScans": "Zaɓi hotunan da aka duba",
+  "csvImportScansHint": "Ginshiƙin Fayil yana ambaton hotunan da aka duba kamar passport.jpg. Zaɓi waɗannan fayiloli kuma kowanne zai haɗu da rikodinsa.",
+  "csvImportScansPicked": "Hotunan da aka zaɓa: {count}",
+  "csvImportNoteWillAttach": "Zai haɗa {file}.",
+  "csvImportNoteFileMissing": "Ba a zaɓi hoton {file} ba.",
+  "csvImportDoneScans": "Hotunan da aka haɗa: {count}"
 }

@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "Kategorienaam is te kort",
   "categoryErrorTooLong": "Kategorienaam is te lank",
   "categoryErrorSymbols": "Kategorienaam kan nie net simbole bevat nie",
-  "categoryErrorNumbers": "Kategorienaam kan nie syfers bevat nie",
   "upgradeRequired": "Opgradering vereis",
   "viewPremiumBenefits": "Bekyk Premium-voordele",
   "createCategory": "Skep",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "Groepnaam is te kort",
   "groupErrorTooLong": "Groepnaam is te lank",
   "groupErrorSymbols": "Groepnaam kan nie simbole bevat nie",
-  "groupErrorNumbers": "Groepnaam kan nie syfers bevat nie",
   "createGroup": "Skep",
   "firstNameLabel": "Voornaam",
   "firstNameHint": "Voer voornaam in",
@@ -55,7 +53,6 @@
   "errorLastName": "Van is verpligtend",
   "errorEmailInvalid": "Voer 'n geldige e-posadres in",
   "errorEmailInUse": "Hierdie e-posadres is reeds\naan 'n Vaultara-rekening gekoppel",
-  "errorPasswordLength": "Wagwoord moet minstens agt karakters lank wees",
   "errorGeneric": "Registrasie het misluk. Probeer asseblief weer",
   "createAccount": "Skep rekening",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "Meld aan",
   "emailRequired": "Jou e-posadres is verpligtend",
   "passwordRequired": "Jou wagwoord is verpligtend",
-  "emailNotFound": "Verkeerde e-pos. Daar is geen\nVaultara-rekening met hierdie e-pos nie",
   "incorrectPassword": "Verkeerde wagwoord",
   "emailLabel": "E-posadres",
   "emailHint": "Voer jou e-pos in",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "Huurooreenkomste",
   "subcategoryAccessCardsAndTags": "Toegangskaarte en -etikette",
   "searchCategories": "Deursoek kategorieë",
-  "filterPreset": "Voorafgestel",
-  "filterCustom": "Pasgemaak",
   "addCategoryTitle": "Voeg kategorie by",
   "noCategoriesFound": "Geen kategorieë gevind nie",
   "searchGroups": "Deursoek groepe",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "Stuur verifikasie-e-pos",
   "deleteAccountWarning": "Hierdie aksie sal jou rekening en alle gestoorde data permanent uitvee.\nDit kan nie ontdoen word nie.",
   "deleteAccountConfirm": "Vee rekening permanent uit",
-  "supportTitle": "Ondersteuning",
-  "supportSubtitle": "Kontak ons as jy hulp nodig het of vrae het.",
   "supportEmailSubject": "Vaultara-ondersteuningsversoek",
   "supportEmailError": "Kan nie e-postoep oopmaak nie.",
   "passwordResetEmailFailed": "Kan nie wagwoordherstel-e-pos stuur nie.",
-  "loggedInPasswordResetBody": "Ons sal 'n wagwoordherstelskakel stuur na:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Rekeningbestuur",
   "changeEmailTitle": "Verander e-posadres",
   "changeEmailSubtitle": "Dateer die e-pos op wat aan jou rekening gekoppel is.",
   "changePasswordTitle": "Verander wagwoord",
-  "changePasswordSubtitle": "Ons sal vir jou 'n skakel e-pos om jou wagwoord veilig te verander.",
   "deleteAccountTitle": "Vee rekening uit",
   "deleteAccountSubtitle": "Verwyder jou Vaultara-rekening permanent.",
   "biometricAuthReason": "Verifieer om toegang tot jou Vaultara-rekening te kry.",
-  "verifyEmailTitle": "Verifieer jou e-pos",
   "verifyEmailSending": "Stuur tans...",
   "navHome": "Tuis",
   "navCategories": "Kategorieë",
@@ -353,19 +334,15 @@
   "globalSearchHint": "Tik rekordnaam, kategorie of groep",
   "globalSearchNoMatches": "Geen rekords pas by jou soektog nie.",
   "snackNoRecordsToSearch": "Daar is geen rekords om te deursoek nie. Voeg 'n paar rekords by en Vaultara sal hulle outomaties indekseer.",
-  "recoveryCentreTitle": "Herstelsentrum",
   "recoveryCentreSubtitle": "Herstel of vee verwyderde rekords permanent uit.",
   "plan_premium": "Premium",
   "plan_free": "Gratis",
-  "profile_app_settings_title": "Toep-instellings",
   "profileAppLockTitle": "Toepassingslot",
   "profile_biometric_on": "Biometriese slot is aan vir hierdie toestel.",
   "profile_biometric_off": "Biometriese slot is af.",
   "profile_biometric_enable_reason": "Bevestig jou identiteit om biometriese slot te aktiveer.",
-  "profile_biometric_disable_reason": "Bevestig jou identiteit om biometriese slot te deaktiveer.",
   "profile_account_management_title": "Rekeningbestuur",
   "profile_account_management_subtitle": "Verander e-pos, wagwoord, of vee jou rekening uit.",
-  "profile_premium_active_title": "Premium is aktief",
   "profileFamilyActiveTitle": "Gesinsplan is aktief",
   "profileBusinessActiveTitle": "Besigheidsplan is aktief",
   "profileIndividualActiveTitle": "Individuele plan is aktief",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "Alles in Individueel, vir almal in jou huishouding.",
   "profileBusinessActiveSubtitle": "Alles in Individueel, vir jou span, met personeelrekords en kliëntskakels.",
   "profile_premium_upgrade_title": "Gradeer op na Premium",
-  "profile_premium_active_subtitle": "Gevorderde herinneringe ontsluit.",
   "profile_premium_upgrade_subtitle": "Vra Ivy, reisplanne, onbeperkte rekords en foto's.",
   "profile_manage_cancel_hint": "Bestuur of kanselleer enige tyd in Google Play.",
   "profile_manage_subscription_button": "Bestuur intekening",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "Te veel pogings. Probeer asseblief later weer.",
   "authErrorSignInFailed": "Aanmelding het misluk. Probeer asseblief weer.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium geaktiveer",
-  "snackPremiumRestored": "Premium herstel",
   "snackFamilyEnabled": "Gesinsplan geaktiveer",
   "snackBusinessEnabled": "Besigheidsplan geaktiveer",
   "snackIndividualEnabled": "Individuele plan geaktiveer",
   "snackFamilyRestored": "Gesinsplan herstel",
   "snackBusinessRestored": "Besigheidsplan herstel",
   "snackIndividualRestored": "Individuele plan herstel",
-  "passwordNeedLower": "Moet 'n kleinletter bevat",
-  "passwordNeedUpper": "Moet 'n hoofletter bevat",
-  "passwordNeedNumber": "Moet 'n syfer bevat",
-  "passwordNeedSymbol": "Moet 'n simbool bevat",
   "confirmIdentityTitle": "Bevestig identiteit",
   "confirm": "Bevestig",
   "profile_sign_out_title": "Meld af",
   "profile_sign_out_confirm_title": "Meld af?",
   "profile_sign_out_confirm_body": "Jy sal weer moet aanmeld om toegang tot jou rekening te kry.",
   "profile_sign_out_action": "Meld af",
-  "todayInsightsAudioHint": "Verkies jy klank? Gebruik die luidsprekerikoon.",
   "category2Label": "Kategorie",
   "enable2BiometricsBody": "Gebruik vingerafdrukherkenning om jou Vaultara-rekening te beskerm.",
   "snackNotificationsDisabled": "Kennisgewings is gedeaktiveer. Skakel dit aan om herinneringe te ontvang.",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "Neem die volle toer",
   "tutorialsFullTourSubtitle": "Stap deur Vaultara van begin tot einde",
   "tutorialsFullTourButton": "Speel volle toer",
-  "tutorialsIndividualHeader": "Individuele tutoriale",
   "tutorialsAddRecordTitle": "Rekords byvoeg",
   "tutorialsAddRecordSubtitle": "Stoor 'n rekord met al sy besonderhede",
   "tutorialsInsightsSubtitle": "Verstaan hoe Vaultara komende risiko's en patrone uitlig",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "Jy kan op Kies jou eie datums tik om 'n herinnering te verander of een by te voeg.",
   "smartInsightExpiresTodayHeading": "Verval vandag",
   "smartInsightSilentRiskHeading": "Vereis jou aandag",
-  "smartInsightClusterHeading": "Verskeie in dieselfde kategorie",
   "smartInsightQuietPeriodHeading": "Rustige tydperk voorlê",
   "smartInsightAllCaughtUpHeading": "Alles is gedek",
-  "smartInsightNearlyAllCoveredHeading": "Byna alles is gedek",
   "smartInsightActionSetReminder": "Stel 'n herinnering",
   "smartInsightNoRecordsHeading": "Voeg jou eerste rekord by",
   "smartInsightNoRecordsBody": "Begin om jou rekords na te spoor, en Vaultara sal slim insigte hier wys.",
   "smartInsightExpiresTodaySingleBody": "{name} verval vandag. As jy dit reeds hernu het, dateer die datum hier op.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} verval vandag.} =1{{names} en {extra} nog verval vandag.} other{{names} en {extra} nog verval vandag.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} verval môre en het geen herinnering nie. Stel een sodat jy dit nie misloop nie.} other{{name} verval op {date} en het geen herinnering nie. Stel een sodat jy dit nie misloop nie.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} verval op {dateA} en {b} op {dateB}, omtrent dieselfde tyd. Dit is maklik om een te vergeet wanneer twee rekords so naby aan mekaar is.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} en {c} verval almal teen {lastDate}, omtrent dieselfde tyd. Dit is maklik om een te vergeet wanneer verskeie rekords so naby aan mekaar is.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} en {extra} nog rekord verval teen {lastDate}, omtrent dieselfde tyd. Dit is maklik om een te vergeet wanneer verskeie rekords so naby aan mekaar is.} other{{a}, {b} en {extra} nog rekords verval teen {lastDate}, omtrent dieselfde tyd. Dit is maklik om een te vergeet wanneer verskeie rekords so naby aan mekaar is.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Niks verval in die volgende dag nie. Jou volgende een is op {date}.} other{Niks verval in die volgende {days} dae nie. Jou volgende een is op {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} of jou {category}-rekords verval op {date}. Dit is maklik om dit mis te kyk.} other{{count} of jou {category}-rekords verval teen {date}. Dit is maklik om een te vergeet wanneer hulle so gegroepeer is.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} komende vervaldatum word deur 'n herinnering gedek. Niks anders vereis jou aandag nie.} other{{count} komende vervaldatums word deur herinneringe gedek. Niks anders vereis jou aandag nie.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Alles is op datum. Niks vereis jou aandag op die oomblik nie.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Niks is dringend op die oomblik nie, maar {count} komende rekord het nog geen herinnering nie.} other{Niks is dringend op die oomblik nie, maar {count} komende rekords het nog geen herinnering nie.}}",
   "smartInsightCloseExpiriesHeading": "Verval Omtrent Dieselfde Tyd",
   "plansHeadline": "Kry die volledige Vaultara",
-  "plansSubhead": "Onbeperkte rekords, jou eie groepe, en herinneringe presies soos jy dit wil hê.",
   "plansSubheadTiers": "{premium}: {individual}, {family} of {business}. Onbeperkte rekords, jou eie groepe en herinneringe soos jy dit wil hê.",
   "planFreeName": "Gratis",
-  "planFreePeriod": "vir altyd",
   "planCurrentFooter": "Jy is op hierdie plan",
   "planFeatureRecordsLimit": "{count} rekords",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Voorafgestelde groepe om rekords te organiseer",
-  "planFeatureSmartInsights": "Slim insigte wat uitwys wat eerste aandag nodig het",
-  "planFeatureCalendar": "'n Visuele kalender van elke vervaldatum",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Pasgemaakte groepe",
   "planFeatureOwnReminderDates": "Kies jou eie herinneringsdatums",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "Skandeer tot 10 dokumente op een slag",
   "planFeatureAutoReminders": "Outomatiese herinneringe",
-  "planTrialThenMonthly": "Gratis vir {days} dae, dan {price}/maand. Kanselleer enige tyd.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Gratis vir {days} dae, dan {price}/jaar. Kanselleer enige tyd.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "Herstel aankoop",
-  "plansNoChargeToday": "Geen betaling nou nie. Jy sal herinner word voor jou proeftydperk van {days} dae eindig.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Maandeliks",
   "planBillingYearly": "Jaarliks",
   "planYearlySavePercent": "Bespaar {percent}% vergeleke met maandelikse betalings",
@@ -678,7 +606,6 @@
   "themeModeSystem": "Stelselverstek",
   "themeModeLight": "Lig",
   "themeModeDark": "Donker",
-  "profileAccountSectionTitle": "Rekening",
   "profileHelpSectionTitle": "Hulp",
   "usePassword": "Gebruik wagwoord",
   "tourBannerTitle": "Nuut hier? Sien hoe Vaultara werk",
@@ -706,7 +633,6 @@
   "renewAction": "Hernu",
   "renewSheetTitle": "Merk as hernu",
   "renewSheetNewExpiry": "Nuwe vervaldatum",
-  "renewSheetSuggestion": "Voorgestel op grond van hoe lank hierdie tipe gewoonlik geldig is. Tik op die datum om dit te verander.",
   "renewSheetConfirm": "Stoor hernuwing",
   "renewHistoryTitle": "Hernuwingsgeskiedenis",
   "renewHistoryEntry": "{previous} tot {next}",
@@ -748,7 +674,6 @@
   "familyNameRequired": "Voer 'n naam in",
   "familyLimitNote": "{count, plural, one{Tot {count} persoon} other{Tot {count} mense}}",
   "familyUpsellTitle": "Hou jou gesin se dokumente dop",
-  "familyBenefitPremium": "Alles in Premium",
   "familyBenefitPeople": "{count, plural, one{Voeg {count} persoon by} other{Voeg tot {count} mense by}}",
   "familyBenefitOwnRecords": "Elke persoon het sy eie rekords en herinneringe",
   "familyBenefitRenewer": "Kies wie elke gedeelde rekord hernu, en herinner hulle met een tik",
@@ -926,11 +851,8 @@
   "scanFoundExpiryOn": "Vervaldatum: {date}",
   "scanFoundGroup": "Ons het die groep ingevul. Voeg die vervaldatum by voordat jy stoor.",
   "scanFoundCategory": "Ons het die kategorie ingevul. Kies 'n groep en voeg die vervaldatum by.",
-  "scanFoundNumberOnly": "Ons het die nommer by jou notas gevoeg. Vul die res hieronder in.",
   "scanFoundNothing": "Ons kon nie die besonderhede uit hierdie foto lees nie. Vul dit hieronder in.",
-  "scanFoundNumberAdded": "Ons het ook die nommer by jou notas gevoeg.",
   "scanBannerDismiss": "Maak toe",
-  "scanNotesNumber": "Nommer: {number}",
   "scanFailed": "Ons kon nie die kamera of die foto oopmaak nie. Kontroleer kameratoegang en probeer weer.",
   "shareLinkCreating": "Skep tans 'n veilige skakel...",
   "shareLinkError": "Ons kon nie die skakel skep nie. Probeer weer.",
@@ -938,7 +860,6 @@
   "shareLinkMessage": "Hier is die besonderhede van my {name}: {url}\nDie skakel werk tot {time}.",
   "exportNoRecords": "Jy het nog geen rekords om uit te voer nie.",
   "exportHolderLine": "Behoort aan {name}",
-  "exportSectionTitle": "Uitvoer",
   "exportPdfTitle": "Voer uit as PDF",
   "exportPdfSubtitle": "'n Drukbare lys van al jou rekords",
   "exportCalendarTitle": "Voeg by kalender",
@@ -956,9 +877,7 @@
   "travelTitle": "Reiskontrole",
   "travelDeparture": "Vertrek",
   "travelReturn": "Terugkoms",
-  "travelTripLength": "{days, plural, one{{days}-dag-reis} other{{days}-dae-reis}}",
   "travelDriving": "Ek gaan bestuur",
-  "travelNeedsVisa": "Ek het 'n visum nodig",
   "travelWho": "Wie reis?",
   "travelMe": "Ek",
   "travelResultsTitle": "Jou rekords vir hierdie reis",
@@ -978,7 +897,6 @@
   "travelOtherExpires": "Verval terwyl jy weg is",
   "travelDetailValidUntil": "{name} is geldig tot {date}.",
   "travelDetailPassportBuffer": "{name} verval op {date}. Baie lande wil hê daar moet {months, plural, one{{months} maand} other{{months} maande}} oor wees nadat jy terugkom.",
-  "travelDetailExpiresBeforeLeaving": "{name} verval op {date}, voordat jy vertrek.",
   "travelDetailExpiresDuringTrip": "{name} verval op {date}, {days, plural, =0{die dag wat jy vertrek} one{{days} dag in jou reis} other{{days} dae in jou reis}}.",
   "travelDetailNoPassport": "Voeg jou paspoort by sodat Vaultara dit kan kontroleer.",
   "travelDetailNoVisa": "Voeg jou visum by sodat Vaultara dit kan kontroleer.",
@@ -997,8 +915,6 @@
   "travelEditTrip": "Wysig reis",
   "travelPlanTrip": "Beplan 'n reis",
   "travelTripName": "Bestemming",
-  "travelTripNameHint": "Byvoorbeeld Mauritius of Kaapstad",
-  "travelErrorTripName": "Voer 'n bestemming in",
   "travelErrorTravellers": "Kies minstens een persoon",
   "travelDateChoose": "Kies datum",
   "travelErrorDates": "Kies beide 'n vertrek- en 'n terugkeerdatum",
@@ -1057,7 +973,6 @@
   "travelItemVaccination": "Inentingsertifikaat, as die land een vereis",
   "travelItemBank": "Laat jou bank weet dat jy reis",
   "travelItemEmergency": "Noodkontakte neergeskryf",
-  "travelItemChargers": "Laaiers en kragpropadapter",
   "travelShareSummary": "Deel PDF",
   "travelAddToCalendar": "Voeg by kalender",
   "travelDeleteTrip": "Vee reis uit",
@@ -1073,7 +988,6 @@
   "recordLockReason": "Ontsluit hierdie rekord",
   "recordLockNoDeviceLock": "Stel eers 'n skermslot op jou foon op.",
   "repeatLabel": "Herhaal",
-  "repeatHelper": "Vir intekeninge. Vaultara skuif die datum self vorentoe wanneer dit verbygaan.",
   "repeatNever": "Herhaal nie",
   "repeatEveryMonths": "{months, plural, one{Elke {months} maand} other{Elke {months} maande}}",
   "repeatEveryMonth": "Elke maand",
@@ -1129,19 +1043,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} week} other{{weeks} weke}}",
   "leadMonths": "{months, plural, one{{months} maand} other{{months} maande}}",
   "walletTileTitle": "In my beursie",
-  "walletTileSubtitle": "As jy jou beursie verloor, wys Vaultara wat jy moet vervang",
   "startRenewingBy": "Begin hernu teen {date}",
   "startRenewingNow": "Tyd om te begin hernu",
   "lostWalletTitle": "Verloor of gesteel",
   "lostWalletSubtitle": "Sien wat daarin was en wat om te vervang",
-  "lostWalletFirstSteps": "Doen dit eerste",
-  "lostWalletStepCards": "Bel jou bank om enige bankkaarte in die beursie te blokkeer.",
-  "lostWalletStepReport": "Rapporteer die verlies by 'n polisiekantoor en hou die saaknommer. Baie kantore vra daarvoor wanneer jy 'n dokument vervang.",
-  "lostWalletStepReplace": "Werk deur die lys hieronder en merk elke item af sodra jy vir 'n nuwe een aansoek gedoen het.",
   "lostWalletEmptyTitle": "Niks gemerk nie",
-  "lostWalletEmptyBody": "Maak 'n rekord oop, tik Meer besonderhede en skakel In my beursie aan. Doen dit vir jou ID, rybewys en enige kaarte wat jy dra, sodat hierdie lys gereed is as jy dit ooit nodig het.",
-  "lostWalletProgress": "{done} van {total} vervang",
-  "lostWalletStartOver": "Begin oor",
   "lostWalletHowToReplace": "Hoe om dit te vervang",
   "lifeEventsTitle": "Lewensgebeure",
   "lifeEventsSubtitle": "Trek, 'n nuwe naam, 'n baba of 'n nuwe motor? Kry 'n plan vir wat om op te dateer",
@@ -1156,7 +1062,6 @@
   "lifeEventJobBody": "Gee terug, kanselleer of skuif hierdie wanneer jou werk verander.",
   "lifeEventCountry": "Ek trek na 'n ander land",
   "lifeEventCountryBody": "Kyk elkeen hiervan voordat jy vertrek en weer nadat jy aankom.",
-  "lifeEventNone": "Geen van jou gestoorde rekords word hierdeur geraak nie.",
   "lifeEventCount": "{count, plural, one{{count} van jou rekords} other{{count} van jou rekords}}",
   "proofPackTitle": "Dokumentepakket",
   "proofPackSubtitle": "Sit gekose rekords en hul foto's in een PDF",
@@ -1198,7 +1103,6 @@
   "smartInsightRenewedHeading": "Mooi so",
   "smartInsightRenewedBody": "Jy het {name} onlangs hernu, en niks het nou jou aandag nodig nie. Volgende is {next} op {date}.",
   "smartInsightRenewedNoNextBody": "Jy het {name} onlangs hernu, en niks het nou jou aandag nodig nie.",
-  "smartInsightMoreHeading": "Meer dinge om na te gaan",
   "smartInsightMoreCount": "{count, plural, =1{Nog 1 wys sodra jy hierdie afhandel} other{Nog {count} wys sodra jy hierdie afhandel}}",
   "planTabIndividual": "Individueel",
   "planTabBusiness": "Besigheid",
@@ -1211,11 +1115,7 @@
   "planSwitchToMonthly": "Skakel oor na maandeliks",
   "planTrialDays": "{count, plural, one{{count} dag} other{{count} dae}}",
   "planTrialMonths": "{count, plural, one{{count} maand} other{{count} maande}}",
-  "planTrialCta": "Probeer {length} gratis",
-  "planTrialThen": "Gratis vir {length}, dan {price}{period}. Kanselleer enige tyd.",
-  "planTrialNoCharge": "Geen betaling nou nie. Jy sal herinner word voordat jou gratis proeftydperk eindig.",
   "planBilledLine": "{price}{period}. Kanselleer enige tyd.",
-  "businessBenefitFamily": "Alles in Gesin",
   "businessBenefitStaffVehicles": "Personeel- en voertuigrekords op een plek",
   "businessBenefitBulk": "Vra personeel se opdaterings in grootmaat, en word ingelig wanneer 'n dokument verval",
   "businessBenefitRoles": "Stel vereiste dokumente per rol en sien wat elke persoon kort",
@@ -1277,43 +1177,32 @@
   "travelRuleThreeMonths": "Paspoort geldig 3 maande nadat jy terugkeer",
   "travelRuleThreeMonthsSchengen": "Paspoort geldig 3 maande nadat jy die Schengen-gebied verlaat",
   "travelRuleWholeTrip": "Paspoort geldig vir die hele reis",
-  "travelRuleAuto": "Outomaties, gebaseer op die bestemming",
   "travelRuleReasonNoDestination": "Geen bestemming gekies nie, so Vaultara gebruik 6 maande, wat die meeste lande aanvaar.",
   "travelRuleReasonFrom": "Gebaseer op {places}.",
   "travelRuleReasonChosen": "Jy het hierdie reël vir hierdie reis gekies.",
   "travelRuleEmbassy": "Gaan die ambassade se reëls na voordat jy reis.",
-  "travelRuleChange": "Verander reël",
   "travelItemLicence": "Rybewys ingepak",
   "travelItemRoute": "Toelatingsreëls nagegaan vir elke land op jou roete",
   "travelItemGroupCopies": "Kopieë van almal se paspoorte op een gedeelde plek",
-  "travelItemLongTrip": "Rekeninge, pos en plante gereël terwyl jy weg is",
   "tutorialsTravelTitle": "Reiskontrole",
   "tutorialsTravelSubtitle": "Gaan jou dokumente na voor 'n reis",
   "tutorialsSmartToolsTitle": "Gebruik Slim nutsmiddels",
   "tutorialsSmartToolsSubtitle": "Verloor of gesteel, lewensgebeure, dokumentepakkette en gedeelde skakels",
   "tutorialsFamilyTitle": "Gesin en mense",
   "tutorialsFamilySubtitle": "Voeg mense by en kies wie se rekord dit is",
-  "tutorialsPlansTitle": "Kies 'n plan",
-  "tutorialsPlansSubtitle": "Vergelyk planne en faktureringsopsies",
   "tutorialsCompletedLabel": "Voltooi",
-  "tutorialAddRecordMoreDetails": "Meer besonderhede bevat die ekstras: notas, herhaal, hernuwingstyd, wie se rekord dit is, slot, beursie en foto's. Maak dit net oop as jy dit nodig het.",
-  "tutorialAddRecordProtect": "Sluit 'n rekord sodat jou vingerafdruk of skermslot gevra word voordat dit wys. Merk kaarte as In my beursie, en voeg foto's van die dokument by.",
   "tutorialTravelReadiness": "Reisgereedheid gaan die paspoorte en rybewyse na wat in Vaultara gestoor is, vir jou en die mense vir wie jy sorg.",
   "tutorialTravelLocked": "Met Premium kan jy reise beplan en sien watter dokumente elke reisiger moet hernu voor vertrek.",
   "tutorialTravelTripCard": "Elke reis wys wanneer jy vertrek en wat reggemaak moet word voor jy gaan. Jy kan op 'n reis tik om dit oop te maak.",
   "tutorialTravelPlanTrip": "Jy kan Beplan 'n reis tik om by te voeg waarheen jy gaan, wanneer, en wie reis.",
   "tutorialTravelTripDocuments": "In 'n reis vergelyk Vaultara elke reisiger se rekords met die reisdatums en wys wat hernu moet word.",
   "tutorialTravelTripChecklist": "Hou 'n kontrolelys vir die reis en merk items af soos jy gereed word.",
-  "tutorialSmartLostWallet": "Jou beursie verloor? Sien elke rekord wat jy as In my beursie gemerk het, sodat jy weet wat om te kanselleer en te vervang.",
-  "tutorialSmartLifeEvents": "Trek jy, verander jy jou naam of koop jy 'n kar? Lewensgebeure wys watter rekords om op te dateer.",
   "tutorialSmartProofPack": "Dokumentepakket sit die rekords wat jy kies, met hul foto's, in een PDF wat jy kan deel.",
   "tutorialSmartSharedLinks": "Gedeelde skakels lys elke skakel wat jy gedeel het. Stop 'n skakel enige tyd en dit maak nie meer oop nie.",
   "tutorialFamilyMe": "Dit is jy. Enige rekord wat nie aan iemand anders behoort nie, bly by jou.",
   "tutorialFamilyAddPerson": "Jy kan Voeg persoon by tik om iemand by te voeg vir wie jy sorg, soos 'n maat, kind of ouer.",
   "tutorialFamilyAddPersonLocked": "Met 'n Gesin- of Besigheid-plan kan jy die mense vir wie jy sorg byvoeg en hul rekords ook hier hou.",
   "tutorialFamilyRecordPerson": "Wanneer jy 'n rekord byvoeg of wysig, maak Meer besonderhede oop en kies wie se rekord dit is. Hul naam wys dan op die rekord en sy herinneringe.",
-  "tutorialPlansTabs": "Wissel tussen Individueel, Gesin en Besigheid om te sien wat elke plan insluit.",
-  "tutorialPlansBilling": "Kies om maandeliks of jaarliks te betaal. Jaarliks betaal kos gewoonlik minder.",
   "calendarLinkTitle": "Kalenderskakel",
   "calendarLinkTileSubtitle": "Hou jou vervaldatums op datum in jou kalender",
   "calendarLinkIntro": "Teken een keer in op Google Calendar, Apple Calendar of Outlook, en jou vervaldatums bly vanself op datum.",
@@ -1349,7 +1238,6 @@
   "monthlySummaryContents": "Dit lys wat hierdie maand en volgende maand verval, enigiets wat reeds verval het, en hernuwingskoste vir die volgende 3 maande. Notas word nooit ingesluit nie.",
   "monthlySummarySendSample": "Stuur nou 'n voorbeeld",
   "monthlySummarySampleTo": "Ons stuur dit na {email}",
-  "monthlySummarySending": "Stuur tans jou voorbeeld",
   "monthlySummarySampleSent": "Voorbeeld gestuur na {email}",
   "monthlySummarySampleLimit": "Jy kan 3 voorbeelde per dag stuur. Probeer asseblief môre weer.",
   "monthlySummarySampleError": "Kon nie die voorbeeld stuur nie. Probeer asseblief weer.",
@@ -1577,10 +1465,6 @@
   "householdSharedTooltip": "Gedeel met jou huishouding",
   "householdMoveFailed": "Ons kon nie verander wie hierdie rekord kan sien nie. Probeer weer.",
   "householdUnsharedToCreator": "Hierdie rekord is terug na die persoon wat dit bygevoeg het.",
-  "householdPlanBanner": "Jy het Premium deur jou huishouding. Jy het nie jou eie intekening nodig nie.",
-  "householdPlanIncluded": "Ingesluit by jou huishouding",
-  "householdPremiumTitle": "Premium deur jou huishouding",
-  "householdPremiumSubtitle": "Jou huishoudingsplan dek jou. Verlaat die huishouding en Premium eindig.",
   "householdProfileTileSubtitle": "Jou huishouding en die mense vir wie jy sorg",
   "profilePhotoTitle": "Profielfoto",
   "profilePhotoChange": "Verander profielfoto",
@@ -1673,7 +1557,6 @@
   "householdIncludedBusinessNoName": "Ingesluit in jou huishouding se Besigheid-plan",
   "assistantTitle": "Vra Ivy",
   "assistantTileSubtitle": "Vra oor rekords, reise en instellings in gewone woorde",
-  "assistantIntro": "Vra my oor jou rekords en hernuwings. Ek kan ook nuwe rekords voorberei vir jou om na te gaan.",
   "assistantHint": "Vra oor rekords, reise of die app",
   "assistantSuggestionMonth": "Wat verval hierdie maand?",
   "assistantSuggestionPassport": "Wanneer verval my paspoort?",
@@ -1694,14 +1577,9 @@
   "assistantEmptyReply": "Ek kon nie 'n antwoord vind nie. Probeer op 'n ander manier vra.",
   "assistantDraftReady": "Hier is die besonderhede. Tik Bevestig om dit te stoor.",
   "assistantNewChat": "Nuwe gesprek",
-  "assistantPrivacyNote": "Antwoorde gebruik KI. Jou vraag en net die rekordbesonderhede wat nodig is om te antwoord, word na ons KI-verskaffer gestuur. Notas van gesluite rekords word nooit gestuur nie. Niks word gestoor voordat jy bevestig nie.",
   "assistantActionAddTitle": "Nuwe rekord",
-  "assistantActionUpdateTitle": "Nuwe vervaldatum",
   "assistantActionDismiss": "Maak toe",
   "assistantActionNoDate": "Nog geen vervaldatum",
-  "assistantActionExpires": "Verval {date}",
-  "assistantActionChange": "Van {from} na {to}",
-  "assistantActionFor": "Vir {person}",
   "assistantActionOpened": "Oopgemaak vir jou om na te gaan",
   "assistantActionOpenAgain": "Maak weer oop",
   "assistantLockedRecord": "Gesluite rekord",
@@ -1721,7 +1599,6 @@
   "staffEmailHint": "Byvoorbeeld, thabo@example.com",
   "staffEmailRemindersTitle": "Stuur hierdie persoon herinnerings per e-pos",
   "staffEmailRemindersSubtitle": "30, 14, 7 en 1 dag voor, en op die dag",
-  "staffEmailConsent": "Voeg net mense by wat ingestem het om e-posse van jou besigheid te kry.",
   "staffEmailOnBadge": "E-posherinnerings aan",
   "complianceReportTitle": "Maandelikse nakomingsverslag per e-pos",
   "complianceReportSubtitle": "Op die 1ste van elke maand: wie op datum is, wat binnekort verval, en 'n sigbladlêer",
@@ -1773,7 +1650,6 @@
   "requestUpdateLimit": "Jy het vandag baie versoeke gestuur. Probeer môre weer.",
   "requestUpdateNoEmail": "Voeg eers 'n e-posadres vir hierdie persoon op die Gesin-skerm by.",
   "dailyDigestSwitchTitle": "Daaglikse opsomming",
-  "dailyDigestSwitchSubtitle": "Kry een kennisgewing op jou herinneringstyd wat alles lys wat daardie dag verskuldig is.",
   "dailyDigestTurnedOn": "Jou herinnerings kom nou as een daaglikse opsomming.",
   "dailyDigestTurnedOff": "Aparte herinnerings vir elke rekord is weer aan.",
   "dailyDigestTitle": "{count, plural, one{{count} rekord het jou aandag nodig} other{{count} rekords het jou aandag nodig}}",
@@ -1849,7 +1725,6 @@
   "visaAddYourPassportCountry": "Voeg jou paspoort by",
   "visaNeedsYourCountry": "Voeg jou paspoort by om visums na te gaan.",
   "visaNeedsCountry": "Voeg die paspoort van {name} by om visums na te gaan.",
-  "visaAutoNote": "Ingestel volgens die visumreëls vir jou paspoorte. Tik om dit te verander.",
   "visaReminderTitle": "Tyd om vir jou visums aansoek te doen",
   "visaReminderBody": "Vandag is die voorgestelde dag om aansoek te doen vir jou reis {trip}. Kyk by die ambassade vir die presiese reëls.",
   "visaApplyOfficial": "Doen aansoek op die amptelike webwerf",
@@ -1914,9 +1789,6 @@
   "secCurrentPassword": "Huidige wagwoord",
   "secNewPassword": "Nuwe wagwoord",
   "secConfirmPassword": "Bevestig nuwe wagwoord",
-  "secPasswordsDoNotMatch": "Die wagwoorde stem nie ooreen nie.",
-  "secPasswordSameAsCurrent": "Kies 'n wagwoord wat verskil van jou huidige een.",
-  "secPasswordLeaked": "Hierdie wagwoord het in 'n bekende datalek verskyn. Kies 'n ander een.",
   "secPasswordChanged": "Jou wagwoord is verander.",
   "secStrengthHint": "Gebruik 12 of meer karakters met 'n mengsel van letters, syfers en simbole.",
   "secStrengthLabel": "Wagwoordsterkte: {level}",
@@ -2033,7 +1905,6 @@
   "assistantHistoryDeleted": "Gesprek uitgevee",
   "assistantHistoryEmpty": "Nog geen gestoorde gesprekke nie. Jou gesprekke met Vra Ivy sal hier verskyn.",
   "assistantHistoryLoadError": "Ons kon nie jou gesprekke laai nie. Gaan jou verbinding na en probeer weer.",
-  "assistantHistoryNote": "Gesprekke word in jou rekening gestoor sodat jy later daarna kan terugkeer. Hulle word na 90 dae outomaties uitgevee.",
   "assistantHistoryTitle": "Gespreksgeskiedenis",
   "assistantIntroAll": "Vra my oor jou rekords, reise en hoe Vaultara werk. Ek kan ook nuwe rekords en veranderinge voorberei sodat jy dit kan nagaan en bevestig.",
   "assistantOpen": "Maak oop",
@@ -2145,7 +2016,6 @@
   "discardChangesDiscard": "Gooi weg",
   "offlineBanner": "Vanlyn. Veranderinge sinkroniseer wanneer jy weer koppel.",
   "reminderHelpTitle": "Kom herinneringe nie aan nie?",
-  "reminderHelpSubtitle": "Herstel batteryinstellings wat herinneringe blokkeer",
   "reminderHelpBody": "Sommige fone stop programme in die agtergrond om battery te spaar, wat herinneringe kan vertraag of blokkeer. Laat Vaultara toe om sonder batteryperke te werk, en maak seker kennisgewings is in die programinstellings aangeskakel.",
   "reminderHelpOpenBattery": "Maak batteryinstellings oop",
   "reminderHelpOpenApp": "Maak programinstellings oop",
@@ -2470,7 +2340,6 @@
   "keptInSubtitle": "Sodat jy weet wat om te blokkeer en te vervang as dit wegraak",
   "keptInWallet": "Beursie",
   "keptInBag": "Sak",
-  "keptInPhoneCase": "Fooncover",
   "keptInTravelPouch": "Reissakkie",
   "keptInCar": "Kar",
   "keptInHome": "By die huis",
@@ -2682,12 +2551,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Betaalde planne",
   "tutorialsInYourPlan": "In jou plan",
-  "tutorialIncludedIn": "Ingesluit by {plan}",
-  "tutorialsPaidNote": "Jy kan dit met enige plan kyk. Die funksie self vereis 'n betaalde plan.",
   "tutorialsBack": "Terug",
-  "tutorialsTryIt": "Probeer dit nou",
   "tutorialHintText": "Nuut hier? Neem die vinnige toer",
   "tutorialHintPlay": "Wys my",
   "tourChapter": "Hoofstuk {number} van {total}",
@@ -2767,7 +2632,6 @@
   "tourPhotos4Title": "Sluit die hele toepassing",
   "tourPhotos4Body": "Skakel die toepassingslot in sekuriteitsinstellings aan en versteek inhoud wanneer jy toepassings wissel.",
   "tourShare1Title": "Deel een inskrywing",
-  "tourShare1Body": "Maak 'n inskrywing oop en deel 'n skakel wat net daardie inskrywing wys, niks anders nie.",
   "tourShare1BodyMenu": "Tik op enige rekord op ⋮ en kies {action}. Die skakel wys net daardie rekord, niks anders nie.",
   "tourShare2Title": "Dokumentepakket",
   "tourShare2Body": "Sit die inskrywings wat jy kies, met hul foto's, in een PDF vir 'n verhuurder, bank of kantoor.",
@@ -2844,7 +2708,6 @@
   "petVetPhone": "Veearts se telefoon",
   "petDocuments": "Dokumente",
   "petStillToAdd": "Nog om by te voeg",
-  "petsNeedsAttention": "Het aandag nodig",
   "petsComingUp": "Binnekort",
   "petBadgeVaccines": "Entstof",
   "petBadgeChip": "Skyfie",
@@ -2884,7 +2747,6 @@
   "tutorialsSubPets": "Troeteldierdokumente, mikroskyfie en reisreëls",
   "tourPetsListBody": "Elke troeteldier het sy eie profiel, met die mikroskyfie, veearts en dokumente op een plek. Troeteldiere tel nie by jou lede nie.",
   "tourPetsDocsBody": "Inentings, lisensie en versekering behoort aan die troeteldier, so herinneringe sê wie s'n dit is. Die kentekens wys wat gestoor is.",
-  "tourPetsTravelBody": "Kies 'n land om te sien wat jou troeteldier nodig het om soontoe te reis, en hoe lank dit neem.",
   "petTypeLabel": "Soort troeteldier",
   "petTypeHint": "Begin tik, byvoorbeeld Konyn of Papegaai",
   "petTypeFerret": "Fret",
@@ -3007,7 +2869,6 @@
   "subcategoryPetCheckups": "Veearts-ondersoeke",
   "subcategoryPetTreatments": "Vlooi-, bosluis- en wurmbehandelings",
   "tourBusinessHistoryBody": "Sien wie gedeelde rekords bygevoeg, verander of uitgevee het, en voer dit uit as 'n PDF vir 'n oudit.",
-  "tourPetsTravelPlanBody": "Kyk wat 'n troeteldier vir enige land nodig het, en kies dan jou reisdatum vir 'n aftelling wat jy by jou herinneringe kan voeg.",
   "tripEntryTitle": "Toegangsbesonderhede",
   "petNameHint": "Voer troeteldier se naam in",
   "petTypeFieldHint": "Voer soort troeteldier in",
@@ -3258,7 +3119,6 @@
   "calendarNextExpiry": "Volgende vervaldatum",
   "calendarViewMonth": "Maand",
   "calendarViewList": "Lys",
-  "calendarLegendExpiry": "Verval",
   "calendarLegendReminder": "Herinnering",
   "calendarMonthSummary": "{count, plural, =1{{count} verval in {month}} other{{count} verval in {month}}}",
   "@calendarMonthSummary": {
@@ -3521,18 +3381,11 @@
   "notifChannelDescription": "Herinneringe voordat jou rekords verval",
   "notifTestTitle": "Toetskennisgewing",
   "notifTestBody": "Herinneringe van Vaultara kom so aan.",
-  "notifTestAction": "Stuur 'n toetskennisgewing",
-  "notifTestSubtitle": "Kyk of herinneringe hierdie foon bereik",
-  "notifTestSent": "Toets gestuur. Dit behoort binne 'n paar sekondes aan te kom.",
   "notifAfterExpiryTitle": "Ná verval",
   "notifAfterExpirySubtitle": "Herinneringe 3 en 14 dae nadat ’n rekord verval het, as dit nie hernu is nie",
-  "notifWeeklyTitle": "Maandag-opsomming",
-  "notifWeeklySubtitle": "'n Nota Maandagoggend wanneer iets daardie week verval",
   "notifPushSection": "Huishouding",
   "notifHouseholdTitle": "Gedeelde rekords",
   "notifHouseholdSubtitle": "Wanneer ’n gedeelde rekord bygevoeg word, ’n nuwe vervaldatum kry of uitgevee word, of binnekort verval en niemand dit hernu het nie",
-  "notifUpdatesTitle": "Opdaterings wat jy gevra het",
-  "notifUpdatesSubtitle": "Wanneer iemand die nuwe besonderhede van 'n rekord stuur",
   "notifSecurityNote": "Waarskuwings oor nuwe aanmeldings op jou rekening word altyd gestuur.",
   "notifSecurityNoteBusiness": "Waarskuwings oor nuwe aanmeldings en opdaterings wat jy gevra het, word altyd gestuur.",
   "batteryWarningText": "Batterybesparing beperk Vaultara, so herinneringe kom dalk nie aan nie.",
@@ -3544,7 +3397,6 @@
   "notifIosHelpStep2": "Skakel Sluitskerm, Kennisgewingsentrum en Baniere aan.",
   "notifIosHelpStep3": "As jy 'n Fokus gebruik, voeg Vaultara by die programme wat dit toelaat.",
   "notifIosHelpStep4": "Maak Vaultara elke paar weke oop. 'n iPhone hou net 'n beperkte aantal herinneringe vooruit, en as jy die program oopmaak, beplan dit die volgendes.",
-  "homeNextUpEmpty": "Niks verval binnekort nie. Alles is reg.",
   "homeDueSoonChip": "{count, plural, one{{count} verval binne 30 dae} other{{count} verval binne 30 dae}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3715,36 +3567,6 @@
   "legendLater": "Later",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} verval in die volgende {days} dae} other{{count} verval in die volgende {days} dae}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} meer}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Alles in orde tot {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Sien alles",
   "@comingUpSeeAll": {
@@ -4017,10 +3839,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Bespreking",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Land",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4110,10 +3928,6 @@
   "talkBye": "Totsiens.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sê ja om te bevestig, of nee om oor te slaan.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Klaar.",
   "@talkDone": {
@@ -4299,10 +4113,6 @@
   "detailsIssuedByHelper": "Die land wat dit uitgereik het. Word gebruik vir die regte hernuwingstappe.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(opsioneel)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Verskaffer",
   "@detailsProvider": {
@@ -4678,7 +4488,6 @@
   "forwardUnverified": "Daar kon nie bevestig word dat hierdie e-pos van jou kom nie, so dit is nie gelees nie.",
   "familyIntroNoPhone": "Hou rekords dop vir die mense na wie jy omsien. Hulle herinneringe wys hul naam sodat jy weet wie se rekord dit is. Hulle het nie hul eie foon of rekening nodig nie.",
   "householdCreateIntroOwnPhone": "Vir gesinslede met hul eie foon. {count, plural, one{Nooi {count} ander Vaultara-rekening na jou huishouding.} other{Nooi tot {count} ander Vaultara-rekeninge na jou huishouding.}} Elke persoon kry Premium deur jou plan en hou hulle eie private rekords. Jy kies watter rekords almal kan sien.",
-  "profileVersion": "Weergawe {version}",
   "assistantDoneAdded": "Bygevoeg",
   "assistantDoneUpdated": "Opgedateer",
   "assistantDoneRenewed": "Hernu",
@@ -4809,5 +4618,27 @@
   "csvImportUndone": "Veranderinge ongedaan gemaak: {count}",
   "csvImportDoneRenewed": "Rekords hernu: {count}",
   "csvImportErrorOtherFile": "Daardie lêertipe kan nie gelees word nie. Gebruik ’n CSV-, Excel-, OpenDocument- of Word-lêer, ’n foto of ’n PDF.",
-  "csvImportUndoLast": "Maak die laaste invoer ongedaan"
+  "csvImportUndoLast": "Maak die laaste invoer ongedaan",
+  "csvImportFieldIssued": "Uitreikdatum",
+  "csvImportFieldFile": "Lêer",
+  "csvImportCheckLongAgo": "Die jaar {year} is lank gelede. Kontroleer die datum.",
+  "csvImportCheckFarAhead": "Die jaar {year} is ver in die toekoms. Kontroleer die datum.",
+  "csvImportCheckBeforeIssue": "Dit verstryk voor dit uitgereik is op {date}. Kontroleer albei datums.",
+  "csvImportCheckNameTwice": "Dieselfde naam vir dieselfde persoon is ook op: {lines}",
+  "csvImportFilterNeedsChecking": "Moet nagegaan word",
+  "csvImportNeedsCheckingCount": "Moet nagegaan word: {count}",
+  "csvImportApproveHint": "Ontmerk die veranderinge wat jy nie wil hê nie. Net die gemerkte een hernu hul rekord.",
+  "csvImportChangeExpiry": "Vervaldatum {before} word {after}",
+  "csvImportChangeExpiryCost": "Vervaldatum {before} word {after}, koste {cost}",
+  "csvImportReasonNotApproved": "Nie gemerk nie, so hierdie rekord bly soos dit is.",
+  "csvImportExportAction": "Voer my rekords in hierdie uitleg uit",
+  "csvImportExportHint": "Wysig die blad in Excel en voer dit weer in. Met “Hernu die ou een” gekies, werk rye met dieselfde naam en persoon hul rekords op.",
+  "csvImportExportEmpty": "Jy het nog geen rekords om uit te voer nie.",
+  "csvImportExportFailed": "Die blad kon nie gemaak word nie. Probeer asseblief weer.",
+  "csvImportPickScans": "Kies die skanderings",
+  "csvImportScansHint": "Die Lêer-kolom noem skanderings, soos passport.jpg. Kies daardie lêers en elkeen word aan sy rekord geheg.",
+  "csvImportScansPicked": "Skanderings gekies: {count}",
+  "csvImportNoteWillAttach": "Sal {file} aanheg.",
+  "csvImportNoteFileMissing": "Die skandering {file} is nie gekies nie.",
+  "csvImportDoneScans": "Skanderings aangeheg: {count}"
 }

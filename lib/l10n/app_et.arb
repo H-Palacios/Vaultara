@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Kategooria nimi on liiga lühike",
   "categoryErrorTooLong": "Kategooria nimi on liiga pikk",
   "categoryErrorSymbols": "Kategooria nimi ei tohi koosneda ainult sümbolitest",
-  "categoryErrorNumbers": "Nimi ei tohi sisaldada numbreid",
   "upgradeRequired": "Vajalik uuendus",
   "viewPremiumBenefits": "Vaata Premiumi eeliseid",
   "createCategory": "Loo",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Grupi nimi on liiga lühike",
   "groupErrorTooLong": "Grupi nimi on liiga pikk",
   "groupErrorSymbols": "Nimi ei tohi sisaldada sümboleid",
-  "groupErrorNumbers": "Nimi ei tohi sisaldada numbreid",
   "createGroup": "Loo",
   "firstNameLabel": "Eesnimi",
   "firstNameHint": "Sisesta eesnimi",
@@ -59,13 +57,11 @@
   "errorEmailInvalid": "Sisesta kehtiv e-posti aadress.",
   "errorEmailInUse": "See e-posti aadress on juba Vaultara kontoga seotud.",
   "passwordLabel": "Parool",
-  "errorPasswordLength": "Parool peab olema vähemalt 8 märki.",
   "errorGeneric": "Registreerimine ebaõnnestus. Proovi uuesti.",
   "createAccount": "Loo konto",
   "appName": "Vaultara",
   "authTagline": "Ära kunagi unusta aegumiskuupäeva",
   "tabSignIn": "Logi sisse",
-  "emailNotFound": "Vale e-post.\nSelle e-postiga Vaultara kontot ei ole",
   "incorrectPassword": "Vale parool",
   "emailRequired": "Sinu e-posti aadress on nõutav",
   "passwordRequired": "Sinu parool on nõutav",
@@ -104,8 +100,6 @@
   "filterAll": "Kõik",
   "chipChoicesSearchHint": "Otsi nimesid",
   "chipChoicesNoMatch": "Selle nimega pole kedagi.",
-  "filterPreset": "Eelseadistatud",
-  "filterCustom": "Kohandatud",
   "noCategoriesFound": "Kategooriaid ei leitud",
   "searchGroups": "Otsi gruppe",
   "filterExpiringWithin": "Aegub {days} päeva jooksul",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "Kustuta konto",
   "deleteAccountWarning": "See toiming kustutab jäädavalt sinu konto ja kõik salvestatud andmed.\nSeda ei saa tagasi võtta.",
   "deleteAccountConfirm": "Kustuta konto jäädavalt",
-  "supportTitle": "Tugi",
-  "supportSubtitle": "Võta meiega ühendust, kui vajad abi või sul on küsimusi.",
   "supportEmailSubject": "Vaultara toe taotlus",
   "supportEmailError": "E-posti rakendust ei saa avada.",
   "passwordResetEmailFailed": "Parooli lähtestamise e-kirja ei õnnestunud saata.",
-  "loggedInPasswordResetBody": "Saadame parooli lähtestamise lingi aadressile:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Konto haldamine",
   "changeEmailSubtitle": "Uuenda oma kontoga seotud e-posti.",
   "changePasswordTitle": "Muuda parooli",
-  "changePasswordSubtitle": "Saadame sulle e-kirja lingiga parooli turvaliseks muutmiseks.",
   "deleteAccountSubtitle": "Eemalda oma Vaultara konto jäädavalt.",
   "biometricAuthReason": "Kinnita oma isik, et pääseda oma Vaultara kontole.",
-  "verifyEmailTitle": "Kinnita oma e-post",
   "verifyEmailSending": "Saatmine...",
   "navHome": "Avaleht",
   "navCategories": "Kategooriad",
@@ -355,19 +336,15 @@
   "globalSearchHint": "Sisesta kirje nimi, kategooria või grupp",
   "globalSearchNoMatches": "Ükski kirje ei vasta sinu otsingule.",
   "snackNoRecordsToSearch": "Otsimiseks pole ühtegi kirjet. Lisa mõned kirjed ja Vaultara indekseerib need automaatselt.",
-  "recoveryCentreTitle": "Taastekeskus",
   "recoveryCentreSubtitle": "Taasta või kustuta eemaldatud kirjed jäädavalt.",
   "plan_premium": "Premium",
   "plan_free": "Tasuta",
-  "profile_app_settings_title": "Rakenduse seaded",
   "profileAppLockTitle": "Rakenduse lukk",
   "profile_biometric_on": "Biomeetriline lukustus on selles seadmes sisse lülitatud.",
   "profile_biometric_off": "Biomeetriline lukustus on välja lülitatud.",
   "profile_biometric_enable_reason": "Kinnita oma isik, et biomeetriline lukustus sisse lülitada.",
-  "profile_biometric_disable_reason": "Kinnita oma isik, et biomeetriline lukustus välja lülitada.",
   "profile_account_management_title": "Konto haldamine",
   "profile_account_management_subtitle": "Muuda e-posti, parooli või kustuta konto.",
-  "profile_premium_active_title": "Premium on aktiivne",
   "profileFamilyActiveTitle": "Family pakett on aktiivne",
   "profileBusinessActiveTitle": "Business pakett on aktiivne",
   "profileIndividualActiveTitle": "Üksikisiku pakett on aktiivne",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "Kõik, mis on Üksikisiku paketis, kogu sinu leibkonnale.",
   "profileBusinessActiveSubtitle": "Kõik, mis on Üksikisiku paketis, sinu meeskonnale, koos töötajate kirjete ja kliendilinkidega.",
   "profile_premium_upgrade_title": "Uuenda Premiumile",
-  "profile_premium_active_subtitle": "Täiustatud meeldetuletused on avatud.",
   "profile_premium_upgrade_subtitle": "Küsi Ivylt, reisiplaanid, piiramatult kirjeid ja fotosid.",
   "profile_manage_cancel_hint": "Halda või tühista igal ajal Google Play’s.",
   "profile_manage_subscription_button": "Halda tellimust",
@@ -412,25 +388,18 @@
   "authErrorTooManyRequests": "Liiga palju katseid. Proovi hiljem.",
   "authErrorSignInFailed": "Sisselogimine ebaõnnestus. Proovi uuesti.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium aktiveeritud",
-  "snackPremiumRestored": "Premium taastatud",
   "snackFamilyEnabled": "Family pakett aktiveeritud",
   "snackBusinessEnabled": "Business pakett aktiveeritud",
   "snackIndividualEnabled": "Üksikisiku pakett aktiveeritud",
   "snackFamilyRestored": "Family pakett taastatud",
   "snackBusinessRestored": "Business pakett taastatud",
   "snackIndividualRestored": "Üksikisiku pakett taastatud",
-  "passwordNeedLower": "Peab sisaldama väiketähte",
-  "passwordNeedUpper": "Peab sisaldama suurtähte",
-  "passwordNeedNumber": "Peab sisaldama numbrit",
-  "passwordNeedSymbol": "Peab sisaldama sümbolit",
   "confirmIdentityTitle": "Kinnita identiteet",
   "confirm": "Kinnita",
   "profile_sign_out_title": "Logi välja",
   "profile_sign_out_confirm_title": "Kas logida välja?",
   "profile_sign_out_confirm_body": "Konto kasutamiseks pead uuesti sisse logima.",
   "profile_sign_out_action": "Logi välja",
-  "todayInsightsAudioHint": "Eelistad heli? Kasuta kõlari ikooni.",
   "category2Label": "Kategooria",
   "enable2BiometricsBody": "Kasuta sõrmejäljetuvastust oma Vaultara konto kaitsmiseks.",
   "snackNotificationsDisabled": "Teavitused on keelatud. Lülita need meeldetuletuste saamiseks sisse.",
@@ -466,7 +435,6 @@
   "tutorialsFullTourTitle": "Tee täielik ringkäik",
   "tutorialsFullTourSubtitle": "Tutvu Vaultaraga algusest lõpuni",
   "tutorialsFullTourButton": "Esita täielik ringkäik",
-  "tutorialsIndividualHeader": "Üksikud õpetused",
   "tutorialsAddRecordTitle": "Kirjete lisamine",
   "tutorialsAddRecordSubtitle": "Salvesta kirje kõigi selle üksikasjadega",
   "tutorialsInsightsSubtitle": "Vaata, kuidas Vaultara toob esile eesseisvad riskid ja mustrid",
@@ -529,18 +497,6 @@
     "placeholders": {
       "name": {
         "type": "String"
-      }
-    }
-  },
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} aeguvad täna.} =1{{names} ja veel {extra} aeguvad täna.} other{{names} ja veel {extra} aeguvad täna.}}",
-  "@smartInsightExpiresTodayMultiBody": {
-    "description": "Body for the expires-today insight when several records expire today. {names} lists up to two names; {extra} is how many more beyond those.",
-    "placeholders": {
-      "names": {
-        "type": "String"
-      },
-      "extra": {
-        "type": "int"
       }
     }
   },
@@ -621,25 +577,6 @@
       }
     }
   },
-  "smartInsightClusterHeading": "Mitu samas kategoorias",
-  "@smartInsightClusterHeading": {
-    "description": "Heading for the insight shown when three or more records in one category expire within a short window."
-  },
-  "smartInsightClusterBody": "{count, plural, =1{{count} sinu kirje kategoorias {category} aegub {date}. Seda on lihtne kahe silma vahele jätta.} other{{count} sinu kirjet kategoorias {category} aegub hiljemalt {date}. Kui need on nii koos, on lihtne üht unustada.}}",
-  "@smartInsightClusterBody": {
-    "description": "Body for the cluster insight. {count} is how many records, {category} is the category label, {date} is the last expiry date in the group.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "category": {
-        "type": "String"
-      },
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "smartInsightQuietPeriodHeading": "Ees ootab vaikne periood",
   "@smartInsightQuietPeriodHeading": {
     "description": "Heading for the insight shown when nothing expires for a long stretch starting today."
@@ -673,24 +610,9 @@
   "@smartInsightAllCaughtUpNoUpcomingBody": {
     "description": "Body used when nothing needs attention and nothing is upcoming (all-caught-up and quiet-period empty cases)."
   },
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Praegu pole midagi kiireloomulist, kuid {count} eesseisval kirjel pole veel meeldetuletust.} other{Praegu pole midagi kiireloomulist, kuid {count} eesseisval kirjel pole veel meeldetuletust.}}",
-  "@smartInsightAllCaughtUpUnremindedBody": {
-    "description": "Body for the all-caught-up state when some upcoming records have no reminder. {count} is how many upcoming records lack a reminder.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "smartInsightNearlyAllCoveredHeading": "Peaaegu kõik on kaetud",
-  "@smartInsightNearlyAllCoveredHeading": {
-    "description": "Heading for the all-caught-up state when almost everything has a reminder set."
-  },
   "plansHeadline": "Saa täielik Vaultara kogemus",
-  "plansSubhead": "Piiramatu arv kirjeid, sinu omad grupid ja täpselt sinu soovi järgi kohandatud meeldetuletused.",
   "plansSubheadTiers": "{premium}: {individual}, {family} või {business}. Piiramatult kirjeid, oma rühmad ja meeldetuletused täpselt nii, nagu soovid.",
   "planFreeName": "Tasuta",
-  "planFreePeriod": "igavesti",
   "planCurrentFooter": "Kasutad seda paketti",
   "planFeatureRecordsLimit": "{count} kirjet",
   "@planFeatureRecordsLimit": {
@@ -708,9 +630,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Eelseadistatud grupid kirjete organiseerimiseks",
-  "planFeatureSmartInsights": "Nutikad ülevaated, mis tähistavad esmalt tähelepanu vajava",
-  "planFeatureCalendar": "Visuaalne kalender igast aegumiskuupäevast",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Kohandatud grupid",
   "planFeatureOwnReminderDates": "Vali oma meeldetuletuse kuupäevad",
@@ -724,28 +643,6 @@
   },
   "planFeatureBatchScan": "Skanni kuni 10 dokumenti korraga",
   "planFeatureAutoReminders": "Automaatsed meeldetuletused",
-  "planTrialThenMonthly": "Tasuta {days} päeva, seejärel {price}/kuu. Tühista igal ajal.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Tasuta {days} päeva, seejärel {price}/aasta. Tühista igal ajal.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -754,14 +651,6 @@
     }
   },
   "plansRestore": "Taasta ost",
-  "plansNoChargeToday": "Praegu maksu ei ole. Sulle tuletatakse meelde enne {days}-päevase prooviperioodi lõppu.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Kuumakse",
   "planBillingYearly": "Aastamakse",
   "planYearlySavePercent": "Säästa {percent}% võrreldes kuupõhise maksmisega",
@@ -805,7 +694,6 @@
   "themeModeSystem": "Süsteemi vaikeseade",
   "themeModeLight": "Hele",
   "themeModeDark": "Tume",
-  "profileAccountSectionTitle": "Konto",
   "profileHelpSectionTitle": "Abi",
   "usePassword": "Kasuta parooli",
   "tourBannerTitle": "Uus siin? Vaata, kuidas Vaultara töötab",
@@ -833,7 +721,6 @@
   "renewAction": "Uuenda",
   "renewSheetTitle": "Märgi uuendatuks",
   "renewSheetNewExpiry": "Uus aegumiskuupäev",
-  "renewSheetSuggestion": "Soovitatud selle kategooria tavapärase kehtivusaja põhjal. Puuduta kuupäeva, et seda muuta.",
   "renewSheetConfirm": "Salvesta uuendus",
   "renewHistoryTitle": "Uuenduste ajalugu",
   "renewHistoryEntry": "Varem {previous}, nüüd {next}",
@@ -875,7 +762,6 @@
   "familyNameRequired": "Sisesta nimi",
   "familyLimitNote": "{count, plural, one{Kuni {count} inimene} other{Kuni {count} inimest}}",
   "familyUpsellTitle": "Jälgi oma pere dokumente",
-  "familyBenefitPremium": "Kõik, mis on Premiumis",
   "familyBenefitPeople": "{count, plural, one{Lisa kuni {count} inimene} other{Lisa kuni {count} inimest}}",
   "familyBenefitOwnRecords": "Igal inimesel on oma kirjed ja meeldetuletused",
   "familyBenefitRenewer": "Vali, kes iga jagatud kirje uuendab, ja tuleta talle ühe puudutusega meelde",
@@ -1053,11 +939,8 @@
   "scanFoundExpiryOn": "Aegumiskuupäev: {date}",
   "scanFoundGroup": "Täitsime grupi. Lisa enne salvestamist aegumiskuupäev.",
   "scanFoundCategory": "Täitsime kategooria. Vali grupp ja lisa aegumiskuupäev.",
-  "scanFoundNumberOnly": "Lisasime numbri sinu märkmetesse. Täida ülejäänu allpool.",
   "scanFoundNothing": "Me ei suutnud sellelt fotolt andmeid lugeda. Täida need allpool.",
-  "scanFoundNumberAdded": "Lisasime numbri ka sinu märkmetesse.",
   "scanBannerDismiss": "Sulge",
-  "scanNotesNumber": "Number: {number}",
   "scanFailed": "Kaamerat või fotot ei õnnestunud avada. Kontrolli kaamera juurdepääsu ja proovi uuesti.",
   "shareLinkCreating": "Loon turvalist linki...",
   "shareLinkError": "Linki ei õnnestunud luua. Proovi uuesti.",
@@ -1065,7 +948,6 @@
   "shareLinkMessage": "Siin on minu dokumendi {name} andmed: {url}\nLink kehtib kuni {time}.",
   "exportNoRecords": "Sul pole veel ühtegi kirjet, mida eksportida.",
   "exportHolderLine": "Kuulub: {name}",
-  "exportSectionTitle": "Eksport",
   "exportPdfTitle": "Ekspordi PDF-ina",
   "exportPdfSubtitle": "Prinditav nimekiri kõigist sinu kirjetest",
   "exportCalendarTitle": "Lisa kalendrisse",
@@ -1083,9 +965,7 @@
   "travelTitle": "Reisikontroll",
   "travelDeparture": "Lahkumine",
   "travelReturn": "Tagasitulek",
-  "travelTripLength": "{days, plural, one{{days}-päevane reis} other{{days}-päevane reis}}",
   "travelDriving": "Sõidan autoga",
-  "travelNeedsVisa": "Vajan viisat",
   "travelWho": "Kes reisib?",
   "travelMe": "Mina",
   "travelResultsTitle": "Sinu kirjed selle reisi jaoks",
@@ -1105,7 +985,6 @@
   "travelOtherExpires": "Aegub sinu reisi ajal",
   "travelDetailValidUntil": "{name} kehtib kuni {date}.",
   "travelDetailPassportBuffer": "{name} aegub {date}. Paljud riigid nõuavad, et pärast tagasitulekut oleks jäänud {months, plural, one{{months} kuu} other{{months} kuud}}.",
-  "travelDetailExpiresBeforeLeaving": "{name} aegub {date}, enne sinu lahkumist.",
   "travelDetailExpiresDuringTrip": "{name} aegub {date}, {days, plural, =0{lahkumise päeval} one{{days} päev pärast reisi algust} other{{days} päeva pärast reisi algust}}.",
   "travelDetailNoPassport": "Lisa oma pass, et Vaultara saaks seda kontrollida.",
   "travelDetailNoVisa": "Lisa oma viisa, et Vaultara saaks seda kontrollida.",
@@ -1124,8 +1003,6 @@
   "travelEditTrip": "Muuda reisi",
   "travelPlanTrip": "Planeeri reis",
   "travelTripName": "Sihtkoht",
-  "travelTripNameHint": "Näiteks Hispaania või Riia",
-  "travelErrorTripName": "Sisesta sihtkoht",
   "travelErrorTravellers": "Vali vähemalt üks inimene",
   "travelDateChoose": "Vali kuupäev",
   "travelErrorDates": "Vali nii lahkumis- kui ka tagasipöördumiskuupäev",
@@ -1184,7 +1061,6 @@
   "travelItemVaccination": "Vaktsineerimistõend, kui riik seda nõuab",
   "travelItemBank": "Anna pangale teada, et reisid",
   "travelItemEmergency": "Hädaabikontaktid kirja pandud",
-  "travelItemChargers": "Laadijad ja pistikuadapter",
   "travelShareSummary": "Jaga PDF-i",
   "travelAddToCalendar": "Lisa kalendrisse",
   "travelDeleteTrip": "Kustuta reis",
@@ -1200,7 +1076,6 @@
   "recordLockReason": "Ava selle kirje lukk",
   "recordLockNoDeviceLock": "Seadista esmalt oma telefonis ekraanilukk.",
   "repeatLabel": "Kordub",
-  "repeatHelper": "Tellimuste jaoks. Kui kuupäev möödub, lükkab Vaultara selle ise edasi.",
   "repeatNever": "Ei kordu",
   "repeatEveryMonths": "{months, plural, one{Iga {months} kuu järel} other{Iga {months} kuu järel}}",
   "repeatEveryMonth": "Iga kuu",
@@ -1256,19 +1131,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} nädal} other{{weeks} nädalat}}",
   "leadMonths": "{months, plural, one{{months} kuu} other{{months} kuud}}",
   "walletTileTitle": "Minu rahakotis",
-  "walletTileSubtitle": "Kui kaotad rahakoti, näitab Vaultara, mida asendada",
   "startRenewingBy": "Alusta uuendamist hiljemalt {date}",
   "startRenewingNow": "On aeg uuendamist alustada",
   "lostWalletTitle": "Kadunud või varastatud",
   "lostWalletSubtitle": "Vaata, mis seal oli ja mida asendada",
-  "lostWalletFirstSteps": "Tee need kõigepealt",
-  "lostWalletStepCards": "Helista pangale ja lukusta pangakaardid, mis rahakotis olid.",
-  "lostWalletStepReport": "Teata kaotusest politseile ja säilita juhtumi number. Paljud asutused küsivad seda dokumendi asendamisel.",
-  "lostWalletStepReplace": "Käi allolev loend läbi ja märgi iga asi ära, kui oled uue taotlenud.",
   "lostWalletEmptyTitle": "Midagi pole veel märgitud",
-  "lostWalletEmptyBody": "Ava kirje, puuduta Rohkem üksikasju ja lülita sisse Minu rahakotis. Tee seda isikutunnistuse, juhiloa ja kaartide jaoks, mida kaasas kannad, et loend oleks valmis, kui seda kunagi vaja läheb.",
-  "lostWalletProgress": "Asendatud: {done} / {total}",
-  "lostWalletStartOver": "Alusta otsast",
   "lostWalletHowToReplace": "Kuidas asendada",
   "lifeEventsTitle": "Elusündmused",
   "lifeEventsSubtitle": "Kolimine, uus nimi, beebi või uus auto? Saa plaan, mida uuendada",
@@ -1283,7 +1150,6 @@
   "lifeEventJobBody": "Tagasta, lõpeta või vii need üle, kui töökoht muutub.",
   "lifeEventCountry": "Kolin teise riiki",
   "lifeEventCountryBody": "Kontrolli neid kõiki enne lahkumist ja uuesti pärast saabumist.",
-  "lifeEventNone": "See ei mõjuta ühtegi sinu salvestatud kirjet.",
   "lifeEventCount": "{count, plural, one{{count} sinu kirje} other{{count} sinu kirjet}}",
   "proofPackTitle": "Dokumendipakett",
   "proofPackSubtitle": "Pane valitud kirjed ja nende fotod ühte PDF-i",
@@ -1325,7 +1191,6 @@
   "smartInsightRenewedHeading": "Hästi tehtud",
   "smartInsightRenewedBody": "Uuendasid hiljuti kirje {name} ja praegu ei vaja miski tähelepanu. Järgmisena on kirje {next} kuupäeval {date}.",
   "smartInsightRenewedNoNextBody": "Uuendasid hiljuti kirje {name} ja praegu ei vaja miski tähelepanu.",
-  "smartInsightMoreHeading": "Veel kontrollida",
   "smartInsightMoreCount": "{count, plural, =1{Veel 1 ilmub, kui need on tehtud} other{Veel {count} ilmub, kui need on tehtud}}",
   "planTabIndividual": "Üksikisik",
   "planTabBusiness": "Business",
@@ -1338,11 +1203,7 @@
   "planSwitchToMonthly": "Lülitu kuumaksele",
   "planTrialDays": "{count, plural, one{{count} päev} other{{count} päeva}}",
   "planTrialMonths": "{count, plural, one{{count} kuu} other{{count} kuud}}",
-  "planTrialCta": "Proovi {length} tasuta",
-  "planTrialThen": "Tasuta {length}, seejärel {price}{period}. Tühista millal tahes.",
-  "planTrialNoCharge": "Praegu makset pole. Tuletame sulle enne tasuta prooviaja lõppu meelde.",
   "planBilledLine": "{price}{period}. Tühista millal tahes.",
-  "businessBenefitFamily": "Kõik, mis on paketis Family",
   "businessBenefitStaffVehicles": "Töötajate ja sõidukite kirjed ühes kohas",
   "businessBenefitBulk": "Küsi töötajatelt uuendusi korraga ja saa teada, kui dokument aegub",
   "businessBenefitRoles": "Määra igale rollile nõutavad dokumendid ja vaata, mis kellelgi puudu on",
@@ -1404,43 +1265,32 @@
   "travelRuleThreeMonths": "Pass kehtib 3 kuud pärast tagasitulekut",
   "travelRuleThreeMonthsSchengen": "Pass kehtib 3 kuud pärast Schengen-alalt lahkumist",
   "travelRuleWholeTrip": "Pass kehtib kogu reisi vältel",
-  "travelRuleAuto": "Automaatne, sihtkoha järgi",
   "travelRuleReasonNoDestination": "Sihtkohta pole valitud, seega kasutab Vaultara 6 kuud, mida enamik riike aktsepteerib.",
   "travelRuleReasonFrom": "Põhineb: {places}.",
   "travelRuleReasonChosen": "Valisid selle reegli sellele reisile.",
   "travelRuleEmbassy": "Enne reisi kontrolli saatkonna reegleid.",
-  "travelRuleChange": "Muuda reeglit",
   "travelItemLicence": "Juhiluba pakitud",
   "travelItemRoute": "Sisenemisreeglid kontrollitud iga marsruudil oleva riigi kohta",
   "travelItemGroupCopies": "Kõigi passide koopiad ühes jagatud kohas",
-  "travelItemLongTrip": "Arved, post ja taimed korda tehtud, kuni oled ära",
   "tutorialsTravelTitle": "Reisikontroll",
   "tutorialsTravelSubtitle": "Kontrolli dokumente enne reisi",
   "tutorialsSmartToolsTitle": "Nutikate tööriistade kasutamine",
   "tutorialsSmartToolsSubtitle": "Kadunud või varastatud, elusündmused, dokumendipaketid ja jagatud lingid",
   "tutorialsFamilyTitle": "Pere ja inimesed",
   "tutorialsFamilySubtitle": "Lisa inimesi ja vali, kelle kirje see on",
-  "tutorialsPlansTitle": "Paketi valimine",
-  "tutorialsPlansSubtitle": "Võrdle pakette ja makseviise",
   "tutorialsCompletedLabel": "Lõpetatud",
-  "tutorialAddRecordMoreDetails": "Rohkem üksikasju sisaldab lisasid: märkmed, kordus, uuendamise aeg, kelle kirje see on, lukk, rahakott ja fotod. Ava see ainult siis, kui seda vaja on.",
-  "tutorialAddRecordProtect": "Lukusta kirje, et enne selle näitamist küsitaks sinu sõrmejälge või ekraanilukku. Märgi kaardid valikuga Minu rahakotis ja lisa dokumendist fotosid.",
   "tutorialTravelReadiness": "Reisivalmidus kontrollib Vaultaras salvestatud passe ja juhilube, nii sinu kui ka nende inimeste omi, kelle eest hoolitsed.",
   "tutorialTravelLocked": "Premiumiga saad reise planeerida ja näha, milliseid dokumente iga reisija enne lahkumist uuendama peab.",
   "tutorialTravelTripCard": "Iga reis näitab, millal lähed ja mida on enne minekut vaja korda teha. Saad reisi puudutada, et see avada.",
   "tutorialTravelPlanTrip": "Saad puudutada valikut Planeeri reis, et lisada, kuhu lähed, millal ja kes reisib.",
   "tutorialTravelTripDocuments": "Reisi sees kontrollib Vaultara iga reisija kirjeid reisi kuupäevade suhtes ja näitab, mida uuendada.",
   "tutorialTravelTripChecklist": "Pea reisi jaoks kontrollnimekirja ja märgi asjad ära, kui valmistud.",
-  "tutorialSmartLostWallet": "Kaotasid rahakoti? Vaata kõiki kirjeid, mille märkisid valikuga Minu rahakotis, et teaksid, mida tühistada ja asendada.",
-  "tutorialSmartLifeEvents": "Kolid, vahetad nime või ostad auto? Elusündmused näitab, milliseid kirjeid uuendada.",
   "tutorialSmartProofPack": "Dokumendipakett paneb sinu valitud kirjed koos fotodega üheks PDF-iks, mida saad jagada.",
   "tutorialSmartSharedLinks": "Jagatud lingid loetleb kõik lingid, mida oled jaganud. Peata link millal tahes ja see enam ei avane.",
   "tutorialFamilyMe": "See oled sina. Iga kirje, mis ei kuulu kellelegi teisele, jääb sinu juurde.",
   "tutorialFamilyAddPerson": "Saad puudutada valikut Lisa inimene, et lisada keegi, kelle eest hoolitsed, näiteks partner, laps või vanem.",
   "tutorialFamilyAddPersonLocked": "Paketiga Family või Business saad lisada inimesi, kelle eest hoolitsed, ja hoida ka nende kirjeid siin.",
   "tutorialFamilyRecordPerson": "Kirjet lisades või muutes ava Rohkem üksikasju ja vali, kelle kirje see on. Siis kuvatakse tema nimi kirjel ja selle meeldetuletustel.",
-  "tutorialPlansTabs": "Vaheta Üksikisiku, Family ja Business vahel, et näha, mida iga pakett sisaldab.",
-  "tutorialPlansBilling": "Vali, kas maksad kuus või aastas. Aastamaks on tavaliselt odavam.",
   "calendarLinkTitle": "Kalendrilink",
   "calendarLinkTileSubtitle": "Hoia aegumiskuupäevad oma kalendris ajakohased",
   "calendarLinkIntro": "Telli see üks kord Google Calendaris, Apple Calendaris või Outlookis ja sinu aegumiskuupäevad uuenevad ise.",
@@ -1476,7 +1326,6 @@
   "monthlySummaryContents": "Seal on kirjed, mis aeguvad sel ja järgmisel kuul, kõik juba aegunud kirjed ja uuendamiskulud järgmise 3 kuu kohta. Märkmeid ei lisata kunagi.",
   "monthlySummarySendSample": "Saada mulle nüüd näidis",
   "monthlySummarySampleTo": "Saadame selle aadressile {email}",
-  "monthlySummarySending": "Näidist saadetakse",
   "monthlySummarySampleSent": "Näidis saadeti aadressile {email}",
   "monthlySummarySampleLimit": "Saad päevas saata 3 näidist. Proovi homme uuesti.",
   "monthlySummarySampleError": "Näidist ei õnnestunud saata. Proovi uuesti.",
@@ -1704,10 +1553,6 @@
   "householdSharedTooltip": "Jagatud sinu leibkonnaga",
   "householdMoveFailed": "Ei õnnestunud muuta, kes seda kirjet näeb. Proovi uuesti.",
   "householdUnsharedToCreator": "See kirje liikus tagasi selle lisanud inimesele.",
-  "householdPlanBanner": "Sul on Premium sinu leibkonna kaudu. Sul pole vaja oma tellimust.",
-  "householdPlanIncluded": "Kaasas sinu leibkonnaga",
-  "householdPremiumTitle": "Premium sinu leibkonna kaudu",
-  "householdPremiumSubtitle": "Sind katab sinu leibkonna pakett. Kui lahkud leibkonnast, Premium lõpeb.",
   "householdProfileTileSubtitle": "Sinu leibkond ja inimesed, kelle eest hoolitsed",
   "profilePhotoTitle": "Profiilifoto",
   "profilePhotoChange": "Muuda profiilifotot",
@@ -1800,7 +1645,6 @@
   "householdIncludedBusinessNoName": "Sisaldub sinu leibkonna Business paketis",
   "assistantTitle": "Küsi Ivylt",
   "assistantTileSubtitle": "Küsi kirjete, reiside ja seadete kohta lihtsate sõnadega",
-  "assistantIntro": "Küsi minult oma kirjete ja uuendamiste kohta. Võin ka uusi kirjeid ette valmistada, et sa need üle vaataksid.",
   "assistantHint": "Küsi kirjete, reiside või rakenduse kohta",
   "assistantSuggestionMonth": "Mis aegub sel kuul?",
   "assistantSuggestionPassport": "Millal mu pass aegub?",
@@ -1821,14 +1665,9 @@
   "assistantEmptyReply": "Ma ei leidnud vastust. Proovi küsida teisiti.",
   "assistantDraftReady": "Siin on üksikasjad. Salvestamiseks puuduta Kinnita.",
   "assistantNewChat": "Uus vestlus",
-  "assistantPrivacyNote": "Vastused kasutavad tehisintellekti. Sinu küsimus ja ainult vastamiseks vajalikud kirje andmed saadetakse meie tehisintellekti pakkujale. Lukustatud kirjete märkmeid ei saadeta kunagi. Midagi ei salvestata, enne kui sa kinnitad.",
   "assistantActionAddTitle": "Uus kirje",
-  "assistantActionUpdateTitle": "Uus aegumiskuupäev",
   "assistantActionDismiss": "Loobu",
   "assistantActionNoDate": "Aegumiskuupäeva veel pole",
-  "assistantActionExpires": "Aegub {date}",
-  "assistantActionChange": "{from} asemel {to}",
-  "assistantActionFor": "Kellele: {person}",
   "assistantActionOpened": "Avatud ülevaatamiseks",
   "assistantActionOpenAgain": "Ava uuesti",
   "assistantLockedRecord": "Lukustatud kirje",
@@ -1848,7 +1687,6 @@
   "staffEmailHint": "Näiteks thabo@example.com",
   "staffEmailRemindersTitle": "Saada sellele inimesele meeldetuletusi e-postiga",
   "staffEmailRemindersSubtitle": "30, 14, 7 ja 1 päev enne ning aegumispäeval",
-  "staffEmailConsent": "Lisa ainult inimesi, kes on nõustunud sinu ettevõttelt e-kirju saama.",
   "staffEmailOnBadge": "E-posti meeldetuletused sees",
   "complianceReportTitle": "Igakuine vastavusaruanne e-postiga",
   "complianceReportSubtitle": "Iga kuu 1. päeval: kes on korras, mis peagi aegub, ja tabelifail",
@@ -1900,7 +1738,6 @@
   "requestUpdateLimit": "Saatsid täna palju taotlusi. Proovi homme uuesti.",
   "requestUpdateNoEmail": "Lisa esmalt sellele inimesele e-posti aadress ekraanil Pere.",
   "dailyDigestSwitchTitle": "Päeva kokkuvõte",
-  "dailyDigestSwitchSubtitle": "Saa meeldetuletuse ajal üks teavitus, mis loetleb kõik, mis sel päeval aegub.",
   "dailyDigestTurnedOn": "Sinu meeldetuletused tulevad nüüd ühe päevakokkuvõttena.",
   "dailyDigestTurnedOff": "Iga kirje eraldi meeldetuletused on tagasi sees.",
   "dailyDigestTitle": "{count, plural, one{{count} kirje vajab sinu tähelepanu} other{{count} kirjet vajavad sinu tähelepanu}}",
@@ -1976,7 +1813,6 @@
   "visaAddYourPassportCountry": "Lisa oma pass",
   "visaNeedsYourCountry": "Lisa oma pass viisade kontrollimiseks.",
   "visaNeedsCountry": "Lisa isiku {name} pass viisade kontrollimiseks.",
-  "visaAutoNote": "Määratud sinu passide viisareeglite järgi. Puuduta muutmiseks.",
   "visaReminderTitle": "On aeg taotleda oma viisad",
   "visaReminderBody": "Täna on soovitatav päev, et taotleda viisat reisiks {trip}. Täpsete reeglite kohta uuri saatkonnast.",
   "visaApplyOfficial": "Taotle ametlikul saidil",
@@ -2041,9 +1877,6 @@
   "secCurrentPassword": "Praegune parool",
   "secNewPassword": "Uus parool",
   "secConfirmPassword": "Kinnita uus parool",
-  "secPasswordsDoNotMatch": "Paroolid ei ühti.",
-  "secPasswordSameAsCurrent": "Vali parool, mis erineb praegusest.",
-  "secPasswordLeaked": "See parool on ilmunud teadaolevas andmelekkes. Vali mõni muu.",
   "secPasswordChanged": "Sinu parool on muudetud.",
   "secStrengthHint": "Kasuta vähemalt 12 märki, milles on segamini tähti, numbreid ja sümboleid.",
   "secStrengthLabel": "Parooli tugevus: {level}",
@@ -2160,7 +1993,6 @@
   "assistantHistoryDeleted": "Vestlus on kustutatud",
   "assistantHistoryEmpty": "Salvestatud vestlusi veel pole. Sinu vestlused funktsiooniga Küsi Ivylt ilmuvad siia.",
   "assistantHistoryLoadError": "Me ei saanud sinu vestlusi laadida. Kontrolli ühendust ja proovi uuesti.",
-  "assistantHistoryNote": "Vestlused salvestatakse sinu kontole, et saaksid nende juurde tagasi tulla. Need kustutatakse automaatselt 90 päeva pärast.",
   "assistantHistoryTitle": "Vestluste ajalugu",
   "assistantIntroAll": "Küsi minult oma kirjete, reiside ja Vaultara toimimise kohta. Võin ka uusi kirjeid ja muudatusi ette valmistada, et sa need üle vaataksid ja kinnitaksid.",
   "assistantOpen": "Ava",
@@ -2272,7 +2104,6 @@
   "discardChangesDiscard": "Loobu",
   "offlineBanner": "Võrguühendus puudub. Muudatused sünkroonitakse, kui ühendus taastub.",
   "reminderHelpTitle": "Meeldetuletused ei jõua kohale?",
-  "reminderHelpSubtitle": "Paranda akuseaded, mis meeldetuletusi blokeerivad",
   "reminderHelpBody": "Mõned telefonid peatavad rakendused taustal, et akut säästa, mis võib meeldetuletusi hilistada või blokeerida. Luba Vaultaral töötada ilma akupiiranguteta ja veendu, et teavitused on rakenduse seadetes sisse lülitatud.",
   "reminderHelpOpenBattery": "Ava akuseaded",
   "reminderHelpOpenApp": "Ava rakenduse seaded",
@@ -2597,7 +2428,6 @@
   "keptInSubtitle": "Et teaksid, mida sulgeda ja asendada, kui see kaob",
   "keptInWallet": "Rahakott",
   "keptInBag": "Kott",
-  "keptInPhoneCase": "Telefoniümbris",
   "keptInTravelPouch": "Reisikott",
   "keptInCar": "Auto",
   "keptInHome": "Kodus",
@@ -2809,12 +2639,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Tasulised paketid",
   "tutorialsInYourPlan": "Sinu paketis",
-  "tutorialIncludedIn": "Sisaldub paketis {plan}",
-  "tutorialsPaidNote": "Saad seda vaadata iga paketiga. Funktsioon ise vajab tasulist paketti.",
   "tutorialsBack": "Tagasi",
-  "tutorialsTryIt": "Proovi kohe",
   "tutorialHintText": "Oled uus? Vaata lühituuri",
   "tutorialHintPlay": "Näita",
   "tourChapter": "Peatükk {number}/{total}",
@@ -2894,7 +2720,6 @@
   "tourPhotos4Title": "Lukusta kogu rakendus",
   "tourPhotos4Body": "Lülita turvaseadetes sisse rakenduse lukk ja peida sisu rakendust vahetades.",
   "tourShare1Title": "Jaga üht kirjet",
-  "tourShare1Body": "Ava kirje ja jaga linki, mis näitab ainult seda kirjet ja mitte midagi muud.",
   "tourShare1BodyMenu": "Puuduta mis tahes kirjel ⋮ ja vali {action}. Link näitab ainult seda kirjet, mitte midagi muud.",
   "tourShare2Title": "Dokumendipakett",
   "tourShare2Body": "Pane valitud kirjed koos fotodega ühte PDF-i üürileandjale, pangale või asutusele.",
@@ -2971,7 +2796,6 @@
   "petVetPhone": "Loomaarsti telefon",
   "petDocuments": "Dokumendid",
   "petStillToAdd": "Veel lisada",
-  "petsNeedsAttention": "Vajab tähelepanu",
   "petsComingUp": "Tulekul",
   "petBadgeVaccines": "Vaktsiinid",
   "petBadgeChip": "Kiip",
@@ -3011,7 +2835,6 @@
   "tutorialsSubPets": "Lemmikute dokumendid, mikrokiip ja reisireeglid",
   "tourPetsListBody": "Igal lemmikul on oma profiil, mikrokiip, loomaarst ja dokumendid ühes kohas. Lemmikuid ei loeta sinu liikmete hulka.",
   "tourPetsDocsBody": "Vaktsiinid, litsents ja kindlustus kuuluvad lemmikule, nii et meeldetuletused ütlevad, kelle omad need on. Märgid näitavad, mis on salvestatud.",
-  "tourPetsTravelBody": "Vali riik, et näha, mida su lemmik sinna reisimiseks vajab ja kui kaua see võtab.",
   "petTypeLabel": "Lemmiklooma liik",
   "petTypeHint": "Alusta kirjutamist, näiteks Küülik või Papagoi",
   "petTypeFerret": "Tuhkur",
@@ -3134,7 +2957,6 @@
   "subcategoryPetCheckups": "Veterinaarsed kontrollid",
   "subcategoryPetTreatments": "Kirbu-, puugi- ja ussitõrje",
   "tourBusinessHistoryBody": "Vaata, kes lisas, muutis või kustutas jagatud kirjeid, ja ekspordi see auditi jaoks PDF-ina.",
-  "tourPetsTravelPlanBody": "Vaata, mida lemmikloom mis tahes riigi jaoks vajab, ja vali reisi kuupäev loenduseks, mille saad lisada meeldetuletustesse.",
   "tripEntryTitle": "Sisenemise andmed",
   "petNameHint": "Sisesta lemmiklooma nimi",
   "petTypeFieldHint": "Sisesta lemmiklooma liik",
@@ -3385,7 +3207,6 @@
   "calendarNextExpiry": "Järgmine aegumine",
   "calendarViewMonth": "Kuu",
   "calendarViewList": "Loend",
-  "calendarLegendExpiry": "Aegub",
   "calendarLegendReminder": "Meeldetuletus",
   "calendarMonthSummary": "{count, plural, =1{{month}: aegub {count}} other{{month}: aegub {count}}}",
   "@calendarMonthSummary": {
@@ -3648,18 +3469,11 @@
   "notifChannelDescription": "Meeldetuletused enne sinu kirjete aegumist",
   "notifTestTitle": "Testteavitus",
   "notifTestBody": "Vaultara meeldetuletused saabuvad nii.",
-  "notifTestAction": "Saada testteavitus",
-  "notifTestSubtitle": "Kontrolli, et meeldetuletused jõuavad sellesse telefoni",
-  "notifTestSent": "Test saadetud. See peaks saabuma mõne sekundi pärast.",
   "notifAfterExpiryTitle": "Pärast aegumist",
   "notifAfterExpirySubtitle": "Meeldetuletused 3 ja 14 päeva pärast kirje aegumist, kui seda pole uuendatud",
-  "notifWeeklyTitle": "Esmaspäeva kokkuvõte",
-  "notifWeeklySubtitle": "Teade esmaspäeva hommikul, kui sel nädalal midagi aegub",
   "notifPushSection": "Leibkond",
   "notifHouseholdTitle": "Jagatud kirjed",
   "notifHouseholdSubtitle": "Kui jagatud kirje lisatakse, saab uue aegumiskuupäeva või kustutatakse, või aegub peagi ja keegi pole seda uuendanud",
-  "notifUpdatesTitle": "Sinu küsitud uuendused",
-  "notifUpdatesSubtitle": "Kui keegi saadab kirje uued andmed",
   "notifSecurityNote": "Teated uute sisselogimiste kohta sinu kontole saadetakse alati.",
   "notifSecurityNoteBusiness": "Teated uute sisselogimiste ja sinu küsitud uuenduste kohta saadetakse alati.",
   "batteryWarningText": "Akusäästja piirab Vaultarat, seega ei pruugi meeldetuletused kohale jõuda.",
@@ -3671,7 +3485,6 @@
   "notifIosHelpStep2": "Lülita sisse Lukustuskuva, Teavituskeskus ja Bännerid.",
   "notifIosHelpStep3": "Kui kasutad fookust, lisa Vaultara rakenduste hulka, mida see lubab.",
   "notifIosHelpStep4": "Ava Vaultara iga paari nädala tagant. iPhone hoiab ette vaid piiratud arvu meeldetuletusi ja rakenduse avamine planeerib järgmised.",
-  "homeNextUpEmpty": "Varsti ei aegu midagi. Kõik on korras.",
   "homeDueSoonChip": "{count, plural, one{{count} tähtaeg 30 päeva jooksul} other{{count} tähtaega 30 päeva jooksul}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3842,36 +3655,6 @@
   "legendLater": "Hiljem",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} aegub järgmise {days} päeva jooksul} other{{count} aeguvad järgmise {days} päeva jooksul}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} veel}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Kõik korras kuni {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Näita kõiki",
   "@comingUpSeeAll": {
@@ -4144,10 +3927,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Broneerimine",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Riik",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4237,10 +4016,6 @@
   "talkBye": "Head aega.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Ütle jah kinnitamiseks või ei vahelejätmiseks.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Valmis.",
   "@talkDone": {
@@ -4426,10 +4201,6 @@
   "detailsIssuedByHelper": "Riik, mis selle väljastas. Kasutatakse õigete uuendussammude jaoks.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(valikuline)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Teenusepakkuja",
   "@detailsProvider": {
@@ -4805,7 +4576,6 @@
   "forwardUnverified": "Ei õnnestunud kinnitada, et see e-kiri on sinult, seega seda ei loetud.",
   "familyIntroNoPhone": "Jälgi nende inimeste kirjeid, kelle eest hoolitsed. Nende meeldetuletustes on nende nimi, et teaksid, kelle kirjega on tegu. Neil pole vaja oma telefoni ega kontot.",
   "householdCreateIntroOwnPhone": "Pereliikmetele, kellel on oma telefon. {count, plural, one{Kutsu oma leibkonda veel {count} Vaultara konto.} other{Kutsu oma leibkonda kuni {count} muud Vaultara kontot.}} Igaüks saab Premiumi sinu paketi kaudu ja säilitab oma privaatsed kirjed. Sina valid, milliseid kirjeid kõik näevad.",
-  "profileVersion": "Versioon {version}",
   "assistantDoneAdded": "Lisatud",
   "assistantDoneUpdated": "Uuendatud",
   "assistantDoneRenewed": "Uuendatud",
@@ -4936,5 +4706,27 @@
   "csvImportUndone": "Tagasi võetud muudatused: {count}",
   "csvImportDoneRenewed": "Uuendatud kirjed: {count}",
   "csvImportErrorOtherFile": "Seda failitüüpi ei saa lugeda. Kasutage CSV-, Exceli-, OpenDocumenti- või Wordi-faili, fotot või PDF-i.",
-  "csvImportUndoLast": "Võta viimane import tagasi"
+  "csvImportUndoLast": "Võta viimane import tagasi",
+  "csvImportFieldIssued": "Väljastamise kuupäev",
+  "csvImportFieldFile": "Fail",
+  "csvImportCheckLongAgo": "Aasta {year} on väga ammu. Kontrollige kuupäeva.",
+  "csvImportCheckFarAhead": "Aasta {year} on väga kauge tulevikus. Kontrollige kuupäeva.",
+  "csvImportCheckBeforeIssue": "See aegub enne, kui see väljastati {date}. Kontrollige mõlemat kuupäeva.",
+  "csvImportCheckNameTwice": "Sama nimi samale isikule on ka siin: {lines}",
+  "csvImportFilterNeedsChecking": "Vajab kontrollimist",
+  "csvImportNeedsCheckingCount": "Vajab kontrollimist: {count}",
+  "csvImportApproveHint": "Eemaldage linnuke muudatustelt, mida te ei soovi. Ainult märgitud uuendavad oma kirje.",
+  "csvImportChangeExpiry": "Aegumine {before} muutub kuupäevaks {after}",
+  "csvImportChangeExpiryCost": "Aegumine {before} muutub kuupäevaks {after}, hind {cost}",
+  "csvImportReasonNotApproved": "Pole märgitud, seega see kirje jääb nagu on.",
+  "csvImportExportAction": "Ekspordi minu kirjed selles paigutuses",
+  "csvImportExportHint": "Muutke tabelit Excelis ja importige see uuesti. Kui on valitud “Uuenda vana”, uuendavad sama nime ja isikuga read oma kirjeid.",
+  "csvImportExportEmpty": "Teil pole veel eksportimiseks kirjeid.",
+  "csvImportExportFailed": "Tabelit ei õnnestunud teha. Proovige uuesti.",
+  "csvImportPickScans": "Valige skaneeringud",
+  "csvImportScansHint": "Veerg Fail nimetab skaneeringuid, näiteks passport.jpg. Valige need failid ja igaüks lisatakse oma kirjele.",
+  "csvImportScansPicked": "Valitud skaneeringuid: {count}",
+  "csvImportNoteWillAttach": "Lisab faili {file}.",
+  "csvImportNoteFileMissing": "Skaneeringut {file} pole valitud.",
+  "csvImportDoneScans": "Lisatud skaneeringuid: {count}"
 }

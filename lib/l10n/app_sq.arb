@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "Emri i kategorisë është shumë i shkurtër",
   "categoryErrorTooLong": "Emri i kategorisë është shumë i gjatë",
   "categoryErrorSymbols": "Emri i kategorisë nuk mund të përmbajë vetëm simbole",
-  "categoryErrorNumbers": "Emri i kategorisë nuk mund të përmbajë numra",
   "upgradeRequired": "Kërkohet përmirësim i planit",
   "viewPremiumBenefits": "Shiko përfitimet Premium",
   "createCategory": "Krijo",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "Emri i grupit është shumë i shkurtër",
   "groupErrorTooLong": "Emri i grupit është shumë i gjatë",
   "groupErrorSymbols": "Emri i grupit nuk mund të përmbajë simbole",
-  "groupErrorNumbers": "Emri i grupit nuk mund të përmbajë numra",
   "createGroup": "Krijo",
   "firstNameLabel": "Emri",
   "firstNameHint": "Shkruani emrin",
@@ -55,7 +53,6 @@
   "errorLastName": "Mbiemri është i detyrueshëm",
   "errorEmailInvalid": "Shkruani një adresë emaili të vlefshme",
   "errorEmailInUse": "Kjo adresë emaili është tashmë\ne lidhur me një llogari Vaultara",
-  "errorPasswordLength": "Fjalëkalimi duhet të ketë të paktën tetë karaktere",
   "errorGeneric": "Regjistrimi dështoi. Ju lutemi provoni përsëri",
   "createAccount": "Krijo llogari",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "Hyr",
   "emailRequired": "Adresa juaj e emailit është e detyrueshme",
   "passwordRequired": "Fjalëkalimi juaj është i detyrueshëm",
-  "emailNotFound": "Email i gabuar. Nuk ka asnjë\nllogari Vaultara me këtë email",
   "incorrectPassword": "Fjalëkalim i pasaktë",
   "emailLabel": "Adresa e emailit",
   "emailHint": "Shkruani emailin tuaj",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "Kontrata qiraje",
   "subcategoryAccessCardsAndTags": "Karta dhe etiketa aksesi",
   "searchCategories": "Kërko kategori",
-  "filterPreset": "Të paracaktuara",
-  "filterCustom": "Të personalizuara",
   "addCategoryTitle": "Shto kategori",
   "noCategoriesFound": "Nuk u gjetën kategori",
   "searchGroups": "Kërko grupe",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "Dërgo emailin e verifikimit",
   "deleteAccountWarning": "Ky veprim do të fshijë përgjithmonë llogarinë tuaj dhe të gjitha të dhënat e ruajtura.\nKjo nuk mund të zhbëhet.",
   "deleteAccountConfirm": "Fshi llogarinë përgjithmonë",
-  "supportTitle": "Mbështetja",
-  "supportSubtitle": "Na kontaktoni nëse keni nevojë për ndihmë ose keni pyetje.",
   "supportEmailSubject": "Kërkesë për mbështetje Vaultara",
   "supportEmailError": "Nuk mund të hapet aplikacioni i emailit.",
   "passwordResetEmailFailed": "Nuk mund të dërgohet emaili i rivendosjes së fjalëkalimit.",
-  "loggedInPasswordResetBody": "Do t'ju dërgojmë një lidhje për rivendosjen e fjalëkalimit te:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Menaxhimi i llogarisë",
   "changeEmailTitle": "Ndrysho adresën e emailit",
   "changeEmailSubtitle": "Përditësoni emailin e lidhur me llogarinë tuaj.",
   "changePasswordTitle": "Ndrysho fjalëkalimin",
-  "changePasswordSubtitle": "Do t'ju dërgojmë me email një lidhje për të ndryshuar fjalëkalimin në mënyrë të sigurt.",
   "deleteAccountTitle": "Fshi llogarinë",
   "deleteAccountSubtitle": "Hiqni përgjithmonë llogarinë tuaj Vaultara.",
   "biometricAuthReason": "Vërtetohuni për të aksesuar llogarinë tuaj Vaultara.",
-  "verifyEmailTitle": "Verifikoni emailin tuaj",
   "verifyEmailSending": "Duke dërguar...",
   "navHome": "Kreu",
   "navCategories": "Kategoritë",
@@ -353,19 +334,15 @@
   "globalSearchHint": "Shkruani emrin e regjistrimit, kategorinë ose grupin",
   "globalSearchNoMatches": "Asnjë regjistrim nuk përputhet me kërkimin tuaj.",
   "snackNoRecordsToSearch": "Nuk ka regjistrime për të kërkuar. Shtoni disa regjistrime dhe Vaultara do t'i indeksojë automatikisht.",
-  "recoveryCentreTitle": "Qendra e Rikthimit",
   "recoveryCentreSubtitle": "Riktheni ose fshini përgjithmonë regjistrimet e hequra.",
   "plan_premium": "Premium",
   "plan_free": "Falas",
-  "profile_app_settings_title": "Cilësimet e aplikacionit",
   "profileAppLockTitle": "Kyçja e aplikacionit",
   "profile_biometric_on": "Bllokimi biometrik është i aktivizuar për këtë pajisje.",
   "profile_biometric_off": "Bllokimi biometrik është i çaktivizuar.",
   "profile_biometric_enable_reason": "Konfirmoni identitetin tuaj për të aktivizuar bllokimin biometrik.",
-  "profile_biometric_disable_reason": "Konfirmoni identitetin tuaj për të çaktivizuar bllokimin biometrik.",
   "profile_account_management_title": "Menaxhimi i llogarisë",
   "profile_account_management_subtitle": "Ndryshoni emailin, fjalëkalimin ose fshini llogarinë tuaj.",
-  "profile_premium_active_title": "Premium është aktiv",
   "profileFamilyActiveTitle": "Plani Familja është aktiv",
   "profileBusinessActiveTitle": "Plani Biznes është aktiv",
   "profileIndividualActiveTitle": "Plani Personal është aktiv",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "Gjithçka që ka Personal, për të gjithë në shtëpinë tënde.",
   "profileBusinessActiveSubtitle": "Gjithçka që ka Personal, për ekipin tënd, me regjistrime të stafit dhe lidhje për klientët.",
   "profile_premium_upgrade_title": "Kalo në Premium",
-  "profile_premium_active_subtitle": "Kujtesat e avancuara janë zhbllokuar.",
   "profile_premium_upgrade_subtitle": "Pyet Ivy, plane udhëtimi, regjistrime dhe foto pa kufi.",
   "profile_manage_cancel_hint": "Menaxhoni ose anuloni në çdo kohë në Google Play.",
   "profile_manage_subscription_button": "Menaxho abonimin",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "Shumë përpjekje. Ju lutemi provoni përsëri më vonë.",
   "authErrorSignInFailed": "Hyrja dështoi. Ju lutemi provoni përsëri.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium u aktivizua",
-  "snackPremiumRestored": "Premium u rikthye",
   "snackFamilyEnabled": "Plani Familja u aktivizua",
   "snackBusinessEnabled": "Plani Biznes u aktivizua",
   "snackIndividualEnabled": "Plani Personal u aktivizua",
   "snackFamilyRestored": "Plani Familja u rikthye",
   "snackBusinessRestored": "Plani Biznes u rikthye",
   "snackIndividualRestored": "Plani Personal u rikthye",
-  "passwordNeedLower": "Duhet të përmbajë një shkronjë të vogël",
-  "passwordNeedUpper": "Duhet të përmbajë një shkronjë të madhe",
-  "passwordNeedNumber": "Duhet të përmbajë një numër",
-  "passwordNeedSymbol": "Duhet të përmbajë një simbol",
   "confirmIdentityTitle": "Konfirmo identitetin",
   "confirm": "Konfirmo",
   "profile_sign_out_title": "Dil",
   "profile_sign_out_confirm_title": "Të dilni?",
   "profile_sign_out_confirm_body": "Do t'ju duhet të hyni përsëri për të aksesuar llogarinë tuaj.",
   "profile_sign_out_action": "Dil",
-  "todayInsightsAudioHint": "Preferoni audio? Përdorni ikonën e altoparlantit.",
   "category2Label": "Kategoria",
   "enable2BiometricsBody": "Përdorni njohjen e gjurmës së gishtit për të mbrojtur llogarinë tuaj Vaultara.",
   "snackNotificationsDisabled": "Njoftimet janë të çaktivizuara. Aktivizojini për të marrë kujtesa.",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "Bëni turin e plotë",
   "tutorialsFullTourSubtitle": "Njihuni me Vaultara nga fillimi në fund",
   "tutorialsFullTourButton": "Luaj turin e plotë",
-  "tutorialsIndividualHeader": "Udhëzues individualë",
   "tutorialsAddRecordTitle": "Shtimi i regjistrimeve",
   "tutorialsAddRecordSubtitle": "Ruani një regjistrim me të gjitha detajet e tij",
   "tutorialsInsightsSubtitle": "Kuptoni si Vaultara nxjerr në pah rreziqet dhe modelet e ardhshme",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "Mund të prekni Zgjidhni datat tuaja për të ndryshuar një kujtesë ose për të shtuar një.",
   "smartInsightExpiresTodayHeading": "Skadon sot",
   "smartInsightSilentRiskHeading": "Kërkon vëmendjen tuaj",
-  "smartInsightClusterHeading": "Disa në të njëjtën kategori",
   "smartInsightQuietPeriodHeading": "Periudhë e qetë përpara",
   "smartInsightAllCaughtUpHeading": "Çdo gjë është e mbuluar",
-  "smartInsightNearlyAllCoveredHeading": "Gati çdo gjë është e mbuluar",
   "smartInsightActionSetReminder": "Cakto kujtesë",
   "smartInsightNoRecordsHeading": "Shtoni regjistrimin tuaj të parë",
   "smartInsightNoRecordsBody": "Filloni të ndiqni regjistrimet tuaja dhe Vaultara do të shfaqë analiza inteligjente këtu.",
   "smartInsightExpiresTodaySingleBody": "{name} skadon sot. Nëse e keni rinovuar tashmë, përditësoni datën këtu.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} skadojnë sot.} =1{{names} dhe {extra} tjetër skadojnë sot.} other{{names} dhe {extra} të tjerë skadojnë sot.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} skadon nesër dhe nuk ka asnjë kujtesë. Caktoni një që të mos e harroni.} other{{name} skadon më {date} dhe nuk ka asnjë kujtesë. Caktoni një që të mos e harroni.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} skadon më {dateA} dhe {b} më {dateB}, afërsisht në të njëjtën kohë. Është e lehtë të harrohet njëri kur dy regjistrime janë kaq afër.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} dhe {c} skadojnë të gjithë deri më {lastDate}, afërsisht në të njëjtën kohë. Është e lehtë të harrohet njëri kur disa regjistrime janë kaq afër.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} dhe {extra} regjistrim tjetër skadojnë deri më {lastDate}, afërsisht në të njëjtën kohë. Është e lehtë të harrohet njëri kur disa regjistrime janë kaq afër.} other{{a}, {b} dhe {extra} regjistrime të tjera skadojnë deri më {lastDate}, afërsisht në të njëjtën kohë. Është e lehtë të harrohet njëri kur disa regjistrime janë kaq afër.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Asgjë nuk skadon ditën tjetër. Afati juaj i radhës është më {date}.} other{Asgjë nuk skadon në {days} ditët e ardhshme. Afati juaj i radhës është më {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} nga regjistrimet tuaja në kategorinë {category} skadon më {date}. Mund të anashkalohet lehtë.} other{{count} nga regjistrimet tuaja në kategorinë {category} skadojnë deri më {date}. Është e lehtë të harrohet njëri kur janë të grupuar kështu.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} skadim i ardhshëm është i mbuluar me kujtesë. Asgjë tjetër nuk kërkon vëmendjen tuaj.} other{{count} skadime të ardhshme janë të mbuluara me kujtesa. Asgjë tjetër nuk kërkon vëmendjen tuaj.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Çdo gjë është e përditësuar. Për momentin asgjë nuk kërkon vëmendjen tuaj.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Për momentin asgjë nuk është urgjente, por {count} regjistrim i ardhshëm nuk ka ende kujtesë.} other{Për momentin asgjë nuk është urgjente, por {count} regjistrime të ardhshme nuk kanë ende kujtesa.}}",
   "smartInsightCloseExpiriesHeading": "Skadojnë afërsisht në të njëjtën kohë",
   "plansHeadline": "Përfitoni paketën e plotë Vaultara",
-  "plansSubhead": "Regjistrime të pakufizuara, grupet tuaja dhe kujtesa të përshtatura saktësisht ashtu siç dëshironi.",
   "plansSubheadTiers": "{premium}: {individual}, {family} ose {business}. Regjistrime të pakufizuara, grupet tuaja dhe kujtesa sipas dëshirës.",
   "planFreeName": "Falas",
-  "planFreePeriod": "përgjithmonë",
   "planCurrentFooter": "Jeni në këtë plan",
   "planFeatureRecordsLimit": "{count} regjistrime",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Grupe të paracaktuara për të organizuar regjistrimet",
-  "planFeatureSmartInsights": "Analiza inteligjente që sinjalizojnë se çfarë ka nevojë për vëmendje fillimisht",
-  "planFeatureCalendar": "Një kalendar vizual i çdo date skadence",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Grupe të personalizuara",
   "planFeatureOwnReminderDates": "Zgjidhni datat tuaja të kujtesave",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "Skano deri në 10 dokumente njëherësh",
   "planFeatureAutoReminders": "Kujtesa automatike",
-  "planTrialThenMonthly": "Falas për {days} ditë, më pas {price}/muaj. Anuloni në çdo kohë.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Falas për {days} ditë, më pas {price}/vit. Anuloni në çdo kohë.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "Rikthe blerjen",
-  "plansNoChargeToday": "Asnjë pagesë tani. Do të kujtoheni përpara se të përfundojë prova juaj {days}-ditore.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Mujore",
   "planBillingYearly": "Vjetore",
   "planYearlySavePercent": "Kurseni {percent}% krahasuar me pagesën mujore",
@@ -654,7 +582,6 @@
   "themeModeSystem": "Parazgjedhja e sistemit",
   "themeModeLight": "E çelët",
   "themeModeDark": "E errët",
-  "profileAccountSectionTitle": "Llogaria",
   "profileHelpSectionTitle": "Ndihmë",
   "usePassword": "Përdor fjalëkalimin",
   "tourBannerTitle": "I ri këtu? Shihni se si funksionon Vaultara",
@@ -682,7 +609,6 @@
   "renewAction": "Rinovo",
   "renewSheetTitle": "Shëno si të rinovuar",
   "renewSheetNewExpiry": "Data e re e skadimit",
-  "renewSheetSuggestion": "Sugjeruar sipas kohës që zgjat zakonisht ky lloj. Prekni datën për ta ndryshuar.",
   "renewSheetConfirm": "Ruaj rinovimin",
   "renewHistoryTitle": "Historiku i rinovimeve",
   "renewHistoryEntry": "Nga {previous} në {next}",
@@ -724,7 +650,6 @@
   "familyNameRequired": "Shkruani një emër",
   "familyLimitNote": "{count, plural, one{Deri në {count} person} other{Deri në {count} persona}}",
   "familyUpsellTitle": "Ndiqni dokumentet e familjes suaj",
-  "familyBenefitPremium": "Gjithçka që ka Premium",
   "familyBenefitPeople": "{count, plural, one{Shtoni deri në {count} person} other{Shtoni deri në {count} persona}}",
   "familyBenefitOwnRecords": "Çdo person ka regjistrimet dhe kujtesat e veta",
   "familyBenefitRenewer": "Zgjidh kush e rinovon çdo regjistrim të ndarë dhe kujtoja me një prekje",
@@ -902,11 +827,8 @@
   "scanFoundExpiryOn": "Data e skadimit: {date}",
   "scanFoundGroup": "Plotësuam grupin. Shtoni datën e skadimit para se të ruani.",
   "scanFoundCategory": "Plotësuam kategorinë. Zgjidhni një grup dhe shtoni datën e skadimit.",
-  "scanFoundNumberOnly": "E shtuam numrin te shënimet tuaja. Plotësoni pjesën tjetër më poshtë.",
   "scanFoundNothing": "Nuk arritëm t'i lexojmë të dhënat nga kjo foto. Plotësojini më poshtë.",
-  "scanFoundNumberAdded": "E shtuam edhe numrin te shënimet tuaja.",
   "scanBannerDismiss": "Largo",
-  "scanNotesNumber": "Numri: {number}",
   "scanFailed": "Nuk arritëm të hapim kamerën ose foton. Kontrolloni aksesin te kamera dhe provoni sërish.",
   "shareLinkCreating": "Po krijohet një lidhje e sigurt...",
   "shareLinkError": "Nuk arritëm ta krijojmë lidhjen. Provoni sërish.",
@@ -914,7 +836,6 @@
   "shareLinkMessage": "Ja të dhënat e regjistrimit tim „{name}“: {url}\nLidhja vlen deri më {time}.",
   "exportNoRecords": "Nuk keni ende regjistrime për të eksportuar.",
   "exportHolderLine": "I përket: {name}",
-  "exportSectionTitle": "Eksporto",
   "exportPdfTitle": "Eksporto si PDF",
   "exportPdfSubtitle": "Një listë e printueshme e të gjitha regjistrimeve tuaja",
   "exportCalendarTitle": "Shto në kalendar",
@@ -932,9 +853,7 @@
   "travelTitle": "Kontrolli i udhëtimit",
   "travelDeparture": "Nisja",
   "travelReturn": "Kthimi",
-  "travelTripLength": "{days, plural, one{Udhëtim {days}-ditor} other{Udhëtim {days}-ditor}}",
   "travelDriving": "Do të ngas makinën",
-  "travelNeedsVisa": "Më duhet vizë",
   "travelWho": "Kush udhëton?",
   "travelMe": "Unë",
   "travelResultsTitle": "Regjistrimet tuaja për këtë udhëtim",
@@ -954,7 +873,6 @@
   "travelOtherExpires": "Skadon ndërsa jeni larg",
   "travelDetailValidUntil": "{name} vlen deri më {date}.",
   "travelDetailPassportBuffer": "{name} skadon më {date}. Shumë vende kërkojnë që të mbeten {months, plural, one{{months} muaj} other{{months} muaj}} pas kthimit.",
-  "travelDetailExpiresBeforeLeaving": "{name} skadon më {date}, para nisjes.",
   "travelDetailExpiresDuringTrip": "{name} skadon më {date}, {days, plural, =0{ditën e nisjes} one{{days} ditë pas nisjes} other{{days} ditë pas nisjes}}.",
   "travelDetailNoPassport": "Shtoni pasaportën që Vaultara ta kontrollojë.",
   "travelDetailNoVisa": "Shtoni vizën që Vaultara ta kontrollojë.",
@@ -973,8 +891,6 @@
   "travelEditTrip": "Modifiko udhëtimin",
   "travelPlanTrip": "Planifiko një udhëtim",
   "travelTripName": "Destinacioni",
-  "travelTripNameHint": "Për shembull Italia ose Greqia",
-  "travelErrorTripName": "Shkruani një destinacion",
   "travelErrorTravellers": "Zgjidhni të paktën një person",
   "travelDateChoose": "Zgjidh datën",
   "travelErrorDates": "Zgjidh datën e nisjes dhe datën e kthimit",
@@ -1033,7 +949,6 @@
   "travelItemVaccination": "Certifikata e vaksinimit, nëse vendi e kërkon",
   "travelItemBank": "Njoftoni bankën që po udhëtoni",
   "travelItemEmergency": "Kontaktet e urgjencës të shkruara",
-  "travelItemChargers": "Karikuesit dhe përshtatësi i prizës",
   "travelShareSummary": "Ndaj PDF",
   "travelAddToCalendar": "Shto në kalendar",
   "travelDeleteTrip": "Fshi udhëtimin",
@@ -1049,7 +964,6 @@
   "recordLockReason": "Shkyç këtë regjistrim",
   "recordLockNoDeviceLock": "Fillimisht vendosni një kyçje ekrani në telefonin tuaj.",
   "repeatLabel": "Përsëritet",
-  "repeatHelper": "Për abonimet. Vaultara e shtyn datën përpara vetë kur ajo kalon.",
   "repeatNever": "Nuk përsëritet",
   "repeatEveryMonths": "{months, plural, one{Çdo {months} muaj} other{Çdo {months} muaj}}",
   "repeatEveryMonth": "Çdo muaj",
@@ -1105,19 +1019,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} javë} other{{weeks} javë}}",
   "leadMonths": "{months, plural, one{{months} muaj} other{{months} muaj}}",
   "walletTileTitle": "Në portofolin tim",
-  "walletTileSubtitle": "Nëse humbisni portofolin, Vaultara tregon çfarë duhet zëvendësuar",
   "startRenewingBy": "Filloni rinovimin deri më {date}",
   "startRenewingNow": "Koha për të filluar rinovimin",
   "lostWalletTitle": "Humbur ose vjedhur",
   "lostWalletSubtitle": "Shihni çfarë kishte brenda dhe çfarë duhet zëvendësuar",
-  "lostWalletFirstSteps": "Bëni këto së pari",
-  "lostWalletStepCards": "Telefononi bankën për të bllokuar kartat bankare që ishin në portofol.",
-  "lostWalletStepReport": "Raportoni humbjen në një stacion policie dhe ruani numrin e çështjes. Shumë zyra e kërkojnë kur zëvendësoni një dokument.",
-  "lostWalletStepReplace": "Ndiqni listën më poshtë dhe shënoni çdo artikull sapo të keni aplikuar për një të ri.",
   "lostWalletEmptyTitle": "Ende asgjë e shënuar",
-  "lostWalletEmptyBody": "Hapni një regjistrim, prekni Më shumë detaje dhe aktivizoni Në portofolin tim. Bëjeni këtë për letërnjoftimin, patentën dhe çdo kartë që mbani me vete, që kjo listë të jetë gati nëse ju duhet ndonjëherë.",
-  "lostWalletProgress": "{done} nga {total} u zëvendësuan",
-  "lostWalletStartOver": "Fillo nga e para",
   "lostWalletHowToReplace": "Si ta zëvendësoni",
   "lifeEventsTitle": "Ngjarjet e jetës",
   "lifeEventsSubtitle": "Shpërngulje, emër i ri, bebe apo makinë e re? Merr një plan për çfarë duhet përditësuar",
@@ -1132,7 +1038,6 @@
   "lifeEventJobBody": "Ktheni, anuloni ose zhvendosni këto kur ndryshon puna juaj.",
   "lifeEventCountry": "Po shpërngulem në një vend tjetër",
   "lifeEventCountryBody": "Kontrolloni secilin para se të nisni dhe përsëri pasi të arrini.",
-  "lifeEventNone": "Asnjë nga regjistrimet tuaja të ruajtura nuk preket nga kjo.",
   "lifeEventCount": "{count, plural, one{{count} nga regjistrimet tuaja} other{{count} nga regjistrimet tuaja}}",
   "proofPackTitle": "Paketa e dokumenteve",
   "proofPackSubtitle": "Vendosni regjistrimet e zgjedhura dhe fotot e tyre në një PDF",
@@ -1174,7 +1079,6 @@
   "smartInsightRenewedHeading": "Mirë e bërë",
   "smartInsightRenewedBody": "Rinovuat së fundmi {name} dhe asgjë nuk ka nevojë për vëmendjen tuaj tani. Më pas vjen {next}, më {date}.",
   "smartInsightRenewedNoNextBody": "Rinovuat së fundmi {name} dhe asgjë nuk ka nevojë për vëmendjen tuaj tani.",
-  "smartInsightMoreHeading": "Më shumë gjëra për të kontrolluar",
   "smartInsightMoreCount": "{count, plural, =1{Edhe 1 shfaqet kur t'i zgjidhni këto} other{Edhe {count} shfaqen kur t'i zgjidhni këto}}",
   "planTabIndividual": "Personal",
   "planTabBusiness": "Biznes",
@@ -1187,11 +1091,7 @@
   "planSwitchToMonthly": "Kaloni në mujor",
   "planTrialDays": "{count, plural, one{{count} ditë} other{{count} ditë}}",
   "planTrialMonths": "{count, plural, one{{count} muaj} other{{count} muaj}}",
-  "planTrialCta": "Provoni falas për {length}",
-  "planTrialThen": "Falas për {length}, më pas {price}{period}. Anuloni në çdo kohë.",
-  "planTrialNoCharge": "Asnjë pagesë tani. Do të kujtoheni përpara se të përfundojë prova juaj falas.",
   "planBilledLine": "{price}{period}. Anuloni në çdo kohë.",
-  "businessBenefitFamily": "Gjithçka që ka Familja",
   "businessBenefitStaffVehicles": "Regjistrimet e stafit dhe të automjeteve në një vend",
   "businessBenefitBulk": "Kërko përditësime nga stafi njëherësh dhe merr njoftim kur skadon një dokument",
   "businessBenefitRoles": "Cakto dokumentet e kërkuara për çdo rol dhe shiko çfarë i mungon secilit",
@@ -1253,43 +1153,32 @@
   "travelRuleThreeMonths": "Pasaporta e vlefshme 3 muaj pas kthimit",
   "travelRuleThreeMonthsSchengen": "Pasaporta e vlefshme 3 muaj pasi të largoheni nga zona Schengen",
   "travelRuleWholeTrip": "Pasaporta e vlefshme për të gjithë udhëtimin",
-  "travelRuleAuto": "Automatik, sipas destinacionit",
   "travelRuleReasonNoDestination": "Nuk është zgjedhur destinacion, prandaj Vaultara përdor 6 muaj, që e pranojnë shumica e vendeve.",
   "travelRuleReasonFrom": "Bazuar në {places}.",
   "travelRuleReasonChosen": "Ju e zgjodhët këtë rregull për këtë udhëtim.",
   "travelRuleEmbassy": "Kontrolloni rregullat e ambasadës para udhëtimit.",
-  "travelRuleChange": "Ndrysho rregullin",
   "travelItemLicence": "Patenta është futur në valixhe",
   "travelItemRoute": "Rregullat e hyrjes janë kontrolluar për çdo vend të itinerarit tuaj",
   "travelItemGroupCopies": "Kopjet e pasaportave të të gjithëve në një vend të përbashkët",
-  "travelItemLongTrip": "Faturat, posta dhe bimët janë rregulluar për kohën që mungoni",
   "tutorialsTravelTitle": "Kontrolli i udhëtimit",
   "tutorialsTravelSubtitle": "Kontrolloni dokumentet para një udhëtimi",
   "tutorialsSmartToolsTitle": "Përdorimi i mjeteve të zgjuara",
   "tutorialsSmartToolsSubtitle": "Humbur ose vjedhur, ngjarje jete, paketa dokumentesh dhe lidhje të ndara",
   "tutorialsFamilyTitle": "Familja dhe personat",
   "tutorialsFamilySubtitle": "Shtoni persona dhe zgjidhni i kujt është regjistrimi",
-  "tutorialsPlansTitle": "Zgjedhja e një plani",
-  "tutorialsPlansSubtitle": "Krahasoni planet dhe opsionet e faturimit",
   "tutorialsCompletedLabel": "Përfunduar",
-  "tutorialAddRecordMoreDetails": "Më shumë detaje përmban gjërat shtesë: shënime, përsëritje, kohën e rinovimit, i kujt është regjistrimi, kyçjen, portofolin dhe fotot. Hapeni vetëm kur ju duhet.",
-  "tutorialAddRecordProtect": "Kyçeni një regjistrim që t'ju kërkohet shenja e gishtit ose kyçja e ekranit para se të shfaqet. Shënoni kartat si Në portofolin tim dhe shtoni foto të dokumentit.",
   "tutorialTravelReadiness": "Gatishmëria për udhëtim kontrollon pasaportat dhe patentat e ruajtura në Vaultara, për ju dhe për personat që kujdeseni.",
   "tutorialTravelLocked": "Me Premium mund të planifikoni udhëtime dhe të shihni cilat dokumente duhet të rinovojë çdo udhëtar përpara nisjes.",
   "tutorialTravelTripCard": "Çdo udhëtim tregon kur niseni dhe çfarë duhet rregulluar para nisjes. Mund të prekni një udhëtim për ta hapur.",
   "tutorialTravelPlanTrip": "Mund të prekni Planifiko një udhëtim për të shtuar ku shkoni, kur dhe kush udhëton.",
   "tutorialTravelTripDocuments": "Brenda një udhëtimi, Vaultara kontrollon regjistrimet e çdo udhëtari kundrejt datave të udhëtimit dhe tregon çfarë duhet rinovuar.",
   "tutorialTravelTripChecklist": "Mbani një listë kontrolli për udhëtimin dhe shënoni artikujt teksa përgatiteni.",
-  "tutorialSmartLostWallet": "Humbët portofolin? Shihni çdo regjistrim që keni shënuar Në portofolin tim, që të dini çfarë të anuloni dhe të zëvendësoni.",
-  "tutorialSmartLifeEvents": "Po ndërroni shtëpi, emër ose po blini makinë? Ngjarjet e jetës tregon cilat regjistrime duhen përditësuar.",
   "tutorialSmartProofPack": "Paketa e dokumenteve i vë regjistrimet që zgjidhni, me fotot e tyre, në një PDF të vetëm që mund ta ndani.",
   "tutorialSmartSharedLinks": "Lidhjet e ndara liston çdo lidhje që keni ndarë. Ndalojeni një lidhje në çdo kohë dhe ajo nuk hapet më.",
   "tutorialFamilyMe": "Ky jeni ju. Çdo regjistrim që nuk i përket dikujt tjetër mbetet tek ju.",
   "tutorialFamilyAddPerson": "Mund të prekni Shto person për të shtuar dikë që kujdeseni, si partneri, fëmija ose prindi.",
   "tutorialFamilyAddPersonLocked": "Me një plan Familja ose Biznes mund të shtoni personat që kujdeseni dhe t'i mbani regjistrimet e tyre edhe këtu.",
   "tutorialFamilyRecordPerson": "Kur shtoni ose ndryshoni një regjistrim, hapni Më shumë detaje dhe zgjidhni i kujt është. Emri i tyre shfaqet pastaj te regjistrimi dhe kujtesat e tij.",
-  "tutorialPlansTabs": "Kaloni mes Personal, Familja dhe Biznes për të parë çfarë përfshin çdo plan.",
-  "tutorialPlansBilling": "Zgjidhni të paguani çdo muaj ose çdo vit. Pagesa vjetore zakonisht kushton më pak.",
   "calendarLinkTitle": "Lidhja e kalendarit",
   "calendarLinkTileSubtitle": "Mbani datat e skadimit të përditësuara në kalendarin tuaj",
   "calendarLinkIntro": "Abonohuni një herë në Google Calendar, Apple Calendar ose Outlook dhe datat tuaja të skadimit përditësohen vetë.",
@@ -1325,7 +1214,6 @@
   "monthlySummaryContents": "Ajo liston çfarë skadon këtë muaj dhe muajin tjetër, çdo gjë që ka skaduar tashmë dhe kostot e rinovimit për 3 muajt e ardhshëm. Shënimet nuk përfshihen kurrë.",
   "monthlySummarySendSample": "Më dërgoni një shembull tani",
   "monthlySummarySampleTo": "E dërgojmë te {email}",
-  "monthlySummarySending": "Po dërgohet shembulli juaj",
   "monthlySummarySampleSent": "Shembulli u dërgua te {email}",
   "monthlySummarySampleLimit": "Mund të dërgoni 3 shembuj në ditë. Ju lutemi provoni përsëri nesër.",
   "monthlySummarySampleError": "Shembulli nuk u dërgua. Ju lutemi provoni përsëri.",
@@ -1553,10 +1441,6 @@
   "householdSharedTooltip": "Ndarë me grupin tuaj të shtëpisë",
   "householdMoveFailed": "Nuk e ndryshuam dot kush mund ta shohë këtë regjistrim. Provoni përsëri.",
   "householdUnsharedToCreator": "Ky regjistrim u kthye te personi që e shtoi.",
-  "householdPlanBanner": "Keni Premium përmes grupit tuaj të shtëpisë. Nuk ju duhet abonimi juaj.",
-  "householdPlanIncluded": "I përfshirë me grupin tuaj të shtëpisë",
-  "householdPremiumTitle": "Premium përmes grupit tuaj të shtëpisë",
-  "householdPremiumSubtitle": "Plani i grupit tuaj të shtëpisë ju mbulon. Nëse largoheni nga grupi, Premium mbaron.",
   "householdProfileTileSubtitle": "Grupi juaj i shtëpisë dhe njerëzit për të cilët kujdeseni",
   "profilePhotoTitle": "Foto e profilit",
   "profilePhotoChange": "Ndrysho foton e profilit",
@@ -1649,7 +1533,6 @@
   "householdIncludedBusinessNoName": "I përfshirë në planin Biznes të grupit tuaj të shtëpisë",
   "assistantTitle": "Pyet Ivy",
   "assistantTileSubtitle": "Pyet për regjistrime, udhëtime dhe cilësime me fjalë të thjeshta",
-  "assistantIntro": "Më pyesni për regjistrimet dhe rinovimet tuaja. Mund të përgatis edhe regjistrime të reja që t'i kontrolloni ju.",
   "assistantHint": "Pyet për regjistrime, udhëtime ose aplikacionin",
   "assistantSuggestionMonth": "Çfarë skadon këtë muaj?",
   "assistantSuggestionPassport": "Kur skadon pasaporta ime?",
@@ -1670,14 +1553,9 @@
   "assistantEmptyReply": "Nuk gjeta dot një përgjigje. Provoni ta pyesni ndryshe.",
   "assistantDraftReady": "Ja detajet. Prek Konfirmo për t'i ruajtur.",
   "assistantNewChat": "Bisedë e re",
-  "assistantPrivacyNote": "Përgjigjet përdorin AI. Pyetja juaj dhe vetëm detajet e regjistrimit që duhen për t'u përgjigjur i dërgohen ofruesit tonë të AI. Shënimet e regjistrimeve të kyçura nuk dërgohen kurrë. Asgjë nuk ruhet derisa ta konfirmoni.",
   "assistantActionAddTitle": "Regjistrim i ri",
-  "assistantActionUpdateTitle": "Datë e re skadimi",
   "assistantActionDismiss": "Largo",
   "assistantActionNoDate": "Ende pa datë skadimi",
-  "assistantActionExpires": "Skadon më {date}",
-  "assistantActionChange": "Nga {from} në {to}",
-  "assistantActionFor": "Për {person}",
   "assistantActionOpened": "U hap që ta shqyrtoni",
   "assistantActionOpenAgain": "Hape përsëri",
   "assistantLockedRecord": "Regjistrim i kyçur",
@@ -1697,7 +1575,6 @@
   "staffEmailHint": "Për shembull, thabo@example.com",
   "staffEmailRemindersTitle": "Dërgoji këtij personi kujtesa me email",
   "staffEmailRemindersSubtitle": "30, 14, 7 dhe 1 ditë para skadimit, dhe në ditën e skadimit",
-  "staffEmailConsent": "Shtoni vetëm persona që kanë pranuar të marrin email nga biznesi juaj.",
   "staffEmailOnBadge": "Kujtesat me email aktive",
   "complianceReportTitle": "Raport mujor i përputhshmërisë me email",
   "complianceReportSubtitle": "Më 1 të çdo muaji: kush është në rregull, çfarë skadon së shpejti dhe një skedar fletë llogaritëse",
@@ -1749,7 +1626,6 @@
   "requestUpdateLimit": "Keni dërguar shumë kërkesa sot. Provoni përsëri nesër.",
   "requestUpdateNoEmail": "Fillimisht shtoni një adresë emaili për këtë person te ekrani Familja.",
   "dailyDigestSwitchTitle": "Përmbledhje ditore",
-  "dailyDigestSwitchSubtitle": "Merrni një njoftim në orën e kujtesës suaj që rendit gjithçka që ka afat atë ditë.",
   "dailyDigestTurnedOn": "Kujtesat tuaja tani vijnë si një përmbledhje ditore.",
   "dailyDigestTurnedOff": "Kujtesat e veçanta për çdo regjistrim u rikthyen.",
   "dailyDigestTitle": "{count, plural, one{{count} regjistrim ka nevojë për vëmendjen tuaj} other{{count} regjistrime kanë nevojë për vëmendjen tuaj}}",
@@ -1825,7 +1701,6 @@
   "visaAddYourPassportCountry": "Shto pasaportën tënde",
   "visaNeedsYourCountry": "Shto pasaportën tënde për të kontrolluar vizat.",
   "visaNeedsCountry": "Shto pasaportën e {name} për të kontrolluar vizat.",
-  "visaAutoNote": "U caktua nga rregullat e vizës për pasaportat tuaja. Prekni për ta ndryshuar.",
   "visaReminderTitle": "Koha për të aplikuar për viza",
   "visaReminderBody": "Sot është dita e sugjeruar për të aplikuar për udhëtimin tuaj {trip}. Kontrolloni me ambasadën për rregullat e sakta.",
   "visaApplyOfficial": "Aplikoni në faqen zyrtare",
@@ -1890,9 +1765,6 @@
   "secCurrentPassword": "Fjalëkalimi aktual",
   "secNewPassword": "Fjalëkalimi i ri",
   "secConfirmPassword": "Konfirmoni fjalëkalimin e ri",
-  "secPasswordsDoNotMatch": "Fjalëkalimet nuk përputhen.",
-  "secPasswordSameAsCurrent": "Zgjidhni një fjalëkalim që është i ndryshëm nga ai aktual.",
-  "secPasswordLeaked": "Ky fjalëkalim është shfaqur në një rrjedhje të njohur të dhënash. Zgjidhni një tjetër.",
   "secPasswordChanged": "Fjalëkalimi juaj u ndryshua.",
   "secStrengthHint": "Përdorni 12 ose më shumë karaktere me një përzierje shkronjash, numrash dhe simbolesh.",
   "secStrengthLabel": "Forca e fjalëkalimit: {level}",
@@ -2009,7 +1881,6 @@
   "assistantHistoryDeleted": "Biseda u fshi",
   "assistantHistoryEmpty": "Ende nuk ka biseda të ruajtura. Bisedat tuaja me Pyet Ivy do të shfaqen këtu.",
   "assistantHistoryLoadError": "Nuk mundëm të ngarkonim bisedat tuaja. Kontrolloni lidhjen dhe provoni përsëri.",
-  "assistantHistoryNote": "Bisedat ruhen në llogarinë tuaj që t'u ktheheni më vonë. Ato fshihen automatikisht pas 90 ditësh.",
   "assistantHistoryTitle": "Historiku i bisedave",
   "assistantIntroAll": "Më pyesni për regjistrimet, udhëtimet tuaja dhe si funksionon Vaultara. Mund të përgatis edhe regjistrime të reja dhe ndryshime që t'i kontrolloni dhe t'i konfirmoni.",
   "assistantOpen": "Hap",
@@ -2121,7 +1992,6 @@
   "discardChangesDiscard": "Hidh poshtë",
   "offlineBanner": "Jashtë linje. Ndryshimet do të sinkronizohen kur të lidheni përsëri.",
   "reminderHelpTitle": "Kujtesat nuk po vijnë?",
-  "reminderHelpSubtitle": "Rregulloni cilësimet e baterisë që bllokojnë kujtesat",
   "reminderHelpBody": "Disa telefona i ndalojnë aplikacionet në sfond për të kursyer baterinë, gjë që mund t’i vonojë ose t’i bllokojë kujtesat. Lejoni Vaultara të funksionojë pa kufizime baterie dhe sigurohuni që njoftimet janë të aktivizuara te cilësimet e aplikacionit.",
   "reminderHelpOpenBattery": "Hap cilësimet e baterisë",
   "reminderHelpOpenApp": "Hap cilësimet e aplikacionit",
@@ -2446,7 +2316,6 @@
   "keptInSubtitle": "Që të dish çfarë të bllokosh dhe të zëvendësosh nëse humbet",
   "keptInWallet": "Portofol",
   "keptInBag": "Çantë",
-  "keptInPhoneCase": "Këllëf telefoni",
   "keptInTravelPouch": "Qeskë udhëtimi",
   "keptInCar": "Makinë",
   "keptInHome": "Në shtëpi",
@@ -2658,12 +2527,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Plane me pagesë",
   "tutorialsInYourPlan": "Në planin tënd",
-  "tutorialIncludedIn": "Përfshihet në {plan}",
-  "tutorialsPaidNote": "Mund ta shikosh këtë me çdo plan. Vetë veçoria kërkon plan me pagesë.",
   "tutorialsBack": "Prapa",
-  "tutorialsTryIt": "Provoje tani",
   "tutorialHintText": "I ri këtu? Bëj turin e shkurtër",
   "tutorialHintPlay": "Më trego",
   "tourChapter": "Kapitulli {number} nga {total}",
@@ -2743,7 +2608,6 @@
   "tourPhotos4Title": "Kyç gjithë aplikacionin",
   "tourPhotos4Body": "Te cilësimet e sigurisë, aktivizo kyçjen e aplikacionit dhe fshih përmbajtjen kur ndërron aplikacion.",
   "tourShare1Title": "Ndaj një regjistrim",
-  "tourShare1Body": "Hap një regjistrim dhe ndaj një lidhje që tregon vetëm atë regjistrim, asgjë tjetër.",
   "tourShare1BodyMenu": "Në çdo regjistrim, prek ⋮ dhe zgjidh {action}. Lidhja tregon vetëm atë regjistrim, asgjë tjetër.",
   "tourShare2Title": "Paketa e dokumenteve",
   "tourShare2Body": "Bashko regjistrimet që zgjedh, me fotot e tyre, në një PDF për pronarin, bankën ose zyrën.",
@@ -2820,7 +2684,6 @@
   "petVetPhone": "Telefoni i veterinerit",
   "petDocuments": "Dokumente",
   "petStillToAdd": "Ende për t'u shtuar",
-  "petsNeedsAttention": "Kërkon vëmendje",
   "petsComingUp": "Së shpejti",
   "petBadgeVaccines": "Vaksinat",
   "petBadgeChip": "Çipi",
@@ -2860,7 +2723,6 @@
   "tutorialsSubPets": "Dokumentet e kafshëve, mikroçipi dhe rregullat e udhëtimit",
   "tourPetsListBody": "Çdo kafshë ka profilin e vet, me mikroçipin, veterinerin dhe dokumentet në një vend. Kafshët shtëpiake nuk numërohen te anëtarët e tu.",
   "tourPetsDocsBody": "Vaksinat, licenca dhe sigurimi i përkasin kafshës, kështu që kujtesat tregojnë të kujt janë. Distinktivët tregojnë çfarë është ruajtur.",
-  "tourPetsTravelBody": "Zgjidh një vend për të parë çfarë i duhet kafshës tënde për të udhëtuar atje dhe sa kohë merr.",
   "petTypeLabel": "Lloji i kafshës",
   "petTypeHint": "Filloni të shkruani, p.sh. Lepur ose Papagall",
   "petTypeFerret": "Ferret",
@@ -2983,7 +2845,6 @@
   "subcategoryPetCheckups": "Kontrolle te veterineri",
   "subcategoryPetTreatments": "Trajtime kundër pleshtave, rriqrave dhe krimbave",
   "tourBusinessHistoryBody": "Shih kush shtoi, ndryshoi ose fshiu regjistrime të ndara dhe eksportoje në PDF për auditim.",
-  "tourPetsTravelPlanBody": "Kontrollo çfarë i duhet kafshës për çdo vend, pastaj zgjidh datën e udhëtimit për një numërim që mund ta shtosh te kujtesat.",
   "tripEntryTitle": "Detajet e hyrjes",
   "petNameHint": "Fut emrin e kafshës",
   "petTypeFieldHint": "Fut llojin e kafshës",
@@ -3234,7 +3095,6 @@
   "calendarNextExpiry": "Skadimi i radhës",
   "calendarViewMonth": "Muaj",
   "calendarViewList": "Listë",
-  "calendarLegendExpiry": "Skadon",
   "calendarLegendReminder": "Kujtesë",
   "calendarMonthSummary": "{count, plural, =1{{count} skadon në {month}} other{{count} skadojnë në {month}}}",
   "@calendarMonthSummary": {
@@ -3497,18 +3357,11 @@
   "notifChannelDescription": "Kujtues para se të skadojnë regjistrimet tuaja",
   "notifTestTitle": "Njoftim provë",
   "notifTestBody": "Kujtuesit e Vaultara vijnë kështu.",
-  "notifTestAction": "Dërgo një njoftim provë",
-  "notifTestSubtitle": "Kontrolloni që kujtuesit arrijnë në këtë telefon",
-  "notifTestSent": "Prova u dërgua. Duhet të arrijë pas pak sekondash.",
   "notifAfterExpiryTitle": "Pas skadimit",
   "notifAfterExpirySubtitle": "Kujtesa 3 dhe 14 ditë pasi skadon një regjistrim, nëse nuk është rinovuar",
-  "notifWeeklyTitle": "Përmbledhja e së hënës",
-  "notifWeeklySubtitle": "Një shënim të hënën në mëngjes kur diçka skadon atë javë",
   "notifPushSection": "Familja",
   "notifHouseholdTitle": "Regjistrimet e ndara",
   "notifHouseholdSubtitle": "Kur një regjistrim i përbashkët shtohet, merr datë të re skadimi ose fshihet, ose skadon së shpejti dhe askush nuk e ka rinovuar",
-  "notifUpdatesTitle": "Përditësimet që kërkuat",
-  "notifUpdatesSubtitle": "Kur dikush dërgon të dhënat e reja të një regjistrimi",
   "notifSecurityNote": "Sinjalizimet për hyrje të reja në llogarinë tuaj dërgohen gjithmonë.",
   "notifSecurityNoteBusiness": "Sinjalizimet për hyrje të reja dhe për përditësimet që kërkuat dërgohen gjithmonë.",
   "batteryWarningText": "Kursimi i baterisë po e kufizon Vaultara-n, prandaj kujtesat mund të mos mbërrijnë.",
@@ -3520,7 +3373,6 @@
   "notifIosHelpStep2": "Aktivizoni Ekranin e kyçjes, Qendrën e njoftimeve dhe Banerët.",
   "notifIosHelpStep3": "Nëse përdorni një Fokus, shtoni Vaultara te aplikacionet që lejon.",
   "notifIosHelpStep4": "Hapni Vaultara çdo disa javë. iPhone mban vetëm një numër të kufizuar kujtuesish përpara, dhe hapja e aplikacionit planifikon të tjerët.",
-  "homeNextUpEmpty": "Asgjë nuk skadon së shpejti. Gjithçka është në rregull.",
   "homeDueSoonChip": "{count, plural, one{{count} skadon brenda 30 ditëve} other{{count} skadojnë brenda 30 ditëve}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3691,36 +3543,6 @@
   "legendLater": "Më vonë",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} skadon në {days} ditët e ardhshme} other{{count} skadojnë në {days} ditët e ardhshme}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} të tjera}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Gjithçka në rregull deri më {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Shiko të gjitha",
   "@comingUpSeeAll": {
@@ -3993,10 +3815,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Rezervim",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Shteti",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4086,10 +3904,6 @@
   "talkBye": "Mirupafshim.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Thoni po për të konfirmuar ose jo për ta kaluar.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "U krye.",
   "@talkDone": {
@@ -4275,10 +4089,6 @@
   "detailsIssuedByHelper": "Shteti që e lëshoi. Përdoret për hapat e duhur të rinovimit.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(opsionale)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Ofruesi",
   "@detailsProvider": {
@@ -4654,7 +4464,6 @@
   "forwardUnverified": "Nuk u konfirmua që ky email vjen nga ju, ndaj nuk u lexua.",
   "familyIntroNoPhone": "Ndiqni regjistrimet e njerëzve për të cilët kujdeseni. Kujtesat e tyre tregojnë emrin, që ta dini kujt i përket regjistrimi. Nuk u duhet telefon apo llogari e tyre.",
   "householdCreateIntroOwnPhone": "Për anëtarët e familjes me telefonin e tyre. {count, plural, one{Ftoni edhe {count} llogari tjetër Vaultara në grupin tuaj të shtëpisë.} other{Ftoni deri në {count} llogari të tjera Vaultara në grupin tuaj të shtëpisë.}} Secili merr Premium përmes planit tuaj dhe i mban regjistrimet e veta private. Ju vendosni cilat regjistrime mund t'i shohë kushdo.",
-  "profileVersion": "Versioni {version}",
   "assistantDoneAdded": "U shtua",
   "assistantDoneUpdated": "Përditësuar",
   "assistantDoneRenewed": "U rinovua",
@@ -4785,5 +4594,27 @@
   "csvImportUndone": "Ndryshime të zhbëra: {count}",
   "csvImportDoneRenewed": "Regjistrime të rinovuara: {count}",
   "csvImportErrorOtherFile": "Ky lloj skedari nuk mund të lexohet. Përdorni një skedar CSV, Excel, OpenDocument ose Word, një foto ose një PDF.",
-  "csvImportUndoLast": "Zhbëj importimin e fundit"
+  "csvImportUndoLast": "Zhbëj importimin e fundit",
+  "csvImportFieldIssued": "Data e lëshimit",
+  "csvImportFieldFile": "Skedari",
+  "csvImportCheckLongAgo": "Viti {year} është shumë kohë më parë. Kontrollo datën.",
+  "csvImportCheckFarAhead": "Viti {year} është shumë larg në të ardhmen. Kontrollo datën.",
+  "csvImportCheckBeforeIssue": "Skadon para se të lëshohet më {date}. Kontrollo të dyja datat.",
+  "csvImportCheckNameTwice": "I njëjti emër për të njëjtin person është edhe te: {lines}",
+  "csvImportFilterNeedsChecking": "Duhet kontrolluar",
+  "csvImportNeedsCheckingCount": "Duhet kontrolluar: {count}",
+  "csvImportApproveHint": "Hiq shenjën te ndryshimet që nuk i dëshiron. Vetëm ato të shënuarat rinovojnë regjistrimin e tyre.",
+  "csvImportChangeExpiry": "Skadimi {before} bëhet {after}",
+  "csvImportChangeExpiryCost": "Skadimi {before} bëhet {after}, kostoja {cost}",
+  "csvImportReasonNotApproved": "Nuk është shënuar, kështu që ky regjistrim mbetet siç është.",
+  "csvImportExportAction": "Eksporto regjistrimet e mia në këtë format",
+  "csvImportExportHint": "Redakto fletën në Excel dhe importoje përsëri. Me “Rinovo të vjetrin” të zgjedhur, rreshtat me të njëjtin emër dhe person përditësojnë regjistrimet e tyre.",
+  "csvImportExportEmpty": "Ende nuk ke regjistrime për t’u eksportuar.",
+  "csvImportExportFailed": "Flete nuk u krijua dot. Provo përsëri.",
+  "csvImportPickScans": "Zgjidh skanimet",
+  "csvImportScansHint": "Kolona Skedari emërton skanime si passport.jpg. Zgjidh ato skedarë dhe secili bashkëngjitet te regjistrimi i vet.",
+  "csvImportScansPicked": "Skanime të zgjedhura: {count}",
+  "csvImportNoteWillAttach": "Do të bashkëngjitë {file}.",
+  "csvImportNoteFileMissing": "Skanimi {file} nuk është zgjedhur.",
+  "csvImportDoneScans": "Skanime të bashkëngjitura: {count}"
 }

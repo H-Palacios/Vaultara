@@ -36,7 +36,6 @@
   "categoryErrorTooShort": "Kategorinavn er for kort",
   "categoryErrorTooLong": "Kategorinavn er for langt",
   "categoryErrorSymbols": "Kategorinavnet må ikke kun bestå af symboler",
-  "categoryErrorNumbers": "Navnet må ikke indeholde tal",
   "upgradeRequired": "Opgradering påkrævet",
   "viewPremiumBenefits": "Se Premium-fordele",
   "createCategory": "Opret",
@@ -47,7 +46,6 @@
   "groupErrorTooShort": "Gruppenavn er for kort",
   "groupErrorTooLong": "Gruppenavn er for langt",
   "groupErrorSymbols": "Navnet må ikke indeholde symboler",
-  "groupErrorNumbers": "Navnet må ikke indeholde tal",
   "createGroup": "Opret",
   "firstNameLabel": "Fornavn",
   "firstNameHint": "Indtast fornavn",
@@ -59,7 +57,6 @@
   "errorEmailInvalid": "Indtast en gyldig e-mailadresse.",
   "errorEmailInUse": "Denne e-mail er allerede knyttet til en Vaultara-konto.",
   "passwordLabel": "Adgangskode",
-  "errorPasswordLength": "Adgangskoden skal være mindst 8 tegn.",
   "errorGeneric": "Registrering mislykkedes. Prøv igen.",
   "createAccount": "Opret konto",
   "appName": "Vaultara",
@@ -70,7 +67,6 @@
   "registerPasswordHint": "Indtast adgangskode",
   "loginPasswordHint": "Indtast din adgangskode",
   "emailHint": "Indtast din e-mailadresse",
-  "emailNotFound": "Forkert e-mail.\nDer findes ingen Vaultara-konto med denne e-mail",
   "incorrectPassword": "Forkert adgangskode",
   "signIn": "Log ind",
   "categoryPersonalIdentification": "Personlig identifikation",
@@ -104,8 +100,6 @@
   "filterAll": "Alle",
   "chipChoicesSearchHint": "Søg efter navne",
   "chipChoicesNoMatch": "Ingen matcher det navn.",
-  "filterPreset": "Forudindstillede",
-  "filterCustom": "Brugerdefinerede",
   "noCategoriesFound": "Ingen kategorier fundet",
   "searchGroups": "Søg grupper",
   "filterExpiringWithin": "Udløber inden for {days} dage",
@@ -213,27 +207,14 @@
   "deleteAccountTitle": "Slet konto",
   "deleteAccountWarning": "Denne handling vil permanent slette din konto og alle gemte data.\nHandlingen kan ikke fortrydes.",
   "deleteAccountConfirm": "Slet konto permanent",
-  "supportTitle": "Support",
-  "supportSubtitle": "Kontakt os, hvis du har brug for hjælp eller har spørgsmål.",
   "supportEmailSubject": "Vaultara supportanmodning",
   "supportEmailError": "Kan ikke åbne mailappen.",
   "passwordResetEmailFailed": "Kan ikke sende e-mail til nulstilling af adgangskode.",
-  "loggedInPasswordResetBody": "Vi sender et link til nulstilling af adgangskoden til:\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Kontoadministration",
   "changeEmailSubtitle": "Opdater e-mailen, der er knyttet til din konto.",
   "changePasswordTitle": "Skift adgangskode",
-  "changePasswordSubtitle": "Vi sender dig en e-mail med et link til sikkert at ændre din adgangskode.",
   "deleteAccountSubtitle": "Fjern din Vaultara-konto permanent.",
   "biometricAuthReason": "Godkend for at få adgang til din Vaultara-konto",
-  "verifyEmailTitle": "Bekræft din e-mail",
   "verifyEmailSending": "Sender...",
   "navHome": "Hjem",
   "navCategories": "Kategorier",
@@ -355,19 +336,15 @@
   "globalSearchHint": "Indtast postenavn, kategori eller gruppe",
   "globalSearchNoMatches": "Ingen poster matcher din søgning.",
   "snackNoRecordsToSearch": "Der er ingen poster at søge i. Tilføj et par poster, så indekserer Vaultara dem automatisk.",
-  "recoveryCentreTitle": "Gendannelsescenter",
   "recoveryCentreSubtitle": "Gendan eller slet fjernede poster permanent.",
   "plan_premium": "Premium",
   "plan_free": "Gratis",
-  "profile_app_settings_title": "App-indstillinger",
   "profileAppLockTitle": "Applås",
   "profile_biometric_on": "Biometrisk lås er aktiveret på denne enhed.",
   "profile_biometric_off": "Biometrisk lås er deaktiveret.",
   "profile_biometric_enable_reason": "Bekræft din identitet for at aktivere biometrisk lås.",
-  "profile_biometric_disable_reason": "Bekræft din identitet for at deaktivere biometrisk lås.",
   "profile_account_management_title": "Kontoadministration",
   "profile_account_management_subtitle": "Skift e-mail, adgangskode eller slet din konto.",
-  "profile_premium_active_title": "Premium er aktiv",
   "profileFamilyActiveTitle": "Familieabonnement er aktivt",
   "profileBusinessActiveTitle": "Business-abonnement er aktivt",
   "profileIndividualActiveTitle": "Enkeltperson-abonnement er aktivt",
@@ -375,7 +352,6 @@
   "profileFamilyActiveSubtitle": "Alt i Enkeltperson, til alle i din husstand.",
   "profileBusinessActiveSubtitle": "Alt i Enkeltperson, til dit team, med medarbejderposter og kundelinks.",
   "profile_premium_upgrade_title": "Opgrader til Premium",
-  "profile_premium_active_subtitle": "Avancerede påmindelser er låst op.",
   "profile_premium_upgrade_subtitle": "Spørg Ivy, rejseplaner, ubegrænsede poster og billeder.",
   "profile_manage_cancel_hint": "Administrer eller annuller når som helst i Google Play.",
   "profile_manage_subscription_button": "Administrer abonnement",
@@ -412,25 +388,18 @@
   "authErrorTooManyRequests": "For mange forsøg. Prøv senere.",
   "authErrorSignInFailed": "Login mislykkedes. Prøv igen.",
   "ok": "OK",
-  "snackPremiumEnabled": "Premium aktiveret",
-  "snackPremiumRestored": "Premium gendannet",
   "snackFamilyEnabled": "Familieabonnement aktiveret",
   "snackBusinessEnabled": "Business-abonnement aktiveret",
   "snackIndividualEnabled": "Enkeltperson-abonnement aktiveret",
   "snackFamilyRestored": "Familieabonnement gendannet",
   "snackBusinessRestored": "Business-abonnement gendannet",
   "snackIndividualRestored": "Enkeltperson-abonnement gendannet",
-  "passwordNeedLower": "Skal indeholde et lille bogstav",
-  "passwordNeedUpper": "Skal indeholde et stort bogstav",
-  "passwordNeedNumber": "Skal indeholde et tal",
-  "passwordNeedSymbol": "Skal indeholde et symbol",
   "confirmIdentityTitle": "Bekræft identitet",
   "confirm": "Bekræft",
   "profile_sign_out_title": "Log ud",
   "profile_sign_out_confirm_title": "Vil du logge ud?",
   "profile_sign_out_confirm_body": "Du skal logge ind igen for at få adgang til din konto.",
   "profile_sign_out_action": "Log ud",
-  "todayInsightsAudioHint": "Tryk for at høre dagens indsigter",
   "category2Label": "Kategori",
   "enable2BiometricsBody": "Brug fingeraftryksgenkendelse til at beskytte din Vaultara-konto.",
   "snackNotificationsDisabled": "Notifikationer er slået fra. Slå dem til for at modtage påmindelser.",
@@ -466,7 +435,6 @@
   "tutorialsFullTourTitle": "Tag den Fulde Rundtur",
   "tutorialsFullTourSubtitle": "Gå gennem Vaultara fra start til slut",
   "tutorialsFullTourButton": "Afspil Fuld Rundtur",
-  "tutorialsIndividualHeader": "Individuelle Vejledninger",
   "tutorialsAddRecordTitle": "Tilføjelse af Poster",
   "tutorialsAddRecordSubtitle": "Gem en post med alle dens detaljer",
   "tutorialsInsightsSubtitle": "Se hvordan Vaultara fremhæver kommende risici og mønstre",
@@ -509,30 +477,23 @@
   "tutorialRemindersOwnDatesPremium": "Du kan trykke på Vælg dine egne datoer for at ændre en påmindelse eller tilføje en.",
   "smartInsightExpiresTodayHeading": "Udløber i dag",
   "smartInsightSilentRiskHeading": "Kræver din opmærksomhed",
-  "smartInsightClusterHeading": "Flere i samme kategori",
   "smartInsightQuietPeriodHeading": "Rolig periode forude",
   "smartInsightAllCaughtUpHeading": "Alt er dækket",
-  "smartInsightNearlyAllCoveredHeading": "Næsten alt er dækket",
   "smartInsightActionSetReminder": "Indstil påmindelse",
   "smartInsightNoRecordsHeading": "Tilføj din første post",
   "smartInsightNoRecordsBody": "Begynd at spore dine poster, så vil Vaultara vise smarte indsigter her.",
   "smartInsightExpiresTodaySingleBody": "{name} udløber i dag. Hvis du allerede har fornyet det, kan du opdatere datoen her.",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names} udløber i dag.} =1{{names} og {extra} mere udløber i dag.} other{{names} og {extra} mere udløber i dag.}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name} udløber i morgen og mangler en påmindelse. Indstil en, så du ikke går glip af det.} other{{name} udløber den {date} og mangler en påmindelse. Indstil en, så du ikke går glip af det.}}",
   "smartInsightCloseExpiriesBodyTwo": "{a} udløber den {dateA} og {b} den {dateB}, omtrent på samme tid. Det er nemt at glemme den ene, når to poster ligger så tæt på hinanden.",
   "smartInsightCloseExpiriesBodyThree": "{a}, {b} og {c} udløber alle senest {lastDate}, omtrent på samme tid. Det er nemt at glemme den ene, når flere poster ligger så tæt på hinanden.",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}, {b} og {extra} post mere udløber senest {lastDate}, omtrent på samme tid. Det er nemt at glemme den ene, når flere poster ligger så tæt på hinanden.} other{{a}, {b} og {extra} poster mere udløber senest {lastDate}, omtrent på samme tid. Det er nemt at glemme den ene, når flere poster ligger så tæt på hinanden.}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Intet udløber den næste dag. Din næste frist er {date}.} other{Intet udløber de næste {days} dage. Din næste frist er {date}.}}",
-  "smartInsightClusterBody": "{count, plural, =1{{count} af dine poster i kategorien {category} udløber den {date}. Den overses nemt.} other{{count} af dine poster i kategorien {category} udløber senest {date}. Det er nemt at glemme en, når de er grupperet på denne måde.}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{{count} kommende udløb er dækket af en påmindelse. Intet andet kræver din opmærksomhed.} other{{count} kommende udløb er dækket af påmindelser. Intet andet kræver din opmærksomhed.}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Alt er opdateret. Intet kræver din opmærksomhed lige nu.",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Intet haster lige nu, men {count} kommende post har endnu ikke en påmindelse.} other{Intet haster lige nu, men {count} kommende poster har endnu ikke påmindelser.}}",
   "smartInsightCloseExpiriesHeading": "Udløber omtrent på samme tid",
   "plansHeadline": "Få den fulde Vaultara-oplevelse",
-  "plansSubhead": "Ubegrænsede poster, dine egne grupper og påmindelser tilpasset nøjagtigt som du vil have dem.",
   "plansSubheadTiers": "{premium}: {individual}, {family} eller {business}. Ubegrænsede poster, dine egne grupper og påmindelser, som du vil have dem.",
   "planFreeName": "Gratis",
-  "planFreePeriod": "altid",
   "planCurrentFooter": "Du er på dette abonnement",
   "planFeatureRecordsLimit": "{count} poster",
   "@planFeatureRecordsLimit": {
@@ -550,9 +511,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Foruddefinerede grupper til organisering af poster",
-  "planFeatureSmartInsights": "Smarte indsigter, der fremhæver det, der kræver opmærksomhed først",
-  "planFeatureCalendar": "En visuel kalender over alle udløbsdatoer",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Brugerdefinerede grupper",
   "planFeatureOwnReminderDates": "Vælg dine egne påmindelsesdatoer",
@@ -566,28 +524,6 @@
   },
   "planFeatureBatchScan": "Scan op til 10 dokumenter ad gangen",
   "planFeatureAutoReminders": "Automatiske påmindelser",
-  "planTrialThenMonthly": "Gratis i {days} dage, derefter {price}/måned. Afmeld når som helst.",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Gratis i {days} dage, derefter {price}/år. Afmeld når som helst.",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -596,14 +532,6 @@
     }
   },
   "plansRestore": "Gendan køb",
-  "plansNoChargeToday": "Ingen betaling nu. Du vil blive påmindet, før din {days} dages prøveperiode slutter.",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Månedlig",
   "planBillingYearly": "Årlig",
   "planYearlySavePercent": "Spar {percent}% i forhold til månedlig betaling",
@@ -671,7 +599,6 @@
   "themeModeSystem": "Systemstandard",
   "themeModeLight": "Lys",
   "themeModeDark": "Mørk",
-  "profileAccountSectionTitle": "Konto",
   "profileHelpSectionTitle": "Hjælp",
   "usePassword": "Brug adgangskode",
   "tourBannerTitle": "Ny her? Se hvordan Vaultara fungerer",
@@ -699,7 +626,6 @@
   "renewAction": "Forny",
   "renewSheetTitle": "Markér som fornyet",
   "renewSheetNewExpiry": "Ny udløbsdato",
-  "renewSheetSuggestion": "Foreslået ud fra, hvor længe denne type normalt gælder. Tryk på datoen for at ændre den.",
   "renewSheetConfirm": "Gem fornyelse",
   "renewHistoryTitle": "Fornyelseshistorik",
   "renewHistoryEntry": "{previous} til {next}",
@@ -741,7 +667,6 @@
   "familyNameRequired": "Indtast et navn",
   "familyLimitNote": "{count, plural, one{Op til {count} person} other{Op til {count} personer}}",
   "familyUpsellTitle": "Hold styr på familiens dokumenter",
-  "familyBenefitPremium": "Alt i Premium",
   "familyBenefitPeople": "{count, plural, one{Tilføj {count} person} other{Tilføj op til {count} personer}}",
   "familyBenefitOwnRecords": "Hver person har sine egne poster og påmindelser",
   "familyBenefitRenewer": "Vælg, hvem der fornyer hver delt post, og mind dem om det med ét tryk",
@@ -919,11 +844,8 @@
   "scanFoundExpiryOn": "Udløbsdato: {date}",
   "scanFoundGroup": "Vi har udfyldt gruppen. Tilføj udløbsdatoen, før du gemmer.",
   "scanFoundCategory": "Vi har udfyldt kategorien. Vælg en gruppe, og tilføj udløbsdatoen.",
-  "scanFoundNumberOnly": "Vi har tilføjet nummeret til dine noter. Udfyld resten nedenfor.",
   "scanFoundNothing": "Vi kunne ikke læse oplysningerne på billedet. Udfyld dem nedenfor.",
-  "scanFoundNumberAdded": "Vi har også tilføjet nummeret til dine noter.",
   "scanBannerDismiss": "Luk",
-  "scanNotesNumber": "Nummer: {number}",
   "scanFailed": "Vi kunne ikke åbne kameraet eller billedet. Tjek kameraadgang, og prøv igen.",
   "shareLinkCreating": "Opretter et sikkert link...",
   "shareLinkError": "Vi kunne ikke oprette linket. Prøv igen.",
@@ -931,7 +853,6 @@
   "shareLinkMessage": "Her er oplysningerne om {name}: {url}\nLinket virker indtil {time}.",
   "exportNoRecords": "Du har endnu ingen poster at eksportere.",
   "exportHolderLine": "Tilhører {name}",
-  "exportSectionTitle": "Eksport",
   "exportPdfTitle": "Eksportér som PDF",
   "exportPdfSubtitle": "En liste over alle dine poster, der kan udskrives",
   "exportCalendarTitle": "Føj til kalender",
@@ -949,9 +870,7 @@
   "travelTitle": "Rejsetjek",
   "travelDeparture": "Afrejse",
   "travelReturn": "Hjemkomst",
-  "travelTripLength": "{days, plural, one{Rejse på {days} dag} other{Rejse på {days} dage}}",
   "travelDriving": "Jeg skal køre bil",
-  "travelNeedsVisa": "Jeg skal bruge visum",
   "travelWho": "Hvem rejser?",
   "travelMe": "Mig",
   "travelResultsTitle": "Dine poster til denne rejse",
@@ -971,7 +890,6 @@
   "travelOtherExpires": "Udløber, mens du er væk",
   "travelDetailValidUntil": "{name} er gyldigt indtil {date}.",
   "travelDetailPassportBuffer": "{name} udløber {date}. Mange lande kræver {months, plural, one{{months} måned} other{{months} måneder}} tilbage, når du kommer hjem.",
-  "travelDetailExpiresBeforeLeaving": "{name} udløber {date}, før du rejser.",
   "travelDetailExpiresDuringTrip": "{name} udløber {date}, {days, plural, =0{den dag du rejser} one{{days} dag inde i din rejse} other{{days} dage inde i din rejse}}.",
   "travelDetailNoPassport": "Tilføj dit pas, så Vaultara kan tjekke det.",
   "travelDetailNoVisa": "Tilføj dit visum, så Vaultara kan tjekke det.",
@@ -990,8 +908,6 @@
   "travelEditTrip": "Rediger rejse",
   "travelPlanTrip": "Planlæg en rejse",
   "travelTripName": "Rejsemål",
-  "travelTripNameHint": "For eksempel Mallorca eller London",
-  "travelErrorTripName": "Angiv et rejsemål",
   "travelErrorTravellers": "Vælg mindst én person",
   "travelDateChoose": "Vælg dato",
   "travelErrorDates": "Vælg både en afrejsedato og en hjemrejsedato",
@@ -1050,7 +966,6 @@
   "travelItemVaccination": "Vaccinationsattest, hvis landet kræver det",
   "travelItemBank": "Giv din bank besked om, at du rejser",
   "travelItemEmergency": "Nødkontakter skrevet ned",
-  "travelItemChargers": "Opladere og stikadapter",
   "travelShareSummary": "Del PDF",
   "travelAddToCalendar": "Tilføj til kalender",
   "travelDeleteTrip": "Slet rejse",
@@ -1066,7 +981,6 @@
   "recordLockReason": "Lås denne post op",
   "recordLockNoDeviceLock": "Konfigurer først en skærmlås på din telefon.",
   "repeatLabel": "Gentages",
-  "repeatHelper": "Til abonnementer. Vaultara flytter selv datoen frem, når den er passeret.",
   "repeatNever": "Gentages ikke",
   "repeatEveryMonths": "{months, plural, one{Hver {months}. måned} other{Hver {months}. måned}}",
   "repeatEveryMonth": "Hver måned",
@@ -1122,19 +1036,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} uge} other{{weeks} uger}}",
   "leadMonths": "{months, plural, one{{months} måned} other{{months} måneder}}",
   "walletTileTitle": "I min tegnebog",
-  "walletTileSubtitle": "Hvis du mister din tegnebog, viser Vaultara, hvad du skal erstatte",
   "startRenewingBy": "Begynd at forny senest {date}",
   "startRenewingNow": "Det er tid til at begynde at forny",
   "lostWalletTitle": "Mistet eller stjålet",
   "lostWalletSubtitle": "Se, hvad der lå i den, og hvad du skal erstatte",
-  "lostWalletFirstSteps": "Gør det her først",
-  "lostWalletStepCards": "Ring til din bank og bed dem spærre alle bankkort, der lå i tegnebogen.",
-  "lostWalletStepReport": "Anmeld tabet på en politistation, og gem sagsnummeret. Mange kontorer spørger efter det, når du erstatter et dokument.",
-  "lostWalletStepReplace": "Gå listen nedenfor igennem, og sæt flueben ved hvert punkt, når du har ansøgt om et nyt.",
   "lostWalletEmptyTitle": "Intet markeret endnu",
-  "lostWalletEmptyBody": "Åbn en post, tryk på Flere detaljer, og slå I min tegnebog til. Gør det for dit ID, dit kørekort og de kort, du har på dig, så listen er klar, hvis du får brug for den.",
-  "lostWalletProgress": "{done} af {total} erstattet",
-  "lostWalletStartOver": "Start forfra",
   "lostWalletHowToReplace": "Sådan erstatter du det",
   "lifeEventsTitle": "Livsbegivenheder",
   "lifeEventsSubtitle": "Flytning, nyt navn, en baby eller en ny bil? Få en plan for, hvad du skal opdatere",
@@ -1149,7 +1055,6 @@
   "lifeEventJobBody": "Aflever, opsig eller flyt disse, når dit job skifter.",
   "lifeEventCountry": "Jeg flytter til et andet land",
   "lifeEventCountryBody": "Tjek hver af dem, før du rejser, og igen, når du er ankommet.",
-  "lifeEventNone": "Ingen af dine gemte poster berøres af dette.",
   "lifeEventCount": "{count, plural, one{{count} af dine poster} other{{count} af dine poster}}",
   "proofPackTitle": "Dokumentpakke",
   "proofPackSubtitle": "Saml valgte poster og deres billeder i én PDF",
@@ -1191,7 +1096,6 @@
   "smartInsightRenewedHeading": "Godt gået",
   "smartInsightRenewedBody": "Du har for nylig fornyet {name}, og intet kræver din opmærksomhed lige nu. Næste er {next} den {date}.",
   "smartInsightRenewedNoNextBody": "Du har for nylig fornyet {name}, og intet kræver din opmærksomhed lige nu.",
-  "smartInsightMoreHeading": "Flere ting at tjekke",
   "smartInsightMoreCount": "{count, plural, =1{1 mere vises, når du har klaret disse} other{{count} mere vises, når du har klaret disse}}",
   "planTabIndividual": "Enkeltperson",
   "planTabBusiness": "Business",
@@ -1204,11 +1108,7 @@
   "planSwitchToMonthly": "Skift til månedlig",
   "planTrialDays": "{count, plural, one{{count} dag} other{{count} dage}}",
   "planTrialMonths": "{count, plural, one{{count} måned} other{{count} måneder}}",
-  "planTrialCta": "Prøv gratis i {length}",
-  "planTrialThen": "Gratis i {length}, derefter {price}{period}. Opsig når som helst.",
-  "planTrialNoCharge": "Ingen betaling nu. Du får en påmindelse, før din gratis prøveperiode slutter.",
   "planBilledLine": "{price}{period}. Opsig når som helst.",
-  "businessBenefitFamily": "Alt i Familie",
   "businessBenefitStaffVehicles": "Medarbejder- og køretøjsposter samlet ét sted",
   "businessBenefitBulk": "Bed om opdateringer fra personalet samlet, og få besked, når et dokument udløber",
   "businessBenefitRoles": "Angiv påkrævede dokumenter pr. rolle, og se, hvad hver person mangler",
@@ -1270,43 +1170,32 @@
   "travelRuleThreeMonths": "Pas gyldigt 3 måneder efter hjemkomst",
   "travelRuleThreeMonthsSchengen": "Pas gyldigt 3 måneder efter udrejse fra Schengen-området",
   "travelRuleWholeTrip": "Pas gyldigt hele rejsen",
-  "travelRuleAuto": "Automatisk, ud fra destinationen",
   "travelRuleReasonNoDestination": "Ingen destination valgt, så Vaultara bruger 6 måneder, som de fleste lande accepterer.",
   "travelRuleReasonFrom": "Baseret på {places}.",
   "travelRuleReasonChosen": "Du valgte denne regel til denne rejse.",
   "travelRuleEmbassy": "Tjek ambassadens regler, før du rejser.",
-  "travelRuleChange": "Skift regel",
   "travelItemLicence": "Kørekort pakket",
   "travelItemRoute": "Indrejseregler tjekket for hvert land på din rute",
   "travelItemGroupCopies": "Kopier af alles pas samlet ét delt sted",
-  "travelItemLongTrip": "Regninger, post og planter ordnet, mens du er væk",
   "tutorialsTravelTitle": "Rejsetjek",
   "tutorialsTravelSubtitle": "Tjek dine dokumenter før en rejse",
   "tutorialsSmartToolsTitle": "Brug af Smarte værktøjer",
   "tutorialsSmartToolsSubtitle": "Mistet eller stjålet, livsbegivenheder, bevispakker og delte links",
   "tutorialsFamilyTitle": "Familie og personer",
   "tutorialsFamilySubtitle": "Tilføj personer, og vælg hvis post det er",
-  "tutorialsPlansTitle": "Valg af abonnement",
-  "tutorialsPlansSubtitle": "Sammenlign abonnementer og betalingsmuligheder",
   "tutorialsCompletedLabel": "Gennemført",
-  "tutorialAddRecordMoreDetails": "Flere detaljer rummer det ekstra: noter, gentagelse, fornyelsestid, hvis post det er, lås, tegnebog og billeder. Åbn det kun, når du har brug for det.",
-  "tutorialAddRecordProtect": "Lås en post for at bede om dit fingeraftryk eller din skærmlås, før den vises. Markér kort som I min tegnebog, og tilføj billeder af dokumentet.",
   "tutorialTravelReadiness": "Rejseklarhed tjekker de pas og kørekort, der er gemt i Vaultara, for dig og de personer, du passer på.",
   "tutorialTravelLocked": "Med Premium kan du planlægge rejser og se, hvilke dokumenter hver rejsende skal forny før afrejse.",
   "tutorialTravelTripCard": "Hver rejse viser, hvornår du rejser, og hvad der skal ordnes før da. Du kan trykke på en rejse for at åbne den.",
   "tutorialTravelPlanTrip": "Du kan trykke på Planlæg en rejse for at tilføje, hvor du skal hen, hvornår, og hvem der rejser.",
   "tutorialTravelTripDocuments": "Inde i en rejse tjekker Vaultara hver rejsendes poster mod rejsens datoer og viser, hvad der skal fornyes.",
   "tutorialTravelTripChecklist": "Hav en tjekliste til rejsen, og sæt flueben, mens du gør dig klar.",
-  "tutorialSmartLostWallet": "Mistet din tegnebog? Se alle poster, du har markeret som I min tegnebog, så du ved, hvad du skal spærre og erstatte.",
-  "tutorialSmartLifeEvents": "Flytter du, skifter navn eller køber bil? Livsbegivenheder viser, hvilke poster der skal opdateres.",
   "tutorialSmartProofPack": "Dokumentpakke samler de poster, du vælger, med deres billeder i én PDF, du kan dele.",
   "tutorialSmartSharedLinks": "Delte links viser alle links, du har delt. Stop et link når som helst, og det kan ikke længere åbnes.",
   "tutorialFamilyMe": "Det er dig. Alle poster, der ikke tilhører en anden, bliver hos dig.",
   "tutorialFamilyAddPerson": "Du kan trykke på Tilføj person for at tilføje en, du passer på, for eksempel en partner, et barn eller en forælder.",
   "tutorialFamilyAddPersonLocked": "Med et Familie- eller Business-abonnement kan du tilføje de personer, du passer på, og gemme deres poster her også.",
   "tutorialFamilyRecordPerson": "Når du tilføjer eller redigerer en post, så åbn Flere detaljer og vælg, hvis post det er. Personens navn vises så på posten og dens påmindelser.",
-  "tutorialPlansTabs": "Skift mellem Enkeltperson, Familie og Business for at se, hvad hvert abonnement indeholder.",
-  "tutorialPlansBilling": "Vælg at betale månedligt eller årligt. Årlig betaling er normalt billigere.",
   "calendarLinkTitle": "Kalenderlink",
   "calendarLinkTileSubtitle": "Hold dine udløbsdatoer opdateret i din kalender",
   "calendarLinkIntro": "Abonner én gang i Google Calendar, Apple Calendar eller Outlook, så holder dine udløbsdatoer sig opdateret af sig selv.",
@@ -1342,7 +1231,6 @@
   "monthlySummaryContents": "Den viser, hvad der udløber denne måned og næste måned, alt der allerede er udløbet, og fornyelsesomkostninger for de næste 3 måneder. Noter er aldrig med.",
   "monthlySummarySendSample": "Send mig en prøve nu",
   "monthlySummarySampleTo": "Vi sender den til {email}",
-  "monthlySummarySending": "Sender din prøve",
   "monthlySummarySampleSent": "Prøve sendt til {email}",
   "monthlySummarySampleLimit": "Du kan sende 3 prøver om dagen. Prøv igen i morgen.",
   "monthlySummarySampleError": "Prøven kunne ikke sendes. Prøv igen.",
@@ -1570,10 +1458,6 @@
   "householdSharedTooltip": "Delt med din husstand",
   "householdMoveFailed": "Vi kunne ikke ændre, hvem der kan se denne post. Prøv igen.",
   "householdUnsharedToCreator": "Denne post er flyttet tilbage til den, der tilføjede den.",
-  "householdPlanBanner": "Du har Premium gennem din husstand. Du behøver ikke dit eget abonnement.",
-  "householdPlanIncluded": "Inkluderet i din husstand",
-  "householdPremiumTitle": "Premium gennem din husstand",
-  "householdPremiumSubtitle": "Din husstands plan dækker dig. Forlader du husstanden, slutter Premium.",
   "householdProfileTileSubtitle": "Din husstand og de mennesker, du passer på",
   "profilePhotoTitle": "Profilbillede",
   "profilePhotoChange": "Skift profilbillede",
@@ -1666,7 +1550,6 @@
   "householdIncludedBusinessNoName": "Inkluderet i din husstands Business-plan",
   "assistantTitle": "Spørg Ivy",
   "assistantTileSubtitle": "Spørg om poster, rejser og indstillinger med almindelige ord",
-  "assistantIntro": "Spørg mig om dine poster og fornyelser. Jeg kan også forberede nye poster, som du kan tjekke.",
   "assistantHint": "Spørg om poster, rejser eller appen",
   "assistantSuggestionMonth": "Hvad udløber denne måned?",
   "assistantSuggestionPassport": "Hvornår udløber mit pas?",
@@ -1687,14 +1570,9 @@
   "assistantEmptyReply": "Jeg kunne ikke finde et svar. Prøv at spørge på en anden måde.",
   "assistantDraftReady": "Her er detaljerne. Tryk på Bekræft for at gemme dem.",
   "assistantNewChat": "Ny samtale",
-  "assistantPrivacyNote": "Svar bruger AI. Dit spørgsmål og kun de postdetaljer, der skal bruges til svaret, sendes til vores AI-udbyder. Noter fra låste poster sendes aldrig. Intet gemmes, før du bekræfter.",
   "assistantActionAddTitle": "Ny post",
-  "assistantActionUpdateTitle": "Ny udløbsdato",
   "assistantActionDismiss": "Afvis",
   "assistantActionNoDate": "Ingen udløbsdato endnu",
-  "assistantActionExpires": "Udløber {date}",
-  "assistantActionChange": "Fra {from} til {to}",
-  "assistantActionFor": "Til {person}",
   "assistantActionOpened": "Åbnet, så du kan tjekke den",
   "assistantActionOpenAgain": "Åbn igen",
   "assistantLockedRecord": "Låst post",
@@ -1714,7 +1592,6 @@
   "staffEmailHint": "For eksempel thabo@example.com",
   "staffEmailRemindersTitle": "Send denne person påmindelser på e-mail",
   "staffEmailRemindersSubtitle": "30, 14, 7 og 1 dag før samt på dagen",
-  "staffEmailConsent": "Tilføj kun personer, der har sagt ja til at få e-mails fra din virksomhed.",
   "staffEmailOnBadge": "E-mailpåmindelser slået til",
   "complianceReportTitle": "Månedlig compliancerapport på e-mail",
   "complianceReportSubtitle": "Den 1. i hver måned: hvem der er ajour, hvad der snart udløber, og en regnearksfil",
@@ -1766,7 +1643,6 @@
   "requestUpdateLimit": "Du har sendt mange anmodninger i dag. Prøv igen i morgen.",
   "requestUpdateNoEmail": "Tilføj først en e-mailadresse til denne person på skærmen Familie.",
   "dailyDigestSwitchTitle": "Daglig oversigt",
-  "dailyDigestSwitchSubtitle": "Få én meddelelse på dit påmindelsestidspunkt med alt, der skal ordnes den dag.",
   "dailyDigestTurnedOn": "Dine påmindelser kommer nu som én daglig oversigt.",
   "dailyDigestTurnedOff": "Separate påmindelser for hver post er slået til igen.",
   "dailyDigestTitle": "{count, plural, one{{count} post kræver din opmærksomhed} other{{count} poster kræver din opmærksomhed}}",
@@ -1842,7 +1718,6 @@
   "visaAddYourPassportCountry": "Tilføj dit pas",
   "visaNeedsYourCountry": "Tilføj dit pas for at tjekke visum.",
   "visaNeedsCountry": "Tilføj passet for {name} for at tjekke visum.",
-  "visaAutoNote": "Indstillet ud fra visumreglerne for dine pas. Tryk for at ændre det.",
   "visaReminderTitle": "Tid til at søge om dine visa",
   "visaReminderBody": "I dag er den foreslåede dag til at ansøge til din rejse {trip}. Tjek med ambassaden for de præcise regler.",
   "visaApplyOfficial": "Ansøg på den officielle side",
@@ -1907,9 +1782,6 @@
   "secCurrentPassword": "Nuværende adgangskode",
   "secNewPassword": "Ny adgangskode",
   "secConfirmPassword": "Bekræft ny adgangskode",
-  "secPasswordsDoNotMatch": "Adgangskoderne er ikke ens.",
-  "secPasswordSameAsCurrent": "Vælg en adgangskode, der er forskellig fra din nuværende.",
-  "secPasswordLeaked": "Denne adgangskode er dukket op i et kendt databrud. Vælg en anden.",
   "secPasswordChanged": "Din adgangskode er blevet skiftet.",
   "secStrengthHint": "Brug 12 eller flere tegn med en blanding af bogstaver, tal og symboler.",
   "secStrengthLabel": "Adgangskodens styrke: {level}",
@@ -2026,7 +1898,6 @@
   "assistantHistoryDeleted": "Samtalen er slettet",
   "assistantHistoryEmpty": "Ingen gemte samtaler endnu. Dine samtaler med Spørg Ivy vises her.",
   "assistantHistoryLoadError": "Vi kunne ikke indlæse dine samtaler. Tjek din forbindelse, og prøv igen.",
-  "assistantHistoryNote": "Samtaler gemmes på din konto, så du kan vende tilbage til dem. De slettes automatisk efter 90 dage.",
   "assistantHistoryTitle": "Samtalehistorik",
   "assistantIntroAll": "Spørg mig om dine poster, rejser og hvordan Vaultara virker. Jeg kan også forberede nye poster og ændringer, som du kan tjekke og bekræfte.",
   "assistantOpen": "Åbn",
@@ -2138,7 +2009,6 @@
   "discardChangesDiscard": "Kassér",
   "offlineBanner": "Offline. Ændringer synkroniseres, når du får forbindelse igen.",
   "reminderHelpTitle": "Kommer påmindelserne ikke frem?",
-  "reminderHelpSubtitle": "Ret batteriindstillinger, der blokerer påmindelser",
   "reminderHelpBody": "Nogle telefoner stopper apps i baggrunden for at spare batteri, hvilket kan forsinke eller blokere påmindelser. Giv Vaultara lov til at køre uden batteribegrænsninger, og sørg for, at notifikationer er slået til i appens indstillinger.",
   "reminderHelpOpenBattery": "Åbn batteriindstillinger",
   "reminderHelpOpenApp": "Åbn appindstillinger",
@@ -2463,7 +2333,6 @@
   "keptInSubtitle": "Så du ved, hvad du skal spærre og erstatte, hvis det bliver væk",
   "keptInWallet": "Pung",
   "keptInBag": "Taske",
-  "keptInPhoneCase": "Telefoncover",
   "keptInTravelPouch": "Rejsetaske",
   "keptInCar": "Bil",
   "keptInHome": "Derhjemme",
@@ -2675,12 +2544,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Betalte abonnementer",
   "tutorialsInYourPlan": "I din plan",
-  "tutorialIncludedIn": "Inkluderet i {plan}",
-  "tutorialsPaidNote": "Du kan se dette med ethvert abonnement. Selve funktionen kræver et betalt abonnement.",
   "tutorialsBack": "Tilbage",
-  "tutorialsTryIt": "Prøv det nu",
   "tutorialHintText": "Ny her? Tag den hurtige rundvisning",
   "tutorialHintPlay": "Vis mig",
   "tourChapter": "Kapitel {number} af {total}",
@@ -2760,7 +2625,6 @@
   "tourPhotos4Title": "Lås hele appen",
   "tourPhotos4Body": "Slå applås til i sikkerhedsindstillingerne, og skjul indholdet, når du skifter app.",
   "tourShare1Title": "Del én post",
-  "tourShare1Body": "Åbn en post, og del et link, der kun viser den post, intet andet.",
   "tourShare1BodyMenu": "Tryk på ⋮ på en post, og vælg {action}. Linket viser kun den post, intet andet.",
   "tourShare2Title": "Dokumentpakke",
   "tourShare2Body": "Saml de poster, du vælger, med fotos i én PDF til en udlejer, bank eller myndighed.",
@@ -2837,7 +2701,6 @@
   "petVetPhone": "Dyrlægens telefon",
   "petDocuments": "Dokumenter",
   "petStillToAdd": "Mangler stadig",
-  "petsNeedsAttention": "Kræver opmærksomhed",
   "petsComingUp": "Kommende",
   "petBadgeVaccines": "Vacciner",
   "petBadgeChip": "Chip",
@@ -2877,7 +2740,6 @@
   "tutorialsSubPets": "Kæledyrsdokumenter, mikrochip og rejseregler",
   "tourPetsListBody": "Hvert kæledyr har sin egen profil med mikrochip, dyrlæge og dokumenter samlet ét sted. Kæledyr tæller ikke med i dine medlemmer.",
   "tourPetsDocsBody": "Vaccinationer, licens og forsikring hører til kæledyret, så påmindelser siger, hvis de er. Mærkerne viser, hvad der er gemt.",
-  "tourPetsTravelBody": "Vælg et land for at se, hvad dit kæledyr skal bruge for at rejse dertil, og hvor lang tid det tager.",
   "petTypeLabel": "Type kæledyr",
   "petTypeHint": "Begynd at skrive, f.eks. Kanin eller Papegøje",
   "petTypeFerret": "Fritte",
@@ -3000,7 +2862,6 @@
   "subcategoryPetCheckups": "Dyrlægetjek",
   "subcategoryPetTreatments": "Loppe-, flåt- og ormebehandlinger",
   "tourBusinessHistoryBody": "Se, hvem der har tilføjet, ændret eller slettet delte poster, og eksportér det som PDF til en revision.",
-  "tourPetsTravelPlanBody": "Se, hvad et kæledyr skal bruge til et hvilket som helst land, og vælg din rejsedato for en nedtælling, du kan føje til dine påmindelser.",
   "tripEntryTitle": "Indrejseoplysninger",
   "petNameHint": "Indtast kæledyrets navn",
   "petTypeFieldHint": "Indtast type kæledyr",
@@ -3251,7 +3112,6 @@
   "calendarNextExpiry": "Næste udløb",
   "calendarViewMonth": "Måned",
   "calendarViewList": "Liste",
-  "calendarLegendExpiry": "Udløber",
   "calendarLegendReminder": "Påmindelse",
   "calendarMonthSummary": "{count, plural, =1{{count} udløber i {month}} other{{count} udløber i {month}}}",
   "@calendarMonthSummary": {
@@ -3514,18 +3374,11 @@
   "notifChannelDescription": "Påmindelser, før dine poster udløber",
   "notifTestTitle": "Testnotifikation",
   "notifTestBody": "Påmindelser fra Vaultara kommer sådan her.",
-  "notifTestAction": "Send en testnotifikation",
-  "notifTestSubtitle": "Tjek, at påmindelser når frem til denne telefon",
-  "notifTestSent": "Test sendt. Den bør komme om få sekunder.",
   "notifAfterExpiryTitle": "Efter udløb",
   "notifAfterExpirySubtitle": "Påmindelser 3 og 14 dage efter en post er udløbet, hvis den ikke er fornyet",
-  "notifWeeklyTitle": "Mandagsoversigt",
-  "notifWeeklySubtitle": "En besked mandag morgen, når noget udløber den uge",
   "notifPushSection": "Husstand",
   "notifHouseholdTitle": "Delte poster",
   "notifHouseholdSubtitle": "Når en delt post tilføjes, får en ny udløbsdato eller slettes, eller snart udløber og ingen har fornyet den",
-  "notifUpdatesTitle": "Opdateringer, du har bedt om",
-  "notifUpdatesSubtitle": "Når nogen sender de nye oplysninger for en post",
   "notifSecurityNote": "Advarsler om nye logins på din konto sendes altid.",
   "notifSecurityNoteBusiness": "Advarsler om nye logins og opdateringer, du har bedt om, sendes altid.",
   "batteryWarningText": "Batterisparing begrænser Vaultara, så påmindelser når måske ikke frem.",
@@ -3537,7 +3390,6 @@
   "notifIosHelpStep2": "Slå Låst skærm, Notifikationscenter og Bannere til.",
   "notifIosHelpStep3": "Hvis du bruger et fokus, så føj Vaultara til de apps, det tillader.",
   "notifIosHelpStep4": "Åbn Vaultara med få ugers mellemrum. En iPhone gemmer kun et begrænset antal kommende påmindelser, og når du åbner appen, planlægges de næste.",
-  "homeNextUpEmpty": "Intet udløber snart. Du er klar.",
   "homeDueSoonChip": "{count, plural, one{{count} forfalder inden for 30 dage} other{{count} forfalder inden for 30 dage}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3708,36 +3560,6 @@
   "legendLater": "Senere",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, =1{{count} udløber inden for de næste {days} dage} other{{count} udløber inden for de næste {days} dage}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} mere}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Alt i orden indtil {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Se alle",
   "@comingUpSeeAll": {
@@ -4010,10 +3832,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Booking",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Land",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4103,10 +3921,6 @@
   "talkBye": "Farvel.",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Sig ja for at bekræfte eller nej for at springe over.",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Færdig.",
   "@talkDone": {
@@ -4292,10 +4106,6 @@
   "detailsIssuedByHelper": "Landet, der udstedte det. Bruges til de rigtige fornyelsestrin.",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(valgfrit)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Udbyder",
   "@detailsProvider": {
@@ -4671,7 +4481,6 @@
   "forwardUnverified": "Det kunne ikke bekræftes, at denne e-mail kom fra dig, så den blev ikke læst.",
   "familyIntroNoPhone": "Hold styr på poster for de mennesker, du tager dig af. Deres påmindelser viser deres navn, så du ved, hvis post det er. De behøver ikke deres egen telefon eller konto.",
   "householdCreateIntroOwnPhone": "Til familiemedlemmer med deres egen telefon. {count, plural, one{Inviter {count} anden Vaultara-konto til din husstand.} other{Inviter op til {count} andre Vaultara-konti til din husstand.}} Hver person får Premium gennem din plan og beholder sine egne private poster. Du vælger, hvilke poster alle kan se.",
-  "profileVersion": "Version {version}",
   "assistantDoneAdded": "Tilføjet",
   "assistantDoneUpdated": "Opdateret",
   "assistantDoneRenewed": "Fornyet",
@@ -4802,5 +4611,27 @@
   "csvImportUndone": "Fortrudte ændringer: {count}",
   "csvImportDoneRenewed": "Fornyede poster: {count}",
   "csvImportErrorOtherFile": "Den filtype kan ikke læses. Brug en CSV-, Excel-, OpenDocument- eller Word-fil, et foto eller en PDF.",
-  "csvImportUndoLast": "Fortryd den seneste import"
+  "csvImportUndoLast": "Fortryd den seneste import",
+  "csvImportFieldIssued": "Udstedelsesdato",
+  "csvImportFieldFile": "Fil",
+  "csvImportCheckLongAgo": "Året {year} er langt tilbage. Tjek datoen.",
+  "csvImportCheckFarAhead": "Året {year} er langt ude i fremtiden. Tjek datoen.",
+  "csvImportCheckBeforeIssue": "Den udløber, før den blev udstedt den {date}. Tjek begge datoer.",
+  "csvImportCheckNameTwice": "Det samme navn for den samme person står også på: {lines}",
+  "csvImportFilterNeedsChecking": "Skal tjekkes",
+  "csvImportNeedsCheckingCount": "Skal tjekkes: {count}",
+  "csvImportApproveHint": "Fjern markeringen ved de ændringer, du ikke vil have. Kun de markerede fornyer deres post.",
+  "csvImportChangeExpiry": "Udløb {before} bliver til {after}",
+  "csvImportChangeExpiryCost": "Udløb {before} bliver til {after}, pris {cost}",
+  "csvImportReasonNotApproved": "Ikke markeret, så denne post forbliver som den er.",
+  "csvImportExportAction": "Eksportér mine poster i dette layout",
+  "csvImportExportHint": "Redigér arket i Excel, og importér det igen. Med “Forny den gamle” valgt opdaterer rækker med samme navn og person deres poster.",
+  "csvImportExportEmpty": "Du har endnu ingen poster at eksportere.",
+  "csvImportExportFailed": "Arket kunne ikke laves. Prøv igen.",
+  "csvImportPickScans": "Vælg scanningerne",
+  "csvImportScansHint": "Kolonnen Fil nævner scanninger, for eksempel passport.jpg. Vælg de filer, og hver enkelt vedhæftes sin post.",
+  "csvImportScansPicked": "Valgte scanninger: {count}",
+  "csvImportNoteWillAttach": "Vedhæfter {file}.",
+  "csvImportNoteFileMissing": "Scanningen {file} er ikke valgt.",
+  "csvImportDoneScans": "Vedhæftede scanninger: {count}"
 }

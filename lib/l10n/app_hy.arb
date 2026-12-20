@@ -33,7 +33,6 @@
   "categoryErrorTooShort": "Կատեգորիայի անունը չափազանց կարճ է",
   "categoryErrorTooLong": "Կատեգորիայի անունը չափազանց երկար է",
   "categoryErrorSymbols": "Կատեգորիայի անունը չի կարող պարունակել միայն նշաններ",
-  "categoryErrorNumbers": "Կատեգորիայի անունը չի կարող պարունակել թվեր",
   "upgradeRequired": "Անհրաժեշտ է պլանի բարելավում",
   "viewPremiumBenefits": "Դիտել Premium-ի առավելությունները",
   "createCategory": "Ստեղծել",
@@ -43,7 +42,6 @@
   "groupErrorTooShort": "Խմբի անունը չափազանց կարճ է",
   "groupErrorTooLong": "Խմբի անունը չափազանց երկար է",
   "groupErrorSymbols": "Խմբի անունը չի կարող պարունակել նշաններ",
-  "groupErrorNumbers": "Խմբի անունը չի կարող պարունակել թվեր",
   "createGroup": "Ստեղծել",
   "firstNameLabel": "Անուն",
   "firstNameHint": "Մուտքագրեք անունը",
@@ -55,7 +53,6 @@
   "errorLastName": "Ազգանունը պարտադիր է",
   "errorEmailInvalid": "Մուտքագրեք վավեր էլ. հասցե",
   "errorEmailInUse": "Այս էլ. հասցեն արդեն\nկապված է Vaultara հաշվի հետ",
-  "errorPasswordLength": "Գաղտնաբառը պետք է լինի առնվազն ութ նիշ երկարությամբ",
   "errorGeneric": "Գրանցումը ձախողվեց։ Խնդրում ենք կրկին փորձել",
   "createAccount": "Ստեղծել հաշիվ",
   "appName": "Vaultara",
@@ -63,7 +60,6 @@
   "tabSignIn": "Մուտք",
   "emailRequired": "Ձեր էլ. հասցեն պարտադիր է",
   "passwordRequired": "Ձեր գաղտնաբառը պարտադիր է",
-  "emailNotFound": "Սխալ էլ. հասցե։ Այս էլ. հասցեով\nVaultara հաշիվ գոյություն չունի",
   "incorrectPassword": "Սխալ գաղտնաբառ",
   "emailLabel": "Էլ. հասցե",
   "emailHint": "Մուտքագրեք ձեր էլ. հասցեն",
@@ -97,8 +93,6 @@
   "subcategoryLeaseAgreements": "Վարձակալության պայմանագրեր",
   "subcategoryAccessCardsAndTags": "Մուտքի քարտեր և պիտակներ",
   "searchCategories": "Որոնել կատեգորիաներ",
-  "filterPreset": "Նախադրված",
-  "filterCustom": "Սեփական",
   "addCategoryTitle": "Ավելացնել կատեգորիա",
   "noCategoriesFound": "Կատեգորիաներ չեն գտնվել",
   "searchGroups": "Որոնել խմբեր",
@@ -209,29 +203,16 @@
   "sendVerificationEmail": "Ուղարկել հաստատման նամակ",
   "deleteAccountWarning": "Այս գործողությունը մշտապես կջնջի ձեր հաշիվը և բոլոր պահված տվյալները։\nՍա հնարավոր չէ հետարկել։",
   "deleteAccountConfirm": "Ջնջել հաշիվը մշտապես",
-  "supportTitle": "Աջակցություն",
-  "supportSubtitle": "Կապվեք մեզ հետ, եթե օգնության կարիք ունեք կամ հարցեր ունեք։",
   "supportEmailSubject": "Vaultara-ի աջակցության հարցում",
   "supportEmailError": "Հնարավոր չէ բացել էլ. փոստի հավելվածը։",
   "passwordResetEmailFailed": "Հնարավոր չէ ուղարկել գաղտնաբառի վերականգնման նամակը։",
-  "loggedInPasswordResetBody": "Մենք գաղտնաբառի վերականգնման հղում կուղարկենք հետևյալ հասցեին՝\n{email}",
-  "@loggedInPasswordResetBody": {
-    "description": "Informs the user that a password reset email will be sent",
-    "placeholders": {
-      "email": {
-        "type": "String"
-      }
-    }
-  },
   "accountManagementTitle": "Հաշվի կառավարում",
   "changeEmailTitle": "Փոխել էլ. հասցեն",
   "changeEmailSubtitle": "Թարմացրեք ձեր հաշվին կապված էլ. հասցեն։",
   "changePasswordTitle": "Փոխել գաղտնաբառը",
-  "changePasswordSubtitle": "Մենք ձեզ նամակով կուղարկենք հղում՝ գաղտնաբառն անվտանգ փոխելու համար։",
   "deleteAccountTitle": "Ջնջել հաշիվը",
   "deleteAccountSubtitle": "Մշտապես հեռացրեք ձեր Vaultara հաշիվը։",
   "biometricAuthReason": "Նույնականացեք՝ ձեր Vaultara հաշիվ մուտք գործելու համար։",
-  "verifyEmailTitle": "Հաստատեք ձեր էլ. հասցեն",
   "verifyEmailSending": "Ուղարկվում է...",
   "navHome": "Գլխավոր",
   "navCategories": "Կատեգորիաներ",
@@ -353,19 +334,15 @@
   "globalSearchHint": "Մուտքագրեք գրառման անունը, կատեգորիան կամ խումբը",
   "globalSearchNoMatches": "Ձեր որոնմանը համապատասխանող գրառումներ չկան։",
   "snackNoRecordsToSearch": "Որոնելու գրառումներ չկան։ Ավելացրեք մի քանի գրառում, և Vaultara-ն դրանք ավտոմատ կինդեքսավորի։",
-  "recoveryCentreTitle": "Վերականգնման կենտրոն",
   "recoveryCentreSubtitle": "Վերականգնեք կամ մշտապես ջնջեք հեռացված գրառումները։",
   "plan_premium": "Պրեմիում",
   "plan_free": "Անվճար",
-  "profile_app_settings_title": "Հավելվածի կարգավորումներ",
   "profileAppLockTitle": "Հավելվածի կողպում",
   "profile_biometric_on": "Կենսաչափական կողպումը միացված է այս սարքի համար։",
   "profile_biometric_off": "Կենսաչափական կողպումն անջատված է։",
   "profile_biometric_enable_reason": "Հաստատեք ձեր ինքնությունը՝ կենսաչափական կողպումը միացնելու համար։",
-  "profile_biometric_disable_reason": "Հաստատեք ձեր ինքնությունը՝ կենսաչափական կողպումն անջատելու համար։",
   "profile_account_management_title": "Հաշվի կառավարում",
   "profile_account_management_subtitle": "Փոխեք էլ. հասցեն, գաղտնաբառը կամ ջնջեք ձեր հաշիվը։",
-  "profile_premium_active_title": "Premium-ն ակտիվ է",
   "profileFamilyActiveTitle": "Ընտանեկան պլանն ակտիվ է",
   "profileBusinessActiveTitle": "Բիզնես պլանն ակտիվ է",
   "profileIndividualActiveTitle": "Անհատական պլանն ակտիվ է",
@@ -373,7 +350,6 @@
   "profileFamilyActiveSubtitle": "Ամբողջը, ինչ կա Անհատականում, ձեր տնային տնտեսության բոլորի համար։",
   "profileBusinessActiveSubtitle": "Ամբողջը, ինչ կա Անհատականում, ձեր թիմի համար՝ աշխատակիցների գրառումներով և հաճախորդների հղումներով։",
   "profile_premium_upgrade_title": "Անցնել Premium-ի",
-  "profile_premium_active_subtitle": "Ընդլայնված հիշեցումները բացված են։",
   "profile_premium_upgrade_subtitle": "Հարցրեք Ivy-ին, ճամփորդության պլաններ, անսահմանափակ գրառումներ և լուսանկարներ։",
   "profile_manage_cancel_hint": "Կառավարեք կամ չեղարկեք ցանկացած պահի Google Play-ում։",
   "profile_manage_subscription_button": "Կառավարել բաժանորդագրությունը",
@@ -411,25 +387,18 @@
   "authErrorTooManyRequests": "Չափազանց շատ փորձեր։ Խնդրում ենք ավելի ուշ կրկին փորձել։",
   "authErrorSignInFailed": "Մուտքը ձախողվեց։ Խնդրում ենք կրկին փորձել։",
   "ok": "Լավ",
-  "snackPremiumEnabled": "Premium-ը միացված է",
-  "snackPremiumRestored": "Premium-ը վերականգնված է",
   "snackFamilyEnabled": "Ընտանեկան պլանը միացված է",
   "snackBusinessEnabled": "Բիզնես պլանը միացված է",
   "snackIndividualEnabled": "Անհատական պլանը միացված է",
   "snackFamilyRestored": "Ընտանեկան պլանը վերականգնված է",
   "snackBusinessRestored": "Բիզնես պլանը վերականգնված է",
   "snackIndividualRestored": "Անհատական պլանը վերականգնված է",
-  "passwordNeedLower": "Պետք է պարունակի փոքրատառ",
-  "passwordNeedUpper": "Պետք է պարունակի մեծատառ",
-  "passwordNeedNumber": "Պետք է պարունակի թիվ",
-  "passwordNeedSymbol": "Պետք է պարունակի նշան",
   "confirmIdentityTitle": "Հաստատել ինքնությունը",
   "confirm": "Հաստատել",
   "profile_sign_out_title": "Դուրս գալ",
   "profile_sign_out_confirm_title": "Դո՞ւրս գալ:",
   "profile_sign_out_confirm_body": "Ձեր հաշիվը բացելու համար կրկին անհրաժեշտ կլինի մուտք գործել։",
   "profile_sign_out_action": "Դուրս գալ",
-  "todayInsightsAudioHint": "Նախընտրում եք լսե՞լ։ Օգտագործեք բարձրախոսի պատկերակը։",
   "category2Label": "Կատեգորիա",
   "enable2BiometricsBody": "Օգտագործեք մատնահետքի ճանաչում՝ ձեր Vaultara հաշիվը պաշտպանելու համար։",
   "snackNotificationsDisabled": "Ծանուցումներն անջատված են։ Միացրեք դրանք՝ հիշեցումներ ստանալու համար։",
@@ -465,7 +434,6 @@
   "tutorialsFullTourTitle": "Անցեք ամբողջական շրջայցը",
   "tutorialsFullTourSubtitle": "Ծանոթացեք Vaultara-ին սկզբից մինչև վերջ",
   "tutorialsFullTourButton": "Միացնել ամբողջական շրջայցը",
-  "tutorialsIndividualHeader": "Առանձին ուսուցումներ",
   "tutorialsAddRecordTitle": "Գրառումների ավելացում",
   "tutorialsAddRecordSubtitle": "Պահպանեք գրառումն իր բոլոր մանրամասներով",
   "tutorialsInsightsSubtitle": "Հասկացեք, թե ինչպես է Vaultara-ն ցույց տալիս մոտալուտ ռիսկերն ու օրինաչափությունները",
@@ -516,30 +484,23 @@
   "tutorialRemindersOwnDatesPremium": "Կարող եք հպել Ընտրեք ձեր ամսաթվերը՝ հիշեցումը փոխելու կամ նորը ավելացնելու համար։",
   "smartInsightExpiresTodayHeading": "Ժամկետն ավարտվում է այսօր",
   "smartInsightSilentRiskHeading": "Պահանջում է ձեր ուշադրությունը",
-  "smartInsightClusterHeading": "Մի քանի տարր նույն կատեգորիայում",
   "smartInsightQuietPeriodHeading": "Առջևում հանգիստ ժամանակաշրջան է",
   "smartInsightAllCaughtUpHeading": "Ամեն ինչ ապահովված է",
-  "smartInsightNearlyAllCoveredHeading": "Գրեթե ամեն ինչ ապահովված է",
   "smartInsightActionSetReminder": "Սահմանել հիշեցում",
   "smartInsightNoRecordsHeading": "Ավելացրեք ձեր առաջին գրառումը",
   "smartInsightNoRecordsBody": "Սկսեք հետևել ձեր գրառումներին, և Vaultara-ն այստեղ կցուցադրի խելացի վերլուծություններ:",
   "smartInsightExpiresTodaySingleBody": "{name}-ի ժամկետն ավարտվում է այսօր: Եթե այն արդեն նորացրել եք, թարմացրեք ամսաթիվն այստեղ:",
-  "smartInsightExpiresTodayMultiBody": "{extra, plural, =0{{names}-ի ժամկետն ավարտվում է այսօր:} =1{{names}-ը և ևս {extra} գրառում ավարտվում են այսօր:} other{{names}-ը և ևս {extra} գրառում ավարտվում են այսօր:}}",
   "smartInsightSilentRiskBody": "{days, plural, =1{{name}-ի ժամկետն ավարտվում է վաղը և հիշեցում չունի: Սահմանեք այն, որպեսզի բաց չթողնեք:} other{{name}-ի ժամկետն ավարտվում է {date}-ին և հիշեցում չունի: Սահմանեք այն, որպեսզի բաց չթողնեք:}}",
   "smartInsightCloseExpiriesBodyTwo": "{a}-ի ժամկետն ավարտվում է {dateA}-ին, իսկ {b}-ինը՝ {dateB}-ին, մոտավորապես նույն ժամանակահատվածում: Հեշտ է մոռանալ մեկը, երբ երկու գրառումներն այսքան մոտ են միմյանց:",
   "smartInsightCloseExpiriesBodyThree": "{a}-ի, {b}-ի և {c}-ի ժամկետները լրանում են մինչև {lastDate}, մոտավորապես նույն ժամանակահատվածում: Հեշտ է մոռանալ մեկը, երբ մի քանի գրառումներն այսքան մոտ են միմյանց:",
   "smartInsightCloseExpiriesBodyMany": "{extra, plural, =1{{a}-ի, {b}-ի և ևս {extra} գրառման ժամկետները լրանում են մինչև {lastDate}, մոտավորապես նույն ժամանակահատվածում: Հեշտ է մոռանալ մեկը, երբ մի քանի գրառումներն այսքան մոտ են միմյանց:} other{{a}-ի, {b}-ի և ևս {extra} գրառման ժամկետները լրանում են մինչև {lastDate}, մոտավորապես նույն ժամանակահատվածում: Հեշտ է մոռանալ մեկը, երբ մի քանի գրառումներն այսքան մոտ են միմյանց:}}",
   "smartInsightQuietPeriodBody": "{days, plural, =1{Հաջորդ օրը ոչ մի բանի ժամկետ չի ավարտվում: Ձեր հաջորդ վերջնաժամկետը {date}-ին է:} other{Հաջորդ {days} օրերի ընթացքում ոչ մի բանի ժամկետ չի ավարտվում: Ձեր հաջորդ վերջնաժամկետը {date}-ին է:}}",
-  "smartInsightClusterBody": "{count, plural, =1{{category} կատեգորիայում ձեր {count} գրառման ժամկետն ավարտվում է {date}-ին: Այն հեշտ է անտեսել:} other{{category} կատեգորիայում ձեր {count} գրառումների ժամկետն ավարտվում է մինչև {date}: Հեշտ է մոռանալ մեկը, երբ դրանք այսպես խմբավորված են:}}",
   "smartInsightAllCaughtUpBody": "{count, plural, =1{Առաջիկա {count} ավարտի ժամկետ ապահովված է հիշեցումով: Ուրիշ ոչինչ չի պահանջում ձեր ուշադրությունը:} other{Առաջիկա {count} ավարտի ժամկետներ ապահովված են հիշեցումներով: Ուրիշ ոչինչ չի պահանջում ձեր ուշադրությունը:}}",
   "smartInsightAllCaughtUpNoUpcomingBody": "Ամեն ինչ թարմացված է: Այս պահին ոչինչ չի պահանջում ձեր ուշադրությունը:",
-  "smartInsightAllCaughtUpUnremindedBody": "{count, plural, =1{Այս պահին հրատապ ոչինչ չկա, բայց առաջիկա {count} գրառում դեռևս հիշեցում չունի:} other{Այս պահին հրատապ ոչինչ չկա, բայց առաջիկա {count} գրառում դեռևս հիշեցում չունեն:}}",
   "smartInsightCloseExpiriesHeading": "Ժամկետները լրանում են մոտավորապես նույն ժամանակահատվածում",
   "plansHeadline": "Ստացեք Vaultara-ի ամբողջական տարբերակը",
-  "plansSubhead": "Անսահմանափակ գրառումներ, ձեր սեփական խմբերը և հիշեցումներ՝ հարմարեցված ճիշտ ձեր ուզած ձևով։",
   "plansSubheadTiers": "{premium}՝ {individual}, {family} կամ {business}։ Անսահմանափակ գրառումներ, ձեր սեփական խմբերը և ձեր ուզածով կարգավորված հիշեցումներ։",
   "planFreeName": "Անվճար",
-  "planFreePeriod": "ընդմիշտ",
   "planCurrentFooter": "Դուք այս փաթեթում եք",
   "planFeatureRecordsLimit": "{count} գրառում",
   "@planFeatureRecordsLimit": {
@@ -557,9 +518,6 @@
       }
     }
   },
-  "planFeaturePresetGroups": "Նախապես սահմանված խմբեր գրառումները կազմակերպելու համար",
-  "planFeatureSmartInsights": "Խելացի վերլուծություն, որը նշում է, թե ինչն է առաջնահերթ ուշադրության կարիք ունի",
-  "planFeatureCalendar": "Յուրաքանչյուր ժամկետի ավարտի տեսողական օրացույց",
   "planPremiumName": "Premium",
   "planFeatureCustomGroups": "Անհատական խմբեր",
   "planFeatureOwnReminderDates": "Ընտրեք ձեր հիշեցման ամսաթվերը",
@@ -573,28 +531,6 @@
   },
   "planFeatureBatchScan": "Սկանավորեք մինչև 10 փաստաթուղթ միանգամից",
   "planFeatureAutoReminders": "Ավտոմատ հիշեցումներ",
-  "planTrialThenMonthly": "Անվճար {days} օր, այնուհետև {price}/ամիս։ Չեղարկեք ցանկացած պահի։",
-  "@planTrialThenMonthly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
-  "planTrialThenYearly": "Անվճար {days} օր, այնուհետև {price}/տարի։ Չեղարկեք ցանկացած պահի։",
-  "@planTrialThenYearly": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      },
-      "price": {
-        "type": "String"
-      }
-    }
-  },
   "@plansStartFreeTrial": {
     "placeholders": {
       "days": {
@@ -603,14 +539,6 @@
     }
   },
   "plansRestore": "Վերականգնել գնումը",
-  "plansNoChargeToday": "Այժմ վճարում չկա։ Ձեզ կհիշեցնեն նախքան ձեր {days}-օրյա փորձաշրջանի ավարտը։",
-  "@plansNoChargeToday": {
-    "placeholders": {
-      "days": {
-        "type": "int"
-      }
-    }
-  },
   "planBillingMonthly": "Ամսական",
   "planBillingYearly": "Տարեկան",
   "planYearlySavePercent": "Խնայեք {percent}% ամսական վճարման համեմատ",
@@ -654,7 +582,6 @@
   "themeModeSystem": "Համակարգի կանխադրված",
   "themeModeLight": "Բաց",
   "themeModeDark": "Մուգ",
-  "profileAccountSectionTitle": "Հաշիվ",
   "profileHelpSectionTitle": "Օգնություն",
   "usePassword": "Օգտագործել գաղտնաբառ",
   "tourBannerTitle": "Նոր ե՞ք այստեղ: Տեսեք, թե ինչպես է աշխատում Vaultara-ն",
@@ -682,7 +609,6 @@
   "renewAction": "Նորացնել",
   "renewSheetTitle": "Նշել որպես նորացված",
   "renewSheetNewExpiry": "Ժամկետի ավարտի նոր ամսաթիվ",
-  "renewSheetSuggestion": "Առաջարկված է՝ ելնելով այն բանից, թե որքան է սովորաբար գործում այս տեսակը: Հպեք ամսաթվին՝ այն փոխելու համար:",
   "renewSheetConfirm": "Պահպանել նորացումը",
   "renewHistoryTitle": "Նորացումների պատմություն",
   "renewHistoryEntry": "{previous} → {next}",
@@ -724,7 +650,6 @@
   "familyNameRequired": "Մուտքագրեք անուն",
   "familyLimitNote": "{count, plural, one{Մինչև {count} անձ} other{Մինչև {count} անձ}}",
   "familyUpsellTitle": "Հետևեք ձեր ընտանիքի փաստաթղթերին",
-  "familyBenefitPremium": "Ամբողջը, ինչ կա Premium-ում",
   "familyBenefitPeople": "{count, plural, one{Ավելացրեք մինչև {count} անձ} other{Ավելացրեք մինչև {count} անձ}}",
   "familyBenefitOwnRecords": "Յուրաքանչյուր անձ ունի իր գրառումներն ու հիշեցումները",
   "familyBenefitRenewer": "Ընտրեք, թե ով է թարմացնում յուրաքանչյուր ընդհանուր գրառում, և հիշեցրեք մեկ հպումով",
@@ -902,11 +827,8 @@
   "scanFoundExpiryOn": "Ժամկետի ավարտի ամսաթիվ: {date}",
   "scanFoundGroup": "Մենք լրացրինք խումբը։ Ավելացրեք ժամկետի ավարտի ամսաթիվը՝ նախքան պահպանելը։",
   "scanFoundCategory": "Մենք լրացրինք կատեգորիան։ Ընտրեք խումբ և ավելացրեք ժամկետի ավարտի ամսաթիվը։",
-  "scanFoundNumberOnly": "Մենք համարն ավելացրինք ձեր նշումներին։ Մնացածը լրացրեք ստորև։",
   "scanFoundNothing": "Չհաջողվեց կարդալ տվյալները այս լուսանկարից։ Լրացրեք դրանք ստորև։",
-  "scanFoundNumberAdded": "Մենք նաև համարն ավելացրինք ձեր նշումներին։",
   "scanBannerDismiss": "Փակել",
-  "scanNotesNumber": "Համար՝ {number}",
   "scanFailed": "Չհաջողվեց բացել տեսախցիկը կամ լուսանկարը։ Ստուգեք տեսախցիկի հասանելիությունը և կրկին փորձեք։",
   "shareLinkCreating": "Ստեղծում ենք անվտանգ հղում...",
   "shareLinkError": "Չհաջողվեց ստեղծել հղումը։ Կրկին փորձեք։",
@@ -914,7 +836,6 @@
   "shareLinkMessage": "Ահա իմ {name}-ի տվյալները՝ {url}\nՀղումը գործում է մինչև {time}։",
   "exportNoRecords": "Դեռ արտահանելու գրառումներ չունեք։",
   "exportHolderLine": "Պատկանում է՝ {name}",
-  "exportSectionTitle": "Արտահանում",
   "exportPdfTitle": "Արտահանել PDF-ով",
   "exportPdfSubtitle": "Ձեր բոլոր գրառումների տպելու ցուցակ",
   "exportCalendarTitle": "Ավելացնել օրացույցում",
@@ -932,9 +853,7 @@
   "travelTitle": "Ճամփորդության ստուգում",
   "travelDeparture": "Մեկնում",
   "travelReturn": "Վերադարձ",
-  "travelTripLength": "{days, plural, one{{days} օրվա ճամփորդություն} other{{days} օրվա ճամփորդություն}}",
   "travelDriving": "Ես մեքենա կվարեմ",
-  "travelNeedsVisa": "Ինձ վիզա է պետք",
   "travelWho": "Ո՞վ է ճամփորդում",
   "travelMe": "Ես",
   "travelResultsTitle": "Ձեր գրառումները այս ճամփորդության համար",
@@ -954,7 +873,6 @@
   "travelOtherExpires": "Ժամկետը լրանում է ձեր բացակայության ընթացքում",
   "travelDetailValidUntil": "{name}-ը վավեր է մինչև {date}։",
   "travelDetailPassportBuffer": "{name}-ի ժամկետը լրանում է {date}-ին։ Շատ երկրներ պահանջում են, որ վերադարձից հետո մնա {months, plural, one{{months} ամիս} other{{months} ամիս}}։",
-  "travelDetailExpiresBeforeLeaving": "{name}-ի ժամկետը լրանում է {date}-ին՝ մեկնելուց առաջ։",
   "travelDetailExpiresDuringTrip": "{name}-ի ժամկետը լրանում է {date}-ին՝ {days, plural, =0{մեկնելու օրը} one{մեկնելուց {days} օր անց} other{մեկնելուց {days} օր անց}}։",
   "travelDetailNoPassport": "Ավելացրեք ձեր անձնագիրը, որպեսզի Vaultara-ն կարողանա այն ստուգել։",
   "travelDetailNoVisa": "Ավելացրեք ձեր վիզան, որպեսզի Vaultara-ն կարողանա այն ստուգել։",
@@ -973,8 +891,6 @@
   "travelEditTrip": "Խմբագրել ճամփորդությունը",
   "travelPlanTrip": "Պլանավորել ճամփորդություն",
   "travelTripName": "Ուղղություն",
-  "travelTripNameHint": "Օրինակ՝ Թբիլիսի կամ Փարիզ",
-  "travelErrorTripName": "Մուտքագրեք ուղղությունը",
   "travelErrorTravellers": "Ընտրեք առնվազն մեկ անձ",
   "travelDateChoose": "Ընտրեք ամսաթիվը",
   "travelErrorDates": "Ընտրեք մեկնման և վերադարձի ամսաթվերը",
@@ -1033,7 +949,6 @@
   "travelItemVaccination": "Պատվաստման վկայական, եթե երկիրը պահանջում է",
   "travelItemBank": "Տեղեկացրեք ձեր բանկին, որ ճամփորդում եք",
   "travelItemEmergency": "Արտակարգ իրավիճակների կոնտակտները գրառված",
-  "travelItemChargers": "Լիցքավորիչներ և խրոցի ադապտեր",
   "travelShareSummary": "Կիսվել PDF-ով",
   "travelAddToCalendar": "Ավելացնել օրացույցում",
   "travelDeleteTrip": "Ջնջել ճամփորդությունը",
@@ -1049,7 +964,6 @@
   "recordLockReason": "Ապակողպեք այս գրառումը",
   "recordLockNoDeviceLock": "Նախ կարգավորեք էկրանի կողպում ձեր հեռախոսում։",
   "repeatLabel": "Կրկնություն",
-  "repeatHelper": "Բաժանորդագրությունների համար։ Երբ ամսաթիվն անցնում է, Vaultara-ն ինքն է այն առաջ տեղափոխում։",
   "repeatNever": "Չի կրկնվում",
   "repeatEveryMonths": "{months, plural, one{{months} ամիսը մեկ} other{{months} ամիսը մեկ}}",
   "repeatEveryMonth": "Ամեն ամիս",
@@ -1105,19 +1019,11 @@
   "leadWeeks": "{weeks, plural, one{{weeks} շաբաթ} other{{weeks} շաբաթ}}",
   "leadMonths": "{months, plural, one{{months} ամիս} other{{months} ամիս}}",
   "walletTileTitle": "Իմ դրամապանակում",
-  "walletTileSubtitle": "Եթե կորցնեք դրամապանակը, Vaultara-ն ցույց կտա, թե ինչ պետք է փոխարինել",
   "startRenewingBy": "Սկսեք նորացնել մինչև {date}",
   "startRenewingNow": "Նորացումը սկսելու ժամանակն է",
   "lostWalletTitle": "Կորած կամ գողացված",
   "lostWalletSubtitle": "Տեսեք, թե ինչ կար դրա մեջ և ինչ պետք է փոխարինել",
-  "lostWalletFirstSteps": "Նախ արեք սա",
-  "lostWalletStepCards": "Զանգահարեք ձեր բանկ և արգելափակել տվեք դրամապանակում եղած բոլոր բանկային քարտերը։",
-  "lostWalletStepReport": "Կորստի մասին հայտնեք ոստիկանություն և պահեք գործի համարը։ Շատ գրասենյակներ այն պահանջում են փաստաթուղթը փոխարինելիս։",
-  "lostWalletStepReplace": "Անցեք ստորև նշված ցանկով և նշեք յուրաքանչյուր կետ, երբ նորի համար դիմում ներկայացնեք։",
   "lostWalletEmptyTitle": "Դեռ ոչինչ նշված չէ",
-  "lostWalletEmptyBody": "Բացեք գրառում, հպեք Լրացուցիչ մանրամասներ և միացրեք Իմ դրամապանակում։ Արեք սա ձեր նույնականացման քարտի, վարորդական իրավունքի և ձեզ հետ կրած քարտերի համար, որպեսզի այս ցանկը պատրաստ լինի, եթե երբևէ պետք գա։",
-  "lostWalletProgress": "Փոխարինվել է {done}-ը {total}-ից",
-  "lostWalletStartOver": "Սկսել նորից",
   "lostWalletHowToReplace": "Ինչպես փոխարինել",
   "lifeEventsTitle": "Կյանքի իրադարձություններ",
   "lifeEventsSubtitle": "Տեղափոխություն, նոր անուն, երեխա թե նոր մեքենա? Ստացեք պլան, թե ինչ թարմացնել",
@@ -1132,7 +1038,6 @@
   "lifeEventJobBody": "Վերադարձրեք, չեղարկեք կամ տեղափոխեք սրանք, երբ ձեր աշխատանքը փոխվում է։",
   "lifeEventCountry": "Տեղափոխվում եմ այլ երկիր",
   "lifeEventCountryBody": "Ստուգեք յուրաքանչյուրը մեկնելուց առաջ և նորից՝ ժամանելուց հետո։",
-  "lifeEventNone": "Սա չի ազդում ձեր պահված գրառումներից ոչ մեկի վրա։",
   "lifeEventCount": "{count, plural, one{Ձեր {count} գրառումը} other{Ձեր {count} գրառումները}}",
   "proofPackTitle": "Փաստաթղթերի փաթեթ",
   "proofPackSubtitle": "Ընտրված գրառումները և դրանց լուսանկարները դրեք մեկ PDF-ում",
@@ -1174,7 +1079,6 @@
   "smartInsightRenewedHeading": "Լավ արեցիք",
   "smartInsightRenewedBody": "Վերջերս նորացրել եք {name}-ը, և հիմա ոչինչ ուշադրություն չի պահանջում։ Հաջորդը {next}-ն է՝ {date}-ին։",
   "smartInsightRenewedNoNextBody": "Վերջերս նորացրել եք {name}-ը, և հիմա ոչինչ ուշադրություն չի պահանջում։",
-  "smartInsightMoreHeading": "Ստուգելու ավելի շատ բաներ",
   "smartInsightMoreCount": "{count, plural, =1{Եվս 1-ը կհայտնվի, երբ սրանք լուծեք} other{Եվս {count}-ը կհայտնվեն, երբ սրանք լուծեք}}",
   "planTabIndividual": "Անհատական",
   "planTabBusiness": "Բիզնես",
@@ -1187,11 +1091,7 @@
   "planSwitchToMonthly": "Անցնել ամսականին",
   "planTrialDays": "{count, plural, one{{count} օր} other{{count} օր}}",
   "planTrialMonths": "{count, plural, one{{count} ամիս} other{{count} ամիս}}",
-  "planTrialCta": "Փորձեք անվճար՝ {length}",
-  "planTrialThen": "Անվճար՝ {length}, ապա {price}{period}։ Չեղարկեք ցանկացած ժամանակ։",
-  "planTrialNoCharge": "Հիմա վճարում չկա։ Անվճար փորձաշրջանի ավարտից առաջ կհիշեցնենք։",
   "planBilledLine": "{price}{period}։ Չեղարկեք ցանկացած ժամանակ։",
-  "businessBenefitFamily": "Ամբողջը, ինչ կա Ընտանեկանում",
   "businessBenefitStaffVehicles": "Աշխատակիցների և մեքենաների գրառումները մեկ տեղում",
   "businessBenefitBulk": "Խնդրեք աշխատակիցներից թարմացումներ միանգամից և տեղեկացեք, երբ փաստաթղթի ժամկետը լրանա",
   "businessBenefitRoles": "Սահմանեք պահանջվող փաստաթղթեր ըստ դերի և տեսեք, թե ում ինչ է պակասում",
@@ -1253,43 +1153,32 @@
   "travelRuleThreeMonths": "Անձնագիրը վավեր է վերադառնալուց 3 ամիս հետո",
   "travelRuleThreeMonthsSchengen": "Անձնագիրը վավեր է Շենգենյան գոտուց դուրս գալուց 3 ամիս հետո",
   "travelRuleWholeTrip": "Անձնագիրը վավեր է ամբողջ ճամփորդության համար",
-  "travelRuleAuto": "Ավտոմատ՝ ըստ նպատակակետի",
   "travelRuleReasonNoDestination": "Նպատակակետ ընտրված չէ, ուստի Vaultara-ն օգտագործում է 6 ամիս, որն ընդունում են երկրների մեծ մասը։",
   "travelRuleReasonFrom": "Հիմք՝ {places}։",
   "travelRuleReasonChosen": "Դուք ընտրել եք այս կանոնը այս ճամփորդության համար։",
   "travelRuleEmbassy": "Ճամփորդելուց առաջ ստուգեք դեսպանատան կանոնները։",
-  "travelRuleChange": "Փոխել կանոնը",
   "travelItemLicence": "Վարորդական իրավունքը վերցված է",
   "travelItemRoute": "Մուտքի կանոնները ստուգված են ձեր երթուղու յուրաքանչյուր երկրի համար",
   "travelItemGroupCopies": "Բոլորի անձնագրերի պատճենները մեկ ընդհանուր տեղում",
-  "travelItemLongTrip": "Հաշիվները, փոստը և բույսերը կարգավորված են ձեր բացակայության ժամանակ",
   "tutorialsTravelTitle": "Ճամփորդության ստուգում",
   "tutorialsTravelSubtitle": "Ստուգեք ձեր փաստաթղթերը ճամփորդությունից առաջ",
   "tutorialsSmartToolsTitle": "Խելացի գործիքների օգտագործում",
   "tutorialsSmartToolsSubtitle": "Կորած կամ գողացված, կյանքի իրադարձություններ, փաստաթղթերի փաթեթներ և կիսված հղումներ",
   "tutorialsFamilyTitle": "Ընտանիք և մարդիկ",
   "tutorialsFamilySubtitle": "Ավելացրեք մարդկանց և ընտրեք, թե ում գրառումն է",
-  "tutorialsPlansTitle": "Փաթեթի ընտրություն",
-  "tutorialsPlansSubtitle": "Համեմատեք փաթեթներն ու վճարման տարբերակները",
   "tutorialsCompletedLabel": "Ավարտված է",
-  "tutorialAddRecordMoreDetails": "Լրացուցիչ մանրամասներ բաժնում են հավելյալները՝ նշումներ, կրկնություն, նորացման ժամանակ, ում գրառումն է, կողպում, դրամապանակ և լուսանկարներ։ Բացեք միայն երբ պետք լինի։",
-  "tutorialAddRecordProtect": "Կողպեք գրառումը, որպեսզի ցուցադրելուց առաջ պահանջվի ձեր մատնահետքը կամ էկրանի կողպումը։ Քարտերը նշեք որպես Իմ դրամապանակում և ավելացրեք փաստաթղթի լուսանկարներ։",
   "tutorialTravelReadiness": "Ճամփորդության պատրաստվածությունը ստուգում է Vaultara-ում պահված անձնագրերն ու վարորդական իրավունքները՝ ձեր և ձեր խնամքի տակ գտնվող մարդկանց համար։",
   "tutorialTravelLocked": "Premium-ով կարող եք պլանավորել ճամփորդություններ և տեսնել, թե ճամփորդներից յուրաքանչյուրի որ փաստաթղթերը պետք է նորացնել մեկնելուց առաջ։",
   "tutorialTravelTripCard": "Յուրաքանչյուր ճամփորդություն ցույց է տալիս, թե երբ եք մեկնում և ինչ պետք է կարգավորել մինչ այդ։ Կարող եք հպել ճամփորդությանը՝ այն բացելու համար։",
   "tutorialTravelPlanTrip": "Կարող եք հպել Պլանավորել ճամփորդություն՝ ավելացնելու համար, թե ուր եք գնում, երբ և ովքեր են գնում։",
   "tutorialTravelTripDocuments": "Ճամփորդության ներսում Vaultara-ն յուրաքանչյուր ճամփորդի գրառումները համեմատում է ճամփորդության ամսաթվերի հետ և ցույց է տալիս, թե ինչ պետք է նորացնել։",
   "tutorialTravelTripChecklist": "Պահեք ճամփորդության ստուգաթերթ և նշեք կետերը, երբ պատրաստվում եք։",
-  "tutorialSmartLostWallet": "Կորցրե՞լ եք դրամապանակը։ Տեսեք բոլոր գրառումները, որոնք նշել եք որպես Իմ դրամապանակում, որպեսզի իմանաք՝ ինչ պետք է չեղարկել և փոխարինել։",
-  "tutorialSmartLifeEvents": "Տեղափոխվո՞ւմ եք, փոխո՞ւմ եք անունը, թե՞ մեքենա եք գնում։ Կյանքի իրադարձություններ բաժինը ցույց է տալիս, թե որ գրառումները թարմացնել։",
   "tutorialSmartProofPack": "Փաստաթղթերի փաթեթը ձեր ընտրած գրառումները՝ իրենց լուսանկարներով, հավաքում է մեկ PDF-ում, որը կարող եք կիսվել։",
   "tutorialSmartSharedLinks": "Կիսված հղումներ բաժինը ցուցակագրում է ձեր կիսված յուրաքանչյուր հղում։ Կանգնեցրեք հղումը ցանկացած ժամանակ, և այն այլևս չի բացվի։",
   "tutorialFamilyMe": "Սա դուք եք։ Ցանկացած գրառում, որը ուրիշինը չէ, մնում է ձեզ մոտ։",
   "tutorialFamilyAddPerson": "Կարող եք հպել Ավելացնել անձ՝ ձեր խնամքի տակ գտնվող մեկին ավելացնելու համար, օրինակ՝ զուգընկերոջը, երեխային կամ ծնողին։",
   "tutorialFamilyAddPersonLocked": "Ընտանեկան կամ Բիզնես փաթեթով կարող եք ավելացնել ձեր խնամքի տակ գտնվող մարդկանց և նրանց գրառումները նույնպես պահել այստեղ։",
   "tutorialFamilyRecordPerson": "Գրառում ավելացնելիս կամ խմբագրելիս բացեք Լրացուցիչ մանրամասներ և ընտրեք, թե ում գրառումն է։ Նրա անունն այնուհետև երևում է գրառման և դրա հիշեցումների վրա։",
-  "tutorialPlansTabs": "Փոխարկեք Անհատական, Ընտանեկան և Բիզնես տարբերակների միջև՝ տեսնելու, թե ինչ է ներառում յուրաքանչյուր փաթեթ։",
-  "tutorialPlansBilling": "Ընտրեք վճարել ամսական կամ տարեկան։ Տարեկան վճարումը սովորաբար ավելի էժան է։",
   "calendarLinkTitle": "Օրացույցի հղում",
   "calendarLinkTileSubtitle": "Ձեր ժամկետների ամսաթվերը միշտ թարմ պահեք օրացույցում",
   "calendarLinkIntro": "Բաժանորդագրվեք մեկ անգամ Google Calendar-ում, Apple Calendar-ում կամ Outlook-ում, և ձեր ժամկետների ամսաթվերը ինքնաբերաբար կմնան թարմ։",
@@ -1325,7 +1214,6 @@
   "monthlySummaryContents": "Այն թվարկում է, թե ինչն է լրանում այս և հաջորդ ամիս, ինչն արդեն լրացել է, և նորացման ծախսերը առաջիկա 3 ամսվա համար։ Նշումները երբեք չեն ներառվում։",
   "monthlySummarySendSample": "Հիմա ուղարկել նմուշ",
   "monthlySummarySampleTo": "Մենք այն ուղարկում ենք {email} հասցեին",
-  "monthlySummarySending": "Ուղարկում ենք ձեր նմուշը",
   "monthlySummarySampleSent": "Նմուշն ուղարկվեց {email} հասցեին",
   "monthlySummarySampleLimit": "Օրը կարող եք ուղարկել 3 նմուշ։ Կրկին փորձեք վաղը։",
   "monthlySummarySampleError": "Չհաջողվեց ուղարկել նմուշը։ Կրկին փորձեք։",
@@ -1553,10 +1441,6 @@
   "householdSharedTooltip": "Կիսված է ձեր տնային տնտեսության հետ",
   "householdMoveFailed": "Չհաջողվեց փոխել, թե ով կարող է տեսնել այս գրառումը։ Կրկին փորձեք։",
   "householdUnsharedToCreator": "Այս գրառումը վերադարձավ այն ավելացրած անձին։",
-  "householdPlanBanner": "Դուք ունեք Premium ձեր տնային տնտեսության միջոցով։ Ձեզ սեփական բաժանորդագրություն պետք չէ։",
-  "householdPlanIncluded": "Ներառված է ձեր տնային տնտեսության մեջ",
-  "householdPremiumTitle": "Premium ձեր տնային տնտեսության միջոցով",
-  "householdPremiumSubtitle": "Տնային տնտեսության պլանը ծածկում է ձեզ։ Լքեք տնային տնտեսությունը, և Premium-ը կավարտվի։",
   "householdProfileTileSubtitle": "Ձեր տնային տնտեսությունը և մարդիկ, ում մասին հոգ եք տանում",
   "profilePhotoTitle": "Պրոֆիլի լուսանկար",
   "profilePhotoChange": "Փոխել պրոֆիլի լուսանկարը",
@@ -1649,7 +1533,6 @@
   "householdIncludedBusinessNoName": "Ներառված է ձեր տնային տնտեսության Բիզնես պլանում",
   "assistantTitle": "Հարցրեք Ivy-ին",
   "assistantTileSubtitle": "Հարցրեք գրառումների, ճամփորդությունների և կարգավորումների մասին պարզ խոսքերով",
-  "assistantIntro": "Հարցրեք ինձ ձեր գրառումների և նորացումների մասին։ Ես կարող եմ նաև պատրաստել նոր գրառումներ, որ դուք ստուգեք։",
   "assistantHint": "Հարցրեք գրառումների, ճամփորդությունների կամ հավելվածի մասին",
   "assistantSuggestionMonth": "Ի՞նչ է լրանում այս ամիս",
   "assistantSuggestionPassport": "Ե՞րբ է լրանում իմ անձնագրի ժամկետը",
@@ -1670,14 +1553,9 @@
   "assistantEmptyReply": "Չկարողացա պատասխան գտնել։ Փորձեք հարցնել այլ կերպ։",
   "assistantDraftReady": "Ահա մանրամասները։ Պահելու համար հպեք Հաստատել։",
   "assistantNewChat": "Նոր զրույց",
-  "assistantPrivacyNote": "Պատասխանները կազմվում են արհեստական բանականությամբ։ Ձեր հարցը և միայն պատասխանի համար անհրաժեշտ գրառումների տվյալները ուղարկվում են մեր AI մատակարարին։ Կողպված գրառումների նշումները երբեք չեն ուղարկվում։ Ոչինչ չի պահպանվում, մինչև դուք չհաստատեք։",
   "assistantActionAddTitle": "Նոր գրառում",
-  "assistantActionUpdateTitle": "Ժամկետի նոր ամսաթիվ",
   "assistantActionDismiss": "Փակել",
   "assistantActionNoDate": "Ժամկետի ամսաթիվ դեռ չկա",
-  "assistantActionExpires": "Ժամկետը լրանում է՝ {date}",
-  "assistantActionChange": "{from}-ից {to}",
-  "assistantActionFor": "{person}-ի համար",
   "assistantActionOpened": "Բացվել է ստուգման համար",
   "assistantActionOpenAgain": "Բացել կրկին",
   "assistantLockedRecord": "Կողպված գրառում",
@@ -1697,7 +1575,6 @@
   "staffEmailHint": "Օրինակ՝ thabo@example.com",
   "staffEmailRemindersTitle": "Այս անձին հիշեցումներ ուղարկել էլ. փոստով",
   "staffEmailRemindersSubtitle": "30, 14, 7 և 1 օր առաջ, ինչպես նաև նույն օրը",
-  "staffEmailConsent": "Ավելացրեք միայն այն մարդկանց, ովքեր համաձայնել են ստանալ ձեր բիզնեսի էլ. նամակները։",
   "staffEmailOnBadge": "Էլ. փոստով հիշեցումները միացված են",
   "complianceReportTitle": "Ամսական համապատասխանության հաշվետվություն էլ. փոստով",
   "complianceReportSubtitle": "Ամեն ամսվա 1-ին՝ ով է կարգին, ինչի ժամկետն է շուտով լրանում, և աղյուսակի ֆայլ",
@@ -1749,7 +1626,6 @@
   "requestUpdateLimit": "Այսօր շատ հարցումներ եք ուղարկել։ Փորձեք վաղը։",
   "requestUpdateNoEmail": "Նախ ավելացրեք այս անձի էլ. փոստի հասցեն Ընտանիք էկրանում։",
   "dailyDigestSwitchTitle": "Օրվա ամփոփում",
-  "dailyDigestSwitchSubtitle": "Ստացեք մեկ ծանուցում ձեր հիշեցման ժամին, որտեղ կթվարկվի այդ օրվա ամեն ինչ։",
   "dailyDigestTurnedOn": "Ձեր հիշեցումները հիմա գալիս են որպես մեկ օրական ամփոփում։",
   "dailyDigestTurnedOff": "Յուրաքանչյուր գրառման համար առանձին հիշեցումները նորից միացված են։",
   "dailyDigestTitle": "{count, plural, one{{count} գրառում ձեր ուշադրության կարիքն ունի} other{{count} գրառում ձեր ուշադրության կարիքն ունեն}}",
@@ -1825,7 +1701,6 @@
   "visaAddYourPassportCountry": "Ավելացրեք ձեր անձնագիրը",
   "visaNeedsYourCountry": "Ավելացրեք ձեր անձնագիրը՝ վիզաները ստուգելու համար։",
   "visaNeedsCountry": "Ավելացրեք {name}-ի անձնագիրը՝ վիզաները ստուգելու համար։",
-  "visaAutoNote": "Սահմանվել է ձեր անձնագրերի վիզայի կանոններից։ Հպեք՝ փոխելու համար։",
   "visaReminderTitle": "Ժամանակն է դիմել վիզաների համար",
   "visaReminderBody": "Այսօր {trip} ճամփորդության համար դիմելու առաջարկվող օրն է։ Ճշգրիտ կանոնների համար ստուգեք դեսպանատանը։",
   "visaApplyOfficial": "Դիմել պաշտոնական կայքում",
@@ -1890,9 +1765,6 @@
   "secCurrentPassword": "Ընթացիկ գաղտնաբառ",
   "secNewPassword": "Նոր գաղտնաբառ",
   "secConfirmPassword": "Հաստատեք նոր գաղտնաբառը",
-  "secPasswordsDoNotMatch": "Գաղտնաբառերը չեն համընկնում։",
-  "secPasswordSameAsCurrent": "Ընտրեք գաղտնաբառ, որը տարբերվում է ընթացիկից։",
-  "secPasswordLeaked": "Այս գաղտնաբառը հայտնվել է հայտնի տվյալների արտահոսքում։ Ընտրեք այլ գաղտնաբառ։",
   "secPasswordChanged": "Ձեր գաղտնաբառը փոխվել է։",
   "secStrengthHint": "Օգտագործեք 12 կամ ավելի նիշ՝ տառերի, թվերի և նշանների համադրությամբ։",
   "secStrengthLabel": "Գաղտնաբառի ուժը՝ {level}",
@@ -2009,7 +1881,6 @@
   "assistantHistoryDeleted": "Զրույցը ջնջված է",
   "assistantHistoryEmpty": "Պահված զրույցներ դեռ չկան։ Ivy-ի հետ ձեր զրույցները կհայտնվեն այստեղ։",
   "assistantHistoryLoadError": "Չհաջողվեց բեռնել ձեր զրույցները։ Ստուգեք կապը և կրկին փորձեք։",
-  "assistantHistoryNote": "Զրույցները պահվում են ձեր հաշվում, որպեսզի կարողանաք վերադառնալ դրանց։ Դրանք ավտոմատ ջնջվում են 90 օր հետո։",
   "assistantHistoryTitle": "Զրույցների պատմություն",
   "assistantIntroAll": "Հարցրեք ինձ ձեր գրառումների, ճամփորդությունների և Vaultara-ի աշխատանքի մասին։ Կարող եմ նաև պատրաստել նոր գրառումներ և փոփոխություններ, որոնք դուք կստուգեք և կհաստատեք։",
   "assistantOpen": "Բացել",
@@ -2121,7 +1992,6 @@
   "discardChangesDiscard": "Չեղարկել",
   "offlineBanner": "Անցանց։ Փոփոխությունները կհամաժամեցվեն, երբ նորից միանաք։",
   "reminderHelpTitle": "Հիշեցումները չե՞ն գալիս",
-  "reminderHelpSubtitle": "Ուղղեք մարտկոցի կարգավորումները, որոնք արգելափակում են հիշեցումները",
   "reminderHelpBody": "Որոշ հեռախոսներ մարտկոցը խնայելու համար կանգնեցնում են հավելվածները ֆոնային ռեժիմում, ինչը կարող է ուշացնել կամ արգելափակել հիշեցումները։ Թույլ տվեք Vaultara-ին աշխատել առանց մարտկոցի սահմանափակումների և համոզվեք, որ ծանուցումները միացված են հավելվածի կարգավորումներում։",
   "reminderHelpOpenBattery": "Բացել մարտկոցի կարգավորումները",
   "reminderHelpOpenApp": "Բացել հավելվածի կարգավորումները",
@@ -2446,7 +2316,6 @@
   "keptInSubtitle": "Որպեսզի իմանաք՝ կորչելու դեպքում ինչ արգելափակել և ինչ փոխարինել",
   "keptInWallet": "Դրամապանակ",
   "keptInBag": "Պայուսակ",
-  "keptInPhoneCase": "Հեռախոսի պատյան",
   "keptInTravelPouch": "Ճանապարհորդական պայուսակ",
   "keptInCar": "Մեքենա",
   "keptInHome": "Տանը",
@@ -2658,12 +2527,8 @@
       }
     }
   },
-  "tutorialsPaidBadge": "Վճարովի պլաններ",
   "tutorialsInYourPlan": "Ձեր պլանում",
-  "tutorialIncludedIn": "Ներառված է {plan}-ում",
-  "tutorialsPaidNote": "Սա կարող եք դիտել ցանկացած պլանով։ Գործառույթն ինքնին պահանջում է վճարովի պլան։",
   "tutorialsBack": "Հետ",
-  "tutorialsTryIt": "Փորձել հիմա",
   "tutorialHintText": "Նո՞ր եք այստեղ։ Դիտեք կարճ շրջայցը",
   "tutorialHintPlay": "Ցույց տալ",
   "tourChapter": "Գլուխ {number}՝ {total}-ից",
@@ -2743,7 +2608,6 @@
   "tourPhotos4Title": "Կողպեք ամբողջ հավելվածը",
   "tourPhotos4Body": "Անվտանգության կարգավորումներում միացրեք հավելվածի կողպեքը և թաքցրեք բովանդակությունը հավելվածները փոխելիս։",
   "tourShare1Title": "Կիսվեք մեկ գրառումով",
-  "tourShare1Body": "Բացեք գրառումը և կիսվեք հղումով, որը ցույց է տալիս միայն այդ գրառումը, ուրիշ ոչինչ։",
   "tourShare1BodyMenu": "Ցանկացած գրառման վրա հպեք ⋮ և ընտրեք {action}։ Հղումը ցույց է տալիս միայն այդ գրառումը, ուրիշ ոչինչ։",
   "tourShare2Title": "Փաստաթղթերի փաթեթ",
   "tourShare2Body": "Ընտրված գրառումները լուսանկարներով հավաքեք մեկ PDF-ում՝ տանտիրոջ, բանկի կամ գրասենյակի համար։",
@@ -2820,7 +2684,6 @@
   "petVetPhone": "Անասնաբույժի հեռախոս",
   "petDocuments": "Փաստաթղթեր",
   "petStillToAdd": "Դեռ ավելացնելու",
-  "petsNeedsAttention": "Ուշադրության կարիք ունի",
   "petsComingUp": "Մոտակա",
   "petBadgeVaccines": "Պատվաստումներ",
   "petBadgeChip": "Չիպ",
@@ -2860,7 +2723,6 @@
   "tutorialsSubPets": "Կենդանիների փաստաթղթեր, միկրոչիպ և ճամփորդության կանոններ",
   "tourPetsListBody": "Յուրաքանչյուր կենդանի ունի իր պրոֆիլը՝ միկրոչիպը, անասնաբույժը և փաստաթղթերը մեկ տեղում։ Ընտանի կենդանիները չեն հաշվվում ձեր անդամների մեջ։",
   "tourPetsDocsBody": "Պատվաստումները, լիցենզիան և ապահովագրությունը կենդանունն են, ուստի հիշեցումները ասում են՝ ումն են։ Նշանները ցույց են տալիս, թե ինչ է պահված։",
-  "tourPetsTravelBody": "Ընտրեք երկիր՝ տեսնելու, թե ինչ է պետք ձեր կենդանուն այնտեղ ճամփորդելու համար և որքան ժամանակ է պահանջվում։",
   "petTypeLabel": "Ընտանի կենդանու տեսակ",
   "petTypeHint": "Սկսեք մուտքագրել, օրինակ՝ Ճագար կամ Թութակ",
   "petTypeFerret": "Ֆրետկա",
@@ -2983,7 +2845,6 @@
   "subcategoryPetCheckups": "Անասնաբուժական զննումներ",
   "subcategoryPetTreatments": "Լուերի, տզերի և որդերի դեմ բուժումներ",
   "tourBusinessHistoryBody": "Տեսեք, թե ով է ավելացրել, փոխել կամ ջնջել համատեղ գրառումները, և արտահանեք PDF աուդիտի համար։",
-  "tourPetsTravelPlanBody": "Ստուգեք, թե ինչ է պետք կենդանուն ցանկացած երկրի համար, ապա ընտրեք ճամփորդության ամսաթիվը հետհաշվարկի համար, որը կարող եք ավելացնել հիշեցումներին։",
   "tripEntryTitle": "Մուտքի մանրամասներ",
   "petNameHint": "Մուտքագրեք ընտանի կենդանու անունը",
   "petTypeFieldHint": "Մուտքագրեք ընտանի կենդանու տեսակը",
@@ -3234,7 +3095,6 @@
   "calendarNextExpiry": "Հաջորդ ժամկետը",
   "calendarViewMonth": "Ամիս",
   "calendarViewList": "Ցանկ",
-  "calendarLegendExpiry": "Լրանում է",
   "calendarLegendReminder": "Հիշեցում",
   "calendarMonthSummary": "{count, plural, =1{{month}՝ լրանում է {count}} other{{month}՝ լրանում է {count}}}",
   "@calendarMonthSummary": {
@@ -3497,18 +3357,11 @@
   "notifChannelDescription": "Հիշեցումներ՝ նախքան ձեր գրառումների ժամկետի ավարտը",
   "notifTestTitle": "Փորձնական ծանուցում",
   "notifTestBody": "Vaultara-ի հիշեցումները գալիս են այսպես:",
-  "notifTestAction": "Ուղարկել փորձնական ծանուցում",
-  "notifTestSubtitle": "Ստուգեք, որ հիշեցումները հասնում են այս հեռախոսին",
-  "notifTestSent": "Փորձն ուղարկվեց: Այն պետք է գա մի քանի վայրկյանից:",
   "notifAfterExpiryTitle": "Ժամկետը լրանալուց հետո",
   "notifAfterExpirySubtitle": "Հիշեցումներ գրառման ժամկետը լրանալուց 3 և 14 օր անց, եթե այն չի թարմացվել",
-  "notifWeeklyTitle": "Երկուշաբթիի ամփոփում",
-  "notifWeeklySubtitle": "Հաղորդագրություն երկուշաբթի առավոտյան, երբ այդ շաբաթ ինչ-որ բան ավարտվում է",
   "notifPushSection": "Ընտանիք",
   "notifHouseholdTitle": "Կիսված գրառումներ",
   "notifHouseholdSubtitle": "Երբ ընդհանուր գրառումն ավելացվում է, ստանում է նոր ժամկետ կամ ջնջվում է, կամ շուտով լրանում է, և ոչ ոք այն չի թարմացրել",
-  "notifUpdatesTitle": "Ձեր խնդրած թարմացումները",
-  "notifUpdatesSubtitle": "Երբ որևէ մեկն ուղարկում է գրառման նոր տվյալները",
   "notifSecurityNote": "Ձեր հաշվին նոր մուտքերի մասին զգուշացումները միշտ ուղարկվում են:",
   "notifSecurityNoteBusiness": "Նոր մուտքերի և ձեր խնդրած թարմացումների մասին ծանուցումները միշտ ուղարկվում են։",
   "batteryWarningText": "Մարտկոցի տնտեսումը սահմանափակում է Vaultara-ն, ուստի հիշեցումները կարող են չհասնել։",
@@ -3520,7 +3373,6 @@
   "notifIosHelpStep2": "Միացրեք Կողպէկրանը, Ծանուցումների կենտրոնը և Բաններները:",
   "notifIosHelpStep3": "Եթե օգտագործում եք Կենտրոնացում, ավելացրեք Vaultara-ն թույլատրված հավելվածներին:",
   "notifIosHelpStep4": "Բացեք Vaultara-ն մի քանի շաբաթը մեկ: iPhone-ը պահում է միայն սահմանափակ թվով ապագա հիշեցումներ, և հավելվածը բացելիս պլանավորվում են հաջորդները:",
-  "homeNextUpEmpty": "Շուտով ոչինչ չի ավարտվում: Ամեն ինչ կարգին է:",
   "homeDueSoonChip": "{count, plural, one{{count}-ը ավարտվում է 30 օրում} other{{count}-ը ավարտվում են 30 օրում}}",
   "@homeDueSoonChip": {
     "placeholders": {
@@ -3691,36 +3543,6 @@
   "legendLater": "Ավելի ուշ",
   "@legendLater": {
     "description": "Calendar legend: records expiring after 30 days (green)."
-  },
-  "comingUpCount": "{count, plural, other{Կավարտվի հաջորդ {days} օրվա ընթացքում՝ {count}}}",
-  "@comingUpCount": {
-    "description": "Heading of the Coming up list on Home, such as \"3 expire in the next 30 days\". days is 30.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "days": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpMore": "{count, plural, other{+{count} ևս}}",
-  "@comingUpMore": {
-    "description": "Under the Coming up rows on Home: how many more records are not listed.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "comingUpAllClear": "Ամեն ինչ կարգին է մինչև {date}",
-  "@comingUpAllClear": {
-    "description": "Shown on Home when nothing expires within 30 days; date is the next expiry.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
   },
   "comingUpSeeAll": "Տեսնել բոլորը",
   "@comingUpSeeAll": {
@@ -3993,10 +3815,6 @@
   "@coachBookOnSite": {
     "description": "coachBookOnSite"
   },
-  "coachBookingLabel": "Գրանցում",
-  "@coachBookingLabel": {
-    "description": "coachBookingLabel"
-  },
   "coachCountryLabel": "Երկիր",
   "@coachCountryLabel": {
     "description": "coachCountryLabel"
@@ -4086,10 +3904,6 @@
   "talkBye": "Ցտեսություն։",
   "@talkBye": {
     "description": "talkBye"
-  },
-  "talkConfirmAsk": "Ասեք այո՝ հաստատելու, կամ ոչ՝ բաց թողնելու համար։",
-  "@talkConfirmAsk": {
-    "description": "talkConfirmAsk"
   },
   "talkDone": "Պատրաստ է։",
   "@talkDone": {
@@ -4275,10 +4089,6 @@
   "detailsIssuedByHelper": "Այն տրամադրած երկիրը։ Օգտագործվում է ճիշտ թարմացման քայլերի համար։",
   "@detailsIssuedByHelper": {
     "description": "detailsIssuedByHelper"
-  },
-  "detailsOptional": "(ըստ ցանկության)",
-  "@detailsOptional": {
-    "description": "detailsOptional"
   },
   "detailsProvider": "Մատակարար",
   "@detailsProvider": {
@@ -4654,7 +4464,6 @@
   "forwardUnverified": "Չհաջողվեց հաստատել, որ այս նամակը ձեզնից է, ուստի այն չի կարդացվել։",
   "familyIntroNoPhone": "Հետևեք այն մարդկանց գրառումներին, որոնց մասին հոգ եք տանում։ Նրանց հիշեցումներում երևում է անունը, որպեսզի իմանաք, թե ում գրառումն է։ Նրանց սեփական հեռախոս կամ հաշիվ պետք չէ։",
   "householdCreateIntroOwnPhone": "Սեփական հեռախոս ունեցող ընտանիքի անդամների համար։ {count, plural, one{Հրավիրեք ևս {count} Vaultara հաշիվ ձեր տնային տնտեսություն։} other{Հրավիրեք մինչև {count} այլ Vaultara հաշիվ ձեր տնային տնտեսություն։}} Յուրաքանչյուրը ստանում է Premium ձեր պլանի միջոցով և պահպանում է իր անձնական գրառումները։ Դուք ընտրում եք, թե որ գրառումները կարող են տեսնել բոլորը։",
-  "profileVersion": "Տարբերակ {version}",
   "assistantDoneAdded": "Ավելացվեց",
   "assistantDoneUpdated": "Թարմացված",
   "assistantDoneRenewed": "Նորացված է",
@@ -4785,5 +4594,27 @@
   "csvImportUndone": "Չեղարկված փոփոխություններ՝ {count}",
   "csvImportDoneRenewed": "Թարմացված գրառումներ՝ {count}",
   "csvImportErrorOtherFile": "Այս տեսակի ֆայլը հնարավոր չէ կարդալ։ Օգտագործեք CSV, Excel, OpenDocument կամ Word ֆայլ, լուսանկար կամ PDF։",
-  "csvImportUndoLast": "Չեղարկել վերջին ներմուծումը"
+  "csvImportUndoLast": "Չեղարկել վերջին ներմուծումը",
+  "csvImportFieldIssued": "Տրամադրման ամսաթիվ",
+  "csvImportFieldFile": "Ֆայլ",
+  "csvImportCheckLongAgo": "{year} թվականը շատ վաղուց է։ Ստուգեք ամսաթիվը։",
+  "csvImportCheckFarAhead": "{year} թվականը շատ հեռու ապագայում է։ Ստուգեք ամսաթիվը։",
+  "csvImportCheckBeforeIssue": "Սա ավարտվում է մինչև {date}-ին տրամադրվելը։ Ստուգեք երկու ամսաթվերը։",
+  "csvImportCheckNameTwice": "Նույն անձի համար նույն անունը կա նաև այստեղ՝ {lines}",
+  "csvImportFilterNeedsChecking": "Պետք է ստուգել",
+  "csvImportNeedsCheckingCount": "Պետք է ստուգել՝ {count}",
+  "csvImportApproveHint": "Հանեք նշումը այն փոփոխություններից, որոնք չեք ուզում։ Միայն նշվածները կթարմացնեն իրենց գրառումը։",
+  "csvImportChangeExpiry": "Ավարտը {before} դառնում է {after}",
+  "csvImportChangeExpiryCost": "Ավարտը {before} դառնում է {after}, արժեքը {cost}",
+  "csvImportReasonNotApproved": "Նշված չէ, ուստի այս գրառումը մնում է այնպես, ինչպես կա։",
+  "csvImportExportAction": "Արտահանել իմ գրառումները այս դասավորությամբ",
+  "csvImportExportHint": "Խմբագրեք աղյուսակը Excel-ում և նորից ներմուծեք։ Երբ ընտրված է «Թարմացնել հինը», նույն անունով և անձով տողերը թարմացնում են իրենց գրառումները։",
+  "csvImportExportEmpty": "Դեռ արտահանելու գրառումներ չունեք։",
+  "csvImportExportFailed": "Աղյուսակը չհաջողվեց ստեղծել։ Նորից փորձեք։",
+  "csvImportPickScans": "Ընտրեք սկանները",
+  "csvImportScansHint": "Ֆայլ սյունակը նշում է սկաններ, օրինակ՝ passport.jpg։ Ընտրեք այդ ֆայլերը, և յուրաքանչյուրը կկցվի իր գրառմանը։",
+  "csvImportScansPicked": "Ընտրված սկաններ՝ {count}",
+  "csvImportNoteWillAttach": "Կկցի {file}։",
+  "csvImportNoteFileMissing": "{file} սկանը ընտրված չէ։",
+  "csvImportDoneScans": "Կցված սկաններ՝ {count}"
 }
