@@ -17,6 +17,7 @@ import '../services/import_file_picker.dart';
 import '../services/import_undo_store.dart';
 import 'batch_scan_button.dart';
 import 'batch_scan_flow.dart';
+import 'import_export_button.dart';
 import 'import_mapping_screen.dart';
 import 'import_paste_dialog.dart';
 import 'import_sheet_chooser.dart';
@@ -325,6 +326,8 @@ class _ImportScreenState extends State<ImportScreen> {
                       color: scheme.onSurfaceVariant,
                     ),
                   ),
+                  const SizedBox(height: 16),
+                  const ImportExportButton(),
                   if (_undo != null) ...[
                     const SizedBox(height: 16),
                     TextButton.icon(
