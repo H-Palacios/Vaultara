@@ -231,6 +231,7 @@ class TrackedItem {
     List<int>? reminderSteps,
     bool clearReminderSteps = false,
     DateTime? lastRenewedAt,
+    bool clearLastRenewedAt = false,
     List<RenewalEntry>? renewals,
     String? holderId,
     String? holderName,
@@ -291,7 +292,9 @@ class TrackedItem {
       reminderSteps: clearReminderSteps
           ? null
           : (reminderSteps ?? this.reminderSteps),
-      lastRenewedAt: lastRenewedAt ?? this.lastRenewedAt,
+      lastRenewedAt: clearLastRenewedAt
+          ? null
+          : (lastRenewedAt ?? this.lastRenewedAt),
       renewals: renewals ?? this.renewals,
       holderId: clearHolder ? null : (holderId ?? this.holderId),
       holderName: clearHolder ? null : (holderName ?? this.holderName),

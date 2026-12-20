@@ -87,6 +87,7 @@ class ImportUndoStore {
             ? history.sublist(0, history.length - 1)
             : history,
         lastRenewedAt: change.previousLastRenewedAt,
+        clearLastRenewedAt: change.previousLastRenewedAt == null,
         renewalCost: cost,
         costCurrency: change.previousCurrency,
         clearCost: cost == null,
