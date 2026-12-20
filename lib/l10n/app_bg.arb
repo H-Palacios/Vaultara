@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "Избрани сканирания: {count}",
   "csvImportNoteWillAttach": "Ще прикрепи {file}.",
   "csvImportNoteFileMissing": "Сканирането {file} не е избрано.",
-  "csvImportDoneScans": "Прикрепени сканирания: {count}"
+  "csvImportDoneScans": "Прикрепени сканирания: {count}",
+  "forwardListFound": "Намерени записи: {count}",
+  "forwardListReview": "Прегледайте списъка",
+  "forwardListFileName": "Препратен имейл"
 }

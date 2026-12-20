@@ -4616,5 +4616,8 @@
   "csvImportScansPicked": "Aukeratutako eskaneatzeak: {count}",
   "csvImportNoteWillAttach": "{file} erantsiko du.",
   "csvImportNoteFileMissing": "{file} eskaneatzea ez da aukeratu.",
-  "csvImportDoneScans": "Erantsitako eskaneatzeak: {count}"
+  "csvImportDoneScans": "Erantsitako eskaneatzeak: {count}",
+  "forwardListFound": "Aurkitutako erregistroak: {count}",
+  "forwardListReview": "Berrikusi zerrenda",
+  "forwardListFileName": "Birbidalitako posta"
 }

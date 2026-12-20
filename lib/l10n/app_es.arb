@@ -4609,5 +4609,8 @@
   "csvImportScansPicked": "Escaneos elegidos: {count}",
   "csvImportNoteWillAttach": "Adjuntará {file}.",
   "csvImportNoteFileMissing": "El escaneo {file} no se ha elegido.",
-  "csvImportDoneScans": "Escaneos adjuntados: {count}"
+  "csvImportDoneScans": "Escaneos adjuntados: {count}",
+  "forwardListFound": "Registros encontrados: {count}",
+  "forwardListReview": "Revisar la lista",
+  "forwardListFileName": "Correo reenviado"
 }

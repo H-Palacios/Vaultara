@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Gekozen scans: {count}",
   "csvImportNoteWillAttach": "Koppelt {file}.",
   "csvImportNoteFileMissing": "De scan {file} is niet gekozen.",
-  "csvImportDoneScans": "Gekoppelde scans: {count}"
+  "csvImportDoneScans": "Gekoppelde scans: {count}",
+  "forwardListFound": "Gevonden records: {count}",
+  "forwardListReview": "Controleer de lijst",
+  "forwardListFileName": "Doorgestuurde e-mail"
 }

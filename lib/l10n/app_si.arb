@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "තෝරාගත් ස්කෑන්: {count}",
   "csvImportNoteWillAttach": "{file} අමුණනු ඇත.",
   "csvImportNoteFileMissing": "ස්කෑන් {file} තෝරා නැත.",
-  "csvImportDoneScans": "අමුණන ලද ස්කෑන්: {count}"
+  "csvImportDoneScans": "අමුණන ලද ස්කෑන්: {count}",
+  "forwardListFound": "හමු වූ වාර්තා: {count}",
+  "forwardListReview": "ලැයිස්තුව පරීක්ෂා කරන්න",
+  "forwardListFileName": "ඉදිරිපත් කළ ඊමේල්"
 }

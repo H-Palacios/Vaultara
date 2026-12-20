@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "غوره شوي سکنونه: {count}",
   "csvImportNoteWillAttach": "{file} به وصل کړي.",
   "csvImportNoteFileMissing": "سکن {file} غوره شوی نه دی.",
-  "csvImportDoneScans": "وصل شوي سکنونه: {count}"
+  "csvImportDoneScans": "وصل شوي سکنونه: {count}",
+  "forwardListFound": "موندل شوي ریکارډونه: {count}",
+  "forwardListReview": "لیست وګورئ",
+  "forwardListFileName": "بل ځای ته لیږل شوی ایمیل"
 }

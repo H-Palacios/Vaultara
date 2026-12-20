@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "არჩეული სკანები: {count}",
   "csvImportNoteWillAttach": "მიამაგრებს {file}-ს.",
   "csvImportNoteFileMissing": "სკანი {file} არჩეული არ არის.",
-  "csvImportDoneScans": "მიმაგრებული სკანები: {count}"
+  "csvImportDoneScans": "მიმაგრებული სკანები: {count}",
+  "forwardListFound": "ნაპოვნი ჩანაწერები: {count}",
+  "forwardListReview": "სიის შემოწმება",
+  "forwardListFileName": "გადამისამართებული წერილი"
 }

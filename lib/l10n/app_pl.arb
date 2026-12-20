@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Wybrane skany: {count}",
   "csvImportNoteWillAttach": "Dołączy {file}.",
   "csvImportNoteFileMissing": "Skan {file} nie został wybrany.",
-  "csvImportDoneScans": "Dołączone skany: {count}"
+  "csvImportDoneScans": "Dołączone skany: {count}",
+  "forwardListFound": "Znalezione wpisy: {count}",
+  "forwardListReview": "Sprawdź listę",
+  "forwardListFileName": "Przekazany e-mail"
 }

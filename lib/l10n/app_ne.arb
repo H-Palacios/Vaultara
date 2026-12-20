@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "छानिएका स्क्यान: {count}",
   "csvImportNoteWillAttach": "{file} जोड्नेछ।",
   "csvImportNoteFileMissing": "स्क्यान {file} छानिएको छैन।",
-  "csvImportDoneScans": "जोडिएका स्क्यान: {count}"
+  "csvImportDoneScans": "जोडिएका स्क्यान: {count}",
+  "forwardListFound": "भेटिएका रेकर्ड: {count}",
+  "forwardListReview": "सूची जाँच्नुहोस्",
+  "forwardListFileName": "फर्वार्ड गरिएको इमेल"
 }

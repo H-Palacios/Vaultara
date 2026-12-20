@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Uchanganuzi uliochaguliwa: {count}",
   "csvImportNoteWillAttach": "Itaambatisha {file}.",
   "csvImportNoteFileMissing": "Uchanganuzi {file} haujachaguliwa.",
-  "csvImportDoneScans": "Uchanganuzi ulioambatishwa: {count}"
+  "csvImportDoneScans": "Uchanganuzi ulioambatishwa: {count}",
+  "forwardListFound": "Rekodi zilizopatikana: {count}",
+  "forwardListReview": "Kagua orodha",
+  "forwardListFileName": "Barua pepe iliyotumwa"
 }

@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "Seçilən skanlar: {count}",
   "csvImportNoteWillAttach": "{file} əlavə ediləcək.",
   "csvImportNoteFileMissing": "{file} skanı seçilməyib.",
-  "csvImportDoneScans": "Əlavə edilən skanlar: {count}"
+  "csvImportDoneScans": "Əlavə edilən skanlar: {count}",
+  "forwardListFound": "Tapılan qeydlər: {count}",
+  "forwardListReview": "Siyahını yoxlayın",
+  "forwardListFileName": "Yönləndirilmiş e-poçt"
 }

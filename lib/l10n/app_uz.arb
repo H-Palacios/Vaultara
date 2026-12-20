@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "Tanlangan skanerlar: {count}",
   "csvImportNoteWillAttach": "{file} ni biriktiradi.",
   "csvImportNoteFileMissing": "{file} skaneri tanlanmagan.",
-  "csvImportDoneScans": "Biriktirilgan skanerlar: {count}"
+  "csvImportDoneScans": "Biriktirilgan skanerlar: {count}",
+  "forwardListFound": "Topilgan yozuvlar: {count}",
+  "forwardListReview": "Ro‘yxatni tekshirish",
+  "forwardListFileName": "Yo‘naltirilgan xat"
 }

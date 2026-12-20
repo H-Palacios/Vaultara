@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "اسکن‌های انتخاب‌شده: {count}",
   "csvImportNoteWillAttach": "{file} پیوست خواهد شد.",
   "csvImportNoteFileMissing": "اسکن {file} انتخاب نشده است.",
-  "csvImportDoneScans": "اسکن‌های پیوست‌شده: {count}"
+  "csvImportDoneScans": "اسکن‌های پیوست‌شده: {count}",
+  "forwardListFound": "رکوردهای پیدا شده: {count}",
+  "forwardListReview": "بررسی فهرست",
+  "forwardListFileName": "ایمیل ارسال‌شده"
 }

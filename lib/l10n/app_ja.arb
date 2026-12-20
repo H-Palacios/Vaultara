@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "選んだスキャン: {count}",
   "csvImportNoteWillAttach": "{file} を添付します。",
   "csvImportNoteFileMissing": "スキャン {file} は選ばれていません。",
-  "csvImportDoneScans": "添付したスキャン: {count}"
+  "csvImportDoneScans": "添付したスキャン: {count}",
+  "forwardListFound": "見つかった記録: {count}",
+  "forwardListReview": "リストを確認",
+  "forwardListFileName": "転送されたメール"
 }

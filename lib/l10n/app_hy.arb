@@ -4616,5 +4616,8 @@
   "csvImportScansPicked": "Ընտրված սկաններ՝ {count}",
   "csvImportNoteWillAttach": "Կկցի {file}։",
   "csvImportNoteFileMissing": "{file} սկանը ընտրված չէ։",
-  "csvImportDoneScans": "Կցված սկաններ՝ {count}"
+  "csvImportDoneScans": "Կցված սկաններ՝ {count}",
+  "forwardListFound": "Գտնված գրառումներ՝ {count}",
+  "forwardListReview": "Ստուգել ցանկը",
+  "forwardListFileName": "Վերահասցեավորված նամակ"
 }

@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "Hotunan da aka zaɓa: {count}",
   "csvImportNoteWillAttach": "Zai haɗa {file}.",
   "csvImportNoteFileMissing": "Ba a zaɓi hoton {file} ba.",
-  "csvImportDoneScans": "Hotunan da aka haɗa: {count}"
+  "csvImportDoneScans": "Hotunan da aka haɗa: {count}",
+  "forwardListFound": "Bayanan da aka samu: {count}",
+  "forwardListReview": "Duba jerin",
+  "forwardListFileName": "Imel da aka tura"
 }

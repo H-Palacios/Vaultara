@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Сонгосон скан: {count}",
   "csvImportNoteWillAttach": "{file}-г хавсаргана.",
   "csvImportNoteFileMissing": "{file} скан сонгогдоогүй байна.",
-  "csvImportDoneScans": "Хавсаргасан скан: {count}"
+  "csvImportDoneScans": "Хавсаргасан скан: {count}",
+  "forwardListFound": "Олдсон бүртгэл: {count}",
+  "forwardListReview": "Жагсаалтыг шалгах",
+  "forwardListFileName": "Дамжуулсан и-мэйл"
 }

@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Iiskeni ezikhethiweyo: {count}",
   "csvImportNoteWillAttach": "Iya kunqanyulwa {file}.",
   "csvImportNoteFileMissing": "Iskeni {file} ayikhethwanga.",
-  "csvImportDoneScans": "Iiskeni ezinqanyuliweyo: {count}"
+  "csvImportDoneScans": "Iiskeni ezinqanyuliweyo: {count}",
+  "forwardListFound": "Iirekhodi ezifunyenweyo: {count}",
+  "forwardListReview": "Jonga uluhlu",
+  "forwardListFileName": "I-imeyile edluliselweyo"
 }

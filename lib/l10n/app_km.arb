@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "ការស្កេនដែលបានជ្រើស៖ {count}",
   "csvImportNoteWillAttach": "នឹងភ្ជាប់ {file}។",
   "csvImportNoteFileMissing": "ការស្កេន {file} មិនទាន់បានជ្រើសទេ។",
-  "csvImportDoneScans": "ការស្កេនដែលបានភ្ជាប់៖ {count}"
+  "csvImportDoneScans": "ការស្កេនដែលបានភ្ជាប់៖ {count}",
+  "forwardListFound": "កំណត់ត្រាដែលរកឃើញ៖ {count}",
+  "forwardListReview": "ពិនិត្យបញ្ជី",
+  "forwardListFileName": "អ៊ីមែលដែលបានបញ្ជូនបន្ត"
 }

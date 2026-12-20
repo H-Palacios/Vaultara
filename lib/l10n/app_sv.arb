@@ -4595,5 +4595,8 @@
   "csvImportScansPicked": "Valda skanningar: {count}",
   "csvImportNoteWillAttach": "Bifogar {file}.",
   "csvImportNoteFileMissing": "Skanningen {file} har inte valts.",
-  "csvImportDoneScans": "Bifogade skanningar: {count}"
+  "csvImportDoneScans": "Bifogade skanningar: {count}",
+  "forwardListFound": "Hittade poster: {count}",
+  "forwardListReview": "Kontrollera listan",
+  "forwardListFileName": "Vidarebefordrat e-postmeddelande"
 }

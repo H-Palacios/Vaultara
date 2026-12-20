@@ -4619,5 +4619,8 @@
   "csvImportScansPicked": "ఎంచుకున్న స్కాన్‌లు: {count}",
   "csvImportNoteWillAttach": "{file} ను జత చేస్తుంది.",
   "csvImportNoteFileMissing": "స్కాన్ {file} ఎంచుకోలేదు.",
-  "csvImportDoneScans": "జత చేసిన స్కాన్‌లు: {count}"
+  "csvImportDoneScans": "జత చేసిన స్కాన్‌లు: {count}",
+  "forwardListFound": "కనుగొన్న రికార్డులు: {count}",
+  "forwardListReview": "జాబితాను సరిచూడండి",
+  "forwardListFileName": "ఫార్వర్డ్ చేసిన ఇమెయిల్"
 }

@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "سکانە هەڵبژێردراوەکان: {count}",
   "csvImportNoteWillAttach": "{file} دەنووسێنێت.",
   "csvImportNoteFileMissing": "سکانی {file} هەڵنەبژێردراوە.",
-  "csvImportDoneScans": "سکانە نووسێنراوەکان: {count}"
+  "csvImportDoneScans": "سکانە نووسێنراوەکان: {count}",
+  "forwardListFound": "تۆمارە دۆزراوەکان: {count}",
+  "forwardListReview": "لیستەکە بپشکنە",
+  "forwardListFileName": "ئیمەیڵی ناردراو"
 }

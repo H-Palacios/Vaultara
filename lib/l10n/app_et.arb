@@ -4728,5 +4728,8 @@
   "csvImportScansPicked": "Valitud skaneeringuid: {count}",
   "csvImportNoteWillAttach": "Lisab faili {file}.",
   "csvImportNoteFileMissing": "Skaneeringut {file} pole valitud.",
-  "csvImportDoneScans": "Lisatud skaneeringuid: {count}"
+  "csvImportDoneScans": "Lisatud skaneeringuid: {count}",
+  "forwardListFound": "Leitud kirjeid: {count}",
+  "forwardListReview": "Vaata loend üle",
+  "forwardListFileName": "Edastatud e-kiri"
 }

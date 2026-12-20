@@ -4607,5 +4607,8 @@
   "csvImportScansPicked": "Pindaian dipilih: {count}",
   "csvImportNoteWillAttach": "Akan melampirkan {file}.",
   "csvImportNoteFileMissing": "Pindaian {file} belum dipilih.",
-  "csvImportDoneScans": "Pindaian terlampir: {count}"
+  "csvImportDoneScans": "Pindaian terlampir: {count}",
+  "forwardListFound": "Catatan ditemukan: {count}",
+  "forwardListReview": "Periksa daftar",
+  "forwardListFileName": "Email yang diteruskan"
 }

@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "ရွေးထားသော စကင်များ- {count}",
   "csvImportNoteWillAttach": "{file} ကို ပူးတွဲမည်။",
   "csvImportNoteFileMissing": "စကင် {file} ကို မရွေးရသေးပါ။",
-  "csvImportDoneScans": "ပူးတွဲပြီးသော စကင်များ- {count}"
+  "csvImportDoneScans": "ပူးတွဲပြီးသော စကင်များ- {count}",
+  "forwardListFound": "တွေ့ရှိသော မှတ်တမ်းများ- {count}",
+  "forwardListReview": "စာရင်းကို စစ်ဆေးပါ",
+  "forwardListFileName": "ထပ်ဆင့်ပို့ထားသော အီးမေးလ်"
 }

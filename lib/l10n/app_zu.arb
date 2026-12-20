@@ -4594,5 +4594,8 @@
   "csvImportScansPicked": "Ama-skeni akhethiwe: {count}",
   "csvImportNoteWillAttach": "Izofaka {file}.",
   "csvImportNoteFileMissing": "Iskeni {file} alikhethiwe.",
-  "csvImportDoneScans": "Ama-skeni afakiwe: {count}"
+  "csvImportDoneScans": "Ama-skeni afakiwe: {count}",
+  "forwardListFound": "Amarekhodi atholakele: {count}",
+  "forwardListReview": "Hlola uhlu",
+  "forwardListFileName": "I-imeyili edluliselwe"
 }

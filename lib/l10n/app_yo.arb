@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Àwọn àyẹ̀wò tí a yàn: {count}",
   "csvImportNoteWillAttach": "Yóò so {file} mọ́.",
   "csvImportNoteFileMissing": "A kò tíì yan àyẹ̀wò {file}.",
-  "csvImportDoneScans": "Àwọn àyẹ̀wò tí a so mọ́: {count}"
+  "csvImportDoneScans": "Àwọn àyẹ̀wò tí a so mọ́: {count}",
+  "forwardListFound": "Àwọn àkọsílẹ̀ tí a rí: {count}",
+  "forwardListReview": "Ṣàyẹ̀wò àtòjọ náà",
+  "forwardListFileName": "Imeeli tí a fi ránṣẹ́ síwájú"
 }

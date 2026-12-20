@@ -15186,5 +15186,20 @@
     "placeholders": {
       "count": { "type": "int" }
     }
+  },
+  "forwardListFound": "Records found: {count}",
+  "@forwardListFound": {
+    "description": "Line on a forwarded email that holds a list. count = how many records were found.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "forwardListReview": "Check the list",
+  "@forwardListReview": {
+    "description": "Button on a forwarded email that holds a list. It opens the list to check before saving."
+  },
+  "forwardListFileName": "Forwarded email",
+  "@forwardListFileName": {
+    "description": "Name shown for the forwarded list on the import preview screen."
   }
 }

@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Тандалган сканерлөөлөр: {count}",
   "csvImportNoteWillAttach": "{file} тиркейт.",
   "csvImportNoteFileMissing": "{file} сканерлөөсү тандалган жок.",
-  "csvImportDoneScans": "Тиркелген сканерлөөлөр: {count}"
+  "csvImportDoneScans": "Тиркелген сканерлөөлөр: {count}",
+  "forwardListFound": "Табылган жазуулар: {count}",
+  "forwardListReview": "Тизмени текшерүү",
+  "forwardListFileName": "Жөнөтүлгөн кат"
 }

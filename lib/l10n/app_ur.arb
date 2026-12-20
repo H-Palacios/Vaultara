@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "منتخب اسکین: {count}",
   "csvImportNoteWillAttach": "{file} منسلک کرے گا۔",
   "csvImportNoteFileMissing": "اسکین {file} منتخب نہیں کیا گیا۔",
-  "csvImportDoneScans": "منسلک اسکین: {count}"
+  "csvImportDoneScans": "منسلک اسکین: {count}",
+  "forwardListFound": "ملے ہوئے ریکارڈ: {count}",
+  "forwardListReview": "فہرست چیک کریں",
+  "forwardListFileName": "فارورڈ کی گئی ای میل"
 }

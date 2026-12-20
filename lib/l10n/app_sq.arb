@@ -4616,5 +4616,8 @@
   "csvImportScansPicked": "Skanime të zgjedhura: {count}",
   "csvImportNoteWillAttach": "Do të bashkëngjitë {file}.",
   "csvImportNoteFileMissing": "Skanimi {file} nuk është zgjedhur.",
-  "csvImportDoneScans": "Skanime të bashkëngjitura: {count}"
+  "csvImportDoneScans": "Skanime të bashkëngjitura: {count}",
+  "forwardListFound": "Regjistrime të gjetura: {count}",
+  "forwardListReview": "Kontrollo listën",
+  "forwardListFileName": "Email i përcjellë"
 }

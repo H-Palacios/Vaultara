@@ -4619,5 +4619,8 @@
   "csvImportScansPicked": "ไฟล์สแกนที่เลือก: {count}",
   "csvImportNoteWillAttach": "จะแนบ {file}",
   "csvImportNoteFileMissing": "ยังไม่ได้เลือกไฟล์สแกน {file}",
-  "csvImportDoneScans": "ไฟล์สแกนที่แนบแล้ว: {count}"
+  "csvImportDoneScans": "ไฟล์สแกนที่แนบแล้ว: {count}",
+  "forwardListFound": "พบบันทึก: {count}",
+  "forwardListReview": "ตรวจสอบรายการ",
+  "forwardListFileName": "อีเมลที่ส่งต่อ"
 }

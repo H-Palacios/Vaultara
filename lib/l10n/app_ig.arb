@@ -4607,5 +4607,8 @@
   "csvImportScansPicked": "Nyocha ndị a họọrọ: {count}",
   "csvImportNoteWillAttach": "Ga-ejikọ {file}.",
   "csvImportNoteFileMissing": "Ahọrọbeghị nyocha {file}.",
-  "csvImportDoneScans": "Nyocha ndị e jikọtara: {count}"
+  "csvImportDoneScans": "Nyocha ndị e jikọtara: {count}",
+  "forwardListFound": "Ndekọ ahụrụ: {count}",
+  "forwardListReview": "Lelee ndepụta ahụ",
+  "forwardListFileName": "Ozi email e zigara ọzọ"
 }

@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Bản quét đã chọn: {count}",
   "csvImportNoteWillAttach": "Sẽ đính kèm {file}.",
   "csvImportNoteFileMissing": "Bản quét {file} chưa được chọn.",
-  "csvImportDoneScans": "Bản quét đã đính kèm: {count}"
+  "csvImportDoneScans": "Bản quét đã đính kèm: {count}",
+  "forwardListFound": "Bản ghi tìm thấy: {count}",
+  "forwardListReview": "Kiểm tra danh sách",
+  "forwardListFileName": "Email đã chuyển tiếp"
 }

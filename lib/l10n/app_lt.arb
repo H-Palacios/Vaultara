@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Pasirinkta nuskaitymų: {count}",
   "csvImportNoteWillAttach": "Pridės {file}.",
   "csvImportNoteFileMissing": "Nuskaitymas {file} nepasirinktas.",
-  "csvImportDoneScans": "Pridėta nuskaitymų: {count}"
+  "csvImportDoneScans": "Pridėta nuskaitymų: {count}",
+  "forwardListFound": "Rasti įrašai: {count}",
+  "forwardListReview": "Patikrinti sąrašą",
+  "forwardListFileName": "Persiųstas el. laiškas"
 }

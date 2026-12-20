@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Valittuja skannauksia: {count}",
   "csvImportNoteWillAttach": "Liittää tiedoston {file}.",
   "csvImportNoteFileMissing": "Skannausta {file} ei ole valittu.",
-  "csvImportDoneScans": "Liitettyjä skannauksia: {count}"
+  "csvImportDoneScans": "Liitettyjä skannauksia: {count}",
+  "forwardListFound": "Löydetyt tietueet: {count}",
+  "forwardListReview": "Tarkista luettelo",
+  "forwardListFileName": "Edelleenlähetetty sähköposti"
 }

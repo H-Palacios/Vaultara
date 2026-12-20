@@ -4640,5 +4640,8 @@
   "csvImportScansPicked": "المسوحات المختارة: {count}",
   "csvImportNoteWillAttach": "سيتم إرفاق {file}.",
   "csvImportNoteFileMissing": "لم يتم اختيار المسح {file}.",
-  "csvImportDoneScans": "المسوحات المرفقة: {count}"
+  "csvImportDoneScans": "المسوحات المرفقة: {count}",
+  "forwardListFound": "السجلات التي تم العثور عليها: {count}",
+  "forwardListReview": "راجع القائمة",
+  "forwardListFileName": "بريد إلكتروني تمت إعادة توجيهه"
 }

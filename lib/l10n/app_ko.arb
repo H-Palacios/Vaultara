@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "선택한 스캔: {count}",
   "csvImportNoteWillAttach": "{file}을(를) 첨부합니다.",
   "csvImportNoteFileMissing": "스캔 {file}이(가) 선택되지 않았습니다.",
-  "csvImportDoneScans": "첨부한 스캔: {count}"
+  "csvImportDoneScans": "첨부한 스캔: {count}",
+  "forwardListFound": "찾은 기록: {count}",
+  "forwardListReview": "목록 확인",
+  "forwardListFileName": "전달된 이메일"
 }

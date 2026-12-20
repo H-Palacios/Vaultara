@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Scanări alese: {count}",
   "csvImportNoteWillAttach": "Va atașa {file}.",
   "csvImportNoteFileMissing": "Scanarea {file} nu a fost aleasă.",
-  "csvImportDoneScans": "Scanări atașate: {count}"
+  "csvImportDoneScans": "Scanări atașate: {count}",
+  "forwardListFound": "Înregistrări găsite: {count}",
+  "forwardListReview": "Verifică lista",
+  "forwardListFileName": "E-mail redirecționat"
 }

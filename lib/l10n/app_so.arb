@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Iskaanka la doortay: {count}",
   "csvImportNoteWillAttach": "Wuxuu ku lifaaqi doonaa {file}.",
   "csvImportNoteFileMissing": "Iskaanka {file} lama dooran.",
-  "csvImportDoneScans": "Iskaanka la lifaaqay: {count}"
+  "csvImportDoneScans": "Iskaanka la lifaaqay: {count}",
+  "forwardListFound": "Diiwaannada la helay: {count}",
+  "forwardListReview": "Hubi liiska",
+  "forwardListFileName": "Iimaylka la gudbiyay"
 }

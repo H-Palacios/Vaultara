@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Kiválasztott beolvasások: {count}",
   "csvImportNoteWillAttach": "Csatolja: {file}.",
   "csvImportNoteFileMissing": "A(z) {file} beolvasás nincs kiválasztva.",
-  "csvImportDoneScans": "Csatolt beolvasások: {count}"
+  "csvImportDoneScans": "Csatolt beolvasások: {count}",
+  "forwardListFound": "Talált rekordok: {count}",
+  "forwardListReview": "A lista ellenőrzése",
+  "forwardListFileName": "Továbbított e-mail"
 }

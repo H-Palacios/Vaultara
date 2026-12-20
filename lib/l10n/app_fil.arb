@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "Mga napiling scan: {count}",
   "csvImportNoteWillAttach": "Ikakabit ang {file}.",
   "csvImportNoteFileMissing": "Hindi pa napipili ang scan na {file}.",
-  "csvImportDoneScans": "Mga naikabit na scan: {count}"
+  "csvImportDoneScans": "Mga naikabit na scan: {count}",
+  "forwardListFound": "Mga nahanap na tala: {count}",
+  "forwardListReview": "Suriin ang listahan",
+  "forwardListFileName": "Na-forward na email"
 }

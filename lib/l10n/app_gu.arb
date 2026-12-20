@@ -4387,5 +4387,8 @@
   "csvImportScansPicked": "પસંદ કરેલા સ્કેન: {count}",
   "csvImportNoteWillAttach": "{file} જોડશે.",
   "csvImportNoteFileMissing": "સ્કેન {file} પસંદ કર્યો નથી.",
-  "csvImportDoneScans": "જોડાયેલા સ્કેન: {count}"
+  "csvImportDoneScans": "જોડાયેલા સ્કેન: {count}",
+  "forwardListFound": "મળેલા રેકોર્ડ: {count}",
+  "forwardListReview": "યાદી તપાસો",
+  "forwardListFileName": "ફોરવર્ડ કરેલો ઇમેઇલ"
 }

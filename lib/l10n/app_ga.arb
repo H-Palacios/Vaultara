@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "Scananna roghnaithe: {count}",
   "csvImportNoteWillAttach": "Ceanglóidh sé {file}.",
   "csvImportNoteFileMissing": "Níor roghnaíodh an scanadh {file}.",
-  "csvImportDoneScans": "Scananna ceangailte: {count}"
+  "csvImportDoneScans": "Scananna ceangailte: {count}",
+  "forwardListFound": "Taifid aimsithe: {count}",
+  "forwardListReview": "Seiceáil an liosta",
+  "forwardListFileName": "Ríomhphost seolta ar aghaidh"
 }

@@ -4633,5 +4633,8 @@
   "csvImportScansPicked": "বাছাই করা স্ক্যান: {count}",
   "csvImportNoteWillAttach": "{file} যুক্ত করা হবে।",
   "csvImportNoteFileMissing": "স্ক্যান {file} বাছাই করা হয়নি।",
-  "csvImportDoneScans": "যুক্ত করা স্ক্যান: {count}"
+  "csvImportDoneScans": "যুক্ত করা স্ক্যান: {count}",
+  "forwardListFound": "পাওয়া রেকর্ড: {count}",
+  "forwardListReview": "তালিকাটি দেখুন",
+  "forwardListFileName": "ফরওয়ার্ড করা ইমেইল"
 }

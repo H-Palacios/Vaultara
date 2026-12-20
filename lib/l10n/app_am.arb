@@ -4640,5 +4640,8 @@
   "csvImportScansPicked": "የተመረጡ ስካኖች፦ {count}",
   "csvImportNoteWillAttach": "{file} ያያይዛል።",
   "csvImportNoteFileMissing": "ስካኑ {file} አልተመረጠም።",
-  "csvImportDoneScans": "የተያያዙ ስካኖች፦ {count}"
+  "csvImportDoneScans": "የተያያዙ ስካኖች፦ {count}",
+  "forwardListFound": "የተገኙ መዝገቦች፦ {count}",
+  "forwardListReview": "ዝርዝሩን ይመልከቱ",
+  "forwardListFileName": "የተላለፈ ኢሜይል"
 }

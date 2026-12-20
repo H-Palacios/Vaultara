@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "ການສະແກນທີ່ເລືອກ: {count}",
   "csvImportNoteWillAttach": "ຈະແນບ {file}.",
   "csvImportNoteFileMissing": "ການສະແກນ {file} ຍັງບໍ່ໄດ້ເລືອກ.",
-  "csvImportDoneScans": "ການສະແກນທີ່ແນບແລ້ວ: {count}"
+  "csvImportDoneScans": "ການສະແກນທີ່ແນບແລ້ວ: {count}",
+  "forwardListFound": "ບັນທຶກທີ່ພົບ: {count}",
+  "forwardListReview": "ກວດສອບລາຍການ",
+  "forwardListFileName": "ອີເມວທີ່ສົ່ງຕໍ່"
 }

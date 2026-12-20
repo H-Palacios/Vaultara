@@ -4609,5 +4609,8 @@
   "csvImportScansPicked": "ਚੁਣੇ ਗਏ ਸਕੈਨ: {count}",
   "csvImportNoteWillAttach": "{file} ਜੋੜੇਗਾ।",
   "csvImportNoteFileMissing": "ਸਕੈਨ {file} ਚੁਣਿਆ ਨਹੀਂ ਗਿਆ।",
-  "csvImportDoneScans": "ਜੋੜੇ ਗਏ ਸਕੈਨ: {count}"
+  "csvImportDoneScans": "ਜੋੜੇ ਗਏ ਸਕੈਨ: {count}",
+  "forwardListFound": "ਮਿਲੇ ਰਿਕਾਰਡ: {count}",
+  "forwardListReview": "ਸੂਚੀ ਦੀ ਜਾਂਚ ਕਰੋ",
+  "forwardListFileName": "ਅੱਗੇ ਭੇਜੀ ਈਮੇਲ"
 }

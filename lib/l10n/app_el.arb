@@ -4609,5 +4609,8 @@
   "csvImportScansPicked": "Επιλεγμένες σαρώσεις: {count}",
   "csvImportNoteWillAttach": "Θα επισυνάψει το {file}.",
   "csvImportNoteFileMissing": "Η σάρωση {file} δεν έχει επιλεγεί.",
-  "csvImportDoneScans": "Επισυναπτόμενες σαρώσεις: {count}"
+  "csvImportDoneScans": "Επισυναπτόμενες σαρώσεις: {count}",
+  "forwardListFound": "Εγγραφές που βρέθηκαν: {count}",
+  "forwardListReview": "Έλεγχος της λίστας",
+  "forwardListFileName": "Προωθημένο email"
 }

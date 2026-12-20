@@ -4595,5 +4595,8 @@
   "csvImportScansPicked": "已選擇的掃描檔：{count}",
   "csvImportNoteWillAttach": "將附加 {file}。",
   "csvImportNoteFileMissing": "尚未選擇掃描檔 {file}。",
-  "csvImportDoneScans": "已附加的掃描檔：{count}"
+  "csvImportDoneScans": "已附加的掃描檔：{count}",
+  "forwardListFound": "找到的記錄：{count}",
+  "forwardListReview": "檢查清單",
+  "forwardListFileName": "轉寄的郵件"
 }

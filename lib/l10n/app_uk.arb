@@ -4619,5 +4619,8 @@
   "csvImportScansPicked": "Вибрано сканів: {count}",
   "csvImportNoteWillAttach": "Прикріпить {file}.",
   "csvImportNoteFileMissing": "Скан {file} не вибрано.",
-  "csvImportDoneScans": "Прикріплено сканів: {count}"
+  "csvImportDoneScans": "Прикріплено сканів: {count}",
+  "forwardListFound": "Знайдено записів: {count}",
+  "forwardListReview": "Перевірити список",
+  "forwardListFileName": "Переслане повідомлення"
 }

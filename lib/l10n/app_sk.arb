@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Vybrané skeny: {count}",
   "csvImportNoteWillAttach": "Pripojí {file}.",
   "csvImportNoteFileMissing": "Sken {file} nebol vybraný.",
-  "csvImportDoneScans": "Pripojené skeny: {count}"
+  "csvImportDoneScans": "Pripojené skeny: {count}",
+  "forwardListFound": "Nájdené záznamy: {count}",
+  "forwardListReview": "Skontrolovať zoznam",
+  "forwardListFileName": "Preposlaný e-mail"
 }

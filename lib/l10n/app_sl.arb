@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Izbrane skenirane datoteke: {count}",
   "csvImportNoteWillAttach": "Priložil bo {file}.",
   "csvImportNoteFileMissing": "Skenirana datoteka {file} ni izbrana.",
-  "csvImportDoneScans": "Priložene skenirane datoteke: {count}"
+  "csvImportDoneScans": "Priložene skenirane datoteke: {count}",
+  "forwardListFound": "Najdeni zapisi: {count}",
+  "forwardListReview": "Preveri seznam",
+  "forwardListFileName": "Posredovano e-sporočilo"
 }

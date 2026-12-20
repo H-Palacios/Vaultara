@@ -4607,5 +4607,8 @@
   "csvImportScansPicked": "Valdar skannanir: {count}",
   "csvImportNoteWillAttach": "Festir {file}.",
   "csvImportNoteFileMissing": "Skönnunin {file} hefur ekki verið valin.",
-  "csvImportDoneScans": "Festar skannanir: {count}"
+  "csvImportDoneScans": "Festar skannanir: {count}",
+  "forwardListFound": "Færslur fundnar: {count}",
+  "forwardListReview": "Athuga listann",
+  "forwardListFileName": "Áframsendur tölvupóstur"
 }

@@ -4607,5 +4607,8 @@
   "csvImportScansPicked": "Scansioni scelte: {count}",
   "csvImportNoteWillAttach": "Allegherà {file}.",
   "csvImportNoteFileMissing": "La scansione {file} non è stata scelta.",
-  "csvImportDoneScans": "Scansioni allegate: {count}"
+  "csvImportDoneScans": "Scansioni allegate: {count}",
+  "forwardListFound": "Record trovati: {count}",
+  "forwardListReview": "Controlla l’elenco",
+  "forwardListFileName": "E-mail inoltrata"
 }

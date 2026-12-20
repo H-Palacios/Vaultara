@@ -4607,5 +4607,8 @@
   "csvImportScansPicked": "סריקות שנבחרו: {count}",
   "csvImportNoteWillAttach": "יצרף את {file}.",
   "csvImportNoteFileMissing": "הסריקה {file} לא נבחרה.",
-  "csvImportDoneScans": "סריקות שצורפו: {count}"
+  "csvImportDoneScans": "סריקות שצורפו: {count}",
+  "forwardListFound": "רשומות שנמצאו: {count}",
+  "forwardListReview": "בדיקת הרשימה",
+  "forwardListFileName": "אימייל שהועבר"
 }

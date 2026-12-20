@@ -4633,5 +4633,8 @@
   "csvImportScansPicked": "Escanejos triats: {count}",
   "csvImportNoteWillAttach": "Adjuntarà {file}.",
   "csvImportNoteFileMissing": "L’escaneig {file} no s’ha triat.",
-  "csvImportDoneScans": "Escanejos adjuntats: {count}"
+  "csvImportDoneScans": "Escanejos adjuntats: {count}",
+  "forwardListFound": "Registres trobats: {count}",
+  "forwardListReview": "Revisa la llista",
+  "forwardListFileName": "Correu reenviat"
 }

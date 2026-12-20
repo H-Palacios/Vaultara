@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Digitalizações escolhidas: {count}",
   "csvImportNoteWillAttach": "Vai anexar {file}.",
   "csvImportNoteFileMissing": "A digitalização {file} não foi escolhida.",
-  "csvImportDoneScans": "Digitalizações anexadas: {count}"
+  "csvImportDoneScans": "Digitalizações anexadas: {count}",
+  "forwardListFound": "Registos encontrados: {count}",
+  "forwardListReview": "Verificar a lista",
+  "forwardListFileName": "E-mail reencaminhado"
 }

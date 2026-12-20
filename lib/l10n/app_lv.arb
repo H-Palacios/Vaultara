@@ -4620,5 +4620,8 @@
   "csvImportScansPicked": "Izvēlētie skenējumi: {count}",
   "csvImportNoteWillAttach": "Pievienos {file}.",
   "csvImportNoteFileMissing": "Skenējums {file} nav izvēlēts.",
-  "csvImportDoneScans": "Pievienotie skenējumi: {count}"
+  "csvImportDoneScans": "Pievienotie skenējumi: {count}",
+  "forwardListFound": "Atrastie ieraksti: {count}",
+  "forwardListReview": "Pārbaudīt sarakstu",
+  "forwardListFileName": "Pārsūtīta e-pasta ziņa"
 }

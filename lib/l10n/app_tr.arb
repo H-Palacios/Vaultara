@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Seçilen taramalar: {count}",
   "csvImportNoteWillAttach": "{file} eklenecek.",
   "csvImportNoteFileMissing": "{file} taraması seçilmedi.",
-  "csvImportDoneScans": "Eklenen taramalar: {count}"
+  "csvImportDoneScans": "Eklenen taramalar: {count}",
+  "forwardListFound": "Bulunan kayıtlar: {count}",
+  "forwardListReview": "Listeyi kontrol et",
+  "forwardListFileName": "Yönlendirilen e-posta"
 }

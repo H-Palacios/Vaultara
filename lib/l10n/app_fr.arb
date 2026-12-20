@@ -4614,5 +4614,8 @@
   "csvImportScansPicked": "Numérisations choisies : {count}",
   "csvImportNoteWillAttach": "Joindra {file}.",
   "csvImportNoteFileMissing": "La numérisation {file} n’a pas été choisie.",
-  "csvImportDoneScans": "Numérisations jointes : {count}"
+  "csvImportDoneScans": "Numérisations jointes : {count}",
+  "forwardListFound": "Enregistrements trouvés : {count}",
+  "forwardListReview": "Vérifier la liste",
+  "forwardListFileName": "E-mail transféré"
 }

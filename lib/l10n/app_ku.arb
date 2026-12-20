@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Şopandinên hilbijartî: {count}",
   "csvImportNoteWillAttach": "{file} dê girêde.",
   "csvImportNoteFileMissing": "Şopandina {file} nehatiye hilbijartin.",
-  "csvImportDoneScans": "Şopandinên girêdayî: {count}"
+  "csvImportDoneScans": "Şopandinên girêdayî: {count}",
+  "forwardListFound": "Tomarên hatine dîtin: {count}",
+  "forwardListReview": "Lîsteyê kontrol bike",
+  "forwardListFileName": "E-nameya hatiye şandin"
 }

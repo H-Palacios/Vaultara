@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "Imbasan dipilih: {count}",
   "csvImportNoteWillAttach": "Akan melampirkan {file}.",
   "csvImportNoteFileMissing": "Imbasan {file} belum dipilih.",
-  "csvImportDoneScans": "Imbasan dilampirkan: {count}"
+  "csvImportDoneScans": "Imbasan dilampirkan: {count}",
+  "forwardListFound": "Rekod ditemui: {count}",
+  "forwardListReview": "Semak senarai",
+  "forwardListFileName": "E-mel yang dimajukan"
 }

@@ -4602,5 +4602,8 @@
   "csvImportScansPicked": "தேர்ந்தெடுத்த ஸ்கேன்கள்: {count}",
   "csvImportNoteWillAttach": "{file} ஐ இணைக்கும்.",
   "csvImportNoteFileMissing": "ஸ்கேன் {file} தேர்ந்தெடுக்கப்படவில்லை.",
-  "csvImportDoneScans": "இணைத்த ஸ்கேன்கள்: {count}"
+  "csvImportDoneScans": "இணைத்த ஸ்கேன்கள்: {count}",
+  "forwardListFound": "கண்டறிந்த பதிவுகள்: {count}",
+  "forwardListReview": "பட்டியலைச் சரிபாருங்கள்",
+  "forwardListFileName": "முன்னனுப்பிய மின்னஞ்சல்"
 }

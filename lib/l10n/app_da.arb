@@ -4633,5 +4633,8 @@
   "csvImportScansPicked": "Valgte scanninger: {count}",
   "csvImportNoteWillAttach": "Vedhæfter {file}.",
   "csvImportNoteFileMissing": "Scanningen {file} er ikke valgt.",
-  "csvImportDoneScans": "Vedhæftede scanninger: {count}"
+  "csvImportDoneScans": "Vedhæftede scanninger: {count}",
+  "forwardListFound": "Fundne poster: {count}",
+  "forwardListReview": "Tjek listen",
+  "forwardListFileName": "Videresendt e-mail"
 }
