@@ -2,18 +2,41 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:receive_sharing_intent/receive_sharing_intent.dart';
+import 'package:vaultara/features/import/logic/scan_file_paths.dart';
 
 class SharedPayload {
   final String? filePath;
   final bool isPdf;
   final String? text;
 
+  /// A spreadsheet or Word file, to be read by the import.
+  final String? sheetPath;
+
+  /// Several photos or PDFs shared together.
+  final List<String> paths;
+
   const SharedPayload.file(String this.filePath, {required this.isPdf})
-      : text = null;
+      : text = null,
+        sheetPath = null,
+        paths = const <String>[];
 
   const SharedPayload.text(String this.text)
       : filePath = null,
-        isPdf = false;
+        isPdf = false,
+        sheetPath = null,
+        paths = const <String>[];
+
+  const SharedPayload.sheet(String this.sheetPath)
+      : filePath = null,
+        isPdf = false,
+        text = null,
+        paths = const <String>[];
+
+  const SharedPayload.many(this.paths)
+      : filePath = null,
+        isPdf = false,
+        text = null,
+        sheetPath = null;
 
   bool get isFile => filePath != null;
 }
@@ -62,9 +85,49 @@ class ShareIntake {
   }
 
   static void _onMedia(List<SharedMediaFile> files) {
-    if (files.isEmpty) return;
-    final payload = _payloadFrom(files.first);
+    final payload = payloadFor(files);
     if (payload != null) pending.value = payload;
+  }
+
+  /// What a share holds: a sheet for the import, several photos or PDFs to
+  /// read together, or the first file or text as before.
+  @visibleForTesting
+  static SharedPayload? payloadFor(List<SharedMediaFile> files) {
+    if (files.isEmpty) return null;
+    for (final file in files) {
+      if (_looksSheet(file)) return SharedPayload.sheet(file.path);
+    }
+    final scans = <String>[];
+    for (final file in files) {
+      final path = _payloadFrom(file)?.filePath;
+      if (path != null && !scans.contains(path)) scans.add(path);
+    }
+    if (scans.length >= 2) {
+      return SharedPayload.many(
+        scans.take(ScanFilePaths.maxFiles).toList(growable: false),
+      );
+    }
+    return _payloadFrom(files.first);
+  }
+
+  static const List<String> sheetExtensions = <String>[
+    'csv',
+    'tsv',
+    'xlsx',
+    'xlsm',
+    'ods',
+    'docx',
+  ];
+
+  static bool _looksSheet(SharedMediaFile file) {
+    if (file.type == SharedMediaType.text || file.type == SharedMediaType.url) {
+      return false;
+    }
+    final path = file.path.trim().toLowerCase();
+    if (path.isEmpty) return false;
+    final dot = path.lastIndexOf('.');
+    if (dot < 0) return false;
+    return sheetExtensions.contains(path.substring(dot + 1));
   }
 
   static bool _looksPdf(SharedMediaFile file) {

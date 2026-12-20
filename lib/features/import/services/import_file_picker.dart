@@ -39,8 +39,8 @@ class ImportPickResult {
 class ImportFilePicker {
   const ImportFilePicker._();
 
-  static Future<ImportPickResult> pick() async {
-    final file = await ImportFileSource.pick(
+  static Future<ImportPickResult> pick() async => _resolve(
+    await ImportFileSource.pick(
       iosExtensions: const <String>[
         'csv',
         'txt',
@@ -51,7 +51,14 @@ class ImportFilePicker {
         'docx',
         ...ScanFilePaths.extensions,
       ],
-    );
+    ),
+  );
+
+  /// A file that is already on the phone, such as one shared into the app.
+  static Future<ImportPickResult> fromPath(String path) async =>
+      _resolve(await ImportFileSource.fromPath(path));
+
+  static Future<ImportPickResult> _resolve(PickedImportFile file) async {
     if (file.isCancelled) return ImportPickResult.cancelled;
     final name = file.name;
     if (file.problem == PickedFileProblem.tooBig) {

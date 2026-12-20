@@ -31,13 +31,16 @@ import 'package:vaultara/features/tutorials/data/models/tutorial_ids.dart';
 class ImportScreen extends StatefulWidget {
   static const String routeName = '/csv-import';
 
-  const ImportScreen({super.key});
+  /// A file shared into the app, read as soon as the screen opens.
+  final String? sharedPath;
 
-  static Future<void> open(BuildContext context) {
+  const ImportScreen({super.key, this.sharedPath});
+
+  static Future<void> open(BuildContext context, {String? sharedPath}) {
     return Navigator.of(context).push(
       MaterialPageRoute<void>(
         settings: const RouteSettings(name: routeName),
-        builder: (_) => const ImportScreen(),
+        builder: (_) => ImportScreen(sharedPath: sharedPath),
       ),
     );
   }
@@ -70,6 +73,12 @@ class _ImportScreenState extends State<ImportScreen> {
     ImportUndoStore.load().then((entry) {
       if (mounted) setState(() => _undo = entry);
     });
+    final shared = widget.sharedPath;
+    if (shared != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _chooseFile(path: shared);
+      });
+    }
   }
 
   Future<void> _undoLast() async {
@@ -128,13 +137,15 @@ class _ImportScreenState extends State<ImportScreen> {
     );
   }
 
-  Future<void> _chooseFile() async {
+  Future<void> _chooseFile({String? path}) async {
     if (_reading) return;
     final loc = AppLocalizations.of(context)!;
     setState(() => _reading = true);
     final ImportPickResult picked;
     try {
-      picked = await ImportFilePicker.pick();
+      picked = path == null
+          ? await ImportFilePicker.pick()
+          : await ImportFilePicker.fromPath(path);
     } finally {
       if (mounted) setState(() => _reading = false);
     }

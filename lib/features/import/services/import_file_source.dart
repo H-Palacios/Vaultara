@@ -39,6 +39,40 @@ class PickedImportFile {
 class ImportFileSource {
   const ImportFileSource._();
 
+  /// A file that is already on the phone, such as one shared into the app,
+  /// with the same size limit as a picked file.
+  static Future<PickedImportFile> fromPath(String path) async {
+    final slash = path.lastIndexOf(RegExp(r'[\\/]'));
+    final name = slash < 0 ? path : path.substring(slash + 1);
+    final dot = name.lastIndexOf('.');
+    final extension = dot < 0 ? '' : name.substring(dot + 1).toLowerCase();
+    final limit = ScanFilePaths.isScanExtension(extension)
+        ? ScanFilePaths.maxBytes
+        : ImportCsvReader.maxBytes;
+    try {
+      final file = File(path);
+      if (await file.length() > limit) {
+        return PickedImportFile._(
+          name: name,
+          extension: extension,
+          problem: PickedFileProblem.tooBig,
+        );
+      }
+      return PickedImportFile._(
+        name: name,
+        extension: extension,
+        bytes: await file.readAsBytes(),
+        path: path,
+      );
+    } catch (_) {
+      return PickedImportFile._(
+        name: name,
+        extension: extension,
+        problem: PickedFileProblem.unreadable,
+      );
+    }
+  }
+
   static Future<PickedImportFile> pick({
     required List<String> iosExtensions,
   }) async {
