@@ -22,6 +22,7 @@ class ImportTemplate {
     'Category',
     'Group',
     'Person',
+    'Pet',
     'Notes',
     'Cost',
     'Currency',
@@ -62,6 +63,7 @@ class ImportTemplate {
         '',
         '',
         '',
+        '',
         '7',
       ],
       <String>[
@@ -69,6 +71,7 @@ class ImportTemplate {
         _iso(DateTime(now.year + 1, now.month, 28)),
         PresetCatalog.categoryLabel(context, 'insurance_and_cover'),
         PresetCatalog.groupLabel(context, 'vehicle_insurances'),
+        '',
         '',
         loc.csvImportTemplateNote,
         '450',

@@ -7,7 +7,15 @@ import 'import_text.dart';
 
 enum ImportRowStatus { ready, skipped, needsCategory }
 
-enum ImportSkipReason { noName, noDate, badDate, duplicate, duplicateInFile }
+enum ImportSkipReason {
+  noName,
+  noDate,
+  badDate,
+  duplicate,
+  duplicateInFile,
+  notNewer,
+  cannotChange,
+}
 
 enum ImportNoteKind {
   personNotFound,
@@ -16,6 +24,8 @@ enum ImportNoteKind {
   groupNotFound,
   badCost,
   alreadyTracked,
+  petNotFound,
+  willRenew,
 }
 
 class ImportNote {
@@ -41,6 +51,10 @@ class ImportOptions {
   final String? fallbackCategoryKey;
   final String? fallbackGroupKey;
 
+  /// A row that matches a record the person already has, with a later date,
+  /// renews that record instead of adding a copy.
+  final bool renewExisting;
+
   const ImportOptions({
     required this.mapping,
     required this.dateOrder,
@@ -49,6 +63,7 @@ class ImportOptions {
     this.defaultReminderDays,
     this.fallbackCategoryKey,
     this.fallbackGroupKey,
+    this.renewExisting = false,
   });
 }
 
@@ -66,6 +81,17 @@ class ImportRow {
   final String? currency;
   final int? reminderDays;
   final bool usedFallback;
+
+  /// The record this row matches, when the person already has one with the
+  /// same name, group and person, and the day it expires.
+  final String? matchId;
+  final DateTime? matchExpiry;
+
+  /// True when the row renews [matchId] instead of adding a new record.
+  final bool renews;
+
+  /// True when the person chose the date, because the file had none.
+  final bool dateChosen;
   final ImportRowStatus status;
   final ImportSkipReason? reason;
   final List<ImportNote> messages;
@@ -85,11 +111,20 @@ class ImportRow {
     this.currency,
     this.reminderDays,
     this.usedFallback = false,
+    this.matchId,
+    this.matchExpiry,
+    this.renews = false,
+    this.dateChosen = false,
     this.reason,
     this.messages = const <ImportNote>[],
   });
 
   bool get isReady => status == ImportRowStatus.ready;
+
+  /// A row that was left out only because its date is missing or unreadable.
+  bool get needsDate =>
+      status == ImportRowStatus.skipped &&
+      (reason == ImportSkipReason.noDate || reason == ImportSkipReason.badDate);
 }
 
 class ImportPlan {
@@ -108,9 +143,29 @@ class ImportPlan {
       rows.where((r) => r.status == ImportRowStatus.skipped).length;
   int get needsCategoryCount =>
       rows.where((r) => r.status == ImportRowStatus.needsCategory).length;
+  int get renewCount => rows.where((r) => r.isReady && r.renews).length;
+  int get newReadyCount => readyCount - renewCount;
+  int get matchCount => rows.where((r) => r.matchId != null).length;
+  int get needsDateCount => rows.where((r) => r.needsDate).length;
   int get unmatchedCount => rows
       .where((r) => r.status == ImportRowStatus.needsCategory || r.usedFallback)
       .length;
+}
+
+/// A record the person already has, as the import needs to know it.
+class ImportExisting {
+  final String id;
+  final DateTime expiry;
+
+  /// False for a locked record, or one the person may not change: the
+  /// import leaves those alone.
+  final bool canChange;
+
+  const ImportExisting({
+    required this.id,
+    required this.expiry,
+    required this.canChange,
+  });
 }
 
 typedef NewGroupKey = String Function(String categoryKey, String label);
@@ -142,6 +197,9 @@ class ImportPlanner {
   const ImportPlanner._();
 
   static const int maxRows = 500;
+
+  /// The category that holds the documents of pets.
+  static const String petCategoryKey = 'pets_and_animals';
   static const int maxNameLength = 120;
   static const int maxNotesLength = 4000;
   static const int maxReminderDays = 365;
@@ -174,12 +232,16 @@ class ImportPlanner {
     required List<ImportPerson> people,
     required NewGroupKey newGroupKey,
     Map<String, DateTime> similarRecords = const <String, DateTime>{},
+    Map<String, ImportExisting> existing = const <String, ImportExisting>{},
+    List<ImportPerson> pets = const <ImportPerson>[],
+    Map<int, DateTime> chosenDates = const <int, DateTime>{},
   }) {
     final truncated = dataRows.length > maxRows;
     final limited = truncated ? dataRows.sublist(0, maxRows) : dataRows;
     final seen = <String>{};
     final placements = <String, _Placement>{};
     final rows = <ImportRow>[];
+    final renewedIds = <String>{};
     final mapping = options.mapping;
 
     for (var i = 0; i < limited.length; i++) {
@@ -201,40 +263,47 @@ class ImportPlanner {
         );
         continue;
       }
-      if (rawExpiry.isEmpty) {
-        rows.add(
-          ImportRow(
-            line: line,
-            name: name,
-            rawExpiry: rawExpiry,
-            status: ImportRowStatus.skipped,
-            reason: ImportSkipReason.noDate,
-          ),
+      final chosen = chosenDates[line];
+      final DateTime expiry;
+      if (chosen != null) {
+        expiry = _dateOnly(chosen);
+      } else {
+        if (rawExpiry.isEmpty) {
+          rows.add(
+            ImportRow(
+              line: line,
+              name: name,
+              rawExpiry: rawExpiry,
+              status: ImportRowStatus.skipped,
+              reason: ImportSkipReason.noDate,
+            ),
+          );
+          continue;
+        }
+        final parsed = ImportDateParser.parse(
+          rawExpiry,
+          order: options.dateOrder,
         );
-        continue;
-      }
-      final expiry = ImportDateParser.parse(
-        rawExpiry,
-        order: options.dateOrder,
-      );
-      if (expiry == null) {
-        rows.add(
-          ImportRow(
-            line: line,
-            name: name,
-            rawExpiry: rawExpiry,
-            status: ImportRowStatus.skipped,
-            reason: ImportSkipReason.badDate,
-          ),
-        );
-        continue;
+        if (parsed == null) {
+          rows.add(
+            ImportRow(
+              line: line,
+              name: name,
+              rawExpiry: rawExpiry,
+              status: ImportRowStatus.skipped,
+              reason: ImportSkipReason.badDate,
+            ),
+          );
+          continue;
+        }
+        expiry = parsed;
       }
 
       final messages = <ImportNote>[];
 
       final categoryText = _cell(row, mapping, ImportField.category);
       final groupText = _cell(row, mapping, ImportField.group);
-      final placement = placements.putIfAbsent(
+      final basePlacement = placements.putIfAbsent(
         '${ImportText.normalise(categoryText)}|${ImportText.normalise(groupText)}',
         () => _place(
           catalog: catalog,
@@ -244,7 +313,7 @@ class ImportPlanner {
           newGroupKey: newGroupKey,
         ),
       );
-      if (placement.note != null) messages.add(placement.note!);
+      if (basePlacement.note != null) messages.add(basePlacement.note!);
 
       final notesText = _cell(row, mapping, ImportField.notes);
       final notes = notesText.isEmpty
@@ -261,6 +330,21 @@ class ImportPlanner {
           messages.add(ImportNote(ImportNoteKind.personNotFound, personText));
         }
       }
+
+      var petMatched = false;
+      final petText = _cell(row, mapping, ImportField.pet);
+      if (petText.isNotEmpty) {
+        final petId = matchPerson(petText, pets);
+        if (petId == null) {
+          messages.add(ImportNote(ImportNoteKind.petNotFound, petText));
+        } else {
+          holderId = petId;
+          petMatched = true;
+        }
+      }
+      final placement = petMatched && basePlacement.groupKey == null
+          ? (_petPlacement(catalog) ?? basePlacement)
+          : basePlacement;
 
       double? cost;
       String? currency;
@@ -300,6 +384,7 @@ class ImportPlanner {
             cost: cost,
             currency: currency,
             reminderDays: reminder,
+            dateChosen: chosen != null,
             status: ImportRowStatus.needsCategory,
             messages: messages,
           ),
@@ -321,7 +406,31 @@ class ImportPlanner {
       } else if (!seen.add(key)) {
         reason = ImportSkipReason.duplicateInFile;
       }
+      String? matchId;
+      DateTime? matchExpiry;
+      var renews = false;
       if (reason == null) {
+        final found = existing[similarKey(name, placement.groupKey!, holderId)];
+        if (found != null) {
+          matchId = found.id;
+          matchExpiry = found.expiry;
+          if (options.renewExisting) {
+            if (!found.canChange) {
+              reason = ImportSkipReason.cannotChange;
+            } else if (!expiry.isAfter(_dateOnly(found.expiry))) {
+              reason = ImportSkipReason.notNewer;
+            } else if (!renewedIds.add(found.id)) {
+              reason = ImportSkipReason.duplicateInFile;
+            } else {
+              renews = true;
+              messages.add(
+                ImportNote(ImportNoteKind.willRenew, _isoDay(found.expiry)),
+              );
+            }
+          }
+        }
+      }
+      if (reason == null && !renews) {
         final similar =
             similarRecords[similarKey(name, placement.groupKey!, holderId)];
         if (similar != null) {
@@ -347,8 +456,12 @@ class ImportPlanner {
           holderId: holderId,
           cost: cost,
           currency: currency,
-          reminderDays: reminder,
+          reminderDays: renews ? null : reminder,
           usedFallback: placement.usedFallback,
+          matchId: matchId,
+          matchExpiry: matchExpiry,
+          renews: renews,
+          dateChosen: chosen != null,
           status: reason == null
               ? ImportRowStatus.ready
               : ImportRowStatus.skipped,
@@ -363,6 +476,22 @@ class ImportPlanner {
       totalDataRows: dataRows.length,
       truncated: truncated,
     );
+  }
+
+  static DateTime _dateOnly(DateTime d) => DateTime(d.year, d.month, d.day);
+
+  static String _isoDay(DateTime d) =>
+      '${d.year.toString().padLeft(4, '0')}-'
+      '${d.month.toString().padLeft(2, '0')}-'
+      '${d.day.toString().padLeft(2, '0')}';
+
+  /// Where a record of a pet goes when the file says nothing about its
+  /// category: the first group of the pets category.
+  static _Placement? _petPlacement(ImportCatalog catalog) {
+    final category = catalog.categoryByKey(petCategoryKey);
+    final group = category?.defaultGroupKey;
+    if (category == null || group == null) return null;
+    return _Placement(categoryKey: category.key, groupKey: group);
   }
 
   static String _cleanName(String raw) {

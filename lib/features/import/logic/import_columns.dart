@@ -7,6 +7,7 @@ enum ImportField {
   category,
   group,
   person,
+  pet,
   notes,
   cost,
   currency,
@@ -63,6 +64,12 @@ class ImportColumns {
       'persona', 'titular', 'propietario', 'personne', 'titulaire',
       'proprietaire', 'persoon', 'eigenaar', 'houder', 'inhaber', 'besitzer',
       'pessoa', 'dono', 'persoon naam', 'person in charge',
+    ],
+    ImportField.pet: <String>[
+      'pet', 'pets', 'pet name', 'animal', 'animals', 'dog', 'cat',
+      'companion animal', 'mascota', 'mascotas', 'animal de compagnie',
+      'animal de companhia', 'huisdier', 'dier', 'haustier', 'tier',
+      'animale', 'husdjur', 'kjaledyr', 'kaeledyr', 'zwierze',
     ],
     ImportField.notes: <String>[
       'notes', 'note', 'comments', 'comment', 'remarks', 'remark',

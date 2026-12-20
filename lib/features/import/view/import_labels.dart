@@ -20,6 +20,8 @@ class ImportLabels {
         return loc.editorGroup;
       case ImportField.person:
         return loc.csvImportFieldPerson;
+      case ImportField.pet:
+        return loc.csvImportFieldPet;
       case ImportField.notes:
         return loc.editorNotes;
       case ImportField.cost:
@@ -49,6 +51,10 @@ class ImportLabels {
         return loc.csvImportReasonDuplicate;
       case ImportSkipReason.duplicateInFile:
         return loc.csvImportReasonDuplicateInFile;
+      case ImportSkipReason.notNewer:
+        return loc.csvImportReasonNotNewer;
+      case ImportSkipReason.cannotChange:
+        return loc.csvImportReasonCannotChange;
       case null:
         return null;
     }
@@ -66,6 +72,14 @@ class ImportLabels {
         return loc.csvImportNoteGroupNotFound(note.value);
       case ImportNoteKind.badCost:
         return loc.csvImportNoteBadCost(note.value);
+      case ImportNoteKind.petNotFound:
+        return loc.csvImportNotePetNotFound(note.value);
+      case ImportNoteKind.willRenew:
+        final renewed = DateTime.tryParse(note.value);
+        final shownRenewed = renewed == null
+            ? note.value
+            : DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).format(renewed);
+        return loc.csvImportNoteWillRenew(shownRenewed);
       case ImportNoteKind.alreadyTracked:
         final date = DateTime.tryParse(note.value);
         final shown = date == null
