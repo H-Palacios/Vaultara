@@ -1,9 +1,8 @@
-import 'dart:io';
-
-import 'package:file_picker/file_picker.dart';
 import 'package:flutter/foundation.dart';
 
 import '../logic/import_csv_reader.dart';
+import '../logic/import_file_sniffer.dart';
+import 'import_file_source.dart';
 
 /// Why a picked file could not be read as a table.
 enum CsvPickError { notCsv, tooBig, unreadable, empty }
@@ -23,68 +22,36 @@ class CsvPickResult {
 }
 
 /// Lets the person pick a CSV file and reads it off the main thread, with
-/// the same size and type checks for every import.
+/// the same size and type checks for every import. A photo, a PDF, a
+/// workbook or anything else that is not text is refused.
 class CsvFilePicker {
   const CsvFilePicker._();
 
-  static const Set<String> _spreadsheetExtensions = <String>{
-    'xlsx',
-    'xls',
-    'xlsm',
-    'xlsb',
-    'numbers',
-    'ods',
-  };
-
   static Future<CsvPickResult> pick() async {
-    String fileName = '';
+    final file = await ImportFileSource.pick(
+      iosExtensions: const <String>['csv', 'txt', 'tsv'],
+    );
+    if (file.isCancelled) return CsvPickResult.cancelled;
+    final name = file.name;
+    if (file.problem == PickedFileProblem.tooBig) {
+      return CsvPickResult._(fileName: name, error: CsvPickError.tooBig);
+    }
+    final bytes = file.bytes;
+    if (bytes == null) {
+      return CsvPickResult._(fileName: name, error: CsvPickError.unreadable);
+    }
     try {
-      final result = await FilePicker.platform.pickFiles(
-        type: Platform.isIOS ? FileType.custom : FileType.any,
-        allowedExtensions: Platform.isIOS
-            ? const <String>['csv', 'txt', 'tsv']
-            : null,
-        withData: true,
-      );
-      if (result == null || result.files.isEmpty) {
-        return CsvPickResult.cancelled;
+      if (ImportFileSniffer.detect(bytes, file.extension) !=
+          ImportFileKind.text) {
+        return CsvPickResult._(fileName: name, error: CsvPickError.notCsv);
       }
-
-      final picked = result.files.single;
-      fileName = picked.name;
-      final extension = (picked.extension ?? '').toLowerCase();
-      if (_spreadsheetExtensions.contains(extension)) {
-        return CsvPickResult._(fileName: fileName, error: CsvPickError.notCsv);
-      }
-      if (picked.size > ImportCsvReader.maxBytes) {
-        return CsvPickResult._(fileName: fileName, error: CsvPickError.tooBig);
-      }
-
-      Uint8List? bytes = picked.bytes;
-      final path = picked.path;
-      if (bytes == null && path != null) {
-        bytes = await File(path).readAsBytes();
-      }
-      if (bytes == null) {
-        return CsvPickResult._(
-          fileName: fileName,
-          error: CsvPickError.unreadable,
-        );
-      }
-      if (bytes.length > ImportCsvReader.maxBytes) {
-        return CsvPickResult._(fileName: fileName, error: CsvPickError.tooBig);
-      }
-
       final table = await compute(ImportCsvReader.read, bytes);
       if (table.isEmpty || table.columnCount == 0) {
-        return CsvPickResult._(fileName: fileName, error: CsvPickError.empty);
+        return CsvPickResult._(fileName: name, error: CsvPickError.empty);
       }
-      return CsvPickResult._(table: table, fileName: fileName);
+      return CsvPickResult._(table: table, fileName: name);
     } catch (_) {
-      return CsvPickResult._(
-        fileName: fileName,
-        error: CsvPickError.unreadable,
-      );
+      return CsvPickResult._(fileName: name, error: CsvPickError.unreadable);
     }
   }
 }
