@@ -102,11 +102,7 @@ void main() {
     testWidgets('in Arabic or Hebrew the form opens from the left', (
       tester,
     ) async {
-      await _openSheet(
-        tester,
-        _tabletSideways,
-        direction: TextDirection.rtl,
-      );
+      await _openSheet(tester, _tabletSideways, direction: TextDirection.rtl);
       expect(
         tester.getTopRight(find.text('Save')).dx,
         lessThan(_tabletSideways.width / 2),
@@ -153,7 +149,10 @@ void main() {
         builder: _longForm,
       );
       final field = tester.getRect(find.byKey(const Key('last-field')));
-      expect(field.bottom, lessThanOrEqualTo(_tabletSideways.height - keyboard));
+      expect(
+        field.bottom,
+        lessThanOrEqualTo(_tabletSideways.height - keyboard),
+      );
       // Not pushed far up either: it sits just above the keyboard.
       expect(field.bottom, greaterThan(_tabletSideways.height - keyboard - 80));
     });
@@ -244,7 +243,10 @@ void main() {
       expect(size.width, WideCentered.oneColumnMaxWidth);
       expect(size.height, _tabletSideways.height);
       final left = tester.getTopLeft(find.byKey(const Key('page'))).dx;
-      expect(left, (_tabletSideways.width - WideCentered.oneColumnMaxWidth) / 2);
+      expect(
+        left,
+        (_tabletSideways.width - WideCentered.oneColumnMaxWidth) / 2,
+      );
     });
 
     testWidgets('a phone turned sideways is centred the same way', (
@@ -267,7 +269,10 @@ void main() {
       tester,
     ) async {
       expect((await pageSize(tester, _phone)).width, _phone.width);
-      expect((await pageSize(tester, _sevenUpright)).width, _sevenUpright.width);
+      expect(
+        (await pageSize(tester, _sevenUpright)).width,
+        _sevenUpright.width,
+      );
     });
   });
 
@@ -346,6 +351,49 @@ void main() {
       );
       expect(find.byType(BottomSheet), findsOneWidget);
       expect(width, _sevenUpright.width);
+    });
+  });
+
+  group('when the device turns with a sheet open', () {
+    void turnTo(WidgetTester tester, Size size) {
+      tester.view.physicalSize = size * 2;
+    }
+
+    testWidgets(
+      'a side sheet becomes a bottom sheet and keeps what was typed',
+      (tester) async {
+        await _openSheet(
+          tester,
+          _tabletSideways,
+          builder: (_) => const TextField(key: Key('name')),
+        );
+        await tester.enterText(find.byKey(const Key('name')), 'Passport');
+        expect(find.byType(BottomSheet), findsNothing);
+
+        turnTo(tester, _tabletUpright);
+        await tester.pumpAndSettle();
+
+        expect(find.byType(BottomSheet), findsOneWidget);
+        expect(find.text('Passport'), findsOneWidget);
+      },
+    );
+
+    testWidgets('a bottom sheet becomes a side sheet and still sends back '
+        'what it saved', (tester) async {
+      final sheet = await _openSheet(tester, _phone);
+      expect(find.byType(BottomSheet), findsOneWidget);
+
+      turnTo(tester, _phoneSideways);
+      await tester.pumpAndSettle();
+
+      expect(find.byType(BottomSheet), findsNothing);
+      expect(
+        tester.getTopLeft(find.text('Save')).dx,
+        greaterThan(_phoneSideways.width / 3),
+      );
+      await tester.tap(find.text('Save'));
+      await tester.pumpAndSettle();
+      expect(await sheet.result, 'saved');
     });
   });
 }

@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/core/layout/wide_layout.dart';
-import 'package:vaultara/core/view/widgets/app_sheet_dialog.dart';
-import 'package:vaultara/core/view/widgets/app_sheet_frame.dart';
-import 'package:vaultara/core/view/widgets/app_side_sheet.dart';
+import 'package:vaultara/core/view/widgets/adaptive_sheet_route.dart';
 import 'package:vaultara/core/view/widgets/wide_sheet_style.dart';
 
 export 'package:vaultara/core/view/widgets/app_sheet_frame.dart';
@@ -13,6 +10,10 @@ export 'package:vaultara/core/view/widgets/wide_sheet_style.dart';
 /// sheet for forms, or a centred dialog for short choices, as [wideStyle]
 /// says. A long form ([WideSheetStyle.form]) gets a wider sheet, so on a
 /// tablet its fields can sit in two columns.
+///
+/// The sheet follows the screen while it is open: turn the device and a
+/// side sheet becomes a bottom sheet, or the other way round, keeping what
+/// was typed.
 class AppSheet {
   const AppSheet._();
 
@@ -35,48 +36,29 @@ class AppSheet {
     bool keepHeightWithKeyboard = false,
     WideSheetStyle wideStyle = WideSheetStyle.side,
   }) {
-    if (WideLayout.of(context)) {
-      switch (wideStyle) {
-        case WideSheetStyle.side:
-        case WideSheetStyle.form:
-          return AppSideSheet.show<T>(
-            context: context,
-            builder: builder,
-            isDismissible: isDismissible,
-            useRootNavigator: useRootNavigator,
-            backgroundColor: backgroundColor,
-            keepHeightWithKeyboard: keepHeightWithKeyboard,
-            form: wideStyle == WideSheetStyle.form,
-          );
-        case WideSheetStyle.dialog:
-          return AppSheetDialog.show<T>(
-            context: context,
-            builder: builder,
-            isDismissible: isDismissible,
-            useRootNavigator: useRootNavigator,
-            backgroundColor: backgroundColor,
-          );
-      }
-    }
-
-    final height = MediaQuery.sizeOf(context).height;
-    return showModalBottomSheet<T>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      showDragHandle: showDragHandle,
-      isDismissible: isDismissible,
-      enableDrag: enableDrag,
-      useRootNavigator: useRootNavigator,
-      shape: shape,
-      backgroundColor: backgroundColor,
-      constraints: BoxConstraints(
-        maxWidth: wideStyle == WideSheetStyle.form ? formMaxWidth : maxWidth,
-        maxHeight: height * maxHeightFactor,
-      ),
-      builder: (sheetContext) => AppSheetFrame(
+    final navigator = Navigator.of(context, rootNavigator: useRootNavigator);
+    return navigator.push(
+      AdaptiveSheetRoute<T>(
+        builder: builder,
+        wideStyle: wideStyle,
+        capturedThemes: InheritedTheme.capture(
+          from: context,
+          to: navigator.context,
+        ),
+        barrierLabel: MaterialLocalizations.of(
+          context,
+        ).modalBarrierDismissLabel,
+        bottomMaxWidth: wideStyle == WideSheetStyle.form
+            ? formMaxWidth
+            : maxWidth,
+        bottomMaxHeightFactor: maxHeightFactor,
+        isDismissible: isDismissible,
+        enableDrag: enableDrag,
+        showDragHandle: showDragHandle,
+        shape: shape,
+        backgroundColor: backgroundColor,
         keepHeightWithKeyboard: keepHeightWithKeyboard,
-        child: builder(sheetContext),
+        animate: !MediaQuery.of(context).disableAnimations,
       ),
     );
   }
