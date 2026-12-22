@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import '../logic/import_workbook.dart';
@@ -9,9 +10,11 @@ Future<int?> showImportSheetChooser(
   BuildContext context,
   ImportWorkbook workbook,
 ) {
-  return showModalBottomSheet<int>(
+  return AppSheet.show<int>(
     context: context,
-    isScrollControlled: true,
+    // A short choice: a box in the middle on a screen held sideways.
+    wideStyle: WideSheetStyle.dialog,
+    showDragHandle: false,
     builder: (sheet) => _ImportSheetChooser(workbook: workbook),
   );
 }

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:intl/intl.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
@@ -89,8 +90,10 @@ class _BackupScreenState extends State<BackupScreen> {
       return;
     }
     final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).add_Hm();
-    final chosen = await showModalBottomSheet<DriveBackupFile>(
+    final chosen = await AppSheet.show<DriveBackupFile>(
       context: context,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
       builder: (sheetContext) => SafeArea(
         child: ListView(
@@ -116,7 +119,8 @@ class _BackupScreenState extends State<BackupScreen> {
     await _busyWhile(() async {
       final (outcome, result) = await BackupRunner.restore(chosen, password);
       if (!mounted) return;
-      if (outcome != BackupOutcome.done || result == null) return _tell(outcome);
+      if (outcome != BackupOutcome.done || result == null)
+        return _tell(outcome);
       await CategoryRepository.loadForCurrentUser(force: true);
       if (!mounted) return;
       ActionFeedbackSnackbar.showInfo(
@@ -162,20 +166,23 @@ class _BackupScreenState extends State<BackupScreen> {
                 const Center(child: CircularProgressIndicator())
               else ...[
                 if (!_on)
-                  FilledButton(onPressed: _turnOn, child: Text(loc.backupTurnOn))
+                  FilledButton(
+                    onPressed: _turnOn,
+                    child: Text(loc.backupTurnOn),
+                  )
                 else ...[
                   FilledButton(
                     onPressed: _backupNow,
                     child: Text(loc.backupNow),
                   ),
                   const SizedBox(height: 8),
-                  TextButton(onPressed: _turnOff, child: Text(loc.calendarLinkTurnOff)),
+                  TextButton(
+                    onPressed: _turnOff,
+                    child: Text(loc.calendarLinkTurnOff),
+                  ),
                 ],
                 const SizedBox(height: 8),
-                OutlinedButton(
-                  onPressed: _restore,
-                  child: Text(loc.restore),
-                ),
+                OutlinedButton(onPressed: _restore, child: Text(loc.restore)),
               ],
             ],
           ),

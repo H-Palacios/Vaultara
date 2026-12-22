@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/household/data/household_repository.dart';
@@ -15,8 +16,10 @@ class RemindAction {
     String name,
   ) async {
     final loc = AppLocalizations.of(context)!;
-    final send = await showModalBottomSheet<bool>(
+    final send = await AppSheet.show<bool>(
       context: context,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
       builder: (sheetContext) => SafeArea(
         child: ListTile(

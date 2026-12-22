@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/tools/logic/proof_pack_language.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -6,9 +7,11 @@ import 'package:vaultara/l10n/app_localizations.dart';
 /// '' for the language of the app, or null when the sheet was closed.
 Future<String?> showPackLanguageSheet(BuildContext context, String current) {
   final loc = AppLocalizations.of(context)!;
-  return showModalBottomSheet<String>(
+  return AppSheet.show<String>(
     context: context,
-    isScrollControlled: true,
+    // A short choice: a box in the middle on a screen held sideways.
+    wideStyle: WideSheetStyle.dialog,
+    showDragHandle: false,
     builder: (sheet) => SafeArea(
       child: ConstrainedBox(
         constraints: BoxConstraints(
@@ -21,7 +24,10 @@ Future<String?> showPackLanguageSheet(BuildContext context, String current) {
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
               child: Text(
                 loc.proofPackLanguage,
-                style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+                style: const TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ),
             ListTile(

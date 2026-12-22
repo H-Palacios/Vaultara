@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/assistant/services/assistant_chat_privacy.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -9,8 +10,10 @@ class AssistantKeepChatsSheet extends StatelessWidget {
 
   const AssistantKeepChatsSheet({super.key, required this.current});
 
-  static Future<int?> show(BuildContext context) => showModalBottomSheet<int>(
+  static Future<int?> show(BuildContext context) => AppSheet.show<int>(
     context: context,
+    // A short choice: a box in the middle on a screen held sideways.
+    wideStyle: WideSheetStyle.dialog,
     showDragHandle: true,
     builder: (_) =>
         AssistantKeepChatsSheet(current: AssistantChatPrivacy.keepDays),

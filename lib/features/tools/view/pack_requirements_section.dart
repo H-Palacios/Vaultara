@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:intl/intl.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
@@ -90,9 +91,11 @@ class _PackRequirementsSectionState extends State<PackRequirementsSection> {
     final loc = AppLocalizations.of(context)!;
     final chosen = widget.requirements[index].recordId;
     final locale = SafeLocale.date(loc.localeName);
-    final picked = await showModalBottomSheet<String>(
+    final picked = await AppSheet.show<String>(
       context: context,
-      isScrollControlled: true,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
+      showDragHandle: false,
       builder: (sheet) => SafeArea(
         child: ConstrainedBox(
           constraints: BoxConstraints(
@@ -171,10 +174,7 @@ class _PackRequirementsSectionState extends State<PackRequirementsSection> {
             style: subdued.copyWith(color: scheme.error),
           );
         case RequirementState.notInPack:
-          return Text(
-            '$name${loc.packReqNotTicked}',
-            style: subdued,
-          );
+          return Text('$name${loc.packReqNotTicked}', style: subdued);
         case RequirementState.valid:
           return Text(
             '$name${loc.packReqValid(DateFormat.yMMMMd(locale).format(record!.expiryDate))}',
@@ -204,7 +204,11 @@ class _PackRequirementsSectionState extends State<PackRequirementsSection> {
           ),
           Padding(
             padding: const EdgeInsets.fromLTRB(4, 0, 4, 8),
-            child: Text(loc.packReqHint, key: const Key('pack-req-hint'), style: subdued),
+            child: Text(
+              loc.packReqHint,
+              key: const Key('pack-req-hint'),
+              style: subdued,
+            ),
           ),
           for (var i = 0; i < widget.requirements.length; i++)
             Builder(

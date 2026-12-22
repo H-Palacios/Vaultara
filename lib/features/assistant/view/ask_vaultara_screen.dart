@@ -6,6 +6,7 @@ import 'package:vaultara/features/assistant/services/ivy_intro.dart';
 import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
 import 'package:vaultara/features/assistant/logic/assistant_hand_off.dart';
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:flutter/services.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
@@ -917,10 +918,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final loc = AppLocalizations.of(context)!;
     final options = _voice.locales;
     if (options.isEmpty) return;
-    final picked = await showModalBottomSheet<String>(
+    final picked = await AppSheet.show<String>(
       context: context,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
-      isScrollControlled: true,
       builder: (sheetContext) => SafeArea(
         child: ConstrainedBox(
           constraints: BoxConstraints(
@@ -988,10 +990,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
         .where((o) => o.localeId != _voice.localeId)
         .toList();
     if (options.isEmpty) return;
-    final picked = await showModalBottomSheet<List<String>>(
+    final picked = await AppSheet.show<List<String>>(
       context: context,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
-      isScrollControlled: true,
       builder: (sheetContext) {
         final chosen = <String>{..._voice.otherLanguages};
         return StatefulBuilder(

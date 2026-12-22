@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/backup/logic/backup_cipher.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -10,9 +11,10 @@ class BackupPasswordSheet extends StatefulWidget {
   const BackupPasswordSheet({super.key, this.confirm = true});
 
   static Future<String?> show(BuildContext context, {bool confirm = true}) =>
-      showModalBottomSheet<String>(
+      AppSheet.show<String>(
         context: context,
-        isScrollControlled: true,
+        // A short choice: a box in the middle on a screen held sideways.
+        wideStyle: WideSheetStyle.dialog,
         showDragHandle: true,
         builder: (_) => BackupPasswordSheet(confirm: confirm),
       );

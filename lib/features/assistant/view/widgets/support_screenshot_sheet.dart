@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What the user chose after confirming a support email.
@@ -11,8 +12,10 @@ class SupportScreenshotSheet extends StatelessWidget {
   const SupportScreenshotSheet({super.key});
 
   static Future<SupportShotChoice?> show(BuildContext context) =>
-      showModalBottomSheet<SupportShotChoice>(
+      AppSheet.show<SupportShotChoice>(
         context: context,
+        // A short choice: a box in the middle on a screen held sideways.
+        wideStyle: WideSheetStyle.dialog,
         showDragHandle: true,
         builder: (_) => const SupportScreenshotSheet(),
       );

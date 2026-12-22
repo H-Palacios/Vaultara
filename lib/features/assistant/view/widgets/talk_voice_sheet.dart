@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/app_sheet.dart';
 
 import 'package:vaultara/features/assistant/services/talk_voice.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -31,9 +32,10 @@ class TalkVoiceSheet extends StatefulWidget {
     required TalkVoiceOption? selected,
     required void Function(TalkVoiceOption option) onPreview,
   }) {
-    return showModalBottomSheet<TalkVoiceChoice>(
+    return AppSheet.show<TalkVoiceChoice>(
       context: context,
-      isScrollControlled: true,
+      // A short choice: a box in the middle on a screen held sideways.
+      wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
       builder: (_) => TalkVoiceSheet(
         voices: voices,
