@@ -2673,7 +2673,10 @@ class _LiveThinking extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(text),
+                    // The same widget as the finished answer, so a list is already
+                    // rows while it is written and does not jump when it is done,
+                    // and a long number is hidden from the first word.
+                    AssistantLinkedText(text: text),
                     const SizedBox(height: 8),
                     // What it is doing now (for example searching official
                     // sites), so a pause after the first words does not
