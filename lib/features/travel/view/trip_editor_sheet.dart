@@ -21,6 +21,8 @@ import 'package:vaultara/features/travel/view/trip_purpose_picker.dart';
 import 'package:vaultara/features/travel/view/visa_section.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 
 Future<SavedTrip?> showTripEditorSheet(
   BuildContext context, {
@@ -771,251 +773,186 @@ class _TripEditorSheetState extends State<_TripEditorSheet> {
   Widget _buildForm(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final bottomInset = MediaQuery.of(context).viewInsets.bottom;
     final departure = _departure;
     final returnDate = _return;
     final tripNights = departure != null && returnDate != null
         ? Dates.daysBetween(departure, returnDate)
         : null;
-    final maxHeight = MediaQuery.of(context).size.height * 0.92;
 
-    return SafeArea(
-      child: Padding(
-        padding: EdgeInsets.only(top: 14, bottom: bottomInset),
-        child: ConstrainedBox(
-          constraints: BoxConstraints(maxHeight: maxHeight),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+    return SheetFormLayout(
+      header: SheetFormTitle(_isEdit ? loc.travelEditTrip : loc.travelNewTrip),
+      error: _saveError,
+      actions: SheetFormActions(saving: _saving, onSave: _save),
+      // In a wide sheet where and when sit on the left, and why, the flights
+      // and the trip's name on the right.
+      body: AdaptiveColumns(
+        left: [
+          _destinationField(loc, scheme),
+          if (_nameError != null) ...[
+            const SizedBox(height: 6),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Text(
+                _nameError!,
+                style: TextStyle(fontSize: 12, color: scheme.error),
+              ),
+            ),
+          ],
+          const SizedBox(height: 10),
+          TextField(
+            controller: _places,
+            textCapitalization: TextCapitalization.words,
+            onChanged: (_) => setState(() {}),
+            decoration: AppInputDecorations.field(
+              context,
+              labelText: loc.travelPlacesOptional,
+              hintText: loc.travelPlacesHint,
+              hintFontSize: 14,
+              prefixIcon: const Icon(Icons.location_city_rounded),
+            ),
+          ),
+          const SizedBox(height: 12),
+          Row(
             children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-                child: Text(
-                  _isEdit ? loc.travelEditTrip : loc.travelNewTrip,
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(
-                    fontSize: 20,
-                    fontWeight: FontWeight.w800,
-                  ),
+              Expanded(
+                child: TravelDateField(
+                  label: loc.travelDeparture,
+                  value: departure == null
+                      ? loc.travelDateChoose
+                      : TravelText.date(context, departure),
+                  placeholder: departure == null,
+                  icon: Icons.flight_takeoff_rounded,
+                  onTap: _pickDeparture,
                 ),
               ),
-              Divider(height: 1, color: scheme.outlineVariant),
-              Flexible(
-                child: SingleChildScrollView(
-                  padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
-                  // In a wide sheet where and when sit on the left, and why,
-                  // the flights and the trip's name on the right.
-                  child: AdaptiveColumns(
-                    left: [
-                      _destinationField(loc, scheme),
-                      if (_nameError != null) ...[
-                        const SizedBox(height: 6),
-                        Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 4),
-                          child: Text(
-                            _nameError!,
-                            style: TextStyle(fontSize: 12, color: scheme.error),
-                          ),
-                        ),
-                      ],
-                      const SizedBox(height: 10),
-                      TextField(
-                        controller: _places,
-                        textCapitalization: TextCapitalization.words,
-                        onChanged: (_) => setState(() {}),
-                        decoration: AppInputDecorations.field(
-                          context,
-                          labelText: loc.travelPlacesOptional,
-                          hintText: loc.travelPlacesHint,
-                          hintFontSize: 14,
-                          prefixIcon: const Icon(Icons.location_city_rounded),
-                        ),
-                      ),
-                      const SizedBox(height: 12),
-                      Row(
-                        children: [
-                          Expanded(
-                            child: TravelDateField(
-                              label: loc.travelDeparture,
-                              value: departure == null
-                                  ? loc.travelDateChoose
-                                  : TravelText.date(context, departure),
-                              placeholder: departure == null,
-                              icon: Icons.flight_takeoff_rounded,
-                              onTap: _pickDeparture,
-                            ),
-                          ),
-                          const SizedBox(width: 10),
-                          Expanded(
-                            child: TravelDateField(
-                              label: loc.travelReturn,
-                              value: returnDate == null
-                                  ? loc.travelDateChoose
-                                  : TravelText.date(context, returnDate),
-                              placeholder: returnDate == null,
-                              icon: Icons.flight_land_rounded,
-                              onTap: _pickReturn,
-                            ),
-                          ),
-                        ],
-                      ),
-                      if (_dateError == null && _flightsOutsideDates()) ...[
-                        const SizedBox(height: 6),
-                        Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 4),
-                          child: Text(
-                            loc.travelFlightsOutsideDates,
-                            style: TextStyle(fontSize: 12, color: scheme.error),
-                          ),
-                        ),
-                      ] else if (_dateError != null) ...[
-                        const SizedBox(height: 6),
-                        Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 4),
-                          child: Text(
-                            _dateError!,
-                            style: TextStyle(fontSize: 12, color: scheme.error),
-                          ),
-                        ),
-                      ] else if (tripNights != null) ...[
-                        const SizedBox(height: 6),
-                        Padding(
-                          padding: const EdgeInsets.symmetric(horizontal: 4),
-                          child: Text(
-                            '${loc.travelNights(tripNights)} · ${loc.travelDaysShort(tripNights + 1)}',
-                            style: TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: scheme.onSurfaceVariant,
-                            ),
-                          ),
-                        ),
-                      ],
-                      ValueListenableBuilder<List<Person>>(
-                        valueListenable: PeopleRepository.people,
-                        builder: (context, people, _) =>
-                            _who(loc, scheme, people),
-                      ),
-                      const SizedBox(height: 16),
-                    ],
-                    right: [
-                      TripPurposePicker(
-                        value: _purpose,
-                        onChanged: (p) => setState(() => _purpose = p),
-                      ),
-                      const SizedBox(height: 16),
-                      _flightsSection(loc, scheme),
-                      const SizedBox(height: 16),
-                      ListenableBuilder(
-                        listenable: VisaText.changes,
-                        builder: (context, _) {
-                          final auto = _autoNeedsVisa();
-                          return Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              Align(
-                                alignment: AlignmentDirectional.centerStart,
-                                child: FilterChip(
-                                  avatar: const Icon(
-                                    Icons.directions_car_rounded,
-                                    size: 18,
-                                  ),
-                                  label: Text(loc.travelDriving),
-                                  selected: _driving,
-                                  onSelected: (v) =>
-                                      setState(() => _driving = v),
-                                ),
-                              ),
-                              if (auto != null) ...[
-                                const SizedBox(height: 10),
-                                Row(
-                                  children: [
-                                    Icon(
-                                      Icons.approval_rounded,
-                                      size: 18,
-                                      color: auto
-                                          ? scheme.error
-                                          : scheme.primary,
-                                    ),
-                                    const SizedBox(width: 8),
-                                    Text(
-                                      auto ? loc.visaRequired : loc.visaFree,
-                                      style: TextStyle(
-                                        fontSize: 13,
-                                        fontWeight: FontWeight.w700,
-                                        color: scheme.onSurfaceVariant,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ],
-                            ],
-                          );
-                        },
-                      ),
-                      const SizedBox(height: 16),
-                      TextField(
-                        controller: _name,
-                        maxLength: SavedTrip.maxNameLength,
-                        textCapitalization: TextCapitalization.words,
-                        onChanged: (_) {
-                          if (_nameError != null) {
-                            setState(() => _nameError = null);
-                          }
-                        },
-                        decoration: AppInputDecorations.field(
-                          context,
-                          labelText: loc.travelTripNameOptional,
-                          hintText: _countries.isEmpty
-                              ? loc.travelTripNameOptional
-                              : SavedTrip.defaultName(
-                                  _countries,
-                                  places: SavedTrip.placesFromText(
-                                    _places.text,
-                                  ),
-                                ),
-                          hintFontSize: 14,
-                          prefixIcon: const Icon(Icons.edit_note_rounded),
-                        ).copyWith(counterText: ''),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-              Divider(height: 1, color: scheme.outlineVariant),
-              if (_saveError != null)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
-                  child: Text(
-                    _saveError!,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 12.5, color: scheme.error),
-                  ),
-                ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
-                child: Row(
-                  children: [
-                    TextButton(
-                      onPressed: _saving
-                          ? null
-                          : () => Navigator.of(context).maybePop(),
-                      child: Text(loc.cancel),
-                    ),
-                    const Spacer(),
-                    SizedBox(
-                      width: 140,
-                      child: FilledButton(
-                        onPressed: _saving ? null : _save,
-                        child: Text(loc.save),
-                      ),
-                    ),
-                  ],
+              const SizedBox(width: 10),
+              Expanded(
+                child: TravelDateField(
+                  label: loc.travelReturn,
+                  value: returnDate == null
+                      ? loc.travelDateChoose
+                      : TravelText.date(context, returnDate),
+                  placeholder: returnDate == null,
+                  icon: Icons.flight_land_rounded,
+                  onTap: _pickReturn,
                 ),
               ),
             ],
           ),
-        ),
+          if (_dateError == null && _flightsOutsideDates()) ...[
+            const SizedBox(height: 6),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Text(
+                loc.travelFlightsOutsideDates,
+                style: TextStyle(fontSize: 12, color: scheme.error),
+              ),
+            ),
+          ] else if (_dateError != null) ...[
+            const SizedBox(height: 6),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Text(
+                _dateError!,
+                style: TextStyle(fontSize: 12, color: scheme.error),
+              ),
+            ),
+          ] else if (tripNights != null) ...[
+            const SizedBox(height: 6),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Text(
+                '${loc.travelNights(tripNights)} · ${loc.travelDaysShort(tripNights + 1)}',
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w600,
+                  color: scheme.onSurfaceVariant,
+                ),
+              ),
+            ),
+          ],
+          ValueListenableBuilder<List<Person>>(
+            valueListenable: PeopleRepository.people,
+            builder: (context, people, _) => _who(loc, scheme, people),
+          ),
+          const SizedBox(height: 16),
+        ],
+        right: [
+          TripPurposePicker(
+            value: _purpose,
+            onChanged: (p) => setState(() => _purpose = p),
+          ),
+          const SizedBox(height: 16),
+          _flightsSection(loc, scheme),
+          const SizedBox(height: 16),
+          ListenableBuilder(
+            listenable: VisaText.changes,
+            builder: (context, _) {
+              final auto = _autoNeedsVisa();
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: FilterChip(
+                      avatar: const Icon(
+                        Icons.directions_car_rounded,
+                        size: 18,
+                      ),
+                      label: Text(loc.travelDriving),
+                      selected: _driving,
+                      onSelected: (v) => setState(() => _driving = v),
+                    ),
+                  ),
+                  if (auto != null) ...[
+                    const SizedBox(height: 10),
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.approval_rounded,
+                          size: 18,
+                          color: auto ? scheme.error : scheme.primary,
+                        ),
+                        const SizedBox(width: 8),
+                        Text(
+                          auto ? loc.visaRequired : loc.visaFree,
+                          style: TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w700,
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ],
+              );
+            },
+          ),
+          const SizedBox(height: 16),
+          TextField(
+            controller: _name,
+            maxLength: SavedTrip.maxNameLength,
+            textCapitalization: TextCapitalization.words,
+            onChanged: (_) {
+              if (_nameError != null) {
+                setState(() => _nameError = null);
+              }
+            },
+            decoration: AppInputDecorations.field(
+              context,
+              labelText: loc.travelTripNameOptional,
+              hintText: _countries.isEmpty
+                  ? loc.travelTripNameOptional
+                  : SavedTrip.defaultName(
+                      _countries,
+                      places: SavedTrip.placesFromText(_places.text),
+                    ),
+              hintFontSize: 14,
+              prefixIcon: const Icon(Icons.edit_note_rounded),
+            ).copyWith(counterText: ''),
+          ),
+        ],
       ),
     );
   }

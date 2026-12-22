@@ -5,6 +5,8 @@ import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/core/view/widgets/unsaved_changes_guard.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
@@ -233,138 +235,117 @@ class _PetEditorSheetState extends State<_PetEditorSheet> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final bottom = MediaQuery.of(context).viewInsets.bottom;
     final born = _born;
 
     return UnsavedChangesGuard(
       isDirty: () => _signature() != _start,
-      child: SingleChildScrollView(
-        padding: EdgeInsets.fromLTRB(16, 18, 16, 16 + bottom),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              widget.pet == null ? loc.petsAdd : loc.edit,
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+      // The same layout as Add record: Save stays at the bottom in view.
+      child: SheetFormLayout(
+        header: SheetFormTitle(widget.pet == null ? loc.petsAdd : loc.edit),
+        actions: SheetFormActions(onSave: _typeBlocked ? null : _save),
+        // In a wide sheet the name, type and birthday sit on the left and
+        // More details on the right.
+        body: AdaptiveColumns(
+          left: [
+            _field(
+              _name,
+              loc.familyNameLabel,
+              loc.petNameHint,
+              max: Pet.maxName,
+              error: _nameError,
+              icon: Icons.badge_rounded,
+              caps: TextCapitalization.words,
             ),
-            const SizedBox(height: 4),
-            // In a wide sheet the name, type and birthday sit on the left
-            // and More details on the right.
-            AdaptiveColumns(
-              left: [
+            const SizedBox(height: 12),
+            PetTypeField(
+              typeId: _typeId,
+              customType: _customType,
+              customGroup: _customGroup,
+              customEmoji: _customEmoji,
+              useHelper: true,
+              errorText: _typeError,
+              onChanged: (pick) => setState(() {
+                _typeId = pick.typeId;
+                if (pick.typeId != null) _typeError = null;
+                _customType = pick.customType;
+                _customGroup = pick.customGroup;
+                _customEmoji = pick.customEmoji;
+                _typeBlocked = pick.blocked;
+              }),
+            ),
+            const SizedBox(height: 12),
+            // The same kind of date field as the record form: a hint
+            // while empty, the label above once a date is chosen.
+            TextField(
+              key: const ValueKey('pet-birthday'),
+              controller: _bornText,
+              readOnly: true,
+              onTap: _pickBirthday,
+              decoration: AppInputDecorations.field(
+                context,
+                labelText: loc.petBirthday,
+                hintText: loc.petBirthdayHint,
+                showLabel: born != null,
+                prefixIcon: const Icon(Icons.cake_rounded),
+                suffixIcon: born == null
+                    ? const Icon(Icons.arrow_drop_down_rounded)
+                    : IconButton(
+                        tooltip: loc.familyRemove,
+                        icon: const Icon(Icons.close_rounded),
+                        onPressed: () => _setBorn(null),
+                      ),
+                suffixIconColor: scheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(height: 12),
+          ],
+          right: [
+            EditorMoreDetails(
+              expanded: _details,
+              filledCount: _detailsFilled,
+              subtitle: loc.petMoreDetailsHint,
+              onToggle: (open) => setState(() => _details = open),
+              children: [
                 _field(
-                  _name,
-                  loc.familyNameLabel,
-                  loc.petNameHint,
-                  max: Pet.maxName,
-                  error: _nameError,
-                  icon: Icons.badge_rounded,
+                  _chip,
+                  loc.petChipNumber,
+                  loc.petChipHint,
+                  keyboard: TextInputType.number,
+                  max: 20,
+                  error: _chipError,
+                  icon: Icons.memory_rounded,
+                  formatters: [
+                    FilteringTextInputFormatter.allow(RegExp(r'[0-9 \-]')),
+                  ],
+                ),
+                _field(
+                  _registry,
+                  loc.petChipRegistry,
+                  loc.petRegistryHint,
+                  max: Pet.maxRegistry,
+                  icon: Icons.storage_rounded,
                   caps: TextCapitalization.words,
                 ),
-                const SizedBox(height: 12),
-                PetTypeField(
-                  typeId: _typeId,
-                  customType: _customType,
-                  customGroup: _customGroup,
-                  customEmoji: _customEmoji,
-                  useHelper: true,
-                  errorText: _typeError,
-                  onChanged: (pick) => setState(() {
-                    _typeId = pick.typeId;
-                    if (pick.typeId != null) _typeError = null;
-                    _customType = pick.customType;
-                    _customGroup = pick.customGroup;
-                    _customEmoji = pick.customEmoji;
-                    _typeBlocked = pick.blocked;
-                  }),
+                _field(
+                  _vet,
+                  loc.petVetName,
+                  loc.petVetHint,
+                  max: Pet.maxVet,
+                  icon: Icons.local_hospital_rounded,
+                  caps: TextCapitalization.words,
                 ),
-                const SizedBox(height: 12),
-                // The same kind of date field as the record form: a hint
-                // while empty, the label above once a date is chosen.
-                TextField(
-                  key: const ValueKey('pet-birthday'),
-                  controller: _bornText,
-                  readOnly: true,
-                  onTap: _pickBirthday,
-                  decoration: AppInputDecorations.field(
-                    context,
-                    labelText: loc.petBirthday,
-                    hintText: loc.petBirthdayHint,
-                    showLabel: born != null,
-                    prefixIcon: const Icon(Icons.cake_rounded),
-                    suffixIcon: born == null
-                        ? const Icon(Icons.arrow_drop_down_rounded)
-                        : IconButton(
-                            tooltip: loc.familyRemove,
-                            icon: const Icon(Icons.close_rounded),
-                            onPressed: () => _setBorn(null),
-                          ),
-                    suffixIconColor: scheme.onSurfaceVariant,
-                  ),
-                ),
-                const SizedBox(height: 12),
-              ],
-              right: [
-                EditorMoreDetails(
-                  expanded: _details,
-                  filledCount: _detailsFilled,
-                  subtitle: loc.petMoreDetailsHint,
-                  onToggle: (open) => setState(() => _details = open),
-                  children: [
-                    _field(
-                      _chip,
-                      loc.petChipNumber,
-                      loc.petChipHint,
-                      keyboard: TextInputType.number,
-                      max: 20,
-                      error: _chipError,
-                      icon: Icons.memory_rounded,
-                      formatters: [
-                        FilteringTextInputFormatter.allow(RegExp(r'[0-9 \-]')),
-                      ],
-                    ),
-                    _field(
-                      _registry,
-                      loc.petChipRegistry,
-                      loc.petRegistryHint,
-                      max: Pet.maxRegistry,
-                      icon: Icons.storage_rounded,
-                      caps: TextCapitalization.words,
-                    ),
-                    _field(
-                      _vet,
-                      loc.petVetName,
-                      loc.petVetHint,
-                      max: Pet.maxVet,
-                      icon: Icons.local_hospital_rounded,
-                      caps: TextCapitalization.words,
-                    ),
-                    _field(
-                      _phone,
-                      loc.petVetPhone,
-                      loc.petVetPhoneHint,
-                      keyboard: TextInputType.phone,
-                      max: Pet.maxPhone,
-                      icon: Icons.call_rounded,
-                      formatters: [
-                        FilteringTextInputFormatter.allow(
-                          RegExp(r'[0-9+()\- ]'),
-                        ),
-                      ],
-                    ),
+                _field(
+                  _phone,
+                  loc.petVetPhone,
+                  loc.petVetPhoneHint,
+                  keyboard: TextInputType.phone,
+                  max: Pet.maxPhone,
+                  icon: Icons.call_rounded,
+                  formatters: [
+                    FilteringTextInputFormatter.allow(RegExp(r'[0-9+()\- ]')),
                   ],
                 ),
               ],
-            ),
-            const SizedBox(height: 18),
-            FilledButton(
-              onPressed: _typeBlocked ? null : _save,
-              style: FilledButton.styleFrom(
-                minimumSize: const Size.fromHeight(50),
-              ),
-              child: Text(loc.save),
             ),
           ],
         ),

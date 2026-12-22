@@ -9,6 +9,8 @@ import 'package:vaultara/features/travel/view/country_picker_sheet.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 
 class TripFlightText {
   const TripFlightText._();
@@ -471,114 +473,80 @@ class _FlightSheetState extends State<_FlightSheet> {
   Widget _buildForm(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final bottomInset = MediaQuery.of(context).viewInsets.bottom;
 
-    return Padding(
-      padding: EdgeInsets.only(bottom: bottomInset),
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(16, 18, 16, 16),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Padding(
-              padding: const EdgeInsets.only(bottom: 14),
-              child: Text(
-                loc.travelFlightEdit,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 20,
-                  fontWeight: FontWeight.w800,
+    // The same layout as Add record: Cancel and Save stay at the bottom in
+    // view while the fields scroll.
+    return SheetFormLayout(
+      header: SheetFormTitle(loc.travelFlightEdit),
+      error: _error,
+      actions: SheetFormActions(onSave: _save),
+      body: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _place(
+            loc,
+            _from,
+            loc.travelFlightFrom,
+            Icons.flight_takeoff_rounded,
+          ),
+          const SizedBox(height: 12),
+          _place(loc, _to, loc.travelFlightTo, Icons.flight_land_rounded),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              Expanded(
+                child: TravelDateField(
+                  label: loc.travelFlightLandsIn,
+                  value: _toCountry == null
+                      ? loc.travelFlightLandsInChoose
+                      : '${Countries.flag(_toCountry!)} ${Countries.name(_toCountry!)}',
+                  placeholder: _toCountry == null,
+                  icon: Icons.public_rounded,
+                  onTap: _chooseToCountry,
                 ),
               ),
-            ),
-            _place(
-              loc,
-              _from,
-              loc.travelFlightFrom,
-              Icons.flight_takeoff_rounded,
-            ),
-            const SizedBox(height: 12),
-            _place(loc, _to, loc.travelFlightTo, Icons.flight_land_rounded),
-            const SizedBox(height: 12),
-            Row(
-              children: [
-                Expanded(
-                  child: TravelDateField(
-                    label: loc.travelFlightLandsIn,
-                    value: _toCountry == null
-                        ? loc.travelFlightLandsInChoose
-                        : '${Countries.flag(_toCountry!)} ${Countries.name(_toCountry!)}',
-                    placeholder: _toCountry == null,
-                    icon: Icons.public_rounded,
-                    onTap: _chooseToCountry,
-                  ),
+              if (_toCountry != null)
+                IconButton(
+                  icon: const Icon(Icons.close_rounded, size: 20),
+                  tooltip: loc.delete,
+                  onPressed: () => setState(() => _toCountry = null),
                 ),
-                if (_toCountry != null)
-                  IconButton(
-                    icon: const Icon(Icons.close_rounded, size: 20),
-                    tooltip: loc.delete,
-                    onPressed: () => setState(() => _toCountry = null),
-                  ),
-              ],
-            ),
-            const SizedBox(height: 14),
-            _dateTimeRow(
-              loc: loc,
-              label: loc.travelFlightDeparts,
-              icon: Icons.event_rounded,
-              date: _departDate,
-              time: _departTime,
-              onDate: _chooseDepartDate,
-              onTime: _chooseDepartTime,
-            ),
-            const SizedBox(height: 14),
-            _dateTimeRow(
-              loc: loc,
-              label: loc.travelFlightLands,
-              icon: Icons.event_rounded,
-              date: _landDate,
-              time: _landTime,
-              onDate: _chooseLandDate,
-              onTime: _chooseLandTime,
-            ),
-            if (_error != null) ...[
-              const SizedBox(height: 10),
-              Text(
-                _error!,
-                style: TextStyle(fontSize: 12.5, color: scheme.error),
-              ),
             ],
-            const SizedBox(height: 16),
-            Row(
-              children: [
-                Expanded(
-                  child: OutlinedButton(
-                    onPressed: () => Navigator.of(context).maybePop(),
-                    child: Text(loc.cancel),
-                  ),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: FilledButton(onPressed: _save, child: Text(loc.save)),
-                ),
-              ],
-            ),
-            if (widget.flight != null) ...[
-              const SizedBox(height: 6),
-              Center(
-                child: TextButton.icon(
-                  style: TextButton.styleFrom(foregroundColor: scheme.error),
-                  onPressed: () => Navigator.of(
-                    context,
-                  ).pop(const FlightSheetResult.delete()),
-                  icon: const Icon(Icons.delete_outline_rounded, size: 20),
-                  label: Text(loc.travelFlightDelete),
-                ),
+          ),
+          const SizedBox(height: 14),
+          _dateTimeRow(
+            loc: loc,
+            label: loc.travelFlightDeparts,
+            icon: Icons.event_rounded,
+            date: _departDate,
+            time: _departTime,
+            onDate: _chooseDepartDate,
+            onTime: _chooseDepartTime,
+          ),
+          const SizedBox(height: 14),
+          _dateTimeRow(
+            loc: loc,
+            label: loc.travelFlightLands,
+            icon: Icons.event_rounded,
+            date: _landDate,
+            time: _landTime,
+            onDate: _chooseLandDate,
+            onTime: _chooseLandTime,
+          ),
+          if (widget.flight != null) ...[
+            const SizedBox(height: 10),
+            Center(
+              child: TextButton.icon(
+                style: TextButton.styleFrom(foregroundColor: scheme.error),
+                onPressed: () =>
+                    Navigator.of(context).pop(const FlightSheetResult.delete()),
+                icon: const Icon(Icons.delete_outline_rounded, size: 20),
+                label: Text(loc.travelFlightDelete),
               ),
-            ],
+            ),
           ],
-        ),
+        ],
       ),
     );
   }

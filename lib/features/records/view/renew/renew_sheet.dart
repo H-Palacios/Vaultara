@@ -20,6 +20,8 @@ import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/shell/shell_state.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 
 /// Opens the sheet to save a renewal. With [preview] it shows a sample
 /// record for the Renew tutorial and never saves anything.
@@ -210,286 +212,240 @@ class _RenewSheetState extends State<_RenewSheet> {
           )
         : null;
 
-    return SafeArea(
-      child: Padding(
-        padding: EdgeInsets.fromLTRB(
-          24,
-          0,
-          24,
-          24 + MediaQuery.of(context).viewInsets.bottom,
+    // The same layout as Add record: Cancel and Mark as renewed stay at the
+    // bottom in view while the rest scrolls.
+    return SheetFormLayout(
+      header: SheetFormTitle(
+        loc.renewSheetTitle,
+        subtitle: Text(
+          widget.record.name,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          textAlign: TextAlign.center,
+          style: TextStyle(fontSize: 14, color: scheme.onSurfaceVariant),
         ),
-        child: SingleChildScrollView(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Text(
-                loc.renewSheetTitle,
-                textAlign: TextAlign.center,
-                style: const TextStyle(
-                  fontSize: 20,
-                  fontWeight: FontWeight.w800,
+      ),
+      bodyPadding: const EdgeInsets.fromLTRB(24, 8, 24, 16),
+      actions: SheetFormActions(
+        saving: _saving,
+        saveLabel: loc.renewSheetConfirm,
+        onCancel: () => Navigator.pop(context, false),
+        onSave: newExpiry == null ? null : () => _save(isPremium),
+      ),
+      body: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (!isPremium &&
+              widget.record.renewalCost != null &&
+              (widget.record.costCurrency ?? '').isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(
+              loc.costRenewSheetCost(
+                CostFormat.format(
+                  context,
+                  widget.record.renewalCost!,
+                  widget.record.costCurrency!,
                 ),
               ),
-              const SizedBox(height: 4),
-              Text(
-                widget.record.name,
-                maxLines: 2,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(fontSize: 14, color: scheme.onSurfaceVariant),
+              style: TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: scheme.primary,
               ),
-              if (!isPremium &&
-                  widget.record.renewalCost != null &&
-                  (widget.record.costCurrency ?? '').isNotEmpty) ...[
-                const SizedBox(height: 6),
-                Text(
-                  loc.costRenewSheetCost(
-                    CostFormat.format(
-                      context,
-                      widget.record.renewalCost!,
-                      widget.record.costCurrency!,
-                    ),
+            ),
+          ],
+          if (RenewalGuides.has(widget.record.subcategoryName))
+            TutorialTarget(
+              steps: const [TutorialStep.renewGuide],
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: TextButton.icon(
+                  style: TextButton.styleFrom(
+                    padding: EdgeInsets.zero,
+                    visualDensity: VisualDensity.compact,
                   ),
-                  style: TextStyle(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
+                  onPressed: _saving
+                      ? null
+                      : () => showRenewalGuide(
+                          context,
+                          groupKey: widget.record.subcategoryName,
+                          recordName: widget.record.name,
+                          record: widget.record,
+                          showRenewButton: false,
+                        ),
+                  icon: const Icon(Icons.menu_book_rounded, size: 18),
+                  label: Text(loc.guideTitle),
+                ),
+              ),
+            ),
+          const SizedBox(height: 20),
+          Text(
+            loc.renewSheetNewExpiry,
+            style: TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w700,
+              color: scheme.onSurfaceVariant,
+            ),
+          ),
+          const SizedBox(height: 8),
+          TutorialTarget(
+            steps: const [TutorialStep.renewDate],
+            child: Material(
+              color: scheme.primary.withValues(alpha: 0.08),
+              borderRadius: BorderRadius.circular(14),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(14),
+                onTap: _saving ? null : _pickDate,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 14,
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(
+                        Icons.event_available_rounded,
+                        color: scheme.primary,
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Text(
+                          newExpiry == null
+                              ? loc.renewPickDate
+                              : _format(newExpiry),
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w700,
+                            color: newExpiry == null
+                                ? scheme.primary
+                                : scheme.onSurface,
+                          ),
+                        ),
+                      ),
+                      Icon(Icons.edit_calendar_rounded, color: scheme.primary),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          if (reason != null) ...[
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(top: 1),
+                  child: Icon(
+                    Icons.auto_awesome_rounded,
+                    size: 15,
                     color: scheme.primary,
                   ),
                 ),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    reason,
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      fontWeight: FontWeight.w600,
+                      color: scheme.primary,
+                    ),
+                  ),
+                ),
               ],
-              if (RenewalGuides.has(widget.record.subcategoryName))
-                TutorialTarget(
-                  steps: const [TutorialStep.renewGuide],
-                  child: Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: TextButton.icon(
-                      style: TextButton.styleFrom(
-                        padding: EdgeInsets.zero,
-                        visualDensity: VisualDensity.compact,
-                      ),
-                      onPressed: _saving
-                          ? null
-                          : () => showRenewalGuide(
-                              context,
-                              groupKey: widget.record.subcategoryName,
-                              recordName: widget.record.name,
-                              record: widget.record,
-                              showRenewButton: false,
-                            ),
-                      icon: const Icon(Icons.menu_book_rounded, size: 18),
-                      label: Text(loc.guideTitle),
-                    ),
-                  ),
-                ),
-              const SizedBox(height: 20),
-              Text(
-                loc.renewSheetNewExpiry,
-                style: TextStyle(
-                  fontSize: 12.5,
-                  fontWeight: FontWeight.w700,
-                  color: scheme.onSurfaceVariant,
-                ),
-              ),
+            ),
+            const SizedBox(height: 2),
+          ],
+          Text(
+            newExpiry == null ? loc.renewPickDateHint : loc.renewChangeHint,
+            style: TextStyle(fontSize: 12.5, color: scheme.onSurfaceVariant),
+          ),
+          if (isPremium) ...[
+            const SizedBox(height: 18),
+            CostField(
+              amount: _cost,
+              currency: _currencyOrDefault(),
+              enabled: !_saving,
+              onChanged: (amount, currency) => setState(() {
+                _cost = amount;
+                _currency = currency;
+              }),
+            ),
+            if (jump != null && previous != null) ...[
               const SizedBox(height: 8),
-              TutorialTarget(
-                steps: const [TutorialStep.renewDate],
-                child: Material(
-                  color: scheme.primary.withValues(alpha: 0.08),
-                  borderRadius: BorderRadius.circular(14),
-                  child: InkWell(
-                    borderRadius: BorderRadius.circular(14),
-                    onTap: _saving ? null : _pickDate,
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 14,
-                      ),
-                      child: Row(
-                        children: [
-                          Icon(
-                            Icons.event_available_rounded,
-                            color: scheme.primary,
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Text(
-                              newExpiry == null
-                                  ? loc.renewPickDate
-                                  : _format(newExpiry),
-                              style: TextStyle(
-                                fontSize: 16,
-                                fontWeight: FontWeight.w700,
-                                color: newExpiry == null
-                                    ? scheme.primary
-                                    : scheme.onSurface,
-                              ),
-                            ),
-                          ),
-                          Icon(
-                            Icons.edit_calendar_rounded,
-                            color: scheme.primary,
-                          ),
-                        ],
-                      ),
-                    ),
-                  ),
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 10,
                 ),
-              ),
-              const SizedBox(height: 8),
-              if (reason != null) ...[
-                Row(
+                decoration: BoxDecoration(
+                  color: scheme.secondaryContainer,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Padding(
-                      padding: const EdgeInsets.only(top: 1),
-                      child: Icon(
-                        Icons.auto_awesome_rounded,
-                        size: 15,
-                        color: scheme.primary,
-                      ),
+                    Icon(
+                      Icons.trending_up_rounded,
+                      size: 18,
+                      color: scheme.onSecondaryContainer,
                     ),
-                    const SizedBox(width: 6),
+                    const SizedBox(width: 8),
                     Expanded(
                       child: Text(
-                        reason,
+                        loc.renewCostJump(
+                          jump,
+                          CostFormat.format(context, previous.$1, previous.$2),
+                        ),
                         style: TextStyle(
                           fontSize: 12.5,
-                          fontWeight: FontWeight.w600,
-                          color: scheme.primary,
+                          color: scheme.onSecondaryContainer,
                         ),
                       ),
                     ),
                   ],
                 ),
-                const SizedBox(height: 2),
-              ],
-              Text(
-                newExpiry == null ? loc.renewPickDateHint : loc.renewChangeHint,
-                style: TextStyle(
-                  fontSize: 12.5,
-                  color: scheme.onSurfaceVariant,
-                ),
-              ),
-              if (isPremium) ...[
-                const SizedBox(height: 18),
-                CostField(
-                  amount: _cost,
-                  currency: _currencyOrDefault(),
-                  enabled: !_saving,
-                  onChanged: (amount, currency) => setState(() {
-                    _cost = amount;
-                    _currency = currency;
-                  }),
-                ),
-                if (jump != null && previous != null) ...[
-                  const SizedBox(height: 8),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 12,
-                      vertical: 10,
-                    ),
-                    decoration: BoxDecoration(
-                      color: scheme.secondaryContainer,
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Icon(
-                          Icons.trending_up_rounded,
-                          size: 18,
-                          color: scheme.onSecondaryContainer,
-                        ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            loc.renewCostJump(
-                              jump,
-                              CostFormat.format(
-                                context,
-                                previous.$1,
-                                previous.$2,
-                              ),
-                            ),
-                            style: TextStyle(
-                              fontSize: 12.5,
-                              color: scheme.onSecondaryContainer,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ],
-              if (history.isNotEmpty) ...[
-                const SizedBox(height: 20),
-                Text(
-                  loc.renewHistoryTitle,
-                  style: TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w700,
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-                const SizedBox(height: 6),
-                for (final entry in history)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 3),
-                    child: Row(
-                      children: [
-                        Icon(
-                          Icons.history_rounded,
-                          size: 16,
-                          color: scheme.onSurfaceVariant,
-                        ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            loc.renewHistoryEntry(
-                              _format(entry.previousExpiry),
-                              _format(entry.newExpiry),
-                            ),
-                            style: const TextStyle(fontSize: 13),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-              ],
-              const SizedBox(height: 24),
-              Row(
-                children: [
-                  TextButton(
-                    onPressed: _saving
-                        ? null
-                        : () => Navigator.pop(context, false),
-                    child: Text(loc.cancel),
-                  ),
-                  const Spacer(),
-                  SizedBox(
-                    width: 160,
-                    child: FilledButton(
-                      onPressed: _saving || newExpiry == null
-                          ? null
-                          : () => _save(isPremium),
-                      child: _saving
-                          ? const SizedBox(
-                              width: 18,
-                              height: 18,
-                              child: CircularProgressIndicator(
-                                strokeWidth: 2,
-                                color: Colors.white,
-                              ),
-                            )
-                          : Text(loc.renewSheetConfirm),
-                    ),
-                  ),
-                ],
               ),
             ],
-          ),
-        ),
+          ],
+          if (history.isNotEmpty) ...[
+            const SizedBox(height: 20),
+            Text(
+              loc.renewHistoryTitle,
+              style: TextStyle(
+                fontSize: 12.5,
+                fontWeight: FontWeight.w700,
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(height: 6),
+            for (final entry in history)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 3),
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.history_rounded,
+                      size: 16,
+                      color: scheme.onSurfaceVariant,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        loc.renewHistoryEntry(
+                          _format(entry.previousExpiry),
+                          _format(entry.newExpiry),
+                        ),
+                        style: const TextStyle(fontSize: 13),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+        ],
       ),
     );
   }

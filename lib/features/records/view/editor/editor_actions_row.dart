@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/l10n/app_localizations.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 
+/// Cancel and Save at the bottom of the record form: the same buttons as
+/// every other form sheet.
 class EditorActionsRow extends StatelessWidget {
   final GlobalKey saveButtonKey;
   final bool isSaving;
@@ -17,24 +19,11 @@ class EditorActionsRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final loc = AppLocalizations.of(context)!;
-
-    return Row(
-      children: [
-        TextButton(
-          onPressed: isSaving ? null : onCancel,
-          child: Text(loc.cancel),
-        ),
-        const Spacer(),
-        ConstrainedBox(
-          constraints: const BoxConstraints(minWidth: 110, maxWidth: 140),
-          child: FilledButton(
-            key: saveButtonKey,
-            onPressed: isSaving ? null : onSave,
-            child: Text(loc.save),
-          ),
-        ),
-      ],
+    return SheetFormActions(
+      saveKey: saveButtonKey,
+      saving: isSaving,
+      onCancel: onCancel,
+      onSave: onSave,
     );
   }
 }

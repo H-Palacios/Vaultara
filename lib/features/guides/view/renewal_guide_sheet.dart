@@ -7,6 +7,7 @@ import 'package:vaultara/features/guides/logic/renewal_checklist.dart';
 import 'package:vaultara/features/guides/view/renewal_plan_section.dart';
 import 'package:vaultara/features/records/view/renew/renew_sheet.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/core/util/dates.dart';
 
 Future<void> showRenewalGuide(
@@ -22,23 +23,15 @@ Future<void> showRenewalGuide(
   final markRenewed = await AppSheet.show<bool>(
     context: context,
     showDragHandle: true,
-    // Wide enough on a tablet for the plan's steps beside its summary.
-    wideStyle: WideSheetStyle.form,
-    builder: (_) => DraggableScrollableSheet(
-      expand: false,
-      // Opens at full height: the guide is long and was cut off at three
-      // quarters, so people had to drag it up.
-      initialChildSize: 0.95,
-      minChildSize: 0.4,
-      maxChildSize: 0.95,
-      builder: (sheetContext, controller) => _RenewalGuideSheet(
-        guide: guide,
-        groupKey: groupKey,
-        recordName: recordName,
-        record: record,
-        showRenewButton: showRenewButton,
-        controller: controller,
-      ),
+    // The normal side sheet: the plan is one column of steps, and the
+    // records behind it stay in view on a tablet held sideways.
+    wideStyle: WideSheetStyle.side,
+    builder: (_) => _RenewalGuideSheet(
+      guide: guide,
+      groupKey: groupKey,
+      recordName: recordName,
+      record: record,
+      showRenewButton: showRenewButton,
     ),
   );
   final target = record;
@@ -85,7 +78,6 @@ class _RenewalGuideSheet extends StatefulWidget {
   final String recordName;
   final TrackedItem? record;
   final bool showRenewButton;
-  final ScrollController controller;
 
   const _RenewalGuideSheet({
     required this.guide,
@@ -93,7 +85,6 @@ class _RenewalGuideSheet extends StatefulWidget {
     required this.recordName,
     required this.record,
     required this.showRenewButton,
-    required this.controller,
   });
 
   @override
@@ -225,169 +216,177 @@ class _RenewalGuideSheetState extends State<_RenewalGuideSheet> {
     final record = widget.record;
     final urgency = startUrgency(record);
 
-    return ListView(
-      controller: widget.controller,
-      padding: EdgeInsets.fromLTRB(
-        24,
-        0,
-        24,
-        24 + MediaQuery.of(context).padding.bottom,
+    // The same layout as Add record: the record stays at the top, the plan
+    // scrolls, and Mark as renewed stays at the bottom in view, so the
+    // sheet never has to be dragged up to reach it.
+    return SheetFormLayout(
+      header: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          // The record is the title; what kind it is and what this sheet is
+          // sit under it.
+          Text(
+            widget.recordName.trim().isNotEmpty
+                ? widget.recordName
+                : loc.guideTitle,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800),
+          ),
+          const SizedBox(height: 4),
+          Text(
+            widget.recordName.trim().isNotEmpty
+                ? '${PresetCatalog.groupLabel(context, widget.groupKey)}  ·  '
+                      '${loc.guideTitle}'
+                : PresetCatalog.groupLabel(context, widget.groupKey),
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(
+              fontSize: 13.5,
+              fontWeight: FontWeight.w600,
+              color: scheme.primary,
+            ),
+          ),
+        ],
       ),
-      children: [
-        // The record is the title; what kind it is and what this sheet is
-        // sit under it.
-        Text(
-          widget.recordName.trim().isNotEmpty
-              ? widget.recordName
-              : loc.guideTitle,
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-          style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          widget.recordName.trim().isNotEmpty
-              ? '${PresetCatalog.groupLabel(context, widget.groupKey)}  ·  '
-                    '${loc.guideTitle}'
-              : PresetCatalog.groupLabel(context, widget.groupKey),
-          maxLines: 2,
-          overflow: TextOverflow.ellipsis,
-          style: TextStyle(
-            fontSize: 13.5,
-            fontWeight: FontWeight.w600,
-            color: scheme.primary,
-          ),
-        ),
-        const SizedBox(height: 18),
-        // Expired or due soon: the most important line, so it comes first,
-        // in red or orange.
-        if (urgency != StartUrgency.none) ...[
-          _StartBox(
-            urgency: urgency,
-            text: urgency == StartUrgency.expired
-                ? loc.guideStartExpired
-                : loc.guideStartSoon,
-          ),
-          const SizedBox(height: 14),
-        ],
-        if (record != null)
-          RenewalPlanSection(
-            record: record,
-            onPlanLoaded: (has) {
-              if (mounted && has != _hasPlan) setState(() => _hasPlan = has);
-            },
-          ),
-        if (guide != null) ...[
-          if (urgency == StartUrgency.none)
-            _StartBox(urgency: urgency, text: startText(loc, guide, record)),
-          SizedBox(height: _hasPlan ? 6 : 20),
-          if (_hasPlan)
-            // The plan above replaces the general checklist; it stays one tap
-            // away for anyone who wants it.
-            Theme(
-              data: Theme.of(
-                context,
-              ).copyWith(dividerColor: Colors.transparent),
-              child: ExpansionTile(
-                tilePadding: EdgeInsets.zero,
-                childrenPadding: EdgeInsets.zero,
-                dense: true,
-                visualDensity: VisualDensity.compact,
-                title: Text(
-                  loc.guideChecklist,
-                  style: TextStyle(
-                    fontSize: 13.5,
-                    fontWeight: FontWeight.w700,
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-                // The count and the arrow together, so the row reads as
-                // something that opens.
-                trailing: ChecklistFoldTrailing(
-                  label: loc.guideProgress(_ticked.length, steps.length),
-                  open: _checklistOpen,
-                ),
-                onExpansionChanged: (open) =>
-                    setState(() => _checklistOpen = open),
-                children: [
-                  _generalChecklist(loc, scheme, steps, header: false),
-                ],
-              ),
+      bodyPadding: const EdgeInsets.fromLTRB(24, 16, 24, 20),
+      actions: widget.record != null && widget.showRenewButton
+          ? FilledButton.icon(
+              onPressed: () => Navigator.pop(context, true),
+              icon: const Icon(Icons.autorenew_rounded),
+              label: Text(loc.guideMarkRenewed),
             )
-          else
-            _generalChecklist(loc, scheme, steps, header: true),
-          const SizedBox(height: 14),
-          Container(
-            padding: const EdgeInsets.all(14),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
-              border: Border.all(
-                color: scheme.onSurfaceVariant.withValues(alpha: 0.25),
-              ),
+          : null,
+      body: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          // Expired or due soon: the most important line, so it comes first,
+          // in red or orange.
+          if (urgency != StartUrgency.none) ...[
+            _StartBox(
+              urgency: urgency,
+              text: urgency == StartUrgency.expired
+                  ? loc.guideStartExpired
+                  : loc.guideStartSoon,
             ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(
-                  Icons.lightbulb_outline_rounded,
-                  color: scheme.primary,
-                  size: 22,
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        loc.guideTipTitle,
-                        style: TextStyle(
-                          fontSize: 12.5,
-                          fontWeight: FontWeight.w700,
-                          color: scheme.onSurfaceVariant,
-                        ),
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        guide.tip(loc),
-                        style: TextStyle(fontSize: 14, color: scheme.onSurface),
-                      ),
-                    ],
+            const SizedBox(height: 14),
+          ],
+          if (record != null)
+            RenewalPlanSection(
+              record: record,
+              onPlanLoaded: (has) {
+                if (mounted && has != _hasPlan) setState(() => _hasPlan = has);
+              },
+            ),
+          if (guide != null) ...[
+            if (urgency == StartUrgency.none)
+              _StartBox(urgency: urgency, text: startText(loc, guide, record)),
+            SizedBox(height: _hasPlan ? 6 : 20),
+            if (_hasPlan)
+              // The plan above replaces the general checklist; it stays one tap
+              // away for anyone who wants it.
+              Theme(
+                data: Theme.of(
+                  context,
+                ).copyWith(dividerColor: Colors.transparent),
+                child: ExpansionTile(
+                  tilePadding: EdgeInsets.zero,
+                  childrenPadding: EdgeInsets.zero,
+                  dense: true,
+                  visualDensity: VisualDensity.compact,
+                  title: Text(
+                    loc.guideChecklist,
+                    style: TextStyle(
+                      fontSize: 13.5,
+                      fontWeight: FontWeight.w700,
+                      color: scheme.onSurfaceVariant,
+                    ),
                   ),
+                  // The count and the arrow together, so the row reads as
+                  // something that opens.
+                  trailing: ChecklistFoldTrailing(
+                    label: loc.guideProgress(_ticked.length, steps.length),
+                    open: _checklistOpen,
+                  ),
+                  onExpansionChanged: (open) =>
+                      setState(() => _checklistOpen = open),
+                  children: [
+                    _generalChecklist(loc, scheme, steps, header: false),
+                  ],
                 ),
-              ],
-            ),
-          ),
-        ],
-        const SizedBox(height: 14),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Icon(
-              Icons.public_rounded,
-              size: 16,
-              color: scheme.onSurfaceVariant,
-            ),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Text(
-                loc.guideDisclaimer,
-                style: TextStyle(
-                  fontSize: 12.5,
-                  color: scheme.onSurfaceVariant,
+              )
+            else
+              _generalChecklist(loc, scheme, steps, header: true),
+            const SizedBox(height: 14),
+            Container(
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(14),
+                border: Border.all(
+                  color: scheme.onSurfaceVariant.withValues(alpha: 0.25),
                 ),
+              ),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(
+                    Icons.lightbulb_outline_rounded,
+                    color: scheme.primary,
+                    size: 22,
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          loc.guideTipTitle,
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            fontWeight: FontWeight.w700,
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          guide.tip(loc),
+                          style: TextStyle(
+                            fontSize: 14,
+                            color: scheme.onSurface,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
           ],
-        ),
-        if (widget.record != null && widget.showRenewButton) ...[
-          const SizedBox(height: 20),
-          FilledButton.icon(
-            onPressed: () => Navigator.pop(context, true),
-            icon: const Icon(Icons.autorenew_rounded),
-            label: Text(loc.guideMarkRenewed),
+          const SizedBox(height: 14),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(
+                Icons.public_rounded,
+                size: 16,
+                color: scheme.onSurfaceVariant,
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  loc.guideDisclaimer,
+                  style: TextStyle(
+                    fontSize: 12.5,
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+              ),
+            ],
           ),
         ],
-      ],
+      ),
     );
   }
 }

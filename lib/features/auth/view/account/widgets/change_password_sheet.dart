@@ -2,6 +2,8 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 import 'package:vaultara/l10n/app_localizations.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/features/auth/logic/auth_error_mapper.dart';
 import 'package:vaultara/features/auth/logic/password_rules.dart';
@@ -247,126 +249,93 @@ class _ChangePasswordSheetState extends State<ChangePasswordSheet> {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
 
-    return Padding(
-      padding: EdgeInsets.fromLTRB(
-        16,
-        4,
-        16,
-        MediaQuery.of(context).viewInsets.bottom + 16,
+    // The same layout as Add record: Cancel and Save stay at the bottom in
+    // view while the fields scroll.
+    return SheetFormLayout(
+      header: SheetFormTitle(loc.changePasswordTitle),
+      actions: SheetFormActions(
+        saving: _busy,
+        onCancel: () => Navigator.of(context).pop(false),
+        onSave: _save,
       ),
-      child: SingleChildScrollView(
-        keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              loc.changePasswordTitle,
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
-            ),
-            const SizedBox(height: 16),
-            TextField(
-              controller: _currentController,
-              focusNode: _currentFocus,
-              obscureText: !_showCurrent,
-              enabled: !_busy,
-              textInputAction: TextInputAction.next,
-              autofillHints: const [AutofillHints.password],
-              onEditingComplete: () =>
-                  FocusScope.of(context).requestFocus(_newFocus),
-              decoration: AppInputDecorations.field(
-                context,
-                labelText: loc.secCurrentPassword,
-                hintText: loc.loginPasswordHint,
-                focused: _currentFocus.hasFocus,
-                errorText: _currentError,
-                suffixIcon: _visibilityButton(
-                  _showCurrent,
-                  () => setState(() => _showCurrent = !_showCurrent),
-                ),
+      body: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          TextField(
+            controller: _currentController,
+            focusNode: _currentFocus,
+            obscureText: !_showCurrent,
+            enabled: !_busy,
+            textInputAction: TextInputAction.next,
+            autofillHints: const [AutofillHints.password],
+            onEditingComplete: () =>
+                FocusScope.of(context).requestFocus(_newFocus),
+            decoration: AppInputDecorations.field(
+              context,
+              labelText: loc.secCurrentPassword,
+              hintText: loc.loginPasswordHint,
+              focused: _currentFocus.hasFocus,
+              errorText: _currentError,
+              suffixIcon: _visibilityButton(
+                _showCurrent,
+                () => setState(() => _showCurrent = !_showCurrent),
               ),
             ),
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton(
-                onPressed: _busy || _sendingReset ? null : _sendReset,
-                child: Text(loc.forgotPassword),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: TextButton(
+              onPressed: _busy || _sendingReset ? null : _sendReset,
+              child: Text(loc.forgotPassword),
+            ),
+          ),
+          TextField(
+            controller: _newController,
+            focusNode: _newFocus,
+            obscureText: !_showNew,
+            enabled: !_busy,
+            textInputAction: TextInputAction.next,
+            autofillHints: const [AutofillHints.newPassword],
+            onEditingComplete: () =>
+                FocusScope.of(context).requestFocus(_confirmFocus),
+            decoration: AppInputDecorations.field(
+              context,
+              labelText: loc.secNewPassword,
+              hintText: loc.registerPasswordHint,
+              focused: _newFocus.hasFocus,
+              errorText: _newError,
+              suffixIcon: _visibilityButton(
+                _showNew,
+                () => setState(() => _showNew = !_showNew),
               ),
             ),
-            TextField(
-              controller: _newController,
-              focusNode: _newFocus,
-              obscureText: !_showNew,
-              enabled: !_busy,
-              textInputAction: TextInputAction.next,
-              autofillHints: const [AutofillHints.newPassword],
-              onEditingComplete: () =>
-                  FocusScope.of(context).requestFocus(_confirmFocus),
-              decoration: AppInputDecorations.field(
-                context,
-                labelText: loc.secNewPassword,
-                hintText: loc.registerPasswordHint,
-                focused: _newFocus.hasFocus,
-                errorText: _newError,
-                suffixIcon: _visibilityButton(
-                  _showNew,
-                  () => setState(() => _showNew = !_showNew),
-                ),
-              ),
+          ),
+          const SizedBox(height: 10),
+          PasswordStrengthMeter(password: _newController.text),
+          const SizedBox(height: 8),
+          PasswordRuleChecklist(
+            password: _newController.text,
+            showErrors: _showRuleErrors,
+          ),
+          const SizedBox(height: 12),
+          TextField(
+            controller: _confirmController,
+            focusNode: _confirmFocus,
+            obscureText: !_showNew,
+            enabled: !_busy,
+            textInputAction: TextInputAction.done,
+            autofillHints: const [AutofillHints.newPassword],
+            onSubmitted: (_) => _save(),
+            decoration: AppInputDecorations.field(
+              context,
+              labelText: loc.secConfirmPassword,
+              hintText: loc.registerPasswordHint,
+              focused: _confirmFocus.hasFocus,
+              errorText: _confirmError,
             ),
-            const SizedBox(height: 10),
-            PasswordStrengthMeter(password: _newController.text),
-            const SizedBox(height: 8),
-            PasswordRuleChecklist(
-              password: _newController.text,
-              showErrors: _showRuleErrors,
-            ),
-            const SizedBox(height: 12),
-            TextField(
-              controller: _confirmController,
-              focusNode: _confirmFocus,
-              obscureText: !_showNew,
-              enabled: !_busy,
-              textInputAction: TextInputAction.done,
-              autofillHints: const [AutofillHints.newPassword],
-              onSubmitted: (_) => _save(),
-              decoration: AppInputDecorations.field(
-                context,
-                labelText: loc.secConfirmPassword,
-                hintText: loc.registerPasswordHint,
-                focused: _confirmFocus.hasFocus,
-                errorText: _confirmError,
-              ),
-            ),
-            const SizedBox(height: 20),
-            Row(
-              children: [
-                Expanded(
-                  child: TextButton(
-                    onPressed: _busy
-                        ? null
-                        : () => Navigator.of(context).pop(false),
-                    child: Text(loc.cancel),
-                  ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: FilledButton(
-                    onPressed: _busy ? null : _save,
-                    child: _busy
-                        ? const SizedBox(
-                            width: 18,
-                            height: 18,
-                            child: CircularProgressIndicator(strokeWidth: 2),
-                          )
-                        : Text(loc.save),
-                  ),
-                ),
-              ],
-            ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

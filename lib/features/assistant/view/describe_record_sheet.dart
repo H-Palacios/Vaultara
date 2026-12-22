@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
+import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/view/widgets/unsaved_changes_guard.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
@@ -160,30 +162,31 @@ class _DescribeRecordSheetState extends State<_DescribeRecordSheet> {
   Widget _buildForm(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final bottomInset = MediaQuery.of(context).viewInsets.bottom;
 
-    return SingleChildScrollView(
-      padding: EdgeInsets.fromLTRB(16, 18, 16, 12 + bottomInset),
-      child: Column(
+    // The same layout as Add record: Cancel and Fill in stay at the bottom
+    // in view, above the keyboard.
+    return SheetFormLayout(
+      header: SheetFormTitle(
+        loc.describeItTitle,
+        subtitle: Text(
+          loc.describeItBody,
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            fontSize: 13.5,
+            height: 1.35,
+            color: scheme.onSurfaceVariant,
+          ),
+        ),
+      ),
+      actions: SheetFormActions(
+        saving: _busy,
+        saveLabel: loc.describeItFill,
+        onSave: _controller.text.trim().isEmpty ? null : _submit,
+      ),
+      body: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            loc.describeItTitle,
-            textAlign: TextAlign.center,
-            style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
-          ),
-          const SizedBox(height: 6),
-          Text(
-            loc.describeItBody,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontSize: 13.5,
-              height: 1.35,
-              color: scheme.onSurfaceVariant,
-            ),
-          ),
-          const SizedBox(height: 14),
           ValueListenableBuilder<bool>(
             valueListenable: _voice.open,
             builder: (context, listening, _) => TextField(
@@ -239,37 +242,6 @@ class _DescribeRecordSheetState extends State<_DescribeRecordSheet> {
                     )
                   : const SizedBox(width: double.infinity),
             ),
-          ),
-          const SizedBox(height: 6),
-          Row(
-            children: [
-              Expanded(
-                child: OutlinedButton(
-                  onPressed: _busy
-                      ? null
-                      : () => Navigator.of(context).maybePop(),
-                  child: Text(loc.cancel),
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: FilledButton(
-                  onPressed: _busy || _controller.text.trim().isEmpty
-                      ? null
-                      : _submit,
-                  child: _busy
-                      ? SizedBox(
-                          width: 18,
-                          height: 18,
-                          child: CircularProgressIndicator(
-                            strokeWidth: 2.2,
-                            color: scheme.primary,
-                          ),
-                        )
-                      : Text(loc.describeItFill),
-                ),
-              ),
-            ],
           ),
         ],
       ),
