@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/year_navigator.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/features/insights/data/models/expiry_timeline_month.dart';
@@ -10,7 +8,6 @@ import 'package:vaultara/features/insights/data/models/expiry_timeline_result.da
 import 'package:vaultara/features/insights/data/models/expiry_timeline_view_state.dart';
 import 'package:vaultara/features/insights/logic/expiry_timeline_controller.dart';
 import 'package:vaultara/features/insights/view/widgets/expiry_timeline_month_row.dart';
-import 'package:vaultara/features/insights/logic/busy_month.dart';
 
 class ExpiryTimelineCard extends StatefulWidget {
   final ExpiryTimelineResult result;
@@ -18,10 +15,6 @@ class ExpiryTimelineCard extends StatefulWidget {
   /// Opens a record from an expanded month. Null makes the rows display
   /// only, as in the tutorial.
   final void Function(TrackedItem record)? onOpenRecord;
-
-  /// The records behind the busy-month note above the months. Null leaves
-  /// the note out, as in the tutorial, which shows sample months only.
-  final List<TrackedItem>? upcomingRecords;
 
   /// The year from the one picker on Insights. When set, the card shows that
   /// year and leaves out its own arrows. Null keeps the card's own picker.
@@ -31,7 +24,6 @@ class ExpiryTimelineCard extends StatefulWidget {
     super.key,
     required this.result,
     this.onOpenRecord,
-    this.upcomingRecords,
     this.year,
   });
 
@@ -83,8 +75,6 @@ class _ExpiryTimelineCardState extends State<ExpiryTimelineCard> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                if (widget.upcomingRecords != null)
-                  _BusyMonthNote(records: widget.upcomingRecords!),
                 if (widget.year == null)
                   YearNavigator(
                     year: year,
@@ -107,46 +97,6 @@ class _ExpiryTimelineCardState extends State<ExpiryTimelineCard> {
             ),
           ),
       },
-    );
-  }
-}
-
-class _BusyMonthNote extends StatelessWidget {
-  final List<TrackedItem> records;
-
-  const _BusyMonthNote({required this.records});
-
-  @override
-  Widget build(BuildContext context) {
-    final busy = BusyMonth.of(records);
-    if (busy == null) {
-      return const SizedBox.shrink();
-    }
-    final loc = AppLocalizations.of(context)!;
-    final scheme = Theme.of(context).colorScheme;
-    final month = DateFormat.yMMMM(
-      SafeLocale.date(loc.localeName),
-    ).format(busy.month);
-
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 12),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Icon(
-            Icons.lightbulb_outline_rounded,
-            size: 16,
-            color: scheme.onSurfaceVariant,
-          ),
-          const SizedBox(width: 6),
-          Expanded(
-            child: Text(
-              loc.insightsBusyMonth(month, busy.count),
-              style: TextStyle(fontSize: 12.5, color: scheme.onSurfaceVariant),
-            ),
-          ),
-        ],
-      ),
     );
   }
 }

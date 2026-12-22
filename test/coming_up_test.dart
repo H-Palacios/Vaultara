@@ -5,7 +5,6 @@ import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/features/home/logic/coming_up.dart';
 import 'package:vaultara/features/home/view/widgets/home_coming_up.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
-import 'package:vaultara/features/insights/logic/busy_month.dart';
 
 TrackedItem _record(String name, DateTime expiry, {int? leadDays, int id = 1}) {
   return TrackedItem.fromMap('r$id', <String, dynamic>{
@@ -128,38 +127,6 @@ void main() {
         _record('Visa', today.add(const Duration(days: 10)), leadDays: 42),
       ], today: today);
       expect(data.withinMonth.single.startNow, isTrue);
-    });
-  });
-
-  group('Busy month', () {
-    final records = [
-      for (var i = 0; i < 4; i++)
-        _record('R$i', DateTime(2027, 3, 5 + i), id: i + 1),
-      _record('Other', DateTime(2027, 5, 1), id: 9),
-    ];
-
-    test('finds the month with the most renewals', () {
-      expect(BusyMonth.of(records, today: today)?.month, DateTime(2027, 3));
-    });
-
-    test('counts the renewals in that month', () {
-      expect(BusyMonth.of(records, today: today)?.count, 4);
-    });
-
-    test('says nothing when no month has three renewals', () {
-      final quiet = [
-        _record('A', DateTime(2027, 3, 5), id: 1),
-        _record('B', DateTime(2027, 3, 6), id: 2),
-      ];
-      expect(BusyMonth.of(quiet, today: today), isNull);
-    });
-
-    test('ignores records more than a year away', () {
-      final far = [
-        for (var i = 0; i < 4; i++)
-          _record('R$i', DateTime(2028, 3, 5 + i), id: i + 1),
-      ];
-      expect(BusyMonth.of(far, today: today), isNull);
     });
   });
 
