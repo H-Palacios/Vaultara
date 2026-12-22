@@ -59,7 +59,7 @@ const ctx = {
   lifePlanList: [{ event: "lostWallet", date: null, done: 2, total: 5, next: "Block the Visa card" }],
 };
 
-const V18 = require("../assistant-v18")({
+const V18 = require("../assistant-travel-reminders-and-packs")({
   admin: fakeAdmin({
     house: { memberUids: ["me-uid", "mia-uid"] },
     records: { "shared-lic": { assigneeUid: "mia-uid", createdBy: "me-uid" }, gym: {} },

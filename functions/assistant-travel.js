@@ -4,7 +4,7 @@
 // problems in time, entry rules beyond visas, children, a lost passport
 // abroad and the Talk mode briefing.
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
 // Many countries ask for a passport valid 6 months after you leave; the
 // country's official rule decides, which the guide says.

@@ -1,4 +1,4 @@
-// Run with: node functions/test/v40.test.js (no packages needed)
+// Run with: node functions/test/forwarded-email-security.test.js (no packages needed)
 // Update 40: forwarded emails. Only email the person's own address's domain
 // vouches for (DMARC) is read; other addresses they forward from are
 // confirmed with a code; and forwarding is part of the paid plans. These

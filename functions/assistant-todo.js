@@ -2,7 +2,7 @@
 // first, across records that expired or expire soon, trips coming up with
 // problems, pets' documents and life plans in progress.
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
 const DEFAULT_DAYS = 30;
 const MAX_DAYS = 365;

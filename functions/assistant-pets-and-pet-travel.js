@@ -7,7 +7,7 @@
 // hand (pet-rules.js, the same as the app), and otherwise the official link
 // and "ask that country's official vet service".
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
 const petRules = require("./pet-rules");
 

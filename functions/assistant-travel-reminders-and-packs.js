@@ -3,7 +3,7 @@
 // their tools, steps and guides, and adds the Talk mode guide for Lost or
 // stolen.
 //
-// Built with helpers from assistant.js passed in, like assistant-v17.js.
+// Built with helpers from assistant.js passed in, like assistant-add-pet.js.
 
 const buildTravel = require("./assistant-travel");
 const buildToDo = require("./assistant-todo");

@@ -10,7 +10,7 @@ const Anthropic = require("@anthropic-ai/sdk");
 const { isoDay } = require("./document-read")._internal;
 const { modelFor, createMessage } = require("./models");
 
-const NAME_MAX = 30;
+const NAME_MAX = 60;
 const KIND_MAX = 40;
 const ITEMS_MAX = 30;
 
@@ -25,7 +25,7 @@ const SYSTEM = [
   "- expiryLine is the line that contains the expiry date, copied exactly.",
   "- expiryInAttachment is true when that line is in the attachment rather than the email.",
   "- kind is a short English description of the type of document, such as \"car insurance\", \"life cover\", \"gym membership\" or \"passport\".",
-  "- name is a short, specific name for the record, at most 30 characters, in the language of the locale you are given, for example \"Sanlam Life Cover\" or \"Virgin Active Membership\". Never include a person's name or any number.",
+  "- name is a short, specific name for the record, at most 60 characters, in the language of the locale you are given, for example \"Sanlam Life Cover\" or \"Virgin Active Membership\". Never include a person's name or any number.",
   "- country is the two letter ISO code of the country it belongs to, or null.",
   "- noExpiry is true only when it clearly never expires.",
   "- items: when the email or the attachment is a list or a table of several separate documents or covers, each with its own expiry date (for example a schedule of policies, a list of memberships or a table of licences), put each one in items, at most 30, in the order they are listed. Each item has the same name, kind, expiry, expiryLine and expiryInAttachment rules as above. When there is only one document, items is an empty array.",

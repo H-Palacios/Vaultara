@@ -1,4 +1,4 @@
-// Run with: node functions/test/assistant-v23.test.js (no packages needed)
+// Run with: node functions/test/assistant-gaps-and-support-fixes.test.js (no packages needed)
 // Ask Vaultara protocol 23: noting privately what it could not do, counting
 // tools that fail, support that tries the fix before the email, and the
 // optional screenshot on a support email.
@@ -194,7 +194,7 @@ function chat(people = [], pets = []) {
   assert.ok(!("attachments" in plain));
   assert.doesNotMatch(plain.text, /Screenshot/);
 
-  console.log("assistant-v23 tests passed");
+  console.log("assistant-gaps-and-support-fixes tests passed");
 })().catch((err) => {
   console.error(err);
   process.exit(1);

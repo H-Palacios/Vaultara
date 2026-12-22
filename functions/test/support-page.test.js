@@ -1,4 +1,4 @@
-// Run with: node functions/test/v45-support.test.js (no packages needed)
+// Run with: node functions/test/support-page.test.js (no packages needed)
 // Update 45: the Vaultara support page at /support/, which is the Support URL
 // in App Store Connect. Apple checks that this page works and shows a way to
 // get help. These tests read the real files that Firebase Hosting serves and

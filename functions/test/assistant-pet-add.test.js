@@ -12,7 +12,7 @@ function pushAction(actions, action) {
 }
 const draftReady = () => ({ status: "draft_ready" });
 
-const V17 = require("../assistant-v17")({ str, pushAction, draftReady });
+const V17 = require("../assistant-add-pet")({ str, pushAction, draftReady });
 
 function ctxWith(names) {
   return {

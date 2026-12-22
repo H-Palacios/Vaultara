@@ -1,4 +1,4 @@
-// Run with: node functions/test/assistant-v22.test.js (no packages needed)
+// Run with: node functions/test/assistant-id-number-rules.test.js (no packages needed)
 // Ask Vaultara protocol 22: ID and passport numbers are checked against
 // each country's rules (length, characters, check digit, birth date), the
 // same way on the server and in the app.
@@ -297,7 +297,7 @@ function user() {
     assert.match(prompt(talking), /it now ends 9 0 8 7/);
   }
 
-  console.log("assistant-v22 tests passed");
+  console.log("assistant-id-number-rules tests passed");
 })().catch((err) => {
   console.error(err);
   process.exit(1);

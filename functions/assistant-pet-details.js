@@ -8,7 +8,7 @@
 // Confirm. Separate cards could not work: a document needs the pet, and the
 // pet is only saved when the user confirms.
 //
-// Built with helpers from assistant.js and assistant-v17.js passed in.
+// Built with helpers from assistant.js and assistant-add-pet.js passed in.
 
 const MAX_DOCUMENTS = 10;
 const REGISTRY_MAX = 60;

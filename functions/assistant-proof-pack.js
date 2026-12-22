@@ -4,7 +4,7 @@
 // call the pack and what to show or hide ("no notes", "show the full
 // numbers", "leave out the photos"); those choices ride on the same card.
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
 const MAX_RECORDS = 20;
 const MAX_NAME = 60;

@@ -1,9 +1,14 @@
-// Ask Vaultara protocol 22: checking ID and passport numbers against each
-// country's rules. Joined into assistant.js like assistant-v21.js.
-const buildIdCheck = require("./assistant-id-check");
+// Ask Vaultara protocol 19: puts together the features that need app
+// version 19. Each feature lives in its own module; this one only joins
+// their tools, steps and guides, like assistant-travel-reminders-and-packs.js.
+
+const buildPetDetails = require("./assistant-pet-details");
+const buildDelete = require("./assistant-delete");
 
 module.exports = function build(h) {
-  const modules = [buildIdCheck(h)];
+  const petDetails = buildPetDetails(h);
+  const modules = [petDetails, buildDelete(h)];
+
   const TOOLS = modules.flatMap((m) => m.TOOLS);
   const NAMES = new Set(TOOLS.map((t) => t.name));
 
@@ -22,7 +27,6 @@ module.exports = function build(h) {
   }
 
   const GUIDE = modules.flatMap((m) => m.GUIDE);
-  const TALK_GUIDE = modules.map((m) => m.TALK_GUIDE).join("\n");
 
-  return { TOOLS, NAMES, run, step, GUIDE, TALK_GUIDE };
+  return { TOOLS, NAMES, run, step, GUIDE, petDetails };
 };

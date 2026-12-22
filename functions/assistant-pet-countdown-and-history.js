@@ -2,7 +2,7 @@
 // history, and the guide for pet types, pet photos, care reminders, entry
 // details, calendar link choices and renewal savings.
 //
-// Built with helpers from assistant.js passed in, like assistant-v15.js.
+// Built with helpers from assistant.js passed in, like assistant-pets-and-pet-travel.js.
 
 const petRules = require("./pet-rules");
 

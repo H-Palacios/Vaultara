@@ -7,7 +7,7 @@
 // users/{uid}/renewalPlans/{recordId}. Vaultara never books anything: the
 // booking link opens the official site.
 //
-// Built with helpers from assistant.js passed in, like assistant-v10.js, so
+// Built with helpers from assistant.js passed in, like assistant-categories-and-groups.js, so
 // the two files do not require each other.
 
 const MAX_STEPS = 12;

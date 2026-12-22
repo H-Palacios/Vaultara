@@ -1,4 +1,4 @@
-// Run with: node functions/test/v24.test.js (no packages needed)
+// Run with: node functions/test/staff-reminder-consent-and-passkeys.test.js (no packages needed)
 // Update 24: staff are asked before reminder emails, and passkeys.
 // Passkeys are checked against a real simulated
 // authenticator: real P-256 keys, real signatures, real CBOR.

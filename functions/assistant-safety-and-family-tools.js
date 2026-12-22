@@ -1,6 +1,6 @@
 // Ask Vaultara protocol 21: puts together the features that need app
 // version 21. Each feature lives in its own module; this one only joins
-// their tools, steps and guides, like assistant-v20.js.
+// their tools, steps and guides, like assistant-support-invites-and-calendar.js.
 
 const buildScam = require("./assistant-scam");
 const buildLostWallet = require("./assistant-lost-wallet");

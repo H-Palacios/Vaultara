@@ -1,10 +1,12 @@
 // Ask Vaultara protocol 17: adding a pet from the chat. How-to questions
 // get a short answer and an offer to do it for the user.
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
+
+const { relation, similarError, LIMITS } = require("./assistant-name-checks");
 
 const MAX_PETS = 20;
-const NAME_MAX = 40;
+const NAME_MAX = LIMITS.pet;
 const CUSTOM_MAX = 30;
 
 // The app's pet type ids, and other words that mean the same animal.
@@ -84,6 +86,10 @@ module.exports = function build(h) {
     const names = await petNames(ctx);
     if (names.length >= MAX_PETS) return { error: `The user already has ${MAX_PETS} pets, the most Vaultara keeps.` };
     if (names.includes(fold(name))) return { error: "A pet with this name already exists. Ask if they mean another pet." };
+    if (input?.name_confirmed !== true) {
+      const near = relation(name, names);
+      if (near && near.kind === "near") return similarError("pet name", name, near, "a pet");
+    }
     const failed = pushAction(actions, {
       type: "pet_add",
       name,

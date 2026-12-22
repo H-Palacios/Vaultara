@@ -14,6 +14,7 @@ const MAX_COST_ITEMS = 15;
 const DELETED_KEEP_DAYS = 30;
 const DAY_MS = 24 * 60 * 60 * 1000;
 const typo = require("./typo");
+const { relation, similarError } = require("./assistant-name-checks");
 
 const PRESET_CATEGORIES = [
   "personal_identification",
@@ -56,6 +57,13 @@ function titleCase(text) {
       return w[0].toLocaleUpperCase() + w.slice(1);
     })
     .join(" ");
+}
+
+// A name one typing slip away from one that exists: ask the user first.
+function nearName(others, name, input, kind) {
+  if (input?.name_confirmed === true) return null;
+  const found = relation(name, others.filter((other) => typeof other === "string" && typo.fold(other) !== typo.fold(name)));
+  return found && found.kind === "near" ? similarError(`${kind} name`, name, found, `a ${kind}`) : null;
 }
 
 function cleanItemName(value) {
@@ -344,6 +352,8 @@ module.exports = function makeV10(h) {
     if (nameTaken(list.map((c) => c.name).concat(list.map((c) => readable(c.key))), cleaned.name)) {
       return { error: "A category with that name already exists. Call list_categories." };
     }
+    const nearCategory = nearName(list.map((c) => c.name), cleaned.name, input, "category");
+    if (nearCategory) return nearCategory;
     const failed = pushAction(actions, { type: "category_add", name: cleaned.name });
     if (failed) return failed;
     return { ...draftReady(), note: "The user sees a card and confirms. An icon is picked from the name. Offer to add a group to it next." };
@@ -359,6 +369,8 @@ module.exports = function makeV10(h) {
     if (nameTaken(list.filter((c) => c.key !== category.key).map((c) => c.name), cleaned.name)) {
       return { error: "Another category already has that name." };
     }
+    const nearOther = nearName(list.filter((c) => c.key !== category.key).map((c) => c.name), cleaned.name, input, "category");
+    if (nearOther) return nearOther;
     const failed = pushAction(actions, {
       type: "category_rename",
       categoryKey: category.key,
@@ -376,6 +388,8 @@ module.exports = function makeV10(h) {
     if (cleaned.error) return cleaned;
     const names = category.groups.map((g) => g.name).concat(category.deletedGroups);
     if (nameTaken(names, cleaned.name)) return { error: "That category already has a group with that name (it may be in Recently deleted)." };
+    const nearGroup = nearName(names, cleaned.name, input, "group");
+    if (nearGroup) return nearGroup;
     const failed = pushAction(actions, {
       type: "group_add",
       categoryKey: category.key,

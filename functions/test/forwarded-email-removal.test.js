@@ -1,4 +1,4 @@
-// Run with: node functions/test/v26.test.js (no packages needed)
+// Run with: node functions/test/forwarded-email-removal.test.js (no packages needed)
 // Update 26: forwarded emails are removed. These tests check that what
 // stays still works without them: deleting an account, the list of
 // functions firebase deploy uploads, and the push texts in every language.

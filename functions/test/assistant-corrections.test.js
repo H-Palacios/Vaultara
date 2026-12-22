@@ -5,7 +5,7 @@
 const assert = require("assert");
 
 const str = (v, max = 200) => (typeof v === "string" ? v.trim().slice(0, max) : "");
-const V17 = require("../assistant-v17")({ str, pushAction: (a, x) => (a.push(x), null), draftReady: () => ({ status: "draft_ready" }) });
+const V17 = require("../assistant-add-pet")({ str, pushAction: (a, x) => (a.push(x), null), draftReady: () => ({ status: "draft_ready" }) });
 
 const pets = [{ id: "p1", name: "Rex" }, { id: "p2", name: "Bella Rose" }];
 const ctx = {

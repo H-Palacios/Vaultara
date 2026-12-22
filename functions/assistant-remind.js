@@ -2,7 +2,7 @@
 // her licence" prepares the same nudge as the Remind button on a shared
 // record. The member is chosen by the same rule (household-remind-target).
 //
-// Built with helpers from assistant.js passed in, like assistant-v14.js.
+// Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
 const { membersOf, remindTarget } = require("./household-remind-target");
 

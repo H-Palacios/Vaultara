@@ -1,6 +1,6 @@
 // Ask Vaultara protocol 23: learning from what it could not do, and support
 // that tries to fix a problem before emailing. Joined into assistant.js like
-// assistant-v22.js.
+// assistant-id-number-rules.js.
 const buildGaps = require("./assistant-gaps");
 
 // Support from protocol 23: the app offers to add a screenshot after the

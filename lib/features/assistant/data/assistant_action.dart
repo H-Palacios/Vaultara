@@ -136,12 +136,12 @@ class AssistantRecordChanges {
   static AssistantRecordChanges? fromMap(Object? raw) {
     if (raw is! Map) return null;
     final changes = AssistantRecordChanges(
-      name: AssistantAction.text(raw['name'], 30),
+      name: AssistantAction.text(raw['name'], 60),
       groupKey: AssistantAction.text(raw['groupKey'], 80),
       categoryKey: AssistantAction.text(raw['categoryKey'], 80),
       expiryDate: AssistantAction.date(raw['expiryDate']),
       notes: raw.containsKey('notes')
-          ? AssistantValue<String>(AssistantAction.text(raw['notes'], 1000))
+          ? AssistantValue<String>(AssistantAction.text(raw['notes'], 4000))
           : null,
       renewalCost: raw.containsKey('renewalCost')
           ? AssistantValue<double>(AssistantAction.cost(raw['renewalCost']))
@@ -956,7 +956,7 @@ class AssistantAction {
       expiryDate: date(raw['expiryDate']),
       personId: text(raw['personId'], 200),
       person: text(raw['person'], 40),
-      notes: text(raw['notes'], 1000),
+      notes: text(raw['notes'], 4000),
       renewalCost: cost(raw['renewalCost']),
       hasCost: cost(raw['renewalCost']) != null,
       currency: currencyOf(raw['currency']),

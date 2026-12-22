@@ -1,4 +1,4 @@
-// Run with: node functions/test/v43.test.js (no packages needed)
+// Run with: node functions/test/empty-answer-and-add-record-intent.test.js (no packages needed)
 // Update 43: Ask Vaultara never answers "I could not find an answer" when
 // its turn ended empty, and it treats "add record" and a sentence about a
 // trip as things to do, not how-to questions.

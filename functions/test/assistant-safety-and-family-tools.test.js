@@ -1,4 +1,4 @@
-// Run with: node functions/test/assistant-v21.test.js (no packages needed)
+// Run with: node functions/test/assistant-safety-and-family-tools.test.js (no packages needed)
 // Ask Vaultara protocol 21: scam check, lost wallet help, the renewal
 // guide, cost forecast, tidy-up, undo, family overview, the security
 // check-up, "was I hacked", share links, chat privacy, secrets never
@@ -496,7 +496,7 @@ const record = (id, name, extra = {}) => ({
     assert.doesNotMatch(prompt(v20), /Talk mode and these features/);
   }
 
-  console.log("assistant-v21 tests passed");
+  console.log("assistant-safety-and-family-tools tests passed");
 })().catch((err) => {
   console.error(err);
   process.exit(1);

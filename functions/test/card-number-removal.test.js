@@ -1,4 +1,4 @@
-// Run with: node functions/test/v25.test.js (no packages needed)
+// Run with: node functions/test/card-number-removal.test.js (no packages needed)
 // Update 25: only real card numbers are removed before Ask Vaultara reads a
 // message. A pet's microchip, an IMEI or an ID number is not a card.
 const assert = require("assert");

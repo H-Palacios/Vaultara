@@ -24,7 +24,7 @@ const PER_HOUR = 40;
 const PER_DAY = 120;
 const TEXT_MAX = 3000;
 const GROUPS_MAX = 400;
-const NAME_MAX = 30;
+const NAME_MAX = 60;
 const OTHER_DATES_MAX = 4;
 
 const SYSTEM = [
@@ -37,7 +37,7 @@ const SYSTEM = [
   "- expiryLine is the line from the text that contains the expiry date, copied exactly.",
   "- noExpiry is true only when the document is clearly one that has no expiry date.",
   "- group must be one of the keys in the list you are given, or null.",
-  "- name is a short, specific name for the record, at most 30 characters, in the language of the locale you are given, for example \"Discovery Medical Aid Card\" or \"German ID Card\". Do not include a person's name or any number.",
+  "- name is a short, specific name for the record, at most 60 characters, in the language of the locale you are given, for example \"Discovery Medical Aid Card\" or \"German ID Card\". Do not include a person's name or any number.",
   "- country is the two letter ISO code of the issuing country, or null.",
   "Reply with JSON only, no other text:",
   "{\"document\": string, \"country\": string|null, \"group\": string|null, \"name\": string|null, \"expiry\": \"YYYY-MM-DD\"|null, \"expiryLine\": string|null, \"noExpiry\": boolean, \"otherDates\": [\"YYYY-MM-DD\", ...]}",

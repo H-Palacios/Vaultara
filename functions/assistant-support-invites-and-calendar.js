@@ -1,6 +1,6 @@
 // Ask Vaultara protocol 20: puts together the features that need app
 // version 20. Each feature lives in its own module; this one only joins
-// their tools, steps and guides, like assistant-v19.js.
+// their tools, steps and guides, like assistant-pet-details-and-delete.js.
 
 const buildSupport = require("./assistant-support");
 const buildInvite = require("./assistant-invite");

@@ -1,4 +1,4 @@
-// Run with: node functions/test/v28.test.js (no packages needed)
+// Run with: node functions/test/individual-subscription-ids.test.js (no packages needed)
 // Update 28: Individual is sold as vaultara_individual_monthly and
 // vaultara_individual_yearly. These tests check that a real Google Play
 // subscription under the new IDs gives Individual, that people who bought

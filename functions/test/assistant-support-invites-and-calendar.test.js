@@ -1,4 +1,4 @@
-// Run with: node functions/test/assistant-v20.test.js (no packages needed)
+// Run with: node functions/test/assistant-support-invites-and-calendar.test.js (no packages needed)
 // Ask Vaultara protocol 20: emailing support, inviting someone to the
 // household by email, many records on one card, devices and security
 // history, a record in the calendar, a secure link instead of details in
@@ -364,7 +364,7 @@ const record = (id, name, extra = {}) => ({ id, name, day: dayOf("2027-03-10"), 
   assert.doesNotMatch(promptText(true, false), /Talk mode and the new cards/);
   assert.match(t.STATIC_PROMPT_V20, /replies within one working day/);
 
-  console.log("assistant-v20: all checks passed");
+  console.log("assistant-support-invites-and-calendar: all checks passed");
 })().catch((err) => {
   console.error(err);
   process.exit(1);

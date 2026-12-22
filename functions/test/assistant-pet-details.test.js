@@ -144,7 +144,7 @@ const bella = {
     [{ ...bella, vet_phone: "call me" }, /vet_phone may only have digits/],
     [{ ...bella, vet_name: "x".repeat(61) }, /vet_name is longer than 60/],
     [{ ...bella, documents: [{ name: "Gym", group: "gym" }] }, /documents\[0\] \(Gym\): .*pet groups/],
-    [{ ...bella, documents: [{ name: "Rabies", group: "rabies", date: "8 Dec" }] }, /documents\[0\] \(Rabies\): expiry_date must be YYYY-MM-DD/],
+    [{ ...bella, documents: [{ name: "Rabies", group: "rabies", date: "after the vet visit" }] }, /documents\[0\] \(Rabies\): expiry_date must be YYYY-MM-DD/],
   ]) {
     actions = [];
     result = await run(user(), "propose_create_pet", input, actions);

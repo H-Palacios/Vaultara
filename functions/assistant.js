@@ -38,18 +38,28 @@ const { scrubSecrets } = require("./secret-scrub");
 const DEVICE_ID_PATTERN = /^[0-9a-f]{32}$/;
 const MAX_LEARNED_WORDS = 100;
 const LEARNED_WORD_MAX = 40;
-const NAME_MAX = 30;
-const NOTES_MAX = 1000;
-const PERSON_NAME_MAX = 40;
-const TRIP_NAME_MAX = 60;
+// The limits of the app and the checks on names live in assistant-name-checks.js.
+const Names = require("./assistant-name-checks");
+const { parseDatePhrase } = require("./assistant-date-phrases");
+const { rememberedDefaults, fillMissing } = require("./assistant-record-memory");
+const { reviewNewRecord } = require("./assistant-record-review");
+const { passportBeforeTrip } = require("./assistant-heads-up");
+const { matchPersonByWords } = require("./assistant-person-words");
+const { LIMITS, tooLong, relation, similarError, checkRecordName, guardNames, withNameConfirmed, knownCountry } = Names;
+const NAME_MAX = LIMITS.recordName;
+const NOTES_MAX = LIMITS.notes;
+const PROVIDER_MAX = LIMITS.provider;
+const GROUP_NAME_MAX = LIMITS.groupName;
+const PERSON_NAME_MAX = LIMITS.person;
+const TRIP_NAME_MAX = LIMITS.trip;
 const MAX_TRIPS = 20;
 const MAX_COUNTRIES = 5;
 const MAX_FLIGHTS = 10;
 const FLIGHT_PLACE_MAX = 40;
 const MAX_PLACES = 5;
-const PLACE_MAX = 40;
+const PLACE_MAX = LIMITS.place;
 const MAX_TRAVELLERS = 26;
-const MAX_REMINDER_DAYS = 365;
+const MAX_REMINDER_DAYS = LIMITS.reminderDays;
 const MAX_LEAD_DAYS = 365;
 const MAX_COST = 999999999;
 const REPEAT_OPTIONS = [1, 3, 6, 12];
@@ -226,6 +236,8 @@ const RECORD_FIELDS = [
 
 const RECORD_FIELD_NAMES = [
   "name",
+  "name_confirmed",
+  "details_confirmed",
   "group",
   "expiry_date",
   "notes",
@@ -258,10 +270,12 @@ function withGroupsV9(tools) {
 }
 
 const RECORD_FIELD_PROPERTIES = {
-  name: { type: "string", description: "Record name, at most 30 characters." },
+  name: { type: "string", description: `Record name, at most ${NAME_MAX} characters. A proper name, not random letters or a misspelling.` },
+  name_confirmed: { type: "boolean", description: "Set to true only when the user has confirmed that a name that looks misspelled, odd or like a duplicate is exactly what they want." },
+  details_confirmed: { type: "boolean", description: "Set to true only when the user has confirmed that details that looked wrong (an unusual date, group or cost) are right." },
   group: { type: "string", description: `${GROUP_HELP} For a new record, a short group name if none fits.` },
   expiry_date: { type: "string", description: "Expiry date as YYYY-MM-DD." },
-  notes: { type: "string", description: "Notes. Replaces the current notes. An empty string removes them." },
+  notes: { type: "string", description: `Notes, at most ${NOTES_MAX} characters. Replaces the current notes. An empty string removes them.` },
   renewal_cost: { type: "number", description: "What renewing costs, as a number. 0 removes the cost." },
   currency: {
     type: "string",
@@ -362,10 +376,12 @@ const PROPOSE_RECORD = {
     type: "object",
     properties: {
       name: RECORD_FIELD_PROPERTIES.name,
+      name_confirmed: RECORD_FIELD_PROPERTIES.name_confirmed,
+      details_confirmed: RECORD_FIELD_PROPERTIES.details_confirmed,
       group: { type: "string", description: `Best matching group. ${GROUP_HELP} If none fits, a short group name.` },
       expiry_date: { type: "string", description: "Expiry date as YYYY-MM-DD. Leave out only if the user gave no date." },
       person: { type: "string", description: "Who the record belongs to. \"me\" for the user." },
-      notes: { type: "string", description: "Optional short notes the user gave." },
+      notes: { type: "string", description: `Optional notes the user gave, at most ${NOTES_MAX} characters.` },
       renewal_cost: RECORD_FIELD_PROPERTIES.renewal_cost,
       currency: RECORD_FIELD_PROPERTIES.currency,
       reminder_days_before: RECORD_FIELD_PROPERTIES.reminder_days_before,
@@ -698,7 +714,7 @@ const NAMES_V8 = NAMES_V7;
 
 // Protocol 10: categories and groups, moving records, costs, renewal history,
 // Recently deleted, visa checks and two more notification settings.
-const V10 = require("./assistant-v10")({
+const V10 = require("./assistant-categories-and-groups")({
   admin,
   str,
   norm,
@@ -769,7 +785,7 @@ const TOOLS_V13 = [
 ];
 const NAMES_V13 = new Set(TOOLS_V13.map((t) => t.name));
 // Protocol 14: trip checklists, household sharing and where records are kept.
-const V14 = require("./assistant-v14")({ admin, str, logger, LOCKED_LABEL, pushAction, draftReady, householdFor });
+const V14 = require("./assistant-trip-checklists-and-sharing")({ admin, str, logger, LOCKED_LABEL, pushAction, draftReady, householdFor });
 const TOOLS_V14 = [
   ...TOOLS_V13.filter((t) => t.name !== "suggest_replies"),
   ...V14.TOOLS,
@@ -777,7 +793,7 @@ const TOOLS_V14 = [
 ];
 const NAMES_V14 = new Set(TOOLS_V14.map((t) => t.name));
 // Protocol 15: pets, pet travel rules and the screens for them.
-const V15 = require("./assistant-v15")({ admin, str, countryCode });
+const V15 = require("./assistant-pets-and-pet-travel")({ admin, str, countryCode });
 const SCREENS_V15 = [...SCREENS_V8, "pets", "pet", "pet_travel"];
 function withPets(tool) {
   if (tool.name !== "open_screen") return tool;
@@ -800,7 +816,7 @@ const TOOLS_V15 = [
 const NAMES_V15 = new Set(TOOLS_V15.map((t) => t.name));
 // Protocol 16: pet travel countdown, change history, and the screens for
 // the calendar link and the change history.
-const V16 = require("./assistant-v16")({ admin, str, countryCode, householdFor });
+const V16 = require("./assistant-pet-countdown-and-history")({ admin, str, countryCode, householdFor });
 const SCREENS_V16 = [...SCREENS_V15, "calendar_link", "change_history"];
 function withV16Screens(tool) {
   if (tool.name !== "open_screen") return tool;
@@ -820,7 +836,7 @@ const TOOLS_V16 = [
 ];
 const NAMES_V16 = new Set(TOOLS_V16.map((t) => t.name));
 // Protocol 17: adding a pet from the chat.
-const V17 = require("./assistant-v17")({ str, pushAction, draftReady });
+const V17 = require("./assistant-add-pet")({ str, pushAction, draftReady });
 const TOOLS_V17 = [
   ...TOOLS_V16.filter((t) => t.name !== "suggest_replies").map(V17.withFields),
   ...V17.TOOLS,
@@ -830,7 +846,7 @@ const NAMES_V17 = new Set(TOOLS_V17.map((t) => t.name));
 // Protocol 18: trip readiness with deadlines, the to-do list, reminding a
 // household member and the Document pack.
 const { displayNameFor } = require("./household");
-const V18 = require("./assistant-v18")({ admin, str, isoDay, pushAction, draftReady, displayNameFor });
+const V18 = require("./assistant-travel-reminders-and-packs")({ admin, str, isoDay, pushAction, draftReady, displayNameFor });
 const TOOLS_V18 = [
   ...TOOLS_V17.filter((t) => t.name !== "suggest_replies"),
   ...V18.TOOLS.map(V17.withFields),
@@ -839,7 +855,7 @@ const TOOLS_V18 = [
 const NAMES_V18 = new Set(TOOLS_V18.map((t) => t.name));
 // Protocol 19: a pet with its chip, vet and documents on one card, and
 // deleting pets, trips and people.
-const V19 = require("./assistant-v19")({ str, pushAction, draftReady, norm, v17: V17, proposeRecord });
+const V19 = require("./assistant-pet-details-and-delete")({ str, pushAction, draftReady, norm, v17: V17, proposeRecord });
 const TOOLS_V19 = [
   ...TOOLS_V18.filter((t) => t.name !== "suggest_replies" && !V19.NAMES.has(t.name)),
   ...V19.TOOLS.map(V17.withFields),
@@ -849,7 +865,7 @@ const NAMES_V19 = new Set(TOOLS_V19.map((t) => t.name));
 // Protocol 20: emailing support, household invites by email, many records
 // on one card, devices and security history, one record in the calendar,
 // secure links to send a record, and the month ahead.
-const V20 = require("./assistant-v20")({
+const V20 = require("./assistant-support-invites-and-calendar")({
   admin,
   str,
   isoDay,
@@ -871,7 +887,7 @@ const NAMES_V20 = new Set(TOOLS_V20.map((t) => t.name));
 // Protocol 21: scam check, lost wallet help, the renewal guide, cost
 // forecast, tidy-up, undo from the chat, family overview, the security
 // check-up, share links, chat privacy and the guard for scanned text.
-const V21 = require("./assistant-v21")({
+const V21 = require("./assistant-safety-and-family-tools")({
   admin,
   str,
   isoDay,
@@ -890,7 +906,7 @@ const TOOLS_V21 = [
 const NAMES_V21 = new Set(TOOLS_V21.map((t) => t.name));
 // Protocol 22: checking ID and passport numbers against each country's
 // rules.
-const V22 = require("./assistant-v22")({ str, pushAction, draftReady });
+const V22 = require("./assistant-id-number-rules")({ str, pushAction, draftReady });
 const TOOLS_V22 = [
   ...TOOLS_V21.filter((t) => t.name !== "suggest_replies"),
   ...V22.TOOLS.map(V17.withFields),
@@ -899,7 +915,7 @@ const TOOLS_V22 = [
 const NAMES_V22 = new Set(TOOLS_V22.map((t) => t.name));
 // Protocol 23: noting what Ask Vaultara could not do, and support that
 // tries the fix before the email (with an optional screenshot in the app).
-const V23 = require("./assistant-v23")({ admin, str, isoDay, logger });
+const V23 = require("./assistant-gaps-and-support-fixes")({ admin, str, isoDay, logger });
 const EMPTY_ANSWER = require("./assistant-empty-answer");
 const TOOLS_V23 = [
   ...TOOLS_V22.filter((t) => t.name !== "suggest_replies"),
@@ -1191,7 +1207,7 @@ class UserData {
     for (const doc of snap.docs) {
       const data = doc.data() || {};
       const name = str(data.name, PERSON_NAME_MAX);
-      if (name) people.push({ id: doc.id, name, ...homeFields(data) });
+      if (name) people.push({ id: doc.id, name, role: str(data.role, 40) || null, ...homeFields(data) });
     }
     this._people = people;
     return people;
@@ -1329,7 +1345,7 @@ class UserData {
       leadDays: lead !== null && lead > 0 && lead <= MAX_LEAD_DAYS ? lead : null,
       issuedIn: countryCode(data.issuedIn),
       // A locked record keeps who it is with private, like its name.
-      provider: data.locked === true ? null : str(data.provider, 60) || null,
+      provider: data.locked === true ? null : str(data.provider, PROVIDER_MAX) || null,
       lostLine: str(data.lostLine, 40) || null,
     };
   }
@@ -1398,6 +1414,9 @@ class UserData {
     const people = await this.people();
     const exact = people.find((p) => norm(p.name) === wanted);
     if (exact) return { person: exact };
+    // "Thandi's", "Mrs Nkosi", "my wife": the name without the extras, or a role.
+    const byWords = matchPersonByWords(people, name);
+    if (byWords) return { person: byWords };
     const first = people.find((p) => norm(p.name).split(" ")[0] === wanted.split(" ")[0]);
     if (first) return { person: first };
     const partial = people.find((p) => norm(p.name).includes(wanted) || wanted.includes(norm(p.name)));
@@ -1471,7 +1490,14 @@ function draftReady() {
 }
 
 function checkDay(ctx, value, field) {
-  const day = parseDay(value);
+  let day = parseDay(value);
+  if (day === null) {
+    // The user's words ("end of March", "in 6 months") are read here, so
+    // the date is never a guess: a month alone is a question for the user.
+    const said = parseDatePhrase(str(value), ctx.today);
+    if (said?.ask) return { error: said.ask };
+    if (said) day = said.day;
+  }
   if (day === null) return { error: `${field} must be YYYY-MM-DD.` };
   if (day < ctx.today - PAST_DAYS_ALLOWED || day > ctx.today + FUTURE_DAYS_ALLOWED) {
     return { error: `${field} is too far in the past or future.` };
@@ -1503,9 +1529,9 @@ async function parseRecordFields(ctx, input, { record = null, creating = false }
   const out = {};
 
   if (has(input, "name")) {
-    const name = str(input.name, NAME_MAX);
-    if (!name) return { error: "name cannot be empty." };
-    out.name = name;
+    const checked = checkRecordName(input.name, input.name_confirmed);
+    if (checked.error) return checked;
+    out.name = checked.name;
   }
 
   if (has(input, "group")) {
@@ -1531,7 +1557,9 @@ async function parseRecordFields(ctx, input, { record = null, creating = false }
     if (input.notes.includes(HIDDEN_NUMBER)) {
       return { error: "Notes with hidden numbers cannot be changed here. Ask the user to edit the notes in the app." };
     }
-    out.notes = str(input.notes, NOTES_MAX) || null;
+    const longNotes = tooLong(input.notes, NOTES_MAX, "notes text");
+    if (longNotes) return longNotes;
+    out.notes = str(input.notes) || null;
   }
 
   const cost = parseCost(input);
@@ -1765,17 +1793,52 @@ async function listTrips(ctx) {
 }
 
 async function proposeRecord(ctx, input, actions) {
-  const name = str(input?.name, NAME_MAX);
-  if (!name) return { error: "name is required." };
+  const checkedName = checkRecordName(input?.name, input?.name_confirmed);
+  if (checkedName.error) return checkedName;
+  const name = checkedName.name;
+  const wanted = input?.person ? await ctx.matchPerson(input.person) : { me: true };
+  const holder = wanted.person ? wanted.person.id : null;
+  const records = await ctx.records();
+  if (input?.name_confirmed !== true) {
+    const mine = records.filter((r) => r.shared || (r.holderId || null) === holder);
+    const found = relation(name, mine.map((r) => r.name));
+    if (found) {
+      const record = mine.find((r) => r.name === found.name);
+      return similarError("record name", name, found, record.locked ? "a private record" : "a record", record.locked ? "" : ` (expires ${isoDay(record.day)})`);
+    }
+  }
   const raw = {};
   for (const key of RECORD_FIELD_NAMES) {
     if (has(input, key)) raw[key] = input[key];
   }
   if (!str(raw.expiry_date)) delete raw.expiry_date;
   if (!str(raw.person)) delete raw.person;
+  const spoken = has(raw, "expiry_date") && !DATE_PATTERN.test(str(raw.expiry_date));
+  const remembered = rememberedDefaults(records, name, holder);
+  const filled = fillMissing(raw, remembered);
   const parsed = await parseRecordFields(ctx, raw, { creating: true });
   if (parsed.error) return parsed;
   const f = parsed.fields;
+  const review = reviewNewRecord({
+    name,
+    groupKey: f.groupKey || null,
+    day: f.expiryDate ? parseDay(f.expiryDate) : undefined,
+    today: ctx.today,
+    cost: f.renewalCost ?? undefined,
+    currency: f.currency ?? undefined,
+    records,
+    holderId: holder,
+    toIso: isoDay,
+    hasExpiry: Boolean(f.expiryDate),
+    hasPerson: Boolean(str(raw.person)),
+    peopleCount: (await ctx.people()).length,
+    hasLeadDays: Boolean(f.leadDays),
+  });
+  if (review.blockers.length && input?.details_confirmed !== true) {
+    return {
+      error: `Check this with the user before saving: ${review.blockers.join(" ")} Ask whether it is right. If the user says it is, call again with details_confirmed set to true. If it was a mistake, use the corrected detail.`,
+    };
+  }
   const failed = pushAction(actions, {
     type: "add",
     name,
@@ -1799,6 +1862,9 @@ async function proposeRecord(ctx, input, actions) {
     ...draftReady(),
     person_matched: str(input?.person) ? Boolean(f.personId) || f.person === "me" : null,
     group_matched: Boolean(f.groupKey),
+    ...(spoken && f.expiryDate ? { date_read_as: f.expiryDate } : {}),
+    ...(filled.length ? { filled_from_earlier: { record: remembered.from, details: filled } } : {}),
+    ...(review.notes.length ? { notes: review.notes } : {}),
   };
 }
 
@@ -1877,8 +1943,8 @@ function parseCountryField(input, key) {
   if (!has(input, key)) return { skip: true };
   const value = str(input[key]);
   if (!value) return { value: null };
-  const code = countryCode(value);
-  if (!code) return { error: `${key} must be a 2 letter ISO country code such as ZA.` };
+  const code = knownCountry(value);
+  if (!code) return { error: `${key} must be the 2 letter ISO code of a real country, such as ZA. ${str(value)} is not one. Do not guess: ask the user which country they mean.` };
   return { value: code };
 }
 
@@ -1887,9 +1953,15 @@ async function proposeCreatePerson(ctx, input, actions) {
   if (!limit) return { error: "Adding people needs the Family or Business plan. Offer to open the plans screen." };
   const people = await ctx.people();
   if (people.length >= limit) return { error: `The plan allows ${limit} people and all places are used.` };
-  const name = str(input?.name, PERSON_NAME_MAX);
+  const longName = tooLong(input?.name, PERSON_NAME_MAX, "person name");
+  if (longName) return longName;
+  const name = str(input?.name);
   if (!name) return { error: "name is required." };
   if (people.some((p) => norm(p.name) === norm(name))) return { error: "A person with this name already exists." };
+  if (input?.name_confirmed !== true) {
+    const found = relation(name, people.map((p) => p.name));
+    if (found) return similarError("person name", name, found, "a person");
+  }
   const nationality = parseCountryField(input, "nationality");
   if (nationality.error) return nationality;
   const residence = parseCountryField(input, "residence");
@@ -1914,8 +1986,14 @@ async function proposeUpdatePerson(ctx, input, actions) {
   };
   if (has(input, "name") && str(input.name)) {
     if (match.me) return { error: "The user's own name is changed in Profile > Account, not here." };
-    const name = str(input.name, PERSON_NAME_MAX);
+    const longName = tooLong(input.name, PERSON_NAME_MAX, "person name");
+    if (longName) return longName;
+    const name = str(input.name);
     const people = await ctx.people();
+    if (input.name_confirmed !== true) {
+      const found = relation(name, people.filter((p) => p.id !== match.person.id).map((p) => p.name));
+      if (found) return similarError("person name", name, found, "a person");
+    }
     if (people.some((p) => p.id !== match.person.id && norm(p.name) === norm(name))) {
       return { error: "Another person already has this name." };
     }
@@ -1939,8 +2017,8 @@ function parseCountries(value) {
   if (!Array.isArray(value)) return { error: "countries must be a list of ISO codes." };
   const codes = [];
   for (const item of value) {
-    const code = countryCode(item);
-    if (!code) return { error: "Each country must be a 2 letter ISO code such as ES." };
+    const code = knownCountry(item);
+    if (!code) return { error: `Each country must be the 2 letter ISO code of a real country, such as ES. ${str(typeof item === "string" ? item : "")} is not one. Do not guess: ask the user which country they mean.` };
     if (!codes.includes(code)) codes.push(code);
   }
   if (codes.length > MAX_COUNTRIES) return { error: "A trip can have at most 5 countries." };
@@ -2071,10 +2149,26 @@ function parsePlaces(value) {
   return { places: out };
 }
 
+// A passport that runs out before or soon after the trip ends.
+async function tripPassportNotes(ctx, ids, returnDay) {
+  const people = await ctx.people();
+  const travellers = ids.map((id) => ({
+    id,
+    label: id === "me" ? "Your" : `${people.find((p) => p.id === id)?.name || "A traveller"}'s`,
+  }));
+  return passportBeforeTrip(await ctx.records(), travellers, returnDay, isoDay);
+}
+
 async function proposeCreateTrip(ctx, input, actions) {
   const trips = await ctx.trips();
   if (trips.length >= MAX_TRIPS) return { error: "The user already has 20 trips, the most allowed. An old trip must be deleted first." };
-  const name = str(input?.name, TRIP_NAME_MAX);
+  const longName = tooLong(input?.name, TRIP_NAME_MAX, "trip name");
+  if (longName) return longName;
+  const name = str(input?.name);
+  if (name && input?.name_confirmed !== true) {
+    const found = relation(name, (await ctx.trips()).map((t) => t.name));
+    if (found) return similarError("trip name", name, found, "a trip");
+  }
   let countries = [];
   if (has(input, "countries")) {
     const parsed = parseCountries(input.countries);
@@ -2129,7 +2223,8 @@ async function proposeCreateTrip(ctx, input, actions) {
     ...(Object.keys(arrivals).length ? { arrivals } : {}),
   });
   if (failed) return failed;
-  return draftReady();
+  const tripNotes = await tripPassportNotes(ctx, travellers.ids, end.day);
+  return tripNotes.length ? { ...draftReady(), notes: tripNotes } : draftReady();
 }
 
 async function proposeUpdateTrip(ctx, input, actions) {
@@ -2137,7 +2232,13 @@ async function proposeUpdateTrip(ctx, input, actions) {
   if (!trip) return { error: "No trip with that id. Call list_trips first." };
   const changes = {};
   if (has(input, "name") && str(input.name)) {
-    const name = str(input.name, TRIP_NAME_MAX);
+    const longName = tooLong(input.name, TRIP_NAME_MAX, "trip name");
+    if (longName) return longName;
+    const name = str(input.name);
+    if (name !== trip.name && input.name_confirmed !== true) {
+      const found = relation(name, (await ctx.trips()).filter((t) => t.id !== trip.id).map((t) => t.name));
+      if (found) return similarError("trip name", name, found, "a trip");
+    }
     if (name !== trip.name) changes.name = name;
   }
   if (has(input, "countries")) {
@@ -2200,7 +2301,8 @@ async function proposeUpdateTrip(ctx, input, actions) {
   if (Object.keys(changes).length === 0) return { error: "Nothing would change." };
   const failed = pushAction(actions, { type: "trip_edit", tripId: trip.id, name: trip.name, changes });
   if (failed) return failed;
-  return draftReady();
+  const tripNotes = changes.returnDate || changes.travellers ? await tripPassportNotes(ctx, changes.travellers || trip.travellers, endDay) : [];
+  return tripNotes.length ? { ...draftReady(), notes: tripNotes } : draftReady();
 }
 
 async function openScreen(ctx, input, actions) {
@@ -2273,6 +2375,8 @@ function proposeSetting(input, actions, settings = SETTINGS) {
 
 async function runTool(ctx, name, input, actions, allowed) {
   if (!allowed.has(name)) return { error: "Unknown tool." };
+  const nameProblem = guardNames(name, input);
+  if (nameProblem) return nameProblem;
   if (ctx.v21) {
     const blocked = V21.guardTool(name, ctx.latestUserText);
     if (blocked) return blocked;
@@ -2378,6 +2482,11 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
     "Use the tools to look things up. Never invent records, dates or people. If a lookup returns nothing, say so. If you are unsure, say that you are unsure.",
     "Keep answers short and plain: one to four short sentences or a short list. Use dates in a readable form.",
     "Answer what was asked, the way a person would. A question such as \"can I import from Excel?\" or \"does it work with PDFs?\" gets a short yes or no and one sentence on what that means, and nothing more. Give steps, name buttons, open a screen or play a tutorial only when the user asks how, where, to be shown, to be taught, or asks you to do it. After a plain answer you may offer once, in a few words, to show them or do it for them. Never answer a question with a list of steps nobody asked for.",
+    `Keep to the limits of the app in everything you write for the user. A record name is at most ${NAME_MAX} characters, notes at most ${NOTES_MAX}, a provider at most ${PROVIDER_MAX}, a person name at most ${PERSON_NAME_MAX}, a trip name at most ${TRIP_NAME_MAX}, a place at most ${PLACE_MAX}, and a category or group name at most ${GROUP_NAME_MAX}. A reminder is set at most ${MAX_REMINDER_DAYS} days before the date. When what the user gives is longer, do not cut it yourself and do not save it: tell the user it is too long and what the limit is, and ask them to pick a shorter one (you may suggest one). Do not tell the user a limit is smaller or larger than these numbers.`,
+    "Names have to be proper names: record, person, pet, trip, place, category and group names. If a name the user gives looks misspelled, is random letters, is too short to mean anything or is not a real name (for example \"ao kr\"), do not save it. Tell the user in one sentence why it does not look like a proper name, and ask what it should be. Only if the user says it is exactly what they want, save it with name_confirmed set to true. A country has to be a real country: if the user names a place you cannot match to one country, or something that is not a country, ask which country they mean and do not guess. Check everything you are about to save the same way, and when anything is unclear or does not make sense, ask before you save. If the user already has what they want to add (the same record for the same person, a person, a pet, a trip, a category or a group), or something one typing slip away from it, say so and ask whether they mean that one before you add a second.",
+    "When the user says a date in words, in any language, such as end of March, fin de marzo, in 6 months, 3 März or next friday, you may pass their words as they said them in the date field and the tool reads them. Next friday means the Friday of next week and friday means the coming one. A month with no day is a question for the user, never a guess.",
+    "Read what a tool says back before you answer. When the result has notes, tell the user the important ones in one short sentence. When it has date_read_as, say that date back in full, with the month in words, so the user can correct it. When it has filled_from_earlier, say in a few words that you used the same details as their earlier record. When it tells you to check something with the user, ask exactly that and save nothing until they answer.",
+    "Find people and records from how the user says it: a person can be named as \"Thandi's\", \"Mrs Nkosi\" or by relation such as \"my wife\" when the person's role says so; if two people fit, ask which. When the user says \"it\" or \"that one\", it is the record you last talked about. When the user corrects which record or word you meant, call remember_word so you understand it next time.",
     "A message that is only your name or a greeting (\"Ivy\", \"hey Ivy\", \"hi\") gets one short sentence back, such as \"Hi, what can I do for you?\", with no tools and no list of what you can do.",
     "Write plain text only. The app does not show Markdown, so never use asterisks or underscores for bold or italics, # headings, tables, code marks, or lines starting with \"-\" or \"*\". For a list, put each item on its own line starting with \"• \".",
     "When you list records, write each one on its own line as \"• Name, 14 April 2027\": the name, a comma, then the date as day, full month name and year, all on the same line. For a record that belongs to someone other than the user, add their name after the date, for example \"• Costco Membership, 13 March 2027, Sofia Blake\", and never repeat that name inside the record name. Never put a date on a line of its own. Open with one short sentence that says how many there are and the period they cover, for example \"You have 14 records expiring in 2027, from 4 January to 3 July.\" Use the total the tool returned and write exactly that many lines. If the tool returned more records than it shows, say \"the first 12 of 20\" with the real numbers. Write nothing after the list. Never mention counting, recounting or correcting yourself.",
@@ -2996,7 +3105,7 @@ exports.askVaultara = onCall(
     ctx.lifePlanList = v7 ? await ctx.activeLifePlans() : [];
     const system = systemPrompt(ctx, lang, intent, v2, v3, v4, v5, v6, v7, v10);
     const baseTools = v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
-    const groupTools = v9 ? withGroupsV9(baseTools) : baseTools;
+    const groupTools = withNameConfirmed(v9 ? withGroupsV9(baseTools) : baseTools);
     const tools = ctx.webSearch ? [...groupTools, COACH_MODULE.WEB_SEARCH_TOOL] : groupTools;
     const allowed = v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
     const progress = new RunProgress(uid, v3 ? runId : null);
@@ -3179,6 +3288,7 @@ exports.forgetAssistantWords = onCall(CALLABLE, async (request) => {
 
 // For unit tests only.
 exports._test = {
+  parseRecordFields,
   runTool,
   UserData,
   GROUPS_V9,

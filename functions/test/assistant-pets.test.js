@@ -31,7 +31,7 @@ const rules = {
   TH: { petsPending: { animals: { cat: { certificate: true, permit: true } }, sourceUrl: "https://dld.go.th/x" } },
 };
 
-const V15 = require("../assistant-v15")({ admin: fakeAdmin(rules), str, countryCode });
+const V15 = require("../assistant-pets-and-pet-travel")({ admin: fakeAdmin(rules), str, countryCode });
 
 const pets = [
   { id: "p1", data: { name: "Rex", type: "dog", microchip: "985112345678903", birthDate: ts(new Date("2025-01-10")) } },
@@ -96,7 +96,7 @@ const ctx = {
 
 // Protocol 16: the countdown works back from the travel date.
 (async () => {
-  const V16 = require("../assistant-v16")({
+  const V16 = require("../assistant-pet-countdown-and-history")({
     admin: fakeAdmin({}),
     str,
     countryCode,
