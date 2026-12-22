@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/view/widgets/month_bar_row.dart';
 import 'package:vaultara/features/costs/view/renewal_savings_section.dart';
 import 'package:intl/intl.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -639,62 +640,26 @@ class _MiniBarChart extends StatelessWidget {
 
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 5),
-      child: Row(
-        children: [
-          SizedBox(
-            width: 92,
-            child: Text(
-              i < monthNames.length ? monthNames[i] : '',
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: TextStyle(
-                fontSize: 13,
-                fontWeight: isCurrent ? FontWeight.w800 : FontWeight.w700,
-                color: isCurrent ? scheme.primary : textColor,
-              ),
-            ),
+      child: MonthBarRow(
+        label: i < monthNames.length ? monthNames[i] : '',
+        labelStyle: TextStyle(
+          fontSize: 13,
+          fontWeight: isCurrent ? FontWeight.w800 : FontWeight.w700,
+          color: isCurrent ? scheme.primary : textColor,
+        ),
+        ratio: ratio,
+        barColour: _barColor(scheme, i),
+        trailing: Text(
+          value > 0 && i < amounts.length ? amounts[i] : '\u2013',
+          maxLines: 1,
+          style: TextStyle(
+            fontSize: 12,
+            fontWeight: FontWeight.w600,
+            color: value > 0
+                ? textColor
+                : scheme.onSurfaceVariant.withValues(alpha: 0.5),
           ),
-          Expanded(
-            child: LayoutBuilder(
-              builder: (context, constraints) {
-                if (value <= 0) return const SizedBox(height: 12);
-                final width = constraints.maxWidth * ratio;
-                return Align(
-                  alignment: Alignment.centerLeft,
-                  child: AnimatedContainer(
-                    duration: const Duration(milliseconds: 300),
-                    curve: Curves.easeOut,
-                    width: width < 4 ? 4.0 : width,
-                    height: 12,
-                    decoration: BoxDecoration(
-                      color: _barColor(scheme, i),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
-                  ),
-                );
-              },
-            ),
-          ),
-          const SizedBox(width: 8),
-          SizedBox(
-            width: 92,
-            child: FittedBox(
-              fit: BoxFit.scaleDown,
-              alignment: Alignment.centerRight,
-              child: Text(
-                value > 0 && i < amounts.length ? amounts[i] : '\u2013',
-                maxLines: 1,
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  color: value > 0
-                      ? textColor
-                      : scheme.onSurfaceVariant.withValues(alpha: 0.5),
-                ),
-              ),
-            ),
-          ),
-        ],
+        ),
       ),
     );
   }

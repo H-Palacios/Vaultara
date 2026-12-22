@@ -3,13 +3,15 @@ import 'package:intl/intl.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
+import 'package:vaultara/core/view/widgets/month_bar_row.dart';
 import 'package:vaultara/features/insights/data/models/expiry_timeline_month.dart';
 import 'package:vaultara/features/insights/data/models/expiry_timeline_record.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /*
   One month in the timeline: the month name, a bar for how many records
-  expire in it (against the busiest month in any year) and the count.
+  expire in it (against the busiest month in any year) and the count, on
+  one line like the months in the renewal costs.
   Tapping the row opens the month's records, and tapping a record opens it.
 
   The bars are all the app colour: their length already shows how many
@@ -31,6 +33,9 @@ class ExpiryTimelineMonthRow extends StatelessWidget {
     required this.onToggle,
     this.onOpenRecord,
   });
+
+  /// Room for the count and the arrow at the end of the row.
+  static const double trailingWidth = 120;
 
   /// The bar colour: the app colour for every month (see the class
   /// comment). [month] and [now] stay for callers that pass them.
@@ -69,73 +74,41 @@ class ExpiryTimelineMonthRow extends StatelessWidget {
             borderRadius: BorderRadius.circular(10),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 4),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          monthLabel,
-                          style: TextStyle(
-                            fontSize: 13.5,
-                            fontWeight: isCurrent
-                                ? FontWeight.w900
-                                : FontWeight.w700,
-                            color: isCurrent
-                                ? scheme.primary
-                                : scheme.onSurface,
-                          ),
-                        ),
+              child: MonthBarRow(
+                label: monthLabel,
+                labelStyle: TextStyle(
+                  fontSize: 13.5,
+                  fontWeight: isCurrent ? FontWeight.w900 : FontWeight.w700,
+                  color: isCurrent ? scheme.primary : scheme.onSurface,
+                ),
+                ratio: ratio,
+                barColour: colour,
+                trailingWidth: trailingWidth,
+                trailing: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      loc.expiryTimelineDetailCount(month.count),
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w600,
+                        color: scheme.onSurfaceVariant,
                       ),
-                      Text(
-                        loc.expiryTimelineDetailCount(month.count),
-                        style: TextStyle(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w600,
-                          color: scheme.onSurfaceVariant,
-                        ),
+                    ),
+                    const SizedBox(width: 6),
+                    AnimatedRotation(
+                      duration: animate
+                          ? const Duration(milliseconds: 200)
+                          : Duration.zero,
+                      turns: isExpanded ? 0.5 : 0,
+                      child: Icon(
+                        Icons.expand_more_rounded,
+                        size: 20,
+                        color: scheme.onSurfaceVariant,
                       ),
-                      const SizedBox(width: 6),
-                      AnimatedRotation(
-                        duration: animate
-                            ? const Duration(milliseconds: 200)
-                            : Duration.zero,
-                        turns: isExpanded ? 0.5 : 0,
-                        child: Icon(
-                          Icons.expand_more_rounded,
-                          size: 20,
-                          color: scheme.onSurfaceVariant,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 10),
-                  LayoutBuilder(
-                    builder: (context, constraints) {
-                      return Align(
-                        alignment: Alignment.centerLeft,
-                        child: TweenAnimationBuilder<double>(
-                          tween: Tween<double>(begin: 0, end: ratio),
-                          duration: animate
-                              ? const Duration(milliseconds: 450)
-                              : Duration.zero,
-                          curve: Curves.easeOutCubic,
-                          builder: (context, value, _) => Container(
-                            width: constraints.maxWidth * value < 4
-                                ? 4.0
-                                : constraints.maxWidth * value,
-                            height: 14,
-                            decoration: BoxDecoration(
-                              color: colour,
-                              borderRadius: BorderRadius.circular(4),
-                            ),
-                          ),
-                        ),
-                      );
-                    },
-                  ),
-                ],
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
