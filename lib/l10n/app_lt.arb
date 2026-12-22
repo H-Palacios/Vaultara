@@ -4624,5 +4624,8 @@
   "forwardListFound": "Rasti įrašai: {count}",
   "forwardListReview": "Patikrinti sąrašą",
   "forwardListFileName": "Persiųstas el. laiškas",
-  "sharedListAskBody": "Norint patikrinti, ar tai kelių įrašų sąrašas, el. laiško tekstas arba PDF per mūsų serverius siunčiamas „Anthropic“ dirbtinio intelekto modeliui. Ilgi skaičiai tekste pirmiausia paslepiami, PDF siunčiamas toks, koks yra, ir niekas nesaugoma."
+  "sharedListAskBody": "Norint patikrinti, ar tai kelių įrašų sąrašas, el. laiško tekstas arba PDF per mūsų serverius siunčiamas „Anthropic“ dirbtinio intelekto modeliui. Ilgi skaičiai tekste pirmiausia paslepiami, PDF siunčiamas toks, koks yra, ir niekas nesaugoma.",
+  "planFeatureDocumentPack": "Dokumentų paketas: vienas PDF su jūsų pasirinktais įrašais",
+  "planFeatureScanFiles": "Nuskaitykite iki 30 nuotraukų ir PDF iš savo failų",
+  "planFeatureListImport": "Pridėkite daug įrašų iš Word failo arba iš bendrinamo el. laiško ar PDF"
 }

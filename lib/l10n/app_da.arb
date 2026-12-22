@@ -4637,5 +4637,8 @@
   "forwardListFound": "Fundne poster: {count}",
   "forwardListReview": "Tjek listen",
   "forwardListFileName": "Videresendt e-mail",
-  "sharedListAskBody": "For at se, om det er en liste med flere poster, sendes e-mailens tekst eller PDF’en via vores servere til en AI-model fra Anthropic. Lange tal i teksten skjules først, en PDF sendes som den er, og intet gemmes."
+  "sharedListAskBody": "For at se, om det er en liste med flere poster, sendes e-mailens tekst eller PDF’en via vores servere til en AI-model fra Anthropic. Lange tal i teksten skjules først, en PDF sendes som den er, og intet gemmes.",
+  "planFeatureDocumentPack": "Dokumentpakke: én PDF med de poster, du vælger",
+  "planFeatureScanFiles": "Scan op til 30 fotos og PDF’er fra dine filer",
+  "planFeatureListImport": "Tilføj mange poster fra en Word-fil eller fra en e-mail eller PDF, du deler"
 }

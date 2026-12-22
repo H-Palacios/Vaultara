@@ -4599,5 +4599,8 @@
   "forwardListFound": "找到的記錄：{count}",
   "forwardListReview": "檢查清單",
   "forwardListFileName": "轉寄的郵件",
-  "sharedListAskBody": "為了檢查這是否是包含多筆記錄的清單，電子郵件內文或 PDF 會透過我們的伺服器傳送給 Anthropic 的 AI 模型。內文中的長號碼會先被隱藏，PDF 會依原樣傳送，不會儲存任何內容。"
+  "sharedListAskBody": "為了檢查這是否是包含多筆記錄的清單，電子郵件內文或 PDF 會透過我們的伺服器傳送給 Anthropic 的 AI 模型。內文中的長號碼會先被隱藏，PDF 會依原樣傳送，不會儲存任何內容。",
+  "planFeatureDocumentPack": "文件包：把你選的記錄彙整成一個 PDF",
+  "planFeatureScanFiles": "從你的檔案中最多掃描 30 張照片和 PDF",
+  "planFeatureListImport": "從 Word 檔案，或從你分享的郵件或 PDF 中批次新增記錄"
 }

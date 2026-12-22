@@ -4637,5 +4637,8 @@
   "forwardListFound": "Nalezené záznamy: {count}",
   "forwardListReview": "Zkontrolovat seznam",
   "forwardListFileName": "Přeposlaný e-mail",
-  "sharedListAskBody": "Aby se zjistilo, zda jde o seznam několika záznamů, odešle se text e-mailu nebo PDF přes naše servery do AI modelu společnosti Anthropic. Dlouhá čísla v textu se nejdřív skryjí, PDF se odešle tak, jak je, a nic se neukládá."
+  "sharedListAskBody": "Aby se zjistilo, zda jde o seznam několika záznamů, odešle se text e-mailu nebo PDF přes naše servery do AI modelu společnosti Anthropic. Dlouhá čísla v textu se nejdřív skryjí, PDF se odešle tak, jak je, a nic se neukládá.",
+  "planFeatureDocumentPack": "Balíček dokumentů: jedno PDF se záznamy, které vyberete",
+  "planFeatureScanFiles": "Skenujte až 30 fotek a PDF ze svých souborů",
+  "planFeatureListImport": "Přidejte mnoho záznamů ze souboru Word nebo z e-mailu či PDF, který sdílíte"
 }

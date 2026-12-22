@@ -4606,5 +4606,8 @@
   "forwardListFound": "Gevonden records: {count}",
   "forwardListReview": "Controleer de lijst",
   "forwardListFileName": "Doorgestuurde e-mail",
-  "sharedListAskBody": "Om te controleren of dit een lijst met meerdere items is, wordt de tekst van de e-mail of de pdf via onze servers naar een AI-model van Anthropic gestuurd. Lange nummers in de tekst worden eerst verborgen, een pdf wordt ongewijzigd verstuurd en er wordt niets opgeslagen."
+  "sharedListAskBody": "Om te controleren of dit een lijst met meerdere items is, wordt de tekst van de e-mail of de pdf via onze servers naar een AI-model van Anthropic gestuurd. Lange nummers in de tekst worden eerst verborgen, een pdf wordt ongewijzigd verstuurd en er wordt niets opgeslagen.",
+  "planFeatureDocumentPack": "Documentenpakket: één PDF met de records die je kiest",
+  "planFeatureScanFiles": "Scan tot 30 foto’s en pdf’s uit je bestanden",
+  "planFeatureListImport": "Voeg veel records toe uit een Word-bestand, of uit een e-mail of pdf die je deelt"
 }

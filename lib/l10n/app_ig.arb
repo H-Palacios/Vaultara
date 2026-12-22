@@ -4611,5 +4611,8 @@
   "forwardListFound": "Ndekọ ahụrụ: {count}",
   "forwardListReview": "Lelee ndepụta ahụ",
   "forwardListFileName": "Ozi email e zigara ọzọ",
-  "sharedListAskBody": "Iji lelee ma nke a bụ ndepụta ọtụtụ ndekọ, a na-ezipụ ederede email ma ọ bụ PDF site na sava anyị gaa n’ụdị AI nke Anthropic. A na-ezo ogologo ọnụọgụ dị n’ederede nke mbụ, a na-ezipụ PDF dịka o si dị, ọ dịghịkwa ihe a na-echekwa."
+  "sharedListAskBody": "Iji lelee ma nke a bụ ndepụta ọtụtụ ndekọ, a na-ezipụ ederede email ma ọ bụ PDF site na sava anyị gaa n’ụdị AI nke Anthropic. A na-ezo ogologo ọnụọgụ dị n’ederede nke mbụ, a na-ezipụ PDF dịka o si dị, ọ dịghịkwa ihe a na-echekwa.",
+  "planFeatureDocumentPack": "Ngwugwu akwụkwọ: otu PDF nke ndekọ ndị ị họọrọ",
+  "planFeatureScanFiles": "Nyochaa ruo foto na PDF 30 si na faịlụ gị",
+  "planFeatureListImport": "Tinye ọtụtụ ndekọ site na faịlụ Word, ma ọ bụ site na email ma ọ bụ PDF ị kekọrịtara"
 }

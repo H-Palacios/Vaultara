@@ -4620,5 +4620,8 @@
   "forwardListFound": "Aurkitutako erregistroak: {count}",
   "forwardListReview": "Berrikusi zerrenda",
   "forwardListFileName": "Birbidalitako posta",
-  "sharedListAskBody": "Hau hainbat erregistroren zerrenda den egiaztatzeko, mezuaren testua edo PDFa gure zerbitzarien bidez Anthropic-en IA eredu batera bidaltzen da. Testuko zenbaki luzeak lehenago ezkutatzen dira, PDFa dagoen bezala bidaltzen da eta ez da ezer gordetzen."
+  "sharedListAskBody": "Hau hainbat erregistroren zerrenda den egiaztatzeko, mezuaren testua edo PDFa gure zerbitzarien bidez Anthropic-en IA eredu batera bidaltzen da. Testuko zenbaki luzeak lehenago ezkutatzen dira, PDFa dagoen bezala bidaltzen da eta ez da ezer gordetzen.",
+  "planFeatureDocumentPack": "Dokumentu-paketea: aukeratzen dituzun erregistroen PDF bat",
+  "planFeatureScanFiles": "Eskaneatu zure fitxategietako 30 argazki eta PDF arte",
+  "planFeatureListImport": "Gehitu erregistro asko Word fitxategi batetik, edo partekatzen duzun posta elektroniko edo PDF batetik"
 }

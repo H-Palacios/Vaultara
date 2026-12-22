@@ -4606,5 +4606,8 @@
   "forwardListFound": "Tomarên hatine dîtin: {count}",
   "forwardListReview": "Lîsteyê kontrol bike",
   "forwardListFileName": "E-nameya hatiye şandin",
-  "sharedListAskBody": "Ji bo kontrolkirina ka ev lîsteyeke çend tomaran e, nivîsa e-nameyê an PDF bi riya serverên me ve ji modelek AI ya Anthropic re tê şandin. Jimarên dirêj ên di nivîsê de pêşî têne veşartin, PDF wekî ku heye tê şandin û tiştek nayê tomarkirin."
+  "sharedListAskBody": "Ji bo kontrolkirina ka ev lîsteyeke çend tomaran e, nivîsa e-nameyê an PDF bi riya serverên me ve ji modelek AI ya Anthropic re tê şandin. Jimarên dirêj ên di nivîsê de pêşî têne veşartin, PDF wekî ku heye tê şandin û tiştek nayê tomarkirin.",
+  "planFeatureDocumentPack": "Pakêta belgeyan: PDFeke ji tomarên ku hûn hildibijêrin",
+  "planFeatureScanFiles": "Heta 30 wêne û PDFan ji pelên xwe bişopînin",
+  "planFeatureListImport": "Gelek tomaran ji pelê Word, an ji e-name an PDFa ku hûn parve dikin zêde bikin"
 }

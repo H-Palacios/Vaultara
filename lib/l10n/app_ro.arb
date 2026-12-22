@@ -4606,5 +4606,8 @@
   "forwardListFound": "Înregistrări găsite: {count}",
   "forwardListReview": "Verifică lista",
   "forwardListFileName": "E-mail redirecționat",
-  "sharedListAskBody": "Pentru a verifica dacă aceasta este o listă de mai multe înregistrări, textul e-mailului sau PDF-ul este trimis prin serverele noastre către un model de IA de la Anthropic. Numerele lungi din text sunt ascunse mai întâi, PDF-ul este trimis așa cum este și nu se stochează nimic."
+  "sharedListAskBody": "Pentru a verifica dacă aceasta este o listă de mai multe înregistrări, textul e-mailului sau PDF-ul este trimis prin serverele noastre către un model de IA de la Anthropic. Numerele lungi din text sunt ascunse mai întâi, PDF-ul este trimis așa cum este și nu se stochează nimic.",
+  "planFeatureDocumentPack": "Pachet de documente: un PDF cu înregistrările pe care le alegi",
+  "planFeatureScanFiles": "Scanează până la 30 de fotografii și PDF-uri din fișierele tale",
+  "planFeatureListImport": "Adaugă multe înregistrări dintr-un fișier Word sau dintr-un e-mail ori PDF pe care îl distribui"
 }

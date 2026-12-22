@@ -4618,5 +4618,8 @@
   "forwardListFound": "Enregistrements trouvés : {count}",
   "forwardListReview": "Vérifier la liste",
   "forwardListFileName": "E-mail transféré",
-  "sharedListAskBody": "Pour vérifier s’il s’agit d’une liste de plusieurs enregistrements, le texte de l’e-mail ou le PDF est envoyé via nos serveurs à un modèle d’IA d’Anthropic. Les longs numéros du texte sont d’abord masqués, le PDF est envoyé tel quel et rien n’est conservé."
+  "sharedListAskBody": "Pour vérifier s’il s’agit d’une liste de plusieurs enregistrements, le texte de l’e-mail ou le PDF est envoyé via nos serveurs à un modèle d’IA d’Anthropic. Les longs numéros du texte sont d’abord masqués, le PDF est envoyé tel quel et rien n’est conservé.",
+  "planFeatureDocumentPack": "Dossier de documents: un PDF des enregistrements que vous choisissez",
+  "planFeatureScanFiles": "Scannez jusqu’à 30 photos et PDF depuis vos fichiers",
+  "planFeatureListImport": "Ajoutez de nombreux enregistrements depuis un fichier Word, ou depuis un e-mail ou un PDF que vous partagez"
 }

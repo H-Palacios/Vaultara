@@ -15205,5 +15205,17 @@
   "sharedListAskBody": "To check whether this is a list of several records, the email text or the PDF is sent through our servers to an AI model made by Anthropic. Long numbers in text are hidden first, a PDF is sent as it is, and nothing is stored.",
   "@sharedListAskBody": {
     "description": "Asked once before an email or PDF that was shared into the app is sent to be read as a list of several records."
+  },
+  "planFeatureDocumentPack": "Document pack: one PDF of the records you choose",
+  "planFeatureScanFiles": "Scan up to 30 photos and PDFs from your files",
+  "planFeatureListImport": "Add many records from a Word file, or from an email or PDF you share",
+  "@planFeatureDocumentPack": {
+    "description": "A line on the Individual plan card: the Document pack makes one PDF of the records the person chooses."
+  },
+  "@planFeatureScanFiles": {
+    "description": "A line on the Individual plan card: many photos and PDFs from the phone files are scanned at once."
+  },
+  "@planFeatureListImport": {
+    "description": "A line on the Individual plan card: many records can be added from a Word file, or from an email or PDF shared into the app."
   }
 }

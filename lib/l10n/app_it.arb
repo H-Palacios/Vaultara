@@ -4611,5 +4611,8 @@
   "forwardListFound": "Record trovati: {count}",
   "forwardListReview": "Controlla l’elenco",
   "forwardListFileName": "E-mail inoltrata",
-  "sharedListAskBody": "Per verificare se è un elenco di più registrazioni, il testo dell’e-mail o il PDF viene inviato tramite i nostri server a un modello di IA di Anthropic. I numeri lunghi nel testo vengono prima nascosti, il PDF viene inviato così com’è e non viene salvato nulla."
+  "sharedListAskBody": "Per verificare se è un elenco di più registrazioni, il testo dell’e-mail o il PDF viene inviato tramite i nostri server a un modello di IA di Anthropic. I numeri lunghi nel testo vengono prima nascosti, il PDF viene inviato così com’è e non viene salvato nulla.",
+  "planFeatureDocumentPack": "Pacchetto di documenti: un PDF con i record che scegli",
+  "planFeatureScanFiles": "Scansiona fino a 30 foto e PDF dai tuoi file",
+  "planFeatureListImport": "Aggiungi molti record da un file Word, o da un’e-mail o un PDF che condividi"
 }

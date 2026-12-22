@@ -4606,5 +4606,8 @@
   "forwardListFound": "Diiwaannada la helay: {count}",
   "forwardListReview": "Hubi liiska",
   "forwardListFileName": "Iimaylka la gudbiyay",
-  "sharedListAskBody": "Si loo hubiyo haddii kani yahay liis ka kooban diiwaanno dhowr ah, qoraalka iimaylka ama PDF-ka waxaa loo diraa iyada oo loo marinayo serfarradayada, una socda moodel AI ah oo ay leedahay Anthropic. Tirooyinka dhaadheer ee qoraalka waa la qariyaa marka hore, PDF-ka waxaa loo diraa sidiisa, wax lagana kaydin."
+  "sharedListAskBody": "Si loo hubiyo haddii kani yahay liis ka kooban diiwaanno dhowr ah, qoraalka iimaylka ama PDF-ka waxaa loo diraa iyada oo loo marinayo serfarradayada, una socda moodel AI ah oo ay leedahay Anthropic. Tirooyinka dhaadheer ee qoraalka waa la qariyaa marka hore, PDF-ka waxaa loo diraa sidiisa, wax lagana kaydin.",
+  "planFeatureDocumentPack": "Xirmada dukumentiyada: hal PDF oo ka kooban diiwaannada aad doorato",
+  "planFeatureScanFiles": "Sawir ilaa 30 ah iyo PDF ka soo sawir faylashaada",
+  "planFeatureListImport": "Ku dar diiwaanno badan fayl Word, ama iimaylka ama PDF-ka aad wadaagto"
 }

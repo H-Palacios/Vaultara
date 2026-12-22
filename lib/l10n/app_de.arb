@@ -4637,5 +4637,8 @@
   "forwardListFound": "Gefundene Einträge: {count}",
   "forwardListReview": "Liste prüfen",
   "forwardListFileName": "Weitergeleitete E-Mail",
-  "sharedListAskBody": "Um zu prüfen, ob dies eine Liste mehrerer Einträge ist, wird der Text der E-Mail oder die PDF-Datei über unsere Server an ein KI-Modell von Anthropic gesendet. Lange Nummern im Text werden vorher verborgen, eine PDF-Datei wird unverändert gesendet, und nichts wird gespeichert."
+  "sharedListAskBody": "Um zu prüfen, ob dies eine Liste mehrerer Einträge ist, wird der Text der E-Mail oder die PDF-Datei über unsere Server an ein KI-Modell von Anthropic gesendet. Lange Nummern im Text werden vorher verborgen, eine PDF-Datei wird unverändert gesendet, und nichts wird gespeichert.",
+  "planFeatureDocumentPack": "Dokumentenpaket: ein PDF mit den Einträgen, die Sie wählen",
+  "planFeatureScanFiles": "Bis zu 30 Fotos und PDFs aus Ihren Dateien scannen",
+  "planFeatureListImport": "Viele Einträge aus einer Word-Datei oder aus einer geteilten E-Mail oder PDF hinzufügen"
 }

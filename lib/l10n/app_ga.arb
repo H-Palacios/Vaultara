@@ -4618,5 +4618,8 @@
   "forwardListFound": "Taifid aimsithe: {count}",
   "forwardListReview": "Seiceáil an liosta",
   "forwardListFileName": "Ríomhphost seolta ar aghaidh",
-  "sharedListAskBody": "Chun a sheiceáil an liosta de roinnt taifead é seo, seoltar téacs an ríomhphoist nó an PDF trí ár bhfreastalaithe chuig samhail AI de chuid Anthropic. Folaítear uimhreacha fada sa téacs ar dtús, seoltar PDF mar atá sé, agus ní stóráiltear rud ar bith."
+  "sharedListAskBody": "Chun a sheiceáil an liosta de roinnt taifead é seo, seoltar téacs an ríomhphoist nó an PDF trí ár bhfreastalaithe chuig samhail AI de chuid Anthropic. Folaítear uimhreacha fada sa téacs ar dtús, seoltar PDF mar atá sé, agus ní stóráiltear rud ar bith.",
+  "planFeatureDocumentPack": "Paca doiciméad: PDF amháin leis na taifid a roghnaíonn tú",
+  "planFeatureScanFiles": "Scanáil suas le 30 grianghraf agus PDF ó do chomhaid",
+  "planFeatureListImport": "Cuir go leor taifead leis ó chomhad Word, nó ó ríomhphost nó PDF a roinneann tú"
 }

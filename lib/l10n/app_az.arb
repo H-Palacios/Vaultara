@@ -4391,5 +4391,8 @@
   "forwardListFound": "Tapılan qeydlər: {count}",
   "forwardListReview": "Siyahını yoxlayın",
   "forwardListFileName": "Yönləndirilmiş e-poçt",
-  "sharedListAskBody": "Bunun bir neçə qeydin siyahısı olub-olmadığını yoxlamaq üçün e-poçtun mətni və ya PDF serverlərimiz vasitəsilə Anthropic-in süni intellekt modelinə göndərilir. Mətndəki uzun nömrələr əvvəlcədən gizlədilir, PDF olduğu kimi göndərilir və heç nə saxlanmır."
+  "sharedListAskBody": "Bunun bir neçə qeydin siyahısı olub-olmadığını yoxlamaq üçün e-poçtun mətni və ya PDF serverlərimiz vasitəsilə Anthropic-in süni intellekt modelinə göndərilir. Mətndəki uzun nömrələr əvvəlcədən gizlədilir, PDF olduğu kimi göndərilir və heç nə saxlanmır.",
+  "planFeatureDocumentPack": "Sənəd paketi: seçdiyiniz sənədlərin bir PDF faylı",
+  "planFeatureScanFiles": "Fayllarınızdan 30 şəkilə və PDF-ə qədər skan edin",
+  "planFeatureListImport": "Word faylından və ya paylaşdığınız e-poçt və ya PDF-dən çoxlu sənəd əlavə edin"
 }

@@ -4391,5 +4391,8 @@
   "forwardListFound": "Topilgan yozuvlar: {count}",
   "forwardListReview": "Ro‘yxatni tekshirish",
   "forwardListFileName": "Yo‘naltirilgan xat",
-  "sharedListAskBody": "Bu bir nechta yozuvdan iborat ro‘yxat ekanini tekshirish uchun xatning matni yoki PDF serverlarimiz orqali Anthropic sun’iy intellekt modeliga yuboriladi. Matndagi uzun raqamlar avval yashiriladi, PDF o‘z holicha yuboriladi va hech narsa saqlanmaydi."
+  "sharedListAskBody": "Bu bir nechta yozuvdan iborat ro‘yxat ekanini tekshirish uchun xatning matni yoki PDF serverlarimiz orqali Anthropic sun’iy intellekt modeliga yuboriladi. Matndagi uzun raqamlar avval yashiriladi, PDF o‘z holicha yuboriladi va hech narsa saqlanmaydi.",
+  "planFeatureDocumentPack": "Hujjatlar toʻplami: tanlagan yozuvlaringizdan bitta PDF",
+  "planFeatureScanFiles": "Fayllaringizdan 30 tagacha rasm va PDFni skanerlang",
+  "planFeatureListImport": "Word faylidan yoki ulashgan xat yoki PDFdan koʻp yozuv qoʻshing"
 }

@@ -4606,5 +4606,8 @@
   "forwardListFound": "Rekod ditemui: {count}",
   "forwardListReview": "Semak senarai",
   "forwardListFileName": "E-mel yang dimajukan",
-  "sharedListAskBody": "Untuk menyemak sama ada ini senarai beberapa rekod, teks e-mel atau PDF dihantar melalui pelayan kami kepada model AI buatan Anthropic. Nombor panjang dalam teks disembunyikan dahulu, PDF dihantar seperti sedia ada, dan tiada apa-apa disimpan."
+  "sharedListAskBody": "Untuk menyemak sama ada ini senarai beberapa rekod, teks e-mel atau PDF dihantar melalui pelayan kami kepada model AI buatan Anthropic. Nombor panjang dalam teks disembunyikan dahulu, PDF dihantar seperti sedia ada, dan tiada apa-apa disimpan.",
+  "planFeatureDocumentPack": "Pek dokumen: satu PDF rekod yang anda pilih",
+  "planFeatureScanFiles": "Imbas sehingga 30 foto dan PDF daripada fail anda",
+  "planFeatureListImport": "Tambah banyak rekod daripada fail Word, atau daripada e-mel atau PDF yang anda kongsi"
 }

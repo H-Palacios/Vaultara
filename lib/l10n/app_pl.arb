@@ -4606,5 +4606,8 @@
   "forwardListFound": "Znalezione wpisy: {count}",
   "forwardListReview": "Sprawdź listę",
   "forwardListFileName": "Przekazany e-mail",
-  "sharedListAskBody": "Aby sprawdzić, czy to lista kilku rekordów, tekst e-maila lub plik PDF jest wysyłany przez nasze serwery do modelu AI firmy Anthropic. Długie numery w tekście są najpierw ukrywane, PDF jest wysyłany w niezmienionej postaci, a nic nie jest przechowywane."
+  "sharedListAskBody": "Aby sprawdzić, czy to lista kilku rekordów, tekst e-maila lub plik PDF jest wysyłany przez nasze serwery do modelu AI firmy Anthropic. Długie numery w tekście są najpierw ukrywane, PDF jest wysyłany w niezmienionej postaci, a nic nie jest przechowywane.",
+  "planFeatureDocumentPack": "Pakiet dokumentów: jeden PDF z wybranymi przez Ciebie rekordami",
+  "planFeatureScanFiles": "Skanuj do 30 zdjęć i plików PDF z własnych plików",
+  "planFeatureListImport": "Dodaj wiele rekordów z pliku Word albo z udostępnionego e-maila lub pliku PDF"
 }

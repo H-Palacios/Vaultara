@@ -4606,5 +4606,8 @@
   "forwardListFound": "Postar funne: {count}",
   "forwardListReview": "Sjekk lista",
   "forwardListFileName": "Vidaresend e-post",
-  "sharedListAskBody": "For å sjekke om dette er ei liste med fleire postar, blir teksten i e-posten eller PDF-fila send via tenarane våre til ein KI-modell frå Anthropic. Lange tal i teksten blir skjulte først, ein PDF blir send som han er, og ingenting blir lagra."
+  "sharedListAskBody": "For å sjekke om dette er ei liste med fleire postar, blir teksten i e-posten eller PDF-fila send via tenarane våre til ein KI-modell frå Anthropic. Lange tal i teksten blir skjulte først, ein PDF blir send som han er, og ingenting blir lagra.",
+  "planFeatureDocumentPack": "Dokumentpakke: éin PDF med oppføringane du vel",
+  "planFeatureScanFiles": "Skann opptil 30 bilete og PDF-ar frå filene dine",
+  "planFeatureListImport": "Legg til mange oppføringar frå ei Word-fil, eller frå ein e-post eller PDF du deler"
 }

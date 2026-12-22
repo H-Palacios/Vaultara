@@ -4606,5 +4606,8 @@
   "forwardListFound": "Àwọn àkọsílẹ̀ tí a rí: {count}",
   "forwardListReview": "Ṣàyẹ̀wò àtòjọ náà",
   "forwardListFileName": "Imeeli tí a fi ránṣẹ́ síwájú",
-  "sharedListAskBody": "Láti ṣàyẹ̀wò bóyá èyí jẹ́ àtòjọ àwọn àkọsílẹ̀ púpọ̀, a máa fi ọ̀rọ̀ ímeèlì tàbí PDF ránṣẹ́ nípasẹ̀ àwọn sáfà wa sí àwòṣe AI ti Anthropic. A máa kọ́kọ́ fi àwọn nọ́mbà gígùn inú ọ̀rọ̀ pamọ́, a máa fi PDF ránṣẹ́ bí ó ti wà, kò sì sí ohunkóhun tí a ó fi pamọ́."
+  "sharedListAskBody": "Láti ṣàyẹ̀wò bóyá èyí jẹ́ àtòjọ àwọn àkọsílẹ̀ púpọ̀, a máa fi ọ̀rọ̀ ímeèlì tàbí PDF ránṣẹ́ nípasẹ̀ àwọn sáfà wa sí àwòṣe AI ti Anthropic. A máa kọ́kọ́ fi àwọn nọ́mbà gígùn inú ọ̀rọ̀ pamọ́, a máa fi PDF ránṣẹ́ bí ó ti wà, kò sì sí ohunkóhun tí a ó fi pamọ́.",
+  "planFeatureDocumentPack": "Àpò àwọn ìwé: PDF kan ti àwọn àkọsílẹ̀ tí o yàn",
+  "planFeatureScanFiles": "Ṣàyẹ̀wò tó fọ́tò àti PDF 30 láti inú àwọn fáìlì rẹ",
+  "planFeatureListImport": "Fi ọ̀pọ̀ àkọsílẹ̀ kún láti inú fáìlì Word, tàbí láti inú ímeèlì tàbí PDF tí o pín"
 }

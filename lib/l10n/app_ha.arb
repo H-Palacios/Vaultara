@@ -4618,5 +4618,8 @@
   "forwardListFound": "Bayanan da aka samu: {count}",
   "forwardListReview": "Duba jerin",
   "forwardListFileName": "Imel da aka tura",
-  "sharedListAskBody": "Don duba ko wannan jerin rikodi da yawa ne, ana aika rubutun imel ko PDF ta sabobinmu zuwa samfurin AI na Anthropic. Ana ɓoye dogayen lambobi a cikin rubutu tukuna, ana aika PDF yadda yake, kuma ba a adana komai."
+  "sharedListAskBody": "Don duba ko wannan jerin rikodi da yawa ne, ana aika rubutun imel ko PDF ta sabobinmu zuwa samfurin AI na Anthropic. Ana ɓoye dogayen lambobi a cikin rubutu tukuna, ana aika PDF yadda yake, kuma ba a adana komai.",
+  "planFeatureDocumentPack": "Fakitin takardu: PDF guda na rikodin da kuka zaɓa",
+  "planFeatureScanFiles": "Duba hotuna da PDF har 30 daga fayilolinku",
+  "planFeatureListImport": "Ƙara rikodi da yawa daga fayil ɗin Word, ko daga imel ko PDF da kuka raba"
 }

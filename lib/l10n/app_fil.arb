@@ -4618,5 +4618,8 @@
   "forwardListFound": "Mga nahanap na tala: {count}",
   "forwardListReview": "Suriin ang listahan",
   "forwardListFileName": "Na-forward na email",
-  "sharedListAskBody": "Para tingnan kung listahan ito ng ilang rekord, ipapadala ang teksto ng email o ang PDF sa pamamagitan ng aming mga server sa isang AI model ng Anthropic. Itinatago muna ang mahahabang numero sa teksto, ipinapadala ang PDF kung ano ito, at walang itinatabi."
+  "sharedListAskBody": "Para tingnan kung listahan ito ng ilang rekord, ipapadala ang teksto ng email o ang PDF sa pamamagitan ng aming mga server sa isang AI model ng Anthropic. Itinatago muna ang mahahabang numero sa teksto, ipinapadala ang PDF kung ano ito, at walang itinatabi.",
+  "planFeatureDocumentPack": "Pakete ng dokumento: isang PDF ng mga record na pipiliin mo",
+  "planFeatureScanFiles": "Mag-scan ng hanggang 30 larawan at PDF mula sa iyong mga file",
+  "planFeatureListImport": "Magdagdag ng maraming record mula sa Word file, o mula sa email o PDF na ibinabahagi mo"
 }

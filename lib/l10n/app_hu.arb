@@ -4624,5 +4624,8 @@
   "forwardListFound": "Talált rekordok: {count}",
   "forwardListReview": "A lista ellenőrzése",
   "forwardListFileName": "Továbbított e-mail",
-  "sharedListAskBody": "Annak ellenőrzésére, hogy ez több rekord listája-e, az e-mail szövege vagy a PDF a szervereinken keresztül az Anthropic egyik MI-modelljéhez kerül. A szövegben szereplő hosszú számokat előbb elrejtjük, a PDF-et úgy küldjük, ahogy van, és semmit sem tárolunk."
+  "sharedListAskBody": "Annak ellenőrzésére, hogy ez több rekord listája-e, az e-mail szövege vagy a PDF a szervereinken keresztül az Anthropic egyik MI-modelljéhez kerül. A szövegben szereplő hosszú számokat előbb elrejtjük, a PDF-et úgy küldjük, ahogy van, és semmit sem tárolunk.",
+  "planFeatureDocumentPack": "Dokumentumcsomag: egy PDF a kiválasztott bejegyzésekből",
+  "planFeatureScanFiles": "Legfeljebb 30 fotó és PDF beolvasása a fájljaiból",
+  "planFeatureListImport": "Sok bejegyzés hozzáadása Word-fájlból, vagy megosztott e-mailből vagy PDF-ből"
 }

@@ -4606,5 +4606,8 @@
   "forwardListFound": "找到的记录：{count}",
   "forwardListReview": "检查列表",
   "forwardListFileName": "转发的邮件",
-  "sharedListAskBody": "为了检查这是否是包含多条记录的列表，电子邮件正文或 PDF 会通过我们的服务器发送给 Anthropic 的 AI 模型。正文中的长号码会先被隐藏，PDF 按原样发送，不会保存任何内容。"
+  "sharedListAskBody": "为了检查这是否是包含多条记录的列表，电子邮件正文或 PDF 会通过我们的服务器发送给 Anthropic 的 AI 模型。正文中的长号码会先被隐藏，PDF 按原样发送，不会保存任何内容。",
+  "planFeatureDocumentPack": "文件包：把你选的记录汇成一个 PDF",
+  "planFeatureScanFiles": "从你的文件中最多扫描 30 张照片和 PDF",
+  "planFeatureListImport": "从 Word 文件，或从你分享的邮件或 PDF 中批量添加记录"
 }

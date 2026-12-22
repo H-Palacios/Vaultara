@@ -4618,5 +4618,8 @@
   "forwardListFound": "Rexistros atopados: {count}",
   "forwardListReview": "Revisar a lista",
   "forwardListFileName": "Correo reenviado",
-  "sharedListAskBody": "Para comprobar se isto é unha lista de varios rexistros, o texto do correo ou o PDF envíase a través dos nosos servidores a un modelo de IA de Anthropic. Os números longos do texto ocúltanse antes, o PDF envíase tal cal e non se garda nada."
+  "sharedListAskBody": "Para comprobar se isto é unha lista de varios rexistros, o texto do correo ou o PDF envíase a través dos nosos servidores a un modelo de IA de Anthropic. Os números longos do texto ocúltanse antes, o PDF envíase tal cal e non se garda nada.",
+  "planFeatureDocumentPack": "Paquete de documentos: un PDF cos rexistros que escolles",
+  "planFeatureScanFiles": "Escanea ata 30 fotos e PDF dos teus ficheiros",
+  "planFeatureListImport": "Engade moitos rexistros desde un ficheiro de Word, ou desde un correo ou PDF que compartas"
 }

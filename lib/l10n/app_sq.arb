@@ -4620,5 +4620,8 @@
   "forwardListFound": "Regjistrime të gjetura: {count}",
   "forwardListReview": "Kontrollo listën",
   "forwardListFileName": "Email i përcjellë",
-  "sharedListAskBody": "Për të kontrolluar nëse ky është një listë me disa regjistrime, teksti i email-it ose PDF-ja dërgohet përmes serverëve tanë te një model IA i Anthropic. Numrat e gjatë në tekst fshihen së pari, PDF-ja dërgohet siç është dhe asgjë nuk ruhet."
+  "sharedListAskBody": "Për të kontrolluar nëse ky është një listë me disa regjistrime, teksti i email-it ose PDF-ja dërgohet përmes serverëve tanë te një model IA i Anthropic. Numrat e gjatë në tekst fshihen së pari, PDF-ja dërgohet siç është dhe asgjë nuk ruhet.",
+  "planFeatureDocumentPack": "Paketa e dokumenteve: një PDF me regjistrimet që zgjidhni",
+  "planFeatureScanFiles": "Skano deri në 30 foto dhe PDF nga skedarët tuaj",
+  "planFeatureListImport": "Shtoni shumë regjistrime nga një skedar Word, ose nga një email ose PDF që ndani"
 }

@@ -4611,5 +4611,8 @@
   "forwardListFound": "Pronađeni zapisi: {count}",
   "forwardListReview": "Provjeri popis",
   "forwardListFileName": "Proslijeđena e-pošta",
-  "sharedListAskBody": "Da bi se provjerilo je li ovo popis više zapisa, tekst e-pošte ili PDF šalje se preko naših poslužitelja AI modelu tvrtke Anthropic. Dugi brojevi u tekstu prvo se skrivaju, PDF se šalje onakav kakav jest i ništa se ne pohranjuje."
+  "sharedListAskBody": "Da bi se provjerilo je li ovo popis više zapisa, tekst e-pošte ili PDF šalje se preko naših poslužitelja AI modelu tvrtke Anthropic. Dugi brojevi u tekstu prvo se skrivaju, PDF se šalje onakav kakav jest i ništa se ne pohranjuje.",
+  "planFeatureDocumentPack": "Paket dokumenata: jedan PDF sa zapisima koje odaberete",
+  "planFeatureScanFiles": "Skenirajte do 30 fotografija i PDF-ova iz svojih datoteka",
+  "planFeatureListImport": "Dodajte mnogo zapisa iz Word datoteke ili iz e-pošte ili PDF-a koji podijelite"
 }

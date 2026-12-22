@@ -4618,5 +4618,8 @@
   "forwardListFound": "見つかった記録: {count}",
   "forwardListReview": "リストを確認",
   "forwardListFileName": "転送されたメール",
-  "sharedListAskBody": "これが複数の記録の一覧かどうかを確認するため、メールの本文またはPDFを当社のサーバー経由でAnthropicのAIモデルに送信します。本文中の長い番号は先に隠され、PDFはそのまま送られ、何も保存されません。"
+  "sharedListAskBody": "これが複数の記録の一覧かどうかを確認するため、メールの本文またはPDFを当社のサーバー経由でAnthropicのAIモデルに送信します。本文中の長い番号は先に隠され、PDFはそのまま送られ、何も保存されません。",
+  "planFeatureDocumentPack": "書類パック：選んだ記録を1つのPDFにまとめます",
+  "planFeatureScanFiles": "ファイルから写真とPDFを最大30件スキャン",
+  "planFeatureListImport": "Wordファイル、または共有したメールやPDFから多数の記録を追加"
 }

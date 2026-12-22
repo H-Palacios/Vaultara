@@ -4606,5 +4606,8 @@
   "forwardListFound": "Iirekhodi ezifunyenweyo: {count}",
   "forwardListReview": "Jonga uluhlu",
   "forwardListFileName": "I-imeyile edluliselweyo",
-  "sharedListAskBody": "Ukujonga ukuba oku luluhlu lweerekhodi ezininzi, isicatshulwa se-imeyile okanye i-PDF ithunyelwa ngeeseva zethu kwimodeli ye-AI ye-Anthropic. Amanani amade kwisicatshulwa afihlwa kuqala, i-PDF ithunyelwa injalo, kwaye akukho nto igcinwayo."
+  "sharedListAskBody": "Ukujonga ukuba oku luluhlu lweerekhodi ezininzi, isicatshulwa se-imeyile okanye i-PDF ithunyelwa ngeeseva zethu kwimodeli ye-AI ye-Anthropic. Amanani amade kwisicatshulwa afihlwa kuqala, i-PDF ithunyelwa injalo, kwaye akukho nto igcinwayo.",
+  "planFeatureDocumentPack": "Ipakethe yamaxwebhu: i-PDF enye yeerekhodi ozikhethayo",
+  "planFeatureScanFiles": "Skena ukuya kwiifoto ezingama-30 kunye nee-PDF kwiifayile zakho",
+  "planFeatureListImport": "Yongeza iirekhodi ezininzi kwifayile ye-Word, okanye kwi-imeyile okanye kwi-PDF oyabelanayo"
 }

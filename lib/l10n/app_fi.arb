@@ -4624,5 +4624,8 @@
   "forwardListFound": "Löydetyt tietueet: {count}",
   "forwardListReview": "Tarkista luettelo",
   "forwardListFileName": "Edelleenlähetetty sähköposti",
-  "sharedListAskBody": "Jotta voidaan tarkistaa, onko tämä luettelo useista tietueista, sähköpostin teksti tai PDF lähetetään palvelimiemme kautta Anthropicin tekoälymallille. Pitkät numerot tekstissä piilotetaan ensin, PDF lähetetään sellaisenaan eikä mitään tallenneta."
+  "sharedListAskBody": "Jotta voidaan tarkistaa, onko tämä luettelo useista tietueista, sähköpostin teksti tai PDF lähetetään palvelimiemme kautta Anthropicin tekoälymallille. Pitkät numerot tekstissä piilotetaan ensin, PDF lähetetään sellaisenaan eikä mitään tallenneta.",
+  "planFeatureDocumentPack": "Asiakirjapaketti: yksi PDF valitsemistasi tietueista",
+  "planFeatureScanFiles": "Skannaa jopa 30 kuvaa ja PDF-tiedostoa omista tiedostoistasi",
+  "planFeatureListImport": "Lisää monta tietuetta Word-tiedostosta tai jakamastasi sähköpostista tai PDF:stä"
 }

@@ -4611,5 +4611,8 @@
   "forwardListFound": "Færslur fundnar: {count}",
   "forwardListReview": "Athuga listann",
   "forwardListFileName": "Áframsendur tölvupóstur",
-  "sharedListAskBody": "Til að athuga hvort þetta sé listi yfir nokkrar færslur er texti tölvupóstsins eða PDF-skjalið sent í gegnum netþjóna okkar til gervigreindarlíkans frá Anthropic. Langar tölur í texta eru faldar fyrst, PDF er sent eins og það er og engu er haldið eftir."
+  "sharedListAskBody": "Til að athuga hvort þetta sé listi yfir nokkrar færslur er texti tölvupóstsins eða PDF-skjalið sent í gegnum netþjóna okkar til gervigreindarlíkans frá Anthropic. Langar tölur í texta eru faldar fyrst, PDF er sent eins og það er og engu er haldið eftir.",
+  "planFeatureDocumentPack": "Skjalapakki: ein PDF-skrá með færslunum sem þú velur",
+  "planFeatureScanFiles": "Skannaðu allt að 30 myndir og PDF-skjöl úr skránum þínum",
+  "planFeatureListImport": "Bættu við mörgum færslum úr Word-skrá, eða úr tölvupósti eða PDF sem þú deilir"
 }

@@ -4624,5 +4624,8 @@
   "forwardListFound": "Atrastie ieraksti: {count}",
   "forwardListReview": "Pārbaudīt sarakstu",
   "forwardListFileName": "Pārsūtīta e-pasta ziņa",
-  "sharedListAskBody": "Lai pārbaudītu, vai tas ir vairāku ierakstu saraksts, e-pasta teksts vai PDF tiek nosūtīts caur mūsu serveriem uz Anthropic mākslīgā intelekta modeli. Garie skaitļi tekstā vispirms tiek paslēpti, PDF tiek nosūtīts tāds, kāds tas ir, un nekas netiek glabāts."
+  "sharedListAskBody": "Lai pārbaudītu, vai tas ir vairāku ierakstu saraksts, e-pasta teksts vai PDF tiek nosūtīts caur mūsu serveriem uz Anthropic mākslīgā intelekta modeli. Garie skaitļi tekstā vispirms tiek paslēpti, PDF tiek nosūtīts tāds, kāds tas ir, un nekas netiek glabāts.",
+  "planFeatureDocumentPack": "Dokumentu komplekts: viens PDF ar jūsu izvēlētajiem ierakstiem",
+  "planFeatureScanFiles": "Skenējiet līdz 30 fotoattēliem un PDF no saviem failiem",
+  "planFeatureListImport": "Pievienojiet daudz ierakstu no Word faila vai no kopīgota e-pasta vai PDF"
 }

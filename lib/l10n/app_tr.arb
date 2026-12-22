@@ -4606,5 +4606,8 @@
   "forwardListFound": "Bulunan kayıtlar: {count}",
   "forwardListReview": "Listeyi kontrol et",
   "forwardListFileName": "Yönlendirilen e-posta",
-  "sharedListAskBody": "Bunun birden çok kaydın listesi olup olmadığını denetlemek için e-postanın metni veya PDF, sunucularımız üzerinden Anthropic’in bir yapay zeka modeline gönderilir. Metindeki uzun numaralar önce gizlenir, PDF olduğu gibi gönderilir ve hiçbir şey saklanmaz."
+  "sharedListAskBody": "Bunun birden çok kaydın listesi olup olmadığını denetlemek için e-postanın metni veya PDF, sunucularımız üzerinden Anthropic’in bir yapay zeka modeline gönderilir. Metindeki uzun numaralar önce gizlenir, PDF olduğu gibi gönderilir ve hiçbir şey saklanmaz.",
+  "planFeatureDocumentPack": "Belge paketi: seçtiğiniz kayıtların tek bir PDF dosyası",
+  "planFeatureScanFiles": "Dosyalarınızdan en fazla 30 fotoğraf ve PDF tarayın",
+  "planFeatureListImport": "Bir Word dosyasından ya da paylaştığınız e-posta veya PDF dosyasından çok sayıda kayıt ekleyin"
 }

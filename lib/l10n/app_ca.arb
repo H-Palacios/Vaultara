@@ -4637,5 +4637,8 @@
   "forwardListFound": "Registres trobats: {count}",
   "forwardListReview": "Revisa la llista",
   "forwardListFileName": "Correu reenviat",
-  "sharedListAskBody": "Per comprovar si això és una llista de diversos registres, el text del correu o el PDF s’envia a través dels nostres servidors a un model d’IA d’Anthropic. Els números llargs del text s’amaguen primer, el PDF s’envia tal com és i no es desa res."
+  "sharedListAskBody": "Per comprovar si això és una llista de diversos registres, el text del correu o el PDF s’envia a través dels nostres servidors a un model d’IA d’Anthropic. Els números llargs del text s’amaguen primer, el PDF s’envia tal com és i no es desa res.",
+  "planFeatureDocumentPack": "Paquet de documents: un PDF amb els registres que triïs",
+  "planFeatureScanFiles": "Escaneja fins a 30 fotos i PDF dels teus fitxers",
+  "planFeatureListImport": "Afegeix molts registres d’un fitxer Word, o d’un correu o PDF que comparteixis"
 }

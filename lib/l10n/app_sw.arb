@@ -4606,5 +4606,8 @@
   "forwardListFound": "Rekodi zilizopatikana: {count}",
   "forwardListReview": "Kagua orodha",
   "forwardListFileName": "Barua pepe iliyotumwa",
-  "sharedListAskBody": "Ili kuangalia kama hii ni orodha ya rekodi kadhaa, maandishi ya barua pepe au PDF hutumwa kupitia seva zetu kwa modeli ya AI ya Anthropic. Namba ndefu katika maandishi hufichwa kwanza, PDF hutumwa kama ilivyo, na hakuna kinachohifadhiwa."
+  "sharedListAskBody": "Ili kuangalia kama hii ni orodha ya rekodi kadhaa, maandishi ya barua pepe au PDF hutumwa kupitia seva zetu kwa modeli ya AI ya Anthropic. Namba ndefu katika maandishi hufichwa kwanza, PDF hutumwa kama ilivyo, na hakuna kinachohifadhiwa.",
+  "planFeatureDocumentPack": "Kifurushi cha hati: PDF moja ya rekodi unazochagua",
+  "planFeatureScanFiles": "Changanua hadi picha na PDF 30 kutoka kwenye faili zako",
+  "planFeatureListImport": "Ongeza rekodi nyingi kutoka kwa faili ya Word, au barua pepe au PDF unayoshiriki"
 }

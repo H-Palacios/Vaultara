@@ -4611,5 +4611,8 @@
   "forwardListFound": "Catatan ditemukan: {count}",
   "forwardListReview": "Periksa daftar",
   "forwardListFileName": "Email yang diteruskan",
-  "sharedListAskBody": "Untuk memeriksa apakah ini daftar beberapa catatan, teks email atau PDF dikirim melalui server kami ke model AI buatan Anthropic. Angka panjang dalam teks disembunyikan lebih dulu, PDF dikirim apa adanya, dan tidak ada yang disimpan."
+  "sharedListAskBody": "Untuk memeriksa apakah ini daftar beberapa catatan, teks email atau PDF dikirim melalui server kami ke model AI buatan Anthropic. Angka panjang dalam teks disembunyikan lebih dulu, PDF dikirim apa adanya, dan tidak ada yang disimpan.",
+  "planFeatureDocumentPack": "Paket dokumen: satu PDF berisi catatan yang Anda pilih",
+  "planFeatureScanFiles": "Pindai hingga 30 foto dan PDF dari berkas Anda",
+  "planFeatureListImport": "Tambahkan banyak catatan dari berkas Word, atau dari email atau PDF yang Anda bagikan"
 }

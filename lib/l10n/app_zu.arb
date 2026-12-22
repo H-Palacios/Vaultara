@@ -4598,5 +4598,8 @@
   "forwardListFound": "Amarekhodi atholakele: {count}",
   "forwardListReview": "Hlola uhlu",
   "forwardListFileName": "I-imeyili edluliselwe",
-  "sharedListAskBody": "Ukuhlola ukuthi lolu luhlu lwamarekhodi amaningi, umbhalo we-imeyili noma i-PDF kuthunyelwa ngama-seva ethu emodeli ye-AI ye-Anthropic. Izinombolo ezinde embhalweni zifihlwa kuqala, i-PDF ithunyelwa injalo, futhi akukho okugcinwayo."
+  "sharedListAskBody": "Ukuhlola ukuthi lolu luhlu lwamarekhodi amaningi, umbhalo we-imeyili noma i-PDF kuthunyelwa ngama-seva ethu emodeli ye-AI ye-Anthropic. Izinombolo ezinde embhalweni zifihlwa kuqala, i-PDF ithunyelwa injalo, futhi akukho okugcinwayo.",
+  "planFeatureDocumentPack": "Iphakheji lamadokhumenti: i-PDF eyodwa yamarekhodi owakhethayo",
+  "planFeatureScanFiles": "Skena kuze kufike ezithombeni nama-PDF angu-30 kumafayela akho",
+  "planFeatureListImport": "Engeza amarekhodi amaningi kufayela le-Word, noma kuleimeyili noma kuPDF oyabelanayo"
 }

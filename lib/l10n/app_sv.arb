@@ -4599,5 +4599,8 @@
   "forwardListFound": "Hittade poster: {count}",
   "forwardListReview": "Kontrollera listan",
   "forwardListFileName": "Vidarebefordrat e-postmeddelande",
-  "sharedListAskBody": "För att kontrollera om det här är en lista med flera poster skickas e-postens text eller PDF-filen via våra servrar till en AI-modell från Anthropic. Långa nummer i texten döljs först, en PDF skickas som den är och inget sparas."
+  "sharedListAskBody": "För att kontrollera om det här är en lista med flera poster skickas e-postens text eller PDF-filen via våra servrar till en AI-modell från Anthropic. Långa nummer i texten döljs först, en PDF skickas som den är och inget sparas.",
+  "planFeatureDocumentPack": "Dokumentpaket: en PDF med de poster du väljer",
+  "planFeatureScanFiles": "Skanna upp till 30 foton och PDF-filer från dina filer",
+  "planFeatureListImport": "Lägg till många poster från en Word-fil, eller från ett e-postmeddelande eller en PDF som du delar"
 }

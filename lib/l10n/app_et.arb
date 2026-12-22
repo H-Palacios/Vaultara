@@ -4732,5 +4732,8 @@
   "forwardListFound": "Leitud kirjeid: {count}",
   "forwardListReview": "Vaata loend üle",
   "forwardListFileName": "Edastatud e-kiri",
-  "sharedListAskBody": "Et kontrollida, kas see on mitme kirje loend, saadetakse e-kirja tekst või PDF meie serverite kaudu Anthropicu tehisintellekti mudelile. Pikad numbrid tekstis peidetakse enne, PDF saadetakse sellisena nagu see on ja midagi ei salvestata."
+  "sharedListAskBody": "Et kontrollida, kas see on mitme kirje loend, saadetakse e-kirja tekst või PDF meie serverite kaudu Anthropicu tehisintellekti mudelile. Pikad numbrid tekstis peidetakse enne, PDF saadetakse sellisena nagu see on ja midagi ei salvestata.",
+  "planFeatureDocumentPack": "Dokumendipakett: üks PDF valitud kirjetega",
+  "planFeatureScanFiles": "Skanni kuni 30 fotot ja PDF-i oma failidest",
+  "planFeatureListImport": "Lisa palju kirjeid Wordi failist või jagatud e-kirjast või PDF-ist"
 }

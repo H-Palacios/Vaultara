@@ -4606,5 +4606,8 @@
   "forwardListFound": "Bản ghi tìm thấy: {count}",
   "forwardListReview": "Kiểm tra danh sách",
   "forwardListFileName": "Email đã chuyển tiếp",
-  "sharedListAskBody": "Để kiểm tra xem đây có phải là danh sách gồm nhiều bản ghi hay không, nội dung email hoặc tệp PDF được gửi qua máy chủ của chúng tôi tới một mô hình AI của Anthropic. Các số dài trong văn bản được ẩn trước, tệp PDF được gửi nguyên trạng và không có gì được lưu trữ."
+  "sharedListAskBody": "Để kiểm tra xem đây có phải là danh sách gồm nhiều bản ghi hay không, nội dung email hoặc tệp PDF được gửi qua máy chủ của chúng tôi tới một mô hình AI của Anthropic. Các số dài trong văn bản được ẩn trước, tệp PDF được gửi nguyên trạng và không có gì được lưu trữ.",
+  "planFeatureDocumentPack": "Gói tài liệu: một tệp PDF gồm các mục bạn chọn",
+  "planFeatureScanFiles": "Quét tối đa 30 ảnh và PDF từ tệp của bạn",
+  "planFeatureListImport": "Thêm nhiều mục từ tệp Word, hoặc từ email hay PDF bạn chia sẻ"
 }

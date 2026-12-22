@@ -4644,5 +4644,8 @@
   "forwardListFound": "Rekords gevind: {count}",
   "forwardListReview": "Gaan die lys na",
   "forwardListFileName": "Aangestuurde e-pos",
-  "sharedListAskBody": "Om te kyk of dit ’n lys van verskeie rekords is, word die e-posteks of die PDF deur ons bedieners na ’n KI-model van Anthropic gestuur. Lang nommers in teks word eers versteek, ’n PDF word soos dit is gestuur, en niks word gestoor nie."
+  "sharedListAskBody": "Om te kyk of dit ’n lys van verskeie rekords is, word die e-posteks of die PDF deur ons bedieners na ’n KI-model van Anthropic gestuur. Lang nommers in teks word eers versteek, ’n PDF word soos dit is gestuur, en niks word gestoor nie.",
+  "planFeatureDocumentPack": "Dokumentepakket: een PDF van die rekords wat jy kies",
+  "planFeatureScanFiles": "Skandeer tot 30 foto’s en PDF’s uit jou lêers",
+  "planFeatureListImport": "Voeg baie rekords by uit ’n Word-lêer, of uit ’n e-pos of PDF wat jy deel"
 }

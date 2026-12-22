@@ -4606,5 +4606,8 @@
   "forwardListFound": "Registos encontrados: {count}",
   "forwardListReview": "Verificar a lista",
   "forwardListFileName": "E-mail reencaminhado",
-  "sharedListAskBody": "Para verificar se isto é uma lista de vários registos, o texto do e-mail ou o PDF é enviado através dos nossos servidores para um modelo de IA da Anthropic. Os números longos no texto são ocultados primeiro, o PDF é enviado tal como está e nada é guardado."
+  "sharedListAskBody": "Para verificar se isto é uma lista de vários registos, o texto do e-mail ou o PDF é enviado através dos nossos servidores para um modelo de IA da Anthropic. Os números longos no texto são ocultados primeiro, o PDF é enviado tal como está e nada é guardado.",
+  "planFeatureDocumentPack": "Pacote de documentos: um PDF com os registos que escolher",
+  "planFeatureScanFiles": "Digitalize até 30 fotos e PDFs dos seus ficheiros",
+  "planFeatureListImport": "Adicione muitos registos a partir de um ficheiro Word, ou de um e-mail ou PDF que partilhe"
 }
