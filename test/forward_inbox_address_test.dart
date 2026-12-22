@@ -275,7 +275,14 @@ void main() {
       expect(privacy, contains('<td>Addresses you forward from</td>'));
       expect(privacy, contains('confirmed, and its email provider confirms that it really sent it (DMARC)'));
       expect(privacy, contains('Forwarding emails is part of the paid plans.'));
-      expect(version(privacy), version(read('hosting/terms/index.html')));
+      // The privacy policy and the terms are separate documents, each with
+      // its own date, so the privacy page only has to agree with itself.
+      final shown = RegExp(r'Last updated (\d{1,2}) (\w+) (\d{4})').firstMatch(privacy)!;
+      const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      final parts = version(privacy).split('-');
+      expect(shown.group(3), parts[0]);
+      expect(months.indexOf(shown.group(2)!) + 1, int.parse(parts[1]));
+      expect(int.parse(shown.group(1)!), int.parse(parts[2]));
     });
   });
 }
