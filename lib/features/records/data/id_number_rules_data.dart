@@ -1,5 +1,5 @@
 // Made from functions/id-number-rules.json by the v22 update script. The
-// server and the app read the same rules; functions/test/assistant-v22.test.js
+// server and the app read the same rules; functions/test/assistant-id-number-rules.test.js
 // checks that this copy matches. Change the JSON file, then copy it here.
 const String idNumberRulesJson = r'''
 {

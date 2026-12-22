@@ -4,7 +4,12 @@ class NameValidator {
   const NameValidator._();
 
   static const int minLength = 2;
+  /// Category and group names.
   static const int maxLength = 30;
+
+  /// A record name. Ask Ivy and the readers that suggest names use the same
+  /// number, and a test checks they still do.
+  static const int recordMaxLength = 60;
 
   /// Returns the error message to show, or null when the name is valid.
   static String? validate(

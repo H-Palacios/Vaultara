@@ -790,8 +790,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
               ? _subcategoryLabelForKey(context, groupForName)
               : null);
       if (name != null && name.trim().isNotEmpty) {
-        nameController.text = name.length > NameValidator.maxLength
-            ? name.substring(0, NameValidator.maxLength).trimRight()
+        nameController.text = name.length > NameValidator.recordMaxLength
+            ? name.substring(0, NameValidator.recordMaxLength).trimRight()
             : name;
         nameError = null;
       }
@@ -1193,7 +1193,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
   }
 
   String? _licenceDiscName(AppLocalizations loc, ScanParseResult r) {
-    const int max = NameValidator.maxLength;
+    const int max = NameValidator.recordMaxLength;
     final String? plate = r.plateNumber;
     if (plate == null || plate.isEmpty) {
       final String? vehicle = LicenceDiscParser.summary(
@@ -1307,8 +1307,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     if (name != null &&
         name.isNotEmpty &&
         (overwrite || nameController.text.trim().isEmpty)) {
-      nameController.text = name.length > NameValidator.maxLength
-          ? name.substring(0, NameValidator.maxLength).trimRight()
+      nameController.text = name.length > NameValidator.recordMaxLength
+          ? name.substring(0, NameValidator.recordMaxLength).trimRight()
           : name;
       nameError = null;
     }

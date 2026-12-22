@@ -143,7 +143,7 @@ class EditorCategoryGroupFields extends StatelessWidget {
             controller: nameController,
             focusNode: nameFocus,
             onChanged: onNameChanged,
-            maxLength: NameValidator.maxLength,
+            maxLength: NameValidator.recordMaxLength,
             buildCounter:
                 (
                   context, {
