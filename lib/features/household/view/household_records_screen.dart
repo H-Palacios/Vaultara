@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/core/view/widgets/chip_choices.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
+import 'package:vaultara/core/search/text_search.dart';
+import 'package:vaultara/core/view/widgets/search_and_filters.dart';
+import 'package:vaultara/core/view/widgets/search_empty_state.dart';
+import 'package:vaultara/core/view/widgets/search_field.dart';
+import 'package:vaultara/features/records/logic/record_search_text.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -62,10 +67,18 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
   /// The person picked in the filter, or null for everyone.
   String? _person;
 
+  final TextEditingController _searchController = TextEditingController();
+
   @override
   void initState() {
     super.initState();
     _loadFirstName();
+  }
+
+  @override
+  void dispose() {
+    _searchController.dispose();
+    super.dispose();
   }
 
   Future<void> _loadFirstName() async {
@@ -195,9 +208,16 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                 final all = _records();
                 final people = RecordOwner.filterNames(all.map(ownerOf), you);
                 final person = people.contains(_person) ? _person : null;
-                final records = person == null
+                final byPerson = person == null
                     ? all
                     : all.where((r) => ownerOf(r) == person).toList();
+                final search = TextSearch.run<TrackedItem>(
+                  items: byPerson,
+                  query: _searchController.text,
+                  textOf: RecordSearchText.of,
+                  fuzzy: true,
+                );
+                final records = search.matches;
                 final readOnly =
                     HouseholdRepository.isMember &&
                     !HouseholdRepository.canEditShared;
@@ -208,70 +228,83 @@ class _HouseholdRecordsScreenState extends State<HouseholdRecordsScreen> {
                   children: [
                     ScreenHeader(title: loc.householdSharedRecordsTitle),
                     const SizedBox(height: 12),
-                    // Where there is room, such as on a phone held sideways, this sits
-                    // in two columns, so far less of the page is below the screen.
-                    AdaptiveColumns(
-                      left: [
-                        Text(
-                          loc.householdSharedRecordsIntro,
+                    Text(
+                      loc.householdSharedRecordsIntro,
+                      style: TextStyle(
+                        fontSize: 13,
+                        height: 1.4,
+                        color: scheme.onSurfaceVariant,
+                      ),
+                    ),
+                    if (readOnly) ...[
+                      const SizedBox(height: 12),
+                      _Notice(text: loc.householdReadOnly),
+                    ],
+                    if (people.isNotEmpty && !focused) ...[
+                      const SizedBox(height: 12),
+                      // The search and the person chips share one row where
+                      // there is room, so the records below get the page.
+                      SearchAndFilters(
+                        search:
+                            SearchField.shows(
+                              all.length,
+                              query: _searchController.text,
+                            )
+                            ? SearchField(
+                                controller: _searchController,
+                                hintText: loc.searchRecords,
+                                onChanged: () => setState(() {}),
+                              )
+                            : null,
+                        // Wraps, and a long household or team becomes one
+                        // chip that opens the full list.
+                        filters: ChipChoices(
+                          listTitle: loc.profileSectionPeople,
+                          toggleOff: true,
+                          selected: person,
+                          onChanged: (value) => setState(() => _person = value),
+                          choices: [
+                            ChipChoice(label: loc.filterAll, value: null),
+                            for (final name in people)
+                              ChipChoice(label: name, value: name),
+                          ],
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 16),
+                    if (records.isEmpty && search.hasQuery)
+                      SearchEmptyState(
+                        reason: search.emptyReason,
+                        noMatchesText: loc.recordsNoMatch(search.query),
+                        emptyText: loc.householdSharedRecordsEmpty,
+                      )
+                    else if (records.isEmpty)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 32),
+                        child: Text(
+                          loc.householdSharedRecordsEmpty,
+                          textAlign: TextAlign.center,
                           style: TextStyle(
-                            fontSize: 13,
-                            height: 1.4,
+                            fontSize: 14,
                             color: scheme.onSurfaceVariant,
                           ),
                         ),
-                        if (readOnly) ...[
-                          const SizedBox(height: 12),
-                          _Notice(text: loc.householdReadOnly),
+                      )
+                    else
+                      // Where there is room the cards sit in two columns
+                      // across the page, read across and then down.
+                      AdaptiveList(
+                        items: [
+                          for (final record in records) _card(record, loc),
                         ],
-                        if (people.isNotEmpty && !focused) ...[
-                          const SizedBox(height: 12),
-                          // Wraps, and a long household or team becomes one
-                          // chip that opens the full list.
-                          ChipChoices(
-                            listTitle: loc.profileSectionPeople,
-                            toggleOff: true,
-                            selected: person,
-                            onChanged: (value) =>
-                                setState(() => _person = value),
-                            choices: [
-                              ChipChoice(label: loc.filterAll, value: null),
-                              for (final name in people)
-                                ChipChoice(label: name, value: name),
-                            ],
-                          ),
-                        ],
-                        const SizedBox(height: 16),
-                      ],
-                      right: [
-                        if (records.isEmpty)
-                          Padding(
-                            padding: const EdgeInsets.symmetric(vertical: 32),
-                            child: Text(
-                              loc.householdSharedRecordsEmpty,
-                              textAlign: TextAlign.center,
-                              style: TextStyle(
-                                fontSize: 14,
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          )
-                        else
-                          // Where there is room the cards sit in two columns.
-                          AdaptiveList(
-                            items: [
-                              for (final record in records) _card(record, loc),
-                            ],
-                          ),
-                        if (focused && records.isNotEmpty)
-                          Center(
-                            child: TextButton(
-                              onPressed: () => setState(() => _showAll = true),
-                              child: Text(loc.householdShowAllShared),
-                            ),
-                          ),
-                      ],
-                    ),
+                      ),
+                    if (focused && records.isNotEmpty)
+                      Center(
+                        child: TextButton(
+                          onPressed: () => setState(() => _showAll = true),
+                          child: Text(loc.householdShowAllShared),
+                        ),
+                      ),
                   ],
                 );
               },

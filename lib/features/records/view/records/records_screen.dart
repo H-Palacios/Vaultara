@@ -1,4 +1,7 @@
-import 'package:vaultara/core/layout/beside_list.dart';
+import 'package:vaultara/core/layout/adaptive_columns.dart';
+import 'package:vaultara/core/layout/wide_layout.dart';
+import 'package:vaultara/core/view/widgets/search_and_filters.dart';
+import 'package:vaultara/features/records/logic/record_search_text.dart';
 import 'package:vaultara/features/reminders/view/notification_ask_sheet.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/errors/error_reporter.dart';
@@ -74,8 +77,6 @@ class RecordsScreen extends StatefulWidget {
 enum _RecordsMenu { sortExpiry, sortName, select }
 
 class _RecordsScreenState extends State<RecordsScreen> {
-  static const int _searchFrom = 6;
-
   final TextEditingController _searchController = TextEditingController();
 
   String _userFirstName = '';
@@ -467,6 +468,13 @@ class _RecordsScreenState extends State<RecordsScreen> {
     );
   }
 
+  /// [records] as cards: one column on a phone held upright, two where
+  /// there is room, read across and then down.
+  Widget _cards(List<TrackedItem> records, AppLocalizations loc) =>
+      AdaptiveList(
+        items: [for (final record in records) _recordCard(record, loc)],
+      );
+
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
@@ -475,19 +483,20 @@ class _RecordsScreenState extends State<RecordsScreen> {
     final user = FirebaseAuth.instance.currentUser;
     if (user == null) return Center(child: Text(loc.notLoggedIn));
 
-    // Held sideways the page is two narrower columns, so the edges stay
-    // small instead of growing with the width.
-    final edgePad = BesideList.sideBySide(context)
+    // Held sideways the records sit in two columns across the page, so the
+    // edges stay small instead of growing with the width.
+    final sideways = WideLayout.of(context);
+    final edgePad = sideways
         ? 12.0
         : (MediaQuery.of(context).size.width * 0.05).clamp(16.0, 40.0);
-    const maxContentWidth = 720.0;
+    final maxContentWidth = sideways ? double.infinity : 720.0;
     final groupName = CategoryResolver.groupLabel(context, widget.groupKey);
 
     Widget constrained(Widget child) => Center(
       child: Padding(
         padding: EdgeInsets.symmetric(horizontal: edgePad),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: maxContentWidth),
+          constraints: BoxConstraints(maxWidth: maxContentWidth),
           child: child,
         ),
       ),
@@ -495,6 +504,9 @@ class _RecordsScreenState extends State<RecordsScreen> {
 
     return Scaffold(
       body: WideCentered(
+        maxWidth: sideways
+            ? WideCentered.twoColumnMaxWidth
+            : WideCentered.oneColumnMaxWidth,
         child: SafeArea(
           child: Column(
             children: [
@@ -596,7 +608,9 @@ class _RecordsScreenState extends State<RecordsScreen> {
                           }
                           final all = byId.values.toList();
                           var records = all
-                              .where((r) => PersonFilterChips.matches(r, _person))
+                              .where(
+                                (r) => PersonFilterChips.matches(r, _person),
+                              )
                               .toList();
 
                           final focused = _focusId != null
@@ -623,8 +637,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
                           final result = TextSearch.run<TrackedItem>(
                             items: records,
                             query: _searchController.text,
-                            textOf: (r) =>
-                                r.locked ? r.name : '${r.name} ${r.notes ?? ''}',
+                            textOf: RecordSearchText.of,
                             fuzzy: true,
                           );
 
@@ -647,14 +660,10 @@ class _RecordsScreenState extends State<RecordsScreen> {
                                   count: section.value.length,
                                 ),
                               );
-                              for (final record in section.value) {
-                                children.add(_recordCard(record, loc));
-                              }
+                              children.add(_cards(section.value, loc));
                             }
                           } else {
-                            for (final record in result.matches) {
-                              children.add(_recordCard(record, loc));
-                            }
+                            children.add(_cards(result.matches, loc));
                           }
 
                           final groupEmpty = all.isEmpty;
@@ -664,100 +673,90 @@ class _RecordsScreenState extends State<RecordsScreen> {
 
                           return Column(
                             children: [
-                              Expanded(
-                                // Held sideways the search and the filters
-                                // sit beside the records, so the list keeps
-                                // the whole height.
-                                child: BesideList(
-                                  controls: hasControls
-                                      ? constrained(
-                                    Column(
-                                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                                      children: [
-                                        if (!groupEmpty) ...[
-                                          if (all.length > _searchFrom ||
-                                              _searchController.text.isNotEmpty)
-                                            Padding(
-                                              padding: const EdgeInsets.fromLTRB(
-                                                0,
-                                                12,
-                                                0,
-                                                4,
-                                              ),
-                                              child: SearchField(
-                                                controller: _searchController,
-                                                hintText: loc.searchRecords,
-                                                onChanged: () => setState(() {}),
-                                              ),
-                                            ),
-                                          Padding(
-                                            padding: const EdgeInsets.fromLTRB(
-                                              0,
-                                              8,
-                                              0,
-                                              4,
-                                            ),
-                                            child: Row(
-                                              children: [
-                                                Expanded(
-                                                  child: PersonFilterChips(
-                                                    padding: EdgeInsets.zero,
-                                                    records: all,
-                                                    value: _person,
-                                                    onChanged: (value) => setState(
-                                                      () => _person = value,
-                                                    ),
-                                                  ),
-                                                ),
-                                              ],
-                                            ),
+                              // The search and the filters sit above the
+                              // records, in one row where there is room.
+                              if (hasControls)
+                                constrained(
+                                  Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.stretch,
+                                    children: [
+                                      if (!groupEmpty)
+                                        Padding(
+                                          padding: const EdgeInsets.fromLTRB(
+                                            0,
+                                            12,
+                                            0,
+                                            4,
                                           ),
-                                        ],
-                                        if (focused != null && focused.isNotEmpty)
-                                          Align(
-                                            alignment:
-                                                AlignmentDirectional.centerStart,
-                                            child: TextButton.icon(
-                                              onPressed: () =>
-                                                  setState(() => _focusId = null),
-                                              icon: const Icon(
-                                                Icons.unfold_more_rounded,
-                                                size: 18,
-                                              ),
-                                              label: Text(
-                                                loc.recordsShowAll(all.length),
+                                          child: SearchAndFilters(
+                                            search:
+                                                SearchField.shows(
+                                                  all.length,
+                                                  query: _searchController.text,
+                                                )
+                                                ? SearchField(
+                                                    controller:
+                                                        _searchController,
+                                                    hintText: loc.searchRecords,
+                                                    onChanged: () =>
+                                                        setState(() {}),
+                                                  )
+                                                : null,
+                                            filters: PersonFilterChips(
+                                              padding: EdgeInsets.zero,
+                                              records: all,
+                                              value: _person,
+                                              onChanged: (value) => setState(
+                                                () => _person = value,
                                               ),
                                             ),
                                           ),
-                                      ],
-                                    ),
-                                  )
-                                      : null,
-                                  list: constrained(
-                                    groupEmpty
-                                        ? _EmptyGroup(
-                                            groupName: groupName,
-                                            onScan: () =>
-                                                _openAddRecordSheet(scan: true),
-                                          )
-                                        : result.isEmpty
-                                        ? SearchEmptyState(
-                                            reason: result.emptyReason,
-                                            noMatchesText: loc.recordsNoMatch(
-                                              result.query,
+                                        ),
+                                      if (focused != null && focused.isNotEmpty)
+                                        Align(
+                                          alignment:
+                                              AlignmentDirectional.centerStart,
+                                          child: TextButton.icon(
+                                            onPressed: () =>
+                                                setState(() => _focusId = null),
+                                            icon: const Icon(
+                                              Icons.unfold_more_rounded,
+                                              size: 18,
                                             ),
-                                            emptyText: loc.noRecordsYet,
-                                          )
-                                        : ListView(
-                                            padding: const EdgeInsets.fromLTRB(
-                                              0,
-                                              8,
-                                              0,
-                                              16,
+                                            label: Text(
+                                              loc.recordsShowAll(all.length),
                                             ),
-                                            children: children,
                                           ),
+                                        ),
+                                    ],
                                   ),
+                                ),
+                              Expanded(
+                                child: constrained(
+                                  groupEmpty
+                                      ? _EmptyGroup(
+                                          groupName: groupName,
+                                          onScan: () =>
+                                              _openAddRecordSheet(scan: true),
+                                        )
+                                      : result.isEmpty
+                                      ? SearchEmptyState(
+                                          reason: result.emptyReason,
+                                          noMatchesText: loc.recordsNoMatch(
+                                            result.query,
+                                          ),
+                                          emptyText: loc.noRecordsYet,
+                                        )
+                                      : ListView(
+                                          padding: const EdgeInsets.fromLTRB(
+                                            0,
+                                            8,
+                                            0,
+                                            16,
+                                          ),
+                                          children: children,
+                                        ),
                                 ),
                               ),
                               if (_selecting)
