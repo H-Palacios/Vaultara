@@ -23,6 +23,15 @@ import 'core/theme/theme_preference.dart';
 import 'features/screenshots/screenshot_mode.dart';
 
 Future<void> _initAppServices() async {
+  // The reads that only need the phone's own storage start now and run
+  // while Firebase starts, so they no longer add to the wait after it.
+  final phoneReads = Future.wait<void>(<Future<void>>[
+    SharedReminderSync.prime(),
+    PetEmoji.init(),
+    HomeTripHint.prime(),
+    AppPrefs.prime(),
+  ]);
+
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   // Started before any other Firebase call, but not waited for: the
@@ -61,13 +70,8 @@ Future<void> _initAppServices() async {
   AnalyticsService.observer();
 
   FirebaseMessaging.onBackgroundMessage(vaultaraBackgroundPush);
-  await Future.wait<void>([
-    SharedReminderSync.prime(),
-    PlanStore.prime(),
-    PetEmoji.init(),
-    HomeTripHint.prime(),
-    AppPrefs.prime(),
-  ]);
+  await phoneReads;
+  await PlanStore.prime();
   // Time zones and the notification plugin take a moment to load; every
   // reminder call waits for this itself, so the first screen does not.
   unawaited(ReminderScheduler.init());
