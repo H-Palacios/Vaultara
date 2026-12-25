@@ -8,7 +8,12 @@ Future<bool> showUpdateDialog(BuildContext context) async {
   final chose = await showDialog<bool>(
     context: context,
     builder: (dialogContext) => AlertDialog(
-      icon: const Icon(Icons.system_update_rounded),
+      // The main colour of the app. The icon of a dialog takes the accent
+      // colour of the theme by default, which is purple here.
+      icon: Icon(
+        Icons.system_update_rounded,
+        color: Theme.of(dialogContext).colorScheme.primary,
+      ),
       title: Text(loc.updateDialogTitle),
       content: Text(loc.updateDialogBody),
       actions: [
