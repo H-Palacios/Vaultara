@@ -6,6 +6,7 @@ import 'package:vaultara/features/assistant/logic/assistant_list_row.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_mask.dart';
 import 'package:vaultara/features/assistant/logic/assistant_plain_text.dart';
 import 'package:vaultara/features/assistant/logic/assistant_row_holder.dart';
+import 'package:vaultara/features/family/logic/person_short_name.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/features/security/logic/identity_gate.dart';
 
@@ -245,15 +246,21 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
     // such as "Rabies Vaccination (Luna)", is shown without it. When the
     // line names nobody, the people and pets of the account are used to
     // find them in the name.
+    final people = widget.people ?? _accountPeople();
     final resolved = AssistantRowHolder.resolve(
       name: row.name,
       holder: row.holder,
-      people: widget.people ?? _accountPeople(),
+      people: people,
       pets: widget.pets ?? _accountPets(),
     );
     final shown = resolved.name;
     final holder = resolved.holder;
     final kind = resolved.kind;
+    // A family member is shown by first name, as on the cards of the app. A
+    // pet keeps its name, and so does a name that is not in the account.
+    final holderShown = holder != null && kind == RowHolderKind.person
+        ? PersonShortName.of(holder, people)
+        : holder;
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(vertical: 8),
@@ -284,7 +291,9 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
                 if (holder != null) ...<InlineSpan>[
                   const TextSpan(text: ' \u00B7 '),
                   if (kind != null) _holderIcon(kind, scheme),
-                  if (row.holder != null && holderStart != null)
+                  if (row.holder != null &&
+                      holderStart != null &&
+                      holderShown == holder)
                     ..._spans(
                       text,
                       matches,
@@ -293,7 +302,7 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
                       lineStart + holderStart + row.holder!.length,
                     )
                   else
-                    TextSpan(text: holder),
+                    TextSpan(text: holderShown),
                 ],
               ],
             ),

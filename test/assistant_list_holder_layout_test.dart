@@ -77,7 +77,7 @@ void main() {
     testWidgets('shows a person icon before the name', (tester) async {
       await tester.pumpWidget(_host(_answer, people: _people, pets: _pets));
       expect(
-        _secondLine('13${_n}February${_n}2027', 'Mason Blake'),
+        _secondLine('13${_n}February${_n}2027', 'Mason'),
         findsOneWidget,
       );
       expect(find.byIcon(Icons.person_outline_rounded), findsNWidgets(2));

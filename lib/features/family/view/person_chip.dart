@@ -8,6 +8,7 @@ import 'package:vaultara/core/data/models/person.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/features/family/view/person_avatar.dart';
 import 'package:vaultara/core/util/initials.dart';
+import 'package:vaultara/features/family/logic/person_short_name.dart';
 
 class PersonChip extends StatelessWidget {
   final String? holderId;
@@ -90,8 +91,15 @@ class RecordOwnerChip extends StatelessWidget {
     );
     if (owner == null) return const SizedBox.shrink();
     final scheme = Theme.of(context).colorScheme;
+    // The first name, like every other person chip, so a long name does not
+    // end in dots and does not push the title of the record aside.
+    final shortName = PersonShortName.of(owner.name, <String>[
+      for (final p in PeopleRepository.people.value) p.name,
+      ...names.values,
+    ]);
     return Padding(
-      padding: const EdgeInsetsDirectional.only(start: 8),
+      // The right side keeps a gap, because the card has little padding there.
+      padding: const EdgeInsetsDirectional.only(start: 8, end: 10),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -107,7 +115,7 @@ class RecordOwnerChip extends StatelessWidget {
           ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 110),
             child: Text(
-              owner.name,
+              shortName,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
