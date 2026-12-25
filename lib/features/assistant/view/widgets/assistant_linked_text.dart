@@ -1,10 +1,12 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/assistant/logic/assistant_list_row.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_mask.dart';
 import 'package:vaultara/features/assistant/logic/assistant_plain_text.dart';
-import 'package:vaultara/features/family/logic/record_name_parts.dart';
+import 'package:vaultara/features/assistant/logic/assistant_row_holder.dart';
+import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/features/security/logic/identity_gate.dart';
 
 /// An answer where the names of the user's records can be tapped to open
@@ -20,11 +22,18 @@ class AssistantLinkedText extends StatefulWidget {
   /// Asks the user to confirm it is them before numbers are shown.
   final Future<bool> Function(BuildContext context) confirm;
 
+  /// The names of the people and pets in the account, used to find who a
+  /// record in a list is for. They are read from the account when not given.
+  final List<String>? people;
+  final List<String>? pets;
+
   const AssistantLinkedText({
     super.key,
     required this.text,
     this.onOpenRecord,
     this.confirm = IdentityGate.device,
+    this.people,
+    this.pets,
   });
 
   static const int minName = 3;
@@ -229,13 +238,22 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
     int lineStart, {
     required bool divider,
   }) {
-    final holder = row.holder;
     final holderStart = row.holderStart;
     final nameFrom = lineStart + row.nameStart;
     final nameTo = nameFrom + row.name.length;
-    // The person is shown on the date line, so a name that repeats them,
-    // such as "Rabies Vaccination (Luna)", is shown without it.
-    final shown = RecordNameParts.of(name: row.name, holder: holder).name;
+    // Who it is for is shown on the date line, so a name that repeats them,
+    // such as "Rabies Vaccination (Luna)", is shown without it. When the
+    // line names nobody, the people and pets of the account are used to
+    // find them in the name.
+    final resolved = AssistantRowHolder.resolve(
+      name: row.name,
+      holder: row.holder,
+      people: widget.people ?? _accountPeople(),
+      pets: widget.pets ?? _accountPets(),
+    );
+    final shown = resolved.name;
+    final holder = resolved.holder;
+    final kind = resolved.kind;
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(vertical: 8),
@@ -263,15 +281,19 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
             TextSpan(
               children: <InlineSpan>[
                 TextSpan(text: AssistantLinkedText.keepDatesTogether(row.date)),
-                if (holder != null && holderStart != null) ...<InlineSpan>[
+                if (holder != null) ...<InlineSpan>[
                   const TextSpan(text: ' \u00B7 '),
-                  ..._spans(
-                    text,
-                    matches,
-                    scheme,
-                    lineStart + holderStart,
-                    lineStart + holderStart + holder.length,
-                  ),
+                  if (kind != null) _holderIcon(kind, scheme),
+                  if (row.holder != null && holderStart != null)
+                    ..._spans(
+                      text,
+                      matches,
+                      scheme,
+                      lineStart + holderStart,
+                      lineStart + holderStart + row.holder!.length,
+                    )
+                  else
+                    TextSpan(text: holder),
                 ],
               ],
             ),
@@ -283,6 +305,30 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
       ),
     );
   }
+
+  /// A small paw for a pet and a person for a family member, so a name on
+  /// the date line is not read as the owner of the account.
+  InlineSpan _holderIcon(RowHolderKind kind, ColorScheme scheme) => WidgetSpan(
+    alignment: PlaceholderAlignment.middle,
+    child: Padding(
+      padding: const EdgeInsets.only(right: 3),
+      child: Icon(
+        kind == RowHolderKind.pet
+            ? Icons.pets_rounded
+            : Icons.person_outline_rounded,
+        size: 13,
+        color: scheme.onSurfaceVariant,
+      ),
+    ),
+  );
+
+  List<String> _accountPeople() => <String>[
+    for (final person in PeopleRepository.people.value) person.name,
+  ];
+
+  List<String> _accountPets() => <String>[
+    for (final pet in PetRepository.pets.value) pet.name,
+  ];
 
   /// The name of a record with the person taken out. It still opens the
   /// record that the full name pointed to.
