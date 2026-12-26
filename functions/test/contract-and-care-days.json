@@ -1,0 +1,22 @@
+{
+  "about": "The same cases are checked in functions/test/cancel-and-care.test.js and in test/contract_last_day_test.dart and test/care_due_test.dart, so Ivy and the app always give the same day.",
+  "contracts": [
+    { "case": "30 days before a yearly renewal", "today": "2026-12-26", "renewsOn": "2027-03-01", "repeatMonths": 12, "amount": 30, "unit": "days", "state": "open", "renews": "2027-03-01", "lastDay": "2027-01-30", "daysLeft": 35 },
+    { "case": "the last day is today", "today": "2026-12-26", "renewsOn": "2027-01-25", "repeatMonths": 12, "amount": 30, "unit": "days", "state": "open", "renews": "2027-01-25", "lastDay": "2026-12-26", "daysLeft": 0 },
+    { "case": "the last day was yesterday, so the next one is a year later", "today": "2026-12-27", "renewsOn": "2027-01-25", "repeatMonths": 12, "amount": 30, "unit": "days", "state": "tooLate", "renews": "2027-01-25", "lastDay": "2027-12-26", "daysLeft": 364 },
+    { "case": "a renewal that has passed moves on by itself", "today": "2026-12-26", "renewsOn": "2024-02-29", "repeatMonths": 12, "amount": 1, "unit": "months", "state": "open", "renews": "2027-02-28", "lastDay": "2027-01-28", "daysLeft": 33 },
+    { "case": "10 working days skip the weekends", "today": "2026-12-26", "renewsOn": "2027-02-01", "repeatMonths": 12, "amount": 10, "unit": "workingDays", "state": "open", "renews": "2027-02-01", "lastDay": "2027-01-18", "daysLeft": 23 },
+    { "case": "one full calendar month before the middle of a month", "today": "2026-12-26", "renewsOn": "2027-03-15", "repeatMonths": 12, "amount": 1, "unit": "fullMonths", "state": "open", "renews": "2027-03-15", "lastDay": "2027-01-31", "daysLeft": 36 },
+    { "case": "one full calendar month before the first of a month", "today": "2026-12-26", "renewsOn": "2027-03-01", "repeatMonths": 12, "amount": 1, "unit": "fullMonths", "state": "open", "renews": "2027-03-01", "lastDay": "2027-01-31", "daysLeft": 36 },
+    { "case": "a notice longer than one period", "today": "2026-12-26", "renewsOn": "2027-01-10", "repeatMonths": 1, "amount": 2, "unit": "months", "state": "tooLate", "renews": "2027-01-10", "lastDay": "2027-01-10", "daysLeft": 15 },
+    { "case": "31 days in a short month", "today": "2027-01-01", "renewsOn": "2027-03-31", "repeatMonths": 6, "amount": 1, "unit": "months", "state": "open", "renews": "2027-03-31", "lastDay": "2027-02-28", "daysLeft": 58 },
+    { "case": "kept until after this renewal", "today": "2026-12-26", "renewsOn": "2027-03-01", "repeatMonths": 12, "amount": 30, "unit": "days", "keptUntil": "2027-03-01", "state": "kept", "renews": "2027-03-01", "lastDay": "2028-01-31", "daysLeft": 401 }
+  ],
+  "care": [
+    { "case": "by date only", "today": "2026-12-26", "everyMonths": 12, "lastOn": "2026-02-28", "readings": [], "due": "2027-02-28", "estimated": false, "passed": false },
+    { "case": "the distance comes first", "today": "2026-12-26", "everyMonths": 12, "everyDistance": 15000, "lastOn": "2026-06-01", "lastDistance": 60000, "readings": [["2026-12-01", 72000], ["2026-06-01", 60000]], "due": "2027-01-16", "estimated": true, "passed": false },
+    { "case": "the date comes first", "today": "2026-12-26", "everyMonths": 6, "everyDistance": 15000, "lastOn": "2026-08-01", "lastDistance": 60000, "readings": [["2026-12-01", 62000], ["2026-08-01", 60000]], "due": "2027-02-01", "estimated": false, "passed": false },
+    { "case": "already driven further", "today": "2026-12-26", "everyMonths": null, "everyDistance": 10000, "lastOn": "2026-03-01", "lastDistance": 50000, "readings": [["2026-12-20", 60000], ["2026-03-01", 50000]], "due": null, "estimated": false, "passed": true },
+    { "case": "two readings a week apart say nothing yet", "today": "2026-12-26", "everyMonths": null, "everyDistance": 10000, "lastOn": "2026-12-10", "lastDistance": 50000, "readings": [["2026-12-17", 50400], ["2026-12-10", 50000]], "due": null, "estimated": false, "passed": false }
+  ]
+}

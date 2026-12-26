@@ -1,6 +1,7 @@
 // Ask Vaultara "what do I need to do?" (protocol 18): one list, soonest
 // first, across records that expired or expire soon, trips coming up with
-// problems, pets' documents and life plans in progress.
+// problems, pets' documents, the Lost or stolen plan, contracts to cancel
+// and jobs on a car or a home (protocol 24).
 //
 // Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
@@ -11,14 +12,14 @@ const MAX_ITEMS = 25;
 const EXPIRED_WINDOW = 60;
 
 module.exports = function build(h) {
-  const { str, isoDay, travel } = h;
+  const { str, isoDay, travel, cancelAndCare } = h;
 
   const GET_TO_DO = {
     name: "get_to_do",
     description:
       "Everything the user has to do in the next days (default 30): records that expired in the last 60 days or expire soon " +
-      "(with whose they are, people and pets), trips leaving in that time with their problems, and life plans in progress " +
-      "with their next step. Sorted by date. Use it for \"what do I need to do\", \"what is coming up\" or a weekly or monthly overview.",
+      "(with whose they are, people and pets), trips leaving in that time with their problems, the last day to cancel a contract, jobs due on a car or a home, " +
+      "and a Lost or stolen plan in progress with its next step. Sorted by date. Use it for \"what do I need to do\", \"what is coming up\" or a weekly or monthly overview.",
     input_schema: {
       type: "object",
       properties: { days: { type: "integer", description: "How many days ahead, 1 to 365. Default 30." } },
@@ -86,13 +87,42 @@ module.exports = function build(h) {
       });
     }
 
-    for (const plan of ctx.lifePlanList || []) {
-      // Plans have no deadline of their own, so they come after the dated items.
+    if (ctx.v24) {
+      for (const c of await cancelAndCare.contracts(ctx)) {
+        if (c.lastDay === undefined || c.lastDay > until || c.state === "kept") continue;
+        items.push({
+          date: isoDay(c.lastDay),
+          sort: c.lastDay,
+          kind: "cancel_contract",
+          name: c.name,
+          renews_on: isoDay(c.lastDayRenewal),
+          days_left: c.daysLeft,
+        });
+      }
+      for (const thing of await cancelAndCare.careThings(ctx)) {
+        for (const task of thing.tasks) {
+          const due = task.due;
+          if (!due.distancePassed && (due.day === null || due.day > until)) continue;
+          items.push({
+            date: due.distancePassed && due.day === null ? null : isoDay(due.day),
+            sort: due.distancePassed ? Math.min(today, due.day ?? today) : due.day,
+            kind: "care_job",
+            name: task.name,
+            thing: thing.name,
+            ...(due.estimated ? { due_estimated: true } : {}),
+            ...(due.distancePassed ? { distance_passed: true, due_at: `${due.atDistance} ${thing.unit}` } : {}),
+            days_left: due.daysLeft,
+          });
+        }
+      }
+    }
+
+    for (const plan of ctx.lostPlanList || []) {
+      // The plan has no deadline of its own, so it comes after the dated items.
       items.push({
         date: plan.date || null,
         sort: until + 1,
-        kind: "life_plan",
-        event: plan.event,
+        kind: "lost_wallet_plan",
         progress: plan.total ? `${plan.done || 0} of ${plan.total} done` : null,
         next_step: plan.next || null,
       });
@@ -118,7 +148,7 @@ module.exports = function build(h) {
   }
 
   const GUIDE = [
-    "What to do: for \"what do I need to do\", \"what is coming up this month\" or a weekly overview, call get_to_do and answer with one short list, soonest first: expired first, then by date, naming whose each one is. Offer to help with the first item (renew it, check the trip, or the next step of a plan).",
+    "What to do: for \"what do I need to do\", \"what is coming up this month\" or a weekly overview, call get_to_do and answer with one short list, soonest first: expired first, then by date, naming whose each one is. Offer to help with the first item (renew it, check the trip, cancel the contract, mark the job as done, or the next step of the Lost or stolen plan).",
   ];
 
   return { TOOLS, NAMES, run, step, GUIDE, getToDo };
