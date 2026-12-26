@@ -1,15 +1,12 @@
 // Ask Vaultara protocol 24: Cancel in time (contracts that renew by
 // themselves) and Car and home care (jobs that come back). Ivy reads both
-// and gives the same days as the app. Changes are made in the app.
+// and gives the same days as the app. From protocol 25 she can change them
+// too, see assistant-cancel-and-care-changes.js.
 //
 // Built with helpers from assistant.js passed in, like assistant-todo.js.
 
-const { contractStatus, noticeOf, weekendFor } = require("./contract-days");
-const { careDue } = require("./care-days");
+const buildReader = require("./contracts-and-care");
 
-const MAX_CONTRACTS = 100;
-const MAX_THINGS = 40;
-const MAX_TASKS = 20;
 const MAX_VISITS = 5;
 
 const JOB_WORDS = {
@@ -26,13 +23,17 @@ const JOB_WORDS = {
 const NOTICE_WORDS = { days: "days", workingDays: "working days", months: "months", fullMonths: "full calendar months" };
 
 module.exports = function build(h) {
-  const { str, isoDay, dayNumber, toMillis, logger } = h;
+  const { isoDay } = h;
+  // Long numbers in a note, such as an invoice number, are not needed to
+  // answer and are hidden.
+  const hideNumbers = h.redactNumbers || ((text) => text);
+  const { contracts, careThings } = buildReader(h);
 
   const LIST_CONTRACTS = {
     name: "list_contracts",
     description:
       "The user's contracts in Cancel in time: things that renew by themselves, such as a gym, insurance or phone contract. " +
-      "For each: when it renews, the notice period, the last day to cancel, days left and the cost. state is open (there is still time), " +
+      "For each: its contract_id, when it renews, the notice period, the last day to cancel, days left and the cost. state is open (there is still time), " +
       "too_late (this renewal can no longer be stopped; last_day_to_cancel is for the one after it), notice_unknown (the user still has to find the notice period in the contract), " +
       "kept or cancelled. Use it for \"when do I have to cancel my gym\" or \"which contracts can I still get out of\".",
     input_schema: { type: "object", properties: {} },
@@ -41,8 +42,8 @@ module.exports = function build(h) {
   const LIST_CARE = {
     name: "list_care",
     description:
-      "What the user looks after in Car and home care: each car, home or other thing with its jobs, when each was last done, when it is due " +
-      "(due_estimated means the date comes from how much they drive), the distance it is due at, and the last visits with what they cost. " +
+      "What the user looks after in Car and home care: each car, home or other thing (thing_id) with its jobs (job_id), when each was last done, when it is due " +
+      "(due_estimated means the date comes from how much they drive), the distance it is due at, what was spent, and the last visits with what they cost. " +
       "Use it for \"when is my car due for a service\", \"what did I spend on the car\" or \"what needs doing at home\".",
     input_schema: { type: "object", properties: {} },
   };
@@ -50,46 +51,10 @@ module.exports = function build(h) {
   const TOOLS = [LIST_CONTRACTS, LIST_CARE];
   const NAMES = new Set(TOOLS.map((t) => t.name));
 
-  const dayFrom = (ctx, value) => {
-    const ms = toMillis(value);
-    return ms === null ? null : dayNumber(ms, ctx.offset);
-  };
-
-  async function docsOf(ctx, collection, limit) {
-    try {
-      const snap = await ctx.userRef.collection(collection).limit(limit).get();
-      return snap.docs.map((doc) => doc.data() || {});
-    } catch (err) {
-      logger.warn("cancel and care lookup failed", { collection, message: err?.message });
-      return [];
-    }
-  }
-
-  // Each contract as the app shows it. Used by the to-do list as well.
-  async function contracts(ctx) {
-    const weekend = weekendFor(ctx.me?.residence || null);
-    const list = [];
-    for (const data of await docsOf(ctx, "contracts", MAX_CONTRACTS)) {
-      const name = str(data.name, 60);
-      const renewsDay = dayFrom(ctx, data.renewsOn);
-      if (!name || renewsDay === null) continue;
-      const notice = noticeOf(data.noticeAmount, data.noticeUnit);
-      const status = contractStatus(
-        {
-          renewsDay,
-          repeatMonths: data.repeatMonths,
-          notice,
-          keptUntilDay: dayFrom(ctx, data.keptUntil),
-          cancelled: dayFrom(ctx, data.cancelledOn) !== null,
-        },
-        ctx.today,
-        weekend,
-      );
-      const cost = Number(data.cost) > 0 ? `${data.cost} ${str(data.currency, 3)}`.trim() : null;
-      list.push({ name, company: str(data.company, 60) || null, notice, cost, endsDay: dayFrom(ctx, data.endsOn), ...status });
-    }
-    return list;
-  }
+  const unitOf = (thing) => (thing.miles ? "miles" : "km");
+  const jobName = (task) => task.ownName || JOB_WORDS[task.job] || "job";
+  const costText = (item) => (item.cost === null ? null : `${item.cost} ${item.currency || ""}`.trim());
+  const noticeText = (notice) => `${notice.amount} ${NOTICE_WORDS[notice.unit]}`;
 
   async function listContracts(ctx) {
     const list = await contracts(ctx);
@@ -97,69 +62,45 @@ module.exports = function build(h) {
     return {
       today: isoDay(ctx.today),
       contracts: list.map((c) => ({
+        contract_id: c.id,
         name: c.name,
         ...(c.company ? { company: c.company } : {}),
         state: c.state,
         renews_on: isoDay(c.renewsDay),
-        ...(c.notice ? { notice: `${c.notice.amount} ${NOTICE_WORDS[c.notice.unit]}` } : {}),
+        every_months: c.repeatMonths,
+        ...(c.notice ? { notice: noticeText(c.notice) } : {}),
         ...(c.state === "cancelled"
           ? c.endsDay === null ? {} : { ends_on: isoDay(c.endsDay) }
           : c.lastDay === undefined ? {} : { last_day_to_cancel: isoDay(c.lastDay), days_left: c.daysLeft }),
-        ...(c.cost ? { cost: c.cost } : {}),
+        ...(c.cost === null ? {} : { cost: costText(c) }),
       })),
     };
   }
 
-  function readTask(ctx, raw) {
-    if (!raw || typeof raw !== "object") return null;
-    const visits = (Array.isArray(raw.visits) ? raw.visits : [])
-      .map((v) => ({
-        day: dayFrom(ctx, v?.on),
-        distance: Number.isInteger(v?.distance) ? v.distance : null,
-        cost: Number(v?.cost) > 0 ? `${v.cost} ${str(v.currency, 3)}`.trim() : null,
-        by: str(v?.by, 60) || null,
-        note: str(v?.note, 200) || null,
-      }))
-      .filter((v) => v.day !== null);
-    if (!visits.length) return null;
+  function visitView(thing, v) {
     return {
-      name: str(raw.name, 60) || JOB_WORDS[raw.job] || "job",
-      everyMonths: Number.isInteger(raw.everyMonths) && raw.everyMonths > 0 ? raw.everyMonths : null,
-      everyDistance: Number.isInteger(raw.everyDistance) && raw.everyDistance > 0 ? raw.everyDistance : null,
-      visits,
+      on: isoDay(v.day),
+      ...(v.distance === null ? {} : { at: `${v.distance} ${unitOf(thing)}` }),
+      ...(v.cost === null ? {} : { cost: costText(v) }),
+      ...(v.by ? { by: v.by } : {}),
+      ...(v.note ? { note: hideNumbers(v.note) } : {}),
     };
   }
 
-  // Each thing with its jobs and when they are due. Used by the to-do list
-  // as well.
-  async function careThings(ctx) {
-    const things = [];
-    for (const data of await docsOf(ctx, "careThings", MAX_THINGS)) {
-      const name = str(data.name, 60);
-      if (!name) continue;
-      const readings = (Array.isArray(data.readings) ? data.readings : [])
-        .map((r) => ({ day: dayFrom(ctx, r?.on), value: r?.value }))
-        .filter((r) => r.day !== null && Number.isInteger(r.value))
-        .sort((a, b) => b.day - a.day);
-      const tasks = (Array.isArray(data.tasks) ? data.tasks.slice(0, MAX_TASKS) : [])
-        .map((raw) => readTask(ctx, raw))
-        .filter(Boolean)
-        .map((task) => ({
-          ...task,
-          due: careDue(
-            {
-              everyMonths: task.everyMonths,
-              everyDistance: task.everyDistance,
-              lastDay: task.visits[0].day,
-              lastDistance: task.visits[0].distance,
-            },
-            readings,
-            ctx.today,
-          ),
-        }));
-      things.push({ name, kind: str(data.kind, 10) || "other", unit: data.miles === true ? "miles" : "km", readings, tasks });
+  // What was spent on a thing per currency, over its whole history and in
+  // the year of today, so nobody has to add up visits.
+  function spentOn(ctx, thing) {
+    const year = isoDay(ctx.today).slice(0, 4);
+    const all = {};
+    const now = {};
+    for (const task of thing.tasks) {
+      for (const v of task.visits) {
+        if (v.cost === null || !v.currency) continue;
+        all[v.currency] = Math.round(((all[v.currency] || 0) + v.cost) * 100) / 100;
+        if (isoDay(v.day).startsWith(year)) now[v.currency] = Math.round(((now[v.currency] || 0) + v.cost) * 100) / 100;
+      }
     }
-    return things;
+    return Object.keys(all).length ? { spent_in_all: all, spent_this_year: now } : {};
   }
 
   async function listCare(ctx) {
@@ -167,23 +108,22 @@ module.exports = function build(h) {
     return {
       today: isoDay(ctx.today),
       things: things.map((t) => ({
+        thing_id: t.id,
         name: t.name,
         kind: t.kind,
-        ...(t.readings.length ? { dashboard: `${t.readings[0].value} ${t.unit} on ${isoDay(t.readings[0].day)}` } : {}),
+        ...(t.kind === "home" ? {} : { unit: unitOf(t) }),
+        ...(t.readings.length ? { dashboard: `${t.readings[0].value} ${unitOf(t)} on ${isoDay(t.readings[0].day)}` } : {}),
+        ...spentOn(ctx, t),
         jobs: t.tasks.map((task) => ({
-          name: task.name,
+          job_id: task.id,
+          name: jobName(task),
           ...(task.everyMonths ? { every_months: task.everyMonths } : {}),
-          ...(task.everyDistance ? { every_distance: `${task.everyDistance} ${t.unit}` } : {}),
+          ...(task.everyDistance ? { every_distance: `${task.everyDistance} ${unitOf(t)}` } : {}),
           ...(task.due.day === null ? {} : { due: isoDay(task.due.day), days_left: task.due.daysLeft }),
           ...(task.due.estimated ? { due_estimated: true } : {}),
-          ...(task.due.atDistance === null ? {} : { due_at: `${task.due.atDistance} ${t.unit}`, distance_passed: task.due.distancePassed }),
-          visits: task.visits.slice(0, MAX_VISITS).map((v) => ({
-            on: isoDay(v.day),
-            ...(v.distance === null ? {} : { at: `${v.distance} ${t.unit}` }),
-            ...(v.cost ? { cost: v.cost } : {}),
-            ...(v.by ? { by: v.by } : {}),
-            ...(v.note ? { note: v.note } : {}),
-          })),
+          ...(task.due.atDistance === null ? {} : { due_at: `${task.due.atDistance} ${unitOf(t)}`, distance_passed: task.due.distancePassed }),
+          times_done: task.visits.length,
+          visits: task.visits.slice(0, MAX_VISITS).map((v) => visitView(t, v)),
         })),
       })),
     };
@@ -208,5 +148,5 @@ module.exports = function build(h) {
     "The Free plan has 3 contracts and 3 care jobs; the paid plans have no limit. Reading a contract or an invoice from a photo, and saving the history as a PDF, are on paid plans.",
   ];
 
-  return { TOOLS, NAMES, run, step, GUIDE, contracts, careThings };
+  return { TOOLS, NAMES, run, step, GUIDE, contracts, careThings, unitOf, jobName, noticeText, visitView };
 };

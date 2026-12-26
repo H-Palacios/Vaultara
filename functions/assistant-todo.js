@@ -107,10 +107,10 @@ module.exports = function build(h) {
             date: due.distancePassed && due.day === null ? null : isoDay(due.day),
             sort: due.distancePassed ? Math.min(today, due.day ?? today) : due.day,
             kind: "care_job",
-            name: task.name,
+            name: cancelAndCare.jobName(task),
             thing: thing.name,
             ...(due.estimated ? { due_estimated: true } : {}),
-            ...(due.distancePassed ? { distance_passed: true, due_at: `${due.atDistance} ${thing.unit}` } : {}),
+            ...(due.distancePassed ? { distance_passed: true, due_at: `${due.atDistance} ${cancelAndCare.unitOf(thing)}` } : {}),
             days_left: due.daysLeft,
           });
         }
