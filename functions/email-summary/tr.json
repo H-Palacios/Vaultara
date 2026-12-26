@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Belgenin süresi doluyor",
   "calendarHiddenRenew": "Belge yenileme yaklaşıyor",
   "calendarTripTitle": "Seyahat: {name}",
-  "calendarTripHidden": "Seyahat"
+  "calendarTripHidden": "Seyahat",
+  "calendarCancelTitle": "İptal için son gün: {name}",
+  "calendarCancelHidden": "Zamanında iptal et",
+  "calendarCareHidden": "Araba ve ev bakımı",
+  "careJobService": "Bakım",
+  "careJobTyres": "Lastikler",
+  "careJobBattery": "Akü",
+  "careJobBrakes": "Frenler",
+  "careJobSmokeAlarm": "Duman alarmı",
+  "careJobWaterHeater": "Su ısıtıcısı",
+  "careJobGas": "Gaz kontrolü",
+  "careJobAircon": "Klima",
+  "careJobPests": "Haşere kontrolü"
 }

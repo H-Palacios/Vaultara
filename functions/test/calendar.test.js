@@ -1,7 +1,8 @@
 // Run with: node functions/test/calendar.test.js (no packages needed)
 // The calendar link: the renew-by day as its own event (Google Calendar
-// ignores alarms in subscribed calendars), trips, hidden names and the
-// people and category filters.
+// ignores alarms in subscribed calendars), trips, the last day to cancel a
+// contract and the jobs that are due, hidden names and the people and
+// category filters.
 const Module = require("module");
 const path = require("path");
 
@@ -72,7 +73,59 @@ assert.deepStrictEqual(filterRecords(records, cleanOptions({ categories: ["drivi
 // Bad options fall back to safe defaults.
 assert.deepStrictEqual(
   cleanOptions({ renew: "yes", people: ["../x", 5, "ok_id"], categories: ["DROP TABLE"], hideNames: 1 }),
-  { renew: true, trips: true, hideNames: false, people: ["ok_id"], categories: null },
+  { renew: true, trips: true, tools: true, hideNames: false, people: ["ok_id"], categories: null },
 );
+
+// The last day to cancel a contract and the day a job is due.
+const fs = require("fs");
+const { toolDates, toolTitle, JOB_KEYS } = require("../calendar-tool-dates");
+const { summaryStrings } = require("../email-summary");
+const number = (y, m, d) => day(y, m, d) / 86400000;
+const today = number(2026, 12, 26);
+const contracts = [
+  { id: "gym", name: "Gym", state: "open", lastDay: number(2027, 1, 30) },
+  { id: "kept", name: "Insurance", state: "kept", lastDay: number(2028, 1, 3) },
+  { id: "old", name: "Old phone", state: "cancelled" },
+  { id: "fibre", name: "Fibre", state: "notice_unknown" },
+];
+const due = (values) => ({ day: null, distancePassed: false, ...values });
+const things = [
+  {
+    id: "polo", name: "Polo, blue",
+    tasks: [
+      { id: "s", job: "service", ownName: null, due: due({ day: number(2027, 6, 1) }) },
+      { id: "t", job: "tyres", ownName: null, due: due({ day: number(2027, 9, 1), distancePassed: true }) },
+      { id: "w", job: "own", ownName: "Wipers", due: due({}) },
+    ],
+  },
+];
+const tools = toolDates(contracts, things, today);
+assert.deepStrictEqual(tools.map((d) => [d.uid, d.day - today]), [["care-polo-t", 0], ["cancel-gym", 35], ["care-polo-s", 157], ["cancel-kept", 373]]);
+
+const english = summaryStrings("en");
+const withTools = buildCalendar([], { ...opts, strings: english, options: cleanOptions({}), tools });
+assert.ok(withTools.includes("SUMMARY:Last day to cancel: Gym\r\n"));
+assert.ok(withTools.includes("UID:cancel-gym@vaultara.app") && withTools.includes("DTSTART;VALUE=DATE:20270130"));
+assert.ok(withTools.includes("SUMMARY:Service · Polo\\, blue\r\n"), "a comma in a name does not break the event");
+assert.ok(!withTools.includes("Old phone") && !withTools.includes("Fibre"));
+const namesHidden = buildCalendar([], { ...opts, strings: english, options: cleanOptions({ hideNames: true }), tools });
+assert.ok(!/Gym|Polo|Service/.test(namesHidden) && namesHidden.includes("SUMMARY:Cancel in time") && namesHidden.includes("SUMMARY:Car and home care"));
+const none = (options) => !buildCalendar([], { ...opts, options: cleanOptions(options), tools }).includes("VEVENT");
+assert.ok(none({ tools: false }), "switched off");
+assert.ok(none({ people: ["kid"] }), "they are the user's own");
+assert.ok(!none({ people: ["me", "kid"] }));
+
+// Every language has the words, and they are the words of the app.
+const arb = (code) => JSON.parse(fs.readFileSync(path.join(__dirname, `../../lib/l10n/app_${code}.arb`), "utf8"));
+const files = fs.readdirSync(path.join(__dirname, "../email-summary")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
+assert.ok(files.length >= 80);
+for (const code of files) {
+  const app = arb({ sr_latn: "sr_Latn", zh_tw: "zh_TW" }[code] || code);
+  const words = summaryStrings(code);
+  assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, false), app.contractLastDay.replace("{date}", "Gym"), code);
+  assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, true), app.contractsTitle, code);
+  assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job: "gas" }, words, true), app.careTitle, code);
+  for (const [job, key] of Object.entries(JOB_KEYS)) assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job }, words, false), `${app[key]} · Polo`, `${code} ${job}`);
+}
 
 console.log("calendar: all checks passed");

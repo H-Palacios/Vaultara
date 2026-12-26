@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokument går ut",
   "calendarHiddenRenew": "Förnyelse av dokument närmar sig",
   "calendarTripTitle": "Resa: {name}",
-  "calendarTripHidden": "Resa"
+  "calendarTripHidden": "Resa",
+  "calendarCancelTitle": "Sista dagen att säga upp: {name}",
+  "calendarCancelHidden": "Säg upp i tid",
+  "calendarCareHidden": "Skötsel av bil och hem",
+  "careJobService": "Service",
+  "careJobTyres": "Däck",
+  "careJobBattery": "Batteri",
+  "careJobBrakes": "Bromsar",
+  "careJobSmokeAlarm": "Brandvarnare",
+  "careJobWaterHeater": "Varmvattenberedare",
+  "careJobGas": "Gaskontroll",
+  "careJobAircon": "Luftkonditionering",
+  "careJobPests": "Skadedjursbekämpning"
 }

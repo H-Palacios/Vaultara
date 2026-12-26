@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Document expires",
   "calendarHiddenRenew": "Document renewal coming up",
   "calendarTripTitle": "Trip: {name}",
-  "calendarTripHidden": "Trip"
+  "calendarTripHidden": "Trip",
+  "calendarCancelTitle": "Last day to cancel: {name}",
+  "calendarCancelHidden": "Cancel in time",
+  "calendarCareHidden": "Car and home care",
+  "careJobService": "Service",
+  "careJobTyres": "Tyres",
+  "careJobBattery": "Battery",
+  "careJobBrakes": "Brakes",
+  "careJobSmokeAlarm": "Smoke alarm",
+  "careJobWaterHeater": "Water heater",
+  "careJobGas": "Gas check",
+  "careJobAircon": "Air conditioner",
+  "careJobPests": "Pest control"
 }

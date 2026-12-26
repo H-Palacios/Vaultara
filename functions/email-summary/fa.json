@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "سند منقضی می‌شود",
   "calendarHiddenRenew": "زمان تمدید سند نزدیک است",
   "calendarTripTitle": "سفر: {name}",
-  "calendarTripHidden": "سفر"
+  "calendarTripHidden": "سفر",
+  "calendarCancelTitle": "آخرین روز لغو: {name}",
+  "calendarCancelHidden": "لغو به‌موقع",
+  "calendarCareHidden": "مراقبت از خودرو و خانه",
+  "careJobService": "سرویس",
+  "careJobTyres": "لاستیک‌ها",
+  "careJobBattery": "باتری",
+  "careJobBrakes": "ترمزها",
+  "careJobSmokeAlarm": "هشدار دود",
+  "careJobWaterHeater": "آبگرمکن",
+  "careJobGas": "بررسی گاز",
+  "careJobAircon": "کولر گازی",
+  "careJobPests": "دفع آفات"
 }

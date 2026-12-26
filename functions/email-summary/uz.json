@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Hujjat muddati tugaydi",
   "calendarHiddenRenew": "Hujjatni yangilash yaqinlashmoqda",
   "calendarTripTitle": "Safar: {name}",
-  "calendarTripHidden": "Safar"
+  "calendarTripHidden": "Safar",
+  "calendarCancelTitle": "Bekor qilishning oxirgi kuni: {name}",
+  "calendarCancelHidden": "Vaqtida bekor qiling",
+  "calendarCareHidden": "Mashina va uy parvarishi",
+  "careJobService": "Servis",
+  "careJobTyres": "Shinalar",
+  "careJobBattery": "Akkumulyator",
+  "careJobBrakes": "Tormozlar",
+  "careJobSmokeAlarm": "Tutun signalizatsiyasi",
+  "careJobWaterHeater": "Suv isitgich",
+  "careJobGas": "Gaz tekshiruvi",
+  "careJobAircon": "Konditsioner",
+  "careJobPests": "Zararkunandalarga qarshi kurash"
 }

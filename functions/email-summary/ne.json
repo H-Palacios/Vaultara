@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "कागजातको म्याद सकिँदै",
   "calendarHiddenRenew": "कागजात नवीकरण नजिकिँदै",
   "calendarTripTitle": "यात्रा: {name}",
-  "calendarTripHidden": "यात्रा"
+  "calendarTripHidden": "यात्रा",
+  "calendarCancelTitle": "रद्द गर्ने अन्तिम दिन: {name}",
+  "calendarCancelHidden": "समयमै रद्द गर्नुहोस्",
+  "calendarCareHidden": "कार र घरको हेरचाह",
+  "careJobService": "सर्भिस",
+  "careJobTyres": "टायर",
+  "careJobBattery": "ब्याट्री",
+  "careJobBrakes": "ब्रेक",
+  "careJobSmokeAlarm": "धुवाँ अलार्म",
+  "careJobWaterHeater": "पानी तताउने यन्त्र",
+  "careJobGas": "ग्यास जाँच",
+  "careJobAircon": "एयर कन्डिसनर",
+  "careJobPests": "कीरा नियन्त्रण"
 }

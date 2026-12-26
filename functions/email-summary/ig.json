@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Akwụkwọ na-agwụ",
   "calendarHiddenRenew": "Mmeghari akwụkwọ na-abịa nso",
   "calendarTripTitle": "Njem: {name}",
-  "calendarTripHidden": "Njem"
+  "calendarTripHidden": "Njem",
+  "calendarCancelTitle": "Ụbọchị ikpeazụ ịkagbu: {name}",
+  "calendarCancelHidden": "Kagbuo n'oge",
+  "calendarCareHidden": "Nlekọta ụgbọala na ụlọ",
+  "careJobService": "Ọrụ nlekọta",
+  "careJobTyres": "Taya",
+  "careJobBattery": "Batrị",
+  "careJobBrakes": "Breeki",
+  "careJobSmokeAlarm": "Mkpu anwụrụ ọkụ",
+  "careJobWaterHeater": "Igwe na-ekpo mmiri ọkụ",
+  "careJobGas": "Nlele gas",
+  "careJobAircon": "Igwe oyi",
+  "careJobPests": "Mgbochi ụmụ ahụhụ"
 }

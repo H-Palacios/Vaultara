@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dukumentigu wuu dhacayaa",
   "calendarHiddenRenew": "Cusboonaysiinta dukumentiga ayaa soo dhow",
   "calendarTripTitle": "Safar: {name}",
-  "calendarTripHidden": "Safar"
+  "calendarTripHidden": "Safar",
+  "calendarCancelTitle": "Maalinta ugu dambaysa ee joojinta: {name}",
+  "calendarCancelHidden": "Jooji waqtigeeda",
+  "calendarCareHidden": "Daryeelka gaariga iyo guriga",
+  "careJobService": "Adeeg",
+  "careJobTyres": "Taayirro",
+  "careJobBattery": "Baytari",
+  "careJobBrakes": "Bareegyo",
+  "careJobSmokeAlarm": "Digniinta qiiqa",
+  "careJobWaterHeater": "Kululeeyaha biyaha",
+  "careJobGas": "Hubinta gaaska",
+  "careJobAircon": "Qaboojiye",
+  "careJobPests": "Xakamaynta cayayaanka"
 }

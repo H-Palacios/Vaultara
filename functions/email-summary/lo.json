@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "ເອກະສານໝົດອາຍຸ",
   "calendarHiddenRenew": "ການຕໍ່ອາຍຸເອກະສານໃກ້ມາຮອດ",
   "calendarTripTitle": "ການເດີນທາງ: {name}",
-  "calendarTripHidden": "ການເດີນທາງ"
+  "calendarTripHidden": "ການເດີນທາງ",
+  "calendarCancelTitle": "ມື້ສຸດທ້າຍທີ່ຍົກເລີກໄດ້: {name}",
+  "calendarCancelHidden": "ຍົກເລີກໃຫ້ທັນເວລາ",
+  "calendarCareHidden": "ການດູແລລົດ ແລະ ເຮືອນ",
+  "careJobService": "ບໍລິການ",
+  "careJobTyres": "ຢາງລົດ",
+  "careJobBattery": "ແບັດເຕີຣີ",
+  "careJobBrakes": "ເບຣກ",
+  "careJobSmokeAlarm": "ເຄື່ອງເຕືອນຄວັນ",
+  "careJobWaterHeater": "ເຄື່ອງເຮັດນ້ຳຮ້ອນ",
+  "careJobGas": "ກວດແກັສ",
+  "careJobAircon": "ແອ",
+  "careJobPests": "ກຳຈັດແມງໄມ້"
 }

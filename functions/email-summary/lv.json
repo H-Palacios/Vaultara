@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Beidzas dokumenta derīgums",
   "calendarHiddenRenew": "Tuvojas dokumenta atjaunošana",
   "calendarTripTitle": "Ceļojums: {name}",
-  "calendarTripHidden": "Ceļojums"
+  "calendarTripHidden": "Ceļojums",
+  "calendarCancelTitle": "Pēdējā diena atcelšanai: {name}",
+  "calendarCancelHidden": "Atceliet laikus",
+  "calendarCareHidden": "Auto un mājas kopšana",
+  "careJobService": "Apkope",
+  "careJobTyres": "Riepas",
+  "careJobBattery": "Akumulators",
+  "careJobBrakes": "Bremzes",
+  "careJobSmokeAlarm": "Dūmu detektors",
+  "careJobWaterHeater": "Ūdens sildītājs",
+  "careJobGas": "Gāzes pārbaude",
+  "careJobAircon": "Gaisa kondicionieris",
+  "careJobPests": "Kaitēkļu apkarošana"
 }

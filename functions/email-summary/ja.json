@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "書類の期限切れ",
   "calendarHiddenRenew": "書類の更新が近づいています",
   "calendarTripTitle": "旅行: {name}",
-  "calendarTripHidden": "旅行"
+  "calendarTripHidden": "旅行",
+  "calendarCancelTitle": "解約できる最終日：{name}",
+  "calendarCancelHidden": "期限内に解約",
+  "calendarCareHidden": "車と家のお手入れ",
+  "careJobService": "点検整備",
+  "careJobTyres": "タイヤ",
+  "careJobBattery": "バッテリー",
+  "careJobBrakes": "ブレーキ",
+  "careJobSmokeAlarm": "火災警報器",
+  "careJobWaterHeater": "給湯器",
+  "careJobGas": "ガス点検",
+  "careJobAircon": "エアコン",
+  "careJobPests": "害虫駆除"
 }

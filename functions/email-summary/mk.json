@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Документ истекува",
   "calendarHiddenRenew": "Се приближува обнова на документ",
   "calendarTripTitle": "Патување: {name}",
-  "calendarTripHidden": "Патување"
+  "calendarTripHidden": "Патување",
+  "calendarCancelTitle": "Последен ден за откажување: {name}",
+  "calendarCancelHidden": "Откажете навреме",
+  "calendarCareHidden": "Грижа за автомобил и дом",
+  "careJobService": "Сервис",
+  "careJobTyres": "Гуми",
+  "careJobBattery": "Акумулатор",
+  "careJobBrakes": "Сопирачки",
+  "careJobSmokeAlarm": "Детектор за чад",
+  "careJobWaterHeater": "Бојлер",
+  "careJobGas": "Проверка на гас",
+  "careJobAircon": "Клима уред",
+  "careJobPests": "Сузбивање штетници"
 }

@@ -9,10 +9,10 @@ import 'package:vaultara/features/calendar/data/calendar_options.dart';
 import 'package:vaultara/features/calendar/services/calendar_link_service.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// What goes into the calendar link: the renew-by day, trips, hidden names,
-/// and which people and categories. Changes are saved straight away (a
-/// moment after the last tap) and calendars pick them up on their next
-/// check.
+/// What goes into the calendar link: the renew-by day, trips, contracts to
+/// cancel and care jobs, hidden names, and which people and categories.
+/// Changes are saved straight away (a moment after the last tap) and
+/// calendars pick them up on their next check.
 class CalendarOptionsCard extends StatefulWidget {
   final CalendarOptions initial;
 
@@ -113,6 +113,12 @@ class _CalendarOptionsCardState extends State<CalendarOptionsCard> {
               value: _options.trips,
               onChanged: (v) => _change(_options.copyWith(trips: v)),
               title: Text(loc.calendarOptionTrips),
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              value: _options.tools,
+              onChanged: (v) => _change(_options.copyWith(tools: v)),
+              title: Text('${loc.contractsTitle} · ${loc.careTitle}'),
             ),
             SwitchListTile(
               contentPadding: EdgeInsets.zero,

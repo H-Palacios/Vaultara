@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "เอกสารหมดอายุ",
   "calendarHiddenRenew": "ใกล้ถึงเวลาต่ออายุเอกสาร",
   "calendarTripTitle": "การเดินทาง: {name}",
-  "calendarTripHidden": "การเดินทาง"
+  "calendarTripHidden": "การเดินทาง",
+  "calendarCancelTitle": "วันสุดท้ายที่ยกเลิกได้: {name}",
+  "calendarCancelHidden": "ยกเลิกให้ทันเวลา",
+  "calendarCareHidden": "การดูแลรถและบ้าน",
+  "careJobService": "เข้าศูนย์",
+  "careJobTyres": "ยาง",
+  "careJobBattery": "แบตเตอรี่",
+  "careJobBrakes": "เบรก",
+  "careJobSmokeAlarm": "เครื่องตรวจจับควัน",
+  "careJobWaterHeater": "เครื่องทำน้ำอุ่น",
+  "careJobGas": "ตรวจแก๊ส",
+  "careJobAircon": "แอร์",
+  "careJobPests": "กำจัดแมลง"
 }

@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Документтин мөөнөтү бүтөт",
   "calendarHiddenRenew": "Документти жаңыртуу жакындап калды",
   "calendarTripTitle": "Сапар: {name}",
-  "calendarTripHidden": "Сапар"
+  "calendarTripHidden": "Сапар",
+  "calendarCancelTitle": "Жокко чыгаруунун акыркы күнү: {name}",
+  "calendarCancelHidden": "Өз убагында жокко чыгарыңыз",
+  "calendarCareHidden": "Унаа жана үй кароо",
+  "careJobService": "Тейлөө",
+  "careJobTyres": "Дөңгөлөктөр",
+  "careJobBattery": "Аккумулятор",
+  "careJobBrakes": "Тормоздор",
+  "careJobSmokeAlarm": "Түтүн сигнализациясы",
+  "careJobWaterHeater": "Суу жылыткыч",
+  "careJobGas": "Газ текшерүү",
+  "careJobAircon": "Кондиционер",
+  "careJobPests": "Зыянкечтерге каршы күрөш"
 }

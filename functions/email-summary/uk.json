@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Спливає документ",
   "calendarHiddenRenew": "Наближається поновлення документа",
   "calendarTripTitle": "Подорож: {name}",
-  "calendarTripHidden": "Подорож"
+  "calendarTripHidden": "Подорож",
+  "calendarCancelTitle": "Останній день для скасування: {name}",
+  "calendarCancelHidden": "Скасування вчасно",
+  "calendarCareHidden": "Догляд за авто й домом",
+  "careJobService": "Обслуговування",
+  "careJobTyres": "Шини",
+  "careJobBattery": "Акумулятор",
+  "careJobBrakes": "Гальма",
+  "careJobSmokeAlarm": "Датчик диму",
+  "careJobWaterHeater": "Водонагрівач",
+  "careJobGas": "Перевірка газу",
+  "careJobAircon": "Кондиціонер",
+  "careJobPests": "Боротьба зі шкідниками"
 }

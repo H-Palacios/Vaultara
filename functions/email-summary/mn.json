@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Баримт бичгийн хугацаа дуусна",
   "calendarHiddenRenew": "Баримт бичиг сунгах хугацаа ойртож байна",
   "calendarTripTitle": "Аялал: {name}",
-  "calendarTripHidden": "Аялал"
+  "calendarTripHidden": "Аялал",
+  "calendarCancelTitle": "Цуцлах сүүлийн өдөр: {name}",
+  "calendarCancelHidden": "Цагтаа цуцлаарай",
+  "calendarCareHidden": "Машин ба гэрийн арчилгаа",
+  "careJobService": "Үйлчилгээ",
+  "careJobTyres": "Дугуй",
+  "careJobBattery": "Аккумулятор",
+  "careJobBrakes": "Тоормос",
+  "careJobSmokeAlarm": "Утаа мэдрэгч",
+  "careJobWaterHeater": "Ус халаагч",
+  "careJobGas": "Хийн шалгалт",
+  "careJobAircon": "Агааржуулагч",
+  "careJobPests": "Хортон шавж устгал"
 }

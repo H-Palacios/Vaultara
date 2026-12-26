@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "दस्तऐवजाची मुदत संपते",
   "calendarHiddenRenew": "दस्तऐवज नूतनीकरण जवळ आले",
   "calendarTripTitle": "प्रवास: {name}",
-  "calendarTripHidden": "प्रवास"
+  "calendarTripHidden": "प्रवास",
+  "calendarCancelTitle": "रद्द करण्याचा शेवटचा दिवस: {name}",
+  "calendarCancelHidden": "वेळेत रद्द करा",
+  "calendarCareHidden": "कार आणि घराची देखभाल",
+  "careJobService": "सर्व्हिस",
+  "careJobTyres": "टायर",
+  "careJobBattery": "बॅटरी",
+  "careJobBrakes": "ब्रेक",
+  "careJobSmokeAlarm": "धूर अलार्म",
+  "careJobWaterHeater": "वॉटर हीटर",
+  "careJobGas": "गॅस तपासणी",
+  "careJobAircon": "एअर कंडिशनर",
+  "careJobPests": "कीटक नियंत्रण"
 }

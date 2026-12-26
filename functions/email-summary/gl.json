@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Caduca un documento",
   "calendarHiddenRenew": "Achégase a renovación dun documento",
   "calendarTripTitle": "Viaxe: {name}",
-  "calendarTripHidden": "Viaxe"
+  "calendarTripHidden": "Viaxe",
+  "calendarCancelTitle": "Último día para cancelar: {name}",
+  "calendarCancelHidden": "Cancela a tempo",
+  "calendarCareHidden": "Coidado do coche e da casa",
+  "careJobService": "Revisión",
+  "careJobTyres": "Pneumáticos",
+  "careJobBattery": "Batería",
+  "careJobBrakes": "Freos",
+  "careJobSmokeAlarm": "Detector de fume",
+  "careJobWaterHeater": "Quentador de auga",
+  "careJobGas": "Revisión do gas",
+  "careJobAircon": "Aire acondicionado",
+  "careJobPests": "Control de pragas"
 }

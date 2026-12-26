@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "ದಾಖಲೆಯ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ",
   "calendarHiddenRenew": "ದಾಖಲೆ ನವೀಕರಣ ಹತ್ತಿರವಾಗಿದೆ",
   "calendarTripTitle": "ಪ್ರಯಾಣ: {name}",
-  "calendarTripHidden": "ಪ್ರಯಾಣ"
+  "calendarTripHidden": "ಪ್ರಯಾಣ",
+  "calendarCancelTitle": "ರದ್ದುಮಾಡಲು ಕೊನೆಯ ದಿನ: {name}",
+  "calendarCancelHidden": "ಸಮಯಕ್ಕೆ ರದ್ದುಮಾಡಿ",
+  "calendarCareHidden": "ಕಾರು ಮತ್ತು ಮನೆಯ ಆರೈಕೆ",
+  "careJobService": "ಸರ್ವಿಸ್",
+  "careJobTyres": "ಟೈರ್‌ಗಳು",
+  "careJobBattery": "ಬ್ಯಾಟರಿ",
+  "careJobBrakes": "ಬ್ರೇಕ್‌ಗಳು",
+  "careJobSmokeAlarm": "ಹೊಗೆ ಅಲಾರಂ",
+  "careJobWaterHeater": "ವಾಟರ್ ಹೀಟರ್",
+  "careJobGas": "ಗ್ಯಾಸ್ ಪರಿಶೀಲನೆ",
+  "careJobAircon": "ಏರ್ ಕಂಡಿಷನರ್",
+  "careJobPests": "ಕೀಟ ನಿಯಂತ್ರಣ"
 }

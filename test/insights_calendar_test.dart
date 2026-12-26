@@ -131,7 +131,7 @@ void main() {
         'next',
         'm1',
       ]);
-      expect(sections.first.value.single.record, old);
+      expect(sections.first.value.single.entry!.record, old);
     });
   });
 

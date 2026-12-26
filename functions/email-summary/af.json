@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokument verval",
   "calendarHiddenRenew": "Dokumenthernuwing kom nader",
   "calendarTripTitle": "Reis: {name}",
-  "calendarTripHidden": "Reis"
+  "calendarTripHidden": "Reis",
+  "calendarCancelTitle": "Laaste dag om te kanselleer: {name}",
+  "calendarCancelHidden": "Kanselleer betyds",
+  "calendarCareHidden": "Motor- en huisversorging",
+  "careJobService": "Diens",
+  "careJobTyres": "Bande",
+  "careJobBattery": "Battery",
+  "careJobBrakes": "Remme",
+  "careJobSmokeAlarm": "Rookalarm",
+  "careJobWaterHeater": "Geyser",
+  "careJobGas": "Gastoets",
+  "careJobAircon": "Lugversorger",
+  "careJobPests": "Plaagbeheer"
 }

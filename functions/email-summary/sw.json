@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Hati inaisha muda",
   "calendarHiddenRenew": "Kuhuisha hati kunakaribia",
   "calendarTripTitle": "Safari: {name}",
-  "calendarTripHidden": "Safari"
+  "calendarTripHidden": "Safari",
+  "calendarCancelTitle": "Siku ya mwisho ya kughairi: {name}",
+  "calendarCancelHidden": "Ghairi kwa wakati",
+  "calendarCareHidden": "Utunzaji wa gari na nyumba",
+  "careJobService": "Huduma",
+  "careJobTyres": "Matairi",
+  "careJobBattery": "Betri",
+  "careJobBrakes": "Breki",
+  "careJobSmokeAlarm": "Kengele ya moshi",
+  "careJobWaterHeater": "Hita ya maji",
+  "careJobGas": "Ukaguzi wa gesi",
+  "careJobAircon": "Kiyoyozi",
+  "careJobPests": "Udhibiti wa wadudu"
 }

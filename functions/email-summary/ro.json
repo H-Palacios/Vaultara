@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Un document expiră",
   "calendarHiddenRenew": "Se apropie reînnoirea unui document",
   "calendarTripTitle": "Călătorie: {name}",
-  "calendarTripHidden": "Călătorie"
+  "calendarTripHidden": "Călătorie",
+  "calendarCancelTitle": "Ultima zi pentru anulare: {name}",
+  "calendarCancelHidden": "Anulează la timp",
+  "calendarCareHidden": "Îngrijirea mașinii și a casei",
+  "careJobService": "Revizie",
+  "careJobTyres": "Anvelope",
+  "careJobBattery": "Baterie",
+  "careJobBrakes": "Frâne",
+  "careJobSmokeAlarm": "Detector de fum",
+  "careJobWaterHeater": "Boiler",
+  "careJobGas": "Verificare gaz",
+  "careJobAircon": "Aer condiționat",
+  "careJobPests": "Combaterea dăunătorilor"
 }

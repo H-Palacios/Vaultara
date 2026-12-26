@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "ឯកសារផុតកំណត់",
   "calendarHiddenRenew": "ការបន្តឯកសារជិតមកដល់",
   "calendarTripTitle": "ការធ្វើដំណើរ៖ {name}",
-  "calendarTripHidden": "ការធ្វើដំណើរ"
+  "calendarTripHidden": "ការធ្វើដំណើរ",
+  "calendarCancelTitle": "ថ្ងៃចុងក្រោយដើម្បីបោះបង់៖ {name}",
+  "calendarCancelHidden": "បោះបង់ទាន់ពេល",
+  "calendarCareHidden": "ការថែទាំរថយន្ត និងផ្ទះ",
+  "careJobService": "សេវាកម្ម",
+  "careJobTyres": "សំបកកង់",
+  "careJobBattery": "ថ្ម",
+  "careJobBrakes": "ហ្វ្រាំង",
+  "careJobSmokeAlarm": "ឧបករណ៍ប្រកាសអាសន្នផ្សែង",
+  "careJobWaterHeater": "ម៉ាស៊ីនទឹកក្ដៅ",
+  "careJobGas": "ពិនិត្យហ្គាស",
+  "careJobAircon": "ម៉ាស៊ីនត្រជាក់",
+  "careJobPests": "កម្ចាត់សត្វល្អិត"
 }

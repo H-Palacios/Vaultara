@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "תוקף מסמך פג",
   "calendarHiddenRenew": "חידוש מסמך מתקרב",
   "calendarTripTitle": "נסיעה: {name}",
-  "calendarTripHidden": "נסיעה"
+  "calendarTripHidden": "נסיעה",
+  "calendarCancelTitle": "היום האחרון לביטול: {name}",
+  "calendarCancelHidden": "לבטל בזמן",
+  "calendarCareHidden": "טיפול ברכב ובבית",
+  "careJobService": "טיפול",
+  "careJobTyres": "צמיגים",
+  "careJobBattery": "מצבר",
+  "careJobBrakes": "בלמים",
+  "careJobSmokeAlarm": "גלאי עשן",
+  "careJobWaterHeater": "דוד מים",
+  "careJobGas": "בדיקת גז",
+  "careJobAircon": "מזגן",
+  "careJobPests": "הדברה"
 }

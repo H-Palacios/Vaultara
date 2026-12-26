@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "تنتهي صلاحية مستند",
   "calendarHiddenRenew": "موعد تجديد مستند يقترب",
   "calendarTripTitle": "رحلة: {name}",
-  "calendarTripHidden": "رحلة"
+  "calendarTripHidden": "رحلة",
+  "calendarCancelTitle": "آخر يوم للإلغاء: {name}",
+  "calendarCancelHidden": "الإلغاء في الوقت المناسب",
+  "calendarCareHidden": "العناية بالسيارة والمنزل",
+  "careJobService": "الصيانة",
+  "careJobTyres": "الإطارات",
+  "careJobBattery": "البطارية",
+  "careJobBrakes": "الفرامل",
+  "careJobSmokeAlarm": "إنذار الدخان",
+  "careJobWaterHeater": "سخان الماء",
+  "careJobGas": "فحص الغاز",
+  "careJobAircon": "مكيف الهواء",
+  "careJobPests": "مكافحة الحشرات"
 }

@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokument läuft ab",
   "calendarHiddenRenew": "Erneuerung eines Dokuments steht an",
   "calendarTripTitle": "Reise: {name}",
-  "calendarTripHidden": "Reise"
+  "calendarTripHidden": "Reise",
+  "calendarCancelTitle": "Letzter Kündigungstag: {name}",
+  "calendarCancelHidden": "Rechtzeitig kündigen",
+  "calendarCareHidden": "Auto- und Hauspflege",
+  "careJobService": "Inspektion",
+  "careJobTyres": "Reifen",
+  "careJobBattery": "Batterie",
+  "careJobBrakes": "Bremsen",
+  "careJobSmokeAlarm": "Rauchmelder",
+  "careJobWaterHeater": "Warmwasserbereiter",
+  "careJobGas": "Gasprüfung",
+  "careJobAircon": "Klimaanlage",
+  "careJobPests": "Schädlingsbekämpfung"
 }

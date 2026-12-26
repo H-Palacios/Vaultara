@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Un document expire",
   "calendarHiddenRenew": "Renouvellement d'un document à prévoir",
   "calendarTripTitle": "Voyage : {name}",
-  "calendarTripHidden": "Voyage"
+  "calendarTripHidden": "Voyage",
+  "calendarCancelTitle": "Dernier jour pour résilier : {name}",
+  "calendarCancelHidden": "Résilier à temps",
+  "calendarCareHidden": "Entretien auto et maison",
+  "careJobService": "Révision",
+  "careJobTyres": "Pneus",
+  "careJobBattery": "Batterie",
+  "careJobBrakes": "Freins",
+  "careJobSmokeAlarm": "Détecteur de fumée",
+  "careJobWaterHeater": "Chauffe-eau",
+  "careJobGas": "Contrôle du gaz",
+  "careJobAircon": "Climatiseur",
+  "careJobPests": "Lutte contre les nuisibles"
 }

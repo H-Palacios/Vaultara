@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Baigiasi dokumento galiojimas",
   "calendarHiddenRenew": "Artėja dokumento atnaujinimas",
   "calendarTripTitle": "Kelionė: {name}",
-  "calendarTripHidden": "Kelionė"
+  "calendarTripHidden": "Kelionė",
+  "calendarCancelTitle": "Paskutinė diena atšaukti: {name}",
+  "calendarCancelHidden": "Atšaukite laiku",
+  "calendarCareHidden": "Automobilio ir namų priežiūra",
+  "careJobService": "Aptarnavimas",
+  "careJobTyres": "Padangos",
+  "careJobBattery": "Akumuliatorius",
+  "careJobBrakes": "Stabdžiai",
+  "careJobSmokeAlarm": "Dūmų detektorius",
+  "careJobWaterHeater": "Vandens šildytuvas",
+  "careJobGas": "Dujų patikra",
+  "careJobAircon": "Oro kondicionierius",
+  "careJobPests": "Kenkėjų kontrolė"
 }

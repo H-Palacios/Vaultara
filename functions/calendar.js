@@ -6,6 +6,7 @@ const logger = require("firebase-functions/logger");
 const { admin, ENFORCE_APP_CHECK, sha256, consumeRateLimit } = require("./shared");
 const { isPaid } = require("./plans");
 const { summaryStrings } = require("./email-summary");
+const { buildLoader, toolTitle } = require("./calendar-tool-dates");
 const {
   functionsBase,
   cleanLanguage,
@@ -14,11 +15,19 @@ const {
   userLanguage,
   rememberLocale,
   dayNumber,
+  todayNumber,
   dayToDate,
   loadRecords,
 } = require("./expiry-data");
 
 const CALLABLE = { enforceAppCheck: ENFORCE_APP_CHECK };
+
+const loadToolDates = buildLoader({
+  str: (value, max) => (typeof value === "string" ? value.trim().slice(0, max) : ""),
+  dayNumber,
+  toMillis: millis,
+  logger,
+});
 
 const FEEDS = "calendarFeeds";
 const OWNERS = "calendarFeedOwners";
@@ -46,9 +55,9 @@ const MAX_EVENTS = 2000;
 const ALARM_HOUR = 9;
 
 // What the user chose to put in their calendar link. Unknown or odd values
-// fall back to the defaults: renew-by events and trips on, names shown,
-// every person and category.
-const DEFAULT_OPTIONS = { renew: true, trips: true, hideNames: false, people: null, categories: null };
+// fall back to the defaults: renew-by events, trips, contracts to cancel and
+// care jobs on, names shown, every person and category.
+const DEFAULT_OPTIONS = { renew: true, trips: true, tools: true, hideNames: false, people: null, categories: null };
 const PERSON_ID = /^[A-Za-z0-9_-]{1,128}$/;
 const CATEGORY_KEY = /^[a-z_]{2,40}$/;
 const MAX_TRIP_EVENTS = 200;
@@ -64,6 +73,7 @@ function cleanOptions(raw) {
   return {
     renew: typeof o.renew === "boolean" ? o.renew : DEFAULT_OPTIONS.renew,
     trips: typeof o.trips === "boolean" ? o.trips : DEFAULT_OPTIONS.trips,
+    tools: typeof o.tools === "boolean" ? o.tools : DEFAULT_OPTIONS.tools,
     hideNames: typeof o.hideNames === "boolean" ? o.hideNames : DEFAULT_OPTIONS.hideNames,
     people: cleanList(o.people, PERSON_ID),
     categories: cleanList(o.categories, CATEGORY_KEY),
@@ -78,6 +88,11 @@ function filterRecords(records, options) {
     if (options.categories && !options.categories.includes(r.categoryKey || "")) return false;
     return true;
   });
+}
+
+// Contracts and care jobs are the user's own, so they go with "me".
+function wantsTools(options) {
+  return options.tools && (!options.people || options.people.includes("me"));
 }
 
 function linksFor(token) {
@@ -247,7 +262,7 @@ function alarmTrigger(daysBefore) {
   return days > 0 ? `-P${days}DT${hoursBack}H` : `-PT${hoursBack}H`;
 }
 
-function buildCalendar(records, { offsetMinutes, strings, now, options = DEFAULT_OPTIONS, trips = [] }) {
+function buildCalendar(records, { offsetMinutes, strings, now, options = DEFAULT_OPTIONS, trips = [], tools = [] }) {
   const lines = [];
   const push = (line) => lines.push(foldLine(line));
   const stamp = icsStamp(now);
@@ -323,6 +338,20 @@ function buildCalendar(records, { offsetMinutes, strings, now, options = DEFAULT
       push(`DTSTART;VALUE=DATE:${icsDate(start)}`);
       push(`DTEND;VALUE=DATE:${icsDate(end + 1)}`);
       push(`SUMMARY:${escapeText(hidden ? strings.t("calendarTripHidden") : strings.t("calendarTripTitle", { name: trip.name }))}`);
+      push("TRANSP:TRANSPARENT");
+      push("CLASS:PRIVATE");
+      push("END:VEVENT");
+    }
+  }
+
+  if (wantsTools(options)) {
+    for (const date of tools) {
+      push("BEGIN:VEVENT");
+      push(`UID:${escapeText(`${date.uid}@vaultara.app`)}`);
+      push(`DTSTAMP:${stamp}`);
+      push(`DTSTART;VALUE=DATE:${icsDate(date.day)}`);
+      push(`DTEND;VALUE=DATE:${icsDate(date.day + 1)}`);
+      push(`SUMMARY:${escapeText(toolTitle(date, strings, hidden))}`);
       push("TRANSP:TRANSPARENT");
       push("CLASS:PRIVATE");
       push("END:VEVENT");
@@ -431,12 +460,22 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
     const options = cleanOptions(feedSnap.data()?.options);
     const { records } = await loadRecords(uid, userData);
     const trips = options.trips ? await loadTrips(uid, now) : [];
+    const offsetMinutes = userOffset(userData);
+    const tools = wantsTools(options)
+      ? await loadToolDates({
+          userRef: db.collection("users").doc(uid),
+          offset: offsetMinutes,
+          today: todayNumber(offsetMinutes, now),
+          me: { residence: typeof userData.residence === "string" ? userData.residence.trim().toUpperCase() || null : null },
+        })
+      : [];
     const body = buildCalendar(filterRecords(records, options), {
-      offsetMinutes: userOffset(userData),
+      offsetMinutes,
       strings: summaryStrings(userLanguage(userData)),
       now,
       options,
       trips,
+      tools,
     });
 
     const lastFetched = millis(feedSnap.data()?.lastFetchedAt) || 0;

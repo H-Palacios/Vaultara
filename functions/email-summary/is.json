@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Skjal rennur út",
   "calendarHiddenRenew": "Endurnýjun skjals nálgast",
   "calendarTripTitle": "Ferð: {name}",
-  "calendarTripHidden": "Ferð"
+  "calendarTripHidden": "Ferð",
+  "calendarCancelTitle": "Síðasti dagur til að segja upp: {name}",
+  "calendarCancelHidden": "Segðu upp í tíma",
+  "calendarCareHidden": "Umhirða bíls og heimilis",
+  "careJobService": "Þjónusta",
+  "careJobTyres": "Dekk",
+  "careJobBattery": "Rafgeymir",
+  "careJobBrakes": "Bremsur",
+  "careJobSmokeAlarm": "Reykskynjari",
+  "careJobWaterHeater": "Vatnshitari",
+  "careJobGas": "Gasskoðun",
+  "careJobAircon": "Loftkæling",
+  "careJobPests": "Meindýraeyðing"
 }

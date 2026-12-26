@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Ìwé ń parí",
   "calendarHiddenRenew": "Ìsọdọ̀tun ìwé ń sún mọ́",
   "calendarTripTitle": "Ìrìn àjò: {name}",
-  "calendarTripHidden": "Ìrìn àjò"
+  "calendarTripHidden": "Ìrìn àjò",
+  "calendarCancelTitle": "Ọjọ́ ìkẹyìn láti fagilé: {name}",
+  "calendarCancelHidden": "Fagilé ní àsìkò",
+  "calendarCareHidden": "Ìtọ́jú ọkọ̀ àti ilé",
+  "careJobService": "Ìtọ́jú ọkọ̀",
+  "careJobTyres": "Táyà",
+  "careJobBattery": "Bátìrì",
+  "careJobBrakes": "Bíréèkì",
+  "careJobSmokeAlarm": "Aago èéfín",
+  "careJobWaterHeater": "Ẹ̀rọ amómigbóná",
+  "careJobGas": "Àyẹ̀wò gáàsì",
+  "careJobAircon": "Ẹ̀rọ amúlétutù",
+  "careJobPests": "Ìdènà kòkòrò"
 }

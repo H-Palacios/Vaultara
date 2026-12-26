@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Platnosť dokumentu končí",
   "calendarHiddenRenew": "Blíži sa obnova dokumentu",
   "calendarTripTitle": "Cesta: {name}",
-  "calendarTripHidden": "Cesta"
+  "calendarTripHidden": "Cesta",
+  "calendarCancelTitle": "Posledný deň na zrušenie: {name}",
+  "calendarCancelHidden": "Zrušte včas",
+  "calendarCareHidden": "Starostlivosť o auto a domov",
+  "careJobService": "Servis",
+  "careJobTyres": "Pneumatiky",
+  "careJobBattery": "Batéria",
+  "careJobBrakes": "Brzdy",
+  "careJobSmokeAlarm": "Detektor dymu",
+  "careJobWaterHeater": "Ohrievač vody",
+  "careJobGas": "Kontrola plynu",
+  "careJobAircon": "Klimatizácia",
+  "careJobPests": "Ničenie škodcov"
 }

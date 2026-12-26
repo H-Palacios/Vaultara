@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Sənədin müddəti bitir",
   "calendarHiddenRenew": "Sənədin yenilənməsi yaxınlaşır",
   "calendarTripTitle": "Səfər: {name}",
-  "calendarTripHidden": "Səfər"
+  "calendarTripHidden": "Səfər",
+  "calendarCancelTitle": "Ləğv etmək üçün son gün: {name}",
+  "calendarCancelHidden": "Vaxtında ləğv et",
+  "calendarCareHidden": "Avtomobil və ev qulluğu",
+  "careJobService": "Servis",
+  "careJobTyres": "Təkərlər",
+  "careJobBattery": "Akkumulyator",
+  "careJobBrakes": "Əyləclər",
+  "careJobSmokeAlarm": "Tüstü siqnalı",
+  "careJobWaterHeater": "Su qızdırıcısı",
+  "careJobGas": "Qaz yoxlaması",
+  "careJobAircon": "Kondisioner",
+  "careJobPests": "Zərərvericilərə qarşı mübarizə"
 }

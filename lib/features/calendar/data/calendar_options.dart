@@ -1,5 +1,6 @@
 /// What goes into the calendar link: the renew-by day as its own event,
-/// trips, names or not, and which people and categories. Null lists mean
+/// trips, contracts to cancel and care jobs, names or not, and which people
+/// and categories. Null lists mean
 /// everyone and every category; "me" is the user's own records.
 class CalendarOptions {
   static const String me = 'me';
@@ -8,6 +9,10 @@ class CalendarOptions {
 
   final bool renew;
   final bool trips;
+
+  /// The last day to cancel each contract, and the day each job on a car or
+  /// a home is due.
+  final bool tools;
   final bool hideNames;
   final List<String>? people;
   final List<String>? categories;
@@ -15,6 +20,7 @@ class CalendarOptions {
   const CalendarOptions({
     this.renew = true,
     this.trips = true,
+    this.tools = true,
     this.hideNames = false,
     this.people,
     this.categories,
@@ -25,6 +31,7 @@ class CalendarOptions {
   CalendarOptions copyWith({
     bool? renew,
     bool? trips,
+    bool? tools,
     bool? hideNames,
     List<String>? people,
     bool clearPeople = false,
@@ -33,6 +40,7 @@ class CalendarOptions {
   }) => CalendarOptions(
     renew: renew ?? this.renew,
     trips: trips ?? this.trips,
+    tools: tools ?? this.tools,
     hideNames: hideNames ?? this.hideNames,
     people: clearPeople ? null : (people ?? this.people),
     categories: clearCategories ? null : (categories ?? this.categories),
@@ -54,6 +62,7 @@ class CalendarOptions {
     return CalendarOptions(
       renew: raw['renew'] is bool ? raw['renew'] as bool : true,
       trips: raw['trips'] is bool ? raw['trips'] as bool : true,
+      tools: raw['tools'] is bool ? raw['tools'] as bool : true,
       hideNames: raw['hideNames'] == true,
       people: _list(raw['people'], _person),
       categories: _list(raw['categories'], _category),
@@ -63,6 +72,7 @@ class CalendarOptions {
   Map<String, dynamic> toMap() => <String, dynamic>{
     'renew': renew,
     'trips': trips,
+    'tools': tools,
     'hideNames': hideNames,
     'people': people,
     'categories': categories,

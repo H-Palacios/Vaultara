@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokumentu bat iraungitzen da",
   "calendarHiddenRenew": "Dokumentu baten berritzea hurbil dago",
   "calendarTripTitle": "Bidaia: {name}",
-  "calendarTripHidden": "Bidaia"
+  "calendarTripHidden": "Bidaia",
+  "calendarCancelTitle": "Bertan behera uzteko azken eguna: {name}",
+  "calendarCancelHidden": "Utzi garaiz",
+  "calendarCareHidden": "Auto eta etxearen zaintza",
+  "careJobService": "Berrikuspena",
+  "careJobTyres": "Gurpilak",
+  "careJobBattery": "Bateria",
+  "careJobBrakes": "Balaztak",
+  "careJobSmokeAlarm": "Ke-detektagailua",
+  "careJobWaterHeater": "Ur-berogailua",
+  "careJobGas": "Gas-berrikuspena",
+  "careJobAircon": "Aire girotua",
+  "careJobPests": "Izurriteen kontrola"
 }

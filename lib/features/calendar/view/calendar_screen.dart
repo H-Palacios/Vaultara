@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show mergeSort;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart' hide TextDirection;
@@ -7,6 +8,8 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/services/records_live_sync.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/costs/logic/cost_forecast.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/guides/view/renewal_guide_sheet.dart';
@@ -28,6 +31,7 @@ import 'widgets/calendar_record_card.dart';
 import 'widgets/month_calendar_grid.dart';
 import 'widgets/month_picker_dialog.dart';
 import 'widgets/quick_day_chip.dart';
+import 'widgets/tool_date_card.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 
@@ -65,6 +69,12 @@ class _CalendarScreenState extends State<CalendarScreen>
 
   RecordsLiveSync? _sync;
 
+  /// Changes when a contract or a care job does.
+  final Listenable _tools = Listenable.merge(<Listenable>[
+    ContractRepository.contracts,
+    CareRepository.things,
+  ]);
+
   @override
   bool get wantKeepAlive => true;
 
@@ -83,6 +93,9 @@ class _CalendarScreenState extends State<CalendarScreen>
           if (mounted) _refresh(reload: true);
         },
       )..start();
+      ContractRepository.start();
+      CareRepository.start();
+      _tools.addListener(_refresh);
     }
 
     _refresh();
@@ -91,6 +104,7 @@ class _CalendarScreenState extends State<CalendarScreen>
   @override
   void dispose() {
     _sync?.dispose();
+    _tools.removeListener(_refresh);
     super.dispose();
   }
 
@@ -288,7 +302,10 @@ class _CalendarScreenState extends State<CalendarScreen>
         : _person;
     final index = person == null
         ? fullIndex
-        : fullIndex.where((r) => PersonFilterChips.matches(r, person));
+        : fullIndex.where(
+            (r) => PersonFilterChips.matches(r, person),
+            withTools: person == PersonFilterChips.me,
+          );
 
     final currentMonth = DateTime(_today.year, _today.month, 1);
     final awayFromToday =
@@ -477,10 +494,11 @@ class _CalendarScreenState extends State<CalendarScreen>
     ColorScheme scheme,
   ) {
     final entries = index.entriesForDay(day);
+    final tools = index.toolsForDay(day);
     final reminders = index.remindersForDay(day);
     final dateFormat = DateFormat('d MMMM', SafeLocale.date(localeTag));
     return [
-      if (entries.isEmpty && reminders.isEmpty) ...[
+      if (entries.isEmpty && tools.isEmpty && reminders.isEmpty) ...[
         CalendarEmptyDay(
           text: CalendarDayText.emptyText(
             loc,
@@ -501,8 +519,12 @@ class _CalendarScreenState extends State<CalendarScreen>
         _card(entries[i]),
         if (i < entries.length - 1) const SizedBox(height: 8),
       ],
+      for (var i = 0; i < tools.length; i++) ...[
+        if (i > 0 || entries.isNotEmpty) const SizedBox(height: 8),
+        ToolDateCard(date: tools[i]),
+      ],
       if (reminders.isNotEmpty) ...[
-        if (entries.isNotEmpty) const SizedBox(height: 12),
+        if (entries.isNotEmpty || tools.isNotEmpty) const SizedBox(height: 12),
         for (final r in reminders)
           Padding(
             padding: const EdgeInsets.only(bottom: 6),
@@ -541,11 +563,18 @@ class _CalendarScreenState extends State<CalendarScreen>
   }
 
   List<Widget> _monthContent(ExpiryIndex index) {
-    final entries = index.entriesInMonth(_displayedMonth);
+    final cards = <(DateTime, Widget)>[
+      for (final entry in index.entriesInMonth(_displayedMonth))
+        (entry.date, _card(entry, showDate: true)),
+      for (final tool in index.toolsInMonth(_displayedMonth))
+        (tool.date, ToolDateCard(date: tool)),
+    ];
+    // Keeps the records in their order on a day they share with a contract.
+    mergeSort(cards, compare: (a, b) => a.$1.compareTo(b.$1));
     return [
-      for (var i = 0; i < entries.length; i++) ...[
-        _card(entries[i], showDate: true),
-        if (i < entries.length - 1) const SizedBox(height: 8),
+      for (var i = 0; i < cards.length; i++) ...[
+        cards[i].$2,
+        if (i < cards.length - 1) const SizedBox(height: 8),
       ],
     ];
   }

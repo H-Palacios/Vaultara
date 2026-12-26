@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Lejár egy dokumentum",
   "calendarHiddenRenew": "Közeleg egy dokumentum megújítása",
   "calendarTripTitle": "Utazás: {name}",
-  "calendarTripHidden": "Utazás"
+  "calendarTripHidden": "Utazás",
+  "calendarCancelTitle": "A felmondás utolsó napja: {name}",
+  "calendarCancelHidden": "Mondd fel időben",
+  "calendarCareHidden": "Autó és otthon karbantartása",
+  "careJobService": "Szerviz",
+  "careJobTyres": "Gumik",
+  "careJobBattery": "Akkumulátor",
+  "careJobBrakes": "Fékek",
+  "careJobSmokeAlarm": "Füstjelző",
+  "careJobWaterHeater": "Vízmelegítő",
+  "careJobGas": "Gázellenőrzés",
+  "careJobAircon": "Légkondicionáló",
+  "careJobPests": "Kártevőirtás"
 }

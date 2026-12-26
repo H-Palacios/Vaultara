@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Λήγει έγγραφο",
   "calendarHiddenRenew": "Πλησιάζει ανανέωση εγγράφου",
   "calendarTripTitle": "Ταξίδι: {name}",
-  "calendarTripHidden": "Ταξίδι"
+  "calendarTripHidden": "Ταξίδι",
+  "calendarCancelTitle": "Τελευταία μέρα ακύρωσης: {name}",
+  "calendarCancelHidden": "Ακύρωση εγκαίρως",
+  "calendarCareHidden": "Φροντίδα αυτοκινήτου και σπιτιού",
+  "careJobService": "Σέρβις",
+  "careJobTyres": "Ελαστικά",
+  "careJobBattery": "Μπαταρία",
+  "careJobBrakes": "Φρένα",
+  "careJobSmokeAlarm": "Ανιχνευτής καπνού",
+  "careJobWaterHeater": "Θερμοσίφωνας",
+  "careJobGas": "Έλεγχος αερίου",
+  "careJobAircon": "Κλιματιστικό",
+  "careJobPests": "Απεντόμωση"
 }

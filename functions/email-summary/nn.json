@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokument går ut",
   "calendarHiddenRenew": "Fornying av dokument nærmar seg",
   "calendarTripTitle": "Reise: {name}",
-  "calendarTripHidden": "Reise"
+  "calendarTripHidden": "Reise",
+  "calendarCancelTitle": "Siste dag å seie opp: {name}",
+  "calendarCancelHidden": "Sei opp i tide",
+  "calendarCareHidden": "Stell av bil og heim",
+  "careJobService": "Service",
+  "careJobTyres": "Dekk",
+  "careJobBattery": "Batteri",
+  "careJobBrakes": "Bremser",
+  "careJobSmokeAlarm": "Røykvarslar",
+  "careJobWaterHeater": "Varmtvassberedar",
+  "careJobGas": "Gasskontroll",
+  "careJobAircon": "Klimaanlegg",
+  "careJobPests": "Skadedyrkontroll"
 }

@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Uxwebhu luyaphelelwa",
   "calendarHiddenRenew": "Ukuhlaziywa koxwebhu kuyasondela",
   "calendarTripTitle": "Uhambo: {name}",
-  "calendarTripHidden": "Uhambo"
+  "calendarTripHidden": "Uhambo",
+  "calendarCancelTitle": "Usuku lokugqibela lokurhoxisa: {name}",
+  "calendarCancelHidden": "Rhoxisa ngexesha",
+  "calendarCareHidden": "Ukhathalelo lwemoto nekhaya",
+  "careJobService": "Inkonzo",
+  "careJobTyres": "Amavili",
+  "careJobBattery": "Ibhetri",
+  "careJobBrakes": "Iziqhoboshi",
+  "careJobSmokeAlarm": "I-alam yomsi",
+  "careJobWaterHeater": "Isifudumezi samanzi",
+  "careJobGas": "Ukuhlolwa kwegesi",
+  "careJobAircon": "Isipholisi somoya",
+  "careJobPests": "Ulawulo lwezinambuzane"
 }

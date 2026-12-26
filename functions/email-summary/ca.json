@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Un document caduca",
   "calendarHiddenRenew": "S'acosta la renovació d'un document",
   "calendarTripTitle": "Viatge: {name}",
-  "calendarTripHidden": "Viatge"
+  "calendarTripHidden": "Viatge",
+  "calendarCancelTitle": "Últim dia per cancel·lar: {name}",
+  "calendarCancelHidden": "Cancel·la a temps",
+  "calendarCareHidden": "Cura del cotxe i la casa",
+  "careJobService": "Revisió",
+  "careJobTyres": "Pneumàtics",
+  "careJobBattery": "Bateria",
+  "careJobBrakes": "Frens",
+  "careJobSmokeAlarm": "Detector de fum",
+  "careJobWaterHeater": "Escalfador d'aigua",
+  "careJobGas": "Revisió del gas",
+  "careJobAircon": "Aire condicionat",
+  "careJobPests": "Control de plagues"
 }

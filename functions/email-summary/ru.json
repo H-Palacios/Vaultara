@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Истекает документ",
   "calendarHiddenRenew": "Скоро продление документа",
   "calendarTripTitle": "Поездка: {name}",
-  "calendarTripHidden": "Поездка"
+  "calendarTripHidden": "Поездка",
+  "calendarCancelTitle": "Последний день для отмены: {name}",
+  "calendarCancelHidden": "Отмена вовремя",
+  "calendarCareHidden": "Уход за машиной и домом",
+  "careJobService": "Обслуживание",
+  "careJobTyres": "Шины",
+  "careJobBattery": "Аккумулятор",
+  "careJobBrakes": "Тормоза",
+  "careJobSmokeAlarm": "Датчик дыма",
+  "careJobWaterHeater": "Водонагреватель",
+  "careJobGas": "Проверка газа",
+  "careJobAircon": "Кондиционер",
+  "careJobPests": "Борьба с вредителями"
 }

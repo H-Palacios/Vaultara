@@ -1,5 +1,6 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/repeat_dates.dart';
+import 'package:vaultara/features/calendar/data/models/tool_date.dart';
 
 /// One date on the calendar for a record: its stored expiry date, or a
 /// later date of a repeating record ([repeats]).
@@ -24,20 +25,26 @@ class ExpiryIndex {
   /// Days a reminder goes off, with the records it is for.
   final Map<DateTime, List<TrackedItem>> remindersByDay;
 
+  /// The days from Cancel in time and Car and home care, by date.
+  final List<ToolDate> tools;
+
   const ExpiryIndex({
     required this.entriesByDay,
     this.remindersByDay = const <DateTime, List<TrackedItem>>{},
+    this.tools = const <ToolDate>[],
   });
 
   const ExpiryIndex.empty()
     : entriesByDay = const <DateTime, List<CalendarEntry>>{},
-      remindersByDay = const <DateTime, List<TrackedItem>>{};
+      remindersByDay = const <DateTime, List<TrackedItem>>{},
+      tools = const <ToolDate>[];
 
   /// How far ahead repeating records are worked out.
   static const int repeatHorizonDays = 730;
 
   factory ExpiryIndex.fromRecords(
     Iterable<TrackedItem> records, {
+    List<ToolDate> tools = const <ToolDate>[],
     DateTime? now,
   }) {
     final today = _dateOnly(now ?? DateTime.now());
@@ -80,7 +87,11 @@ class ExpiryIndex {
       );
     }
 
-    return ExpiryIndex(entriesByDay: byDay, remindersByDay: reminders);
+    return ExpiryIndex(
+      entriesByDay: byDay,
+      remindersByDay: reminders,
+      tools: tools,
+    );
   }
 
   List<CalendarEntry> entriesForDay(DateTime day) =>
@@ -95,10 +106,30 @@ class ExpiryIndex {
 
   int countForDay(DateTime day) => entriesForDay(day).length;
 
-  /// How many records fall on each day, which is all the grid needs.
-  Map<DateTime, int> get countsByDay => <DateTime, int>{
-    for (final entry in entriesByDay.entries) entry.key: entry.value.length,
-  };
+  /// How much falls on each day, records and days from the tools together,
+  /// which is all the grid needs.
+  Map<DateTime, int> get countsByDay {
+    final counts = <DateTime, int>{
+      for (final entry in entriesByDay.entries) entry.key: entry.value.length,
+    };
+    for (final tool in tools) {
+      counts.update(tool.date, (n) => n + 1, ifAbsent: () => 1);
+    }
+    return counts;
+  }
+
+  List<ToolDate> toolsForDay(DateTime day) {
+    final wanted = _dateOnly(day);
+    return <ToolDate>[
+      for (final tool in tools)
+        if (tool.date == wanted) tool,
+    ];
+  }
+
+  List<ToolDate> toolsInMonth(DateTime month) => <ToolDate>[
+    for (final tool in tools)
+      if (tool.date.year == month.year && tool.date.month == month.month) tool,
+  ];
 
   Set<DateTime> get reminderDays => remindersByDay.keys.toSet();
 
@@ -140,8 +171,12 @@ class ExpiryIndex {
     return best;
   }
 
-  /// Only the records [keep] accepts, for the person filter.
-  ExpiryIndex where(bool Function(TrackedItem record) keep) {
+  /// Only the records [keep] accepts, for the person filter. Contracts and
+  /// care jobs are the user's own, so they go with [withTools].
+  ExpiryIndex where(
+    bool Function(TrackedItem record) keep, {
+    bool withTools = true,
+  }) {
     final entries = <DateTime, List<CalendarEntry>>{};
     entriesByDay.forEach((day, list) {
       final kept = [
@@ -158,7 +193,11 @@ class ExpiryIndex {
       ];
       if (kept.isNotEmpty) reminders[day] = kept;
     });
-    return ExpiryIndex(entriesByDay: entries, remindersByDay: reminders);
+    return ExpiryIndex(
+      entriesByDay: entries,
+      remindersByDay: reminders,
+      tools: withTools ? tools : const <ToolDate>[],
+    );
   }
 
   static DateTime _dateOnly(DateTime d) => DateTime(d.year, d.month, d.day);

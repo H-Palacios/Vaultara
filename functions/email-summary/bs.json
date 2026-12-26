@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokument ističe",
   "calendarHiddenRenew": "Uskoro obnova dokumenta",
   "calendarTripTitle": "Putovanje: {name}",
-  "calendarTripHidden": "Putovanje"
+  "calendarTripHidden": "Putovanje",
+  "calendarCancelTitle": "Posljednji dan za otkazivanje: {name}",
+  "calendarCancelHidden": "Otkažite na vrijeme",
+  "calendarCareHidden": "Briga o autu i kući",
+  "careJobService": "Servis",
+  "careJobTyres": "Gume",
+  "careJobBattery": "Akumulator",
+  "careJobBrakes": "Kočnice",
+  "careJobSmokeAlarm": "Detektor dima",
+  "careJobWaterHeater": "Bojler",
+  "careJobGas": "Provjera plina",
+  "careJobAircon": "Klima uređaj",
+  "careJobPests": "Suzbijanje štetočina"
 }

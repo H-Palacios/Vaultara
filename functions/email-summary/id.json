@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Dokumen kedaluwarsa",
   "calendarHiddenRenew": "Perpanjangan dokumen segera tiba",
   "calendarTripTitle": "Perjalanan: {name}",
-  "calendarTripHidden": "Perjalanan"
+  "calendarTripHidden": "Perjalanan",
+  "calendarCancelTitle": "Hari terakhir membatalkan: {name}",
+  "calendarCancelHidden": "Batalkan tepat waktu",
+  "calendarCareHidden": "Perawatan mobil dan rumah",
+  "careJobService": "Servis",
+  "careJobTyres": "Ban",
+  "careJobBattery": "Aki",
+  "careJobBrakes": "Rem",
+  "careJobSmokeAlarm": "Alarm asap",
+  "careJobWaterHeater": "Pemanas air",
+  "careJobGas": "Pemeriksaan gas",
+  "careJobAircon": "AC",
+  "careJobPests": "Pengendalian hama"
 }

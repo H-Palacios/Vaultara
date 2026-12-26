@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "စာရွက်စာတမ်း သက်တမ်းကုန်မည်",
   "calendarHiddenRenew": "စာရွက်စာတမ်း သက်တမ်းတိုးရန် နီးလာပြီ",
   "calendarTripTitle": "ခရီး: {name}",
-  "calendarTripHidden": "ခရီး"
+  "calendarTripHidden": "ခရီး",
+  "calendarCancelTitle": "ပယ်ဖျက်နိုင်သည့် နောက်ဆုံးရက်- {name}",
+  "calendarCancelHidden": "အချိန်မီ ပယ်ဖျက်ပါ",
+  "calendarCareHidden": "ကားနှင့် အိမ် ပြုစုစောင့်ရှောက်မှု",
+  "careJobService": "ဆားဗစ်",
+  "careJobTyres": "တာယာ",
+  "careJobBattery": "ဘက်ထရီ",
+  "careJobBrakes": "ဘရိတ်",
+  "careJobSmokeAlarm": "မီးခိုးအချက်ပေး",
+  "careJobWaterHeater": "ရေပူစက်",
+  "careJobGas": "ဂတ်စ်စစ်ဆေးမှု",
+  "careJobAircon": "အဲကွန်း",
+  "careJobPests": "ပိုးမွှားနှိမ်နင်းရေး"
 }

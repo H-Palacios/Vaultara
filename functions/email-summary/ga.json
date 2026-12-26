@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Rachaidh doiciméad in éag",
   "calendarHiddenRenew": "Athnuachan doiciméid ag druidim linn",
   "calendarTripTitle": "Turas: {name}",
-  "calendarTripHidden": "Turas"
+  "calendarTripHidden": "Turas",
+  "calendarCancelTitle": "Lá deireanach le cealú: {name}",
+  "calendarCancelHidden": "Cealaigh in am",
+  "calendarCareHidden": "Cúram cairr agus tí",
+  "careJobService": "Seirbhís",
+  "careJobTyres": "Boinn",
+  "careJobBattery": "Ceallra",
+  "careJobBrakes": "Coscáin",
+  "careJobSmokeAlarm": "Aláram deataigh",
+  "careJobWaterHeater": "Téitheoir uisce",
+  "careJobGas": "Seiceáil gáis",
+  "careJobAircon": "Aerchóiritheoir",
+  "careJobPests": "Rialú lotnaidí"
 }

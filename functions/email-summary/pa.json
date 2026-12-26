@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "ਦਸਤਾਵੇਜ਼ ਦੀ ਮਿਆਦ ਖਤਮ ਹੁੰਦੀ ਹੈ",
   "calendarHiddenRenew": "ਦਸਤਾਵੇਜ਼ ਨਵਿਆਉਣ ਦਾ ਸਮਾਂ ਨੇੜੇ ਹੈ",
   "calendarTripTitle": "ਯਾਤਰਾ: {name}",
-  "calendarTripHidden": "ਯਾਤਰਾ"
+  "calendarTripHidden": "ਯਾਤਰਾ",
+  "calendarCancelTitle": "ਰੱਦ ਕਰਨ ਦਾ ਆਖਰੀ ਦਿਨ: {name}",
+  "calendarCancelHidden": "ਸਮੇਂ ਸਿਰ ਰੱਦ ਕਰੋ",
+  "calendarCareHidden": "ਕਾਰ ਅਤੇ ਘਰ ਦੀ ਸੰਭਾਲ",
+  "careJobService": "ਸਰਵਿਸ",
+  "careJobTyres": "ਟਾਇਰ",
+  "careJobBattery": "ਬੈਟਰੀ",
+  "careJobBrakes": "ਬ੍ਰੇਕ",
+  "careJobSmokeAlarm": "ਧੂੰਆਂ ਅਲਾਰਮ",
+  "careJobWaterHeater": "ਵਾਟਰ ਹੀਟਰ",
+  "careJobGas": "ਗੈਸ ਜਾਂਚ",
+  "careJobAircon": "ਏਅਰ ਕੰਡੀਸ਼ਨਰ",
+  "careJobPests": "ਕੀਟ ਕੰਟਰੋਲ"
 }

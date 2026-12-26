@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "سند پای ته رسېږي",
   "calendarHiddenRenew": "د سند نوي کول نږدې دي",
   "calendarTripTitle": "سفر: {name}",
-  "calendarTripHidden": "سفر"
+  "calendarTripHidden": "سفر",
+  "calendarCancelTitle": "د لغوه کولو وروستۍ ورځ: {name}",
+  "calendarCancelHidden": "پر وخت یې لغوه کړئ",
+  "calendarCareHidden": "د موټر او کور پاملرنه",
+  "careJobService": "سرویس",
+  "careJobTyres": "ټایرونه",
+  "careJobBattery": "بټرۍ",
+  "careJobBrakes": "برېکونه",
+  "careJobSmokeAlarm": "د لوګي الارم",
+  "careJobWaterHeater": "د اوبو ګرموونکی",
+  "careJobGas": "د ګاز کتنه",
+  "careJobAircon": "ایرکنډیشن",
+  "careJobPests": "د حشراتو مخنیوی"
 }

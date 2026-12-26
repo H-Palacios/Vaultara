@@ -35,5 +35,17 @@
   "calendarHiddenTitle": "Documento vence",
   "calendarHiddenRenew": "Renovação de documento se aproxima",
   "calendarTripTitle": "Viagem: {name}",
-  "calendarTripHidden": "Viagem"
+  "calendarTripHidden": "Viagem",
+  "calendarCancelTitle": "Último dia para cancelar: {name}",
+  "calendarCancelHidden": "Cancelar a tempo",
+  "calendarCareHidden": "Cuidados do carro e da casa",
+  "careJobService": "Revisão",
+  "careJobTyres": "Pneus",
+  "careJobBattery": "Bateria",
+  "careJobBrakes": "Travões",
+  "careJobSmokeAlarm": "Detetor de fumo",
+  "careJobWaterHeater": "Esquentador",
+  "careJobGas": "Verificação do gás",
+  "careJobAircon": "Ar condicionado",
+  "careJobPests": "Controlo de pragas"
 }
