@@ -2,6 +2,8 @@ import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/data/assistant_message.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
 
 /// Brings back cards that were never confirmed when an older chat is
 /// opened, as long as they are still safe to confirm: less than a week old
@@ -18,6 +20,20 @@ class AssistantCardRestore {
     if (recordId == null) return null;
     final record = RecordRepository.findById(recordId);
     return record == null ? 'gone' : stampOf(record);
+  }
+
+  /// The fingerprint of what [action] is about: its record, or its contract,
+  /// car or home.
+  static String? stampForAction(
+    AssistantAction action, {
+    String? Function(String? recordId) record = stampFor,
+  }) {
+    final id = action.upkeep?.id;
+    if (id == null) return record(action.recordId);
+    final signature =
+        ContractRepository.byId(id)?.signature ??
+        CareRepository.byId(id)?.signature;
+    return signature == null ? 'gone' : _fnv(signature);
   }
 
   /// Changes whenever anything a card could change on the record changes.
@@ -76,7 +92,8 @@ class AssistantCardRestore {
       if (time - at > keepFor.inMilliseconds || at > time + 60000) return null;
       final action = AssistantAction.fromMap(card);
       if (action == null) return null;
-      if (proposal.stamp != null && proposal.stamp != stamp(action.recordId)) {
+      if (proposal.stamp != null &&
+          proposal.stamp != stampForAction(action, record: stamp)) {
         return null;
       }
       out.add(action);

@@ -9,6 +9,7 @@ import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/core/view/widgets/unsaved_changes_guard.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/care_job_details.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/care/view/distance_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -102,33 +103,17 @@ class _CareTaskSheetState extends State<CareTaskSheet> {
       setState(() => _tried = true);
       return;
     }
-    final before = widget.task;
-    final distance = widget.thing.hasDistance
-        ? DistanceField.valueOf(_lastDistance)
-        : null;
-    final first = CareVisit(
-      on: lastOn,
-      distance: distance,
-      cost: before?.last.cost,
-      currency: before?.last.currency,
-      by: before?.last.by,
-      note: before?.last.note,
-    );
-    final task = CareTask(
-      id: before?.id ?? DateTime.now().microsecondsSinceEpoch.toRadixString(36),
+    final details = CareJobDetails(
       job: _job,
-      name: _job == CareJob.own
-          ? CareThing.cleanText(_name.text, CareTask.maxName)
-          : null,
+      name: _name.text,
       everyMonths: _months,
       everyDistance: _everyDistance,
-      visits: <CareVisit>[first, ...?before?.visits.skip(1)],
+      lastOn: lastOn,
+      lastDistance: DistanceField.valueOf(_lastDistance),
     );
-    var next = widget.thing.withTask(task);
-    if (distance != null) {
-      next = next.withReading(DistanceReading(lastOn, distance));
-    }
-    Navigator.of(context).pop(next);
+    Navigator.of(
+      context,
+    ).pop(details.putIn(widget.thing, before: widget.task));
   }
 
   @override

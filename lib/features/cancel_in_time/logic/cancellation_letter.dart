@@ -10,14 +10,17 @@ class CancellationLetter {
 
   static const int maxNumber = 40;
 
+  /// The app's own words, or [written] when Ivy wrote it in the chat. The
+  /// number is added here either way, since Ivy never gets it.
   static CancellationLetter write(
     AppLocalizations loc, {
     required String contract,
     required String endDate,
     String? number,
+    String? written,
   }) {
     final clean = number?.replaceAll(RegExp(r'\s+'), ' ').trim() ?? '';
-    final text = loc.contractLetterBody(contract, endDate);
+    final text = written ?? loc.contractLetterBody(contract, endDate);
     return CancellationLetter(
       subject: loc.contractLetterSubject(contract),
       body: clean.isEmpty

@@ -1,0 +1,523 @@
+import 'package:flutter/material.dart';
+import 'package:vaultara/core/l10n/plural_labels.dart';
+import 'package:vaultara/features/assistant/data/assistant_action.dart';
+import 'package:vaultara/features/assistant/data/assistant_upkeep.dart';
+import 'package:vaultara/features/assistant/logic/assistant_action_preview.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
+import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
+import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/care_due.dart';
+import 'package:vaultara/features/care/logic/care_job_details.dart';
+import 'package:vaultara/features/care/logic/distance_unit.dart';
+import 'package:vaultara/features/care/view/care_text.dart';
+import 'package:vaultara/features/costs/logic/cost_format.dart';
+import 'package:vaultara/features/costs/view/cost_field.dart';
+import 'package:vaultara/features/travel/view/travel_widgets.dart';
+import 'package:vaultara/l10n/app_localizations.dart';
+
+/// What the app version 25 cards show before Confirm. What is saved now
+/// comes from this phone, and the last day to cancel and the day a job is
+/// due are worked out by the same code as on their own screens.
+class AssistantUpkeepPreviews {
+  final BuildContext context;
+  final AppLocalizations loc;
+  final AssistantAction action;
+  final AssistantUpkeep upkeep;
+
+  AssistantUpkeepPreviews._(this.context, this.action, this.upkeep)
+    : loc = AppLocalizations.of(context)!;
+
+  static AssistantActionPreview build(
+    BuildContext context,
+    AssistantAction action,
+  ) => AssistantUpkeepPreviews._(
+    context,
+    action,
+    action.upkeep ?? const AssistantUpkeep(),
+  )._build();
+
+  AssistantActionPreview _build() {
+    switch (action.type) {
+      case AssistantActionType.contractAdd:
+        return _contractAdd(upkeep.contract!);
+      case AssistantActionType.contractEdit:
+        return _contractEdit(upkeep.contractChanges!);
+      case AssistantActionType.contractDelete:
+        return _plain(
+          loc.delete,
+          Icons.delete_outline_rounded,
+          note: loc.contractDeleteNote,
+          destructive: true,
+        );
+      case AssistantActionType.contractDecision:
+        return _decision(upkeep.decision!);
+      case AssistantActionType.contractLetter:
+        return _plain(
+          loc.contractWrite,
+          Icons.edit_rounded,
+          rows: <AssistantChangeRow>[
+            if (upkeep.letter != null)
+              AssistantChangeRow(
+                label: loc.contractLetterByIvy,
+                after: upkeep.letter!,
+                wide: true,
+              ),
+          ],
+          note: loc.contractLetterNote,
+        );
+      case AssistantActionType.careThingAdd:
+        return _thingAdd();
+      case AssistantActionType.careThingEdit:
+        return _thingEdit();
+      case AssistantActionType.careThingDelete:
+        return _plain(
+          loc.delete,
+          Icons.delete_outline_rounded,
+          note: loc.careDeleteNote,
+          destructive: true,
+        );
+      case AssistantActionType.careTaskAdd:
+        return _taskCard(loc.careAddTask);
+      case AssistantActionType.careTaskEdit:
+        return _taskCard(loc.edit, before: _task);
+      case AssistantActionType.careTaskDelete:
+        return _plain(
+          loc.delete,
+          Icons.delete_outline_rounded,
+          note: loc.careDeleteNote,
+          destructive: true,
+        );
+      case AssistantActionType.careDone:
+        return _done(upkeep.visit!);
+      case AssistantActionType.careReading:
+        return _reading(upkeep.reading!);
+      default:
+        return _calendar();
+    }
+  }
+
+  // ----------------------------------------------------------- the pieces
+
+  RenewingContract? get _contract {
+    final id = upkeep.id;
+    return id == null ? null : ContractRepository.byId(id);
+  }
+
+  CareThing? get _thing {
+    final id = upkeep.id;
+    return id == null ? null : CareRepository.byId(id);
+  }
+
+  CareTask? get _task {
+    final id = upkeep.taskId;
+    return id == null ? null : _thing?.taskById(id);
+  }
+
+  String get _thingName => _thing?.name ?? action.name ?? '';
+
+  /// The contract, or the job with the car or home it is on.
+  String get _subject {
+    final contract = _contract;
+    if (contract != null) return contract.fullName;
+    final task = _task;
+    return task == null
+        ? _thingName
+        : '${CareText.job(loc, task)} · $_thingName';
+  }
+
+  String _date(DateTime day) => TravelText.date(context, day);
+
+  String _cost(double? amount, String? currency) => amount == null
+      ? loc.assistantValueNone
+      : CostFormat.format(
+          context,
+          amount,
+          currency ??
+              CostField.defaultCurrency(Localizations.localeOf(context)),
+        );
+
+  /// "Months: 2", which reads right in every language, whatever the number.
+  String _notice(NoticePeriod? notice) => notice == null
+      ? loc.noticeUnknown
+      : '${ContractText.unit(loc, notice.unit)}: ${notice.amount}';
+
+  AssistantActionPreview _plain(
+    String title,
+    IconData icon, {
+    String? subject,
+    List<AssistantChangeRow> rows = const <AssistantChangeRow>[],
+    String? note,
+    bool destructive = false,
+  }) => AssistantActionPreview(
+    title: title,
+    icon: icon,
+    subject: subject ?? _subject,
+    rows: rows,
+    note: note,
+    destructive: destructive,
+  );
+
+  // ---------------------------------------------------------- contracts
+
+  /// The last day to cancel, in the words of the screen itself.
+  String _outcome(RenewingContract contract) {
+    final status = ContractStatus.of(contract);
+    return <String>[
+      ContractText.state(context, loc, contract, status),
+      if (contract.notice?.unit == NoticeUnit.workingDays &&
+          !contract.isCancelled)
+        loc.noticeWorkingDaysNote,
+    ].join('\n');
+  }
+
+  AssistantActionPreview _contractAdd(RenewingContract contract) => _plain(
+    loc.contractAdd,
+    Icons.event_busy_rounded,
+    subject: contract.name,
+    rows: <AssistantChangeRow>[
+      if (contract.company != null)
+        AssistantChangeRow(
+          label: loc.detailsProvider,
+          after: contract.company!,
+        ),
+      AssistantChangeRow(
+        label: loc.contractRenewsOn,
+        after: _date(contract.renewsOn),
+      ),
+      AssistantChangeRow(
+        label: loc.repeatLabel,
+        after: loc.repeatEvery(contract.repeatMonths),
+      ),
+      AssistantChangeRow(
+        label: loc.contractNotice,
+        after: _notice(contract.notice),
+      ),
+      if (contract.cost != null)
+        AssistantChangeRow(
+          label: loc.csvImportFieldCost,
+          after: _cost(contract.cost, contract.currency),
+        ),
+    ],
+    note: _outcome(contract),
+  );
+
+  AssistantActionPreview _contractEdit(AssistantContractChanges changes) {
+    final before = _contract;
+    final none = loc.assistantValueNone;
+    return _plain(
+      loc.contractsTitle,
+      Icons.event_busy_rounded,
+      rows: <AssistantChangeRow>[
+        if (changes.name != null)
+          AssistantChangeRow(
+            label: loc.familyNameLabel,
+            before: before?.name,
+            after: changes.name!,
+          ),
+        if (changes.company != null)
+          AssistantChangeRow(
+            label: loc.detailsProvider,
+            before: before == null ? null : before.company ?? none,
+            after: changes.company!.value ?? none,
+          ),
+        if (changes.renewsOn != null)
+          AssistantChangeRow(
+            label: loc.contractRenewsOn,
+            before: before == null ? null : _date(before.renewsOn),
+            after: _date(changes.renewsOn!),
+          ),
+        if (changes.repeatMonths != null)
+          AssistantChangeRow(
+            label: loc.repeatLabel,
+            before: before == null
+                ? null
+                : loc.repeatEvery(before.repeatMonths),
+            after: loc.repeatEvery(changes.repeatMonths!),
+          ),
+        if (changes.notice != null)
+          AssistantChangeRow(
+            label: loc.contractNotice,
+            before: before == null ? null : _notice(before.notice),
+            after: _notice(changes.notice!.value),
+          ),
+        if (changes.cost != null)
+          AssistantChangeRow(
+            label: loc.csvImportFieldCost,
+            before: before == null
+                ? null
+                : _cost(before.cost, before.currency),
+            after: _cost(
+              changes.cost!.value,
+              changes.currency ?? before?.currency,
+            ),
+          ),
+      ],
+      note: before == null
+          ? null
+          : _outcome(
+              changes.applyTo(
+                before,
+                currencyOf: () => CostField.defaultCurrency(
+                  Localizations.localeOf(context),
+                ),
+              ),
+            ),
+    );
+  }
+
+  AssistantActionPreview _decision(ContractDecision decision) {
+    final contract = _contract;
+    final (title, icon) = switch (decision) {
+      ContractDecision.keep => (loc.contractKeep, Icons.event_repeat_rounded),
+      ContractDecision.cancelled => (
+        loc.contractICancelled,
+        Icons.event_available_rounded,
+      ),
+      ContractDecision.undo => (loc.assistantUndo, Icons.undo_rounded),
+    };
+    return _plain(
+      title,
+      icon,
+      note: contract == null
+          ? null
+          : _outcome(decided(contract, decision)),
+    );
+  }
+
+  /// [contract] after a decision, as its own screen makes it.
+  static RenewingContract decided(
+    RenewingContract contract,
+    ContractDecision decision,
+  ) => switch (decision) {
+    ContractDecision.keep => ContractStatus.keep(contract),
+    ContractDecision.cancelled => ContractStatus.cancel(contract),
+    ContractDecision.undo => contract.copyWith(
+      clearKept: true,
+      clearCancelled: true,
+    ),
+  };
+
+  // --------------------------------------------------------------- care
+
+  String _jobName(CareJobDetails job) => job.job == CareJob.own
+      ? job.name ?? CareText.jobName(loc, CareJob.own)
+      : CareText.jobName(loc, job.job);
+
+  String _interval(int? months, int? distance, String unit) => <String>[
+    if (months != null) loc.repeatEvery(months),
+    if (distance != null) CareText.distance(context, distance, unit),
+  ].join(' · ');
+
+  /// A new car, home or other thing as the card would save it.
+  static CareThing thingFrom(
+    BuildContext context,
+    AssistantAction action,
+  ) {
+    final loc = AppLocalizations.of(context)!;
+    final upkeep = action.upkeep!;
+    final kind = upkeep.kind!;
+    var thing = CareThing(
+      id: '',
+      kind: kind,
+      name: action.name ?? CareText.kind(loc, kind),
+      miles:
+          upkeep.miles ??
+          DistanceUnit.milesIn(
+            View.of(context).platformDispatcher.locale.countryCode,
+          ),
+    );
+    for (var i = 0; i < upkeep.jobs.length; i++) {
+      thing = upkeep.jobs[i].putIn(thing, index: i);
+    }
+    return thing;
+  }
+
+  AssistantActionPreview _thingAdd() {
+    final thing = thingFrom(context, action);
+    return _plain(
+      loc.careAddThing,
+      CareText.icon(thing.kind),
+      subject: thing.name,
+      rows: <AssistantChangeRow>[
+        for (final task in thing.tasks)
+          AssistantChangeRow(
+            label: CareText.job(loc, task),
+            after: <String>[
+              _interval(task.everyMonths, task.everyDistance, thing.unit),
+              '${loc.careLastDone}: ${_date(task.last.on)}',
+              CareText.due(context, loc, CareDue.of(task, thing), thing),
+            ].join('\n'),
+            wide: true,
+          ),
+      ],
+    );
+  }
+
+  AssistantActionPreview _thingEdit() {
+    final before = _thing;
+    final miles = upkeep.miles;
+    return _plain(
+      loc.careTitle,
+      before == null ? Icons.build_rounded : CareText.icon(before.kind),
+      rows: <AssistantChangeRow>[
+        if (action.newName != null)
+          AssistantChangeRow(
+            label: loc.familyNameLabel,
+            before: before?.name,
+            after: action.newName!,
+          ),
+        if (miles != null)
+          AssistantChangeRow(
+            label: loc.careDistanceLabel(miles ? 'mi' : 'km'),
+            before: before?.unit,
+            after: miles ? 'mi' : 'km',
+          ),
+      ],
+    );
+  }
+
+  AssistantActionPreview _taskCard(String title, {CareTask? before}) {
+    final job = upkeep.jobs.first;
+    final thing = _thing;
+    final unit = thing?.unit ?? 'km';
+    final next = thing == null ? null : job.putIn(thing, before: before);
+    final task = next == null
+        ? null
+        : before == null
+        ? next.tasks.last
+        : next.taskById(before.id);
+    final lastOn = before?.last.on;
+    final lastDistance = before?.last.distance;
+    return _plain(
+      title,
+      Icons.handyman_rounded,
+      subject:
+          '${before == null ? _jobName(job) : CareText.job(loc, before)}'
+          ' · $_thingName',
+      rows: <AssistantChangeRow>[
+        if (before != null && CareText.job(loc, before) != _jobName(job))
+          AssistantChangeRow(
+            label: loc.familyNameLabel,
+            before: CareText.job(loc, before),
+            after: _jobName(job),
+          ),
+        AssistantChangeRow(
+          label: loc.repeatLabel,
+          before: before == null
+              ? null
+              : _interval(before.everyMonths, before.everyDistance, unit),
+          after: _interval(job.everyMonths, job.everyDistance, unit),
+        ),
+        AssistantChangeRow(
+          label: loc.careLastDone,
+          before: lastOn == null ? null : _date(lastOn),
+          after: _date(job.lastOn),
+        ),
+        if (job.lastDistance != null)
+          AssistantChangeRow(
+            label: loc.careDistanceLabel(unit),
+            before: lastDistance == null
+                ? null
+                : CareText.distance(context, lastDistance, unit),
+            after: CareText.distance(context, job.lastDistance!, unit),
+          ),
+      ],
+      note: next == null || task == null
+          ? null
+          : CareText.due(context, loc, CareDue.of(task, next), next),
+    );
+  }
+
+  AssistantActionPreview _done(CareVisit visit) {
+    final thing = _thing;
+    final task = _task;
+    final unit = thing?.unit ?? 'km';
+    final next = thing == null || task == null
+        ? null
+        : thing.withVisit(task.id, visit);
+    final after = next?.taskById(upkeep.taskId!);
+    return _plain(
+      loc.careMarkDone,
+      Icons.check_circle_outline_rounded,
+      rows: <AssistantChangeRow>[
+        AssistantChangeRow(label: loc.travelDateLabel, after: _date(visit.on)),
+        if (visit.distance != null)
+          AssistantChangeRow(
+            label: loc.careDistanceLabel(unit),
+            after: CareText.distance(context, visit.distance!, unit),
+          ),
+        if (visit.cost != null)
+          AssistantChangeRow(
+            label: loc.csvImportFieldCost,
+            after: _cost(visit.cost, visit.currency ?? task?.last.currency),
+          ),
+        if (visit.by != null)
+          AssistantChangeRow(label: loc.detailsProvider, after: visit.by!),
+        if (visit.note != null)
+          AssistantChangeRow(
+            label: loc.careWhatWasDone,
+            after: visit.note!,
+            wide: true,
+          ),
+      ],
+      note: next == null || after == null
+          ? null
+          : CareText.due(context, loc, CareDue.of(after, next), next),
+    );
+  }
+
+  AssistantActionPreview _reading(DistanceReading reading) {
+    final thing = _thing;
+    final unit = thing?.unit ?? 'km';
+    final latest = thing?.latest;
+    return _plain(
+      loc.careTitle,
+      Icons.speed_rounded,
+      subject: _thingName,
+      rows: <AssistantChangeRow>[
+        AssistantChangeRow(
+          label: loc.travelDateLabel,
+          after: _date(reading.on),
+        ),
+        AssistantChangeRow(
+          label: loc.careDistanceLabel(unit),
+          before: latest == null
+              ? null
+              : CareText.distance(context, latest.value, unit),
+          after: CareText.distance(context, reading.value, unit),
+        ),
+      ],
+    );
+  }
+
+  // ----------------------------------------------------------- calendar
+
+  AssistantActionPreview _calendar() {
+    final contract = _contract;
+    final deadline = contract == null
+        ? null
+        : ContractStatus.of(contract).deadline;
+    final thing = _thing;
+    final task = _task;
+    return _plain(
+      loc.exportCalendarTitle,
+      Icons.event_available_rounded,
+      rows: <AssistantChangeRow>[
+        if (deadline != null)
+          AssistantChangeRow(
+            label: loc.contractsTitle,
+            after: loc.contractLastDay(_date(deadline)),
+          ),
+        if (thing != null && task != null)
+          AssistantChangeRow(
+            label: loc.careTitle,
+            after: CareText.due(context, loc, CareDue.of(task, thing), thing),
+          ),
+      ],
+    );
+  }
+}

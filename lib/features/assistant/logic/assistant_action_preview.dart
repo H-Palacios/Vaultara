@@ -16,6 +16,8 @@ import 'package:vaultara/features/assistant/logic/assistant_settings.dart';
 import 'package:vaultara/features/assistant/logic/assistant_account_previews.dart';
 import 'package:vaultara/features/assistant/logic/assistant_safety_previews.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_fix_previews.dart';
+import 'package:vaultara/features/assistant/logic/assistant_upkeep_previews.dart';
+import 'package:vaultara/features/records/logic/renewal_scan.dart';
 import 'package:vaultara/features/records/view/editor/id_number_message.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
@@ -109,10 +111,18 @@ class AssistantActionPreview {
       case 'person_add':
       case 'trip_add':
       case 'pet_add':
+      case 'contract_add':
+      case 'care_thing_add':
+      case 'care_task_add':
         return loc.assistantDoneAdded;
       case 'record_edit':
       case 'person_edit':
       case 'trip_edit':
+      case 'contract_edit':
+      case 'contract_decision':
+      case 'care_thing_edit':
+      case 'care_task_edit':
+      case 'care_reading':
         return loc.assistantDoneUpdated;
       case 'record_renew':
         return loc.assistantDoneRenewed;
@@ -120,6 +130,9 @@ class AssistantActionPreview {
       case 'pet_delete':
       case 'trip_delete':
       case 'person_delete':
+      case 'contract_delete':
+      case 'care_thing_delete':
+      case 'care_task_delete':
         return loc.assistantDoneRemoved;
       default:
         return null;
@@ -205,6 +218,34 @@ class AssistantActionPreview {
         return 'chat_privacy';
       case AssistantActionType.numberFix:
         return 'number_fix';
+      case AssistantActionType.contractAdd:
+        return 'contract_add';
+      case AssistantActionType.contractEdit:
+        return 'contract_edit';
+      case AssistantActionType.contractDelete:
+        return 'contract_delete';
+      case AssistantActionType.contractDecision:
+        return 'contract_decision';
+      case AssistantActionType.contractLetter:
+        return 'contract_letter';
+      case AssistantActionType.careThingAdd:
+        return 'care_thing_add';
+      case AssistantActionType.careThingEdit:
+        return 'care_thing_edit';
+      case AssistantActionType.careThingDelete:
+        return 'care_thing_delete';
+      case AssistantActionType.careTaskAdd:
+        return 'care_task_add';
+      case AssistantActionType.careTaskEdit:
+        return 'care_task_edit';
+      case AssistantActionType.careTaskDelete:
+        return 'care_task_delete';
+      case AssistantActionType.careDone:
+        return 'care_done';
+      case AssistantActionType.careReading:
+        return 'care_reading';
+      case AssistantActionType.toolCalendar:
+        return 'tool_calendar';
     }
   }
 
@@ -245,6 +286,21 @@ class AssistantActionPreview {
         return AssistantSafetyPreviews.build(f.loc, action);
       case AssistantActionType.numberFix:
         return AssistantNumberFixPreviews.build(f.loc, action);
+      case AssistantActionType.contractAdd:
+      case AssistantActionType.contractEdit:
+      case AssistantActionType.contractDelete:
+      case AssistantActionType.contractDecision:
+      case AssistantActionType.contractLetter:
+      case AssistantActionType.careThingAdd:
+      case AssistantActionType.careThingEdit:
+      case AssistantActionType.careThingDelete:
+      case AssistantActionType.careTaskAdd:
+      case AssistantActionType.careTaskEdit:
+      case AssistantActionType.careTaskDelete:
+      case AssistantActionType.careDone:
+      case AssistantActionType.careReading:
+      case AssistantActionType.toolCalendar:
+        return AssistantUpkeepPreviews.build(context, action);
       case AssistantActionType.remind:
         return AssistantActionPreview(
           title: f.loc.householdRemindAction(action.person ?? ''),
@@ -889,6 +945,23 @@ class AssistantActionPreview {
             action.renewalCost,
             action.currency ?? record?.costCurrency,
           ),
+        ),
+      );
+    }
+    // The number on the photo of the new document, kept on this phone.
+    final expiry = action.expiryDate;
+    if (record != null &&
+        expiry != null &&
+        AssistantPhotoDraft.isFor(
+          group: record.subcategoryName,
+          expiry: expiry,
+        ) &&
+        RenewalScan.newNumber(AssistantPhotoDraft.number, record) != null) {
+      rows.add(
+        AssistantChangeRow(
+          label: loc.detailsReference,
+          before: visible?.referenceMasked,
+          after: AssistantPhotoDraft.maskedNumber ?? '',
         ),
       );
     }

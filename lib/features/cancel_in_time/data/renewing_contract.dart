@@ -89,6 +89,24 @@ class RenewingContract {
     );
   }
 
+  /// Everything that is saved, as plain text. Two contracts with the same
+  /// signature hold the same details, so an Undo can tell whether something
+  /// was changed since.
+  String get signature => <Object?>[
+    name,
+    company,
+    renewsOn.toIso8601String(),
+    repeatMonths,
+    notice?.amount,
+    notice?.unit.name,
+    cost,
+    currency,
+    recordId,
+    keptUntil?.toIso8601String(),
+    cancelledOn?.toIso8601String(),
+    endsOn?.toIso8601String(),
+  ].join('\u0001');
+
   Map<String, dynamic> toMap() => <String, dynamic>{
     'name': name,
     if (company != null) 'company': company,

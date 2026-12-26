@@ -11,14 +11,19 @@ import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/billing/view/billing_history_screen.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/family/view/family_screen.dart';
+import 'package:vaultara/features/household/logic/household_access.dart';
 import 'package:vaultara/features/household/view/household_records_screen.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/profile/view/profile_screen.dart';
+import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/records/view/recently_deleted_screen.dart';
+import 'package:vaultara/features/records/view/renew/renew_sheet.dart';
 import 'package:vaultara/features/records/view/records/records_screen.dart';
 import 'package:vaultara/features/reminders/view/notification_settings_screen.dart';
 import 'package:vaultara/features/security/view/devices_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/care/view/care_history_screen.dart';
 import 'package:vaultara/features/care/view/care_screen.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
@@ -105,6 +110,33 @@ class AssistantNavigator {
     );
   }
 
+  /// Opens Mark as renewed for one record, where the new document can be
+  /// scanned. A locked record asks for the fingerprint, face or PIN first.
+  static Future<void> _renew(
+    BuildContext context,
+    ShellState shell,
+    String? id,
+  ) async {
+    final loc = AppLocalizations.of(context)!;
+    final record = id == null ? null : RecordRepository.findById(id);
+    if (record == null || !HouseholdAccess.canEdit(context, record)) {
+      ActionFeedbackSnackbar.showInfo(
+        context,
+        record == null
+            ? loc.assistantRecordMissing
+            : loc.assistantActionNotPossible,
+        icon: Icons.info_outline_rounded,
+      );
+      return;
+    }
+    if (!await RecordLock.unlock(context, record) || !context.mounted) return;
+    final renewed = await showRenewSheet(
+      context,
+      RecordRepository.findById(id!) ?? record,
+    );
+    if (renewed && shell.mounted) shell.update(() {});
+  }
+
   static void _travel(BuildContext context, ShellState shell) {
     _push(
       context,
@@ -129,6 +161,9 @@ class AssistantNavigator {
     switch (screen) {
       case 'record':
         _record(context, shell, action.targetId);
+        return true;
+      case 'renew':
+        unawaited(_renew(context, shell, action.targetId));
         return true;
       case 'people':
       case 'person':
@@ -187,6 +222,15 @@ class AssistantNavigator {
       case 'care':
         _push(context, const CareScreen());
         return true;
+      case 'care_history':
+        final id = action.targetId;
+        _push(
+          context,
+          id != null && CareRepository.byId(id) != null
+              ? CareHistoryScreen(thingId: id)
+              : const CareScreen(),
+        );
+        return true;
       case 'tutorial':
         final id = action.targetId;
         if (id == null || !TutorialIds.all.contains(id)) return false;
@@ -228,6 +272,8 @@ class AssistantNavigator {
 
   static bool needsTarget(String screen) =>
       screen == 'record' ||
+      screen == 'renew' ||
+      screen == 'care_history' ||
       screen == 'trip' ||
       screen == 'tutorial' ||
       screen == 'pet';

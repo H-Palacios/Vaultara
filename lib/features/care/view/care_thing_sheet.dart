@@ -5,6 +5,7 @@ import 'package:vaultara/core/view/widgets/plain_text_field.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/distance_unit.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -30,9 +31,6 @@ class _CareThingSheet extends StatefulWidget {
 }
 
 class _CareThingSheetState extends State<_CareThingSheet> {
-  /// Countries that drive in miles.
-  static const Set<String> _mileCountries = <String>{'US', 'GB', 'LR', 'MM'};
-
   late final TextEditingController _name;
   late CareKind _kind;
   bool? _miles;
@@ -49,7 +47,7 @@ class _CareThingSheetState extends State<_CareThingSheet> {
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _miles ??= _mileCountries.contains(
+    _miles ??= DistanceUnit.milesIn(
       View.of(context).platformDispatcher.locale.countryCode,
     );
   }

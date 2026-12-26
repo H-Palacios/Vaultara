@@ -595,7 +595,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       status: stored.status,
       action: action.sent,
       at: DateTime.now().millisecondsSinceEpoch,
-      stamp: AssistantCardRestore.stampFor(action.recordId),
+      stamp: AssistantCardRestore.stampForAction(action),
     );
   }
 
@@ -856,7 +856,8 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final outcome = await DocumentScanner.scan(context);
     if (outcome == null || !mounted) return;
     final result = outcome.result;
-    final text = DocumentReader.prepare(outcome.rawText);
+    // Prices and distances are kept: a contract or an invoice is about them.
+    final text = DocumentReader.prepare(outcome.rawText, keepAmounts: true);
     if (outcome.failed || (text.length < 10 && result.isEmpty)) {
       ActionFeedbackSnackbar.showInfo(
         context,

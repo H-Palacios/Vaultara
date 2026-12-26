@@ -16,22 +16,24 @@ import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Shows the letter that cancels [contract], to send with the user's own
-/// email app.
+/// email app. [text] is the letter when Ivy wrote it in the chat.
 Future<void> showCancellationLetterSheet(
   BuildContext context,
-  RenewingContract contract,
-) {
+  RenewingContract contract, {
+  String? text,
+}) {
   return AppSheet.show<void>(
     context: context,
     showDragHandle: false,
-    builder: (_) => _CancellationLetterSheet(contract: contract),
+    builder: (_) => _CancellationLetterSheet(contract: contract, text: text),
   );
 }
 
 class _CancellationLetterSheet extends StatefulWidget {
   final RenewingContract contract;
+  final String? text;
 
-  const _CancellationLetterSheet({required this.contract});
+  const _CancellationLetterSheet({required this.contract, this.text});
 
   @override
   State<_CancellationLetterSheet> createState() =>
@@ -73,6 +75,7 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
         contract: widget.contract.fullName,
         endDate: _endDate(context),
         number: _number.text,
+        written: widget.text,
       );
 
   Future<void> _copy(CancellationLetter letter) async {
@@ -151,6 +154,13 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          if (widget.text != null) ...[
+            HintBanner(
+              text: loc.contractLetterByIvy,
+              icon: Icons.auto_awesome_rounded,
+            ),
+            const SizedBox(height: 8),
+          ],
           HintBanner(text: loc.contractLetterNote),
           const SizedBox(height: 12),
           TextField(
@@ -193,23 +203,25 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
             letter.body,
             style: const TextStyle(fontSize: 14, height: 1.45),
           ),
-          const SizedBox(height: 10),
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: ValueListenableBuilder<PlanState?>(
-              valueListenable: PlanStore.current,
-              builder: (context, plan, _) => TextButton.icon(
-                onPressed: () => _askIvy(loc),
-                icon: Icon(
-                  plan?.tier.isPaid ?? false
-                      ? Icons.auto_awesome_rounded
-                      : Icons.lock_rounded,
-                  size: 18,
+          if (widget.text == null) ...[
+            const SizedBox(height: 10),
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: ValueListenableBuilder<PlanState?>(
+                valueListenable: PlanStore.current,
+                builder: (context, plan, _) => TextButton.icon(
+                  onPressed: () => _askIvy(loc),
+                  icon: Icon(
+                    plan?.tier.isPaid ?? false
+                        ? Icons.auto_awesome_rounded
+                        : Icons.lock_rounded,
+                    size: 18,
+                  ),
+                  label: Text(loc.contractAskIvy),
                 ),
-                label: Text(loc.contractAskIvy),
               ),
             ),
-          ),
+          ],
         ],
       ),
     );

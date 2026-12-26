@@ -82,6 +82,16 @@ class CareVisit {
   final String? by;
   final String? note;
 
+  /// Everything that is saved of it, as plain text.
+  String get signature => <Object?>[
+    on.toIso8601String(),
+    distance,
+    cost,
+    currency,
+    by,
+    note,
+  ].join('\u0002');
+
   const CareVisit({
     required this.on,
     this.distance,
@@ -148,6 +158,16 @@ class CareTask {
   });
 
   CareVisit get last => visits.first;
+
+  /// Everything that is saved of it, as plain text.
+  String get signature => <Object?>[
+    id,
+    job.name,
+    name,
+    everyMonths,
+    everyDistance,
+    for (final visit in visits) visit.signature,
+  ].join('\u0003');
 
   CareTask copyWith({
     CareJob? job,
@@ -263,6 +283,19 @@ class CareThing {
     if (text.isEmpty) return null;
     return text.length > max ? text.substring(0, max).trim() : text;
   }
+
+  /// Everything that is saved, as plain text. Two with the same signature
+  /// hold the same details, so an Undo can tell whether something was
+  /// changed since.
+  String get signature => <Object?>[
+    kind.name,
+    name,
+    miles,
+    skips,
+    for (final reading in readings)
+      '${reading.on.toIso8601String()} ${reading.value}',
+    for (final task in tasks) task.signature,
+  ].join('\u0004');
 
   CareTask? taskById(String id) {
     for (final task in tasks) {

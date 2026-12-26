@@ -19,6 +19,7 @@ import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_navigator.dart';
 import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
+import 'package:vaultara/features/assistant/logic/assistant_upkeep_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_account_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_safety_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_fix_launcher.dart';
@@ -36,6 +37,8 @@ import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/features/records/logic/record_defaults.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/records/logic/record_match.dart';
+import 'package:vaultara/features/records/logic/renewal_photo.dart';
+import 'package:vaultara/features/records/logic/renewal_scan.dart';
 import 'package:vaultara/features/records/logic/renewal_suggestion.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
@@ -324,6 +327,25 @@ class AssistantActionLauncher {
           );
         case AssistantActionType.numberFix:
           return await AssistantNumberFixLauncher.run(
+            context,
+            action,
+            onUndo: (undo) => slot.undo = undo,
+          );
+        case AssistantActionType.contractAdd:
+        case AssistantActionType.contractEdit:
+        case AssistantActionType.contractDelete:
+        case AssistantActionType.contractDecision:
+        case AssistantActionType.contractLetter:
+        case AssistantActionType.careThingAdd:
+        case AssistantActionType.careThingEdit:
+        case AssistantActionType.careThingDelete:
+        case AssistantActionType.careTaskAdd:
+        case AssistantActionType.careTaskEdit:
+        case AssistantActionType.careTaskDelete:
+        case AssistantActionType.careDone:
+        case AssistantActionType.careReading:
+        case AssistantActionType.toolCalendar:
+          return await AssistantUpkeepLauncher.run(
             context,
             action,
             onUndo: (undo) => slot.undo = undo,
@@ -1095,8 +1117,14 @@ class AssistantActionLauncher {
       return AssistantApplyResult.failed;
     }
 
+    // A photo of the new document in this chat: its number and the photo go
+    // on the record with the new date.
+    final fromPhoto = AssistantPhotoDraft.isFor(
+      group: record.subcategoryName,
+      expiry: next,
+    );
     final cost = action.renewalCost;
-    final TrackedItem updated;
+    TrackedItem updated;
     if (!action.hasCost) {
       updated = record.copyWith(expiryDate: next);
     } else if (cost == null) {
@@ -1109,17 +1137,64 @@ class AssistantActionLauncher {
       );
     }
 
+    if (fromPhoto) {
+      updated = updated.copyWith(
+        reference: RenewalScan.newNumber(
+          AssistantPhotoDraft.takeNumber(),
+          record,
+        ),
+      );
+    }
+
     await RecordRepository.updateRecord(record, updated);
     slot.undo = _restoreRecord(record);
     await RenewalChecklist.clear(record.id);
+    final photo = fromPhoto ? AssistantPhotoDraft.takePhoto() : null;
+    final said = photo == null || photo.isEmpty
+        ? loc.renewDone
+        : await _keepNewPhoto(loc, record, updated, photo, slot);
     if (!context.mounted) return AssistantApplyResult.applied;
     _refreshHome();
     ActionFeedbackSnackbar.showInfo(
       context,
-      loc.renewDone,
+      said,
       icon: Icons.autorenew_rounded,
     );
     return AssistantApplyResult.applied;
+  }
+
+  /// Puts the photo of the new document next to the ones that are there, and
+  /// gives back what to tell the user. A card says nothing about a photo that
+  /// would be deleted, so here a full record keeps its old one.
+  static Future<String> _keepNewPhoto(
+    AppLocalizations loc,
+    TrackedItem before,
+    TrackedItem renewed,
+    String path,
+    _UndoSlot slot,
+  ) async {
+    final place = RenewalPhoto.of(
+      before,
+      isPremium: ShellState.current?.isPremium ?? false,
+    );
+    if (place != RenewalPhoto.add) return loc.scanPhotoNotSaved;
+    if (!await place.save(renewed, path)) return loc.renewPhotoFailed;
+    final had = before.attachments.map((a) => a.id).toSet();
+    final added = <String>{
+      for (final a in RecordRepository.stored(renewed).attachments)
+        if (!had.contains(a.id)) a.id,
+    };
+    slot.undo = () async {
+      final current = RecordRepository.findById(before.id!);
+      if (current == null) return false;
+      final left = await RecordRepository.applyAttachments(
+        current,
+        keep: current.attachments.where((a) => !added.contains(a.id)).toList(),
+        newPaths: const <String>[],
+      );
+      return _restoreRecord(before.copyWith(attachments: left.attachments))();
+    };
+    return loc.renewDone;
   }
 
   static Future<AssistantApplyResult> _delete(

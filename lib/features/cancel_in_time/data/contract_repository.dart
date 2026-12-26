@@ -43,12 +43,16 @@ class ContractRepository {
     return isPremium || used(contracts.value) < freeLimit;
   }
 
-  /// Saves a new contract or a changed one. False when it was not saved.
-  static Future<bool> save(RenewingContract contract) {
-    if (contract.id.isNotEmpty) return _store.save(contract);
-    final id = _store.newId();
-    if (id == null) return Future<bool>.value(false);
-    return _store.save(contract.copyWith(id: id));
+  /// Saves a new contract or a changed one, and gives it back with its id.
+  /// Null when it was not saved.
+  static Future<RenewingContract?> save(RenewingContract contract) async {
+    var saved = contract;
+    if (saved.id.isEmpty) {
+      final id = _store.newId();
+      if (id == null) return null;
+      saved = saved.copyWith(id: id);
+    }
+    return await _store.save(saved) ? saved : null;
   }
 
   static Future<bool> delete(String id) => _store.delete(id);

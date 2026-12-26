@@ -4,9 +4,9 @@ import 'package:vaultara/features/records/logic/id_number_check.dart';
 
 /// What the chat is working on that stays on this phone: the picture from
 /// a photo, and the document number read from it or typed by the user.
-/// Neither goes to the server. Both go on the next record the user adds
-/// from a card, and are forgotten when a new chat starts or another photo
-/// is taken. A number fix card changes the number here.
+/// Neither goes to the server. Both go on the next record the user adds or
+/// renews from a card, and are forgotten when a new chat starts or another
+/// photo is taken. A number fix card changes the number here.
 class AssistantPhotoDraft {
   const AssistantPhotoDraft._();
 
@@ -17,6 +17,20 @@ class AssistantPhotoDraft {
   static IdCheckResult? _check;
   static IdDocumentFacts? _facts;
   static DateTime? _expiry;
+  static String? _group;
+
+  /// True when the photo is of the document that is renewed: the same kind,
+  /// or, when the kind was not read, the same date. A photo of something
+  /// else in the same chat never lands on the record.
+  static bool isFor({required String group, required DateTime expiry}) {
+    final kind = _group;
+    if (kind != null) return kind == group;
+    final day = _expiry;
+    return day != null &&
+        day.year == expiry.year &&
+        day.month == expiry.month &&
+        day.day == expiry.day;
+  }
 
   /// The number checked against the rest of its document.
   static List<IdCrossNote> get crossNotes => _kind == null || _number == null
@@ -112,6 +126,7 @@ class AssistantPhotoDraft {
     _set(number, country, IdNumberCheck.kindForGroup(group, number));
     _facts = facts;
     _expiry = expiry;
+    _group = group;
     _typedNewer = false;
   }
 
@@ -174,6 +189,7 @@ class AssistantPhotoDraft {
     _set(null, null, null);
     _facts = null;
     _expiry = null;
+    _group = null;
     _typed = null;
     _typedNewer = false;
   }

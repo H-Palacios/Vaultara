@@ -33,7 +33,7 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
 
   Future<void> _save(RenewingContract contract) async {
     final saved = await ContractRepository.save(contract);
-    if (saved || !mounted) return;
+    if (saved != null || !mounted) return;
     ActionFeedbackSnackbar.showError(
       context,
       AppLocalizations.of(context)!.assistantActionFailed,

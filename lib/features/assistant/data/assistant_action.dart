@@ -3,6 +3,8 @@ import 'package:vaultara/features/assistant/data/assistant_pet_details.dart';
 import 'package:vaultara/features/assistant/data/assistant_account_cards.dart';
 import 'package:vaultara/features/assistant/data/assistant_safety_cards.dart';
 import 'package:vaultara/features/assistant/data/assistant_number_fix_cards.dart';
+import 'package:vaultara/features/assistant/data/assistant_upkeep.dart';
+import 'package:vaultara/features/assistant/data/assistant_upkeep_cards.dart';
 import 'package:vaultara/features/guides/data/renewal_plan.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
@@ -64,6 +66,24 @@ enum AssistantActionType {
   /// From app version 22: fix part of the ID or passport number the chat is
   /// working on, without saying the whole number again.
   numberFix,
+
+  /// From app version 25: Cancel in time and Car and home care, with what
+  /// each card carries in [AssistantAction.upkeep], and one of their dates in
+  /// the phone's calendar.
+  contractAdd,
+  contractEdit,
+  contractDelete,
+  contractDecision,
+  contractLetter,
+  careThingAdd,
+  careThingEdit,
+  careThingDelete,
+  careTaskAdd,
+  careTaskEdit,
+  careTaskDelete,
+  careDone,
+  careReading,
+  toolCalendar,
 }
 
 enum AssistantActionState { pending, busy, applied, opened, cancelled }
@@ -289,6 +309,8 @@ class AssistantAction {
     'lost_wallet',
     'cancel_in_time',
     'care',
+    'care_history',
+    'renew',
     'tutorial',
     'pets',
     'pet',
@@ -429,6 +451,11 @@ class AssistantAction {
   final String? editAnchor2;
   final String? editDigits2;
 
+  /// A card about a contract, a car, a home or one of their jobs. [name] is
+  /// what it is called now and [newName] what it will be called.
+  final AssistantUpkeep? upkeep;
+  final String? newName;
+
   const AssistantAction({
     required this.type,
     this.name,
@@ -516,6 +543,8 @@ class AssistantAction {
     this.editPlace2,
     this.editAnchor2,
     this.editDigits2,
+    this.upkeep,
+    this.newName,
   });
 
   bool get isOpen => type == AssistantActionType.open;
@@ -658,7 +687,10 @@ class AssistantAction {
       type == other.type &&
       recordId == other.recordId &&
       tripId == other.tripId &&
-      (type != AssistantActionType.personEdit || personId == other.personId);
+      (type != AssistantActionType.personEdit || personId == other.personId) &&
+      (upkeep == null ||
+          other.upkeep == null ||
+          upkeep!.sameTargetAs(other.upkeep!));
 
   static AssistantAction? fromMap(Object? raw) {
     final action = _parse(raw);
@@ -860,7 +892,8 @@ class AssistantAction {
     }
     return AssistantAccountCards.parse(raw) ??
         AssistantSafetyCards.parse(raw) ??
-        AssistantNumberFixCards.parse(raw);
+        AssistantNumberFixCards.parse(raw) ??
+        AssistantUpkeepCards.parse(raw);
   }
 
   static AssistantAction? _fromRenewalPlan(Map<dynamic, dynamic> raw) {

@@ -15,7 +15,8 @@ class AssistantNextStep {
 }
 
 /// The obvious next step after something was added from the chat: a new
-/// pet's first documents, a new person's passport, or checking a new trip.
+/// pet's first documents, a new person's passport, checking a new trip, or
+/// the first job of a new car or home.
 class AssistantNextSteps {
   const AssistantNextSteps._();
 
@@ -73,6 +74,18 @@ class AssistantNextSteps {
         if (place.isEmpty) return const <AssistantNextStep>[];
         return <AssistantNextStep>[
           AssistantNextStep(loc.assistantSuggestTripReady(place)),
+        ];
+      case AssistantActionType.careThingAdd:
+        if (name.isEmpty || (action.upkeep?.jobs.isNotEmpty ?? true)) {
+          return const <AssistantNextStep>[];
+        }
+        return <AssistantNextStep>[
+          AssistantNextStep(
+            '${loc.careAddTask} · $name',
+            '[The app] The user tapped: ${loc.careAddTask}. Add a job to '
+            '$name in Car and home care with propose_add_care_job. Ask which '
+            'job it is, how often it is due and when it was last done.',
+          ),
         ];
       default:
         return const <AssistantNextStep>[];
