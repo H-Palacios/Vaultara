@@ -175,8 +175,6 @@ class AssistantActionPreview {
         return 'share';
       case AssistantActionType.petAdd:
         return 'pet_add';
-      case AssistantActionType.proofPack:
-        return 'proof_pack';
       case AssistantActionType.remind:
         return 'remind';
       case AssistantActionType.petDelete:
@@ -233,8 +231,6 @@ class AssistantActionPreview {
       case AssistantActionType.tripDelete:
       case AssistantActionType.personDelete:
         return _remove(f, action);
-      case AssistantActionType.proofPack:
-        return _proofPack(f, action);
       case AssistantActionType.supportEmail:
       case AssistantActionType.householdInvite:
       case AssistantActionType.signOutOthers:
@@ -949,98 +945,6 @@ class AssistantActionPreview {
       subject: action.name ?? '',
       rows: rows,
     );
-  }
-
-  /// The records going into the Proof pack, each on its own line.
-  static AssistantActionPreview _proofPack(
-    _Formatter f,
-    AssistantAction action,
-  ) {
-    final loc = f.loc;
-    final names = <String>[];
-    for (var i = 0; i < action.recordIds.length; i++) {
-      final record = RecordRepository.findById(action.recordIds[i]);
-      if (record != null && record.locked) continue;
-      final name =
-          record?.name ??
-          (i < action.recordNames.length ? action.recordNames[i] : null);
-      if (name != null) names.add(name);
-    }
-    return AssistantActionPreview(
-      title: loc.proofPackTitle,
-      icon: Icons.picture_as_pdf_rounded,
-      subject: loc.proofPackCreate(names.length),
-      rows: <AssistantChangeRow>[
-        AssistantChangeRow(
-          label: loc.proofPackColRecord,
-          after: names.join('\n'),
-          wide: true,
-        ),
-        ..._packChoiceRows(loc, action.packChoices),
-      ],
-      note: loc.proofPackSubtitle,
-    );
-  }
-
-  /// What Ask Ivy chose for the pack: its name, its note, what to show, and
-  /// what to hide. Nothing is listed that Ivy did not set.
-  static List<AssistantChangeRow> _packChoiceRows(
-    AppLocalizations loc,
-    Map<String, Object?> choices,
-  ) {
-    final rows = <AssistantChangeRow>[];
-    final name = choices['name'];
-    if (name is String) {
-      rows.add(AssistantChangeRow(label: loc.proofPackNameLabel, after: name));
-    }
-    final note = choices['note'];
-    if (note is String) {
-      rows.add(
-        AssistantChangeRow(
-          label: loc.proofPackNoteLabel,
-          after: note,
-          wide: true,
-        ),
-      );
-    }
-    final labels = <String, String>{
-      'provider': loc.detailsProvider,
-      'country': loc.detailsCountry,
-      'notes': loc.editorNotes,
-      'photos': loc.proofPackPhotos,
-    };
-    final shown = <String>[
-      for (final e in labels.entries)
-        if (choices[e.key] == true) e.value,
-      if (choices['smaller'] == true) loc.proofPackSmaller,
-    ];
-    if (shown.isNotEmpty) {
-      rows.add(
-        AssistantChangeRow(
-          label: loc.proofPackIncludeTitle,
-          after: shown.join(', '),
-          wide: true,
-        ),
-      );
-    }
-    for (final e in labels.entries) {
-      if (choices[e.key] == false) {
-        rows.add(
-          AssistantChangeRow(label: e.value, after: loc.proofPackNumbersHidden),
-        );
-      }
-    }
-    final numbers = choices['numbers'];
-    final modeLabel = switch (numbers) {
-      'hidden' => loc.proofPackNumbersHidden,
-      'masked' => loc.proofPackNumbersMasked,
-      'full' => loc.proofPackNumbersFull,
-      _ => null,
-    };
-    if (modeLabel != null) {
-      rows.add(AssistantChangeRow(label: loc.detailsReference, after: modeLabel));
-    }
-    return rows;
   }
 
   /// The new pet's name, with its type, birthday, microchip, registry and

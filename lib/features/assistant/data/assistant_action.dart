@@ -6,7 +6,6 @@ import 'package:vaultara/features/assistant/data/assistant_number_fix_cards.dart
 import 'package:vaultara/features/guides/data/renewal_plan.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
-import 'package:vaultara/features/tools/logic/proof_pack_options.dart';
 import 'package:vaultara/features/records/data/models/record_prefill.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
 import 'package:vaultara/features/travel/data/trip_purpose.dart';
@@ -36,7 +35,6 @@ enum AssistantActionType {
   recordDetails,
   share,
   petAdd,
-  proofPack,
   remind,
 
   /// From app version 19: removing a pet, deleting a trip and removing a
@@ -288,8 +286,9 @@ class AssistantAction {
     'import',
     'export',
     'recovery_centre',
-    'life_events',
-    'life_event',
+    'lost_wallet',
+    'cancel_in_time',
+    'care',
     'tutorial',
     'pets',
     'pet',
@@ -351,10 +350,6 @@ class AssistantAction {
   /// Records a move card covers, and the names it may show.
   final List<String> recordIds;
   final List<String> recordNames;
-
-  /// What Ask Ivy set on a Document pack card: its name, note and switches.
-  /// Only valid choices are kept, and only the ones that were given.
-  final Map<String, Object?> packChoices;
 
   /// A renewal plan card: the record's expiry date it was made for
   /// (YYYY-MM-DD), the country whose rules it follows, its steps, the
@@ -482,7 +477,6 @@ class AssistantAction {
     this.groupName,
     this.recordIds = const <String>[],
     this.recordNames = const <String>[],
-    this.packChoices = const <String, Object?>{},
     this.planExpiry,
     this.planCountry,
     this.planLivesIn,
@@ -712,8 +706,6 @@ class AssistantAction {
         return _fromRemove(raw, AssistantActionType.tripDelete, 80);
       case 'person_delete':
         return _fromRemove(raw, AssistantActionType.personDelete, 40);
-      case 'proof_pack':
-        return _fromProofPack(raw);
       case 'remind':
         {
           final id = text(raw['recordId'], 200);
@@ -906,9 +898,6 @@ class AssistantAction {
 
   static const int maxMove = 25;
 
-  /// The most records the server puts in a Proof pack card.
-  static const int maxProofPack = 20;
-
   static AssistantAction? _fromMove(Map<dynamic, dynamic> raw) {
     final ids = <String>[];
     final rawIds = raw['recordIds'];
@@ -1066,36 +1055,6 @@ class AssistantAction {
       type: type,
       targetId: id,
       name: text(raw['name'], maxName),
-    );
-  }
-
-  /// Records for a Proof pack: their ids, and names to show while a record
-  /// is not on this phone yet.
-  static AssistantAction? _fromProofPack(Map<dynamic, dynamic> raw) {
-    final ids = <String>[];
-    final rawIds = raw['recordIds'];
-    if (rawIds is List) {
-      for (final item in rawIds) {
-        final id = text(item, 200);
-        if (id != null && !ids.contains(id)) ids.add(id);
-        if (ids.length >= maxProofPack) break;
-      }
-    }
-    if (ids.isEmpty) return null;
-    final names = <String>[];
-    final rawNames = raw['names'];
-    if (rawNames is List) {
-      for (final item in rawNames) {
-        final n = text(item, 60);
-        if (n != null) names.add(n);
-        if (names.length >= maxProofPack) break;
-      }
-    }
-    return AssistantAction(
-      type: AssistantActionType.proofPack,
-      recordIds: ids,
-      recordNames: names,
-      packChoices: ProofPackOptions.cleanChoices(raw['pack']),
     );
   }
 

@@ -18,8 +18,10 @@ import 'package:vaultara/features/records/view/recently_deleted_screen.dart';
 import 'package:vaultara/features/records/view/records/records_screen.dart';
 import 'package:vaultara/features/reminders/view/notification_settings_screen.dart';
 import 'package:vaultara/features/security/view/devices_screen.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/view/life_events_screen.dart';
+import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
+import 'package:vaultara/features/care/view/care_screen.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:vaultara/features/security/view/security_history_screen.dart';
 import 'package:vaultara/features/security/view/security_privacy_screen.dart';
 import 'package:vaultara/features/calendar/view/calendar_link_screen.dart';
@@ -171,19 +173,19 @@ class AssistantNavigator {
       case 'recovery_centre':
         _push(context, const RecentlyDeletedScreen());
         return true;
-      case 'life_events':
-        unawaited(openLifeEvents(context));
-        return true;
-      case 'life_event':
-        // "lostWallet:stolen" starts the plan with its answer filled in.
-        final parts = (action.targetId ?? '').split(':');
+      case 'lost_wallet':
+        // The id says lost or stolen, so the plan starts with its answer
+        // filled in. Without one the screen opens as from Profile.
+        final variant = LostWalletRules.cleanVariant(action.targetId);
         unawaited(
-          openLifeEvents(
-            context,
-            start: LifeEvents.fromName(parts.first),
-            variant: parts.length > 1 ? parts[1] : null,
-          ),
+          openLostWallet(context, start: variant != null, variant: variant),
         );
+        return true;
+      case 'cancel_in_time':
+        _push(context, const CancelInTimeScreen());
+        return true;
+      case 'care':
+        _push(context, const CareScreen());
         return true;
       case 'tutorial':
         final id = action.targetId;
@@ -227,7 +229,6 @@ class AssistantNavigator {
   static bool needsTarget(String screen) =>
       screen == 'record' ||
       screen == 'trip' ||
-      screen == 'life_event' ||
       screen == 'tutorial' ||
       screen == 'pet';
 }

@@ -45,8 +45,8 @@ class PlanBenefits {
           // Each forwarded email is read by the model, so forwarding is
           // part of the paid plans (functions/forward-inbox.js).
           loc.forwardTileTitle,
-          // The Document pack is a paid feature, so it is named here.
-          loc.planFeatureDocumentPack,
+          // Three items each on the Free plan, no limit on the paid ones.
+          loc.planFeatureCancelAndCare,
           loc.planFeatureUnlimitedRecords,
           loc.planFeatureUnlimitedCategories,
           loc.planFeatureCustomGroups,

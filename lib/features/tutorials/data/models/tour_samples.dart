@@ -3,8 +3,8 @@ import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/data/models/person.dart';
 
@@ -162,55 +162,13 @@ class TourSamples {
   }
 
   /// A wallet lost today, with nothing ticked yet.
-  static LifePlan walletPlan(List<TrackedItem> records) {
-    return LifePlan(
+  static LostWalletPlan walletPlan(List<TrackedItem> records) {
+    return LostWalletPlan(
       id: 'tour-wallet',
-      event: LifeEvent.lostWallet,
       date: _inDays(0),
-      people: const <String>[LifePlan.meKey],
-      country: null,
       createdAt: DateTime.now(),
-      variant: LifeEvents.variantLost,
+      variant: LostWalletRules.variantLost,
       places: const <String>[KeptIn.wallet],
-      start: _start(records),
-    );
-  }
-
-  /// Records a house move touches: one to update before the day and two
-  /// after it.
-  static List<TrackedItem> movingRecords(AppLocalizations loc) {
-    return <TrackedItem>[
-      _record(
-        id: 'tour-move-car',
-        name: loc.csvImportTemplateExampleTwo,
-        categoryKey: 'insurance_and_cover',
-        groupKey: 'vehicle_insurances',
-      ),
-      _record(
-        id: 'tour-move-health',
-        name: loc.tutorialInsightsSampleRecordThree,
-        categoryKey: 'insurance_and_cover',
-        groupKey: 'health_insurances',
-      ),
-      _record(
-        id: 'tour-move-card',
-        name: loc.tutorialSampleRecordName,
-        categoryKey: 'banking_and_cards',
-        groupKey: 'debit_and_credit_cards',
-        days: 700,
-      ),
-    ];
-  }
-
-  /// Moving house in a month.
-  static LifePlan movingPlan(List<TrackedItem> records) {
-    return LifePlan(
-      id: 'tour-moving',
-      event: LifeEvent.moving,
-      date: _inDays(30),
-      people: const <String>[LifePlan.meKey],
-      country: null,
-      createdAt: DateTime.now(),
       start: _start(records),
     );
   }
@@ -231,7 +189,7 @@ class TourSamples {
   static Map<String, int> _start(List<TrackedItem> records) {
     return <String, int>{
       for (final record in records)
-        if (record.id != null) record.id!: LifePlan.fingerprint(record),
+        if (record.id != null) record.id!: LostWalletPlan.fingerprint(record),
     };
   }
 }

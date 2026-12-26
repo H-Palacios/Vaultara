@@ -8,7 +8,6 @@ import 'package:vaultara/features/family/view/family_screen.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/records/view/renew/renew_sheet.dart';
 import 'package:vaultara/features/security/view/security_privacy_screen.dart';
-import 'package:vaultara/features/tools/view/life_events_screen.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/data/models/renew_tutorial_sample.dart';
@@ -82,13 +81,6 @@ class ScreenTourLauncher {
           group,
           premium,
           (_) => const LostWalletScreen(tour: true),
-        );
-      case TutorialIds.lifeEvents:
-        await _sample(
-          navigator,
-          group,
-          premium,
-          (_) => const LifeEventsScreen(tour: true),
         );
       case TutorialIds.photosSecurity:
         await _push(

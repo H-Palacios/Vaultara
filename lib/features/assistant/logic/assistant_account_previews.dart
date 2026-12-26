@@ -26,7 +26,7 @@ class AssistantAccountPreviews {
           rows: <AssistantChangeRow>[
             if (action.recordId != null)
               AssistantChangeRow(
-                label: loc.proofPackColRecord,
+                label: loc.softDeleteRecord,
                 after: _recordName(loc, action),
               ),
             AssistantChangeRow(

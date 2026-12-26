@@ -5,7 +5,9 @@ import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
-import 'package:vaultara/features/tools/data/life_plan_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/assistant/services/voice_question_link.dart';
@@ -88,7 +90,9 @@ class ShellState extends State<Shell> {
     PetRepository.start();
     TripRepository.start();
     PassportRuleSync.start();
-    LifePlanRepository.start();
+    LostWalletPlanRepository.start();
+    ContractRepository.start();
+    CareRepository.start();
     FamilyReminderSync.attach();
     ReferralLinkService.attach();
     HouseholdRepository.start();
@@ -245,7 +249,7 @@ class ShellState extends State<Shell> {
     if (type == _kShortcutAdd) openAddRecord(context, this);
     if (type == _kShortcutScan) openAddRecord(context, this, autoScan: true);
     if (type == _kShortcutWallet) {
-      LifePlanRepository.start();
+      LostWalletPlanRepository.start();
       unawaited(openLostWallet(context, start: true));
     }
     if (type == _kShortcutTalk) {

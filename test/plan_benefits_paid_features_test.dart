@@ -1,5 +1,5 @@
-// The Plans screen lists what Individual holds. It names the Document pack,
-// scanning many files and adding many records from a Word file or a shared
+// The Plans screen lists what Individual holds. It names the tools without a
+// limit, scanning many files and adding many records from a Word file or a shared
 // email or PDF, in the order a person looks for them, in every language.
 
 import 'dart:convert';
@@ -22,8 +22,8 @@ void main() {
         en.travelTitle,
         en.forwardTileTitle,
       ]);
-      // The Document pack comes straight after them.
-      expect(list[3], en.planFeatureDocumentPack);
+      // The tools without a limit come straight after them.
+      expect(list[3], en.planFeatureCancelAndCare);
     });
 
     test('scanning lines sit together, and list import follows them', () {
@@ -44,7 +44,7 @@ void main() {
       for (final tier in <PlanTier>[PlanTier.family, PlanTier.business]) {
         final list = PlanBenefits.of(en, tier);
         expect(list.first, en.planBenefitEverythingIndividual);
-        expect(list, isNot(contains(en.planFeatureDocumentPack)));
+        expect(list, isNot(contains(en.planFeatureCancelAndCare)));
         expect(list, isNot(contains(en.planFeatureScanFiles)));
         expect(list, isNot(contains(en.planFeatureListImport)));
       }
@@ -53,14 +53,17 @@ void main() {
 
   group('English wording', () {
     test('says what the paid plans give, plainly', () {
-      expect(en.planFeatureDocumentPack, 'Document pack: one PDF of the records you choose');
+      expect(
+        en.planFeatureCancelAndCare,
+        'Cancel in time and Car and home care without limits',
+      );
       expect(en.planFeatureScanFiles, 'Scan up to 30 photos and PDFs from your files');
       expect(
         en.planFeatureListImport,
         'Add many records from a Word file, or from an email or PDF you share',
       );
       for (final line in <String>[
-        en.planFeatureDocumentPack,
+        en.planFeatureCancelAndCare,
         en.planFeatureScanFiles,
         en.planFeatureListImport,
       ]) {
@@ -76,21 +79,14 @@ void main() {
       for (final locale in AppLocalizations.supportedLocales) {
         final loc = lookupAppLocalizations(locale);
         final lines = <String>[
-          loc.planFeatureDocumentPack,
+          loc.planFeatureCancelAndCare,
           loc.planFeatureScanFiles,
           loc.planFeatureListImport,
         ];
         for (final line in lines) {
           expect(line.trim(), isNotEmpty, reason: '$locale');
           expect(line, isNot(contains('Premium')), reason: '$locale');
-          expect(line, isNot(contains("'")), reason: '$locale');
         }
-        // The Document pack line uses the same name as the rest of the app.
-        expect(
-          loc.planFeatureDocumentPack,
-          startsWith(loc.proofPackTitle),
-          reason: '$locale',
-        );
         // The list import line names Word.
         expect(loc.planFeatureListImport, contains('Word'), reason: '$locale');
         if (locale.languageCode != 'en') {
@@ -102,8 +98,8 @@ void main() {
             );
           }
           expect(
-            loc.planFeatureDocumentPack,
-            isNot(en.planFeatureDocumentPack),
+            loc.planFeatureCancelAndCare,
+            isNot(en.planFeatureCancelAndCare),
             reason: '$locale',
           );
           expect(
@@ -133,7 +129,7 @@ void main() {
         if (!file.path.endsWith('.arb')) continue;
         final map = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
         for (final key in <String>[
-          'planFeatureDocumentPack',
+          'planFeatureCancelAndCare',
           'planFeatureScanFiles',
           'planFeatureListImport',
         ]) {

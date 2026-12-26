@@ -10,7 +10,6 @@ import 'package:vaultara/core/layout/two_columns.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
-import 'package:vaultara/features/tools/view/life_plan_suggestions.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
 import 'package:vaultara/features/travel/logic/travel_check.dart';
@@ -319,10 +318,6 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
     bool isPremium,
   ) {
     return [
-      if (LifePlanSuggestions.tripLooksLikeMove(trip)) ...[
-        LifePlanTripCard(trip: trip),
-        const SizedBox(height: 12),
-      ],
       if (isPremium) StayCard(trip: trip),
       TripOverviewCard(trip: trip, results: results),
     ];

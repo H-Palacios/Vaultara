@@ -23,6 +23,8 @@ class DataExport {
     'people',
     'trips',
     'lifePlans',
+    'contracts',
+    'careThings',
     'preferences',
   ];
 

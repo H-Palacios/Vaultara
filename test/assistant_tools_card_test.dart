@@ -3,7 +3,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_preview.dart';
-import 'package:vaultara/features/assistant/logic/assistant_proof_pack_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_remind_action.dart';
 import 'package:vaultara/features/assistant/services/assistant_service.dart';
 import 'package:vaultara/features/household/data/household_repository.dart';
@@ -45,52 +44,20 @@ AssistantAction _remind() => AssistantAction.fromMap({
 })!;
 
 void main() {
-  test('the app asks the server for protocol 18', () {
-    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(18));
+  test('a card for the Document pack, which is gone, is not shown', () {
+    // A server that was not updated yet, or an old chat, can still send one.
+    expect(
+      AssistantAction.fromMap({
+        'type': 'proof_pack',
+        'recordIds': ['p1'],
+        'names': ['Passport'],
+      }),
+      isNull,
+    );
   });
 
-  group('Proof pack from the chat', () {
-    test('the card keeps the records, without repeats', () {
-      final action = AssistantAction.fromMap({
-        'type': 'proof_pack',
-        'recordIds': ['p1', 'p2', 'p1'],
-        'names': ['Passport', 'Visa'],
-      });
-      expect(action?.type, AssistantActionType.proofPack);
-      expect(action?.recordIds, ['p1', 'p2']);
-      expect(action?.recordNames, ['Passport', 'Visa']);
-      expect(
-        AssistantAction.fromMap({'type': 'proof_pack', 'recordIds': []}),
-        isNull,
-      );
-    });
-
-    testWidgets('the card says what goes in the PDF', (tester) async {
-      await _withContext(tester, (context) async {
-        final preview = AssistantActionPreview.build(
-          context,
-          AssistantAction.fromMap({
-            'type': 'proof_pack',
-            'recordIds': ['p1', 'p2'],
-            'names': ['Passport', 'Visa'],
-          })!,
-        );
-        expect(preview.title, loc.proofPackTitle);
-        expect(preview.subject, loc.proofPackCreate(2));
-        expect(preview.rows.single.after, 'Passport\nVisa');
-        expect(preview.rows.single.wide, isTrue);
-      });
-    });
-
-    testWidgets('a card without records opens nothing', (tester) async {
-      await _withContext(tester, (context) async {
-        final result = AssistantProofPackAction.open(
-          context,
-          const AssistantAction(type: AssistantActionType.proofPack),
-        );
-        expect(result, AssistantApplyResult.failed);
-      });
-    });
+  test('the app asks the server for protocol 18', () {
+    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(18));
   });
 
   group('Reminding a household member from the chat', () {

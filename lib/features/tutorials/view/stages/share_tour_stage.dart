@@ -8,8 +8,7 @@ import 'package:vaultara/features/tutorials/view/stages/tour_stage_switch.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// The sharing tutorial: a sample record card for the step about sharing
-/// one record from its menu, then Profile for proof packs and shared
-/// links.
+/// one record from its menu, then Profile for shared links.
 class ShareTourStage extends StatelessWidget {
   final bool isPremium;
 

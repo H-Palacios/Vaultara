@@ -10,8 +10,8 @@ import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/sharing/pdf_export.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// One page with the number to call for every card the user carries, made
@@ -32,7 +32,7 @@ class EmergencySheet {
               (r) =>
                   !r.isDeleted &&
                   KeptIn.carried.contains(r.place) &&
-                  LifeEvents.blocksFirst(r.subcategoryName),
+                  LostWalletRules.blocksFirst(r.subcategoryName),
             )
             .toList()
           ..sort(
@@ -56,7 +56,7 @@ class EmergencySheet {
     final locale = Localizations.localeOf(context);
     final list = cards();
     final made = loc.lostWalletSheetMade(
-      LifePlanText.date(context, DateTime.now()),
+      LostWalletPlanText.date(context, DateTime.now()),
     );
     final rows = <List<String>>[
       for (final r in list)

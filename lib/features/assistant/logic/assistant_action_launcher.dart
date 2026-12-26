@@ -22,7 +22,6 @@ import 'package:vaultara/features/assistant/logic/assistant_photo_draft.dart';
 import 'package:vaultara/features/assistant/logic/assistant_account_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_safety_launcher.dart';
 import 'package:vaultara/features/assistant/logic/assistant_number_fix_launcher.dart';
-import 'package:vaultara/features/assistant/logic/assistant_proof_pack_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_remind_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_remove_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_settings.dart';
@@ -297,8 +296,6 @@ class AssistantActionLauncher {
           return await _share(context, action, slot);
         case AssistantActionType.petAdd:
           return await _addPet(context, action, slot);
-        case AssistantActionType.proofPack:
-          return AssistantProofPackAction.open(context, action);
         case AssistantActionType.remind:
           return await AssistantRemindAction.send(context, action);
         case AssistantActionType.petDelete:

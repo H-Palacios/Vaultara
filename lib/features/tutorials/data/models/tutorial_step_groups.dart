@@ -52,8 +52,8 @@ class TutorialStepGroups {
 
   static const List<TutorialStep> smartTools = [
     TutorialStep.smartLostWallet,
-    TutorialStep.smartLifeEvents,
-    TutorialStep.smartProofPack,
+    TutorialStep.smartCancelInTime,
+    TutorialStep.smartCare,
     TutorialStep.smartSharedLinks,
   ];
 
@@ -102,13 +102,6 @@ class TutorialStepGroups {
     TutorialStep.walletReplace,
   ];
 
-  static const List<TutorialStep> lifeEvents = [
-    TutorialStep.lifeChoose,
-    TutorialStep.lifeRecords,
-    TutorialStep.lifeSteps,
-    TutorialStep.lifeOwn,
-  ];
-
   // The record's own photos and lock first, on a sample record, then the
   // app-wide settings in Security and privacy.
   static const List<TutorialStep> photosSecurity = [
@@ -120,7 +113,6 @@ class TutorialStepGroups {
 
   static const List<TutorialStep> sharing = [
     TutorialStep.shareRecord,
-    TutorialStep.shareProofPack,
     TutorialStep.shareLinks,
   ];
 
@@ -173,7 +165,6 @@ class TutorialStepGroups {
     TutorialIds.renew: renew,
     TutorialIds.askVaultara: askVaultara,
     TutorialIds.lostWallet: lostWallet,
-    TutorialIds.lifeEvents: lifeEvents,
     TutorialIds.photosSecurity: photosSecurity,
     TutorialIds.sharing: sharing,
     TutorialIds.household: household,
@@ -206,8 +197,8 @@ class TutorialStepGroups {
     TutorialStep.travelTripDocuments,
     TutorialStep.travelTripChecklist,
     TutorialStep.smartLostWallet,
-    TutorialStep.smartLifeEvents,
-    TutorialStep.smartProofPack,
+    TutorialStep.smartCancelInTime,
+    TutorialStep.smartCare,
     TutorialStep.smartSharedLinks,
     TutorialStep.familyMe,
     TutorialStep.familyAddPerson,
@@ -218,7 +209,6 @@ class TutorialStepGroups {
     ...renew,
     ...askVaultara,
     ...lostWallet,
-    ...lifeEvents,
     ...photosSecurity,
     ...sharing,
     ...household,

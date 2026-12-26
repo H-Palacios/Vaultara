@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/features/tools/logic/life_tasks.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_steps.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Asks for the text of a step the user adds to the plan themselves, and
@@ -35,7 +35,7 @@ class _OwnStepDialogState extends State<OwnStepDialog> {
       content: TextField(
         controller: _controller,
         autofocus: true,
-        maxLength: LifeTasks.maxCustomLength,
+        maxLength: LostWalletSteps.maxCustomLength,
         textCapitalization: TextCapitalization.sentences,
         textInputAction: TextInputAction.done,
         minLines: 1,

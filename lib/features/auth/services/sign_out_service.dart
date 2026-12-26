@@ -2,7 +2,9 @@ import 'package:vaultara/features/assistant/services/gemini_share.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
-import 'package:vaultara/features/tools/data/life_plan_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/core/data/models/sealed_references.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
@@ -82,7 +84,9 @@ class SignOutService {
       PetTypeHelper.clearForSignOut,
       OfficialRulesRepository.clearForSignOut,
       InsightSnoozes.clearForSignOut,
-      LifePlanRepository.clearForSignOut,
+      LostWalletPlanRepository.clearForSignOut,
+      ContractRepository.clearForSignOut,
+      CareRepository.clearForSignOut,
       VisaLinkRepository.clearForSignOut,
       AttachmentRepository.clearForSignOut,
       AvatarRepository.clearForSignOut,

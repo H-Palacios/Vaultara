@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
@@ -155,7 +155,7 @@ class _CaseNumberFieldState extends State<_CaseNumberField> {
     return TextField(
       controller: widget.controller,
       focusNode: _focus,
-      maxLength: LifePlan.maxCaseNumber,
+      maxLength: LostWalletPlan.maxCaseNumber,
       textInputAction: TextInputAction.done,
       onSubmitted: (_) => _leave(),
       onTapOutside: (_) {

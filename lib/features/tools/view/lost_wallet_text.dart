@@ -1,5 +1,5 @@
-import 'package:vaultara/features/tools/logic/life_plan_items.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_items.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Words the Lost or stolen plan shows that depend on where the plan is:
@@ -12,21 +12,21 @@ class LostWalletText {
   /// open is left.
   static String? nextStep(
     AppLocalizations loc, {
-    required List<LifeRecordItem> block,
-    required List<LifeTaskItem> urgent,
-    required LifeTaskItem? police,
-    required List<LifeRecordItem> replace,
+    required List<LostWalletRecordItem> block,
+    required List<LostWalletStepItem> urgent,
+    required LostWalletStepItem? police,
+    required List<LostWalletRecordItem> replace,
   }) {
     if (block.isNotEmpty) {
       return loc.lostWalletNextBlock(block.first.record.name);
     }
     for (final task in urgent) {
       if (!task.done) {
-        return loc.lostWalletNextStep(LifePlanText.task(loc, task));
+        return loc.lostWalletNextStep(LostWalletPlanText.task(loc, task));
       }
     }
     if (police != null && !police.done) {
-      return loc.lostWalletNextStep(LifePlanText.task(loc, police));
+      return loc.lostWalletNextStep(LostWalletPlanText.task(loc, police));
     }
     if (replace.isNotEmpty) {
       return loc.lostWalletNextReplace(replace.first.record.name);

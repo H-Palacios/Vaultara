@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/logic/life_plan_items.dart';
-import 'package:vaultara/features/tools/logic/life_tasks.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_items.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_steps.dart';
 
 /// What adding an own step came to.
 enum OwnStepResult {
@@ -40,10 +40,10 @@ enum CaseNumberResult {
 class LostWalletPlanController {
   /// The plan as it is now. Read again before every change, so a change
   /// never undoes one saved a moment before.
-  final LifePlan Function() current;
+  final LostWalletPlan Function() current;
 
   /// Stores a changed plan. True when it was saved.
-  final Future<bool> Function(LifePlan plan) save;
+  final Future<bool> Function(LostWalletPlan plan) save;
 
   /// The time now. Tests pass a fixed one.
   final DateTime Function() now;
@@ -56,13 +56,13 @@ class LostWalletPlanController {
 
   /// Gives a record a status, or none for "not done yet". None also
   /// forgets a change Vaultara noticed, so the record counts as open.
-  Future<bool> mark(LifeRecordItem item, LifeItemStatus? status) {
+  Future<bool> mark(LostWalletRecordItem item, LostWalletStatus? status) {
     final id = item.record.id;
     if (id == null) return Future<bool>.value(false);
     var next = current().withStatus(id, status);
     if (status == null) {
       final start = Map<String, int>.of(next.start);
-      start[id] = LifePlan.fingerprint(item.record);
+      start[id] = LostWalletPlan.fingerprint(item.record);
       next = next.copyWith(start: start);
     }
     return save(next);
@@ -70,19 +70,19 @@ class LostWalletPlanController {
 
   /// Ticks a record off as [doneStatus] when it is open, or opens it again
   /// when it is done.
-  Future<bool> toggleRecord(LifeRecordItem item, LifeItemStatus doneStatus) {
+  Future<bool> toggleRecord(LostWalletRecordItem item, LostWalletStatus doneStatus) {
     return mark(item, item.isDone ? null : doneStatus);
   }
 
   /// Ticks a step off, or opens it again: a built-in step or an own one.
-  Future<bool> setStep(LifeTaskItem item, bool done) {
+  Future<bool> setStep(LostWalletStepItem item, bool done) {
     final task = item.task;
     if (task != null) return save(current().withTask(task.name, done));
     final custom = item.custom;
     if (custom == null) return Future<bool>.value(false);
     final plan = current();
     return save(
-      plan.withCustom(<LifeCustomTask>[
+      plan.withCustom(<LostWalletOwnStep>[
         for (final t in plan.custom)
           t.id == custom.id ? t.copyWith(done: done) : t,
       ]),
@@ -90,7 +90,7 @@ class LostWalletPlanController {
   }
 
   /// Whether another own step fits in the plan.
-  bool get canAddOwnStep => current().custom.length < LifeTasks.maxCustom;
+  bool get canAddOwnStep => current().custom.length < LostWalletSteps.maxCustom;
 
   /// Adds a step the user typed, cut to the longest a step may be.
   OwnStepResult addOwnStep(String? text) {
@@ -100,12 +100,12 @@ class LostWalletPlanController {
     final plan = current();
     unawaited(
       save(
-        plan.withCustom(<LifeCustomTask>[
+        plan.withCustom(<LostWalletOwnStep>[
           ...plan.custom,
-          LifeCustomTask(
+          LostWalletOwnStep(
             id: now().microsecondsSinceEpoch.toRadixString(36),
-            text: clean.length > LifeTasks.maxCustomLength
-                ? clean.substring(0, LifeTasks.maxCustomLength)
+            text: clean.length > LostWalletSteps.maxCustomLength
+                ? clean.substring(0, LostWalletSteps.maxCustomLength)
                 : clean,
           ),
         ]),
@@ -115,10 +115,10 @@ class LostWalletPlanController {
   }
 
   /// Removes a step the user added.
-  Future<bool> removeOwnStep(LifeCustomTask task) {
+  Future<bool> removeOwnStep(LostWalletOwnStep task) {
     final plan = current();
     return save(
-      plan.withCustom(<LifeCustomTask>[
+      plan.withCustom(<LostWalletOwnStep>[
         for (final t in plan.custom)
           if (t.id != task.id) t,
       ]),
@@ -127,15 +127,15 @@ class LostWalletPlanController {
 
   /// Saves the case number from [text]. A new number also ticks off
   /// reporting to the police, as a case number means it was reported.
-  CaseNumberResult saveCaseNumber(String text, {LifeTaskItem? police}) {
-    final value = LifePlan.cleanCaseNumber(text);
+  CaseNumberResult saveCaseNumber(String text, {LostWalletStepItem? police}) {
+    final value = LostWalletPlan.cleanCaseNumber(text);
     final plan = current();
     if (value == plan.caseNumber) return CaseNumberResult.unchanged;
     var next = value == null
         ? plan.copyWith(clearCaseNumber: true)
         : plan.copyWith(caseNumber: value);
     if (value != null && police != null && !police.done) {
-      next = next.withTask(LifeTask.reportToPolice.name, true);
+      next = next.withTask(LostWalletStep.reportToPolice.name, true);
     }
     unawaited(save(next));
     return value == null ? CaseNumberResult.cleared : CaseNumberResult.saved;
@@ -150,10 +150,10 @@ class LostWalletPlanController {
   /// steps and the case number stay. True when the plan is now stolen.
   Future<bool> switchLostStolen() async {
     final plan = current();
-    final toStolen = plan.variant != LifeEvents.variantStolen;
+    final toStolen = plan.variant != LostWalletRules.variantStolen;
     await save(
       plan.copyWith(
-        variant: toStolen ? LifeEvents.variantStolen : LifeEvents.variantLost,
+        variant: toStolen ? LostWalletRules.variantStolen : LostWalletRules.variantLost,
       ),
     );
     return toStolen;
@@ -178,15 +178,15 @@ class LostWalletPlanController {
   /// Saves the plan as edited. Records in a place that was just added are
   /// new to the plan, so how they look now is remembered; a later change
   /// to them then counts as done.
-  Future<bool> applyEdit(LifePlan edited, List<TrackedItem> records) {
+  Future<bool> applyEdit(LostWalletPlan edited, List<TrackedItem> records) {
     final before = current().start.keys.toSet();
     final start = Map<String, int>.of(edited.start);
-    for (final record in LifePlanItems.matching(edited, records)) {
+    for (final record in LostWalletItems.matching(edited, records)) {
       final id = record.id;
       if (id != null &&
           !before.contains(id) &&
-          start.length < LifePlan.maxItems) {
-        start[id] = LifePlan.fingerprint(record);
+          start.length < LostWalletPlan.maxItems) {
+        start[id] = LostWalletPlan.fingerprint(record);
       }
     }
     return save(edited.copyWith(start: start));

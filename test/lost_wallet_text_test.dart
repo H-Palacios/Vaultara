@@ -1,15 +1,15 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/logic/life_plan_items.dart';
-import 'package:vaultara/features/tools/logic/life_tasks.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_items.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_steps.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-LifeRecordItem _item(String name, LifeAction action) {
-  return LifeRecordItem(
+LostWalletRecordItem _item(String name, LostWalletAction action) {
+  return LostWalletRecordItem(
     record: TrackedItem(
       id: name,
       name: name,
@@ -19,10 +19,9 @@ LifeRecordItem _item(String name, LifeAction action) {
       subcategoryName: 'bank_cards',
       reminderBaseId: 1,
     ),
-    rule: LifeRule(action, LifePhase.after),
+    action: action,
     status: null,
     doneBy: null,
-    flag: null,
   );
 }
 
@@ -34,13 +33,13 @@ void main() {
   });
 
   group('the one thing to do now', () {
-    final card = _item('Visa card', LifeAction.cancel);
-    final passport = _item('Passport', LifeAction.renew);
-    const freeze = LifeTaskItem.builtIn(
-      LifeTask.walletFreezeCards,
+    final card = _item('Visa card', LostWalletAction.cancel);
+    final passport = _item('Passport', LostWalletAction.renew);
+    const freeze = LostWalletStepItem.builtIn(
+      LostWalletStep.walletFreezeCards,
       done: false,
     );
-    const police = LifeTaskItem.builtIn(LifeTask.reportToPolice, done: false);
+    const police = LostWalletStepItem.builtIn(LostWalletStep.reportToPolice, done: false);
 
     test('a card to block comes before everything else', () {
       expect(
@@ -64,7 +63,7 @@ void main() {
           police: police,
           replace: [passport],
         ),
-        loc.lostWalletNextStep(LifePlanText.task(loc, freeze)),
+        loc.lostWalletNextStep(LostWalletPlanText.task(loc, freeze)),
       );
     });
 
@@ -74,12 +73,12 @@ void main() {
           loc,
           block: const [],
           urgent: const [
-            LifeTaskItem.builtIn(LifeTask.walletFreezeCards, done: true),
+            LostWalletStepItem.builtIn(LostWalletStep.walletFreezeCards, done: true),
           ],
           police: police,
           replace: [passport],
         ),
-        loc.lostWalletNextStep(LifePlanText.task(loc, police)),
+        loc.lostWalletNextStep(LostWalletPlanText.task(loc, police)),
       );
     });
 
@@ -89,8 +88,8 @@ void main() {
           loc,
           block: const [],
           urgent: const [],
-          police: const LifeTaskItem.builtIn(
-            LifeTask.reportToPolice,
+          police: const LostWalletStepItem.builtIn(
+            LostWalletStep.reportToPolice,
             done: true,
           ),
           replace: [passport],

@@ -3,21 +3,21 @@ import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/records/view/kept_in_text.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 
 /// Asks whether the wallet was lost or stolen, when, and what went missing.
 /// Returns the plan to start, or the edited plan.
-Future<LifePlan?> showLostWalletSheet(
+Future<LostWalletPlan?> showLostWalletSheet(
   BuildContext context, {
-  LifePlan? plan,
+  LostWalletPlan? plan,
   String? variant,
 }) {
-  return AppSheet.show<LifePlan>(
+  return AppSheet.show<LostWalletPlan>(
     context: context,
     showDragHandle: true,
     builder: (_) => _LostWalletSheet(plan: plan, variant: variant),
@@ -25,7 +25,7 @@ Future<LifePlan?> showLostWalletSheet(
 }
 
 class _LostWalletSheet extends StatefulWidget {
-  final LifePlan? plan;
+  final LostWalletPlan? plan;
   final String? variant;
 
   const _LostWalletSheet({required this.plan, required this.variant});
@@ -43,10 +43,7 @@ class _LostWalletSheetState extends State<_LostWalletSheet> {
   void initState() {
     super.initState();
     final plan = widget.plan;
-    _variant = LifeEvents.cleanVariant(
-      LifeEvent.lostWallet,
-      plan?.variant ?? widget.variant,
-    );
+    _variant = LostWalletRules.cleanVariant(plan?.variant ?? widget.variant);
     _date = plan?.date ?? DateUtils.dateOnly(DateTime.now());
     _places = <String>{...?plan?.missing};
     if (_places.isEmpty) _places.add(KeptIn.wallet);
@@ -79,12 +76,9 @@ class _LostWalletSheetState extends State<_LostWalletSheet> {
       return;
     }
     Navigator.of(context).pop(
-      LifePlan(
+      LostWalletPlan(
         id: '',
-        event: LifeEvent.lostWallet,
         date: _date,
-        people: const <String>[LifePlan.meKey],
-        country: null,
         createdAt: DateTime.now(),
         variant: variant,
         places: places,
@@ -125,9 +119,9 @@ class _LostWalletSheetState extends State<_LostWalletSheet> {
                     icon: Icons.search_off_rounded,
                     title: loc.lifeVariantLost,
                     body: loc.lostWalletLostHint,
-                    selected: _variant == LifeEvents.variantLost,
+                    selected: _variant == LostWalletRules.variantLost,
                     onTap: () =>
-                        setState(() => _variant = LifeEvents.variantLost),
+                        setState(() => _variant = LostWalletRules.variantLost),
                   ),
                 ),
                 const SizedBox(width: 10),
@@ -136,9 +130,9 @@ class _LostWalletSheetState extends State<_LostWalletSheet> {
                     icon: Icons.front_hand_rounded,
                     title: loc.lifeVariantStolen,
                     body: loc.lostWalletStolenHint,
-                    selected: _variant == LifeEvents.variantStolen,
+                    selected: _variant == LostWalletRules.variantStolen,
                     onTap: () =>
-                        setState(() => _variant = LifeEvents.variantStolen),
+                        setState(() => _variant = LostWalletRules.variantStolen),
                   ),
                 ),
               ],
@@ -163,7 +157,7 @@ class _LostWalletSheetState extends State<_LostWalletSheet> {
                 title: Text(
                   DateUtils.isSameDay(_date, DateTime.now())
                       ? loc.today
-                      : LifePlanText.date(context, _date),
+                      : LostWalletPlanText.date(context, _date),
                   style: const TextStyle(fontWeight: FontWeight.w700),
                 ),
                 trailing: const Icon(Icons.edit_calendar_rounded),

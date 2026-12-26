@@ -3,6 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:vaultara/features/backup/logic/backup_codec.dart';
 import 'package:vaultara/features/security/data/photo_key_store.dart';
 import 'package:vaultara/features/security/logic/reference_cipher.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 
 /// What a restore did.
 class RestoreResult {
@@ -35,6 +36,8 @@ class BackupSnapshot {
     'pets',
     'trips',
     'lifePlans',
+    'contracts',
+    'careThings',
     'renewalPlans',
     'preferences',
   ];
@@ -79,12 +82,22 @@ class BackupSnapshot {
     return out;
   }
 
+  /// A plan for a life event, from a backup made while the app had them. The
+  /// app has no place for it any more, so it is left out of a restore and not
+  /// counted.
+  static bool _isRetired(String name, Object? row) {
+    if (name != 'lifePlans' || row is! Map) return false;
+    final data = row['data'];
+    return data is Map && data['event'] != LostWalletRules.storedEvent;
+  }
+
   /// How many items a backup holds, for the restore list.
   static int countOf(Map<String, dynamic> content) {
     var count = 0;
     for (final name in collections) {
       final rows = content[name];
-      if (rows is List) count += rows.length;
+      if (rows is! List) continue;
+      count += rows.where((row) => !_isRetired(name, row)).length;
     }
     return count;
   }
@@ -103,6 +116,7 @@ class BackupSnapshot {
       final collection = _userRef(uid).collection(name);
       final existing = (await collection.get()).docs.map((d) => d.id).toSet();
       for (final row in rows) {
+        if (_isRetired(name, row)) continue;
         if (row is! Map || row['id'] is! String || row['data'] is! Map) {
           failed++;
           continue;

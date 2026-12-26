@@ -1,4 +1,4 @@
-// Build 77: a month is always written in full, never as three letters.
+// A month is always written in full, never as three letters.
 
 import 'dart:io';
 
@@ -6,10 +6,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
 import 'package:intl/intl.dart';
-import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/short_date.dart';
 import 'package:vaultara/features/calendar/view/widgets/month_picker_dialog.dart';
-import 'package:vaultara/features/tools/view/proof_pack_record_list.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 const List<String> _locales = <String>[
@@ -85,36 +83,6 @@ void main() {
   });
 
   group('On screen', () {
-    testWidgets('the Document pack list writes the month in full', (tester) async {
-      final record = TrackedItem(
-        id: 'a',
-        name: 'Passport',
-        expiryDate: DateTime(2027, 9, 18),
-        categoryKey: 'misc',
-        categoryLabel: 'Misc',
-        subcategoryName: 'passports',
-        reminderBaseId: 1,
-        provider: 'Home Affairs',
-      );
-      await tester.pumpWidget(
-        _app(
-          SingleChildScrollView(
-            child: ProofPackRecordList(
-              records: [record],
-              selected: const <String>{},
-              busy: false,
-              onToggle: (r, v) {},
-              onSelectVisible: (_) {},
-              onClear: () {},
-              onToggleHolder: (_) {},
-            ),
-          ),
-        ),
-      );
-      expect(find.textContaining('September 18, 2027'), findsOneWidget);
-      expect(find.textContaining('Sep 18'), findsNothing);
-    });
-
     testWidgets('the month picker shows all twelve months in full and still picks', (
       tester,
     ) async {
@@ -167,21 +135,9 @@ void main() {
       expect(found, isEmpty, reason: 'These lines still write a short month: $found');
     });
 
-    test('the PDF and the Document pack screen ask for the full month', () {
-      for (final path in <String>[
-        'lib/features/tools/logic/proof_pack.dart',
-        'lib/features/tools/view/proof_pack_record_list.dart',
-        'lib/features/sharing/pdf_export.dart',
-      ]) {
-        expect(File(path).readAsStringSync(), contains('yMMMMd'), reason: path);
-      }
-    });
-
-    test('the Document pack table gives the date column room for a long month', () {
-      final source = File('lib/features/tools/logic/proof_pack_table.dart')
-          .readAsStringSync()
-          .replaceAll('\r\n', '\n');
-      expect(source, contains('loc.proofPackColExpires, 2.3'));
+    test('the PDF asks for the full month', () {
+      const path = 'lib/features/sharing/pdf_export.dart';
+      expect(File(path).readAsStringSync(), contains('yMMMMd'), reason: path);
     });
   });
 

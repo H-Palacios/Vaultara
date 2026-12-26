@@ -49,14 +49,6 @@ class TutorialStepTexts {
         return loc.tourWallet4Title;
       case TutorialStep.walletReplace:
         return loc.tourWallet5Title;
-      case TutorialStep.lifeChoose:
-        return loc.tourLife1Title;
-      case TutorialStep.lifeRecords:
-        return loc.tourLife2Title;
-      case TutorialStep.lifeSteps:
-        return loc.tourLife3Title;
-      case TutorialStep.lifeOwn:
-        return loc.tourLife4Title;
       case TutorialStep.photosAdd:
         return loc.tourPhotos1Title;
       case TutorialStep.photosEncrypt:
@@ -67,8 +59,6 @@ class TutorialStepTexts {
         return loc.tourPhotos4Title;
       case TutorialStep.shareRecord:
         return loc.tourShare1Title;
-      case TutorialStep.shareProofPack:
-        return loc.tourShare2Title;
       case TutorialStep.shareLinks:
         return loc.tourShare3Title;
       case TutorialStep.householdInvite:
@@ -166,14 +156,6 @@ class TutorialStepTexts {
         return Icons.block_rounded;
       case TutorialStep.walletReplace:
         return Icons.celebration_rounded;
-      case TutorialStep.lifeChoose:
-        return Icons.event_note_rounded;
-      case TutorialStep.lifeRecords:
-        return Icons.checklist_rounded;
-      case TutorialStep.lifeSteps:
-        return Icons.schedule_rounded;
-      case TutorialStep.lifeOwn:
-        return Icons.edit_note_rounded;
       case TutorialStep.photosAdd:
         return Icons.photo_library_rounded;
       case TutorialStep.photosEncrypt:
@@ -184,8 +166,6 @@ class TutorialStepTexts {
         return Icons.lock_rounded;
       case TutorialStep.shareRecord:
         return Icons.ios_share_rounded;
-      case TutorialStep.shareProofPack:
-        return Icons.picture_as_pdf_rounded;
       case TutorialStep.shareLinks:
         return Icons.link_off_rounded;
       case TutorialStep.householdInvite:
@@ -301,10 +281,10 @@ class TutorialStepTexts {
         return loc.tutorialTravelTripChecklist;
       case TutorialStep.smartLostWallet:
         return loc.tutorialSmartLostWallet2;
-      case TutorialStep.smartLifeEvents:
-        return loc.tutorialSmartLifeEvents2;
-      case TutorialStep.smartProofPack:
-        return loc.tutorialSmartProofPack;
+      case TutorialStep.smartCancelInTime:
+        return loc.contractsEmpty;
+      case TutorialStep.smartCare:
+        return loc.careEmpty;
       case TutorialStep.smartSharedLinks:
         return loc.tutorialSmartSharedLinks;
       case TutorialStep.familyMe:
@@ -353,14 +333,6 @@ class TutorialStepTexts {
         return loc.tourWallet4Body;
       case TutorialStep.walletReplace:
         return loc.tourWallet5Body;
-      case TutorialStep.lifeChoose:
-        return loc.tourLife1Body;
-      case TutorialStep.lifeRecords:
-        return loc.tourLife2Body;
-      case TutorialStep.lifeSteps:
-        return loc.tourLife3Body;
-      case TutorialStep.lifeOwn:
-        return loc.tourLife4Body;
       case TutorialStep.photosAdd:
         return loc.tourPhotos1Body;
       case TutorialStep.photosEncrypt:
@@ -371,8 +343,6 @@ class TutorialStepTexts {
         return loc.tourPhotos4Body;
       case TutorialStep.shareRecord:
         return loc.tourShare1BodyMenu(loc.recordMenuShareLink);
-      case TutorialStep.shareProofPack:
-        return loc.tourShare2Body;
       case TutorialStep.shareLinks:
         return loc.tourShare3Body;
       case TutorialStep.householdInvite:

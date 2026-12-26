@@ -174,7 +174,7 @@ void main() {
           _row(preview, loc.assistantSupportMessage),
           'I was charged twice for my plan this month.',
         );
-        expect(_row(preview, loc.proofPackColRecord), isNull);
+        expect(_row(preview, loc.softDeleteRecord), isNull);
         expect(preview.note, loc.assistantSupportNote);
         // A locked record named in the email keeps its name private.
         final locked = AssistantActionPreview.build(
@@ -182,7 +182,7 @@ void main() {
           _support(recordId: 'r2'),
         );
         expect(
-          _row(locked, loc.proofPackColRecord),
+          _row(locked, loc.softDeleteRecord),
           loc.assistantLockedRecord,
         );
       });

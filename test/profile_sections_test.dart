@@ -43,12 +43,12 @@ void main() {
     expect(PremiumLockIcon.unless(true), isNull);
   });
 
-  testWidgets('free users see a lock on Ask Vaultara and the proof pack', (
+  testWidgets('free users see a lock on Ivy only: every other tool opens', (
     tester,
   ) async {
     PlanStore.setForTest(PlanState.free);
     await tester.pumpWidget(_host(const ProfileToolsSection(isPremium: false)));
-    expect(find.byType(PremiumLockIcon), findsNWidgets(2));
+    expect(find.byType(PremiumLockIcon), findsOneWidget);
   });
 
   testWidgets('Premium users see every tool without a lock', (tester) async {
@@ -60,8 +60,8 @@ void main() {
     for (final title in [
       loc.assistantTitle,
       loc.lostWalletTitle,
-      loc.lifeEventsTitle,
-      loc.proofPackTitle,
+      loc.contractsTitle,
+      loc.careTitle,
       loc.sharedLinksTitle,
     ]) {
       expect(find.text(title), findsOneWidget, reason: title);
@@ -74,6 +74,6 @@ void main() {
     PlanStore.setForTest(const PlanState(tier: PlanTier.premium));
     await tester.pumpWidget(_host(const ProfileToolsSection(isPremium: false)));
     expect(find.byType(PremiumLockIcon), findsNothing);
-    expect(find.byType(PremiumBuilder), findsNWidgets(2));
+    expect(find.byType(PremiumBuilder), findsOneWidget);
   });
 }

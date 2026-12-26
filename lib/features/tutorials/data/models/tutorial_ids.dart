@@ -15,7 +15,6 @@ class TutorialIds {
   static const String renew = 'renew';
   static const String askVaultara = 'ask_vaultara';
   static const String lostWallet = 'lost_wallet';
-  static const String lifeEvents = 'life_events';
   static const String photosSecurity = 'photos_security';
   static const String sharing = 'sharing';
   static const String household = 'household';
@@ -41,7 +40,6 @@ class TutorialIds {
     family,
     household,
     lostWallet,
-    lifeEvents,
     smartTools,
     askVaultara,
     business,

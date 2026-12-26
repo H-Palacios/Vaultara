@@ -17,7 +17,10 @@ import 'package:flutter_test/flutter_test.dart';
 
 /// Messages the person sends to a bank or an office keep the polite form,
 /// because they are written to strangers, not to the person using the app.
-const Set<String> toOrganisations = {'lifePlanTellAddress', 'lifePlanTellName'};
+const Set<String> toOrganisations = {
+  'contractLetterSubject',
+  'contractLetterBody',
+};
 
 /// Things the person says to Ivy, not things the app says to them.
 const Set<String> userSpeech = {
@@ -87,12 +90,10 @@ void main() {
       expect(offenders('de', yours), isEmpty);
     });
 
-    test('German life events, pets and plans now say du', () {
+    test('German pets and tools say du', () {
       final de = strings('de');
-      expect(de['lifeVariantCarQuestion'], 'Hast du gekauft oder verkauft?');
-      expect(de['lifePlanPrivateTitle'], 'Dein Plan');
       expect(de['petTypeDidYouMean'], 'Meintest du {name}?');
-      expect(de['lifeEventLostPhoneBody'], contains('dein Handy'));
+      expect(de['careEmpty'], contains('dein Auto'));
     });
 
     test('Romanian uses tu: no dvs., no dumneavoastră, no polite commands',
@@ -102,7 +103,7 @@ void main() {
           'Deschideți|Alegeți|Întrebați|Sunați|Obțineți|Schimbați|Returnați|'
           'Aduceți|Încercați|Confirmați|Creați|Puteți adăuga');
       expect(offenders('ro', polite), isEmpty);
-      expect(strings('ro')['lifePlanPrivateTitle'], 'Planul tău');
+      expect(strings('ro')['careEmpty'], startsWith('Adaugă mașina'));
     });
 
     test('Estonian uses sina: no polite plural commands', () {
@@ -185,10 +186,10 @@ void main() {
   test('messages to banks and offices stay polite', () {
     final data = jsonDecode(File('lib/l10n/app_de.arb').readAsStringSync())
         as Map<String, dynamic>;
-    expect(data['lifePlanTellAddress'], contains('Bitte ändern Sie'));
+    expect(data['contractLetterBody'], contains('Sie'));
     final zh = jsonDecode(File('lib/l10n/app_zh.arb').readAsStringSync())
         as Map<String, dynamic>;
-    expect(zh['lifePlanTellAddress'] as String, startsWith('您好'));
+    expect(zh['contractLetterBody'] as String, startsWith('您好'));
   });
 
   test('every placeholder the app fills in is still in each string', () {

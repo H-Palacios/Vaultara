@@ -35,7 +35,7 @@ class _TutorialsScreenState extends State<TutorialsScreen> {
       case TutorialGroup.travelFamily:
         return t.tutorialsGroupTravelFamily;
       case TutorialGroup.emergencies:
-        return t.tutorialsGroupEmergencies;
+        return t.smartToolsSection;
       case TutorialGroup.paid:
         return t.tutorialsGroupPaid;
     }

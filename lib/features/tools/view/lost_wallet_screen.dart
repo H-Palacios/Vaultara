@@ -16,11 +16,11 @@ import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_navigator.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/records/view/kept_in_text.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/data/life_plan_repository.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/services/life_plan_reminders.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/services/lost_wallet_reminders.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_plan_view.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_sheet.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_widgets.dart';
@@ -81,26 +81,26 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
   @override
   void initState() {
     super.initState();
-    LifePlanRepository.start();
+    LostWalletPlanRepository.start();
     _watcher = UserDataWatcher(
       onChanged: () {
         if (mounted) setState(() {});
       },
     )..start();
-    LifePlanReminders.walletCheckOn().then((on) {
+    LostWalletReminders.walletCheckOn().then((on) {
       if (!mounted) return;
       setState(() => _checkOn = on);
       // Opening the screen is a check-up, so the next one moves on.
       final loc = AppLocalizations.of(context);
       if (on && loc != null && !widget.tour) {
-        unawaited(LifePlanReminders.setWalletCheck(loc, on: true));
+        unawaited(LostWalletReminders.setWalletCheck(loc, on: true));
       }
     });
     if (widget.startNow && widget.planId == null) {
       WidgetsBinding.instance.addPostFrameCallback((_) async {
         // From the app icon the plans may still be loading; give them a
         // moment so a plan in progress opens instead of a second one.
-        if (LifePlanRepository.plans.value.isEmpty) {
+        if (LostWalletPlanRepository.plans.value.isEmpty) {
           await Future<void>.delayed(const Duration(milliseconds: 900));
         }
         if (mounted && _activePlan() == null) _start(widget.variant);
@@ -111,22 +111,20 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
   @override
   void dispose() {
     _watcher?.dispose();
-    LifePlanReminders.refreshSoon(LifePlanRepository.plans.value);
+    LostWalletReminders.refreshSoon(LostWalletPlanRepository.plans.value);
     super.dispose();
   }
 
-  LifePlan? _activePlan() {
-    for (final plan in LifePlanRepository.active) {
-      if (plan.event == LifeEvent.lostWallet) return plan;
-    }
-    return null;
+  LostWalletPlan? _activePlan() {
+    final active = LostWalletPlanRepository.active;
+    return active.isEmpty ? null : active.first;
   }
 
   Future<void> _start(String? variant) async {
     if (_starting) return;
     final loc = AppLocalizations.of(context)!;
     if (_activePlan() != null) return;
-    if (!LifePlanRepository.canStart) {
+    if (!LostWalletPlanRepository.canStart) {
       ActionFeedbackSnackbar.showInfo(
         context,
         loc.lifePlanLimit,
@@ -138,7 +136,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
     try {
       final draft = await showLostWalletSheet(context, variant: variant);
       if (draft == null || !mounted) return;
-      await LifePlanRepository.startPlan(draft);
+      await LostWalletPlanRepository.startPlan(draft);
     } catch (_) {
       if (mounted) {
         ActionFeedbackSnackbar.showInfo(
@@ -155,7 +153,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
   Future<void> _setCheck(bool on) async {
     final loc = AppLocalizations.of(context)!;
     setState(() => _checkOn = on);
-    await LifePlanReminders.setWalletCheck(loc, on: on);
+    await LostWalletReminders.setWalletCheck(loc, on: on);
   }
 
   void _openRecord(TrackedItem record) {
@@ -177,21 +175,21 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
       body: WideCentered(
         maxWidth: WideCentered.twoColumnMaxWidth,
         child: SafeArea(
-          child: ValueListenableBuilder<List<LifePlan>>(
-            valueListenable: LifePlanRepository.plans,
+          child: ValueListenableBuilder<List<LostWalletPlan>>(
+            valueListenable: LostWalletPlanRepository.plans,
             builder: (context, plans, _) {
               if (widget.tour) return _tourStage(context);
               final id = widget.planId;
               final plan = widget.tour
                   ? null
                   : id != null
-                  ? LifePlanRepository.byId(id)
+                  ? LostWalletPlanRepository.byId(id)
                   : _activePlan();
-              if (plan != null && plan.event == LifeEvent.lostWallet) {
+              if (plan != null) {
                 return LostWalletPlanView(key: ValueKey(plan.id), plan: plan);
               }
               final history = plans
-                  .where((p) => p.event == LifeEvent.lostWallet && p.isFinished)
+                  .where((p) => p.isFinished)
                   .toList();
               return _prep(context, history);
             },
@@ -202,7 +200,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
   }
 
   List<TrackedItem>? _tourRecords;
-  LifePlan? _tourPlan;
+  LostWalletPlan? _tourPlan;
 
   /// The tutorial: the start screen first, then a sample plan for the
   /// steps about blocking and replacing, as if a wallet had gone missing.
@@ -213,7 +211,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
         final step = TutorialController.instance.currentStep;
         if (step != TutorialStep.walletBlock &&
             step != TutorialStep.walletReplace) {
-          return _prep(context, const <LifePlan>[]);
+          return _prep(context, const <LostWalletPlan>[]);
         }
         final loc = AppLocalizations.of(context)!;
         final records = _tourRecords ??= TourSamples.walletRecords(loc);
@@ -223,7 +221,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
     );
   }
 
-  Widget _prep(BuildContext context, List<LifePlan> history) {
+  Widget _prep(BuildContext context, List<LostWalletPlan> history) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     // The tutorial shows the screen as it is before anything is set up,
@@ -274,8 +272,8 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
           TutorialTarget(
             steps: const [TutorialStep.walletLost],
             child: _Hero(
-              onLost: () => _start(LifeEvents.variantLost),
-              onStolen: () => _start(LifeEvents.variantStolen),
+              onLost: () => _start(LostWalletRules.variantLost),
+              onStolen: () => _start(LostWalletRules.variantStolen),
             ),
           ),
           WalletSection(
@@ -363,7 +361,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
               ),
             ),
           ),
-          if (carried.any((r) => LifeEvents.blocksFirst(r.subcategoryName)))
+          if (carried.any((r) => LostWalletRules.blocksFirst(r.subcategoryName)))
             Padding(
               padding: const EdgeInsets.only(top: 10),
               child: WalletPanel(
@@ -479,7 +477,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              LifePlanText.title(loc, plan),
+                              LostWalletPlanText.title(loc, plan),
                               style: const TextStyle(
                                 fontSize: 14.5,
                                 fontWeight: FontWeight.w800,
@@ -489,7 +487,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
                             Text(
                               <String>[
                                 if (plan.date != null)
-                                  LifePlanText.date(context, plan.date!),
+                                  LostWalletPlanText.date(context, plan.date!),
                                 if (plan.isFound) loc.lostWalletFound,
                               ].join(' · '),
                               style: TextStyle(

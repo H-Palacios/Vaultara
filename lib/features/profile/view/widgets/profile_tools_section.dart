@@ -2,21 +2,20 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
-import 'package:vaultara/features/billing/view/open_plans.dart';
+import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
+import 'package:vaultara/features/care/view/care_screen.dart';
 import 'package:vaultara/features/profile/view/widgets/premium_lock_icon.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_highlight.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_page_route.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_section.dart';
 import 'package:vaultara/features/sharing/view/shared_links_screen.dart';
-import 'package:vaultara/features/tools/view/life_events_screen.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
-import 'package:vaultara/features/tools/view/proof_pack_screen.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Tools on Profile: Ask Vaultara at the top, then Lost or stolen, Life
-/// events, the proof pack and shared links. The Smart tools and Sharing
+/// Tools on Profile: Ask Vaultara at the top, then Lost or stolen, Cancel in
+/// time, Car and home care and shared links. The Smart tools and Sharing
 /// tutorials point at these rows.
 class ProfileToolsSection extends StatelessWidget {
   final bool isPremium;
@@ -53,31 +52,22 @@ class ProfileToolsSection extends StatelessWidget {
           ),
         ),
         TutorialTarget(
-          steps: const [TutorialStep.smartLifeEvents],
+          steps: const [TutorialStep.smartCancelInTime],
           child: SettingsTile(
-            icon: Icons.event_note_rounded,
-            title: t.lifeEventsTitle,
-            subtitle: t.lifeEventsSubtitle,
+            icon: Icons.event_busy_rounded,
+            title: t.contractsTitle,
+            subtitle: t.contractsSubtitle,
             onTap: () =>
-                openProfilePage<void>(context, const LifeEventsScreen()),
+                openProfilePage<void>(context, const CancelInTimeScreen()),
           ),
         ),
         TutorialTarget(
-          steps: const [
-            TutorialStep.smartProofPack,
-            TutorialStep.shareProofPack,
-          ],
-          child: PremiumBuilder(
-            initial: isPremium,
-            builder: (context, isPremium) => SettingsTile(
-              icon: Icons.folder_shared_rounded,
-              title: t.proofPackTitle,
-              subtitle: t.proofPackSubtitle,
-              trailing: PremiumLockIcon.unless(isPremium),
-              onTap: () => isPremium
-                  ? openProfilePage<void>(context, const ProofPackScreen())
-                  : openPlans(context),
-            ),
+          steps: const [TutorialStep.smartCare],
+          child: SettingsTile(
+            icon: Icons.handyman_rounded,
+            title: t.careTitle,
+            subtitle: t.careSubtitle,
+            onTap: () => openProfilePage<void>(context, const CareScreen()),
           ),
         ),
         TutorialTarget(

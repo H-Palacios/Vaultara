@@ -29,13 +29,12 @@ void main() {
         final playable = ScreenTourLauncher.handles(id) || guided.contains(id);
         expect(playable, isTrue, reason: '$id has no way to play');
       }
-      // The eleven that used to be picture stories are all screen tours now.
+      // The ones that used to be picture stories are all screen tours now.
       expect(tours.keys.toSet(), {
         TutorialIds.home,
         TutorialIds.renew,
         TutorialIds.askVaultara,
         TutorialIds.lostWallet,
-        TutorialIds.lifeEvents,
         TutorialIds.photosSecurity,
         TutorialIds.sharing,
         TutorialIds.household,
@@ -171,7 +170,6 @@ void main() {
         isNot(contains('optional notes, and reminder')),
       );
       expect(l.tourWallet3Body, isNot(contains('Lost or Stolen')));
-      expect(l.tourLife3Body, startsWith('Each plan'));
     });
 
     test('the step counter shows both numbers in every language', () {

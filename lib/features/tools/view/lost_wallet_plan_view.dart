@@ -13,15 +13,15 @@ import 'package:vaultara/features/assistant/logic/assistant_navigator.dart';
 import 'package:vaultara/features/family/view/person_chip.dart';
 import 'package:vaultara/features/guides/data/renewal_guides.dart';
 import 'package:vaultara/features/records/view/kept_in_text.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/data/life_plan_repository.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/logic/life_plan_items.dart';
-import 'package:vaultara/features/tools/logic/life_tasks.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_items.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_steps.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_plan_controller.dart';
-import 'package:vaultara/features/tools/services/life_plan_share.dart';
+import 'package:vaultara/features/tools/services/lost_wallet_share.dart';
 import 'package:vaultara/features/tools/services/lost_wallet_report.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_sheet.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_text.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_widgets.dart';
@@ -38,7 +38,7 @@ import 'package:vaultara/features/vault/view/record_photos_button.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/shell/shell_state.dart';
 import 'package:vaultara/features/tools/view/block_number_sheet.dart';
-import 'package:vaultara/features/tools/services/life_plan_summary.dart';
+import 'package:vaultara/features/tools/services/lost_wallet_summary.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/features/tutorials/services/tutorial_controller.dart';
@@ -48,7 +48,7 @@ import 'package:vaultara/core/data/models/tracked_item.dart';
 /// number, replace the documents, then the steps that keep the damage
 /// small. Cards come first because every minute counts.
 class LostWalletPlanView extends StatefulWidget {
-  final LifePlan plan;
+  final LostWalletPlan plan;
 
   /// The tutorial: records to show in place of the user's. The plan is
   /// then a sample too, so nothing is saved or synced.
@@ -91,7 +91,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
   /// ask whether it is blocked now.
   String? _callingId;
 
-  LifePlan get _plan => widget.plan;
+  LostWalletPlan get _plan => widget.plan;
 
   bool get _preview => widget.sampleRecords != null;
 
@@ -113,8 +113,8 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     final id = _callingId;
     _callingId = null;
     if (id == null || !mounted) return;
-    final view = LifePlanItems.build(_current, _records);
-    LifeRecordItem? item;
+    final view = LostWalletItems.build(_current, _records);
+    LostWalletRecordItem? item;
     for (final r in view.records) {
       if (r.record.id == id) item = r;
     }
@@ -127,7 +127,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
       kind: SnackKind.notice,
       icon: Icons.phone_callback_rounded,
       actionLabel: loc.lostWalletBlocked,
-      onAction: () => _mark(found, LifeItemStatus.cancelled),
+      onAction: () => _mark(found, LostWalletStatus.cancelled),
       duration: const Duration(seconds: 10),
     );
   }
@@ -150,10 +150,10 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
 
   /// Saves the plan, or nothing in the tutorial's sample, and says so
   /// when saving failed. True when it was saved.
-  Future<bool> _save(LifePlan plan) async {
+  Future<bool> _save(LostWalletPlan plan) async {
     if (_preview) return true;
     final loc = AppLocalizations.of(context)!;
-    final ok = await LifePlanRepository.save(plan);
+    final ok = await LostWalletPlanRepository.save(plan);
     if (!ok && mounted) {
       ActionFeedbackSnackbar.showInfo(
         context,
@@ -164,8 +164,8 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     return ok;
   }
 
-  LifePlan get _current =>
-      _preview ? _plan : LifePlanRepository.byId(_plan.id) ?? _plan;
+  LostWalletPlan get _current =>
+      _preview ? _plan : LostWalletPlanRepository.byId(_plan.id) ?? _plan;
 
   /// Lost turned out to be stolen, or the other way round. Blocked cards,
   /// ticked steps and the case number stay; only the steps that differ
@@ -188,25 +188,25 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 14)),
   );
 
-  void _mark(LifeRecordItem item, LifeItemStatus? status) {
+  void _mark(LostWalletRecordItem item, LostWalletStatus? status) {
     unawaited(_controller.mark(item, status));
   }
 
-  void _toggleRecord(LifeRecordItem item) {
+  void _toggleRecord(LostWalletRecordItem item) {
     if (item.isDone) {
       _mark(item, null);
       return;
     }
-    _markDone(item, LifePlanText.statusFor(item.rule.action));
+    _markDone(item, LostWalletPlanText.statusFor(item.action));
   }
 
   /// Marks a card done (blocked, not needed) and offers Undo.
-  void _markDone(LifeRecordItem item, LifeItemStatus status) {
+  void _markDone(LostWalletRecordItem item, LostWalletStatus status) {
     _mark(item, status);
     _offerUndo(() => _mark(item, null));
   }
 
-  void _toggleTask(LifeTaskItem item) {
+  void _toggleTask(LostWalletStepItem item) {
     unawaited(_controller.setStep(item, !item.done));
     if (!item.done) {
       _offerUndo(() => unawaited(_controller.setStep(item, false)));
@@ -228,7 +228,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  void _removeCustom(LifeCustomTask task) {
+  void _removeCustom(LostWalletOwnStep task) {
     unawaited(_controller.removeOwnStep(task));
   }
 
@@ -251,7 +251,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
   }
 
   /// Saving a case number also ticks off reporting it to the police.
-  void _saveCase(LifeTaskItem? police) {
+  void _saveCase(LostWalletStepItem? police) {
     final loc = AppLocalizations.of(context)!;
     final result = _controller.saveCaseNumber(_case.text, police: police);
     if (result == CaseNumberResult.unchanged) return;
@@ -261,7 +261,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     }
   }
 
-  void _openRecord(LifeRecordItem item) {
+  void _openRecord(LostWalletRecordItem item) {
     AssistantNavigator.open(
       context,
       AssistantAction(
@@ -290,10 +290,10 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     await _controller.applyEdit(edited, RecordRepository.allActive());
   }
 
-  Future<void> _found(LifePlanView view) async {
+  Future<void> _found(LostWalletProgress view) async {
     final loc = AppLocalizations.of(context)!;
     final blocked = view.records
-        .where((r) => r.status == LifeItemStatus.cancelled)
+        .where((r) => r.status == LostWalletStatus.cancelled)
         .map((r) => r.record.name)
         .toList();
     final ok = await showDialog<bool>(
@@ -403,7 +403,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
       ),
     );
     if (ok != true || !mounted) return;
-    final done = await LifePlanRepository.delete(_plan.id);
+    final done = await LostWalletPlanRepository.delete(_plan.id);
     if (!done && mounted) {
       ActionFeedbackSnackbar.showInfo(
         context,
@@ -429,21 +429,21 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final plan = _plan;
-    final view = LifePlanItems.build(plan, _records);
-    final stolen = plan.variant == LifeEvents.variantStolen;
+    final view = LostWalletItems.build(plan, _records);
+    final stolen = plan.variant == LostWalletRules.variantStolen;
     final open = view.records.where((r) => !r.isDone).toList();
     final done = view.records.where((r) => r.isDone).toList();
     final block = open
-        .where((r) => r.rule.action == LifeAction.cancel)
+        .where((r) => r.action == LostWalletAction.cancel)
         .toList();
     final replace = open
-        .where((r) => r.rule.action == LifeAction.renew)
+        .where((r) => r.action == LostWalletAction.renew)
         .toList();
     final check = open
         .where(
           (r) =>
-              r.rule.action != LifeAction.cancel &&
-              r.rule.action != LifeAction.renew,
+              r.action != LostWalletAction.cancel &&
+              r.action != LostWalletAction.renew,
         )
         .toList();
     final urgent = view.tasks.where((t) => t.isUrgent).toList();
@@ -454,20 +454,20 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
       }.contains(r.record.subcategoryName),
     );
     final steps = view.tasks
-        .where((t) => !t.isUrgent && t.task != LifeTask.reportToPolice)
+        .where((t) => !t.isUrgent && t.task != LostWalletStep.reportToPolice)
         .toList();
     final trip = plan.isFinished || _preview ? null : _tripNow();
 
-    LifeTaskItem? police;
+    LostWalletStepItem? police;
     for (final t in view.tasks) {
-      if (t.task == LifeTask.reportToPolice) police = t;
+      if (t.task == LostWalletStep.reportToPolice) police = t;
     }
     final policeTask = police;
     final caseCard = LostWalletCaseCard(
       controller: _case,
       stolen: stolen,
       onSave: () => _saveCase(policeTask),
-      title: policeTask == null ? null : LifePlanText.task(loc, policeTask),
+      title: policeTask == null ? null : LostWalletPlanText.task(loc, policeTask),
       done: policeTask?.done ?? false,
       onToggle: policeTask == null ? null : () => _toggleTask(policeTask),
     );
@@ -483,7 +483,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
           );
     if (!_preview) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted) LifePlanSummary.sync(context, plan, view, next: nextLine);
+        if (mounted) LostWalletSummary.sync(context, plan, view, next: nextLine);
       });
     }
 
@@ -494,8 +494,8 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
       cacheExtent: TutorialController.listCacheExtent,
       children: [
         ScreenHeader(
-          title: LifePlanText.title(loc, plan),
-          subtitle: LifePlanText.dateLine(context, loc, plan),
+          title: LostWalletPlanText.title(loc, plan),
+          subtitle: LostWalletPlanText.dateLine(context, loc, plan),
           onBack: () => Navigator.of(context).maybePop(),
           trailing: PopupMenuButton<String>(
             icon: const Icon(Icons.more_vert_rounded),
@@ -513,7 +513,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
                     includePhotos: _isPremium,
                   );
                 case 'pdf':
-                  LifePlanShare.sharePdf(context, plan, view);
+                  LostWalletShare.sharePdf(context, plan, view);
                 case 'finish':
                   _finish(true);
                 case 'reopen':
@@ -528,7 +528,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
                 _menu(
                   'switch',
                   Icons.swap_horiz_rounded,
-                  plan.variant == LifeEvents.variantStolen
+                  plan.variant == LostWalletRules.variantStolen
                       ? loc.lostWalletSwitchToLost
                       : loc.lostWalletSwitchToStolen,
                 ),
@@ -661,9 +661,9 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
   List<Widget> _doneSection(
     AppLocalizations loc,
     ColorScheme scheme,
-    LifePlanView view,
-    List<LifeRecordItem> done,
-    List<LifeTaskItem> urgent,
+    LostWalletProgress view,
+    List<LostWalletRecordItem> done,
+    List<LostWalletStepItem> urgent,
   ) {
     final doneUrgent = urgent.where((t) => t.done).toList();
     final count = done.length + doneUrgent.length + view.removed;
@@ -730,7 +730,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
   }
 
   /// The name, who it belongs to and where it was kept.
-  Widget _recordTitle(LifeRecordItem item, {bool done = false}) {
+  Widget _recordTitle(LostWalletRecordItem item, {bool done = false}) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final record = item.record;
@@ -765,7 +765,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _rowMenu(LifeRecordItem item) {
+  Widget _rowMenu(LostWalletRecordItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     return PopupMenuButton<String>(
@@ -775,7 +775,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
           case 'open':
             _openRecord(item);
           case 'notNeeded':
-            _markDone(item, LifeItemStatus.notNeeded);
+            _markDone(item, LostWalletStatus.notNeeded);
         }
       },
       itemBuilder: (_) => [
@@ -789,7 +789,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _blockRow(LifeRecordItem item) {
+  Widget _blockRow(LostWalletRecordItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final line = item.record.lostLine;
@@ -805,7 +805,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
             WalletDoneCircle(
               done: false,
               label: loc.lostWalletBlocked,
-              onTap: () => _markDone(item, LifeItemStatus.cancelled),
+              onTap: () => _markDone(item, LostWalletStatus.cancelled),
             ),
             const SizedBox(width: 10),
             Expanded(
@@ -824,7 +824,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
                     WalletNote(
                       icon: Icons.call_made_rounded,
                       text: loc.lostWalletCalledAt(
-                        LifePlanText.dateTime(context, at),
+                        LostWalletPlanText.dateTime(context, at),
                       ),
                       colour: scheme.primary,
                     ),
@@ -855,7 +855,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
                       FilledButton.tonalIcon(
                         style: _compact,
                         onPressed: () =>
-                            _markDone(item, LifeItemStatus.cancelled),
+                            _markDone(item, LostWalletStatus.cancelled),
                         icon: const Icon(Icons.check_rounded, size: 18),
                         label: Text(loc.lostWalletBlocked),
                       ),
@@ -871,7 +871,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _replaceRow(LifeRecordItem item) {
+  Widget _replaceRow(LostWalletRecordItem item) {
     final loc = AppLocalizations.of(context)!;
     final group = item.record.subcategoryName;
     return Padding(
@@ -934,7 +934,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _checkRow(LifeRecordItem item) {
+  Widget _checkRow(LostWalletRecordItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     return Padding(
@@ -979,7 +979,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _doneRow(LifeRecordItem item) {
+  Widget _doneRow(LostWalletRecordItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final status = item.status;
@@ -1005,9 +1005,9 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
                   _recordTitle(item, done: true),
                   const SizedBox(height: 4),
                   Text(
-                    status == LifeItemStatus.cancelled
+                    status == LostWalletStatus.cancelled
                         ? loc.lostWalletBlocked
-                        : LifePlanText.done(loc, item),
+                        : LostWalletPlanText.done(loc, item),
                     style: TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w700,
@@ -1026,7 +1026,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
 
   /// The steps without a deadline, as one checklist card with a line
   /// between rows instead of a card each.
-  Widget _stepList(List<LifeTaskItem> steps) {
+  Widget _stepList(List<LostWalletStepItem> steps) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     return WalletPanel(
@@ -1084,19 +1084,19 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
 
   /// A step's text. The other cards step leaves out medical aid when the
   /// medical aid card is already listed under Check these.
-  String _taskText(AppLocalizations loc, LifeTaskItem item) {
-    if (item.task == LifeTask.walletLoyalty && _hasMedicalCard) {
+  String _taskText(AppLocalizations loc, LostWalletStepItem item) {
+    if (item.task == LostWalletStep.walletLoyalty && _hasMedicalCard) {
       return loc.lifeTaskWalletOtherCardsShort;
     }
-    return LifePlanText.task(loc, item);
+    return LostWalletPlanText.task(loc, item);
   }
 
   bool _hasMedicalCard = false;
 
-  Widget _stepText(LifeTaskItem item) {
+  Widget _stepText(LostWalletStepItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final statements = item.task == LifeTask.walletStatements;
+    final statements = item.task == LostWalletStep.walletStatements;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1121,12 +1121,12 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     );
   }
 
-  Widget _taskRow(LifeTaskItem item) {
+  Widget _taskRow(LostWalletStepItem item) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final custom = item.custom;
-    final text = LifePlanText.task(loc, item);
-    final statements = item.task == LifeTask.walletStatements;
+    final text = LostWalletPlanText.task(loc, item);
+    final statements = item.task == LostWalletStep.walletStatements;
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
       child: WalletPanel(

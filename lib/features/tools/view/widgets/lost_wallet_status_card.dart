@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/records/view/kept_in_text.dart';
-import 'package:vaultara/features/tools/data/life_plan.dart';
-import 'package:vaultara/features/tools/logic/life_events.dart';
-import 'package:vaultara/features/tools/logic/life_plan_items.dart';
-import 'package:vaultara/features/tools/view/life_plan_text.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/features/tools/logic/lost_wallet_items.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_plan_text.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/features/tools/view/widgets/lost_wallet_pill.dart';
@@ -11,8 +11,8 @@ import 'package:vaultara/features/tools/view/widgets/lost_wallet_pill.dart';
 /// How far along the plan is, what happened, and the button for when the
 /// wallet turns up.
 class LostWalletStatusCard extends StatelessWidget {
-  final LifePlan plan;
-  final LifePlanView view;
+  final LostWalletPlan plan;
+  final LostWalletProgress view;
   final VoidCallback onFound;
 
   const LostWalletStatusCard({
@@ -34,7 +34,7 @@ class LostWalletStatusCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final stolen = plan.variant == LifeEvents.variantStolen;
+    final stolen = plan.variant == LostWalletRules.variantStolen;
     final progress = view.total == 0 ? 0.0 : view.done / view.total;
     final accent = plan.isFound
         ? scheme.primary
@@ -80,7 +80,7 @@ class LostWalletStatusCard extends StatelessWidget {
                     Text(
                       plan.isFound
                           ? loc.lostWalletFoundOn(
-                              LifePlanText.date(context, plan.foundAt!),
+                              LostWalletPlanText.date(context, plan.foundAt!),
                             )
                           : loc.lifePlanProgress(view.done, view.total),
                       style: const TextStyle(
@@ -107,7 +107,7 @@ class LostWalletStatusCard extends StatelessWidget {
                     if (next == null) ...[
                       const SizedBox(height: 4),
                       Text(
-                        LifeEvents.body(loc, plan.event, plan.variant),
+                        LostWalletRules.body(loc, plan.variant),
                         style: TextStyle(
                           fontSize: 13,
                           height: 1.4,

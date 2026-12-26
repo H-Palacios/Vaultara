@@ -5,7 +5,9 @@ import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/home/data/home_overview_loader.dart';
-import 'package:vaultara/features/tools/data/life_plan_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
 
 /// Reads what Home shows first, from the copies kept on the phone, as soon
@@ -80,14 +82,25 @@ class HomeWarmUp {
     _quietly(RecordRepository.loadForCurrentUser()),
     _quietly(CategoryRepository.fillFromPhoneCopy()),
     _quietly(_trips()),
-    _quietly(_lifePlans()),
+    _quietly(_lostWallet()),
+    _quietly(_tools()),
   ]);
 
-  /// Plans in progress, such as a lost or stolen wallet, so their card is
-  /// on Home when it opens rather than appearing after it.
-  static Future<void> _lifePlans() {
-    LifePlanRepository.start();
-    return untilTrue(LifePlanRepository.loaded);
+  /// A lost or stolen wallet in progress, so its card is on Home when it
+  /// opens rather than appearing after it.
+  static Future<void> _lostWallet() {
+    LostWalletPlanRepository.start();
+    return untilTrue(LostWalletPlanRepository.loaded);
+  }
+
+  /// Contracts and care that may be due soon, for the same reason.
+  static Future<void> _tools() {
+    ContractRepository.start();
+    CareRepository.start();
+    return Future.wait<void>([
+      untilTrue(ContractRepository.loaded),
+      untilTrue(CareRepository.loaded),
+    ]);
   }
 
   /// The trips, so the trip card shows the next trip, or the invitation

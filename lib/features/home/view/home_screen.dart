@@ -23,7 +23,8 @@ import 'package:vaultara/features/profile/view/widgets/my_avatar.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tour_screen.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
-import 'package:vaultara/features/tools/view/life_plans_home_section.dart';
+import 'package:vaultara/features/home/view/widgets/home_tools_due.dart';
+import 'package:vaultara/features/tools/view/lost_wallet_home_section.dart';
 import 'package:vaultara/features/travel/view/travel_check_card.dart';
 import 'package:vaultara/features/tutorials/services/tutorial_controller.dart';
 
@@ -154,7 +155,8 @@ class HomeScreenState extends State<HomeScreen>
       isPremium: widget.isPremium,
       onOpenCategories: widget.onOpenCategories,
     );
-    // Trips and life event plans, pointed at together by the Home tour.
+    // Trips, a lost wallet in progress, and what is due in the tools,
+    // pointed at together by the Home tour.
     final rest = <Widget>[
       const SizedBox(height: 16),
       TutorialTarget(
@@ -163,7 +165,8 @@ class HomeScreenState extends State<HomeScreen>
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             TravelCheckCard(isPremium: widget.isPremium, sample: tour),
-            LifePlansHomeSection(sample: tour),
+            LostWalletHomeSection(sample: tour),
+            HomeToolsDue(sample: tour),
           ],
         ),
       ),

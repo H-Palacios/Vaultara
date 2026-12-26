@@ -140,11 +140,6 @@ class PhotoLockPoints extends StatelessWidget {
           icon: Icons.link_off_rounded,
           text: loc.photoLockPointShare,
         ),
-        const SizedBox(height: 12),
-        PhotoLockPoint(
-          icon: Icons.folder_shared_rounded,
-          text: loc.photoLockPointProofPack,
-        ),
       ],
     );
   }
