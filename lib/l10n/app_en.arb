@@ -3041,105 +3041,6 @@
   "@lostWalletHowToReplace": {
     "description": "Button that opens a replacement guide"
   },
-  "lifeEventsTitle": "Life events",
-  "@lifeEventsTitle": {
-    "description": "Screen and settings tile title"
-  },
-  "lifeEventsSubtitle": "Moving, a new name, a baby or a new car? Get a plan for what to update",
-  "@lifeEventsSubtitle": {
-    "description": "Settings tile subtitle"
-  },
-  "lifeEventsIntro": "Pick what is happening. Vaultara makes a plan from your saved records, shows what to do before and after the day, and reminds you.",
-  "@lifeEventsIntro": {
-    "description": "Intro text"
-  },
-  "lifeEventMoving": "I am moving house",
-  "@lifeEventMoving": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventMovingBody": "These usually have your address on them. Update each one after you move.",
-  "@lifeEventMovingBody": {
-    "description": "Explanation"
-  },
-  "lifeEventName": "I am changing my name",
-  "@lifeEventName": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventNameBody": "These show your name. Most of them need updating after a marriage or a name change.",
-  "@lifeEventNameBody": {
-    "description": "Explanation"
-  },
-  "lifeEventCar": "I bought or sold a car",
-  "@lifeEventCar": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventCarBody": "Transfer, update or cancel these for the car.",
-  "@lifeEventCarBody": {
-    "description": "Explanation"
-  },
-  "lifeEventJob": "I am starting or leaving a job",
-  "@lifeEventJob": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventJobBody": "Return, cancel or move these when your job changes.",
-  "@lifeEventJobBody": {
-    "description": "Explanation"
-  },
-  "lifeEventCountry": "I am moving to another country",
-  "@lifeEventCountry": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventCountryBody": "Check each of these before you leave and again after you arrive.",
-  "@lifeEventCountryBody": {
-    "description": "Explanation"
-  },
-  "lifeEventCount": "{count, plural, one{{count} of your records} other{{count} of your records}}",
-  "@lifeEventCount": {
-    "description": "How many saved records this event affects",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "proofPackTitle": "Document pack",
-  "@proofPackTitle": {
-    "description": "Feature name: one PDF with chosen documents to prove things to someone. Screen and tile title"
-  },
-  "proofPackSubtitle": "Put chosen records and their photos into one PDF",
-  "@proofPackSubtitle": {
-    "description": "Settings tile subtitle"
-  },
-  "proofPackIntro": "Choose the records someone asked you for, like an employer, an embassy or an insurer. Vaultara puts them in one PDF you can email or upload.",
-  "@proofPackIntro": {
-    "description": "Intro text"
-  },
-  "proofPackPhotos": "Include photos",
-  "@proofPackPhotos": {
-    "description": "Switch label"
-  },
-  "proofPackCreate": "{count, plural, one{Create PDF with {count} record} other{Create PDF with {count} records}}",
-  "@proofPackCreate": {
-    "description": "Button label",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "proofPackPickOne": "Choose at least one record",
-  "@proofPackPickOne": {
-    "description": "Disabled button label when nothing is selected"
-  },
-  "proofPackPrepared": "Prepared on {date}",
-  "@proofPackPrepared": {
-    "description": "Line in the PDF. date is a formatted date",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
   "proofPackExpires": "Expires {date}",
   "@proofPackExpires": {
     "description": "Line in the PDF. date is a formatted date",
@@ -3148,18 +3049,6 @@
         "type": "String"
       }
     }
-  },
-  "proofPackBuilding": "Creating your PDF",
-  "@proofPackBuilding": {
-    "description": "Progress message"
-  },
-  "proofPackError": "Could not create the PDF. Try again.",
-  "@proofPackError": {
-    "description": "Error message"
-  },
-  "proofPackPdfSkipped": "This record also has a PDF file, which is not included here.",
-  "@proofPackPdfSkipped": {
-    "description": "Note in the PDF"
   },
   "smartToolsSection": "Smart tools",
   "@smartToolsSection": {
@@ -3834,10 +3723,6 @@
   "@tutorialsSmartToolsTitle": {
     "description": "Title of the Smart tools tutorial card on the Tutorials screen."
   },
-  "tutorialsSmartToolsSubtitle": "Lost or stolen, life events, document packs and shared links",
-  "@tutorialsSmartToolsSubtitle": {
-    "description": "Short description of the Smart tools tutorial card."
-  },
   "tutorialsFamilyTitle": "Family and People",
   "@tutorialsFamilyTitle": {
     "description": "Title of the Family and people tutorial card on the Tutorials screen."
@@ -3873,10 +3758,6 @@
   "tutorialTravelTripChecklist": "Keep a checklist for the trip and tick items off as you get ready.",
   "@tutorialTravelTripChecklist": {
     "description": "Travel tutorial message over the trip checklist."
-  },
-  "tutorialSmartProofPack": "Document pack puts the records you choose, with their photos, into one PDF you can share.",
-  "@tutorialSmartProofPack": {
-    "description": "Smart tools tutorial message over the Proof pack tile."
   },
   "tutorialSmartSharedLinks": "Shared links lists every link you have shared. Stop a link at any time and it no longer opens.",
   "@tutorialSmartSharedLinks": {
@@ -4520,10 +4401,6 @@
   },
   "photoLockPointShare": "Share links cannot show encrypted photos. You can still share the record details.",
   "@photoLockPointShare": {
-    "description": ""
-  },
-  "photoLockPointProofPack": "Document packs still include your photos when you make them on your phone.",
-  "@photoLockPointProofPack": {
     "description": ""
   },
   "photoLockTurnOn": "Turn on encrypted photos",
@@ -8474,66 +8351,18 @@
   "@assistantHistoryOlder": {
     "description": "Group heading in the Ask Vaultara chat list for chats older than 30 days."
   },
-  "lifeEventHomeBuy": "I am buying a home",
-  "lifeEventHomeBuyBody": "Arrange cover for the new home before you move in, then update your address everywhere.",
-  "lifeEventHomeSell": "I am selling my home",
-  "lifeEventHomeSellBody": "Keep your cover until the sale is final, then cancel what you no longer need.",
-  "lifeEventMarriage": "I am getting married",
-  "lifeEventMarriageBody": "Update these after the wedding, especially if you change your name or add your partner to a policy.",
-  "lifeEventDivorce": "I am getting divorced",
-  "lifeEventDivorceBody": "Check who is covered and named on each of these, and close or split anything you shared.",
-  "lifeEventBaby": "We are having a baby",
-  "lifeEventBabyBody": "Add the baby to your cover and check your policies. Add the baby in Family to track their documents.",
-  "lifeEventStudies": "I am starting studies",
-  "lifeEventStudiesBody": "Check your permits, cover and student documents before your studies start.",
-  "lifeEventRetiring": "I am retiring",
-  "lifeEventRetiringBody": "Return work items and check your cover, because work benefits usually end.",
-  "lifeEventChildAdult": "My child is turning 16 or 18",
-  "@lifeEventChildAdult": {
-    "description": "Life event: the user's child turns 16 or 18."
-  },
-  "lifeEventChildAdultBody": "Pick your child. At this age they often need their own ID, passport, licence or cover.",
-  "lifeEventBereavement": "Someone in my family died",
-  "@lifeEventBereavement": {
-    "description": "Life event: a family member died. Keep it gentle."
-  },
-  "lifeEventBereavementBody": "Pick the person who died. Their records may need to be cancelled, claimed or moved to someone else. Take it one step at a time.",
-  "lifeNeedProofOfAddress": "Proof of address",
-  "lifeNeedPoliceClearance": "Police clearance certificate",
-  "@lifeNeedPoliceClearance": {
-    "description": "Document showing a person has no criminal record, often needed to move abroad."
-  },
-  "lifeNeedVaccination": "Vaccination certificate",
-  "lifeNeedStudentCard": "Student card",
-  "lifePlanStartTitle": "Start a plan",
-  "lifePlanStartNew": "What is happening?",
-  "lifePlanInProgress": "In progress",
-  "lifePlanFinishedSection": "Finished",
-  "lifePlanWhen": "When is it happening?",
   "lifePlanPickDate": "Pick a date",
   "lifePlanNoDate": "No date yet",
-  "lifePlanWho": "Who is it for?",
-  "lifePlanAddPerson": "Add them in Family first, so Vaultara can find their records.",
-  "lifePlanDestination": "Which country are you moving to?",
-  "lifePlanDestinationOptional": "Country (optional)",
-  "lifePlanBefore": "Before",
-  "lifePlanAfter": "After",
   "lifePlanToDo": "To do",
   "lifePlanDoneSection": "Done",
-  "lifePlanMayNeed": "You may also need",
-  "lifePlanDoUpdate": "Update the details",
   "lifePlanDoRenew": "Renew it",
   "lifePlanDoCancel": "Cancel or return it",
   "lifePlanDoCheck": "Check it still fits",
-  "lifePlanMark": "Mark as",
   "lifePlanStatusUpdated": "Updated",
   "lifePlanStatusRenewed": "Renewed",
   "lifePlanStatusCancelled": "Cancelled",
   "lifePlanStatusNotNeeded": "Not needed",
   "lifePlanStatusUndo": "Not done yet",
-  "lifePlanFlagExpires": "Expires around this date. Renew it first.",
-  "lifePlanFlagPassport": "Expires within 6 months of the move. Many countries want more time left, so renew it before you go.",
-  "lifePlanFlagConvert": "You may need to swap it for a local licence after you move. Check the local rules.",
   "lifePlanAutoChanged": "Vaultara saw this record change, so it is marked as done.",
   "lifePlanAutoAdded": "Added after you started this plan.",
   "lifePlanProgress": "{done} of {total} done",
@@ -8548,15 +8377,6 @@
       }
     }
   },
-  "lifePlanDaysToGo": "{count, plural, =1{{count} day to go} other{{count} days to go}}",
-  "@lifePlanDaysToGo": {
-    "description": "Days until the date of a life event plan.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "lifePlanDaysAgo": "{count, plural, =1{{count} day ago} other{{count} days ago}}",
   "@lifePlanDaysAgo": {
     "description": "Days since the date of a life event plan.",
@@ -8566,7 +8386,6 @@
       }
     }
   },
-  "lifePlanAllDone": "Everything is done. You can mark the plan as finished.",
   "lifePlanFinish": "Mark as finished",
   "lifePlanReopen": "Open it again",
   "lifePlanDelete": "Delete plan",
@@ -8574,360 +8393,10 @@
   "lifePlanDeleteBody": "Only the plan is deleted. Your records stay as they are.",
   "lifePlanLimit": "You can have up to 10 plans in progress. Finish or delete one first.",
   "lifePlanSaveError": "The plan could not be saved. Check your connection and try again.",
-  "lifePlanStarted": "Plan started",
-  "lifePlanReminderBody": "Open the plan to see what is left to do.",
   "lifePlanReminderAfter": "Some things are still left to do. Open the plan to finish them.",
-  "lifePlanSuggestCar": "Bought or sold a car? See what else to update.",
-  "lifePlanSuggestTrip": "Moving there for a while?",
-  "lifePlanSuggestTripBody": "Start a plan for moving to another country. Vaultara shows what to sort out before you go.",
-  "lifeGroupHome": "Home",
-  "@lifeGroupHome": {
-    "description": "Group heading in the life events picker."
-  },
-  "lifeGroupFamily": "Family",
-  "@lifeGroupFamily": {
-    "description": "Group heading in the life events picker."
-  },
-  "lifeGroupWork": "Work and study",
-  "@lifeGroupWork": {
-    "description": "Group heading in the life events picker."
-  },
-  "lifeGroupCarTravel": "Car and travel",
-  "@lifeGroupCarTravel": {
-    "description": "Group heading in the life events picker."
-  },
-  "lifeGroupEmergency": "Something went wrong",
-  "@lifeGroupEmergency": {
-    "description": "Group heading in the life events picker."
-  },
-  "lifeEventCarBuy": "I bought a car",
-  "@lifeEventCarBuy": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventCarBuyBody": "Get cover before you drive it home, then put the car in your name.",
-  "@lifeEventCarBuyBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventCarSell": "I sold a car",
-  "@lifeEventCarSell": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventCarSellBody": "Tell the licensing office about the sale and cancel the cover once the car is no longer yours.",
-  "@lifeEventCarSellBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventJobStart": "I am starting a new job",
-  "@lifeEventJobStart": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventJobStartBody": "Check your permits before you start, then set up your work card and benefits.",
-  "@lifeEventJobStartBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventJobLeave": "I am leaving my job",
-  "@lifeEventJobLeave": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventJobLeaveBody": "Return work items and check what happens to the cover your job gave you.",
-  "@lifeEventJobLeaveBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventLostPhone": "I lost my phone or it was stolen",
-  "@lifeEventLostPhone": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventLostPhoneBody": "Act fast. Someone with your phone and SIM card can get into your bank and email. Do the first steps right away.",
-  "@lifeEventLostPhoneBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventJobLoss": "I lost my job",
-  "@lifeEventJobLoss": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventJobLossBody": "This is hard. Take it one step at a time. Some claims have a deadline, so start with those.",
-  "@lifeEventJobLossBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventDisaster": "Fire, flood or break-in at home",
-  "@lifeEventDisaster": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventDisasterBody": "Make sure everyone is safe first. Then take photos, contact your insurer and replace what was lost.",
-  "@lifeEventDisasterBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeEventCaringParent": "I am looking after a parent",
-  "@lifeEventCaringParent": {
-    "description": "Life event option, first person"
-  },
-  "lifeEventCaringParentBody": "Pick the person you are caring for. Check their documents and cover, and keep what you need close by.",
-  "@lifeEventCaringParentBody": {
-    "description": "Short explanation shown when starting a plan for this life event."
-  },
-  "lifeVariantCarQuestion": "Did you buy or sell?",
-  "@lifeVariantCarQuestion": {
-    "description": "Question in the car life event plan."
-  },
-  "lifeVariantJobQuestion": "Are you starting or leaving?",
-  "@lifeVariantJobQuestion": {
-    "description": "Question in the job life event plan."
-  },
-  "lifeVariantBuy": "Bought",
-  "@lifeVariantBuy": {
-    "description": "Answer: bought a car."
-  },
-  "lifeVariantSell": "Sold",
-  "@lifeVariantSell": {
-    "description": "Answer: sold a car."
-  },
-  "lifeVariantStart": "Starting",
-  "@lifeVariantStart": {
-    "description": "Answer: starting a job."
-  },
-  "lifeVariantLeave": "Leaving",
-  "@lifeVariantLeave": {
-    "description": "Answer: leaving a job."
-  },
-  "lifeTaskRedirectPost": "Ask for your post to be sent to your new address",
-  "@lifeTaskRedirectPost": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskNewAddressEveryone": "Give your new address to your employer, tax office, doctor and school",
-  "@lifeTaskNewAddressEveryone": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskMoveUtilities": "Close or move your electricity, water and internet accounts",
-  "@lifeTaskMoveUtilities": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskMeterReadings": "Take meter readings and photos on the day you move out",
-  "@lifeTaskMeterReadings": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskSaveHomePapers": "Add a photo of the sale or transfer papers to Vaultara",
-  "@lifeTaskSaveHomePapers": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskHandOverKeys": "Hand over keys, remotes and access tags",
-  "@lifeTaskHandOverKeys": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskOfficialNameProof": "Get official proof of your new name first. Most offices ask for it.",
-  "@lifeTaskOfficialNameProof": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskTellNameChange": "Tell your bank, employer, doctor and tax office about your new name",
-  "@lifeTaskTellNameChange": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskUpdateOnlineAccounts": "Change your name on your email, phone and online accounts",
-  "@lifeTaskUpdateOnlineAccounts": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskSaveMarriageCertificate": "Add a photo of the marriage certificate to Vaultara",
-  "@lifeTaskSaveMarriageCertificate": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCheckBeneficiaries": "Check who is named as beneficiary on your policies and accounts",
-  "@lifeTaskCheckBeneficiaries": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskUpdateWill": "Make or update a will",
-  "@lifeTaskUpdateWill": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskSaveDivorceOrder": "Add a photo of the final divorce order to Vaultara",
-  "@lifeTaskSaveDivorceOrder": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskSplitSharedAccounts": "Close or split shared accounts and change shared passwords",
-  "@lifeTaskSplitSharedAccounts": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskRegisterBirth": "Register the birth and get the birth certificate",
-  "@lifeTaskRegisterBirth": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskAddBabyToFamily": "Add the baby in Family so their documents are tracked",
-  "@lifeTaskAddBabyToFamily": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCarRegisterInName": "Put the car in your name within the time the law allows",
-  "@lifeTaskCarRegisterInName": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCarSavePapers": "Add a photo of the sale agreement to Vaultara",
-  "@lifeTaskCarSavePapers": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCarNotifySale": "Tell the licensing office you sold the car and keep the proof",
-  "@lifeTaskCarNotifySale": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCarRemoveTags": "Remove toll tags, parking cards and personal items",
-  "@lifeTaskCarRemoveTags": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobGiveDetails": "Give your bank details and tax number to your new employer",
-  "@lifeTaskJobGiveDetails": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobJoinBenefits": "Join the medical cover and pension your employer offers",
-  "@lifeTaskJobJoinBenefits": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobReturnItems": "Return work items such as a laptop, card or keys",
-  "@lifeTaskJobReturnItems": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobLastPayslip": "Ask for your last payslip and a letter that confirms your work dates",
-  "@lifeTaskJobLastPayslip": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobAskBenefits": "Ask what happens to your medical cover and pension",
-  "@lifeTaskJobAskBenefits": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobUnemployment": "Ask about unemployment benefits now. Claims often have a deadline.",
-  "@lifeTaskJobUnemployment": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskJobPauseDebits": "List your debit orders and subscriptions, and pause what you can",
-  "@lifeTaskJobPauseDebits": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskStudySaveLetters": "Add photos of your acceptance letter and fee statements to Vaultara",
-  "@lifeTaskStudySaveLetters": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskStudyFunding": "Check the deadlines for bursaries, loans or other funding",
-  "@lifeTaskStudyFunding": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskRetirePension": "Ask how and when your pension will be paid",
-  "@lifeTaskRetirePension": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskRetireOwnCover": "Arrange your own medical cover if your work cover ends",
-  "@lifeTaskRetireOwnCover": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCountryTellBankTax": "Tell your bank and tax office that you are leaving",
-  "@lifeTaskCountryTellBankTax": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCountryScanCopies": "Add a photo of every important document to Vaultara",
-  "@lifeTaskCountryScanCopies": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskCountryLicenceRules": "Check whether you must swap your driving licence",
-  "@lifeTaskCountryLicenceRules": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskChildOwnId": "Help them apply for their own ID if they need one",
-  "@lifeTaskChildOwnId": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskChildBankAccount": "Help them open their own bank account",
-  "@lifeTaskChildBankAccount": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDeathCertificates": "Get a few certified copies of the death certificate",
-  "@lifeTaskDeathCertificates": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDeathTellOrganisations": "Tell the bank, insurers and employer",
-  "@lifeTaskDeathTellOrganisations": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDeathFindWill": "Find the will and contact the executor",
-  "@lifeTaskDeathFindWill": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDeathStopReminders": "When you are ready, turn off reminders for their records",
-  "@lifeTaskDeathStopReminders": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskPhoneBlockSim": "Call your network to block the SIM card. This stops SIM swap fraud.",
-  "@lifeTaskPhoneBlockSim": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskPhoneBlockBanking": "Call your bank to block banking on the phone",
-  "@lifeTaskPhoneBlockBanking": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskPhoneLockErase": "Lock or erase the phone from another device",
-  "@lifeTaskPhoneLockErase": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskPhoneChangePasswords": "Change your email and social media passwords",
-  "@lifeTaskPhoneChangePasswords": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
   "lifeTaskReportToPolice": "Report it to the police and keep the case number",
   "@lifeTaskReportToPolice": {
     "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDisasterSafePlace": "Make sure everyone is safe and has a place to stay",
-  "@lifeTaskDisasterSafePlace": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDisasterPhotos": "Take photos of the damage before you clean up",
-  "@lifeTaskDisasterPhotos": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDisasterContactInsurer": "Contact your insurer as soon as you can",
-  "@lifeTaskDisasterContactInsurer": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskDisasterProofPack": "Send copies of your documents with Document pack",
-  "@lifeTaskDisasterProofPack": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskParentFindPapers": "Find out where their important papers are kept",
-  "@lifeTaskParentFindPapers": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskParentPermission": "Ask if you may speak to their bank, doctor and insurer for them",
-  "@lifeTaskParentPermission": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifeTaskParentMedicines": "Keep a list of their medicines and doctors",
-  "@lifeTaskParentMedicines": {
-    "description": "A step in a life event plan that is not a saved record. Imperative, short."
-  },
-  "lifePlanDoClaim": "Make a claim",
-  "@lifePlanDoClaim": {
-    "description": "What to do with a record in a life event plan, such as a life policy after a death."
-  },
-  "lifePlanStatusClaimed": "Claimed",
-  "@lifePlanStatusClaimed": {
-    "description": "Status of a record in a life event plan."
-  },
-  "lifePlanStartBy": "{weeks, plural, =1{Start by {date}. A new one usually takes about a week.} other{Start by {date}. A new one usually takes about {weeks} weeks.}}",
-  "@lifePlanStartBy": {
-    "description": "When to start renewing so a new document is ready by the date of the event.",
-    "placeholders": {
-      "date": {
-        "type": "String"
-      },
-      "weeks": {
-        "type": "int"
-      }
-    }
-  },
-  "lifePlanStartNow": "{weeks, plural, =1{Start now. A new one usually takes about a week.} other{Start now. A new one usually takes about {weeks} weeks.}}",
-  "@lifePlanStartNow": {
-    "description": "Shown when the suggested start date has passed.",
-    "placeholders": {
-      "weeks": {
-        "type": "int"
-      }
-    }
-  },
-  "lifePlanPrivateTitle": "Your plan",
-  "@lifePlanPrivateTitle": {
-    "description": "Notification title for a private life event, so the event does not show on a locked screen."
   },
   "lifePlanWhenHappened": "When did it happen?",
   "@lifePlanWhenHappened": {
@@ -8941,10 +8410,6 @@
   "@lifePlanReminderCheckIn": {
     "description": "Reminder 30 days after the date of a life event plan."
   },
-  "lifePlanDoFirst": "Do this first",
-  "@lifePlanDoFirst": {
-    "description": "Heading for urgent steps in a life event plan."
-  },
   "lifePlanSteps": "Other steps",
   "@lifePlanSteps": {
     "description": "Heading for steps in a life event plan that are not saved records."
@@ -8952,51 +8417,6 @@
   "lifePlanAddOwnStep": "Add your own step",
   "@lifePlanAddOwnStep": {
     "description": "Button and dialog title to add a step to a life event plan."
-  },
-  "lifePlanWhoToTell": "Who to tell",
-  "@lifePlanWhoToTell": {
-    "description": "Plan menu (moving, a new name): shares the organisations to tell and a message."
-  },
-  "lifePlanTellHeading": "Organisations to tell:",
-  "@lifePlanTellHeading": {
-    "description": "First line of the shared Who to tell text."
-  },
-  "lifePlanTellAddress": "Hello, I have moved. Please update the address on my account to: (your new address). Thank you.",
-  "@lifePlanTellAddress": {
-    "description": "Message to send organisations after moving. Keep the square brackets."
-  },
-  "lifePlanTellName": "Hello, my name has changed. Please update the name on my account to: (your new name). I can send proof if you need it. Thank you.",
-  "@lifePlanTellName": {
-    "description": "Message to send organisations after a name change. Keep the square brackets."
-  },
-  "lifePlanReuseSteps": "Add my own steps from last time ({count})",
-  "@lifePlanReuseSteps": {
-    "description": "Start sheet: copies the own steps of the last finished plan for the same event.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "lifeVariantJobAnyQuestion": "What is happening with your job?",
-  "@lifeVariantJobAnyQuestion": {
-    "description": "Start sheet question for the Job plan with three answers."
-  },
-  "lifeVariantJobLost": "I lost my job",
-  "@lifeVariantJobLost": {
-    "description": "Job plan answer that starts the job loss plan."
-  },
-  "lifeVariantMoveQuestion": "Are you renting or buying?",
-  "@lifeVariantMoveQuestion": {
-    "description": "Start sheet question for the Moving plan."
-  },
-  "lifeVariantMoveRent": "Renting or other",
-  "@lifeVariantMoveRent": {
-    "description": "Moving plan answer."
-  },
-  "lifeVariantMoveBuy": "Buying a home",
-  "@lifeVariantMoveBuy": {
-    "description": "Moving plan answer that starts the home buying plan."
   },
   "assistantStepLifePlan": "Checking your plan",
   "@assistantStepLifePlan": {
@@ -9022,14 +8442,6 @@
   "@lifePlanStopReading": {
     "description": "Button that stops reading a life event plan aloud."
   },
-  "lifePlanProofPack": "Make a document pack",
-  "@lifePlanProofPack": {
-    "description": "Opens Proof pack with the records of a life event plan ticked."
-  },
-  "lifePlanOpenFamily": "Open Family",
-  "@lifePlanOpenFamily": {
-    "description": "Button that opens the Family screen from a life event plan."
-  },
   "lifePlanRemoved": "{count, plural, =1{{count} record you deleted counts as cancelled.} other{{count} records you deleted count as cancelled.}}",
   "@lifePlanRemoved": {
     "description": "Records deleted after a life event plan started.",
@@ -9038,19 +8450,6 @@
         "type": "int"
       }
     }
-  },
-  "lifePlanCosts": "Renewing these usually costs about {amount}.",
-  "@lifePlanCosts": {
-    "description": "The renewal costs of the records in a life event plan.",
-    "placeholders": {
-      "amount": {
-        "type": "String"
-      }
-    }
-  },
-  "lifePlanSuggestMove": "Moving to a new home? See what else to update.",
-  "@lifePlanSuggestMove": {
-    "description": "Offer to start a moving plan after a new lease or home cover is saved."
   },
   "keptInTitle": "Where I keep it",
   "@keptInTitle": {
@@ -9108,10 +8507,6 @@
   "@lifeEventWalletStolenBody": {
     "description": "Short explanation shown in a lost wallet plan."
   },
-  "lifeVariantWalletQuestion": "Was it lost or stolen?",
-  "@lifeVariantWalletQuestion": {
-    "description": "Question in the lost wallet plan."
-  },
   "lifeVariantLost": "Lost",
   "@lifeVariantLost": {
     "description": "Answer: the wallet was lost."
@@ -9138,18 +8533,6 @@
   },
   "lifeTaskWalletSubscriptions": "Put the new bank card on your debit orders, subscriptions and Google Pay or Apple Pay",
   "@lifeTaskWalletSubscriptions": {
-    "description": "A step in a lost wallet plan. Imperative, short."
-  },
-  "lifeTaskWalletPayApps": "Add the new cards to Google Pay or Apple Pay",
-  "@lifeTaskWalletPayApps": {
-    "description": "A step in a lost wallet plan. Imperative, short."
-  },
-  "lifeTaskWalletHealthCard": "Ask your medical aid or health insurer for a new member card",
-  "@lifeTaskWalletHealthCard": {
-    "description": "A step in a lost wallet plan. Imperative, short."
-  },
-  "lifeTaskWalletTransport": "Block your transport or toll card and move the balance",
-  "@lifeTaskWalletTransport": {
     "description": "A step in a lost wallet plan. Imperative, short."
   },
   "lifeTaskWalletLoyalty": "Replace other cards, like medical aid, transport and loyalty cards, and move any balance",
@@ -9636,10 +9019,6 @@
   "@tutorialsTitleSharing": {
     "description": "Short title of a tutorial."
   },
-  "tutorialsSubSharing": "Share a record, make a Document pack, stop a link",
-  "@tutorialsSubSharing": {
-    "description": "One line on what a tutorial covers."
-  },
   "tutorialsTitleImportScan": "Scan and import",
   "@tutorialsTitleImportScan": {
     "description": "Short title of a tutorial."
@@ -9662,14 +9041,6 @@
   },
   "tutorialsSubLostWallet": "Get ready now, act fast if it goes missing",
   "@tutorialsSubLostWallet": {
-    "description": "One line on what a tutorial covers."
-  },
-  "tutorialsTitleLifeEvents": "Life events",
-  "@tutorialsTitleLifeEvents": {
-    "description": "Short title of a tutorial."
-  },
-  "tutorialsSubLifeEvents": "A plan for moving, a baby, a new job and more",
-  "@tutorialsSubLifeEvents": {
     "description": "One line on what a tutorial covers."
   },
   "tutorialsTitleAsk": "Ask Ivy",
@@ -9698,10 +9069,6 @@
   },
   "tutorialsGroupTravelFamily": "Travel and family",
   "@tutorialsGroupTravelFamily": {
-    "description": "Heading on the Tutorials screen."
-  },
-  "tutorialsGroupEmergencies": "Life events and emergencies",
-  "@tutorialsGroupEmergencies": {
     "description": "Heading on the Tutorials screen."
   },
   "tutorialsGroupPaid": "Paid features",
@@ -9777,10 +9144,6 @@
   "@tutorialSmartLostWallet2": {
     "description": "Tip in a guided tutorial."
   },
-  "tutorialSmartLifeEvents2": "Moving, a new baby, a new job or an emergency? Life events gives you a plan with your records, steps and dates.",
-  "@tutorialSmartLifeEvents2": {
-    "description": "Tip in a guided tutorial."
-  },
   "tourHome1Title": "Your day at a glance",
   "@tourHome1Title": {
     "description": "Title of a tutorial step. Short."
@@ -9801,7 +9164,7 @@
   "@tourHome3Title": {
     "description": "Title of a tutorial step. Short."
   },
-  "tourHome3Body": "Trips you are planning and life event plans in progress show here, with what is left to do.",
+  "tourHome3Body": "Trips, contracts to cancel soon and jobs that are due show here.",
   "@tourHome3Body": {
     "description": "Text of a tutorial step."
   },
@@ -9949,38 +9312,6 @@
   "@tourWallet5Body": {
     "description": "Text of a tutorial step."
   },
-  "tourLife1Title": "Big moments, one plan",
-  "@tourLife1Title": {
-    "description": "Title of a tutorial step. Short."
-  },
-  "tourLife1Body": "Moving, a baby, a new job or an emergency: choose what is happening in Life events.",
-  "@tourLife1Body": {
-    "description": "Text of a tutorial step."
-  },
-  "tourLife2Title": "Your records, sorted",
-  "@tourLife2Title": {
-    "description": "Title of a tutorial step. Short."
-  },
-  "tourLife2Body": "The plan lists which records to update, cancel or renew, and which ones you may need to add.",
-  "@tourLife2Body": {
-    "description": "Text of a tutorial step."
-  },
-  "tourLife3Title": "Steps and dates",
-  "@tourLife3Title": {
-    "description": "Title of a tutorial step. Short."
-  },
-  "tourLife3Body": "Each plan also has steps that are not records, and start-by dates that tell you when to apply so nothing is late.",
-  "@tourLife3Body": {
-    "description": "Text of a tutorial step."
-  },
-  "tourLife4Title": "Make it yours",
-  "@tourLife4Title": {
-    "description": "Title of a tutorial step. Short."
-  },
-  "tourLife4Body": "Add your own steps, share the plan as a PDF and get reminders around the date.",
-  "@tourLife4Body": {
-    "description": "Text of a tutorial step."
-  },
   "tourPhotos1Title": "Photos of your documents",
   "@tourPhotos1Title": {
     "description": "Title of a tutorial step. Short."
@@ -10025,14 +9356,6 @@
         "type": "String"
       }
     }
-  },
-  "tourShare2Title": "Document pack",
-  "@tourShare2Title": {
-    "description": "Title of a tutorial step. Short."
-  },
-  "tourShare2Body": "Put the records you choose, with their photos, into one PDF for a landlord, bank or office.",
-  "@tourShare2Body": {
-    "description": "Text of a tutorial step."
   },
   "tourShare3Title": "Stay in control",
   "@tourShare3Title": {
@@ -12656,34 +11979,6 @@
   "@helpNoMailApp": {
     "description": "helpNoMailApp"
   },
-  "proofPackFooter": "Page {page} of {total} · Prepared with Vaultara",
-  "@proofPackFooter": {
-    "description": "Footer on every page of the proof pack PDF.",
-    "placeholders": {
-      "page": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "proofPackColRecord": "Record",
-  "@proofPackColRecord": {
-    "description": "proofPackColRecord"
-  },
-  "proofPackColHolder": "Holder",
-  "@proofPackColHolder": {
-    "description": "proofPackColHolder"
-  },
-  "proofPackColExpires": "Expires",
-  "@proofPackColExpires": {
-    "description": "proofPackColExpires"
-  },
-  "proofPackColStatus": "Status",
-  "@proofPackColStatus": {
-    "description": "proofPackColStatus"
-  },
   "assistantReport": "Report",
   "@assistantReport": {
     "description": "Tooltip of the flag button under an Ask Vaultara answer that reports it."
@@ -14475,159 +13770,9 @@
   "@updateDialogAction": {
     "description": "Button on the update dialog that starts the update."
   },
-  "proofPackShare": "Share",
-  "@proofPackShare": {
-    "description": "Button on the finished Proof pack PDF that opens the phone share menu."
-  },
-  "proofPackSave": "Save to phone",
-  "@proofPackSave": {
-    "description": "Button on the finished Proof pack PDF that saves the PDF on the phone."
-  },
-  "proofPackSaved": "Saved to your phone",
-  "@proofPackSaved": {
-    "description": "Message after the Proof pack PDF was saved on the phone."
-  },
-  "proofPackSaveError": "Could not save the PDF. Try again.",
-  "@proofPackSaveError": {
-    "description": "Message when the Proof pack PDF could not be saved on the phone."
-  },
-  "proofPackNameLabel": "Name of this pack",
-  "@proofPackNameLabel": {
-    "description": "Label of the field for the name of a Document pack."
-  },
-  "proofPackNoteLabel": "Note for the reader (optional)",
-  "@proofPackNoteLabel": {
-    "description": "Label of the optional note field on a Document pack."
-  },
-  "proofPackPurposeRental": "Rental application",
-  "@proofPackPurposeRental": {
-    "description": "Quick choice that fills in the name of a Document pack."
-  },
-  "proofPackPurposeVisa": "Visa application",
-  "@proofPackPurposeVisa": {
-    "description": "Quick choice that fills in the name of a Document pack."
-  },
-  "proofPackPurposeInsurance": "Insurance claim",
-  "@proofPackPurposeInsurance": {
-    "description": "Quick choice that fills in the name of a Document pack."
-  },
-  "proofPackPurposeJob": "Job application",
-  "@proofPackPurposeJob": {
-    "description": "Quick choice that fills in the name of a Document pack."
-  },
-  "proofPackPurposeSchool": "School enrolment",
-  "@proofPackPurposeSchool": {
-    "description": "Quick choice that fills in the name of a Document pack."
-  },
-  "proofPackIncludeTitle": "What to include",
-  "@proofPackIncludeTitle": {
-    "description": "Heading above the switches that choose what a Document pack shows."
-  },
-  "proofPackNumbersHidden": "Hidden",
-  "@proofPackNumbersHidden": {
-    "description": "Reference numbers are left out of the PDF."
-  },
-  "proofPackNumbersMasked": "Masked",
-  "@proofPackNumbersMasked": {
-    "description": "Reference numbers show only their last four characters."
-  },
-  "proofPackNumbersFull": "Full",
-  "@proofPackNumbersFull": {
-    "description": "Reference numbers show in full."
-  },
-  "proofPackPresetEverything": "Everything",
-  "@proofPackPresetEverything": {
-    "description": "Quick choice: photos, provider, country and masked numbers, no notes."
-  },
-  "proofPackPresetSafe": "No photos or numbers",
-  "@proofPackPresetSafe": {
-    "description": "Quick choice: no photos and no numbers."
-  },
-  "proofPackSmaller": "Smaller file",
-  "@proofPackSmaller": {
-    "description": "Switch that makes the photos smaller so the file is easier to send."
-  },
-  "proofPackPhotosWarning": "Photos of your documents are included. Only send this file to people you trust.",
-  "@proofPackPhotosWarning": {
-    "description": "Warning under the photos switch."
-  },
-  "proofPackSizeEstimate": "Photos: {count} · about {size}",
-  "@proofPackSizeEstimate": {
-    "description": "Rough size of the PDF. count is a number, size is such as 1.2 MB.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "size": {
-        "type": "String"
-      }
-    }
-  },
-  "proofPackPreparedFor": "Prepared for {name}",
-  "@proofPackPreparedFor": {
-    "description": "Line in the PDF with the name of the person the documents belong to.",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "proofPackColNumber": "Number",
-  "@proofPackColNumber": {
-    "description": "Column heading in the PDF for the reference number."
-  },
-  "proofPackDisclaimer": "Details entered by the holder. Check the attached documents for the original.",
-  "@proofPackDisclaimer": {
-    "description": "Line at the foot of every page of the PDF."
-  },
-  "proofPackContents": "Contents",
-  "@proofPackContents": {
-    "description": "Heading of the list of links to each record page in the PDF."
-  },
-  "proofPackFileSize": "File size: {size}",
-  "@proofPackFileSize": {
-    "description": "Size of the finished PDF under its preview. size is such as 1.2 MB.",
-    "placeholders": {
-      "size": {
-        "type": "String"
-      }
-    }
-  },
-  "proofPackNameHint": "Enter the name of this pack",
-  "@proofPackNameHint": {
-    "description": "Hint inside the empty name field of a Document pack."
-  },
-  "proofPackNoteHint": "Enter notes for the reader (optional)",
-  "@proofPackNoteHint": {
-    "description": "Hint inside the empty note field of a Document pack."
-  },
-  "proofPackSelectAll": "Select all",
-  "@proofPackSelectAll": {
-    "description": "Button above the records of a Document pack that ticks every record shown."
-  },
   "renewDoneAction": "I renewed it",
   "@renewDoneAction": {
     "description": "Button on a record, Home and the calendar that records a renewal the person has already done. It opens the Mark as renewed sheet."
-  },
-  "proofPackQuickTitle": "Pack for a purpose",
-  "@proofPackQuickTitle": {
-    "description": "Heading above the purpose chips on the Document pack screen."
-  },
-  "proofPackQuickTravel": "Travel",
-  "@proofPackQuickTravel": {
-    "description": "Purpose chip on the Document pack screen. Ticks the passport, visa and travel records."
-  },
-  "proofPackQuickVet": "Vet visit",
-  "@proofPackQuickVet": {
-    "description": "Purpose chip on the Document pack screen. Ticks the records of the pets."
-  },
-  "proofPackQuickVehicle": "Vehicle",
-  "@proofPackQuickVehicle": {
-    "description": "Purpose chip on the Document pack screen. Ticks the licence, registration and vehicle insurance records."
-  },
-  "proofPackQuickHint": "Tap one to tick the records it needs. You can still change the ticks afterwards.",
-  "@proofPackQuickHint": {
-    "description": "Line under the heading above the purpose chips on the Document pack screen."
   },
   "nameListTwo": "{first} and {second}",
   "@nameListTwo": {
@@ -14656,259 +13801,6 @@
   "nameListSeparator": ", ",
   "@nameListSeparator": {
     "description": "What goes between the names in a list of three or more, including the space after it. Example: a comma and a space in English."
-  },
-  "proofPackLockTitle": "Lock with a password",
-  "@proofPackLockTitle": {
-    "description": "Label of the switch on the Document pack screen that locks the PDF with a password."
-  },
-  "proofPackLockHelp": "The PDF you save or send asks for this password before it opens. Vaultara does not keep the password, so give it to the reader another way.",
-  "@proofPackLockHelp": {
-    "description": "Explains the password lock: the PDF asks for the password, and the app does not keep it."
-  },
-  "proofPackLockRule": "Use 10 to 32 letters, numbers or symbols. Spaces and accents are not allowed.",
-  "@proofPackLockRule": {
-    "description": "Rule for the password that locks a Document pack PDF."
-  },
-  "proofPackLockedNote": "The file you save or send asks for the password. This preview is not locked.",
-  "@proofPackLockedNote": {
-    "description": "Shown on the Document pack preview when a password was chosen."
-  },
-  "proofPackCheckTitle": "Check before you send",
-  "@proofPackCheckTitle": {
-    "description": "Heading of the box under the Document pack purposes that lists what is missing or about to expire."
-  },
-  "proofPackCheckMissing": "{kind}: none found",
-  "@proofPackCheckMissing": {
-    "description": "A line in that box: no record of this kind was found. The kind is a record type such as Passports.",
-    "placeholders": {
-      "kind": { "type": "String" }
-    }
-  },
-  "proofPackCheckMissingFor": "{kind}: none found for {who}",
-  "@proofPackCheckMissingFor": {
-    "description": "A line in that box: no record of this kind was found for this person or pet.",
-    "placeholders": {
-      "kind": { "type": "String" },
-      "who": { "type": "String" }
-    }
-  },
-  "proofPackCheckPassportNote": "Many countries ask for a passport that is valid for 6 months or more. Check the rule for where you are going.",
-  "@proofPackCheckPassportNote": {
-    "description": "Note shown under a passport that is close to expiring when a travel or visa purpose is on."
-  },
-  "proofPackPurposeMedical": "Medical",
-  "@proofPackPurposeMedical": {
-    "description": "Document pack purpose that ticks health insurance, vaccinations and medical certificates."
-  },
-  "proofPackPurposeBoarding": "Pet boarding",
-  "@proofPackPurposeBoarding": {
-    "description": "Document pack purpose that ticks the records a pet needs for a stay in a kennel or pet hotel."
-  },
-  "proofPackPurposeExpiring": "Expiring soon",
-  "@proofPackPurposeExpiring": {
-    "description": "Document pack purpose that ticks every record that has expired or is due within 90 days."
-  },
-  "proofPackCheckTripPassport": "{record} must be valid until {date} for {trip}",
-  "@proofPackCheckTripPassport": {
-    "description": "A line in the check under the Document pack purposes: a passport must be valid until this day for the named trip.",
-    "placeholders": {
-      "record": { "type": "String" },
-      "date": { "type": "String" },
-      "trip": { "type": "String" }
-    }
-  },
-  "proofPackCheckNoScan": "Records without a photo or scan: {count}",
-  "@proofPackCheckNoScan": {
-    "description": "A line in the check under the Document pack purposes: how many of the chosen records have no photo or scan.",
-    "placeholders": {
-      "count": { "type": "int" }
-    }
-  },
-  "proofPackWatermarkOption": "Watermark every page",
-  "@proofPackWatermarkOption": {
-    "description": "Label of the switch in the Document pack options that puts a faint line on every page of the PDF."
-  },
-  "proofPackWatermarkHint": "Adds a faint line across each page that says what the pack is for and the date. A copy is harder to use for something else.",
-  "@proofPackWatermarkHint": {
-    "description": "Short explanation under the watermark switch in the Document pack options."
-  },
-  "proofPackWatermark": "For {purpose} only, {date}",
-  "@proofPackWatermark": {
-    "description": "The watermark line on every page of a Document pack. purpose = the name of the pack, date = the day it was made with the full month name.",
-    "placeholders": {
-      "purpose": { "type": "String" },
-      "date": { "type": "String" }
-    }
-  },
-  "proofPackWatermarkPlain": "For this request only, {date}",
-  "@proofPackWatermarkPlain": {
-    "description": "The watermark line when the pack has no name. date = the day it was made with the full month name.",
-    "placeholders": {
-      "date": { "type": "String" }
-    }
-  },
-  "proofPackSizeWarning": "This file is larger than {limit}. Many upload forms refuse files this big. Go back, switch on the smaller file option or leave out some photos, then create the pack again.",
-  "@proofPackSizeWarning": {
-    "description": "Warning under the finished Document pack PDF when the file is big. limit = the size above which many upload forms refuse a file, such as 5.0 MB.",
-    "placeholders": {
-      "limit": { "type": "String" }
-    }
-  },
-  "proofPackLinkButton": "Send as a secure link",
-  "@proofPackLinkButton": {
-    "description": "Button on the finished Document pack PDF screen that puts the PDF on the server and shares a link."
-  },
-  "proofPackLinkHint": "The link stops working after the time you choose. Your PDF is kept on our server until then and is deleted afterwards.",
-  "@proofPackLinkHint": {
-    "description": "Line under the secure link button: how long the link works and what happens to the file."
-  },
-  "packHistoryTitle": "Pack history",
-  "@packHistoryTitle": {
-    "description": "Title of the screen that lists the Document packs the person made, and the tooltip of the button that opens it."
-  },
-  "packHistoryEmpty": "Packs you create are listed here with the date and the records in them. Only names are kept on this phone, never the PDF.",
-  "@packHistoryEmpty": {
-    "description": "Shown on the pack history screen when no pack has been made yet."
-  },
-  "packHistoryLinkActive": "Link works until {date}",
-  "@packHistoryLinkActive": {
-    "description": "Under a pack in the history whose secure link still works. date = the day and time the link stops working.",
-    "placeholders": {
-      "date": { "type": "String" }
-    }
-  },
-  "packHistoryLinkEnded": "Link ended",
-  "@packHistoryLinkEnded": {
-    "description": "Under a pack in the history whose secure link has run out or was stopped."
-  },
-  "packHistoryStopLink": "Stop link",
-  "@packHistoryStopLink": {
-    "description": "Button in the pack history that ends a secure link at once, and the label of the button that confirms it."
-  },
-  "packHistoryStopAsk": "Stop this link? Nobody will be able to open it, and the PDF is deleted from our server.",
-  "@packHistoryStopAsk": {
-    "description": "Question that asks the person to confirm stopping a secure link."
-  },
-  "packHistoryClear": "Clear finished packs",
-  "@packHistoryClear": {
-    "description": "Button in the pack history that removes the packs that have no working link."
-  },
-  "proofPackLinkOneHour": "1 hour",
-  "@proofPackLinkOneHour": {
-    "description": "Choice for how long a secure link works: one hour."
-  },
-  "proofPackLinkOneDay": "24 hours",
-  "@proofPackLinkOneDay": {
-    "description": "Choice for how long a secure link works: 24 hours."
-  },
-  "proofPackLinkThreeDays": "3 days",
-  "@proofPackLinkThreeDays": {
-    "description": "Choice for how long a secure link works: three days."
-  },
-  "packReqTitle": "Your requirements list",
-  "@packReqTitle": {
-    "description": "Title of the list where the person writes what an office asked for, on the Document pack screen."
-  },
-  "packReqHint": "Write what the office asked for, or paste its list. This is your own list, so the office’s own list comes first.",
-  "@packReqHint": {
-    "description": "Short help under the requirements list title. It says the list is the person's own and the office's own list comes first."
-  },
-  "packReqAddLabel": "Add a requirement",
-  "@packReqAddLabel": {
-    "description": "Label of the field where a requirement is typed."
-  },
-  "packReqPaste": "Paste a list",
-  "@packReqPaste": {
-    "description": "Button that opens a box to paste a whole list. Also the title of that box."
-  },
-  "packReqPasteHint": "Paste the list you were sent. Each line becomes one requirement.",
-  "@packReqPasteHint": {
-    "description": "Help in the paste box: each pasted line becomes one requirement."
-  },
-  "packReqPasteAdd": "Add lines",
-  "@packReqPasteAdd": {
-    "description": "Button in the paste box that adds the pasted lines."
-  },
-  "packReqValid": "Valid until {date}",
-  "@packReqValid": {
-    "description": "Under a requirement whose record is in date. date = the day the record expires.",
-    "placeholders": {
-      "date": { "type": "String" }
-    }
-  },
-  "packReqExpired": "Expired on {date}",
-  "@packReqExpired": {
-    "description": "Under a requirement whose record has expired. date = the day it expired.",
-    "placeholders": {
-      "date": { "type": "String" }
-    }
-  },
-  "packReqNone": "No record chosen",
-  "@packReqNone": {
-    "description": "Under a requirement with no record chosen, and the choice that removes the record from a requirement."
-  },
-  "packReqPick": "Choose the record for this requirement",
-  "@packReqPick": {
-    "description": "Title of the list of records to choose from for a requirement."
-  },
-  "packReqWarn": "Some requirements have no valid record in this pack. Create the pack anyway?",
-  "@packReqWarn": {
-    "description": "Question before a pack is made when some requirements have no valid record in it."
-  },
-  "packReqCreateAnyway": "Create anyway",
-  "@packReqCreateAnyway": {
-    "description": "Button that makes the pack although some requirements have a gap."
-  },
-  "packReqNotTicked": "Not ticked in this pack",
-  "@packReqNotTicked": {
-    "description": "Under a requirement whose record is in date but not ticked for the pack."
-  },
-  "packReqTick": "Tick it",
-  "@packReqTick": {
-    "description": "Button that ticks the record of a requirement for the pack."
-  },
-  "packNoteTravel": "Documents for a trip.",
-  "@packNoteTravel": {
-    "description": "Note line the Travel purpose writes: what the pack holds."
-  },
-  "packNoteVisa": "Documents for a visa application.",
-  "@packNoteVisa": {
-    "description": "Note line the Visa purpose writes: what the pack holds."
-  },
-  "packNoteVet": "Pet documents for a vet visit.",
-  "@packNoteVet": {
-    "description": "Note line the Vet purpose writes: what the pack holds."
-  },
-  "packNoteVehicle": "Vehicle and driving documents.",
-  "@packNoteVehicle": {
-    "description": "Note line the Vehicle purpose writes: what the pack holds."
-  },
-  "packNoteMedical": "Medical and insurance documents.",
-  "@packNoteMedical": {
-    "description": "Note line the Medical purpose writes: what the pack holds."
-  },
-  "packNoteBoarding": "Pet documents for boarding.",
-  "@packNoteBoarding": {
-    "description": "Note line the Boarding purpose writes: what the pack holds."
-  },
-  "packNoteExpiring": "Documents that are expired or expire soon.",
-  "@packNoteExpiring": {
-    "description": "Note line the Expiring soon purpose writes: what the pack holds."
-  },
-  "proofPackLanguage": "Language of the PDF",
-  "@proofPackLanguage": {
-    "description": "Title of the choice of the language of the PDF, and of its list."
-  },
-  "proofPackLanguageApp": "Same as the app",
-  "@proofPackLanguageApp": {
-    "description": "The choice that makes the PDF use the language of the app."
-  },
-  "packHistoryOpens": "Times the link was opened: {count}",
-  "@packHistoryOpens": {
-    "description": "Under a secure link in the pack history. count = how many times the link page was loaded.",
-    "placeholders": {
-      "count": { "type": "int" }
-    }
   },
   "csvImportIntroFiles": "Choose an Excel, CSV or Word file, or paste cells straight from Excel or Google Sheets.",
   "@csvImportIntroFiles": {
@@ -15206,16 +14098,189 @@
   "@sharedListAskBody": {
     "description": "Asked once before an email or PDF that was shared into the app is sent to be read as a list of several records."
   },
-  "planFeatureDocumentPack": "Document pack: one PDF of the records you choose",
   "planFeatureScanFiles": "Scan up to 30 photos and PDFs from your files",
   "planFeatureListImport": "Add many records from a Word file, or from an email or PDF you share",
-  "@planFeatureDocumentPack": {
-    "description": "A line on the Individual plan card: the Document pack makes one PDF of the records the person chooses."
-  },
   "@planFeatureScanFiles": {
     "description": "A line on the Individual plan card: many photos and PDFs from the phone files are scanned at once."
   },
   "@planFeatureListImport": {
     "description": "A line on the Individual plan card: many records can be added from a Word file, or from an email or PDF shared into the app."
-  }
+  },
+  "contractsTitle": "Cancel in time",
+  "contractsSubtitle": "The last day to cancel before it renews",
+  "contractsEmpty": "Insurance, gym and phone contracts often renew by themselves. Add one to see the last day to cancel and get a reminder a week before.",
+  "contractAdd": "Add a contract",
+  "contractRenewsOn": "Renews on",
+  "contractNotice": "Notice period",
+  "contractFindNotice": "Look up the notice period in your contract: how long before the renewal you must tell the company.",
+  "contractLastDay": "Last day to cancel: {date}",
+  "@contractLastDay": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractTooLate": "It is too late to stop the renewal on {date}. The next last day to cancel is {next}.",
+  "@contractTooLate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      }
+    }
+  },
+  "contractKept": "You are keeping it. The next last day to cancel is {date}.",
+  "@contractKept": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractMarkedCancelled": "You marked it as cancelled on {date}.",
+  "@contractMarkedCancelled": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractICancelled": "I cancelled it",
+  "contractKeep": "Keep it",
+  "contractWrite": "Write cancellation",
+  "contractLetterSubject": "Cancellation: {name}",
+  "@contractLetterSubject": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contractLetterBody": "Hello,\n\nPlease cancel {name}, so that it does not renew on {date}. Please confirm this in writing.\n\nThank you.",
+  "@contractLetterBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractNumberNotSaved": "Only used in this letter. It is not saved.",
+  "contractLetterNote": "Nothing is sent until you press send in your email app. Some companies only accept a call or their own form.",
+  "contractAskIvy": "Let Ivy write it",
+  "contractFromRecords": "From your records",
+  "contractCancelBy": "Cancel {name} by {date}",
+  "@contractCancelBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractReminderBody": "After that day it renews. Open Vaultara to cancel it or keep it.",
+  "contractReminderStopped": "Check that {name} stopped taking payments",
+  "@contractReminderStopped": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDays": "Days",
+  "noticeWorkingDays": "Working days",
+  "noticeMonths": "Months",
+  "noticeFullMonths": "Full calendar months",
+  "noticeUnknown": "I do not know yet",
+  "noticeWorkingDaysNote": "The app does not know public holidays, so cancel a few days earlier.",
+  "paperAskBody": "Your phone reads the photo. Only the text is sent to our server, so Ivy can find the details. Long numbers are hidden and nothing is kept.",
+  "paperCheck": "Read from the photo. Check it before you save.",
+  "careTitle": "Car and home care",
+  "careSubtitle": "When each job is due and what was done",
+  "careEmpty": "Add your car, your home or something else. You see when each job is due and keep a history of what was done and what it cost.",
+  "careAddThing": "Add something to look after",
+  "careAddTask": "Add a job",
+  "careIntervalHelp": "Choose how often. Use the manual or the sticker from the garage, because the app does not guess it.",
+  "careEveryDistance": "Every how many {unit}",
+  "@careEveryDistance": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "careOnlyDistance": "Only by distance",
+  "careLastDone": "Last done",
+  "careDistanceLabel": "Dashboard reading ({unit})",
+  "@careDistanceLabel": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "careDistanceLower": "This is less than the last reading, {distance}. Check it.",
+  "@careDistanceLower": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "careDistancePassed": "Due now: it was due at {distance}",
+  "@careDistancePassed": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "careNeedsReading": "Add another dashboard reading in two weeks or later to see a date.",
+  "careDueOn": "Due {date}",
+  "@careDueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careDueAbout": "Due about {date}, based on how much you drive",
+  "@careDueAbout": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careOverdue": "Overdue since {date}",
+  "@careOverdue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careAskDistance": "What does the dashboard show now?",
+  "careAskDistanceBody": "It gives a better date for the next service. You can skip this.",
+  "careMarkDone": "Mark as done",
+  "careWhatWasDone": "What was done",
+  "careHistory": "History",
+  "careHistoryNote": "Entered by the owner. Not checked by Vaultara.",
+  "careJobService": "Service",
+  "careJobTyres": "Tyres",
+  "careJobBattery": "Battery",
+  "careJobBrakes": "Brakes",
+  "careJobSmokeAlarm": "Smoke alarm",
+  "careJobWaterHeater": "Water heater",
+  "careJobGas": "Gas check",
+  "careJobAircon": "Air conditioner",
+  "careJobPests": "Pest control",
+  "planFeatureCancelAndCare": "Cancel in time and Car and home care without limits"
 }
