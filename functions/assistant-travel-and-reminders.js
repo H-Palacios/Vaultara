@@ -8,11 +8,10 @@
 const buildTravel = require("./assistant-travel");
 const buildToDo = require("./assistant-todo");
 const buildRemind = require("./assistant-remind");
-const buildProofPack = require("./assistant-proof-pack");
 
 module.exports = function build(h) {
   const travel = buildTravel(h);
-  const modules = [travel, buildToDo({ ...h, travel }), buildRemind(h), buildProofPack(h)];
+  const modules = [travel, buildToDo({ ...h, travel }), buildRemind(h)];
 
   const TOOLS = modules.flatMap((m) => m.TOOLS);
   const NAMES = new Set(TOOLS.map((t) => t.name));

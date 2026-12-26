@@ -165,7 +165,7 @@ const record = (id, name, extra = {}) => ({
     assert.strictEqual(id.person, "Lerato");
     const hidden = out.items.find((i) => i.name !== "FNB Visa" && i.group === null);
     assert.ok(hidden && hidden.name !== "Hidden", "a locked record keeps its name private");
-    assert.match(out.note, /lostWallet:stolen/);
+    assert.match(out.note, /open_screen lost_wallet and the id stolen or lost/);
 
     const pouch = await run(ctx, "lost_wallet_items", { place: "travelPouch" });
     assert.deepStrictEqual(pouch.items.map((i) => i.name), ["Passport"]);

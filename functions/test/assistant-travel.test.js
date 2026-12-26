@@ -1,7 +1,7 @@
 // Run with: node functions/test/assistant-travel.test.js (no packages needed)
 // Ask Vaultara protocol 18: a trip check that gives each problem a deadline
-// and lists what is missing, the to-do list, reminding a household member
-// and the Proof pack.
+// and lists what is missing, the to-do list and reminding a household
+// member.
 const assert = require("assert");
 
 const str = (v, max = 200) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -56,10 +56,10 @@ const ctx = {
   people: async () => [{ id: "sam", name: "Sam" }],
   findRecord: async (id) => records.find((r) => r.id === id) || null,
   userRef: { collection: () => ({ limit: () => ({ get: async () => docs([{ id: "rex", name: "Rex" }]) }) }) },
-  lifePlanList: [{ event: "lostWallet", date: null, done: 2, total: 5, next: "Block the Visa card" }],
+  lostPlanList: [{ event: "lostWallet", date: null, done: 2, total: 5, next: "Block the Visa card" }],
 };
 
-const V18 = require("../assistant-travel-reminders-and-packs")({
+const V18 = require("../assistant-travel-and-reminders")({
   admin: fakeAdmin({
     house: { memberUids: ["me-uid", "mia-uid"] },
     records: { "shared-lic": { assigneeUid: "mia-uid", createdBy: "me-uid" }, gym: {} },
@@ -116,7 +116,7 @@ const V18 = require("../assistant-travel-reminders-and-packs")({
   assert.ok(tripItem.problems >= 2 && tripItem.missing >= 2);
   // Expired long ago is left out; plans come last with their next step.
   assert.ok(!names.includes("Old card"));
-  assert.strictEqual(kinds[kinds.length - 1], "life_plan");
+  assert.strictEqual(kinds[kinds.length - 1], "lost_wallet_plan");
   assert.strictEqual(todo.items[todo.items.length - 1].next_step, "Block the Visa card");
   assert.strictEqual((await V18.run(ctx, "get_to_do", { days: 5000 }, [])).days, 365);
 
@@ -130,19 +130,11 @@ const V18 = require("../assistant-travel-reminders-and-packs")({
   assert.match(result.error, /shared with the household/);
   assert.strictEqual(actions.length, 0);
 
-  // ---- propose_proof_pack
-  actions = [];
-  result = await V18.run(ctx, "propose_proof_pack", { record_ids: ["p-me", "ins", "lockd", "p-me", "missing"] }, actions);
-  assert.strictEqual(result.records, 2);
-  assert.strictEqual(result.locked_left_out, 1);
-  assert.deepStrictEqual(actions[0], { type: "proof_pack", recordIds: ["p-me", "ins"], names: ["My passport", "Travel cover"] });
-  assert.match((await V18.run(ctx, "propose_proof_pack", { record_ids: ["lockd"] }, [])).error, /Locked/);
-
   // ---- steps and guide
   assert.deepStrictEqual(V18.step(ctx, "check_trip_ready"), { step: "trips" });
   assert.strictEqual(V18.step(ctx, "list_pets"), undefined);
   const guide = V18.GUIDE.join("\n");
-  for (const words of ["apply_by", "too_late", "web_search", "consent letter", "embassy or consulate", "[Talk start]", "get_to_do", "propose_remind", "propose_proof_pack", "one at a time"]) {
+  for (const words of ["apply_by", "too_late", "web_search", "consent letter", "embassy or consulate", "[Talk start]", "get_to_do", "propose_remind", "one at a time"]) {
     assert.ok(guide.includes(words), words);
   }
 

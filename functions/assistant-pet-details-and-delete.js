@@ -1,6 +1,6 @@
 // Ask Vaultara protocol 19: puts together the features that need app
 // version 19. Each feature lives in its own module; this one only joins
-// their tools, steps and guides, like assistant-travel-reminders-and-packs.js.
+// their tools, steps and guides, like assistant-travel-and-reminders.js.
 
 const buildPetDetails = require("./assistant-pet-details");
 const buildDelete = require("./assistant-delete");

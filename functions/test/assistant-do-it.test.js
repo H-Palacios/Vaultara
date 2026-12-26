@@ -75,8 +75,8 @@ const t = require(path.join(__dirname, "..", "assistant"))._test;
   assert.doesNotMatch(t.STATIC_PROMPT_V17, /adding a pet and the travel rules/);
   assert.match(t.STATIC_PROMPT_V16, /Pets > Pet travel rules, or a pet's Pet travel button/);
 
-  // Version 18 adds the trip check, the to-do list, Remind and Proof pack.
-  for (const name of ["check_trip_ready", "get_to_do", "propose_remind", "propose_proof_pack"]) {
+  // Version 18 adds the trip check, the to-do list and Remind.
+  for (const name of ["check_trip_ready", "get_to_do", "propose_remind"]) {
     assert.ok(t.NAMES_V18.has(name), name);
     assert.ok(!t.NAMES_V17.has(name), name);
   }

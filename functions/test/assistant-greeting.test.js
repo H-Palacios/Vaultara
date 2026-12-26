@@ -48,7 +48,7 @@ for (const [name, prompt] of Object.entries({
   // Her name followed by a request is still a request.
   assert.match(prompt, /treat the rest as their request/, `${name}: the name before a request`);
   // The plans line names what Individual holds, including the newer features.
-  for (const words of ["Document pack", "Forward emails", "Scan files", "Word import", "shared emails or PDFs read as a list"]) {
+  for (const words of ["Forward emails", "Scan files", "Word import", "shared emails or PDFs read as a list"]) {
     assert.ok(prompt.includes(words), `${name}: plans line mentions ${words}`);
   }
 }

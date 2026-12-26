@@ -155,36 +155,15 @@ const SCREENS = [
   "recovery_centre",
 ];
 
-// Life event plans. Only clients on protocol 7 can open them.
-const LIFE_EVENTS = [
-  "moving",
-  "homeBuy",
-  "homeSell",
-  "nameChange",
-  "marriage",
-  "divorce",
-  "baby",
-  "car",
-  "job",
-  "studies",
-  "retiring",
-  "country",
-  "childAdult",
-  "bereavement",
-  "lostPhone",
-  "jobLoss",
-  "disaster",
-  "caringParent",
-  "lostWallet",
-];
+// Lost or stolen, the plan for a wallet, bag or car. Only clients on
+// protocol 7 can open it.
+const LOST_WALLET = "lostWallet";
+const LOST_WALLET_ANSWERS = ["lost", "stolen"];
 const KEPT_IN = ["wallet", "bag", "car", "home", "travelPouch"];
 // Phone case is no longer a place; records saved with it count as wallet.
 const keptInOf = (data) =>
   data.keptIn === "phoneCase" ? "wallet" : KEPT_IN.includes(data.keptIn) ? data.keptIn : data.inWallet === true ? "wallet" : null;
-// Answers a plan can start with, after a colon: car buy or sell, job start or
-// leave, lostWallet lost or stolen.
-const LIFE_VARIANTS = ["buy", "sell", "start", "leave", "lost", "stolen"];
-const SCREENS_V7 = [...SCREENS, "life_events", "life_event"];
+const SCREENS_V7 = [...SCREENS, "lost_wallet"];
 
 // Tutorials the app can play. Only clients on protocol 8 can open them.
 // Keep in step with TutorialIds.all in the app.
@@ -202,7 +181,6 @@ const TUTORIALS = [
   "family",
   "household",
   "lost_wallet",
-  "life_events",
   "smart_tools",
   "ask_vaultara",
   "business",
@@ -655,15 +633,13 @@ const TOOLS_V6 = [
   USE_LOCATION,
   SUGGEST_REPLIES,
 ];
-function withLifeEvents(tool) {
+function withLostWallet(tool) {
   if (tool.name !== "open_screen") return tool;
   return {
     ...tool,
     description:
       tool.description +
-      " life_events opens Life events, with the plans in progress. life_event starts a plan for one life event (or opens the one in progress); give its key as id: " +
-      LIFE_EVENTS.join(", ") +
-      ".",
+      " lost_wallet opens Lost or stolen: it starts a plan for a lost or stolen wallet, bag or car, or opens the one in progress; give lost or stolen as id when the user said which.",
     input_schema: {
       ...tool.input_schema,
       properties: {
@@ -673,7 +649,7 @@ function withLifeEvents(tool) {
     },
   };
 }
-const TOOLS_V7 = TOOLS_V6.map(withLifeEvents);
+const TOOLS_V7 = TOOLS_V6.map(withLostWallet);
 function withTutorials(tool) {
   if (tool.name !== "open_screen") return tool;
   return {
@@ -775,12 +751,11 @@ const TOOLS_V12 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V12 = new Set(TOOLS_V12.map((t) => t.name));
-// Protocol 13: Ask Vaultara reads and changes life plans and Lost or stolen.
-const LIFE = require("./assistant-life")({ admin, str, toMillis, logger, LOCKED_LABEL });
-const LIFE_EVENT_KEY_V13 = /^[a-zA-Z]+(:[a-zA-Z]+)?$/;
+// Protocol 13: Ask Vaultara reads and changes the Lost or stolen plan.
+const LOST_PLAN = require("./assistant-lost-plan")({ admin, str, toMillis, logger, LOCKED_LABEL });
 const TOOLS_V13 = [
   ...TOOLS_V12.filter((t) => t.name !== "suggest_replies"),
-  ...LIFE.TOOLS,
+  ...LOST_PLAN.TOOLS,
   SUGGEST_REPLIES,
 ];
 const NAMES_V13 = new Set(TOOLS_V13.map((t) => t.name));
@@ -843,10 +818,13 @@ const TOOLS_V17 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V17 = new Set(TOOLS_V17.map((t) => t.name));
-// Protocol 18: trip readiness with deadlines, the to-do list, reminding a
-// household member and the Document pack.
+// Protocol 24: Cancel in time and Car and home care. Read here already, as
+// the to-do list of protocol 18 shows their dates too.
+const V24 = require("./assistant-cancel-and-care")({ str, isoDay, dayNumber, toMillis, logger });
+// Protocol 18: trip readiness with deadlines, the to-do list and reminding
+// a household member.
 const { displayNameFor } = require("./household");
-const V18 = require("./assistant-travel-reminders-and-packs")({ admin, str, isoDay, pushAction, draftReady, displayNameFor });
+const V18 = require("./assistant-travel-and-reminders")({ admin, str, isoDay, pushAction, draftReady, displayNameFor, cancelAndCare: V24 });
 const TOOLS_V18 = [
   ...TOOLS_V17.filter((t) => t.name !== "suggest_replies"),
   ...V18.TOOLS.map(V17.withFields),
@@ -923,6 +901,25 @@ const TOOLS_V23 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V23 = new Set(TOOLS_V23.map((t) => t.name));
+// Protocol 24: the screens and tools of Cancel in time and Car and home care.
+const SCREENS_V24 = [...SCREENS_V16, "cancel_in_time", "care"];
+function withV24Screens(tool) {
+  if (tool.name !== "open_screen") return tool;
+  return {
+    ...tool,
+    description: tool.description + " cancel_in_time opens Cancel in time; care opens Car and home care.",
+    input_schema: {
+      ...tool.input_schema,
+      properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V24 } },
+    },
+  };
+}
+const TOOLS_V24 = [
+  ...TOOLS_V23.filter((t) => t.name !== "suggest_replies").map(withV24Screens),
+  ...V24.TOOLS,
+  SUGGEST_REPLIES,
+];
+const NAMES_V24 = new Set(TOOLS_V24.map((t) => t.name));
 let webSearchOff = false;
 
 // Sent when a turn ended with no words and no card.
@@ -973,6 +970,27 @@ function learnedRecordIds(ctx, query) {
   return ids.size ? ids : null;
 }
 
+// What Ivy says about Lost or stolen. The short one is for apps that cannot
+// change the plan from the chat.
+const LOST_WALLET_START =
+  "Lost or stolen: when the user says a wallet, purse, bag, travel pouch or car was lost or stolen, call open_screen with screen lost_wallet so they can start the plan, with id lost or stolen when they said which. ";
+const LOST_WALLET_KEEPS =
+  "Vaultara keeps the police case number and reminds them to check their statements after 30, 60 and 90 days. kept_in on a record says where the user keeps it (wallet, bag, car, home or travelPouch).";
+const LOST_PHONE_AND_LIFE_CHANGES =
+  " There is no plan for a lost phone: tell them to block the SIM card with their network and their banking apps with the bank first. " +
+  "When something big happens (moving house, a new name, a baby, a new job, a death in the family), help from their own records: call list_records, say which ones usually need updating, renewing or cancelling and why, and offer the cards for the changes they want. For a death or a lost job, be brief and kind.";
+const LOST_WALLET_GUIDE =
+  LOST_WALLET_START +
+  "A plan in progress is in the dynamic facts with its progress and next step; do not start a second one, open it instead. For what is left or what to do next, call get_life_plan and answer from it, naming the records and steps. When the user says they did something in the plan (blocked a card, got a case number, replaced a document, did a step, found the wallet), save it with update_life_plan and say in a few words what you changed. " +
+  "If it was stolen, tell them to block their bank cards and report it first; if it was lost, to freeze the cards in their banking app first, which can be undone if it turns up, and to cancel them if it is still missing the next day. Each card with a lost card number saved has a call button, and Vaultara notes when it was called. When the user gives a card's lost card number, save it with propose_update_record and lost_card_number. " +
+  LOST_WALLET_KEEPS +
+  LOST_PHONE_AND_LIFE_CHANGES;
+const LOST_WALLET_GUIDE_V7 =
+  LOST_WALLET_START +
+  "A plan in progress is in the dynamic facts; open it instead of starting another. Tell them to block their bank cards first; Vaultara shows a call button for each card that has its lost card number saved. " +
+  LOST_WALLET_KEEPS +
+  LOST_PHONE_AND_LIFE_CHANGES;
+
 const APP_GUIDE = [
   "How Vaultara works. Use this to answer questions about the app. If something is not covered here or by the tools, say you are not sure instead of guessing.",
   "- Vaultara tracks expiry dates of records (passports, ID cards, licences, permits, visas, insurance policies, bank and store cards, leases, subscriptions, medical aid cards, prescriptions, vaccinations, memberships and warranties) and reminds the user before they expire.",
@@ -991,11 +1009,11 @@ const APP_GUIDE = [
   "- Calendar tab: Month and List views (switch at the top). Coloured dots mark expiries in the app's one colour scale (red expired, orange within 7 days, amber within 30 days, green later), named in the legend under the month, and a ring marks a reminder day. Swipe left or right to change month, tap the month name to jump to any month, and use Today or Next expiry. Tap a day to see its records, tap it again to see the whole month. Each record has Renew and Renewal checklist; swiping it right also opens Renew. A long press on a day adds a record expiring that day. The menu (three dots) has Calendar link (a live calendar feed, paid plans). Profile > Your data > Export and calendar has Export as PDF (paid plans), Add to calendar, and Calendar link.",
   "- Travel check (paid plans): Home > \"Planning a trip?\". A trip has up to 5 destination countries, dates, travellers, whether the user drives and the reason for the trip (holiday, visiting family or friends, business, study or work). Visa results describe short visits; for study and work trips Vaultara warns that a study or work visa is usually needed and links to the official rules. Vaultara checks passport validity, visas, travel insurance and driving licence, runs a visa check from each traveller's nationality and residence, and builds a trip checklist. A trip can also have cities or towns, flights with connections, and the date the user reaches each country. Trips inside the user's home country get no visa checks and a checklist for travelling at home. Up to 20 trips.",
   "- Family: Profile > Family. The Family plan tracks records for up to 5 people and Business for up to 25; each person has their own records and reminders. Household (Family and Business): the owner creates a household and invites people with a code or link (each invite works once, for 7 days). Members get the paid features through the plan, their own records stay private, and records with Shared with household turned on can be seen and edited by everyone in it.",
-  "- Smart tools in Profile: Lost or stolen (what was in it and what to replace), Life events (what to update after moving, a new name or a new car), Document pack (paid plans: chosen records and photos in one PDF), Shared links (see and stop links; a link works for 1 to 72 hours, 24 hours by default).",
+  "- Smart tools in Profile: Lost or stolen (what was in it and what to replace), Shared links (see and stop links; a link works for 1 to 72 hours, 24 hours by default).",
   "- Import: Profile > Your data > Import from spreadsheet. It reads CSV files, Excel files (.xlsx), OpenDocument sheets (.ods) and, on the paid plans Word files (.docx) that hold a table or lines. Cells copied from a sheet can be pasted instead, and Get a template gives a sheet to fill in. Only Name and Expiry date are needed and the order of the columns does not matter. Every row is shown before anything is added, so it can be fixed first. Older Excel (.xls) and Word (.doc) files and Apple Numbers files are not read; saving them as .xlsx or CSV first works. Undo last import appears on that screen after an import and puts back what that import added; a record changed since then is left as it is. Export on the same screen saves the records to a file. Invite friends is in Profile > People: both people get a free month of a paid plan.",
   "- Scanning many documents (paid plans): on the same import screen, Scan several documents reads up to 10 photos taken or picked at once, and Scan files reads up to 30 photos and PDFs picked from the phone's files. Everything is read on the phone and each document is checked before anything is saved. A photo or PDF chosen with Choose file is scanned in the same way.",
   "- Sharing into Vaultara: a file, photo, PDF, email or piece of text can be shared into Vaultara from another app with the phone's Share button. A spreadsheet or Word file opens in the import. On the paid plans, several photos or PDFs shared at once are scanned together, up to 30. One photo or PDF opens the form for a new record. An email or PDF that is a list of several records opens as a list to check, after the person agrees once to send it to be read online: long numbers in an email are hidden first, a PDF is sent as it is, and nothing is stored. Other shared text goes to Ivy on the paid plans, and to the notes of a new record on the free plan.",
-  "- Plans (the plan card in Profile): Free has 10 records, 3 custom categories, 2 custom groups and the basic reminders. Individual has unlimited records, custom categories and custom groups, multiple and custom reminders, Ivy, Travel check, PDF export, Document pack, Forward emails, Scan several documents and Scan files, Word import and shared emails or PDFs read as a list, pets, Calendar link, renewal costs, and up to 10 photos or files per record instead of 1. Family has everything in Individual for up to 5 people and a household, with one subscription. Business has everything in Family, staff and vehicle records for up to 25 people, staff email reminders and a team PDF with the company name. Billing is monthly or yearly. Free trials: Individual and Family 7 days, Business 14 days. Billing history is on the Plans screen. Subscriptions are managed and cancelled in Google Play or the App Store.",
+  "- Plans (the plan card in Profile): Free has 10 records, 3 custom categories, 2 custom groups and the basic reminders. Individual has unlimited records, custom categories and custom groups, multiple and custom reminders, Ivy, Travel check, PDF export, Forward emails, Scan several documents and Scan files, Word import and shared emails or PDFs read as a list, pets, Calendar link, renewal costs, and up to 10 photos or files per record instead of 1. Family has everything in Individual for up to 5 people and a household, with one subscription. Business has everything in Family, staff and vehicle records for up to 25 people, staff email reminders and a team PDF with the company name. Billing is monthly or yearly. Free trials: Individual and Family 7 days, Business 14 days. Billing history is on the Plans screen. Subscriptions are managed and cancelled in Google Play or the App Store.",
   "- Security and privacy (Profile > Security and privacy): security checkup, change password, two-step sign-in with an authenticator app, Your devices (see and sign out devices), Security history (last 90 days), App lock with fingerprint or face, Lock again, Privacy screen, Block screenshots, Encrypted photos (only the user's recovery key can unlock them; it cannot be reset), Share usage data, Privacy Policy, Terms of Service, Download my data, Use my location for trips (off by default: only the country is used, to tell if the user is at home or travelling, and it is not saved), and Delete account.",
   "- Delete account: Profile > Security and privacy > Delete account, or on the web at vaultara-f49ab.web.app/delete. It does not cancel a subscription; cancel that in Google Play or the App Store first.",
   "- Privacy: data is stored on Google Cloud in the United States and is not sold. Scanning happens on the phone. The one exception is a shared email or PDF that looks like a list, which is sent to be read online only after the person agrees, with nothing stored. Ivy sends the user's messages and the record details it looks up to Anthropic to answer. Chats are saved to the account so the user can come back to them; they are deleted automatically after 90 days, and the user can delete one chat or all chats at any time in the chat history. Under each answer there are buttons to copy it, read it aloud, mark it helpful or not helpful, and report it with the flag button (offensive or harmful, wrong or misleading, or something else); a report sends the question and the answer to Vorkalis for review.",
@@ -1004,12 +1022,6 @@ const APP_GUIDE = [
   "- Ivy screen: the camera button left of the text field takes or picks a photo of a document; the text is read on the phone and Ivy offers a card to add the record, and the photo is attached when the user confirms. When an answer stops before the task is done, a Continue button under it asks for the rest. Ivy learns the user's own words for records when they correct it (for example \"green book\" for a passport); the menu in Chat history has Forget learned words. If the phone cannot listen in the app's language, the voice panel says which language it is listening in and has Change to pick another; the choice is remembered.",
   "- Help: Profile > Help has Tutorials, Ivy and Email us (support@vorkalis.com; the app version and phone model are added, never records). Appearance and Currency are in Profile > Preferences > Display.",
 ].join("\n");
-
-// Protocol 7 clients have life event plans.
-const APP_GUIDE_V7 = APP_GUIDE.replace(
-  "Life events (what to update after moving, a new name or a new car)",
-  "Life events (free: pick what is happening, such as moving house, a new home, a new name, marriage, divorce, a baby, a car, a job, studies, retiring, moving abroad, a child turning 16 or 18, looking after a parent, a death in the family, a lost or stolen phone, losing a job, or a fire, flood or break-in at home, and Vaultara makes a plan with a date and the people it is for, with steps that are not records such as blocking a SIM card or registering a birth, and room for the user's own steps; it lists the user's records to update, renew or cancel before and after the day, flags records that expire around the date, suggests records that may be missing, marks a record as done when it changes, reminds 7 days before, on the day and 7 days after, and can share the plan as a PDF or add it to the calendar; plans in progress also show on Home)"
-);
 
 let anthropicClient = null;
 
@@ -1213,20 +1225,20 @@ class UserData {
     return people;
   }
 
-  async activeLifePlans() {
+  // The Lost or stolen plans in progress, usually none or one.
+  async activeLostPlans() {
     try {
       const snap = await this.userRef.collection("lifePlans").limit(40).get();
       const plans = [];
       for (const doc of snap.docs) {
         const data = doc.data() || {};
         if (data.finishedAt) continue;
-        if (!LIFE_EVENTS.includes(data.event)) continue;
+        if (data.event !== LOST_WALLET) continue;
         const date = toMillis(data.date);
         const summary = data.summary && typeof data.summary === "object" ? data.summary : null;
         plans.push({
-          event: data.event,
+          event: LOST_WALLET,
           date: date === null ? null : isoDay(dayNumber(date, this.offset)),
-          country: typeof data.country === "string" && COUNTRY_PATTERN.test(data.country) ? data.country : null,
           variant: typeof data.variant === "string" ? data.variant : null,
           done: Number.isInteger(summary?.done) ? summary.done : null,
           total: Number.isInteger(summary?.total) ? summary.total : null,
@@ -1235,7 +1247,7 @@ class UserData {
       }
       return plans.slice(0, 10);
     } catch (err) {
-      logger.warn("life plans lookup failed", { message: err?.message });
+      logger.warn("lost plans lookup failed", { message: err?.message });
       return [];
     }
   }
@@ -2307,21 +2319,22 @@ async function proposeUpdateTrip(ctx, input, actions) {
 
 async function openScreen(ctx, input, actions) {
   const screen = str(input?.screen);
-  const screens = ctx.v16 ? SCREENS_V16 : ctx.v15 ? SCREENS_V15 : ctx.tutorials ? SCREENS_V8 : ctx.lifePlans ? SCREENS_V7 : SCREENS;
+  const screens = ctx.v24 ? SCREENS_V24 : ctx.v16 ? SCREENS_V16 : ctx.v15 ? SCREENS_V15 : ctx.tutorials ? SCREENS_V8 : ctx.lostPlans ? SCREENS_V7 : SCREENS;
   if (!screens.includes(screen)) return { error: `screen must be one of ${screens.join(", ")}.` };
   const action = { type: "open", screen };
   if (screen === "tutorial") {
     const tutorial = str(input?.id);
     if (!TUTORIALS.includes(tutorial)) return { error: `Give the tutorial key as id: ${TUTORIALS.join(", ")}.` };
     action.id = tutorial;
-  } else if (screen === "life_event") {
-    const raw = str(input?.id);
-    const [event, variant] = ctx.v13 && LIFE_EVENT_KEY_V13.test(raw) ? raw.split(":") : [raw, null];
-    if (!LIFE_EVENTS.includes(event) || (ctx.v13 && event === "lostPhone")) {
-      return { error: `Give the life event key as id: ${LIFE_EVENTS.filter((e) => e !== "lostPhone").join(", ")}.` };
+  } else if (screen === "lost_wallet") {
+    const answer = LOST_WALLET_ANSWERS.includes(str(input?.id)) ? str(input.id) : null;
+    if (ctx.v24) {
+      if (answer) action.id = answer;
+    } else {
+      // Apps before version 24 know this screen by its older name.
+      action.screen = "life_event";
+      action.id = answer && ctx.v13 ? `${LOST_WALLET}:${answer}` : LOST_WALLET;
     }
-    if (variant && !LIFE_VARIANTS.includes(variant)) return { error: `The answer after the colon must be one of: ${LIFE_VARIANTS.join(", ")}.` };
-    action.id = variant ? `${event}:${variant}` : event;
   } else if (screen === "record") {
     const record = await ctx.findRecord(input?.id);
     if (!record) return { error: "Give the record id from list_records." };
@@ -2381,6 +2394,7 @@ async function runTool(ctx, name, input, actions, allowed) {
     const blocked = V21.guardTool(name, ctx.latestUserText);
     if (blocked) return blocked;
   }
+  if (ctx.v24 && V24.NAMES.has(name)) return V24.run(ctx, name, input, actions);
   if (ctx.v23 && V23.NAMES.has(name)) {
     return V17.around(ctx, name, input, actions, (n, i) => V23.run(ctx, n, i, actions));
   }
@@ -2454,7 +2468,7 @@ async function runToolCore(ctx, name, input, actions) {
         if (handled !== undefined) return handled;
         const coached = ctx.v12 ? await COACH.run(ctx, name, input, actions) : undefined;
         if (coached !== undefined) return coached;
-        const life = ctx.v13 ? await LIFE.run(ctx, name, input) : undefined;
+        const life = ctx.v13 ? await LOST_PLAN.run(ctx, name, input) : undefined;
         if (life !== undefined) return life;
         const later = ctx.v14 ? await V14.run(ctx, name, input, actions) : undefined;
         if (later !== undefined) return later;
@@ -2475,7 +2489,7 @@ async function runToolCore(ctx, name, input, actions) {
 }
 
 // Built once when the module loads, so it may only use its own arguments.
-function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false) {
+function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false, v24 = false) {
   const lines = [
     "You are Ivy, the assistant inside the Vaultara app, which tracks expiry dates of documents, cards, licences, permits and policies. Your name is Ivy; if asked who you are, say you are Ivy, Vaultara's assistant. When the user calls you by name (\"Ivy, ...\", \"Hey Ivy\"), treat the rest as their request.",
     "Help with the user's own records, people, trips and renewals in Vaultara, and answer questions about how the app works and where things are. Politely decline unrelated topics in one sentence.",
@@ -2550,8 +2564,8 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
   if (v7) {
     lines.push(
       v13
-        ? "Life events: when the user says something big is happening or happened (moving house, selling a home, a new name, getting married or divorced, a baby, buying or selling a car, a new job, leaving or losing a job, starting studies, retiring, moving to another country, a child turning 16 or 18, looking after a parent, a death in the family, a lost or stolen wallet or purse, or a fire, flood or break-in at home), say in one or two sentences what usually needs updating and call open_screen with screen life_event and the event key, so they can start a plan. Buying a home is the key homeBuy and losing a job is jobLoss; in the app they are answers under Moving and Job. When you already know the answer, add it after a colon: lostWallet:stolen or lostWallet:lost, job:start or job:leave, car:buy or car:sell. There is no plan for a lost phone any more: tell them to block the SIM card with their network and their banking apps with the bank first. Plans in progress are in the dynamic facts with their progress and next step; do not start a second plan for the same event, open it instead. For what is left, what to do next or anything about a plan, call get_life_plan and answer from it, naming the records and steps. When the user says they did something in a plan (blocked a card, got a case number, replaced a document, did a step, found the wallet), save it with update_life_plan and say in a few words what you changed. For a death in the family or a lost job, be brief and kind. Lost or stolen (key lostWallet, for a wallet, bag, travel pouch or car): if it was stolen, tell them to block their bank cards and report it first; if it was lost, to freeze the cards in their banking app first, which can be undone if it turns up, and to cancel them if it is still missing the next day. Each card with a lost card number saved has a call button, and Vaultara notes when it was called. When the user gives a card's lost card number, save it with propose_update_record and lost_card_number. Vaultara keeps the police case number and reminds them to check their statements after 30, 60 and 90 days. kept_in on a record says where the user keeps it (wallet, bag, car, home or travelPouch)."
-        : "Life events: when the user says something big is happening or happened (moving house, buying or selling a home, a new name, getting married or divorced, a baby, buying or selling a car, a new job or leaving one, starting studies, retiring, moving to another country, a child turning 16 or 18, looking after a parent, a death in the family, a lost or stolen phone, a lost or stolen wallet or purse, losing a job, or a fire, flood or break-in at home), say in one or two sentences what usually needs updating and call open_screen with screen life_event and the event key, so they can start a plan. Vaultara then lists their own records to update, what may be missing, and reminds them around the date. The plans in progress are in the dynamic facts; do not start a second plan for the same event, open it instead. For a death in the family or a lost job, be brief and kind. For a lost or stolen phone, tell them to block the SIM card and banking first. For a lost or stolen wallet (key lostWallet), tell them to block their bank cards first; Vaultara shows a call button for each card that has its lost card number saved, keeps the police case number, and reminds them to check their statements after 30, 60 and 90 days. kept_in on a record says where the user keeps it (wallet, bag, car, home or travelPouch)."
+        ? LOST_WALLET_GUIDE
+        : LOST_WALLET_GUIDE_V7,
     );
   }
   if (v14) {
@@ -2570,7 +2584,7 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
       "Searching: list_records understands other spellings and languages for group names, so pass the user's own words as group."
     );
   }
-  lines.push("", v7 ? APP_GUIDE_V7 : APP_GUIDE);
+  lines.push("", APP_GUIDE);
   if (v10) lines.push(...V10.GUIDE);
   if (v15) lines.push(...(v17 ? V17.petGuide(V15.GUIDE) : V15.GUIDE));
   if (v16) lines.push(...V16.GUIDE);
@@ -2581,6 +2595,7 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
   if (v21) lines.push(...V21.GUIDE);
   if (v22) lines.push(...V22.GUIDE);
   if (v23) lines.push(...V23.GUIDE);
+  if (v24) lines.push(...V24.GUIDE);
   return lines.join("\n");
 }
 
@@ -2603,6 +2618,7 @@ const STATIC_PROMPT_V20 = staticPrompt(true, true, true, true, true, true, true,
 const STATIC_PROMPT_V21 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V22 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V23 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
+const STATIC_PROMPT_V24 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 
 // From protocol 19 a new pet's chip, vet and documents go on its card, so
 // the protocol 17 line saying they are added later on the pet's page is
@@ -2637,18 +2653,17 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
     );
   }
   if (v7) {
-    const plans = (ctx.lifePlanList || []).map((p) => {
+    const plans = (ctx.lostPlanList || []).map((p) => {
       const parts = [p.variant ? `${p.event} (${p.variant})` : p.event];
       if (p.date) parts.push(`on ${p.date}`);
-      if (p.country) parts.push(`to ${p.country}`);
       if (ctx.v13 && p.total !== null) parts.push(`${p.done} of ${p.total} done`);
       if (ctx.v13 && p.next) parts.push(`next: ${p.next}`);
       return parts.join(" ");
     });
     dynamic.push(
       plans.length
-        ? `Life event plans in progress: ${plans.join("; ")}.`
-        : "No life event plans are in progress."
+        ? `Lost or stolen plan in progress: ${plans.join("; ")}.`
+        : "No Lost or stolen plan is in progress."
     );
   }
   if (ctx.v11) {
@@ -2688,7 +2703,7 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
   return [
     {
       type: "text",
-      text: ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
+      text: ctx.v24 && v10 ? STATIC_PROMPT_V24 : ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
       cache_control: { type: "ephemeral" },
     },
     { type: "text", text: dynamic.join("\n") },
@@ -2776,7 +2791,7 @@ async function stepFor(ctx, name, input) {
       if (step !== undefined && step !== null) return step;
       const coached = ctx.v12 ? await COACH.step(ctx, name, input) : undefined;
       if (coached !== undefined) return coached;
-      const life = ctx.v13 ? await LIFE.step(ctx, name) : undefined;
+      const life = ctx.v13 ? await LOST_PLAN.step(ctx, name) : undefined;
       if (life !== undefined) return life;
       const later = ctx.v14 ? await V14.step(ctx, name, input) : undefined;
       if (later !== undefined) return later;
@@ -2786,6 +2801,8 @@ async function stepFor(ctx, name, input) {
       if (v16 !== undefined) return v16;
       const v17 = ctx.v17 ? V17.step(ctx, name, input) : undefined;
       if (v17 !== undefined) return v17;
+      const v24 = ctx.v24 ? V24.step(ctx, name, input) : undefined;
+      if (v24 !== undefined) return v24;
       const v23 = ctx.v23 ? V23.step(ctx, name, input) : undefined;
       if (v23 !== undefined) return v23;
       const v22 = ctx.v22 ? V22.step(ctx, name, input) : undefined;
@@ -2820,7 +2837,7 @@ const COMPLEX_HINTS = new RegExp(
   "\\b(?:" +
     [
       "plan(?:s|ned|ning)?", "trips?", "travel\\w*", "visas?", "compare", "which", "why",
-      "all my", "every", "each", "schedule", "budget", "total", "life event", "move to",
+      "all my", "every", "each", "schedule", "budget", "total", "move to",
       "moving", "abroad", "emigrat\\w*", "relocat\\w*", "study", "wedding", "baby",
       "before i", "by the time", "what do i need",
       "reise\\w*", "reis", "voyage\\w*", "viajes?", "viage[mn]s?", "viaggi\\w*", "visum",
@@ -3040,6 +3057,7 @@ exports.askVaultara = onCall(
     const v21 = version >= 21 && intent === "chat";
     const v22 = version >= 22 && intent === "chat";
     const v23 = version >= 23 && intent === "chat";
+    const v24 = version >= 24 && intent === "chat";
     const v7 = version >= 7 && intent === "chat";
     const v8 = version >= 8 && intent === "chat";
     const v9 = version >= 9;
@@ -3075,7 +3093,7 @@ exports.askVaultara = onCall(
     ctx.tripExtras = v5;
     ctx.tripPlaces = v6;
     ctx.here = v6 ? countryCode(request.data?.here) : null;
-    ctx.lifePlans = v7;
+    ctx.lostPlans = v7;
     ctx.tutorials = v8;
     ctx.groups = v9 ? GROUPS_V9 : GROUPS;
     ctx.v10 = v10;
@@ -3092,6 +3110,7 @@ exports.askVaultara = onCall(
     ctx.v21 = v21;
     ctx.v22 = v22;
     ctx.v23 = v23;
+    ctx.v24 = v24;
     // Version 21: the phone's security check-up (which items are still to
     // do), and the latest message, so text read from a photo can never ask
     // for a change.
@@ -3102,12 +3121,12 @@ exports.askVaultara = onCall(
     ctx.talk = v12 && request.data?.mode === "talk";
     ctx.webSearch = v12 && !webSearchOff && process.env.ASSISTANT_WEB_SEARCH !== "off";
     ctx.learned = v11 ? await ctx.learnedWords() : [];
-    ctx.lifePlanList = v7 ? await ctx.activeLifePlans() : [];
+    ctx.lostPlanList = v7 ? await ctx.activeLostPlans() : [];
     const system = systemPrompt(ctx, lang, intent, v2, v3, v4, v5, v6, v7, v10);
-    const baseTools = v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
+    const baseTools = v24 ? TOOLS_V24 : v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
     const groupTools = withNameConfirmed(v9 ? withGroupsV9(baseTools) : baseTools);
     const tools = ctx.webSearch ? [...groupTools, COACH_MODULE.WEB_SEARCH_TOOL] : groupTools;
-    const allowed = v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
+    const allowed = v24 ? NAMES_V24 : v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
     const progress = new RunProgress(uid, v3 ? runId : null);
     let replies = [];
     const conversation = messages.map((m) => ({ role: m.role, content: m.content }));
@@ -3325,6 +3344,9 @@ exports._test = {
   NAMES_V22,
   TOOLS_V23,
   NAMES_V23,
+  TOOLS_V24,
+  NAMES_V24,
+  SCREENS_V24,
   STATIC_PROMPT_V16,
   STATIC_PROMPT_V17,
   STATIC_PROMPT_V18,
@@ -3333,6 +3355,7 @@ exports._test = {
   STATIC_PROMPT_V21,
   STATIC_PROMPT_V22,
   STATIC_PROMPT_V23,
+  STATIC_PROMPT_V24,
   helpers: { str, pushAction, draftReady },
   systemPrompt,
 };

@@ -1,4 +1,4 @@
-// Ask Vaultara protocol 13: life plans and Lost or stolen.
+// Ask Vaultara protocol 13: the Lost or stolen plan.
 //
 // Ask Vaultara reads a plan as the user sees it and changes it the way the
 // app does. The app keeps a short summary in each plan document (progress,
@@ -8,8 +8,10 @@
 // step in the app, and the app shows them at once.
 //
 // Built with helpers from assistant.js passed in, like assistant-coach.js,
-// so the two files do not require each other.
+// so the two files do not require each other. The tools keep their names,
+// get_life_plan and update_life_plan, because installed apps know them.
 
+const EVENT = "lostWallet";
 const CASE_MAX = 40;
 const STEP_TEXT_MAX = 120;
 const MAX_CUSTOM = 20;
@@ -23,7 +25,6 @@ const STATUS = {
   renewed: "renewed",
   updated: "updated",
   not_needed: "notNeeded",
-  claimed: "claimed",
 };
 
 const CHANGES = [
@@ -42,23 +43,23 @@ const CHANGES = [
 module.exports = function build(h) {
   const { admin, str, toMillis, logger } = h;
 
-  const GET_LIFE_PLAN = {
+  const GET_PLAN = {
     name: "get_life_plan",
     description:
-      "Read a life event plan in progress (including Lost or stolen) as the user sees it: progress, the next step, " +
+      "Read the Lost or stolen plan in progress as the user sees it: progress, the next step, " +
       "each record with what to do (block, replace, update, check) and whether it is done, each step with its id and " +
       "whether it is ticked, the police case number, what went missing, when each card's bank was called, and whether " +
-      "the wallet was lost or stolen. Without event it lists every plan in progress. Use it before answering what is " +
-      "left, what to do next, or before changing a plan.",
+      "the wallet was lost or stolen. Without event it lists the plans in progress. Use it before answering what is " +
+      "left, what to do next, or before changing the plan.",
     input_schema: {
       type: "object",
       properties: {
-        event: { type: "string", description: "The plan's event key, from the dynamic facts or a previous call." },
+        event: { type: "string", description: "Always lostWallet, the only plan there is." },
       },
     },
   };
 
-  const UPDATE_LIFE_PLAN = {
+  const UPDATE_PLAN = {
     name: "update_life_plan",
     description:
       "Change a plan in progress, the same way the user would in the app. It is saved at once and the user can undo " +
@@ -66,13 +67,13 @@ module.exports = function build(h) {
       "blocked my FNB card\", \"the police gave me case number CAS 123/11/2026\", \"I found my wallet\", \"tick off " +
       "the statements step\"). Call get_life_plan first for record ids and step ids. Changes: tick_step / untick_step " +
       "(step id), add_step (text, the user's own step), mark_record (record_id and status: blocked for cards, " +
-      "replaced for documents, updated, not_needed or claimed) / unmark_record, set_case_number (case_number) / " +
-      "clear_case_number, mark_found (Lost or stolen: it turned up), finish, reopen. Saving a case number also " +
+      "replaced for documents, updated or not_needed) / unmark_record, set_case_number (case_number) / " +
+      "clear_case_number, mark_found (it turned up), finish, reopen. Saving a case number also " +
       "ticks the police step. To save a card's lost card number use propose_update_record with lost_card_number.",
     input_schema: {
       type: "object",
       properties: {
-        event: { type: "string", description: "The plan's event key." },
+        event: { type: "string", description: "Always lostWallet." },
         change: { type: "string", enum: CHANGES },
         step: { type: "string", description: "Step id from get_life_plan, for tick_step and untick_step." },
         text: { type: "string", description: "For add_step: the step in the user's words, up to 120 characters." },
@@ -84,16 +85,17 @@ module.exports = function build(h) {
     },
   };
 
-  const TOOLS = [GET_LIFE_PLAN, UPDATE_LIFE_PLAN];
+  const TOOLS = [GET_PLAN, UPDATE_PLAN];
   const NAMES = new Set(TOOLS.map((t) => t.name));
 
-  // Plans in progress, newest first, with their Firestore references.
+  // Plans in progress, newest first, with their Firestore references. Plans
+  // for other events are from older versions of the app and are left out.
   async function activePlans(ctx) {
     const snap = await ctx.userRef.collection("lifePlans").limit(40).get();
     const plans = [];
     for (const doc of snap.docs) {
       const data = doc.data() || {};
-      if (data.finishedAt) continue;
+      if (data.finishedAt || data.event !== EVENT) continue;
       plans.push({ id: doc.id, ref: doc.ref, data });
     }
     plans.sort((a, b) => (toMillis(b.data.createdAt) || 0) - (toMillis(a.data.createdAt) || 0));
@@ -102,7 +104,7 @@ module.exports = function build(h) {
 
   async function findPlan(ctx, event, { includeFinished = false } = {}) {
     const key = str(event, 40);
-    if (!key) return null;
+    if (key !== EVENT) return null;
     const active = await activePlans(ctx);
     const hit = active.find((p) => p.data.event === key);
     if (hit || !includeFinished) return hit || null;
@@ -194,13 +196,13 @@ module.exports = function build(h) {
     return record.locked ? h.LOCKED_LABEL : record.name;
   }
 
-  async function getLifePlan(ctx, input) {
+  async function getPlan(ctx, input) {
     if (!str(input?.event)) {
       const plans = await activePlans(ctx);
       return { plans: plans.slice(0, 10).map(short) };
     }
     const plan = await findPlan(ctx, input.event, { includeFinished: true });
-    if (!plan) return { error: "No plan for that event. Start one with open_screen life_event." };
+    if (!plan) return { error: "No Lost or stolen plan. Start one with open_screen lost_wallet." };
     const d = plan.data;
     const summary = parseSummary(d);
     const out = short(plan);
@@ -235,11 +237,11 @@ module.exports = function build(h) {
     return text.replace(/\s+/g, " ").trim().slice(0, CASE_MAX) || null;
   }
 
-  async function updateLifePlan(ctx, input) {
+  async function updatePlan(ctx, input) {
     const change = input?.change;
     if (!CHANGES.includes(change)) return { error: `change must be one of: ${CHANGES.join(", ")}.` };
     const plan = await findPlan(ctx, input?.event, { includeFinished: change === "reopen" });
-    if (!plan) return { error: "No plan in progress for that event." };
+    if (!plan) return { error: "No Lost or stolen plan is in progress." };
     const d = plan.data;
     const update = {};
     const FieldValue = admin.firestore.FieldValue;
@@ -294,7 +296,6 @@ module.exports = function build(h) {
         update.caseNumber = FieldValue.delete();
         break;
       case "mark_found":
-        if (d.event !== "lostWallet") return { error: "Only a Lost or stolen plan can be marked as found." };
         update.foundAt = FieldValue.serverTimestamp();
         update.finishedAt = FieldValue.serverTimestamp();
         break;
@@ -309,7 +310,7 @@ module.exports = function build(h) {
     try {
       await plan.ref.update(update);
     } catch (err) {
-      logger.warn("life plan update failed", { code: err?.code || null });
+      logger.warn("lost plan update failed", { code: err?.code || null });
       return { error: "Saving the change failed. Tell the user to try in the plan." };
     }
     return { status: "saved", change, event: d.event, note: "Saved. Tell the user in a few words; they can undo it in the plan." };
@@ -318,9 +319,9 @@ module.exports = function build(h) {
   async function run(ctx, name, input) {
     switch (name) {
       case "get_life_plan":
-        return getLifePlan(ctx, input);
+        return getPlan(ctx, input);
       case "update_life_plan":
-        return updateLifePlan(ctx, input);
+        return updatePlan(ctx, input);
       default:
         return undefined;
     }

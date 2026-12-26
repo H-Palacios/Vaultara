@@ -62,7 +62,7 @@ module.exports = function build(h) {
       place,
       items,
       note: items.length
-        ? "List the cards to block first, with the number to call when it is saved, then the documents to replace. Then offer the Lost or stolen plan with open_screen life_event lostWallet:stolen or lostWallet:lost, which makes the to-do list and keeps the police case number."
+        ? "List the cards to block first, with the number to call when it is saved, then the documents to replace. Then offer the Lost or stolen plan with open_screen lost_wallet and the id stolen or lost, which makes the to-do list and keeps the police case number."
         : `No records are marked as kept in the ${place}. Say so, ask what was in it, and offer the Lost or stolen plan, where they can tick what was in it.`,
     };
   }
