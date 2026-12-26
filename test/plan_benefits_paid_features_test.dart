@@ -7,8 +7,12 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vaultara/core/data/repositories/category_repository.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/billing/logic/plan_benefits.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 void main() {
@@ -48,6 +52,44 @@ void main() {
         expect(list, isNot(contains(en.planFeatureScanFiles)));
         expect(list, isNot(contains(en.planFeatureListImport)));
       }
+    });
+  });
+
+  group('Free plan', () {
+    test('says how many contracts and care jobs it holds', () {
+      expect(PlanBenefits.free(en), <String>[
+        en.planFeatureRecordsLimit(RecordRepository.freeRecordLimit),
+        en.planFeatureCategoriesLimit(CategoryRepository.freeCategoryLimit),
+        '3 contracts',
+        '3 car and home jobs',
+        en.planFeatureAutoReminders,
+      ]);
+      // The numbers are the ones the two tools really stop at.
+      expect(ContractRepository.freeLimit, 3);
+      expect(CareRepository.freeLimit, 3);
+    });
+
+    test('names both limits in every language', () {
+      for (final locale in AppLocalizations.supportedLocales) {
+        final loc = lookupAppLocalizations(locale);
+        final lines = PlanBenefits.free(loc);
+        expect(lines.toSet().length, 5, reason: '$locale');
+        expect(loc.planFeatureContractsLimit(3), contains('3'), reason: '$locale');
+        expect(loc.planFeatureCareJobsLimit(3), contains('3'), reason: '$locale');
+        if (locale.languageCode == 'en') continue;
+        expect(loc.planBenefitCalendar, isNot(en.planBenefitCalendar));
+      }
+    });
+  });
+
+  group('The calendar link', () {
+    test('says that it also holds contracts and car and home jobs', () {
+      expect(en.planBenefitCalendar, contains('contracts to cancel'));
+      expect(en.planBenefitCalendar, contains('car and home jobs'));
+      expect(
+        PlanBenefits.of(en, PlanTier.premium),
+        contains(en.planBenefitCalendar),
+      );
     });
   });
 

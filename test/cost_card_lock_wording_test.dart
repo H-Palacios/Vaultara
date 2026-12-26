@@ -23,7 +23,7 @@ void main() {
   tearDown(() => PlanStore.current.value = null);
 
   group('Who the card is open for', () {
-    Future<String> _seen(WidgetTester tester, PlanTier tier) async {
+    Future<String> seen(WidgetTester tester, PlanTier tier) async {
       PlanStore.current.value = PlanState(tier: tier);
       await tester.pumpWidget(
         Directionality(
@@ -37,7 +37,7 @@ void main() {
     }
 
     testWidgets('Free sees the lock', (tester) async {
-      expect(await _seen(tester, PlanTier.free), 'locked');
+      expect(await seen(tester, PlanTier.free), 'locked');
     });
 
     for (final tier in <PlanTier>[
@@ -46,7 +46,7 @@ void main() {
       PlanTier.business,
     ]) {
       testWidgets('$tier opens it', (tester) async {
-        expect(await _seen(tester, tier), 'open');
+        expect(await seen(tester, tier), 'open');
       });
     }
   });

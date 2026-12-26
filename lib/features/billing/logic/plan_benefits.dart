@@ -1,5 +1,9 @@
 import 'package:vaultara/core/data/repositories/attachment_repository.dart';
+import 'package:vaultara/core/data/repositories/category_repository.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What each plan's card on the Plans screen lists. Family and Business
@@ -7,6 +11,16 @@ import 'package:vaultara/l10n/app_localizations.dart';
 /// is included in them too.
 class PlanBenefits {
   const PlanBenefits._();
+
+  /// What the Free plan holds, with its limits by number, so nobody finds
+  /// one out only by reaching it.
+  static List<String> free(AppLocalizations loc) => [
+    loc.planFeatureRecordsLimit(RecordRepository.freeRecordLimit),
+    loc.planFeatureCategoriesLimit(CategoryRepository.freeCategoryLimit),
+    loc.planFeatureContractsLimit(ContractRepository.freeLimit),
+    loc.planFeatureCareJobsLimit(CareRepository.freeLimit),
+    loc.planFeatureAutoReminders,
+  ];
 
   static List<String> of(AppLocalizations loc, PlanTier tier) {
     switch (tier) {

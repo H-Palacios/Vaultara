@@ -10404,7 +10404,7 @@
   "@petTypeOwnNote": {
     "description": "Pets, calendar, costs and change history: petTypeOwnNote"
   },
-  "planBenefitCalendar": "Calendar link with Renew soon events and trips",
+  "planBenefitCalendar": "Calendar link with Renew soon events, trips, contracts to cancel and car and home jobs",
   "@planBenefitCalendar": {
     "description": "Pets, calendar, costs and change history: planBenefitCalendar"
   },
@@ -14282,5 +14282,62 @@
   "careJobGas": "Gas check",
   "careJobAircon": "Air conditioner",
   "careJobPests": "Pest control",
-  "planFeatureCancelAndCare": "Cancel in time and Car and home care without limits"
+  "planFeatureCancelAndCare": "Cancel in time and Car and home care without limits",
+  "assistantAlreadyThere": "{name} is already there, so nothing was added.",
+  "@assistantAlreadyThere": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contractDeleteNote": "It only comes off this list. The contract itself is not cancelled.",
+  "careDeleteNote": "Its history is deleted with it.",
+  "contractLetterByIvy": "Written by Ivy. Check it before you send it.",
+  "assistantSuggestCancelBy": "When must I cancel {name}?",
+  "@assistantSuggestCancelBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantSuggestCareNext": "What does {name} need next?",
+  "@assistantSuggestCareNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "renewScanTitle": "Scan the new document",
+  "renewScanBody": "The new date is filled in for you to check.",
+  "renewScanSameDate": "The date on it is {date}. That is not later than the date now, so this may be the old document.",
+  "@renewScanSameDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "renewScanOtherKind": "This may be a different document. Check that you scanned the right one.",
+  "renewKeepPhoto": "Keep the new photo with this record",
+  "renewPhotoReplaces": "It takes the place of the photo that is saved now.",
+  "renewPhotoFailed": "Renewed, but the new photo could not be saved. Add it to the record again.",
+  "planFeatureContractsLimit": "{count} contracts",
+  "@planFeatureContractsLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "planFeatureCareJobsLimit": "{count} car and home jobs",
+  "@planFeatureCareJobsLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

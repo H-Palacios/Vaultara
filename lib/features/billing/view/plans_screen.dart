@@ -9,8 +9,6 @@ import 'package:vaultara/features/household/data/household_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/view/widgets/screen_header.dart';
-import 'package:vaultara/core/data/repositories/record_repository.dart';
-import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/features/billing/services/subscription_service.dart';
 import 'package:vaultara/features/billing/services/premium_sync.dart';
 import 'package:vaultara/features/billing/services/entitlement_service.dart';
@@ -509,15 +507,7 @@ class _PlansScreenState extends State<PlansScreen> {
                   _FreePlanStrip(
                     name: loc.planFreeName,
                     badge: loc.planBadgeCurrent,
-                    details: [
-                      loc.planFeatureRecordsLimit(
-                        RecordRepository.freeRecordLimit,
-                      ),
-                      loc.planFeatureCategoriesLimit(
-                        CategoryRepository.freeCategoryLimit,
-                      ),
-                      loc.planFeatureAutoReminders,
-                    ],
+                    details: PlanBenefits.free(loc),
                   ),
                 ],
                 if (tier == PlanTier.business &&

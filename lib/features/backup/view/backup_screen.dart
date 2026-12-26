@@ -119,8 +119,9 @@ class _BackupScreenState extends State<BackupScreen> {
     await _busyWhile(() async {
       final (outcome, result) = await BackupRunner.restore(chosen, password);
       if (!mounted) return;
-      if (outcome != BackupOutcome.done || result == null)
+      if (outcome != BackupOutcome.done || result == null) {
         return _tell(outcome);
+      }
       await CategoryRepository.loadForCurrentUser(force: true);
       if (!mounted) return;
       ActionFeedbackSnackbar.showInfo(
