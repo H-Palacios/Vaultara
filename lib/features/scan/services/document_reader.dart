@@ -68,10 +68,22 @@ class DocumentReader {
   static final RegExp _longNumber = RegExp(r'\d(?:[ -]?\d){5,}');
   static final RegExp _token = RegExp(r'\S+');
 
+  /// An amount with two decimals, or a distance: "1,250.00" or "75 432 km".
+  static final RegExp _amountOrDistance = RegExp(
+    r'(?<!\d)(?:\d{1,3}(?:[ .,]\d{3})+|\d{1,6})[.,]\d{2}(?!\d)'
+    r'|(?<!\d)(?:\d{1,3}(?:[ .,]\d{3})+|\d{2,7})\s?(?:kms?|mi|miles)\b',
+    caseSensitive: false,
+  );
+
   /// The text that is sent: without code lines, with every run of six or more
   /// digits and every word holding five or more digits replaced by #, and at
-  /// most [maxText] characters. Dates are kept.
-  static String prepare(String raw) {
+  /// most [max] characters. Dates are kept, and with [keepAmounts] also
+  /// prices and distances, which an invoice is read for.
+  static String prepare(
+    String raw, {
+    bool keepAmounts = false,
+    int max = maxText,
+  }) {
     final lines = raw
         .replaceAll('\r', '')
         .split('\n')
@@ -79,11 +91,14 @@ class DocumentReader {
         .toList();
     var text = lines.join('\n');
 
-    final dates = <String>[];
-    text = text.replaceAllMapped(_numericDate, (m) {
-      dates.add(m[0]!);
-      return '\u0000${dates.length - 1}\u0000';
-    });
+    final kept = <String>[];
+    String keep(Match m) {
+      kept.add(m[0]!);
+      return '\u0000${kept.length - 1}\u0000';
+    }
+
+    text = text.replaceAllMapped(_numericDate, keep);
+    if (keepAmounts) text = text.replaceAllMapped(_amountOrDistance, keep);
 
     String hide(String value) => value.replaceAll(RegExp(r'\d'), '#');
 
@@ -97,11 +112,11 @@ class DocumentReader {
 
     text = text.replaceAllMapped(
       RegExp('\u0000(\\d+)\u0000'),
-      (m) => dates[int.parse(m[1]!)],
+      (m) => kept[int.parse(m[1]!)],
     );
 
     text = text.trim();
-    return text.length > maxText ? text.substring(0, maxText) : text;
+    return text.length > max ? text.substring(0, max) : text;
   }
 
   static DateTime? _day(Object? value) {
