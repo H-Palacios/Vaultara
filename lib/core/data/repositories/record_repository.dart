@@ -1125,7 +1125,51 @@ class RecordRepository {
         next.length != record.attachments.length ||
         next.any((a) => !record.attachments.any((b) => b.id == a.id));
     if (!changed) return record;
+    return _writeAttachments(record, next);
+  }
 
+  /// Puts one more photo on a record, or puts it in the place of the photos
+  /// in [replacing]. Those are deleted only after the new one is uploaded,
+  /// so a photo is never lost to a bad connection. Null when it could not be
+  /// uploaded: then nothing has changed.
+  static Future<TrackedItem?> addPhoto(
+    TrackedItem record,
+    String path, {
+    List<RecordAttachment> replacing = const <RecordAttachment>[],
+  }) async {
+    final id = record.id;
+    if (id == null) return null;
+    final uploaded = await AttachmentRepository.upload(
+      recordId: id,
+      filePath: path,
+      householdId: record.householdId,
+    );
+    if (uploaded == null) return null;
+
+    final current = findById(id) ?? record;
+    final goneIds = replacing.map((a) => a.id).toSet();
+    final gone = current.attachments
+        .where((a) => goneIds.contains(a.id))
+        .toList();
+    final updated = _writeAttachments(current, <RecordAttachment>[
+      for (final a in current.attachments)
+        if (!goneIds.contains(a.id)) a,
+      uploaded,
+    ]);
+    for (final old in gone) {
+      await AttachmentRepository.delete(
+        old,
+        recordId: id,
+        householdId: current.householdId,
+      );
+    }
+    return updated;
+  }
+
+  static TrackedItem _writeAttachments(
+    TrackedItem record,
+    List<RecordAttachment> next,
+  ) {
     final updated = record.copyWith(attachments: next);
     _remove(record);
     _add(updated);

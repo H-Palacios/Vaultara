@@ -4,7 +4,6 @@ import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/features/pets/logic/pet_document_groups.dart';
 import 'dart:async';
 
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
@@ -35,7 +34,6 @@ import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/features/records/data/enums/record_editor_mode.dart';
 import 'package:vaultara/features/records/data/models/record_input.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
-import 'package:vaultara/features/profile/data/avatar_repository.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/core/data/models/record_attachment.dart';
@@ -49,10 +47,11 @@ import 'package:vaultara/features/scan/logic/licence_disc_parser.dart';
 import 'package:vaultara/features/scan/logic/scan_parser.dart';
 import 'package:vaultara/features/records/logic/name_validator.dart';
 import 'package:vaultara/features/scan/services/document_scanner.dart';
+import 'package:vaultara/features/scan/services/holder_names.dart';
+import 'package:vaultara/features/scan/services/scan_second_look.dart';
 import 'package:vaultara/features/records/view/editor/editor_actions_row.dart';
 import 'package:vaultara/features/records/view/editor/editor_expiry_help.dart';
 import 'package:vaultara/features/scan/logic/document_names.dart';
-import 'package:vaultara/features/scan/services/document_reader.dart';
 import 'package:vaultara/features/scan/view/scan_review_banner.dart';
 import 'package:vaultara/features/records/logic/expiry_dates.dart';
 import 'package:vaultara/features/records/view/editor/editor_category_group_fields.dart';
@@ -180,7 +179,6 @@ class _RecordEditorSheet extends StatefulWidget {
 }
 
 class _RecordEditorSheetState extends State<_RecordEditorSheet> {
-  static const String _ownerKey = '__owner__';
   static bool _defaultsHintShownThisSession = false;
 
   bool get isEditMode => widget.initialInput != null;
@@ -633,104 +631,15 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     unawaited(_applyScan(read));
   }
 
-  /// Sends the text of the photo, never the photo, to be read online when the
-  /// phone could not read it with certainty. Asks once before the first time.
-  /// Keeps what the phone read when the person says no, there is no internet,
-  /// or the answer has nothing new.
+  /// Reads the text online when the phone was not sure. Keeps what the phone
+  /// read when the person says no or there is nothing new.
   Future<ScanOutcome> _readOnlineIfUnsure(ScanOutcome outcome) async {
     scanReadOnline = false;
     scanNoExpiry = false;
-    if (!DocumentReader.worthReading(outcome.result, outcome.rawText)) {
-      return outcome;
-    }
-    if (!await DocumentReader.allowed()) {
-      if (!mounted) return outcome;
-      final bool ok = await _askReadOnline();
-      if (!ok) return outcome;
-      await DocumentReader.allow();
-    }
-    if (!mounted) return outcome;
-
-    final loc = AppLocalizations.of(context)!;
-    final List<String> groups = <String>[
-      for (final String category in _buildCategoryKeyList())
-        if (PresetCatalog.groupsByCategory.containsKey(category))
-          ...PresetCatalog.groupsByCategory[category]!,
-    ];
-    final DocumentReading? reading = await DocumentReader.read(
-      outcome.rawText,
-      locale: loc.localeName,
-      groupKeys: groups,
-    );
-    if (reading == null) return outcome;
-
-    final ScanParseResult r = outcome.result;
-    final String? group = reading.groupKey ?? r.groupKey;
-    final DateTime? expiry = reading.expiryDate ?? r.expiryDate;
-    final bool newDate = reading.expiryDate != null;
-    final List<DateTime> dates =
-        <DateTime>{
-              ...reading.otherDates,
-              ...r.otherDates,
-              if (newDate && r.expiryDate != null)
-                DateUtils.dateOnly(r.expiryDate!),
-            }
-            .where((d) => expiry == null || !DateUtils.isSameDay(d, expiry))
-            .toList()
-          ..sort();
-
-    scanReadOnline = true;
-    scanNoExpiry = reading.noExpiry && expiry == null;
-    return ScanOutcome(
-      imagePath: outcome.imagePath,
-      rawText: outcome.rawText,
-      failed: outcome.failed,
-      result: ScanParseResult(
-        expiryDate: expiry,
-        groupKey: group,
-        categoryKey: group != null
-            ? (GroupSuggester.categoryFor(group) ?? r.categoryKey)
-            : r.categoryKey,
-        suggestedName: reading.name ?? r.suggestedName,
-        documentNumber: r.documentNumber,
-        confidence: newDate ? 0.7 : r.confidence,
-        dateSource: newDate ? ScanDateSource.online : r.dateSource,
-        kind: r.kind,
-        holderSurname: r.holderSurname,
-        holderGivenNames: r.holderGivenNames,
-        issuingCountry: r.issuingCountry,
-        nationality: r.nationality,
-        mrzVerified: r.mrzVerified,
-        otherDates: dates.length > 4 ? dates.sublist(0, 4) : dates,
-      ),
-    );
-  }
-
-  Future<bool> _askReadOnline() async {
-    final loc = AppLocalizations.of(context)!;
-    final bool? ok = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(
-          loc.scanReadOnlineTitle,
-          textAlign: TextAlign.center,
-          style: const TextStyle(fontWeight: FontWeight.w800),
-        ),
-        content: Text(loc.scanReadOnlineBody),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(loc.scanReadOnlineNo),
-          ),
-          FilledButton(
-            autofocus: true,
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(loc.scanReadOnlineYes),
-          ),
-        ],
-      ),
-    );
-    return ok == true;
+    final look = await ScanSecondLook.of(context, outcome);
+    scanReadOnline = look.readOnline;
+    scanNoExpiry = look.noExpiry;
+    return look.outcome;
   }
 
   Future<void> _applyScan(ScanOutcome outcome) async {
@@ -812,21 +721,13 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     }
     if (holderId == null && r.hasHolderName) {
       final people = PeopleRepository.people.value;
-      // The saved full name: the account's display name was never set for
-      // people who registered by email.
-      final String owner = AvatarRepository.knownName.trim().isNotEmpty
-          ? AvatarRepository.knownName.trim()
-          : (FirebaseAuth.instance.currentUser?.displayName ?? '').trim();
       final String? matchId = HolderMatcher.match(
-        <String, String>{
-          for (final p in people) p.id: p.name,
-          if (owner.isNotEmpty) _ownerKey: owner,
-        },
+        HolderNames.all(),
         surname: r.holderSurname,
         givenNames: r.holderGivenNames,
       );
       if (matchId == null) holderUnknown = true;
-      if (matchId != null && matchId != _ownerKey) {
+      if (matchId != null && matchId != HolderMatcher.owner) {
         for (final p in people) {
           if (p.id == matchId) {
             holderId = p.id;
@@ -1592,6 +1493,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       original: draft?.subcategoryName ?? '',
     );
     if (!await _confirmNotDuplicate(formattedName, groupForSave)) return;
+    if (!mounted) return;
 
     setState(() => isSaving = true);
 

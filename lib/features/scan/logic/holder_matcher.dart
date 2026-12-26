@@ -1,6 +1,9 @@
 class HolderMatcher {
   const HolderMatcher._();
 
+  /// Stands for the user among the ids given to [match].
+  static const String owner = '__owner__';
+
   static const Map<String, String> _folds = <String, String>{
     'à': 'a', 'á': 'a', 'â': 'a', 'ã': 'a', 'ä': 'a', 'å': 'a',
     'ç': 'c', 'è': 'e', 'é': 'e', 'ê': 'e', 'ë': 'e',

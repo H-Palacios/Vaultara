@@ -5,10 +5,16 @@ class ScanToFillButton extends StatelessWidget {
   final VoidCallback onPressed;
   final bool busy;
 
+  /// What it says, when it is not the button of the record form.
+  final String? title;
+  final String? subtitle;
+
   const ScanToFillButton({
     super.key,
     required this.onPressed,
     this.busy = false,
+    this.title,
+    this.subtitle,
   });
 
   @override
@@ -63,7 +69,7 @@ class ScanToFillButton extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          loc.scanButtonTitle,
+                          title ?? loc.scanButtonTitle,
                           maxLines: 2,
                           softWrap: true,
                           overflow: TextOverflow.ellipsis,
@@ -76,7 +82,9 @@ class ScanToFillButton extends StatelessWidget {
                         ),
                         const SizedBox(height: 3),
                         Text(
-                          busy ? loc.scanButtonBusy : loc.scanButtonSubtitle,
+                          busy
+                              ? loc.scanButtonBusy
+                              : subtitle ?? loc.scanButtonSubtitle,
                           maxLines: 3,
                           softWrap: true,
                           overflow: TextOverflow.ellipsis,

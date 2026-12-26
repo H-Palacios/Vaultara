@@ -9,7 +9,14 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
+import 'package:vaultara/features/records/logic/renewal_photo.dart';
+import 'package:vaultara/features/records/logic/renewal_scan.dart';
 import 'package:vaultara/features/records/logic/renewal_suggestion.dart';
+import 'package:vaultara/features/records/view/editor/editor_expiry_help.dart';
+import 'package:vaultara/features/records/view/renew/renew_scan_section.dart';
+import 'package:vaultara/features/scan/services/document_scanner.dart';
+import 'package:vaultara/features/scan/services/holder_names.dart';
+import 'package:vaultara/features/scan/services/scan_second_look.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
 import 'package:vaultara/features/guides/data/renewal_guides.dart';
@@ -31,21 +38,26 @@ Future<bool> showRenewSheet(
   bool preview = false,
 }) async {
   if (!preview && !HouseholdAccess.canEdit(context, record)) return false;
-  final renewed = await AppSheet.show<bool>(
+  final renewed = await AppSheet.show<_Renewed>(
     context: context,
     showDragHandle: true,
     builder: (_) => _RenewSheet(record: record, preview: preview),
   );
   if (preview) return false;
-  if (renewed == true && context.mounted) {
+  if (renewed != null && context.mounted) {
+    final loc = AppLocalizations.of(context)!;
     ActionFeedbackSnackbar.showInfo(
       context,
-      AppLocalizations.of(context)!.renewDone,
+      renewed == _Renewed.withoutPhoto ? loc.renewPhotoFailed : loc.renewDone,
       icon: Icons.autorenew_rounded,
     );
   }
-  return renewed == true;
+  return renewed != null;
 }
+
+/// How a renewal was saved: everything, or all but the new photo, which
+/// could not be uploaded.
+enum _Renewed { done, withoutPhoto }
 
 class RenewalCostHistory {
   const RenewalCostHistory._();
@@ -101,6 +113,16 @@ class _RenewSheetState extends State<_RenewSheet> {
   bool _isPremium = false;
   StreamSubscription<bool>? _premiumSub;
 
+  RenewalScan? _scan;
+  bool _scanBusy = false;
+  bool _bannerClosed = false;
+  bool _scanFailed = false;
+  bool _scanReadOnline = false;
+  bool _scanNoExpiry = false;
+  String? _photoPath;
+  bool _keepPhoto = true;
+  final TextEditingController _number = TextEditingController();
+
   @override
   void initState() {
     super.initState();
@@ -120,6 +142,7 @@ class _RenewSheetState extends State<_RenewSheet> {
   @override
   void dispose() {
     _premiumSub?.cancel();
+    _number.dispose();
     super.dispose();
   }
 
@@ -166,16 +189,65 @@ class _RenewSheetState extends State<_RenewSheet> {
     }
   }
 
+  /// Reads the new document. The date is filled in when it is later than
+  /// the one now; everything stays on screen for the user to check.
+  Future<void> _scanNew() async {
+    if (widget.preview || _saving || _scanBusy) return;
+    final outcome = await DocumentScanner.scan(
+      context,
+      onReading: () {
+        if (mounted) setState(() => _scanBusy = true);
+      },
+    );
+    if (!mounted) return;
+    if (outcome == null) {
+      setState(() => _scanBusy = false);
+      return;
+    }
+    if (outcome.failed && !outcome.hasImage) {
+      setState(() {
+        _scanBusy = false;
+        _scanFailed = true;
+        _scan = null;
+        _photoPath = null;
+      });
+      return;
+    }
+    final look = await ScanSecondLook.of(context, outcome);
+    if (!mounted) return;
+    final scan = RenewalScan.of(
+      look.outcome.result,
+      record: widget.record,
+      names: HolderNames.all(),
+    );
+    setState(() {
+      _scanBusy = false;
+      _scanFailed = false;
+      _scanReadOnline = look.readOnline;
+      _scanNoExpiry = look.noExpiry;
+      _scan = scan;
+      _bannerClosed = false;
+      _photoPath = outcome.hasImage ? outcome.imagePath : null;
+      _number.text = scan.number ?? '';
+      if (scan.date == RenewalScanDate.later) _newExpiry = scan.expiry;
+    });
+  }
+
+  /// Where the photo of the new document goes, or null without one.
+  RenewalPhoto? get _photo => _photoPath == null
+      ? null
+      : RenewalPhoto.of(widget.record, isPremium: _isPremium);
+
   Future<void> _save(bool withCost) async {
     if (widget.preview) {
-      Navigator.pop(context, false);
+      Navigator.pop(context);
       return;
     }
     final expiry = _newExpiry;
     if (_saving || expiry == null) return;
     setState(() => _saving = true);
     final cost = _cost;
-    final updated = !withCost
+    final renewed = !withCost
         ? widget.record.copyWith(expiryDate: expiry)
         : cost == null
         ? widget.record.copyWith(expiryDate: expiry, clearCost: true)
@@ -184,6 +256,12 @@ class _RenewSheetState extends State<_RenewSheet> {
             renewalCost: cost,
             costCurrency: _currencyOrDefault(),
           );
+    // An empty field leaves the number that is there.
+    final updated = renewed.copyWith(
+      reference: _scan?.number == null
+          ? null
+          : TrackedItem.cleanReference(_number.text),
+    );
     try {
       await RecordRepository.updateRecord(widget.record, updated);
     } catch (_) {
@@ -191,8 +269,20 @@ class _RenewSheetState extends State<_RenewSheet> {
       return;
     }
     await RenewalChecklist.clear(widget.record.id);
+    final path = _photoPath;
+    final photo = _photo;
+    var photoSaved = true;
+    if (path != null &&
+        photo != null &&
+        photo != RenewalPhoto.full &&
+        _keepPhoto) {
+      photoSaved = await photo.save(updated, path);
+    }
     if (!mounted) return;
-    Navigator.pop(context, true);
+    Navigator.pop(
+      context,
+      photoSaved ? _Renewed.done : _Renewed.withoutPhoto,
+    );
   }
 
   @override
@@ -202,6 +292,7 @@ class _RenewSheetState extends State<_RenewSheet> {
     final scheme = Theme.of(context).colorScheme;
     final history = widget.record.renewals.reversed.take(3).toList();
     final newExpiry = _newExpiry;
+    final scan = _scan;
     final reason = _reason(loc);
     final previous = _previousCost;
     final jump = isPremium
@@ -229,8 +320,8 @@ class _RenewSheetState extends State<_RenewSheet> {
       actions: SheetFormActions(
         saving: _saving,
         saveLabel: loc.renewSheetConfirm,
-        onCancel: () => Navigator.pop(context, false),
-        onSave: newExpiry == null ? null : () => _save(isPremium),
+        onCancel: () => Navigator.pop(context),
+        onSave: newExpiry == null || _scanBusy ? null : () => _save(isPremium),
       ),
       body: Column(
         mainAxisSize: MainAxisSize.min,
@@ -279,6 +370,20 @@ class _RenewSheetState extends State<_RenewSheet> {
                 ),
               ),
             ),
+          const SizedBox(height: 12),
+          RenewScanSection(
+            scan: _bannerClosed ? null : _scan,
+            busy: _scanBusy,
+            failed: _scanFailed,
+            readOnline: _scanReadOnline,
+            noExpiry: _scanNoExpiry,
+            photoFull: _photo == RenewalPhoto.full,
+            onScan: _scanNew,
+            onDismiss: () => setState(() {
+              _bannerClosed = true;
+              _scanFailed = false;
+            }),
+          ),
           const SizedBox(height: 20),
           Text(
             loc.renewSheetNewExpiry,
@@ -362,6 +467,27 @@ class _RenewSheetState extends State<_RenewSheet> {
             newExpiry == null ? loc.renewPickDateHint : loc.renewChangeHint,
             style: TextStyle(fontSize: 12.5, color: scheme.onSurfaceVariant),
           ),
+          if (scan != null) ...[
+            EditorExpiryHelp(
+              expiryDate: newExpiry,
+              guessed: scan.result.expiryGuessed &&
+                  DateUtils.isSameDay(newExpiry, scan.expiry),
+              foundDates: scan.choices,
+              enabled: !_saving,
+              onPicked: (day) => setState(() => _newExpiry = day),
+            ),
+            RenewScanDetails(
+              record: widget.record,
+              scan: scan,
+              number: _number,
+              expiry: newExpiry,
+              photo: _photo,
+              keepPhoto: _keepPhoto,
+              enabled: !_saving,
+              onKeepPhoto: (keep) => setState(() => _keepPhoto = keep),
+              onNumberChanged: () => setState(() {}),
+            ),
+          ],
           if (isPremium) ...[
             const SizedBox(height: 18),
             CostField(
