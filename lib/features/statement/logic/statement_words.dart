@@ -259,44 +259,6 @@ class StatementWords {
     caseSensitive: false,
   );
 
-  /// Words that say how something was paid, not to whom.
-  static const Set<String> howItWasPaid = <String>{
-    'debit', 'order', 'orders', 'direct', 'dd', 'standing', 'so', 'card',
-    'purchase', 'purchases', 'pos', 'payment', 'payments', 'pymt', 'pmt',
-    'paid', 'to', 'from', 'visa', 'mastercard', 'maestro', 'recurring',
-    'internet', 'online', 'ach', 'withdrawal', 'transfer', 'trf', 'external',
-    'magtape', 'naedo', 'debicheck', 'eft', 'lastschrift', 'sepa',
-    'basislastschrift', 'folgelastschrift', 'kartenzahlung', 'paiement',
-    'prelevement', 'prlv', 'virement', 'carte', 'cb', 'cc', 'eftpos', 'pur', 'dda',
-    'dbt', 'crd', 'pap', 'onb', 'tfer', 'm-banking', 'p2m', 'p2a', 'via', 'recibo', 'compra',
-    'tarjeta', 'pago', 'adeudo', 'domiciliacion', 'addebito', 'sdd',
-    'pagamento', 'carta', 'incasso', 'betaalautomaat', 'ideal', 'debito',
-    'automatico', 'web', 'id', 'ref', 'reference', 'no', 'nr', 'number',
-    'inst', 'instant', 'app', 'bank', 'banking', 'service', 'cheque',
-    'checkcard', 'mandate', 'mandat', 'purch', 'int', 'acb', 'core',
-    'contactless', 'apple', 'pay', 'google', 'cashless', 'sale', 'autopay',
-    'autogiro', 'stop', 'the', 'des', 'indn', 'co', 'authorized',
-    'authorised', 'authorisation', 'authorization', 'transaction',
-    'transactions', 'trans', 'receipt', 'wdl', 'bpay', 'anyone', 'date',
-    'value', 'dr', 'ddr', 'd.dr', 'db', 'cr', 'bp', 'bacs', 'fps', 'faster',
-    'chaps', 'giro', 'bgc', 'tfr', 'upi', 'neft', 'imps', 'nach', 'ecs',
-    'rtgs', 'pix', 'boleto', 'qr', 'point', 'chip', 'contactloos', 'pin',
-    'von', 'an', 'fur', 'bei', 'lastschrifteinzug', 'referenz', 'e2e-ref',
-    'e2e', 'iban', 'bic', 'mandaat', 'kenmerk', 'omschrijving', 'naam',
-    'preauthorized', 'preauthorised', 'pre-auth', 'ppd', 'ccd', 'eur', 'usd',
-    'gbp', 'zar', 'aud', 'cad', 'inr', 'nzd', 'kartu', 'debet', 'debt',
-    'bill', 'platba', 'kartou', 'uhrada', 'odchozi', 'prichozi', 'tuzemska',
-    'okamzita', 'obchodnika', 'cislo', 'uctu', 'prevod', 'trvaly', 'prikaz',
-    'platnosc', 'platnosci', 'karta', 'karty', 'zakup', 'przelew',
-    'transakcja', 'transakcji', 'overforing', 'varekjop', 'korttiosto',
-    'betalning', 'kortkop', 'dankort', 'kop', 'achat', 'facture', 'retrait',
-    'pagto', 'pgto', 'transferencia', 'bizum', 'bonifico', 'favore', 'vostro',
-    'disposizione', 'e-commerce', 'del', 'fizetes', 'kartya', 'vasarlas',
-    'plata', 'card.', 'placanje', 'karticom', 'odeme', 'harcama', 'kart',
-    'pembayaran', 'belanja', 'thanh', 'toan', 'оплата', 'покупка', 'перевод',
-    'карта', 'πληρωμη', 'αγορα',
-  };
-
   /// Companies with a number in their name. Any other word with a digit is a
   /// reference.
   static const Set<String> namesWithDigits = <String>{
@@ -305,7 +267,4 @@ class StatementWords {
     'hetzner24', 'c24', 'n26', '123rf', '1und1', '24hourfitness', 'rain5g',
     'sixty60', 'forever21', 'level3',
   };
-
-  /// These two are also the company that is paid, unless "pay" follows.
-  static const Set<String> companyToo = <String>{'apple', 'google'};
 }

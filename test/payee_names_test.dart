@@ -71,6 +71,45 @@ void main() {
     expect(names.first, startsWith('Checkers Sixty60'));
   });
 
+  test('a word that banks use too stays when it is part of the name', () {
+    for (final (text, name) in <(String, String)>[
+      ('POS PURCHASE STOP & SHOP 0123', 'Stop & Shop'),
+      ('DEBIT ORDER WEB AFRICA 88213', 'Web Africa'),
+      ('DIRECT AXIS', 'Direct Axis'),
+      ('CARD PURCHASE THE BODY SHOP', 'The Body Shop'),
+      ('CARD FACTORY 0231', 'Card Factory'),
+      ('FUEL STOP HILLSIDE', 'Fuel Stop Hillside'),
+      ('H&M 0123', 'H&M'),
+      ('BANK OF AMERICA', 'Bank of America'),
+      ('PAYMENT TO CASH APP', 'Cash App'),
+    ]) {
+      expect(_names(<StatementPayment>[_paid(text)]).single, name);
+    }
+  });
+
+  test('the same words go when the bank put them there', () {
+    for (final text in <String>[
+      'STOP ORDER NETFLIX',
+      'DIRECT DEBIT NETFLIX',
+      'WEB PMT NETFLIX',
+      'CARD 5521 NETFLIX',
+      'INTERNET PAYMENT TO NETFLIX',
+      'ONLINE TRANSFER NETFLIX',
+      'NETFLIX CARD PURCHASE',
+      'BILL PAYMENT NETFLIX',
+    ]) {
+      expect(_names(<StatementPayment>[_paid(text)]).single, 'Netflix');
+    }
+  });
+
+  test('a shop is one shop with and without "The"', () {
+    final names = PayeeNames.of(const <List<StatementPayment>>[]);
+    String? key(String text) => names.nameOf(_paid(text))?.key;
+    expect(key('THE HOME DEPOT 0412'), key('HOME DEPOT 0412'));
+    // Every other "Bank of" is another bank.
+    expect(key('BANK OF AMERICA'), isNot(key('BANK OF SCOTLAND')));
+  });
+
   test('without a name there is none, instead of numbers', () {
     expect(_names(<StatementPayment>[_paid('88213 7741 0092')]), <String?>[
       null,
