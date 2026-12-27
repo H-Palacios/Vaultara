@@ -72,6 +72,22 @@ class ShareIntake {
     } catch (_) {}
   }
 
+  /// Where the files are that another app shared to start this one. They wait
+  /// in the temporary folder until somebody is signed in.
+  static Future<List<String>> sharedAtStart() async {
+    try {
+      final files = await ReceiveSharingIntent.instance.getInitialMedia();
+      return <String>[
+        for (final file in files)
+          if (file.type != SharedMediaType.text &&
+              file.type != SharedMediaType.url)
+            file.path,
+      ];
+    } catch (_) {
+      return const <String>[];
+    }
+  }
+
   static void stop() {
     _subscription?.cancel();
     _subscription = null;

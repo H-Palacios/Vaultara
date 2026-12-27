@@ -5,6 +5,7 @@ import android.content.ClipData
 import android.content.ClipDescription
 import android.content.ClipboardManager
 import android.content.Context
+import android.content.Intent
 import android.os.Build
 import android.os.Bundle
 import android.os.PersistableBundle
@@ -21,8 +22,15 @@ class MainActivity : FlutterFragmentActivity() {
     private var backgrounded = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Before the plugins see it, which is while the activity is created.
+        SharedFiles.takeIn(this, intent)
         super.onCreate(savedInstanceState)
         applyRecents()
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        SharedFiles.takeIn(this, intent)
+        super.onNewIntent(intent)
     }
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {

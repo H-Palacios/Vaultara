@@ -12,6 +12,7 @@ import 'package:vaultara/features/reminders/services/push_service.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:vaultara/features/household/services/shared_reminder_sync.dart';
 import 'core/analytics/analytics_service.dart';
+import 'features/assistant/services/share_intake.dart';
 import 'features/security/services/analytics_consent.dart';
 import 'app.dart';
 import 'features/billing/data/repositories/plan_repository.dart';
@@ -62,7 +63,10 @@ Future<void> _initAppServices() async {
     } catch (_) {}
   }
 
-  unawaited(TempFiles.clear());
+  // What was shared to start the app is in the same folder, so that stays.
+  unawaited(
+    ShareIntake.sharedAtStart().then((paths) => TempFiles.clear(keep: paths)),
+  );
 
   // Not needed before the first screen, so it no longer delays it.
   unawaited(AnalyticsConsent.applyAtStartup().catchError((Object _) {}));
