@@ -48,6 +48,9 @@ class ContractStatus {
   /// Days from today to [deadline].
   final int? daysLeft;
 
+  /// It is still a free trial: [renewsOn] is the first day it takes money.
+  final bool inTrial;
+
   const ContractStatus({
     required this.state,
     required this.renewsOn,
@@ -55,6 +58,7 @@ class ContractStatus {
     this.deadline,
     this.deadlineRenewal,
     this.daysLeft,
+    this.inTrial = false,
   });
 
   bool get isSoon =>
@@ -78,6 +82,26 @@ class ContractStatus {
       return ContractStatus(state: ContractState.cancelled, renewsOn: renewsOn);
     }
     final notice = contract.notice;
+    final trial = contract.trialUntil;
+    final kept = contract.keptUntil;
+    // A trial can be stopped until the day before it takes money, unless
+    // the user knows it needs a longer notice. Once the user keeps it, it is
+    // a contract like any other.
+    if (trial != null &&
+        trial.isAfter(today) &&
+        notice == null &&
+        (kept == null || kept.isBefore(trial))) {
+      final last = DateTime(trial.year, trial.month, trial.day - 1);
+      return ContractStatus(
+        state: ContractState.open,
+        renewsOn: trial,
+        lastDay: last,
+        deadline: last,
+        deadlineRenewal: trial,
+        daysLeft: Dates.daysBetween(today, last),
+        inTrial: true,
+      );
+    }
     if (notice == null) {
       return ContractStatus(
         state: ContractState.noticeUnknown,
@@ -92,7 +116,6 @@ class ContractStatus {
     DateTime lastDayFor(DateTime renewal) =>
         LastDayToCancel.of(renewal, notice, weekend: days);
 
-    final kept = contract.keptUntil;
     final keptDay = kept != null && !kept.isBefore(renewsOn) ? kept : null;
     final lastDay = lastDayFor(renewsOn);
 
@@ -117,6 +140,7 @@ class ContractStatus {
       deadline: deadline,
       deadlineRenewal: deadlineRenewal,
       daysLeft: Dates.daysBetween(today, deadline),
+      inTrial: trial != null && trial.isAfter(today) && keptDay == null,
     );
   }
 

@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
+import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
+import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// One contract: its name, the last day to cancel, and what to do about it.
@@ -18,6 +21,12 @@ class ContractCard extends StatelessWidget {
   final VoidCallback onCancelled;
   final VoidCallback onUndo;
 
+  /// Ivy looks up how this company wants it cancelled.
+  final VoidCallback? onHowToCancel;
+
+  /// The card the tutorial points at.
+  final bool tour;
+
   const ContractCard({
     super.key,
     required this.contract,
@@ -27,6 +36,8 @@ class ContractCard extends StatelessWidget {
     required this.onKeep,
     required this.onCancelled,
     required this.onUndo,
+    this.onHowToCancel,
+    this.tour = false,
     this.now,
   });
 
@@ -39,6 +50,8 @@ class ContractCard extends StatelessWidget {
     final decided =
         state == ContractState.cancelled || state == ContractState.kept;
     final company = contract.company;
+    final wentUp = decided ? null : ContractText.wentUp(context, loc, contract);
+    final onHowToCancel = this.onHowToCancel;
 
     return Material(
       color: scheme.surface,
@@ -102,11 +115,21 @@ class ContractCard extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const SizedBox(height: 6),
-                    StatusDotLabel(
-                      text: ContractText.state(context, loc, contract, status),
-                      colour: ContractText.colour(context, status),
-                      fontSize: 14,
-                      wrap: true,
+                    TutorialTarget(
+                      steps: tour
+                          ? const [TutorialStep.cancelLastDay]
+                          : const [],
+                      child: StatusDotLabel(
+                        text: ContractText.state(
+                          context,
+                          loc,
+                          contract,
+                          status,
+                        ),
+                        colour: ContractText.colour(context, status),
+                        fontSize: 14,
+                        wrap: true,
+                      ),
                     ),
                     const SizedBox(height: 6),
                     Text(
@@ -117,34 +140,51 @@ class ContractCard extends StatelessWidget {
                         color: scheme.onSurfaceVariant,
                       ),
                     ),
+                    if (wentUp != null) ...[
+                      const SizedBox(height: 6),
+                      StatusDotLabel(
+                        text: wentUp,
+                        colour: RecordStatusColours.urgent,
+                        fontSize: 13,
+                        wrap: true,
+                      ),
+                    ],
                     const SizedBox(height: 8),
-                    Wrap(
-                      spacing: 8,
-                      runSpacing: 4,
-                      crossAxisAlignment: WrapCrossAlignment.center,
-                      children: decided
-                          ? [
-                              TextButton(
-                                onPressed: onUndo,
-                                child: Text(loc.assistantUndo),
-                              ),
-                            ]
-                          : [
-                              FilledButton.tonalIcon(
-                                onPressed: onWrite,
-                                icon: const Icon(Icons.edit_rounded, size: 18),
-                                label: Text(loc.contractWrite),
-                              ),
-                              TextButton(
-                                onPressed: onCancelled,
-                                child: Text(loc.contractICancelled),
-                              ),
-                              if (state != ContractState.noticeUnknown)
+                    TutorialTarget(
+                      steps: tour ? const [TutorialStep.cancelHow] : const [],
+                      child: Wrap(
+                        spacing: 8,
+                        runSpacing: 4,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: decided
+                            ? [
                                 TextButton(
-                                  onPressed: onKeep,
-                                  child: Text(loc.contractKeep),
+                                  onPressed: onUndo,
+                                  child: Text(loc.assistantUndo),
                                 ),
-                            ],
+                              ]
+                            : [
+                                FilledButton.tonalIcon(
+                                  onPressed: onWrite,
+                                  icon: const Icon(Icons.edit_rounded, size: 18),
+                                  label: Text(loc.contractWrite),
+                                ),
+                                TextButton(
+                                  onPressed: onCancelled,
+                                  child: Text(loc.contractICancelled),
+                                ),
+                                if (state != ContractState.noticeUnknown)
+                                  TextButton(
+                                    onPressed: onKeep,
+                                    child: Text(loc.contractKeep),
+                                  ),
+                                if (onHowToCancel != null)
+                                  TextButton(
+                                    onPressed: onHowToCancel,
+                                    child: Text(loc.contractHowToCancel),
+                                  ),
+                              ],
+                      ),
                     ),
                   ],
                 ),

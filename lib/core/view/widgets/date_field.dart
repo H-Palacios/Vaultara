@@ -4,13 +4,15 @@ import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 
 /// A field that opens the date picker and shows the chosen day with the
-/// month in full.
+/// month in full. With [onCleared] the day can be taken out again, for a date
+/// that does not have to be there.
 class DateField extends StatefulWidget {
   final String label;
   final DateTime? value;
   final DateTime firstDate;
   final DateTime lastDate;
   final ValueChanged<DateTime> onChanged;
+  final VoidCallback? onCleared;
   final String? errorText;
 
   const DateField({
@@ -20,6 +22,7 @@ class DateField extends StatefulWidget {
     required this.firstDate,
     required this.lastDate,
     required this.onChanged,
+    this.onCleared,
     this.errorText,
   });
 
@@ -74,6 +77,7 @@ class _DateFieldState extends State<DateField> {
 
   @override
   Widget build(BuildContext context) {
+    final onCleared = widget.value == null ? null : widget.onCleared;
     return TextField(
       controller: _text,
       readOnly: true,
@@ -85,7 +89,15 @@ class _DateFieldState extends State<DateField> {
         showLabel: widget.value != null,
         errorText: widget.errorText,
         prefixIcon: const Icon(Icons.event_rounded),
-        suffixIcon: const Icon(Icons.arrow_drop_down_rounded),
+        suffixIcon: onCleared == null
+            ? const Icon(Icons.arrow_drop_down_rounded)
+            : IconButton(
+                tooltip: MaterialLocalizations.of(
+                  context,
+                ).clearButtonTooltip,
+                onPressed: onCleared,
+                icon: const Icon(Icons.close_rounded, size: 20),
+              ),
       ),
     );
   }

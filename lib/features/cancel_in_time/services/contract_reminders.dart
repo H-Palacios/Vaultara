@@ -7,12 +7,17 @@ import 'package:vaultara/features/reminders/services/day_reminders.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Reminders for Cancel in time: a week before the last day and again the
-/// day before it, a nudge to look up a notice period that is not known, and
+/// day before it, two days and one day before a free trial takes money, a
+/// nudge to look up a notice period that is not known, and
 /// a check after a cancelled contract ended that the payments stopped.
 class ContractReminders {
   const ContractReminders._();
 
   static const int weekBefore = 7;
+
+  /// Counted from the first day a trial takes money. A week before is too
+  /// early for a trial that only lasts a week.
+  static const List<int> trialDays = <int>[2, 1];
   static const List<int> findNoticeDays = <int>[90, 60];
   static const int checkPaymentsDays = 7;
 
@@ -74,6 +79,20 @@ class ContractReminders {
         continue;
       }
       final title = loc.contractCancelBy(contract.name, format.format(deadline));
+      if (status.inTrial && contract.notice == null) {
+        for (var slot = 0; slot < trialDays.length; slot++) {
+          out.add(
+            DayReminder(
+              ownerId: contract.id,
+              slot: slot,
+              day: before(status.renewsOn, trialDays[slot]),
+              title: title,
+              body: loc.trialReminderBody(format.format(status.renewsOn)),
+            ),
+          );
+        }
+        continue;
+      }
       out
         ..add(
           DayReminder(

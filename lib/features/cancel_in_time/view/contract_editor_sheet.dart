@@ -23,23 +23,34 @@ import 'package:vaultara/features/scan/services/paper_reader.dart';
 import 'package:vaultara/features/scan/view/paper_photo.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Adds or edits a contract. Returns it filled in, or null when closed.
+/// Adds or edits a contract. A new one can start as a free [trial] or from
+/// a [record]. Returns it filled in, or null when closed.
 Future<RenewingContract?> showContractEditorSheet(
   BuildContext context, {
   RenewingContract? contract,
+  bool trial = false,
+  TrackedItem? record,
 }) {
   return AppSheet.show<RenewingContract>(
     context: context,
     showDragHandle: false,
     enableDrag: false,
-    builder: (_) => ContractEditorSheet(contract: contract),
+    builder: (_) =>
+        ContractEditorSheet(contract: contract, trial: trial, record: record),
   );
 }
 
 class ContractEditorSheet extends StatefulWidget {
   final RenewingContract? contract;
+  final bool trial;
+  final TrackedItem? record;
 
-  const ContractEditorSheet({super.key, this.contract});
+  const ContractEditorSheet({
+    super.key,
+    this.contract,
+    this.trial = false,
+    this.record,
+  });
 
   @override
   State<ContractEditorSheet> createState() => _ContractEditorSheetState();
@@ -56,6 +67,9 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
   late final String _start;
   DateTime? _renewsOn;
   late int _repeat;
+
+  /// It is free now and takes money for the first time on [_renewsOn].
+  late bool _trial;
   NoticeUnit? _unit;
   double? _cost;
   String _currency = '';
@@ -76,16 +90,22 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
     _amount = TextEditingController(text: '${notice?.amount ?? ''}');
     _unit = notice?.unit;
     _renewsOn = contract?.renewsOn;
-    _repeat = contract?.repeatMonths ?? 12;
+    final trialUntil = contract?.trialUntil;
+    _trial = contract == null
+        ? widget.trial
+        : trialUntil != null && trialUntil.isAfter(DateTime.now());
+    _repeat = contract?.repeatMonths ?? (_trial ? 1 : 12);
     _cost = contract?.cost;
     _currency = contract?.currency ?? '';
     _recordId = contract?.recordId;
-    _offered = contract != null
+    _offered = contract != null || widget.trial
         ? const <TrackedItem>[]
         : ContractRecords.offered(
             RecordRepository.allActive(),
             ContractRepository.contracts.value,
           );
+    final record = widget.record;
+    if (record != null) _fillFrom(record);
     _start = _signature();
   }
 
@@ -112,6 +132,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
     _unit,
     _renewsOn,
     _repeat,
+    _trial,
     _cost,
     _recordId,
   ].join('|');
@@ -129,7 +150,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
     final renewsOn = _renewsOn;
     if (name == null || renewsOn == null) return null;
     final before = widget.contract;
-    return RenewingContract(
+    final filled = RenewingContract(
       id: before?.id ?? '',
       name: name,
       company: RenewingContract.cleanText(
@@ -139,28 +160,36 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
       renewsOn: renewsOn,
       repeatMonths: _repeat,
       notice: _notice,
-      cost: _cost,
-      currency: _cost == null ? null : _currency,
+      cost: before == null ? _cost : before.cost,
+      currency: before == null
+          ? (_cost == null ? null : _currency)
+          : before.currency,
+      previousCost: before?.previousCost,
+      trialUntil: _trial ? renewsOn : null,
       recordId: _recordId,
       keptUntil: before?.keptUntil,
       cancelledOn: before?.cancelledOn,
       endsOn: before?.endsOn,
     );
+    // A changed price keeps the old one, so it shows how much it went up.
+    return before == null
+        ? filled
+        : filled.withCost(_cost, _cost == null ? null : _currency);
   }
 
-  void _useRecord(TrackedItem record) {
+  void _useRecord(TrackedItem record) => setState(() => _fillFrom(record));
+
+  void _fillFrom(TrackedItem record) {
     final repeat = record.repeatMonths;
-    setState(() {
-      _recordId = record.id;
-      _name.text = record.name;
-      _company.text = record.provider ?? '';
-      _renewsOn = DateUtils.dateOnly(record.expiryDate);
-      if (RenewingContract.repeatOptions.contains(repeat)) _repeat = repeat!;
-      if (CostForecast.hasCost(record)) {
-        _cost = record.renewalCost;
-        _currency = CostForecast.normaliseCurrency(record.costCurrency)!;
-      }
-    });
+    _recordId = record.id;
+    _name.text = record.name;
+    _company.text = record.provider ?? '';
+    _renewsOn = DateUtils.dateOnly(record.expiryDate);
+    if (RenewingContract.repeatOptions.contains(repeat)) _repeat = repeat!;
+    if (CostForecast.hasCost(record)) {
+      _cost = record.renewalCost;
+      _currency = CostForecast.normaliseCurrency(record.costCurrency)!;
+    }
   }
 
   Future<void> _readPhoto() async {
@@ -196,6 +225,13 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
     });
   }
 
+  void _switchTrial(bool on) => setState(() {
+    _trial = on;
+    final day = _renewsOn;
+    // A day that has passed cannot be the first day it takes money.
+    if (on && day != null && !day.isAfter(DateTime.now())) _renewsOn = null;
+  });
+
   void _save() {
     final contract = _filled();
     final noticeWrong = _unit != null && _notice == null;
@@ -208,11 +244,11 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
 
   /// What the notice period comes to, so it can be checked before saving.
   Widget _result(AppLocalizations loc) {
-    if (_unit == null) {
+    if (_unit == null && !_trial) {
       return HintBanner(text: loc.contractFindNotice);
     }
     final contract = _filled();
-    if (contract == null || contract.notice == null) {
+    if (contract == null || (contract.notice == null && !_trial)) {
       return const SizedBox.shrink();
     }
     final open = contract.copyWith(clearKept: true, clearCancelled: true);
@@ -237,7 +273,11 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
       isDirty: () => _signature() != _start,
       child: SheetFormLayout(
         header: SheetFormTitle(
-          widget.contract == null ? loc.contractAdd : loc.edit,
+          widget.contract != null
+              ? loc.edit
+              : widget.trial
+              ? loc.contractTrialAdd
+              : loc.contractAdd,
         ),
         error: _photoError,
         actions: SheetFormActions(onSave: _save),
@@ -290,14 +330,30 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
             ),
             const SizedBox(height: 12),
             DateField(
-              label: loc.contractRenewsOn,
+              label: _trial ? loc.contractTrialDay : loc.contractRenewsOn,
               value: _renewsOn,
-              firstDate: DateTime(today.year - 5),
+              // A trial that is over is a contract like any other.
+              firstDate: _trial
+                  ? DateTime(today.year, today.month, today.day + 1)
+                  : DateTime(today.year - 5),
               lastDate: DateTime(today.year + 10),
               errorText: _tried && _renewsOn == null
                   ? loc.lifePlanPickDate
                   : null,
               onChanged: (day) => setState(() => _renewsOn = day),
+            ),
+            SwitchListTile(
+              value: _trial,
+              onChanged: _switchTrial,
+              contentPadding: EdgeInsets.zero,
+              dense: true,
+              title: Text(
+                loc.contractTrial,
+                style: const TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
             ),
             FormLabel(loc.repeatLabel),
             ChipChoices(

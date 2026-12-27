@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:vaultara/core/errors/error_reporter.dart';
 
@@ -42,8 +43,14 @@ class UserCollection<T> {
   StreamSubscription<QuerySnapshot<Map<String, dynamic>>>? _sub;
   String? _uid;
 
+  /// The signed-in user, or null when there is none. Also null when Firebase
+  /// has not been started, as in tests, instead of throwing.
+  static String? _signedIn() => Firebase.apps.isEmpty
+      ? null
+      : FirebaseAuth.instance.currentUser?.uid;
+
   CollectionReference<Map<String, dynamic>>? _collection() {
-    final uid = FirebaseAuth.instance.currentUser?.uid;
+    final uid = _signedIn();
     if (uid == null) return null;
     return FirebaseFirestore.instance
         .collection('users')
@@ -52,7 +59,7 @@ class UserCollection<T> {
   }
 
   void start() {
-    final uid = FirebaseAuth.instance.currentUser?.uid;
+    final uid = _signedIn();
     if (uid == null || uid == _uid) return;
     _sub?.cancel();
     _uid = uid;

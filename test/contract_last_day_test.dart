@@ -21,6 +21,7 @@ RenewingContract contract(
   NoticePeriod? notice = const NoticePeriod(30, NoticeUnit.days),
   DateTime? keptUntil,
   DateTime? cancelledOn,
+  DateTime? trialUntil,
 }) => RenewingContract(
   id: id,
   name: name,
@@ -29,6 +30,7 @@ RenewingContract contract(
   notice: notice,
   keptUntil: keptUntil,
   cancelledOn: cancelledOn,
+  trialUntil: trialUntil,
 );
 
 void main() {
@@ -45,22 +47,28 @@ void main() {
     for (final raw in cases.cast<Map<String, dynamic>>()) {
       test(raw['case'] as String, () {
         final kept = raw['keptUntil'] as String?;
+        final trial = raw['trialUntil'] as String?;
+        final lastDay = raw['lastDay'] as String?;
         final status = ContractStatus.of(
           contract(
             DateTime.parse(raw['renewsOn'] as String),
             repeat: raw['repeatMonths'] as int,
             notice: NoticePeriod.of(
-              raw['amount'] as int,
+              raw['amount'] as int?,
               NoticePeriod.unitFromName(raw['unit']),
             ),
             keptUntil: kept == null ? null : DateTime.parse(kept),
+            trialUntil: trial == null ? null : DateTime.parse(trial),
           ),
           now: DateTime.parse(raw['today'] as String),
           weekend: _weekend,
         );
         expect(status.state.name, raw['state']);
         expect(status.renewsOn, DateTime.parse(raw['renews'] as String));
-        expect(status.deadline, DateTime.parse(raw['lastDay'] as String));
+        expect(
+          status.deadline,
+          lastDay == null ? isNull : DateTime.parse(lastDay),
+        );
         expect(status.daysLeft, raw['daysLeft']);
       });
     }

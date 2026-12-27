@@ -28,6 +28,13 @@ class RenewingContract {
   final double? cost;
   final String? currency;
 
+  /// What it cost before the price last changed, in the same [currency].
+  final double? previousCost;
+
+  /// The first day it takes money, for something that started as a free
+  /// trial.
+  final DateTime? trialUntil;
+
   /// The record it was made from, if any.
   final String? recordId;
 
@@ -47,6 +54,8 @@ class RenewingContract {
     this.notice,
     this.cost,
     this.currency,
+    this.previousCost,
+    this.trialUntil,
     this.recordId,
     this.keptUntil,
     this.cancelledOn,
@@ -54,6 +63,13 @@ class RenewingContract {
   });
 
   bool get isCancelled => cancelledOn != null;
+
+  /// How much more it costs than before, or null when it did not go up.
+  double? get wentUpBy {
+    final now = cost;
+    final before = previousCost;
+    return now == null || before == null || now <= before ? null : now - before;
+  }
 
   /// "Gym (City Fitness)", for a letter, or only the name without a company.
   String get fullName => company == null ? name : '$name ($company)';
@@ -72,6 +88,7 @@ class RenewingContract {
     DateTime? cancelledOn,
     DateTime? endsOn,
     bool clearCancelled = false,
+    NoticePeriod? notice,
   }) {
     return RenewingContract(
       id: id ?? this.id,
@@ -79,13 +96,42 @@ class RenewingContract {
       company: company,
       renewsOn: renewsOn,
       repeatMonths: repeatMonths,
-      notice: notice,
+      notice: notice ?? this.notice,
       cost: cost,
       currency: currency,
+      previousCost: previousCost,
+      trialUntil: trialUntil,
       recordId: recordId,
       keptUntil: clearKept ? null : (keptUntil ?? this.keptUntil),
       cancelledOn: clearCancelled ? null : (cancelledOn ?? this.cancelledOn),
       endsOn: clearCancelled ? null : (endsOn ?? this.endsOn),
+    );
+  }
+
+  /// The same contract at a new price. What it cost until now is kept, so
+  /// the user can see how much it went up. A price in another currency
+  /// cannot be compared.
+  RenewingContract withCost(double? amount, String? newCurrency) {
+    final changed = amount != cost || newCurrency != currency;
+    return RenewingContract(
+      id: id,
+      name: name,
+      company: company,
+      renewsOn: renewsOn,
+      repeatMonths: repeatMonths,
+      notice: notice,
+      cost: amount,
+      currency: amount == null ? null : newCurrency,
+      previousCost: !changed
+          ? previousCost
+          : amount != null && cost != null && newCurrency == currency
+          ? cost
+          : null,
+      trialUntil: trialUntil,
+      recordId: recordId,
+      keptUntil: keptUntil,
+      cancelledOn: cancelledOn,
+      endsOn: endsOn,
     );
   }
 
@@ -101,6 +147,8 @@ class RenewingContract {
     notice?.unit.name,
     cost,
     currency,
+    previousCost,
+    trialUntil?.toIso8601String(),
     recordId,
     keptUntil?.toIso8601String(),
     cancelledOn?.toIso8601String(),
@@ -116,6 +164,8 @@ class RenewingContract {
     if (notice != null) 'noticeUnit': notice!.unit.name,
     if (cost != null) 'cost': cost,
     if (cost != null && currency != null) 'currency': currency,
+    if (cost != null && previousCost != null) 'previousCost': previousCost,
+    if (trialUntil != null) 'trialUntil': Timestamp.fromDate(trialUntil!),
     if (recordId != null) 'recordId': recordId,
     if (keptUntil != null) 'keptUntil': Timestamp.fromDate(keptUntil!),
     if (cancelledOn != null) 'cancelledOn': Timestamp.fromDate(cancelledOn!),
@@ -134,6 +184,7 @@ class RenewingContract {
     final amount = map['noticeAmount'];
     final cost = map['cost'];
     final currency = map['currency'];
+    final previous = map['previousCost'];
     final recordId = map['recordId'];
     return RenewingContract(
       id: id,
@@ -147,6 +198,10 @@ class RenewingContract {
       ),
       cost: cost is num && cost > 0 ? cost.toDouble() : null,
       currency: currency is String && currency.length == 3 ? currency : null,
+      previousCost: previous is num && previous > 0
+          ? previous.toDouble()
+          : null,
+      trialUntil: _day(map['trialUntil']),
       recordId: recordId is String && recordId.isNotEmpty ? recordId : null,
       keptUntil: _day(map['keptUntil']),
       cancelledOn: _day(map['cancelledOn']),

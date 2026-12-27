@@ -2,13 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// How much of a tool the Free plan has used, shown from the first item on
-/// so the limit never comes as a surprise, with the way to the plans.
+/// How much of a tool the Free plan has used, such as "Free: 0 of 3 jobs",
+/// with the way to the plans. It is there from the start, so the limit never
+/// comes as a surprise.
 class ToolLimitLine extends StatelessWidget {
-  final int used;
-  final int limit;
+  /// The whole line, which also says what is counted.
+  final String text;
 
-  const ToolLimitLine({super.key, required this.used, required this.limit});
+  const ToolLimitLine({super.key, required this.text});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +19,7 @@ class ToolLimitLine extends StatelessWidget {
       children: [
         Expanded(
           child: Text(
-            '${loc.planFreeName}: ${loc.vaultCount(used, limit)}',
+            text,
             style: TextStyle(
               fontSize: 12.5,
               height: 1.35,

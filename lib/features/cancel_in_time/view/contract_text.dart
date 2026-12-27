@@ -64,7 +64,8 @@ class ContractText {
     }
   }
 
-  /// "Renews on 1 April 2027 · Every year · R 499".
+  /// "Renews on 1 April 2027 · Every year · R 499". A free trial says when it
+  /// takes money for the first time instead.
   static String facts(
     BuildContext context,
     AppLocalizations loc,
@@ -74,10 +75,24 @@ class ContractText {
     final cost = contract.cost;
     final currency = contract.currency;
     return <String>[
-      '${loc.contractRenewsOn}: ${TravelText.date(context, status.renewsOn)}',
+      '${status.inTrial ? loc.contractTrialDay : loc.contractRenewsOn}: '
+          '${TravelText.date(context, status.renewsOn)}',
       loc.repeatEvery(contract.repeatMonths),
       if (cost != null && currency != null)
         CostFormat.format(context, cost, currency),
     ].join(' · ');
+  }
+
+  /// "R 80 more than before", or null when the price did not go up.
+  static String? wentUp(
+    BuildContext context,
+    AppLocalizations loc,
+    RenewingContract contract,
+  ) {
+    final by = contract.wentUpBy;
+    final currency = contract.currency;
+    return by == null || currency == null
+        ? null
+        : loc.paymentWentUp(CostFormat.format(context, by, currency));
   }
 }
