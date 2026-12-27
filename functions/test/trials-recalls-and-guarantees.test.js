@@ -95,6 +95,8 @@ async function refused(name, input, pattern, options) {
   assert.match(t.STATIC_PROMPT_V26, /what the bank itself charged \(monthly account fee, electronic payments, failed payments/, "she can tell the fees of a bank apart");
   assert.match(t.STATIC_PROMPT_V26, /each name once, how many times and the total/);
   assert.match(t.STATIC_PROMPT_V26, /When a company keeps trying to take money/);
+  assert.match(t.STATIC_PROMPT_V26, /a bank statement or a credit card statement/);
+  assert.match(t.STATIC_PROMPT_V26, /the button next to Currency on that screen changes it; that changes no amount/);
   assert.doesNotMatch(t.STATIC_PROMPT_V25, /Free trials of other apps|find_payments/);
 
   const screen = await ask("open_screen", { screen: "find_payments" });
