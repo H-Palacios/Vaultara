@@ -16,10 +16,11 @@ class CareMatch {
   }
 
   /// The job in [thing] that is the same ready-made one, or has the same
-  /// name when the user named it.
+  /// name when the user named it. A job that was done once and is finished
+  /// does not count, because it can come up again.
   static CareTask? task(CareJob job, String? name, CareThing thing) {
     for (final other in thing.tasks) {
-      if (other.job != job) continue;
+      if (other.job != job || other.isFinished) continue;
       if (job != CareJob.own || _fold(other.name) == _fold(name)) return other;
     }
     return null;
@@ -27,5 +28,5 @@ class CareMatch {
 
   /// Whether [task] is already marked as done on that day.
   static bool visited(CareTask task, DateTime on) =>
-      task.visits.any((visit) => visit.on == on);
+      task.done.any((visit) => visit.on == on);
 }

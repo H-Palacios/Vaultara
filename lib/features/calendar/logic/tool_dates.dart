@@ -26,7 +26,7 @@ class ToolDates {
       if (deadline != null) out.add(ToolDate.contract(deadline, contract));
     }
     for (final thing in things) {
-      for (final task in thing.tasks) {
+      for (final task in thing.openTasks) {
         final due = CareDue.of(task, thing, now: today);
         final day = due.distancePassed ? today : due.date;
         if (day != null) out.add(ToolDate.care(day, thing, task));

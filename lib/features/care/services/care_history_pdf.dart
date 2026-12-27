@@ -21,7 +21,7 @@ class CareHistoryPdf {
   static List<(CareTask, CareVisit)> visits(CareThing thing) {
     final all = <(CareTask, CareVisit)>[
       for (final task in thing.tasks)
-        for (final visit in task.visits) (task, visit),
+        for (final visit in task.done) (task, visit),
     ]..sort((a, b) => b.$2.on.compareTo(a.$2.on));
     return all;
   }

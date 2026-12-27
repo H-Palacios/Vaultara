@@ -66,11 +66,13 @@ class CareDue {
     final today = Dates.only(now ?? DateTime.now());
     final last = task.last;
     final months = task.everyMonths;
-    final byDate = months == null ? null : Months.add(last.on, months);
+    final byDate =
+        task.dueOn ?? (months == null ? null : Months.add(last.on, months));
 
     final every = task.everyDistance;
     final from = last.distance;
-    final target = every == null || from == null ? null : from + every;
+    final target =
+        task.dueAt ?? (every == null || from == null ? null : from + every);
     final latest = thing.latest;
     final passed =
         target != null && latest != null && latest.value >= target;
@@ -119,8 +121,8 @@ class DistanceQuestion {
     if (latest != null && Dates.daysBetween(latest.on, today) < everyDays) {
       return false;
     }
-    for (final task in thing.tasks) {
-      if (task.everyDistance == null) continue;
+    for (final task in thing.openTasks) {
+      if (task.everyDistance == null && task.dueAt == null) continue;
       final due = CareDue.of(task, thing, now: today);
       if (due.distancePassed) continue;
       final pace = DistancePace.perDay(thing.readings);

@@ -5,9 +5,11 @@ import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/care_totals.dart';
 import 'package:vaultara/features/care/services/care_history_pdf.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
+import 'package:vaultara/features/costs/view/year_total_card.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -17,6 +19,20 @@ class CareHistoryScreen extends StatelessWidget {
   final String thingId;
 
   const CareHistoryScreen({super.key, required this.thingId});
+
+  /// What this year came to, when a cost was saved.
+  static List<Widget> _spent(
+    BuildContext context,
+    AppLocalizations loc,
+    CareThing thing,
+  ) {
+    final totals = CareTotals.thisYear(thing, DateTime.now());
+    if (totals.isEmpty) return const <Widget>[];
+    return <Widget>[
+      YearTotalCard(label: loc.careSpentThisYear, totals: totals),
+      const SizedBox(height: 14),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -37,6 +53,7 @@ class CareHistoryScreen extends StatelessWidget {
                 children: [
                   ScreenHeader(title: loc.careHistory, subtitle: thing?.name),
                   const SizedBox(height: 12),
+                  if (thing != null) ..._spent(context, loc, thing),
                   for (final (task, visit) in visits) ...[
                     Text(
                       '${CareText.job(loc, task)} · '
@@ -63,6 +80,10 @@ class CareHistoryScreen extends StatelessWidget {
                               visit.cost!,
                               visit.currency!,
                             ),
+                      visit.guaranteeUntil == null
+                          ? null
+                          : '${loc.careGuaranteeUntil}: '
+                                '${TravelText.date(context, visit.guaranteeUntil!)}',
                     ])
                       if (line != null)
                         Padding(

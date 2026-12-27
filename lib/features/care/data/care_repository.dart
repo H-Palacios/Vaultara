@@ -39,7 +39,7 @@ class CareRepository {
   static CareThing? byId(String id) => _store.byId(id);
 
   static int usedTasks(List<CareThing> list) =>
-      list.fold(0, (total, thing) => total + thing.tasks.length);
+      list.fold(0, (total, thing) => total + thing.openTasks.length);
 
   static bool canAddTask({required bool isPremium}) =>
       isPremium || usedTasks(things.value) < freeLimit;

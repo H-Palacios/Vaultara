@@ -82,6 +82,13 @@ class CareVisit {
   final String? by;
   final String? note;
 
+  /// The last day a repair or a part is still under guarantee.
+  final DateTime? guaranteeUntil;
+
+  /// True for the day a job was written down that has not been done yet,
+  /// such as what the garage said comes next. It is not part of the history.
+  final bool planned;
+
   /// Everything that is saved of it, as plain text.
   String get signature => <Object?>[
     on.toIso8601String(),
@@ -90,6 +97,8 @@ class CareVisit {
     currency,
     by,
     note,
+    guaranteeUntil?.toIso8601String(),
+    planned,
   ].join('\u0002');
 
   const CareVisit({
@@ -99,7 +108,14 @@ class CareVisit {
     this.currency,
     this.by,
     this.note,
+    this.guaranteeUntil,
+    this.planned = false,
   });
+
+  bool isGuaranteed(DateTime today) {
+    final until = guaranteeUntil;
+    return until != null && !until.isBefore(Dates.only(today));
+  }
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     'on': Timestamp.fromDate(on),
@@ -108,6 +124,9 @@ class CareVisit {
     if (cost != null && currency != null) 'currency': currency,
     if (by != null) 'by': by,
     if (note != null) 'note': note,
+    if (guaranteeUntil != null)
+      'guaranteeUntil': Timestamp.fromDate(guaranteeUntil!),
+    if (planned) 'planned': true,
   };
 
   static CareVisit? fromMap(Object? raw) {
@@ -117,6 +136,7 @@ class CareVisit {
     final distance = raw['distance'];
     final cost = raw['cost'];
     final currency = raw['currency'];
+    final guarantee = raw['guaranteeUntil'];
     return CareVisit(
       on: Dates.only(on.toDate()),
       distance: distance is num && distance >= 0 ? distance.toInt() : null,
@@ -124,11 +144,16 @@ class CareVisit {
       currency: currency is String && currency.length == 3 ? currency : null,
       by: CareThing.cleanText(raw['by'], maxBy),
       note: CareThing.cleanText(raw['note'], maxNote),
+      guaranteeUntil: guarantee is Timestamp
+          ? Dates.only(guarantee.toDate())
+          : null,
+      planned: raw['planned'] == true,
     );
   }
 }
 
-/// A job that comes back, such as a service every 12 months or 15 000 km.
+/// A job that comes back, such as a service every 12 months or 15 000 km, or
+/// one that has to be done once, such as what the garage said comes next.
 class CareTask {
   static const int maxName = 60;
   static const int maxVisits = 60;
@@ -144,6 +169,10 @@ class CareTask {
   final int? everyMonths;
   final int? everyDistance;
 
+  /// The day and the distance a job that is done once is due.
+  final DateTime? dueOn;
+  final int? dueAt;
+
   /// Newest first. There is always at least the first one, the day the user
   /// gave when they added the job.
   final List<CareVisit> visits;
@@ -155,9 +184,31 @@ class CareTask {
     this.name,
     this.everyMonths,
     this.everyDistance,
+    this.dueOn,
+    this.dueAt,
   });
 
   CareVisit get last => visits.first;
+
+  /// It does not come back.
+  bool get isOnce => everyMonths == null && everyDistance == null;
+
+  /// A job that is done once, and was. It stays for the history.
+  bool get isFinished => isOnce && dueOn == null && dueAt == null;
+
+  /// What was really done, newest first.
+  List<CareVisit> get done => <CareVisit>[
+    for (final visit in visits)
+      if (!visit.planned) visit,
+  ];
+
+  /// The newest time it was done that is still under guarantee.
+  CareVisit? guaranteed(DateTime today) {
+    for (final visit in done) {
+      if (visit.isGuaranteed(today)) return visit;
+    }
+    return null;
+  }
 
   /// Everything that is saved of it, as plain text.
   String get signature => <Object?>[
@@ -166,6 +217,8 @@ class CareTask {
     name,
     everyMonths,
     everyDistance,
+    dueOn?.toIso8601String(),
+    dueAt,
     for (final visit in visits) visit.signature,
   ].join('\u0003');
 
@@ -176,6 +229,9 @@ class CareTask {
     bool clearMonths = false,
     int? everyDistance,
     bool clearDistance = false,
+    DateTime? dueOn,
+    int? dueAt,
+    bool clearDue = false,
     List<CareVisit>? visits,
   }) => CareTask(
     id: id,
@@ -183,12 +239,16 @@ class CareTask {
     name: name ?? this.name,
     everyMonths: clearMonths ? null : (everyMonths ?? this.everyMonths),
     everyDistance: clearDistance ? null : (everyDistance ?? this.everyDistance),
+    dueOn: clearDue ? null : (dueOn ?? this.dueOn),
+    dueAt: clearDue ? null : (dueAt ?? this.dueAt),
     visits: visits ?? this.visits,
   );
 
-  /// Puts [visit] in the history, in date order.
+  /// Puts [visit] in the history, in date order. A job that is done once is
+  /// finished after it.
   CareTask withVisit(CareVisit visit) => copyWith(
-    visits: _ordered(<CareVisit>[visit, ...visits]),
+    clearDue: true,
+    visits: _ordered(<CareVisit>[visit, ...done]),
   );
 
   static List<CareVisit> _ordered(List<CareVisit> list) {
@@ -209,6 +269,8 @@ class CareTask {
     if (name != null) 'name': name,
     if (everyMonths != null) 'everyMonths': everyMonths,
     if (everyDistance != null) 'everyDistance': everyDistance,
+    if (dueOn != null) 'dueOn': Timestamp.fromDate(dueOn!),
+    if (dueAt != null) 'dueAt': dueAt,
     'visits': <Map<String, dynamic>>[
       for (final visit in visits.take(maxVisits)) visit.toMap(),
     ],
@@ -226,12 +288,16 @@ class CareTask {
     if (visits.isEmpty) return null;
     final months = raw['everyMonths'];
     final distance = raw['everyDistance'];
+    final dueOn = raw['dueOn'];
+    final dueAt = raw['dueAt'];
     return CareTask(
       id: id,
       job: CareJob.fromName(raw['job']),
       name: CareThing.cleanText(raw['name'], maxName),
       everyMonths: monthOptions.contains(months) ? months as int : null,
       everyDistance: distance is num && distance > 0 ? distance.toInt() : null,
+      dueOn: dueOn is Timestamp ? Dates.only(dueOn.toDate()) : null,
+      dueAt: dueAt is num && dueAt > 0 ? dueAt.toInt() : null,
       visits: visits,
     );
   }
@@ -241,7 +307,13 @@ class CareTask {
 /// Saved in users/{uid}/careThings.
 class CareThing {
   static const int maxName = 60;
+  static const int maxModel = 60;
+  static const int maxRecords = 8;
+
+  /// Jobs that still have to be done. Finished ones stay for the history, up
+  /// to [maxSaved] in all.
   static const int maxTasks = 20;
+  static const int maxSaved = 40;
   static const int maxReadings = 40;
 
   /// After this many skipped questions the app stops asking for the
@@ -251,6 +323,13 @@ class CareThing {
   final String id;
   final CareKind kind;
   final String name;
+
+  /// The make, the model and the year, to look for a recall.
+  final String? model;
+
+  /// The records that go with it, such as the licence disc and the
+  /// insurance of a car.
+  final List<String> recordIds;
 
   /// Miles instead of kilometres.
   final bool miles;
@@ -264,6 +343,8 @@ class CareThing {
     required this.id,
     required this.kind,
     required this.name,
+    this.model,
+    this.recordIds = const <String>[],
     this.miles = false,
     this.readings = const <DistanceReading>[],
     this.skips = 0,
@@ -274,6 +355,15 @@ class CareThing {
 
   /// A home does not drive anywhere.
   bool get hasDistance => kind != CareKind.home;
+
+  /// The jobs that still have to be done.
+  List<CareTask> get openTasks => <CareTask>[
+    for (final task in tasks)
+      if (!task.isFinished) task,
+  ];
+
+  bool get canHoldTask =>
+      openTasks.length < maxTasks && tasks.length < maxSaved;
 
   DistanceReading? get latest => readings.isEmpty ? null : readings.first;
 
@@ -290,6 +380,8 @@ class CareThing {
   String get signature => <Object?>[
     kind.name,
     name,
+    model,
+    recordIds.join(','),
     miles,
     skips,
     for (final reading in readings)
@@ -307,6 +399,9 @@ class CareThing {
   CareThing copyWith({
     String? id,
     String? name,
+    String? model,
+    bool clearModel = false,
+    List<String>? recordIds,
     bool? miles,
     List<DistanceReading>? readings,
     int? skips,
@@ -315,6 +410,8 @@ class CareThing {
     id: id ?? this.id,
     kind: kind,
     name: name ?? this.name,
+    model: clearModel ? null : (model ?? this.model),
+    recordIds: recordIds ?? this.recordIds,
     miles: miles ?? this.miles,
     readings: readings ?? this.readings,
     skips: skips ?? this.skips,
@@ -361,13 +458,16 @@ class CareThing {
   Map<String, dynamic> toMap() => <String, dynamic>{
     'kind': kind.name,
     'name': name,
+    if (model != null) 'model': model,
+    if (recordIds.isNotEmpty)
+      'recordIds': recordIds.take(maxRecords).toList(),
     'miles': miles,
     'readings': <Map<String, dynamic>>[
       for (final reading in readings.take(maxReadings)) reading.toMap(),
     ],
     'skips': skips.clamp(0, maxSkips),
     'tasks': <Map<String, dynamic>>[
-      for (final task in tasks.take(maxTasks)) task.toMap(),
+      for (final task in tasks.take(maxSaved)) task.toMap(),
     ],
     'updatedAt': FieldValue.serverTimestamp(),
   };
@@ -384,6 +484,12 @@ class CareThing {
       id: id,
       kind: kind,
       name: name,
+      model: cleanText(map['model'], maxModel),
+      recordIds: <String>[
+        if (map['recordIds'] case final List list)
+          for (final item in list.take(maxRecords))
+            if (item is String && item.isNotEmpty) item,
+      ],
       miles: map['miles'] == true,
       readings: <DistanceReading>[
         if (map['readings'] case final List list)

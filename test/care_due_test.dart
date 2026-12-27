@@ -22,11 +22,15 @@ CareTask task({
   int? every,
   DateTime? on,
   int? at,
+  DateTime? dueOn,
+  int? dueAt,
 }) => CareTask(
   id: id,
   job: job,
   everyMonths: months,
   everyDistance: every,
+  dueOn: dueOn,
+  dueAt: dueAt,
   visits: <CareVisit>[CareVisit(on: on ?? DateTime(2026, 6, 1), distance: at)],
 );
 
@@ -66,6 +70,10 @@ void main() {
           every: raw['everyDistance'] as int?,
           on: DateTime.parse(raw['lastOn'] as String),
           at: raw['lastDistance'] as int?,
+          dueOn: raw['dueOn'] == null
+              ? null
+              : DateTime.parse(raw['dueOn'] as String),
+          dueAt: raw['dueAt'] as int?,
         );
         final due = CareDue.of(
           job,

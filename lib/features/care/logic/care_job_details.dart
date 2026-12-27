@@ -48,6 +48,7 @@ class CareJobDetails {
           currency: before?.last.currency,
           by: before?.last.by,
           note: before?.last.note,
+          guaranteeUntil: before?.last.guaranteeUntil,
         ),
         ...?before?.visits.skip(1),
       ],

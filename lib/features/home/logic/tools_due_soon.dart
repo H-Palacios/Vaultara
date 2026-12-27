@@ -32,7 +32,7 @@ class ToolsDueSoon {
     (CareThing, CareTask)? best;
     int? bestDays;
     for (final thing in things) {
-      for (final task in thing.tasks) {
+      for (final task in thing.openTasks) {
         final due = CareDue.of(task, thing, now: now);
         if (!due.isSoon) continue;
         final days = due.distancePassed ? -1 : due.daysLeft!;
