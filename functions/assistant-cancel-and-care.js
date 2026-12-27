@@ -42,7 +42,7 @@ module.exports = function build(h) {
   const LIST_CARE = {
     name: "list_care",
     description:
-      "What the user looks after in Car and home care: each car, home or other thing (thing_id) with its jobs (job_id), the records that go with it such as the licence disc and the insurance, when each job was last done, when it is due " +
+      "What the user looks after in Car and home care: each car or home (thing_id) with its jobs (job_id), the records that go with it such as the licence disc and the insurance, when each job was last done, when it is due " +
       "(due_estimated means the date comes from how much they drive), the distance it is due at, whether it is still under guarantee, what was spent, and the last visits with what they cost. A job with once true does not come back. " +
       "Use it for \"when is my car due for a service\", \"what did I spend on the car\" or \"what needs doing at home\".",
     input_schema: { type: "object", properties: {} },

@@ -245,11 +245,11 @@ class AssistantUpkeepCards {
 
   static AssistantAction? _thingAdd(Map<dynamic, dynamic> raw) {
     CareKind? kind;
-    for (final value in CareKind.values) {
+    for (final value in CareKind.offered) {
       if (value.name == raw['kind']) kind = value;
     }
     final name = CareThing.cleanText(raw['name'], CareThing.maxName);
-    // One home does not need a name; anything else does.
+    // One home does not need a name; a car does.
     if (kind == null || (name == null && kind != CareKind.home)) return null;
     final given = raw['tasks'];
     final jobs = <CareJobDetails>[];

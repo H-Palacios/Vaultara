@@ -123,7 +123,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
     };
   }
 
-  // Each car, home or other thing with its jobs and when they are due.
+  // Each car or home with its jobs and when they are due.
   async function careThings(ctx) {
     const things = [];
     for (const { id, data } of await docsOf(ctx, "careThings", MAX_THINGS)) {

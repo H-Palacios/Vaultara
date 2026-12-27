@@ -196,7 +196,8 @@ async function refused(name, input, pattern, options) {
     { job: "Wipers", due: "2027-05-01" },
   ]);
   assert.strictEqual((await ask("propose_add_care_thing", { kind: "car", name: "i20" })).card.miles, null, "the app picks the unit of the country");
-  await refused("propose_add_care_thing", { kind: "car" }, /Ask which car/);
+  await refused("propose_add_care_thing", { kind: "car" }, /Ask for the make and the model/);
+  await refused("propose_add_care_thing", { kind: "other", name: "Boat" }, /kind must be one of: car, home\./);
   await refused("propose_add_care_thing", { kind: "car", name: "polo" }, /already has Polo.*propose_add_care_job/s);
   await refused("propose_add_care_thing", { kind: "car", name: "Pollo" }, /very close to Polo/);
   await refused("propose_add_care_thing", { kind: "home" }, /already a home/);

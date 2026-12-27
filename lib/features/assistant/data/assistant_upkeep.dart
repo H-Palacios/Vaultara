@@ -78,7 +78,7 @@ class AssistantContractChanges {
 }
 
 /// What a card about Cancel in time or Car and home care carries. [id] is
-/// the contract, or the car, home or other thing; null for a new one.
+/// the contract, or the car or home; null for a new one.
 class AssistantUpkeep {
   final String? id;
 
@@ -93,7 +93,7 @@ class AssistantUpkeep {
   /// The cancellation email as Ivy wrote it. Null for the standard one.
   final String? letter;
 
-  /// A new car, home or other thing.
+  /// A new car or home.
   final CareKind? kind;
 
   /// Miles or kilometres. Null leaves it as it is, or to the country for a

@@ -328,7 +328,7 @@ class AssistantUpkeepPreviews {
     if (distance != null) CareText.distance(context, distance, unit),
   ].join(' · ');
 
-  /// A new car, home or other thing as the card would save it.
+  /// A new car or home as the card would save it.
   static CareThing thingFrom(
     BuildContext context,
     AssistantAction action,

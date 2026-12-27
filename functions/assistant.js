@@ -939,7 +939,7 @@ function withV25Screens(tool) {
     ...tool,
     description:
       tool.description +
-      " care_history opens the history of one car, home or other thing: give its thing_id as id. renew opens Mark as renewed for a record, where the new document can be scanned: give its record_id as id.",
+      " care_history opens the history of one car or home: give its thing_id as id. renew opens Mark as renewed for a record, where the new document can be scanned: give its record_id as id.",
     input_schema: {
       ...tool.input_schema,
       properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V25 } },

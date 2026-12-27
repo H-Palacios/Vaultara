@@ -1,5 +1,5 @@
-// Ask Vaultara protocol 25: Car and home care from the chat. Adding a car, a
-// home or something else with its jobs, changing and deleting them, marking a
+// Ask Vaultara protocol 25: Car and home care from the chat. Adding a car or
+// a home with its jobs, changing and deleting them, marking a
 // job as done, saving what the dashboard shows, and reading the whole
 // history. Every change is a card the user confirms.
 //
@@ -40,16 +40,17 @@ const JOBS = {
   pest_control: { key: "pests", kinds: ["home"] },
   own: { key: "own", kinds: ["car", "home", "other"] },
 };
-const KINDS = ["car", "home", "other"];
+// What can be added. "other" is only on what was saved before.
+const KINDS = ["car", "home"];
 
 module.exports = function build(h) {
   const { str, has, given, isoDay, dayOf, moneyOf, data, words, pushAction, draftReady, more = false } = h;
 
   const JOB_FIELDS = {
-    job: { type: "string", enum: Object.keys(JOBS), description: "For a car: service, tyres, battery, brakes. For a home: smoke_alarm, water_heater, gas_check, air_conditioner, pest_control. For something else: service, battery. Anything else is own, with a name." },
+    job: { type: "string", enum: Object.keys(JOBS), description: "For a car: service, tyres, battery, brakes. For a home: smoke_alarm, water_heater, gas_check, air_conditioner, pest_control. Any other job is own, with a name." },
     name: { type: "string", description: `The name of the job, only for own, at most ${NAME_MAX} characters.` },
     every_months: { type: "integer", enum: JOB_MONTHS, description: "How often it comes back, in months. Only what the user says." },
-    every_distance: { type: "integer", description: "How often it comes back in km or miles, for a car or something else that drives. Only what the user says." },
+    every_distance: { type: "integer", description: "How often it comes back in km or miles, for a car. Only what the user says." },
     last_done_on: { type: "string", description: "The day it was last done, YYYY-MM-DD or the user's own words." },
     last_distance: { type: "integer", description: "What the dashboard showed that day. Needed when every_distance is given." },
   };
@@ -71,7 +72,7 @@ module.exports = function build(h) {
   const ADD_THING = {
     name: "propose_add_care_thing",
     description:
-      "Prepare adding a car, a home or something else to Car and home care, with its first jobs when the user gave them. A car needs a name such as Toyota Corolla. A home does not need one unless there is already a home. " +
+      "Prepare adding a car or a home to Car and home care, with its first jobs when the user gave them. Only cars and homes can be added: for anything else say so. The name of a car is its make and model, such as Toyota Corolla: ask for the one that is missing. A home does not need one unless there is already a home. " +
       "Each job needs how often it comes back and when it was last done; ask for what is missing in one short question. Call list_care first, so nothing is added twice.",
     input_schema: {
       type: "object",
@@ -89,7 +90,7 @@ module.exports = function build(h) {
   const UPDATE_THING = {
     name: "propose_update_care_thing",
     description:
-      "Prepare changing the name of a car, home or other thing, or whether it counts in km or miles. Changing the unit does not convert the numbers that are saved." +
+      "Prepare changing the name of a car or home, or whether it counts in km or miles. Changing the unit does not convert the numbers that are saved." +
       (more ? " Also its make and model, and the records that go with it: record_ids adds them, unlink_record_ids takes them off without deleting them." : ""),
     input_schema: {
       type: "object",
@@ -105,12 +106,12 @@ module.exports = function build(h) {
   };
   const DELETE_THING = {
     name: "propose_delete_care_thing",
-    description: "Prepare deleting a car, home or other thing with all its jobs and its history. Only when clearly asked.",
+    description: "Prepare deleting a car or home with all its jobs and its history. Only when clearly asked.",
     input_schema: { type: "object", properties: { thing_id: THING_ID }, required: ["thing_id"] },
   };
   const ADD_JOB = {
     name: "propose_add_care_job",
-    description: "Prepare adding a job that comes back to a car, home or other thing from list_care.",
+    description: "Prepare adding a job that comes back to a car or home from list_care.",
     input_schema: { type: "object", properties: { thing_id: THING_ID, ...JOB_FIELDS, second_one: SECOND }, required: ["thing_id", "job", "last_done_on"] },
   };
   const UPDATE_JOB = {
@@ -174,7 +175,7 @@ module.exports = function build(h) {
   const ADD_ONCE = {
     name: "propose_add_one_time_job",
     description:
-      "Prepare adding a job that has to be done once to a car, home or other thing, such as what the garage said comes next. Give due_on, due_at or both. For a job that comes back use propose_add_care_job.",
+      "Prepare adding a job that has to be done once to a car or home, such as what the garage said comes next. Give due_on, due_at or both. For a job that comes back use propose_add_care_job.",
     input_schema: {
       type: "object",
       properties: { thing_id: THING_ID, name: { type: "string", description: `What has to be done, at most ${NAME_MAX} characters.` }, ...ONCE, second_one: SECOND },
@@ -183,7 +184,7 @@ module.exports = function build(h) {
   };
   const HISTORY = {
     name: "care_history",
-    description: "Everything that was done to one car, home or other thing, newest first, with what it cost and who did it, and the total per currency. Give year for one year.",
+    description: "Everything that was done to one car or home, newest first, with what it cost and who did it, and the total per currency. Give year for one year.",
     input_schema: { type: "object", properties: { thing_id: THING_ID, year: { type: "integer" } }, required: ["thing_id"] },
   };
 
@@ -195,7 +196,7 @@ module.exports = function build(h) {
   async function findThing(ctx, input) {
     const things = await data.careThings(ctx);
     const thing = things.find((t) => t.id === str(input?.thing_id));
-    return thing ? { things, thing } : { error: "No car, home or other thing with that thing_id. Call list_care first." };
+    return thing ? { things, thing } : { error: "No car or home with that thing_id. Call list_care first." };
   }
 
   async function findJob(ctx, input) {
@@ -437,10 +438,12 @@ module.exports = function build(h) {
     if (!KINDS.includes(kind)) return { error: `kind must be one of: ${KINDS.join(", ")}.` };
     const long = tooLong(input.name, NAME_MAX, "name");
     if (long) return long;
-    const name = str(input.name, NAME_MAX) || null;
+    // "Toyota Corolla 2018" as the model also says what the car is called.
+    const fromModel = more && kind === "car" ? str(input.model, NAME_MAX).replace(/\s*\b(?:19|20)\d{2}$/, "") : "";
+    const name = str(input.name, NAME_MAX) || fromModel || null;
     const things = await data.careThings(ctx);
     if (things.length >= MAX_THINGS) return { error: `There are already ${MAX_THINGS}, the most Car and home care keeps. The user can delete an old one first.` };
-    if (!name && kind !== "home") return { error: "name is missing. Ask which car it is, or what it is called." };
+    if (!name && kind !== "home") return { error: "name is missing. Ask for the make and the model of the car." };
     if (!name && things.some((t) => t.kind === "home")) return { error: "There is already a home. Ask what to call this one, or whether they mean the one that is there." };
     if (name && input.second_one !== true) {
       const found = relation(name, things.map((t) => t.name));
@@ -780,7 +783,7 @@ module.exports = function build(h) {
 
   const GUIDE = [
     "Car and home care (Profile > Smart tools, open_screen care): jobs that come back, such as a car service or a smoke alarm battery, by date, by distance or whichever comes first, with a history of what was done and what it cost. For when something is due call list_care; for what was done or spent call care_history. When due_estimated is true, say it is an estimate from how much they drive.",
-    "You can do everything in Car and home care from here: add a car, a home or something else with its first jobs (propose_add_care_thing), rename it (propose_update_care_thing), delete it (propose_delete_care_thing), add, change or delete a job (propose_add_care_job, propose_update_care_job, propose_delete_care_job), mark a job as done (propose_care_done) and save what the dashboard shows (propose_dashboard_reading). Each shows a card the user confirms. The history can be saved as a PDF on its own screen: open_screen care_history with the thing_id as id.",
+    "You can do everything in Car and home care from here: add a car or a home with its first jobs (propose_add_care_thing), rename it (propose_update_care_thing), delete it (propose_delete_care_thing), add, change or delete a job (propose_add_care_job, propose_update_care_job, propose_delete_care_job), mark a job as done (propose_care_done) and save what the dashboard shows (propose_dashboard_reading). Each shows a card the user confirms. The history can be saved as a PDF on its own screen: open_screen care_history with the thing_id as id.",
     "Never tell the user how often a car or appliance needs a job from your own knowledge: the manual or the sticker from the garage says it. Ask for it when it is missing.",
     "The same thing twice: before adding a car, a home or a job, look in list_care. When it is already there, or the name is almost the same, say so instead of adding it again. When a job was done again, mark it as done; do not add a second job.",
     ...(more

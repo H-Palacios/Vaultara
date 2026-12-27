@@ -92,6 +92,9 @@ async function refused(name, input, pattern, options) {
   assert.match(t.STATIC_PROMPT_V26, /Free trials of other apps/);
   assert.match(t.STATIC_PROMPT_V26, /find_payments/);
   assert.match(t.STATIC_PROMPT_V26, /Never ask the user to paste a bank statement/);
+  assert.match(t.STATIC_PROMPT_V26, /what the bank itself charged \(monthly account fee, electronic payments, failed payments/, "she can tell the fees of a bank apart");
+  assert.match(t.STATIC_PROMPT_V26, /each name once, how many times and the total/);
+  assert.match(t.STATIC_PROMPT_V26, /When a company keeps trying to take money/);
   assert.doesNotMatch(t.STATIC_PROMPT_V25, /Free trials of other apps|find_payments/);
 
   const screen = await ask("open_screen", { screen: "find_payments" });
@@ -157,6 +160,11 @@ async function refused(name, input, pattern, options) {
   await refused("propose_update_care_thing", { thing_id: "home", record_ids: ["nope"] }, /No record/);
   const fresh = await ask("propose_add_care_thing", { kind: "car", name: "Corolla", model: "Toyota Corolla 2020", record_ids: ["r-cover"] });
   assert.strictEqual(fresh.card.model, "Toyota Corolla 2020");
+  const named = await ask("propose_add_care_thing", { kind: "car", model: "Kia Picanto 2021" });
+  assert.strictEqual(named.card.name, "Kia Picanto", "the make and the model say what the car is called");
+  assert.strictEqual(named.card.model, "Kia Picanto 2021");
+  const words = JSON.stringify(t.TOOLS_V26.filter((tool) => /care/.test(tool.name))) + t.STATIC_PROMPT_V26;
+  assert.ok(!/car, (?:a )?home or (?:other thing|something else)/.test(words), "only cars and homes are offered");
   assert.deepStrictEqual(fresh.card.records, [{ id: "r-cover", name: "Car insurance" }]);
 
   // ------------------------------ guarantees and what the garage said
