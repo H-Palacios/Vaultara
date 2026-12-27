@@ -57,11 +57,7 @@ class _HouseholdSectionState extends State<HouseholdSection> {
   void _showError(HouseholdError error) {
     if (!mounted) return;
     final loc = AppLocalizations.of(context)!;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      householdErrorText(loc, error),
-      icon: Icons.error_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showError(context, householdErrorText(loc, error));
   }
 
   Future<void> _run(Future<void> Function() action) async {
@@ -79,10 +75,9 @@ class _HouseholdSectionState extends State<HouseholdSection> {
   Future<void> _create() => _run(() async {
     await HouseholdRepository.create();
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       AppLocalizations.of(context)!.householdCreated,
-      icon: Icons.home_rounded,
     );
   });
 
@@ -96,11 +91,7 @@ class _HouseholdSectionState extends State<HouseholdSection> {
     } catch (_) {
       await Clipboard.setData(ClipboardData(text: invite.link));
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.householdInviteCopied,
-        icon: Icons.copy_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.householdInviteCopied);
     }
   }
 
@@ -115,10 +106,9 @@ class _HouseholdSectionState extends State<HouseholdSection> {
     await HouseholdRepository.revokeInvite(invite.code);
     if (!mounted) return;
     _reload();
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       AppLocalizations.of(context)!.householdInviteRevoked,
-      icon: Icons.link_off_rounded,
     );
   });
 
@@ -164,10 +154,9 @@ class _HouseholdSectionState extends State<HouseholdSection> {
       await HouseholdRepository.removeMember(member.uid);
       if (!mounted) return;
       _reload();
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showDone(
         context,
         loc.householdMemberRemoved(name),
-        icon: Icons.person_remove_alt_1_rounded,
       );
     });
   }
@@ -184,10 +173,9 @@ class _HouseholdSectionState extends State<HouseholdSection> {
       await HouseholdRepository.leave();
       if (!mounted) return;
       _reload();
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showDone(
         context,
         isOwner ? loc.householdClosed : loc.householdLeft,
-        icon: Icons.logout_rounded,
       );
     });
   }

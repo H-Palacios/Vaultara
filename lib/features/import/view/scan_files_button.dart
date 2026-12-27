@@ -48,11 +48,7 @@ class _ScanFilesButtonState extends State<ScanFilesButton> {
     if (!mounted || outcomes == null) return;
     final read = outcomes.where((o) => !o.failed).toList();
     if (read.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.batchScanFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.batchScanFailed);
       return;
     }
     await BatchScanFlow.openPreview(context, read);

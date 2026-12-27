@@ -20,9 +20,9 @@ class ClientLinkTile extends StatefulWidget {
 class _ClientLinkTileState extends State<ClientLinkTile> {
   bool _busy = false;
 
-  void _say(String message, IconData icon) {
+  void _say(String message, [SnackKind kind = SnackKind.success]) {
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+    ActionFeedbackSnackbar.show(context, message, kind: kind);
   }
 
   Future<void> _open() async {
@@ -36,7 +36,7 @@ class _ClientLinkTileState extends State<ClientLinkTile> {
     try {
       if (choice == 0) {
         final stopped = await ClientLinkService.stopAll();
-        _say(loc.clientLinkStopped(stopped), Icons.link_off_rounded);
+        _say(loc.clientLinkStopped(stopped));
         return;
       }
       final url = await ClientLinkService.create(choice);
@@ -47,10 +47,10 @@ class _ClientLinkTileState extends State<ClientLinkTile> {
         e.error == ClientLinkError.tooMany
             ? loc.clientLinkTooMany
             : loc.clientLinkError,
-        Icons.error_outline_rounded,
+        SnackKind.error,
       );
     } catch (_) {
-      _say(loc.clientLinkError, Icons.error_outline_rounded);
+      _say(loc.clientLinkError, SnackKind.error);
     } finally {
       if (mounted) setState(() => _busy = false);
     }

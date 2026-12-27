@@ -101,10 +101,9 @@ class _FamilyScreenState extends State<FamilyScreen> {
 
   void _showError() {
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showError(
       context,
       AppLocalizations.of(context)!.verifyCodeFailed,
-      icon: Icons.error_outline_rounded,
     );
   }
 
@@ -147,11 +146,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
         await StaffEmailService.rememberLocale(loc.localeName);
         if (!mounted) return;
       }
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.familyAdded(person.name),
-        icon: Icons.person_add_alt_1_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.familyAdded(person.name));
     } catch (_) {
       _showError();
     }
@@ -226,11 +221,7 @@ class _FamilyScreenState extends State<FamilyScreen> {
       await RecordRepository.clearHolder(person.id);
       if (!mounted) return;
       setState(() {});
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.familyRemoved(person.name),
-        icon: Icons.person_remove_alt_1_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.familyRemoved(person.name));
     } catch (_) {
       _showError();
     }

@@ -56,11 +56,7 @@ class _TwoStepScreenState extends State<TwoStepScreen> {
   Future<void> _setUp() async {
     final loc = AppLocalizations.of(context)!;
     if (!TwoStepService.emailVerified) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.twoStepVerifyEmailFirst,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.twoStepVerifyEmailFirst);
       return;
     }
     final added = await Navigator.of(
@@ -144,14 +140,10 @@ class _TwoStepScreenState extends State<TwoStepScreen> {
     setState(() => _removing.remove(info.uid));
     if (removed) {
       if (last) SecurityEvents.log(SecurityEvents.twoStepDisabled);
-      ActionFeedbackSnackbar.showInfo(context, loc.twoStepRemoved);
+      ActionFeedbackSnackbar.showDone(context, loc.twoStepRemoved);
       await _load();
     } else if (problem != null) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        problem,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, problem);
     }
   }
 

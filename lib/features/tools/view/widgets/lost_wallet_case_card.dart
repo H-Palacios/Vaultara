@@ -142,10 +142,9 @@ class _CaseNumberFieldState extends State<_CaseNumberField> {
     if (text.isEmpty) return;
     await Clipboard.setData(ClipboardData(text: text));
     if (!mounted) return;
-    ActionFeedbackSnackbar.show(
+    ActionFeedbackSnackbar.showDone(
       context,
       AppLocalizations.of(context)!.lostWalletCaseCopied,
-      icon: Icons.copy_rounded,
     );
   }
 

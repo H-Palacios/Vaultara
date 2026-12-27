@@ -61,9 +61,9 @@ class _UpdatesReviewSectionState extends State<UpdatesReviewSection> {
     });
   }
 
-  void _info(String message, IconData icon) {
+  void _info(String message, [SnackKind kind = SnackKind.success]) {
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+    ActionFeedbackSnackbar.show(context, message, kind: kind);
   }
 
   String _formatDate(DateTime date) {
@@ -75,7 +75,7 @@ class _UpdatesReviewSectionState extends State<UpdatesReviewSection> {
     final loc = AppLocalizations.of(context)!;
     final TrackedItem? before = RecordRepository.findById(item.recordId);
     if (before == null || before.isDeleted || before.isShared) {
-      _info(loc.updatesRecordMissing, Icons.info_outline_rounded);
+      _info(loc.updatesRecordMissing, SnackKind.notice);
       return;
     }
     if (!await RecordLock.unlock(context, before) || !mounted) return;
@@ -109,22 +109,21 @@ class _UpdatesReviewSectionState extends State<UpdatesReviewSection> {
         result.attachmentsFull
             ? loc.updatesApprovedNoFile
             : loc.updatesApproved(current.name, _formatDate(result.newExpiry)),
-        Icons.verified_rounded,
       );
     } on FirebaseFunctionsException catch (e) {
       if (!mounted) return;
       setState(() => _busy.remove(item.id));
       if (e.code == 'not-found' && e.message == 'record-missing') {
-        _info(loc.updatesRecordMissing, Icons.info_outline_rounded);
+        _info(loc.updatesRecordMissing, SnackKind.notice);
       } else if (e.code == 'not-found') {
         _drop(item.id);
       } else {
-        _info(loc.updatesActionError, Icons.error_outline_rounded);
+        _info(loc.updatesActionError, SnackKind.error);
       }
     } catch (_) {
       if (!mounted) return;
       setState(() => _busy.remove(item.id));
-      _info(loc.updatesActionError, Icons.error_outline_rounded);
+      _info(loc.updatesActionError, SnackKind.error);
     }
   }
 
@@ -179,19 +178,19 @@ class _UpdatesReviewSectionState extends State<UpdatesReviewSection> {
       await StaffEmailService.reject(item.id);
       if (!mounted) return;
       _drop(item.id);
-      _info(loc.updatesRejected, Icons.block_rounded);
+      _info(loc.updatesRejected);
     } on FirebaseFunctionsException catch (e) {
       if (!mounted) return;
       if (e.code == 'not-found') {
         _drop(item.id);
       } else {
         setState(() => _busy.remove(item.id));
-        _info(loc.updatesActionError, Icons.error_outline_rounded);
+        _info(loc.updatesActionError, SnackKind.error);
       }
     } catch (_) {
       if (!mounted) return;
       setState(() => _busy.remove(item.id));
-      _info(loc.updatesActionError, Icons.error_outline_rounded);
+      _info(loc.updatesActionError, SnackKind.error);
     }
   }
 
@@ -423,11 +422,7 @@ class _UpdateThumbState extends State<_UpdateThumb> {
     if (!mounted) return;
     setState(() => _opening = false);
     if (bytes == null) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.updatesFileError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.updatesFileError);
       return;
     }
     await Navigator.of(context).push<void>(
@@ -457,11 +452,7 @@ class _UpdateThumbState extends State<_UpdateThumb> {
     if (!mounted) return;
     setState(() => _opening = false);
     if (bytes == null) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.updatesFileError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.updatesFileError);
       return;
     }
     _open(bytes);

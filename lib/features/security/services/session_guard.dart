@@ -215,8 +215,6 @@ class SessionGuard {
       Theme.of(ctx).colorScheme,
       message(loc),
       kind: SnackKind.notice,
-      icon: Icons.shield_outlined,
-      duration: const Duration(seconds: 6),
     );
   }
 

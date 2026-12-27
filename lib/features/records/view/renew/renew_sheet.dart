@@ -46,10 +46,11 @@ Future<bool> showRenewSheet(
   if (preview) return false;
   if (renewed != null && context.mounted) {
     final loc = AppLocalizations.of(context)!;
-    ActionFeedbackSnackbar.showInfo(
+    final isWhole = renewed == _Renewed.done;
+    ActionFeedbackSnackbar.show(
       context,
-      renewed == _Renewed.withoutPhoto ? loc.renewPhotoFailed : loc.renewDone,
-      icon: Icons.autorenew_rounded,
+      isWhole ? loc.renewDone : loc.renewPhotoFailed,
+      kind: isWhole ? SnackKind.success : SnackKind.notice,
     );
   }
   return renewed != null;

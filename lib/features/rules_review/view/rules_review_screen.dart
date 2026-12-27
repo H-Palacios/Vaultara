@@ -50,7 +50,9 @@ class _RulesReviewScreenState extends State<RulesReviewScreen> {
         ],
       );
     } catch (_) {
-      if (mounted) ActionFeedbackSnackbar.showInfo(context, loc.errorGeneric);
+      if (mounted) {
+        ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
+      }
     } finally {
       if (mounted) setState(() => _busy = null);
     }
@@ -76,7 +78,7 @@ class _RulesReviewScreenState extends State<RulesReviewScreen> {
                 ),
                 const SizedBox(height: 16),
                 if (_failed)
-                  Text(loc.errorGeneric, style: TextStyle(color: scheme.error))
+                  Text(loc.verifyCodeFailed, style: TextStyle(color: scheme.error))
                 else if (reviews == null)
                   const Center(child: CircularProgressIndicator())
                 else if (reviews.isEmpty)

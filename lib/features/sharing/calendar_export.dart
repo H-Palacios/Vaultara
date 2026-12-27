@@ -41,11 +41,7 @@ class CalendarExport {
       ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
 
     if (records.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.exportNoRecords,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.exportNoRecords);
       return;
     }
 

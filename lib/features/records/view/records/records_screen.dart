@@ -324,11 +324,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
       if (!ok) return null;
     }
     if (editable.length < chosen.length && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.householdReadOnly,
-        icon: Icons.lock_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.householdReadOnly);
     }
     return editable;
   }
@@ -339,11 +335,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
     if (editable == null || !mounted) return;
     final records = editable.where(RecordRepository.canDelete).toList();
     if (records.length < editable.length) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.recordDeleteOnlyCreator,
-        icon: Icons.lock_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.recordDeleteOnlyCreator);
     }
     if (records.isEmpty) return;
 
@@ -374,7 +366,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
     }
 
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       loc.recordsDeletedMany(records.length),
     );
@@ -405,11 +397,7 @@ class _RecordsScreenState extends State<RecordsScreen> {
     }
 
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.recordsMoved(records.length),
-      icon: Icons.drive_file_move_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.recordsMoved(records.length));
     _stopSelecting();
   }
 

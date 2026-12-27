@@ -88,11 +88,7 @@ class _ImportScreenState extends State<ImportScreen> {
     final done = await confirmImportUndo(context, entry);
     if (done == null || !mounted) return;
     setState(() => _undo = null);
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.csvImportUndone(done),
-      icon: Icons.undo_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.csvImportUndone(done));
   }
 
   /// A photo or a PDF chosen in place of a sheet: the document scanner
@@ -121,11 +117,7 @@ class _ImportScreenState extends State<ImportScreen> {
 
   void _showError(String message) {
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      message,
-      icon: Icons.error_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showError(context, message);
   }
 
   Future<void> _openMapping(ImportTable table, String fileName) async {

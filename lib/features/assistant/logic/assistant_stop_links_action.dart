@@ -21,20 +21,15 @@ class AssistantStopLinksAction {
     try {
       final count = await revoke(scope);
       if (context.mounted) {
-        ActionFeedbackSnackbar.showInfo(
+        ActionFeedbackSnackbar.showDone(
           context,
           loc.assistantStopLinksDone(count),
-          icon: Icons.link_off_rounded,
         );
       }
       return AssistantApplyResult.applied;
     } catch (_) {
       if (context.mounted) {
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.assistantActionFailed,
-          icon: Icons.error_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showError(context, loc.assistantActionFailed);
       }
       return AssistantApplyResult.failed;
     }

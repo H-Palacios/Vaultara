@@ -41,11 +41,7 @@ class SharingSupport {
 
   static void showError(BuildContext context, String message) {
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      message,
-      icon: Icons.error_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showError(context, message);
   }
 }
 

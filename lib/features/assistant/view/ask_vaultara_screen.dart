@@ -450,10 +450,9 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       if (!mounted) return;
     }
     if (!_tts.available) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showError(
         context,
         AppLocalizations.of(context)!.assistantErrorFailed,
-        icon: Icons.volume_off_rounded,
       );
       return;
     }
@@ -471,11 +470,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     if (!mounted || !identical(_pendingSpeech, message)) return;
     if (!voiced && language != null && !_noVoiceShown) {
       _noVoiceShown = true;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.talkNoVoiceForLanguage,
-        icon: Icons.record_voice_over_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.talkNoVoiceForLanguage);
     }
     await _tts.speak(speech);
   }
@@ -859,11 +854,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     // Prices and distances are kept: a contract or an invoice is about them.
     final text = DocumentReader.prepare(outcome.rawText, keepAmounts: true);
     if (outcome.failed || (text.length < 10 && result.isEmpty)) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantPhotoUnreadable,
-        icon: Icons.no_photography_outlined,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.assistantPhotoUnreadable);
       return;
     }
     // The number stays on this phone, like the photo. The server only
@@ -1121,11 +1112,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final voiceOk = await _talkVoice.init(locale);
     if (!mounted || !_talkLive(token)) return;
     if (!voiceOk) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.talkNoVoice,
-        icon: Icons.volume_off_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.talkNoVoice);
     }
     if (_busy) {
       _talkPhase.value = TalkPhase.idle;
@@ -1256,10 +1243,9 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       // No voice for that language on this phone: say so once, and read it
       // with the voice there is.
       _noVoiceShown = true;
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         AppLocalizations.of(context)!.talkNoVoiceForLanguage,
-        icon: Icons.record_voice_over_rounded,
       );
     }
     if (interruptible) await _talkListenWhileSpeaking(token);
@@ -1579,12 +1565,12 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       // Said out loud too, with a way to the setting, since the user may
       // not be looking at the screen.
       _talkCaption.value = loc.assistantMicUnavailable;
-      ActionFeedbackSnackbar.showInfoWithAction(
+      ActionFeedbackSnackbar.show(
         context,
         loc.assistantMicUnavailable,
+        kind: SnackKind.notice,
         actionLabel: loc.openSettings,
         onAction: () => unawaited(openAppSettings()),
-        icon: Icons.mic_off_rounded,
       );
       await _talkSay(loc.assistantMicUnavailable, token);
       if (_talkLive(token)) _talkPhase.value = TalkPhase.idle;
@@ -1837,12 +1823,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     final problem = _voice.problem.value;
     if (problem == null || !mounted) return;
     final loc = AppLocalizations.of(context)!;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(
       context,
       problem == VoiceProblem.noSpeech
           ? loc.assistantVoiceNoSpeech
           : loc.assistantVoiceFailed,
-      icon: Icons.mic_off_rounded,
     );
   }
 
@@ -1869,11 +1854,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       },
     );
     if (!started && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantMicUnavailable,
-        icon: Icons.mic_off_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.assistantMicUnavailable);
     }
   }
 
@@ -2052,10 +2033,10 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
   }
 
   void _undoFeedback(AppLocalizations loc, bool ok) {
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       ok ? loc.assistantUndone : loc.assistantUndoFailed,
-      icon: ok ? Icons.undo_rounded : Icons.error_outline_rounded,
+      kind: ok ? SnackKind.success : SnackKind.error,
     );
   }
 
@@ -2112,13 +2093,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       answer: message.text,
       chatId: _chatId,
     );
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.assistantFeedbackThanks,
-      icon: rating == 1
-          ? Icons.thumb_up_alt_rounded
-          : Icons.thumb_down_alt_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.assistantFeedbackThanks);
   }
 
   Future<void> _report(AssistantMessage message) async {
@@ -2137,19 +2112,11 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
     );
     if (!mounted) return;
     if (!saved) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantErrorFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.assistantErrorFailed);
       return;
     }
     setState(() => message.reported = true);
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.assistantReportThanks,
-      icon: Icons.flag_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.assistantReportThanks);
   }
 
   void _openRecord(String id) {
@@ -2242,11 +2209,7 @@ class _AskVaultaraScreenState extends State<AskVaultaraScreen>
       if (!mounted) return;
       setState(() => _loadingChat = false);
       if (quiet) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantHistoryLoadError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.assistantHistoryLoadError);
     }
   }
 

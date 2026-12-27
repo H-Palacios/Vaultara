@@ -69,11 +69,7 @@ class _RecoveryKeyEntryScreenState extends State<RecoveryKeyEntryScreen> {
     String? error;
     switch (result.outcome) {
       case UnlockOutcome.success:
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.photoLockUnlocked,
-          icon: Icons.lock_open_rounded,
-        );
+        ActionFeedbackSnackbar.showDone(context, loc.photoLockUnlocked);
         Navigator.of(context).pop(true);
         return;
       case UnlockOutcome.invalidFormat:

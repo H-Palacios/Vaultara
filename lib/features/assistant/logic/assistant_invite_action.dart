@@ -33,10 +33,10 @@ class AssistantInviteAction {
     try {
       invite = await create();
     } on HouseholdException catch (e) {
-      if (context.mounted) _say(context, householdErrorText(loc, e.error));
+      if (context.mounted) _fail(context, householdErrorText(loc, e.error));
       return AssistantApplyResult.failed;
     } catch (_) {
-      if (context.mounted) _say(context, loc.assistantInviteFailed);
+      if (context.mounted) _fail(context, loc.assistantInviteFailed);
       return AssistantApplyResult.failed;
     }
     try {
@@ -50,23 +50,15 @@ class AssistantInviteAction {
       try {
         await revoke(invite.code);
       } catch (_) {}
-      if (context.mounted) _say(context, loc.assistantInviteFailed);
+      if (context.mounted) _fail(context, loc.assistantInviteFailed);
       return AssistantApplyResult.failed;
     }
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantInviteSent(to),
-        icon: Icons.forward_to_inbox_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.assistantInviteSent(to));
     }
     return AssistantApplyResult.applied;
   }
 
-  static void _say(BuildContext context, String text) =>
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        text,
-        icon: Icons.info_outline_rounded,
-      );
+  static void _fail(BuildContext context, String text) =>
+      ActionFeedbackSnackbar.showError(context, text);
 }

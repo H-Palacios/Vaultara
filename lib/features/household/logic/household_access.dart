@@ -9,10 +9,9 @@ class HouseholdAccess {
 
   static bool canEdit(BuildContext context, TrackedItem record) {
     if (HouseholdRepository.canEdit(record)) return true;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(
       context,
       AppLocalizations.of(context)!.householdReadOnly,
-      icon: Icons.lock_outline_rounded,
     );
     return false;
   }
@@ -20,10 +19,9 @@ class HouseholdAccess {
   static bool canDelete(BuildContext context, TrackedItem record) {
     if (!canEdit(context, record)) return false;
     if (HouseholdRepository.canDelete(record)) return true;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(
       context,
       AppLocalizations.of(context)!.recordDeleteOnlyCreator,
-      icon: Icons.lock_outline_rounded,
     );
     return false;
   }

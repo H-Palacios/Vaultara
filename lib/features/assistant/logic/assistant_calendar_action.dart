@@ -18,10 +18,9 @@ class AssistantCalendarAction {
     final id = action.recordId;
     final record = id == null ? null : RecordRepository.findById(id);
     if (record == null) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showError(
         context,
         AppLocalizations.of(context)!.assistantActionFailed,
-        icon: Icons.info_outline_rounded,
       );
       return AssistantApplyResult.failed;
     }

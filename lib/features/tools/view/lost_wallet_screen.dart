@@ -125,11 +125,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
     final loc = AppLocalizations.of(context)!;
     if (_activePlan() != null) return;
     if (!LostWalletPlanRepository.canStart) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.lifePlanLimit,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.lifePlanLimit);
       return;
     }
     _starting = true;
@@ -139,11 +135,7 @@ class _LostWalletScreenState extends State<LostWalletScreen> {
       await LostWalletPlanRepository.startPlan(draft);
     } catch (_) {
       if (mounted) {
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.lifePlanSaveError,
-          icon: Icons.error_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showError(context, loc.lifePlanSaveError);
       }
     } finally {
       _starting = false;

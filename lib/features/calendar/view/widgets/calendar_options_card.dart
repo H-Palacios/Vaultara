@@ -41,11 +41,7 @@ class _CalendarOptionsCardState extends State<CalendarOptionsCard> {
       } catch (_) {
         if (!mounted) return;
         final loc = AppLocalizations.of(context)!;
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.calendarLinkError,
-          icon: Icons.error_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showError(context, loc.calendarLinkError);
       }
     });
   }

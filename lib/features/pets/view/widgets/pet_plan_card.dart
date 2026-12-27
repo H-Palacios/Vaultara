@@ -66,9 +66,10 @@ class _PetPlanCardState extends State<PetPlanCard> {
     );
     if (!mounted) return;
     setState(() => _busy = false);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       added > 0 ? loc.petPlanAdded(added) : loc.petPlanNothingToAdd,
+      kind: added > 0 ? SnackKind.success : SnackKind.notice,
     );
   }
 

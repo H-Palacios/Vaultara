@@ -75,10 +75,9 @@ class _ForwardInboxScreenState extends State<ForwardInboxScreen> {
     if (widget.tour || address == null) return;
     await Clipboard.setData(ClipboardData(text: address));
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       AppLocalizations.of(context)!.forwardCopied,
-      icon: Icons.copy_rounded,
     );
   }
 

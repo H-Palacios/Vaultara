@@ -4,6 +4,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'package:vaultara/features/auth/logic/sign_up_error_text.dart';
 import 'package:vaultara/features/auth/services/first_run.dart';
 import 'package:vaultara/features/auth/services/new_account_setup.dart';
 import 'package:vaultara/features/auth/services/sign_up_service.dart';
@@ -116,24 +117,6 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
     });
   }
 
-  String _messageFor(AppLocalizations loc, SignUpError error) {
-    switch (error) {
-      case SignUpError.invalidCode:
-        return loc.signUpCodeWrong;
-      case SignUpError.tooMany:
-        return loc.authErrorTooManyRequests;
-      case SignUpError.network:
-        return loc.authErrorNetwork;
-      case SignUpError.disposableEmail:
-        return loc.signUpEmailNotAllowed;
-      case SignUpError.invalidEmail:
-        return loc.errorEmailInvalid;
-      case SignUpError.weakPassword:
-      case SignUpError.failed:
-        return loc.authErrorSignInFailed;
-    }
-  }
-
   Future<void> _submit() async {
     final loc = AppLocalizations.of(context)!;
     final code = _codeController.text.trim();
@@ -160,7 +143,7 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
       if (!mounted) return;
       setState(() {
         _verifying = false;
-        _codeError = _messageFor(loc, e.error);
+        _codeError = SignUpErrorText.of(loc, e.error);
       });
       return;
     }
@@ -213,15 +196,11 @@ class _SignUpCodeScreenState extends State<SignUpCodeScreen>
         locale: loc.localeName,
       );
       if (!mounted) return;
-      ActionFeedbackSnackbar.show(
-        context,
-        loc.signUpResent,
-        icon: Icons.mark_email_read_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.signUpResent);
       _startCooldown();
     } on SignUpException catch (e) {
       if (!mounted) return;
-      setState(() => _codeError = _messageFor(loc, e.error));
+      setState(() => _codeError = SignUpErrorText.of(loc, e.error));
     } finally {
       if (mounted) setState(() => _sending = false);
     }

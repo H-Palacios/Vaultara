@@ -23,11 +23,7 @@ class HelpScreen extends StatelessWidget {
       const ClipboardData(text: SupportEmailService.supportEmail),
     );
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.show(
-      context,
-      loc.helpAddressCopied,
-      icon: Icons.copy_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.helpAddressCopied);
   }
 
   Future<void> _email(BuildContext context, bool isPremium) async {

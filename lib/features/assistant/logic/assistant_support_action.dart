@@ -31,7 +31,7 @@ class AssistantSupportAction {
     final plan = ShellState.current?.isPremium == true ? 'Paid' : 'Free';
     String text;
     var result = AssistantApplyResult.applied;
-    var icon = Icons.mark_email_read_rounded;
+    var kind = SnackKind.success;
     try {
       final sent = await send(
         subject: subject,
@@ -42,15 +42,15 @@ class AssistantSupportAction {
       text = loc.assistantSupportSent(sent.replyTo);
     } on SupportRequestException catch (e) {
       result = AssistantApplyResult.failed;
-      icon = Icons.info_outline_rounded;
+      kind = SnackKind.error;
       text = messageFor(loc, e.error);
     } catch (_) {
       result = AssistantApplyResult.failed;
-      icon = Icons.info_outline_rounded;
+      kind = SnackKind.error;
       text = loc.assistantSupportFailed;
     }
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(context, text, icon: icon);
+      ActionFeedbackSnackbar.show(context, text, kind: kind);
     }
     return result;
   }

@@ -85,11 +85,7 @@ class _EncryptedPhotosScreenState extends State<EncryptedPhotosScreen> {
       await _reload();
       return;
     }
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.photoLockTurnedOn,
-      icon: Icons.enhanced_encryption_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.photoLockTurnedOn);
     await _refreshPending();
     if (!mounted) return;
     final pending = _pending ?? 0;
@@ -110,12 +106,10 @@ class _EncryptedPhotosScreenState extends State<EncryptedPhotosScreen> {
     if (!mounted) return;
     await _refreshPending();
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       ok ? loc.photoLockEncryptDone : loc.photoLockSomeFailed,
-      icon: ok
-          ? Icons.enhanced_encryption_rounded
-          : Icons.error_outline_rounded,
+      kind: ok ? SnackKind.success : SnackKind.error,
     );
   }
 
@@ -160,10 +154,10 @@ class _EncryptedPhotosScreenState extends State<EncryptedPhotosScreen> {
 
     if (!mounted) return;
     setState(() => _turningOff = false);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       ok ? loc.photoLockTurnedOff : loc.photoLockSomeFailed,
-      icon: ok ? Icons.no_encryption_rounded : Icons.error_outline_rounded,
+      kind: ok ? SnackKind.success : SnackKind.error,
     );
     await _reload();
   }

@@ -165,7 +165,6 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
     ActionFeedbackSnackbar.show(
       context,
       loc.travelFlightDeleted,
-      icon: Icons.delete_outline_rounded,
       actionLabel: loc.assistantUndo,
       onAction: () {
         if (!mounted) return;

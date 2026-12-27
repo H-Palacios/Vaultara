@@ -1,4 +1,5 @@
 import 'package:vaultara/core/view/splash_gate.dart';
+import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/brand_splash.dart';
 import 'package:vaultara/shell/shell_tab_visibility.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
@@ -131,9 +132,7 @@ class ShellState extends State<Shell> {
     if (!mounted) return;
     final loc = AppLocalizations.of(context);
     if (loc == null) return;
-    ScaffoldMessenger.maybeOf(
-      context,
-    )?.showSnackBar(SnackBar(content: Text(loc.householdRemovedNotice)));
+    ActionFeedbackSnackbar.showNotice(context, loc.householdRemovedNotice);
   }
 
   void _onTutorialChanged() {

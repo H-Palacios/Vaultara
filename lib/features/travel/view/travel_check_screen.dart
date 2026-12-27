@@ -99,10 +99,9 @@ class _TravelCheckScreenState extends State<TravelCheckScreen> {
   Future<void> _plan() async {
     final loc = AppLocalizations.of(context)!;
     if (!TripRepository.canAdd) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         loc.travelTripLimit(TripRepository.maxTrips),
-        icon: Icons.info_outline_rounded,
       );
       return;
     }
@@ -134,11 +133,7 @@ class _TravelCheckScreenState extends State<TravelCheckScreen> {
         TravelText.travellerName(loc, short.first),
       );
     }
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      message,
-      icon: Icons.warning_amber_rounded,
-    );
+    ActionFeedbackSnackbar.showNotice(context, message);
   }
 
   void _open(SavedTrip trip) {

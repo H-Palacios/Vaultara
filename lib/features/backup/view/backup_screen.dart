@@ -48,7 +48,7 @@ class _BackupScreenState extends State<BackupScreen> {
     final loc = AppLocalizations.of(context)!;
     switch (outcome) {
       case BackupOutcome.done:
-        ActionFeedbackSnackbar.showInfo(context, loc.backupDone);
+        ActionFeedbackSnackbar.showDone(context, loc.backupDone);
       case BackupOutcome.needsDrive:
         ActionFeedbackSnackbar.showError(context, loc.backupDriveNeeded);
       case BackupOutcome.wrongPassword:
@@ -86,7 +86,7 @@ class _BackupScreenState extends State<BackupScreen> {
     if (!mounted) return;
     if (files == null) return _tell(BackupOutcome.needsDrive);
     if (files!.isEmpty) {
-      ActionFeedbackSnackbar.showError(context, loc.backupNoBackups);
+      ActionFeedbackSnackbar.showNotice(context, loc.backupNoBackups);
       return;
     }
     final format = DateFormat.yMMMMd(SafeLocale.date(loc.localeName)).add_Hm();
@@ -124,7 +124,7 @@ class _BackupScreenState extends State<BackupScreen> {
       }
       await CategoryRepository.loadForCurrentUser(force: true);
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showDone(
         context,
         loc.backupRestored('${result.added}'),
       );

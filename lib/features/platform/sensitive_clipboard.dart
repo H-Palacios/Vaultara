@@ -34,7 +34,7 @@ class SensitiveClipboard {
     final message = clearsAutomatically
         ? loc.secCopiedWillClear
         : (fallbackMessage ?? loc.secCopiedWillClear);
-    ActionFeedbackSnackbar.showInfo(context, message);
+    ActionFeedbackSnackbar.showDone(context, message);
   }
 
   static void _schedule(String text) {

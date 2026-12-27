@@ -39,18 +39,10 @@ class _CompanyNameTileState extends State<CompanyNameTile> {
     try {
       await UserProfile.saveCompanyName(value);
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.companyNameSaved,
-        icon: Icons.business_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.companyNameSaved);
     } catch (_) {
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 

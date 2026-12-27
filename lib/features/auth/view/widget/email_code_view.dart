@@ -244,12 +244,7 @@ class EmailCodeView extends StatelessWidget {
     if (!context.mounted) return;
 
     void notFound() {
-      ActionFeedbackSnackbar.show(
-        context,
-        loc.emailAppNotFound,
-        kind: SnackKind.notice,
-        icon: Icons.mail_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.emailAppNotFound);
     }
 
     switch (result) {

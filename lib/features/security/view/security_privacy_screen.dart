@@ -103,10 +103,9 @@ class _SecurityPrivacyScreenState extends State<SecurityPrivacyScreen> {
       return;
     }
     if (await LocationCountry.enable() || !mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(
       context,
       AppLocalizations.of(context)!.secLocationDenied,
-      icon: Icons.location_off_rounded,
     );
     if (await LocationCountry.blockedForever()) {
       await LocationCountry.openPhoneSettings();

@@ -29,7 +29,7 @@ class PetChipCard extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     await Clipboard.setData(ClipboardData(text: chip));
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(context, loc.assistantCopied);
+      ActionFeedbackSnackbar.showDone(context, loc.assistantCopied);
     }
   }
 

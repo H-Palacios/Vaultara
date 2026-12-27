@@ -20,11 +20,7 @@ class SharedScanFlow {
       for (final path in paths) (path: path, size: _size(path)),
     ]);
     if (chosen.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.batchScanFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.batchScanFailed);
       return;
     }
 
@@ -69,11 +65,7 @@ class SharedScanFlow {
     if (!context.mounted) return;
     final read = outcomes.where((o) => !o.failed).toList();
     if (read.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.batchScanFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.batchScanFailed);
       return;
     }
     await BatchScanFlow.openPreview(context, read);

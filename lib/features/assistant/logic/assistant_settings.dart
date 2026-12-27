@@ -113,10 +113,9 @@ class AssistantSettings {
 
   static void _already(BuildContext context, String setting) {
     final loc = AppLocalizations.of(context)!;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(
       context,
       loc.assistantSettingAlready(label(loc, setting)),
-      icon: Icons.check_circle_rounded,
     );
   }
 

@@ -69,19 +69,20 @@ class AssistantUpkeepLauncher {
     AppLocalizations.of(context)!.assistantActionNotPossible,
   );
 
-  static AssistantApplyResult notSaved(BuildContext context) =>
-      _say(context, AppLocalizations.of(context)!.assistantActionFailed);
+  static AssistantApplyResult notSaved(BuildContext context) {
+    ActionFeedbackSnackbar.showError(
+      context,
+      AppLocalizations.of(context)!.assistantActionFailed,
+    );
+    return AssistantApplyResult.failed;
+  }
 
   /// The same one is there already, so nothing is added a second time.
   static AssistantApplyResult alreadyThere(BuildContext context, String name) =>
       _say(context, AppLocalizations.of(context)!.assistantAlreadyThere(name));
 
   static AssistantApplyResult _say(BuildContext context, String message) {
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      message,
-      icon: Icons.info_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showNotice(context, message);
     return AssistantApplyResult.failed;
   }
 }

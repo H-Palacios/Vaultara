@@ -160,10 +160,14 @@ class AssistantActionLauncher {
   static const int _reminderIdSpacing = 10;
 
   static void _info(BuildContext context, String message) {
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showNotice(context, message);
+  }
+
+  /// Without [message]: it could not be saved.
+  static void _failed(BuildContext context, [String? message]) {
+    ActionFeedbackSnackbar.showError(
       context,
-      message,
-      icon: Icons.info_outline_rounded,
+      message ?? AppLocalizations.of(context)!.assistantActionFailed,
     );
   }
 
@@ -353,7 +357,7 @@ class AssistantActionLauncher {
       }
     } catch (_) {
       if (context.mounted) {
-        _info(context, AppLocalizations.of(context)!.assistantActionFailed);
+        _failed(context);
       }
       return AssistantApplyResult.failed;
     }
@@ -371,7 +375,7 @@ class AssistantActionLauncher {
     final expiry = action.planExpiry;
     final record = id == null ? null : RecordRepository.findById(id);
     if (id == null || expiry == null || record == null) {
-      _info(context, loc.assistantActionFailed);
+      _failed(context);
       return AssistantApplyResult.failed;
     }
     final previous = await RenewalPlanStore.load(id);
@@ -394,18 +398,14 @@ class AssistantActionLauncher {
       appointment: keep,
     );
     if (!await RenewalPlanStore.save(plan)) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     slot.undo = () async => previous == null
         ? RenewalPlanStore.delete(id)
         : RenewalPlanStore.save(previous);
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.coachPlanSaved,
-        icon: Icons.checklist_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.coachPlanSaved);
     }
     return AssistantApplyResult.applied;
   }
@@ -422,7 +422,7 @@ class AssistantActionLauncher {
     final appointment = action.appointment;
     final record = id == null ? null : RecordRepository.findById(id);
     if (id == null || appointment == null || record == null) {
-      _info(context, loc.assistantActionFailed);
+      _failed(context);
       return AssistantApplyResult.failed;
     }
     final name = record.locked ? null : record.name;
@@ -443,7 +443,7 @@ class AssistantActionLauncher {
       name: name,
     );
     if (saved == null) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     slot.undo = () async =>
@@ -455,11 +455,7 @@ class AssistantActionLauncher {
         ) !=
         null;
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.coachAppointmentSaved,
-        icon: Icons.event_available_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.coachAppointmentSaved);
     }
     return AssistantApplyResult.applied;
   }
@@ -494,11 +490,7 @@ class AssistantActionLauncher {
       return true;
     };
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.detailsSaved,
-        icon: Icons.fact_check_outlined,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.detailsSaved);
     }
     return AssistantApplyResult.applied;
   }
@@ -513,7 +505,7 @@ class AssistantActionLauncher {
     final index = action.stepIndex;
     final record = id == null ? null : RecordRepository.findById(id);
     if (id == null || index == null || record == null) {
-      _info(context, loc.assistantActionFailed);
+      _failed(context);
       return AssistantApplyResult.failed;
     }
     final plan = await RenewalPlanStore.current(id, record.expiryDate);
@@ -528,7 +520,7 @@ class AssistantActionLauncher {
       done: action.stepDone,
     );
     if (saved == null) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     slot.undo = () async =>
@@ -806,11 +798,7 @@ class AssistantActionLauncher {
       return any;
     };
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.recordsMoved(before.length),
-        icon: Icons.drive_file_move_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.recordsMoved(before.length));
     }
     return AssistantApplyResult.applied;
   }
@@ -833,7 +821,7 @@ class AssistantActionLauncher {
     final on = action.shareOn;
     if (record.isShared == on) return AssistantApplyResult.applied;
     if (!HouseholdRepository.canEditShared) {
-      _info(context, loc.householdMoveFailed);
+      _failed(context, loc.householdMoveFailed);
       return AssistantApplyResult.failed;
     }
     var stillHere = true;
@@ -844,7 +832,7 @@ class AssistantActionLauncher {
         stillHere = await RecordRepository.moveToPrivate(record);
       }
     } catch (_) {
-      if (context.mounted) _info(context, loc.householdMoveFailed);
+      if (context.mounted) _failed(context, loc.householdMoveFailed);
       return AssistantApplyResult.failed;
     }
     _refreshHome();
@@ -873,7 +861,7 @@ class AssistantActionLauncher {
             : on
             ? loc.assistantShareDone
             : loc.assistantUnshareDone,
-        icon: on ? Icons.group_rounded : Icons.person_rounded,
+        kind: stillHere ? SnackKind.success : SnackKind.notice,
       );
     }
     return AssistantApplyResult.applied;
@@ -1155,10 +1143,10 @@ class AssistantActionLauncher {
         : await _keepNewPhoto(loc, record, updated, photo, slot);
     if (!context.mounted) return AssistantApplyResult.applied;
     _refreshHome();
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       said,
-      icon: Icons.autorenew_rounded,
+      kind: said == loc.renewDone ? SnackKind.success : SnackKind.notice,
     );
     return AssistantApplyResult.applied;
   }
@@ -1283,7 +1271,7 @@ class AssistantActionLauncher {
     }
     final Person? person = await PeopleRepository.add(name, tier: tier);
     if (person == null) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     final nationality = _knownCountry(action.nationality);
@@ -1301,11 +1289,7 @@ class AssistantActionLauncher {
       return true;
     };
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.familyAdded(person.name),
-        icon: Icons.person_add_alt_1_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.familyAdded(person.name));
     }
     return AssistantApplyResult.applied;
   }
@@ -1321,7 +1305,7 @@ class AssistantActionLauncher {
     final name = action.name;
     final type = action.petType;
     if (name == null || type == null || !PetRepository.canAdd) {
-      _info(context, loc.assistantActionFailed);
+      _failed(context);
       return AssistantApplyResult.failed;
     }
     final details = action.petDetails;
@@ -1339,7 +1323,7 @@ class AssistantActionLauncher {
       ),
     );
     if (pet == null) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     if (!context.mounted) return AssistantApplyResult.applied;
@@ -1358,11 +1342,7 @@ class AssistantActionLauncher {
       return true;
     };
     if (!context.mounted) return AssistantApplyResult.applied;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.familyAdded(pet.name),
-      icon: Icons.pets_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.familyAdded(pet.name));
     // A document without a date cannot be saved yet: the first one opens
     // in the add record form for the pet, as a record card does.
     final undated = details.documents.where((d) => d.expiryDate == null);
@@ -1460,7 +1440,7 @@ class AssistantActionLauncher {
             ) &&
             ok;
       }
-      if (!ok && context.mounted) _info(context, loc.assistantActionFailed);
+      if (!ok && context.mounted) _failed(context);
       if (ok) {
         slot.undo = () async {
           var undone = true;
@@ -1643,7 +1623,7 @@ class AssistantActionLauncher {
       draft.copyWith(checklist: TripChecklist.build(loc, draft)),
     );
     if (saved == null) {
-      if (context.mounted) _info(context, loc.assistantActionFailed);
+      if (context.mounted) _failed(context);
       return AssistantApplyResult.failed;
     }
     slot.undo = () async {

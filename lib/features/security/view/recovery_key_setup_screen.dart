@@ -94,28 +94,16 @@ class _RecoveryKeySetupScreenState extends State<RecoveryKeySetupScreen> {
       if (!mounted) return;
       setState(() => _busy = false);
       if (e.alreadyOn) {
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.photoLockAlreadyOn,
-          icon: Icons.info_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showNotice(context, loc.photoLockAlreadyOn);
         Navigator.of(context).pop(false);
         return;
       }
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.photoLockSetupFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.photoLockSetupFailed);
       return;
     } catch (_) {
       if (!mounted) return;
       setState(() => _busy = false);
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.photoLockSetupFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.photoLockSetupFailed);
       return;
     }
 

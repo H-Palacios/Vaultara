@@ -211,10 +211,9 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
 
           setState(() {});
           final loc = AppLocalizations.of(context)!;
-          ActionFeedbackSnackbar.showInfoWithAction(
+          ActionFeedbackSnackbar.show(
             context,
             loc.categoryCreatedAddGroup(newCategory.label),
-            icon: Icons.check_circle_rounded,
             actionLabel: loc.addGroupTitle,
             onAction: () {
               if (mounted) _openCategory(newCategory, addGroup: true);
@@ -251,10 +250,9 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
     setState(() {});
     final loc = AppLocalizations.of(context)!;
     final pinned = CategoryRepository.isPinned(category.key);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       pinned ? loc.pinnedToHome : loc.unpinnedFromHome,
-      icon: pinned ? Icons.push_pin_rounded : Icons.push_pin_outlined,
     );
   }
 

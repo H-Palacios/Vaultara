@@ -35,11 +35,7 @@ class _ComplianceReportTileState extends State<ComplianceReportTile> {
     if (!mounted) return;
     setState(() => _pending = null);
     if (!saved) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.complianceReportSaveError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.complianceReportSaveError);
     }
   }
 

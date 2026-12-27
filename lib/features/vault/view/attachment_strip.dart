@@ -87,10 +87,9 @@ class AttachmentStrip extends StatelessWidget {
       );
     } catch (_) {
       if (context.mounted) {
-        ActionFeedbackSnackbar.showInfo(
+        ActionFeedbackSnackbar.showError(
           context,
           AppLocalizations.of(context)!.verifyCodeFailed,
-          icon: Icons.error_outline_rounded,
         );
       }
       return;

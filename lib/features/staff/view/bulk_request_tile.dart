@@ -72,12 +72,10 @@ class _BulkRequestTileState extends State<BulkRequestTile> {
     }
     if (!mounted) return;
     setState(() => _sending = false);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       loc.staffBulkDone(sent, records.length),
-      icon: sent > 0
-          ? Icons.mark_email_read_rounded
-          : Icons.info_outline_rounded,
+      kind: sent > 0 ? SnackKind.success : SnackKind.notice,
     );
   }
 

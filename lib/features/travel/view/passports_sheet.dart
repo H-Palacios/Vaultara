@@ -45,11 +45,7 @@ class _PassportsSheet extends StatelessWidget {
     if (code == null || !context.mounted) return;
     final ok = await NationalityRepository.addPassport(holderId, code);
     if (!ok && context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -71,11 +67,7 @@ class _PassportsSheet extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     final saved = _savedPassports(holderId);
     if (saved.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.passportNoRecords,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.passportNoRecords);
       return;
     }
     final id = await AppSheet.show<String>(

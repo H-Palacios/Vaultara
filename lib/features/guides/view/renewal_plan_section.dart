@@ -139,7 +139,6 @@ class _RenewalPlanSectionState extends State<RenewalPlanSection> {
     ActionFeedbackSnackbar.show(
       context,
       loc.coachThanks,
-      icon: next > 0 ? Icons.thumb_up_alt_rounded : Icons.check_circle_rounded,
       actionLabel: recheck ? loc.coachRecheck : null,
       onAction: recheck ? () => _askCoach(recheck: true) : null,
     );

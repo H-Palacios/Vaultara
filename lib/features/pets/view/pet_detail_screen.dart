@@ -110,12 +110,7 @@ class _PetDetailBody extends StatelessWidget {
     Navigator.of(context).pop();
     await PetRepository.remove(pet);
     if (messenger != null && messenger.mounted) {
-      ActionFeedbackSnackbar.showOn(
-        messenger,
-        scheme,
-        done,
-        icon: Icons.delete_forever_rounded,
-      );
+      ActionFeedbackSnackbar.showOn(messenger, scheme, done);
     }
   }
 

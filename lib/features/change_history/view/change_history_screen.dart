@@ -111,7 +111,7 @@ class _ChangeHistoryScreenState extends State<ChangeHistoryScreen> {
                     child: Center(child: CircularProgressIndicator()),
                   )
                 else if (_failed && _entries.isEmpty)
-                  Text(loc.errorGeneric, style: TextStyle(color: scheme.error))
+                  Text(loc.verifyCodeFailed, style: TextStyle(color: scheme.error))
                 else if (_entries.isEmpty)
                   Text(
                     loc.historyEmpty,

@@ -42,11 +42,7 @@ class _MonthAheadTileState extends State<MonthAheadTile> {
       await MonthAheadService.setEnabled(value, loc.localeName);
     } catch (_) {
       if (mounted) {
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.monthlySummarySaveError,
-          icon: Icons.error_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showError(context, loc.monthlySummarySaveError);
       }
     }
     if (mounted) setState(() => _pending = null);

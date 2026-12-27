@@ -87,11 +87,7 @@ class _InviteFriendsScreenState extends State<InviteFriendsScreen> {
       );
     } catch (_) {
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -99,7 +95,7 @@ class _InviteFriendsScreenState extends State<InviteFriendsScreen> {
     final loc = AppLocalizations.of(context)!;
     await Clipboard.setData(ClipboardData(text: status.code));
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, loc.inviteCodeCopied);
+    ActionFeedbackSnackbar.showDone(context, loc.inviteCodeCopied);
   }
 
   String? _errorFor(AppLocalizations loc, RedeemOutcome outcome) {
@@ -152,12 +148,11 @@ class _InviteFriendsScreenState extends State<InviteFriendsScreen> {
 
     HapticFeedback.mediumImpact();
     _codeController.clear();
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       outcome == RedeemOutcome.granted
           ? loc.inviteRedeemGranted
           : loc.inviteRedeemPending,
-      icon: Icons.card_giftcard_rounded,
     );
     await _load();
   }

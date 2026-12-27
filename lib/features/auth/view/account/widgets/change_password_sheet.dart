@@ -145,12 +145,7 @@ class _ChangePasswordSheetState extends State<ChangePasswordSheet> {
       );
       if (!mounted) return;
       navigator.pop(true);
-      ActionFeedbackSnackbar.showOn(
-        messenger,
-        scheme,
-        loc.secPasswordChanged,
-        icon: Icons.lock_reset_rounded,
-      );
+      ActionFeedbackSnackbar.showOn(messenger, scheme, loc.secPasswordChanged);
     } on FirebaseAuthException catch (e) {
       if (!mounted || MfaChallenge.isCancelled(e)) return;
       final code = e.code.toLowerCase();
@@ -182,7 +177,7 @@ class _ChangePasswordSheetState extends State<ChangePasswordSheet> {
       final email = FirebaseAuth.instance.currentUser?.email ?? '';
       final uiError = await AuthErrorMapper.fromFirebase(loc, e, email);
       if (!mounted) return;
-      final generic = uiError.message == loc.authErrorSignInFailed;
+      final generic = uiError.message == loc.verifyCodeFailed;
       setState(
         () => _currentError = generic
             ? loc.passwordErrorChangeFailed
@@ -199,35 +194,20 @@ class _ChangePasswordSheetState extends State<ChangePasswordSheet> {
   Future<void> _sendReset() async {
     if (_sendingReset) return;
     final loc = AppLocalizations.of(context)!;
-    final messenger = ScaffoldMessenger.of(context);
-    final scheme = Theme.of(context).colorScheme;
     final email = FirebaseAuth.instance.currentUser?.email;
     if (email == null || email.isEmpty) {
-      ActionFeedbackSnackbar.showOn(
-        messenger,
-        scheme,
-        loc.passwordResetEmailFailed,
-        kind: SnackKind.error,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.passwordResetEmailFailed);
       return;
     }
 
     setState(() => _sendingReset = true);
     try {
       await PasswordResetService.sendPasswordResetEmail(email);
-      ActionFeedbackSnackbar.showOn(
-        messenger,
-        scheme,
-        loc.passwordResetEmailSent,
-        icon: Icons.mark_email_read_rounded,
-      );
+      if (!mounted) return;
+      ActionFeedbackSnackbar.showDone(context, loc.passwordResetEmailSent);
     } catch (_) {
-      ActionFeedbackSnackbar.showOn(
-        messenger,
-        scheme,
-        loc.passwordResetEmailFailed,
-        kind: SnackKind.error,
-      );
+      if (!mounted) return;
+      ActionFeedbackSnackbar.showError(context, loc.passwordResetEmailFailed);
     } finally {
       if (mounted) setState(() => _sendingReset = false);
     }

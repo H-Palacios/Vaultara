@@ -79,11 +79,7 @@ class _PetPhotoButtonState extends State<PetPhotoButton> {
   }
 
   void _fail(String text) {
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      text,
-      icon: Icons.error_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showError(context, text);
   }
 
   Future<void> _pick(ImageSource source) async {

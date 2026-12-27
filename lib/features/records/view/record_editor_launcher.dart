@@ -113,10 +113,9 @@ Future<void> openRecordEditor({
           if (stored.isShared) {
             stillHere = await RecordRepository.moveToPrivate(stored);
             if (!stillHere && context.mounted) {
-              ActionFeedbackSnackbar.showInfo(
+              ActionFeedbackSnackbar.showNotice(
                 context,
                 loc.householdUnsharedToCreator,
-                icon: Icons.info_outline_rounded,
               );
             }
           } else {
@@ -125,11 +124,7 @@ Future<void> openRecordEditor({
           stored = RecordRepository.stored(stored);
         } on HouseholdException catch (_) {
           if (context.mounted) {
-            ActionFeedbackSnackbar.showInfo(
-              context,
-              loc.householdMoveFailed,
-              icon: Icons.error_outline_rounded,
-            );
+            ActionFeedbackSnackbar.showError(context, loc.householdMoveFailed);
           }
         }
       }

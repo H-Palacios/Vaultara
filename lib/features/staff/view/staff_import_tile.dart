@@ -22,9 +22,9 @@ class StaffImportTile extends StatefulWidget {
 class _StaffImportTileState extends State<StaffImportTile> {
   bool _busy = false;
 
-  void _say(String message, IconData icon) {
+  void _say(String message, [SnackKind kind = SnackKind.success]) {
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+    ActionFeedbackSnackbar.show(context, message, kind: kind);
   }
 
   Future<void> _import() async {
@@ -41,7 +41,7 @@ class _StaffImportTileState extends State<StaffImportTile> {
           CsvPickError.tooBig => loc.csvImportErrorTooBig,
           CsvPickError.empty => loc.csvImportErrorEmpty,
           _ => loc.csvImportErrorRead,
-        }, Icons.error_outline_rounded);
+        }, SnackKind.error);
         return;
       }
 
@@ -53,7 +53,7 @@ class _StaffImportTileState extends State<StaffImportTile> {
         limit: limit,
       );
       if (!plan.foundNameColumn) {
-        _say(loc.staffImportNoColumns, Icons.error_outline_rounded);
+        _say(loc.staffImportNoColumns, SnackKind.error);
         return;
       }
       final emails = await _confirm(loc, plan, limit);
@@ -67,9 +67,9 @@ class _StaffImportTileState extends State<StaffImportTile> {
       if (emails && added > 0) {
         await StaffEmailService.rememberLocale(loc.localeName);
       }
-      _say(loc.staffImportDone(added), Icons.group_add_rounded);
+      _say(loc.staffImportDone(added));
     } catch (_) {
-      _say(loc.csvImportErrorRead, Icons.error_outline_rounded);
+      _say(loc.csvImportErrorRead, SnackKind.error);
     } finally {
       if (mounted) setState(() => _busy = false);
     }

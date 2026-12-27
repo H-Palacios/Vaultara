@@ -109,7 +109,7 @@ class _ChangeEmailSheetState extends State<ChangeEmailSheet> {
       await _showAuthError(loc, e, newEmail);
     } catch (_) {
       if (!mounted) return;
-      setState(() => _passwordError = loc.errorGeneric);
+      setState(() => _passwordError = loc.verifyCodeFailed);
     } finally {
       if (mounted) setState(() => _loading = false);
     }

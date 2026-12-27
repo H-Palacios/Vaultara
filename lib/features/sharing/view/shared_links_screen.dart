@@ -62,7 +62,7 @@ class _SharedLinksScreenState extends State<SharedLinksScreen> {
       }
     });
     if (ok) {
-      ActionFeedbackSnackbar.showInfo(context, loc.sharedLinksStopped);
+      ActionFeedbackSnackbar.showDone(context, loc.sharedLinksStopped);
     } else {
       SharingSupport.showError(context, loc.sharedLinksError);
     }

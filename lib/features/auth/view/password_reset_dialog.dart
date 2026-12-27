@@ -58,8 +58,6 @@ class _PasswordResetDialogState extends State<PasswordResetDialog> {
       messenger,
       scheme,
       loc.passwordResetIfAccount,
-      icon: Icons.mark_email_read_rounded,
-      duration: const Duration(seconds: 6),
     );
   }
 
@@ -104,7 +102,7 @@ class _PasswordResetDialogState extends State<PasswordResetDialog> {
         return;
       }
 
-      setState(() => _emailError = loc.errorGeneric);
+      setState(() => _emailError = loc.verifyCodeFailed);
     } finally {
       if (mounted) {
         setState(() => _sending = false);

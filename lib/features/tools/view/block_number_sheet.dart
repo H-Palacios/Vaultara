@@ -35,10 +35,9 @@ Future<bool> showBlockNumberSheet(
     current.copyWith(lostLine: picked.number),
   );
   if (context.mounted) {
-    ActionFeedbackSnackbar.show(
+    ActionFeedbackSnackbar.showDone(
       context,
       AppLocalizations.of(context)!.lostWalletNumberSaved,
-      icon: Icons.phone_enabled_rounded,
     );
   }
   return true;

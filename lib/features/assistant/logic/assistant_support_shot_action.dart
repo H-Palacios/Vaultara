@@ -83,10 +83,9 @@ class AssistantSupportShotAction {
     final shot = await choose(context);
     if (!context.mounted || shot.cancelled) return AssistantApplyResult.failed;
     if (shot.unusable) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showError(
         context,
         AppLocalizations.of(context)!.supportShotUnusable,
-        icon: Icons.info_outline_rounded,
       );
       return AssistantApplyResult.failed;
     }

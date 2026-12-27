@@ -228,10 +228,9 @@ class _CountryPickerSheetState extends State<_CountryPickerSheet> {
         return;
       }
       if (_selected.length >= Countries.maxPerTrip) {
-        ActionFeedbackSnackbar.showInfo(
+        ActionFeedbackSnackbar.showNotice(
           context,
           loc.travelCountryLimit(Countries.maxPerTrip),
-          icon: Icons.info_outline_rounded,
         );
         return;
       }

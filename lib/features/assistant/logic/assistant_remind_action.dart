@@ -22,23 +22,24 @@ class AssistantRemindAction {
     if (id == null) return AssistantApplyResult.failed;
     String message;
     var result = AssistantApplyResult.applied;
-    var icon = Icons.notifications_active_rounded;
+    var kind = SnackKind.success;
     try {
       await send(id);
       message = loc.householdReminded(action.person ?? '');
     } on HouseholdException catch (e) {
       result = AssistantApplyResult.failed;
-      icon = Icons.info_outline_rounded;
-      message = e.error == HouseholdError.tooManyAttempts
+      final isLimit = e.error == HouseholdError.tooManyAttempts;
+      kind = isLimit ? SnackKind.notice : SnackKind.error;
+      message = isLimit
           ? loc.householdRemindLimit
           : loc.householdRemindError;
     } catch (_) {
       result = AssistantApplyResult.failed;
-      icon = Icons.info_outline_rounded;
+      kind = SnackKind.error;
       message = loc.householdRemindError;
     }
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+      ActionFeedbackSnackbar.show(context, message, kind: kind);
     }
     return result;
   }

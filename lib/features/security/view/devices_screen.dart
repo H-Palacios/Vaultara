@@ -116,14 +116,10 @@ class _DevicesScreenState extends State<DevicesScreen> {
     try {
       await SecurityEvents.signOutDevice(device.id);
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(context, loc.secDeviceSignedOut(name));
+      ActionFeedbackSnackbar.showDone(context, loc.secDeviceSignedOut(name));
     } catch (e) {
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        _errorText(loc, e),
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, _errorText(loc, e));
     } finally {
       if (mounted) setState(() => _signingOut.remove(device.id));
     }
@@ -218,7 +214,7 @@ class _DevicesScreenState extends State<DevicesScreen> {
         notBeforeMs: revokedAtMs,
       );
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(context, loc.secSignedOutOthers);
+      ActionFeedbackSnackbar.showDone(context, loc.secSignedOutOthers);
     } catch (e) {
       if (revoked) {
         SessionGuard.resume();
@@ -227,11 +223,7 @@ class _DevicesScreenState extends State<DevicesScreen> {
         return;
       }
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        _errorText(loc, e),
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, _errorText(loc, e));
     } finally {
       if (!revoked || FirebaseAuth.instance.currentUser != null) {
         SessionGuard.resume();

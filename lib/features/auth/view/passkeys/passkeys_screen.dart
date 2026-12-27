@@ -40,7 +40,7 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
       final device = await DeviceRegistry.details();
       await PasskeyService.add(device.label);
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(context, loc.passkeyAdded);
+      ActionFeedbackSnackbar.showDone(context, loc.passkeyAdded);
       _reload();
     } on PasskeyException catch (e) {
       if (!mounted || e.kind == PasskeyError.cancelled) return;
@@ -56,7 +56,10 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
       }
       ActionFeedbackSnackbar.showError(context, _message(loc, e.kind));
     } catch (_) {
-      if (mounted) ActionFeedbackSnackbar.showError(context, loc.passkeyAddFailed);
+      if (mounted) ActionFeedbackSnackbar.showError(
+        context,
+        loc.passkeyAddFailed,
+      );
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -85,7 +88,10 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
     try {
       await PasskeyService.remove(item.id);
     } catch (_) {
-      if (mounted) ActionFeedbackSnackbar.showError(context, loc.passkeyAddFailed);
+      if (mounted) ActionFeedbackSnackbar.showError(
+        context,
+        loc.passkeyAddFailed,
+      );
     }
     if (mounted) _reload();
   }

@@ -100,11 +100,7 @@ class PdfExport {
 
     final records = RecordRepository.allActive();
     if (records.isEmpty) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.exportNoRecords,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.exportNoRecords);
       return;
     }
 

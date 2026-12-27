@@ -314,21 +314,13 @@ class _MfaChallengeSheetState extends State<MfaChallengeSheet> {
 
   Future<void> _contactSupport() async {
     final loc = AppLocalizations.of(context)!;
-    final messenger = ScaffoldMessenger.maybeOf(context);
-    final scheme = Theme.of(context).colorScheme;
     try {
       await SupportEmailService.contactSupport(
         subject: loc.twoStepSupportSubject,
       );
     } catch (_) {
-      if (messenger != null) {
-        ActionFeedbackSnackbar.showOn(
-          messenger,
-          scheme,
-          loc.supportEmailError,
-          kind: SnackKind.error,
-        );
-      }
+      if (!mounted) return;
+      ActionFeedbackSnackbar.showError(context, loc.supportEmailError);
     }
   }
 

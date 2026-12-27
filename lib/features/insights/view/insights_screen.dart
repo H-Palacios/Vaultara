@@ -234,7 +234,6 @@ class _InsightsScreenState extends State<InsightsScreen>
       messenger,
       scheme,
       loc.insightSnoozed,
-      icon: Icons.snooze_rounded,
       actionLabel: loc.assistantUndo,
       onAction: () => InsightSnoozes.clear(key),
     );

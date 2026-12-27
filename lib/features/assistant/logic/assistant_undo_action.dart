@@ -13,19 +13,15 @@ class AssistantUndoAction {
     final loc = AppLocalizations.of(context)!;
     final undo = AssistantChatHooks.undoLatest;
     if (AssistantChatHooks.latestUndo?.call() == null || undo == null) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.assistantUndoNothing,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.assistantUndoNothing);
       return AssistantApplyResult.failed;
     }
     final ok = await undo();
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.show(
         context,
         ok ? loc.assistantUndone : loc.assistantUndoFailed,
-        icon: ok ? Icons.undo_rounded : Icons.error_outline_rounded,
+        kind: ok ? SnackKind.success : SnackKind.error,
       );
     }
     return ok ? AssistantApplyResult.applied : AssistantApplyResult.failed;

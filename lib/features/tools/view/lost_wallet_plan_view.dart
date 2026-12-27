@@ -125,10 +125,8 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
       context,
       loc.lostWalletDidBlock(found.record.name),
       kind: SnackKind.notice,
-      icon: Icons.phone_callback_rounded,
       actionLabel: loc.lostWalletBlocked,
       onAction: () => _mark(found, LostWalletStatus.cancelled),
-      duration: const Duration(seconds: 10),
     );
   }
 
@@ -155,11 +153,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     final loc = AppLocalizations.of(context)!;
     final ok = await LostWalletPlanRepository.save(plan);
     if (!ok && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.lifePlanSaveError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.lifePlanSaveError);
     }
     return ok;
   }
@@ -174,10 +168,9 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     final loc = AppLocalizations.of(context)!;
     final toStolen = await _controller.switchLostStolen();
     if (!mounted) return;
-    ActionFeedbackSnackbar.show(
+    ActionFeedbackSnackbar.showDone(
       context,
       toStolen ? loc.lostWalletSwitchedStolen : loc.lostWalletSwitchedLost,
-      icon: Icons.swap_horiz_rounded,
     );
   }
 
@@ -220,7 +213,6 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     ActionFeedbackSnackbar.show(
       context,
       loc.lostWalletMarkedDone,
-      icon: Icons.task_alt_rounded,
       actionLabel: loc.assistantUndo,
       onAction: () {
         if (mounted) undo();
@@ -235,11 +227,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
   Future<void> _addCustom() async {
     final loc = AppLocalizations.of(context)!;
     if (!_controller.canAddOwnStep) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.lifePlanOwnStepLimit,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.lifePlanOwnStepLimit);
       return;
     }
     final text = await showDialog<String>(
@@ -257,7 +245,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     if (result == CaseNumberResult.unchanged) return;
     FocusScope.of(context).unfocus();
     if (result == CaseNumberResult.saved) {
-      ActionFeedbackSnackbar.showInfo(context, loc.lostWalletCaseSaved);
+      ActionFeedbackSnackbar.showDone(context, loc.lostWalletCaseSaved);
     }
   }
 
@@ -405,11 +393,7 @@ class _LostWalletPlanViewState extends State<LostWalletPlanView>
     if (ok != true || !mounted) return;
     final done = await LostWalletPlanRepository.delete(_plan.id);
     if (!done && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.lifePlanSaveError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.lifePlanSaveError);
     }
   }
 

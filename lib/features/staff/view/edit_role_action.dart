@@ -24,7 +24,7 @@ class EditRoleAction {
     );
     if (choice == null || !context.mounted) return;
     String message = loc.roleSaved;
-    IconData icon = Icons.badge_rounded;
+    var kind = SnackKind.success;
     try {
       await PeopleRepository.setRole(
         person,
@@ -34,9 +34,9 @@ class EditRoleAction {
       );
     } catch (_) {
       message = loc.verifyCodeFailed;
-      icon = Icons.error_outline_rounded;
+      kind = SnackKind.error;
     }
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+    ActionFeedbackSnackbar.show(context, message, kind: kind);
   }
 }

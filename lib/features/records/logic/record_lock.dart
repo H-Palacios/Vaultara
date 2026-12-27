@@ -20,11 +20,7 @@ class RecordLock {
     final supported = await ReauthService.deviceSupportsBiometrics();
     if (!supported) {
       if (context.mounted) {
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.recordLockNoDeviceLock,
-          icon: Icons.info_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showNotice(context, loc.recordLockNoDeviceLock);
       }
       return false;
     }

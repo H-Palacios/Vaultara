@@ -37,10 +37,9 @@ class AssistantSecurityFixAction {
       });
       if (context.mounted) {
         final loc = AppLocalizations.of(context)!;
-        ActionFeedbackSnackbar.showInfo(
+        ActionFeedbackSnackbar.showDone(
           context,
           '${loc.secAutoLockTitle}: ${autoLockLabel(loc, safeDelay)}',
-          icon: Icons.lock_clock_rounded,
         );
       }
       return AssistantApplyResult.applied;

@@ -148,10 +148,9 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen>
     _finished = true;
 
     if (announce) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showDone(
         context,
         AppLocalizations.of(context)!.verifyEmailSuccess,
-        icon: Icons.verified_rounded,
       );
     }
 

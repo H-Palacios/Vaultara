@@ -231,11 +231,7 @@ class _TotpSetupScreenState extends State<TotpSetupScreen> {
       opened = false;
     }
     if (!opened && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.twoStepNoAuthApp,
-        icon: Icons.info_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showNotice(context, loc.twoStepNoAuthApp);
     }
   }
 

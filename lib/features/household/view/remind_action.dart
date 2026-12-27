@@ -33,17 +33,18 @@ class RemindAction {
     final id = record.id;
     if (id == null) return;
     String message;
-    IconData icon = Icons.notifications_active_rounded;
+    var kind = SnackKind.success;
     try {
       await HouseholdRepository.remind(id);
       message = loc.householdReminded(name);
     } on HouseholdException catch (e) {
-      icon = Icons.info_outline_rounded;
-      message = e.error == HouseholdError.tooManyAttempts
+      final isLimit = e.error == HouseholdError.tooManyAttempts;
+      kind = isLimit ? SnackKind.notice : SnackKind.error;
+      message = isLimit
           ? loc.householdRemindLimit
           : loc.householdRemindError;
     }
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(context, message, icon: icon);
+    ActionFeedbackSnackbar.show(context, message, kind: kind);
   }
 }

@@ -44,10 +44,10 @@ class AssistantChatPrivacyAction {
       ok = false;
     }
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.show(
         context,
         ok && text != null ? text : loc.assistantActionFailed,
-        icon: ok ? Icons.privacy_tip_rounded : Icons.error_outline_rounded,
+        kind: ok ? SnackKind.success : SnackKind.error,
       );
     }
     return ok ? AssistantApplyResult.applied : AssistantApplyResult.failed;

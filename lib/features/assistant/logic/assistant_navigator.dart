@@ -83,10 +83,9 @@ class AssistantNavigator {
   static void _record(BuildContext context, ShellState shell, String? id) {
     final record = id == null ? null : RecordRepository.findById(id);
     if (record == null) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         AppLocalizations.of(context)!.assistantRecordMissing,
-        icon: Icons.info_outline_rounded,
       );
       return;
     }
@@ -121,12 +120,11 @@ class AssistantNavigator {
     final loc = AppLocalizations.of(context)!;
     final record = id == null ? null : RecordRepository.findById(id);
     if (record == null || !HouseholdAccess.canEdit(context, record)) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         record == null
             ? loc.assistantRecordMissing
             : loc.assistantActionNotPossible,
-        icon: Icons.info_outline_rounded,
       );
       return;
     }

@@ -149,16 +149,14 @@ class _NotificationSettingsScreenState extends State<NotificationSettingsScreen>
       _digestOn = actual;
     });
 
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       !saved
           ? loc.monthlySummarySaveError
           : actual
           ? loc.dailyDigestTurnedOn
           : loc.dailyDigestTurnedOff,
-      icon: !saved
-          ? Icons.error_outline_rounded
-          : Icons.notifications_active_rounded,
+      kind: !saved ? SnackKind.error : SnackKind.success,
     );
   }
 
@@ -308,17 +306,9 @@ class _NotificationSettingsScreenState extends State<NotificationSettingsScreen>
     setState(() => _summaryPending = null);
 
     if (!saved) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.monthlySummarySaveError,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.monthlySummarySaveError);
     } else if (value) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.monthlySummaryTurnedOn,
-        icon: Icons.mark_email_read_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.monthlySummaryTurnedOn);
     }
   }
 
@@ -344,18 +334,16 @@ class _NotificationSettingsScreenState extends State<NotificationSettingsScreen>
 
     if (!failed) {
       final email = sentTo ?? FirebaseAuth.instance.currentUser?.email ?? '';
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showDone(
         context,
         loc.monthlySummarySampleSent(email),
-        icon: Icons.mark_email_read_rounded,
       );
       return;
     }
 
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showError(
       context,
       limited ? loc.monthlySummarySampleLimit : loc.monthlySummarySampleError,
-      icon: Icons.error_outline_rounded,
     );
   }
 

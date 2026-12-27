@@ -96,10 +96,9 @@ class RequestUpdateAction {
       return;
     }
 
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       loc.requestUpdateSent(person.name),
-      icon: Icons.mark_email_read_rounded,
     );
   }
 }

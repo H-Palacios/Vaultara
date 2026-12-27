@@ -26,17 +26,9 @@ class _ImportExportButtonState extends State<ImportExportButton> {
       case ImportExportOutcome.shared:
         break;
       case ImportExportOutcome.nothing:
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.csvImportExportEmpty,
-          icon: Icons.info_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showNotice(context, loc.csvImportExportEmpty);
       case ImportExportOutcome.failed:
-        ActionFeedbackSnackbar.showInfo(
-          context,
-          loc.csvImportExportFailed,
-          icon: Icons.error_outline_rounded,
-        );
+        ActionFeedbackSnackbar.showError(context, loc.csvImportExportFailed);
     }
   }
 

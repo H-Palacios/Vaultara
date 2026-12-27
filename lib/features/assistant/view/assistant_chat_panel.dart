@@ -179,10 +179,10 @@ class _AssistantChatPanelState extends State<AssistantChatPanel> {
       _working = false;
       if (done && removeNow) _remove(chat.id);
     });
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       done ? loc.assistantHistoryDeleted : loc.assistantHistoryDeleteFailed,
-      icon: done ? Icons.delete_outline_rounded : Icons.error_outline_rounded,
+      kind: done ? SnackKind.success : SnackKind.error,
     );
     return done;
   }
@@ -201,12 +201,12 @@ class _AssistantChatPanelState extends State<AssistantChatPanel> {
     setState(() => _working = false);
     if (done) await _load(quiet: true);
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       done
           ? '${loc.chatKeepTitle}: ${AssistantChatPrivacy.periodLabel(loc, days)}'
           : loc.assistantActionFailed,
-      icon: done ? Icons.history_toggle_off_rounded : Icons.error_outline_rounded,
+      kind: done ? SnackKind.success : SnackKind.error,
     );
   }
 
@@ -225,10 +225,10 @@ class _AssistantChatPanelState extends State<AssistantChatPanel> {
     setState(() => _working = false);
     if (done) await _load(quiet: true);
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       done ? loc.chatNotSaved : loc.assistantActionFailed,
-      icon: done ? Icons.visibility_off_rounded : Icons.error_outline_rounded,
+      kind: done ? SnackKind.success : SnackKind.error,
     );
   }
 
@@ -261,10 +261,10 @@ class _AssistantChatPanelState extends State<AssistantChatPanel> {
       _working = false;
       if (done) _chats = const <AssistantChatSummary>[];
     });
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       done ? loc.assistantHistoryAllDeleted : loc.assistantHistoryDeleteFailed,
-      icon: done ? Icons.delete_outline_rounded : Icons.error_outline_rounded,
+      kind: done ? SnackKind.success : SnackKind.error,
     );
   }
 

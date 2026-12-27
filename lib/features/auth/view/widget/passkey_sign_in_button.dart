@@ -42,13 +42,16 @@ class _PasskeySignInButtonState extends State<PasskeySignInButton> {
       widget.onSignedIn();
     } on PasskeyException catch (e) {
       if (!mounted || e.kind == PasskeyError.cancelled) return;
-      ActionFeedbackSnackbar.showError(context, switch (e.kind) {
+      ActionFeedbackSnackbar.showError(
+        context,
+        switch (e.kind) {
         PasskeyError.notRecognised => loc.passkeyNotRecognised,
         PasskeyError.unsupported => loc.passkeyUnsupported,
         PasskeyError.network => loc.authErrorNetwork,
         PasskeyError.tooMany => loc.passkeyTooMany,
         _ => loc.authErrorSignInFailed,
-      });
+      },
+      );
     } catch (_) {
       if (mounted) {
         ActionFeedbackSnackbar.showError(context, loc.authErrorSignInFailed);

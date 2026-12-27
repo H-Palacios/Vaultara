@@ -44,11 +44,7 @@ class AssistantRemoveAction {
     if (pet == null) return _missing(context, loc);
     await PetRepository.remove(pet);
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.familyRemoved(pet.name),
-        icon: Icons.pets_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.familyRemoved(pet.name));
     }
     return AssistantApplyResult.applied;
   }
@@ -87,11 +83,7 @@ class AssistantRemoveAction {
     await PeopleRepository.remove(person);
     await RecordRepository.clearHolder(person.id);
     if (context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.familyRemoved(person.name),
-        icon: Icons.person_remove_alt_1_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.familyRemoved(person.name));
     }
     return AssistantApplyResult.applied;
   }
@@ -100,11 +92,7 @@ class AssistantRemoveAction {
     BuildContext context,
     AppLocalizations loc,
   ) {
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.assistantActionFailed,
-      icon: Icons.info_outline_rounded,
-    );
+    ActionFeedbackSnackbar.showError(context, loc.assistantActionFailed);
     return AssistantApplyResult.failed;
   }
 }

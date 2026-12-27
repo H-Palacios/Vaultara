@@ -57,10 +57,9 @@ class AssistantNumberFixAction {
     final result = preview(action);
     final number = result.number;
     if (number == null) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         problemText(loc, result.problem!),
-        icon: Icons.info_outline_rounded,
       );
       return AssistantApplyResult.failed;
     }
@@ -87,14 +86,12 @@ class AssistantNumberFixAction {
       return true;
     });
     final check = result.check;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       check == null
           ? loc.assistantNumberFixDone
           : '${loc.assistantNumberFixDone} ${IdNumberMessage.of(loc, check)}',
-      icon: check == null || check.ok
-          ? Icons.check_circle_rounded
-          : Icons.info_outline_rounded,
+      kind: check == null || check.ok ? SnackKind.success : SnackKind.notice,
     );
     return AssistantApplyResult.applied;
   }

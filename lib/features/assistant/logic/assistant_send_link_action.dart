@@ -22,10 +22,9 @@ class AssistantSendLinkAction {
     final record = id == null ? null : RecordRepository.findById(id);
     // The same records the record card offers a link for.
     if (record == null || record.locked || record.isShared) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showNotice(
         context,
         AppLocalizations.of(context)!.assistantActionNotPossible,
-        icon: Icons.info_outline_rounded,
       );
       return AssistantApplyResult.failed;
     }

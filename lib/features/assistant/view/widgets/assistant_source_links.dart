@@ -17,10 +17,9 @@ Future<void> openOfficialLink(BuildContext context, String url) async {
     }
   }
   if (!opened && context.mounted) {
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showError(
       context,
       AppLocalizations.of(context)!.coachLinkFailed,
-      icon: Icons.link_off_rounded,
     );
   }
 }

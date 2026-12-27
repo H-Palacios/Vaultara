@@ -184,10 +184,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
           await _load(forceReload: true);
 
           if (!mounted) return;
-          ActionFeedbackSnackbar.showInfoWithAction(
+          ActionFeedbackSnackbar.show(
             context,
             loc.groupCreatedAddRecord(name),
-            icon: Icons.check_circle_rounded,
             actionLabel: loc.addRecord,
             onAction: () {
               if (mounted) _openRecords(groupKey, addNow: true);

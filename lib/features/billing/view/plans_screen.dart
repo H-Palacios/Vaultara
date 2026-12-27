@@ -136,7 +136,7 @@ class _PlansScreenState extends State<PlansScreen> {
       await _service.buySubscription(product, alreadyPaid: _plan.paysInStore);
     } catch (_) {
       if (mounted) {
-        ActionFeedbackSnackbar.showPurchaseProblem(
+        ActionFeedbackSnackbar.showError(
           context,
           AppLocalizations.of(context)!.verifyCodeFailed,
         );
@@ -184,14 +184,14 @@ class _PlansScreenState extends State<PlansScreen> {
           break;
         case SubscriptionUiEventType.otherAccount:
           _boughtTier = null;
-          ActionFeedbackSnackbar.showPurchaseProblem(
+          ActionFeedbackSnackbar.showError(
             context,
             AppLocalizations.of(context)!.purchaseOtherAccount,
           );
           break;
         case SubscriptionUiEventType.verifyFailed:
           _boughtTier = null;
-          ActionFeedbackSnackbar.showPurchaseProblem(
+          ActionFeedbackSnackbar.showError(
             context,
             AppLocalizations.of(context)!.purchaseVerifyFailed,
           );

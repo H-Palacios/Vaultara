@@ -133,11 +133,7 @@ class _CalendarLinkScreenState extends State<CalendarLinkScreen> {
       return;
     }
     if (rotating) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.calendarLinkRotated,
-        icon: Icons.autorenew_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.calendarLinkRotated);
     }
   }
 
@@ -172,11 +168,7 @@ class _CalendarLinkScreenState extends State<CalendarLinkScreen> {
     });
 
     if (done) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.calendarLinkTurnedOff,
-        icon: Icons.link_off_rounded,
-      );
+      ActionFeedbackSnackbar.showDone(context, loc.calendarLinkTurnedOff);
     } else {
       SharingSupport.showError(context, loc.calendarLinkError);
     }
@@ -202,11 +194,7 @@ class _CalendarLinkScreenState extends State<CalendarLinkScreen> {
     final loc = AppLocalizations.of(context)!;
     await Clipboard.setData(ClipboardData(text: link.url));
     if (!mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.calendarLinkCopied,
-      icon: Icons.copy_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.calendarLinkCopied);
   }
 
   @override

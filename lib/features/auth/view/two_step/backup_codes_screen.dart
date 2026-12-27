@@ -140,11 +140,7 @@ class _BackupCodesScreenState extends State<BackupCodesScreen> {
       await Share.share(_asText(loc, codes), subject: loc.backupCodesFileTitle);
     } catch (_) {
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 

@@ -167,11 +167,7 @@ class VisaActions {
     if (code == null || code == current || !context.mounted) return;
     final ok = await NationalityRepository.set(holderId, code);
     if (!ok && context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -203,11 +199,7 @@ class VisaActions {
       await TripRepository.saveChecked(latest.copyWith(passportChoice: choice));
     } on TripSaveException {
       if (!context.mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.travelSaveFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.travelSaveFailed);
     }
   }
 
@@ -220,11 +212,7 @@ class VisaActions {
       opened = false;
     }
     if (!opened && context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -304,11 +292,7 @@ class VisaActions {
     if (code == null || !context.mounted) return;
     final ok = await NationalityRepository.setResidence(holderId, code);
     if (!ok && context.mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -327,11 +311,7 @@ class VisaActions {
   }
 
   static void _linked(BuildContext context, AppLocalizations loc) {
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.visaLinked,
-      icon: Icons.link_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.visaLinked);
   }
 
   static Future<void> addVisaRecord(
@@ -422,10 +402,9 @@ class VisaActions {
       label: VisaText.checklistLabel(loc, country, status),
     );
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.showDone(
       context,
       added ? loc.visaAdded : loc.visaOnChecklist,
-      icon: Icons.playlist_add_check_rounded,
     );
   }
 }

@@ -46,11 +46,7 @@ class RolledCheckSheet {
     final date = DateFormat.yMMMMd(
       SafeLocale.date(loc.localeName),
     ).format(notice.from);
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.rolledUndone(date),
-      icon: Icons.history_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.rolledUndone(date));
   }
 }
 

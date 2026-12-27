@@ -165,10 +165,6 @@ class NotificationActionRouter {
       firstName: firstName,
     );
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.snoozeConfirmed,
-      icon: Icons.snooze_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.snoozeConfirmed);
   }
 }

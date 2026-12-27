@@ -138,19 +138,14 @@ class _ProfileAvatarButtonState extends State<ProfileAvatarButton> {
       if (!mounted) return;
       final denied = e.code.contains('access_denied') ||
           e.code.contains('permission');
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showError(
         context,
         denied ? loc.profilePhotoAccessDenied : loc.profilePhotoFailed,
-        icon: Icons.error_outline_rounded,
       );
       return;
     } catch (_) {
       if (!mounted) return;
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.profilePhotoFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.profilePhotoFailed);
       return;
     }
     if (file == null || !mounted) return;
@@ -173,10 +168,10 @@ class _ProfileAvatarButtonState extends State<ProfileAvatarButton> {
 
     if (!mounted) return;
     setState(() => _busy = false);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       ok ? loc.profilePhotoUpdated : loc.profilePhotoFailed,
-      icon: ok ? Icons.check_circle_rounded : Icons.error_outline_rounded,
+      kind: ok ? SnackKind.success : SnackKind.error,
     );
   }
 
@@ -218,10 +213,10 @@ class _ProfileAvatarButtonState extends State<ProfileAvatarButton> {
 
     if (!mounted) return;
     setState(() => _busy = false);
-    ActionFeedbackSnackbar.showInfo(
+    ActionFeedbackSnackbar.show(
       context,
       ok ? loc.profilePhotoRemoved : loc.profilePhotoFailed,
-      icon: ok ? Icons.check_circle_rounded : Icons.error_outline_rounded,
+      kind: ok ? SnackKind.success : SnackKind.error,
     );
   }
 

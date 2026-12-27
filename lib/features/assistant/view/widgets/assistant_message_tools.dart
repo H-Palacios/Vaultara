@@ -35,11 +35,7 @@ class AssistantMessageTools extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     await Clipboard.setData(ClipboardData(text: text));
     if (!context.mounted) return;
-    ActionFeedbackSnackbar.showInfo(
-      context,
-      loc.assistantCopied,
-      icon: Icons.content_copy_rounded,
-    );
+    ActionFeedbackSnackbar.showDone(context, loc.assistantCopied);
   }
 
   @override
