@@ -5,7 +5,6 @@ import 'dart:ui' show ImageFilter;
 
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:vaultara/features/auth/services/google_account_picker.dart';
 import 'package:vaultara/features/home/data/home_warm_up.dart';
@@ -33,10 +32,12 @@ import 'core/l10n/fallback_localizations.dart';
 import 'features/platform/home_widget_sync.dart';
 import 'features/platform/privacy_screen.dart';
 import 'features/platform/sensitive_clipboard.dart';
-import 'features/security/logic/auto_lock.dart';
+import 'features/security/logic/away_time.dart';
 import 'features/security/logic/identity_gate.dart';
 import 'features/security/services/auto_lock_preference.dart';
 import 'features/security/services/session_guard.dart';
+import 'features/security/view/app_lock_back_guard.dart';
+import 'features/security/view/app_lock_layer.dart';
 import 'features/household/services/household_link_service.dart';
 
 class MainApp extends StatefulWidget {
@@ -47,12 +48,22 @@ class MainApp extends StatefulWidget {
 }
 
 class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
-  static const String _kBackgroundAtMsKey = 'backgroundAtMs';
   static const Duration _authGrace = Duration(milliseconds: 1200);
   static const Duration _restoreGrace = Duration(seconds: 6);
 
   bool _unlocked = false;
-  final Stopwatch _awayWatch = Stopwatch();
+
+  /// There was no lock when the app started, so it opened without one.
+  bool _openedWithoutLock = false;
+
+  /// The app was left for too long, and the lock screen is over everything
+  /// that is open.
+  final ValueNotifier<bool> _isCovered = ValueNotifier<bool>(false);
+  final AwayTime _away = AwayTime();
+
+  /// Whether this account uses the lock, as it was when the app was left.
+  /// Null while that is not known.
+  bool? _hasLock;
   bool _authSettled = false;
   Timer? _graceTimer;
 
@@ -129,6 +140,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
   void dispose() {
     _graceTimer?.cancel();
     WidgetsBinding.instance.removeObserver(this);
+    _isCovered.dispose();
     super.dispose();
   }
 
@@ -191,8 +203,14 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     _rememberedUid = null;
     _reconciledUid = null;
     _unlocked = false;
+    _openedWithoutLock = false;
     _bioFuture = null;
     _bioForUid = null;
+    // Nobody is signed in, so there is nothing left to cover.
+    _away.forget();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _isCovered.value = false;
+    });
     EntitlementService.instance.resetForSignOut();
     SessionGuard.stop();
     unawaited(HomeWidgetSync.clear());
@@ -207,14 +225,14 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
         state == AppLifecycleState.detached) {
       RecordLock.forgetAll();
       IdentityGate.forget();
-      _markBackgroundTime();
+      _onLeft();
       return;
     }
 
     if (state == AppLifecycleState.resumed) {
       _didKickReload = false;
       SensitiveClipboard.onResumed();
-      _relockIfStale();
+      _lockIfAwayTooLong();
       unawaited(RecordRepository.rollRepeatingRecords());
       final ctx = navigatorKey.currentContext;
       if (ctx != null && FirebaseAuth.instance.currentUser != null) {
@@ -223,71 +241,46 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
     }
   }
 
-  Future<void> _markBackgroundTime() async {
-    if (FirebaseAuth.instance.currentUser == null) return;
-
-    _awayWatch
-      ..reset()
-      ..start();
-
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.setInt(
-        _kBackgroundAtMsKey,
-        DateTime.now().millisecondsSinceEpoch,
-      );
-    } catch (_) {}
+  void _onLeft() {
+    final uid = FirebaseAuth.instance.currentUser?.uid;
+    if (uid == null || _away.isAway) return;
+    _away.leave();
+    _hasLock = null;
+    // Asked now, so that nothing shows before the lock screen does.
+    unawaited(
+      BiometricPreference.isEnabledFor(
+        uid,
+      ).then<void>((on) => _hasLock = on).catchError((Object _) {}),
+    );
   }
 
-  Future<void> _relockIfStale() async {
-    if (!_unlocked) return;
-    if (FirebaseAuth.instance.currentUser == null) return;
-
-    if (!_awayWatch.isRunning) return;
-    final elapsed = _awayWatch.elapsedMilliseconds;
-    _awayWatch
-      ..stop()
-      ..reset();
-
-    final delay = AutoLockPreference.delay.value;
-    var stale = AutoLock.shouldLock(awayMs: elapsed, delay: delay);
-    if (!stale) {
-      try {
-        final prefs = await SharedPreferences.getInstance();
-        final bgMs = prefs.getInt(_kBackgroundAtMsKey);
-        if (bgMs != null) {
-          final away = DateTime.now().millisecondsSinceEpoch - bgMs;
-          stale = AutoLock.shouldLock(awayMs: away, delay: delay);
-        }
-      } catch (_) {}
-    }
-    if (!stale) return;
-
+  void _lockIfAwayTooLong() {
+    final isDue = _away.comeBack(AutoLockPreference.delay.value);
     final uid = FirebaseAuth.instance.currentUser?.uid;
-    if (uid == null) return;
-    var lockOn = false;
-    try {
-      lockOn = await BiometricPreference.isEnabledFor(uid);
-    } catch (_) {}
-    if (!lockOn) return;
+    final isInside = _unlocked || _openedWithoutLock;
+    if (!isDue || !isInside || uid == null || _hasLock == false) return;
+    _isCovered.value = true;
+    if (_hasLock == null) unawaited(_uncoverWithoutLock(uid));
+  }
 
-    if (!mounted) return;
-    _bioForUid = uid;
-    _bioFuture = Future<bool>.value(true);
-    setState(() => _unlocked = false);
+  /// The app is covered until it is known whether there is a lock at all.
+  Future<void> _uncoverWithoutLock(String uid) async {
+    var hasLock = false;
+    try {
+      hasLock = await BiometricPreference.isEnabledFor(uid);
+    } catch (_) {}
+    if (!hasLock && mounted) _isCovered.value = false;
+  }
+
+  /// The lock screen over the open screens was passed. They are still there.
+  Future<void> _onCoverPassed() async {
+    _away.forget();
+    if (mounted) _isCovered.value = false;
   }
 
   Future<void> _onReauthConfirmed() async {
-    _awayWatch
-      ..stop()
-      ..reset();
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.remove(_kBackgroundAtMsKey);
-    } catch (_) {}
-
-    if (!mounted) return;
-    setState(() => _unlocked = true);
+    _away.forget();
+    if (mounted) setState(() => _unlocked = true);
   }
 
   void _onSignedInManually() {
@@ -322,7 +315,10 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      AppLockBackGuard(isLocked: _isCovered, child: _app());
+
+  Widget _app() {
     return ValueListenableBuilder<ThemeMode>(
       valueListenable: ThemePreference.mode,
       builder: (context, themeMode, _) {
@@ -351,18 +347,27 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
                 fit: StackFit.expand,
                 children: [
                   ValueListenableBuilder<bool>(
-                    valueListenable: ConnectionStatus.offline,
-                    builder: (context, offline, _) => Column(
-                      children: [
-                        const OfflineBanner(),
-                        Expanded(
-                          child: MediaQuery.removePadding(
-                            context: context,
-                            removeTop: offline,
-                            child: _LeaveFieldOnTapOutside(child: child!),
+                    valueListenable: _isCovered,
+                    builder: (context, isCovered, app) => AppLockLayer(
+                      isLocked: isCovered,
+                      lockScreen: (_) =>
+                          ReauthenticateScreen(onConfirmed: _onCoverPassed),
+                      child: app!,
+                    ),
+                    child: ValueListenableBuilder<bool>(
+                      valueListenable: ConnectionStatus.offline,
+                      builder: (context, offline, _) => Column(
+                        children: [
+                          const OfflineBanner(),
+                          Expanded(
+                            child: MediaQuery.removePadding(
+                              context: context,
+                              removeTop: offline,
+                              child: _LeaveFieldOnTapOutside(child: child!),
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                   ValueListenableBuilder<bool>(
@@ -454,6 +459,7 @@ class _MainAppState extends State<MainApp> with WidgetsBindingObserver {
                       );
                     }
 
+                    _openedWithoutLock = true;
                     return _shell(refreshedUser.uid);
                   },
                 );
