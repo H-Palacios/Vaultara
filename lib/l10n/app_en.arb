@@ -14339,5 +14339,162 @@
         "type": "int"
       }
     }
-  }
+  },
+  "careFreeUsed": "Free: {count} of {limit} jobs",
+  "@careFreeUsed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "careLimitReached": "You have used your {limit} free jobs. Delete one, or see plans for no limit.",
+  "@careLimitReached": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "careModel": "Make, model and year",
+  "careRecallCheck": "Check for a recall",
+  "careRecallAsk": "Is there a safety recall for my {name}?",
+  "@careRecallAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "careGuaranteeUntil": "Guarantee until",
+  "careUnderGuarantee": "Under guarantee until {date}",
+  "@careUnderGuarantee": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careGuaranteeHint": "The last time is under guarantee until {date}. Ask for a free repair first.",
+  "@careGuaranteeHint": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careGuaranteeEnds": "The guarantee ends on {date}. If something is wrong, go back before then.",
+  "@careGuaranteeEnds": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "careNextJob": "What has to be done next",
+  "careNextAt": "Due at ({unit})",
+  "@careNextAt": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "careNextWhen": "Add a day or a distance.",
+  "careOnlyOnce": "Only once",
+  "careSpentThisYear": "Spent this year",
+  "contractsFreeUsed": "Free: {count} of {limit} contracts",
+  "@contractsFreeUsed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "contractsLimitReached": "You have used your {limit} free contracts. Delete one, or see plans for no limit.",
+  "@contractsLimitReached": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "contractsPerYear": "What you pay in a year",
+  "contractHowToCancel": "How do I cancel this?",
+  "contractHowToCancelAsk": "How do I cancel {name}?",
+  "@contractHowToCancelAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "contractPriceNow": "What does it cost now?",
+  "contractTrial": "It is a free trial",
+  "contractTrialAdd": "Add a free trial",
+  "contractTrialAddBody": "Get a reminder two days before it takes money.",
+  "contractTrialDay": "First day it takes money",
+  "trialReminderBody": "It takes money from {date}. Cancel before then if you do not want it.",
+  "@trialReminderBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "findPaymentsTitle": "Find what I pay for",
+  "findPaymentsBody": "Pick a bank statement and see every payment that comes back.",
+  "findPaymentsPrivate": "The statement is read on this phone. It is not saved and not sent.",
+  "findPaymentsTip": "Two or three months work best, as a PDF, a photo or a CSV file.",
+  "findPaymentsPick": "Pick statements",
+  "findPaymentsReading": "Reading page {page}",
+  "@findPaymentsReading": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "findPaymentsNothing": "No payments that come back were found. Try more months, or the CSV file from your bank.",
+  "findPaymentsPassword": "This file has a password. Save it without the password, or use the CSV file from your bank.",
+  "findPaymentsUnreadable": "No payments could be read in this file. Try the PDF or the CSV file from your bank.",
+  "findPaymentsOnce": "Only seen once, so check how often you pay it.",
+  "findPaymentsFollowed": "You already follow this as {name}",
+  "@findPaymentsFollowed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "findPaymentsAdd": "Save the ticked ones",
+  "findPaymentsAdded": "Saved. Open each one and add the notice period to see the last day to cancel.",
+  "paymentWentUp": "{amount} more than before",
+  "@paymentWentUp": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentPerYear": "{amount} a year",
+  "@paymentPerYear": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tourCancelLastDayBody": "It is worked out from the day it renews and the notice period. You get a reminder a week before and the day before.",
+  "tourCancelHowBody": "Write the cancellation here and send it yourself. Ivy can look up how the company wants it done.",
+  "tourCareDoneBody": "Add the cost, who did it and the guarantee. The next date is worked out for you.",
+  "tourCareRecallBody": "Ivy looks on official sites for a safety recall of your car and gives you the page to check.",
+  "tutorialsSubCancelInTime": "See the last day to cancel and what you pay for",
+  "tutorialsSubCare": "Keep track of each job and what was done"
 }

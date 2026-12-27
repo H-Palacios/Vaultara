@@ -32,6 +32,21 @@ void main() {
     'careDueOn': l.careDueOn('DAY'),
     'careDueAbout': l.careDueAbout('DAY'),
     'careOverdue': l.careOverdue('DAY'),
+    'trialReminderBody': l.trialReminderBody('DAY'),
+    'careUnderGuarantee': l.careUnderGuarantee('DAY'),
+    'careGuaranteeHint': l.careGuaranteeHint('DAY'),
+    'careGuaranteeEnds': l.careGuaranteeEnds('DAY'),
+    'careRecallAsk': l.careRecallAsk('NAME'),
+    'careNextAt': l.careNextAt('UNIT'),
+    'contractHowToCancelAsk': l.contractHowToCancelAsk('NAME'),
+    'findPaymentsFollowed': l.findPaymentsFollowed('NAME'),
+    'paymentWentUp': l.paymentWentUp('FAR'),
+    'paymentPerYear': l.paymentPerYear('FAR'),
+    'careFreeUsed': l.careFreeUsed(1, 3),
+    'contractsFreeUsed': l.contractsFreeUsed(1, 3),
+    'careLimitReached': l.careLimitReached(3),
+    'contractsLimitReached': l.contractsLimitReached(3),
+    'findPaymentsReading': l.findPaymentsReading(7),
   };
 
   const parts = <String, List<String>>{
@@ -44,6 +59,17 @@ void main() {
     'careDistanceLabel': <String>['UNIT'],
     'careDistanceLower': <String>['FAR'],
     'careDistancePassed': <String>['FAR'],
+    'careRecallAsk': <String>['NAME'],
+    'careNextAt': <String>['UNIT'],
+    'contractHowToCancelAsk': <String>['NAME'],
+    'findPaymentsFollowed': <String>['NAME'],
+    'paymentWentUp': <String>['FAR'],
+    'paymentPerYear': <String>['FAR'],
+    'careFreeUsed': <String>['1', '3'],
+    'contractsFreeUsed': <String>['1', '3'],
+    'careLimitReached': <String>['3'],
+    'contractsLimitReached': <String>['3'],
+    'findPaymentsReading': <String>['7'],
   };
 
   test('every line keeps what is filled in, in every language', () {
@@ -85,6 +111,13 @@ void main() {
       expect(l.careEmpty, isNot(en.careEmpty), reason: '$locale');
       expect(l.paperAskBody, isNot(en.paperAskBody), reason: '$locale');
       expect(l.paperAskBody, contains('Ivy'), reason: '$locale');
+      expect(
+        l.findPaymentsPrivate,
+        isNot(en.findPaymentsPrivate),
+        reason: '$locale',
+      );
+      expect(l.tourCancelHowBody, contains('Ivy'), reason: '$locale');
+      expect(l.tourCareRecallBody, contains('Ivy'), reason: '$locale');
     }
   });
 
