@@ -8,18 +8,26 @@ class StatementAmount {
   /// as money that came in, null when nothing says so.
   final bool? isOut;
 
-  /// The cell it is in, where it starts in the text of that cell, and the
-  /// middle of it on the page.
+  /// The mark is a word, such as Cr, and not a sign.
+  final bool isWordMark;
+
+  /// The cell it is in, where it starts and ends in the text of that cell,
+  /// and where it is on the page.
   final PageCell cell;
   final int start;
-  final double centre;
+  final int end;
+  final double left;
+  final double right;
 
   const StatementAmount({
     required this.value,
     required this.isOut,
+    required this.isWordMark,
     required this.cell,
     required this.start,
-    required this.centre,
+    required this.end,
+    required this.left,
+    required this.right,
   });
 
   double get signed => isOut == true ? -value : value;
@@ -32,28 +40,36 @@ class StatementMoney {
 
   static const String _currency =
       r'(?:R\$|zł|Kč|kr|Fr|[A-Z]{3}|R|[$€£¥₹₦₺₽₴₪₩฿₫₱])';
-  static const String _mark = r'(?:CR|DR|Cr|Dr|cr|dr|[DCSHK](?![A-Za-z]))';
+  static const String _noLetter =
+      r'(?![A-Za-z\u00C0-\u024F\u0370-\u03FF\u0400-\u04FF])';
+  static const String _mark = '(?:CR|DR|DB|Cr|Dr|Db|cr|dr|db|[DCSHK])$_noLetter';
   static const String _sign = r'[-\u2212\u2013+]';
+  static const String _after =
+      r'\((?:[-+]|[CDcd][Rr])\)|\)|' '$_sign(?!\\s?\\d)|$_mark';
   static const String _group = r"[ \u00A0\u202F.,'\u2019]\d{3}";
 
   /// An amount with two decimals, anywhere in a text. Two decimals are
-  /// asked for, so a reference number is never taken for an amount.
+  /// asked for, so a reference number is never taken for an amount. A
+  /// percentage and a rate such as 25.10 CZK/EUR are not amounts. After three
+  /// letters a mark only counts at the end: in "10.00 POS DB" they are the
+  /// start of a description.
   static final RegExp _withDecimals = RegExp(
     r'(?<![\w.,/])(\(|' +
         _sign +
-        r'\s?)?(?:' +
+        r'\s?)?(?:(?:' +
         _currency +
-        r'\s?)?(' +
+        r'|C)\s?)?(' +
         _sign +
         r'\s?)?(\d{1,3}(?:,\d{2}(?=,\d))*(?:' +
         _group +
-        r')+|\d+)([.,]\d{2})(?![.,/]?\d)(?:\s?' +
+        r')+|\d+)([.,]\d{2})(?![.,/]?\d|\s?%|\s?[A-Z]{3}/)(?:\s?' +
         _currency +
-        r'(?![A-Za-z]))?\s?(\)|' +
-        _sign +
-        r'(?!\s?\d)|' +
-        _mark +
-        r')?',
+        _noLetter +
+        r'(?:\s?(' +
+        _after +
+        r')\s*$)?|\s?(' +
+        _after +
+        r'))?',
   );
 
   /// A whole cell that is an amount without decimals, for currencies that
@@ -67,9 +83,9 @@ class StatementMoney {
         _sign +
         r'\s?)?(\d{1,3}(?:' +
         _group +
-        r')+|\d{3,6})()(?:\s?(?:' +
+        r')+|\d{1,6})()(?:\s?(?:' +
         _currency +
-        r'|\u5186|\uC6D0))?\s?(\)|' +
+        r'|\u5186|\uC6D0))?\s?(\((?:[-+]|[CDcd][Rr])\)|\)|' +
         _sign +
         r'|' +
         _mark +
@@ -79,7 +95,7 @@ class StatementMoney {
   static final RegExp _minusBefore = RegExp(r'[-\u2212\u2013(]');
   static final RegExp _minusAfter = RegExp(r'^[-\u2212\u2013)]');
   static final RegExp _notDigit = RegExp(r'\D');
-  static const Set<String> _out = <String>{'dr', 'd', 's'};
+  static const Set<String> _out = <String>{'dr', 'db', 'd', 's'};
   static const Set<String> _in = <String>{'cr', 'c', 'h', 'k'};
 
   static List<StatementAmount> inCells(
@@ -93,30 +109,44 @@ class StatementMoney {
     ];
   }
 
+  /// A mark without the brackets that some banks put around it.
+  static String _bare(String mark) => mark.length > 2
+      ? mark.substring(1, mark.length - 1).toLowerCase()
+      : mark.toLowerCase();
+
   static StatementAmount _read(PageCell cell, RegExpMatch match) {
     final units = match.group(3)!.replaceAll(_notDigit, '');
     final decimals = match.group(4)!;
     final before = '${match.group(1) ?? ''}${match.group(2) ?? ''}';
-    final after = (match.group(5) ?? '').toLowerCase();
+    final after = _bare(
+      match.group(5) ?? (match.groupCount > 5 ? match.group(6) : null) ?? '',
+    );
     bool? isOut;
-    if (_minusBefore.hasMatch(before) ||
-        _minusAfter.hasMatch(after) ||
-        _out.contains(after)) {
+    if (_in.contains(after)) {
+      isOut = false;
+    } else if (_out.contains(after) ||
+        _minusBefore.hasMatch(before) ||
+        _minusAfter.hasMatch(after)) {
       isOut = true;
-    } else if (before.contains('+') || after == '+' || _in.contains(after)) {
+    } else if (before.contains('+') || after.contains('+')) {
       isOut = false;
     }
-    final middle = (match.start + match.end) / 2 / cell.text.length;
     return StatementAmount(
       value: double.parse(
         decimals.isEmpty ? units : '$units.${decimals.substring(1)}',
       ),
       isOut: isOut,
+      isWordMark: _out.contains(after) || _in.contains(after),
       cell: cell,
       start: match.start,
-      centre: cell.left + (cell.right - cell.left) * middle,
+      end: match.end,
+      left: cell.leftAt(match.start),
+      right: cell.rightAt(match.end),
     );
   }
+
+  /// Whether there is an amount somewhere in [text].
+  static bool isIn(String text) => _withDecimals.hasMatch(text);
 
   static bool same(double a, double b) => (a - b).abs() < 0.011;
 

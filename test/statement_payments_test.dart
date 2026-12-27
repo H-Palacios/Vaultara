@@ -1,5 +1,3 @@
-import 'dart:typed_data';
-
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/import/logic/import_csv_reader.dart';
@@ -9,6 +7,7 @@ import 'package:vaultara/features/statement/logic/payee_name.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
 import 'package:vaultara/features/statement/logic/repeating_payments.dart';
 import 'package:vaultara/features/statement/logic/statement_currency.dart';
+import 'package:vaultara/features/statement/logic/statement_payment.dart';
 import 'package:vaultara/features/statement/logic/statement_reader.dart';
 import 'package:vaultara/features/statement/logic/statement_table.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
@@ -22,7 +21,7 @@ final DateTime today = DateTime(2026, 12, 27);
 typedef Line = List<(double, String)>;
 
 /// The words of a page, each where a bank would print it. [slope] tilts the
-/// page, as on a photo that was not taken straight.
+/// page, as in a PDF with pages that were scanned at an angle.
 List<List<PageCell>> page(List<Line> lines, {double slope = 0}) {
   final words = <PageWord>[];
   for (var i = 0; i < lines.length; i++) {
@@ -212,7 +211,7 @@ void main() {
       ]);
       expect(found.map(line), <String>[
         'MR Smith Rent 900.0 every 1, 2 times',
-        'SKY Digital 49.5 was 45.0 every 1, 2 times',
+        'Sky Digital 49.5 was 45.0 every 1, 2 times',
       ]);
     });
 
@@ -288,7 +287,7 @@ void main() {
       expect(lakh.single.amount, 105000);
     });
 
-    test('a photo that was not taken straight', () {
+    test('a page that was scanned at an angle', () {
       final found = find(<List<List<List<PageCell>>>>[
         <List<List<PageCell>>>[
           page(const <Line>[
@@ -354,7 +353,7 @@ void main() {
   test('who was paid is told apart from how it was paid', () {
     String? name(String text) => PayeeName.of(text)?.name;
     expect(name('POS Purchase Netflix.com 5412*8837 01 Oct'), 'Netflix.com');
-    expect(name('PAYPAL *SPOTIFY'), 'Paypal Spotify');
+    expect(name('PAYPAL *SPOTIFY'), 'Spotify');
     expect(name('GOOGLE *YouTube Premium'), 'Google YouTube Premium');
     expect(name('Apple Pay Corner Shop'), 'Corner Shop');
     expect(name('SEPA Lastschrift 88431'), isNull);
@@ -362,6 +361,149 @@ void main() {
       PayeeName.of('Netflix.com 123 CA')!.key,
       PayeeName.of('NETFLIX.COM 987 CA')!.key,
     );
+  });
+
+  test('a word that is on every payment is not who was paid', () {
+    StatementPayment paid(int number, String shop) => StatementPayment(
+      on: DateTime(2026, 11, number),
+      text: 'Visa Purchase - Receipt 1301$number',
+      more: <String>['$shop BRUNSWICK', 'Date $number/11/26 Card 9037'],
+      amount: 10.0 + number,
+    );
+    final shops = <String>[
+      'TT MART', 'CARMELOS CAFE', 'SAIGON VILLAGE', 'SCHNITZ', 'NETFLIX',
+      'KMART', 'ALDI STORES', 'BP FUEL', 'OFFICEWORKS', 'SPOTIFY', 'MYKI',
+      'TELSTRA',
+    ];
+    final payments = <StatementPayment>[
+      for (var i = 0; i < shops.length; i++) paid(i + 1, shops[i]),
+    ];
+    final common = PayeeName.commonIn(payments);
+    expect(common, contains('brunswick'));
+    final names = <String?>[
+      for (final p in payments)
+        PayeeName.of(p.text, more: p.more, common: common)?.name,
+    ];
+    expect(names.take(3), <String>['TT Mart', 'Carmelos Cafe', 'Saigon Village']);
+    expect(names[4], 'Netflix');
+    expect(names, isNot(contains('Receipt')));
+    // With only a few payments nothing can be said about a word.
+    expect(PayeeName.commonIn(payments.take(3)), isEmpty);
+  });
+
+  test('a company that is paid all the time keeps its name', () {
+    final payments = <StatementPayment>[
+      for (var i = 1; i <= 14; i++)
+        StatementPayment(
+          on: DateTime(2026, 11, i),
+          text: 'APPLE.COM/BILL IRL',
+          amount: 1.0 + i,
+        ),
+    ];
+    final common = PayeeName.commonIn(payments);
+    expect(
+      PayeeName.of(payments.first.text, common: common)?.name,
+      startsWith('Apple.com'),
+    );
+  });
+
+  group('over many months', () {
+    StatementPayment paid(DateTime on, String text, double amount) =>
+        StatementPayment(on: on, text: text, amount: amount);
+
+    /// [text] on [day] of each month, from [from] months ago until [until].
+    List<StatementPayment> monthly(
+      String text,
+      double amount, {
+      required int from,
+      int until = 0,
+      int day = 4,
+      int step = 1,
+    }) => <StatementPayment>[
+      for (var i = from; i >= until; i -= step)
+        paid(DateTime(2026, 12 - i, day), text, amount),
+    ];
+
+    List<String> found(List<StatementPayment> payments) =>
+        RepeatingPayments.find(<List<StatementPayment>>[payments]).map((p) {
+          final end = p.hasStopped ? ', stopped' : '';
+          return '${line(p)}$end';
+        }).toList();
+
+    test('the same coffee every few days is not a subscription', () {
+      final coffee = <StatementPayment>[
+        for (var i = 0; i < 180; i++)
+          paid(DateTime(2026, 7, 1 + i), 'Coffee Bean', 45),
+      ];
+      // Parking a few times a month, on no day in particular.
+      final parking = <StatementPayment>[
+        for (final days in <int>[2, 11, 17, 30, 44, 49, 61, 70, 88, 93, 101])
+          paid(DateTime(2026, 9, days), 'Parking Baywest', 12),
+      ];
+      final gym = monthly('Acme gym', 250, from: 5);
+      expect(found(<StatementPayment>[...coffee, ...parking, ...gym]), <String>[
+        'Acme gym 250.0 every 1, 6 times',
+      ]);
+    });
+
+    test('what is paid every three months and once a year is found', () {
+      expect(
+        found(<StatementPayment>[
+          ...monthly('Pest Control', 750, from: 12, step: 3),
+          ...monthly('Domain host', 180, from: 14, until: 2, step: 12, day: 9),
+          ...monthly('Netflix.com', 199, from: 14),
+        ]),
+        <String>[
+          'Pest Control 750.0 every 3, 5 times',
+          'Netflix.com 199.0 every 1, 15 times',
+          'Domain host 180.0 every 12, 2 times',
+        ],
+      );
+    });
+
+    test('what was cancelled says so, and is left out after a year', () {
+      final netflix = monthly('Netflix.com', 199, from: 30);
+      expect(
+        found(<StatementPayment>[
+          ...netflix,
+          ...monthly('Planet Fitness', 299, from: 20, until: 7, day: 3),
+          ...monthly('Laptop loan', 1500, from: 30, until: 15, day: 7),
+        ]),
+        <String>[
+          'Netflix.com 199.0 every 1, 31 times',
+          'Planet Fitness 299.0 every 1, 14 times, stopped',
+        ],
+      );
+    });
+
+    test('a contract that got much more expensive is one contract', () {
+      expect(
+        found(<StatementPayment>[
+          ...monthly('Cellshop contract', 399, from: 12, until: 4, day: 18),
+          ...monthly('Cellshop contract', 899, from: 3, day: 18),
+        ]),
+        <String>['Cellshop contract 899.0 was 399.0 every 1, 4 times'],
+      );
+    });
+
+    test('a price that went up years ago is no news', () {
+      final prices = <StatementPayment>[
+        ...monthly('Acme gym', 200, from: 30, until: 20),
+        ...monthly('Acme gym', 230, from: 19),
+      ];
+      expect(found(prices), <String>['Acme gym 230.0 every 1, 31 times']);
+    });
+
+    test('electricity is another amount every month', () {
+      final amounts = <double>[812, 940, 1105, 990, 870, 925];
+      expect(
+        found(<StatementPayment>[
+          for (var i = 0; i < 6; i++)
+            paid(DateTime(2026, 7 + i, 20), 'City power', amounts[i]),
+        ]),
+        <String>['City power 925.0 every 1, 6 times'],
+      );
+    });
   });
 
   test('the currency of the account, not of one payment abroad', () {
@@ -474,8 +616,5 @@ void main() {
       ).problem,
       StatementProblem.password,
     );
-    Uint8List bytes(String text) => Uint8List.fromList(text.codeUnits);
-    expect(StatementFiles.hasPassword(bytes('%PDF-1.6 /Encrypt 5 0 R')), isTrue);
-    expect(StatementFiles.hasPassword(bytes('%PDF-1.6 /Root 5 0 R')), isFalse);
   });
 }

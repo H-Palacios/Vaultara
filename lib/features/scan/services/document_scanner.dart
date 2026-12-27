@@ -1,14 +1,17 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:google_mlkit_barcode_scanning/google_mlkit_barcode_scanning.dart';
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:printing/printing.dart';
+import 'package:vaultara/core/pdf_text/pdf_text.dart';
 import 'package:vaultara/features/scan/logic/licence_disc_parser.dart';
 import 'package:vaultara/features/scan/logic/scan_parser.dart';
 import 'package:vaultara/features/scan/services/document_camera.dart';
+import 'package:vaultara/features/scan/services/page_words.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 
@@ -126,10 +129,12 @@ class DocumentScanner {
       final File source = File(path);
       if (await source.length() > _maxPdfBytes) return null;
       final bytes = await source.readAsBytes();
+      final look = await compute(PdfText.firstPage, bytes);
+      if (look.isTooBig) return null;
       await for (final PdfRaster raster in Printing.raster(
         bytes,
         pages: const <int>[0],
-        dpi: 200,
+        dpi: PageWords.dpiFor(look.longestSide),
       )) {
         final png = await raster.toPng();
         final Directory dir = await getTemporaryDirectory();

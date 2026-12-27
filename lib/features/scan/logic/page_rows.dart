@@ -23,12 +23,73 @@ class PageCell {
   final double left;
   final double right;
 
-  const PageCell(this.text, this.left, this.right);
+  /// The words it is made of, when it comes from a page. With them the place
+  /// of a part of the text is exact.
+  final List<PageWord> words;
+
+  const PageCell(
+    this.text,
+    this.left,
+    this.right, {
+    this.words = const <PageWord>[],
+  });
 
   double get centre => (left + right) / 2;
 
   PageCell withText(String next, {double? left}) =>
       PageCell(next, left ?? this.left, right);
+
+  /// Where the letter at [index] of the text starts.
+  double leftAt(int index) => _at(index, false);
+
+  /// Where the letter before [index] of the text ends.
+  double rightAt(int index) => _at(index, true);
+
+  double _at(int index, bool isEnd) {
+    var start = 0;
+    for (final word in words) {
+      final end = start + word.text.length;
+      if (index < end || (isEnd && index == end)) {
+        final share = word.text.isEmpty
+            ? 0
+            : (index - start) / word.text.length;
+        return word.left +
+            (word.right - word.left) * (share < 0 ? 0 : share);
+      }
+      start = end + 1;
+    }
+    return text.isEmpty
+        ? left
+        : left + (right - left) * (index / text.length);
+  }
+
+  /// What is left of it from [index] on.
+  PageCell from(int index) {
+    var cut = index;
+    while (cut < text.length && text[cut] == ' ') {
+      cut++;
+    }
+    final rest = <PageWord>[];
+    var start = 0;
+    for (final word in words) {
+      final end = start + word.text.length;
+      if (start >= cut) {
+        rest.add(word);
+      } else if (end > cut) {
+        rest.add(
+          PageWord(
+            word.text.substring(cut - start),
+            left: leftAt(cut),
+            top: word.top,
+            right: word.right,
+            bottom: word.bottom,
+          ),
+        );
+      }
+      start = end + 1;
+    }
+    return PageCell(text.substring(cut), leftAt(cut), right, words: rest);
+  }
 }
 
 /// Puts the words of a page back into rows. A phone reads a page block by
@@ -39,7 +100,7 @@ class PageRows {
 
   /// The rows from top to bottom, each with its cells from left to right.
   /// [slope] is how much a line goes down for each step to the right, for a
-  /// photo that was not taken straight.
+  /// page that was scanned at an angle.
   static List<List<PageCell>> of(
     Iterable<PageWord> words, {
     double slope = 0,
@@ -82,19 +143,23 @@ class PageRows {
   }
 
   static List<PageCell> _cells(List<PageWord> row) {
-    final cells = <PageCell>[];
+    final cells = <List<PageWord>>[];
     for (final word in row) {
-      final last = cells.isEmpty ? null : cells.last;
+      final last = cells.isEmpty ? null : cells.last.last;
       if (last != null && word.left - last.right < word.height * 0.9) {
-        cells[cells.length - 1] = PageCell(
-          '${last.text} ${word.text}',
-          last.left,
-          word.right,
-        );
+        cells.last.add(word);
       } else {
-        cells.add(PageCell(word.text, word.left, word.right));
+        cells.add(<PageWord>[word]);
       }
     }
-    return cells;
+    return <PageCell>[
+      for (final cell in cells)
+        PageCell(
+          cell.map((w) => w.text).join(' '),
+          cell.first.left,
+          cell.last.right,
+          words: cell,
+        ),
+    ];
   }
 }

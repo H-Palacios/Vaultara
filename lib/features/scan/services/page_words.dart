@@ -1,26 +1,47 @@
 import 'dart:io';
+import 'dart:math' as math;
 import 'dart:typed_data';
 
 import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:printing/printing.dart';
+import 'package:vaultara/core/pdf_text/pdf_page_text.dart';
 import 'package:vaultara/features/scan/logic/page_rows.dart';
 
-/// Reads the words on a photo or on the pages of a PDF with where they are,
-/// on the phone itself. For papers where the place says what belongs
-/// together, such as the columns of a bank statement.
+/// Reads the words on the pages of a PDF with where they are, on the phone
+/// itself. For papers where the place says what belongs together, such as
+/// the columns of a bank statement.
 class PageWords {
   const PageWords._();
 
   static const int maxPages = 60;
   static const double _dpi = 200;
 
+  /// A page of A4 is 2339 dots high. A poster would not fit in memory.
+  static const double _mostDots = 4200;
+
   /// A line has to be at least this many times wider than it is high to say
-  /// how a photo is tilted.
+  /// how a page is tilted.
   static const int _longLine = 6;
 
-  /// The rows on a photo, or nothing when it cannot be read.
-  static Future<List<List<PageCell>>> ofPhoto(String path) async {
+  /// The rows of the pages of a PDF that has its text in it.
+  static List<List<List<PageCell>>> ofText(List<List<PdfTextWord>> pages) =>
+      <List<List<PageCell>>>[
+        for (final page in pages)
+          PageRows.of(<PageWord>[
+            for (final word in page)
+              PageWord(
+                word.text,
+                left: word.left,
+                top: word.top,
+                right: word.right,
+                bottom: word.bottom,
+              ),
+          ]),
+      ];
+
+  /// The rows on the picture of a page, or nothing when it cannot be read.
+  static Future<List<List<PageCell>>> _ofPicture(String path) async {
     final recognizer = TextRecognizer(script: TextRecognitionScript.latin);
     try {
       return _rows(await recognizer.processImage(InputImage.fromFilePath(path)));
@@ -35,24 +56,34 @@ class PageWords {
     }
   }
 
+  /// How sharp the picture of a page is made. [longestSide] is that of the
+  /// largest page of the file, in points, or 0 when it is not known.
+  static double dpiFor(double longestSide) => longestSide <= 0
+      ? _dpi
+      : math.min(_dpi, _mostDots * 72 / longestSide);
+
   /// The rows of each page of a PDF. [onPage] runs before each page, and
   /// reading stops when it gives back false. Null when the file cannot be
   /// opened, such as one with a password.
   static Future<List<List<List<PageCell>>>?> ofPdf(
     Uint8List bytes, {
     required bool Function(int page) onPage,
+    double longestSide = 0,
   }) async {
     final pages = <List<List<PageCell>>>[];
     final folder = await getTemporaryDirectory();
     try {
-      await for (final raster in Printing.raster(bytes, dpi: _dpi)) {
+      await for (final raster in Printing.raster(
+        bytes,
+        dpi: dpiFor(longestSide),
+      )) {
         if (pages.length >= maxPages || !onPage(pages.length + 1)) break;
         final file = File(
           '${folder.path}/page_${DateTime.now().microsecondsSinceEpoch}.png',
         );
         try {
           await file.writeAsBytes(await raster.toPng(), flush: true);
-          pages.add(await ofPhoto(file.path));
+          pages.add(await _ofPicture(file.path));
         } finally {
           if (await file.exists()) await file.delete();
         }
