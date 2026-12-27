@@ -38,6 +38,7 @@ class TutorialsService {
     TutorialIds.travel,
     TutorialIds.family,
     TutorialIds.lostWallet,
+    TutorialIds.smartTools,
   ];
 
   static List<Tutorial> catalogue(BuildContext context) {
@@ -125,6 +126,22 @@ class TutorialsService {
         steps: TutorialStepGroups.forwardEmails.length,
       ),
       Tutorial(
+        id: TutorialIds.cancelInTime,
+        icon: Icons.event_busy_rounded,
+        title: t.contractsTitle,
+        subtitle: t.tutorialsSubCancelInTime,
+        group: TutorialGroup.onTop,
+        steps: TutorialStepGroups.cancelInTime.length,
+      ),
+      Tutorial(
+        id: TutorialIds.care,
+        icon: Icons.handyman_rounded,
+        title: t.careTitle,
+        subtitle: t.tutorialsSubCare,
+        group: TutorialGroup.onTop,
+        steps: TutorialStepGroups.care.length,
+      ),
+      Tutorial(
         id: idTravel,
         icon: Icons.luggage_rounded,
         title: t.tutorialsTravelTitle,
@@ -163,12 +180,7 @@ class TutorialsService {
         id: idSmartTools,
         icon: Icons.auto_awesome_rounded,
         title: t.tutorialsSmartToolsTitle,
-        subtitle: <String>[
-          t.lostWalletTitle,
-          t.contractsTitle,
-          t.careTitle,
-          t.sharedLinksTitle,
-        ].join(', '),
+        subtitle: '${t.lostWalletTitle}, ${t.sharedLinksTitle}',
         group: TutorialGroup.emergencies,
         steps: TutorialStepGroups.smartTools.length,
       ),
@@ -237,7 +249,7 @@ class TutorialsService {
         await TravelTutorialLauncher.launch(context);
         break;
       case idSmartTools:
-        await SmartToolsTutorialLauncher.launch(context);
+        await SmartToolsTutorialLauncher.launch(context, inTour: fromTour);
         break;
       case idFamily:
         await FamilyTutorialLauncher.launch(context);

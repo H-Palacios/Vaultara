@@ -50,8 +50,15 @@ class TutorialStepGroups {
     TutorialStep.travelLocked,
   ];
 
+  /// Cancel in time and Car and home care have tutorials of their own.
   static const List<TutorialStep> smartTools = [
     TutorialStep.smartLostWallet,
+    TutorialStep.smartSharedLinks,
+  ];
+
+  /// The same tutorial as a chapter of the full tour: Lost or stolen has a
+  /// chapter of its own there, and the other tools get one short step each.
+  static const List<TutorialStep> smartToolsInTour = [
     TutorialStep.smartCancelInTime,
     TutorialStep.smartCare,
     TutorialStep.smartSharedLinks,
@@ -159,6 +166,20 @@ class TutorialStepGroups {
     TutorialStep.forwardReview,
   ];
 
+  static const List<TutorialStep> cancelInTime = [
+    TutorialStep.cancelFind,
+    TutorialStep.cancelAdd,
+    TutorialStep.cancelLastDay,
+    TutorialStep.cancelHow,
+  ];
+
+  static const List<TutorialStep> care = [
+    TutorialStep.careAdd,
+    TutorialStep.careJob,
+    TutorialStep.careDone,
+    TutorialStep.careRecall,
+  ];
+
   /// The tours that each walk through one screen, by tutorial id.
   static const Map<String, List<TutorialStep>> screenTours = {
     TutorialIds.home: home,
@@ -173,6 +194,8 @@ class TutorialStepGroups {
     TutorialIds.business: business,
     TutorialIds.pets: pets,
     TutorialIds.forwardEmails: forwardEmails,
+    TutorialIds.cancelInTime: cancelInTime,
+    TutorialIds.care: care,
   };
 
   /// Steps with nothing on screen to point at. They show in the middle,
@@ -217,6 +240,8 @@ class TutorialStepGroups {
     ...business,
     ...pets,
     ...forwardEmails,
+    ...cancelInTime,
+    ...care,
   };
 
   static const Set<TutorialStep> travelDetailSteps = {
@@ -231,6 +256,7 @@ class TutorialStepGroups {
     if (travelWithTrip.contains(step)) return travelWithTrip;
     if (travelFree.contains(step)) return travelFree;
     if (smartTools.contains(step)) return smartTools;
+    if (smartToolsInTour.contains(step)) return smartToolsInTour;
     if (family.contains(step)) return family;
     for (final group in screenTours.values) {
       if (group.contains(step)) return group;
@@ -245,7 +271,9 @@ class TutorialStepGroups {
     if (travelWithTrip.contains(step) || travelFree.contains(step)) {
       return TutorialIds.travel;
     }
-    if (smartTools.contains(step)) return TutorialIds.smartTools;
+    if (smartTools.contains(step) || smartToolsInTour.contains(step)) {
+      return TutorialIds.smartTools;
+    }
     if (family.contains(step)) return TutorialIds.family;
     for (final entry in screenTours.entries) {
       if (entry.value.contains(step)) return entry.key;

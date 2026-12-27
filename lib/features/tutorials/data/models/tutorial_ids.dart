@@ -23,9 +23,11 @@ class TutorialIds {
   static const String business = 'business';
   static const String pets = 'pets';
   static const String forwardEmails = 'forward_emails';
+  static const String cancelInTime = 'cancel_in_time';
+  static const String care = 'care';
 
   /// Every tutorial, for Ask Vaultara and the tests. Keep in step with
-  /// TUTORIALS in functions/assistant.js.
+  /// TUTORIALS_V26 in functions/assistant.js.
   static const List<String> all = <String>[
     home,
     addRecord,
@@ -45,5 +47,7 @@ class TutorialIds {
     business,
     pets,
     forwardEmails,
+    cancelInTime,
+    care,
   ];
 }

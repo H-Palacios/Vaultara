@@ -111,6 +111,22 @@ class TutorialStepTexts {
         return loc.tourForward2Title;
       case TutorialStep.forwardReview:
         return loc.tourForward3Title;
+      case TutorialStep.cancelFind:
+        return loc.findPaymentsTitle;
+      case TutorialStep.cancelAdd:
+        return loc.contractAdd;
+      case TutorialStep.cancelLastDay:
+        return loc.contractsSubtitle;
+      case TutorialStep.cancelHow:
+        return loc.contractHowToCancel;
+      case TutorialStep.careAdd:
+        return loc.careAddThing;
+      case TutorialStep.careJob:
+        return loc.careAddTask;
+      case TutorialStep.careDone:
+        return loc.careMarkDone;
+      case TutorialStep.careRecall:
+        return loc.careRecallCheck;
       default:
         return null;
     }
@@ -218,6 +234,20 @@ class TutorialStepTexts {
         return Icons.forward_to_inbox_rounded;
       case TutorialStep.forwardReview:
         return Icons.fact_check_rounded;
+      case TutorialStep.cancelFind:
+        return Icons.manage_search_rounded;
+      case TutorialStep.cancelAdd:
+      case TutorialStep.careAdd:
+      case TutorialStep.careJob:
+        return Icons.add_rounded;
+      case TutorialStep.cancelLastDay:
+        return Icons.event_busy_rounded;
+      case TutorialStep.cancelHow:
+        return Icons.edit_rounded;
+      case TutorialStep.careDone:
+        return Icons.check_rounded;
+      case TutorialStep.careRecall:
+        return Icons.campaign_rounded;
       default:
         return null;
     }
@@ -287,6 +317,22 @@ class TutorialStepTexts {
         return loc.careEmpty;
       case TutorialStep.smartSharedLinks:
         return loc.tutorialSmartSharedLinks;
+      case TutorialStep.cancelFind:
+        return loc.findPaymentsBody;
+      case TutorialStep.cancelAdd:
+        return loc.contractsEmpty;
+      case TutorialStep.cancelLastDay:
+        return loc.tourCancelLastDayBody;
+      case TutorialStep.cancelHow:
+        return loc.tourCancelHowBody;
+      case TutorialStep.careAdd:
+        return loc.careEmpty;
+      case TutorialStep.careJob:
+        return loc.careIntervalHelp;
+      case TutorialStep.careDone:
+        return loc.tourCareDoneBody;
+      case TutorialStep.careRecall:
+        return loc.tourCareRecallBody;
       case TutorialStep.familyMe:
         return loc.tutorialFamilyMe;
       case TutorialStep.familyAddPerson:

@@ -1,4 +1,7 @@
 import 'package:vaultara/core/data/preset_catalog.dart';
+import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
+import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
@@ -108,6 +111,68 @@ class TourSamples {
       record('tour-pet-insurance', 'pet_insurances', 160),
     ];
   }
+
+  /// Two contracts for the Cancel in time tour: one with a last day coming
+  /// up and one that costs more than before.
+  static List<RenewingContract> contracts(AppLocalizations loc) =>
+      <RenewingContract>[
+        RenewingContract(
+          id: 'tour-contract-insurance',
+          name: loc.csvImportTemplateExampleTwo,
+          company: 'Seaview',
+          renewsOn: _inDays(50),
+          notice: NoticePeriod.of(30, NoticeUnit.days),
+          cost: 420,
+          currency: 'GBP',
+          previousCost: 380,
+        ),
+        RenewingContract(
+          id: 'tour-contract-music',
+          name: 'Music',
+          renewsOn: _inDays(12),
+          repeatMonths: 1,
+          notice: NoticePeriod.of(1, NoticeUnit.days),
+          cost: 11,
+          currency: 'GBP',
+        ),
+      ];
+
+  /// A car for the Car and home care tour, with a service coming up.
+  static List<CareThing> careThings() => <CareThing>[
+    CareThing(
+      id: 'tour-car',
+      kind: CareKind.car,
+      name: 'Toyota Corolla',
+      recordIds: const <String>[carDiscId],
+      tasks: <CareTask>[
+        CareTask(
+          id: 'tour-car-service',
+          job: CareJob.service,
+          everyMonths: 12,
+          visits: <CareVisit>[CareVisit(on: _inDays(-340))],
+        ),
+        CareTask(
+          id: 'tour-car-tyres',
+          job: CareJob.tyres,
+          everyMonths: 24,
+          visits: <CareVisit>[CareVisit(on: _inDays(-300))],
+        ),
+      ],
+    ),
+  ];
+
+  static const String carDiscId = 'tour-car-insurance';
+
+  /// The insurance that goes with that car.
+  static List<TrackedItem> careRecords(AppLocalizations loc) => <TrackedItem>[
+    _record(
+      id: carDiscId,
+      name: loc.csvImportTemplateExampleTwo,
+      categoryKey: 'insurance_and_cover',
+      groupKey: 'vehicle_insurances',
+      days: 50,
+    ),
+  ];
 
   /// Records for the Home and Calendar tours: one due this week and two later
   /// this month, so Home has something to show and the calendar has days

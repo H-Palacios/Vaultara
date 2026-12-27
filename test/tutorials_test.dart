@@ -30,14 +30,21 @@ void main() {
 
     test('match the list the assistant can open', () {
       final source = File('functions/assistant.js').readAsStringSync();
-      final block = RegExp(
-        r'const TUTORIALS = \[([^\]]*)\]',
-      ).firstMatch(source);
-      expect(block, isNotNull);
-      final server = RegExp(
-        r'"([a-z_]+)"',
-      ).allMatches(block!.group(1)!).map((m) => m.group(1)!).toSet();
-      expect(server, TutorialIds.all.toSet());
+      Set<String> ids(String list) {
+        final block = RegExp(
+          'const $list = \\[([^\\]]*)\\]',
+        ).firstMatch(source);
+        expect(block, isNotNull, reason: list);
+        return RegExp(
+          r'"([a-z_]+)"',
+        ).allMatches(block!.group(1)!).map((m) => m.group(1)!).toSet();
+      }
+
+      // The second list adds to the first one, for the apps that have them.
+      expect(<String>{
+        ...ids('TUTORIALS'),
+        ...ids('TUTORIALS_V26'),
+      }, TutorialIds.all.toSet());
     });
   });
 

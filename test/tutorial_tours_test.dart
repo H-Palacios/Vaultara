@@ -43,6 +43,8 @@ void main() {
         TutorialIds.business,
         TutorialIds.pets,
         TutorialIds.forwardEmails,
+        TutorialIds.cancelInTime,
+        TutorialIds.care,
       });
     });
 
@@ -133,6 +135,7 @@ void main() {
         TutorialStepGroups.travelWithTrip,
         TutorialStepGroups.travelFree,
         TutorialStepGroups.smartTools,
+        TutorialStepGroups.smartToolsInTour,
         TutorialStepGroups.family,
       ];
       for (final locale in AppLocalizations.supportedLocales) {

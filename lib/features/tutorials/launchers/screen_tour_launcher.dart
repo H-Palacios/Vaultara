@@ -4,6 +4,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
+import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
+import 'package:vaultara/features/care/view/care_screen.dart';
 import 'package:vaultara/features/family/view/family_screen.dart';
 import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/records/view/renew/renew_sheet.dart';
@@ -143,6 +145,20 @@ class ScreenTourLauncher {
           group,
           premium,
           (_) => const ForwardInboxScreen(tour: true),
+        );
+      case TutorialIds.cancelInTime:
+        await _sample(
+          navigator,
+          group,
+          premium,
+          (_) => const CancelInTimeScreen(tour: true),
+        );
+      case TutorialIds.care:
+        await _sample(
+          navigator,
+          group,
+          premium,
+          (_) => const CareScreen(tour: true),
         );
       case TutorialIds.importScan:
         await _push(

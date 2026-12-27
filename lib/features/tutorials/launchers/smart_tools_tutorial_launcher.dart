@@ -7,7 +7,12 @@ import 'package:vaultara/features/tutorials/launchers/tutorial_route_launcher.da
 class SmartToolsTutorialLauncher {
   const SmartToolsTutorialLauncher._();
 
-  static Future<void> launch(BuildContext context) async {
+  /// [inTour] plays it as a chapter of the full tour, which also shows
+  /// Cancel in time and Car and home care in one short step each.
+  static Future<void> launch(
+    BuildContext context, {
+    bool inTour = false,
+  }) async {
     final NavigatorState navigator = Navigator.of(context, rootNavigator: true);
     final bool isPremium = TutorialRouteLauncher.shellPremium;
 
@@ -20,7 +25,9 @@ class SmartToolsTutorialLauncher {
           onUpgrade: TutorialRouteLauncher.upgradeShell,
         ),
       ),
-      group: TutorialStepGroups.smartTools,
+      group: inTour
+          ? TutorialStepGroups.smartToolsInTour
+          : TutorialStepGroups.smartTools,
       isPremium: isPremium,
     );
   }

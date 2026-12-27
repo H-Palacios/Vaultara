@@ -83,4 +83,12 @@ enum TutorialStep {
   forwardAddress,
   forwardFrom,
   forwardReview,
+  cancelFind,
+  cancelAdd,
+  cancelLastDay,
+  cancelHow,
+  careAdd,
+  careJob,
+  careDone,
+  careRecall,
 }
