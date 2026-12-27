@@ -25,6 +25,7 @@ import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/view/care_history_screen.dart';
 import 'package:vaultara/features/care/view/care_screen.dart';
+import 'package:vaultara/features/statement/view/find_payments_screen.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:vaultara/features/security/view/security_history_screen.dart';
@@ -218,6 +219,9 @@ class AssistantNavigator {
         return true;
       case 'cancel_in_time':
         _push(context, const CancelInTimeScreen());
+        return true;
+      case 'find_payments':
+        _push(context, const FindPaymentsScreen());
         return true;
       case 'care':
         _push(context, const CareScreen());

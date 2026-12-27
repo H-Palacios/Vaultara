@@ -308,6 +308,7 @@ class AssistantAction {
     'recovery_centre',
     'lost_wallet',
     'cancel_in_time',
+    'find_payments',
     'care',
     'care_history',
     'renew',

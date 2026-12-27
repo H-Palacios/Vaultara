@@ -3,6 +3,7 @@ import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_job_details.dart';
+import 'package:vaultara/features/care/logic/next_job.dart';
 
 /// What the user decided about a contract.
 enum ContractDecision { keep, cancelled, undo }
@@ -18,6 +19,9 @@ class AssistantContractChanges {
   final AssistantValue<double>? cost;
   final String? currency;
 
+  /// The first day a free trial takes money.
+  final DateTime? trialUntil;
+
   const AssistantContractChanges({
     this.name,
     this.company,
@@ -26,6 +30,7 @@ class AssistantContractChanges {
     this.notice,
     this.cost,
     this.currency,
+    this.trialUntil,
   });
 
   bool get isEmpty =>
@@ -34,30 +39,40 @@ class AssistantContractChanges {
       renewsOn == null &&
       repeatMonths == null &&
       notice == null &&
-      cost == null;
+      cost == null &&
+      trialUntil == null;
 
   /// [contract] with these changes. A cost without a currency keeps the one
-  /// it had, or takes [currencyOf] when it had none.
+  /// it had, or takes [currencyOf] when it had none. The price it had until
+  /// now is kept next to a new one.
   RenewingContract applyTo(
     RenewingContract contract, {
     required String Function() currencyOf,
   }) {
-    final amount = cost == null ? contract.cost : cost!.value;
-    return RenewingContract(
+    // A free trial that takes money on another day is still a free trial.
+    final trial =
+        trialUntil ?? (contract.trialUntil == null ? null : renewsOn);
+    final changed = RenewingContract(
       id: contract.id,
       name: name ?? contract.name,
       company: company == null ? contract.company : company!.value,
       renewsOn: renewsOn ?? contract.renewsOn,
       repeatMonths: repeatMonths ?? contract.repeatMonths,
       notice: notice == null ? contract.notice : notice!.value,
-      cost: amount,
-      currency: amount == null
-          ? null
-          : currency ?? contract.currency ?? currencyOf(),
+      cost: contract.cost,
+      currency: contract.currency,
+      previousCost: contract.previousCost,
+      trialUntil: trial ?? contract.trialUntil,
       recordId: contract.recordId,
       keptUntil: contract.keptUntil,
       cancelledOn: contract.cancelledOn,
       endsOn: contract.endsOn,
+    );
+    if (cost == null && currency == null) return changed;
+    final amount = cost == null ? contract.cost : cost!.value;
+    return changed.withCost(
+      amount,
+      amount == null ? null : currency ?? contract.currency ?? currencyOf(),
     );
   }
 }
@@ -91,6 +106,18 @@ class AssistantUpkeep {
   final CareVisit? visit;
   final DistanceReading? reading;
 
+  /// A job that is done once: the one a card adds or changes, or what the
+  /// garage said comes next when a job is marked as done.
+  final NextJob? nextJob;
+
+  /// The make and model. Null leaves it as it is.
+  final AssistantValue<String>? model;
+
+  /// The records to link to a car or a home, with their names, and the ones
+  /// to take off again.
+  final List<(String, String)> records;
+  final List<String> unlinked;
+
   /// The user said it really is a second one like it, so the check for the
   /// same one is not made again.
   final bool second;
@@ -107,8 +134,20 @@ class AssistantUpkeep {
     this.jobs = const <CareJobDetails>[],
     this.visit,
     this.reading,
+    this.nextJob,
+    this.model,
+    this.records = const <(String, String)>[],
+    this.unlinked = const <String>[],
     this.second = false,
   });
+
+  /// The records of [thing] after this card.
+  List<String> recordIdsFor(CareThing thing) => <String>[
+    for (final id in thing.recordIds)
+      if (!unlinked.contains(id)) id,
+    for (final (id, _) in records)
+      if (!thing.recordIds.contains(id)) id,
+  ].take(CareThing.maxRecords).toList();
 
   bool sameTargetAs(AssistantUpkeep other) =>
       id == other.id && taskId == other.taskId;

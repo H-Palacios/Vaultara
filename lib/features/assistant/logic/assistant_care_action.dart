@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/data/assistant_upkeep.dart';
@@ -41,7 +42,13 @@ class AssistantCareAction {
         return _change(
           context,
           thing,
-          thing.copyWith(name: action.newName, miles: upkeep.miles),
+          thing.copyWith(
+            name: action.newName,
+            miles: upkeep.miles,
+            model: upkeep.model?.value,
+            clearModel: upkeep.model != null && upkeep.model!.value == null,
+            recordIds: upkeep.recordIdsFor(thing),
+          ),
           onUndo,
         );
       case AssistantActionType.careThingDelete:
@@ -67,7 +74,7 @@ class AssistantCareAction {
         return _change(
           context,
           thing,
-          upkeep.jobs.first.putIn(thing, before: task),
+          AssistantUpkeepPreviews.withJob(thing, upkeep, before: task),
           onUndo,
           name: name,
         );
@@ -137,10 +144,16 @@ class AssistantCareAction {
     AssistantUpkeep upkeep,
     void Function(AssistantUndo undo) onUndo,
   ) async {
-    final job = upkeep.jobs.first;
+    final once = upkeep.nextJob;
     final loc = AppLocalizations.of(context)!;
     if (!upkeep.second) {
-      final there = CareMatch.task(job.job, job.name, thing);
+      final there = once != null
+          ? CareMatch.task(CareJob.own, once.name, thing)
+          : CareMatch.task(
+              upkeep.jobs.first.job,
+              upkeep.jobs.first.name,
+              thing,
+            );
       if (there != null) {
         return AssistantUpkeepLauncher.alreadyThere(
           context,
@@ -148,12 +161,12 @@ class AssistantCareAction {
         );
       }
     }
-    if (thing.tasks.length >= CareThing.maxTasks) {
+    if (!thing.canHoldTask) {
       return AssistantUpkeepLauncher.notPossible(context);
     }
     if (!await _room(context, 1)) return AssistantApplyResult.failed;
     if (!context.mounted) return AssistantApplyResult.failed;
-    final next = job.putIn(thing);
+    final next = AssistantUpkeepPreviews.withJob(thing, upkeep);
     return _change(
       context,
       thing,
@@ -177,26 +190,36 @@ class AssistantCareAction {
     if (!upkeep.second && CareMatch.visited(task, visit.on)) {
       return AssistantUpkeepLauncher.alreadyThere(context, name);
     }
+    final next = upkeep.nextJob;
+    // A job that is done once makes room for the one that comes next.
+    if (next != null && !await _room(context, task.isOnce ? 0 : 1)) {
+      return AssistantApplyResult.failed;
+    }
+    if (!context.mounted) return AssistantApplyResult.failed;
     final cost = visit.cost;
     final currency = cost == null
         ? null
         : visit.currency ??
               task.last.currency ??
               CostField.defaultCurrency(Localizations.localeOf(context));
+    final done = thing.withVisit(
+      task.id,
+      CareVisit(
+        on: visit.on,
+        distance: thing.hasDistance ? visit.distance : null,
+        cost: cost,
+        currency: currency,
+        by: visit.by,
+        note: visit.note,
+        guaranteeUntil: visit.guaranteeUntil,
+      ),
+    );
     return _change(
       context,
       thing,
-      thing.withVisit(
-        task.id,
-        CareVisit(
-          on: visit.on,
-          distance: thing.hasDistance ? visit.distance : null,
-          cost: cost,
-          currency: currency,
-          by: visit.by,
-          note: visit.note,
-        ),
-      ),
+      next == null || !done.canHoldTask
+          ? done
+          : next.putIn(done, today: Dates.only(DateTime.now())),
       onUndo,
       name: name,
     );

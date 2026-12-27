@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
+import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/data/assistant_upkeep.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_preview.dart';
@@ -13,6 +15,7 @@ import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_due.dart';
 import 'package:vaultara/features/care/logic/care_job_details.dart';
 import 'package:vaultara/features/care/logic/distance_unit.dart';
+import 'package:vaultara/features/care/logic/next_job.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
@@ -166,8 +169,10 @@ class AssistantUpkeepPreviews {
   /// The last day to cancel, in the words of the screen itself.
   String _outcome(RenewingContract contract) {
     final status = ContractStatus.of(contract);
+    final wentUp = ContractText.wentUp(context, loc, contract);
     return <String>[
       ContractText.state(context, loc, contract, status),
+      if (wentUp != null && !contract.isCancelled) wentUp,
       if (contract.notice?.unit == NoticeUnit.workingDays &&
           !contract.isCancelled)
         loc.noticeWorkingDaysNote,
@@ -175,7 +180,7 @@ class AssistantUpkeepPreviews {
   }
 
   AssistantActionPreview _contractAdd(RenewingContract contract) => _plain(
-    loc.contractAdd,
+    contract.trialUntil == null ? loc.contractAdd : loc.contractTrialAdd,
     Icons.event_busy_rounded,
     subject: contract.name,
     rows: <AssistantChangeRow>[
@@ -185,17 +190,20 @@ class AssistantUpkeepPreviews {
           after: contract.company!,
         ),
       AssistantChangeRow(
-        label: loc.contractRenewsOn,
+        label: contract.trialUntil == null
+            ? loc.contractRenewsOn
+            : loc.contractTrialDay,
         after: _date(contract.renewsOn),
       ),
       AssistantChangeRow(
         label: loc.repeatLabel,
         after: loc.repeatEvery(contract.repeatMonths),
       ),
-      AssistantChangeRow(
-        label: loc.contractNotice,
-        after: _notice(contract.notice),
-      ),
+      if (contract.trialUntil == null || contract.notice != null)
+        AssistantChangeRow(
+          label: loc.contractNotice,
+          after: _notice(contract.notice),
+        ),
       if (contract.cost != null)
         AssistantChangeRow(
           label: loc.csvImportFieldCost,
@@ -224,7 +232,15 @@ class AssistantUpkeepPreviews {
             before: before == null ? null : before.company ?? none,
             after: changes.company!.value ?? none,
           ),
-        if (changes.renewsOn != null)
+        if (changes.trialUntil != null)
+          AssistantChangeRow(
+            label: loc.contractTrialDay,
+            before: before?.trialUntil == null
+                ? null
+                : _date(before!.trialUntil!),
+            after: _date(changes.trialUntil!),
+          )
+        else if (changes.renewsOn != null)
           AssistantChangeRow(
             label: loc.contractRenewsOn,
             before: before == null ? null : _date(before.renewsOn),
@@ -329,6 +345,8 @@ class AssistantUpkeepPreviews {
           DistanceUnit.milesIn(
             View.of(context).platformDispatcher.locale.countryCode,
           ),
+      model: kind == CareKind.home ? null : upkeep.model?.value,
+      recordIds: <String>[for (final (id, _) in upkeep.records) id],
     );
     for (var i = 0; i < upkeep.jobs.length; i++) {
       thing = upkeep.jobs[i].putIn(thing, index: i);
@@ -343,6 +361,9 @@ class AssistantUpkeepPreviews {
       CareText.icon(thing.kind),
       subject: thing.name,
       rows: <AssistantChangeRow>[
+        if (thing.model != null)
+          AssistantChangeRow(label: loc.careModel, after: thing.model!),
+        ..._recordRows(),
         for (final task in thing.tasks)
           AssistantChangeRow(
             label: CareText.job(loc, task),
@@ -376,11 +397,109 @@ class AssistantUpkeepPreviews {
             before: before?.unit,
             after: miles ? 'mi' : 'km',
           ),
+        if (upkeep.model != null)
+          AssistantChangeRow(
+            label: loc.careModel,
+            before: before?.model,
+            after: upkeep.model!.value ?? loc.assistantValueNone,
+          ),
+        ..._recordRows(),
+        for (final id in upkeep.unlinked)
+          AssistantChangeRow(
+            label: loc.contractFromRecords,
+            before: _recordName(id),
+            after: loc.assistantValueNone,
+          ),
+      ],
+    );
+  }
+
+  String? _recordName(String id) {
+    for (final record in RecordRepository.allActive()) {
+      if (record.id == id && !record.locked) return record.name;
+    }
+    return null;
+  }
+
+  /// The records a card links, by the name they have now.
+  List<AssistantChangeRow> _recordRows() {
+    final names = <String>[
+      for (final (id, name) in upkeep.records) _recordName(id) ?? name,
+    ].where((name) => name.isNotEmpty).toList();
+    return <AssistantChangeRow>[
+      if (names.isNotEmpty)
+        AssistantChangeRow(
+          label: loc.contractFromRecords,
+          after: names.join('\n'),
+          wide: true,
+        ),
+    ];
+  }
+
+  /// [thing] with the job of a card in it: one that comes back or one that
+  /// is done once, new or in the place of [before].
+  static CareThing withJob(
+    CareThing thing,
+    AssistantUpkeep upkeep, {
+    CareTask? before,
+  }) {
+    final once = upkeep.nextJob;
+    return once == null
+        ? upkeep.jobs.first.putIn(thing, before: before)
+        : once.putIn(
+            thing,
+            before: before,
+            today: Dates.only(DateTime.now()),
+          );
+  }
+
+  /// "Front brakes", with the day or the distance it is due.
+  String _onceText(NextJob job, String unit) => <String>[
+    job.name,
+    if (job.dueOn != null) _date(job.dueOn!),
+    if (job.dueAt != null) CareText.distance(context, job.dueAt!, unit),
+  ].join(' · ');
+
+  /// A job that is done once.
+  AssistantActionPreview _onceCard(String title, NextJob job, CareTask? before) {
+    final unit = _thing?.unit ?? 'km';
+    final dueOn = before?.dueOn;
+    final dueAt = before?.dueAt;
+    return _plain(
+      title,
+      Icons.handyman_rounded,
+      subject:
+          '${before == null ? job.name : CareText.job(loc, before)}'
+          ' · $_thingName',
+      rows: <AssistantChangeRow>[
+        if (before != null && CareText.job(loc, before) != job.name)
+          AssistantChangeRow(
+            label: loc.familyNameLabel,
+            before: CareText.job(loc, before),
+            after: job.name,
+          ),
+        AssistantChangeRow(label: loc.repeatLabel, after: loc.careOnlyOnce),
+        if (job.dueOn != null)
+          AssistantChangeRow(
+            label: loc.travelDateLabel,
+            before: dueOn == null ? null : _date(dueOn),
+            after: _date(job.dueOn!),
+          ),
+        if (job.dueAt != null)
+          AssistantChangeRow(
+            label: loc.careNextAt(unit),
+            before: dueAt == null
+                ? null
+                : CareText.distance(context, dueAt, unit),
+            after: CareText.distance(context, job.dueAt!, unit),
+          ),
       ],
     );
   }
 
   AssistantActionPreview _taskCard(String title, {CareTask? before}) {
+    final once = upkeep.nextJob;
+    if (once != null) return _onceCard(title, once, before);
     final job = upkeep.jobs.first;
     final thing = _thing;
     final unit = thing?.unit ?? 'km';
@@ -463,11 +582,37 @@ class AssistantUpkeepPreviews {
             after: visit.note!,
             wide: true,
           ),
+        if (visit.guaranteeUntil != null)
+          AssistantChangeRow(
+            label: loc.careGuaranteeUntil,
+            after: _date(visit.guaranteeUntil!),
+          ),
+        if (upkeep.nextJob != null)
+          AssistantChangeRow(
+            label: loc.careNextJob,
+            after: _onceText(upkeep.nextJob!, unit),
+            wide: true,
+          ),
       ],
-      note: next == null || after == null
-          ? null
-          : CareText.due(context, loc, CareDue.of(after, next), next),
+      note: _doneNote(visit, task, after, next),
     );
+  }
+
+  /// When the job is due again, and that the last time may still be under
+  /// guarantee.
+  String? _doneNote(
+    CareVisit visit,
+    CareTask? task,
+    CareTask? after,
+    CareThing? next,
+  ) {
+    final covered = task?.guaranteed(visit.on)?.guaranteeUntil;
+    final lines = <String>[
+      if (covered != null) loc.careGuaranteeHint(_date(covered)),
+      if (after != null && next != null && !after.isFinished)
+        CareText.due(context, loc, CareDue.of(after, next), next),
+    ];
+    return lines.isEmpty ? null : lines.join('\n');
   }
 
   AssistantActionPreview _reading(DistanceReading reading) {

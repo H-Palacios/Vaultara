@@ -114,8 +114,11 @@ void main() {
   });
 
   test('the app asks for the version that has these cards', () {
-    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(25));
-    expect(AssistantAction.screens, containsAll(<String>['care_history', 'renew']));
+    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(26));
+    expect(
+      AssistantAction.screens,
+      containsAll(<String>['care_history', 'renew', 'find_payments']),
+    );
   });
 
   group('contracts', () {
@@ -362,6 +365,141 @@ void main() {
       expect(CareMatch.task(CareJob.tyres, null, polo), isNull);
       expect(CareMatch.visited(polo.tasks.first, _in(-300)), isTrue);
       expect(CareMatch.visited(polo.tasks.first, today), isFalse);
+    });
+  });
+
+  group('trials, guarantees and what comes next', () {
+    testWidgets('a free trial shows when it takes money', (tester) async {
+      final card = await _preview(tester, <String, dynamic>{
+        'type': 'contract_add',
+        'name': 'Design app',
+        'renewsOn': _iso(_in(20)),
+        'trialUntil': _iso(_in(20)),
+        'repeatMonths': 1,
+        'cost': 250,
+        'currency': 'ZAR',
+      });
+      expect(card.title, loc.contractTrialAdd);
+      final rows = _rows(card);
+      expect(rows[loc.contractTrialDay]?.$2, _said(_in(20)));
+      expect(rows.containsKey(loc.contractNotice), isFalse);
+      expect(card.note, contains(_said(_in(19))));
+    });
+
+    testWidgets('a new price says how much it went up', (tester) async {
+      ContractRepository.show(<RenewingContract>[
+        _gym().withCost(400, 'ZAR'),
+      ]);
+      final card = await _preview(tester, <String, dynamic>{
+        'type': 'contract_edit',
+        'id': 'gym',
+        'name': 'Gym',
+        'changes': <String, dynamic>{'cost': 480},
+      });
+      expect(card.note, contains('more than before'));
+      final changes = _card(<String, dynamic>{
+        'type': 'contract_edit',
+        'id': 'gym',
+        'changes': <String, dynamic>{'cost': 480},
+      }).upkeep!.contractChanges!;
+      final after = changes.applyTo(
+        _gym().withCost(400, 'ZAR'),
+        currencyOf: () => 'USD',
+      );
+      expect(after.previousCost, 400);
+      expect(after.currency, 'ZAR');
+      await _settle(tester);
+    });
+
+    testWidgets('a job that was done shows its guarantee and the next one', (
+      tester,
+    ) async {
+      CareRepository.show(<CareThing>[_polo()]);
+      final card = await _preview(tester, <String, dynamic>{
+        'type': 'care_done',
+        'id': 'polo',
+        'taskId': 'service',
+        'thing': 'Polo',
+        'visit': <String, dynamic>{
+          'on': _iso(today),
+          'guaranteeUntil': _iso(_in(365)),
+        },
+        'next': <String, dynamic>{
+          'job': 'own',
+          'name': 'Front brakes',
+          'once': true,
+          'dueOn': null,
+          'dueAt': 67000,
+        },
+      });
+      final rows = _rows(card);
+      expect(rows[loc.careGuaranteeUntil]?.$2, _said(_in(365)));
+      expect(rows[loc.careNextJob]?.$2, startsWith('Front brakes · 67'));
+      await _settle(tester);
+    });
+
+    testWidgets('a car shows the records that go with it', (tester) async {
+      CareRepository.show(<CareThing>[_polo()]);
+      final raw = <String, dynamic>{
+        'type': 'care_thing_edit',
+        'id': 'polo',
+        'thing': 'Polo',
+        'changes': <String, dynamic>{
+          'model': 'Volkswagen Polo 2018',
+          'records': <Map<String, dynamic>>[
+            <String, dynamic>{'id': 'disc', 'name': 'Licence disc'},
+          ],
+          'unlink': <String>['old'],
+        },
+      };
+      final rows = _rows(await _preview(tester, raw));
+      expect(rows[loc.careModel]?.$2, 'Volkswagen Polo 2018');
+      final upkeep = _card(raw).upkeep!;
+      expect(
+        upkeep.recordIdsFor(
+          _polo().copyWith(recordIds: <String>['old', 'cover']),
+        ),
+        <String>['cover', 'disc'],
+      );
+      await _settle(tester);
+    });
+
+    test('a job that is done once is read, and half of one is not', () {
+      Map<String, dynamic> add(Map<String, dynamic> task) => <String, dynamic>{
+        'type': 'care_task_add',
+        'id': 'polo',
+        'thing': 'Polo',
+        'task': task,
+      };
+      final job = _card(
+        add(<String, dynamic>{
+          'job': 'own',
+          'name': 'Rear tyres',
+          'once': true,
+          'dueOn': _iso(_in(60)),
+        }),
+      ).upkeep!;
+      expect(job.nextJob?.dueOn, _in(60));
+      final car = AssistantUpkeepPreviews.withJob(_polo(), job);
+      expect(car.tasks.last.isOnce, isTrue);
+      expect(car.tasks.last.done, isEmpty);
+      expect(
+        AssistantAction.fromMap(
+          add(<String, dynamic>{'job': 'own', 'name': 'Tyres', 'once': true}),
+        ),
+        isNull,
+      );
+      // A next job that cannot be read is not dropped without a word.
+      expect(
+        AssistantAction.fromMap(<String, dynamic>{
+          'type': 'care_done',
+          'id': 'polo',
+          'taskId': 'service',
+          'visit': <String, dynamic>{'on': _iso(today)},
+          'next': <String, dynamic>{'name': 'Tyres', 'once': true},
+        }),
+        isNull,
+      );
     });
   });
 

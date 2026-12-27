@@ -4,6 +4,7 @@ import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_job_details.dart';
+import 'package:vaultara/features/care/logic/next_job.dart';
 
 /// The cards Ask Vaultara sends from app version 25, about Cancel in time and
 /// Car and home care. Read the same careful way as the others: anything that
@@ -93,6 +94,7 @@ class AssistantUpkeepCards {
               ? null
               : AssistantAction.currencyOf(raw['currency']),
           recordId: _id(raw['recordId']),
+          trialUntil: AssistantAction.date(raw['trialUntil']),
         ),
       ),
     );
@@ -134,6 +136,7 @@ class AssistantUpkeepCards {
           ? AssistantValue<double>(AssistantAction.cost(given['cost']))
           : null,
       currency: AssistantAction.currencyOf(given['currency']),
+      trialUntil: AssistantAction.date(given['trialUntil']),
     );
     if (changes.isEmpty) return null;
     return AssistantAction(
@@ -223,6 +226,23 @@ class AssistantUpkeepCards {
     );
   }
 
+  /// A job that is done once. Null when it is not one, or cannot be read.
+  static NextJob? _once(Object? raw) => raw is Map && raw['once'] == true
+      ? NextJob.of(
+          raw['name'] is String ? raw['name'] as String : null,
+          dueOn: AssistantAction.date(raw['dueOn']),
+          dueAt: AssistantAction.intIn(raw['dueAt'], 1, DistanceReading.max),
+        )
+      : null;
+
+  static List<(String, String)> _records(Object? raw) => <(String, String)>[
+    if (raw is List)
+      for (final item in raw.take(CareThing.maxRecords))
+        if (item is Map)
+          if (_id(item['id']) case final id?)
+            (id, AssistantAction.text(item['name'], 80) ?? ''),
+  ];
+
   static AssistantAction? _thingAdd(Map<dynamic, dynamic> raw) {
     CareKind? kind;
     for (final value in CareKind.values) {
@@ -248,10 +268,19 @@ class AssistantUpkeepCards {
         kind: kind,
         miles: raw['miles'] is bool ? raw['miles'] as bool : null,
         jobs: jobs,
+        model: _model(raw),
+        records: _records(raw['records']),
         second: raw['second'] == true,
       ),
     );
   }
+
+  static AssistantValue<String>? _model(Map<dynamic, dynamic> raw) =>
+      raw.containsKey('model')
+      ? AssistantValue<String>(
+          CareThing.cleanText(raw['model'], CareThing.maxModel),
+        )
+      : null;
 
   static AssistantAction? _thingEdit(Map<dynamic, dynamic> raw) {
     final id = _id(raw['id']);
@@ -259,12 +288,31 @@ class AssistantUpkeepCards {
     if (id == null || given is! Map) return null;
     final name = CareThing.cleanText(given['name'], CareThing.maxName);
     final miles = given['miles'] is bool ? given['miles'] as bool : null;
-    if (name == null && miles == null) return null;
+    final model = _model(given);
+    final records = _records(given['records']);
+    final unlinked = <String>[
+      if (given['unlink'] case final List list)
+        for (final item in list.take(CareThing.maxRecords))
+          if (_id(item) case final gone?) gone,
+    ];
+    if (name == null &&
+        miles == null &&
+        model == null &&
+        records.isEmpty &&
+        unlinked.isEmpty) {
+      return null;
+    }
     return AssistantAction(
       type: AssistantActionType.careThingEdit,
       name: _name(raw),
       newName: name,
-      upkeep: AssistantUpkeep(id: id, miles: miles),
+      upkeep: AssistantUpkeep(
+        id: id,
+        miles: miles,
+        model: model,
+        records: records,
+        unlinked: unlinked,
+      ),
     );
   }
 
@@ -274,8 +322,9 @@ class AssistantUpkeepCards {
   ) {
     final id = _id(raw['id']);
     final taskId = _id(raw['taskId']);
-    final job = _job(raw['task']);
-    if (id == null || job == null) return null;
+    final once = _once(raw['task']);
+    final job = once == null ? _job(raw['task']) : null;
+    if (id == null || (job == null && once == null)) return null;
     if (type == AssistantActionType.careTaskEdit && taskId == null) return null;
     return AssistantAction(
       type: type,
@@ -283,7 +332,8 @@ class AssistantUpkeepCards {
       upkeep: AssistantUpkeep(
         id: id,
         taskId: taskId,
-        jobs: <CareJobDetails>[job],
+        jobs: <CareJobDetails>[if (job != null) job],
+        nextJob: once,
         second: raw['second'] == true,
       ),
     );
@@ -296,6 +346,9 @@ class AssistantUpkeepCards {
     if (id == null || taskId == null || given is! Map) return null;
     final on = AssistantAction.date(given['on']);
     if (on == null) return null;
+    final next = _once(raw['next']);
+    // A next job that cannot be read would go missing without a word.
+    if (raw['next'] != null && next == null) return null;
     final cost = AssistantAction.cost(given['cost']);
     return AssistantAction(
       type: AssistantActionType.careDone,
@@ -304,6 +357,7 @@ class AssistantUpkeepCards {
         id: id,
         taskId: taskId,
         second: raw['second'] == true,
+        nextJob: next,
         visit: CareVisit(
           on: on,
           distance: AssistantAction.intIn(
@@ -317,6 +371,7 @@ class AssistantUpkeepCards {
               : AssistantAction.currencyOf(given['currency']),
           by: CareThing.cleanText(given['by'], CareVisit.maxBy),
           note: CareThing.cleanText(given['note'], CareVisit.maxNote),
+          guaranteeUntil: AssistantAction.date(given['guaranteeUntil']),
         ),
       ),
     );
