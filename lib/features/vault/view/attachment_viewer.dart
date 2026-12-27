@@ -7,6 +7,7 @@ import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/repositories/attachment_repository.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/platform/privacy_screen.dart';
+import 'package:vaultara/features/platform/screenshot_note.dart';
 import 'package:vaultara/features/security/view/photo_lock_widgets.dart';
 import 'package:vaultara/features/security/view/recovery_key_entry_screen.dart';
 import 'package:vaultara/features/vault/view/attachment_image.dart';
@@ -64,6 +65,7 @@ class _AttachmentViewerState extends State<AttachmentViewer> {
     _index = start < 0 ? 0 : (start > last ? last : start);
     _controller = PageController(initialPage: _index);
     PrivacyScreen.acquire();
+    ScreenshotNote.whenOpened(context, BlockedScreen.photo);
   }
 
   @override
@@ -82,11 +84,7 @@ class _AttachmentViewerState extends State<AttachmentViewer> {
       ok = false;
     }
     if (!ok && mounted) {
-      ActionFeedbackSnackbar.showInfo(
-        context,
-        loc.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
-      );
+      ActionFeedbackSnackbar.showError(context, loc.verifyCodeFailed);
     }
   }
 
@@ -111,10 +109,9 @@ class _AttachmentViewerState extends State<AttachmentViewer> {
       return;
     }
     if (bytes == null) {
-      ActionFeedbackSnackbar.showInfo(
+      ActionFeedbackSnackbar.showError(
         context,
         AppLocalizations.of(context)!.verifyCodeFailed,
-        icon: Icons.error_outline_rounded,
       );
       return;
     }

@@ -11,6 +11,7 @@ import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
 import 'package:vaultara/features/travel/data/nationality_repository.dart';
 import 'package:vaultara/features/platform/privacy_screen.dart';
+import 'package:vaultara/features/platform/screenshot_note.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/core/util/short_date.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
@@ -278,6 +279,9 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
 
     // A new record can show a scanned document number too.
     PrivacyScreen.acquire();
+    if (isEditMode && !isAnyTutorialMode) {
+      ScreenshotNote.whenOpened(context, BlockedScreen.record);
+    }
 
     final draft = widget.initialInput;
 
@@ -870,7 +874,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     }
     if (!mounted) return false;
     if (!PeopleRepository.canAdd(tier)) {
-      ActionFeedbackSnackbar.showInfo(context, loc.assistantPeopleLimit);
+      ActionFeedbackSnackbar.showNotice(context, loc.assistantPeopleLimit);
       return false;
     }
     final person = await PeopleRepository.add(name, tier: tier);
