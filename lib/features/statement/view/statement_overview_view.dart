@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
+import 'package:vaultara/features/costs/view/currency_button.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/view/bank_fee_text.dart';
 import 'package:vaultara/features/statement/view/paid_totals_card.dart';
@@ -7,15 +9,18 @@ import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What came in and what went out on the statements that were read, to
-/// compare with what the bank prints.
+/// compare with what the bank prints, and the currency, to change it when it
+/// is not the right one.
 class StatementMoneyCard extends StatelessWidget {
-  final StatementOverview overview;
-  final String currency;
+  final CurrencyStatements money;
+
+  /// Null switches the button off.
+  final VoidCallback? onChangeCurrency;
 
   const StatementMoneyCard({
     super.key,
-    required this.overview,
-    required this.currency,
+    required this.money,
+    required this.onChangeCurrency,
   });
 
   @override
@@ -23,6 +28,7 @@ class StatementMoneyCard extends StatelessWidget {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final small = TextStyle(fontSize: 13, color: scheme.onSurfaceVariant);
+    final overview = money.overview;
     final from = overview.from;
     final until = overview.until;
     Widget side(String label, double amount) => Expanded(
@@ -32,7 +38,7 @@ class StatementMoneyCard extends StatelessWidget {
           Text(label, style: small),
           const SizedBox(height: 2),
           Text(
-            CostFormat.format(context, amount, currency),
+            CostFormat.format(context, amount, money.currency),
             style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800),
           ),
         ],
@@ -60,6 +66,34 @@ class StatementMoneyCard extends StatelessWidget {
                 '${TravelText.date(context, from)} - '
                 '${TravelText.date(context, until)}',
                 style: small,
+              ),
+            ],
+            const SizedBox(height: 6),
+            Row(
+              children: [
+                Expanded(child: Text(loc.currencyDisplayTitle, style: small)),
+                const SizedBox(width: 12),
+                CurrencyButton(
+                  code: money.currency,
+                  onPressed: onChangeCurrency,
+                ),
+              ],
+            ),
+            if (!money.isSure) ...[
+              const SizedBox(height: 6),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(
+                    Icons.info_outline_rounded,
+                    size: 18,
+                    color: scheme.primary,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(loc.statementCurrencyCheck, style: small),
+                  ),
+                ],
               ),
             ],
           ],

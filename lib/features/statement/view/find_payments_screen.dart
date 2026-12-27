@@ -11,13 +11,15 @@ import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/view/ask_how_to_cancel.dart';
+import 'package:vaultara/features/costs/data/display_currency.dart';
+import 'package:vaultara/features/costs/logic/country_currency.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
 import 'package:vaultara/features/costs/view/year_total_card.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
 import 'package:vaultara/features/platform/screenshot_note.dart';
 import 'package:vaultara/features/platform/secure_screen.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
-import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
 import 'package:vaultara/features/statement/view/found_payment_tile.dart';
 import 'package:vaultara/features/statement/view/statement_overview_view.dart';
@@ -48,8 +50,14 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
   List<PaymentToFollow> _found = const <PaymentToFollow>[];
   final Set<PaymentToFollow> _ticked = <PaymentToFollow>{};
   StatementProblem? _problem;
-  StatementOverview _overview = const StatementOverview();
-  String _currency = '';
+
+  /// What was read, with the currency the user chose for it when the one that
+  /// was found is wrong.
+  List<CurrencyStatements> _statements = const <CurrencyStatements>[];
+
+  /// The last currency the user chose here, for the next statement that does
+  /// not say its own.
+  String? _chosen;
 
   /// The page that is being read, or null when nothing is.
   int? _page;
@@ -60,6 +68,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
   void initState() {
     super.initState();
     ContractRepository.start();
+    unawaited(DisplayCurrency.load());
     ScreenshotNote.whenOpened(context, BlockedScreen.statement);
     if (widget.files.isEmpty) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -86,18 +95,21 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   int get _newTicked => _ticked.where((p) => p.isNew).length;
 
+  static List<PaymentToFollow> _toFollow(
+    List<CurrencyStatements> statements,
+  ) => <PaymentToFollow>[
+    for (final money in statements)
+      ...PaymentsToFollow.of(
+        money.payments,
+        ContractRepository.contracts.value,
+        currency: money.currency,
+      ),
+  ];
+
   void _show(StatementResult result, {bool premium = false}) {
-    final currency =
-        result.currency ??
-        CostField.defaultCurrency(Localizations.localeOf(context));
     _problem = result.problem;
-    _overview = result.overview;
-    _currency = currency;
-    _found = PaymentsToFollow.of(
-      result.payments,
-      ContractRepository.contracts.value,
-      currency: currency,
-    );
+    _statements = result.statements;
+    _found = _toFollow(_statements);
     _ticked.clear();
     final room = _room(premium);
     for (final payment in _found) {
@@ -105,6 +117,31 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
       if (payment.isNew && room != null && _newTicked >= room) continue;
       _ticked.add(payment);
     }
+  }
+
+  /// The amounts stay as they are: only the money they are in is another one.
+  /// What the user ticked stays ticked.
+  Future<void> _changeCurrency(CurrencyStatements money) async {
+    final picked = await showCurrencyPicker(
+      context,
+      selected: money.currency,
+      available: CountryCurrency.all,
+    );
+    if (!mounted || picked == null) return;
+    final ticked = <Object>{for (final payment in _ticked) payment.payment};
+    setState(() {
+      _chosen = picked;
+      _statements = <CurrencyStatements>[
+        for (final other in _statements)
+          identical(other, money) ? other.withCurrency(picked) : other,
+      ];
+      _found = _toFollow(_statements);
+      _ticked
+        ..clear()
+        ..addAll(
+          _found.where((p) => p.canTick && ticked.contains(p.payment)),
+        );
+    });
   }
 
   Future<void> _pick(bool premium) async {
@@ -118,19 +155,21 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     setState(() {
       _page = 1;
       _problem = null;
-      _overview = const StatementOverview();
+      _statements = const <CurrencyStatements>[];
       _found = const <PaymentToFollow>[];
       _ticked.clear();
     });
     StatementResult result;
     try {
+      // The currency that was chosen in Profile is on the phone.
+      await DisplayCurrency.load();
+      if (!mounted) return;
       result = await StatementFiles.read(
         paths,
         order: ImportDateParser.orderForLocale(country),
-        knownCurrencies: <String>{
-          ...CostField.commonCurrencies,
-          CostField.defaultCurrency(Localizations.localeOf(context)),
-        },
+        homeCurrency:
+            _chosen ??
+            CostField.defaultCurrency(Localizations.localeOf(context)),
         onPage: (page) {
           if (!mounted) return false;
           setState(() => _page = page);
@@ -189,15 +228,19 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     Navigator.of(context).pop();
   }
 
-  /// What everything on the list that is still paid comes to in a year.
-  List<(String, double)> get _perYear => <(String, double)>[
-    (
-      _found.first.currency,
-      _found
-          .where((p) => !p.payment.hasStopped)
-          .fold<double>(0, (total, p) => total + p.payment.perYear),
-    ),
-  ];
+  /// What everything on the list that is still paid comes to in a year, for
+  /// each currency.
+  List<(String, double)> get _perYear {
+    final totals = <String, double>{};
+    for (final found in _found) {
+      if (found.payment.hasStopped) continue;
+      totals[found.currency] =
+          (totals[found.currency] ?? 0) + found.payment.perYear;
+    }
+    return <(String, double)>[
+      for (final total in totals.entries) (total.key, total.value),
+    ];
+  }
 
   static String _problemText(AppLocalizations loc, StatementProblem problem) {
     switch (problem) {
@@ -261,11 +304,19 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
                           text: _problemText(loc, problem),
                           icon: Icons.error_outline_rounded,
                         ),
-                      if (!_overview.isEmpty)
-                        StatementMoneyCard(
-                          overview: _overview,
-                          currency: _currency,
-                        ),
+                      for (final money in _statements)
+                        if (!money.overview.isEmpty)
+                          Padding(
+                            padding: EdgeInsets.only(
+                              bottom: money == _statements.last ? 0 : 10,
+                            ),
+                            child: StatementMoneyCard(
+                              money: money,
+                              onChangeCurrency: _busy
+                                  ? null
+                                  : () => _changeCurrency(money),
+                            ),
+                          ),
                       if (_found.isNotEmpty) FormLabel(loc.statementComesBack),
                       if (_found.any((p) => !p.payment.hasStopped)) ...[
                         YearTotalCard(
@@ -282,16 +333,17 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
                         ),
                         const SizedBox(height: 10),
                       ],
-                      if (!_overview.isEmpty)
-                        StatementOverviewView(
-                          overview: _overview,
-                          currency: _currency,
-                          onHowToCancel: (company) => askHowToCancel(
-                            context,
-                            company: company,
-                            premium: premium,
+                      for (final money in _statements)
+                        if (!money.overview.isEmpty)
+                          StatementOverviewView(
+                            overview: money.overview,
+                            currency: money.currency,
+                            onHowToCancel: (company) => askHowToCancel(
+                              context,
+                              company: company,
+                              premium: premium,
+                            ),
                           ),
-                        ),
                     ],
                   ),
                 ),

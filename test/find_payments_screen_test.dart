@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/costs/view/currency_button.dart';
 import 'package:vaultara/features/platform/privacy_screen.dart';
 import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/repeating_payments.dart';
 import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
@@ -55,6 +58,29 @@ final StatementOverview _overview = StatementOverview(
     PaidTotal<BankFeeKind>(BankFeeKind.monthly, 2, 15),
   ],
   failed: const <PaidTotal<String>>[PaidTotal<String>('Photohelp', 3, 25.5)],
+);
+
+/// An amount the way the app writes it in English.
+String _money(double amount, String currency) =>
+    NumberFormat.simpleCurrency(locale: 'en', name: currency).format(amount);
+
+/// What was read on statements in one currency.
+StatementResult _result({
+  String currency = 'USD',
+  bool isSure = true,
+  List<RepeatingPayment> payments = const <RepeatingPayment>[],
+  StatementOverview overview = const StatementOverview(),
+  StatementProblem? problem,
+}) => StatementResult(
+  problem: problem,
+  statements: <CurrencyStatements>[
+    CurrencyStatements(
+      currency: currency,
+      isSure: isSure,
+      payments: payments,
+      overview: overview,
+    ),
+  ],
 );
 
 Future<void> _show(
@@ -114,7 +140,7 @@ void main() {
     PlanStore.current.value = const PlanState(tier: PlanTier.premium);
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         payments: <RepeatingPayment>[
           _paid('Virgin Active', 50, was: 42),
@@ -141,7 +167,7 @@ void main() {
     PlanStore.current.value = const PlanState(tier: PlanTier.premium);
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         payments: <RepeatingPayment>[
           _paid('Netflix', 10),
@@ -162,7 +188,7 @@ void main() {
   ) async {
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         problem: StatementProblem.unreadable,
         payments: <RepeatingPayment>[_paid('Netflix', 10)],
@@ -188,7 +214,7 @@ void main() {
     ]);
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         payments: <RepeatingPayment>[_paid('Virgin Active', 50)],
       ),
@@ -203,7 +229,7 @@ void main() {
     PlanStore.current.value = const PlanState(tier: PlanTier.free);
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         payments: <RepeatingPayment>[
           for (var i = 0; i < 5; i++) _paid('Service ${'ABCDE'[i]}', 10.0 + i),
@@ -233,7 +259,7 @@ void main() {
   testWidgets('shows what came in, what went out and over which days', (
     tester,
   ) async {
-    await _show(tester, StatementResult(currency: 'USD', overview: _overview));
+    await _show(tester, _result(currency: 'USD', overview: _overview));
     expect(find.text(loc.statementMoneyIn), findsOneWidget);
     expect(find.text(r'$24,000.00'), findsOneWidget);
     expect(find.text(loc.statementMoneyOut), findsOneWidget);
@@ -241,10 +267,87 @@ void main() {
     expect(find.text('1 October 2026 - 30 November 2026'), findsOneWidget);
   });
 
+  testWidgets('the user can choose another currency, and the ticks stay', (
+    tester,
+  ) async {
+    PlanStore.current.value = const PlanState(tier: PlanTier.premium);
+    await _show(
+      tester,
+      _result(
+        isSure: false,
+        overview: _overview,
+        payments: <RepeatingPayment>[_paid('Gym', 50), _paid('Music', 10)],
+      ),
+    );
+    expect(find.text(loc.statementCurrencyCheck), findsOneWidget);
+    await tester.tap(find.text('Music'));
+    await tester.pump();
+
+    await tester.ensureVisible(find.byType(CurrencyButton));
+    await tester.tap(find.byType(CurrencyButton));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'ZAR');
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(ListTile, 'ZAR').first);
+    await tester.pumpAndSettle();
+
+    // The same amounts in rand: what came in, and what the gym is in a year.
+    expect(find.text(_money(24000, 'ZAR')), findsOneWidget);
+    expect(find.text(loc.paymentPerYear(_money(600, 'ZAR'))), findsOneWidget);
+    expect(find.textContaining(r'$'), findsNothing);
+    expect(_ticked(tester, 'Gym'), isTrue);
+    expect(_ticked(tester, 'Music'), isFalse);
+    expect(
+      find.text(loc.statementCurrencyCheck),
+      findsNothing,
+      reason: 'the user has looked at it',
+    );
+  });
+
+  testWidgets('it only asks to look at a currency that is not certain', (
+    tester,
+  ) async {
+    await _show(tester, _result(overview: _overview));
+    expect(find.text(loc.statementCurrencyCheck), findsNothing);
+    expect(find.widgetWithText(CurrencyButton, 'USD'), findsOneWidget);
+  });
+
+  testWidgets('statements in two currencies are kept apart', (tester) async {
+    PlanStore.current.value = const PlanState(tier: PlanTier.premium);
+    await _show(
+      tester,
+      StatementResult(
+        statements: <CurrencyStatements>[
+          CurrencyStatements(
+            currency: 'ZAR',
+            payments: <RepeatingPayment>[_paid('Gym', 500)],
+            overview: const StatementOverview(moneyIn: 9000, moneyOut: 1500),
+          ),
+          CurrencyStatements(
+            currency: 'USD',
+            payments: <RepeatingPayment>[_paid('Music', 10)],
+            overview: const StatementOverview(moneyIn: 200, moneyOut: 30),
+          ),
+        ],
+      ),
+    );
+    for (final text in <String>[
+      _money(9000, 'ZAR'),
+      _money(1500, 'ZAR'),
+      _money(200, 'USD'),
+      _money(30, 'USD'),
+      // A year of each, in one card.
+      _money(6000, 'ZAR'),
+      _money(120, 'USD'),
+    ]) {
+      expect(find.text(text), findsOneWidget, reason: text);
+    }
+  });
+
   testWidgets('each name is there once with how often and the total', (
     tester,
   ) async {
-    await _show(tester, StatementResult(currency: 'USD', overview: _overview));
+    await _show(tester, _result(currency: 'USD', overview: _overview));
     Finder inRowOf(String name, String text) => find.descendant(
       of: find.ancestor(of: find.text(name), matching: find.byType(Row)).first,
       matching: find.text(text),
@@ -291,7 +394,7 @@ void main() {
   testWidgets('a long list starts short and opens', (tester) async {
     await _show(
       tester,
-      StatementResult(
+      _result(
         currency: 'USD',
         overview: StatementOverview(
           moneyOut: 100,
@@ -317,8 +420,9 @@ void main() {
       await tester.pumpWidget(const SizedBox.shrink());
       await _show(
         tester,
-        StatementResult(
+        _result(
           currency: 'USD',
+          isSure: false,
           overview: _overview,
           payments: <RepeatingPayment>[_paid('Netflix', 10)],
         ),

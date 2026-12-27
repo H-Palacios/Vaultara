@@ -7,6 +7,8 @@ import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/costs/data/display_currency.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
+import 'package:vaultara/features/costs/logic/country_currency.dart';
+import 'package:vaultara/features/costs/view/currency_button.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 
@@ -63,109 +65,17 @@ class CostField extends StatefulWidget {
     'KRW',
   ];
 
-  static const Map<String, String> _countryCurrency = {
-    'ZA': 'ZAR',
-    'US': 'USD',
-    'GB': 'GBP',
-    'NG': 'NGN',
-    'KE': 'KES',
-    'IN': 'INR',
-    'AU': 'AUD',
-    'CA': 'CAD',
-    'BR': 'BRL',
-    'MX': 'MXN',
-    'JP': 'JPY',
-    'CN': 'CNY',
-    'AE': 'AED',
-    'CH': 'CHF',
-    'LI': 'CHF',
-    'NZ': 'NZD',
-    'SG': 'SGD',
-    'HK': 'HKD',
-    'SE': 'SEK',
-    'NO': 'NOK',
-    'DK': 'DKK',
-    'PL': 'PLN',
-    'TR': 'TRY',
-    'SA': 'SAR',
-    'EG': 'EGP',
-    'GH': 'GHS',
-    'BW': 'BWP',
-    'NA': 'NAD',
-    'KR': 'KRW',
-    'LS': 'LSL',
-    'SZ': 'SZL',
-    'ZW': 'USD',
-    'ZM': 'ZMW',
-    'MZ': 'MZN',
-    'TZ': 'TZS',
-    'UG': 'UGX',
-    'RW': 'RWF',
-    'ET': 'ETB',
-    'MA': 'MAD',
-    'AR': 'ARS',
-    'CL': 'CLP',
-    'CO': 'COP',
-    'PE': 'PEN',
-    'RU': 'RUB',
-    'UA': 'UAH',
-    'CZ': 'CZK',
-    'HU': 'HUF',
-    'RO': 'RON',
-    'BG': 'BGN',
-    'IS': 'ISK',
-    'IL': 'ILS',
-    'QA': 'QAR',
-    'KW': 'KWD',
-    'PK': 'PKR',
-    'BD': 'BDT',
-    'LK': 'LKR',
-    'ID': 'IDR',
-    'MY': 'MYR',
-    'TH': 'THB',
-    'VN': 'VND',
-    'PH': 'PHP',
-    'TW': 'TWD',
-  };
-
-  static const Set<String> _euroCountries = {
-    'AT',
-    'BE',
-    'CY',
-    'DE',
-    'EE',
-    'ES',
-    'FI',
-    'FR',
-    'GR',
-    'HR',
-    'IE',
-    'IT',
-    'LT',
-    'LU',
-    'LV',
-    'MT',
-    'NL',
-    'PT',
-    'SI',
-    'SK',
-    'AD',
-    'MC',
-    'SM',
-    'VA',
-    'ME',
-    'XK',
-  };
-
+  /// The currency to start with: the one the user chose, or else that of the
+  /// country the phone is set to. Most languages of the app have no country,
+  /// so English alone does not say whether it is rand or dollars.
   static String defaultCurrency(Locale locale) {
     final chosen = DisplayCurrency.current();
     if (chosen != null) return chosen;
-    final country = (locale.countryCode ?? '').toUpperCase();
-    if (country.isNotEmpty) {
-      if (_euroCountries.contains(country)) return 'EUR';
-      final mapped = _countryCurrency[country];
-      if (mapped != null) return mapped;
-    }
+    final phone = WidgetsBinding.instance.platformDispatcher.locale;
+    final own =
+        CountryCurrency.of(phone.countryCode) ??
+        CountryCurrency.of(locale.countryCode);
+    if (own != null) return own;
     try {
       final name = NumberFormat.simpleCurrency(
         locale: SafeLocale.number(locale.toString()),
@@ -296,34 +206,9 @@ class _CostFieldState extends State<CostField> {
           ),
           suffixIcon: Padding(
             padding: const EdgeInsets.only(right: 6),
-            child: Tooltip(
-              message: loc.costCurrencyButtonTooltip,
-              child: TextButton(
-                onPressed: widget.enabled ? _pickCurrency : null,
-                style: TextButton.styleFrom(
-                  minimumSize: const Size(0, 36),
-                  padding: const EdgeInsets.only(left: 10, right: 4),
-                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                  backgroundColor: scheme.primary.withValues(alpha: 0.08),
-                  foregroundColor: scheme.primary,
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadius.circular(10),
-                  ),
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      code,
-                      style: const TextStyle(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const Icon(Icons.arrow_drop_down_rounded, size: 20),
-                  ],
-                ),
-              ),
+            child: CurrencyButton(
+              code: code,
+              onPressed: widget.enabled ? _pickCurrency : null,
             ),
           ),
         ).copyWith(
