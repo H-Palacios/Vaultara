@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Maalinta ugu horreysa ee ay lacag qaadato",
   "trialReminderBody": "Waxay lacag qaadanaysaa laga bilaabo {date}. Jooji ka hor haddii aadan rabin.",
   "findPaymentsTitle": "Hel waxa aan bixiyo",
-  "findPaymentsBody": "Dooro warqadda xisaabta bangiga oo arag lacag bixin kasta oo soo noqnoqota.",
+  "findPaymentsBody": "Dooro warqadda xisaabta bangiga ama kaarka credit-ka oo arag lacag bixin kasta oo soo noqnoqota.",
   "findPaymentsPrivate": "Warqadda waxaa lagu akhriyaa taleefankan. Lama kaydiyo lamana diro.",
   "findPaymentsTip": "Ka dooro PDF-ka abka bangigaaga, ama halkaas uga wadaag Vaultara. Mar kasta oo aad bilo badan doorato, wax badan ayaa la helayaa. Waxaad hal mar dooran kartaa dhowr fayl.",
   "findPaymentsPick": "Dooro warqadaha",
@@ -4440,5 +4440,6 @@
   "statementCash": "Lacag caddaan ah oo la bixiyay",
   "statementNoName": "Magac kuma jiro warqadda",
   "screenshotsBlockedNote": "Shaashad qabashada waa la xannibay shaashaddan. Waxaad ka ogolaan kartaa {place}.",
-  "registrationFailed": "Diiwaangelintu way fashilantay. Mar kale isku day."
+  "registrationFailed": "Diiwaangelintu way fashilantay. Mar kale isku day.",
+  "statementCurrencyCheck": "Warqaddu ma sheegayso lacagta ay ku qoran tahay. Hubi in tani sax tahay."
 }

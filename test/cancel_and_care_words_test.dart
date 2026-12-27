@@ -142,6 +142,23 @@ void main() {
     }
   });
 
+  test('it says that a credit card statement can be read too', () {
+    expect(en.findPaymentsBody, contains('bank or credit card statement'));
+    // The words for a card in languages that this can check.
+    for (final (language, card) in const <(String, String)>[
+      ('af', 'kredietkaart'),
+      ('de', 'Kreditkarten'),
+      ('es', 'tarjeta de crédito'),
+      ('pt', 'cartão de crédito'),
+      ('fr', 'carte de crédit'),
+      ('zu', 'sekhadi'),
+      ('zh', '信用卡'),
+    ]) {
+      final l = lookupAppLocalizations(Locale(language));
+      expect(l.findPaymentsBody, contains(card), reason: language);
+    }
+  });
+
   test('what is on a statement has its own words in every language', () {
     List<String> fees(AppLocalizations l) => <String>[
       for (final kind in BankFeeKind.values) BankFeeText.of(l, kind),
@@ -191,6 +208,8 @@ void main() {
       l.findPaymentsTip,
       l.findPaymentsUnreadable,
       l.findPaymentsNothing,
+      l.findPaymentsBody,
+      l.statementCurrencyCheck,
     ];
     final english = hints(en);
     for (final locale in AppLocalizations.supportedLocales) {

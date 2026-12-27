@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Prvi dan, ko vzame denar",
   "trialReminderBody": "Denar jemlje od {date}. Če tega ne želite, odpovejte prej.",
   "findPaymentsTitle": "Najdi, za kaj plačujem",
-  "findPaymentsBody": "Izberite bančni izpisek in si oglejte vsako plačilo, ki se ponavlja.",
+  "findPaymentsBody": "Izberite izpisek banke ali kreditne kartice in si oglejte vsako plačilo, ki se ponavlja.",
   "findPaymentsPrivate": "Izpisek se prebere v tem telefonu. Ne shrani se in se ne pošlje.",
   "findPaymentsTip": "Izberite PDF iz aplikacije svoje banke ali ga od tam delite z Vaultara. Več mesecev ko izberete, več se najde. Hkrati lahko izberete več datotek.",
   "findPaymentsPick": "Izberi izpiske",
@@ -4440,5 +4440,6 @@
   "statementCash": "Dvignjena gotovina",
   "statementNoName": "Na izpisku ni imena",
   "screenshotsBlockedNote": "Posnetki zaslona so na tem zaslonu blokirani. Dovolite jih lahko v {place}.",
-  "registrationFailed": "Registracija ni uspela. Poskusite znova."
+  "registrationFailed": "Registracija ni uspela. Poskusite znova.",
+  "statementCurrencyCheck": "Na izpisku ne piše, v kateri valuti je. Preverite, ali je ta prava."
 }

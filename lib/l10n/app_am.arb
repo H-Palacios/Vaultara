@@ -4420,7 +4420,7 @@
   "contractTrialDay": "ገንዘብ የሚወስድበት የመጀመሪያ ቀን",
   "trialReminderBody": "ከ{date} ጀምሮ ገንዘብ ይወስዳል። ካልፈለጉት ከዚያ በፊት ይሰርዙ።",
   "findPaymentsTitle": "የምከፍልባቸውን አግኝ",
-  "findPaymentsBody": "የባንክ መግለጫ ይምረጡ እና የሚደጋገም እያንዳንዱን ክፍያ ይመልከቱ።",
+  "findPaymentsBody": "የባንክ ወይም የክሬዲት ካርድ መግለጫ ይምረጡ እና የሚደጋገም እያንዳንዱን ክፍያ ይመልከቱ።",
   "findPaymentsPrivate": "መግለጫው የሚነበበው በዚህ ስልክ ላይ ነው። አይቀመጥም፣ አይላክምም።",
   "findPaymentsTip": "ከባንክ መተግበሪያዎ PDF ይምረጡ፣ ወይም ከዚያ ወደ Vaultara ያጋሩት። ብዙ ወራት በመረጡ ቁጥር የበለጠ ይገኛል። በአንድ ጊዜ ብዙ ፋይሎችን መምረጥ ይችላሉ።",
   "findPaymentsPick": "መግለጫዎችን ይምረጡ",
@@ -4478,5 +4478,6 @@
   "statementCash": "የወጣ ጥሬ ገንዘብ",
   "statementNoName": "በመግለጫው ላይ ስም የለም",
   "screenshotsBlockedNote": "በዚህ ማያ ገጽ ላይ ቅጽበታዊ ገጽ እይታዎች ታግደዋል። በ{place} ውስጥ ሊፈቅዷቸው ይችላሉ።",
-  "registrationFailed": "ምዝገባ አልተሳካም። እባክዎ እንደገና ይሞክሩ።"
+  "registrationFailed": "ምዝገባ አልተሳካም። እባክዎ እንደገና ይሞክሩ።",
+  "statementCurrencyCheck": "መግለጫው በየትኛው ምንዛሬ እንደሆነ አይገልጽም። ይህ ትክክል መሆኑን ያረጋግጡ።"
 }

@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Ngày đầu tiên bị trừ tiền",
   "trialReminderBody": "Sẽ trừ tiền từ {date}. Hãy hủy trước ngày đó nếu bạn không muốn.",
   "findPaymentsTitle": "Tìm những gì tôi đang trả",
-  "findPaymentsBody": "Chọn sao kê ngân hàng và xem mọi khoản thanh toán lặp lại.",
+  "findPaymentsBody": "Chọn sao kê ngân hàng hoặc thẻ tín dụng và xem mọi khoản thanh toán lặp lại.",
   "findPaymentsPrivate": "Sao kê được đọc ngay trên điện thoại này. Không lưu và không gửi đi.",
   "findPaymentsTip": "Chọn tệp PDF từ ứng dụng ngân hàng của bạn, hoặc chia sẻ từ đó sang Vaultara. Bạn chọn càng nhiều tháng thì tìm được càng nhiều. Bạn có thể chọn nhiều tệp cùng lúc.",
   "findPaymentsPick": "Chọn sao kê",
@@ -4440,5 +4440,6 @@
   "statementCash": "Tiền mặt đã rút",
   "statementNoName": "Không có tên trên sao kê",
   "screenshotsBlockedNote": "Ảnh chụp màn hình bị chặn trên màn hình này. Bạn có thể cho phép trong {place}.",
-  "registrationFailed": "Đăng ký thất bại. Vui lòng thử lại."
+  "registrationFailed": "Đăng ký thất bại. Vui lòng thử lại.",
+  "statementCurrencyCheck": "Sao kê không ghi là loại tiền tệ nào. Hãy kiểm tra xem loại này có đúng không."
 }

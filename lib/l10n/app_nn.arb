@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Første dag han tek pengar",
   "trialReminderBody": "Han tek pengar frå {date}. Sei opp før det om du ikkje vil ha han.",
   "findPaymentsTitle": "Finn kva eg betaler for",
-  "findPaymentsBody": "Vel ei kontoutskrift og sjå kvar betaling som kjem igjen.",
+  "findPaymentsBody": "Vel ei kontoutskrift eller kredittkortutskrift og sjå kvar betaling som kjem igjen.",
   "findPaymentsPrivate": "Kontoutskrifta blir lesen på denne telefonen. Ho blir ikkje lagra og ikkje send.",
   "findPaymentsTip": "Vel PDF-fila frå appen til banken din, eller del ho derifrå til Vaultara. Jo fleire månader du vel, jo meir blir funne. Du kan velje fleire filer på éin gong.",
   "findPaymentsPick": "Vel kontoutskrifter",
@@ -4440,5 +4440,6 @@
   "statementCash": "Uttak av kontantar",
   "statementNoName": "Ikkje noko namn på kontoutskrifta",
   "screenshotsBlockedNote": "Skjermbilete er blokkerte på denne skjermen. Du kan tillate dei i {place}.",
-  "registrationFailed": "Registrering feila. Prøv igjen."
+  "registrationFailed": "Registrering feila. Prøv igjen.",
+  "statementCurrencyCheck": "Det står ikkje på utskrifta kva valuta ho er i. Sjekk at denne er rett."
 }

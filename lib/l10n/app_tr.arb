@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Paranın ilk çekileceği gün",
   "trialReminderBody": "{date} tarihinden itibaren para çekilir. İstemiyorsanız ondan önce iptal edin.",
   "findPaymentsTitle": "Neye ödediğimi bul",
-  "findPaymentsBody": "Bir banka ekstresi seçin ve tekrarlanan her ödemeyi görün.",
+  "findPaymentsBody": "Bir banka veya kredi kartı ekstresi seçin ve tekrarlanan her ödemeyi görün.",
   "findPaymentsPrivate": "Ekstre bu telefonda okunur. Kaydedilmez ve gönderilmez.",
   "findPaymentsTip": "Banka uygulamanızdan PDF'yi seçin veya oradan Vaultara ile paylaşın. Ne kadar çok ay seçerseniz o kadar çok şey bulunur. Aynı anda birkaç dosya seçebilirsiniz.",
   "findPaymentsPick": "Ekstre seç",
@@ -4440,5 +4440,6 @@
   "statementCash": "Çekilen nakit",
   "statementNoName": "Ekstrede ad yok",
   "screenshotsBlockedNote": "Bu ekranda ekran görüntüsü alma engellendi. {place} bölümünden izin verebilirsiniz.",
-  "registrationFailed": "Kayıt başarısız oldu. Lütfen tekrar deneyin."
+  "registrationFailed": "Kayıt başarısız oldu. Lütfen tekrar deneyin.",
+  "statementCurrencyCheck": "Ekstrede hangi para biriminde olduğu yazmıyor. Bunun doğru olduğunu kontrol edin."
 }

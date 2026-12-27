@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Eerste dag dat er wordt afgeschreven",
   "trialReminderBody": "Vanaf {date} wordt er afgeschreven. Zeg voor die tijd op als je het niet wilt.",
   "findPaymentsTitle": "Vind waar ik voor betaal",
-  "findPaymentsBody": "Kies een bankafschrift en zie elke betaling die terugkomt.",
+  "findPaymentsBody": "Kies een bankafschrift of creditcardafschrift en zie elke betaling die terugkomt.",
   "findPaymentsPrivate": "Het afschrift wordt op deze telefoon gelezen. Het wordt niet opgeslagen en niet verstuurd.",
   "findPaymentsTip": "Kies de PDF uit de app van je bank, of deel hem van daaruit met Vaultara. Hoe meer maanden je kiest, hoe meer er wordt gevonden. Je kunt meerdere bestanden tegelijk kiezen.",
   "findPaymentsPick": "Afschriften kiezen",
@@ -4440,5 +4440,6 @@
   "statementCash": "Opgenomen contant geld",
   "statementNoName": "Geen naam op het afschrift",
   "screenshotsBlockedNote": "Schermafbeeldingen zijn geblokkeerd op dit scherm. Je kunt ze toestaan in {place}.",
-  "registrationFailed": "Registratie mislukt. Probeer opnieuw."
+  "registrationFailed": "Registratie mislukt. Probeer opnieuw.",
+  "statementCurrencyCheck": "Op het afschrift staat niet in welke valuta het is. Controleer of deze klopt."
 }

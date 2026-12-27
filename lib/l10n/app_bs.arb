@@ -4413,7 +4413,7 @@
   "contractTrialDay": "Prvi dan kada uzima novac",
   "trialReminderBody": "Uzima novac od {date}. Otkažite prije toga ako to ne želite.",
   "findPaymentsTitle": "Pronađi šta plaćam",
-  "findPaymentsBody": "Odaberite bankovni izvod i vidite svako plaćanje koje se ponavlja.",
+  "findPaymentsBody": "Odaberite izvod banke ili kreditne kartice i vidite svako plaćanje koje se ponavlja.",
   "findPaymentsPrivate": "Izvod se čita na ovom telefonu. Ne čuva se i ne šalje.",
   "findPaymentsTip": "Odaberite PDF iz aplikacije vaše banke ili ga odatle podijelite u Vaultara. Što više mjeseci odaberete, to se više pronađe. Možete odabrati više datoteka odjednom.",
   "findPaymentsPick": "Odaberi izvode",
@@ -4471,5 +4471,6 @@
   "statementCash": "Podignuta gotovina",
   "statementNoName": "Nema imena na izvodu",
   "screenshotsBlockedNote": "Snimci ekrana su blokirani na ovom ekranu. Možete ih dozvoliti u {place}.",
-  "registrationFailed": "Registracija nije uspjela. Pokušajte ponovo."
+  "registrationFailed": "Registracija nije uspjela. Pokušajte ponovo.",
+  "statementCurrencyCheck": "Na izvodu ne piše u kojoj je valuti. Provjerite je li ova tačna."
 }

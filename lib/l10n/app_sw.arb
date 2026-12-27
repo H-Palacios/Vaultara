@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Siku ya kwanza inapochukua pesa",
   "trialReminderBody": "Itachukua pesa kuanzia {date}. Ghairi kabla ya hapo kama huitaki.",
   "findPaymentsTitle": "Tafuta ninacholipia",
-  "findPaymentsBody": "Chagua taarifa ya benki uone kila malipo yanayojirudia.",
+  "findPaymentsBody": "Chagua taarifa ya benki au ya kadi ya mkopo uone kila malipo yanayojirudia.",
   "findPaymentsPrivate": "Taarifa inasomwa kwenye simu hii. Haihifadhiwi na haitumwi.",
   "findPaymentsTip": "Chagua PDF kutoka programu ya benki yako, au ishiriki kutoka huko kwenda Vaultara. Ukichagua miezi mingi zaidi, vinapatikana vingi zaidi. Unaweza kuchagua faili kadhaa kwa pamoja.",
   "findPaymentsPick": "Chagua taarifa",
@@ -4440,5 +4440,6 @@
   "statementCash": "Pesa taslimu zilizotolewa",
   "statementNoName": "Hakuna jina kwenye taarifa",
   "screenshotsBlockedNote": "Picha za skrini zimezuiwa kwenye skrini hii. Unaweza kuziruhusu katika {place}.",
-  "registrationFailed": "Usajili umeshindikana. Tafadhali jaribu tena."
+  "registrationFailed": "Usajili umeshindikana. Tafadhali jaribu tena.",
+  "statementCurrencyCheck": "Taarifa haisemi iko katika sarafu gani. Angalia kama hii ni sahihi."
 }

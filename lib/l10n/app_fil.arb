@@ -4394,7 +4394,7 @@
   "contractTrialDay": "Unang araw ng paniningil",
   "trialReminderBody": "Maniningil ito mula {date}. Kanselahin bago noon kung ayaw mo nito.",
   "findPaymentsTitle": "Hanapin ang binabayaran ko",
-  "findPaymentsBody": "Pumili ng bank statement at tingnan ang bawat bayad na umuulit.",
+  "findPaymentsBody": "Pumili ng bank o credit card statement at tingnan ang bawat bayad na umuulit.",
   "findPaymentsPrivate": "Binabasa ang statement sa teleponong ito. Hindi ito sine-save at hindi ipinapadala.",
   "findPaymentsTip": "Piliin ang PDF mula sa app ng bangko mo, o i-share ito mula roon papunta sa Vaultara. Kapag mas maraming buwan ang pinili mo, mas marami ang mahahanap. Puwede kang pumili ng ilang file nang sabay.",
   "findPaymentsPick": "Pumili ng mga statement",
@@ -4452,5 +4452,6 @@
   "statementCash": "Na-withdraw na cash",
   "statementNoName": "Walang pangalan sa statement",
   "screenshotsBlockedNote": "Naka-block ang mga screenshot sa screen na ito. Puwede mong payagan ang mga ito sa {place}.",
-  "registrationFailed": "Hindi nagtagumpay ang pagrehistro. Subukan muli."
+  "registrationFailed": "Hindi nagtagumpay ang pagrehistro. Subukan muli.",
+  "statementCurrencyCheck": "Hindi nakasulat sa statement kung anong pera ang gamit nito. Tingnan kung tama ito."
 }

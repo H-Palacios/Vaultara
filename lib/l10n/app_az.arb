@@ -4167,7 +4167,7 @@
   "contractTrialDay": "Pulun ilk çıxılacağı gün",
   "trialReminderBody": "{date} tarixindən pul çıxılır. İstəmirsinizsə, ondan əvvəl ləğv edin.",
   "findPaymentsTitle": "Nə üçün ödədiyimi tap",
-  "findPaymentsBody": "Bank çıxarışını seçin və təkrarlanan hər ödənişi görün.",
+  "findPaymentsBody": "Bank və ya kredit kartı çıxarışını seçin və təkrarlanan hər ödənişi görün.",
   "findPaymentsPrivate": "Çıxarış bu telefonda oxunur. Saxlanmır və göndərilmir.",
   "findPaymentsTip": "Bank tətbiqinizdən PDF faylını seçin və ya oradan Vaultara ilə paylaşın. Nə qədər çox ay seçsəniz, o qədər çox tapılır. Bir dəfəyə bir neçə fayl seçə bilərsiniz.",
   "findPaymentsPick": "Çıxarışları seç",
@@ -4225,5 +4225,6 @@
   "statementCash": "Çıxarılan nağd pul",
   "statementNoName": "Çıxarışda ad yoxdur",
   "screenshotsBlockedNote": "Bu ekranda ekran şəkilləri bloklanıb. Onlara {place} bölməsində icazə verə bilərsiniz.",
-  "registrationFailed": "Qeydiyyat alınmadı. Yenidən cəhd edin."
+  "registrationFailed": "Qeydiyyat alınmadı. Yenidən cəhd edin.",
+  "statementCurrencyCheck": "Çıxarışda hansı valyutada olduğu yazılmayıb. Bunun düzgün olduğunu yoxlayın."
 }

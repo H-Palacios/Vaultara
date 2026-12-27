@@ -4167,7 +4167,7 @@
   "contractTrialDay": "Pul yechiladigan birinchi kun",
   "trialReminderBody": "{date} dan pul yechiladi. Istamasangiz, undan oldin bekor qiling.",
   "findPaymentsTitle": "Nimaga toʻlashimni topish",
-  "findPaymentsBody": "Bank koʻchirmasini tanlang va takrorlanadigan har bir toʻlovni koʻring.",
+  "findPaymentsBody": "Bank yoki kredit karta koʻchirmasini tanlang va takrorlanadigan har bir toʻlovni koʻring.",
   "findPaymentsPrivate": "Koʻchirma shu telefonda oʻqiladi. U saqlanmaydi va yuborilmaydi.",
   "findPaymentsTip": "Bankingiz ilovasidan PDF faylni tanlang yoki uni oʻsha yerdan Vaultara bilan ulashing. Qancha koʻp oy tanlasangiz, shuncha koʻp topiladi. Bir vaqtda bir nechta fayl tanlashingiz mumkin.",
   "findPaymentsPick": "Koʻchirmalarni tanlash",
@@ -4225,5 +4225,6 @@
   "statementCash": "Yechilgan naqd pul",
   "statementNoName": "Koʻchirmada nom yoʻq",
   "screenshotsBlockedNote": "Bu ekranda skrinshotlar bloklangan. Ularga {place} boʻlimida ruxsat berishingiz mumkin.",
-  "registrationFailed": "Roʻyxatdan oʻtib boʻlmadi. Qaytadan urinib koʻring."
+  "registrationFailed": "Roʻyxatdan oʻtib boʻlmadi. Qaytadan urinib koʻring.",
+  "statementCurrencyCheck": "Koʻchirmada u qaysi valyutada ekani yozilmagan. Bu toʻgʻri ekanini tekshiring."
 }

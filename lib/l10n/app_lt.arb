@@ -4400,7 +4400,7 @@
   "contractTrialDay": "Pirma diena, kai nuskaičiuojami pinigai",
   "trialReminderBody": "Pinigai nuskaičiuojami nuo {date}. Jei nenorite, atšaukite iki tol.",
   "findPaymentsTitle": "Rasti, už ką moku",
-  "findPaymentsBody": "Pasirinkite banko išrašą ir pamatykite kiekvieną pasikartojantį mokėjimą.",
+  "findPaymentsBody": "Pasirinkite banko arba kredito kortelės išrašą ir pamatykite kiekvieną pasikartojantį mokėjimą.",
   "findPaymentsPrivate": "Išrašas skaitomas šiame telefone. Jis neįrašomas ir nesiunčiamas.",
   "findPaymentsTip": "Pasirinkite PDF iš savo banko programėlės arba iš ten bendrinkite jį su Vaultara. Kuo daugiau mėnesių pasirinksite, tuo daugiau bus rasta. Vienu metu galite pasirinkti kelis failus.",
   "findPaymentsPick": "Pasirinkti išrašus",
@@ -4458,5 +4458,6 @@
   "statementCash": "Išgryninti pinigai",
   "statementNoName": "Išraše nėra pavadinimo",
   "screenshotsBlockedNote": "Šiame ekrane ekrano nuotraukos užblokuotos. Jas leisti galite čia: {place}.",
-  "registrationFailed": "Registracija nepavyko. Bandykite dar kartą."
+  "registrationFailed": "Registracija nepavyko. Bandykite dar kartą.",
+  "statementCurrencyCheck": "Išraše nenurodyta, kokia tai valiuta. Patikrinkite, ar ši teisinga."
 }

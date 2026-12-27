@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Pierwszy dzień pobrania pieniędzy",
   "trialReminderBody": "Pieniądze będą pobierane od {date}. Zrezygnuj wcześniej, jeśli tego nie chcesz.",
   "findPaymentsTitle": "Znajdź, za co płacę",
-  "findPaymentsBody": "Wybierz wyciąg z banku i zobacz każdą płatność, która się powtarza.",
+  "findPaymentsBody": "Wybierz wyciąg z banku lub karty kredytowej i zobacz każdą płatność, która się powtarza.",
   "findPaymentsPrivate": "Wyciąg jest odczytywany na tym telefonie. Nie jest zapisywany ani wysyłany.",
   "findPaymentsTip": "Wybierz PDF z aplikacji swojego banku albo udostępnij go stamtąd do Vaultara. Im więcej miesięcy wybierzesz, tym więcej się znajdzie. Możesz wybrać kilka plików naraz.",
   "findPaymentsPick": "Wybierz wyciągi",
@@ -4440,5 +4440,6 @@
   "statementCash": "Wypłacona gotówka",
   "statementNoName": "Brak nazwy na wyciągu",
   "screenshotsBlockedNote": "Zrzuty ekranu są zablokowane na tym ekranie. Możesz na nie zezwolić w {place}.",
-  "registrationFailed": "Rejestracja nie powiodła się. Spróbuj ponownie."
+  "registrationFailed": "Rejestracja nie powiodła się. Spróbuj ponownie.",
+  "statementCurrencyCheck": "Na wyciągu nie ma informacji, w jakiej jest walucie. Sprawdź, czy ta jest właściwa."
 }

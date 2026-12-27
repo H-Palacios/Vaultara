@@ -56,10 +56,9 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
       }
       ActionFeedbackSnackbar.showError(context, _message(loc, e.kind));
     } catch (_) {
-      if (mounted) ActionFeedbackSnackbar.showError(
-        context,
-        loc.passkeyAddFailed,
-      );
+      if (mounted) {
+        ActionFeedbackSnackbar.showError(context, loc.passkeyAddFailed);
+      }
     } finally {
       if (mounted) setState(() => _busy = false);
     }
@@ -88,10 +87,9 @@ class _PasskeysScreenState extends State<PasskeysScreen> {
     try {
       await PasskeyService.remove(item.id);
     } catch (_) {
-      if (mounted) ActionFeedbackSnackbar.showError(
-        context,
-        loc.passkeyAddFailed,
-      );
+      if (mounted) {
+        ActionFeedbackSnackbar.showError(context, loc.passkeyAddFailed);
+      }
     }
     if (mounted) _reload();
   }

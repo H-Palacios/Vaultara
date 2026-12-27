@@ -4374,7 +4374,7 @@
   "contractTrialDay": "Usuku lokuqala ethatha ngalo imali",
   "trialReminderBody": "Ithatha imali kusukela ngo-{date}. Khansela ngaphambi kwalokho uma ungayifuni.",
   "findPaymentsTitle": "Thola engikukhokhelayo",
-  "findPaymentsBody": "Khetha isitatimende sasebhange ubone yonke inkokhelo ephindaphindayo.",
+  "findPaymentsBody": "Khetha isitatimende sasebhange noma sekhadi lesikweletu ubone yonke inkokhelo ephindaphindayo.",
   "findPaymentsPrivate": "Isitatimende sifundwa kule foni. Asilondolozwa futhi asithunyelwa.",
   "findPaymentsTip": "Khetha i-PDF ku-app yebhange lakho, noma yabelane ngayo usuka lapho uye ku-Vaultara. Uma ukhetha izinyanga eziningi, kutholakala okuningi. Ungakhetha amafayela amaningana ngesikhathi esisodwa.",
   "findPaymentsPick": "Khetha izitatimende",
@@ -4432,5 +4432,6 @@
   "statementCash": "Ukheshi okhishiwe",
   "statementNoName": "Alikho igama esitatimendeni",
   "screenshotsBlockedNote": "Izithombe-skrini zivinjiwe kulesi sikrini. Ungazivumela ku-{place}.",
-  "registrationFailed": "Ukubhalisa kwehlulekile. Zama futhi."
+  "registrationFailed": "Ukubhalisa kwehlulekile. Zama futhi.",
+  "statementCurrencyCheck": "Isitatimende asisho ukuthi sikuyiphi imali. Hlola ukuthi le ilungile yini."
 }

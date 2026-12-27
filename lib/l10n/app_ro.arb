@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Prima zi în care ia bani",
   "trialReminderBody": "Ia bani din {date}. Anulează înainte dacă nu îl vrei.",
   "findPaymentsTitle": "Găsește pentru ce plătesc",
-  "findPaymentsBody": "Alege un extras de cont și vezi fiecare plată care se repetă.",
+  "findPaymentsBody": "Alege un extras de cont sau de card de credit și vezi fiecare plată care se repetă.",
   "findPaymentsPrivate": "Extrasul este citit pe acest telefon. Nu este salvat și nu este trimis.",
   "findPaymentsTip": "Alege PDF-ul din aplicația băncii tale sau distribuie-l de acolo către Vaultara. Cu cât alegi mai multe luni, cu atât se găsesc mai multe. Poți alege mai multe fișiere odată.",
   "findPaymentsPick": "Alege extrase",
@@ -4440,5 +4440,6 @@
   "statementCash": "Numerar retras",
   "statementNoName": "Niciun nume pe extras",
   "screenshotsBlockedNote": "Capturile de ecran sunt blocate pe acest ecran. Le poți permite în {place}.",
-  "registrationFailed": "Înregistrarea a eșuat. Încearcă din nou."
+  "registrationFailed": "Înregistrarea a eșuat. Încearcă din nou.",
+  "statementCurrencyCheck": "Pe extras nu scrie în ce monedă este. Verifică dacă aceasta este corectă."
 }

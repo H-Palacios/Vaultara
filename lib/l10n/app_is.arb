@@ -4387,7 +4387,7 @@
   "contractTrialDay": "Fyrsti dagurinn sem það tekur peninga",
   "trialReminderBody": "Það tekur peninga frá {date}. Segðu upp fyrir þann tíma ef þú vilt það ekki.",
   "findPaymentsTitle": "Finna hvað ég borga fyrir",
-  "findPaymentsBody": "Veldu bankayfirlit og sjáðu hverja greiðslu sem kemur aftur.",
+  "findPaymentsBody": "Veldu bankayfirlit eða kreditkortayfirlit og sjáðu hverja greiðslu sem kemur aftur.",
   "findPaymentsPrivate": "Yfirlitið er lesið í þessum síma. Það er hvorki vistað né sent.",
   "findPaymentsTip": "Veldu PDF-skrána úr appi bankans þíns, eða deildu henni þaðan með Vaultara. Því fleiri mánuði sem þú velur, því meira finnst. Þú getur valið margar skrár í einu.",
   "findPaymentsPick": "Velja yfirlit",
@@ -4445,5 +4445,6 @@
   "statementCash": "Úttekið reiðufé",
   "statementNoName": "Ekkert nafn á yfirlitinu",
   "screenshotsBlockedNote": "Skjáskot eru læst á þessum skjá. Þú getur leyft þau í {place}.",
-  "registrationFailed": "Skráning mistókst. Reyndu aftur."
+  "registrationFailed": "Skráning mistókst. Reyndu aftur.",
+  "statementCurrencyCheck": "Á yfirlitinu kemur ekki fram í hvaða gjaldmiðli það er. Athugaðu hvort þessi sé réttur."
 }

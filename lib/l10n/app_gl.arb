@@ -4394,7 +4394,7 @@
   "contractTrialDay": "Primeiro día que cobra",
   "trialReminderBody": "Cobra desde o {date}. Cancela antes se non o queres.",
   "findPaymentsTitle": "Atopar o que pago",
-  "findPaymentsBody": "Escolle un extracto bancario e mira cada pago que se repite.",
+  "findPaymentsBody": "Escolle un extracto bancario ou de tarxeta de crédito e mira cada pago que se repite.",
   "findPaymentsPrivate": "O extracto lese neste teléfono. Non se garda nin se envía.",
   "findPaymentsTip": "Escolle o PDF da aplicación do teu banco ou compárteo desde alí con Vaultara. Cantos máis meses escollas, máis atopa. Podes escoller varios ficheiros á vez.",
   "findPaymentsPick": "Escoller extractos",
@@ -4452,5 +4452,6 @@
   "statementCash": "Efectivo retirado",
   "statementNoName": "Sen nome no extracto",
   "screenshotsBlockedNote": "As capturas de pantalla están bloqueadas nesta pantalla. Podes permitilas en {place}.",
-  "registrationFailed": "Erro ao rexistrarse. Téntao de novo."
+  "registrationFailed": "Erro ao rexistrarse. Téntao de novo.",
+  "statementCurrencyCheck": "O extracto non di en que moeda está. Comproba que esta sexa a correcta."
 }

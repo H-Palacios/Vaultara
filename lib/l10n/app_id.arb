@@ -4387,7 +4387,7 @@
   "contractTrialDay": "Hari pertama uang ditagih",
   "trialReminderBody": "Uang ditagih mulai {date}. Batalkan sebelum itu jika Anda tidak mau.",
   "findPaymentsTitle": "Temukan yang saya bayar",
-  "findPaymentsBody": "Pilih rekening koran dan lihat setiap pembayaran yang berulang.",
+  "findPaymentsBody": "Pilih rekening koran atau tagihan kartu kredit dan lihat setiap pembayaran yang berulang.",
   "findPaymentsPrivate": "Rekening koran dibaca di ponsel ini. Tidak disimpan dan tidak dikirim.",
   "findPaymentsTip": "Pilih PDF dari aplikasi bank Anda, atau bagikan dari sana ke Vaultara. Makin banyak bulan yang Anda pilih, makin banyak yang ditemukan. Anda bisa memilih beberapa file sekaligus.",
   "findPaymentsPick": "Pilih rekening koran",
@@ -4445,5 +4445,6 @@
   "statementCash": "Tunai yang ditarik",
   "statementNoName": "Tidak ada nama di rekening koran",
   "screenshotsBlockedNote": "Tangkapan layar diblokir di layar ini. Anda dapat mengizinkannya di {place}.",
-  "registrationFailed": "Pendaftaran gagal. Silakan coba lagi."
+  "registrationFailed": "Pendaftaran gagal. Silakan coba lagi.",
+  "statementCurrencyCheck": "Dokumen ini tidak menyebutkan mata uangnya. Pastikan mata uang ini benar."
 }

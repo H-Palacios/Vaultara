@@ -17,6 +17,7 @@ class DueCard extends StatelessWidget {
   final bool outlined;
 
   const DueCard({
+    super.key,
     required this.icon,
     required this.colour,
     required this.title,

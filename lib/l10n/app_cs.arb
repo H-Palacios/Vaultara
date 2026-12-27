@@ -4413,7 +4413,7 @@
   "contractTrialDay": "První den, kdy si strhne peníze",
   "trialReminderBody": "Peníze strhává od {date}. Pokud to nechcete, zrušte to dřív.",
   "findPaymentsTitle": "Najít, za co platím",
-  "findPaymentsBody": "Vyberte výpis z účtu a uvidíte každou platbu, která se opakuje.",
+  "findPaymentsBody": "Vyberte výpis z účtu nebo z kreditní karty a uvidíte každou platbu, která se opakuje.",
   "findPaymentsPrivate": "Výpis se čte v tomto telefonu. Neukládá se a nikam se neposílá.",
   "findPaymentsTip": "Vyberte PDF z aplikace své banky nebo ho odtud sdílejte do Vaultara. Čím více měsíců vyberete, tím více se najde. Můžete vybrat několik souborů najednou.",
   "findPaymentsPick": "Vybrat výpisy",
@@ -4471,5 +4471,6 @@
   "statementCash": "Vybraná hotovost",
   "statementNoName": "Na výpisu není jméno",
   "screenshotsBlockedNote": "Na této obrazovce jsou snímky obrazovky blokované. Povolit je můžete v {place}.",
-  "registrationFailed": "Registrace se nezdařila. Zkuste to znovu."
+  "registrationFailed": "Registrace se nezdařila. Zkuste to znovu.",
+  "statementCurrencyCheck": "Na výpisu není uvedeno, v jaké je měně. Zkontrolujte, zda je tato správná."
 }

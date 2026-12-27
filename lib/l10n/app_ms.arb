@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Hari pertama ia mengambil wang",
   "trialReminderBody": "Ia mengambil wang mulai {date}. Batalkan sebelum itu jika anda tidak mahu.",
   "findPaymentsTitle": "Cari apa yang saya bayar",
-  "findPaymentsBody": "Pilih penyata bank dan lihat setiap bayaran yang berulang.",
+  "findPaymentsBody": "Pilih penyata bank atau kad kredit dan lihat setiap bayaran yang berulang.",
   "findPaymentsPrivate": "Penyata dibaca pada telefon ini. Ia tidak disimpan dan tidak dihantar.",
   "findPaymentsTip": "Pilih PDF daripada aplikasi bank anda, atau kongsikannya dari sana ke Vaultara. Lebih banyak bulan yang anda pilih, lebih banyak yang ditemui. Anda boleh memilih beberapa fail serentak.",
   "findPaymentsPick": "Pilih penyata",
@@ -4440,5 +4440,6 @@
   "statementCash": "Tunai dikeluarkan",
   "statementNoName": "Tiada nama pada penyata",
   "screenshotsBlockedNote": "Tangkapan skrin disekat pada skrin ini. Anda boleh membenarkannya di {place}.",
-  "registrationFailed": "Pendaftaran gagal. Sila cuba lagi."
+  "registrationFailed": "Pendaftaran gagal. Sila cuba lagi.",
+  "statementCurrencyCheck": "Penyata ini tidak menyatakan mata wangnya. Semak sama ada yang ini betul."
 }

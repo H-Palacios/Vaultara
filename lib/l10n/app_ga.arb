@@ -4394,7 +4394,7 @@
   "contractTrialDay": "An chéad lá a mbaineann sé airgead",
   "trialReminderBody": "Baineann sé airgead ó {date}. Cealaigh roimhe sin mura bhfuil sé uait.",
   "findPaymentsTitle": "Faigh amach cad as a n-íocaim",
-  "findPaymentsBody": "Roghnaigh ráiteas bainc agus féach gach íocaíocht a thagann ar ais.",
+  "findPaymentsBody": "Roghnaigh ráiteas bainc nó cárta creidmheasa agus féach gach íocaíocht a thagann ar ais.",
   "findPaymentsPrivate": "Léitear an ráiteas ar an nguthán seo. Ní shábháiltear é agus ní sheoltar é.",
   "findPaymentsTip": "Roghnaigh an PDF ó aip do bhainc, nó roinn as sin é le Vaultara. Dá mhéad míonna a roghnaíonn tú, is ea is mó a aimsítear. Is féidir leat roinnt comhad a roghnú ag an am céanna.",
   "findPaymentsPick": "Roghnaigh ráitis",
@@ -4452,5 +4452,6 @@
   "statementCash": "Airgead tirim a tógadh amach",
   "statementNoName": "Níl ainm ar an ráiteas",
   "screenshotsBlockedNote": "Tá gabhálacha scáileáin blocáilte ar an scáileán seo. Is féidir leat iad a cheadú in {place}.",
-  "registrationFailed": "Theip ar chlárú. Bain triail eile as."
+  "registrationFailed": "Theip ar chlárú. Bain triail eile as.",
+  "statementCurrencyCheck": "Ní deir an ráiteas cén t-airgeadra ina bhfuil sé. Seiceáil go bhfuil an ceann seo ceart."
 }

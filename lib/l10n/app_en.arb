@@ -14444,7 +14444,7 @@
     }
   },
   "findPaymentsTitle": "Find what I pay for",
-  "findPaymentsBody": "Pick a bank statement and see every payment that comes back.",
+  "findPaymentsBody": "Pick a bank or credit card statement and see every payment that comes back.",
   "findPaymentsPrivate": "The statement is read on this phone. It is not saved and not sent.",
   "findPaymentsTip": "Pick the PDF from your bank app, or share it from there to Vaultara. The more months you pick, the more it finds. You can pick several files at once.",
   "findPaymentsPick": "Pick statements",
@@ -14544,5 +14544,6 @@
       }
     }
   },
-  "registrationFailed": "Registration failed. Please try again."
+  "registrationFailed": "Registration failed. Please try again.",
+  "statementCurrencyCheck": "The statement does not say which currency it is in. Check that this one is right."
 }

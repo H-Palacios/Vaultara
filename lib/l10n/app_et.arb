@@ -4508,7 +4508,7 @@
   "contractTrialDay": "Esimene päev, mil raha võetakse",
   "trialReminderBody": "Raha võetakse alates {date}. Kui sa seda ei taha, tühista enne seda.",
   "findPaymentsTitle": "Leia, mille eest ma maksan",
-  "findPaymentsBody": "Vali pangakonto väljavõte ja vaata iga makset, mis kordub.",
+  "findPaymentsBody": "Vali panga- või krediitkaardi väljavõte ja vaata iga makset, mis kordub.",
   "findPaymentsPrivate": "Väljavõtet loetakse selles telefonis. Seda ei salvestata ega saadeta.",
   "findPaymentsTip": "Vali PDF oma panga rakendusest või jaga seda sealt Vaultaraga. Mida rohkem kuid valid, seda rohkem leitakse. Saad valida korraga mitu faili.",
   "findPaymentsPick": "Vali väljavõtted",
@@ -4566,5 +4566,6 @@
   "statementCash": "Välja võetud sularaha",
   "statementNoName": "Väljavõttel pole nime",
   "screenshotsBlockedNote": "Sellel ekraanil on ekraanipildid blokeeritud. Saad need lubada jaotises {place}.",
-  "registrationFailed": "Registreerimine ebaõnnestus. Proovi uuesti."
+  "registrationFailed": "Registreerimine ebaõnnestus. Proovi uuesti.",
+  "statementCurrencyCheck": "Väljavõttel pole kirjas, mis valuutas see on. Kontrolli, kas see siin on õige."
 }

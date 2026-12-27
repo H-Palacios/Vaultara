@@ -4400,7 +4400,7 @@
   "contractTrialDay": "Az első levonás napja",
   "trialReminderBody": "Ettől a naptól von le pénzt: {date}. Mondd le előtte, ha nem kell.",
   "findPaymentsTitle": "Nézd meg, mire fizetek",
-  "findPaymentsBody": "Válassz egy bankszámlakivonatot, és nézd meg az összes ismétlődő fizetést.",
+  "findPaymentsBody": "Válassz egy bankszámla- vagy hitelkártya-kivonatot, és nézd meg az összes ismétlődő fizetést.",
   "findPaymentsPrivate": "A kivonatot ez a telefon olvassa be. Nem mentjük és nem küldjük el.",
   "findPaymentsTip": "Válaszd ki a PDF-et a bankod alkalmazásából, vagy oszd meg onnan a Vaultara alkalmazással. Minél több hónapot választasz, annál többet találunk. Egyszerre több fájlt is választhatsz.",
   "findPaymentsPick": "Kivonatok kiválasztása",
@@ -4458,5 +4458,6 @@
   "statementCash": "Felvett készpénz",
   "statementNoName": "Nincs név a kivonaton",
   "screenshotsBlockedNote": "Ezen a képernyőn a képernyőképek le vannak tiltva. Itt engedélyezheted őket: {place}.",
-  "registrationFailed": "A regisztráció sikertelen. Próbálja újra."
+  "registrationFailed": "A regisztráció sikertelen. Próbálja újra.",
+  "statementCurrencyCheck": "A kivonaton nem szerepel, hogy milyen pénznemben van. Ellenőrizd, hogy ez a helyes."
 }

@@ -4420,7 +4420,7 @@
   "contractTrialDay": "Eerste dag wat dit geld neem",
   "trialReminderBody": "Dit neem geld vanaf {date}. Kanselleer voor dan as jy dit nie wil hê nie.",
   "findPaymentsTitle": "Vind waarvoor ek betaal",
-  "findPaymentsBody": "Kies 'n bankstaat en sien elke betaling wat terugkom.",
+  "findPaymentsBody": "Kies 'n bank- of kredietkaartstaat en sien elke betaling wat terugkom.",
   "findPaymentsPrivate": "Die staat word op hierdie foon gelees. Dit word nie gestoor nie en nie gestuur nie.",
   "findPaymentsTip": "Kies die PDF uit jou bank se toep, of deel dit van daar af na Vaultara. Hoe meer maande jy kies, hoe meer word gevind. Jy kan verskeie lêers gelyk kies.",
   "findPaymentsPick": "Kies state",
@@ -4478,5 +4478,6 @@
   "statementCash": "Kontant onttrek",
   "statementNoName": "Geen naam op die staat nie",
   "screenshotsBlockedNote": "Skermkiekies word op hierdie skerm geblokkeer. Jy kan dit toelaat in {place}.",
-  "registrationFailed": "Registrasie het misluk. Probeer asseblief weer."
+  "registrationFailed": "Registrasie het misluk. Probeer asseblief weer.",
+  "statementCurrencyCheck": "Die staat sê nie in watter geldeenheid dit is nie. Kyk of hierdie een reg is."
 }

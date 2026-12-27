@@ -4396,7 +4396,7 @@
   "contractTrialDay": "Dita e parë kur merr para",
   "trialReminderBody": "Merr para nga {date}. Anulojeni para asaj date nëse nuk e doni.",
   "findPaymentsTitle": "Gjej për çfarë paguaj",
-  "findPaymentsBody": "Zgjidhni një pasqyrë bankare dhe shihni çdo pagesë që përsëritet.",
+  "findPaymentsBody": "Zgjidhni një pasqyrë bankare ose të kartës së kreditit dhe shihni çdo pagesë që përsëritet.",
   "findPaymentsPrivate": "Pasqyra lexohet në këtë telefon. Nuk ruhet dhe nuk dërgohet.",
   "findPaymentsTip": "Zgjidhni PDF-në nga aplikacioni i bankës suaj, ose ndajeni që andej me Vaultara. Sa më shumë muaj të zgjidhni, aq më shumë gjendet. Mund të zgjidhni disa skedarë njëherësh.",
   "findPaymentsPick": "Zgjidh pasqyrat",
@@ -4454,5 +4454,6 @@
   "statementCash": "Para të tërhequra",
   "statementNoName": "Nuk ka emër në pasqyrë",
   "screenshotsBlockedNote": "Pamjet e ekranit janë bllokuar në këtë ekran. Mund t'i lejoni te {place}.",
-  "registrationFailed": "Regjistrimi dështoi. Ju lutemi provoni përsëri."
+  "registrationFailed": "Regjistrimi dështoi. Ju lutemi provoni përsëri.",
+  "statementCurrencyCheck": "Në pasqyrë nuk shkruhet në cilën monedhë është. Kontrolloni nëse kjo është e saktë."
 }

@@ -4387,7 +4387,7 @@
   "contractTrialDay": "Ụbọchị mbụ ọ na-ewere ego",
   "trialReminderBody": "Ọ na-ewere ego site na {date}. Kagbuo tupu mgbe ahụ ma ọ bụrụ na ị chọghị ya.",
   "findPaymentsTitle": "Chọta ihe m na-akwụ ụgwọ ya",
-  "findPaymentsBody": "Họrọ akwụkwọ ndekọ ụlọ akụ ma hụ ịkwụ ụgwọ ọ bụla na-alọghachi.",
+  "findPaymentsBody": "Họrọ akwụkwọ ndekọ ụlọ akụ ma ọ bụ nke kaadị kredit ma hụ ịkwụ ụgwọ ọ bụla na-alọghachi.",
   "findPaymentsPrivate": "A na-agụ ndekọ ahụ na ekwentị a. A naghị echekwa ya, a naghịkwa eziga ya.",
   "findPaymentsTip": "Họrọ PDF sitere na ngwa ụlọ akụ gị, ma ọ bụ si ebe ahụ kesaa ya na Vaultara. Ka ị na-ahọrọ ọnwa karịa, ka a na-ahụkwu ihe. Ị nwere ike ịhọrọ ọtụtụ faịlụ otu mgbe.",
   "findPaymentsPick": "Họrọ ndekọ",
@@ -4445,5 +4445,6 @@
   "statementCash": "Ego nkịtị ewepụtara",
   "statementNoName": "Enweghị aha na ndekọ",
   "screenshotsBlockedNote": "Egbochiri nseta ihuenyo n'ihuenyo a. Ị nwere ike ikwe ka e mee ya na {place}.",
-  "registrationFailed": "Ndebanye aha adaala. Gbalịa ọzọ."
+  "registrationFailed": "Ndebanye aha adaala. Gbalịa ọzọ.",
+  "statementCurrencyCheck": "Akwụkwọ ndekọ a ekwughị ụdị ego ọ bụ. Lelee ma nke a ọ ziri ezi."
 }

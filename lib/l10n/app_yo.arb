@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Ọjọ́ àkọ́kọ́ tí yóò gba owó",
   "trialReminderBody": "Yóò máa gba owó láti {date}. Fagilé ṣáájú ìgbà náà bí o kò bá fẹ́ ẹ.",
   "findPaymentsTitle": "Wá ohun tí mo ń san owó fún",
-  "findPaymentsBody": "Yan ìwé àkọsílẹ̀ báńkì kí o sì rí gbogbo owó sísan tó ń padà wá.",
+  "findPaymentsBody": "Yan ìwé àkọsílẹ̀ báńkì tàbí ti káàdì kírẹ́díìtì kí o sì rí gbogbo owó sísan tó ń padà wá.",
   "findPaymentsPrivate": "A ń ka ìwé náà lórí fóònù yìí. A kì í tọ́jú rẹ̀, a kì í sì í fi ránṣẹ́.",
   "findPaymentsTip": "Yan PDF láti inú áàpù báńkì rẹ, tàbí pín in láti ibẹ̀ sí Vaultara. Bí oṣù tí o yàn bá ṣe pọ̀ tó, bẹ́ẹ̀ ni ohun tí a máa rí ṣe máa pọ̀ tó. O lè yan fáìlì púpọ̀ lẹ́ẹ̀kan náà.",
   "findPaymentsPick": "Yan àwọn ìwé àkọsílẹ̀",
@@ -4440,5 +4440,6 @@
   "statementCash": "Owó ọwọ́ tí a yọ",
   "statementNoName": "Kò sí orúkọ lórí ìwé àkọsílẹ̀",
   "screenshotsBlockedNote": "A ti dí àwòrán ojú ìbòjú lórí ojú ìbòjú yìí. O lè gbà á láàyè ní {place}.",
-  "registrationFailed": "Iforukọsilẹ kuna. Jọwọ gbiyanju lẹẹkansi."
+  "registrationFailed": "Iforukọsilẹ kuna. Jọwọ gbiyanju lẹẹkansi.",
+  "statementCurrencyCheck": "Ìwé àkọsílẹ̀ náà kò sọ irú owó tó wà nínú rẹ̀. Ṣàyẹ̀wò pé èyí tọ̀nà."
 }

@@ -4413,7 +4413,7 @@
   "contractTrialDay": "Første dag den tager penge",
   "trialReminderBody": "Den tager penge fra {date}. Opsig den inden da, hvis du ikke vil have den.",
   "findPaymentsTitle": "Find det, jeg betaler for",
-  "findPaymentsBody": "Vælg et kontoudtog, og se hver betaling, der kommer igen.",
+  "findPaymentsBody": "Vælg et kontoudtog eller kreditkortudtog, og se hver betaling, der kommer igen.",
   "findPaymentsPrivate": "Kontoudtoget læses på denne telefon. Det gemmes ikke og sendes ikke.",
   "findPaymentsTip": "Vælg PDF-filen fra din banks app, eller del den derfra til Vaultara. Jo flere måneder du vælger, jo mere bliver fundet. Du kan vælge flere filer på én gang.",
   "findPaymentsPick": "Vælg kontoudtog",
@@ -4471,5 +4471,6 @@
   "statementCash": "Hævede kontanter",
   "statementNoName": "Intet navn på kontoudtoget",
   "screenshotsBlockedNote": "Skærmbilleder er blokeret på denne skærm. Du kan tillade dem i {place}.",
-  "registrationFailed": "Registrering mislykkedes. Prøv igen."
+  "registrationFailed": "Registrering mislykkedes. Prøv igen.",
+  "statementCurrencyCheck": "Der står ikke på udtoget, hvilken valuta det er i. Tjek, at denne er rigtig."
 }

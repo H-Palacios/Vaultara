@@ -4382,7 +4382,7 @@
   "contractTrialDay": "처음 결제되는 날",
   "trialReminderBody": "{date}부터 결제됩니다. 원하지 않으면 그 전에 해지하세요.",
   "findPaymentsTitle": "내가 내는 돈 찾기",
-  "findPaymentsBody": "은행 거래 내역을 선택하면 반복되는 결제를 모두 볼 수 있습니다.",
+  "findPaymentsBody": "은행 거래 내역이나 신용카드 명세서를 선택하면 반복되는 결제를 모두 볼 수 있습니다.",
   "findPaymentsPrivate": "거래 내역은 이 휴대폰에서 읽습니다. 저장하거나 보내지 않습니다.",
   "findPaymentsTip": "은행 앱의 PDF를 선택하거나 은행 앱에서 Vaultara로 공유하세요. 더 많은 달을 선택할수록 더 많이 찾습니다. 한 번에 여러 파일을 선택할 수 있습니다.",
   "findPaymentsPick": "거래 내역 선택",
@@ -4440,5 +4440,6 @@
   "statementCash": "인출한 현금",
   "statementNoName": "거래 내역에 이름 없음",
   "screenshotsBlockedNote": "이 화면에서는 스크린샷이 차단됩니다. {place}에서 허용할 수 있습니다.",
-  "registrationFailed": "등록에 실패했습니다. 다시 시도하세요."
+  "registrationFailed": "등록에 실패했습니다. 다시 시도하세요.",
+  "statementCurrencyCheck": "명세서에 어떤 통화인지 적혀 있지 않습니다. 이 통화가 맞는지 확인하세요."
 }

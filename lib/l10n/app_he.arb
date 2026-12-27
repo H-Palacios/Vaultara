@@ -4387,7 +4387,7 @@
   "contractTrialDay": "היום הראשון שבו מחייבים",
   "trialReminderBody": "החיוב מתחיל ב-{date}. בטלו לפני כן אם אתם לא רוצים בזה.",
   "findPaymentsTitle": "לגלות על מה אני משלם",
-  "findPaymentsBody": "בחרו דף חשבון בנק וראו כל תשלום שחוזר.",
+  "findPaymentsBody": "בחרו דף חשבון בנק או פירוט כרטיס אשראי וראו כל תשלום שחוזר.",
   "findPaymentsPrivate": "דף החשבון נקרא בטלפון הזה. הוא לא נשמר ולא נשלח.",
   "findPaymentsTip": "בחרו את קובץ ה-PDF מאפליקציית הבנק שלכם, או שתפו אותו משם אל Vaultara. ככל שתבחרו יותר חודשים, כך יימצא יותר. אפשר לבחור כמה קבצים בבת אחת.",
   "findPaymentsPick": "בחירת דפי חשבון",
@@ -4445,5 +4445,6 @@
   "statementCash": "מזומן שנמשך",
   "statementNoName": "אין שם בדף החשבון",
   "screenshotsBlockedNote": "צילומי מסך חסומים במסך הזה. אפשר לאשר אותם דרך {place}.",
-  "registrationFailed": "ההרשמה נכשלה. נסה שוב."
+  "registrationFailed": "ההרשמה נכשלה. נסה שוב.",
+  "statementCurrencyCheck": "בדף לא כתוב באיזה מטבע הוא. בדקו שהמטבע הזה נכון."
 }

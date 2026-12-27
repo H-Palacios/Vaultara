@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Roja yekem ku pere distîne",
   "trialReminderBody": "Ew ji {date} pere distîne. Heke tu naxwazî, berî wê betal bike.",
   "findPaymentsTitle": "Bibîne ez pere ji bo çi didim",
-  "findPaymentsBody": "Dokumenteke hesabê bankê hilbijêre û her dayîna ku dubare dibe bibîne.",
+  "findPaymentsBody": "Dokumenteke hesabê bankê an karta krediyê hilbijêre û her dayîna ku dubare dibe bibîne.",
   "findPaymentsPrivate": "Dokument li ser vê têlefonê tê xwendin. Ew nayê tomarkirin û nayê şandin.",
   "findPaymentsTip": "PDF ji sepana banka xwe hilbijêre, an ji wir bi Vaultara re parve bike. Çiqas mehên zêdetir hilbijêrî, ewqas zêdetir tê dîtin. Tu dikarî di carekê de çend pelan hilbijêrî.",
   "findPaymentsPick": "Dokumentan hilbijêre",
@@ -4440,5 +4440,6 @@
   "statementCash": "Pereyê kaş ê kişandî",
   "statementNoName": "Li ser belgeyê nav tune",
   "screenshotsBlockedNote": "Dîmenên ekranê li ser vê ekranê hatine astengkirin. Hûn dikarin li {place} destûrê bidin.",
-  "registrationFailed": "Tomarkirin bi ser neket. Dîsa biceribîne."
+  "registrationFailed": "Tomarkirin bi ser neket. Dîsa biceribîne.",
+  "statementCurrencyCheck": "Di dokumentê de nayê gotin ku bi kîjan diravî ye. Binêre ka ev rast e."
 }

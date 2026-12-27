@@ -4387,7 +4387,7 @@
   "contractTrialDay": "Primo giorno di addebito",
   "trialReminderBody": "L'addebito parte dal {date}. Disdici prima se non lo vuoi.",
   "findPaymentsTitle": "Trova cosa pago",
-  "findPaymentsBody": "Scegli un estratto conto e guarda ogni pagamento che si ripete.",
+  "findPaymentsBody": "Scegli un estratto conto della banca o della carta di credito e guarda ogni pagamento che si ripete.",
   "findPaymentsPrivate": "L'estratto conto viene letto su questo telefono. Non viene salvato né inviato.",
   "findPaymentsTip": "Scegli il PDF dall'app della tua banca, oppure condividilo da lì con Vaultara. Più mesi scegli, più cose trova. Puoi scegliere più file insieme.",
   "findPaymentsPick": "Scegli estratti conto",
@@ -4445,5 +4445,6 @@
   "statementCash": "Contanti prelevati",
   "statementNoName": "Nessun nome sull'estratto conto",
   "screenshotsBlockedNote": "Gli screenshot sono bloccati in questa schermata. Puoi consentirli in {place}.",
-  "registrationFailed": "Registrazione non riuscita. Riprova."
+  "registrationFailed": "Registrazione non riuscita. Riprova.",
+  "statementCurrencyCheck": "L'estratto conto non dice in che valuta è. Controlla che questa sia giusta."
 }

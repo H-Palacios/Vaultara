@@ -4413,7 +4413,7 @@
   "contractTrialDay": "Primer dia que cobra",
   "trialReminderBody": "Cobra a partir del {date}. Cancel·la abans si no ho vols.",
   "findPaymentsTitle": "Troba què pago",
-  "findPaymentsBody": "Tria un extracte bancari i mira cada pagament que es repeteix.",
+  "findPaymentsBody": "Tria un extracte del banc o de la targeta de crèdit i mira cada pagament que es repeteix.",
   "findPaymentsPrivate": "L'extracte es llegeix en aquest telèfon. No es desa ni s'envia.",
   "findPaymentsTip": "Tria el PDF de l'aplicació del teu banc o comparteix-lo des d'allà amb Vaultara. Com més mesos triïs, més en trobarà. Pots triar diversos fitxers alhora.",
   "findPaymentsPick": "Tria extractes",
@@ -4471,5 +4471,6 @@
   "statementCash": "Efectiu retirat",
   "statementNoName": "Sense nom a l'extracte",
   "screenshotsBlockedNote": "Les captures de pantalla estan bloquejades en aquesta pantalla. Les pots permetre a {place}.",
-  "registrationFailed": "No s’ha pogut registrar. Torna-ho a provar."
+  "registrationFailed": "No s’ha pogut registrar. Torna-ho a provar.",
+  "statementCurrencyCheck": "L'extracte no diu en quina moneda està. Comprova que aquesta sigui la correcta."
 }

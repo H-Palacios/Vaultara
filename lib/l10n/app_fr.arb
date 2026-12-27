@@ -4394,7 +4394,7 @@
   "contractTrialDay": "Premier jour de prélèvement",
   "trialReminderBody": "Le prélèvement commence le {date}. Résiliez avant si vous n'en voulez pas.",
   "findPaymentsTitle": "Trouver ce que je paie",
-  "findPaymentsBody": "Choisissez un relevé bancaire et voyez chaque paiement qui revient.",
+  "findPaymentsBody": "Choisissez un relevé bancaire ou de carte de crédit et voyez chaque paiement qui revient.",
   "findPaymentsPrivate": "Le relevé est lu sur ce téléphone. Il n'est ni enregistré ni envoyé.",
   "findPaymentsTip": "Choisissez le PDF de l'application de votre banque, ou partagez-le de là vers Vaultara. Plus vous choisissez de mois, plus il y a de résultats. Vous pouvez choisir plusieurs fichiers à la fois.",
   "findPaymentsPick": "Choisir des relevés",
@@ -4452,5 +4452,6 @@
   "statementCash": "Espèces retirées",
   "statementNoName": "Aucun nom sur le relevé",
   "screenshotsBlockedNote": "Les captures d'écran sont bloquées sur cet écran. Vous pouvez les autoriser dans {place}.",
-  "registrationFailed": "L’inscription a échoué. Veuillez réessayer."
+  "registrationFailed": "L’inscription a échoué. Veuillez réessayer.",
+  "statementCurrencyCheck": "Le relevé n'indique pas dans quelle devise il est. Vérifiez que celle-ci est la bonne."
 }

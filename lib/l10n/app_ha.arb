@@ -4394,7 +4394,7 @@
   "contractTrialDay": "Rana ta farko da yake cire kuɗi",
   "trialReminderBody": "Zai fara cire kuɗi daga {date}. Soke kafin lokacin idan ba ka so.",
   "findPaymentsTitle": "Nemo abin da nake biya",
-  "findPaymentsBody": "Zaɓi bayanin asusun banki ka ga kowane biya da yake maimaituwa.",
+  "findPaymentsBody": "Zaɓi bayanin asusun banki ko na katin bashi ka ga kowane biya da yake maimaituwa.",
   "findPaymentsPrivate": "Ana karanta bayanin a wannan waya. Ba a adana shi kuma ba a aika shi.",
   "findPaymentsTip": "Zaɓi PDF daga manhajar bankinka, ko ka tura shi daga can zuwa Vaultara. Yawan watannin da ka zaɓa, yawan abin da za a samu. Za ka iya zaɓar fayiloli da yawa lokaci guda.",
   "findPaymentsPick": "Zaɓi bayanan asusu",
@@ -4452,5 +4452,6 @@
   "statementCash": "Tsabar kuɗin da aka cire",
   "statementNoName": "Babu suna a bayanin asusu",
   "screenshotsBlockedNote": "An toshe ɗaukar hoton allo a wannan shafin. Za ka iya ba da izini a {place}.",
-  "registrationFailed": "Rajista ta gaza. Da fatan a sake gwadawa."
+  "registrationFailed": "Rajista ta gaza. Da fatan a sake gwadawa.",
+  "statementCurrencyCheck": "Bayanin bai faɗi irin kuɗin da yake ciki ba. Duba ko wannan daidai ne."
 }

@@ -4400,7 +4400,7 @@
   "contractTrialDay": "Ensimmäinen veloituspäivä",
   "trialReminderBody": "Veloitus alkaa {date}. Peru ennen sitä, jos et halua jatkaa.",
   "findPaymentsTitle": "Etsi, mistä maksan",
-  "findPaymentsBody": "Valitse tiliote ja näe jokainen toistuva maksu.",
+  "findPaymentsBody": "Valitse tiliote tai luottokorttilasku ja näe jokainen toistuva maksu.",
   "findPaymentsPrivate": "Tiliote luetaan tässä puhelimessa. Sitä ei tallenneta eikä lähetetä.",
   "findPaymentsTip": "Valitse PDF pankkisi sovelluksesta tai jaa se sieltä Vaultaraan. Mitä enemmän kuukausia valitset, sitä enemmän löytyy. Voit valita useita tiedostoja kerralla.",
   "findPaymentsPick": "Valitse tiliotteet",
@@ -4458,5 +4458,6 @@
   "statementCash": "Nostettu käteinen",
   "statementNoName": "Tiliotteessa ei ole nimeä",
   "screenshotsBlockedNote": "Kuvakaappaukset on estetty tässä näkymässä. Voit sallia ne kohdassa {place}.",
-  "registrationFailed": "Rekisteröinti epäonnistui. Yritä uudelleen."
+  "registrationFailed": "Rekisteröinti epäonnistui. Yritä uudelleen.",
+  "statementCurrencyCheck": "Otteessa ei lue, missä valuutassa se on. Tarkista, että tämä on oikein."
 }

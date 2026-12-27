@@ -4375,7 +4375,7 @@
   "contractTrialDay": "Första dagen den drar pengar",
   "trialReminderBody": "Den drar pengar från {date}. Säg upp före dess om du inte vill ha den.",
   "findPaymentsTitle": "Hitta vad jag betalar för",
-  "findPaymentsBody": "Välj ett kontoutdrag och se varje betalning som återkommer.",
+  "findPaymentsBody": "Välj ett kontoutdrag eller kreditkortsutdrag och se varje betalning som återkommer.",
   "findPaymentsPrivate": "Kontoutdraget läses på den här telefonen. Det sparas inte och skickas inte.",
   "findPaymentsTip": "Välj PDF-filen från din banks app, eller dela den därifrån till Vaultara. Ju fler månader du väljer, desto mer hittas. Du kan välja flera filer på en gång.",
   "findPaymentsPick": "Välj kontoutdrag",
@@ -4433,5 +4433,6 @@
   "statementCash": "Uttagna kontanter",
   "statementNoName": "Inget namn på kontoutdraget",
   "screenshotsBlockedNote": "Skärmbilder är blockerade på den här skärmen. Du kan tillåta dem i {place}.",
-  "registrationFailed": "Registreringen misslyckades. Försök igen."
+  "registrationFailed": "Registreringen misslyckades. Försök igen.",
+  "statementCurrencyCheck": "Det står inte på utdraget vilken valuta det är i. Kontrollera att den här stämmer."
 }

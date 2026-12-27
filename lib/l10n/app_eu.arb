@@ -4396,7 +4396,7 @@
   "contractTrialDay": "Kobratzen duen lehen eguna",
   "trialReminderBody": "{date} egunetik aurrera kobratzen du. Nahi ez baduzu, utzi bertan behera lehenago.",
   "findPaymentsTitle": "Aurkitu zer ordaintzen dudan",
-  "findPaymentsBody": "Aukeratu bankuko laburpen bat eta ikusi errepikatzen den ordainketa bakoitza.",
+  "findPaymentsBody": "Aukeratu bankuko edo kreditu-txarteleko laburpen bat eta ikusi errepikatzen den ordainketa bakoitza.",
   "findPaymentsPrivate": "Laburpena telefono honetan irakurtzen da. Ez da gordetzen, ezta bidaltzen ere.",
   "findPaymentsTip": "Aukeratu PDFa zure bankuaren aplikaziotik, edo partekatu handik Vaultara aplikaziora. Zenbat eta hilabete gehiago aukeratu, orduan eta gehiago aurkituko da. Hainbat fitxategi batera aukera ditzakezu.",
   "findPaymentsPick": "Aukeratu laburpenak",
@@ -4454,5 +4454,6 @@
   "statementCash": "Ateratako eskudirua",
   "statementNoName": "Ez dago izenik laburpenean",
   "screenshotsBlockedNote": "Pantaila-argazkiak blokeatuta daude pantaila honetan. Hemen baimendu ditzakezu: {place}.",
-  "registrationFailed": "Erregistroak huts egin du. Saiatu berriro."
+  "registrationFailed": "Erregistroak huts egin du. Saiatu berriro.",
+  "statementCurrencyCheck": "Laburpenak ez du esaten zein monetatan dagoen. Egiaztatu hau zuzena dela."
 }

@@ -4413,7 +4413,7 @@
   "contractTrialDay": "Erster Tag, an dem abgebucht wird",
   "trialReminderBody": "Ab dem {date} wird abgebucht. Kündige vorher, wenn du es nicht willst.",
   "findPaymentsTitle": "Finde, wofür ich zahle",
-  "findPaymentsBody": "Wähle einen Kontoauszug und sieh jede Zahlung, die wiederkommt.",
+  "findPaymentsBody": "Wähle einen Konto- oder Kreditkartenauszug und sieh jede Zahlung, die wiederkommt.",
   "findPaymentsPrivate": "Der Kontoauszug wird auf diesem Handy gelesen. Er wird nicht gespeichert und nicht gesendet.",
   "findPaymentsTip": "Wähle die PDF-Datei aus deiner Banking-App oder teile sie von dort mit Vaultara. Je mehr Monate du wählst, desto mehr wird gefunden. Du kannst mehrere Dateien auf einmal wählen.",
   "findPaymentsPick": "Kontoauszüge wählen",
@@ -4471,5 +4471,6 @@
   "statementCash": "Abgehobenes Bargeld",
   "statementNoName": "Kein Name auf dem Kontoauszug",
   "screenshotsBlockedNote": "Screenshots sind auf diesem Bildschirm blockiert. Du kannst sie unter {place} erlauben.",
-  "registrationFailed": "Registrierung fehlgeschlagen. Bitte erneut versuchen."
+  "registrationFailed": "Registrierung fehlgeschlagen. Bitte erneut versuchen.",
+  "statementCurrencyCheck": "Auf dem Auszug steht nicht, in welcher Währung er ist. Prüfe, ob diese stimmt."
 }

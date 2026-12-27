@@ -4382,7 +4382,7 @@
   "contractTrialDay": "首次扣款日",
   "trialReminderBody": "从 {date} 开始扣款。如果不需要，请在此之前取消。",
   "findPaymentsTitle": "查找我在为什么付款",
-  "findPaymentsBody": "选择银行对账单，查看每一笔重复的付款。",
+  "findPaymentsBody": "选择银行或信用卡对账单，查看每一笔重复的付款。",
   "findPaymentsPrivate": "对账单在这部手机上读取，不会保存，也不会发送。",
   "findPaymentsTip": "选择银行应用中的 PDF，或从银行应用分享到 Vaultara。选择的月份越多，找到的就越多。你可以一次选择多个文件。",
   "findPaymentsPick": "选择对账单",
@@ -4440,5 +4440,6 @@
   "statementCash": "取出的现金",
   "statementNoName": "对账单上没有名称",
   "screenshotsBlockedNote": "此屏幕禁止截屏。你可以在{place}中允许。",
-  "registrationFailed": "注册失败，请重试。"
+  "registrationFailed": "注册失败，请重试。",
+  "statementCurrencyCheck": "对账单上没有写明是哪种货币。请确认这个货币是否正确。"
 }

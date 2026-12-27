@@ -4382,7 +4382,7 @@
   "contractTrialDay": "Prvý deň, keď si stiahne peniaze",
   "trialReminderBody": "Peniaze sťahuje od {date}. Ak to nechcete, zrušte to skôr.",
   "findPaymentsTitle": "Nájsť, za čo platím",
-  "findPaymentsBody": "Vyberte výpis z účtu a uvidíte každú platbu, ktorá sa opakuje.",
+  "findPaymentsBody": "Vyberte výpis z účtu alebo z kreditnej karty a uvidíte každú platbu, ktorá sa opakuje.",
   "findPaymentsPrivate": "Výpis sa číta v tomto telefóne. Neukladá sa a nikam sa neposiela.",
   "findPaymentsTip": "Vyberte PDF z aplikácie svojej banky alebo ho odtiaľ zdieľajte do Vaultara. Čím viac mesiacov vyberiete, tým viac sa nájde. Môžete vybrať viac súborov naraz.",
   "findPaymentsPick": "Vybrať výpisy",
@@ -4440,5 +4440,6 @@
   "statementCash": "Vybraná hotovosť",
   "statementNoName": "Na výpise nie je meno",
   "screenshotsBlockedNote": "Na tejto obrazovke sú snímky obrazovky blokované. Povoliť ich môžete v {place}.",
-  "registrationFailed": "Registrácia zlyhala. Skúste to znova."
+  "registrationFailed": "Registrácia zlyhala. Skúste to znova.",
+  "statementCurrencyCheck": "Na výpise nie je uvedené, v akej je mene. Skontrolujte, či je táto správna."
 }

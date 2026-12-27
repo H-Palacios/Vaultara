@@ -4375,7 +4375,7 @@
   "contractTrialDay": "首次扣款日",
   "trialReminderBody": "從 {date} 開始扣款。如果不需要，請在此之前取消。",
   "findPaymentsTitle": "尋找我在為什麼付款",
-  "findPaymentsBody": "選擇銀行對帳單，查看每一筆重複的付款。",
+  "findPaymentsBody": "選擇銀行或信用卡對帳單，查看每一筆重複的付款。",
   "findPaymentsPrivate": "對帳單在這支手機上讀取，不會儲存，也不會傳送。",
   "findPaymentsTip": "選擇銀行應用程式中的 PDF，或從銀行應用程式分享到 Vaultara。選擇的月份越多，找到的就越多。你可以一次選擇多個檔案。",
   "findPaymentsPick": "選擇對帳單",
@@ -4433,5 +4433,6 @@
   "statementCash": "提領的現金",
   "statementNoName": "對帳單上沒有名稱",
   "screenshotsBlockedNote": "此畫面禁止擷取螢幕畫面。你可以在{place}中允許。",
-  "registrationFailed": "註冊失敗，請再試一次。"
+  "registrationFailed": "註冊失敗，請再試一次。",
+  "statementCurrencyCheck": "對帳單上沒有寫明是哪種貨幣。請確認這個貨幣是否正確。"
 }

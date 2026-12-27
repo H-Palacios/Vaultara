@@ -4400,7 +4400,7 @@
   "contractTrialDay": "Pirmā diena, kad noņem naudu",
   "trialReminderBody": "Naudu noņem no {date}. Ja nevēlaties, atceliet pirms tam.",
   "findPaymentsTitle": "Atrast, par ko es maksāju",
-  "findPaymentsBody": "Izvēlieties bankas konta izrakstu un redziet katru maksājumu, kas atkārtojas.",
+  "findPaymentsBody": "Izvēlieties bankas konta vai kredītkartes izrakstu un redziet katru maksājumu, kas atkārtojas.",
   "findPaymentsPrivate": "Izraksts tiek nolasīts šajā tālrunī. Tas netiek saglabāts un netiek sūtīts.",
   "findPaymentsTip": "Izvēlieties PDF no savas bankas lietotnes vai kopīgojiet to no turienes ar Vaultara. Jo vairāk mēnešu izvēlēsieties, jo vairāk tiks atrasts. Vienlaikus varat izvēlēties vairākus failus.",
   "findPaymentsPick": "Izvēlēties izrakstus",
@@ -4458,5 +4458,6 @@
   "statementCash": "Izņemta skaidra nauda",
   "statementNoName": "Izrakstā nav nosaukuma",
   "screenshotsBlockedNote": "Šajā ekrānā ekrānuzņēmumi ir bloķēti. Tos var atļaut šeit: {place}.",
-  "registrationFailed": "Reģistrācija neizdevās. Lūdzu, mēģiniet vēlreiz."
+  "registrationFailed": "Reģistrācija neizdevās. Lūdzu, mēģiniet vēlreiz.",
+  "statementCurrencyCheck": "Izrakstā nav norādīts, kādā valūtā tas ir. Pārbaudiet, vai šī ir pareizā."
 }
