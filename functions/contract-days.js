@@ -54,7 +54,8 @@ function lastDayToCancel(renewsDay, notice, weekend) {
 }
 
 // { state, renewsDay, lastDay, daysLeft } for a contract given as
-// { renewsDay, repeatMonths, notice, keptUntilDay, cancelled }.
+// { renewsDay, repeatMonths, notice, keptUntilDay, cancelled, trialUntilDay }.
+// trialUntilDay is the first day a free trial takes money.
 function contractStatus(contract, today, weekend) {
   const repeat = REPEATS.includes(contract.repeatMonths) ? contract.repeatMonths : 12;
   const renewal = (step) => addMonths(contract.renewsDay, repeat * step);
@@ -62,6 +63,19 @@ function contractStatus(contract, today, weekend) {
   while (renewal(step) < today) step += 1;
   const renewsDay = renewal(step);
   if (contract.cancelled) return { state: "cancelled", renewsDay };
+  const trialDay = Number.isInteger(contract.trialUntilDay) && contract.trialUntilDay > today ? contract.trialUntilDay : null;
+  const keptTrial = trialDay !== null && Number.isInteger(contract.keptUntilDay) && contract.keptUntilDay >= trialDay;
+  if (trialDay !== null && !contract.notice && !keptTrial) {
+    // A trial can be stopped until the day before it takes money.
+    return {
+      state: "open",
+      renewsDay: trialDay,
+      lastDay: trialDay - 1,
+      lastDayRenewal: trialDay,
+      daysLeft: trialDay - 1 - today,
+      inTrial: true,
+    };
+  }
   if (!contract.notice) return { state: "notice_unknown", renewsDay };
 
   const last = (day) => lastDayToCancel(day, contract.notice, weekend);
@@ -75,6 +89,7 @@ function contractStatus(contract, today, weekend) {
     lastDay,
     lastDayRenewal: renewal(next),
     daysLeft: lastDay - today,
+    ...(trialDay !== null && kept === null ? { inTrial: true } : {}),
   };
 }
 

@@ -7,10 +7,14 @@
 // twice, how often a job comes back is never made up, and a distance that
 // does not fit the readings around it is asked about.
 //
+// From protocol 26 (h.more) also the records that go with a car or a home,
+// its make and model, the guarantee on a repair, and jobs that have to be
+// done once, such as what the garage said comes next.
+//
 // Built with helpers passed in by assistant-cancel-and-care-changes.js.
 
 const { careDue } = require("./care-days");
-const { MAX_THINGS, MAX_TASKS, JOB_MONTHS } = require("./contracts-and-care");
+const { MAX_THINGS, MAX_TASKS, MAX_SAVED_TASKS, MAX_RECORDS, JOB_MONTHS } = require("./contracts-and-care");
 const { tooLong, relation } = require("./assistant-name-checks");
 
 const NAME_MAX = 60;
@@ -39,7 +43,7 @@ const JOBS = {
 const KINDS = ["car", "home", "other"];
 
 module.exports = function build(h) {
-  const { str, has, given, isoDay, dayOf, moneyOf, data, words, pushAction, draftReady } = h;
+  const { str, has, given, isoDay, dayOf, moneyOf, data, words, pushAction, draftReady, more = false } = h;
 
   const JOB_FIELDS = {
     job: { type: "string", enum: Object.keys(JOBS), description: "For a car: service, tyres, battery, brakes. For a home: smoke_alarm, water_heater, gas_check, air_conditioner, pest_control. For something else: service, battery. Anything else is own, with a name." },
@@ -52,6 +56,16 @@ module.exports = function build(h) {
   const THING_ID = { type: "string", description: "thing_id from list_care." };
   const JOB_ID = { type: "string", description: "job_id from list_care." };
   const SECOND = { type: "boolean", description: "true only after the user said they really have a second one like it." };
+  const THING_MORE = more
+    ? {
+        model: { type: "string", description: `The make, the model and the year, such as Toyota Corolla 2018, at most ${NAME_MAX} characters. It is used to look for a recall.` },
+        record_ids: { type: "array", maxItems: MAX_RECORDS, items: { type: "string" }, description: "Record ids from list_records that go with it, such as the licence disc and the insurance of a car, so their dates are on its card too." },
+      }
+    : {};
+  const ONCE = {
+    due_on: { type: "string", description: "The day it has to be done, YYYY-MM-DD or the user's own words." },
+    due_at: { type: "integer", description: "What the dashboard shows when it has to be done. For \"in 5000 km\" add that to what it shows now." },
+  };
   const DISTANCE_OK = { type: "boolean", description: "true only after the user confirmed a distance that does not fit the readings before or after it, such as after a new dashboard." };
 
   const ADD_THING = {
@@ -65,6 +79,7 @@ module.exports = function build(h) {
         kind: { type: "string", enum: KINDS },
         name: { type: "string", description: `At most ${NAME_MAX} characters.` },
         unit: { type: "string", enum: ["km", "miles"], description: "Only when the user said it. The app picks the one of their country otherwise." },
+        ...THING_MORE,
         jobs: { type: "array", maxItems: MAX_FIRST_JOBS, items: { type: "object", properties: JOB_FIELDS, required: ["job", "last_done_on"] } },
         second_one: SECOND,
       },
@@ -73,10 +88,18 @@ module.exports = function build(h) {
   };
   const UPDATE_THING = {
     name: "propose_update_care_thing",
-    description: "Prepare changing the name of a car, home or other thing, or whether it counts in km or miles. Changing the unit does not convert the numbers that are saved.",
+    description:
+      "Prepare changing the name of a car, home or other thing, or whether it counts in km or miles. Changing the unit does not convert the numbers that are saved." +
+      (more ? " Also its make and model, and the records that go with it: record_ids adds them, unlink_record_ids takes them off without deleting them." : ""),
     input_schema: {
       type: "object",
-      properties: { thing_id: THING_ID, name: { type: "string" }, unit: { type: "string", enum: ["km", "miles"] } },
+      properties: {
+        thing_id: THING_ID,
+        name: { type: "string" },
+        unit: { type: "string", enum: ["km", "miles"] },
+        ...THING_MORE,
+        ...(more ? { unlink_record_ids: { type: "array", items: { type: "string" } } } : {}),
+      },
       required: ["thing_id"],
     },
   };
@@ -96,7 +119,7 @@ module.exports = function build(h) {
       "Prepare changing a job: what it is, how often it comes back, or when it was last done. Give only what changes. 0 for every_months or every_distance takes that one off; one of the two has to stay. To add a new time it was done, use propose_care_done instead.",
     input_schema: {
       type: "object",
-      properties: { thing_id: THING_ID, job_id: JOB_ID, ...JOB_FIELDS, every_months: { type: "integer", enum: [0, ...JOB_MONTHS] } },
+      properties: { thing_id: THING_ID, job_id: JOB_ID, ...JOB_FIELDS, every_months: { type: "integer", enum: [0, ...JOB_MONTHS] }, ...(more ? ONCE : {}) },
       required: ["thing_id", "job_id"],
     },
   };
@@ -124,6 +147,17 @@ module.exports = function build(h) {
         by: { type: "string", description: `Who did it, at most ${BY_MAX} characters.` },
         note: { type: "string", description: `What was done, at most ${NOTE_MAX} characters.` },
         again: { type: "boolean", description: "true only after the user said it was really done twice on the same day." },
+        ...(more
+          ? {
+              guarantee_until: { type: "string", description: "The last day the repair or the part is under guarantee, YYYY-MM-DD or the user's own words. For \"2 years guarantee\" count from done_on." },
+              next_job: {
+                type: "object",
+                description: "What the garage said has to be done next, such as new front brakes in 5000 km. It becomes a job that is done once. Give due_on, due_at or both.",
+                properties: { name: { type: "string", description: `At most ${NAME_MAX} characters.` }, ...ONCE },
+                required: ["name"],
+              },
+            }
+          : {}),
       },
       required: ["thing_id", "job_id"],
     },
@@ -137,13 +171,23 @@ module.exports = function build(h) {
       required: ["thing_id", "distance"],
     },
   };
+  const ADD_ONCE = {
+    name: "propose_add_one_time_job",
+    description:
+      "Prepare adding a job that has to be done once to a car, home or other thing, such as what the garage said comes next. Give due_on, due_at or both. For a job that comes back use propose_add_care_job.",
+    input_schema: {
+      type: "object",
+      properties: { thing_id: THING_ID, name: { type: "string", description: `What has to be done, at most ${NAME_MAX} characters.` }, ...ONCE, second_one: SECOND },
+      required: ["thing_id", "name"],
+    },
+  };
   const HISTORY = {
     name: "care_history",
     description: "Everything that was done to one car, home or other thing, newest first, with what it cost and who did it, and the total per currency. Give year for one year.",
     input_schema: { type: "object", properties: { thing_id: THING_ID, year: { type: "integer" } }, required: ["thing_id"] },
   };
 
-  const TOOLS = [ADD_THING, UPDATE_THING, DELETE_THING, ADD_JOB, UPDATE_JOB, DELETE_JOB, DONE, READING, HISTORY];
+  const TOOLS = [ADD_THING, UPDATE_THING, DELETE_THING, ADD_JOB, UPDATE_JOB, DELETE_JOB, DONE, READING, HISTORY, ...(more ? [ADD_ONCE] : [])];
   const NAMES = new Set(TOOLS.map((t) => t.name));
 
   // ------------------------------------------------------------- finding
@@ -189,13 +233,120 @@ module.exports = function build(h) {
     error: `${problem}. It is most often a typing mistake. Ask the user to check the number. If they say it is right, call again with distance_confirmed true.`,
   });
 
+  const isFull = (thing) => thing.tasks.filter((t) => !t.finished).length >= MAX_TASKS || thing.tasks.length >= MAX_SAVED_TASKS;
+  const fullError = (thing) => ({ error: `${thing.name} already has the most jobs there can be. The user can delete an old one first.` });
+
+  // ------------------------------------------- records, make and model
+
+  // The records to put on a card, checked: { records: [{ id, name }] }.
+  async function recordsFrom(ctx, ids, linked) {
+    const out = [];
+    for (const raw of Array.isArray(ids) ? ids.slice(0, MAX_RECORDS) : []) {
+      const record = await ctx.findRecord(str(raw));
+      if (!record) return { error: "No record with one of those ids. Call list_records first." };
+      if (record.locked) return { error: "One of those records is locked, so it cannot be shown on the card. The user can unlock it first." };
+      if (linked.includes(record.id) || out.some((r) => r.id === record.id)) continue;
+      out.push({ id: record.id, name: record.name });
+    }
+    if (linked.length + out.length > MAX_RECORDS) return { error: `At most ${MAX_RECORDS} records can go with one car or home.` };
+    return { records: out };
+  }
+
+  function modelFrom(input) {
+    const long = tooLong(input.model, NAME_MAX, "make and model");
+    return long || { model: str(input.model, NAME_MAX) || null };
+  }
+
+  // ------------------------------------------------------- done once
+
+  // When a job that is done once is due: { dueDay, dueAt }.
+  function onceFrom(ctx, thing, input, before = {}) {
+    const out = { dueDay: before.dueDay ?? null, dueAt: before.dueAt ?? null };
+    if (given(input, "due_on")) {
+      const day = dayOf(ctx, input.due_on, "due_on");
+      if (day.error) return day;
+      if (day.day < ctx.today) return { error: `due_on is ${isoDay(day.day)}, which is in the past. Ask the user when it has to be done.` };
+      if (day.day > ctx.today + 10 * YEAR_DAYS) return { error: "due_on is more than 10 years ahead. Ask the user to check the date." };
+      out.dueDay = day.day;
+    }
+    if (given(input, "due_at")) {
+      if (thing.kind === "home") return { error: "A home has no dashboard. Give due_on instead." };
+      const at = wholeNumber(input.due_at, 1, DISTANCE_MAX);
+      if (at === null) return { error: `due_at must be a whole number up to ${DISTANCE_MAX}.` };
+      const now = thing.readings[0];
+      if (now && at <= now.value) {
+        return { error: `due_at is ${at} ${words.unitOf(thing)}, but the dashboard already showed ${now.value} ${words.unitOf(thing)}. due_at is what the dashboard will show, not how far it still is. Work it out again or ask.` };
+      }
+      out.dueAt = at;
+    }
+    if (out.dueDay === null && out.dueAt === null) return { error: "When it has to be done is missing. Ask the user for a day or for what the dashboard will show." };
+    return out;
+  }
+
+  const onceCard = (name, due) => ({
+    job: "own",
+    name,
+    once: true,
+    dueOn: due.dueDay === null ? null : isoDay(due.dueDay),
+    dueAt: due.dueAt,
+  });
+
+  const onceDue = (thing, due) => ({
+    ...(due.dueDay === null ? {} : { due: isoDay(due.dueDay) }),
+    ...(due.dueAt === null ? {} : { due_at: `${due.dueAt} ${words.unitOf(thing)}` }),
+  });
+
+  function onceName(input) {
+    const long = tooLong(input.name, NAME_MAX, "job name");
+    if (long) return long;
+    const name = str(input.name, NAME_MAX);
+    return name ? { name } : { error: "name is missing. Ask the user what has to be done." };
+  }
+
+  async function addOnce(ctx, input, actions) {
+    const found = await findThing(ctx, input);
+    if (found.error) return found;
+    const { thing } = found;
+    if (isFull(thing)) return fullError(thing);
+    const named = onceName(input);
+    if (named.error) return named;
+    const due = onceFrom(ctx, thing, input);
+    if (due.error) return due;
+    if (input.second_one !== true) {
+      const twin = jobTwin(thing.tasks, { job: "own", name: named.name });
+      if (twin) return { error: `${thing.name} already has the job ${words.jobName(twin)} (job_id ${twin.id}). Do not add it again. Offer to change that one with propose_update_care_job. Only when the user says it is another job, call again with second_one true.` };
+    }
+    if (actions.some((a) => a.type === "care_task_add" && a.id === thing.id && relation(named.name, [a.task.name || ""])?.kind === "same")) {
+      return { error: "That job is already waiting for Confirm in this answer." };
+    }
+    const failed = pushAction(actions, { type: "care_task_add", id: thing.id, thing: thing.name, task: onceCard(named.name, due), ...(input.second_one === true ? { second: true } : {}) });
+    if (failed) return failed;
+    return { ...draftReady(), ...onceDue(thing, due) };
+  }
+
+  async function updateOnce(ctx, thing, task, input, actions) {
+    let name = task.ownName;
+    if (given(input, "name")) {
+      const named = onceName(input);
+      if (named.error) return named;
+      name = named.name;
+    }
+    if (task.finished) return { error: "That job was done once and is in the history. If it has to be done again, add it with propose_add_one_time_job." };
+    const due = onceFrom(ctx, thing, input, task);
+    if (due.error) return due;
+    if (name === task.ownName && due.dueDay === task.dueDay && due.dueAt === task.dueAt) return { error: "Nothing would change: the job already says that. Tell the user." };
+    const failed = pushAction(actions, { type: "care_task_edit", id: thing.id, taskId: task.id, thing: thing.name, task: onceCard(name, due) });
+    if (failed) return failed;
+    return { ...draftReady(), ...onceDue(thing, due) };
+  }
+
   // ---------------------------------------------------------------- jobs
 
   // A job as the user described it, checked. before is the saved job when one
   // is changed.
   function readJob(ctx, thing, input, before = null) {
     const out = before
-      ? { job: before.job, name: before.ownName, everyMonths: before.everyMonths, everyDistance: before.everyDistance, lastDay: before.visits[0].day, lastDistance: before.visits[0].distance }
+      ? { job: before.job, name: before.ownName, everyMonths: before.everyMonths, everyDistance: before.everyDistance, lastDay: before.last.day, lastDistance: before.last.distance }
       : { job: null, name: null, everyMonths: null, everyDistance: null, lastDay: null, lastDistance: null };
     const drives = thing.kind !== "home";
 
@@ -253,7 +404,7 @@ module.exports = function build(h) {
   // A job this thing already has: the same ready-made one, or one with the
   // same name.
   function jobTwin(tasks, job, ownId = null) {
-    return tasks.find((t) => t.id !== ownId && relation(jobWords(job), [words.jobName(t)])?.kind === "same") || null;
+    return tasks.find((t) => t.id !== ownId && !t.finished && relation(jobWords(job), [words.jobName(t)])?.kind === "same") || null;
   }
 
   const jobCard = (job) => ({
@@ -316,10 +467,22 @@ module.exports = function build(h) {
       jobs.push(checked.job);
       due.push({ job: jobWords(checked.job), ...dueOf(ctx, thing, checked.job) });
     }
+    let extra = {};
+    if (more) {
+      const named = modelFrom(input);
+      if (named.error) return named;
+      const linked = await recordsFrom(ctx, input.record_ids, []);
+      if (linked.error) return linked;
+      extra = {
+        ...(named.model ? { model: named.model } : {}),
+        ...(linked.records.length ? { records: linked.records } : {}),
+      };
+    }
     const failed = pushAction(actions, {
       type: "care_thing_add",
       kind,
       name,
+      ...extra,
       miles: ["km", "miles"].includes(input.unit) ? input.unit === "miles" : null,
       tasks: jobs.map(jobCard),
       ...(input.second_one === true ? { second: true } : {}),
@@ -351,6 +514,18 @@ module.exports = function build(h) {
       if (!["km", "miles"].includes(input.unit)) return { error: "unit must be km or miles." };
       if ((input.unit === "miles") !== thing.miles) changes.miles = input.unit === "miles";
     }
+    if (more && given(input, "model")) {
+      const named = modelFrom(input);
+      if (named.error) return named;
+      if (named.model !== thing.model) changes.model = named.model;
+    }
+    if (more && (given(input, "record_ids") || given(input, "unlink_record_ids"))) {
+      const off = (Array.isArray(input.unlink_record_ids) ? input.unlink_record_ids : []).map((id) => str(id)).filter((id) => thing.recordIds.includes(id));
+      const linked = await recordsFrom(ctx, input.record_ids, thing.recordIds.filter((id) => !off.includes(id)));
+      if (linked.error) return linked;
+      if (linked.records.length) changes.records = linked.records;
+      if (off.length) changes.unlink = off;
+    }
     if (!Object.keys(changes).length) return { error: "Nothing would change: it already says that. Tell the user." };
     const failed = pushAction(actions, { type: "care_thing_edit", id: thing.id, thing: thing.name, changes });
     if (failed) return failed;
@@ -375,7 +550,7 @@ module.exports = function build(h) {
     const found = await findThing(ctx, input);
     if (found.error) return found;
     const { thing } = found;
-    if (thing.tasks.length >= MAX_TASKS) return { error: `${thing.name} already has ${MAX_TASKS} jobs, the most there can be.` };
+    if (isFull(thing)) return fullError(thing);
     const checked = readJob(ctx, thing, input);
     if (checked.error) return checked;
     const job = checked.job;
@@ -383,7 +558,7 @@ module.exports = function build(h) {
       const twin = jobTwin(thing.tasks, job);
       if (twin) {
         return {
-          error: `${thing.name} already has the job ${words.jobName(twin)} (job_id ${twin.id}), last done on ${isoDay(twin.visits[0].day)}. Do not add it again. If it was done again, use propose_care_done; if how often it comes back changed, use propose_update_care_job. Only when the user says it is really a second job, call again with second_one true.`,
+          error: `${thing.name} already has the job ${words.jobName(twin)} (job_id ${twin.id}), ${twin.visits.length ? `last done on ${isoDay(twin.last.day)}` : "not done yet"}. Do not add it again. If it was done again, use propose_care_done; if how often it comes back changed, use propose_update_care_job. Only when the user says it is really a second job, call again with second_one true.`,
         };
       }
     }
@@ -399,10 +574,11 @@ module.exports = function build(h) {
     const found = await findJob(ctx, input);
     if (found.error) return found;
     const { thing, task } = found;
+    if (task.once) return more ? updateOnce(ctx, thing, task, input, actions) : { error: "That job is done once and can be changed in the app: open_screen care." };
     const checked = readJob(ctx, thing, input, task);
     if (checked.error) return checked;
     const job = checked.job;
-    const before = jobCard({ job: task.job, name: task.ownName, everyMonths: task.everyMonths, everyDistance: task.everyDistance, lastDay: task.visits[0].day, lastDistance: task.visits[0].distance });
+    const before = jobCard({ job: task.job, name: task.ownName, everyMonths: task.everyMonths, everyDistance: task.everyDistance, lastDay: task.last.day, lastDistance: task.last.distance });
     const after = jobCard(job);
     if (JSON.stringify(before) === JSON.stringify(after)) return { error: "Nothing would change: the job already says that. Tell the user." };
     const twin = jobTwin(thing.tasks, job, task.id);
@@ -429,6 +605,7 @@ module.exports = function build(h) {
     const found = await findJob(ctx, input);
     if (found.error) return found;
     const { thing, task } = found;
+    if (task.finished) return { error: "That job was done once and is in the history. If it was done again, add it as a new one." };
     let day = ctx.today;
     if (given(input, "done_on")) {
       const said = pastDay(ctx, input.done_on, "done_on");
@@ -457,6 +634,26 @@ module.exports = function build(h) {
     if (longBy) return longBy;
     const longNote = tooLong(input.note, NOTE_MAX, "note");
     if (longNote) return longNote;
+    let guaranteeDay = null;
+    let next_job = null;
+    if (more && given(input, "guarantee_until")) {
+      const until = dayOf(ctx, input.guarantee_until, "guarantee_until");
+      if (until.error) return until;
+      if (until.day < day) return { error: `guarantee_until is ${isoDay(until.day)}, before the day it was done. Ask the user to check it.` };
+      if (until.day > day + 30 * YEAR_DAYS) return { error: "guarantee_until is more than 30 years ahead. Ask the user to check it." };
+      guaranteeDay = until.day;
+    }
+    if (more && input.next_job && typeof input.next_job === "object") {
+      const named = onceName(input.next_job);
+      if (named.error) return named;
+      const readings = distance === null ? thing.readings : [{ day, value: distance }, ...thing.readings.filter((r) => r.day > day)].sort((a, b) => b.day - a.day);
+      const due = onceFrom(ctx, { ...thing, readings }, input.next_job);
+      if (due.error) return { error: `The next job is not complete: ${due.error}` };
+      if (isFull(thing)) return fullError(thing);
+      const twin = jobTwin(thing.tasks, { job: "own", name: named.name });
+      if (twin) return { error: `${thing.name} already has the job ${words.jobName(twin)} (job_id ${twin.id}). Leave next_job out and offer to change that one.` };
+      next_job = onceCard(named.name, due);
+    }
     if (actions.some((a) => a.type === "care_done" && a.id === thing.id && a.taskId === task.id)) return { error: "That card is already shown." };
     const failed = pushAction(actions, {
       type: "care_done",
@@ -470,14 +667,21 @@ module.exports = function build(h) {
         currency: money.skip ? null : money.currency,
         by: str(input.by, BY_MAX) || null,
         note: str(input.note, NOTE_MAX) || null,
+        ...(guaranteeDay === null ? {} : { guaranteeUntil: isoDay(guaranteeDay) }),
       },
+      ...(next_job ? { next: next_job } : {}),
       ...(input.again === true ? { second: true } : {}),
     });
     if (failed) return failed;
-    const next = day < task.visits[0].day
-      ? { say: `This goes in the history. The next date still counts from ${isoDay(task.visits[0].day)}, the last time it was done.` }
+    const covered = task.visits.find((v) => Number.isInteger(v.guaranteeDay) && v.guaranteeDay >= day);
+    const guarantee = covered
+      ? { guarantee: `The last time, on ${isoDay(covered.day)}, is still under guarantee until ${isoDay(covered.guaranteeDay)}. If the user had to pay for the same thing again, tell them to ask for it to be repaired for free.` }
+      : {};
+    if (task.once) return { ...draftReady(), ...guarantee, next: { say: "This job is done once, so it goes in the history and does not come back." } };
+    const next = day < task.last.day
+      ? { say: `This goes in the history. The next date still counts from ${isoDay(task.last.day)}, the last time it was done.` }
       : dueOf(ctx, thing, { everyMonths: task.everyMonths, everyDistance: task.everyDistance, lastDay: day, lastDistance: distance });
-    return { ...draftReady(), next };
+    return { ...draftReady(), ...guarantee, next };
   }
 
   async function reading(ctx, input, actions) {
@@ -537,6 +741,8 @@ module.exports = function build(h) {
         return deleteThing(ctx, input || {}, actions);
       case "propose_add_care_job":
         return addJob(ctx, input || {}, actions);
+      case "propose_add_one_time_job":
+        return addOnce(ctx, input || {}, actions);
       case "propose_update_care_job":
         return updateJob(ctx, input || {}, actions);
       case "propose_delete_care_job":
@@ -556,6 +762,7 @@ module.exports = function build(h) {
       case "propose_add_care_thing":
         return { step: "record_add", name: str(input?.name, NAME_MAX) || null };
       case "propose_add_care_job":
+      case "propose_add_one_time_job":
         return { step: "record_add", name: str(input?.name, NAME_MAX) || null };
       case "propose_delete_care_thing":
       case "propose_delete_care_job":
@@ -576,6 +783,13 @@ module.exports = function build(h) {
     "You can do everything in Car and home care from here: add a car, a home or something else with its first jobs (propose_add_care_thing), rename it (propose_update_care_thing), delete it (propose_delete_care_thing), add, change or delete a job (propose_add_care_job, propose_update_care_job, propose_delete_care_job), mark a job as done (propose_care_done) and save what the dashboard shows (propose_dashboard_reading). Each shows a card the user confirms. The history can be saved as a PDF on its own screen: open_screen care_history with the thing_id as id.",
     "Never tell the user how often a car or appliance needs a job from your own knowledge: the manual or the sticker from the garage says it. Ask for it when it is missing.",
     "The same thing twice: before adding a car, a home or a job, look in list_care. When it is already there, or the name is almost the same, say so instead of adding it again. When a job was done again, mark it as done; do not add a second job.",
+    ...(more
+      ? [
+          "Everything about a car in one place: the card of a car or a home also shows the records that go with it, such as the licence disc and the insurance, and list_care gives them with their dates. When the user asks about their car, answer with those too, the soonest first. When a car has no records yet and list_records has a licence disc or a car insurance, offer to link them with propose_update_care_thing.",
+          "Guarantees: when a job is marked as done and the user mentions a guarantee, give guarantee_until. When something breaks or has to be paid for again, look in list_care whether it is still under guarantee and say so first, before anything else.",
+          "What the garage said: when the user says what has to be done next (\"brakes in 5000 km\", \"tyres before winter\"), add it with next_job in propose_care_done, or with propose_add_one_time_job when nothing was done now. Never make up when it is due.",
+        ]
+      : []),
   ];
 
   return { TOOLS, NAMES, run, step, GUIDE };

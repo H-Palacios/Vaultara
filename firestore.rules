@@ -286,7 +286,7 @@ service cloud.firestore {
       return d.keys().hasOnly(['name', 'company', 'renewsOn', 'repeatMonths',
                                'noticeAmount', 'noticeUnit', 'cost', 'currency',
                                'recordId', 'keptUntil', 'cancelledOn', 'endsOn',
-                               'updatedAt'])
+                               'previousCost', 'trialUntil', 'updatedAt'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 60
         && (!('company' in d) || (d.company is string && d.company.size() <= 60))
         && d.renewsOn is timestamp
@@ -296,6 +296,9 @@ service cloud.firestore {
             || (d.noticeAmount is int && d.noticeAmount >= 1 && d.noticeAmount <= 365
                 && d.noticeUnit in ['days', 'workingDays', 'months', 'fullMonths']))
         && (!('cost' in d) || (d.cost is number && d.cost > 0 && d.cost < 1000000000))
+        && (!('previousCost' in d)
+            || (d.previousCost is number && d.previousCost > 0 && d.previousCost < 1000000000))
+        && (!('trialUntil' in d) || d.trialUntil is timestamp)
         && (!('currency' in d) || (d.currency is string && d.currency.matches('^[A-Z]{3}$')))
         && (!('recordId' in d) || (d.recordId is string && d.recordId.size() <= 200))
         && (!('keptUntil' in d) || d.keptUntil is timestamp)
@@ -308,14 +311,16 @@ service cloud.firestore {
     // home care). The app keeps each job's history to 60 visits.
     function validCareThing() {
       let d = request.resource.data;
-      return d.keys().hasOnly(['kind', 'name', 'miles', 'readings', 'skips',
-                               'tasks', 'updatedAt'])
+      return d.keys().hasOnly(['kind', 'name', 'model', 'recordIds', 'miles',
+                               'readings', 'skips', 'tasks', 'updatedAt'])
         && d.kind in ['car', 'home', 'other']
         && d.name is string && d.name.size() > 0 && d.name.size() <= 60
+        && (!('model' in d) || (d.model is string && d.model.size() <= 60))
+        && (!('recordIds' in d) || (d.recordIds is list && d.recordIds.size() <= 8))
         && d.miles is bool
         && d.readings is list && d.readings.size() <= 40
         && d.skips is int && d.skips >= 0 && d.skips <= 2
-        && d.tasks is list && d.tasks.size() <= 20
+        && d.tasks is list && d.tasks.size() <= 40
         && d.updatedAt == request.time;
     }
 

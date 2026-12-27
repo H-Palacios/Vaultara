@@ -19,20 +19,21 @@ for (const c of cases.contracts) {
       notice: noticeOf(c.amount, c.unit),
       keptUntilDay: c.keptUntil ? day(c.keptUntil) : null,
       cancelled: false,
+      trialUntilDay: c.trialUntil ? day(c.trialUntil) : null,
     },
     day(c.today),
     weekendFor("ZA"),
   );
   assert.deepStrictEqual(
     [STATES[status.state], iso(status.renewsDay), iso(status.lastDay), status.daysLeft],
-    [c.state, c.renews, c.lastDay, c.daysLeft],
+    [c.state, c.renews, c.lastDay, c.daysLeft ?? undefined],
     c.case,
   );
 }
 
 for (const c of cases.care) {
   const due = careDue(
-    { everyMonths: c.everyMonths, everyDistance: c.everyDistance, lastDay: day(c.lastOn), lastDistance: c.lastDistance },
+    { everyMonths: c.everyMonths, everyDistance: c.everyDistance, lastDay: day(c.lastOn), lastDistance: c.lastDistance, dueDay: c.dueOn ? day(c.dueOn) : null, dueAt: c.dueAt ?? null },
     c.readings.map(([on, value]) => ({ day: day(on), value })),
     day(c.today),
   );

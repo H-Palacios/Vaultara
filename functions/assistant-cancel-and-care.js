@@ -33,7 +33,7 @@ module.exports = function build(h) {
     name: "list_contracts",
     description:
       "The user's contracts in Cancel in time: things that renew by themselves, such as a gym, insurance or phone contract. " +
-      "For each: its contract_id, when it renews, the notice period, the last day to cancel, days left and the cost. state is open (there is still time), " +
+      "For each: its contract_id, when it renews, the notice period, the last day to cancel, days left and the cost. free_trial means it takes money for the first time on renews_on; went_up_by is how much more it costs than before; cost_per_year adds up what is not cancelled. state is open (there is still time), " +
       "too_late (this renewal can no longer be stopped; last_day_to_cancel is for the one after it), notice_unknown (the user still has to find the notice period in the contract), " +
       "kept or cancelled. Use it for \"when do I have to cancel my gym\" or \"which contracts can I still get out of\".",
     input_schema: { type: "object", properties: {} },
@@ -42,8 +42,8 @@ module.exports = function build(h) {
   const LIST_CARE = {
     name: "list_care",
     description:
-      "What the user looks after in Car and home care: each car, home or other thing (thing_id) with its jobs (job_id), when each was last done, when it is due " +
-      "(due_estimated means the date comes from how much they drive), the distance it is due at, what was spent, and the last visits with what they cost. " +
+      "What the user looks after in Car and home care: each car, home or other thing (thing_id) with its jobs (job_id), the records that go with it such as the licence disc and the insurance, when each job was last done, when it is due " +
+      "(due_estimated means the date comes from how much they drive), the distance it is due at, whether it is still under guarantee, what was spent, and the last visits with what they cost. A job with once true does not come back. " +
       "Use it for \"when is my car due for a service\", \"what did I spend on the car\" or \"what needs doing at home\".",
     input_schema: { type: "object", properties: {} },
   };
@@ -56,11 +56,25 @@ module.exports = function build(h) {
   const costText = (item) => (item.cost === null ? null : `${item.cost} ${item.currency || ""}`.trim());
   const noticeText = (notice) => `${notice.amount} ${NOTICE_WORDS[notice.unit]}`;
 
+  const round = (value) => Math.round(value * 100) / 100;
+
+  // What the contracts that are not cancelled come to in a year, per
+  // currency, so nobody has to add them up.
+  function perYear(list) {
+    const totals = {};
+    for (const c of list) {
+      if (c.state === "cancelled" || c.cost === null || !c.currency) continue;
+      totals[c.currency] = round((totals[c.currency] || 0) + (c.cost * 12) / c.repeatMonths);
+    }
+    return Object.keys(totals).length ? { cost_per_year: totals } : {};
+  }
+
   async function listContracts(ctx) {
     const list = await contracts(ctx);
     list.sort((a, b) => (a.lastDay ?? a.renewsDay) - (b.lastDay ?? b.renewsDay));
     return {
       today: isoDay(ctx.today),
+      ...perYear(list),
       contracts: list.map((c) => ({
         contract_id: c.id,
         name: c.name,
@@ -72,7 +86,9 @@ module.exports = function build(h) {
         ...(c.state === "cancelled"
           ? c.endsDay === null ? {} : { ends_on: isoDay(c.endsDay) }
           : c.lastDay === undefined ? {} : { last_day_to_cancel: isoDay(c.lastDay), days_left: c.daysLeft }),
+        ...(c.inTrial ? { free_trial: true } : {}),
         ...(c.cost === null ? {} : { cost: costText(c) }),
+        ...(c.cost !== null && c.previousCost !== null && c.cost > c.previousCost ? { went_up_by: `${round(c.cost - c.previousCost)} ${c.currency || ""}`.trim() } : {}),
       })),
     };
   }
@@ -84,7 +100,25 @@ module.exports = function build(h) {
       ...(v.cost === null ? {} : { cost: costText(v) }),
       ...(v.by ? { by: v.by } : {}),
       ...(v.note ? { note: hideNumbers(v.note) } : {}),
+      ...(v.guaranteeDay === null || v.guaranteeDay === undefined ? {} : { guarantee_until: isoDay(v.guaranteeDay) }),
     };
+  }
+
+  // The newest time a job was done that is still under guarantee.
+  function guaranteeOf(ctx, task) {
+    const visit = task.visits.find((v) => Number.isInteger(v.guaranteeDay) && v.guaranteeDay >= ctx.today);
+    return visit ? { under_guarantee_until: isoDay(visit.guaranteeDay) } : {};
+  }
+
+  // The records that go with a thing, such as the licence disc and the
+  // insurance of a car. A locked one only says that it is locked.
+  async function recordsOf(ctx, thing) {
+    if (!thing.recordIds.length || typeof ctx.records !== "function") return {};
+    const all = await ctx.records();
+    const linked = thing.recordIds.map((id) => all.find((r) => r.id === id)).filter(Boolean);
+    return linked.length
+      ? { records: linked.map((r) => ({ record_id: r.id, name: r.locked ? "Locked record" : r.name, expires: isoDay(r.day), days_left: r.day - ctx.today })) }
+      : {};
   }
 
   // What was spent on a thing per currency, over its whole history and in
@@ -97,7 +131,7 @@ module.exports = function build(h) {
       for (const v of task.visits) {
         if (v.cost === null || !v.currency) continue;
         all[v.currency] = Math.round(((all[v.currency] || 0) + v.cost) * 100) / 100;
-        if (isoDay(v.day).startsWith(year)) now[v.currency] = Math.round(((now[v.currency] || 0) + v.cost) * 100) / 100;
+        if (isoDay(v.day).startsWith(year)) now[v.currency] = round((now[v.currency] || 0) + v.cost);
       }
     }
     return Object.keys(all).length ? { spent_in_all: all, spent_this_year: now } : {};
@@ -107,16 +141,22 @@ module.exports = function build(h) {
     const things = await careThings(ctx);
     return {
       today: isoDay(ctx.today),
-      things: things.map((t) => ({
+      things: await Promise.all(things.map(async (t) => ({
         thing_id: t.id,
         name: t.name,
         kind: t.kind,
+        ...(t.model ? { model: t.model } : {}),
+        ...(await recordsOf(ctx, t)),
         ...(t.kind === "home" ? {} : { unit: unitOf(t) }),
         ...(t.readings.length ? { dashboard: `${t.readings[0].value} ${unitOf(t)} on ${isoDay(t.readings[0].day)}` } : {}),
         ...spentOn(ctx, t),
-        jobs: t.tasks.map((task) => ({
+        // A job that was done once is only in the history, unless it can
+        // still be repaired for free.
+        jobs: t.tasks.filter((task) => !task.finished || guaranteeOf(ctx, task).under_guarantee_until).map((task) => ({
           job_id: task.id,
           name: jobName(task),
+          ...(task.finished ? { once: true, state: "done" } : task.once ? { once: true } : {}),
+          ...guaranteeOf(ctx, task),
           ...(task.everyMonths ? { every_months: task.everyMonths } : {}),
           ...(task.everyDistance ? { every_distance: `${task.everyDistance} ${unitOf(t)}` } : {}),
           ...(task.due.day === null ? {} : { due: isoDay(task.due.day), days_left: task.due.daysLeft }),
@@ -125,7 +165,7 @@ module.exports = function build(h) {
           times_done: task.visits.length,
           visits: task.visits.slice(0, MAX_VISITS).map((v) => visitView(t, v)),
         })),
-      })),
+      }))),
     };
   }
 

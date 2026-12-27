@@ -62,10 +62,19 @@ const open = async (ctx, input) => {
   for (const name of t.NAMES_V23) assert.ok(t.NAMES_V24.has(name), `version 24 keeps ${name}`);
   assert.strictEqual(t.TOOLS_V24.at(-1).name, "suggest_replies");
 
-  // The tutorials Ivy offers are the ones the app has.
+  // The tutorials Ivy offers are the ones the app has. Those of Cancel in time
+  // and Car and home care are only for apps that have them.
   const ids = [...fs.readFileSync(path.join(__dirname, "../../lib/features/tutorials/data/models/tutorial_ids.dart"), "utf8").matchAll(/ = '([a-z_]+)';/g)].map((m) => m[1]).sort();
   const offered = t.TOOLS_V24.find((tool) => tool.name === "open_screen").description.match(/give its key as id: ([a-z_, ]+)\./)[1].split(", ").sort();
-  assert.deepStrictEqual(offered, ids);
+  const own = ["cancel_in_time", "care"];
+  assert.deepStrictEqual(offered, ids.filter((id) => !own.includes(id)));
+  assert.deepStrictEqual([...t.TUTORIALS_V26].sort(), ids);
+  for (const id of own) {
+    assert.match((await open(now, { screen: "tutorial", id })).result.error, /tutorial key/, `an older app has no ${id} tutorial`);
+    const actions = [];
+    await t.runTool({ ...now, v25: true, v26: true }, "open_screen", { screen: "tutorial", id }, actions, t.NAMES_V26);
+    assert.deepStrictEqual(actions[0], { type: "open", screen: "tutorial", id });
+  }
 
   // ---- reading and changing the plan
   const saved = [];

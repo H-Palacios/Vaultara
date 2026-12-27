@@ -96,6 +96,7 @@ module.exports = function build(h) {
           kind: "cancel_contract",
           name: c.name,
           renews_on: isoDay(c.lastDayRenewal),
+          ...(c.inTrial ? { free_trial: true } : {}),
           days_left: c.daysLeft,
         });
       }

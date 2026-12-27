@@ -2,6 +2,10 @@
 // chat, the two of them in the phone's calendar, and renewing a record by
 // scanning the new document. Each feature lives in its own module; this one
 // joins their tools, steps and guides and gives them the helpers they share.
+//
+// Built a second time with h.more for protocol 26: free trials, prices that
+// went up, finding payments in a bank statement, how to cancel with a
+// company, recalls, guarantees, one-time jobs and the records of a car.
 
 const buildContracts = require("./assistant-contract-changes");
 const buildCare = require("./assistant-care-changes");
@@ -10,7 +14,7 @@ const MAX_COST = 999999999;
 const CURRENCY = /^[A-Z]{3}$/;
 
 module.exports = function build(h) {
-  const { str, has, isoDay, parseDay, parseDatePhrase, pushAction, draftReady, upkeep } = h;
+  const { str, has, isoDay, parseDay, parseDatePhrase, pushAction, draftReady, upkeep, more = false } = h;
 
   // A field the user really gave: an empty value from the model is not one.
   const given = (input, key) => has(input, key) && input[key] !== null;
@@ -47,6 +51,7 @@ module.exports = function build(h) {
     moneyOf,
     pushAction,
     draftReady,
+    more,
     data: { contracts: upkeep.contracts, careThings: upkeep.careThings },
     words: { unitOf: upkeep.unitOf, jobName: upkeep.jobName, visitView: upkeep.visitView, noticeUnit: (unit) => NOTICE_NAMES[unit] },
   };
@@ -127,7 +132,30 @@ module.exports = function build(h) {
     "- Say the last day to cancel first, then how many days are left.",
     "- When adding a contract or a job, ask for one missing thing at a time, then say back the name, the date and how often before asking for the yes.",
     "- The cancellation email and the calendar open after the yes, and the user finishes there. Say so before asking for the yes.",
+    ...(more
+      ? [
+          "- For a free trial, say the day it takes money and that you will remind them two days before.",
+          "- How to cancel with a company, or a recall: say the one or two things that matter, and that the official page is on the screen. Never read out a web address.",
+          "- After a job is done, ask in one short question whether there is a guarantee and whether the garage said what comes next.",
+          "- Find what I pay for opens a screen where the user picks the file, so say that they go on there.",
+        ]
+      : []),
   ].join("\n");
 
-  return { TOOLS, NAMES, run, step, GUIDE, TALK_GUIDE };
+  // Both need a search on the web, so they are only said the way that is
+  // possible right now (see COACH_PROMPT in assistant.js).
+  const SEARCH_GUIDE = [
+    "How to cancel with a company: when the user asks how to cancel something, or how to get out of a contract, first call list_contracts for the company and what is saved. Then use web_search for the company's own page about cancelling, at most three searches, with only the name of the company, the kind of contract and the country. Never put a person's name, a contract number or any other number in a search. " +
+      "Use only the company's own site, or the consumer authority of that country. Answer in this order: how they accept a cancellation (email, letter, form, app, a call or in person), the notice period they print, what they ask for, and the link to that page. Say that the user's own contract comes first when it says something else. When no official page is found, say so and tell them to ask the company; never fill it in from memory. " +
+      "Then offer the next step: save the notice period with propose_update_contract when it was not known, and write the email with propose_cancellation_email when the company accepts email.",
+    "Safety recalls: when the user asks whether their car, or something else they look after, was recalled, call list_care for the make, the model and the year. When one of them is missing, ask for it, and offer to save it with propose_update_care_thing (model). Then use web_search on official sites only: the recall site of the government of that country, or the maker's own recall page. At most three searches, with only the make, the model, the year and the country. Never put a number plate, a chassis number or a name in a search. " +
+      "Tell the user only what an official page says for that model and year: what can go wrong, what to do, and the link. A recall often covers only some of the cars, so always give the official page where they can check with their own chassis number, and say that you never need that number here. When nothing was found, say that you found nothing, that this does not mean there is none, and give the page to check. Never say that a car is safe. When it is about airbags, brakes, steering or fire, tell them to call a dealer now; the maker normally repairs a recall for free.",
+  ].join("\n");
+
+  // Without a search nothing about a company or a car can be looked up, and
+  // an answer from memory could be out of date.
+  const SEARCH_GUIDE_OFF =
+    "Web search is not available right now. When the user asks how to cancel with a company, or whether a car was recalled, say that you cannot look it up at this moment and that they can ask again later. For a cancellation, tell them that the contract or the company's own site says how, and offer the email with propose_cancellation_email. For a recall, tell them to look on the maker's own site or the recall site of their government, or to call a dealer. Never answer these from memory.";
+
+  return { TOOLS, NAMES, run, step, GUIDE, TALK_GUIDE, SEARCH_GUIDE, SEARCH_GUIDE_OFF };
 };

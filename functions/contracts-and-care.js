@@ -8,7 +8,11 @@ const { careDue } = require("./care-days");
 
 const MAX_CONTRACTS = 100;
 const MAX_THINGS = 40;
+// Jobs that still have to be done, and all that are saved: a job that was
+// done once stays for the history. CareThing.maxTasks and maxSaved.
 const MAX_TASKS = 20;
+const MAX_SAVED_TASKS = 40;
+const MAX_RECORDS = 8;
 const MAX_VISITS = 60;
 
 const REPEATS = [1, 3, 6, 12];
@@ -53,6 +57,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
       if (!name || savedDay === null) continue;
       const notice = noticeOf(data.noticeAmount, data.noticeUnit);
       const repeatMonths = REPEATS.includes(data.repeatMonths) ? data.repeatMonths : 12;
+      const trialUntilDay = dayFrom(ctx, data.trialUntil);
       const status = contractStatus(
         {
           renewsDay: savedDay,
@@ -60,6 +65,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
           notice,
           keptUntilDay: dayFrom(ctx, data.keptUntil),
           cancelled: dayFrom(ctx, data.cancelledOn) !== null,
+          trialUntilDay,
         },
         ctx.today,
         weekend,
@@ -72,6 +78,8 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
         repeatMonths,
         notice,
         ...money(data),
+        previousCost: Number(data.previousCost) > 0 ? Number(data.previousCost) : null,
+        trialUntilDay,
         recordId: str(data.recordId, 200) || null,
         endsDay: dayFrom(ctx, data.endsOn),
         ...status,
@@ -89,17 +97,29 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
         ...money(v),
         by: str(v?.by, 60) || null,
         note: str(v?.note, 200) || null,
+        guaranteeDay: dayFrom(ctx, v?.guaranteeUntil),
+        planned: v?.planned === true,
       }))
       .filter((v) => v.day !== null)
       .sort((a, b) => b.day - a.day);
     if (!visits.length) return null;
+    const dueDay = dayFrom(ctx, raw.dueOn);
+    const dueAt = wholeAbove(raw.dueAt, 0);
+    const once = !JOB_MONTHS.includes(raw.everyMonths) && wholeAbove(raw.everyDistance, 0) === null;
     return {
       id: str(raw.id, 60) || null,
       job: str(raw.job, 20) || "own",
       ownName: str(raw.name, 60) || null,
       everyMonths: JOB_MONTHS.includes(raw.everyMonths) ? raw.everyMonths : null,
       everyDistance: wholeAbove(raw.everyDistance, 0),
-      visits,
+      dueDay,
+      dueAt,
+      // It does not come back, and it was done.
+      once,
+      finished: once && dueDay === null && dueAt === null,
+      // The day it is counted from, and what was really done.
+      last: visits[0],
+      visits: visits.filter((v) => !v.planned),
     };
   }
 
@@ -113,7 +133,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
         .map((r) => ({ day: dayFrom(ctx, r?.on), value: r?.value }))
         .filter((r) => r.day !== null && Number.isInteger(r.value))
         .sort((a, b) => b.day - a.day);
-      const tasks = (Array.isArray(data.tasks) ? data.tasks.slice(0, MAX_TASKS) : [])
+      const tasks = (Array.isArray(data.tasks) ? data.tasks.slice(0, MAX_SAVED_TASKS) : [])
         .map((raw) => readTask(ctx, raw))
         .filter(Boolean)
         .map((task) => ({
@@ -122,8 +142,10 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
             {
               everyMonths: task.everyMonths,
               everyDistance: task.everyDistance,
-              lastDay: task.visits[0].day,
-              lastDistance: task.visits[0].distance,
+              lastDay: task.last.day,
+              lastDistance: task.last.distance,
+              dueDay: task.dueDay,
+              dueAt: task.dueAt,
             },
             readings,
             ctx.today,
@@ -133,6 +155,8 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
         id,
         name,
         kind: ["car", "home"].includes(data.kind) ? data.kind : "other",
+        model: str(data.model, 60) || null,
+        recordIds: (Array.isArray(data.recordIds) ? data.recordIds : []).map((r) => str(r, 200)).filter(Boolean).slice(0, MAX_RECORDS),
         miles: data.miles === true,
         readings,
         tasks,
@@ -147,5 +171,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
 module.exports.MAX_CONTRACTS = MAX_CONTRACTS;
 module.exports.MAX_THINGS = MAX_THINGS;
 module.exports.MAX_TASKS = MAX_TASKS;
+module.exports.MAX_SAVED_TASKS = MAX_SAVED_TASKS;
+module.exports.MAX_RECORDS = MAX_RECORDS;
 module.exports.REPEATS = REPEATS;
 module.exports.JOB_MONTHS = JOB_MONTHS;

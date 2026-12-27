@@ -952,6 +952,43 @@ const TOOLS_V25 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V25 = new Set(TOOLS_V25.map((t) => t.name));
+// Protocol 26: free trials, prices that went up, payments found in a bank
+// statement, how to cancel with a company, recalls, guarantees, one-time
+// jobs and the records of a car. The tools have the names of protocol 25
+// with more to fill in, so an older app never gets a card it cannot show.
+const V26 = require("./assistant-cancel-and-care-changes")({
+  str,
+  has,
+  isoDay,
+  parseDay,
+  parseDatePhrase,
+  pushAction,
+  draftReady,
+  upkeep: V24,
+  more: true,
+});
+const SCREENS_V26 = [...SCREENS_V25, "find_payments"];
+// Cancel in time and Car and home care have tutorials of their own.
+const TUTORIALS_V26 = [...TUTORIALS, "cancel_in_time", "care"];
+function withV26Screens(tool) {
+  if (tool.name !== "open_screen") return tool;
+  return {
+    ...tool,
+    description:
+      tool.description +
+      " find_payments opens Find what I pay for, where the user picks a bank statement and ticks the payments to follow. tutorial can also play cancel_in_time (Cancel in time) and care (Car and home care).",
+    input_schema: {
+      ...tool.input_schema,
+      properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V26 } },
+    },
+  };
+}
+const TOOLS_V26 = [
+  ...TOOLS_V25.filter((t) => t.name !== "suggest_replies" && !V25.NAMES.has(t.name)).map(withV26Screens),
+  ...V26.TOOLS.map(V17.withFields),
+  SUGGEST_REPLIES,
+];
+const NAMES_V26 = new Set(TOOLS_V26.map((t) => t.name));
 let webSearchOff = false;
 
 // Sent when a turn ended with no words and no card.
@@ -2351,12 +2388,13 @@ async function proposeUpdateTrip(ctx, input, actions) {
 
 async function openScreen(ctx, input, actions) {
   const screen = str(input?.screen);
-  const screens = ctx.v25 ? SCREENS_V25 : ctx.v24 ? SCREENS_V24 : ctx.v16 ? SCREENS_V16 : ctx.v15 ? SCREENS_V15 : ctx.tutorials ? SCREENS_V8 : ctx.lostPlans ? SCREENS_V7 : SCREENS;
+  const screens = ctx.v26 ? SCREENS_V26 : ctx.v25 ? SCREENS_V25 : ctx.v24 ? SCREENS_V24 : ctx.v16 ? SCREENS_V16 : ctx.v15 ? SCREENS_V15 : ctx.tutorials ? SCREENS_V8 : ctx.lostPlans ? SCREENS_V7 : SCREENS;
   if (!screens.includes(screen)) return { error: `screen must be one of ${screens.join(", ")}.` };
   const action = { type: "open", screen };
   if (screen === "tutorial") {
     const tutorial = str(input?.id);
-    if (!TUTORIALS.includes(tutorial)) return { error: `Give the tutorial key as id: ${TUTORIALS.join(", ")}.` };
+    const tutorials = ctx.v26 ? TUTORIALS_V26 : TUTORIALS;
+    if (!tutorials.includes(tutorial)) return { error: `Give the tutorial key as id: ${tutorials.join(", ")}.` };
     action.id = tutorial;
   } else if (screen === "lost_wallet") {
     const answer = LOST_WALLET_ANSWERS.includes(str(input?.id)) ? str(input.id) : null;
@@ -2429,6 +2467,9 @@ async function runTool(ctx, name, input, actions, allowed) {
   if (ctx.v21) {
     const blocked = V21.guardTool(name, ctx.latestUserText);
     if (blocked) return blocked;
+  }
+  if (ctx.v26 && V26.NAMES.has(name)) {
+    return V17.around(ctx, name, input, actions, (n, i) => V26.run(ctx, n, i, actions));
   }
   if (ctx.v25 && V25.NAMES.has(name)) {
     return V17.around(ctx, name, input, actions, (n, i) => V25.run(ctx, n, i, actions));
@@ -2528,7 +2569,7 @@ async function runToolCore(ctx, name, input, actions) {
 }
 
 // Built once when the module loads, so it may only use its own arguments.
-function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false, v24 = false, v25 = false) {
+function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false, v24 = false, v25 = false, v26 = false) {
   const lines = [
     "You are Ivy, the assistant inside the Vaultara app, which tracks expiry dates of documents, cards, licences, permits and policies. Your name is Ivy; if asked who you are, say you are Ivy, Vaultara's assistant. When the user calls you by name (\"Ivy, ...\", \"Hey Ivy\"), treat the rest as their request.",
     "Help with the user's own records, people, trips and renewals in Vaultara, and answer questions about how the app works and where things are. Politely decline unrelated topics in one sentence.",
@@ -2634,7 +2675,7 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
   if (v21) lines.push(...V21.GUIDE);
   if (v22) lines.push(...V22.GUIDE);
   if (v23) lines.push(...V23.GUIDE);
-  if (v24) lines.push(...(v25 ? V25.GUIDE : V24.GUIDE));
+  if (v24) lines.push(...(v26 ? V26.GUIDE : v25 ? V25.GUIDE : V24.GUIDE));
   return lines.join("\n");
 }
 
@@ -2659,6 +2700,7 @@ const STATIC_PROMPT_V22 = staticPrompt(true, true, true, true, true, true, true,
 const STATIC_PROMPT_V23 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V24 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V25 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
+const STATIC_PROMPT_V26 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 
 // From protocol 19 a new pet's chip, vet and documents go on its card, so
 // the protocol 17 line saying they are added later on the pet's page is
@@ -2731,7 +2773,14 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
     if (ctx.talk && ctx.v21) dynamic.push(V21.TALK_GUIDE);
     if (ctx.talk && ctx.v22) dynamic.push(V22.TALK_GUIDE);
     if (ctx.talk && ctx.v23) dynamic.push(V23.TALK_GUIDE);
-    if (ctx.talk && ctx.v25) dynamic.push(V25.TALK_GUIDE);
+    if (ctx.talk && ctx.v25) dynamic.push((ctx.v26 ? V26 : V25).TALK_GUIDE);
+    if (ctx.v26) {
+      dynamic.push(
+        ctx.webSearch
+          ? V26.SEARCH_GUIDE
+          : V26.SEARCH_GUIDE_OFF
+      );
+    }
   }
   if (ctx.v20) {
     dynamic.push(ctx.userData?.monthAhead === true ? "The month ahead notification is on." : "The month ahead notification is off.");
@@ -2744,7 +2793,7 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
   return [
     {
       type: "text",
-      text: ctx.v25 && v10 ? STATIC_PROMPT_V25 : ctx.v24 && v10 ? STATIC_PROMPT_V24 : ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
+      text: ctx.v26 && v10 ? STATIC_PROMPT_V26 : ctx.v25 && v10 ? STATIC_PROMPT_V25 : ctx.v24 && v10 ? STATIC_PROMPT_V24 : ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
       cache_control: { type: "ephemeral" },
     },
     { type: "text", text: dynamic.join("\n") },
@@ -2842,6 +2891,8 @@ async function stepFor(ctx, name, input) {
       if (v16 !== undefined) return v16;
       const v17 = ctx.v17 ? V17.step(ctx, name, input) : undefined;
       if (v17 !== undefined) return v17;
+      const v26 = ctx.v26 ? V26.step(ctx, name, input) : undefined;
+      if (v26 !== undefined) return v26;
       const v25 = ctx.v25 ? V25.step(ctx, name, input) : undefined;
       if (v25 !== undefined) return v25;
       const v24 = ctx.v24 ? V24.step(ctx, name, input) : undefined;
@@ -2886,6 +2937,7 @@ const COMPLEX_HINTS = new RegExp(
       "reise\\w*", "reis", "voyage\\w*", "viajes?", "viage[mn]s?", "viaggi\\w*", "visum",
       "planifi\\w*", "planear", "planen", "planeje\\w*",
       "how (?:do|can|should) i renew", "how to renew", "renewal steps", "next step",
+      "how (?:do|can|should) i cancel", "how to cancel", "recall(?:s|ed)?",
     ].join("|") +
     ")\\b",
   "i",
@@ -3105,6 +3157,7 @@ exports.askVaultara = onCall(
     const v23 = version >= 23 && intent === "chat";
     const v24 = version >= 24 && intent === "chat";
     const v25 = version >= 25 && intent === "chat";
+    const v26 = version >= 26 && intent === "chat";
     const v7 = version >= 7 && intent === "chat";
     const v8 = version >= 8 && intent === "chat";
     const v9 = version >= 9;
@@ -3159,6 +3212,7 @@ exports.askVaultara = onCall(
     ctx.v23 = v23;
     ctx.v24 = v24;
     ctx.v25 = v25;
+    ctx.v26 = v26;
     // Version 21: the phone's security check-up (which items are still to
     // do), and the latest message, so text read from a photo can never ask
     // for a change.
@@ -3171,10 +3225,10 @@ exports.askVaultara = onCall(
     ctx.learned = v11 ? await ctx.learnedWords() : [];
     ctx.lostPlanList = v7 ? await ctx.activeLostPlans() : [];
     const system = systemPrompt(ctx, lang, intent, v2, v3, v4, v5, v6, v7, v10);
-    const baseTools = v25 ? TOOLS_V25 : v24 ? TOOLS_V24 : v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
+    const baseTools = v26 ? TOOLS_V26 : v25 ? TOOLS_V25 : v24 ? TOOLS_V24 : v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
     const groupTools = withNameConfirmed(v9 ? withGroupsV9(baseTools) : baseTools);
     const tools = ctx.webSearch ? [...groupTools, COACH_MODULE.WEB_SEARCH_TOOL] : groupTools;
-    const allowed = v25 ? NAMES_V25 : v24 ? NAMES_V24 : v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
+    const allowed = v26 ? NAMES_V26 : v25 ? NAMES_V25 : v24 ? NAMES_V24 : v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
     const progress = new RunProgress(uid, v3 ? runId : null);
     let replies = [];
     const conversation = messages.map((m) => ({ role: m.role, content: m.content }));
@@ -3398,6 +3452,11 @@ exports._test = {
   TOOLS_V25,
   NAMES_V25,
   SCREENS_V25,
+  TOOLS_V26,
+  NAMES_V26,
+  SCREENS_V26,
+  TUTORIALS_V26,
+  STATIC_PROMPT_V26,
   STATIC_PROMPT_V16,
   STATIC_PROMPT_V17,
   STATIC_PROMPT_V18,

@@ -24,10 +24,12 @@ function pacePerDay(readings) {
   return pace > 0 ? pace : null;
 }
 
-// task: { everyMonths, everyDistance, lastDay, lastDistance }.
+// task: { everyMonths, everyDistance, lastDay, lastDistance }, or
+// { dueDay, dueAt } for a job that has to be done once.
 function careDue(task, readings, today) {
-  const byDate = task.everyMonths ? addMonths(task.lastDay, task.everyMonths) : null;
-  const target = task.everyDistance && Number.isInteger(task.lastDistance) ? task.lastDistance + task.everyDistance : null;
+  const onceDay = Number.isInteger(task.dueDay) ? task.dueDay : null;
+  const byDate = onceDay ?? (task.everyMonths ? addMonths(task.lastDay, task.everyMonths) : null);
+  const target = Number.isInteger(task.dueAt) ? task.dueAt : task.everyDistance && Number.isInteger(task.lastDistance) ? task.lastDistance + task.everyDistance : null;
   const latest = readings[0] || null;
   const passed = target !== null && latest !== null && latest.value >= target;
 

@@ -7,6 +7,8 @@
 // twice, a notice period is never made up, and a day that cannot be right is
 // asked about instead of saved.
 //
+// From protocol 26 (h.more) also free trials and what a price went up by.
+//
 // Built with helpers passed in by assistant-cancel-and-care-changes.js.
 
 const { contractStatus, noticeOf, weekendFor } = require("./contract-days");
@@ -22,7 +24,7 @@ const NOTICE_UNITS = { days: "days", working_days: "workingDays", months: "month
 const NOTICE_LIMITS = { days: 365, working_days: 250, months: 12, full_calendar_months: 12 };
 
 module.exports = function build(h) {
-  const { str, has, given, isoDay, dayOf, moneyOf, data, words, pushAction, draftReady } = h;
+  const { str, has, given, isoDay, dayOf, moneyOf, data, words, pushAction, draftReady, more = false } = h;
 
   const FIELDS = {
     name: { type: "string", description: `What it is, such as Gym or Home insurance, at most ${NAME_MAX} characters.` },
@@ -37,6 +39,16 @@ module.exports = function build(h) {
     },
     cost: { type: "number", description: "What one period costs." },
     currency: { type: "string", description: "3 letter code such as ZAR. Leave it out when the user did not say it." },
+    ...(more
+      ? {
+          trial_ends: {
+            type: "string",
+            description:
+              "Only for a free trial: the first day it takes money, YYYY-MM-DD or the user's own words. Leave renews_on out then. every_months is how often it is paid after the trial, once a month when left out. " +
+              "When the user says how long the trial is, count from the day it started.",
+          },
+        }
+      : {}),
   };
   const SECOND = {
     type: "boolean",
@@ -139,6 +151,14 @@ module.exports = function build(h) {
       if (!REPEATS.includes(input.every_months)) return { error: `every_months must be one of: ${REPEATS.join(", ")}.` };
       out.repeatMonths = input.every_months;
     }
+    if (more && given(input, "trial_ends")) {
+      const day = dayOf(ctx, input.trial_ends, "trial_ends");
+      if (day.error) return day;
+      if (day.day <= ctx.today) return { error: `trial_ends is ${isoDay(day.day)}, so the trial is over and it takes money already. Add it as a normal contract with renews_on, the next day it is paid.` };
+      if (day.day > ctx.today + YEAR_DAYS) return { error: "trial_ends is more than a year ahead. Ask the user to check the date." };
+      out.trialUntilDay = day.day;
+      out.savedDay = day.day;
+    }
     const notice = noticeFrom(input);
     if (notice.error) return notice;
     if (!notice.skip) out.notice = notice.notice;
@@ -183,7 +203,7 @@ module.exports = function build(h) {
   // The last day a contract would have, to say it before the user confirms.
   function outcome(ctx, contract) {
     const status = contractStatus(
-      { renewsDay: contract.savedDay, repeatMonths: contract.repeatMonths, notice: contract.notice, keptUntilDay: null, cancelled: false },
+      { renewsDay: contract.savedDay, repeatMonths: contract.repeatMonths, notice: contract.notice, keptUntilDay: null, cancelled: false, trialUntilDay: contract.trialUntilDay ?? null },
       ctx.today,
       weekendFor(ctx.me?.residence || null),
     );
@@ -193,11 +213,18 @@ module.exports = function build(h) {
         say: "There is no last day to cancel yet, because the notice period is not known. Tell the user to look for it in the contract or ask the company, and that they can tell you when they have it.",
       };
     }
+    if (status.inTrial && !contract.notice) {
+      return {
+        takes_money_on: isoDay(status.renewsDay),
+        last_day_to_cancel: isoDay(status.lastDay),
+        say: "The app reminds the user two days before it takes money and again the day before. Some trials have to be cancelled earlier, so tell them to check the terms.",
+      };
+    }
     return {
       next_renewal: isoDay(status.renewsDay),
       last_day_to_cancel: isoDay(status.lastDay),
       ...(status.state === "too_late" ? { say: "It is too late to stop the next renewal. last_day_to_cancel is for the one after it. Say so." } : {}),
-      ...(contract.notice.unit === "workingDays" ? { holidays: "Public holidays are not counted. Tell the user to cancel a few days earlier." } : {}),
+      ...(contract.notice?.unit === "workingDays" ? { holidays: "Public holidays are not counted. Tell the user to cancel a few days earlier." } : {}),
     };
   }
 
@@ -220,7 +247,8 @@ module.exports = function build(h) {
         recordId: record.id,
       };
     }
-    const contract = { company: null, repeatMonths: 12, notice: null, cost: null, currency: null, recordId: null, ...start, ...checked.fields };
+    const trial = has(checked.fields, "trialUntilDay");
+    const contract = { company: null, repeatMonths: trial ? 1 : 12, trialUntilDay: null, notice: null, cost: null, currency: null, recordId: null, ...start, ...checked.fields };
     if (!contract.name) return { error: "name is missing. Ask the user what the contract is for." };
     if (contract.savedDay === undefined) return { error: "renews_on is missing. Ask the user which day it renews. It is in the contract or on the last invoice." };
 
@@ -246,6 +274,7 @@ module.exports = function build(h) {
       cost: contract.cost,
       currency: contract.currency,
       recordId: contract.recordId,
+      ...(contract.trialUntilDay === null ? {} : { trialUntil: isoDay(contract.trialUntilDay) }),
       ...(input?.second_one === true ? { second: true } : {}),
     });
     if (failed) return failed;
@@ -268,7 +297,7 @@ module.exports = function build(h) {
     const checked = read(ctx, input);
     if (checked.error) return checked;
     const fields = checked.fields;
-    for (const key of ["name", "company", "savedDay", "repeatMonths", "notice"]) {
+    for (const key of ["name", "company", "savedDay", "repeatMonths", "notice", "trialUntilDay"]) {
       if (has(fields, key) && same(fields[key], contract[key])) delete fields[key];
     }
     if (has(fields, "cost") && fields.cost === contract.cost && (!fields.currency || fields.currency === contract.currency)) {
@@ -277,6 +306,8 @@ module.exports = function build(h) {
     }
     if (!Object.keys(fields).length) return { error: "Nothing would change: the contract already says that. Tell the user." };
     const next = { ...contract, ...fields };
+    // A free trial that takes money on another day is still a free trial.
+    if (has(fields, "savedDay") && !has(fields, "trialUntilDay") && contract.trialUntilDay !== null) next.trialUntilDay = fields.savedDay;
     if ((fields.name || has(fields, "company")) && input.second_one !== true) {
       const other = twin(list, next, contract.id);
       if (other?.kind === "same") return twinError(other, next.name);
@@ -287,13 +318,19 @@ module.exports = function build(h) {
     if (has(fields, "savedDay")) changes.renewsOn = isoDay(fields.savedDay);
     if (fields.repeatMonths) changes.repeatMonths = fields.repeatMonths;
     if (has(fields, "notice")) changes.notice = fields.notice;
+    if (has(fields, "trialUntilDay")) changes.trialUntil = isoDay(fields.trialUntilDay);
     if (has(fields, "cost")) {
       changes.cost = fields.cost;
       if (fields.cost !== null) changes.currency = fields.currency || contract.currency;
     }
     const failed = pushAction(actions, { type: "contract_edit", id: contract.id, name: contract.name, changes });
     if (failed) return failed;
-    return { ...draftReady(), ...(contract.state === "cancelled" ? {} : outcome(ctx, next)) };
+    const wentUp = has(fields, "cost") && fields.cost !== null && contract.cost !== null && (fields.currency || contract.currency) === contract.currency && fields.cost > contract.cost;
+    return {
+      ...draftReady(),
+      ...(wentUp ? { went_up_by: Math.round((fields.cost - contract.cost) * 100) / 100 } : {}),
+      ...(contract.state === "cancelled" ? {} : outcome(ctx, next)),
+    };
   }
 
   async function remove(ctx, input, actions) {
@@ -383,6 +420,13 @@ module.exports = function build(h) {
     "You cannot cancel anything with a company and must never say that you did. Marking a contract as cancelled only notes it in the app.",
     "The same contract twice: before adding one, look in list_contracts. When it is already there, or the name is almost the same, say so and offer to change that one instead of adding it again.",
     "Writing a cancellation: when the user shares a cancellation text and asks for a better one, write it as a short, polite and firm email in the language of the text. Keep every name, date and number exactly as given, ask for written confirmation, and add no reason, law or claim the user did not give. When it belongs to a contract in list_contracts, also call propose_cancellation_email with that text, so they can send it from the app.",
+    ...(more
+      ? [
+          "Free trials of other apps and services: when the user started a free trial or asks to be reminded before one takes money, call propose_add_contract with trial_ends. The app reminds them two days before it takes money and again the day before. When they decide to keep it, it becomes a contract like any other.",
+          "Prices: list_contracts says what the contracts cost in a year (cost_per_year) and what went up (went_up_by). When the user says that a price changed, save the new one with propose_update_contract and say how much more it is. Never call a contract too expensive or tell the user to cancel; say what it costs and when they can still get out.",
+          "Find what I pay for (open_screen find_payments): the user picks a bank statement as a PDF, a photo or a CSV file, and the phone finds the payments that repeat, so they can tick the ones to follow. The statement is read on the phone and is never sent or saved. Offer it when they ask what they are paying for, which subscriptions they have, or where their money goes. You cannot see the statement. Never ask the user to paste a bank statement here.",
+        ]
+      : []),
   ];
 
   return { TOOLS, NAMES, run, step, GUIDE };
