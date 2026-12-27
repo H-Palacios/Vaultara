@@ -58,7 +58,6 @@
   "errorLastName": "Last name is required",
   "errorEmailInvalid": "Enter a valid email address",
   "errorEmailInUse": "This email address is already\nlinked to a Vaultara account",
-  "errorGeneric": "Registration failed. Please try again",
   "createAccount": "Create account",
   "appName": "Vaultara",
   "authTagline": "Never miss an expiry date.",
@@ -11862,10 +11861,6 @@
       }
     }
   },
-  "signInWrongDetailsHelp": "Check the email and password. Forgot your password, or new to Vaultara?",
-  "@signInWrongDetailsHelp": {
-    "description": "Card under the sign-in form after a wrong email or password, above Forgot password and Create account."
-  },
   "passwordResetIfAccount": "If there's a Vaultara account for this email, a reset link is on its way. Check your inbox.",
   "@passwordResetIfAccount": {
     "description": "Shown after asking for a password reset. The same for every email."
@@ -14204,8 +14199,8 @@
   "paperCheck": "Read from the photo. Check it before you save.",
   "careTitle": "Car and home care",
   "careSubtitle": "When each job is due and what was done",
-  "careEmpty": "Add your car, your home or something else. You see when each job is due and keep a history of what was done and what it cost.",
-  "careAddThing": "Add something to look after",
+  "careEmpty": "Add your car or your home. You see when each job is due and keep a history of what was done and what it cost.",
+  "careAddThing": "Add a car or home",
   "careAddTask": "Add a job",
   "careIntervalHelp": "Choose how often. Use the manual or the sticker from the garage, because the app does not guess it.",
   "careEveryDistance": "Every how many {unit}",
@@ -14451,7 +14446,7 @@
   "findPaymentsTitle": "Find what I pay for",
   "findPaymentsBody": "Pick a bank statement and see every payment that comes back.",
   "findPaymentsPrivate": "The statement is read on this phone. It is not saved and not sent.",
-  "findPaymentsTip": "Two or three months work best, as a PDF, a photo or a CSV file.",
+  "findPaymentsTip": "Pick the PDF from your bank app, or share it from there to Vaultara. The more months you pick, the more it finds. You can pick several files at once.",
   "findPaymentsPick": "Pick statements",
   "findPaymentsReading": "Reading page {page}",
   "@findPaymentsReading": {
@@ -14461,9 +14456,9 @@
       }
     }
   },
-  "findPaymentsNothing": "No payments that come back were found. Try more months, or the CSV file from your bank.",
-  "findPaymentsPassword": "This file has a password. Save it without the password, or use the CSV file from your bank.",
-  "findPaymentsUnreadable": "No payments could be read in this file. Try the PDF or the CSV file from your bank.",
+  "findPaymentsNothing": "No payments that come back were found. Try more months.",
+  "findPaymentsPassword": "This statement needs its password. Pick it again and enter the password.",
+  "findPaymentsUnreadable": "No payments could be read in this file. Try the PDF from your bank app.",
   "findPaymentsOnce": "Only seen once, so check how often you pay it.",
   "findPaymentsFollowed": "You already follow this as {name}",
   "@findPaymentsFollowed": {
@@ -14496,5 +14491,58 @@
   "tourCareDoneBody": "Add the cost, who did it and the guarantee. The next date is worked out for you.",
   "tourCareRecallBody": "Ivy looks on official sites for a safety recall of your car and gives you the page to check.",
   "tutorialsSubCancelInTime": "See the last day to cancel and what you pay for",
-  "tutorialsSubCare": "Keep track of each job and what was done"
+  "tutorialsSubCare": "Keep track of each job and what was done",
+  "statementLockedTitle": "This statement is locked",
+  "statementLockedBody": "Enter its password to read it. Many banks use your ID number. The password stays on this phone and is not saved.",
+  "statementLockedWrong": "That password does not open this file. Check it and try again.",
+  "carMakeLabel": "Car make",
+  "carMakeHint": "Enter the car make",
+  "carModelLabel": "Car model",
+  "carModelHint": "Enter the car model",
+  "carYearLabel": "Car year",
+  "carYearHint": "Enter the car year",
+  "homeNameHint": "Enter the home name",
+  "jobNameHint": "Enter the job name",
+  "numberHint": "Enter a number",
+  "careDistanceHint": "Enter the dashboard reading",
+  "careWhatWasDoneHint": "Enter what was done",
+  "costHint": "Enter the cost",
+  "contractNameHint": "Enter the contract name",
+  "contractEmailHint": "Enter the company's email",
+  "paymentLastPaid": "Last paid on {date}",
+  "@paymentLastPaid": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedLockedAsk": "This file is locked with a password. Is it a bank statement?",
+  "statementMoneyIn": "Money in",
+  "statementMoneyOut": "Money out",
+  "statementComesBack": "What you pay again and again",
+  "statementFailedTitle": "Payments that did not go through",
+  "statementFailedBody": "These companies tried to take money and it failed. Your bank charges you for each try. Cancel the ones you do not want.",
+  "statementFeesTitle": "What your bank charged",
+  "bankFeeFailed": "Failed payments",
+  "bankFeeMonthly": "Monthly account fee",
+  "bankFeeAbroad": "Payments abroad",
+  "bankFeePayment": "Electronic payments",
+  "bankFeeCash": "Cash",
+  "bankFeeCard": "Card",
+  "bankFeeMessage": "Messages",
+  "bankFeeInterest": "Interest",
+  "bankFeeOther": "Other fees",
+  "statementByName": "Everything you paid, by name",
+  "statementCash": "Cash withdrawn",
+  "statementNoName": "No name on the statement",
+  "screenshotsBlockedNote": "Screenshots are blocked on this screen. You can allow them in {place}.",
+  "@screenshotsBlockedNote": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "registrationFailed": "Registration failed. Please try again."
 }

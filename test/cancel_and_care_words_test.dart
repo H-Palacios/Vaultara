@@ -7,6 +7,8 @@ import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
+import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
+import 'package:vaultara/features/statement/view/bank_fee_text.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_ids.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -42,6 +44,7 @@ void main() {
     'findPaymentsFollowed': l.findPaymentsFollowed('NAME'),
     'paymentWentUp': l.paymentWentUp('FAR'),
     'paymentPerYear': l.paymentPerYear('FAR'),
+    'paymentLastPaid': l.paymentLastPaid('DAY'),
     'careFreeUsed': l.careFreeUsed(1, 3),
     'contractsFreeUsed': l.contractsFreeUsed(1, 3),
     'careLimitReached': l.careLimitReached(3),
@@ -118,6 +121,85 @@ void main() {
       );
       expect(l.tourCancelHowBody, contains('Ivy'), reason: '$locale');
       expect(l.tourCareRecallBody, contains('Ivy'), reason: '$locale');
+    }
+  });
+
+  test('statements are asked for as the PDF of the bank app', () {
+    for (final locale in AppLocalizations.supportedLocales) {
+      final l = lookupAppLocalizations(locale);
+      expect(l.findPaymentsTip, contains('PDF'), reason: '$locale');
+      expect(l.findPaymentsTip, contains('Vaultara'), reason: '$locale');
+      expect(l.findPaymentsUnreadable, contains('PDF'), reason: '$locale');
+      for (final text in <String>[
+        l.findPaymentsTip,
+        l.findPaymentsUnreadable,
+        l.findPaymentsNothing,
+      ]) {
+        expect(text, isNot(contains('CSV')), reason: '$locale');
+        // A number of months would be where people stop.
+        expect(text, isNot(matches(RegExp(r'\d'))), reason: '$locale');
+      }
+    }
+  });
+
+  test('what is on a statement has its own words in every language', () {
+    List<String> fees(AppLocalizations l) => <String>[
+      for (final kind in BankFeeKind.values) BankFeeText.of(l, kind),
+    ];
+    List<String> lines(AppLocalizations l) => <String>[
+      l.statementMoneyIn,
+      l.statementMoneyOut,
+      l.statementComesBack,
+      l.statementFailedTitle,
+      l.statementFailedBody,
+      l.statementFeesTitle,
+      l.statementByName,
+      l.statementCash,
+      l.statementNoName,
+    ];
+    for (final locale in AppLocalizations.supportedLocales) {
+      final l = lookupAppLocalizations(locale);
+      // Two kinds with the same name would look like the same fee.
+      expect(fees(l).toSet().length, fees(l).length, reason: '$locale');
+      final own = lines(l);
+      expect(own.toSet().length, own.length, reason: '$locale $own');
+      if (locale.languageCode == 'en') continue;
+      for (var i = 0; i < own.length; i++) {
+        expect(own[i], isNot(lines(en)[i]), reason: '$locale');
+      }
+      expect(l.bankFeeMonthly, isNot(en.bankFeeMonthly), reason: '$locale');
+      expect(l.bankFeeFailed, isNot(en.bankFeeFailed), reason: '$locale');
+    }
+  });
+
+  test('every field says what to enter, in every language', () {
+    List<String> hints(AppLocalizations l) => <String>[
+      l.carMakeHint,
+      l.carModelHint,
+      l.carYearHint,
+      l.homeNameHint,
+      l.jobNameHint,
+      l.numberHint,
+      l.careDistanceHint,
+      l.careWhatWasDoneHint,
+      l.costHint,
+      l.contractNameHint,
+      l.contractEmailHint,
+      l.statementLockedBody,
+      l.statementLockedWrong,
+      l.sharedLockedAsk,
+      l.findPaymentsTip,
+      l.findPaymentsUnreadable,
+      l.findPaymentsNothing,
+    ];
+    final english = hints(en);
+    for (final locale in AppLocalizations.supportedLocales) {
+      final own = hints(lookupAppLocalizations(locale));
+      expect(own.toSet().length, own.length, reason: '$locale $own');
+      if (locale.languageCode == 'en') continue;
+      for (var i = 0; i < own.length; i++) {
+        expect(own[i], isNot(english[i]), reason: '$locale');
+      }
     }
   });
 
