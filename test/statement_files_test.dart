@@ -31,10 +31,13 @@ void main() {
   }
 
   /// Reads [paths] and fails when a password is asked for.
-  Future<StatementResult> read(List<String> paths) => StatementFiles.read(
+  Future<StatementResult> read(
+    List<String> paths, {
+    String home = 'ZAR',
+  }) => StatementFiles.read(
     paths,
     order: ImportDateOrder.dayFirst,
-    knownCurrencies: const <String>{'ZAR'},
+    homeCurrency: home,
     onPage: (_) => true,
     askPassword: (name, {required wasWrong}) =>
         fail('$name is not locked with a password'),
@@ -45,21 +48,23 @@ void main() {
     final result = await read(<String>[save('statement.pdf', openPdf)]);
     expect(result.problem, isNull);
     expect(
-      <String, double>{for (final p in result.payments) p.name: p.amount},
+      <String, double>{
+        for (final p in result.statements.single.payments) p.name: p.amount,
+      },
       <String, double>{'Netflix.com': 199, 'Virgin Active': 549},
     );
   });
 
   test('a PDF without pdf at the end of its name is read too', () async {
     final result = await read(<String>[save('document', openPdf)]);
-    expect(result.payments, hasLength(2));
+    expect(result.statements.single.payments, hasLength(2));
   });
 
   test('the CSV file from the bank is read', () async {
     final result = await read(<String>[save('october.csv', _csv.codeUnits)]);
-    expect(result.payments.single.name, 'Spotify');
-    expect(result.payments.single.amount, 59.99);
-    expect(result.payments.single.times, 3);
+    expect(result.statements.single.payments.single.name, 'Spotify');
+    expect(result.statements.single.payments.single.amount, 59.99);
+    expect(result.statements.single.payments.single.times, 3);
   });
 
   test('a photo is not read, and the PDF next to it is', () async {
@@ -70,7 +75,7 @@ void main() {
     );
     final both = await read(<String>[photo, save('a.pdf', openPdf)]);
     expect(both.problem, StatementProblem.unreadable, reason: 'it is said');
-    expect(both.payments, hasLength(2));
+    expect(both.statements.single.payments, hasLength(2));
   });
 
   test('years of statements are all read, one file for each month', () async {
@@ -87,8 +92,62 @@ void main() {
       for (var i = 0; i < 30; i++) save('$i.csv', month(i).codeUnits),
     ];
     final result = await read(paths);
-    expect(result.payments.single.times, 30);
-    expect(result.payments.single.lastOn, DateTime(2026, 12, 4));
-    expect(result.payments.single.hasStopped, isFalse);
+    final payment = result.statements.single.payments.single;
+    expect(payment.times, 30);
+    expect(payment.lastOn, DateTime(2026, 12, 4));
+    expect(payment.hasStopped, isFalse);
+  });
+
+  group('the currency of a file', () {
+    String csv(String currency, String shop, double amount) =>
+        'Date,Description,Amount,Currency\n'
+        '2026-10-01,$shop,-$amount,$currency\n'
+        '2026-11-01,$shop,-$amount,$currency\n'
+        '2026-12-01,$shop,-$amount,$currency\n';
+
+    test('comes from the file and not from the phone', () async {
+      final result = await read(<String>[
+        save('a.csv', csv('USD', 'SPOTIFY', 12.5).codeUnits),
+      ]);
+      expect(result.statements.single.currency, 'USD');
+      expect(result.statements.single.isSure, isTrue);
+    });
+
+    test('is that of the user when the file has none, to check', () async {
+      final result = await read(<String>[
+        save('a.csv', _csv.codeUnits),
+      ], home: 'KES');
+      expect(result.statements.single.currency, 'KES');
+      expect(result.statements.single.isSure, isFalse);
+    });
+
+    test('rand and dollars are never added up', () async {
+      final result = await read(<String>[
+        save('a.csv', csv('ZAR', 'SPOTIFY', 60).codeUnits),
+        save('b.csv', csv('USD', 'NETFLIX', 10).codeUnits),
+      ]);
+      expect(
+        <String, double>{
+          for (final money in result.statements)
+            money.currency: money.overview.moneyOut,
+        },
+        <String, double>{'ZAR': 180, 'USD': 30},
+      );
+      expect(
+        <String>[
+          for (final money in result.statements) money.payments.single.name,
+        ],
+        <String>['Spotify', 'Netflix'],
+      );
+    });
+
+    test('a file without one goes with the others of that bank', () async {
+      final result = await read(<String>[
+        save('a.csv', csv('NGN', 'NETFLIX', 10).codeUnits),
+        save('b.csv', _csv.codeUnits),
+      ]);
+      expect(result.statements.single.currency, 'NGN');
+      expect(result.statements.single.payments, hasLength(2));
+    });
   });
 }

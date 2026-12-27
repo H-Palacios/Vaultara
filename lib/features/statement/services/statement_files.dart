@@ -9,9 +9,8 @@ import 'package:vaultara/features/import/logic/import_file_sniffer.dart';
 import 'package:vaultara/features/import/services/import_file_source.dart';
 import 'package:vaultara/features/scan/logic/page_rows.dart';
 import 'package:vaultara/features/scan/services/page_words.dart';
-import 'package:vaultara/features/statement/logic/repeating_payments.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/statement_currency.dart';
-import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/logic/statement_payment.dart';
 import 'package:vaultara/features/statement/logic/statement_reader.dart';
 import 'package:vaultara/features/statement/logic/statement_table.dart';
@@ -30,19 +29,13 @@ enum StatementProblem {
   nothingFound,
 }
 
-/// What was found on the statements that were picked.
+/// What was found on the statements that were picked, for each currency.
 class StatementResult {
-  final List<RepeatingPayment> payments;
-  final String? currency;
+  final List<CurrencyStatements> statements;
   final StatementProblem? problem;
 
-  /// Where all the money went, also what does not come back.
-  final StatementOverview overview;
-
   const StatementResult({
-    this.payments = const <RepeatingPayment>[],
-    this.overview = const StatementOverview(),
-    this.currency,
+    this.statements = const <CurrencyStatements>[],
     this.problem,
   });
 }
@@ -55,6 +48,7 @@ typedef _Money = (List<StatementPayment>, List<StatementPayment>);
 
 /// What came out of one file.
 class _Read {
+  /// All that is on it, to find the currency.
   final StatementPages pages;
   final _Money money;
 
@@ -107,20 +101,20 @@ class StatementFiles {
     await TempFiles.delete(paths);
   }
 
-  /// Reads [paths] and finds what is paid again and again. [onPage] runs for
-  /// each page or file that is read, and gives back false to stop.
+  /// Reads [paths] and finds what is paid again and again. [homeCurrency] is
+  /// that of the user, for a statement that does not say its own. [onPage]
+  /// runs for each page or file that is read, and gives back false to stop.
   /// [askPassword] runs for a file that is locked.
   static Future<StatementResult> read(
     List<String> paths, {
     required ImportDateOrder order,
-    required Set<String> knownCurrencies,
+    required String homeCurrency,
     required bool Function(int page) onPage,
     required AskStatementPassword askPassword,
     DateTime? now,
   }) async {
     final pdf = StatementPdf(askPassword);
-    final statements = <_Money>[];
-    final texts = <String>[];
+    final statements = <ReadStatement>[];
     StatementProblem? problem;
     var page = 0;
     for (final path in paths) {
@@ -143,63 +137,39 @@ class StatementFiles {
         problem ??= failed;
         continue;
       }
-      for (final rows in read.pages) {
-        for (final row in rows) {
-          for (final cell in row) {
-            texts.add(cell.text);
-          }
-        }
-      }
-      statements.add(read.money);
+      statements.add((
+        paid: read.money.$1,
+        received: read.money.$2,
+        currency: await compute(_currencyRequest, (read.pages, homeCurrency)),
+      ));
     }
     // Years of statements take a while, so the screen does not wait for it.
-    return compute(_resultRequest, (
-      statements,
-      texts,
-      knownCurrencies,
-      problem,
-    ));
+    return compute(_resultRequest, (statements, problem));
   }
 
+  static FoundCurrency _currencyRequest((StatementPages, String) request) =>
+      StatementCurrency.read(request.$1, home: request.$2);
+
   static StatementResult _resultRequest(
-    (List<_Money>, List<String>, Set<String>, StatementProblem?) request,
-  ) => resultOf(
-    <List<StatementPayment>>[for (final money in request.$1) money.$1],
-    received: <List<StatementPayment>>[
-      for (final money in request.$1) money.$2,
-    ],
-    currency: StatementCurrency.of(request.$2, known: request.$3),
-    problem: request.$4,
-  );
+    (List<ReadStatement>, StatementProblem?) request,
+  ) => resultOf(request.$1, problem: request.$2);
 
   /// [problem] is that of a file that could not be read. The others can still
   /// have payments, and then both are shown.
   @visibleForTesting
   static StatementResult resultOf(
-    List<List<StatementPayment>> statements, {
-    List<List<StatementPayment>> received = const <List<StatementPayment>>[],
-    String? currency,
+    List<ReadStatement> files, {
     StatementProblem? problem,
   }) {
-    final payments = RepeatingPayments.find(statements);
-    final overview = StatementOverview.of(
-      paid: statements,
-      received: received,
-    );
-    if (payments.isNotEmpty) {
-      return StatementResult(
-        payments: payments,
-        overview: overview,
-        currency: currency,
-        problem: problem,
-      );
+    final statements = CurrencyStatements.of(files);
+    if (statements.any((s) => s.payments.isNotEmpty)) {
+      return StatementResult(statements: statements, problem: problem);
     }
     return StatementResult(
-      overview: overview,
-      currency: currency,
+      statements: statements,
       problem:
           problem ??
-          (statements.every((s) => s.isEmpty)
+          (files.every((file) => file.paid.isEmpty)
               ? StatementProblem.unreadable
               : StatementProblem.nothingFound),
     );
@@ -254,7 +224,9 @@ class StatementFiles {
           for (final table in workbook.tables)
             StatementTable.rows(table, order: order),
         ];
-        return _Read(tables, await moneyOf(tables));
+        return _Read(<List<List<PageCell>>>[
+          for (final table in workbook.tables) StatementTable.allCells(table),
+        ], await moneyOf(tables));
     }
   }
 }

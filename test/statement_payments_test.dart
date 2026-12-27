@@ -3,6 +3,7 @@ import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/import/logic/import_csv_reader.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
 import 'package:vaultara/features/scan/logic/page_rows.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/payee_name.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
 import 'package:vaultara/features/statement/logic/repeating_payments.dart';
@@ -506,19 +507,6 @@ void main() {
     });
   });
 
-  test('the currency of the account, not of one payment abroad', () {
-    const known = <String>{'ZAR', 'USD', 'EUR'};
-    expect(
-      StatementCurrency.of(<String>['ZAR', 'ZAR 10', 'USD 5', 'ZAR'], known: known),
-      'ZAR',
-    );
-    expect(StatementCurrency.of(<String>['USD 5'], known: known), isNull);
-    expect(
-      StatementCurrency.of(<String>['€ 5,00', '€ 6,00', '€ 7,00'], known: known),
-      'EUR',
-    );
-  });
-
   group('next to what is followed already', () {
     RepeatingPayment paid(String name, double amount, {double? was}) =>
         RepeatingPayment(
@@ -599,19 +587,26 @@ void main() {
 
   test('it says why nothing came out of a file', () {
     final paid = StatementPayment(on: today, text: 'Corner Shop', amount: 10);
+    ReadStatement file(List<StatementPayment> payments) => (
+      paid: payments,
+      received: const <StatementPayment>[],
+      currency: const FoundCurrency('ZAR', isSure: true),
+    );
     expect(
-      StatementFiles.resultOf(<List<StatementPayment>>[
-        <StatementPayment>[paid],
+      StatementFiles.resultOf(<ReadStatement>[
+        file(<StatementPayment>[paid]),
       ]).problem,
       StatementProblem.nothingFound,
     );
     expect(
-      StatementFiles.resultOf(const <List<StatementPayment>>[]).problem,
+      StatementFiles.resultOf(<ReadStatement>[
+        file(const <StatementPayment>[]),
+      ]).problem,
       StatementProblem.unreadable,
     );
     expect(
       StatementFiles.resultOf(
-        const <List<StatementPayment>>[],
+        const <ReadStatement>[],
         problem: StatementProblem.password,
       ).problem,
       StatementProblem.password,

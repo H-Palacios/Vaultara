@@ -23,6 +23,16 @@ class StatementTable {
   static final RegExp _shortNumber = RegExp(r'^\d{1,5}$');
   static final RegExp _threeNumbers = RegExp(r'\d[./-]\d+[./-]\d');
 
+  /// Every cell of the file as it is, also the columns that say nothing about
+  /// a payment, such as the one with the currency.
+  static List<List<PageCell>> allCells(ImportTable table) => <List<PageCell>>[
+    for (final row in table.rows)
+      <PageCell>[
+        for (final (i, text) in row.indexed)
+          if (text.trim().isNotEmpty) PageCell(text.trim(), i + 0.0, i + 0.9),
+      ],
+  ];
+
   static List<List<PageCell>> rows(
     ImportTable table, {
     required ImportDateOrder order,
