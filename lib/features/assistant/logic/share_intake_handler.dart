@@ -8,6 +8,7 @@ import 'package:vaultara/features/import/view/import_screen.dart';
 import 'package:vaultara/features/import/view/shared_scan_flow.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/records/data/models/record_prefill.dart';
+import 'package:vaultara/features/statement/view/shared_statement_flow.dart';
 import 'package:vaultara/shell/shell_fab.dart';
 import 'package:vaultara/shell/shell_state.dart';
 
@@ -33,6 +34,15 @@ class ShareIntakeHandler {
       return;
     }
     final many = payload.paths;
+    // A statement is read on the phone, so this comes before the ways to
+    // read a file online.
+    if (await SharedStatementFlow.tryOpen(context, <String>[
+      ...many,
+      if (payload.filePath case final path? when payload.isPdf) path,
+    ])) {
+      return;
+    }
+    if (!context.mounted) return;
     if (many.length >= 2) {
       if (PlanStore.isPaid) {
         SharedScanFlow.open(context, many);

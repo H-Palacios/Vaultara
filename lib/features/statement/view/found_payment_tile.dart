@@ -4,6 +4,7 @@ import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
+import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// One payment that comes back, with a box to tick when there is something
@@ -80,7 +81,7 @@ class FoundPaymentTile extends StatelessWidget {
                         '${loc.repeatEvery(payment.everyMonths)}',
                         style: small,
                       ),
-                      if (payment.everyMonths != 12)
+                      if (payment.everyMonths != 12 && !payment.hasStopped)
                         Text(
                           loc.paymentPerYear(money(payment.perYear)),
                           style: small,
@@ -90,7 +91,14 @@ class FoundPaymentTile extends StatelessWidget {
                           loc.findPaymentsFollowed(contract.name),
                           style: small,
                         ),
-                      if (payment.seenOnce && contract == null)
+                      if (payment.hasStopped)
+                        Text(
+                          loc.paymentLastPaid(
+                            TravelText.date(context, payment.lastOn),
+                          ),
+                          style: small,
+                        )
+                      else if (payment.seenOnce && contract == null)
                         Text(loc.findPaymentsOnce, style: small),
                       if (wentUp != null) ...[
                         const SizedBox(height: 4),

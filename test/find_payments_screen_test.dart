@@ -1,15 +1,23 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/platform/privacy_screen.dart';
+import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
 import 'package:vaultara/features/statement/logic/repeating_payments.dart';
+import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
 import 'package:vaultara/features/statement/view/find_payments_screen.dart';
+import 'package:vaultara/features/statement/view/paid_totals_card.dart';
+import 'package:vaultara/features/statement/view/statement_overview_view.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 // The screen of Find what I pay for: what is ticked for the user, what
-// cannot be added twice, and the limit of the Free plan.
+// cannot be added twice, the limit of the Free plan, and where all the other
+// money went.
 
 final AppLocalizations loc = lookupAppLocalizations(const Locale('en'));
 
@@ -19,6 +27,7 @@ RepeatingPayment _paid(
   double? was,
   int times = 3,
   bool clear = true,
+  bool stopped = false,
 }) => RepeatingPayment(
   name: name,
   amount: amount,
@@ -27,10 +36,33 @@ RepeatingPayment _paid(
   lastOn: DateTime(2026, 12, 1),
   times: times,
   isClear: clear,
+  hasStopped: stopped,
 );
 
-Future<void> _show(WidgetTester tester, StatementResult result) async {
-  tester.view.physicalSize = const Size(1200, 3000);
+final StatementOverview _overview = StatementOverview(
+  moneyIn: 24000,
+  moneyOut: 1745.97,
+  from: DateTime(2026, 10, 1),
+  until: DateTime(2026, 11, 30),
+  paid: const <PaidTotal<String?>>[
+    PaidTotal<String?>('Jane Sample', 1, 650),
+    PaidTotal<String?>('Corner Cafe', 3, 150),
+    PaidTotal<String?>(null, 2, 40),
+  ],
+  cash: const PaidTotal<String?>(null, 4, 900),
+  fees: const <PaidTotal<BankFeeKind>>[
+    PaidTotal<BankFeeKind>(BankFeeKind.failed, 3, 25.5),
+    PaidTotal<BankFeeKind>(BankFeeKind.monthly, 2, 15),
+  ],
+  failed: const <PaidTotal<String>>[PaidTotal<String>('Photohelp', 3, 25.5)],
+);
+
+Future<void> _show(
+  WidgetTester tester,
+  StatementResult result, {
+  Size size = const Size(1200, 3000),
+}) async {
+  tester.view.physicalSize = size;
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
@@ -68,6 +100,16 @@ void main() {
     expect(find.text(loc.findPaymentsAdd), findsNothing);
   });
 
+  testWidgets('asks for the file of the bank and not for a photo', (
+    tester,
+  ) async {
+    await _show(tester, const StatementResult());
+    expect(find.text(loc.scanSourceTitle), findsNothing);
+    expect(find.byIcon(Icons.photo_camera_rounded), findsNothing);
+    expect(find.textContaining('PDF from your bank app'), findsOneWidget);
+    expect(find.textContaining('The more months'), findsOneWidget);
+  });
+
   testWidgets('ticks what is clear and adds up a year', (tester) async {
     PlanStore.current.value = const PlanState(tier: PlanTier.premium);
     await _show(
@@ -91,6 +133,43 @@ void main() {
     await tester.tap(find.text('Showmax'));
     await tester.pump();
     expect(_ticked(tester, 'Showmax'), isTrue);
+  });
+
+  testWidgets('what stopped is not ticked and not in the total', (
+    tester,
+  ) async {
+    PlanStore.current.value = const PlanState(tier: PlanTier.premium);
+    await _show(
+      tester,
+      StatementResult(
+        currency: 'USD',
+        payments: <RepeatingPayment>[
+          _paid('Netflix', 10),
+          _paid('Old Gym', 40, clear: false, stopped: true),
+        ],
+      ),
+    );
+    expect(_ticked(tester, 'Netflix'), isTrue);
+    expect(_ticked(tester, 'Old Gym'), isFalse);
+    expect(find.text(loc.paymentLastPaid('1 December 2026')), findsOneWidget);
+    // Once in the total and once on Netflix.
+    expect(find.textContaining(r'$120.00'), findsNWidgets(2));
+    expect(find.textContaining(r'$600.00'), findsNothing);
+  });
+
+  testWidgets('a file that could not be read shows next to the others', (
+    tester,
+  ) async {
+    await _show(
+      tester,
+      StatementResult(
+        currency: 'USD',
+        problem: StatementProblem.unreadable,
+        payments: <RepeatingPayment>[_paid('Netflix', 10)],
+      ),
+    );
+    expect(find.text(loc.findPaymentsUnreadable), findsOneWidget);
+    expect(find.text('Netflix'), findsOneWidget);
   });
 
   testWidgets('one that is followed at the same price has nothing to tick', (
@@ -149,6 +228,137 @@ void main() {
     await tester.tap(find.text('Service E'));
     await tester.pumpAndSettle();
     expect(_ticked(tester, 'Service E'), isTrue);
+  });
+
+  testWidgets('shows what came in, what went out and over which days', (
+    tester,
+  ) async {
+    await _show(tester, StatementResult(currency: 'USD', overview: _overview));
+    expect(find.text(loc.statementMoneyIn), findsOneWidget);
+    expect(find.text(r'$24,000.00'), findsOneWidget);
+    expect(find.text(loc.statementMoneyOut), findsOneWidget);
+    expect(find.text(r'$1,745.97'), findsOneWidget);
+    expect(find.text('1 October 2026 - 30 November 2026'), findsOneWidget);
+  });
+
+  testWidgets('each name is there once with how often and the total', (
+    tester,
+  ) async {
+    await _show(tester, StatementResult(currency: 'USD', overview: _overview));
+    Finder inRowOf(String name, String text) => find.descendant(
+      of: find.ancestor(of: find.text(name), matching: find.byType(Row)).first,
+      matching: find.text(text),
+    );
+    for (final (name, times, amount) in <(String, String, String)>[
+      ('Corner Cafe', '3 ×', r'$150.00'),
+      (loc.statementNoName, '2 ×', r'$40.00'),
+      (loc.statementCash, '4 ×', r'$900.00'),
+      (loc.bankFeeFailed, '3 ×', r'$25.50'),
+      (loc.bankFeeMonthly, '2 ×', r'$15.00'),
+    ]) {
+      expect(find.text(name), findsOneWidget, reason: name);
+      expect(inRowOf(name, times), findsOneWidget, reason: name);
+      expect(inRowOf(name, amount), findsOneWidget, reason: name);
+    }
+    expect(find.text(r'$40.50'), findsOneWidget, reason: 'all the fees');
+  });
+
+  testWidgets('a company that tried to take money can be cancelled', (
+    tester,
+  ) async {
+    final asked = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        locale: const Locale('en'),
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        home: Scaffold(
+          body: SingleChildScrollView(
+            child: StatementOverviewView(
+              overview: _overview,
+              currency: 'USD',
+              onHowToCancel: asked.add,
+            ),
+          ),
+        ),
+      ),
+    );
+    expect(find.text(loc.statementFailedBody), findsOneWidget);
+    await tester.tap(find.text(loc.contractHowToCancel));
+    expect(asked, <String>['Photohelp']);
+  });
+
+  testWidgets('a long list starts short and opens', (tester) async {
+    await _show(
+      tester,
+      StatementResult(
+        currency: 'USD',
+        overview: StatementOverview(
+          moneyOut: 100,
+          paid: <PaidTotal<String?>>[
+            for (var i = 0; i < 20; i++)
+              PaidTotal<String?>('Shop ${String.fromCharCode(65 + i)}', 1, 5),
+          ],
+        ),
+      ),
+    );
+    expect(
+      find.textContaining('Shop '),
+      findsNWidgets(PaidTotalsCard.firstLines),
+    );
+    await tester.tap(find.text(loc.historyLoadMore));
+    await tester.pump();
+    expect(find.textContaining('Shop '), findsNWidgets(20));
+    expect(find.text(loc.historyLoadMore), findsNothing);
+  });
+
+  testWidgets('it fits on a small phone and on its side', (tester) async {
+    for (final size in <Size>[const Size(320, 640), const Size(740, 360)]) {
+      await tester.pumpWidget(const SizedBox.shrink());
+      await _show(
+        tester,
+        StatementResult(
+          currency: 'USD',
+          overview: _overview,
+          payments: <RepeatingPayment>[_paid('Netflix', 10)],
+        ),
+        size: size,
+      );
+      await tester.scrollUntilVisible(
+        find.text('Corner Cafe'),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(tester.takeException(), isNull, reason: '$size');
+    }
+  });
+
+  testWidgets('screenshots are blocked while it is open', (tester) async {
+    SharedPreferences.setMockInitialValues(<String, Object>{});
+    const channel = MethodChannel('vaultara/privacy');
+    final blocked = <Object?>[];
+    final messenger = tester.binding.defaultBinaryMessenger;
+    messenger.setMockMethodCallHandler(channel, (call) async {
+      if (call.method == 'setSecure') blocked.add(call.arguments);
+      return null;
+    });
+    addTearDown(() async {
+      await PrivacyScreen.setBlockScreenshots(true);
+      messenger.setMockMethodCallHandler(channel, null);
+    });
+    await PrivacyScreen.load();
+    blocked.clear();
+    await _show(tester, const StatementResult());
+    expect(blocked, <Object?>[true]);
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    expect(blocked, <Object?>[true, false], reason: 'only this screen');
+
+    // The user can turn it off for the whole app.
+    await PrivacyScreen.setBlockScreenshots(false);
+    blocked.clear();
+    await _show(tester, const StatementResult());
+    expect(blocked, isEmpty);
   });
 
   testWidgets('each problem has its own words', (tester) async {
