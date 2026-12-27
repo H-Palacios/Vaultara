@@ -22,14 +22,20 @@ import 'package:vaultara/features/auth/view/widget/auth_look.dart';
 class LoginScreen extends StatefulWidget {
   final VoidCallback onAuthenticated;
 
-  /// Switches to the Create account tab.
-  final VoidCallback? onCreateAccount;
+  /// Checks an email and a password. Firebase does it, except in tests.
+  final Future<UserCredential> Function(String email, String password) signIn;
 
   const LoginScreen({
     super.key,
     required this.onAuthenticated,
-    this.onCreateAccount,
+    this.signIn = _withFirebase,
   });
+
+  static Future<UserCredential> _withFirebase(String email, String password) =>
+      FirebaseAuth.instance.signInWithEmailAndPassword(
+        email: email,
+        password: password,
+      );
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -41,10 +47,6 @@ class _LoginScreenState extends State<LoginScreen> {
   // retype (or mistype) it. Kept on the phone only.
   static const String _kLastEmailKey = 'lastSignInEmail';
 
-  // After a wrong email or password: a card offering a password reset or a
-  // new account, without saying which of the two was wrong.
-  bool _showWrongDetailsHelp = false;
-
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
 
@@ -54,10 +56,10 @@ class _LoginScreenState extends State<LoginScreen> {
   bool isBusy = false;
   bool isPasswordVisible = false;
 
-  // After three wrong tries the button waits a moment and the screen offers
-  // a password reset. Firebase also slows repeated attempts on its side; a
-  // hard lockout is avoided because anyone who knows an email could use it
-  // to keep that person out.
+  // After three wrong tries the button waits a moment and a card says why.
+  // Firebase also slows repeated attempts on its side; a hard lockout is
+  // avoided because anyone who knows an email could use it to keep that
+  // person out.
   static const int _triesBeforeWait = 3;
   static const Duration _wait = Duration(seconds: 30);
   final Map<String, int> _failures = <String, int>{};
@@ -110,12 +112,7 @@ class _LoginScreenState extends State<LoginScreen> {
     passwordFocus.addListener(() => setState(() {}));
 
     emailController.addListener(() {
-      if (emailError != null || _showWrongDetailsHelp) {
-        setState(() {
-          emailError = null;
-          _showWrongDetailsHelp = false;
-        });
-      }
+      if (emailError != null) setState(() => emailError = null);
     });
 
     passwordController.addListener(() {
@@ -231,10 +228,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
     try {
       final credential = await MfaChallenge.run(
-        () => FirebaseAuth.instance.signInWithEmailAndPassword(
-          email: email,
-          password: password,
-        ),
+        () => widget.signIn(email, password),
         context: context,
         email: email,
       );
@@ -293,7 +287,6 @@ class _LoginScreenState extends State<LoginScreen> {
         // One message for a wrong email and a wrong password, so the screen
         // does not tell anyone which emails have an account.
         _applyAuthUiError(uiErr);
-        setState(() => _showWrongDetailsHelp = true);
         _countFailure(email);
       } else {
         _applyAuthUiError(uiErr);
@@ -389,37 +382,23 @@ class _LoginScreenState extends State<LoginScreen> {
                         ),
                       ),
                       Align(
-                        alignment: Alignment.centerRight,
+                        alignment: AlignmentDirectional.centerEnd,
+                        // The only way to a password reset on this screen,
+                        // also after a wrong password.
                         child: TextButton(
                           onPressed: () async {
-                            FocusManager.instance.primaryFocus?.unfocus();
-                            await PasswordResetDialog.show(context);
-                          },
-                          child: Text(loc.forgotPassword),
-                        ),
-                      ),
-                      if (_showWrongDetailsHelp && _cooldownSeconds == 0) ...[
-                        const SizedBox(height: 8),
-                        _WrongDetailsCard(
-                          onReset: () async {
                             FocusManager.instance.primaryFocus?.unfocus();
                             await PasswordResetDialog.show(
                               context,
                               initialEmail: emailController.text.trim(),
                             );
                           },
-                          onCreateAccount: widget.onCreateAccount,
+                          child: Text(loc.forgotPassword),
                         ),
-                      ],
+                      ),
                       if (_cooldownSeconds > 0) ...[
                         const SizedBox(height: 8),
-                        _CooldownCard(
-                          seconds: _cooldownSeconds,
-                          onReset: () async {
-                            FocusManager.instance.primaryFocus?.unfocus();
-                            await PasswordResetDialog.show(context);
-                          },
-                        ),
+                        const _CooldownCard(),
                       ],
                       const SizedBox(height: 16),
                       SizedBox(
@@ -465,107 +444,34 @@ class _LoginScreenState extends State<LoginScreen> {
   }
 }
 
-class _WrongDetailsCard extends StatelessWidget {
-  final VoidCallback onReset;
-  final VoidCallback? onCreateAccount;
-
-  const _WrongDetailsCard({required this.onReset, this.onCreateAccount});
-
-  @override
-  Widget build(BuildContext context) {
-    final loc = AppLocalizations.of(context)!;
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      padding: const EdgeInsets.fromLTRB(14, 12, 8, 6),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerHighest.withValues(alpha: 0.6),
-        borderRadius: BorderRadius.circular(14),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(Icons.help_outline_rounded, color: scheme.primary, size: 20),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  loc.signInWrongDetailsHelp,
-                  style: TextStyle(
-                    fontSize: 13.5,
-                    height: 1.4,
-                    color: scheme.onSurface,
-                  ),
-                ),
-              ),
-            ],
-          ),
-          Wrap(
-            alignment: WrapAlignment.end,
-            spacing: 4,
-            children: [
-              TextButton.icon(
-                onPressed: onReset,
-                icon: const Icon(Icons.key_rounded, size: 18),
-                label: Text(loc.forgotPassword),
-              ),
-              if (onCreateAccount != null)
-                TextButton.icon(
-                  onPressed: onCreateAccount,
-                  icon: const Icon(Icons.person_add_alt_1_rounded, size: 18),
-                  label: Text(loc.createAccount),
-                ),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-}
-
+/// Says why the button waits after too many wrong tries. The button counts
+/// down, and the link to reset the password is right above this.
 class _CooldownCard extends StatelessWidget {
-  final int seconds;
-  final VoidCallback onReset;
-
-  const _CooldownCard({required this.seconds, required this.onReset});
+  const _CooldownCard();
 
   @override
   Widget build(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     return Container(
-      padding: const EdgeInsets.fromLTRB(14, 12, 8, 8),
+      padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
         color: scheme.errorContainer.withValues(alpha: 0.5),
         borderRadius: BorderRadius.circular(14),
       ),
-      child: Column(
+      child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(Icons.lock_clock_rounded, color: scheme.error, size: 20),
-              const SizedBox(width: 10),
-              Expanded(
-                child: Text(
-                  loc.signInTooManyTries,
-                  style: TextStyle(
-                    fontSize: 13.5,
-                    height: 1.4,
-                    color: scheme.onErrorContainer,
-                  ),
-                ),
+          Icon(Icons.lock_clock_rounded, color: scheme.error, size: 20),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              loc.signInTooManyTries,
+              style: TextStyle(
+                fontSize: 13.5,
+                height: 1.4,
+                color: scheme.onErrorContainer,
               ),
-            ],
-          ),
-          Align(
-            alignment: AlignmentDirectional.centerEnd,
-            child: TextButton.icon(
-              onPressed: onReset,
-              icon: const Icon(Icons.key_rounded, size: 18),
-              label: Text(loc.forgotPassword),
             ),
           ),
         ],

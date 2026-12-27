@@ -69,10 +69,7 @@ class _AuthGatewayScreenState extends State<AuthGatewayScreen>
       controller: tabController,
       children: [
         const RegisterScreen(),
-        LoginScreen(
-          onAuthenticated: widget.onAuthenticated,
-          onCreateAccount: () => tabController.animateTo(0),
-        ),
+        LoginScreen(onAuthenticated: widget.onAuthenticated),
       ],
     );
 

@@ -14,6 +14,9 @@ class AuthUiError {
   const AuthUiError(this.type, this.message);
 }
 
+/// Words for a problem with an email or a password. With `signIn` they are
+/// for the sign-in screen; without it for somebody who is signed in and
+/// confirms the password to change or delete something.
 class AuthErrorMapper {
   static Future<AuthUiError> fromFirebase(
     AppLocalizations loc,
@@ -47,7 +50,10 @@ class AuthErrorMapper {
         );
 
       default:
-        return AuthUiError(AuthUiErrorType.modal, loc.authErrorSignInFailed);
+        return AuthUiError(
+          AuthUiErrorType.modal,
+          signIn ? loc.authErrorSignInFailed : loc.verifyCodeFailed,
+        );
     }
   }
 }

@@ -8,6 +8,7 @@ import 'package:vaultara/features/auth/view/sign_up_code_screen.dart';
 import 'package:vaultara/features/auth/view/widget/email_typo_hint.dart';
 import 'package:vaultara/features/auth/view/widget/social_sign_in_buttons.dart';
 import 'package:vaultara/features/auth/logic/password_rules.dart';
+import 'package:vaultara/features/auth/logic/sign_up_error_text.dart';
 import 'package:vaultara/core/util/text_normaliser.dart';
 import 'package:vaultara/features/security/logic/pwned_passwords.dart';
 import 'package:vaultara/features/security/view/consent_sheets.dart';
@@ -204,28 +205,27 @@ class _RegisterScreenState extends State<RegisterScreen> {
       if (!mounted) return;
       switch (e.error) {
         case SignUpError.invalidEmail:
-          setState(() => emailErrorText = loc.errorEmailInvalid);
         case SignUpError.disposableEmail:
-          setState(() => emailErrorText = loc.signUpEmailNotAllowed);
+          setState(() => emailErrorText = SignUpErrorText.of(loc, e.error));
         case SignUpError.weakPassword:
           setState(() {
             showPasswordRuleErrors = true;
             passwordErrorText = PasswordRules.ruleError(password, loc);
           });
         case SignUpError.tooMany:
+        case SignUpError.network:
+        case SignUpError.failed:
           await _showErrorModal(
             loc.createAccount,
-            loc.authErrorTooManyRequests,
+            SignUpErrorText.of(loc, e.error),
           );
-        case SignUpError.network:
-          await _showErrorModal(loc.createAccount, loc.authErrorNetwork);
+        // No code has been asked for yet on this form.
         case SignUpError.invalidCode:
-        case SignUpError.failed:
-          await _showErrorModal(loc.createAccount, loc.authErrorSignInFailed);
+          await _showErrorModal(loc.createAccount, loc.registrationFailed);
       }
     } catch (_) {
       if (!mounted) return;
-      await _showErrorModal(loc.createAccount, loc.authErrorSignInFailed);
+      await _showErrorModal(loc.createAccount, loc.registrationFailed);
     } finally {
       if (mounted) setState(() => isBusy = false);
     }

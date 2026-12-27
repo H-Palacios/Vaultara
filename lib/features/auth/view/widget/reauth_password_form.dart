@@ -88,7 +88,7 @@ class _ReauthPasswordFormState extends State<ReauthPasswordForm> {
       setState(() => _passwordError = uiErr.message);
     } catch (_) {
       if (!mounted) return;
-      setState(() => _passwordError = loc.authErrorSignInFailed);
+      setState(() => _passwordError = loc.verifyCodeFailed);
     } finally {
       if (mounted) setState(() => _busy = false);
     }

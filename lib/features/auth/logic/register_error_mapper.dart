@@ -66,17 +66,8 @@ class RegisterErrorMapper {
           loc.authErrorTooManyRequests,
         );
 
-      case 'operation-not-allowed':
-        return RegisterUiError(
-          RegisterUiErrorType.modal,
-          loc.authErrorSignInFailed,
-        );
-
       default:
-        return RegisterUiError(
-          RegisterUiErrorType.modal,
-          loc.authErrorSignInFailed,
-        );
+        return RegisterUiError(RegisterUiErrorType.modal, loc.verifyCodeFailed);
     }
   }
 }

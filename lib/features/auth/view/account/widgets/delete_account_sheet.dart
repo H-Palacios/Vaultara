@@ -75,7 +75,7 @@ class _DeleteAccountSheetState extends State<DeleteAccountSheet> {
       }
 
       if (e.code == 'requires-recent-login') {
-        setState(() => _passwordError = loc.authErrorSignInFailed);
+        setState(() => _passwordError = loc.verifyCodeFailed);
         return;
       }
 
