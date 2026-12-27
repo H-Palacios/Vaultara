@@ -203,6 +203,7 @@ class _CareTaskSheetState extends State<CareTaskSheet> {
               PlainTextField(
                 controller: _name,
                 label: loc.familyNameLabel,
+                hint: loc.jobNameHint,
                 maxLength: CareTask.maxName,
                 icon: Icons.build_rounded,
                 errorText: _tried && _nameMissing
@@ -265,6 +266,7 @@ class _CareTaskSheetState extends State<CareTaskSheet> {
       PlainTextField(
         controller: _every,
         label: loc.careEveryDistance(widget.thing.unit),
+        hint: loc.numberHint,
         maxLength: 6,
         numbersOnly: true,
         icon: Icons.route_rounded,
@@ -287,11 +289,12 @@ class _CareTaskSheetState extends State<CareTaskSheet> {
       PlainTextField(
         controller: _lastDistance,
         label: loc.careDistanceLabel(widget.thing.unit),
+        hint: loc.careDistanceHint,
         maxLength: 7,
         numbersOnly: true,
         icon: Icons.speed_rounded,
         errorText: _tried && _distanceMissing
-            ? loc.careDistanceLabel(widget.thing.unit)
+            ? loc.careDistanceHint
             : null,
         onChanged: (_) => setState(() {}),
       ),

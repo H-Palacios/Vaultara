@@ -13,7 +13,7 @@ import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// One car, home or other thing with its records and its jobs, the most
+/// One car or home with its records and its jobs, the most
 /// urgent first.
 class CareThingCard extends StatelessWidget {
   final CareThing thing;
@@ -79,6 +79,17 @@ class CareThingCard extends StatelessWidget {
       if (task.isFinished && task.guaranteed(today) != null) task,
   ];
 
+  /// What the make, model and year add to the name: "2018" under "Toyota
+  /// Corolla". Null when that is nothing.
+  static String? _modelLine(CareThing thing) {
+    final model = thing.model;
+    if (model == null) return null;
+    final rest = model.startsWith(thing.name)
+        ? model.substring(thing.name.length).trim()
+        : model;
+    return rest.isEmpty ? null : rest;
+  }
+
   static Color colour(BuildContext context, CareDue due) {
     if (due.distancePassed) return RecordStatusColours.expired;
     final days = due.daysLeft;
@@ -93,7 +104,7 @@ class CareThingCard extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final tasks = ordered(thing, now: now);
     final today = Dates.only(now ?? DateTime.now());
-    final model = thing.model;
+    final model = _modelLine(thing);
     final onRecall = this.onRecall;
     return Material(
       color: scheme.surface,
@@ -119,7 +130,7 @@ class CareThingCard extends StatelessWidget {
                           height: 1.25,
                         ),
                       ),
-                      if (model != null && model != thing.name)
+                      if (model != null)
                         Text(
                           model,
                           style: TextStyle(

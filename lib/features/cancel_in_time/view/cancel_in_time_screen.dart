@@ -5,19 +5,17 @@ import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/confirm_remove_dialog.dart';
 import 'package:vaultara/core/view/widgets/from_records_card.dart';
-import 'package:vaultara/core/view/widgets/hint_banner.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
 import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
 import 'package:vaultara/core/view/widgets/tool_limit_line.dart';
-import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
-import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_records.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_totals.dart';
+import 'package:vaultara/features/cancel_in_time/view/ask_how_to_cancel.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancellation_letter_sheet.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_card.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_editor_sheet.dart';
@@ -98,21 +96,8 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
     if (priced != null) await _save(ContractStatus.keep(priced));
   }
 
-  /// Ivy looks up on the company's own site how it has to be cancelled.
-  Future<void> _howToCancel(RenewingContract contract, bool premium) async {
-    if (!premium) {
-      await openPlans(context);
-      return;
-    }
-    await openAskVaultara(
-      context,
-      isPremium: true,
-      sharedText: AppLocalizations.of(
-        context,
-      )!.contractHowToCancelAsk(contract.fullName),
-      sendShared: true,
-    );
-  }
+  Future<void> _howToCancel(RenewingContract contract, bool premium) =>
+      askHowToCancel(context, company: contract.fullName, premium: premium);
 
   Future<void> _edit(RenewingContract contract) async {
     final edited = await showContractEditorSheet(context, contract: contract);
@@ -175,13 +160,6 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
                           YearTotalCard(
                             label: loc.contractsPerYear,
                             totals: totals,
-                          ),
-                          const SizedBox(height: 12),
-                        ],
-                        if (contracts.isEmpty) ...[
-                          HintBanner(
-                            text: loc.contractsEmpty,
-                            icon: Icons.event_busy_rounded,
                           ),
                           const SizedBox(height: 12),
                         ],

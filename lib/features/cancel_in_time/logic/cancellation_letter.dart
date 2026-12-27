@@ -9,6 +9,7 @@ class CancellationLetter {
   const CancellationLetter({required this.subject, required this.body});
 
   static const int maxNumber = 40;
+  static const int maxEmail = 254;
 
   /// The app's own words, or [written] when Ivy wrote it in the chat. The
   /// number is added here either way, since Ivy never gets it.

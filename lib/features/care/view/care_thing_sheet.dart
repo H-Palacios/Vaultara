@@ -8,14 +8,15 @@ import 'package:vaultara/core/view/widgets/plain_text_field.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/car_details.dart';
 import 'package:vaultara/features/care/logic/care_records.dart';
 import 'package:vaultara/features/care/logic/distance_unit.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Adds or changes a car, a home or something else. [kind] and [record] are
-/// what to start a new one with. Null when closed.
+/// Adds or changes a car or a home. [kind] and [record] are what to start a
+/// new one with. Null when closed.
 Future<CareThing?> showCareThingSheet(
   BuildContext context, {
   CareThing? thing,
@@ -55,8 +56,11 @@ class CareThingSheet extends StatefulWidget {
 }
 
 class _CareThingSheetState extends State<CareThingSheet> {
+  /// What a home is called.
   late final TextEditingController _name;
+  late final TextEditingController _make;
   late final TextEditingController _model;
+  late final TextEditingController _year;
   late final Set<String> _linked;
   late CareKind _kind;
   bool? _miles;
@@ -65,8 +69,12 @@ class _CareThingSheetState extends State<CareThingSheet> {
   @override
   void initState() {
     super.initState();
-    _name = TextEditingController(text: widget.thing?.name ?? '');
-    _model = TextEditingController(text: widget.thing?.model ?? '');
+    final thing = widget.thing;
+    final car = CarDetails.of(thing?.kind == CareKind.car ? thing : null);
+    _name = TextEditingController(text: thing?.name ?? '');
+    _make = TextEditingController(text: car.make);
+    _model = TextEditingController(text: car.model);
+    _year = TextEditingController(text: car.year);
     _linked = <String>{
       ...?widget.thing?.recordIds,
       if (widget.record?.id case final id?) id,
@@ -86,24 +94,45 @@ class _CareThingSheetState extends State<CareThingSheet> {
   @override
   void dispose() {
     _name.dispose();
+    _make.dispose();
     _model.dispose();
+    _year.dispose();
     super.dispose();
   }
 
-  void _save(AppLocalizations loc) {
-    var name = CareThing.cleanText(_name.text, CareThing.maxName);
-    // One home does not need a name; a second car does.
-    if (name == null && _kind == CareKind.home) {
-      name = CareText.kind(loc, CareKind.home);
+  CarDetails get _car => CarDetails(
+    make: CareThing.cleanText(_make.text, CarDetails.maxMake) ?? '',
+    model: CareThing.cleanText(_model.text, CarDetails.maxModel) ?? '',
+    year: _year.text,
+  );
+
+  /// The name and the make, model and year to save, or null while something
+  /// is missing.
+  (String, String?)? _details(AppLocalizations loc) {
+    if (_kind == CareKind.car) {
+      final car = _car;
+      return car.make.isEmpty ||
+              car.model.isEmpty ||
+              !car.isYearValid(DateTime.now())
+          ? null
+          : (car.name, car.full);
     }
-    if (name == null) {
+    final name = CareThing.cleanText(_name.text, CareThing.maxName);
+    // One home does not need a name.
+    if (name == null && _kind == CareKind.home) {
+      return (CareText.kind(loc, CareKind.home), null);
+    }
+    return name == null ? null : (name, widget.thing?.model);
+  }
+
+  void _save(AppLocalizations loc) {
+    final details = _details(loc);
+    if (details == null) {
       setState(() => _tried = true);
       return;
     }
+    final (name, model) = details;
     final before = widget.thing;
-    final model = _kind == CareKind.home
-        ? null
-        : CareThing.cleanText(_model.text, CareThing.maxModel);
     // A record that was deleted is not kept. One that was locked since is
     // not on the list, but still goes with it.
     final offered = _offered;
@@ -160,7 +189,7 @@ class _CareThingSheetState extends State<CareThingSheet> {
           if (widget.thing == null) ...[
             ChipChoices(
               choices: [
-                for (final kind in CareKind.values)
+                for (final kind in CareKind.offered)
                   ChipChoice(
                     label: CareText.kind(loc, kind),
                     value: kind.name,
@@ -173,23 +202,20 @@ class _CareThingSheetState extends State<CareThingSheet> {
             ),
             const SizedBox(height: 14),
           ],
-          PlainTextField(
-            controller: _name,
-            label: loc.familyNameLabel,
-            hint: _kind == CareKind.car ? 'Toyota Corolla' : loc.familyNameLabel,
-            maxLength: CareThing.maxName,
-            icon: CareText.icon(_kind),
-            errorText: _tried ? loc.familyNameRequired : null,
-          ),
-          if (_kind != CareKind.home) ...[
-            const SizedBox(height: 12),
+          if (_kind == CareKind.car)
+            ..._carFields(loc)
+          else
             PlainTextField(
-              controller: _model,
-              label: loc.careModel,
-              maxLength: CareThing.maxModel,
-              icon: Icons.sell_rounded,
-              capitalization: TextCapitalization.words,
+              controller: _name,
+              label: loc.familyNameLabel,
+              hint: _kind == CareKind.home
+                  ? loc.homeNameHint
+                  : loc.familyNameRequired,
+              maxLength: CareThing.maxName,
+              icon: CareText.icon(_kind),
+              errorText: _tried ? loc.familyNameRequired : null,
             ),
+          if (_kind != CareKind.home) ...[
             const SizedBox(height: 14),
             ChipChoices(
               choices: const [
@@ -219,5 +245,50 @@ class _CareThingSheetState extends State<CareThingSheet> {
         ],
       ),
     );
+  }
+
+  List<Widget> _carFields(AppLocalizations loc) {
+    final car = _car;
+    return [
+      PlainTextField(
+        controller: _make,
+        label: loc.carMakeLabel,
+        hint: loc.carMakeHint,
+        maxLength: CarDetails.maxMake,
+        icon: Icons.directions_car_rounded,
+        capitalization: TextCapitalization.words,
+        errorText: _tried && car.make.isEmpty ? loc.carMakeHint : null,
+        onChanged: _changed,
+      ),
+      const SizedBox(height: 12),
+      PlainTextField(
+        controller: _model,
+        label: loc.carModelLabel,
+        hint: loc.carModelHint,
+        maxLength: CarDetails.maxModel,
+        icon: Icons.sell_rounded,
+        capitalization: TextCapitalization.words,
+        errorText: _tried && car.model.isEmpty ? loc.carModelHint : null,
+        onChanged: _changed,
+      ),
+      const SizedBox(height: 12),
+      PlainTextField(
+        controller: _year,
+        label: loc.carYearLabel,
+        hint: loc.carYearHint,
+        maxLength: 4,
+        numbersOnly: true,
+        icon: Icons.event_rounded,
+        errorText: _tried && !car.isYearValid(DateTime.now())
+            ? loc.carYearHint
+            : null,
+        onChanged: _changed,
+      ),
+    ];
+  }
+
+  /// Takes the message under a field away once it is filled in.
+  void _changed(String _) {
+    if (_tried) setState(() {});
   }
 }

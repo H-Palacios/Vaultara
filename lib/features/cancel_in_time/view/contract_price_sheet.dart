@@ -58,6 +58,7 @@ class _ContractPriceSheetState extends State<ContractPriceSheet> {
         amount: _cost,
         currency: _currency,
         label: loc.csvImportFieldCost,
+        hint: loc.costHint,
         onChanged: (amount, currency) => setState(() {
           _cost = amount;
           _currency = currency;

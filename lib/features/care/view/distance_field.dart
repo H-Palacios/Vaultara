@@ -83,6 +83,7 @@ class _DistanceFieldState extends State<DistanceField> {
                 PlainTextField(
                   controller: widget.controller,
                   label: loc.careDistanceLabel(widget.thing.unit),
+                  hint: loc.careDistanceHint,
                   maxLength: 7,
                   numbersOnly: true,
                   icon: Icons.speed_rounded,

@@ -3,7 +3,7 @@ import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Car, Home and Other as three buttons, to start with one tap.
+/// Car and Home as two buttons, to start with one tap.
 class CareStartButtons extends StatelessWidget {
   final void Function(CareKind kind) onStart;
 
@@ -15,8 +15,8 @@ class CareStartButtons extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     return Row(
       children: [
-        for (final kind in CareKind.values) ...[
-          if (kind != CareKind.values.first) const SizedBox(width: 10),
+        for (final kind in CareKind.offered) ...[
+          if (kind != CareKind.offered.first) const SizedBox(width: 10),
           Expanded(
             child: Material(
               color: scheme.surface,

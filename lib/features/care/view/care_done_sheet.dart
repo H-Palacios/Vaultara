@@ -204,7 +204,7 @@ class _CareDoneSheetState extends State<CareDoneSheet> {
                   _tried &&
                       _needsDistance &&
                       DistanceField.valueOf(_distance) == null
-                  ? loc.careDistanceLabel(widget.thing.unit)
+                  ? loc.careDistanceHint
                   : null,
             ),
           const SizedBox(height: 12),

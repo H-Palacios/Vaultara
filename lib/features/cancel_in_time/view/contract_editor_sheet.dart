@@ -313,6 +313,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
             PlainTextField(
               controller: _name,
               label: loc.familyNameLabel,
+              hint: loc.contractNameHint,
               maxLength: RenewingContract.maxName,
               icon: Icons.description_rounded,
               errorText: _tried && _name.text.trim().isEmpty
@@ -324,6 +325,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
             PlainTextField(
               controller: _company,
               label: loc.detailsProvider,
+              hint: loc.detailsProviderHint,
               maxLength: RenewingContract.maxCompany,
               icon: Icons.business_rounded,
               capitalization: TextCapitalization.words,
@@ -390,6 +392,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
               PlainTextField(
                 controller: _amount,
                 label: ContractText.unit(loc, _unit!),
+                hint: loc.numberHint,
                 maxLength: 3,
                 numbersOnly: true,
                 icon: Icons.timelapse_rounded,
@@ -406,6 +409,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
               amount: _cost,
               currency: _currency,
               label: loc.csvImportFieldCost,
+              hint: loc.costHint,
               onChanged: (amount, currency) => setState(() {
                 _cost = amount;
                 _currency = currency;

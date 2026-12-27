@@ -29,6 +29,7 @@ class CareVisitFields extends StatelessWidget {
         PlainTextField(
           controller: by,
           label: loc.detailsProvider,
+          hint: loc.detailsProviderHint,
           maxLength: CareVisit.maxBy,
           icon: Icons.handyman_rounded,
           capitalization: TextCapitalization.words,
@@ -37,6 +38,7 @@ class CareVisitFields extends StatelessWidget {
         PlainTextField(
           controller: note,
           label: loc.careWhatWasDone,
+          hint: loc.careWhatWasDoneHint,
           maxLength: CareVisit.maxNote,
           icon: Icons.notes_rounded,
         ),
@@ -45,6 +47,7 @@ class CareVisitFields extends StatelessWidget {
           amount: cost,
           currency: currency,
           label: loc.csvImportFieldCost,
+          hint: loc.costHint,
           onChanged: onCost,
         ),
       ],

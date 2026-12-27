@@ -2,16 +2,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 
-/// One line of text in a form: a hint while it is empty, the label above it
-/// once something is typed, as in the record form.
-class PlainTextField extends StatelessWidget {
+/// One line of text in a form, as in the record form: the hint says what to
+/// enter, and the label moves above it once the field is tapped or filled.
+class PlainTextField extends StatefulWidget {
   final TextEditingController controller;
   final String label;
-  final String? hint;
+
+  /// What to do, such as "Enter the car make".
+  final String hint;
   final int maxLength;
   final IconData? icon;
   final String? errorText;
   final bool numbersOnly;
+
+  /// The keyboard for something that is not plain text, such as an email.
+  final TextInputType? keyboardType;
   final TextCapitalization capitalization;
   final ValueChanged<String>? onChanged;
 
@@ -19,36 +24,57 @@ class PlainTextField extends StatelessWidget {
     super.key,
     required this.controller,
     required this.label,
+    required this.hint,
     required this.maxLength,
-    this.hint,
     this.icon,
     this.errorText,
     this.numbersOnly = false,
+    this.keyboardType,
     this.capitalization = TextCapitalization.sentences,
     this.onChanged,
   });
 
   @override
+  State<PlainTextField> createState() => _PlainTextFieldState();
+}
+
+class _PlainTextFieldState extends State<PlainTextField> {
+  final FocusNode _focus = FocusNode();
+
+  @override
+  void dispose() {
+    _focus.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final icon = widget.icon;
+    final isPlain = !widget.numbersOnly && widget.keyboardType == null;
     return ListenableBuilder(
-      listenable: controller,
+      listenable: Listenable.merge(<Listenable>[widget.controller, _focus]),
       builder: (context, _) => TextField(
-        controller: controller,
-        keyboardType: numbersOnly ? TextInputType.number : TextInputType.text,
-        textCapitalization: numbersOnly
-            ? TextCapitalization.none
-            : capitalization,
+        controller: widget.controller,
+        focusNode: _focus,
+        keyboardType: widget.numbersOnly
+            ? TextInputType.number
+            : widget.keyboardType ?? TextInputType.text,
+        autocorrect: isPlain,
+        textCapitalization: isPlain
+            ? widget.capitalization
+            : TextCapitalization.none,
         inputFormatters: [
-          if (numbersOnly) FilteringTextInputFormatter.digitsOnly,
-          LengthLimitingTextInputFormatter(maxLength),
+          if (widget.numbersOnly) FilteringTextInputFormatter.digitsOnly,
+          LengthLimitingTextInputFormatter(widget.maxLength),
         ],
-        onChanged: onChanged,
+        onChanged: widget.onChanged,
         decoration: AppInputDecorations.field(
           context,
-          labelText: label,
-          hintText: hint ?? label,
-          showLabel: controller.text.isNotEmpty,
-          errorText: errorText,
+          labelText: widget.label,
+          hintText: widget.hint,
+          focused: _focus.hasFocus,
+          showLabel: widget.controller.text.isNotEmpty,
+          errorText: widget.errorText,
           prefixIcon: icon == null ? null : Icon(icon),
         ),
       ),

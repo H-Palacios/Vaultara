@@ -10,7 +10,7 @@ import 'package:vaultara/features/sharing/simple_pdf.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// The history of one car, home or other thing as a PDF, for example for
+/// The history of one car or home as a PDF, for example for
 /// the person who buys the car. It shows what the user entered and says so.
 class CareHistoryPdf {
   const CareHistoryPdf._();

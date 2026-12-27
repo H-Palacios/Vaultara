@@ -179,7 +179,7 @@ void main() {
       expect(find.text('1 - 12'), findsOneWidget);
 
       await tester.enterText(
-        find.widgetWithText(TextField, loc.noticeMonths),
+        find.widgetWithText(TextField, loc.numberHint),
         '2',
       );
       await tester.pumpAndSettle();

@@ -45,6 +45,7 @@ class NextJobFields extends StatelessWidget {
           PlainTextField(
             controller: name,
             label: loc.familyNameLabel,
+            hint: loc.jobNameHint,
             maxLength: CareTask.maxName,
             icon: Icons.build_rounded,
             errorText: showMissing && nameMissing
@@ -67,6 +68,7 @@ class NextJobFields extends StatelessWidget {
           PlainTextField(
             controller: at,
             label: loc.careNextAt(thing.unit),
+            hint: loc.careDistanceHint,
             maxLength: 7,
             numbersOnly: true,
             icon: Icons.speed_rounded,

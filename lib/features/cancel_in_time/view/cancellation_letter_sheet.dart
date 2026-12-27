@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
-import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/core/view/widgets/hint_banner.dart';
+import 'package:vaultara/core/view/widgets/plain_text_field.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
@@ -163,30 +163,22 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
           ],
           HintBanner(text: loc.contractLetterNote),
           const SizedBox(height: 12),
-          TextField(
+          PlainTextField(
             controller: _email,
+            label: loc.emailLabel,
+            hint: loc.contractEmailHint,
+            maxLength: CancellationLetter.maxEmail,
             keyboardType: TextInputType.emailAddress,
-            autocorrect: false,
-            decoration: AppInputDecorations.field(
-              context,
-              labelText: loc.emailLabel,
-              forceLabel: true,
-              prefixIcon: const Icon(Icons.mail_outline_rounded),
-            ),
+            icon: Icons.mail_outline_rounded,
           ),
           const SizedBox(height: 12),
-          TextField(
+          PlainTextField(
             controller: _number,
+            label: loc.detailsReference,
+            hint: loc.detailsReferenceHint,
+            maxLength: CancellationLetter.maxNumber,
+            icon: Icons.numbers_rounded,
             onChanged: (_) => setState(() => _copied = false),
-            inputFormatters: [
-              LengthLimitingTextInputFormatter(CancellationLetter.maxNumber),
-            ],
-            decoration: AppInputDecorations.field(
-              context,
-              labelText: loc.detailsReference,
-              forceLabel: true,
-              prefixIcon: const Icon(Icons.numbers_rounded),
-            ),
           ),
           const SizedBox(height: 4),
           Text(

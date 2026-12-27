@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/date_symbol_data_local.dart';
+import 'package:vaultara/core/view/widgets/plain_text_field.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_due.dart';
@@ -41,6 +42,10 @@ Widget _app(Widget child) => MaterialApp(
   localizationsDelegates: AppLocalizations.localizationsDelegates,
   supportedLocales: AppLocalizations.supportedLocales,
   home: Scaffold(body: SingleChildScrollView(child: child)),
+);
+
+Finder _field(String label) => find.byWidgetPredicate(
+  (w) => w is PlainTextField && w.label == label,
 );
 
 void _bigScreen(WidgetTester tester) {
@@ -212,10 +217,7 @@ void main() {
     testWidgets('adds what the garage said as the next job', (tester) async {
       final car = _polo();
       await open(tester, car, car.tasks.first);
-      await tester.enterText(
-        find.widgetWithText(TextField, loc.familyNameLabel),
-        'Front brakes',
-      );
+      await tester.enterText(_field(loc.familyNameLabel), 'Front brakes');
       await tester.pumpAndSettle();
       // The name alone does not say when.
       await tester.tap(find.widgetWithText(FilledButton, loc.save));
@@ -223,10 +225,7 @@ void main() {
       expect(saved, isNull);
       expect(find.text(loc.careNextWhen), findsOneWidget);
 
-      await tester.enterText(
-        find.widgetWithText(TextField, loc.careNextAt('km')),
-        '67000',
-      );
+      await tester.enterText(_field(loc.careNextAt('km')), '67000');
       await tester.pumpAndSettle();
       await tester.tap(find.widgetWithText(FilledButton, loc.save));
       await tester.pumpAndSettle();

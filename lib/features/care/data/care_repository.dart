@@ -3,7 +3,7 @@ import 'package:vaultara/core/data/user_collection.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/services/care_reminders.dart';
 
-/// What the user looks after: cars, homes and other things.
+/// The cars and homes the user looks after.
 class CareRepository {
   const CareRepository._();
 

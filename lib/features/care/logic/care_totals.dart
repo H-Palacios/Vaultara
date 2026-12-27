@@ -1,6 +1,6 @@
 import 'package:vaultara/features/care/data/care_thing.dart';
 
-/// What was spent on a car, a home or something else.
+/// What was spent on a car or a home.
 class CareTotals {
   const CareTotals._();
 

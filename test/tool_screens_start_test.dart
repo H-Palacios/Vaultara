@@ -74,6 +74,7 @@ void main() {
       expect(find.text(loc.contractsFreeUsed(0, 3)), findsOneWidget);
       expect(find.text(loc.findPaymentsTitle), findsOneWidget);
       expect(find.text(loc.contractTrialAdd), findsOneWidget);
+      expect(find.text(loc.contractsEmpty), findsNothing, reason: 'no tip');
       final add = tester.getCenter(find.byType(HeaderAddButton));
       final title = tester.getCenter(find.text(loc.contractsTitle));
       expect((add.dy - title.dy).abs(), lessThan(24));
@@ -135,15 +136,21 @@ void main() {
   });
 
   group('Car and home care', () {
-    testWidgets('starts with a car, a home or something else', (tester) async {
+    testWidgets('starts with a car or a home, and nothing else', (
+      tester,
+    ) async {
       PlanStore.current.value = const PlanState(tier: PlanTier.free);
       await _show(tester, const CareScreen());
       expect(find.text(loc.careFreeUsed(0, 3)), findsOneWidget);
+      expect(find.text(loc.keptInCar), findsOneWidget);
+      expect(find.text(loc.iconThemeOther), findsNothing);
+      expect(find.text(loc.careEmpty), findsNothing, reason: 'no tip');
       await tester.tap(find.text(loc.iconThemeHome));
       await tester.pumpAndSettle();
       // A home has no make and model, so the form opened for a home.
       expect(find.text(loc.careAddThing), findsWidgets);
-      expect(find.text(loc.careModel), findsNothing);
+      expect(find.text(loc.homeNameHint), findsOneWidget);
+      expect(find.text(loc.carMakeHint), findsNothing);
     });
 
     testWidgets('says that the Free jobs are used, also for a new car', (

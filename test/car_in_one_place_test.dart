@@ -181,18 +181,19 @@ void main() {
     expect(tile(cover).value, isFalse);
     expect(find.text('My licence'), findsNothing);
     await tester.tap(find.text('Car insurance'));
-    await tester.enterText(
-      find.widgetWithText(TextField, 'Toyota Corolla'),
-      'Polo',
-    );
-    await tester.enterText(
-      find.widgetWithText(TextField, loc.careModel),
-      'Volkswagen Polo 2018',
-    );
+    for (final (hint, text) in <(String, String)>[
+      (loc.carMakeHint, 'Volkswagen'),
+      (loc.carModelHint, 'Polo'),
+      (loc.carYearHint, '2018'),
+    ]) {
+      await tester.enterText(find.widgetWithText(TextField, hint), text);
+      await tester.pump();
+    }
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(FilledButton, loc.save));
     await tester.pumpAndSettle();
     expect(saved!.recordIds.toSet(), <String>{'disc', 'cover'});
+    expect(saved!.name, 'Volkswagen Polo');
     expect(saved!.model, 'Volkswagen Polo 2018');
   });
 }

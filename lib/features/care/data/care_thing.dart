@@ -2,8 +2,15 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:vaultara/core/util/dates.dart';
 
 /// What the user looks after. Stored by name in Firestore and listed in
-/// firestore.rules, so never rename them.
-enum CareKind { car, home, other }
+/// firestore.rules, so never rename them. [other] is only for what was
+/// saved before: a new one is a car or a home.
+enum CareKind {
+  car,
+  home,
+  other;
+
+  static const List<CareKind> offered = <CareKind>[car, home];
+}
 
 /// The jobs that are offered ready made. [own] is one the user named.
 /// Stored by name, so never rename them.
@@ -303,7 +310,7 @@ class CareTask {
   }
 }
 
-/// A car, a home or something else the user looks after, with its jobs.
+/// A car or a home the user looks after, with its jobs.
 /// Saved in users/{uid}/careThings.
 class CareThing {
   static const int maxName = 60;
@@ -324,7 +331,7 @@ class CareThing {
   final CareKind kind;
   final String name;
 
-  /// The make, the model and the year, to look for a recall.
+  /// The make, the model and the year of a car, to look for a recall.
   final String? model;
 
   /// The records that go with it, such as the licence disc and the

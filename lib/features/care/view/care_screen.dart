@@ -5,7 +5,6 @@ import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/confirm_remove_dialog.dart';
 import 'package:vaultara/core/view/widgets/from_records_card.dart';
-import 'package:vaultara/core/view/widgets/hint_banner.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
@@ -31,7 +30,7 @@ import 'package:vaultara/features/tutorials/data/models/tour_samples.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Cars, homes and other things with the jobs that come back, when each one
+/// Cars and homes with the jobs that come back, when each one
 /// is due, and the history of what was done.
 class CareScreen extends StatefulWidget {
   /// True in its tutorial: a sample car, and taps do nothing.
@@ -74,7 +73,7 @@ class _CareScreenState extends State<CareScreen> {
     return true;
   }
 
-  /// A new car, home or other thing, on its own, of a kind that was chosen,
+  /// A new car or home, on its own, of a kind that was chosen,
   /// or started from a record.
   Future<void> _addThing(
     bool premium, {
@@ -216,11 +215,6 @@ class _CareScreenState extends State<CareScreen> {
                           const SizedBox(height: 8),
                         ],
                         if (things.isEmpty) ...[
-                          HintBanner(
-                            text: loc.careEmpty,
-                            icon: Icons.handyman_rounded,
-                          ),
-                          const SizedBox(height: 12),
                           CareStartButtons(
                             onStart: (kind) => _addThing(premium, kind: kind),
                           ),

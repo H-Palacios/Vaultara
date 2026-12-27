@@ -16,8 +16,10 @@ class CostField extends StatefulWidget {
   final void Function(double? amount, String currency) onChanged;
   final bool enabled;
 
-  /// What the amount is for. Left out, it is the cost of a renewal.
+  /// What the amount is for, and what to enter. Left out, it is the cost of a
+  /// renewal.
   final String? label;
+  final String? hint;
 
   const CostField({
     super.key,
@@ -26,6 +28,7 @@ class CostField extends StatefulWidget {
     required this.onChanged,
     this.enabled = true,
     this.label,
+    this.hint,
   });
 
   static const List<String> commonCurrencies = [
@@ -277,7 +280,7 @@ class _CostFieldState extends State<CostField> {
         AppInputDecorations.field(
           context,
           labelText: widget.label ?? loc.costFieldLabel,
-          hintText: widget.label ?? loc.costFieldHint,
+          hintText: widget.hint ?? loc.costFieldHint,
           focused: _focus.hasFocus,
           showLabel: _controller.text.isNotEmpty,
           prefixIcon: Padding(
