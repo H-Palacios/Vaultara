@@ -10,6 +10,7 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/records/data/enums/record_editor_mode.dart';
+import 'package:vaultara/features/cancel_in_time/services/record_contract_saver.dart';
 import 'package:vaultara/features/household/data/household_repository.dart';
 import 'package:vaultara/features/household/logic/household_access.dart';
 
@@ -127,6 +128,14 @@ Future<void> openRecordEditor({
             ActionFeedbackSnackbar.showError(context, loc.householdMoveFailed);
           }
         }
+      }
+      if (stillHere) {
+        await RecordContractSaver.save(
+          stored,
+          draft.contract,
+          isPremium: isPremium,
+          before: record,
+        );
       }
       if (!context.mounted) return;
 

@@ -1,4 +1,5 @@
 import 'package:vaultara/core/data/models/record_attachment.dart';
+import 'package:vaultara/features/cancel_in_time/logic/record_contract.dart';
 
 class RecordInput {
   final String name;
@@ -45,6 +46,9 @@ class RecordInput {
   /// The household member who renews it, when it is shared.
   final String? assigneeUid;
 
+  /// What the form says about Cancel in time. Null when it did not ask.
+  final RecordContractChoice? contract;
+
   RecordInput({
     required this.name,
     required this.expiryDate,
@@ -73,5 +77,6 @@ class RecordInput {
     this.leadDays,
     this.shared = false,
     this.assigneeUid,
+    this.contract,
   });
 }

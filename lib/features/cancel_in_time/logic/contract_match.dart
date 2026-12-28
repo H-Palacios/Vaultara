@@ -23,6 +23,8 @@ class ContractMatch {
       if (draft.recordId != null && draft.recordId == other.recordId) {
         return other;
       }
+      // The insurance of two pets has the same name and two records.
+      if (draft.recordId != null && other.recordId != null) continue;
       final theirs = _fold(other.company);
       if (_fold(other.name) == name &&
           (company.isEmpty || theirs.isEmpty || company == theirs)) {

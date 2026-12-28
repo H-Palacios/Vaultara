@@ -1,5 +1,7 @@
 import 'package:flutter/foundation.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/data/user_collection.dart';
+import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/services/contract_reminders.dart';
@@ -51,6 +53,14 @@ class ContractRepository {
       final id = _store.newId();
       if (id == null) return null;
       saved = saved.copyWith(id: id);
+    }
+    // From here on it follows the record when that gets another date.
+    final recordId = saved.recordId;
+    if (recordId != null && saved.recordDay == null) {
+      final record = RecordRepository.findById(recordId);
+      saved = saved.copyWith(
+        recordDay: record == null ? null : Dates.only(record.expiryDate),
+      );
     }
     return await _store.save(saved) ? saved : null;
   }

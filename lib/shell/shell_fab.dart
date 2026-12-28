@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
+import 'package:vaultara/features/cancel_in_time/services/record_contract_saver.dart';
 import 'package:vaultara/features/records/data/enums/record_editor_mode.dart';
 import 'package:vaultara/features/records/data/models/record_prefill.dart';
 import 'package:vaultara/features/records/view/record_editor_sheet.dart';
@@ -106,6 +107,11 @@ void openAddRecord(
         return;
       }
 
+      await RecordContractSaver.save(
+        record,
+        draft.contract,
+        isPremium: shell.isPremium,
+      );
       await RecordRepository.applyAttachments(
         record,
         keep: draft.attachments,

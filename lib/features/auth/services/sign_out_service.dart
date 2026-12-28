@@ -3,6 +3,7 @@ import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'dart:async';
 
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/cancel_in_time/services/contract_record_sync.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/core/data/models/sealed_references.dart';
@@ -86,6 +87,7 @@ class SignOutService {
       InsightSnoozes.clearForSignOut,
       LostWalletPlanRepository.clearForSignOut,
       ContractRepository.clearForSignOut,
+      ContractRecordSync.clearForSignOut,
       CareRepository.clearForSignOut,
       VisaLinkRepository.clearForSignOut,
       AttachmentRepository.clearForSignOut,

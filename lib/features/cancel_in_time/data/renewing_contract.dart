@@ -25,8 +25,17 @@ class RenewingContract {
 
   /// Null while the user has not looked it up yet.
   final NoticePeriod? notice;
+
+  /// What one payment costs.
   final double? cost;
   final String? currency;
+
+  /// How often it is paid, in months, when that is not each time it renews:
+  /// a contract for a year is often paid every month. Null when it is.
+  final int? payMonths;
+
+  /// A day a payment is taken, for [payMonths]. Later ones follow from it.
+  final DateTime? paysOn;
 
   /// What it cost before the price last changed, in the same [currency].
   final double? previousCost;
@@ -37,6 +46,10 @@ class RenewingContract {
 
   /// The record it was made from, if any.
   final String? recordId;
+
+  /// The date that record had when this contract last looked at it. When the
+  /// record has another one, the contract follows it.
+  final DateTime? recordDay;
 
   /// The user chose to keep it, up to and including this renewal.
   final DateTime? keptUntil;
@@ -54,9 +67,12 @@ class RenewingContract {
     this.notice,
     this.cost,
     this.currency,
+    this.payMonths,
+    this.paysOn,
     this.previousCost,
     this.trialUntil,
     this.recordId,
+    this.recordDay,
     this.keptUntil,
     this.cancelledOn,
     this.endsOn,
@@ -64,15 +80,15 @@ class RenewingContract {
 
   bool get isCancelled => cancelledOn != null;
 
+  /// How often money is taken, in months.
+  int get paidEvery => payMonths ?? repeatMonths;
+
   /// How much more it costs than before, or null when it did not go up.
   double? get wentUpBy {
     final now = cost;
     final before = previousCost;
     return now == null || before == null || now <= before ? null : now - before;
   }
-
-  /// "Gym (City Fitness)", for a letter, or only the name without a company.
-  String get fullName => company == null ? name : '$name ($company)';
 
   static String? cleanText(Object? value, int max) {
     if (value is! String) return null;
@@ -83,25 +99,42 @@ class RenewingContract {
 
   RenewingContract copyWith({
     String? id,
+    String? name,
+    DateTime? renewsOn,
+    int? repeatMonths,
+    NoticePeriod? notice,
+    bool clearNotice = false,
+    double? cost,
+    String? currency,
+    bool clearCost = false,
+    int? payMonths,
+    DateTime? paysOn,
+    bool clearPayments = false,
+    double? previousCost,
+    bool clearPrevious = false,
+    DateTime? trialUntil,
+    DateTime? recordDay,
     DateTime? keptUntil,
     bool clearKept = false,
     DateTime? cancelledOn,
     DateTime? endsOn,
     bool clearCancelled = false,
-    NoticePeriod? notice,
   }) {
     return RenewingContract(
       id: id ?? this.id,
-      name: name,
+      name: name ?? this.name,
       company: company,
-      renewsOn: renewsOn,
-      repeatMonths: repeatMonths,
-      notice: notice ?? this.notice,
-      cost: cost,
-      currency: currency,
-      previousCost: previousCost,
-      trialUntil: trialUntil,
+      renewsOn: renewsOn ?? this.renewsOn,
+      repeatMonths: repeatMonths ?? this.repeatMonths,
+      notice: clearNotice ? null : (notice ?? this.notice),
+      cost: clearCost ? null : (cost ?? this.cost),
+      currency: clearCost ? null : (currency ?? this.currency),
+      payMonths: clearPayments ? null : (payMonths ?? this.payMonths),
+      paysOn: clearPayments ? null : (paysOn ?? this.paysOn),
+      previousCost: clearPrevious ? null : (previousCost ?? this.previousCost),
+      trialUntil: trialUntil ?? this.trialUntil,
       recordId: recordId,
+      recordDay: recordDay ?? this.recordDay,
       keptUntil: clearKept ? null : (keptUntil ?? this.keptUntil),
       cancelledOn: clearCancelled ? null : (cancelledOn ?? this.cancelledOn),
       endsOn: clearCancelled ? null : (endsOn ?? this.endsOn),
@@ -112,26 +145,26 @@ class RenewingContract {
   /// the user can see how much it went up. A price in another currency
   /// cannot be compared.
   RenewingContract withCost(double? amount, String? newCurrency) {
-    final changed = amount != cost || newCurrency != currency;
-    return RenewingContract(
-      id: id,
-      name: name,
-      company: company,
-      renewsOn: renewsOn,
-      repeatMonths: repeatMonths,
-      notice: notice,
+    if (amount == cost && newCurrency == currency) return this;
+    if (amount == null) return copyWith(clearCost: true, clearPrevious: true);
+    final before = newCurrency == currency ? cost : null;
+    return copyWith(
+      clearPrevious: before == null,
+      previousCost: before,
       cost: amount,
-      currency: amount == null ? null : newCurrency,
-      previousCost: !changed
-          ? previousCost
-          : amount != null && cost != null && newCurrency == currency
-          ? cost
-          : null,
-      trialUntil: trialUntil,
-      recordId: recordId,
-      keptUntil: keptUntil,
-      cancelledOn: cancelledOn,
-      endsOn: endsOn,
+      currency: newCurrency,
+    );
+  }
+
+  /// The same contract from [day] on, which its record moved to.
+  RenewingContract followingRecord(DateTime day, {DateTime? now}) {
+    final trial = trialUntil;
+    final stillFree =
+        trial != null && trial.isAfter(Dates.only(now ?? DateTime.now()));
+    return copyWith(
+      renewsOn: day,
+      recordDay: day,
+      trialUntil: stillFree ? day : null,
     );
   }
 
@@ -147,6 +180,8 @@ class RenewingContract {
     notice?.unit.name,
     cost,
     currency,
+    payMonths,
+    paysOn?.toIso8601String(),
     previousCost,
     trialUntil?.toIso8601String(),
     recordId,
@@ -164,9 +199,12 @@ class RenewingContract {
     if (notice != null) 'noticeUnit': notice!.unit.name,
     if (cost != null) 'cost': cost,
     if (cost != null && currency != null) 'currency': currency,
+    if (payMonths != null) 'payMonths': payMonths,
+    if (paysOn != null) 'paysOn': Timestamp.fromDate(paysOn!),
     if (cost != null && previousCost != null) 'previousCost': previousCost,
     if (trialUntil != null) 'trialUntil': Timestamp.fromDate(trialUntil!),
     if (recordId != null) 'recordId': recordId,
+    if (recordDay != null) 'recordDay': Timestamp.fromDate(recordDay!),
     if (keptUntil != null) 'keptUntil': Timestamp.fromDate(keptUntil!),
     if (cancelledOn != null) 'cancelledOn': Timestamp.fromDate(cancelledOn!),
     if (endsOn != null) 'endsOn': Timestamp.fromDate(endsOn!),
@@ -186,6 +224,7 @@ class RenewingContract {
     final currency = map['currency'];
     final previous = map['previousCost'];
     final recordId = map['recordId'];
+    final pays = map['payMonths'];
     return RenewingContract(
       id: id,
       name: name,
@@ -198,11 +237,14 @@ class RenewingContract {
       ),
       cost: cost is num && cost > 0 ? cost.toDouble() : null,
       currency: currency is String && currency.length == 3 ? currency : null,
+      payMonths: repeatOptions.contains(pays) ? pays as int : null,
+      paysOn: _day(map['paysOn']),
       previousCost: previous is num && previous > 0
           ? previous.toDouble()
           : null,
       trialUntil: _day(map['trialUntil']),
       recordId: recordId is String && recordId.isNotEmpty ? recordId : null,
+      recordDay: _day(map['recordDay']),
       keptUntil: _day(map['keptUntil']),
       cancelledOn: _day(map['cancelledOn']),
       endsOn: _day(map['endsOn']),

@@ -7,6 +7,7 @@ import 'dart:async';
 
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/cancel_in_time/services/contract_record_sync.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
@@ -93,6 +94,7 @@ class ShellState extends State<Shell> {
     PassportRuleSync.start();
     LostWalletPlanRepository.start();
     ContractRepository.start();
+    ContractRecordSync.start();
     CareRepository.start();
     FamilyReminderSync.attach();
     ReferralLinkService.attach();

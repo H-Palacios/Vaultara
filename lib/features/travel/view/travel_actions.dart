@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:vaultara/features/cancel_in_time/services/record_contract_saver.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
@@ -86,6 +87,11 @@ class TravelActions {
           return;
         }
         savedId = record.id;
+        await RecordContractSaver.save(
+          record,
+          draft.contract,
+          isPremium: isPremium,
+        );
         await RecordRepository.applyAttachments(
           record,
           keep: draft.attachments,

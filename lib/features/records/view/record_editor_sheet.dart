@@ -40,6 +40,12 @@ import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/repositories/attachment_repository.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
+import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
+import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
+import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
+import 'package:vaultara/features/cancel_in_time/logic/record_contract.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
 import 'package:vaultara/features/family/view/person_picker.dart';
 import 'package:vaultara/features/vault/view/attachment_strip.dart';
@@ -60,6 +66,7 @@ import 'package:vaultara/features/records/view/editor/editor_free_limit_banner.d
 import 'package:vaultara/features/records/view/editor/editor_more_details.dart';
 import 'package:vaultara/features/records/view/editor/editor_details_fields.dart';
 import 'package:vaultara/features/records/logic/record_details.dart';
+import 'package:vaultara/features/records/view/editor/editor_contract_fields.dart';
 import 'package:vaultara/features/records/view/editor/editor_repeat_lock.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/records/view/editor/editor_notes_expiry_fields.dart';
@@ -247,6 +254,15 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
   bool _leadTouched = false;
   bool _repeatTouched = false;
   bool _walletTouched = false;
+
+  /// The contract in Cancel in time that was made from this record.
+  RenewingContract? _contract;
+
+  /// Whether to follow it there, once the user touched the switch.
+  bool? _followChoice;
+  NoticeUnit? _noticeUnit;
+  bool _noticeUnknown = false;
+  late final TextEditingController noticeController;
   String? _defaultsHintGroup;
   String? _declinedMatchId;
   Timer? _suggestTimer;
@@ -258,6 +274,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
   final GlobalKey categoryFieldKey = GlobalKey();
   final GlobalKey subcategoryFieldKey = GlobalKey();
   final GlobalKey nameFieldKey = GlobalKey();
+  final GlobalKey contractFieldKey = GlobalKey();
   final GlobalKey notesFieldKey = GlobalKey();
   final GlobalKey expiryFieldKey = GlobalKey();
   final GlobalKey remindersSectionKey = GlobalKey();
@@ -322,6 +339,16 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     providerController = TextEditingController(text: draft?.provider ?? '');
     referenceController = TextEditingController(text: draft?.reference ?? '');
     leadDays = draft?.leadDays;
+    _contract = isEditMode
+        ? RecordContract.of(
+            widget.editedRecord?.id,
+            ContractRepository.contracts.value,
+          )
+        : null;
+    final notice = _contract?.notice;
+    _noticeUnit = notice?.unit;
+    _noticeUnknown = _contract != null && notice == null;
+    noticeController = TextEditingController(text: '${notice?.amount ?? ''}');
     shared = draft?.shared ?? false;
     assigneeUid = draft?.assigneeUid;
     renewalCost = draft?.renewalCost;
@@ -474,6 +501,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     lostLineController.dispose();
     providerController.dispose();
     referenceController.dispose();
+    noticeController.dispose();
     expiryController.dispose();
 
     PrivacyScreen.release();
@@ -596,6 +624,56 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     final label = GroupRepository.labelForKey(key);
     if (label != null && label.trim().isNotEmpty) return label;
     return PresetCatalog.groupLabel(ctx, key);
+  }
+
+  /// The form asks about Cancel in time for what renews by itself.
+  bool get _asksContract =>
+      !isAnyTutorialMode &&
+      RecordContract.fits(selectedSubcategory, repeatMonths, locked: locked);
+
+  /// On by itself for a record that did not renew before, while there is
+  /// room. A record that did renew is not added without being asked.
+  bool get _follows =>
+      _followChoice ??
+      (_contract != null ||
+          (widget.initialInput?.repeatMonths == null &&
+              ContractRepository.canAdd(isPremium: isPremium)));
+
+  NoticePeriod? get _notice =>
+      NoticePeriod.of(int.tryParse(noticeController.text), _noticeUnit);
+
+  /// The unit is chosen and the number is missing or makes no sense.
+  bool get _noticeWrong =>
+      _asksContract && _follows && _noticeUnit != null && _notice == null;
+
+  RecordContractChoice? _contractChoice() {
+    if (!_asksContract) return null;
+    if (!_follows) {
+      return _contract == null
+          ? null
+          : const RecordContractChoice(follow: false);
+    }
+    return RecordContractChoice(
+      follow: true,
+      notice: _notice,
+      isAnswered: _noticeUnit != null || _noticeUnknown,
+    );
+  }
+
+  Future<void> _onFollowChanged(bool on) async {
+    if (on &&
+        _contract == null &&
+        !ContractRepository.canAdd(isPremium: isPremium)) {
+      if (isPremium) return;
+      await showToolLimitDialog(
+        context,
+        AppLocalizations.of(
+          context,
+        )!.contractsLimitReached(ContractRepository.freeLimit),
+      );
+      return;
+    }
+    setState(() => _followChoice = on);
   }
 
   Future<void> _onLockChanged(bool value) async {
@@ -1486,8 +1564,9 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     if (categoryError != null ||
         subcategoryError != null ||
         nameError != null ||
-        expiryError != null) {
-      setState(() {});
+        expiryError != null ||
+        _noticeWrong) {
+      setState(() => moreDetailsOpen = moreDetailsOpen || _noticeWrong);
       _showFirstError();
       return;
     }
@@ -1527,7 +1606,9 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
                     CostField.defaultCurrency(Localizations.localeOf(context))),
           attachments: List<RecordAttachment>.of(attachments),
           newAttachmentPaths: List<String>.of(newAttachmentPaths),
-          repeatMonths: repeatMonths,
+          repeatMonths: RepeatDates.usesRepeat(groupForSave)
+              ? repeatMonths
+              : null,
           locked: locked,
           inWallet: keptIn == KeptIn.wallet,
           keptIn: keptIn,
@@ -1542,6 +1623,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
           leadDays: leadDays,
           shared: shared && HouseholdRepository.canEditShared,
           assigneeUid: shared ? assigneeUid : null,
+          contract: _contractChoice(),
         ),
       );
     } catch (_) {
@@ -1624,6 +1706,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
         ? nameFieldKey
         : expiryError != null
         ? expiryFieldKey
+        : _noticeWrong
+        ? contractFieldKey
         : null;
     if (key == null) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -1655,6 +1739,10 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       attachments.map((a) => a.id).join(','),
       newAttachmentPaths.join(','),
       repeatMonths,
+      _followChoice,
+      _noticeUnit,
+      _noticeUnknown,
+      noticeController.text,
       locked,
       keptIn,
       lostLineController.text.trim(),
@@ -1726,7 +1814,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     final bool showExtras = !isReminderTutorialMode;
 
     final int extrasFilled = [
-      repeatMonths != null,
+      repeatMonths != null && RepeatDates.usesRepeat(selectedSubcategory),
       locked,
       keptIn != null,
       providerController.text.trim().isNotEmpty,
@@ -1788,12 +1876,11 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
         ),
         const SizedBox(height: 10),
       ],
-      // Only for things that renew by themselves (subscriptions, policies,
-      // memberships), or a record that already uses it. Renewal time moved
-      // to the reminders section, since it decides when reminders start.
-      if (showExtras &&
-          (repeatMonths != null ||
-              RecordDetails.renewsByItself(selectedSubcategory))) ...[
+      // Only for what renews by itself (subscriptions, memberships and the
+      // user's own groups) and for pet care, where it suggests the next date.
+      // Renewal time is in the reminders section, since it decides when
+      // reminders start.
+      if (showExtras && RepeatDates.usesRepeat(selectedSubcategory)) ...[
         EditorRepeatField(
           value: repeatMonths,
           group: selectedSubcategory,
@@ -1804,6 +1891,25 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
           }),
         ),
         const SizedBox(height: 10),
+        if (_asksContract) ...[
+          EditorContractFields(
+            key: contractFieldKey,
+            value: _follows,
+            enabled: !isSaving,
+            onChanged: _onFollowChanged,
+            unit: _noticeUnit,
+            isUnknown: _noticeUnknown,
+            amount: noticeController,
+            onUnit: (unit) => setState(() {
+              _noticeUnit = unit;
+              _noticeUnknown = unit == null;
+            }),
+            onAmount: () => setState(() {}),
+            renewsOn: expiryDate,
+            repeatMonths: repeatMonths!,
+          ),
+          const SizedBox(height: 10),
+        ],
       ],
       EditorNotesField(
         fieldKey: notesFieldKey,

@@ -1,6 +1,7 @@
 import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/layout/wide_layout.dart';
 import 'package:vaultara/core/view/widgets/search_and_filters.dart';
+import 'package:vaultara/features/cancel_in_time/services/record_contract_saver.dart';
 import 'package:vaultara/features/records/logic/record_search_text.dart';
 import 'package:vaultara/features/reminders/view/notification_ask_sheet.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
@@ -208,6 +209,11 @@ class _RecordsScreenState extends State<RecordsScreen> {
           return;
         }
 
+        await RecordContractSaver.save(
+          record,
+          draft.contract,
+          isPremium: widget.isPremium,
+        );
         await RecordRepository.applyAttachments(
           record,
           keep: draft.attachments,
