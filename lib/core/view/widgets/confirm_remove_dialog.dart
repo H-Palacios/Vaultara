@@ -9,7 +9,7 @@ Future<bool> confirmRemove(BuildContext context, String name) async {
     context: context,
     builder: (dialog) => AlertDialog(
       title: Text(
-        '${loc.delete}: $name',
+        loc.familyRemoveTitle(name),
         style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800),
       ),
       actions: [

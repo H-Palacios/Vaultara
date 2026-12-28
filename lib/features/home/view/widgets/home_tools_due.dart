@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/view/widgets/due_card.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
@@ -66,7 +67,7 @@ class HomeToolsDue extends StatelessWidget {
       icon: Icons.event_busy_rounded,
       colour: ContractText.colour(context, status),
       title: loc.contractCancelBy(
-        contract.name,
+        ContractName.of(contract, loc),
         TravelText.date(context, status.deadline!),
       ),
       subtitle: loc.contractsTitle,

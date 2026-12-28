@@ -3,6 +3,7 @@ import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -51,7 +52,10 @@ class _ContractPriceSheetState extends State<ContractPriceSheet> {
     return SheetFormLayout(
       header: SheetFormTitle(
         loc.contractPriceNow,
-        subtitle: Text(widget.contract.fullName, textAlign: TextAlign.center),
+        subtitle: Text(
+          ContractName.withCompany(widget.contract, loc),
+          textAlign: TextAlign.center,
+        ),
       ),
       actions: SheetFormActions(onSave: _save),
       body: CostField(

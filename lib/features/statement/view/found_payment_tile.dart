@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
@@ -88,7 +89,9 @@ class FoundPaymentTile extends StatelessWidget {
                         ),
                       if (contract != null)
                         Text(
-                          loc.findPaymentsFollowed(contract.name),
+                          loc.findPaymentsFollowed(
+                            ContractName.of(contract, loc),
+                          ),
                           style: small,
                         ),
                       if (payment.hasStopped)

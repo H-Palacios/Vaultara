@@ -7,6 +7,7 @@ import 'package:vaultara/features/assistant/logic/assistant_number_mask.dart';
 import 'package:vaultara/features/assistant/logic/assistant_plain_text.dart';
 import 'package:vaultara/features/assistant/logic/assistant_row_holder.dart';
 import 'package:vaultara/features/family/logic/person_short_name.dart';
+import 'package:vaultara/features/family/view/holder_mark.dart';
 import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/features/security/logic/identity_gate.dart';
 
@@ -290,7 +291,8 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
                 TextSpan(text: AssistantLinkedText.keepDatesTogether(row.date)),
                 if (holder != null) ...<InlineSpan>[
                   const TextSpan(text: ' \u00B7 '),
-                  if (kind != null) _holderIcon(kind, scheme),
+                  if (kind != null)
+                    HolderMark.icon(scheme, isPet: kind == RowHolderKind.pet),
                   if (row.holder != null &&
                       holderStart != null &&
                       holderShown == holder)
@@ -314,22 +316,6 @@ class _AssistantLinkedTextState extends State<AssistantLinkedText> {
       ),
     );
   }
-
-  /// A small paw for a pet and a person for a family member, so a name on
-  /// the date line is not read as the owner of the account.
-  InlineSpan _holderIcon(RowHolderKind kind, ColorScheme scheme) => WidgetSpan(
-    alignment: PlaceholderAlignment.middle,
-    child: Padding(
-      padding: const EdgeInsets.only(right: 3),
-      child: Icon(
-        kind == RowHolderKind.pet
-            ? Icons.pets_rounded
-            : Icons.person_outline_rounded,
-        size: 13,
-        color: scheme.onSurfaceVariant,
-      ),
-    ),
-  );
 
   List<String> _accountPeople() => <String>[
     for (final person in PeopleRepository.people.value) person.name,

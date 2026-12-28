@@ -26,7 +26,7 @@ class CancellationLetter {
       subject: loc.contractLetterSubject(contract),
       body: clean.isEmpty
           ? text
-          : '$text\n\n${loc.detailsReference}: $clean',
+          : '$text\n\n${loc.detailsReference} $clean',
     );
   }
 

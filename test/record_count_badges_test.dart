@@ -14,7 +14,7 @@ Widget _host(Widget child) {
 
 List<String> _texts(WidgetTester tester) => tester
     .widgetList<Text>(find.byType(Text))
-    .map((text) => text.data ?? '')
+    .map((text) => text.data ?? text.textSpan!.toPlainText())
     .toList();
 
 void main() {

@@ -23,11 +23,17 @@ class RecordDisplayName {
 
   /// The record name and the person or pet it belongs to, with the holder
   /// taken out of the name when the name already carries it.
-  static RecordNameParts partsOf(TrackedItem record) => RecordNameParts.of(
-    name: record.name,
-    holder: holderOf(record),
-    knownHolders: _knownHolders(),
-  );
+  static RecordNameParts partsOf(TrackedItem record) =>
+      partsNamed(record.name, record: record);
+
+  /// The same for a [name] of its own that goes with [record], such as a
+  /// contract that was made from it.
+  static RecordNameParts partsNamed(String name, {TrackedItem? record}) =>
+      RecordNameParts.of(
+        name: name,
+        holder: record == null ? null : holderOf(record),
+        knownHolders: _knownHolders(),
+      );
 
   /// The category label of [record] without the holder saved in it: a pet's
   /// "Pet Insurance (Luna)" is "Pet Insurance". A label that does not carry
@@ -43,8 +49,11 @@ class RecordDisplayName {
     for (final pet in PetRepository.pets.value) pet.name,
   ];
 
-  static String of(TrackedItem record, [AppLocalizations? loc]) {
-    final parts = partsOf(record);
+  static String of(TrackedItem record, [AppLocalizations? loc]) =>
+      say(partsOf(record), loc);
+
+  /// "Luna's Pet Insurance", or only the name when it is nobody else's.
+  static String say(RecordNameParts parts, [AppLocalizations? loc]) {
     final holder = parts.holder;
     if (holder == null) return parts.name;
     if (loc != null) return loc.familyRecordDisplayName(holder, parts.name);

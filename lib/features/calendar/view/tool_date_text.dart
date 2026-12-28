@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:vaultara/features/calendar/data/models/tool_date.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
 import 'package:vaultara/features/care/logic/care_due.dart';
@@ -22,7 +23,7 @@ class ToolDateText {
     return contract == null
         ? '${CareText.job(loc, date.task!)} · ${date.thing!.name}'
         : loc.contractCancelBy(
-            contract.name,
+            ContractName.of(contract, loc),
             TravelText.date(context, date.date),
           );
   }

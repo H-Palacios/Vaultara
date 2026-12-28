@@ -11,6 +11,7 @@ import 'package:vaultara/features/billing/data/repositories/plan_repository.dart
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/cancellation_letter.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -72,7 +73,7 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
   CancellationLetter _letter(BuildContext context, AppLocalizations loc) =>
       CancellationLetter.write(
         loc,
-        contract: widget.contract.fullName,
+        contract: ContractName.withCompany(widget.contract, loc),
         endDate: _endDate(context),
         number: _number.text,
         written: widget.text,
@@ -108,13 +109,13 @@ class _CancellationLetterSheetState extends State<_CancellationLetterSheet> {
     // The number stays on the phone: it is added to the letter afterwards.
     final draft = CancellationLetter.write(
       loc,
-      contract: widget.contract.fullName,
+      contract: ContractName.withCompany(widget.contract, loc),
       endDate: _endDate(context),
     );
     await openAskVaultara(
       context,
       isPremium: true,
-      sharedText: '${loc.contractAskIvy}:\n\n${draft.body}',
+      sharedText: '${loc.contractAskIvy}\n\n${draft.body}',
       sendShared: true,
     );
   }

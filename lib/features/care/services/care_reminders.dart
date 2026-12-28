@@ -92,7 +92,7 @@ class CareReminders {
               ownerId: owner,
               slot: 2,
               day: before(askBefore),
-              title: '${thing.name}: ${loc.careAskDistance}',
+              title: '${thing.name} · ${loc.careAskDistance}',
               body: loc.careAskDistanceBody,
             ),
           );
