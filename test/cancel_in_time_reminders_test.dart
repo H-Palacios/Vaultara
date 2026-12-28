@@ -44,8 +44,73 @@ void main() {
     expect(list.map((r) => r.day), <DateTime>[
       DateTime(2027, 3, 3),
       DateTime(2027, 4, 2),
+      DateTime(2027, 5, 18),
+      DateTime(2027, 5, 30),
     ]);
     expect(list.map((r) => r.body).toSet(), <String>{loc.contractFindNotice});
+    expect(list.map((r) => r.title).toSet(), <String>{'Fibre'});
+  });
+
+  test('one that ends soon still gets its nudge in time', () {
+    // It used to say nothing at all when it was less than 60 days away.
+    final list = plan(
+      RenewingContract(
+        id: 'car',
+        name: 'Car Insurance (Toyota Corolla)',
+        renewsOn: DateTime(2027, 1, 17),
+      ),
+    );
+    expect(list.map((r) => r.day), <DateTime>[
+      DateTime(2027, 1, 3),
+      DateTime(2027, 1, 15),
+    ]);
+  });
+
+  test('what is paid every month is only asked about the first time', () {
+    RenewingContract monthly(DateTime renewsOn) => RenewingContract(
+      id: 'music',
+      name: 'Music',
+      renewsOn: renewsOn,
+      repeatMonths: 1,
+    );
+    expect(plan(monthly(DateTime(2027, 1, 20))).map((r) => r.day), <DateTime>[
+      DateTime(2027, 1, 6),
+      DateTime(2027, 1, 18),
+    ]);
+    // Saved for December: that day has passed, and January does not ask again.
+    expect(plan(monthly(DateTime(2026, 12, 20))), isEmpty);
+  });
+
+  test('many payments do not push out the reminder for a last day', () {
+    final list = DayReminders.upcoming(
+      ContractReminders.plan(loc, <RenewingContract>[
+        for (var i = 0; i < 20; i++)
+          RenewingContract(
+            id: 'p$i',
+            name: 'Payment $i',
+            renewsOn: DateTime(2027, 1, 12 + i ~/ 2),
+            repeatMonths: 1,
+          ),
+        RenewingContract(
+          id: 'gym',
+          name: 'Gym',
+          renewsOn: DateTime(2027, 3, 1),
+          notice: const NoticePeriod(30, NoticeUnit.days),
+        ),
+      ], now: today),
+      now: today,
+    );
+    expect(
+      list.where((r) => r.ownerId == 'gym').map((r) => r.day),
+      <DateTime>[DateTime(2027, 1, 23), DateTime(2027, 1, 29)],
+    );
+    final nudges = list.where((r) => r.ownerId != 'gym').toList();
+    expect(nudges, hasLength(ContractReminders.maxNudges));
+    expect(
+      nudges.map((r) => r.day).toSet(),
+      hasLength(nudges.length),
+      reason: 'never two on one day',
+    );
   });
 
   test('a cancelled one is checked once, after it ended', () {
@@ -121,7 +186,8 @@ void main() {
       );
       expect(letter.subject, contains('Gym (City Fitness)'));
       expect(letter.body, contains('1 March 2027'));
-      expect(letter.body, endsWith('${loc.detailsReference}: CF 1234 56'));
+      expect(letter.subject, 'Cancellation of Gym (City Fitness)');
+      expect(letter.body, endsWith('${loc.detailsReference} CF 1234 56'));
       final plain = CancellationLetter.write(
         loc,
         contract: 'Gym',
