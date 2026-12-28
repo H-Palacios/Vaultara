@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:vaultara/core/l10n/plural_labels.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_card.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_editor_sheet.dart';
+import 'package:vaultara/features/pets/data/pet.dart';
+import 'package:vaultara/features/pets/data/pet_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 // The card of one contract and the form it comes from: what they say, and
@@ -82,6 +85,51 @@ void main() {
       await tester.tap(find.text(loc.contractKeep));
       expect(taps, <String>['write', 'cancelled', 'keep']);
       expect(find.text(loc.assistantUndo), findsNothing);
+    });
+
+    testWidgets('says that it ends or renews, how often and what it costs', (
+      tester,
+    ) async {
+      await show(
+        tester,
+        _gym().copyWith(
+          cost: 499,
+          currency: 'ZAR',
+          payMonths: 1,
+          paysOn: DateTime(2027, 1, 1),
+        ),
+      );
+      expect(
+        find.text(
+          '${loc.contractEndsOrRenews('1 March 2027')} \u00B7 '
+          '${loc.repeatEvery(12)}',
+        ),
+        findsOneWidget,
+      );
+      // The price is what leaves the account each time.
+      final paid = tester.widget<Text>(
+        find.textContaining(' \u00B7 ${loc.repeatEvery(1)}'),
+      );
+      expect(paid.data, contains('499'));
+    });
+
+    testWidgets('a pet stands after the date and never in brackets', (
+      tester,
+    ) async {
+      PetRepository.pets.value = const <Pet>[Pet(id: 'luna', name: 'Luna')];
+      addTearDown(() => PetRepository.pets.value = const <Pet>[]);
+      await show(
+        tester,
+        RenewingContract(
+          id: 'c',
+          name: 'Pet Insurance (Luna)',
+          renewsOn: DateTime(2027, 5, 15),
+        ),
+      );
+      expect(find.text('Pet Insurance'), findsOneWidget);
+      expect(find.textContaining('(Luna)'), findsNothing);
+      expect(find.byIcon(Icons.pets_rounded), findsOneWidget);
+      expect(find.textContaining('Luna'), findsOneWidget);
     });
 
     testWidgets('says so when it is too late, with the next chance', (
@@ -206,6 +254,72 @@ void main() {
         ),
       );
       expect(find.textContaining(loc.noticeWorkingDaysNote), findsOneWidget);
+    });
+
+    testWidgets('does not ask how it is paid while there is no price', (
+      tester,
+    ) async {
+      await open(
+        tester,
+        contract: _gym(renewsOn: DateTime(DateTime.now().year + 1, 6, 1)),
+      );
+      expect(find.text(loc.contractPayEvery), findsNothing);
+    });
+
+    testWidgets('asks how often it is paid once there is a price', (
+      tester,
+    ) async {
+      await open(
+        tester,
+        contract: _gym(
+          renewsOn: DateTime(DateTime.now().year + 1, 6, 1),
+        ).copyWith(cost: 499, currency: 'ZAR'),
+      );
+      expect(find.text(loc.contractPayEvery), findsOneWidget);
+      expect(find.text(loc.contractNextPayment), findsNothing);
+      // Paid every month, so the day of the next payment is needed too.
+      await tester.tap(
+        find.widgetWithText(ChoiceChip, loc.repeatEvery(1)).last,
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(loc.contractNextPayment), findsWidgets);
+      await tester.tap(find.widgetWithText(FilledButton, loc.save));
+      await tester.pumpAndSettle();
+      expect(result, isNull, reason: 'no day of the next payment');
+      expect(find.text(loc.lifePlanPickDate), findsOneWidget);
+    });
+
+    testWidgets('keeps how it is paid, and drops it when it renews as often', (
+      tester,
+    ) async {
+      final renews = DateTime(DateTime.now().year + 1, 6, 1);
+      final pays = DateTime(DateTime.now().year + 1, 1, 5);
+      final monthly = _gym(renewsOn: renews).copyWith(
+        cost: 499,
+        currency: 'ZAR',
+        payMonths: 1,
+        paysOn: pays,
+      );
+      await open(tester, contract: monthly);
+      await tester.enterText(
+        find.widgetWithText(TextField, 'City Fitness'),
+        'Iron House',
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(FilledButton, loc.save));
+      await tester.pumpAndSettle();
+      expect((result!.payMonths, result!.paysOn), (1, pays));
+
+      await open(tester, contract: monthly);
+      await tester.tap(
+        find.widgetWithText(ChoiceChip, loc.repeatEvery(1)).first,
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(loc.contractPayEvery), findsNothing);
+      await tester.tap(find.widgetWithText(FilledButton, loc.save));
+      await tester.pumpAndSettle();
+      expect(result!.repeatMonths, 1);
+      expect((result!.payMonths, result!.paysOn), (null, null));
     });
 
     testWidgets('a notice can be taken out again', (tester) async {

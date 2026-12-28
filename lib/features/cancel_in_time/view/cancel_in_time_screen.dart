@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:vaultara/core/data/models/tracked_item.dart';
-import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/confirm_remove_dialog.dart';
-import 'package:vaultara/core/view/widgets/from_records_card.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
@@ -12,14 +9,17 @@ import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
 import 'package:vaultara/core/view/widgets/tool_limit_line.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
-import 'package:vaultara/features/cancel_in_time/logic/contract_records.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_totals.dart';
+import 'package:vaultara/features/cancel_in_time/logic/next_payments.dart';
 import 'package:vaultara/features/cancel_in_time/view/ask_how_to_cancel.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancellation_letter_sheet.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_card.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_editor_sheet.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_price_sheet.dart';
+import 'package:vaultara/features/cancel_in_time/view/find_payments_card.dart';
+import 'package:vaultara/features/cancel_in_time/view/next_payments_card.dart';
 import 'package:vaultara/features/costs/view/year_total_card.dart';
 import 'package:vaultara/features/records/view/widgets/header_add_button.dart';
 import 'package:vaultara/features/statement/view/find_payments_screen.dart';
@@ -71,23 +71,15 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
     return true;
   }
 
-  Future<void> _add(
-    bool premium, {
-    bool trial = false,
-    TrackedItem? record,
-  }) async {
+  Future<void> _add(bool premium, {bool trial = false}) async {
     if (await _full(premium)) return;
     if (!mounted) return;
-    final draft = await showContractEditorSheet(
-      context,
-      trial: trial,
-      record: record,
-    );
+    final draft = await showContractEditorSheet(context, trial: trial);
     if (draft != null) await _save(draft);
   }
 
-  void _findPayments() => Navigator.of(context).push(
-    MaterialPageRoute<void>(builder: (_) => const FindPaymentsScreen()),
+  void _findPayments({bool pick = false}) => Navigator.of(context).push(
+    MaterialPageRoute<void>(builder: (_) => FindPaymentsScreen(pick: pick)),
   );
 
   /// Keeping it is the moment to look at the new price.
@@ -97,7 +89,14 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
   }
 
   Future<void> _howToCancel(RenewingContract contract, bool premium) =>
-      askHowToCancel(context, company: contract.fullName, premium: premium);
+      askHowToCancel(
+        context,
+        company: ContractName.withCompany(
+          contract,
+          AppLocalizations.of(context)!,
+        ),
+        premium: premium,
+      );
 
   Future<void> _edit(RenewingContract contract) async {
     final edited = await showContractEditorSheet(context, contract: contract);
@@ -105,7 +104,8 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
   }
 
   Future<void> _delete(RenewingContract contract) async {
-    if (!await confirmRemove(context, contract.name)) return;
+    final name = ContractName.of(contract, AppLocalizations.of(context)!);
+    if (!await confirmRemove(context, name)) return;
     await ContractRepository.delete(contract.id);
   }
 
@@ -124,12 +124,7 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
                     final premium = isPaid || tour;
                     final contracts = tour ? TourSamples.contracts(loc) : saved;
                     final totals = ContractTotals.perYear(contracts);
-                    final offered = tour
-                        ? const <TrackedItem>[]
-                        : ContractRecords.offered(
-                            RecordRepository.allActive(),
-                            contracts,
-                          );
+                    final next = NextPayments.of(contracts);
                     return ListView(
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
                       children: [
@@ -163,6 +158,18 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
+                        if (next.isNotEmpty) ...[
+                          TutorialTarget(
+                            steps: tour
+                                ? const [TutorialStep.cancelNext]
+                                : const [],
+                            child: NextPaymentsCard(
+                              payments: next,
+                              onOpen: _edit,
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                        ],
                         for (final contract in contracts) ...[
                           ContractCard(
                             key: ValueKey(contract.id),
@@ -186,17 +193,22 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
-                        TutorialTarget(
-                          steps: tour
-                              ? const [TutorialStep.cancelFind]
-                              : const [],
-                          child: SettingsTile(
-                            icon: Icons.manage_search_rounded,
-                            title: loc.findPaymentsTitle,
-                            subtitle: loc.findPaymentsBody,
-                            onTap: _findPayments,
+                        if (contracts.isEmpty)
+                          FindPaymentsCard(
+                            onPick: () => _findPayments(pick: true),
+                          )
+                        else
+                          TutorialTarget(
+                            steps: tour
+                                ? const [TutorialStep.cancelFind]
+                                : const [],
+                            child: SettingsTile(
+                              icon: Icons.manage_search_rounded,
+                              title: loc.findPaymentsTitle,
+                              subtitle: loc.findPaymentsBody,
+                              onTap: _findPayments,
+                            ),
                           ),
-                        ),
                         const SizedBox(height: 10),
                         SettingsTile(
                           icon: Icons.hourglass_bottom_rounded,
@@ -204,13 +216,6 @@ class _CancelInTimeScreenState extends State<CancelInTimeScreen> {
                           subtitle: loc.contractTrialAddBody,
                           onTap: () => _add(premium, trial: true),
                         ),
-                        if (offered.isNotEmpty) ...[
-                          const SizedBox(height: 12),
-                          FromRecordsCard(
-                            records: offered,
-                            onAdd: (record) => _add(premium, record: record),
-                          ),
-                        ],
                       ],
                     );
                   },

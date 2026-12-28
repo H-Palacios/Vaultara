@@ -28,7 +28,7 @@ class PaymentToFollow {
     final cost = saved.cost;
     return cost == null ||
         (saved.currency == currency &&
-            saved.repeatMonths == payment.everyMonths &&
+            saved.paidEvery == payment.everyMonths &&
             !StatementMoney.same(cost, payment.amount));
   }
 

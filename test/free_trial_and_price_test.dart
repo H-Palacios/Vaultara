@@ -113,7 +113,7 @@ void main() {
       );
       expect(find.text(loc.contractLastDay('9 January 2027')), findsOneWidget);
       expect(
-        find.textContaining('${loc.contractTrialDay}: 10 January 2027'),
+        find.textContaining(loc.contractTrialFrom('10 January 2027')),
         findsOneWidget,
       );
       expect(find.textContaining(loc.contractRenewsOn), findsNothing);

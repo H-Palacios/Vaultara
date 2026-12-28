@@ -14,7 +14,7 @@ class ContractTotals {
       final currency = contract.currency;
       if (contract.isCancelled || cost == null || currency == null) continue;
       totals[currency] =
-          (totals[currency] ?? 0) + cost * 12 / contract.repeatMonths;
+          (totals[currency] ?? 0) + cost * 12 / contract.paidEvery;
     }
     return <(String, double)>[
       for (final entry in totals.entries) (entry.key, entry.value),

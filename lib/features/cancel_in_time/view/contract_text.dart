@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
+import 'package:vaultara/features/family/view/holder_mark.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -64,23 +66,57 @@ class ContractText {
     }
   }
 
-  /// "Renews on 1 April 2027 · Every year · R 499". A free trial says when it
-  /// takes money for the first time instead.
-  static String facts(
+  /// "Ends or renews on 1 April 2027 · Every year · R 499", with who it is
+  /// for after the date. A free trial says when it takes money for the first
+  /// time instead.
+  static List<InlineSpan> facts(
     BuildContext context,
     AppLocalizations loc,
     RenewingContract contract,
     ContractStatus status,
   ) {
+    final day = TravelText.date(context, status.renewsOn);
+    final paid = contract.payMonths == null ? price(context, contract) : null;
+    return <InlineSpan>[
+      TextSpan(
+        text: status.inTrial
+            ? loc.contractTrialFrom(day)
+            : loc.contractEndsOrRenews(day),
+      ),
+      ...HolderMark.after(
+        Theme.of(context).colorScheme,
+        ContractName.partsOf(contract).holder,
+      ),
+      TextSpan(
+        text: <String>[
+          '',
+          loc.repeatEvery(contract.repeatMonths),
+          if (paid != null) paid,
+        ].join(' · '),
+      ),
+    ];
+  }
+
+  /// "R 499 · Every month" for a contract that is paid more often than it
+  /// renews, or null for any other.
+  static String? payments(
+    BuildContext context,
+    AppLocalizations loc,
+    RenewingContract contract,
+  ) {
+    final months = contract.payMonths;
+    final paid = price(context, contract);
+    return months == null || paid == null
+        ? null
+        : '$paid · ${loc.repeatEvery(months)}';
+  }
+
+  static String? price(BuildContext context, RenewingContract contract) {
     final cost = contract.cost;
     final currency = contract.currency;
-    return <String>[
-      '${status.inTrial ? loc.contractTrialDay : loc.contractRenewsOn}: '
-          '${TravelText.date(context, status.renewsOn)}',
-      loc.repeatEvery(contract.repeatMonths),
-      if (cost != null && currency != null)
-        CostFormat.format(context, cost, currency),
-    ].join(' · ');
+    return cost == null || currency == null
+        ? null
+        : CostFormat.format(context, cost, currency);
   }
 
   /// "R 80 more than before", or null when the price did not go up.

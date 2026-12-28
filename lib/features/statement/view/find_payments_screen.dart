@@ -33,12 +33,17 @@ class FindPaymentsScreen extends StatefulWidget {
   /// Statements that were shared into the app, to read right away.
   final List<String> files;
 
+  /// Opens the picker right away, for a button that already said what it is
+  /// for.
+  final bool pick;
+
   /// What was found, for the tests. Otherwise the user picks a statement.
   final StatementResult? result;
 
   const FindPaymentsScreen({
     super.key,
     this.files = const <String>[],
+    this.pick = false,
     this.result,
   });
 
@@ -70,9 +75,13 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     ContractRepository.start();
     unawaited(DisplayCurrency.load());
     ScreenshotNote.whenOpened(context, BlockedScreen.statement);
-    if (widget.files.isEmpty) return;
+    if (widget.files.isEmpty && !widget.pick) return;
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) unawaited(_read(widget.files, PlanStore.isPaid));
+      if (!mounted) return;
+      final premium = PlanStore.isPaid;
+      unawaited(
+        widget.files.isEmpty ? _pick(premium) : _read(widget.files, premium),
+      );
     });
   }
 

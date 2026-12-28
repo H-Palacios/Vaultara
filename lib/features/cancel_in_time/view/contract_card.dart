@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/theme/record_status_colours.dart';
 import 'package:vaultara/core/view/widgets/status_dot_label.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
@@ -50,8 +51,14 @@ class ContractCard extends StatelessWidget {
     final decided =
         state == ContractState.cancelled || state == ContractState.kept;
     final company = contract.company;
+    final paid = ContractText.payments(context, loc, contract);
     final wentUp = decided ? null : ContractText.wentUp(context, loc, contract);
     final onHowToCancel = this.onHowToCancel;
+    final small = TextStyle(
+      fontSize: 13,
+      height: 1.35,
+      color: scheme.onSurfaceVariant,
+    );
 
     return Material(
       color: scheme.surface,
@@ -74,7 +81,7 @@ class ContractCard extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            contract.name,
+                            ContractName.partsOf(contract).name,
                             style: const TextStyle(
                               fontSize: 16,
                               fontWeight: FontWeight.w800,
@@ -132,14 +139,18 @@ class ContractCard extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 6),
-                    Text(
-                      ContractText.facts(context, loc, contract, status),
-                      style: TextStyle(
-                        fontSize: 13,
-                        height: 1.35,
-                        color: scheme.onSurfaceVariant,
+                    Text.rich(
+                      TextSpan(
+                        children: ContractText.facts(
+                          context,
+                          loc,
+                          contract,
+                          status,
+                        ),
                       ),
+                      style: small,
                     ),
+                    if (paid != null) Text(paid, style: small),
                     if (wentUp != null) ...[
                       const SizedBox(height: 6),
                       StatusDotLabel(

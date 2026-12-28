@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// How much of a tool the Free plan has used, such as "Free: 0 of 3 jobs",
+/// How much of a tool the Free plan has used, such as "0 of 3 free jobs used",
 /// with the way to the plans. It is there from the start, so the limit never
 /// comes as a surprise.
 class ToolLimitLine extends StatelessWidget {
