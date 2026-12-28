@@ -4,7 +4,6 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/layout/wide_centered.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/core/view/widgets/confirm_remove_dialog.dart';
-import 'package:vaultara/core/view/widgets/from_records_card.dart';
 import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
 import 'package:vaultara/core/view/widgets/tool_limit_dialog.dart';
@@ -18,7 +17,7 @@ import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_records.dart';
 import 'package:vaultara/features/care/view/care_done_sheet.dart';
 import 'package:vaultara/features/care/view/care_history_screen.dart';
-import 'package:vaultara/features/care/view/care_start_buttons.dart';
+import 'package:vaultara/features/care/view/care_start_cards.dart';
 import 'package:vaultara/features/care/view/care_task_sheet.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/care/view/care_thing_card.dart';
@@ -73,17 +72,12 @@ class _CareScreenState extends State<CareScreen> {
     return true;
   }
 
-  /// A new car or home, on its own, of a kind that was chosen,
-  /// or started from a record.
-  Future<void> _addThing(
-    bool premium, {
-    CareKind? kind,
-    TrackedItem? record,
-  }) async {
+  /// A new car or home, or one of a kind that was chosen.
+  Future<void> _addThing(bool premium, {CareKind? kind}) async {
     if (!CareRepository.canAddThing) return;
     if (await _full(premium)) return;
     if (!mounted) return;
-    final draft = await showCareThingSheet(context, kind: kind, record: record);
+    final draft = await showCareThingSheet(context, kind: kind);
     if (draft == null) return;
     final saved = await _save(draft);
     // Straight on to its first job, which is what it was added for.
@@ -187,7 +181,6 @@ class _CareScreenState extends State<CareScreen> {
                     final records = tour
                         ? TourSamples.careRecords(loc)
                         : RecordRepository.allActive();
-                    final offered = CareRecords.toStartWith(records, things);
                     return ListView(
                       padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
                       children: [
@@ -215,7 +208,7 @@ class _CareScreenState extends State<CareScreen> {
                           const SizedBox(height: 8),
                         ],
                         if (things.isEmpty) ...[
-                          CareStartButtons(
+                          CareStartCards(
                             onStart: (kind) => _addThing(premium, kind: kind),
                           ),
                           const SizedBox(height: 12),
@@ -247,15 +240,6 @@ class _CareScreenState extends State<CareScreen> {
                           ),
                           const SizedBox(height: 12),
                         ],
-                        if (offered.isNotEmpty)
-                          FromRecordsCard(
-                            records: offered,
-                            onAdd: (record) => _addThing(
-                              premium,
-                              kind: CareKind.car,
-                              record: record,
-                            ),
-                          ),
                       ],
                     );
                   },

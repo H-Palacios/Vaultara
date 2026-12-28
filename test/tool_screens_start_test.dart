@@ -4,9 +4,12 @@ import 'package:vaultara/features/billing/data/repositories/plan_repository.dart
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
+import 'package:vaultara/features/cancel_in_time/view/find_payments_card.dart';
+import 'package:vaultara/features/cancel_in_time/view/next_payments_card.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/view/care_screen.dart';
+import 'package:vaultara/features/care/view/care_start_cards.dart';
 import 'package:vaultara/features/records/view/widgets/header_add_button.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_step_groups.dart';
@@ -74,6 +77,11 @@ void main() {
       expect(find.text(loc.contractsFreeUsed(0, 3)), findsOneWidget);
       expect(find.text(loc.findPaymentsTitle), findsOneWidget);
       expect(find.text(loc.contractTrialAdd), findsOneWidget);
+      // The card says what happens with a statement, and has the button.
+      expect(find.byType(FindPaymentsCard), findsOneWidget);
+      expect(find.text(loc.findPaymentsPrivate), findsOneWidget);
+      expect(find.text(loc.findPaymentsPick), findsOneWidget);
+      expect(find.byType(NextPaymentsCard), findsNothing, reason: 'no money');
       expect(find.text(loc.contractsEmpty), findsNothing, reason: 'no tip');
       final add = tester.getCenter(find.byType(HeaderAddButton));
       final title = tester.getCenter(find.text(loc.contractsTitle));
@@ -82,6 +90,63 @@ void main() {
       await tester.tap(find.text(loc.contractTrialAdd));
       await tester.pumpAndSettle();
       expect(find.text(loc.contractTrialDay), findsWidgets);
+    });
+
+    testWidgets('the button for statements is one tap', (tester) async {
+      var picked = 0;
+      await _show(
+        tester,
+        Scaffold(body: FindPaymentsCard(onPick: () => picked++)),
+      );
+      await tester.tap(find.text(loc.findPaymentsPick));
+      expect(picked, 1);
+    });
+
+    testWidgets('with contracts it shows what leaves the account next', (
+      tester,
+    ) async {
+      PlanStore.current.value = const PlanState(tier: PlanTier.premium);
+      final now = DateTime.now();
+      ContractRepository.show(<RenewingContract>[
+        RenewingContract(
+          id: 'films',
+          name: 'Films',
+          renewsOn: DateTime(now.year, now.month, now.day + 6),
+          repeatMonths: 1,
+          cost: 99,
+          currency: 'ZAR',
+        ),
+        _contract('No price'),
+      ]);
+      await _show(tester, const CancelInTimeScreen());
+      expect(find.text(loc.paymentsNextTitle), findsOneWidget);
+      expect(
+        find.descendant(
+          of: find.byType(NextPaymentsCard),
+          matching: find.text('Films'),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(
+          of: find.byType(NextPaymentsCard),
+          matching: find.text('No price'),
+        ),
+        findsNothing,
+      );
+      // The finder is small now, below the contracts.
+      expect(find.byType(FindPaymentsCard), findsNothing);
+      expect(find.text(loc.findPaymentsTitle), findsOneWidget);
+      // A payment opens its contract.
+      await tester.tap(
+        find.descendant(
+          of: find.byType(NextPaymentsCard),
+          matching: find.text('Films'),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text(loc.contractNotice), findsOneWidget);
+      await tester.pump(const Duration(seconds: 3));
     });
 
     testWidgets('says that the Free contracts are used before a form opens', (
@@ -143,6 +208,24 @@ void main() {
       await _show(tester, const CareScreen());
       expect(find.text(loc.careFreeUsed(0, 3)), findsOneWidget);
       expect(find.text(loc.keptInCar), findsOneWidget);
+      expect(find.text(loc.careStartCar), findsOneWidget);
+      expect(find.text(loc.careStartHome), findsOneWidget);
+      // They open something, so they have the arrow of the other cards. The
+      // plus is only on the button that adds.
+      expect(
+        find.descendant(
+          of: find.byType(CareStartCards),
+          matching: find.byIcon(Icons.arrow_forward_ios_rounded),
+        ),
+        findsNWidgets(2),
+      );
+      expect(
+        find.descendant(
+          of: find.byType(CareStartCards),
+          matching: find.byIcon(Icons.add_rounded),
+        ),
+        findsNothing,
+      );
       expect(find.text(loc.iconThemeOther), findsNothing);
       expect(find.text(loc.careEmpty), findsNothing, reason: 'no tip');
       await tester.tap(find.text(loc.iconThemeHome));

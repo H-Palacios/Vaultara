@@ -9,19 +9,21 @@ import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/car_details.dart';
+import 'package:vaultara/features/care/logic/car_in_record.dart';
 import 'package:vaultara/features/care/logic/care_records.dart';
 import 'package:vaultara/features/care/logic/distance_unit.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
+import 'package:vaultara/features/family/logic/record_display_name.dart';
+import 'package:vaultara/features/family/view/holder_mark.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Adds or changes a car or a home. [kind] and [record] are what to start a
-/// new one with. Null when closed.
+/// Adds or changes a car or a home. [kind] is what to start a new one with.
+/// Null when closed.
 Future<CareThing?> showCareThingSheet(
   BuildContext context, {
   CareThing? thing,
   CareKind? kind,
-  TrackedItem? record,
 }) {
   return AppSheet.show<CareThing>(
     context: context,
@@ -29,7 +31,6 @@ Future<CareThing?> showCareThingSheet(
     builder: (_) => CareThingSheet(
       thing: thing,
       kind: kind,
-      record: record,
       records: RecordRepository.allActive(),
     ),
   );
@@ -38,7 +39,6 @@ Future<CareThing?> showCareThingSheet(
 class CareThingSheet extends StatefulWidget {
   final CareThing? thing;
   final CareKind? kind;
-  final TrackedItem? record;
 
   /// The user's records, to link the ones that go with it.
   final List<TrackedItem> records;
@@ -47,7 +47,6 @@ class CareThingSheet extends StatefulWidget {
     super.key,
     this.thing,
     this.kind,
-    this.record,
     this.records = const <TrackedItem>[],
   });
 
@@ -75,10 +74,7 @@ class _CareThingSheetState extends State<CareThingSheet> {
     _make = TextEditingController(text: car.make);
     _model = TextEditingController(text: car.model);
     _year = TextEditingController(text: car.year);
-    _linked = <String>{
-      ...?widget.thing?.recordIds,
-      if (widget.record?.id case final id?) id,
-    };
+    _linked = <String>{...?widget.thing?.recordIds};
     _kind = widget.thing?.kind ?? widget.kind ?? CareKind.car;
     _miles = widget.thing?.miles;
   }
@@ -166,13 +162,31 @@ class _CareThingSheetState extends State<CareThingSheet> {
 
   List<TrackedItem> get _offered => CareRecords.offered(widget.records, _kind);
 
-  void _link(String id, bool on) => setState(() {
+  void _link(TrackedItem record, bool on) => setState(() {
     if (!on) {
-      _linked.remove(id);
+      _linked.remove(record.id);
     } else if (_linked.length < CareThing.maxRecords) {
-      _linked.add(id);
+      _linked.add(record.id!);
+      _fillCar(record);
     }
   });
+
+  /// The car the record names, when nothing was typed yet.
+  void _fillCar(TrackedItem record) {
+    if (_kind != CareKind.car) return;
+    if (_make.text.trim().isNotEmpty || _model.text.trim().isNotEmpty) return;
+    final car = CarInRecord.of(record.name);
+    if (car == null) return;
+    _make.text = car.make;
+    _model.text = car.model;
+    if (_year.text.trim().isEmpty) _year.text = car.year;
+  }
+
+  String _recordsLabel(AppLocalizations loc) => switch (_kind) {
+    CareKind.car => loc.careRecordsCar,
+    CareKind.home => loc.careRecordsHome,
+    CareKind.other => CareText.kind(loc, CareKind.other),
+  };
 
   @override
   Widget build(BuildContext context) {
@@ -228,18 +242,26 @@ class _CareThingSheetState extends State<CareThingSheet> {
             ),
           ],
           if (offered.isNotEmpty) ...[
-            FormLabel(loc.contractFromRecords),
+            FormLabel(_recordsLabel(loc)),
             for (final record in offered)
               CheckboxListTile(
                 key: ValueKey(record.id),
                 value: _linked.contains(record.id),
-                onChanged: (on) => _link(record.id!, on ?? false),
+                onChanged: (on) => _link(record, on ?? false),
                 contentPadding: EdgeInsets.zero,
                 dense: true,
                 visualDensity: VisualDensity.compact,
                 controlAffinity: ListTileControlAffinity.leading,
-                title: Text(record.name),
-                subtitle: Text(TravelText.date(context, record.expiryDate)),
+                title: Text(RecordDisplayName.partsOf(record).name),
+                subtitle: Text.rich(
+                  TextSpan(
+                    text: TravelText.date(context, record.expiryDate),
+                    children: HolderMark.after(
+                      Theme.of(context).colorScheme,
+                      RecordDisplayName.partsOf(record).holder,
+                    ),
+                  ),
+                ),
               ),
           ],
         ],

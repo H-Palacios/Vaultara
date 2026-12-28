@@ -53,17 +53,4 @@ class CareRecords {
         .toList()
       ..sort((a, b) => a.expiryDate.compareTo(b.expiryDate));
   }
-
-  /// Records of a car that no car has yet, to start with one tap.
-  static List<TrackedItem> toStartWith(
-    Iterable<TrackedItem> records,
-    Iterable<CareThing> things, {
-    int max = 3,
-  }) {
-    final used = <String>{for (final thing in things) ...thing.recordIds};
-    return offered(
-      records,
-      CareKind.car,
-    ).where((r) => !used.contains(r.id)).take(max).toList();
-  }
 }

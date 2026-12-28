@@ -82,7 +82,7 @@ class CareHistoryScreen extends StatelessWidget {
                             ),
                       visit.guaranteeUntil == null
                           ? null
-                          : '${loc.careGuaranteeUntil}: '
+                          : '${loc.careGuaranteeUntil} '
                                 '${TravelText.date(context, visit.guaranteeUntil!)}',
                     ])
                       if (line != null)

@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
+import 'package:vaultara/features/care/logic/car_in_record.dart';
 import 'package:vaultara/features/care/logic/care_records.dart';
 import 'package:vaultara/features/care/view/care_thing_card.dart';
 import 'package:vaultara/features/care/view/care_thing_sheet.dart';
@@ -39,6 +40,13 @@ final TrackedItem cover = _record(
   'vehicle_insurances',
   category: 'insurance_and_cover',
   days: 5,
+);
+final TrackedItem corolla = _record(
+  'corolla',
+  'Car Insurance (Toyota Corolla)',
+  'vehicle_insurances',
+  category: 'insurance_and_cover',
+  days: 20,
 );
 final TrackedItem licence = _record('me', 'My licence', 'driving_licences');
 final TrackedItem secret = _record(
@@ -91,17 +99,34 @@ void main() {
     ]);
   });
 
-  test('a record that a car has already is not offered to start with', () {
-    expect(
-      CareRecords.toStartWith(all, const <CareThing>[]).map((r) => r.id),
-      <String>['cover', 'disc'],
-    );
-    expect(
-      CareRecords.toStartWith(all, <CareThing>[
-        _polo(records: <String>['cover', 'disc']),
-      ]),
-      isEmpty,
-    );
+  test('the car is found in the name of a record, and nothing else is', () {
+    (String, String, String)? car(String name) {
+      final found = CarInRecord.of(name);
+      return found == null ? null : (found.make, found.model, found.year);
+    }
+
+    expect(car('Car Insurance (Toyota Corolla)'), ('Toyota', 'Corolla', ''));
+    expect(car('Licence disc [VW Polo Vivo 2018]'), (
+      'VW',
+      'Polo Vivo',
+      '2018',
+    ));
+    expect(car('Versicherung (Mercedes-Benz A 200)'), (
+      'Mercedes-Benz',
+      'A 200',
+      '',
+    ));
+    expect(car('Insurance (Land Rover Defender)'), (
+      'Land Rover',
+      'Defender',
+      '',
+    ));
+    expect(car('Pojištění (Škoda Octavia)'), ('Škoda', 'Octavia', ''));
+    // A plan, a pet or a make on its own is not a car.
+    expect(car('Medical Aid (Gold Plan)'), isNull);
+    expect(car('Pet Insurance (Luna)'), isNull);
+    expect(car('Car Insurance (Toyota)'), isNull);
+    expect(car('Car Insurance'), isNull);
   });
 
   test('a record that was deleted is gone from the card', () {
@@ -151,7 +176,9 @@ void main() {
     expect(taps, <String>['disc', 'recall']);
   });
 
-  testWidgets('a car started from a record has it ticked', (tester) async {
+  testWidgets('ticking a record fills in the car and links it', (
+    tester,
+  ) async {
     _bigScreen(tester);
     CareThing? saved;
     await tester.pumpWidget(
@@ -163,8 +190,7 @@ void main() {
               showDragHandle: false,
               builder: (_) => CareThingSheet(
                 kind: CareKind.car,
-                record: disc,
-                records: all,
+                records: <TrackedItem>[...all, corolla],
               ),
             ),
             child: const Text('open'),
@@ -177,10 +203,49 @@ void main() {
     CheckboxListTile tile(TrackedItem record) => tester.widget(
       find.byKey(ValueKey<String?>(record.id)),
     );
-    expect(tile(disc).value, isTrue);
-    expect(tile(cover).value, isFalse);
+    expect(find.text(loc.careRecordsCar), findsOneWidget);
     expect(find.text('My licence'), findsNothing);
-    await tester.tap(find.text('Car insurance'));
+    for (final record in <TrackedItem>[disc, cover, corolla]) {
+      expect(tile(record).value, isFalse, reason: 'nothing is chosen for you');
+    }
+    // A record that names no car fills in nothing.
+    await tester.tap(find.byKey(const ValueKey<String?>('disc')));
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(TextField, 'Toyota'), findsNothing);
+    await tester.tap(find.byKey(const ValueKey<String?>('corolla')));
+    await tester.pumpAndSettle();
+    expect(find.widgetWithText(TextField, 'Toyota'), findsOneWidget);
+    expect(find.widgetWithText(TextField, 'Corolla'), findsOneWidget);
+    await tester.tap(find.widgetWithText(FilledButton, loc.save));
+    await tester.pumpAndSettle();
+    expect(saved!.recordIds.toSet(), <String>{'disc', 'corolla'});
+    expect(saved!.name, 'Toyota Corolla');
+  });
+
+  testWidgets('a car that was typed is never changed by a record', (
+    tester,
+  ) async {
+    _bigScreen(tester);
+    CareThing? saved;
+    await tester.pumpWidget(
+      _app(
+        Builder(
+          builder: (context) => TextButton(
+            onPressed: () async => saved = await AppSheet.show<CareThing>(
+              context: context,
+              showDragHandle: false,
+              builder: (_) => CareThingSheet(
+                kind: CareKind.car,
+                records: <TrackedItem>[...all, corolla],
+              ),
+            ),
+            child: const Text('open'),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('open'));
+    await tester.pumpAndSettle();
     for (final (hint, text) in <(String, String)>[
       (loc.carMakeHint, 'Volkswagen'),
       (loc.carModelHint, 'Polo'),
@@ -189,10 +254,11 @@ void main() {
       await tester.enterText(find.widgetWithText(TextField, hint), text);
       await tester.pump();
     }
+    await tester.tap(find.byKey(const ValueKey<String?>('corolla')));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(FilledButton, loc.save));
     await tester.pumpAndSettle();
-    expect(saved!.recordIds.toSet(), <String>{'disc', 'cover'});
+    expect(saved!.recordIds, <String>['corolla']);
     expect(saved!.name, 'Volkswagen Polo');
     expect(saved!.model, 'Volkswagen Polo 2018');
   });

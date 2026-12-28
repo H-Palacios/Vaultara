@@ -8,6 +8,8 @@ import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_due.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/care/view/distance_row.dart';
+import 'package:vaultara/features/family/logic/record_display_name.dart';
+import 'package:vaultara/features/family/view/holder_mark.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
@@ -223,6 +225,7 @@ class CareThingCard extends StatelessWidget {
   /// A record of this car or home with the day it expires.
   Widget _record(BuildContext context, TrackedItem record, DateTime today) {
     final open = onOpenRecord;
+    final parts = RecordDisplayName.partsOf(record);
     return InkWell(
       borderRadius: BorderRadius.circular(10),
       onTap: open == null ? null : () => open(record),
@@ -230,7 +233,11 @@ class CareThingCard extends StatelessWidget {
         padding: const EdgeInsets.symmetric(vertical: 5),
         child: StatusDotLabel(
           text:
-              '${record.name} · ${TravelText.date(context, record.expiryDate)}',
+              '${parts.name} · ${TravelText.date(context, record.expiryDate)}',
+          after: HolderMark.after(
+            Theme.of(context).colorScheme,
+            parts.holder,
+          ),
           colour: RecordStatusColours.fromDaysLeft(
             Dates.daysBetween(today, record.expiryDate),
           ),
