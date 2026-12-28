@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ದಾಖಲೆ ನವೀಕರಣ ಹತ್ತಿರವಾಗಿದೆ",
   "calendarTripTitle": "ಪ್ರಯಾಣ: {name}",
   "calendarTripHidden": "ಪ್ರಯಾಣ",
-  "calendarCancelTitle": "ರದ್ದುಮಾಡಲು ಕೊನೆಯ ದಿನ: {name}",
+  "calendarCancelTitle": "ರದ್ದುಮಾಡಲು ಕೊನೆಯ ದಿನ · {name}",
   "calendarCancelHidden": "ಸಮಯಕ್ಕೆ ರದ್ದುಮಾಡಿ",
   "calendarCareHidden": "ಕಾರು ಮತ್ತು ಮನೆಯ ಆರೈಕೆ",
   "careJobService": "ಸರ್ವಿಸ್",

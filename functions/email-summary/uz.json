@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Hujjatni yangilash yaqinlashmoqda",
   "calendarTripTitle": "Safar: {name}",
   "calendarTripHidden": "Safar",
-  "calendarCancelTitle": "Bekor qilishning oxirgi kuni: {name}",
+  "calendarCancelTitle": "Bekor qilishning oxirgi kuni · {name}",
   "calendarCancelHidden": "Vaqtida bekor qiling",
   "calendarCareHidden": "Mashina va uy parvarishi",
   "careJobService": "Servis",

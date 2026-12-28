@@ -104,10 +104,35 @@ assert.deepStrictEqual(tools.map((d) => [d.uid, d.day - today]), [["care-polo-t"
 
 const english = summaryStrings("en");
 const withTools = buildCalendar([], { ...opts, strings: english, options: cleanOptions({}), tools });
-assert.ok(withTools.includes("SUMMARY:Last day to cancel: Gym\r\n"));
+assert.ok(withTools.includes("SUMMARY:Last day to cancel \u00b7 Gym\r\n"));
 assert.ok(withTools.includes("UID:cancel-gym@vaultara.app") && withTools.includes("DTSTART;VALUE=DATE:20270130"));
 assert.ok(withTools.includes("SUMMARY:Service · Polo\\, blue\r\n"), "a comma in a name does not break the event");
 assert.ok(!withTools.includes("Old phone") && !withTools.includes("Fibre"));
+
+// The insurance of two pets has the same name, so the pet stands behind it,
+// never in brackets. A locked record says nothing.
+const { holdersOf } = require("../calendar")._test;
+const holders = holdersOf(
+  [
+    { id: "r1", holderId: "luna", locked: false },
+    { id: "r2", holderId: "rex", locked: false },
+    { id: "r3", holderId: "rex", locked: true },
+    { id: "r4", holderId: null, locked: false },
+    { id: "r5", holderId: "gone", locked: false },
+  ],
+  new Map([["luna", "Luna"], ["rex", "Rex"]]),
+);
+assert.deepStrictEqual([...holders], [["r1", "Luna"], ["r2", "Rex"]]);
+const pets = [
+  { id: "a", name: "Pet Insurance (Luna)", recordId: "r1", state: "open", lastDay: 3 },
+  { id: "b", name: "Pet Insurance", recordId: "r2", state: "open", lastDay: 4 },
+  { id: "c", name: "Car Insurance (Toyota Corolla)", recordId: "r4", state: "open", lastDay: 5 },
+];
+assert.deepStrictEqual(toolDates(pets, [], 1, holders).map((d) => d.name), [
+  "Pet Insurance \u00b7 Luna",
+  "Pet Insurance \u00b7 Rex",
+  "Car Insurance (Toyota Corolla)",
+]);
 const namesHidden = buildCalendar([], { ...opts, strings: english, options: cleanOptions({ hideNames: true }), tools });
 assert.ok(!/Gym|Polo|Service/.test(namesHidden) && namesHidden.includes("SUMMARY:Cancel in time") && namesHidden.includes("SUMMARY:Car and home care"));
 const none = (options) => !buildCalendar([], { ...opts, options: cleanOptions(options), tools }).includes("VEVENT");
@@ -122,7 +147,7 @@ assert.ok(files.length >= 80);
 for (const code of files) {
   const app = arb({ sr_latn: "sr_Latn", zh_tw: "zh_TW" }[code] || code);
   const words = summaryStrings(code);
-  assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, false), app.contractLastDay.replace("{date}", "Gym"), code);
+  assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, false), app.contractLastDay.replace(" {date}", " \u00b7 Gym"), code);
   assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, true), app.contractsTitle, code);
   assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job: "gas" }, words, true), app.careTitle, code);
   for (const [job, key] of Object.entries(JOB_KEYS)) assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job }, words, false), `${app[key]} · Polo`, `${code} ${job}`);

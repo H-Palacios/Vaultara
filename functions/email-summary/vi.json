@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Sắp đến hạn gia hạn giấy tờ",
   "calendarTripTitle": "Chuyến đi: {name}",
   "calendarTripHidden": "Chuyến đi",
-  "calendarCancelTitle": "Ngày cuối cùng để hủy: {name}",
+  "calendarCancelTitle": "Ngày cuối cùng để hủy · {name}",
   "calendarCancelHidden": "Hủy đúng hạn",
   "calendarCareHidden": "Chăm sóc xe và nhà",
   "careJobService": "Bảo dưỡng",

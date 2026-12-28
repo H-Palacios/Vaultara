@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Renovação de documento se aproxima",
   "calendarTripTitle": "Viagem: {name}",
   "calendarTripHidden": "Viagem",
-  "calendarCancelTitle": "Último dia para cancelar: {name}",
+  "calendarCancelTitle": "Último dia para cancelar · {name}",
   "calendarCancelHidden": "Cancelar a tempo",
   "calendarCareHidden": "Cuidados do carro e da casa",
   "careJobService": "Revisão",

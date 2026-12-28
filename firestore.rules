@@ -286,7 +286,8 @@ service cloud.firestore {
       return d.keys().hasOnly(['name', 'company', 'renewsOn', 'repeatMonths',
                                'noticeAmount', 'noticeUnit', 'cost', 'currency',
                                'recordId', 'keptUntil', 'cancelledOn', 'endsOn',
-                               'previousCost', 'trialUntil', 'updatedAt'])
+                               'previousCost', 'trialUntil', 'payMonths',
+                               'paysOn', 'recordDay', 'updatedAt'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 60
         && (!('company' in d) || (d.company is string && d.company.size() <= 60))
         && d.renewsOn is timestamp
@@ -299,6 +300,9 @@ service cloud.firestore {
         && (!('previousCost' in d)
             || (d.previousCost is number && d.previousCost > 0 && d.previousCost < 1000000000))
         && (!('trialUntil' in d) || d.trialUntil is timestamp)
+        && (!('payMonths' in d) || d.payMonths in [1, 3, 6, 12])
+        && (!('paysOn' in d) || d.paysOn is timestamp)
+        && (!('recordDay' in d) || d.recordDay is timestamp)
         && (!('currency' in d) || (d.currency is string && d.currency.matches('^[A-Z]{3}$')))
         && (!('recordId' in d) || (d.recordId is string && d.recordId.size() <= 200))
         && (!('keptUntil' in d) || d.keptUntil is timestamp)

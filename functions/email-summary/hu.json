@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Közeleg egy dokumentum megújítása",
   "calendarTripTitle": "Utazás: {name}",
   "calendarTripHidden": "Utazás",
-  "calendarCancelTitle": "A felmondás utolsó napja: {name}",
+  "calendarCancelTitle": "A felmondás utolsó napja · {name}",
   "calendarCancelHidden": "Mondd fel időben",
   "calendarCareHidden": "Autó és otthon karbantartása",
   "careJobService": "Szerviz",

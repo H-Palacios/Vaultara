@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Malapit na ang renewal ng dokumento",
   "calendarTripTitle": "Biyahe: {name}",
   "calendarTripHidden": "Biyahe",
-  "calendarCancelTitle": "Huling araw para mag-cancel: {name}",
+  "calendarCancelTitle": "Huling araw para mag-cancel · {name}",
   "calendarCancelHidden": "Mag-cancel sa tamang oras",
   "calendarCareHidden": "Alaga sa kotse at bahay",
   "careJobService": "Service",

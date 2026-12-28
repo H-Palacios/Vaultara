@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Verlenging van een document komt eraan",
   "calendarTripTitle": "Reis: {name}",
   "calendarTripHidden": "Reis",
-  "calendarCancelTitle": "Laatste dag om op te zeggen: {name}",
+  "calendarCancelTitle": "Laatste dag om op te zeggen · {name}",
   "calendarCancelHidden": "Op tijd opzeggen",
   "calendarCareHidden": "Onderhoud van auto en huis",
   "careJobService": "Onderhoudsbeurt",

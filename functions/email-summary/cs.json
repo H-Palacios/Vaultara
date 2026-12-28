@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Blíží se obnova dokladu",
   "calendarTripTitle": "Cesta: {name}",
   "calendarTripHidden": "Cesta",
-  "calendarCancelTitle": "Poslední den pro zrušení: {name}",
+  "calendarCancelTitle": "Poslední den pro zrušení · {name}",
   "calendarCancelHidden": "Zrušte včas",
   "calendarCareHidden": "Péče o auto a dům",
   "careJobService": "Servis",

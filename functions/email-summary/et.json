@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Dokumendi uuendamine läheneb",
   "calendarTripTitle": "Reis: {name}",
   "calendarTripHidden": "Reis",
-  "calendarCancelTitle": "Viimane päev tühistamiseks: {name}",
+  "calendarCancelTitle": "Viimane päev tühistamiseks · {name}",
   "calendarCancelHidden": "Tühista õigel ajal",
   "calendarCareHidden": "Auto ja kodu hooldus",
   "careJobService": "Hooldus",

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "חידוש מסמך מתקרב",
   "calendarTripTitle": "נסיעה: {name}",
   "calendarTripHidden": "נסיעה",
-  "calendarCancelTitle": "היום האחרון לביטול: {name}",
+  "calendarCancelTitle": "היום האחרון לביטול · {name}",
   "calendarCancelHidden": "לבטל בזמן",
   "calendarCareHidden": "טיפול ברכב ובבית",
   "careJobService": "טיפול",

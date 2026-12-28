@@ -19,6 +19,11 @@ class AssistantContractChanges {
   final AssistantValue<double>? cost;
   final String? currency;
 
+  /// How often it is paid, when that is not each time it renews, and a day
+  /// it is.
+  final int? payMonths;
+  final DateTime? paysOn;
+
   /// The first day a free trial takes money.
   final DateTime? trialUntil;
 
@@ -30,6 +35,8 @@ class AssistantContractChanges {
     this.notice,
     this.cost,
     this.currency,
+    this.payMonths,
+    this.paysOn,
     this.trialUntil,
   });
 
@@ -40,6 +47,8 @@ class AssistantContractChanges {
       repeatMonths == null &&
       notice == null &&
       cost == null &&
+      payMonths == null &&
+      paysOn == null &&
       trialUntil == null;
 
   /// [contract] with these changes. A cost without a currency keeps the one
@@ -52,18 +61,25 @@ class AssistantContractChanges {
     // A free trial that takes money on another day is still a free trial.
     final trial =
         trialUntil ?? (contract.trialUntil == null ? null : renewsOn);
+    final every = repeatMonths ?? contract.repeatMonths;
+    final pays = payMonths ?? contract.payMonths;
+    final paidApart = pays != null && pays < every;
     final changed = RenewingContract(
       id: contract.id,
       name: name ?? contract.name,
       company: company == null ? contract.company : company!.value,
       renewsOn: renewsOn ?? contract.renewsOn,
-      repeatMonths: repeatMonths ?? contract.repeatMonths,
+      repeatMonths: every,
       notice: notice == null ? contract.notice : notice!.value,
       cost: contract.cost,
       currency: contract.currency,
+      payMonths: paidApart ? pays : null,
+      paysOn: paidApart ? paysOn ?? contract.paysOn : null,
       previousCost: contract.previousCost,
       trialUntil: trial ?? contract.trialUntil,
       recordId: contract.recordId,
+      // A day the user gave stays until the record gets another one.
+      recordDay: renewsOn == null ? contract.recordDay : null,
       keptUntil: contract.keptUntil,
       cancelledOn: contract.cancelledOn,
       endsOn: contract.endsOn,

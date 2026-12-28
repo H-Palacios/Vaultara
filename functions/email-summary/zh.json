@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "证件续期临近",
   "calendarTripTitle": "旅行：{name}",
   "calendarTripHidden": "旅行",
-  "calendarCancelTitle": "可取消的最后一天：{name}",
+  "calendarCancelTitle": "可取消的最后一天 · {name}",
   "calendarCancelHidden": "按时取消",
   "calendarCareHidden": "汽车和家居保养",
   "careJobService": "保养",

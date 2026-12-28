@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Erneuerung eines Dokuments steht an",
   "calendarTripTitle": "Reise: {name}",
   "calendarTripHidden": "Reise",
-  "calendarCancelTitle": "Letzter Kündigungstag: {name}",
+  "calendarCancelTitle": "Letzter Kündigungstag · {name}",
   "calendarCancelHidden": "Rechtzeitig kündigen",
   "calendarCareHidden": "Auto- und Hauspflege",
   "careJobService": "Inspektion",

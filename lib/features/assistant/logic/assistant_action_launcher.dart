@@ -14,6 +14,7 @@ import 'package:vaultara/features/records/services/icon_suggest_service.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/util/dates.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/core/util/text_normaliser.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
@@ -145,7 +146,9 @@ class AssistantActionLauncher {
       costCurrency: cost == null
           ? null
           : _currency(context, action.currency, null),
-      repeatMonths: action.repeatMonths ?? defaults.repeatMonths,
+      repeatMonths: RepeatDates.usesRepeat(groupKey)
+          ? action.repeatMonths ?? defaults.repeatMonths
+          : null,
       locked: action.locked,
       inWallet: action.inWallet ?? defaults.inWallet,
       leadDays: action.leadDays ?? defaults.leadDays,
@@ -1060,7 +1063,9 @@ class AssistantActionLauncher {
           changes.leadDays != null && changes.leadDays!.value == null,
       repeatMonths: changes.repeatMonths?.value,
       clearRepeat:
-          changes.repeatMonths != null && changes.repeatMonths!.value == null,
+          !RepeatDates.usesRepeat(groupKey ?? record.subcategoryName) ||
+          (changes.repeatMonths != null &&
+              changes.repeatMonths!.value == null),
       holderId: personId,
       clearHolder: changes.personId != null && personId == null,
       locked: changes.locked,

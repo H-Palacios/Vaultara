@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Athnuachan doiciméid ag druidim linn",
   "calendarTripTitle": "Turas: {name}",
   "calendarTripHidden": "Turas",
-  "calendarCancelTitle": "Lá deireanach le cealú: {name}",
+  "calendarCancelTitle": "Lá deireanach le cealú · {name}",
   "calendarCancelHidden": "Cealaigh in am",
   "calendarCareHidden": "Cúram cairr agus tí",
   "careJobService": "Seirbhís",

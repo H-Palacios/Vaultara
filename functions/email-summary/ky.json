@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Документти жаңыртуу жакындап калды",
   "calendarTripTitle": "Сапар: {name}",
   "calendarTripHidden": "Сапар",
-  "calendarCancelTitle": "Жокко чыгаруунун акыркы күнү: {name}",
+  "calendarCancelTitle": "Жокко чыгаруунун акыркы күнү · {name}",
   "calendarCancelHidden": "Өз убагында жокко чыгарыңыз",
   "calendarCareHidden": "Унаа жана үй кароо",
   "careJobService": "Тейлөө",

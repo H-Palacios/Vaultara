@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "د سند نوي کول نږدې دي",
   "calendarTripTitle": "سفر: {name}",
   "calendarTripHidden": "سفر",
-  "calendarCancelTitle": "د لغوه کولو وروستۍ ورځ: {name}",
+  "calendarCancelTitle": "د لغوه کولو وروستۍ ورځ · {name}",
   "calendarCancelHidden": "پر وخت یې لغوه کړئ",
   "calendarCareHidden": "د موټر او کور پاملرنه",
   "careJobService": "سرویس",

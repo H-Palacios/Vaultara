@@ -7,6 +7,7 @@ import 'package:vaultara/features/assistant/data/assistant_upkeep.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_preview.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
@@ -19,6 +20,7 @@ import 'package:vaultara/features/care/logic/next_job.dart';
 import 'package:vaultara/features/care/view/care_text.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
+import 'package:vaultara/features/family/logic/record_display_name.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -125,7 +127,7 @@ class AssistantUpkeepPreviews {
   /// The contract, or the job with the car or home it is on.
   String get _subject {
     final contract = _contract;
-    if (contract != null) return contract.fullName;
+    if (contract != null) return ContractName.withCompany(contract, loc);
     final task = _task;
     return task == null
         ? _thingName
@@ -143,10 +145,16 @@ class AssistantUpkeepPreviews {
               CostField.defaultCurrency(Localizations.localeOf(context)),
         );
 
-  /// "Months: 2", which reads right in every language, whatever the number.
-  String _notice(NoticePeriod? notice) => notice == null
-      ? loc.noticeUnknown
-      : '${ContractText.unit(loc, notice.unit)}: ${notice.amount}';
+  /// "2 months", and "5 · Working days" for a unit that has no plural.
+  String _notice(NoticePeriod? notice) {
+    if (notice == null) return loc.noticeUnknown;
+    final amount = notice.amount;
+    return switch (notice.unit) {
+      NoticeUnit.days => loc.assistantDays(amount),
+      NoticeUnit.months => loc.leadMonths(amount),
+      final unit => '$amount · ${ContractText.unit(loc, unit)}',
+    };
+  }
 
   AssistantActionPreview _plain(
     String title,
@@ -182,7 +190,7 @@ class AssistantUpkeepPreviews {
   AssistantActionPreview _contractAdd(RenewingContract contract) => _plain(
     contract.trialUntil == null ? loc.contractAdd : loc.contractTrialAdd,
     Icons.event_busy_rounded,
-    subject: contract.name,
+    subject: ContractName.of(contract, loc),
     rows: <AssistantChangeRow>[
       if (contract.company != null)
         AssistantChangeRow(
@@ -209,6 +217,16 @@ class AssistantUpkeepPreviews {
           label: loc.csvImportFieldCost,
           after: _cost(contract.cost, contract.currency),
         ),
+      if (contract.payMonths != null)
+        AssistantChangeRow(
+          label: loc.contractPayEvery,
+          after: loc.repeatEvery(contract.payMonths!),
+        ),
+      if (contract.paysOn != null)
+        AssistantChangeRow(
+          label: loc.contractNextPayment,
+          after: _date(contract.paysOn!),
+        ),
     ],
     note: _outcome(contract),
   );
@@ -223,7 +241,7 @@ class AssistantUpkeepPreviews {
         if (changes.name != null)
           AssistantChangeRow(
             label: loc.familyNameLabel,
-            before: before?.name,
+            before: before == null ? null : ContractName.of(before, loc),
             after: changes.name!,
           ),
         if (changes.company != null)
@@ -270,6 +288,18 @@ class AssistantUpkeepPreviews {
               changes.cost!.value,
               changes.currency ?? before?.currency,
             ),
+          ),
+        if (changes.payMonths != null)
+          AssistantChangeRow(
+            label: loc.contractPayEvery,
+            before: before == null ? null : loc.repeatEvery(before.paidEvery),
+            after: loc.repeatEvery(changes.payMonths!),
+          ),
+        if (changes.paysOn != null)
+          AssistantChangeRow(
+            label: loc.contractNextPayment,
+            before: before?.paysOn == null ? null : _date(before!.paysOn!),
+            after: _date(changes.paysOn!),
           ),
       ],
       note: before == null
@@ -369,7 +399,7 @@ class AssistantUpkeepPreviews {
             label: CareText.job(loc, task),
             after: <String>[
               _interval(task.everyMonths, task.everyDistance, thing.unit),
-              '${loc.careLastDone}: ${_date(task.last.on)}',
+              '${loc.careLastDone} ${_date(task.last.on)}',
               CareText.due(context, loc, CareDue.of(task, thing), thing),
             ].join('\n'),
             wide: true,
@@ -406,7 +436,7 @@ class AssistantUpkeepPreviews {
         ..._recordRows(),
         for (final id in upkeep.unlinked)
           AssistantChangeRow(
-            label: loc.contractFromRecords,
+            label: _recordsLabel,
             before: _recordName(id),
             after: loc.assistantValueNone,
           ),
@@ -416,10 +446,18 @@ class AssistantUpkeepPreviews {
 
   String? _recordName(String id) {
     for (final record in RecordRepository.allActive()) {
-      if (record.id == id && !record.locked) return record.name;
+      if (record.id == id && !record.locked) {
+        return RecordDisplayName.of(record, loc);
+      }
     }
     return null;
   }
+
+  /// "Records for this car", the words of the form.
+  String get _recordsLabel =>
+      (upkeep.kind ?? _thing?.kind) == CareKind.home
+      ? loc.careRecordsHome
+      : loc.careRecordsCar;
 
   /// The records a card links, by the name they have now.
   List<AssistantChangeRow> _recordRows() {
@@ -429,7 +467,7 @@ class AssistantUpkeepPreviews {
     return <AssistantChangeRow>[
       if (names.isNotEmpty)
         AssistantChangeRow(
-          label: loc.contractFromRecords,
+          label: _recordsLabel,
           after: names.join('\n'),
           wide: true,
         ),

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "زمان تمدید سند نزدیک است",
   "calendarTripTitle": "سفر: {name}",
   "calendarTripHidden": "سفر",
-  "calendarCancelTitle": "آخرین روز لغو: {name}",
+  "calendarCancelTitle": "آخرین روز لغو · {name}",
   "calendarCancelHidden": "لغو به‌موقع",
   "calendarCareHidden": "مراقبت از خودرو و خانه",
   "careJobService": "سرویس",

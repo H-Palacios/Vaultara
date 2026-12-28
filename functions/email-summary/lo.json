@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ການຕໍ່ອາຍຸເອກະສານໃກ້ມາຮອດ",
   "calendarTripTitle": "ການເດີນທາງ: {name}",
   "calendarTripHidden": "ການເດີນທາງ",
-  "calendarCancelTitle": "ມື້ສຸດທ້າຍທີ່ຍົກເລີກໄດ້: {name}",
+  "calendarCancelTitle": "ມື້ສຸດທ້າຍທີ່ຍົກເລີກໄດ້ · {name}",
   "calendarCancelHidden": "ຍົກເລີກໃຫ້ທັນເວລາ",
   "calendarCareHidden": "ການດູແລລົດ ແລະ ເຮືອນ",
   "careJobService": "ບໍລິການ",

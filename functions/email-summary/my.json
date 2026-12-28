@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "စာရွက်စာတမ်း သက်တမ်းတိုးရန် နီးလာပြီ",
   "calendarTripTitle": "ခရီး: {name}",
   "calendarTripHidden": "ခရီး",
-  "calendarCancelTitle": "ပယ်ဖျက်နိုင်သည့် နောက်ဆုံးရက်- {name}",
+  "calendarCancelTitle": "ပယ်ဖျက်နိုင်သည့် နောက်ဆုံးရက် · {name}",
   "calendarCancelHidden": "အချိန်မီ ပယ်ဖျက်ပါ",
   "calendarCareHidden": "ကားနှင့် အိမ် ပြုစုစောင့်ရှောက်မှု",
   "careJobService": "ဆားဗစ်",

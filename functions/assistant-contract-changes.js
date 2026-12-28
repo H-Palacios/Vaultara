@@ -37,7 +37,7 @@ module.exports = function build(h) {
       enum: Object.keys(NOTICE_UNITS),
       description: "days, working_days, months (one month before the renewal), or full_calendar_months (whole months, so the notice has to be in before the first of them starts).",
     },
-    cost: { type: "number", description: "What one period costs." },
+    cost: { type: "number", description: "What one payment costs." },
     currency: { type: "string", description: "3 letter code such as ZAR. Leave it out when the user did not say it." },
     ...(more
       ? {
@@ -47,6 +47,12 @@ module.exports = function build(h) {
               "Only for a free trial: the first day it takes money, YYYY-MM-DD or the user's own words. Leave renews_on out then. every_months is how often it is paid after the trial, once a month when left out. " +
               "When the user says how long the trial is, count from the day it started.",
           },
+          paid_every_months: {
+            type: "integer",
+            enum: REPEATS,
+            description: "Only when it is paid more often than it renews, such as a contract for a year that is paid every month: 1, 3 or 6. cost is then one of those payments.",
+          },
+          next_payment: { type: "string", description: "With paid_every_months: the day the next payment is taken, YYYY-MM-DD or the user's own words. Never a guess; ask when they did not say it." },
         }
       : {}),
   };
@@ -128,6 +134,35 @@ module.exports = function build(h) {
     return { notice };
   }
 
+  function paymentsFrom(ctx, input) {
+    if (!ctx.v27) return { error: "The app on this phone is too old to keep how often a contract is paid. Give cost as what it comes to each time it renews, or tell the user to update Vaultara." };
+    const out = {};
+    if (given(input, "paid_every_months")) {
+      if (!REPEATS.includes(input.paid_every_months)) return { error: `paid_every_months must be one of: ${REPEATS.join(", ")}.` };
+      out.payMonths = input.paid_every_months;
+    }
+    if (given(input, "next_payment")) {
+      const day = dayOf(ctx, input.next_payment, "next_payment");
+      if (day.error) return day;
+      if (Math.abs(day.day - ctx.today) > YEAR_DAYS) return { error: "next_payment is more than a year away. Ask the user which day the next payment is taken." };
+      out.paysDay = day.day;
+    }
+    return out;
+  }
+
+  // A contract that is paid each time it renews needs nothing more. Any other
+  // needs the day a payment is taken, because it is rarely the day it renews.
+  function settlePayments(contract) {
+    if (contract.payMonths === null || contract.payMonths >= contract.repeatMonths) {
+      contract.payMonths = null;
+      contract.paysDay = null;
+      return null;
+    }
+    return contract.paysDay === null
+      ? { error: "next_payment is missing. Ask the user on which day the next payment is taken. It is on the last bank statement." }
+      : null;
+  }
+
   // What the user gave, checked. Only the keys that were given are set.
   function read(ctx, input) {
     const out = {};
@@ -159,6 +194,11 @@ module.exports = function build(h) {
       out.trialUntilDay = day.day;
       out.savedDay = day.day;
     }
+    if (more && (given(input, "paid_every_months") || given(input, "next_payment"))) {
+      const pays = paymentsFrom(ctx, input);
+      if (pays.error) return pays;
+      Object.assign(out, pays);
+    }
     const notice = noticeFrom(input);
     if (notice.error) return notice;
     if (!notice.skip) out.notice = notice.notice;
@@ -181,7 +221,13 @@ module.exports = function build(h) {
   // away. Two with the same name at different companies are two contracts,
   // and a name that is the company of another one is asked about.
   function twin(list, contract, ownId = null) {
-    const others = active(list).filter((c) => c.id !== ownId && !(c.company && contract.company && !relation(contract.company, [c.company])));
+    const others = active(list).filter(
+      (c) =>
+        c.id !== ownId &&
+        !(c.company && contract.company && !relation(contract.company, [c.company])) &&
+        // The insurance of two pets has the same name and two records.
+        !(c.recordId && contract.recordId && c.recordId !== contract.recordId),
+    );
     const found = relation(contract.name, others.map((c) => c.name));
     if (found) return { kind: found.kind, contract: others.find((c) => c.name === found.name) };
     const crossed = others.find((c) => relation(contract.name, [c.company]) || (contract.company && relation(contract.company, [c.name])));
@@ -248,7 +294,9 @@ module.exports = function build(h) {
       };
     }
     const trial = has(checked.fields, "trialUntilDay");
-    const contract = { company: null, repeatMonths: trial ? 1 : 12, trialUntilDay: null, notice: null, cost: null, currency: null, recordId: null, ...start, ...checked.fields };
+    const contract = { company: null, repeatMonths: trial ? 1 : 12, trialUntilDay: null, notice: null, cost: null, currency: null, payMonths: null, paysDay: null, recordId: null, ...start, ...checked.fields };
+    const unpaid = settlePayments(contract);
+    if (unpaid) return unpaid;
     if (!contract.name) return { error: "name is missing. Ask the user what the contract is for." };
     if (contract.savedDay === undefined) return { error: "renews_on is missing. Ask the user which day it renews. It is in the contract or on the last invoice." };
 
@@ -274,6 +322,7 @@ module.exports = function build(h) {
       cost: contract.cost,
       currency: contract.currency,
       recordId: contract.recordId,
+      ...(contract.payMonths === null ? {} : { payMonths: contract.payMonths, paysOn: isoDay(contract.paysDay) }),
       ...(contract.trialUntilDay === null ? {} : { trialUntil: isoDay(contract.trialUntilDay) }),
       ...(input?.second_one === true ? { second: true } : {}),
     });
@@ -297,7 +346,7 @@ module.exports = function build(h) {
     const checked = read(ctx, input);
     if (checked.error) return checked;
     const fields = checked.fields;
-    for (const key of ["name", "company", "savedDay", "repeatMonths", "notice", "trialUntilDay"]) {
+    for (const key of ["name", "company", "savedDay", "repeatMonths", "notice", "trialUntilDay", "payMonths", "paysDay"]) {
       if (has(fields, key) && same(fields[key], contract[key])) delete fields[key];
     }
     if (has(fields, "cost") && fields.cost === contract.cost && (!fields.currency || fields.currency === contract.currency)) {
@@ -306,6 +355,9 @@ module.exports = function build(h) {
     }
     if (!Object.keys(fields).length) return { error: "Nothing would change: the contract already says that. Tell the user." };
     const next = { ...contract, ...fields };
+    const unpaid = settlePayments(next);
+    if (unpaid) return unpaid;
+    if (has(fields, "paysDay") && next.payMonths === null) return { error: "It is paid each time it renews, so it has no payment day of its own. Give paid_every_months with next_payment when it is paid more often." };
     // A free trial that takes money on another day is still a free trial.
     if (has(fields, "savedDay") && !has(fields, "trialUntilDay") && contract.trialUntilDay !== null) next.trialUntilDay = fields.savedDay;
     if ((fields.name || has(fields, "company")) && input.second_one !== true) {
@@ -319,6 +371,8 @@ module.exports = function build(h) {
     if (fields.repeatMonths) changes.repeatMonths = fields.repeatMonths;
     if (has(fields, "notice")) changes.notice = fields.notice;
     if (has(fields, "trialUntilDay")) changes.trialUntil = isoDay(fields.trialUntilDay);
+    if (has(fields, "payMonths")) changes.payMonths = fields.payMonths;
+    if (has(fields, "paysDay")) changes.paysOn = isoDay(fields.paysDay);
     if (has(fields, "cost")) {
       changes.cost = fields.cost;
       if (fields.cost !== null) changes.currency = fields.currency || contract.currency;
@@ -423,6 +477,10 @@ module.exports = function build(h) {
     ...(more
       ? [
           "Free trials of other apps and services: when the user started a free trial or asks to be reminded before one takes money, call propose_add_contract with trial_ends. The app reminds them two days before it takes money and again the day before. When they decide to keep it, it becomes a contract like any other.",
+          "Records and Cancel in time: the form of a record that renews by itself (a subscription, a gym or club membership, or a record in a group the user made) has a switch Add to Cancel in time with the notice period under it, already on. When the user adds such a record here, ask in the same short question whether to put it in Cancel in time as well and what the notice period is, and call propose_add_contract with its record_id once the record is saved. An insurance, a medical aid or a lease goes in Cancel in time when the user asks for it, also with record_id. When the date of a record changes, its contract moves to the new date by itself, so never prepare a second card for that.",
+          "A notice period that is not known: the app reminds the user to look for it 90, 60, 14 and 2 days before the contract ends or renews, and for what renews every month only the first time.",
+          "What leaves the account next: list_contracts has every payment of the next 30 days with its day and the total, the same as at the top of Cancel in time. Use it when the user asks what comes off their account, what is still to be paid this month or how much money has to be there. Only contracts in Cancel in time with a price are in it, so say that other payments are not counted. A contract for a year is often paid every month: when the user says so, give paid_every_months and next_payment, and cost as one payment.",
+          "Whose a contract is: when belongs_to is there, say it as with records: the name, a comma, the date, a comma and then who it is for. Never write the pet or person in brackets behind the name.",
           "Prices: list_contracts says what the contracts cost in a year (cost_per_year) and what went up (went_up_by). When the user says that a price changed, save the new one with propose_update_contract and say how much more it is. Never call a contract too expensive or tell the user to cancel; say what it costs and when they can still get out.",
           "Find what I pay for (open_screen find_payments): the user picks the PDF of a bank statement or a credit card statement from their bank app, of any bank, or shares it from there to Vaultara, and the phone finds the payments that repeat, so they can tick the ones to follow. The more months they pick, the more it finds, such as what is paid every three months or once a year, and they can pick several files at once: never name a number of months as the best one. What was paid before and stopped is shown with the day it was last paid. It also shows what came in and what went out, everything that was paid with each name once, how many times and the total, what the bank itself charged (monthly account fee, electronic payments, failed payments, payments abroad, cash, card, messages, interest), and which companies tried to take money that did not go through. It does this for statements in any language, and shows the amounts in the currency of the statement, each currency on its own. When a statement does not say its currency the app asks the user to look at it, and the button next to Currency on that screen changes it; that changes no amount. When the user asks what a bank charge or a word on a statement means, explain it in plain words and say that their bank sets the amount. When a company keeps trying to take money for something they do not want, help them cancel it with that company, and say that their bank can tell them how to stop it as well. The statement is read on the phone and is never sent or saved. When it is locked with a password the app asks for it, and many banks use the ID number; never ask for that password here. When a file cannot be read, tell them to download the PDF again from the bank app. A photo of a statement cannot be used. Only when they say that their bank gives a CSV or Excel file, say that it works too. Offer it when they ask what they are paying for, which subscriptions they have, or where their money goes. You cannot see the statement. Never ask the user to paste a bank statement here.",
         ]

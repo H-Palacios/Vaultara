@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Πλησιάζει ανανέωση εγγράφου",
   "calendarTripTitle": "Ταξίδι: {name}",
   "calendarTripHidden": "Ταξίδι",
-  "calendarCancelTitle": "Τελευταία μέρα ακύρωσης: {name}",
+  "calendarCancelTitle": "Τελευταία μέρα ακύρωσης · {name}",
   "calendarCancelHidden": "Ακύρωση εγκαίρως",
   "calendarCareHidden": "Φροντίδα αυτοκινήτου και σπιτιού",
   "careJobService": "Σέρβις",

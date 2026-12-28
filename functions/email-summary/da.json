@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Fornyelse af dokument nærmer sig",
   "calendarTripTitle": "Rejse: {name}",
   "calendarTripHidden": "Rejse",
-  "calendarCancelTitle": "Sidste dag at opsige: {name}",
+  "calendarCancelTitle": "Sidste dag at opsige · {name}",
   "calendarCancelHidden": "Opsig i tide",
   "calendarCareHidden": "Pleje af bil og hjem",
   "careJobService": "Service",

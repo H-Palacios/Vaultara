@@ -229,10 +229,31 @@ const today = day("2026-12-22");
   actions = [];
   result = await run(ownEarlier, "propose_record", { name: "Toyota Corolla Registration", expiry_date: "2027-03-01", person: "me" }, actions);
   assert.strictEqual(result.status, "draft_ready", JSON.stringify(result));
-  assert.deepStrictEqual(result.filled_from_earlier.details.sort(), ["group", "renewal_takes_days", "repeat_months", "reminder_days_before"].sort());
+  assert.deepStrictEqual(result.filled_from_earlier.details.sort(), ["group", "renewal_takes_days", "reminder_days_before"].sort());
   assert.strictEqual(actions[0].leadDays, 14, "the lead days of the earlier record");
-  assert.strictEqual(actions[0].repeatMonths, 12);
+  assert.strictEqual(actions[0].repeatMonths, null, "a licence disc never moves by itself");
   assert.strictEqual(actions[0].reminderDays, 30);
+
+  // what is paid again and again keeps the repeat of the earlier one
+  const netflix = { name: "Netflix", group: "subscriptions", repeatMonths: 1, reminderDays: null, leadDays: null, holderId: "1", day: day("2027-01-05"), locked: false };
+  actions = [];
+  result = await run(base({ records: async () => [netflix] }), "propose_record", { name: "Netflix", expiry_date: "2027-03-01", person: "me" }, actions);
+  assert.strictEqual(result.status, "draft_ready", JSON.stringify(result));
+  assert.strictEqual(actions[0].repeatMonths, 1);
+
+  // an insurance, a medical aid, a lease or a document can lapse
+  for (const group of ["vehicle_insurances", "pet_insurances", "medical_aid_cards", "lease_agreements", "passports", "warranties"]) {
+    result = await assistant.parseRecordFields({ groups: assistant.GROUPS_V9 }, { name: "Something", group, repeat_months: 12 }, { creating: true });
+    assert.ok(result.error?.includes("never moves by itself"), `${group} does not renew by itself`);
+    result = await assistant.parseRecordFields({ groups: assistant.GROUPS_V9 }, { name: "Something", group, repeat_months: 0 }, { creating: true });
+    assert.strictEqual(result.fields.repeatMonths, null, `${group} can be told that it does not`);
+  }
+  for (const group of ["subscriptions", "gym_memberships", "club_memberships", "pet_treatments", "My swimming club"]) {
+    result = await assistant.parseRecordFields({ groups: assistant.GROUPS_V9 }, { name: "Something", group, repeat_months: 3 }, { creating: true });
+    assert.strictEqual(result.fields?.repeatMonths, 3, `${group}: ${JSON.stringify(result)}`);
+  }
+  result = await assistant.parseRecordFields({ groups: assistant.GROUPS_V9 }, { repeat_months: 12 }, { record: { group: "life_insurances" } });
+  assert.ok(result.error, "also when it is changed on a record");
 
   actions = [];
   result = await run(base({ records: async () => [{ name: "Gym", day: day("2027-03-02"), holderId: null, locked: false }] }), "propose_record", { name: "Library card", group: "access_cards_and_tags", expiry_date: "2027-03-01" }, actions);

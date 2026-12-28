@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "രേഖ പുതുക്കൽ അടുത്തു",
   "calendarTripTitle": "യാത്ര: {name}",
   "calendarTripHidden": "യാത്ര",
-  "calendarCancelTitle": "റദ്ദാക്കാനുള്ള അവസാന ദിവസം: {name}",
+  "calendarCancelTitle": "റദ്ദാക്കാനുള്ള അവസാന ദിവസം · {name}",
   "calendarCancelHidden": "സമയത്ത് റദ്ദാക്കുക",
   "calendarCareHidden": "കാറിന്റെയും വീടിന്റെയും പരിപാലനം",
   "careJobService": "സർവീസ്",

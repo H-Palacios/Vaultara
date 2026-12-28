@@ -3,6 +3,7 @@
 // app's own calendar, see lib/features/calendar/logic/tool_dates.dart.
 
 const buildReader = require("./contracts-and-care");
+const { withoutHolder } = require("./holder-in-name");
 
 const JOB_KEYS = {
   service: "careJobService",
@@ -19,11 +20,15 @@ const JOB_KEYS = {
 // [{ uid, day, kind, name, job, ownJob }], by day. A cancelled contract, one
 // without a notice period and a job without a date have no day. A job that
 // is due by distance is due now, so it is on today until it is done.
-function toolDates(contracts, things, today) {
+// [holders] has the pet or person a record is for by the id of the record, so
+// the insurance of two pets can be told apart.
+function toolDates(contracts, things, today, holders = new Map()) {
   const dates = [];
   for (const c of contracts) {
     if (c.state === "cancelled" || c.lastDay === undefined) continue;
-    dates.push({ uid: `cancel-${c.id}`, day: c.lastDay, kind: "cancel", name: c.name });
+    const holder = holders.get(c.recordId);
+    const name = holder ? `${withoutHolder(c.name, holder)} · ${holder}` : c.name;
+    dates.push({ uid: `cancel-${c.id}`, day: c.lastDay, kind: "cancel", name });
   }
   for (const thing of things) {
     for (const task of thing.tasks) {
@@ -50,7 +55,7 @@ function buildLoader(h) {
   const reader = buildReader(h);
   return async function loadToolDates(ctx) {
     const [contracts, things] = await Promise.all([reader.contracts(ctx), reader.careThings(ctx)]);
-    return toolDates(contracts, things, ctx.today);
+    return toolDates(contracts, things, ctx.today, ctx.holders);
   };
 }
 

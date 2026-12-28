@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "নথি নবায়নের সময় আসছে",
   "calendarTripTitle": "ভ্রমণ: {name}",
   "calendarTripHidden": "ভ্রমণ",
-  "calendarCancelTitle": "বাতিলের শেষ দিন: {name}",
+  "calendarCancelTitle": "বাতিলের শেষ দিন · {name}",
   "calendarCancelHidden": "সময়মতো বাতিল",
   "calendarCareHidden": "গাড়ি ও বাড়ির যত্ন",
   "careJobService": "সার্ভিস",

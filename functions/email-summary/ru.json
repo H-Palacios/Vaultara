@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Скоро продление документа",
   "calendarTripTitle": "Поездка: {name}",
   "calendarTripHidden": "Поездка",
-  "calendarCancelTitle": "Последний день для отмены: {name}",
+  "calendarCancelTitle": "Последний день для отмены · {name}",
   "calendarCancelHidden": "Отмена вовремя",
   "calendarCareHidden": "Уход за машиной и домом",
   "careJobService": "Обслуживание",

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Құжатты жаңарту уақыты жақындап қалды",
   "calendarTripTitle": "Сапар: {name}",
   "calendarTripHidden": "Сапар",
-  "calendarCancelTitle": "Бас тартудың соңғы күні: {name}",
+  "calendarCancelTitle": "Бас тартудың соңғы күні · {name}",
   "calendarCancelHidden": "Уақытында бас тартыңыз",
   "calendarCareHidden": "Көлік пен үй күтімі",
   "careJobService": "Қызмет көрсету",

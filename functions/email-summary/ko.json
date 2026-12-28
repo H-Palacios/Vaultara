@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "문서 갱신 예정",
   "calendarTripTitle": "여행: {name}",
   "calendarTripHidden": "여행",
-  "calendarCancelTitle": "해지할 수 있는 마지막 날: {name}",
+  "calendarCancelTitle": "해지할 수 있는 마지막 날 · {name}",
   "calendarCancelHidden": "제때 해지하기",
   "calendarCareHidden": "자동차 및 집 관리",
   "careJobService": "정비",

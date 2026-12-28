@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "證件續期將至",
   "calendarTripTitle": "旅行：{name}",
   "calendarTripHidden": "旅行",
-  "calendarCancelTitle": "可取消的最後一天：{name}",
+  "calendarCancelTitle": "可取消的最後一天 · {name}",
   "calendarCancelHidden": "準時取消",
   "calendarCareHidden": "汽車與居家保養",
   "careJobService": "保養",

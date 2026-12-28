@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Баримт бичиг сунгах хугацаа ойртож байна",
   "calendarTripTitle": "Аялал: {name}",
   "calendarTripHidden": "Аялал",
-  "calendarCancelTitle": "Цуцлах сүүлийн өдөр: {name}",
+  "calendarCancelTitle": "Цуцлах сүүлийн өдөр · {name}",
   "calendarCancelHidden": "Цагтаа цуцлаарай",
   "calendarCareHidden": "Машин ба гэрийн арчилгаа",
   "careJobService": "Үйлчилгээ",

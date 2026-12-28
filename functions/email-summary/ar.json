@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "موعد تجديد مستند يقترب",
   "calendarTripTitle": "رحلة: {name}",
   "calendarTripHidden": "رحلة",
-  "calendarCancelTitle": "آخر يوم للإلغاء: {name}",
+  "calendarCancelTitle": "آخر يوم للإلغاء · {name}",
   "calendarCancelHidden": "الإلغاء في الوقت المناسب",
   "calendarCareHidden": "العناية بالسيارة والمنزل",
   "careJobService": "الصيانة",

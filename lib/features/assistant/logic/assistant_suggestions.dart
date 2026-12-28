@@ -2,6 +2,7 @@ import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/family/logic/record_display_name.dart';
@@ -64,7 +65,7 @@ class AssistantSuggestions {
       now: today,
     );
     if (contract != null) {
-      out.add(loc.assistantSuggestCancelBy(contract.name));
+      out.add(loc.assistantSuggestCancelBy(ContractName.of(contract, loc)));
     }
     final care = ToolsDueSoon.task(
       things ?? CareRepository.things.value,

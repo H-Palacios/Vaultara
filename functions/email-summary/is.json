@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Endurnýjun skjals nálgast",
   "calendarTripTitle": "Ferð: {name}",
   "calendarTripHidden": "Ferð",
-  "calendarCancelTitle": "Síðasti dagur til að segja upp: {name}",
+  "calendarCancelTitle": "Síðasti dagur til að segja upp · {name}",
   "calendarCancelHidden": "Segðu upp í tíma",
   "calendarCareHidden": "Umhirða bíls og heimilis",
   "careJobService": "Þjónusta",

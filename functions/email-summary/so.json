@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Cusboonaysiinta dukumentiga ayaa soo dhow",
   "calendarTripTitle": "Safar: {name}",
   "calendarTripHidden": "Safar",
-  "calendarCancelTitle": "Maalinta ugu dambaysa ee joojinta: {name}",
+  "calendarCancelTitle": "Maalinta ugu dambaysa ee joojinta · {name}",
   "calendarCancelHidden": "Jooji waqtigeeda",
   "calendarCareHidden": "Daryeelka gaariga iyo guriga",
   "careJobService": "Adeeg",

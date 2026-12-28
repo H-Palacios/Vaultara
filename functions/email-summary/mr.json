@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "दस्तऐवज नूतनीकरण जवळ आले",
   "calendarTripTitle": "प्रवास: {name}",
   "calendarTripHidden": "प्रवास",
-  "calendarCancelTitle": "रद्द करण्याचा शेवटचा दिवस: {name}",
+  "calendarCancelTitle": "रद्द करण्याचा शेवटचा दिवस · {name}",
   "calendarCancelHidden": "वेळेत रद्द करा",
   "calendarCareHidden": "कार आणि घराची देखभाल",
   "careJobService": "सर्व्हिस",

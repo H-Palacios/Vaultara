@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Artėja dokumento atnaujinimas",
   "calendarTripTitle": "Kelionė: {name}",
   "calendarTripHidden": "Kelionė",
-  "calendarCancelTitle": "Paskutinė diena atšaukti: {name}",
+  "calendarCancelTitle": "Paskutinė diena atšaukti · {name}",
   "calendarCancelHidden": "Atšaukite laiku",
   "calendarCareHidden": "Automobilio ir namų priežiūra",
   "careJobService": "Aptarnavimas",

@@ -12,8 +12,10 @@ import 'package:vaultara/features/billing/view/open_plans.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_match.dart';
+import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancellation_letter_sheet.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
+import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Carries out a confirmed card about Cancel in time, the same way its own
 /// screen does, and gives back a way to undo it.
@@ -61,6 +63,9 @@ class AssistantContractAction {
     }
   }
 
+  static String _name(BuildContext context, RenewingContract contract) =>
+      ContractName.of(contract, AppLocalizations.of(context)!);
+
   static String _currency(BuildContext context) =>
       CostField.defaultCurrency(Localizations.localeOf(context));
 
@@ -73,7 +78,10 @@ class AssistantContractAction {
     if (!upkeep.second) {
       final there = ContractMatch.of(draft, ContractRepository.contracts.value);
       if (there != null) {
-        return AssistantUpkeepLauncher.alreadyThere(context, there.fullName);
+        return AssistantUpkeepLauncher.alreadyThere(
+          context,
+          ContractName.withCompany(there, AppLocalizations.of(context)!),
+        );
       }
     }
     if (!ContractRepository.canAdd(isPremium: PlanStore.isPaid)) {
@@ -97,7 +105,7 @@ class AssistantContractAction {
       if (ContractRepository.byId(saved.id) == null) return false;
       return ContractRepository.delete(saved.id);
     });
-    ActionFeedbackSnackbar.showAdded(context, saved.name);
+    ActionFeedbackSnackbar.showAdded(context, _name(context, saved));
     return AssistantApplyResult.applied;
   }
 
@@ -120,7 +128,7 @@ class AssistantContractAction {
       if (now == null || now.signature != saved.signature) return false;
       return await ContractRepository.save(before) != null;
     });
-    ActionFeedbackSnackbar.showUpdated(context, saved.name);
+    ActionFeedbackSnackbar.showUpdated(context, _name(context, saved));
     return AssistantApplyResult.applied;
   }
 
@@ -140,7 +148,10 @@ class AssistantContractAction {
       if (ContractRepository.byId(contract.id) != null) return false;
       return await ContractRepository.save(contract) != null;
     });
-    ActionFeedbackSnackbar.showPermanentlyDeleted(context, contract.name);
+    ActionFeedbackSnackbar.showPermanentlyDeleted(
+      context,
+      _name(context, contract),
+    );
     return AssistantApplyResult.applied;
   }
 }

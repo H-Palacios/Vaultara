@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Наближається поновлення документа",
   "calendarTripTitle": "Подорож: {name}",
   "calendarTripHidden": "Подорож",
-  "calendarCancelTitle": "Останній день для скасування: {name}",
+  "calendarCancelTitle": "Останній день для скасування · {name}",
   "calendarCancelHidden": "Скасування вчасно",
   "calendarCareHidden": "Догляд за авто й домом",
   "careJobService": "Обслуговування",

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Bliža se podaljšanje dokumenta",
   "calendarTripTitle": "Potovanje: {name}",
   "calendarTripHidden": "Potovanje",
-  "calendarCancelTitle": "Zadnji dan za odpoved: {name}",
+  "calendarCancelTitle": "Zadnji dan za odpoved · {name}",
   "calendarCancelHidden": "Odpovejte pravočasno",
   "calendarCareHidden": "Skrb za avto in dom",
   "careJobService": "Servis",

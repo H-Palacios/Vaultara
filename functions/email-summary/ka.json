@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "დოკუმენტის განახლება ახლოვდება",
   "calendarTripTitle": "მოგზაურობა: {name}",
   "calendarTripHidden": "მოგზაურობა",
-  "calendarCancelTitle": "გაუქმების ბოლო დღე: {name}",
+  "calendarCancelTitle": "გაუქმების ბოლო დღე · {name}",
   "calendarCancelHidden": "გააუქმეთ დროულად",
   "calendarCareHidden": "მანქანისა და სახლის მოვლა",
   "careJobService": "სერვისი",

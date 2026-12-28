@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Ìsọdọ̀tun ìwé ń sún mọ́",
   "calendarTripTitle": "Ìrìn àjò: {name}",
   "calendarTripHidden": "Ìrìn àjò",
-  "calendarCancelTitle": "Ọjọ́ ìkẹyìn láti fagilé: {name}",
+  "calendarCancelTitle": "Ọjọ́ ìkẹyìn láti fagilé · {name}",
   "calendarCancelHidden": "Fagilé ní àsìkò",
   "calendarCareHidden": "Ìtọ́jú ọkọ̀ àti ilé",
   "careJobService": "Ìtọ́jú ọkọ̀",

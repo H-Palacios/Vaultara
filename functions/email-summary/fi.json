@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Asiakirjan uusiminen lähestyy",
   "calendarTripTitle": "Matka: {name}",
   "calendarTripHidden": "Matka",
-  "calendarCancelTitle": "Viimeinen irtisanomispäivä: {name}",
+  "calendarCancelTitle": "Viimeinen irtisanomispäivä · {name}",
   "calendarCancelHidden": "Irtisano ajoissa",
   "calendarCareHidden": "Auton ja kodin huolto",
   "careJobService": "Huolto",

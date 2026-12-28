@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Rinovimi i dokumentit po afron",
   "calendarTripTitle": "Udhëtim: {name}",
   "calendarTripHidden": "Udhëtim",
-  "calendarCancelTitle": "Dita e fundit për të anuluar: {name}",
+  "calendarCancelTitle": "Dita e fundit për të anuluar · {name}",
   "calendarCancelHidden": "Anuloni në kohë",
   "calendarCareHidden": "Kujdesi për makinën dhe shtëpinë",
   "careJobService": "Servis",

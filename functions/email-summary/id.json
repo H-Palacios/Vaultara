@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Perpanjangan dokumen segera tiba",
   "calendarTripTitle": "Perjalanan: {name}",
   "calendarTripHidden": "Perjalanan",
-  "calendarCancelTitle": "Hari terakhir membatalkan: {name}",
+  "calendarCancelTitle": "Hari terakhir membatalkan · {name}",
   "calendarCancelHidden": "Batalkan tepat waktu",
   "calendarCareHidden": "Perawatan mobil dan rumah",
   "careJobService": "Servis",

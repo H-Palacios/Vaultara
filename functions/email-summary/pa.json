@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ਦਸਤਾਵੇਜ਼ ਨਵਿਆਉਣ ਦਾ ਸਮਾਂ ਨੇੜੇ ਹੈ",
   "calendarTripTitle": "ਯਾਤਰਾ: {name}",
   "calendarTripHidden": "ਯਾਤਰਾ",
-  "calendarCancelTitle": "ਰੱਦ ਕਰਨ ਦਾ ਆਖਰੀ ਦਿਨ: {name}",
+  "calendarCancelTitle": "ਰੱਦ ਕਰਨ ਦਾ ਆਖਰੀ ਦਿਨ · {name}",
   "calendarCancelHidden": "ਸਮੇਂ ਸਿਰ ਰੱਦ ਕਰੋ",
   "calendarCareHidden": "ਕਾਰ ਅਤੇ ਘਰ ਦੀ ਸੰਭਾਲ",
   "careJobService": "ਸਰਵਿਸ",

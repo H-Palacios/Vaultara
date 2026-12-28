@@ -21,7 +21,6 @@ import 'package:vaultara/features/cancel_in_time/logic/contract_match.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancellation_letter_sheet.dart';
-import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
 import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/care/logic/care_match.dart';
@@ -100,8 +99,7 @@ CareThing _polo() => CareThing(
   ],
 );
 
-String _notice(int amount) =>
-    '${ContractText.unit(loc, NoticeUnit.days)}: $amount';
+String _notice(int amount) => loc.assistantDays(amount);
 
 /// Lets the wait before the reminders are planned again run out.
 Future<void> _settle(WidgetTester tester) =>
@@ -114,7 +112,7 @@ void main() {
   });
 
   test('the app asks for the version that has these cards', () {
-    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(26));
+    expect(AssistantService.protocolVersion, greaterThanOrEqualTo(27));
     expect(
       AssistantAction.screens,
       containsAll(<String>['care_history', 'renew', 'find_payments']),
@@ -143,6 +141,42 @@ void main() {
       expect(rows[loc.contractNotice]?.$2, _notice(30));
       expect(rows[loc.csvImportFieldCost]?.$2, contains('250'));
       expect(card.note, loc.contractLastDay(_said(_in(70))));
+    });
+
+    testWidgets('one that is paid every month shows the next payment', (
+      tester,
+    ) async {
+      final card = await _preview(tester, <String, dynamic>{
+        'type': 'contract_add',
+        'name': 'Pet Insurance',
+        'renewsOn': _iso(_in(200)),
+        'repeatMonths': 12,
+        'noticeAmount': 2,
+        'noticeUnit': 'months',
+        'cost': 250,
+        'currency': 'ZAR',
+        'payMonths': 1,
+        'paysOn': _iso(_in(4)),
+      });
+      final rows = _rows(card);
+      expect(rows[loc.contractNotice]?.$2, '2 months');
+      expect(rows[loc.contractPayEvery]?.$2, loc.repeatEvery(1));
+      expect(rows[loc.contractNextPayment]?.$2, _said(_in(4)));
+    });
+
+    test('a changed payment is saved, and dropped when it is not needed', () {
+      const monthly = AssistantContractChanges(payMonths: 1);
+      final day = _in(4);
+      final paid = AssistantContractChanges(payMonths: 1, paysOn: day).applyTo(
+        _gym(),
+        currencyOf: () => 'ZAR',
+      );
+      expect((paid.payMonths, paid.paysOn), (1, day));
+      expect(monthly.isEmpty, isFalse);
+      final yearly = const AssistantContractChanges(
+        payMonths: 12,
+      ).applyTo(paid, currencyOf: () => 'ZAR');
+      expect((yearly.payMonths, yearly.paysOn), (null, null));
     });
 
     testWidgets('without a notice period no day is made up', (tester) async {
@@ -244,6 +278,21 @@ void main() {
       expect(found('gym', company: 'city  fitness')?.id, 'gym');
       expect(found('Gym', company: 'Iron House'), isNull);
       expect(found('Fibre'), isNull);
+      // The insurance of two pets has one name and two records.
+      RenewingContract pet(String record) => RenewingContract(
+        id: '',
+        name: 'Pet Insurance',
+        renewsOn: _in(20),
+        recordId: record,
+      );
+      expect(
+        ContractMatch.of(pet('rex'), <RenewingContract>[pet('luna')]),
+        isNull,
+      );
+      expect(
+        ContractMatch.of(pet('luna'), <RenewingContract>[pet('luna')]),
+        isNotNull,
+      );
       expect(
         ContractMatch.of(_gym().copyWith(id: ''), <RenewingContract>[
           ContractStatus.cancel(_gym()),
@@ -283,7 +332,7 @@ void main() {
       await tester.enterText(find.byType(TextField).last, 'AB 1234');
       await tester.pump();
       expect(
-        body('$text\n\n${loc.detailsReference}: AB 1234'),
+        body('$text\n\n${loc.detailsReference} AB 1234'),
         findsOneWidget,
       );
     });

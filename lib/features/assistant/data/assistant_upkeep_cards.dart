@@ -93,6 +93,8 @@ class AssistantUpkeepCards {
           currency: cost == null
               ? null
               : AssistantAction.currencyOf(raw['currency']),
+          payMonths: AssistantAction.repeat(raw['payMonths']),
+          paysOn: AssistantAction.date(raw['paysOn']),
           recordId: _id(raw['recordId']),
           trialUntil: AssistantAction.date(raw['trialUntil']),
         ),
@@ -136,6 +138,8 @@ class AssistantUpkeepCards {
           ? AssistantValue<double>(AssistantAction.cost(given['cost']))
           : null,
       currency: AssistantAction.currencyOf(given['currency']),
+      payMonths: AssistantAction.repeat(given['payMonths']),
+      paysOn: AssistantAction.date(given['paysOn']),
       trialUntil: AssistantAction.date(given['trialUntil']),
     );
     if (changes.isEmpty) return null;

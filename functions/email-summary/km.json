@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ការបន្តឯកសារជិតមកដល់",
   "calendarTripTitle": "ការធ្វើដំណើរ៖ {name}",
   "calendarTripHidden": "ការធ្វើដំណើរ",
-  "calendarCancelTitle": "ថ្ងៃចុងក្រោយដើម្បីបោះបង់៖ {name}",
+  "calendarCancelTitle": "ថ្ងៃចុងក្រោយដើម្បីបោះបង់ · {name}",
   "calendarCancelHidden": "បោះបង់ទាន់ពេល",
   "calendarCareHidden": "ការថែទាំរថយន្ត និងផ្ទះ",
   "careJobService": "សេវាកម្ម",

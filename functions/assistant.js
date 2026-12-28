@@ -63,6 +63,7 @@ const MAX_REMINDER_DAYS = LIMITS.reminderDays;
 const MAX_LEAD_DAYS = 365;
 const MAX_COST = 999999999;
 const REPEAT_OPTIONS = [1, 3, 6, 12];
+const { usesRepeat } = require("./record-repeats");
 const TRIP_PURPOSES = ["holiday", "family", "business", "study", "work"];
 const DEFAULT_TRIP_PURPOSE = "holiday";
 const PEOPLE_LIMITS = { family: 5, business: 25 };
@@ -270,7 +271,8 @@ const RECORD_FIELD_PROPERTIES = {
   repeat_months: {
     type: "integer",
     enum: [0, 1, 3, 6, 12],
-    description: "For subscriptions: the expiry date moves forward by itself every this many months. 0 means it does not repeat.",
+    description:
+      "For subscriptions, gym and club memberships and the user's own groups: the date moves forward by itself every this many months. For pet treatments and check-ups it only sets when the next one is suggested. 0 means it does not. Never for an insurance, a medical aid, a lease or a document: their date only changes when the user renews them.",
   },
   person: { type: "string", description: "Who the record belongs to: \"me\" or a name from list_people." },
   locked: { type: "boolean", description: "Lock the record so the phone's fingerprint, face or screen lock is needed to see it." },
@@ -1065,14 +1067,14 @@ const APP_GUIDE = [
   "- Vaultara tracks expiry dates of records (passports, ID cards, licences, permits, visas, insurance policies, bank and store cards, leases, subscriptions, medical aid cards, prescriptions, vaccinations, memberships and warranties) and reminds the user before they expire.",
   "- Bottom tabs: Home, Categories (all records, sorted into categories and groups), Insights and Calendar. The round + button in the middle of the bottom bar adds a record. On a tablet held sideways the tabs are in a bar on the left, with the + at its top. There is no Records tab.",
   "- Home: search bar for records, the Ask Ivy button (sparkle icon), the profile picture which opens Profile, a greeting by first name, Next expiry (the record that expires next with how long is left, Renew and Renewal checklist, and a chip for expired records), then Coming up: how many records expire in the next 30 days, with See all, and up to five rows grouped under Within 7 days and Within 30 days. Each row has a coloured dot, the name, the date and how many days are left, and a \"Start renewing by\" line for records with a lead time. Tap a row to open the record. When nothing is due in 30 days it says \"All clear until\" the next expiry date. Locked records show only \"Locked record\", pinned categories, and the \"Planning a trip?\" card which opens Travel check. Pull down to refresh. The overall numbers (records, expired, due in 30 days, no reminder) are at the top of Insights.",
-  "- Adding a record: tap +, choose a category and group, enter the name and expiry date and choose a reminder. A passport, ID or licence disc can be scanned to fill the form; scanning happens on the phone. \"More details\" has: Repeats, Renewal takes about, notes, renewal cost, whose record it is, photos and PDF files, Lock this record, In my wallet, and Shared with household.",
+  "- Adding a record: tap +, choose a category and group, enter the name and expiry date and choose a reminder. A passport, ID or licence disc can be scanned to fill the form; scanning happens on the phone. \"More details\" has: Renews by itself (for what can), Renewal takes about, notes, renewal cost, whose record it is, photos and PDF files, Lock this record, In my wallet, and Shared with household.",
   "- Editing: open the record in Categories and tap it. Record cards also offer Renew (mark as renewed with the new expiry date and cost, kept in the renewal history), a renewal guide with a checklist, sharing as a link, and Delete.",
   "- Deleted records stay in Profile > Your data > Recently deleted for 30 days, where they can be restored or deleted permanently. The menu (three dots) at the top of Categories also opens Recently deleted.",
   "- Categories screen: preset categories include Health and medical, and Memberships and subscriptions. Tap the pin on a card to keep it at the top; pins sync to every device. The order never changes by itself: pinned first, then presets, then the user's own by name. Categories and groups the user made have a Yours tag, and their card menu has Rename, Change icon (categories only) and Delete. A new category gets an icon picked from its name, which can be tapped to change. Names can use any language and numbers.",
   "- Inside a group: records are split into Expired, Due soon and Valid. The menu at the top sorts by expiry date or name and has Select, which picks several records to move to another group or delete together (a long press also starts it). Person chips filter by whose record it is when records belong to more than one person. An empty group offers Scan to add a record with the camera. Search on a category's groups appears when it has more than eight groups.",
   "- Reminders: the free choices are on the expiry day or 7 days before. Paid plans add 3, 14, 30, 60 or 90 days, custom days, several reminders on one record, and cascade reminders that get more frequent as the deadline nears. The reminder time and the Monthly email summary (sent on the 1st of each month) are in Profile > Notifications.",
   "- Notifications (Profile > Notifications): Allow notifications (reminders only arrive when the phone allows notifications for Vaultara; turning them off is done in the phone's settings), Reminder time, One daily summary instead of separate reminders, Remind me after a record expires (3 and 14 days after, on by default, not for repeating records), Monday summary (a note on Monday morning when something expires that week, off by default), Send a test notification, How reminders work on Android or Not getting reminders? on iPhone, Household and updates (pushes about shared records nobody has renewed and about updates someone sent; sign-in alerts are always sent), and the Monthly email summary with Send me a sample. Reminders greet the user by first name in the first and last reminder, say whose record it is for family members, and never show the name of a locked record. A reminder missed while the phone was off arrives once when the app opens. iPhones keep a limited number of reminders ahead, so opening the app every few weeks plans the next ones.",
-  "- Repeats (for subscriptions): every 1, 3, 6 or 12 months; the date moves forward by itself when it passes. Renewal takes about: Vaultara starts reminding early enough to renew in time.",
+  "- Renews by itself (only for subscriptions, gym and club memberships and the user's own groups): every 1, 3, 6 or 12 months; the date moves forward by itself when it passes, and a notification asks whether it really renewed. The date of an insurance, a medical aid, a lease or a document never moves by itself. Renewal takes about: Vaultara starts reminding early enough to renew in time.",
   "- Lock this record: the phone's fingerprint, face or screen lock is needed to see it. You cannot see the name or details of locked records.",
   "- Insights tab: four numbers at the top (records, expired, due in 30 days, no reminder) that open the records behind them; smart insights swiped one at a time, tinted red, amber or green, each with its action, Later (hides it for a week) and, on paid plans, Ask about this; a Monday recap; the expiry timeline: a note on the busiest month in the next year when it has three or more renewals, then the months (tap a month, then a record to open it); and renewal costs for the next 12 months (paid plans). The speaker button reads every insight aloud. Pull down to refresh. Family and Business plans can pick one person with the chips at the top.",
   "- Calendar tab: Month and List views (switch at the top). Coloured dots mark expiries in the app's one colour scale (red expired, orange within 7 days, amber within 30 days, green later), named in the legend under the month, and a ring marks a reminder day. Swipe left or right to change month, tap the month name to jump to any month, and use Today or Next expiry. Tap a day to see its records, tap it again to see the whole month. Each record has Renew and Renewal checklist; swiping it right also opens Renew. A long press on a day adds a record expiring that day. The menu (three dots) has Calendar link (a live calendar feed, paid plans). Profile > Your data > Export and calendar has Export as PDF (paid plans), Add to calendar, and Calendar link.",
@@ -1417,7 +1419,7 @@ class UserData {
       locked: data.locked === true,
       holderId: !shared && typeof data.holderId === "string" ? data.holderId : null,
       shared,
-      repeatMonths: Number.isInteger(repeat) && repeat > 0 ? repeat : null,
+      repeatMonths: Number.isInteger(repeat) && repeat > 0 && usesRepeat(str(data.subcategoryName, 80), GROUPS_V9) ? repeat : null,
       cost: Number.isFinite(cost) && cost > 0 && CURRENCY_PATTERN.test(currency) ? cost : null,
       currency: CURRENCY_PATTERN.test(currency) ? currency : null,
       inWallet: data.inWallet === true,
@@ -1675,6 +1677,13 @@ async function parseRecordFields(ctx, input, { record = null, creating = false }
     if (months === null || (months !== 0 && !REPEAT_OPTIONS.includes(months))) {
       return { error: "repeat_months must be 0, 1, 3, 6 or 12." };
     }
+    const group = has(out, "groupKey") ? out.groupKey || out.group : record?.group;
+    if (months !== 0 && group && !usesRepeat(group, GROUPS_V9)) {
+      return {
+        error:
+          "The date of this kind of record never moves by itself: an insurance, a medical aid, a lease or a document can lapse. Leave repeat_months out. When it renews by itself with the company, offer to add it to Cancel in time instead.",
+      };
+    }
     out.repeatMonths = months === 0 ? null : months;
   }
 
@@ -1896,7 +1905,16 @@ async function proposeRecord(ctx, input, actions) {
   if (!str(raw.person)) delete raw.person;
   const spoken = has(raw, "expiry_date") && !DATE_PATTERN.test(str(raw.expiry_date));
   const remembered = rememberedDefaults(records, name, holder);
-  const filled = fillMissing(raw, remembered);
+  let filled = fillMissing(raw, remembered);
+  if (filled.includes("repeat_months")) {
+    // The earlier record can be in a group that renews by itself while this
+    // one is not.
+    const group = resolveGroup(raw.group, ctx.groups || GROUPS);
+    if (!usesRepeat(group.groupKey || group.group, GROUPS_V9)) {
+      delete raw.repeat_months;
+      filled = filled.filter((key) => key !== "repeat_months");
+    }
+  }
   const parsed = await parseRecordFields(ctx, raw, { creating: true });
   if (parsed.error) return parsed;
   const f = parsed.fields;
@@ -3158,6 +3176,7 @@ exports.askVaultara = onCall(
     const v24 = version >= 24 && intent === "chat";
     const v25 = version >= 25 && intent === "chat";
     const v26 = version >= 26 && intent === "chat";
+    const v27 = version >= 27 && intent === "chat";
     const v7 = version >= 7 && intent === "chat";
     const v8 = version >= 8 && intent === "chat";
     const v9 = version >= 9;
@@ -3213,6 +3232,8 @@ exports.askVaultara = onCall(
     ctx.v24 = v24;
     ctx.v25 = v25;
     ctx.v26 = v26;
+    // Version 27: a contract that is paid more often than it renews.
+    ctx.v27 = v27;
     // Version 21: the phone's security check-up (which items are still to
     // do), and the latest message, so text read from a photo can never ask
     // for a change.

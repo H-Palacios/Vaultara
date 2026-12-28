@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Belge yenileme yaklaşıyor",
   "calendarTripTitle": "Seyahat: {name}",
   "calendarTripHidden": "Seyahat",
-  "calendarCancelTitle": "İptal için son gün: {name}",
+  "calendarCancelTitle": "İptal için son gün · {name}",
   "calendarCancelHidden": "Zamanında iptal et",
   "calendarCareHidden": "Araba ve ev bakımı",
   "careJobService": "Bakım",

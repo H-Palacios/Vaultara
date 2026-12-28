@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ஆவணப் புதுப்பிப்பு நெருங்குகிறது",
   "calendarTripTitle": "பயணம்: {name}",
   "calendarTripHidden": "பயணம்",
-  "calendarCancelTitle": "ரத்து செய்ய கடைசி நாள்: {name}",
+  "calendarCancelTitle": "ரத்து செய்ய கடைசி நாள் · {name}",
   "calendarCancelHidden": "சரியான நேரத்தில் ரத்து செய்யுங்கள்",
   "calendarCareHidden": "கார் மற்றும் வீட்டுப் பராமரிப்பு",
   "careJobService": "சர்வீஸ்",

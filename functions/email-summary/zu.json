@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Ukuvuselelwa kwedokhumenti kuyasondela",
   "calendarTripTitle": "Uhambo: {name}",
   "calendarTripHidden": "Uhambo",
-  "calendarCancelTitle": "Usuku lokugcina lokukhansela: {name}",
+  "calendarCancelTitle": "Usuku lokugcina lokukhansela · {name}",
   "calendarCancelHidden": "Khansela ngesikhathi",
   "calendarCareHidden": "Ukunakekelwa kwemoto nekhaya",
   "careJobService": "Isevisi",

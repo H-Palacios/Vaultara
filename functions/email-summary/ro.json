@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Se apropie reînnoirea unui document",
   "calendarTripTitle": "Călătorie: {name}",
   "calendarTripHidden": "Călătorie",
-  "calendarCancelTitle": "Ultima zi pentru anulare: {name}",
+  "calendarCancelTitle": "Ultima zi pentru anulare · {name}",
   "calendarCancelHidden": "Anulează la timp",
   "calendarCareHidden": "Îngrijirea mașinii și a casei",
   "careJobService": "Revizie",

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "S'acosta la renovació d'un document",
   "calendarTripTitle": "Viatge: {name}",
   "calendarTripHidden": "Viatge",
-  "calendarCancelTitle": "Últim dia per cancel·lar: {name}",
+  "calendarCancelTitle": "Últim dia per cancel·lar · {name}",
   "calendarCancelHidden": "Cancel·la a temps",
   "calendarCareHidden": "Cura del cotxe i la casa",
   "careJobService": "Revisió",

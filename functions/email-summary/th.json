@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ใกล้ถึงเวลาต่ออายุเอกสาร",
   "calendarTripTitle": "การเดินทาง: {name}",
   "calendarTripHidden": "การเดินทาง",
-  "calendarCancelTitle": "วันสุดท้ายที่ยกเลิกได้: {name}",
+  "calendarCancelTitle": "วันสุดท้ายที่ยกเลิกได้ · {name}",
   "calendarCancelHidden": "ยกเลิกให้ทันเวลา",
   "calendarCareHidden": "การดูแลรถและบ้าน",
   "careJobService": "เข้าศูนย์",

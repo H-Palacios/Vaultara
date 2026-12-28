@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "نوێکردنەوەی بەڵگەنامە نزیک دەبێتەوە",
   "calendarTripTitle": "گەشت: {name}",
   "calendarTripHidden": "گەشت",
-  "calendarCancelTitle": "دوا ڕۆژی هەڵوەشاندنەوە: {name}",
+  "calendarCancelTitle": "دوا ڕۆژی هەڵوەشاندنەوە · {name}",
   "calendarCancelHidden": "لە کاتی خۆیدا هەڵیبوەشێنەوە",
   "calendarCareHidden": "چاودێری ئۆتۆمبێل و ماڵ",
   "careJobService": "سێرڤیس",

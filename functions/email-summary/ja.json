@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "書類の更新が近づいています",
   "calendarTripTitle": "旅行: {name}",
   "calendarTripHidden": "旅行",
-  "calendarCancelTitle": "解約できる最終日：{name}",
+  "calendarCancelTitle": "解約できる最終日 · {name}",
   "calendarCancelHidden": "期限内に解約",
   "calendarCareHidden": "車と家のお手入れ",
   "careJobService": "点検整備",

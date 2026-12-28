@@ -3,7 +3,7 @@
 // Ask Ivy, the to-do list and the calendar link all read them here, so they
 // always show the same days.
 
-const { contractStatus, noticeOf, weekendFor } = require("./contract-days");
+const { contractStatus, noticeOf, paymentDays, weekendFor } = require("./contract-days");
 const { careDue } = require("./care-days");
 
 const MAX_CONTRACTS = 100;
@@ -14,6 +14,8 @@ const MAX_TASKS = 20;
 const MAX_SAVED_TASKS = 40;
 const MAX_RECORDS = 8;
 const MAX_VISITS = 60;
+// How far What leaves the account next looks ahead. NextPayments.days.
+const PAYMENT_DAYS = 30;
 
 const REPEATS = [1, 3, 6, 12];
 // How often a job can come back, in months. CareTask.monthOptions in the app.
@@ -58,13 +60,18 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
       const notice = noticeOf(data.noticeAmount, data.noticeUnit);
       const repeatMonths = REPEATS.includes(data.repeatMonths) ? data.repeatMonths : 12;
       const trialUntilDay = dayFrom(ctx, data.trialUntil);
+      const payMonths = REPEATS.includes(data.payMonths) ? data.payMonths : null;
+      const paysDay = dayFrom(ctx, data.paysOn);
+      const endsDay = dayFrom(ctx, data.endsOn);
+      const cancelled = dayFrom(ctx, data.cancelledOn) !== null;
+      const price = money(data);
       const status = contractStatus(
         {
           renewsDay: savedDay,
           repeatMonths,
           notice,
           keptUntilDay: dayFrom(ctx, data.keptUntil),
-          cancelled: dayFrom(ctx, data.cancelledOn) !== null,
+          cancelled,
           trialUntilDay,
         },
         ctx.today,
@@ -77,11 +84,18 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
         savedDay,
         repeatMonths,
         notice,
-        ...money(data),
+        ...price,
+        payMonths,
+        paysDay,
+        // The days it takes money in the next 30 days.
+        paysNext:
+          price.cost === null || price.currency === null
+            ? []
+            : paymentDays({ renewsDay: savedDay, repeatMonths, payMonths, paysDay, cancelled, endsDay, trialUntilDay }, ctx.today, PAYMENT_DAYS),
         previousCost: Number(data.previousCost) > 0 ? Number(data.previousCost) : null,
         trialUntilDay,
         recordId: str(data.recordId, 200) || null,
-        endsDay: dayFrom(ctx, data.endsOn),
+        endsDay,
         ...status,
       });
     }
@@ -168,6 +182,7 @@ module.exports = function build({ str, dayNumber, toMillis, logger }) {
   return { contracts, careThings };
 };
 
+module.exports.PAYMENT_DAYS = PAYMENT_DAYS;
 module.exports.MAX_CONTRACTS = MAX_CONTRACTS;
 module.exports.MAX_THINGS = MAX_THINGS;
 module.exports.MAX_TASKS = MAX_TASKS;

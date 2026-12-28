@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Document renewal coming up",
   "calendarTripTitle": "Trip: {name}",
   "calendarTripHidden": "Trip",
-  "calendarCancelTitle": "Last day to cancel: {name}",
+  "calendarCancelTitle": "Last day to cancel · {name}",
   "calendarCancelHidden": "Cancel in time",
   "calendarCareHidden": "Car and home care",
   "careJobService": "Service",

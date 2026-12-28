@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Kuhuisha hati kunakaribia",
   "calendarTripTitle": "Safari: {name}",
   "calendarTripHidden": "Safari",
-  "calendarCancelTitle": "Siku ya mwisho ya kughairi: {name}",
+  "calendarCancelTitle": "Siku ya mwisho ya kughairi · {name}",
   "calendarCancelHidden": "Ghairi kwa wakati",
   "calendarCareHidden": "Utunzaji wa gari na nyumba",
   "careJobService": "Huduma",

@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "دستاویز کی تجدید قریب ہے",
   "calendarTripTitle": "سفر: {name}",
   "calendarTripHidden": "سفر",
-  "calendarCancelTitle": "منسوخ کرنے کا آخری دن: {name}",
+  "calendarCancelTitle": "منسوخ کرنے کا آخری دن · {name}",
   "calendarCancelHidden": "وقت پر منسوخ کریں",
   "calendarCareHidden": "گاڑی اور گھر کی دیکھ بھال",
   "careJobService": "سروس",

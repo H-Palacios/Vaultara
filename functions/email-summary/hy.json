@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Մոտենում է փաստաթղթի երկարաձգումը",
   "calendarTripTitle": "Ուղևորություն՝ {name}",
   "calendarTripHidden": "Ուղևորություն",
-  "calendarCancelTitle": "Չեղարկելու վերջին օրը՝ {name}",
+  "calendarCancelTitle": "Չեղարկելու վերջին օրը՝ · {name}",
   "calendarCancelHidden": "Չեղարկեք ժամանակին",
   "calendarCareHidden": "Մեքենայի և տան խնամք",
   "careJobService": "Սպասարկում",

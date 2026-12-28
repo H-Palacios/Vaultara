@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "દસ્તાવેજ રિન્યૂ કરવાનો સમય નજીક છે",
   "calendarTripTitle": "પ્રવાસ: {name}",
   "calendarTripHidden": "પ્રવાસ",
-  "calendarCancelTitle": "રદ કરવાનો છેલ્લો દિવસ: {name}",
+  "calendarCancelTitle": "રદ કરવાનો છેલ્લો દિવસ · {name}",
   "calendarCancelHidden": "સમયસર રદ કરો",
   "calendarCareHidden": "કાર અને ઘરની સંભાળ",
   "careJobService": "સર્વિસ",

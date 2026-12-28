@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Dokumenthernuwing kom nader",
   "calendarTripTitle": "Reis: {name}",
   "calendarTripHidden": "Reis",
-  "calendarCancelTitle": "Laaste dag om te kanselleer: {name}",
+  "calendarCancelTitle": "Laaste dag om te kanselleer · {name}",
   "calendarCancelHidden": "Kanselleer betyds",
   "calendarCareHidden": "Motor- en huisversorging",
   "careJobService": "Diens",

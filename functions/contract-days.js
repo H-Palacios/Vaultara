@@ -93,4 +93,25 @@ function contractStatus(contract, today, weekend) {
   };
 }
 
-module.exports = { weekendFor, noticeOf, lastDayToCancel, contractStatus };
+// The days a contract takes money from today on, up to and with today plus
+// [days], given as { renewsDay, repeatMonths, payMonths, paysDay, cancelled,
+// endsDay, trialUntilDay }. A contract for a year is often paid every month,
+// from paysDay on. What is cancelled is still paid until it ends, and nothing
+// is taken while a trial is free. The same as NextPayments in the app.
+function paymentDays(contract, today, days) {
+  const repeat = REPEATS.includes(contract.repeatMonths) ? contract.repeatMonths : 12;
+  const apart = REPEATS.includes(contract.payMonths);
+  const first = apart ? contract.paysDay : contract.renewsDay;
+  const out = [];
+  if (!Number.isInteger(first)) return out;
+  if (contract.cancelled && !Number.isInteger(contract.endsDay)) return out;
+  for (let step = 0; ; step += 1) {
+    const day = addMonths(first, (apart ? contract.payMonths : repeat) * step);
+    if (day > today + days) return out;
+    if (contract.cancelled && day >= contract.endsDay) return out;
+    if (day < today || (Number.isInteger(contract.trialUntilDay) && day < contract.trialUntilDay)) continue;
+    out.push(day);
+  }
+}
+
+module.exports = { weekendFor, noticeOf, lastDayToCancel, contractStatus, paymentDays };

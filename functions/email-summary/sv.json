@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Förnyelse av dokument närmar sig",
   "calendarTripTitle": "Resa: {name}",
   "calendarTripHidden": "Resa",
-  "calendarCancelTitle": "Sista dagen att säga upp: {name}",
+  "calendarCancelTitle": "Sista dagen att säga upp · {name}",
   "calendarCancelHidden": "Säg upp i tid",
   "calendarCareHidden": "Skötsel av bil och hem",
   "careJobService": "Service",

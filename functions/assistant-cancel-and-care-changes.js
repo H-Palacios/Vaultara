@@ -134,6 +134,7 @@ module.exports = function build(h) {
     "- The cancellation email and the calendar open after the yes, and the user finishes there. Say so before asking for the yes.",
     ...(more
       ? [
+          "- For what leaves the account next, say the total first and then the first two or three with their day.",
           "- For a free trial, say the day it takes money and that you will remind them two days before.",
           "- How to cancel with a company, or a recall: say the one or two things that matter, and that the official page is on the screen. Never read out a web address.",
           "- After a job is done, ask in one short question whether there is a guarantee and whether the garage said what comes next.",

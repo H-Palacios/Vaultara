@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "Nûkirina belgeyê nêzîk e",
   "calendarTripTitle": "Rêwîtî: {name}",
   "calendarTripHidden": "Rêwîtî",
-  "calendarCancelTitle": "Roja dawî ya betalkirinê: {name}",
+  "calendarCancelTitle": "Roja dawî ya betalkirinê · {name}",
   "calendarCancelHidden": "Di wextê xwe de betal bike",
   "calendarCareHidden": "Lênêrîna otomobîl û malê",
   "careJobService": "Servîs",

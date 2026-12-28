@@ -36,7 +36,7 @@
   "calendarHiddenRenew": "ලේඛන අලුත් කිරීම ළඟයි",
   "calendarTripTitle": "ගමන: {name}",
   "calendarTripHidden": "ගමන",
-  "calendarCancelTitle": "අවලංගු කළ හැකි අවසන් දිනය: {name}",
+  "calendarCancelTitle": "අවලංගු කළ හැකි අවසන් දිනය · {name}",
   "calendarCancelHidden": "නියමිත වේලාවට අවලංගු කරන්න",
   "calendarCareHidden": "මෝටර් රථය සහ නිවස රැකබලා ගැනීම",
   "careJobService": "සේවාව",

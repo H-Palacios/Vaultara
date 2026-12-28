@@ -95,6 +95,17 @@ function wantsTools(options) {
   return options.tools && (!options.people || options.people.includes("me"));
 }
 
+// The pet or person each record is for, by the id of the record. A locked
+// record keeps its name to itself.
+function holdersOf(records, people) {
+  const holders = new Map();
+  for (const r of records) {
+    const name = r.locked || !r.holderId ? null : people.get(r.holderId);
+    if (name) holders.set(r.id, name);
+  }
+  return holders;
+}
+
 function linksFor(token) {
   const httpsUrl = `${functionsBase()}/calendarFeed?t=${token}`;
   const webcalUrl = httpsUrl.replace(/^https:\/\//, "webcal://");
@@ -458,7 +469,7 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
 
     const now = Date.now();
     const options = cleanOptions(feedSnap.data()?.options);
-    const { records } = await loadRecords(uid, userData);
+    const { records, people } = await loadRecords(uid, userData, { withPeople: wantsTools(options) });
     const trips = options.trips ? await loadTrips(uid, now) : [];
     const offsetMinutes = userOffset(userData);
     const tools = wantsTools(options)
@@ -466,6 +477,7 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
           userRef: db.collection("users").doc(uid),
           offset: offsetMinutes,
           today: todayNumber(offsetMinutes, now),
+          holders: holdersOf(records, people),
           me: { residence: typeof userData.residence === "string" ? userData.residence.trim().toUpperCase() || null : null },
         })
       : [];
@@ -501,4 +513,4 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
 });
 
 
-exports._test = { buildCalendar, cleanOptions, filterRecords };
+exports._test = { buildCalendar, cleanOptions, filterRecords, holdersOf };
