@@ -1,53 +1,56 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/features/reminders/logic/rolled_notice.dart';
 import 'package:vaultara/features/records/logic/record_defaults.dart';
 import 'package:vaultara/features/records/logic/record_details.dart';
+import 'package:vaultara/features/records/logic/renewal_suggestion.dart';
+import 'package:vaultara/l10n/app_localizations.dart';
 
 void main() {
-  test('Renews by itself shows for things that renew on their own', () {
+  test('Renews by itself shows for what is paid again and again', () {
     for (final group in <String>[
       'subscriptions',
       'gym_memberships',
-      'vehicle_insurances',
-      'medical_aid_cards',
-      'lease_agreements',
+      'club_memberships',
     ]) {
       expect(RecordDetails.renewsByItself(group), isTrue, reason: group);
     }
   });
 
-  test('documents, licences, cards and warranties do not show it', () {
+  test('an insurance, a medical aid, a lease or a document does not', () {
     for (final group in <String>[
+      'vehicle_insurances',
+      'property_insurances',
+      'life_insurances',
+      'health_insurances',
+      'travel_insurances',
+      'pet_insurances',
+      'medical_aid_cards',
+      'lease_agreements',
       'passports',
       'driving_licences',
       'vehicle_registrations',
       'debit_and_credit_cards',
       'warranties',
+      'pet_vaccinations',
     ]) {
       expect(RecordDetails.renewsByItself(group), isFalse, reason: group);
+      expect(RepeatDates.usesRepeat(group), isFalse, reason: group);
+      expect(
+        RecordDefaults.forGroup(group).repeatMonths,
+        isNull,
+        reason: group,
+      );
     }
     expect(RecordDetails.renewsByItself(null), isFalse);
+    expect(RecordDetails.renewsByItself(''), isFalse);
   });
 
   test("the user's own groups show it", () {
     expect(RecordDetails.renewsByItself('my_boat_club'), isTrue);
-  });
-
-  test('a licence disc and travel cover no longer repeat by default', () {
-    expect(
-      RecordDefaults.forGroup('vehicle_registrations').repeatMonths,
-      isNull,
-    );
-    expect(RecordDefaults.forGroup('travel_insurances').repeatMonths, isNull);
-    expect(RecordDefaults.forGroup('vehicle_insurances').repeatMonths, 12);
-  });
-
-  test('a lease needs a new agreement, so it no longer repeats by default', () {
-    expect(RecordDefaults.forGroup('lease_agreements').repeatMonths, isNull);
-    // Still offered, for a lease that really does roll on by itself.
-    expect(RecordDetails.renewsByItself('lease_agreements'), isTrue);
   });
 
   TrackedItem record(String group, int? repeat, {bool deleted = false}) =>
@@ -63,24 +66,63 @@ void main() {
         isDeleted: deleted,
       );
 
-  test('insurance moves forward by itself, pet care only when renewed', () {
-    expect(RepeatDates.rollsByItself(record('vehicle_insurances', 12)), isTrue);
+  test('only what is paid again and again moves forward by itself', () {
     expect(RepeatDates.rollsByItself(record('subscriptions', 1)), isTrue);
+    expect(RepeatDates.rollsByItself(record('my_boat_club', 12)), isTrue);
+    // A policy that lapsed has to show as expired.
+    expect(
+      RepeatDates.rollsByItself(record('vehicle_insurances', 12)),
+      isFalse,
+    );
+    expect(RepeatDates.rollsByItself(record('lease_agreements', 12)), isFalse);
     // Pet care keeps its repeat for the next suggested date, but a missed
     // flea treatment must not look done.
+    expect(RepeatDates.usesRepeat('pet_treatments'), isTrue);
     expect(RepeatDates.rollsByItself(record('pet_treatments', 3)), isFalse);
     expect(RepeatDates.rollsByItself(record('pet_checkups', 12)), isFalse);
     expect(RecordDefaults.forGroup('pet_treatments').repeatMonths, 3);
+    expect(RepeatDates.rollsByItself(record('subscriptions', null)), isFalse);
     expect(
-      RepeatDates.rollsByItself(record('vehicle_insurances', null)),
+      RepeatDates.rollsByItself(record('subscriptions', 1, deleted: true)),
       isFalse,
     );
-    expect(
-      RepeatDates.rollsByItself(
-        record('vehicle_insurances', 12, deleted: true),
-      ),
-      isFalse,
-    );
+  });
+
+  test('a repeat that was saved on an insurance before is not used', () {
+    int? read(String group) => TrackedItem.fromMap('r1', <String, dynamic>{
+      'name': 'Record',
+      'expiryDate': Timestamp.fromDate(DateTime(2027, 1, 17)),
+      'categoryKey': 'insurance_and_cover',
+      'categoryLabel': 'Insurance',
+      'subcategoryName': group,
+      'repeatMonths': 12,
+    }).repeatMonths;
+    expect(read('vehicle_insurances'), isNull);
+    expect(read('pet_insurances'), isNull);
+    expect(read('subscriptions'), 12);
+    expect(read('pet_checkups'), 12);
+    expect(read('my_boat_club'), 12);
+  });
+
+  test('an insurance or a medical aid is renewed for a year', () {
+    for (final group in <String>[
+      'vehicle_insurances',
+      'pet_insurances',
+      'medical_aid_cards',
+    ]) {
+      final plan = RenewalSuggestion.suggest(
+        record(group, null),
+        now: DateTime(2026, 2, 20),
+      );
+      expect(plan?.date, DateTime(2027, 3, 1), reason: group);
+      expect(plan?.basis, RenewalBasis.typical, reason: group);
+    }
+  });
+
+  test('the notification asks, and does not say that it happened', () {
+    final loc = lookupAppLocalizations(const Locale('en'));
+    expect(loc.rolledTitle('Netflix'), 'Did Netflix renew?');
+    expect(loc.rolledTitleLocked, 'Did a locked record renew?');
   });
 
   group('renewed-by-itself notice', () {

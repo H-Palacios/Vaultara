@@ -3,6 +3,7 @@ import 'package:vaultara/core/data/models/sealed_references.dart';
 import 'package:vaultara/core/data/models/renewal_entry.dart';
 import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
+import 'package:vaultara/core/util/repeat_dates.dart';
 
 class TrackedItem {
   String? id;
@@ -464,7 +465,9 @@ class TrackedItem {
       renewalCost: (map['renewalCost'] as num?)?.toDouble(),
       costCurrency: map['costCurrency'] as String?,
       attachments: RecordAttachment.listFrom(map['attachments']),
-      repeatMonths: _readRepeat(map['repeatMonths']),
+      repeatMonths: RepeatDates.usesRepeat(map['subcategoryName'] as String?)
+          ? _readRepeat(map['repeatMonths'])
+          : null,
       locked: map['locked'] == true,
       inWallet: map['inWallet'] == true,
       keptIn: map['keptIn'] is String ? map['keptIn'] as String : null,

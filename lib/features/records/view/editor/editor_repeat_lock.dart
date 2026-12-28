@@ -33,7 +33,10 @@ class EditorRepeatField extends StatelessWidget {
     final careRoutine = RepeatDates.movesWhenDone(group);
 
     final items = <DropdownMenuItem<int>>[
-      DropdownMenuItem<int>(value: 0, child: look.item(loc.repeatNever)),
+      DropdownMenuItem<int>(
+        value: 0,
+        child: look.item(careRoutine ? loc.repeatNever : loc.renewsNo),
+      ),
       for (final months in TrackedItem.repeatOptions)
         DropdownMenuItem<int>(
           value: months,

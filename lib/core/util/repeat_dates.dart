@@ -1,4 +1,5 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/data/preset_catalog.dart';
 
 /// The dates a repeating record comes round again.
 ///
@@ -22,15 +23,35 @@ class RepeatDates {
     'pet_checkups',
   };
 
+  /// Built-in groups that are paid again and again until someone cancels
+  /// them. An insurance, a medical aid or a lease is not one of them: it can
+  /// lapse, and a date that moved by itself would hide that.
+  static const Set<String> paidAgain = <String>{
+    'subscriptions',
+    'gym_memberships',
+    'club_memberships',
+  };
+
   /// Whether records in [group] move forward only when renewed by hand.
   static bool movesWhenDone(String? group) => movedWhenDone.contains(group);
 
-  /// Whether [record]'s date moves forward by itself once it has passed:
-  /// it repeats and it is not a care routine.
+  /// Whether records in [group] can renew by themselves: the ones that are
+  /// paid again and again, and the user's own groups.
+  static bool renewsByItself(String? group) =>
+      group != null &&
+      group.isNotEmpty &&
+      (paidAgain.contains(group) || PresetCatalog.categoryOf(group) == null);
+
+  /// Whether a repeat means anything for records in [group]. Any other group
+  /// has none, also when an earlier version of the app saved one.
+  static bool usesRepeat(String? group) =>
+      renewsByItself(group) || movesWhenDone(group);
+
+  /// Whether [record]'s date moves forward by itself once it has passed.
   static bool rollsByItself(TrackedItem record) =>
       (record.repeatMonths ?? 0) > 0 &&
       !record.isDeleted &&
-      !movesWhenDone(record.subcategoryName);
+      renewsByItself(record.subcategoryName);
 
   /// [date] moved on by [months] calendar months. The day is kept, or the
   /// last day of a shorter month is used (31 January + 1 month is

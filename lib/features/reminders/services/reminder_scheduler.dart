@@ -529,7 +529,7 @@ class ReminderScheduler {
   /// or a nudge after the record expired.
   static bool isUrgentStep(int offsetDays) => offsetDays <= urgentDays;
 
-  /// First id for the "renewed by itself" notices (up to [_rolledMax]),
+  /// First id for the "Did it renew?" notices (up to [_rolledMax]),
   /// after the appointment reminders (0x64000070 to 0x640000B0).
   static const int kRolledNotificationId = 0x640000C0;
   static const int _rolledMax = 3;
@@ -556,7 +556,7 @@ class ReminderScheduler {
         final item = entry.record;
         final title = item.locked
             ? loc.rolledTitleLocked
-            : loc.rolledTitle(item.name);
+            : loc.rolledTitle(RecordDisplayName.of(item, loc));
         await _plugin.show(
           kRolledNotificationId + slot,
           title,

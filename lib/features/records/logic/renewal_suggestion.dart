@@ -27,6 +27,8 @@ class RenewalSuggestion {
     'life_insurances': 12,
     'health_insurances': 12,
     'travel_insurances': 12,
+    'pet_insurances': 12,
+    'medical_aid_cards': 12,
     'debit_and_credit_cards': 48,
     'store_cards': 36,
     'professional_licences': 12,

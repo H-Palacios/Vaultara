@@ -201,10 +201,10 @@ void main() {
   test('a locked record that renewed by itself is called locked', () {
     // Its name stays hidden, but the notification says it is a locked one,
     // like every other notification about a locked record.
-    expect(loc.rolledTitleLocked, 'A locked record renewed by itself');
+    expect(loc.rolledTitleLocked, 'Did a locked record renew?');
     expect(loc.rolledTitleLocked, contains('locked'));
     final af = lookupAppLocalizations(const Locale('af'));
-    expect(af.rolledTitleLocked, startsWith("'n Gesluite"));
+    expect(af.rolledTitleLocked, contains('gesluite rekord'));
     expect(
       af.rolledTitleLocked.toLowerCase(),
       contains(af.dailyDigestLockedRecord.replaceFirst("'n ", '')),

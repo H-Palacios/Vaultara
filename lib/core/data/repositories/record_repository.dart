@@ -837,7 +837,6 @@ class RecordRepository {
   }) async {
     final record = findById(recordId);
     if (record == null || !canEdit(record) || record.isDeleted) return false;
-    if (!RepeatDates.rollsByItself(record)) return false;
     if (DateUtils.dateOnly(record.expiryDate) != DateUtils.dateOnly(to)) {
       return false;
     }

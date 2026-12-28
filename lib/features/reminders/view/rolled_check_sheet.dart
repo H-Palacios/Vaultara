@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+import 'package:vaultara/features/family/logic/record_display_name.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/data/repositories/record_repository.dart';
@@ -9,7 +10,7 @@ import 'package:vaultara/core/view/widgets/app_sheet.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/reminders/logic/rolled_notice.dart';
 
-/// Opened from the "renewed by itself" notification. Vaultara cannot see
+/// Opened from the "Did it renew?" notification. Vaultara cannot see
 /// whether a debit order went through, so it asks: if the record did not
 /// renew, the old date comes back and the record stops moving by itself,
 /// so it shows as expired and gets the usual reminders.
@@ -31,7 +32,10 @@ class RolledCheckSheet {
       wideStyle: WideSheetStyle.dialog,
       showDragHandle: true,
       builder: (_) => SingleChildScrollView(
-        child: _Body(name: record.name, notice: notice),
+        child: _Body(
+          name: RecordDisplayName.of(record, AppLocalizations.of(context)),
+          notice: notice,
+        ),
       ),
     );
     if (renewed != false || !context.mounted) return;
