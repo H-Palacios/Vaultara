@@ -62,12 +62,9 @@ class AppInputDecorations {
         fontWeight: FontWeight.w400,
       ),
       labelText: labelVisible ? labelText : null,
-      floatingLabelStyle: TextStyle(
-        color: scheme.primary,
-        backgroundColor: scheme.brightness == Brightness.dark
-            ? scheme.surface
-            : Colors.transparent,
-      ),
+      // No colour behind it: the border already leaves room for the label,
+      // and on a sheet a colour shows as a box.
+      floatingLabelStyle: TextStyle(color: scheme.primary),
       filled: true,
       fillColor: fill,
       contentPadding: _contentPadding,
