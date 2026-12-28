@@ -113,7 +113,8 @@ class TourSamples {
   }
 
   /// Two contracts for the Cancel in time tour: one with a last day coming
-  /// up and one that costs more than before.
+  /// up that is paid every month and costs more than before, and one that
+  /// renews every month.
   static List<RenewingContract> contracts(AppLocalizations loc) =>
       <RenewingContract>[
         RenewingContract(
@@ -122,9 +123,11 @@ class TourSamples {
           company: 'Seaview',
           renewsOn: _inDays(50),
           notice: NoticePeriod.of(30, NoticeUnit.days),
-          cost: 420,
+          cost: 42,
           currency: 'GBP',
-          previousCost: 380,
+          payMonths: 1,
+          paysOn: _inDays(5),
+          previousCost: 38,
         ),
         RenewingContract(
           id: 'tour-contract-music',

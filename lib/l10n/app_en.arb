@@ -12807,11 +12807,11 @@
   "@rolledBody": {
     "description": "rolledBody"
   },
-  "rolledTitle": "{name} renewed by itself",
+  "rolledTitle": "Did {name} renew?",
   "@rolledTitle": {
     "description": "rolledTitle"
   },
-  "rolledTitleLocked": "A locked record renewed by itself",
+  "rolledTitleLocked": "Did a locked record renew?",
   "@rolledTitleLocked": {
     "description": "rolledTitleLocked"
   },
@@ -14105,10 +14105,10 @@
   "contractsSubtitle": "The last day to cancel before it renews",
   "contractsEmpty": "Insurance, gym and phone contracts often renew by themselves. Add one to see the last day to cancel and get a reminder a week before.",
   "contractAdd": "Add a contract",
-  "contractRenewsOn": "Renews on",
+  "contractRenewsOn": "Ends or renews on",
   "contractNotice": "Notice period",
-  "contractFindNotice": "Look up the notice period in your contract: how long before the renewal you must tell the company.",
-  "contractLastDay": "Last day to cancel: {date}",
+  "contractFindNotice": "Look up the notice period in your contract. It says how long before the renewal you must tell the company.",
+  "contractLastDay": "Last day to cancel {date}",
   "@contractLastDay": {
     "placeholders": {
       "date": {
@@ -14146,7 +14146,7 @@
   "contractICancelled": "I cancelled it",
   "contractKeep": "Keep it",
   "contractWrite": "Write cancellation",
-  "contractLetterSubject": "Cancellation: {name}",
+  "contractLetterSubject": "Cancellation of {name}",
   "@contractLetterSubject": {
     "placeholders": {
       "name": {
@@ -14168,7 +14168,7 @@
   "contractNumberNotSaved": "Only used in this letter. It is not saved.",
   "contractLetterNote": "Nothing is sent until you press send in your email app. Some companies only accept a call or their own form.",
   "contractAskIvy": "Let Ivy write it",
-  "contractFromRecords": "From your records",
+  "contractFromRecords": "Fill in from a record",
   "contractCancelBy": "Cancel {name} by {date}",
   "@contractCancelBy": {
     "placeholders": {
@@ -14229,7 +14229,7 @@
       }
     }
   },
-  "careDistancePassed": "Due now: it was due at {distance}",
+  "careDistancePassed": "Due now, it was due at {distance}",
   "@careDistancePassed": {
     "placeholders": {
       "distance": {
@@ -14246,7 +14246,7 @@
       }
     }
   },
-  "careDueAbout": "Due about {date}, based on how much you drive",
+  "careDueAbout": "Due around {date}, based on how much you drive",
   "@careDueAbout": {
     "placeholders": {
       "date": {
@@ -14335,7 +14335,7 @@
       }
     }
   },
-  "careFreeUsed": "Free: {count} of {limit} jobs",
+  "careFreeUsed": "{count} of {limit} free jobs used",
   "@careFreeUsed": {
     "placeholders": {
       "count": {
@@ -14401,7 +14401,7 @@
   "careNextWhen": "Add a day or a distance.",
   "careOnlyOnce": "Only once",
   "careSpentThisYear": "Spent this year",
-  "contractsFreeUsed": "Free: {count} of {limit} contracts",
+  "contractsFreeUsed": "{count} of {limit} free contracts used",
   "@contractsFreeUsed": {
     "placeholders": {
       "count": {
@@ -14545,5 +14545,42 @@
     }
   },
   "registrationFailed": "Registration failed. Please try again.",
-  "statementCurrencyCheck": "The statement does not say which currency it is in. Check that this one is right."
+  "statementCurrencyCheck": "The statement does not say which currency it is in. Check that this one is right.",
+  "contractFollow": "Add to Cancel in time",
+  "contractFollowFill": "Fill in the notice period to see the last day to cancel",
+  "contractFollowDay": "The last day to cancel is {date}. You get a reminder a week before and the day before.",
+  "@contractFollowDay": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractFollowUnknown": "You get a reminder to look up the notice period in your contract",
+  "contractEndsOrRenews": "Ends or renews on {date}",
+  "@contractEndsOrRenews": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractTrialFrom": "Takes money from {date}",
+  "@contractTrialFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "contractPayEvery": "How often you pay",
+  "contractNextPayment": "Next payment on",
+  "paymentsNextTitle": "Leaving your account next",
+  "paymentsNextDays": "Next 30 days",
+  "tourCancelNextBody": "See what leaves your account in the next 30 days and what it comes to.",
+  "careRecordsCar": "Records for this car",
+  "careRecordsHome": "Records for this home",
+  "careStartCar": "Get a reminder for the next service, tyres and battery",
+  "careStartHome": "Get a reminder for the smoke alarm, gas check and air conditioner",
+  "renewsNo": "No"
 }

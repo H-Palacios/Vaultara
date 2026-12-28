@@ -47,6 +47,10 @@ void main() {
     'paymentLastPaid': l.paymentLastPaid('DAY'),
     'careFreeUsed': l.careFreeUsed(1, 3),
     'contractsFreeUsed': l.contractsFreeUsed(1, 3),
+    'contractEndsOrRenews': l.contractEndsOrRenews('DAY'),
+    'contractTrialFrom': l.contractTrialFrom('DAY'),
+    'contractFollowDay': l.contractFollowDay('DAY'),
+    'rolledTitle': l.rolledTitle('NAME'),
     'careLimitReached': l.careLimitReached(3),
     'contractsLimitReached': l.contractsLimitReached(3),
     'findPaymentsReading': l.findPaymentsReading(7),
@@ -70,6 +74,7 @@ void main() {
     'paymentPerYear': <String>['FAR'],
     'careFreeUsed': <String>['1', '3'],
     'contractsFreeUsed': <String>['1', '3'],
+    'rolledTitle': <String>['NAME'],
     'careLimitReached': <String>['3'],
     'contractsLimitReached': <String>['3'],
     'findPaymentsReading': <String>['7'],
@@ -218,6 +223,77 @@ void main() {
       if (locale.languageCode == 'en') continue;
       for (var i = 0; i < own.length; i++) {
         expect(own[i], isNot(english[i]), reason: '$locale');
+      }
+    }
+  });
+
+  test('the new lines have their own words in every language', () {
+    List<String> lines(AppLocalizations l) => <String>[
+      l.contractFollow,
+      l.contractFollowFill,
+      l.contractFollowUnknown,
+      l.contractPayEvery,
+      l.contractNextPayment,
+      l.contractRenewsOn,
+      l.contractFromRecords,
+      l.paymentsNextTitle,
+      l.paymentsNextDays,
+      l.tourCancelNextBody,
+      l.careRecordsCar,
+      l.careRecordsHome,
+      l.careStartCar,
+      l.careStartHome,
+    ];
+    final english = lines(en);
+    for (final locale in AppLocalizations.supportedLocales) {
+      final own = lines(lookupAppLocalizations(locale));
+      expect(own.toSet().length, own.length, reason: '$locale $own');
+      if (locale.languageCode == 'en') continue;
+      for (var i = 0; i < own.length; i++) {
+        expect(own[i], isNot(english[i]), reason: '$locale');
+      }
+    }
+    // The switch is called after the screen it adds to.
+    expect(en.contractFollow, contains(en.contractsTitle));
+  });
+
+  test('the texts of both features have no colon, in any language', () {
+    // The names of the texts of Cancel in time, Find what I pay for and Car
+    // and home care.
+    final ours = RegExp(
+      r'^(contract|care|trial|notice|payment|findPayments|statement|rolled|'
+      r'tourCancel|tourCare)[A-Z]|^contractsTitle$',
+    );
+    final colon = RegExp('[:\uFF1A\u1366\u17D6]');
+    final left = <String>[];
+    for (final file in Directory('lib/l10n').listSync().whereType<File>()) {
+      if (!file.path.endsWith('.arb')) continue;
+      final data = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+      for (final entry in data.entries) {
+        final text = entry.value;
+        if (text is! String || !ours.hasMatch(entry.key)) continue;
+        if (colon.hasMatch(text)) left.add('${file.path} ${entry.key} $text');
+      }
+    }
+    expect(left, isEmpty);
+  });
+
+  test('the code of both features puts no colon behind a word', () {
+    // Such as '${loc.contractRenewsOn}: $day'.
+    final joined = RegExp(r'''\}: ?['"\$]''');
+    final raw = RegExp(r'Text\(\s*(record|contract)\.name');
+    for (final folder in const <String>[
+      'lib/features/cancel_in_time',
+      'lib/features/care',
+      'lib/features/statement',
+    ]) {
+      for (final file
+          in Directory(folder).listSync(recursive: true).whereType<File>()) {
+        final code = file.readAsStringSync();
+        expect(joined.hasMatch(code), isFalse, reason: file.path);
+        // A name goes through RecordDisplayName or ContractName, or a pet
+        // shows up in brackets again.
+        expect(raw.hasMatch(code), isFalse, reason: file.path);
       }
     }
   });

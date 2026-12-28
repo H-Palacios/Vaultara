@@ -169,6 +169,7 @@ class TutorialStepGroups {
   static const List<TutorialStep> cancelInTime = [
     TutorialStep.cancelFind,
     TutorialStep.cancelAdd,
+    TutorialStep.cancelNext,
     TutorialStep.cancelLastDay,
     TutorialStep.cancelHow,
   ];

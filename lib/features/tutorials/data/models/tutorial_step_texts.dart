@@ -115,6 +115,8 @@ class TutorialStepTexts {
         return loc.findPaymentsTitle;
       case TutorialStep.cancelAdd:
         return loc.contractAdd;
+      case TutorialStep.cancelNext:
+        return loc.paymentsNextTitle;
       case TutorialStep.cancelLastDay:
         return loc.contractsSubtitle;
       case TutorialStep.cancelHow:
@@ -240,6 +242,8 @@ class TutorialStepTexts {
       case TutorialStep.careAdd:
       case TutorialStep.careJob:
         return Icons.add_rounded;
+      case TutorialStep.cancelNext:
+        return Icons.payments_rounded;
       case TutorialStep.cancelLastDay:
         return Icons.event_busy_rounded;
       case TutorialStep.cancelHow:
@@ -321,6 +325,8 @@ class TutorialStepTexts {
         return loc.findPaymentsBody;
       case TutorialStep.cancelAdd:
         return loc.contractsEmpty;
+      case TutorialStep.cancelNext:
+        return loc.tourCancelNextBody;
       case TutorialStep.cancelLastDay:
         return loc.tourCancelLastDayBody;
       case TutorialStep.cancelHow:

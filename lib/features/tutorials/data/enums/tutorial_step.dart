@@ -85,6 +85,7 @@ enum TutorialStep {
   forwardReview,
   cancelFind,
   cancelAdd,
+  cancelNext,
   cancelLastDay,
   cancelHow,
   careAdd,
