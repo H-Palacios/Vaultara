@@ -83,14 +83,20 @@ class _BackupPasswordSheetState extends State<BackupPasswordSheet> {
             controller: _first,
             obscureText: true,
             autofocus: true,
-            decoration: InputDecoration(labelText: loc.passwordLabel),
+            decoration: InputDecoration(
+              labelText: loc.passwordLabel,
+              hintText: loc.registerPasswordHint,
+            ),
           ),
           if (widget.confirm) ...[
             const SizedBox(height: 10),
             TextField(
               controller: _second,
               obscureText: true,
-              decoration: InputDecoration(labelText: loc.backupPasswordAgain),
+              decoration: InputDecoration(
+                labelText: loc.backupPasswordAgain,
+                hintText: loc.passwordAgainHint,
+              ),
               onSubmitted: (_) => _done(),
             ),
           ],

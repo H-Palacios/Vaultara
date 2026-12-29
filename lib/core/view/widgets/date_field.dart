@@ -2,12 +2,17 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
+import 'package:vaultara/l10n/app_localizations.dart';
 
 /// A field that opens the date picker and shows the chosen day with the
 /// month in full. With [onCleared] the day can be taken out again, for a date
 /// that does not have to be there.
 class DateField extends StatefulWidget {
   final String label;
+
+  /// What to do, such as "Select the last day to return it". "Select date"
+  /// when nothing else is given.
+  final String? hint;
   final DateTime? value;
   final DateTime firstDate;
   final DateTime lastDate;
@@ -18,6 +23,7 @@ class DateField extends StatefulWidget {
   const DateField({
     super.key,
     required this.label,
+    this.hint,
     required this.value,
     required this.firstDate,
     required this.lastDate,
@@ -85,7 +91,7 @@ class _DateFieldState extends State<DateField> {
       decoration: AppInputDecorations.field(
         context,
         labelText: widget.label,
-        hintText: widget.label,
+        hintText: widget.hint ?? AppLocalizations.of(context)!.travelDateChoose,
         showLabel: widget.value != null,
         errorText: widget.errorText,
         prefixIcon: const Icon(Icons.event_rounded),

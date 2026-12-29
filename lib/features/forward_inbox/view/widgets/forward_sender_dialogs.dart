@@ -70,7 +70,8 @@ class _AskDialogState extends State<_AskDialog> {
                 ? [FilteringTextInputFormatter.digitsOnly, LengthLimitingTextInputFormatter(6)]
                 : null,
             decoration: InputDecoration(
-              labelText: isCode ? null : loc.emailLabel,
+              labelText: isCode ? loc.twoStepCodeLabel : loc.emailLabel,
+              hintText: isCode ? loc.codeHint : loc.emailHint,
               border: const OutlineInputBorder(),
             ),
             onChanged: (_) => setState(() {}),

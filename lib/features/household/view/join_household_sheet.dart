@@ -274,7 +274,7 @@ class _JoinHouseholdSheetState extends State<JoinHouseholdSheet> {
         decoration: AppInputDecorations.field(
           context,
           labelText: loc.householdCodeLabel,
-          hintText: loc.householdCodeHint,
+          hintText: loc.codeHint,
           focused: _focus.hasFocus,
           showLabel: _controller.text.isNotEmpty,
           errorText: _error,

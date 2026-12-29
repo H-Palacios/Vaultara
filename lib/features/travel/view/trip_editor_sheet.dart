@@ -4,7 +4,6 @@ import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/view/widgets/app_date_picker.dart';
 import 'package:vaultara/core/data/models/person.dart';
 import 'package:vaultara/core/data/repositories/people_repository.dart';
-import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/core/view/widgets/unsaved_changes_guard.dart';
 import 'package:vaultara/features/family/view/person_avatar.dart';
@@ -21,6 +20,7 @@ import 'package:vaultara/features/travel/view/trip_purpose_picker.dart';
 import 'package:vaultara/features/travel/view/visa_section.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/view/widgets/app_sheet.dart';
+import 'package:vaultara/core/view/widgets/plain_text_field.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_actions.dart';
 import 'package:vaultara/core/view/widgets/sheet_form_layout.dart';
 
@@ -799,17 +799,14 @@ class _TripEditorSheetState extends State<_TripEditorSheet> {
             ),
           ],
           const SizedBox(height: 10),
-          TextField(
+          PlainTextField(
             controller: _places,
-            textCapitalization: TextCapitalization.words,
+            label: loc.travelPlacesOptional,
+            hint: loc.travelPlacesHint,
+            maxLength: 300,
+            icon: Icons.location_city_rounded,
+            capitalization: TextCapitalization.words,
             onChanged: (_) => setState(() {}),
-            decoration: AppInputDecorations.field(
-              context,
-              labelText: loc.travelPlacesOptional,
-              hintText: loc.travelPlacesHint,
-              hintFontSize: 14,
-              prefixIcon: const Icon(Icons.location_city_rounded),
-            ),
           ),
           const SizedBox(height: 12),
           Row(
@@ -930,27 +927,24 @@ class _TripEditorSheetState extends State<_TripEditorSheet> {
             },
           ),
           const SizedBox(height: 16),
-          TextField(
+          PlainTextField(
             controller: _name,
+            label: loc.travelTripNameOptional,
+            // The name it gets when this stays empty.
+            hint: _countries.isEmpty
+                ? loc.tripNameHint
+                : SavedTrip.defaultName(
+                    _countries,
+                    places: SavedTrip.placesFromText(_places.text),
+                  ),
             maxLength: SavedTrip.maxNameLength,
-            textCapitalization: TextCapitalization.words,
+            icon: Icons.edit_note_rounded,
+            capitalization: TextCapitalization.words,
             onChanged: (_) {
               if (_nameError != null) {
                 setState(() => _nameError = null);
               }
             },
-            decoration: AppInputDecorations.field(
-              context,
-              labelText: loc.travelTripNameOptional,
-              hintText: _countries.isEmpty
-                  ? loc.travelTripNameOptional
-                  : SavedTrip.defaultName(
-                      _countries,
-                      places: SavedTrip.placesFromText(_places.text),
-                    ),
-              hintFontSize: 14,
-              prefixIcon: const Icon(Icons.edit_note_rounded),
-            ).copyWith(counterText: ''),
           ),
         ],
       ),

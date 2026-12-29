@@ -350,6 +350,9 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
             const SizedBox(height: 12),
             DateField(
               label: _trial ? loc.contractTrialDay : loc.contractRenewsOn,
+              hint: _trial
+                  ? loc.contractTrialDayHint
+                  : loc.contractRenewsOnHint,
               value: _renewsOn,
               // A trial that is over is a contract like any other.
               firstDate: _trial
@@ -361,19 +364,21 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
                   : null,
               onChanged: (day) => setState(() => _renewsOn = day),
             ),
-            SwitchListTile(
-              value: _trial,
-              onChanged: _switchTrial,
-              contentPadding: EdgeInsets.zero,
-              dense: true,
-              title: Text(
-                loc.contractTrial,
-                style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w600,
+            // Add a free trial was the way in, so there is nothing to ask.
+            if (!widget.trial)
+              SwitchListTile(
+                value: _trial,
+                onChanged: _switchTrial,
+                contentPadding: EdgeInsets.zero,
+                dense: true,
+                title: Text(
+                  loc.contractTrial,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
               ),
-            ),
             FormLabel(loc.repeatLabel),
             ChipChoices(
               choices: [
@@ -434,6 +439,7 @@ class _ContractEditorSheetState extends State<ContractEditorSheet> {
       const SizedBox(height: 12),
       DateField(
         label: loc.contractNextPayment,
+        hint: loc.contractNextPaymentHint,
         value: _paysOn,
         firstDate: DateTime(today.year - 1),
         lastDate: DateTime(today.year + 1, 12, 31),

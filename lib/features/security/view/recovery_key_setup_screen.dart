@@ -250,7 +250,7 @@ class _RecoveryKeySetupScreenState extends State<RecoveryKeySetupScreen> {
                             decoration: AppInputDecorations.field(
                               context,
                               labelText: loc.photoLockConfirmLabel,
-                              hintText: loc.photoLockConfirmLabel,
+                              hintText: loc.photoLockConfirmHint,
                               focused: _confirmFocus.hasFocus,
                               forceLabel: _confirm.text.isNotEmpty,
                               errorText:

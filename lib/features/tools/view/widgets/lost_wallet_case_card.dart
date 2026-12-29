@@ -163,7 +163,7 @@ class _CaseNumberFieldState extends State<_CaseNumberField> {
       decoration: AppInputDecorations.field(
         context,
         labelText: loc.lostWalletCaseLabel,
-        hintText: loc.lostWalletCaseLabel,
+        hintText: loc.numberHint,
         focused: _focus.hasFocus,
         showLabel: widget.controller.text.isNotEmpty,
         hintFontSize: Theme.of(context).textTheme.bodyMedium?.fontSize ?? 14.0,

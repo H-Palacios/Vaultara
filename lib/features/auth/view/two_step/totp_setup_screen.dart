@@ -461,7 +461,7 @@ class _TotpSetupScreenState extends State<TotpSetupScreen> {
                 decoration: AppInputDecorations.field(
                   context,
                   labelText: loc.twoStepCodeLabel,
-                  hintText: loc.twoStepCodeLabel,
+                  hintText: loc.codeHint,
                   focused: _codeFocus.hasFocus,
                   errorText: _codeError,
                   suffixIcon: IconButton(

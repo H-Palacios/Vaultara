@@ -276,13 +276,13 @@ void main() {
         ).copyWith(cost: 499, currency: 'ZAR'),
       );
       expect(find.text(loc.contractPayEvery), findsOneWidget);
-      expect(find.text(loc.contractNextPayment), findsNothing);
+      expect(find.text(loc.contractNextPaymentHint), findsNothing);
       // Paid every month, so the day of the next payment is needed too.
       await tester.tap(
         find.widgetWithText(ChoiceChip, loc.repeatEvery(1)).last,
       );
       await tester.pumpAndSettle();
-      expect(find.text(loc.contractNextPayment), findsWidgets);
+      expect(find.text(loc.contractNextPaymentHint), findsOneWidget);
       await tester.tap(find.widgetWithText(FilledButton, loc.save));
       await tester.pumpAndSettle();
       expect(result, isNull, reason: 'no day of the next payment');

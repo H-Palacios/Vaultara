@@ -402,7 +402,7 @@ class _MfaChallengeSheetState extends State<MfaChallengeSheet> {
                       decoration: AppInputDecorations.field(
                         context,
                         labelText: loc.twoStepCodeLabel,
-                        hintText: loc.twoStepCodeLabel,
+                        hintText: loc.codeHint,
                         focused: _codeFocus.hasFocus,
                         errorText: _error,
                         // A word, not a clipboard icon, which read as "copy".

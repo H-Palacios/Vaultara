@@ -6,19 +6,14 @@ import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/find_payments_card.dart';
 import 'package:vaultara/features/cancel_in_time/view/next_payments_card.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/view/care_screen.dart';
-import 'package:vaultara/features/care/view/care_start_cards.dart';
 import 'package:vaultara/features/records/view/widgets/header_add_button.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_step_groups.dart';
 import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-// Cancel in time and Car and home care when they are opened: something to
-// start with, the button where the other screens have it, what the Free plan
-// has left, and their own tutorials.
+// Cancel in time when it is opened: something to start with, the button where
+// the other screens have it, what the Free plan has left, and its tutorial.
 
 final AppLocalizations loc = lookupAppLocalizations(const Locale('en'));
 
@@ -45,14 +40,6 @@ RenewingContract _contract(String name, {DateTime? cancelled}) =>
       cancelledOn: cancelled,
     );
 
-CareTask _job(String id) => CareTask(
-  id: id,
-  job: CareJob.own,
-  name: id,
-  everyMonths: 12,
-  visits: <CareVisit>[CareVisit(on: DateTime(2026, 6, 1))],
-);
-
 /// Every step a tutorial points at on the screen that is showing.
 Set<TutorialStep> _pointedAt(WidgetTester tester) => <TutorialStep>{
   for (final target in tester.widgetList<TutorialTarget>(
@@ -65,7 +52,6 @@ void main() {
   tearDown(() {
     PlanStore.current.value = null;
     ContractRepository.show(const <RenewingContract>[]);
-    CareRepository.show(const <CareThing>[]);
   });
 
   group('Cancel in time', () {
@@ -80,6 +66,7 @@ void main() {
       // The card says what happens with a statement, and has the button.
       expect(find.byType(FindPaymentsCard), findsOneWidget);
       expect(find.text(loc.findPaymentsPrivate), findsOneWidget);
+      expect(find.text(loc.findPaymentsTip), findsOneWidget);
       expect(find.text(loc.findPaymentsPick), findsOneWidget);
       expect(find.byType(NextPaymentsCard), findsNothing, reason: 'no money');
       expect(find.text(loc.contractsEmpty), findsNothing, reason: 'no tip');
@@ -89,7 +76,9 @@ void main() {
       expect(add.dx, greaterThan(title.dx));
       await tester.tap(find.text(loc.contractTrialAdd));
       await tester.pumpAndSettle();
-      expect(find.text(loc.contractTrialDay), findsWidgets);
+      expect(find.text(loc.contractTrialDayHint), findsOneWidget);
+      // The button said that it is a trial, so the form does not ask it.
+      expect(find.text(loc.contractTrial), findsNothing);
     });
 
     testWidgets('the button for statements is one tap', (tester) async {
@@ -200,86 +189,10 @@ void main() {
     });
   });
 
-  group('Car and home care', () {
-    testWidgets('starts with a car or a home, and nothing else', (
-      tester,
-    ) async {
-      PlanStore.current.value = const PlanState(tier: PlanTier.free);
-      await _show(tester, const CareScreen());
-      expect(find.text(loc.careFreeUsed(0, 3)), findsOneWidget);
-      expect(find.text(loc.keptInCar), findsOneWidget);
-      expect(find.text(loc.careStartCar), findsOneWidget);
-      expect(find.text(loc.careStartHome), findsOneWidget);
-      // They open something, so they have the arrow of the other cards. The
-      // plus is only on the button that adds.
-      expect(
-        find.descendant(
-          of: find.byType(CareStartCards),
-          matching: find.byIcon(Icons.arrow_forward_ios_rounded),
-        ),
-        findsNWidgets(2),
-      );
-      expect(
-        find.descendant(
-          of: find.byType(CareStartCards),
-          matching: find.byIcon(Icons.add_rounded),
-        ),
-        findsNothing,
-      );
-      expect(find.text(loc.iconThemeOther), findsNothing);
-      expect(find.text(loc.careEmpty), findsNothing, reason: 'no tip');
-      await tester.tap(find.text(loc.iconThemeHome));
-      await tester.pumpAndSettle();
-      // A home has no make and model, so the form opened for a home.
-      expect(find.text(loc.careAddThing), findsWidgets);
-      expect(find.text(loc.homeNameHint), findsOneWidget);
-      expect(find.text(loc.carMakeHint), findsNothing);
-    });
-
-    testWidgets('says that the Free jobs are used, also for a new car', (
-      tester,
-    ) async {
-      PlanStore.current.value = const PlanState(tier: PlanTier.free);
-      CareRepository.show(<CareThing>[
-        CareThing(
-          id: 'polo',
-          kind: CareKind.car,
-          name: 'Polo',
-          tasks: <CareTask>[_job('a'), _job('b'), _job('c')],
-        ),
-      ]);
-      await _show(tester, const CareScreen());
-      expect(find.text(loc.careFreeUsed(3, 3)), findsOneWidget);
-      for (final button in <Finder>[
-        find.byType(HeaderAddButton),
-        find.text(loc.careAddTask),
-      ]) {
-        await tester.tap(button);
-        await tester.pumpAndSettle();
-        expect(find.text(loc.careLimitReached(3)), findsOneWidget);
-        await tester.tap(find.text(loc.notNow));
-        await tester.pumpAndSettle();
-      }
-      await tester.pump(const Duration(seconds: 3));
-    });
-
-    testWidgets('its tutorial has every step on screen, on a sample car', (
-      tester,
-    ) async {
-      await _show(tester, const CareScreen(tour: true));
-      expect(_pointedAt(tester), TutorialStepGroups.care.toSet());
-      expect(find.text('Toyota Corolla'), findsOneWidget);
-      expect(find.text(loc.careFreeUsed(0, 3)), findsNothing);
-    });
-  });
-
-  test('the two tools left the smart tools tutorial, not the full tour', () {
-    const both = <TutorialStep>{
-      TutorialStep.smartCancelInTime,
-      TutorialStep.smartCare,
-    };
-    expect(TutorialStepGroups.smartTools.toSet().intersection(both), isEmpty);
-    expect(TutorialStepGroups.smartToolsInTour, containsAll(both));
+  test('it left the smart tools tutorial, not the full tour', () {
+    const own = TutorialStep.smartCancelInTime;
+    expect(TutorialStepGroups.smartTools, isNot(contains(own)));
+    expect(TutorialStepGroups.smartToolsInTour, contains(own));
     expect(
       TutorialStepGroups.smartToolsInTour.map(TutorialStepGroups.tutorialIdFor)
           .toSet(),

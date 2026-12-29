@@ -428,7 +428,7 @@ class _InviteFriendsScreenState extends State<InviteFriendsScreen> {
             decoration: AppInputDecorations.field(
               context,
               labelText: loc.inviteCodeLabel,
-              hintText: loc.inviteCodeLabel,
+              hintText: loc.codeHint,
               focused: _codeFocus.hasFocus,
               errorText: _codeError,
             ),
