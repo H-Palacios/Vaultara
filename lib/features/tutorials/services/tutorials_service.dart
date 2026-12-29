@@ -134,12 +134,12 @@ class TutorialsService {
         steps: TutorialStepGroups.cancelInTime.length,
       ),
       Tutorial(
-        id: TutorialIds.care,
-        icon: Icons.handyman_rounded,
-        title: t.careTitle,
-        subtitle: t.tutorialsSubCare,
+        id: TutorialIds.returns,
+        icon: Icons.assignment_return_rounded,
+        title: t.subcategoryWarranties,
+        subtitle: '${t.returnByLabel}, ${t.keptInTitle}',
         group: TutorialGroup.onTop,
-        steps: TutorialStepGroups.care.length,
+        steps: TutorialStepGroups.returns.length,
       ),
       Tutorial(
         id: idTravel,

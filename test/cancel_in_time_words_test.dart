@@ -5,15 +5,11 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/view/care_text.dart';
-import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
-import 'package:vaultara/features/statement/view/bank_fee_text.dart';
 import 'package:vaultara/features/tutorials/data/models/tutorial_ids.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-// The words of Cancel in time and Car and home care in every language, and
-// nothing left of the two features they replaced.
+// The words of Cancel in time, Find what I pay for and returning something in
+// every language, and nothing left of the features that were taken out.
 void main() {
   final en = lookupAppLocalizations(const Locale('en'));
 
@@ -27,33 +23,22 @@ void main() {
     'contractReminderStopped': l.contractReminderStopped('NAME'),
     'contractLetterSubject': l.contractLetterSubject('NAME'),
     'contractLetterBody': l.contractLetterBody('NAME', 'DAY'),
-    'careEveryDistance': l.careEveryDistance('UNIT'),
-    'careDistanceLabel': l.careDistanceLabel('UNIT'),
-    'careDistanceLower': l.careDistanceLower('FAR'),
-    'careDistancePassed': l.careDistancePassed('FAR'),
-    'careDueOn': l.careDueOn('DAY'),
-    'careDueAbout': l.careDueAbout('DAY'),
-    'careOverdue': l.careOverdue('DAY'),
     'trialReminderBody': l.trialReminderBody('DAY'),
-    'careUnderGuarantee': l.careUnderGuarantee('DAY'),
-    'careGuaranteeHint': l.careGuaranteeHint('DAY'),
-    'careGuaranteeEnds': l.careGuaranteeEnds('DAY'),
-    'careRecallAsk': l.careRecallAsk('NAME'),
-    'careNextAt': l.careNextAt('UNIT'),
     'contractHowToCancelAsk': l.contractHowToCancelAsk('NAME'),
     'findPaymentsFollowed': l.findPaymentsFollowed('NAME'),
     'paymentWentUp': l.paymentWentUp('FAR'),
     'paymentPerYear': l.paymentPerYear('FAR'),
-    'paymentLastPaid': l.paymentLastPaid('DAY'),
-    'careFreeUsed': l.careFreeUsed(1, 3),
     'contractsFreeUsed': l.contractsFreeUsed(1, 3),
     'contractEndsOrRenews': l.contractEndsOrRenews('DAY'),
     'contractTrialFrom': l.contractTrialFrom('DAY'),
     'contractFollowDay': l.contractFollowDay('DAY'),
     'rolledTitle': l.rolledTitle('NAME'),
-    'careLimitReached': l.careLimitReached(3),
     'contractsLimitReached': l.contractsLimitReached(3),
     'findPaymentsReading': l.findPaymentsReading(7),
+    'statementTried': l.statementTried(6),
+    'statementFailedBody': l.statementFailedBody('FAR'),
+    'returnByTitle': l.returnByTitle('NAME', 'DAY'),
+    'returnCountedFrom': l.returnCountedFrom('DAY'),
   };
 
   const parts = <String, List<String>>{
@@ -62,22 +47,17 @@ void main() {
     'contractReminderStopped': <String>['NAME'],
     'contractLetterSubject': <String>['NAME'],
     'contractLetterBody': <String>['NAME', 'DAY'],
-    'careEveryDistance': <String>['UNIT'],
-    'careDistanceLabel': <String>['UNIT'],
-    'careDistanceLower': <String>['FAR'],
-    'careDistancePassed': <String>['FAR'],
-    'careRecallAsk': <String>['NAME'],
-    'careNextAt': <String>['UNIT'],
     'contractHowToCancelAsk': <String>['NAME'],
     'findPaymentsFollowed': <String>['NAME'],
     'paymentWentUp': <String>['FAR'],
     'paymentPerYear': <String>['FAR'],
-    'careFreeUsed': <String>['1', '3'],
     'contractsFreeUsed': <String>['1', '3'],
     'rolledTitle': <String>['NAME'],
-    'careLimitReached': <String>['3'],
     'contractsLimitReached': <String>['3'],
     'findPaymentsReading': <String>['7'],
+    'statementTried': <String>['6'],
+    'statementFailedBody': <String>['FAR'],
+    'returnByTitle': <String>['NAME', 'DAY'],
   };
 
   test('every line keeps what is filled in, in every language', () {
@@ -91,7 +71,7 @@ void main() {
     }
   });
 
-  test('a unit of notice and a job are never the same word twice', () {
+  test('a unit of notice is never the same word twice', () {
     for (final locale in AppLocalizations.supportedLocales) {
       final l = lookupAppLocalizations(locale);
       final units = <String>[
@@ -99,13 +79,6 @@ void main() {
         l.noticeUnknown,
       ];
       expect(units.toSet().length, units.length, reason: '$locale $units');
-      for (final kind in CareKind.values) {
-        final jobs = <String>[
-          for (final job in CareJob.forKind(kind)) CareText.jobName(l, job),
-        ];
-        expect(jobs.toSet().length, jobs.length, reason: '$locale $jobs');
-        expect(jobs.every((j) => j.trim().isNotEmpty), isTrue);
-      }
     }
   });
 
@@ -115,8 +88,6 @@ void main() {
       final l = lookupAppLocalizations(locale);
       expect(l.contractsTitle, isNot(en.contractsTitle), reason: '$locale');
       expect(l.contractsEmpty, isNot(en.contractsEmpty), reason: '$locale');
-      expect(l.careTitle, isNot(en.careTitle), reason: '$locale');
-      expect(l.careEmpty, isNot(en.careEmpty), reason: '$locale');
       expect(l.paperAskBody, isNot(en.paperAskBody), reason: '$locale');
       expect(l.paperAskBody, contains('Ivy'), reason: '$locale');
       expect(
@@ -125,7 +96,6 @@ void main() {
         reason: '$locale',
       );
       expect(l.tourCancelHowBody, contains('Ivy'), reason: '$locale');
-      expect(l.tourCareRecallBody, contains('Ivy'), reason: '$locale');
     }
   });
 
@@ -165,45 +135,69 @@ void main() {
   });
 
   test('what is on a statement has its own words in every language', () {
-    List<String> fees(AppLocalizations l) => <String>[
-      for (final kind in BankFeeKind.values) BankFeeText.of(l, kind),
-    ];
     List<String> lines(AppLocalizations l) => <String>[
-      l.statementMoneyIn,
-      l.statementMoneyOut,
       l.statementComesBack,
+      l.statementTickHelp,
       l.statementFailedTitle,
-      l.statementFailedBody,
-      l.statementFeesTitle,
-      l.statementByName,
-      l.statementCash,
+      l.statementFailedBody('X'),
+      l.statementTried(6),
       l.statementNoName,
+      l.statementAddMore,
+      l.statementCurrencyWhich,
+      l.statementCurrencySame,
+      l.findPaymentsOnce,
+      l.findPaymentsAdded,
     ];
     for (final locale in AppLocalizations.supportedLocales) {
-      final l = lookupAppLocalizations(locale);
-      // Two kinds with the same name would look like the same fee.
-      expect(fees(l).toSet().length, fees(l).length, reason: '$locale');
-      final own = lines(l);
+      final own = lines(lookupAppLocalizations(locale));
       expect(own.toSet().length, own.length, reason: '$locale $own');
       if (locale.languageCode == 'en') continue;
       for (var i = 0; i < own.length; i++) {
         expect(own[i], isNot(lines(en)[i]), reason: '$locale');
       }
-      expect(l.bankFeeMonthly, isNot(en.bankFeeMonthly), reason: '$locale');
-      expect(l.bankFeeFailed, isNot(en.bankFeeFailed), reason: '$locale');
     }
+  });
+
+  test('one try and several tries are said the way a person would', () {
+    expect(en.statementTried(1), 'Tried once');
+    expect(en.statementTried(6), 'Tried 6 times');
+    String tried(String language, int count) =>
+        lookupAppLocalizations(Locale(language)).statementTried(count);
+    // Languages with a word of their own for a few and for many.
+    expect(tried('pl', 2), '2 próby');
+    expect(tried('pl', 5), '5 prób');
+    expect(tried('ru', 21), '21 попытка');
+    expect(tried('ar', 2), 'محاولتان');
+    expect(tried('sl', 2), '2 poskusa');
   });
 
   test('every field says what to enter, in every language', () {
     List<String> hints(AppLocalizations l) => <String>[
-      l.carMakeHint,
-      l.carModelHint,
-      l.carYearHint,
-      l.homeNameHint,
-      l.jobNameHint,
       l.numberHint,
-      l.careDistanceHint,
-      l.careWhatWasDoneHint,
+      l.codeHint,
+      l.passwordAgainHint,
+      l.photoLockConfirmHint,
+      l.lostLineHint,
+      l.tripNameHint,
+      l.travelPlacesHint,
+      l.travelFlightPlaceHint,
+      l.travelFlightLandsInChoose,
+      l.travelTimeChoose,
+      l.travelDateChoose,
+      l.travelChecklistAddHint,
+      l.lifePlanOwnStepHint,
+      l.familyNameHint,
+      l.companyNameHint,
+      l.staffEmailHint,
+      l.roleNameHint,
+      l.detailsReferenceHint,
+      l.costFieldHint,
+      l.addNotesHint,
+      l.keptInOtherHint,
+      l.returnByHint,
+      l.contractTrialDayHint,
+      l.contractRenewsOnHint,
+      l.contractNextPaymentHint,
       l.costHint,
       l.contractNameHint,
       l.contractEmailHint,
@@ -219,6 +213,11 @@ void main() {
     final english = hints(en);
     for (final locale in AppLocalizations.supportedLocales) {
       final own = hints(lookupAppLocalizations(locale));
+      expect(
+        own.where((hint) => hint.contains(RegExp('[:\uFF1A\u1366\u17D6]'))),
+        isEmpty,
+        reason: '$locale',
+      );
       expect(own.toSet().length, own.length, reason: '$locale $own');
       if (locale.languageCode == 'en') continue;
       for (var i = 0; i < own.length; i++) {
@@ -239,10 +238,13 @@ void main() {
       l.paymentsNextTitle,
       l.paymentsNextDays,
       l.tourCancelNextBody,
-      l.careRecordsCar,
-      l.careRecordsHome,
-      l.careStartCar,
-      l.careStartHome,
+      l.returnByLabel,
+      l.returnTakeSlip,
+      l.slipKeepNote,
+      l.keptInOther,
+      l.tourReturnSlipBody,
+      l.tourReturnDayBody,
+      l.tourReturnPlaceBody,
     ];
     final english = lines(en);
     for (final locale in AppLocalizations.supportedLocales) {
@@ -257,12 +259,49 @@ void main() {
     expect(en.contractFollow, contains(en.contractsTitle));
   });
 
-  test('the texts of both features have no colon, in any language', () {
-    // The names of the texts of Cancel in time, Find what I pay for and Car
-    // and home care.
+  test('in English a hint starts with what to do', () {
+    final data = jsonDecode(
+      File('lib/l10n/app_en.arb').readAsStringSync(),
+    ) as Map<String, dynamic>;
+    // The hints of the forms that were gone through. A hint that explains
+    // something, or shows an example, is written another way.
+    for (final key in const <String>[
+      'numberHint',
+      'codeHint',
+      'passwordAgainHint',
+      'photoLockConfirmHint',
+      'lostLineHint',
+      'tripNameHint',
+      'travelPlacesHint',
+      'travelFlightPlaceHint',
+      'travelFlightLandsInChoose',
+      'travelTimeChoose',
+      'travelDateChoose',
+      'travelChecklistAddHint',
+      'lifePlanOwnStepHint',
+      'familyNameHint',
+      'companyNameHint',
+      'staffEmailHint',
+      'roleNameHint',
+      'detailsReferenceHint',
+      'costFieldHint',
+      'addNotesHint',
+      'keptInOtherHint',
+      'returnByHint',
+      'contractTrialDayHint',
+      'contractRenewsOnHint',
+      'contractNextPaymentHint',
+    ]) {
+      expect(data[key], matches(RegExp('^(Enter|Select) ')), reason: key);
+    }
+  });
+
+  test('the texts of these features have no colon, in any language', () {
+    // The names of the texts of Cancel in time, Find what I pay for and
+    // returning something.
     final ours = RegExp(
-      r'^(contract|care|trial|notice|payment|findPayments|statement|rolled|'
-      r'tourCancel|tourCare)[A-Z]|^contractsTitle$',
+      r'^(contract|trial|notice|payment|findPayments|statement|rolled|return|'
+      r'slip|keptIn|tourCancel|tourReturn)[A-Z]|^contractsTitle$',
     );
     final colon = RegExp('[:\uFF1A\u1366\u17D6]');
     final left = <String>[];
@@ -278,13 +317,12 @@ void main() {
     expect(left, isEmpty);
   });
 
-  test('the code of both features puts no colon behind a word', () {
+  test('the code of these features puts no colon behind a word', () {
     // Such as '${loc.contractRenewsOn}: $day'.
     final joined = RegExp(r'''\}: ?['"\$]''');
     final raw = RegExp(r'Text\(\s*(record|contract)\.name');
     for (final folder in const <String>[
       'lib/features/cancel_in_time',
-      'lib/features/care',
       'lib/features/statement',
     ]) {
       for (final file
@@ -299,11 +337,11 @@ void main() {
   });
 
   test('it promises only what the app does', () {
-    // The app never sends or cancels anything, and says who entered the
-    // history.
+    // The app never sends or cancels anything, and a photo of a slip is not
+    // the slip.
     expect(en.contractLetterNote, startsWith('Nothing is sent until you'));
-    expect(en.careHistoryNote, contains('Not checked by Vaultara'));
-    expect(en.careIntervalHelp, contains('does not guess'));
+    expect(en.slipKeepNote, contains('original'));
+    expect(en.statementCurrencySame, 'The amounts stay the same');
     expect(en.noticeWorkingDaysNote, contains('public holidays'));
   });
 
@@ -334,5 +372,28 @@ void main() {
       expect(gone.hasMatch(file.readAsStringSync()), isFalse, reason: path);
     }
     expect(TutorialIds.all, isNot(contains('life_events')));
+  });
+
+  test('nothing is left of Car and home care', () {
+    // The names of the jobs stay: what people had there is moved to their
+    // records under those names.
+    final left = <String>[];
+    for (final file in Directory('lib/l10n').listSync().whereType<File>()) {
+      if (!file.path.endsWith('.arb')) continue;
+      final data = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+      for (final key in data.keys) {
+        if (RegExp(r'^@?care(?!Job[A-Z])|^@?tourCare').hasMatch(key)) {
+          left.add('${file.path} $key');
+        }
+      }
+    }
+    expect(left, isEmpty);
+    final folder = Directory('lib/features/care');
+    if (folder.existsSync()) {
+      final files = folder.listSync(recursive: true).whereType<File>();
+      expect(files, isEmpty);
+    }
+    expect(TutorialIds.all, isNot(contains('care')));
+    expect(TutorialIds.all, contains(TutorialIds.returns));
   });
 }

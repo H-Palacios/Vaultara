@@ -8,7 +8,7 @@ class SmartToolsTutorialLauncher {
   const SmartToolsTutorialLauncher._();
 
   /// [inTour] plays it as a chapter of the full tour, which also shows
-  /// Cancel in time and Car and home care in one short step each.
+  /// Cancel in time in one short step.
   static Future<void> launch(
     BuildContext context, {
     bool inTour = false,

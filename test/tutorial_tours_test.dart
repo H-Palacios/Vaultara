@@ -44,7 +44,7 @@ void main() {
         TutorialIds.pets,
         TutorialIds.forwardEmails,
         TutorialIds.cancelInTime,
-        TutorialIds.care,
+        TutorialIds.returns,
       });
     });
 

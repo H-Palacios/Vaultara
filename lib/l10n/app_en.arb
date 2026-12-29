@@ -457,7 +457,7 @@
       }
     }
   },
-  "addNotesHint": "Add notes (optional)",
+  "addNotesHint": "Enter notes (optional)",
   "expiryTimelineTitle": "Expiry timeline",
   "insightsYourYear": "Your year",
   "@insightsYourYear": {
@@ -1043,7 +1043,7 @@
   "@costFieldLabel": {
     "description": "Label of the optional renewal cost field in the record editor"
   },
-  "costFieldHint": "Renewal cost (optional)",
+  "costFieldHint": "Enter the renewal cost (optional)",
   "@costFieldHint": {
     "description": "Hint inside the empty renewal cost field in the record editor"
   },
@@ -1199,7 +1199,7 @@
   "@familyNameLabel": {
     "description": "Label of the name field when adding or renaming a person"
   },
-  "familyNameHint": "For example, Thabo",
+  "familyNameHint": "Enter the name",
   "@familyNameHint": {
     "description": "Hint in the name field when adding a person"
   },
@@ -2486,7 +2486,7 @@
   "@travelFlightTo": {
     "description": "Label for where a flight lands"
   },
-  "travelFlightPlaceHint": "City or airport",
+  "travelFlightPlaceHint": "Enter a city or airport",
   "@travelFlightPlaceHint": {
     "description": "Hint inside the flight from and to fields"
   },
@@ -2514,7 +2514,7 @@
   "@travelTimeLabel": {
     "description": "Small label on a time field in the flight sheet"
   },
-  "travelTimeChoose": "Add time",
+  "travelTimeChoose": "Select time",
   "@travelTimeChoose": {
     "description": "Placeholder in a time field before a time is chosen"
   },
@@ -2592,7 +2592,7 @@
   "@travelChecklistAdd": {
     "description": "Button that adds a checklist item"
   },
-  "travelChecklistAddHint": "Add your own item",
+  "travelChecklistAddHint": "Enter your own item",
   "@travelChecklistAddHint": {
     "description": "Hint in the field for a new checklist item"
   },
@@ -3455,7 +3455,7 @@
   "@companyNameTitle": {
     "description": "Title and field label for the optional company name"
   },
-  "companyNameHint": "For example, Bay Couriers",
+  "companyNameHint": "Enter the company name",
   "@companyNameHint": {
     "description": "Hint for the company name field"
   },
@@ -4708,10 +4708,6 @@
   "@householdCodeLabel": {
     "description": "Label of the invite code field"
   },
-  "householdCodeHint": "For example, K7MQ2XRA",
-  "@householdCodeHint": {
-    "description": "Hint of the invite code field"
-  },
   "householdContinue": "Continue",
   "@householdContinue": {
     "description": "Button that checks the invite code"
@@ -5632,7 +5628,7 @@
   "@staffEmailLabel": {
     "description": ""
   },
-  "staffEmailHint": "For example, thabo@example.com",
+  "staffEmailHint": "Enter the email (optional)",
   "@staffEmailHint": {
     "description": ""
   },
@@ -5865,7 +5861,7 @@
   "@roleNameLabel": {
     "description": "Field label: the role, such as Driver."
   },
-  "roleNameHint": "For example: Driver",
+  "roleNameHint": "Enter the role",
   "@roleNameHint": {
     "description": "Field hint with an example role."
   },
@@ -7657,7 +7653,7 @@
   "@travelFlightLandsIn": {
     "description": "Label for the country where a flight lands."
   },
-  "travelFlightLandsInChoose": "Country (optional)",
+  "travelFlightLandsInChoose": "Select a country (optional)",
   "@travelFlightLandsInChoose": {
     "description": "Placeholder for the optional country of a flight."
   },
@@ -8323,7 +8319,7 @@
   },
   "travelPlacesLabel": "City or town",
   "travelPlacesOptional": "City or town (optional)",
-  "travelPlacesHint": "For example Durban, or Tokyo, Osaka",
+  "travelPlacesHint": "Enter the places (optional)",
   "secLocationTitle": "Use my location for trips",
   "secLocationSubtitle": "Shows if you are at home or travelling when you ask about trips. Only the country is used and it is not saved.",
   "@secLocationSubtitle": {
@@ -8425,7 +8421,7 @@
   "@assistantStepLifePlanUpdate": {
     "description": "Ask Vaultara progress line while it changes a life plan."
   },
-  "lifePlanOwnStepHint": "For example: Tell the school",
+  "lifePlanOwnStepHint": "Enter your own step",
   "@lifePlanOwnStepHint": {
     "description": "Hint in the field for a step the user adds."
   },
@@ -9163,7 +9159,7 @@
   "@tourHome3Title": {
     "description": "Title of a tutorial step. Short."
   },
-  "tourHome3Body": "Trips, contracts to cancel soon and jobs that are due show here.",
+  "tourHome3Body": "Trips, contracts to cancel soon and things to return show here.",
   "@tourHome3Body": {
     "description": "Text of a tutorial step."
   },
@@ -10403,7 +10399,7 @@
   "@petTypeOwnNote": {
     "description": "Pets, calendar, costs and change history: petTypeOwnNote"
   },
-  "planBenefitCalendar": "Calendar link with Renew soon events, trips, contracts to cancel and car and home jobs",
+  "planBenefitCalendar": "Calendar link with your records, trips and last days to cancel or return",
   "@planBenefitCalendar": {
     "description": "Pets, calendar, costs and change history: planBenefitCalendar"
   },
@@ -12593,7 +12589,7 @@
   "@detailsCardTitle": {
     "description": "Ask Vaultara card that saves the issuing country or company on a record."
   },
-  "detailsChooseCountry": "Choose a country",
+  "detailsChooseCountry": "Select a country",
   "@detailsChooseCountry": {
     "description": "detailsChooseCountry"
   },
@@ -12750,7 +12746,7 @@
   "@scanNumberSavedOnly": {
     "description": "scanNumberSavedOnly"
   },
-  "detailsReferenceHint": "As printed on the card, policy or document",
+  "detailsReferenceHint": "Enter the number as printed",
   "@detailsReferenceHint": {
     "description": "detailsReferenceHint"
   },
@@ -14197,77 +14193,6 @@
   "noticeWorkingDaysNote": "The app does not know public holidays, so cancel a few days earlier.",
   "paperAskBody": "Your phone reads the photo. Only the text is sent to our server, so Ivy can find the details. Long numbers are hidden and nothing is kept.",
   "paperCheck": "Read from the photo. Check it before you save.",
-  "careTitle": "Car and home care",
-  "careSubtitle": "When each job is due and what was done",
-  "careEmpty": "Add your car or your home. You see when each job is due and keep a history of what was done and what it cost.",
-  "careAddThing": "Add a car or home",
-  "careAddTask": "Add a job",
-  "careIntervalHelp": "Choose how often. Use the manual or the sticker from the garage, because the app does not guess it.",
-  "careEveryDistance": "Every how many {unit}",
-  "@careEveryDistance": {
-    "placeholders": {
-      "unit": {
-        "type": "String"
-      }
-    }
-  },
-  "careOnlyDistance": "Only by distance",
-  "careLastDone": "Last done",
-  "careDistanceLabel": "Dashboard reading ({unit})",
-  "@careDistanceLabel": {
-    "placeholders": {
-      "unit": {
-        "type": "String"
-      }
-    }
-  },
-  "careDistanceLower": "This is less than the last reading, {distance}. Check it.",
-  "@careDistanceLower": {
-    "placeholders": {
-      "distance": {
-        "type": "String"
-      }
-    }
-  },
-  "careDistancePassed": "Due now, it was due at {distance}",
-  "@careDistancePassed": {
-    "placeholders": {
-      "distance": {
-        "type": "String"
-      }
-    }
-  },
-  "careNeedsReading": "Add another dashboard reading in two weeks or later to see a date.",
-  "careDueOn": "Due {date}",
-  "@careDueOn": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careDueAbout": "Due around {date}, based on how much you drive",
-  "@careDueAbout": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careOverdue": "Overdue since {date}",
-  "@careOverdue": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careAskDistance": "What does the dashboard show now?",
-  "careAskDistanceBody": "It gives a better date for the next service. You can skip this.",
-  "careMarkDone": "Mark as done",
-  "careWhatWasDone": "What was done",
-  "careHistory": "History",
-  "careHistoryNote": "Entered by the owner. Not checked by Vaultara.",
   "careJobService": "Service",
   "careJobTyres": "Tyres",
   "careJobBattery": "Battery",
@@ -14277,7 +14202,6 @@
   "careJobGas": "Gas check",
   "careJobAircon": "Air conditioner",
   "careJobPests": "Pest control",
-  "planFeatureCancelAndCare": "Cancel in time and Car and home care without limits",
   "assistantAlreadyThere": "{name} is already there, so nothing was added.",
   "@assistantAlreadyThere": {
     "placeholders": {
@@ -14287,18 +14211,9 @@
     }
   },
   "contractDeleteNote": "It only comes off this list. The contract itself is not cancelled.",
-  "careDeleteNote": "Its history is deleted with it.",
   "contractLetterByIvy": "Written by Ivy. Check it before you send it.",
   "assistantSuggestCancelBy": "When must I cancel {name}?",
   "@assistantSuggestCancelBy": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "assistantSuggestCareNext": "What does {name} need next?",
-  "@assistantSuggestCareNext": {
     "placeholders": {
       "name": {
         "type": "String"
@@ -14327,80 +14242,6 @@
       }
     }
   },
-  "planFeatureCareJobsLimit": "{count} car and home jobs",
-  "@planFeatureCareJobsLimit": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "careFreeUsed": "{count} of {limit} free jobs used",
-  "@careFreeUsed": {
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "limit": {
-        "type": "int"
-      }
-    }
-  },
-  "careLimitReached": "You have used your {limit} free jobs. Delete one, or see plans for no limit.",
-  "@careLimitReached": {
-    "placeholders": {
-      "limit": {
-        "type": "int"
-      }
-    }
-  },
-  "careModel": "Make, model and year",
-  "careRecallCheck": "Check for a recall",
-  "careRecallAsk": "Is there a safety recall for my {name}?",
-  "@careRecallAsk": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "careGuaranteeUntil": "Guarantee until",
-  "careUnderGuarantee": "Under guarantee until {date}",
-  "@careUnderGuarantee": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careGuaranteeHint": "The last time is under guarantee until {date}. Ask for a free repair first.",
-  "@careGuaranteeHint": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careGuaranteeEnds": "The guarantee ends on {date}. If something is wrong, go back before then.",
-  "@careGuaranteeEnds": {
-    "placeholders": {
-      "date": {
-        "type": "String"
-      }
-    }
-  },
-  "careNextJob": "What has to be done next",
-  "careNextAt": "Due at ({unit})",
-  "@careNextAt": {
-    "placeholders": {
-      "unit": {
-        "type": "String"
-      }
-    }
-  },
-  "careNextWhen": "Add a day or a distance.",
-  "careOnlyOnce": "Only once",
-  "careSpentThisYear": "Spent this year",
   "contractsFreeUsed": "{count} of {limit} free contracts used",
   "@contractsFreeUsed": {
     "placeholders": {
@@ -14468,7 +14309,6 @@
       }
     }
   },
-  "findPaymentsAdd": "Save the ticked ones",
   "findPaymentsAdded": "Saved. Open each one and add the notice period to see the last day to cancel.",
   "paymentWentUp": "{amount} more than before",
   "@paymentWentUp": {
@@ -14487,54 +14327,26 @@
     }
   },
   "tourCancelLastDayBody": "It is worked out from the day it renews and the notice period. You get a reminder a week before and the day before.",
-  "tourCancelHowBody": "Write the cancellation here and send it yourself. Ivy can look up how the company wants it done.",
-  "tourCareDoneBody": "Add the cost, who did it and the guarantee. The next date is worked out for you.",
-  "tourCareRecallBody": "Ivy looks on official sites for a safety recall of your car and gives you the page to check.",
+  "tourCancelHowBody": "Ivy looks up how to cancel it and shows you the steps. You can write the cancellation here too.",
   "tutorialsSubCancelInTime": "See the last day to cancel and what you pay for",
-  "tutorialsSubCare": "Keep track of each job and what was done",
   "statementLockedTitle": "This statement is locked",
   "statementLockedBody": "Enter its password to read it. Many banks use your ID number. The password stays on this phone and is not saved.",
   "statementLockedWrong": "That password does not open this file. Check it and try again.",
-  "carMakeLabel": "Car make",
-  "carMakeHint": "Enter the car make",
-  "carModelLabel": "Car model",
-  "carModelHint": "Enter the car model",
-  "carYearLabel": "Car year",
-  "carYearHint": "Enter the car year",
-  "homeNameHint": "Enter the home name",
-  "jobNameHint": "Enter the job name",
   "numberHint": "Enter a number",
-  "careDistanceHint": "Enter the dashboard reading",
-  "careWhatWasDoneHint": "Enter what was done",
   "costHint": "Enter the cost",
   "contractNameHint": "Enter the contract name",
   "contractEmailHint": "Enter the company's email",
-  "paymentLastPaid": "Last paid on {date}",
-  "@paymentLastPaid": {
+  "sharedLockedAsk": "This file is locked with a password. Is it a bank statement?",
+  "statementComesBack": "What you pay again and again",
+  "statementFailedTitle": "Payments that did not go through",
+  "statementFailedBody": "Your bank charged {amount} for these tries. Tap one to see how to cancel it.",
+  "@statementFailedBody": {
     "placeholders": {
-      "date": {
+      "amount": {
         "type": "String"
       }
     }
   },
-  "sharedLockedAsk": "This file is locked with a password. Is it a bank statement?",
-  "statementMoneyIn": "Money in",
-  "statementMoneyOut": "Money out",
-  "statementComesBack": "What you pay again and again",
-  "statementFailedTitle": "Payments that did not go through",
-  "statementFailedBody": "These companies tried to take money and it failed. Your bank charges you for each try. Cancel the ones you do not want.",
-  "statementFeesTitle": "What your bank charged",
-  "bankFeeFailed": "Failed payments",
-  "bankFeeMonthly": "Monthly account fee",
-  "bankFeeAbroad": "Payments abroad",
-  "bankFeePayment": "Electronic payments",
-  "bankFeeCash": "Cash",
-  "bankFeeCard": "Card",
-  "bankFeeMessage": "Messages",
-  "bankFeeInterest": "Interest",
-  "bankFeeOther": "Other fees",
-  "statementByName": "Everything you paid, by name",
-  "statementCash": "Cash withdrawn",
   "statementNoName": "No name on the statement",
   "screenshotsBlockedNote": "Screenshots are blocked on this screen. You can allow them in {place}.",
   "@screenshotsBlockedNote": {
@@ -14578,9 +14390,56 @@
   "paymentsNextTitle": "Leaving your account next",
   "paymentsNextDays": "Next 30 days",
   "tourCancelNextBody": "See what leaves your account in the next 30 days and what it comes to.",
-  "careRecordsCar": "Records for this car",
-  "careRecordsHome": "Records for this home",
-  "careStartCar": "Get a reminder for the next service, tyres and battery",
-  "careStartHome": "Get a reminder for the smoke alarm, gas check and air conditioner",
-  "renewsNo": "No"
+  "renewsNo": "No",
+  "keptInOther": "Somewhere else",
+  "keptInOtherHint": "Enter the place",
+  "returnByLabel": "Last day to return it",
+  "returnByHint": "Select the last day to return it",
+  "returnCountedFrom": "Counted from {date}",
+  "@returnCountedFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "slipKeepNote": "Keep the slip, because some shops only accept the original. An invoice sent by email is an original too.",
+  "returnByTitle": "Return {name} by {date}",
+  "@returnByTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "returnTakeSlip": "Take the slip with you",
+  "tourReturnSlipBody": "Take a photo of the slip and Ivy fills in the shop, the date and the price.",
+  "tourReturnDayBody": "Tap how many days the shop gives you. You get a reminder three days and one day before.",
+  "tourReturnPlaceBody": "The reminder tells you where the slip is, so you do not have to look for it.",
+  "statementCurrencyWhich": "Which currency is this statement in?",
+  "statementCurrencySame": "The amounts stay the same",
+  "statementAddMore": "Add more statements",
+  "statementTickHelp": "Tick what you want to add to Cancel in time",
+  "statementTried": "{count, plural, one{Tried once} other{Tried {count} times}}",
+  "@statementTried": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "planFeatureCancelNoLimit": "Cancel in time without limits",
+  "contractTrialDayHint": "Select the first day it takes money",
+  "contractRenewsOnHint": "Select the day it ends or renews",
+  "contractNextPaymentHint": "Select the day of the next payment",
+  "tourCancelFindBody": "Pick your bank statements. You see what you pay again and again, and who tried to take money and could not.",
+  "tourCancelAddBody": "Add a contract or a free trial. You get a reminder before it renews or takes money.",
+  "codeHint": "Enter the code",
+  "passwordAgainHint": "Enter the password again",
+  "photoLockConfirmHint": "Enter the last group",
+  "tripNameHint": "Enter the trip name (optional)",
+  "lostLineHint": "Enter the phone number"
 }

@@ -24,7 +24,7 @@ class TutorialIds {
   static const String pets = 'pets';
   static const String forwardEmails = 'forward_emails';
   static const String cancelInTime = 'cancel_in_time';
-  static const String care = 'care';
+  static const String returns = 'returns';
 
   /// Every tutorial, for Ask Vaultara and the tests. Keep in step with
   /// TUTORIALS_V26 in functions/assistant.js.
@@ -48,6 +48,6 @@ class TutorialIds {
     pets,
     forwardEmails,
     cancelInTime,
-    care,
+    returns,
   ];
 }

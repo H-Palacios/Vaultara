@@ -9,7 +9,7 @@ import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
 
 // The last day to cancel. People plan around this one date, so it is checked
 // against the same worked-out cases as Ivy on the server
-// (functions/test/contract-and-care-days.json).
+// (functions/test/contract-days.json).
 
 const Set<int> _weekend = <int>{DateTime.saturday, DateTime.sunday};
 
@@ -38,7 +38,7 @@ void main() {
     final cases =
         (jsonDecode(
               File(
-                'functions/test/contract-and-care-days.json',
+                'functions/test/contract-days.json',
               ).readAsStringSync(),
             )
             as Map<String, dynamic>)['contracts']

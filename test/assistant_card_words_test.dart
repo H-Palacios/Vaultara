@@ -60,8 +60,6 @@ void main() {
         AssistantActionType.personAdd,
         AssistantActionType.tripAdd,
         AssistantActionType.contractAdd,
-        AssistantActionType.careThingAdd,
-        AssistantActionType.careTaskAdd,
       };
       const updated = <AssistantActionType>{
         AssistantActionType.update,
@@ -70,9 +68,6 @@ void main() {
         AssistantActionType.tripEdit,
         AssistantActionType.contractEdit,
         AssistantActionType.contractDecision,
-        AssistantActionType.careThingEdit,
-        AssistantActionType.careTaskEdit,
-        AssistantActionType.careReading,
       };
       const removed = <AssistantActionType>{
         AssistantActionType.delete,
@@ -80,8 +75,6 @@ void main() {
         AssistantActionType.tripDelete,
         AssistantActionType.personDelete,
         AssistantActionType.contractDelete,
-        AssistantActionType.careThingDelete,
-        AssistantActionType.careTaskDelete,
       };
       for (final type in AssistantActionType.values) {
         final word = AssistantActionPreview.doneText(en, type);

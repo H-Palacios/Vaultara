@@ -1,11 +1,11 @@
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/features/records/logic/return_day.dart';
 import 'package:vaultara/features/tools/data/lost_wallet_plan.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
@@ -140,42 +140,19 @@ class TourSamples {
         ),
       ];
 
-  /// A car for the Car and home care tour, with a service coming up.
-  static List<CareThing> careThings() => <CareThing>[
-    CareThing(
-      id: 'tour-car',
-      kind: CareKind.car,
-      name: 'Toyota Corolla',
-      recordIds: const <String>[carDiscId],
-      tasks: <CareTask>[
-        CareTask(
-          id: 'tour-car-service',
-          job: CareJob.service,
-          everyMonths: 12,
-          visits: <CareVisit>[CareVisit(on: _inDays(-340))],
-        ),
-        CareTask(
-          id: 'tour-car-tyres',
-          job: CareJob.tyres,
-          everyMonths: 24,
-          visits: <CareVisit>[CareVisit(on: _inDays(-300))],
-        ),
-      ],
-    ),
-  ];
+  /// Something bought four days ago that can go back for two weeks, for the
+  /// tour of warranties and guarantees.
+  static TrackedItem guarantee(AppLocalizations loc) => _record(
+    id: 'tour-guarantee',
+    name: loc.subcategoryWarranties,
+    categoryKey: 'memberships_and_subscriptions',
+    groupKey: ReturnDay.group,
+    days: 726,
+    keptIn: KeptIn.home,
+  ).copyWith(returnBy: ReturnDay.after(_inDays(-4), 14));
 
-  static const String carDiscId = 'tour-car-insurance';
-
-  /// The insurance that goes with that car.
-  static List<TrackedItem> careRecords(AppLocalizations loc) => <TrackedItem>[
-    _record(
-      id: carDiscId,
-      name: loc.csvImportTemplateExampleTwo,
-      categoryKey: 'insurance_and_cover',
-      groupKey: 'vehicle_insurances',
-      days: 50,
-    ),
-  ];
+  /// The day on that slip.
+  static DateTime get slipDay => _inDays(-4);
 
   /// Records for the Home and Calendar tours: one due this week and two later
   /// this month, so Home has something to show and the calendar has days

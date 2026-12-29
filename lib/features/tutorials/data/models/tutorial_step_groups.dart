@@ -50,7 +50,7 @@ class TutorialStepGroups {
     TutorialStep.travelLocked,
   ];
 
-  /// Cancel in time and Car and home care have tutorials of their own.
+  /// Cancel in time has a tutorial of its own.
   static const List<TutorialStep> smartTools = [
     TutorialStep.smartLostWallet,
     TutorialStep.smartSharedLinks,
@@ -60,7 +60,6 @@ class TutorialStepGroups {
   /// chapter of its own there, and the other tools get one short step each.
   static const List<TutorialStep> smartToolsInTour = [
     TutorialStep.smartCancelInTime,
-    TutorialStep.smartCare,
     TutorialStep.smartSharedLinks,
   ];
 
@@ -174,11 +173,11 @@ class TutorialStepGroups {
     TutorialStep.cancelHow,
   ];
 
-  static const List<TutorialStep> care = [
-    TutorialStep.careAdd,
-    TutorialStep.careJob,
-    TutorialStep.careDone,
-    TutorialStep.careRecall,
+  /// What the form asks for a warranty or a guarantee.
+  static const List<TutorialStep> returns = [
+    TutorialStep.returnSlip,
+    TutorialStep.returnDay,
+    TutorialStep.returnPlace,
   ];
 
   /// The tours that each walk through one screen, by tutorial id.
@@ -196,7 +195,7 @@ class TutorialStepGroups {
     TutorialIds.pets: pets,
     TutorialIds.forwardEmails: forwardEmails,
     TutorialIds.cancelInTime: cancelInTime,
-    TutorialIds.care: care,
+    TutorialIds.returns: returns,
   };
 
   /// Steps with nothing on screen to point at. They show in the middle,
@@ -222,7 +221,6 @@ class TutorialStepGroups {
     TutorialStep.travelTripChecklist,
     TutorialStep.smartLostWallet,
     TutorialStep.smartCancelInTime,
-    TutorialStep.smartCare,
     TutorialStep.smartSharedLinks,
     TutorialStep.familyMe,
     TutorialStep.familyAddPerson,
@@ -242,7 +240,7 @@ class TutorialStepGroups {
     ...pets,
     ...forwardEmails,
     ...cancelInTime,
-    ...care,
+    ...returns,
   };
 
   static const Set<TutorialStep> travelDetailSteps = {

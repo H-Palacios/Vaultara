@@ -93,7 +93,7 @@ void main() {
     test('German pets and tools say du', () {
       final de = strings('de');
       expect(de['petTypeDidYouMean'], 'Meintest du {name}?');
-      expect(de['careEmpty'], contains('dein Auto'));
+      expect(de['statementTickHelp'], contains('was du zu'));
     });
 
     test('Romanian uses tu: no dvs., no dumneavoastră, no polite commands',
@@ -103,7 +103,7 @@ void main() {
           'Deschideți|Alegeți|Întrebați|Sunați|Obțineți|Schimbați|Returnați|'
           'Aduceți|Încercați|Confirmați|Creați|Puteți adăuga');
       expect(offenders('ro', polite), isEmpty);
-      expect(strings('ro')['careEmpty'], startsWith('Adaugă mașina'));
+      expect(strings('ro')['statementAddMore'], startsWith('Adaugă mai'));
     });
 
     test('Estonian uses sina: no polite plural commands', () {

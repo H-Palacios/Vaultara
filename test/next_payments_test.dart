@@ -45,7 +45,7 @@ void main() {
     final cases =
         (jsonDecode(
                   File(
-                    'functions/test/contract-and-care-days.json',
+                    'functions/test/contract-days.json',
                   ).readAsStringSync(),
                 )
                 as Map<String, dynamic>)['payments']

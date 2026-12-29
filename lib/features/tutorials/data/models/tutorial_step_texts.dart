@@ -121,14 +121,12 @@ class TutorialStepTexts {
         return loc.contractsSubtitle;
       case TutorialStep.cancelHow:
         return loc.contractHowToCancel;
-      case TutorialStep.careAdd:
-        return loc.careAddThing;
-      case TutorialStep.careJob:
-        return loc.careAddTask;
-      case TutorialStep.careDone:
-        return loc.careMarkDone;
-      case TutorialStep.careRecall:
-        return loc.careRecallCheck;
+      case TutorialStep.returnSlip:
+        return loc.scanSourceTitle;
+      case TutorialStep.returnDay:
+        return loc.returnByLabel;
+      case TutorialStep.returnPlace:
+        return loc.keptInTitle;
       default:
         return null;
     }
@@ -239,8 +237,6 @@ class TutorialStepTexts {
       case TutorialStep.cancelFind:
         return Icons.manage_search_rounded;
       case TutorialStep.cancelAdd:
-      case TutorialStep.careAdd:
-      case TutorialStep.careJob:
         return Icons.add_rounded;
       case TutorialStep.cancelNext:
         return Icons.payments_rounded;
@@ -248,10 +244,12 @@ class TutorialStepTexts {
         return Icons.event_busy_rounded;
       case TutorialStep.cancelHow:
         return Icons.edit_rounded;
-      case TutorialStep.careDone:
-        return Icons.check_rounded;
-      case TutorialStep.careRecall:
-        return Icons.campaign_rounded;
+      case TutorialStep.returnSlip:
+        return Icons.photo_camera_rounded;
+      case TutorialStep.returnDay:
+        return Icons.assignment_return_rounded;
+      case TutorialStep.returnPlace:
+        return Icons.place_rounded;
       default:
         return null;
     }
@@ -317,8 +315,6 @@ class TutorialStepTexts {
         return loc.tutorialSmartLostWallet2;
       case TutorialStep.smartCancelInTime:
         return loc.contractsEmpty;
-      case TutorialStep.smartCare:
-        return loc.careEmpty;
       case TutorialStep.smartSharedLinks:
         return loc.tutorialSmartSharedLinks;
       case TutorialStep.cancelFind:
@@ -331,14 +327,12 @@ class TutorialStepTexts {
         return loc.tourCancelLastDayBody;
       case TutorialStep.cancelHow:
         return loc.tourCancelHowBody;
-      case TutorialStep.careAdd:
-        return loc.careEmpty;
-      case TutorialStep.careJob:
-        return loc.careIntervalHelp;
-      case TutorialStep.careDone:
-        return loc.tourCareDoneBody;
-      case TutorialStep.careRecall:
-        return loc.tourCareRecallBody;
+      case TutorialStep.returnSlip:
+        return loc.tourReturnSlipBody;
+      case TutorialStep.returnDay:
+        return loc.tourReturnDayBody;
+      case TutorialStep.returnPlace:
+        return loc.tourReturnPlaceBody;
       case TutorialStep.familyMe:
         return loc.tutorialFamilyMe;
       case TutorialStep.familyAddPerson:

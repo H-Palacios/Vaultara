@@ -4,7 +4,9 @@ import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/costs/view/renewal_costs_card.dart';
 import 'package:vaultara/features/family/view/person_picker.dart';
 import 'package:vaultara/features/records/logic/record_status.dart';
+import 'package:vaultara/features/records/view/editor/editor_kept_place.dart';
 import 'package:vaultara/features/records/view/editor/editor_repeat_lock.dart';
+import 'package:vaultara/features/records/view/editor/editor_return_fields.dart';
 import 'package:vaultara/features/records/view/editor/editor_scan_section.dart';
 import 'package:vaultara/features/records/view/records/widgets/record_card.dart';
 import 'package:vaultara/features/tutorials/data/enums/tutorial_step.dart';
@@ -73,6 +75,31 @@ class TourSamplesView {
         TutorialTarget(
           steps: const [TutorialStep.photosLockRecord],
           child: EditorLockTile(value: true, enabled: true, onChanged: (_) {}),
+        ),
+      ],
+    );
+  }
+
+  /// A warranty or guarantee, with the slip, the last day to return it and
+  /// where the slip is.
+  static Widget returns(BuildContext context) {
+    final loc = AppLocalizations.of(context)!;
+    final record = TourSamples.guarantee(loc);
+    return TourSamplePage(
+      title: loc.subcategoryWarranties,
+      children: [
+        EditorReturnFields(
+          returnBy: record.returnBy,
+          boughtOn: TourSamples.slipDay,
+          enabled: true,
+          onPhoto: () {},
+          onReturnBy: (_) {},
+          place: EditorKeptPlace(
+            place: record.keptIn,
+            own: null,
+            enabled: true,
+            onChanged: (_, _) {},
+          ),
         ),
       ],
     );

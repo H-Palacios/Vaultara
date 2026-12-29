@@ -40,10 +40,11 @@ void main() {
         ).allMatches(block!.group(1)!).map((m) => m.group(1)!).toSet();
       }
 
-      // The second list adds to the first one, for the apps that have them.
+      // The later lists add to the first one, for the apps that have them.
       expect(<String>{
         ...ids('TUTORIALS'),
         ...ids('TUTORIALS_V26'),
+        ...ids('TUTORIALS_V28'),
       }, TutorialIds.all.toSet());
     });
   });
