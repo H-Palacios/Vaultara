@@ -311,24 +311,6 @@ service cloud.firestore {
         && d.updatedAt == request.time;
     }
 
-    // A car or a home with the jobs that come back (Car and home care). The
-    // app keeps each job's history to 60 visits. New ones are never 'other':
-    // that is only on what was saved before.
-    function validCareThing() {
-      let d = request.resource.data;
-      return d.keys().hasOnly(['kind', 'name', 'model', 'recordIds', 'miles',
-                               'readings', 'skips', 'tasks', 'updatedAt'])
-        && d.kind in ['car', 'home', 'other']
-        && d.name is string && d.name.size() > 0 && d.name.size() <= 60
-        && (!('model' in d) || (d.model is string && d.model.size() <= 60))
-        && (!('recordIds' in d) || (d.recordIds is list && d.recordIds.size() <= 8))
-        && d.miles is bool
-        && d.readings is list && d.readings.size() <= 40
-        && d.skips is int && d.skips >= 0 && d.skips <= 2
-        && d.tasks is list && d.tasks.size() <= 40
-        && d.updatedAt == request.time;
-    }
-
     function optionalList(field, max) {
       return !(field in request.resource.data)
         || request.resource.data[field] == null
@@ -336,11 +318,14 @@ service cloud.firestore {
             && request.resource.data[field].size() <= max);
     }
 
-    // Where a card or document is kept, and the number to call to block it.
+    // Where a card or document is kept, the last day something can go back to
+    // the shop, and the number to call to block a card.
     function keptInOk() {
       let d = request.resource.data;
       return (!('keptIn' in d) || d.keptIn == null
               || d.keptIn in ['wallet', 'bag', 'car', 'phoneCase', 'home', 'travelPouch'])
+        && shortText('keptAt', 40)
+        && (!('returnBy' in d) || d.returnBy == null || d.returnBy is timestamp)
         && shortText('lostLine', 40)
         && (!('issuedIn' in d) || d.issuedIn == null
             || (d.issuedIn is string && d.issuedIn.matches('^[A-Z]{2}$')))
@@ -841,9 +826,11 @@ service cloud.firestore {
         allow create, update: if isOwner(uid) && validContract();
       }
 
+      // The jobs of cars and homes are normal records now. The app moves what
+      // was saved here and deletes it.
       match /careThings/{thingId} {
         allow read, delete: if isOwner(uid);
-        allow create, update: if isOwner(uid) && validCareThing();
+        allow create, update: if false;
       }
 
       match /items/{itemId} {
