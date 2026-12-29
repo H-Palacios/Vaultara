@@ -32,10 +32,14 @@ enum StatementProblem {
 /// What was found on the statements that were picked, for each currency.
 class StatementResult {
   final List<CurrencyStatements> statements;
+
+  /// Each file that could be read, so more can be added to them.
+  final List<ReadStatement> files;
   final StatementProblem? problem;
 
   const StatementResult({
     this.statements = const <CurrencyStatements>[],
+    this.files = const <ReadStatement>[],
     this.problem,
   });
 }
@@ -104,17 +108,19 @@ class StatementFiles {
   /// Reads [paths] and finds what is paid again and again. [homeCurrency] is
   /// that of the user, for a statement that does not say its own. [onPage]
   /// runs for each page or file that is read, and gives back false to stop.
-  /// [askPassword] runs for a file that is locked.
+  /// [askPassword] runs for a file that is locked. [before] is what was read
+  /// already, to add these to.
   static Future<StatementResult> read(
     List<String> paths, {
     required ImportDateOrder order,
     required String homeCurrency,
     required bool Function(int page) onPage,
     required AskStatementPassword askPassword,
+    List<ReadStatement> before = const <ReadStatement>[],
     DateTime? now,
   }) async {
     final pdf = StatementPdf(askPassword);
-    final statements = <ReadStatement>[];
+    final statements = <ReadStatement>[...before];
     StatementProblem? problem;
     var page = 0;
     for (final path in paths) {
@@ -156,17 +162,21 @@ class StatementFiles {
 
   /// [problem] is that of a file that could not be read. The others can still
   /// have payments, and then both are shown.
-  @visibleForTesting
   static StatementResult resultOf(
     List<ReadStatement> files, {
     StatementProblem? problem,
   }) {
     final statements = CurrencyStatements.of(files);
     if (statements.any((s) => s.payments.isNotEmpty)) {
-      return StatementResult(statements: statements, problem: problem);
+      return StatementResult(
+        statements: statements,
+        files: files,
+        problem: problem,
+      );
     }
     return StatementResult(
       statements: statements,
+      files: files,
       problem:
           problem ??
           (files.every((file) => file.paid.isEmpty)

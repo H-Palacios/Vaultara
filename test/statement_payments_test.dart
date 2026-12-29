@@ -426,10 +426,9 @@ void main() {
     ];
 
     List<String> found(List<StatementPayment> payments) =>
-        RepeatingPayments.find(<List<StatementPayment>>[payments]).map((p) {
-          final end = p.hasStopped ? ', stopped' : '';
-          return '${line(p)}$end';
-        }).toList();
+        RepeatingPayments.find(<List<StatementPayment>>[
+          payments,
+        ]).map(line).toList();
 
     test('the same coffee every few days is not a subscription', () {
       final coffee = <StatementPayment>[
@@ -462,7 +461,7 @@ void main() {
       );
     });
 
-    test('what was cancelled says so, and is left out after a year', () {
+    test('what was cancelled already is left out', () {
       final netflix = monthly('Netflix.com', 199, from: 30);
       expect(
         found(<StatementPayment>[
@@ -470,10 +469,7 @@ void main() {
           ...monthly('Planet Fitness', 299, from: 20, until: 7, day: 3),
           ...monthly('Laptop loan', 1500, from: 30, until: 15, day: 7),
         ]),
-        <String>[
-          'Netflix.com 199.0 every 1, 31 times',
-          'Planet Fitness 299.0 every 1, 14 times, stopped',
-        ],
+        <String>['Netflix.com 199.0 every 1, 31 times'],
       );
     });
 

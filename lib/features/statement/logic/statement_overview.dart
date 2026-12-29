@@ -3,49 +3,39 @@ import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
 import 'package:vaultara/features/statement/logic/payee_names.dart';
 import 'package:vaultara/features/statement/logic/statement_payment.dart';
 
-/// Everything that went to one name, or one kind of fee, added up.
-class PaidTotal<T> {
-  final T what;
+/// Someone who tried to take money when it did not go through.
+class FailedPayments {
+  /// Null when the bank gives no name.
+  final String? name;
   final int times;
-  final double amount;
 
-  const PaidTotal(this.what, this.times, this.amount);
+  /// What the bank charged for these tries.
+  final double charged;
+
+  const FailedPayments(this.name, this.times, this.charged);
 }
 
-/// Where the money on one or more statements went: what came in and went out,
-/// each name once with everything that was paid to it, and what the bank
-/// itself charged.
+/// What one or more statements say besides what is paid again and again:
+/// which days they are about, and who tried to take money and could not.
 class StatementOverview {
-  final double moneyIn;
-  final double moneyOut;
   final DateTime? from;
   final DateTime? until;
 
-  /// Who was paid, the most first. Null is for payments without a name.
-  final List<PaidTotal<String?>> paid;
-
-  /// Money that was taken out in cash, or null when there was none.
-  final PaidTotal<String?>? cash;
-  final List<PaidTotal<BankFeeKind>> fees;
-
-  /// Who tried to take money when it did not go through, and what the bank
-  /// charged for that.
-  final List<PaidTotal<String>> failed;
+  /// Who tried the most first. Tries without a name are together at the end.
+  final List<FailedPayments> failed;
 
   const StatementOverview({
-    this.moneyIn = 0,
-    this.moneyOut = 0,
     this.from,
     this.until,
-    this.paid = const <PaidTotal<String?>>[],
-    this.cash,
-    this.fees = const <PaidTotal<BankFeeKind>>[],
-    this.failed = const <PaidTotal<String>>[],
+    this.failed = const <FailedPayments>[],
   });
 
-  bool get isEmpty => moneyIn == 0 && moneyOut == 0;
+  /// Nothing was read.
+  bool get isEmpty => from == null;
 
-  double get totalFees => fees.fold<double>(0, (sum, fee) => sum + fee.amount);
+  /// What the bank charged for all the tries.
+  double get charged =>
+      failed.fold<double>(0, (sum, tries) => sum + tries.charged);
 
   /// [paid] and [received] have the payments of each file.
   factory StatementOverview.of({
@@ -54,49 +44,34 @@ class StatementOverview {
   }) {
     final names = PayeeNames.of(paid);
     final out = _once(paid);
-    final incoming = _once(received);
-    final shops = _Totals<String>();
-    final fees = _Totals<BankFeeKind>();
-    final failed = _Totals<String>();
-    final cash = _Totals<String>();
-    final written = <String, String>{};
-    for (final payment in out) {
-      final fee = BankFee.of(payment);
-      final name = fee == null && BankFee.isCash(payment)
-          ? null
-          : names.nameOf(payment);
-      if (name != null) written.putIfAbsent(name.key, () => name.name);
-      if (fee != null) {
-        fees.add(fee, payment.amount);
-        if (fee == BankFeeKind.failed && name != null) {
-          failed.add(name.key, payment.amount);
-        }
-      } else if (BankFee.isCash(payment)) {
-        cash.add('', payment.amount);
-      } else {
-        shops.add(name?.key ?? '', payment.amount);
-      }
-    }
     DateTime? from;
     DateTime? until;
-    for (final payment in <StatementPayment>[...out, ...incoming]) {
+    for (final payment in <StatementPayment>[...out, ..._once(received)]) {
       if (from == null || payment.on.isBefore(from)) from = payment.on;
       if (until == null || payment.on.isAfter(until)) until = payment.on;
     }
+    final tries = <String, FailedPayments>{};
+    for (final payment in out) {
+      if (BankFee.of(payment) != BankFeeKind.failed) continue;
+      final name = names.nameOf(payment);
+      final key = name?.key ?? '';
+      final before = tries[key];
+      tries[key] = FailedPayments(
+        before?.name ?? name?.name,
+        (before?.times ?? 0) + 1,
+        (before?.charged ?? 0) + payment.amount,
+      );
+    }
     return StatementOverview(
-      moneyIn: _sum(incoming),
-      moneyOut: _sum(out),
       from: from,
       until: until,
-      paid: shops.sorted((key) => key.isEmpty ? null : written[key]),
-      cash: cash.sorted<String?>((_) => null).firstOrNull,
-      fees: fees.sorted((kind) => kind),
-      failed: failed.sorted((key) => written[key]!),
+      failed: tries.values.toList()
+        ..sort((a, b) {
+          if ((a.name == null) != (b.name == null)) return a.name == null ? 1 : -1;
+          return b.times.compareTo(a.times);
+        }),
     );
   }
-
-  static double _sum(Iterable<StatementPayment> payments) =>
-      payments.fold<double>(0, (sum, payment) => sum + payment.amount);
 
   /// Files can overlap. The same payment in two of them counts once, and two
   /// that look the same in one file are two.
@@ -115,21 +90,4 @@ class StatementOverview {
     }
     return out;
   }
-}
-
-/// Adds amounts up for each key.
-class _Totals<K> {
-  final Map<K, (int, double)> _all = <K, (int, double)>{};
-
-  void add(K key, double amount) {
-    final (times, sum) = _all[key] ?? (0, 0);
-    _all[key] = (times + 1, sum + amount);
-  }
-
-  /// The highest first, each with what [name] makes of its key.
-  List<PaidTotal<T>> sorted<T>(T Function(K key) name) =>
-      <PaidTotal<T>>[
-        for (final entry in _all.entries)
-          PaidTotal<T>(name(entry.key), entry.value.$1, entry.value.$2),
-      ]..sort((a, b) => b.amount.compareTo(a.amount));
 }

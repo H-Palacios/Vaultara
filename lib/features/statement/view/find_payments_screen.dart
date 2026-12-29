@@ -13,17 +13,20 @@ import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/view/ask_how_to_cancel.dart';
 import 'package:vaultara/features/costs/data/display_currency.dart';
 import 'package:vaultara/features/costs/logic/country_currency.dart';
+import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/costs/view/cost_field.dart';
-import 'package:vaultara/features/costs/view/year_total_card.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
 import 'package:vaultara/features/platform/screenshot_note.dart';
 import 'package:vaultara/features/platform/secure_screen.dart';
 import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
+import 'package:vaultara/features/statement/logic/statement_currency.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
-import 'package:vaultara/features/statement/view/found_payment_tile.dart';
-import 'package:vaultara/features/statement/view/statement_overview_view.dart';
+import 'package:vaultara/features/statement/view/failed_payments_card.dart';
+import 'package:vaultara/features/statement/view/found_payments_card.dart';
+import 'package:vaultara/features/statement/view/statement_currency_row.dart';
 import 'package:vaultara/features/statement/view/statement_password_sheet.dart';
+import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Finds what the user pays for again and again on a bank statement. The
@@ -59,6 +62,9 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
   /// What was read, with the currency the user chose for it when the one that
   /// was found is wrong.
   List<CurrencyStatements> _statements = const <CurrencyStatements>[];
+
+  /// The files behind it, to add more to.
+  List<ReadStatement> _files = const <ReadStatement>[];
 
   /// The last currency the user chose here, for the next statement that does
   /// not say its own.
@@ -96,6 +102,10 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   bool get _busy => _page != null || _saving;
 
+  bool get _hasResult => _statements.any(
+    (money) => money.payments.isNotEmpty || !money.overview.isEmpty,
+  );
+
   /// How many more the Free plan can follow. Null on a paid plan.
   int? _room(bool premium) => premium
       ? null
@@ -117,6 +127,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   void _show(StatementResult result, {bool premium = false}) {
     _problem = result.problem;
+    _files = result.files;
     _statements = result.statements;
     _found = _toFollow(_statements);
     _ticked.clear();
@@ -135,6 +146,8 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
       context,
       selected: money.currency,
       available: CountryCurrency.all,
+      title: AppLocalizations.of(context)!.statementCurrencyWhich,
+      note: AppLocalizations.of(context)!.statementCurrencySame,
     );
     if (!mounted || picked == null) return;
     final ticked = <Object>{for (final payment in _ticked) payment.payment};
@@ -143,6 +156,17 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
       _statements = <CurrencyStatements>[
         for (final other in _statements)
           identical(other, money) ? other.withCurrency(picked) : other,
+      ];
+      // More files can be added later, and these stay in this currency.
+      _files = <ReadStatement>[
+        for (final file in _files)
+          file.currency.isSure || file.currency.code != money.currency
+              ? file
+              : (
+                  paid: file.paid,
+                  received: file.received,
+                  currency: FoundCurrency(picked, isSure: false),
+                ),
       ];
       _found = _toFollow(_statements);
       _ticked
@@ -161,6 +185,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   Future<void> _read(List<String> paths, bool premium) async {
     final country = View.of(context).platformDispatcher.locale.countryCode;
+    final before = _files;
     setState(() {
       _page = 1;
       _problem = null;
@@ -175,6 +200,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
       if (!mounted) return;
       result = await StatementFiles.read(
         paths,
+        before: before,
         order: ImportDateParser.orderForLocale(country),
         homeCurrency:
             _chosen ??
@@ -193,7 +219,10 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
             : null,
       );
     } catch (_) {
-      result = const StatementResult(problem: StatementProblem.unreadable);
+      result = StatementFiles.resultOf(
+        before,
+        problem: StatementProblem.unreadable,
+      );
     } finally {
       await StatementFiles.forget(paths);
     }
@@ -233,22 +262,12 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
       ActionFeedbackSnackbar.showError(context, loc.assistantActionFailed);
       return;
     }
-    ActionFeedbackSnackbar.showDone(context, loc.findPaymentsAdded);
+    // Only what is new still needs its notice period.
+    ActionFeedbackSnackbar.showDone(
+      context,
+      _newTicked > 0 ? loc.findPaymentsAdded : loc.assistantDoneUpdated,
+    );
     Navigator.of(context).pop();
-  }
-
-  /// What everything on the list that is still paid comes to in a year, for
-  /// each currency.
-  List<(String, double)> get _perYear {
-    final totals = <String, double>{};
-    for (final found in _found) {
-      if (found.payment.hasStopped) continue;
-      totals[found.currency] =
-          (totals[found.currency] ?? 0) + found.payment.perYear;
-    }
-    return <(String, double)>[
-      for (final total in totals.entries) (total.key, total.value),
-    ];
   }
 
   static String _problemText(AppLocalizations loc, StatementProblem problem) {
@@ -269,7 +288,6 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   Widget _screen(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
-    final problem = _problem;
     final page = _page;
     return Scaffold(
       body: WideCentered(
@@ -284,86 +302,43 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
                       ScreenHeader(
                         title: loc.findPaymentsTitle,
                         titleMaxLines: 2,
+                        trailing: _hasResult && !_busy
+                            ? IconButton(
+                                tooltip: loc.statementAddMore,
+                                onPressed: () => _pick(premium),
+                                icon: const Icon(Icons.note_add_rounded),
+                              )
+                            : null,
                       ),
                       const SizedBox(height: 12),
-                      HintBanner(
-                        text: '${loc.findPaymentsPrivate}\n${loc.findPaymentsTip}',
-                        icon: Icons.phonelink_lock_rounded,
-                      ),
-                      const SizedBox(height: 12),
-                      Align(
-                        alignment: AlignmentDirectional.centerStart,
-                        child: FilledButton.tonalIcon(
-                          onPressed: _busy ? null : () => _pick(premium),
-                          icon: const Icon(
-                            Icons.upload_file_rounded,
-                            size: 18,
-                          ),
-                          label: Text(loc.findPaymentsPick),
-                        ),
-                      ),
-                      const SizedBox(height: 14),
                       if (page != null) ...[
                         const LinearProgressIndicator(),
                         const SizedBox(height: 8),
                         Text(loc.findPaymentsReading(page)),
-                      ],
-                      if (problem != null)
-                        HintBanner(
-                          text: _problemText(loc, problem),
-                          icon: Icons.error_outline_rounded,
-                        ),
-                      for (final money in _statements)
-                        if (!money.overview.isEmpty)
-                          Padding(
-                            padding: EdgeInsets.only(
-                              bottom: money == _statements.last ? 0 : 10,
-                            ),
-                            child: StatementMoneyCard(
-                              money: money,
-                              onChangeCurrency: _busy
-                                  ? null
-                                  : () => _changeCurrency(money),
-                            ),
+                      ] else ...[
+                        if (!_hasResult) ...[
+                          HintBanner(
+                            text:
+                                '${loc.findPaymentsPrivate}\n${loc.findPaymentsTip}',
+                            icon: Icons.phonelink_lock_rounded,
                           ),
-                      if (_found.isNotEmpty) FormLabel(loc.statementComesBack),
-                      if (_found.any((p) => !p.payment.hasStopped)) ...[
-                        YearTotalCard(
-                          label: loc.contractsPerYear,
-                          totals: _perYear,
-                        ),
-                        const SizedBox(height: 12),
+                          const SizedBox(height: 12),
+                        ],
+                        ..._result(context, loc, premium),
                       ],
-                      for (final payment in _found) ...[
-                        FoundPaymentTile(
-                          found: payment,
-                          ticked: _ticked.contains(payment),
-                          onTick: (on) => _tick(payment, on, premium),
-                        ),
-                        const SizedBox(height: 10),
-                      ],
-                      for (final money in _statements)
-                        if (!money.overview.isEmpty)
-                          StatementOverviewView(
-                            overview: money.overview,
-                            currency: money.currency,
-                            onHowToCancel: (company) => askHowToCancel(
-                              context,
-                              company: company,
-                              premium: premium,
-                            ),
-                          ),
                     ],
                   ),
                 ),
-                if (_found.any((p) => p.canTick))
+                if (_ticked.isNotEmpty)
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
                     child: SizedBox(
                       width: double.infinity,
                       child: FilledButton(
-                        onPressed: _busy || _ticked.isEmpty ? null : _save,
-                        child: Text(loc.findPaymentsAdd),
+                        onPressed: _busy ? null : _save,
+                        child: Text(
+                          _newTicked > 0 ? loc.contractFollow : loc.save,
+                        ),
                       ),
                     ),
                   ),
@@ -373,5 +348,103 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
         ),
       ),
     );
+  }
+
+  /// What was found, or why nothing was, with the button to pick more months
+  /// when there is nothing to add.
+  List<Widget> _result(
+    BuildContext context,
+    AppLocalizations loc,
+    bool premium,
+  ) {
+    final small = TextStyle(
+      fontSize: 13,
+      height: 1.35,
+      color: Theme.of(context).colorScheme.onSurfaceVariant,
+    );
+    final problem = _problem;
+    final days = _days();
+    return <Widget>[
+      if (days != null) ...[
+        Text(
+          '${TravelText.date(context, days.$1)} - '
+          '${TravelText.date(context, days.$2)}',
+          style: small,
+        ),
+        const SizedBox(height: 8),
+      ],
+      for (final money in _statements)
+        if (!money.isSure) ...[
+          StatementCurrencyRow(
+            money: money,
+            onChange: _busy ? null : () => _changeCurrency(money),
+          ),
+          const SizedBox(height: 8),
+        ],
+      if (problem != null) ...[
+        HintBanner(
+          text: _problemText(loc, problem),
+          icon: Icons.error_outline_rounded,
+        ),
+        const SizedBox(height: 12),
+      ],
+      if (_found.isEmpty)
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: FilledButton.tonalIcon(
+            onPressed: _busy ? null : () => _pick(premium),
+            icon: const Icon(Icons.upload_file_rounded, size: 18),
+            label: Text(loc.findPaymentsPick),
+          ),
+        )
+      else ...[
+        FormLabel(loc.statementComesBack),
+        if (_found.any((payment) => payment.isNew)) ...[
+          Text(loc.statementTickHelp, style: small),
+          const SizedBox(height: 8),
+        ],
+        FoundPaymentsCard(
+          found: _found,
+          ticked: _ticked,
+          onTick: (payment, on) => _tick(payment, on, premium),
+        ),
+      ],
+      for (final money in _statements)
+        if (money.overview.failed.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          FormLabel(loc.statementFailedTitle),
+          Text(
+            loc.statementFailedBody(
+              CostFormat.format(
+                context,
+                money.overview.charged,
+                money.currency,
+              ),
+            ),
+            style: small,
+          ),
+          const SizedBox(height: 8),
+          FailedPaymentsCard(
+            failed: money.overview.failed,
+            premium: premium,
+            onHowToCancel: (company) =>
+                askHowToCancel(context, company: company, premium: premium),
+          ),
+        ],
+    ];
+  }
+
+  /// The first and the last day on all the statements together.
+  (DateTime, DateTime)? _days() {
+    DateTime? from;
+    DateTime? until;
+    for (final money in _statements) {
+      final first = money.overview.from;
+      final last = money.overview.until;
+      if (first == null || last == null) continue;
+      if (from == null || first.isBefore(from)) from = first;
+      if (until == null || last.isAfter(until)) until = last;
+    }
+    return from == null || until == null ? null : (from, until);
   }
 }

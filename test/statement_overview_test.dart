@@ -1,14 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
 import 'package:vaultara/features/scan/logic/page_rows.dart';
-import 'package:vaultara/features/statement/logic/bank_fee_kind.dart';
+import 'package:vaultara/features/statement/logic/bank_fee.dart';
+import 'package:vaultara/features/statement/logic/payee_names.dart';
 import 'package:vaultara/features/statement/logic/statement_overview.dart';
 import 'package:vaultara/features/statement/logic/statement_payment.dart';
 import 'package:vaultara/features/statement/logic/statement_reader.dart';
 
-// Where the money on a statement went, from the words on the page to the
-// totals: what came in and went out, each name once with all of it added up,
-// and what the bank charged. The people and the payments are made up.
+// What is read on a statement, from the words on the page: what came in and
+// went out, who was paid, what the bank charged, and who tried to take money
+// and could not. The people and the payments are made up.
 
 typedef Line = List<(double, String)>;
 
@@ -51,11 +52,50 @@ StatementOverview _overview(List<_Money> files) => StatementOverview.of(
   received: <List<StatementPayment>>[for (final (_, got) in files) got],
 );
 
-/// "Netflix.com 3 x 597.00", to compare in one line.
-List<String> _lines<T>(List<PaidTotal<T>> totals) => <String>[
-  for (final t in totals)
-    '${t.what is BankFeeKind ? (t.what as BankFeeKind).name : t.what} '
-        '${t.times} x ${t.amount.toStringAsFixed(2)}',
+double _sum(List<StatementPayment> payments) =>
+    payments.fold<double>(0, (sum, payment) => sum + payment.amount);
+
+/// "Netflix.com 3 x 597.00" for everything with the same name, the most money
+/// first.
+List<String> _together(List<(String, double)> amounts) {
+  final times = <String, int>{};
+  final sums = <String, double>{};
+  for (final (name, amount) in amounts) {
+    times[name] = (times[name] ?? 0) + 1;
+    sums[name] = (sums[name] ?? 0) + amount;
+  }
+  final names = sums.keys.toList()
+    ..sort((a, b) => sums[b]!.compareTo(sums[a]!));
+  return <String>[
+    for (final name in names)
+      '$name ${times[name]} x ${sums[name]!.toStringAsFixed(2)}',
+  ];
+}
+
+/// Who was paid, without the fees of the bank and without cash.
+List<String> _names(_Money file) {
+  final names = PayeeNames.of(<List<StatementPayment>>[file.$1]);
+  return _together(<(String, double)>[
+    for (final payment in file.$1)
+      if (BankFee.of(payment) == null && !BankFee.isCash(payment))
+        (names.nameOf(payment)?.name ?? '', payment.amount),
+  ]);
+}
+
+List<String> _fees(_Money file) => _together(<(String, double)>[
+  for (final payment in file.$1)
+    if (BankFee.of(payment) != null)
+      (BankFee.of(payment)!.name, payment.amount),
+]);
+
+double _cash(_Money file) => _sum(<StatementPayment>[
+  for (final payment in file.$1)
+    if (BankFee.isCash(payment)) payment,
+]);
+
+List<String> _tries(StatementOverview overview) => <String>[
+  for (final tries in overview.failed)
+    '${tries.name} ${tries.times} x ${tries.charged.toStringAsFixed(2)}',
 ];
 
 /// The way the app of Standard Bank gives it: who was paid on one line and
@@ -157,43 +197,67 @@ _Bank _twoMonths() => _Bank()
 
 void main() {
   test('money that came in is told from money that went out', () {
-    final all = _overview(<_Money>[_read(_twoMonths().pages())]);
-    expect(all.moneyIn, 24000);
-    expect(all.moneyOut, closeTo(1745.97, 0.001));
+    final file = _read(_twoMonths().pages());
+    expect(_sum(file.$2), 24000);
+    expect(_sum(file.$1), closeTo(1745.97, 0.001));
+    final all = _overview(<_Money>[file]);
     expect(all.from, DateTime(2026, 10, 1));
     expect(all.until, DateTime(2026, 11, 12));
+    expect(all.isEmpty, isFalse);
   });
 
-  test('a name that is there three times is shown once, added up', () {
-    final all = _overview(<_Money>[_read(_twoMonths().pages())]);
-    expect(_lines(all.paid), <String>[
+  test('a shop has the same name every time', () {
+    final file = _read(_twoMonths().pages());
+    expect(_names(file), <String>[
       'Jane Sample 1 x 650.00',
       'Streambox.com 2 x 398.00',
       'Corner Cafe 3 x 150.00',
     ]);
-    expect(all.cash?.times, 1);
-    expect(all.cash?.amount, 500);
+    expect(_cash(file), 500);
   });
 
-  test('every kind of fee apart, and who tried to take money', () {
-    final all = _overview(<_Money>[_read(_twoMonths().pages())]);
-    expect(_lines(all.fees), <String>[
+  test('who tried to take money, and what the bank charged for it', () {
+    final file = _read(_twoMonths().pages());
+    expect(_fees(file), <String>[
       'failed 3 x 25.50',
       'monthly 2 x 15.00',
       'abroad 1 x 5.47',
       'payment 1 x 2.00',
     ]);
-    expect(all.totalFees, closeTo(47.97, 0.001));
-    expect(_lines(all.failed), <String>['Photohelp.co 3 x 25.50']);
+    final all = _overview(<_Money>[file]);
+    expect(_tries(all), <String>['Photohelp.co 3 x 25.50']);
+    // The other fees of the bank are not for these tries.
+    expect(all.charged, closeTo(25.5, 0.001));
   });
 
-  test('nothing is lost: the parts add up to what went out', () {
-    final all = _overview(<_Money>[_read(_twoMonths().pages())]);
-    final parts =
-        all.paid.fold<double>(0, (sum, p) => sum + p.amount) +
-        all.totalFees +
-        (all.cash?.amount ?? 0);
-    expect(parts, closeTo(all.moneyOut, 0.001));
+  test('who tried the most is first, and tries without a name are last', () {
+    StatementPayment tried(int day, String? who) => StatementPayment(
+      on: DateTime(2026, 11, day),
+      text: who ?? 'UNPAID ITEM FEE',
+      more: <String>[if (who != null) _declined],
+      amount: 8.5,
+    );
+    final all = _overview(<_Money>[
+      (
+        <StatementPayment>[
+          for (var day = 1; day <= 4; day++) tried(day, null),
+          tried(5, 'GYMHOUSE CPT ZAF'),
+          tried(6, 'PHOTOHELP.CO SOFIA BGR'),
+          tried(7, 'PHOTOHELP.CO SOFIA BGR'),
+        ],
+        const <StatementPayment>[],
+      ),
+    ]);
+    expect(all.failed.map((tries) => tries.times), <int>[2, 1, 4]);
+    expect(all.failed.first.name, startsWith('Photohelp'));
+    expect(all.failed.last.name, isNull);
+    expect(all.charged, closeTo(59.5, 0.001));
+  });
+
+  test('nothing was read when there is no payment', () {
+    expect(const StatementOverview().isEmpty, isTrue);
+    expect(_overview(const <_Money>[]).isEmpty, isTrue);
+    expect(_overview(const <_Money>[]).charged, 0);
   });
 
   test('the address and the account number at the top are not used', () {
@@ -214,89 +278,86 @@ void main() {
     final file = _read(_twoMonths().pages());
     final once = _overview(<_Money>[file]);
     final twice = _overview(<_Money>[file, file]);
-    expect(twice.moneyIn, once.moneyIn);
-    expect(twice.moneyOut, once.moneyOut);
-    expect(_lines(twice.paid), _lines(once.paid));
-    expect(_lines(twice.fees), _lines(once.fees));
+    expect(_tries(twice), _tries(once));
+    expect(twice.charged, once.charged);
+    expect((twice.from, twice.until), (once.from, once.until));
   });
 
-  test('two payments that are the same in one file are two', () {
-    StatementPayment coffee() => StatementPayment(
+  test('two tries that look the same in one file are two', () {
+    StatementPayment tried() => StatementPayment(
       on: DateTime(2026, 11, 4),
-      text: 'WOODEN SPOON',
-      amount: 30,
+      text: 'PHOTOHELP.CO SOFIA BGR',
+      more: const <String>[_declined],
+      amount: 8.5,
     );
     final all = _overview(<_Money>[
-      (<StatementPayment>[coffee(), coffee()], <StatementPayment>[]),
+      (<StatementPayment>[tried(), tried()], <StatementPayment>[]),
     ]);
-    expect(_lines(all.paid), <String>['Wooden Spoon 2 x 60.00']);
+    expect(all.failed.single.times, 2);
+    expect(all.charged, 17);
   });
 
   test('a statement in German', () {
-    final all = _overview(<_Money>[
-      _read(<List<Line>>[
-        <Line>[
-          [(0, 'Kontoauszug November 2026'), (300, 'Erika Beispiel')],
-          [(0, 'Datum'), (80, 'Erläuterung'), (400, 'Betrag EUR')],
-          [(80, 'Kontostand am 01.11.2026'), (-480, '1.000,00+')],
-          [(0, '02.11.2026'), (80, 'Kartenzahlung REWE SAGT DANKE'), (-480, '25,10-')],
-          [(0, '09.11.2026'), (80, 'Kartenzahlung REWE SAGT DANKE'), (-480, '14,90-')],
-          [(0, '10.11.2026'), (80, 'Gehalt Muster GmbH'), (-480, '2.400,00+')],
-          [(0, '12.11.2026'), (80, 'Bargeldauszahlung Geldautomat'), (-480, '100,00-')],
-          [(0, '15.11.2026'), (80, 'Auslandseinsatzentgelt'), (-480, '1,75-')],
-          [(0, '30.11.2026'), (80, 'Kontoführungsgebühr'), (-480, '4,90-')],
-          [(80, 'Kontostand am 30.11.2026'), (-480, '3.253,35+')],
-        ],
-      ]),
+    final file = _read(<List<Line>>[
+      <Line>[
+        [(0, 'Kontoauszug November 2026'), (300, 'Erika Beispiel')],
+        [(0, 'Datum'), (80, 'Erläuterung'), (400, 'Betrag EUR')],
+        [(80, 'Kontostand am 01.11.2026'), (-480, '1.000,00+')],
+        [(0, '02.11.2026'), (80, 'Kartenzahlung REWE SAGT DANKE'), (-480, '25,10-')],
+        [(0, '09.11.2026'), (80, 'Kartenzahlung REWE SAGT DANKE'), (-480, '14,90-')],
+        [(0, '10.11.2026'), (80, 'Gehalt Muster GmbH'), (-480, '2.400,00+')],
+        [(0, '12.11.2026'), (80, 'Bargeldauszahlung Geldautomat'), (-480, '100,00-')],
+        [(0, '15.11.2026'), (80, 'Auslandseinsatzentgelt'), (-480, '1,75-')],
+        [(0, '30.11.2026'), (80, 'Kontoführungsgebühr'), (-480, '4,90-')],
+        [(80, 'Kontostand am 30.11.2026'), (-480, '3.253,35+')],
+      ],
     ]);
-    expect(all.moneyIn, 2400);
-    expect(all.moneyOut, closeTo(146.65, 0.001));
-    expect(_lines(all.paid), <String>['Rewe Sagt Danke 2 x 40.00']);
-    expect(all.cash?.amount, 100);
-    expect(_lines(all.fees), <String>['monthly 1 x 4.90', 'abroad 1 x 1.75']);
+    expect(_sum(file.$2), 2400);
+    expect(_sum(file.$1), closeTo(146.65, 0.001));
+    expect(_names(file), <String>['Rewe Sagt Danke 2 x 40.00']);
+    expect(_cash(file), 100);
+    expect(_fees(file), <String>['monthly 1 x 4.90', 'abroad 1 x 1.75']);
   });
 
   test('a statement in Russian', () {
-    final all = _overview(<_Money>[
-      _read(<List<Line>>[
-        <Line>[
-          [(0, 'Дата'), (80, 'Описание'), (380, 'Сумма'), (480, 'Остаток')],
-          [(80, 'Входящий остаток'), (-540, '10 000,00')],
-          [(0, '02.11.2026'), (80, 'Оплата ПЯТЕРОЧКА'), (-440, '-450,00'), (-540, '9 550,00')],
-          [(0, '05.11.2026'), (80, 'Зарплата'), (-440, '+50 000,00'), (-540, '59 550,00')],
-          [(0, '09.11.2026'), (80, 'Оплата ПЯТЕРОЧКА'), (-440, '-550,00'), (-540, '59 000,00')],
-          [(0, '11.11.2026'), (80, 'Комиссия за перевод'), (-440, '-50,00'), (-540, '58 950,00')],
-          [(0, '30.11.2026'), (80, 'Комиссия за обслуживание счета'), (-440, '-99,00'), (-540, '58 851,00')],
-        ],
-      ]),
+    final file = _read(<List<Line>>[
+      <Line>[
+        [(0, 'Дата'), (80, 'Описание'), (380, 'Сумма'), (480, 'Остаток')],
+        [(80, 'Входящий остаток'), (-540, '10 000,00')],
+        [(0, '02.11.2026'), (80, 'Оплата ПЯТЕРОЧКА'), (-440, '-450,00'), (-540, '9 550,00')],
+        [(0, '05.11.2026'), (80, 'Зарплата'), (-440, '+50 000,00'), (-540, '59 550,00')],
+        [(0, '09.11.2026'), (80, 'Оплата ПЯТЕРОЧКА'), (-440, '-550,00'), (-540, '59 000,00')],
+        [(0, '11.11.2026'), (80, 'Комиссия за перевод'), (-440, '-50,00'), (-540, '58 950,00')],
+        [(0, '30.11.2026'), (80, 'Комиссия за обслуживание счета'), (-440, '-99,00'), (-540, '58 851,00')],
+      ],
     ]);
-    expect(all.moneyIn, 50000);
-    expect(all.moneyOut, 1149);
-    expect(_lines(all.paid), hasLength(1));
-    expect(_lines(all.paid).single, endsWith('2 x 1000.00'));
-    expect(_lines(all.fees), <String>['monthly 1 x 99.00', 'payment 1 x 50.00']);
+    expect(_sum(file.$2), 50000);
+    expect(_sum(file.$1), 1149);
+    expect(_names(file), hasLength(1));
+    expect(_names(file).single, endsWith('2 x 1000.00'));
+    expect(_fees(file), <String>['monthly 1 x 99.00', 'payment 1 x 50.00']);
   });
 
   test('a statement in Spanish', () {
-    final all = _overview(<_Money>[
-      _read(<List<Line>>[
-        <Line>[
-          [(0, 'Fecha'), (80, 'Concepto'), (330, 'Cargos'), (410, 'Abonos'), (500, 'Saldo')],
-          [(80, 'Saldo anterior'), (-540, '1.500,00')],
-          [(0, '03/11/2026'), (80, 'COMPRA MERCADONA'), (-370, '30,00'), (-540, '1.470,00')],
-          [(0, '04/11/2026'), (80, 'NOMINA EMPRESA EJEMPLO'), (-450, '1.900,00'), (-540, '3.370,00')],
-          [(0, '08/11/2026'), (80, 'COMPRA MERCADONA'), (-370, '20,50'), (-540, '3.349,50')],
-          [(0, '10/11/2026'), (80, 'RETIRO CAJERO'), (-370, '60,00'), (-540, '3.289,50')],
-          [(0, '15/11/2026'), (80, 'COMISIÓN DEVOLUCIÓN RECIBO'), (-370, '15,00'), (-540, '3.274,50')],
-          [(0, '30/11/2026'), (80, 'COMISIÓN MANTENIMIENTO CUENTA'), (-370, '6,00'), (-540, '3.268,50')],
-        ],
-      ]),
+    final file = _read(<List<Line>>[
+      <Line>[
+        [(0, 'Fecha'), (80, 'Concepto'), (330, 'Cargos'), (410, 'Abonos'), (500, 'Saldo')],
+        [(80, 'Saldo anterior'), (-540, '1.500,00')],
+        [(0, '03/11/2026'), (80, 'COMPRA MERCADONA'), (-370, '30,00'), (-540, '1.470,00')],
+        [(0, '04/11/2026'), (80, 'NOMINA EMPRESA EJEMPLO'), (-450, '1.900,00'), (-540, '3.370,00')],
+        [(0, '08/11/2026'), (80, 'COMPRA MERCADONA'), (-370, '20,50'), (-540, '3.349,50')],
+        [(0, '10/11/2026'), (80, 'RETIRO CAJERO'), (-370, '60,00'), (-540, '3.289,50')],
+        [(0, '15/11/2026'), (80, 'COMISIÓN DEVOLUCIÓN RECIBO'), (-370, '15,00'), (-540, '3.274,50')],
+        [(0, '30/11/2026'), (80, 'COMISIÓN MANTENIMIENTO CUENTA'), (-370, '6,00'), (-540, '3.268,50')],
+      ],
     ]);
-    expect(all.moneyIn, 1900);
-    expect(all.moneyOut, 131.5);
-    expect(_lines(all.paid), <String>['Mercadona 2 x 50.50']);
-    expect(all.cash?.amount, 60);
-    expect(_lines(all.fees), <String>['failed 1 x 15.00', 'monthly 1 x 6.00']);
-    expect(all.failed, isEmpty, reason: 'the bank gives no name');
+    expect(_sum(file.$2), 1900);
+    expect(_sum(file.$1), 131.5);
+    expect(_names(file), <String>['Mercadona 2 x 50.50']);
+    expect(_cash(file), 60);
+    expect(_fees(file), <String>['failed 1 x 15.00', 'monthly 1 x 6.00']);
+    final tries = _overview(<_Money>[file]).failed.single;
+    expect(tries.name, isNull, reason: 'the bank gives no name');
+    expect(tries.charged, 15);
   });
 }

@@ -22,9 +22,7 @@ class PaymentToFollow {
   /// It is followed already, at another price than on the statement.
   bool get hasNewPrice {
     final saved = contract;
-    if (saved == null || payment.seenOnce || payment.hasStopped) {
-      return false;
-    }
+    if (saved == null || payment.seenOnce) return false;
     final cost = saved.cost;
     return cost == null ||
         (saved.currency == currency &&

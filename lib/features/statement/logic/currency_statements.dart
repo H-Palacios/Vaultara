@@ -18,14 +18,18 @@ class CurrencyStatements {
   /// False when no statement says which currency it is, so the user has to
   /// look at it.
   final bool isSure;
+
+  /// The user looked at it and chose this one.
+  final bool isChosen;
   final List<RepeatingPayment> payments;
 
-  /// Where all the money went, also what does not come back.
+  /// The days they are about, and what did not go through.
   final StatementOverview overview;
 
   const CurrencyStatements({
     required this.currency,
     this.isSure = true,
+    this.isChosen = false,
     this.payments = const <RepeatingPayment>[],
     this.overview = const StatementOverview(),
   });
@@ -33,6 +37,8 @@ class CurrencyStatements {
   /// The same statements in the currency the user chose.
   CurrencyStatements withCurrency(String code) => CurrencyStatements(
     currency: code,
+    isSure: isSure,
+    isChosen: true,
     payments: payments,
     overview: overview,
   );

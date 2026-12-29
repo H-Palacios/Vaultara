@@ -243,7 +243,37 @@ class StatementWords {
     'subscription|membership|premium|lastschrift|prelevement|prlv|'
     'domiciliacion|recibo|adeudo|addebito|sdd|incasso|naedo|debicheck|'
     'autopay|autogiro|abonnement|abo|suscripcion|abbonamento|assinatura|'
-    'debito automatico|insurance|assurance|versicherung|seguro',
+    'debito automatico|insurance|assurance|versicherung|seguro|'
+    'renewal|renews?|auto ?renew(?:al)?|renovacion|renovacao|renouvellement|'
+    'rinnovo|verlangerung|verlenging|hernuwing|fornyelse|fornyelsesavgift',
+  );
+
+  /// Words that say a payment is for a whole year. One of those is on a few
+  /// months of statements only once.
+  static final RegExp yearly = _alone(
+    'annual(?:ly)?|yearly|per (?:year|annum)|(?:1|one) ?(?:yr|year)|'
+    '12 ?(?:mo|mths?|months?|monate|mois|meses|mesi|maanden|maande)|'
+    'jaarliks?e?|jaarlikse?|jaargeld|jaarabonnement|jahrlich(?:e[rs]?)?|'
+    'jahresbeitrag|jahresabo(?:nnement)?|jahresgebuhr|anual|anualidad|'
+    'anuidade|annuel(?:le)?|annuale?|abbonamento annuale|arlig(?:t|en)?|'
+    'arsavgift|arsabonnement|arskontingent|vuosi(?:maksu|tilaus)?|roczn[ayei]|'
+    'rocni|rocna|rocny|yillik|godisnj[aie]|aastane|metinis|metine|tahunan|'
+    'hang nam|kila mwaka|ngonyaka|'
+    'годов(?:ая|ой|ое)|ежегодн(?:ый|ая|ое)|річн(?:а|ий|е)|годишн(?:а|о|ен)|'
+    'ετησι(?:α|ο|ος)|वार्षिक|سنوي(?:ة)?|שנתי(?:ת)?',
+    '年费|年費|年会費|年間|包年|연간|연회비|รายปี',
+  );
+
+  /// Companies that are mostly paid once a year: names of websites and
+  /// hosting, antivirus, VPNs and password managers.
+  static final RegExp paidYearly = RegExp(
+    r'godaddy|namecheap|porkbun|name\.com|domains?\.co|hostinger|bluehost|'
+    r'siteground|squarespace|\bwix\b|wordpress|ionos|xneelo|afrihost domain|'
+    r'\bovh\b|\bgandi\b|\bstrato\b|1password|bitwarden|lastpass|dashlane|keeper sec|'
+    r'kaspersky|bitdefender|avast|\bavg\b|\beset\b|malwarebytes|norton|'
+    r'mcafee|trend micro|nordvpn|expressvpn|surfshark|cyberghost|protonvpn|'
+    r'apple developer|web hosting|domain (?:name|renewal|registration)',
+    caseSensitive: false,
   );
 
   /// Services that are always paid again.
@@ -255,7 +285,7 @@ class StatementWords {
     r'duolingo|strava|virgin active|planet fitness|puregym|basic.fit|mcfit|'
     r'anytime fitness|discovery|outsurance|old mutual|sanlam|vodafone|vodacom|'
     r'\bmtn\b|telkom|afrihost|deezer|tidal|patreon|crunchyroll|paramount|'
-    r'headspace|nordvpn|expressvpn|norton|mcafee',
+    r'headspace',
     caseSensitive: false,
   );
 

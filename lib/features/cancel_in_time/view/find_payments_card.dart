@@ -46,6 +46,8 @@ class FindPaymentsCard extends StatelessWidget {
             Text(loc.findPaymentsBody, style: muted),
             const SizedBox(height: 6),
             Text(loc.findPaymentsPrivate, style: muted),
+            const SizedBox(height: 6),
+            Text(loc.findPaymentsTip, style: muted),
             const SizedBox(height: 14),
             FilledButton.icon(
               onPressed: onPick,

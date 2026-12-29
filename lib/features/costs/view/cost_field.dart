@@ -244,6 +244,8 @@ Future<String?> showCurrencyPicker(
   BuildContext context, {
   required String selected,
   Iterable<String>? available,
+  String? title,
+  String? note,
 }) {
   return AppSheet.show<String>(
     context: context,
@@ -251,19 +253,30 @@ Future<String?> showCurrencyPicker(
     shape: const RoundedRectangleBorder(
       borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
     ),
-    builder: (_) =>
-        CurrencyPickerSheet(selected: selected, available: available?.toSet()),
-    );
+    builder: (_) => CurrencyPickerSheet(
+      selected: selected,
+      available: available?.toSet(),
+      title: title,
+      note: note,
+    ),
+  );
 }
 
 class CurrencyPickerSheet extends StatefulWidget {
   final String selected;
   final Set<String>? available;
 
+  /// What the currency is for, when that is not clear by itself, and a line
+  /// under it.
+  final String? title;
+  final String? note;
+
   const CurrencyPickerSheet({
     super.key,
     required this.selected,
     this.available,
+    this.title,
+    this.note,
   });
 
   @override
@@ -334,12 +347,22 @@ class _CurrencyPickerSheetState extends State<CurrencyPickerSheet> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Text(
-                loc.costCurrencyPickerTitle,
+                widget.title ?? loc.costCurrencyPickerTitle,
                 style: const TextStyle(
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
                 ),
               ),
+              if (widget.note != null) ...[
+                const SizedBox(height: 4),
+                Text(
+                  widget.note!,
+                  style: TextStyle(
+                    fontSize: 13,
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+              ],
               const SizedBox(height: 12),
               TextField(
                 controller: _search,

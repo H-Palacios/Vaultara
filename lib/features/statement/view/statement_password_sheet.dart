@@ -100,7 +100,7 @@ class _StatementPasswordSheetState extends State<StatementPasswordSheet> {
                       : Icons.visibility_off_rounded,
                 ),
               ),
-            ),
+            ).copyWith(hintText: loc.loginPasswordHint),
           ),
         ],
       ),

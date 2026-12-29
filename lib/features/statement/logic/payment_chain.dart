@@ -14,7 +14,15 @@ class PaidTo {
   /// service that is always paid again.
   final bool comesBack;
 
-  const PaidTo(this.payment, this.payee, {required this.comesBack});
+  /// It is for a whole year, by its words or by the company.
+  final bool isYearly;
+
+  const PaidTo(
+    this.payment,
+    this.payee, {
+    required this.comesBack,
+    this.isYearly = false,
+  });
 
   DateTime get on => payment.on;
   double get amount => payment.amount;

@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
+import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
 
 import 'statement_pdf_samples.dart';
@@ -34,8 +35,10 @@ void main() {
   Future<StatementResult> read(
     List<String> paths, {
     String home = 'ZAR',
+    List<ReadStatement> before = const <ReadStatement>[],
   }) => StatementFiles.read(
     paths,
+    before: before,
     order: ImportDateOrder.dayFirst,
     homeCurrency: home,
     onPage: (_) => true,
@@ -95,7 +98,49 @@ void main() {
     final payment = result.statements.single.payments.single;
     expect(payment.times, 30);
     expect(payment.lastOn, DateTime(2026, 12, 4));
-    expect(payment.hasStopped, isFalse);
+  });
+
+  test('more statements can be added to the ones that were read', () async {
+    String month(int month) =>
+        'Date,Description,Amount,Balance\n'
+        '2026-$month-01,SPOTIFY,-59.99,940.01\n'
+        '2026-$month-25,SALARY,9000.00,9940.01\n';
+    final first = await read(<String>[save('1.csv', month(10).codeUnits)]);
+    final before = first.statements.single.payments.single;
+    expect(before.seenOnce, isTrue);
+    expect(before.isClear, isFalse, reason: 'one month says little');
+
+    final more = await read(<String>[
+      save('2.csv', month(11).codeUnits),
+      save('3.csv', month(12).codeUnits),
+    ], before: first.files);
+    expect(more.files, hasLength(3));
+    final after = more.statements.single.payments.single;
+    expect((after.name, after.times, after.isClear), ('Spotify', 3, true));
+    // Picking a month a second time adds nothing.
+    final again = await read(<String>[
+      save('4.csv', month(12).codeUnits),
+    ], before: more.files);
+    expect(again.statements.single.payments.single.times, 3);
+  });
+
+  test('what is paid once a year is found on a few months', () async {
+    final result = await read(<String>[
+      save(
+        'a.csv',
+        'Date,Description,Amount,Balance\n'
+                '2026-10-03,GODADDY.COM,-329.00,900.00\n'
+                '2026-11-08,MCAFEE ANNUAL RENEWAL,-899.00,800.00\n'
+                '2026-12-01,CORNER SHOP,-45.00,700.00\n'
+            .codeUnits,
+      ),
+    ]);
+    final payments = result.statements.single.payments;
+    expect(<String, int>{
+      for (final p in payments) p.name.split(' ').first: p.everyMonths,
+    }, <String, int>{'Mcafee': 12, 'Godaddy.com': 12});
+    // The user still looks at it before it is saved.
+    expect(payments.every((p) => p.seenOnce && !p.isClear), isTrue);
   });
 
   group('the currency of a file', () {
@@ -129,9 +174,9 @@ void main() {
       expect(
         <String, double>{
           for (final money in result.statements)
-            money.currency: money.overview.moneyOut,
+            money.currency: money.payments.single.amount,
         },
-        <String, double>{'ZAR': 180, 'USD': 30},
+        <String, double>{'ZAR': 60, 'USD': 10},
       );
       expect(
         <String>[

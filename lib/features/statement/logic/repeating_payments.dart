@@ -25,10 +25,6 @@ class RepeatingPayment {
   /// Clear enough to be ticked before the user looks at it.
   final bool isClear;
 
-  /// It should have been paid again before the end of the statements and was
-  /// not: it was cancelled, or it goes from another account now.
-  final bool hasStopped;
-
   const RepeatingPayment({
     required this.name,
     required this.amount,
@@ -37,7 +33,6 @@ class RepeatingPayment {
     required this.times,
     required this.isClear,
     this.previousAmount,
-    this.hasStopped = false,
   });
 
   /// It was on the statements only once, so how often it is paid is not
@@ -64,15 +59,14 @@ class RepeatingPayment {
 }
 
 /// Finds what is paid again and again in the payments of one or more
-/// statements.
+/// statements. What should have been paid again before the end of them and
+/// was not is left out: it was cancelled already, or it goes from another
+/// account now.
 class RepeatingPayments {
   const RepeatingPayments._();
 
   /// How many days a payment can be late before it has stopped.
   static const int _late = 14;
-
-  /// What stopped longer ago than this many months is left out.
-  static const int _forgotten = 12;
 
   /// A new price is only news for this many months.
   static const int _news = 12;
@@ -103,13 +97,18 @@ class RepeatingPayments {
         final all = ImportText.fold(
           <String>[payment.text, ...payment.more].join(' '),
         );
+        final isYearly =
+            StatementWords.yearly.hasMatch(all) ||
+            StatementWords.paidYearly.hasMatch(all);
         (groups[payee.key] ??= <PaidTo>[]).add(
           PaidTo(
             payment,
             payee,
             comesBack:
+                isYearly ||
                 StatementWords.comesBack.hasMatch(all) ||
                 StatementWords.wellKnown.hasMatch(all),
+            isYearly: isYearly,
           ),
         );
       }
@@ -118,15 +117,10 @@ class RepeatingPayments {
     final out = <RepeatingPayment>[
       for (final group in groups.values) ..._inGroup(PayeeGroup(group), end),
     ];
-    // What is still paid first, then what was seen once, then what stopped.
-    int place(RepeatingPayment p) => p.hasStopped
-        ? 2
-        : p.seenOnce
-        ? 1
-        : 0;
+    // What was only seen once comes last.
     return out..sort((a, b) {
-      final byPlace = place(a).compareTo(place(b));
-      return byPlace != 0 ? byPlace : b.perYear.compareTo(a.perYear);
+      if (a.seenOnce != b.seenOnce) return a.seenOnce ? 1 : -1;
+      return b.perYear.compareTo(a.perYear);
     });
   }
 
@@ -151,14 +145,6 @@ class RepeatingPayments {
       for (final chain in chains)
         if (!_hasStopped(chain.newest.on, chain.months, end)) chain,
     ];
-    if (paid.isEmpty) {
-      final last = chains.first;
-      final isSure = last.length > 2 || last.newest.comesBack;
-      return <RepeatingPayment>[
-        if (isSure && !_isForgotten(last.newest.on, last.months, end))
-          _result(last, end, hasStopped: true),
-      ];
-    }
     return <RepeatingPayment>[
       for (final chain in paid)
         _result(
@@ -172,22 +158,21 @@ class RepeatingPayments {
   /// Payments that were seen once and that the bank says will come back.
   static List<RepeatingPayment> _once(List<PaidTo> all, DateTime end) {
     final days = Dates.daysBetween(all.last.on, all.first.on);
-    if (days >= _oneMonth || all.length > _mostInOneMonth) {
+    final isOften = days >= _oneMonth || all.length > _mostInOneMonth;
+    // Two websites are paid on two days of the year.
+    if (isOften && !all.every((paid) => paid.isYearly)) {
       return const <RepeatingPayment>[];
     }
     return <RepeatingPayment>[
       for (final paid in all)
         // It can be paid once a year.
         if (paid.comesBack && !_hasStopped(paid.on, 12, end))
-          _result(PaymentChain(1, <PaidTo>[paid]), end),
+          _result(PaymentChain(paid.isYearly ? 12 : 1, <PaidTo>[paid]), end),
     ];
   }
 
   static bool _hasStopped(DateTime last, int months, DateTime end) =>
       Dates.daysBetween(Months.add(last, months), end) > _late;
-
-  static bool _isForgotten(DateTime last, int months, DateTime end) =>
-      _hasStopped(last, months + _forgotten, end);
 
   /// [before] is what the same thing was paid with at another price, when
   /// the two are too far apart to be one chain.
@@ -195,7 +180,6 @@ class RepeatingPayments {
     PaymentChain chain,
     DateTime end, {
     PaymentChain? before,
-    bool hasStopped = false,
   }) {
     final now = chain.newest;
     double? previous;
@@ -221,9 +205,7 @@ class RepeatingPayments {
       everyMonths: chain.months,
       lastOn: now.on,
       times: chain.length,
-      hasStopped: hasStopped,
       isClear:
-          !hasStopped &&
           chain.length > 1 &&
           now.payment.isCertain &&
           (now.comesBack || chain.isSteady),
