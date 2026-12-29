@@ -12,7 +12,6 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/billing/logic/plan_benefits.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 void main() {
@@ -27,7 +26,7 @@ void main() {
         en.forwardTileTitle,
       ]);
       // The tools without a limit come straight after them.
-      expect(list[3], en.planFeatureCancelAndCare);
+      expect(list[3], en.planFeatureCancelNoLimit);
     });
 
     test('scanning lines sit together, and list import follows them', () {
@@ -48,7 +47,7 @@ void main() {
       for (final tier in <PlanTier>[PlanTier.family, PlanTier.business]) {
         final list = PlanBenefits.of(en, tier);
         expect(list.first, en.planBenefitEverythingIndividual);
-        expect(list, isNot(contains(en.planFeatureCancelAndCare)));
+        expect(list, isNot(contains(en.planFeatureCancelNoLimit)));
         expect(list, isNot(contains(en.planFeatureScanFiles)));
         expect(list, isNot(contains(en.planFeatureListImport)));
       }
@@ -56,26 +55,23 @@ void main() {
   });
 
   group('Free plan', () {
-    test('says how many contracts and care jobs it holds', () {
+    test('says how many records, categories and contracts it holds', () {
       expect(PlanBenefits.free(en), <String>[
         en.planFeatureRecordsLimit(RecordRepository.freeRecordLimit),
         en.planFeatureCategoriesLimit(CategoryRepository.freeCategoryLimit),
         '3 contracts',
-        '3 car and home jobs',
         en.planFeatureAutoReminders,
       ]);
-      // The numbers are the ones the two tools really stop at.
+      // The number is the one Cancel in time really stops at.
       expect(ContractRepository.freeLimit, 3);
-      expect(CareRepository.freeLimit, 3);
     });
 
-    test('names both limits in every language', () {
+    test('names its limits in every language', () {
       for (final locale in AppLocalizations.supportedLocales) {
         final loc = lookupAppLocalizations(locale);
         final lines = PlanBenefits.free(loc);
-        expect(lines.toSet().length, 5, reason: '$locale');
+        expect(lines.toSet().length, 4, reason: '$locale');
         expect(loc.planFeatureContractsLimit(3), contains('3'), reason: '$locale');
-        expect(loc.planFeatureCareJobsLimit(3), contains('3'), reason: '$locale');
         if (locale.languageCode == 'en') continue;
         expect(loc.planBenefitCalendar, isNot(en.planBenefitCalendar));
       }
@@ -83,9 +79,8 @@ void main() {
   });
 
   group('The calendar link', () {
-    test('says that it also holds contracts and car and home jobs', () {
-      expect(en.planBenefitCalendar, contains('contracts to cancel'));
-      expect(en.planBenefitCalendar, contains('car and home jobs'));
+    test('says that it also holds the last days to cancel or return', () {
+      expect(en.planBenefitCalendar, contains('last days to cancel or return'));
       expect(
         PlanBenefits.of(en, PlanTier.premium),
         contains(en.planBenefitCalendar),
@@ -95,17 +90,14 @@ void main() {
 
   group('English wording', () {
     test('says what the paid plans give, plainly', () {
-      expect(
-        en.planFeatureCancelAndCare,
-        'Cancel in time and Car and home care without limits',
-      );
+      expect(en.planFeatureCancelNoLimit, 'Cancel in time without limits');
       expect(en.planFeatureScanFiles, 'Scan up to 30 photos and PDFs from your files');
       expect(
         en.planFeatureListImport,
         'Add many records from a Word file, or from an email or PDF you share',
       );
       for (final line in <String>[
-        en.planFeatureCancelAndCare,
+        en.planFeatureCancelNoLimit,
         en.planFeatureScanFiles,
         en.planFeatureListImport,
       ]) {
@@ -121,7 +113,7 @@ void main() {
       for (final locale in AppLocalizations.supportedLocales) {
         final loc = lookupAppLocalizations(locale);
         final lines = <String>[
-          loc.planFeatureCancelAndCare,
+          loc.planFeatureCancelNoLimit,
           loc.planFeatureScanFiles,
           loc.planFeatureListImport,
         ];
@@ -140,8 +132,8 @@ void main() {
             );
           }
           expect(
-            loc.planFeatureCancelAndCare,
-            isNot(en.planFeatureCancelAndCare),
+            loc.planFeatureCancelNoLimit,
+            isNot(en.planFeatureCancelNoLimit),
             reason: '$locale',
           );
           expect(
@@ -171,7 +163,7 @@ void main() {
         if (!file.path.endsWith('.arb')) continue;
         final map = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
         for (final key in <String>[
-          'planFeatureCancelAndCare',
+          'planFeatureCancelNoLimit',
           'planFeatureScanFiles',
           'planFeatureListImport',
         ]) {

@@ -3,7 +3,6 @@ import 'package:vaultara/core/view/widgets/premium_builder.dart';
 import 'package:vaultara/core/view/widgets/settings_tile.dart';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
-import 'package:vaultara/features/care/view/care_screen.dart';
 import 'package:vaultara/features/profile/view/widgets/premium_lock_icon.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_highlight.dart';
 import 'package:vaultara/features/profile/view/widgets/profile_page_route.dart';
@@ -15,8 +14,8 @@ import 'package:vaultara/features/tutorials/view/tutorial_target.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Tools on Profile: Ask Vaultara at the top, then Lost or stolen, Cancel in
-/// time, Car and home care and shared links. The Smart tools and Sharing
-/// tutorials point at these rows.
+/// time and shared links. The Smart tools and Sharing tutorials point at
+/// these rows.
 class ProfileToolsSection extends StatelessWidget {
   final bool isPremium;
 
@@ -59,15 +58,6 @@ class ProfileToolsSection extends StatelessWidget {
             subtitle: t.contractsSubtitle,
             onTap: () =>
                 openProfilePage<void>(context, const CancelInTimeScreen()),
-          ),
-        ),
-        TutorialTarget(
-          steps: const [TutorialStep.smartCare],
-          child: SettingsTile(
-            icon: Icons.handyman_rounded,
-            title: t.careTitle,
-            subtitle: t.careSubtitle,
-            onTap: () => openProfilePage<void>(context, const CareScreen()),
           ),
         ),
         TutorialTarget(

@@ -1,9 +1,14 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:vaultara/core/data/repositories/group_repository.dart';
+import 'package:vaultara/core/navigation/navigator_key.dart';
 import 'package:vaultara/features/backup/logic/backup_codec.dart';
+import 'package:vaultara/features/records/logic/old_care_jobs.dart';
+import 'package:vaultara/features/records/services/old_care_jobs_mover.dart';
 import 'package:vaultara/features/security/data/photo_key_store.dart';
 import 'package:vaultara/features/security/logic/reference_cipher.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
+import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What a restore did.
 class RestoreResult {
@@ -37,7 +42,6 @@ class BackupSnapshot {
     'trips',
     'lifePlans',
     'contracts',
-    'careThings',
     'renewalPlans',
     'preferences',
   ];
@@ -91,10 +95,11 @@ class BackupSnapshot {
     return data is Map && data['event'] != LostWalletRules.storedEvent;
   }
 
-  /// How many items a backup holds, for the restore list.
+  /// How many items a backup holds, for the restore list. The cars and homes
+  /// of an older backup come back as records.
   static int countOf(Map<String, dynamic> content) {
     var count = 0;
-    for (final name in collections) {
+    for (final name in <String>[...collections, OldCareJobs.collection]) {
       final rows = content[name];
       if (rows is! List) continue;
       count += rows.where((row) => !_isRetired(name, row)).length;
@@ -145,6 +150,56 @@ class BackupSnapshot {
         }
       }
     }
+    final old = content[OldCareJobs.collection];
+    if (old is List && old.isNotEmpty) {
+      // The groups that were just put back, so a new one is added to them.
+      await GroupRepository.loadForCurrentUser(forceReload: true);
+    }
+    for (final row in old is List ? old : const <Object?>[]) {
+      final restored = await _restoreJobs(uid, row);
+      if (restored == null) {
+        failed++;
+      } else if (restored) {
+        added++;
+      } else {
+        skipped++;
+      }
+    }
     return RestoreResult(added: added, skipped: skipped, failed: failed);
+  }
+
+  /// Puts the jobs of a car or a home from an older backup back as records.
+  /// False when they are all there already, null when they cannot be read.
+  static Future<bool?> _restoreJobs(String uid, Object? row) async {
+    final context = appContext;
+    final loc = context == null || !context.mounted
+        ? null
+        : AppLocalizations.of(context);
+    if (loc == null ||
+        row is! Map ||
+        row['id'] is! String ||
+        row['data'] is! Map) {
+      return null;
+    }
+    try {
+      final data = Map<String, dynamic>.from(
+        BackupCodec.decode(row['data'], db: FirebaseFirestore.instance) as Map,
+      );
+      final records = _userRef(uid).collection('records');
+      var added = false;
+      for (final record in await OldCareJobsMover.toRecords(
+        loc,
+        row['id'] as String,
+        data,
+      )) {
+        final doc = records.doc(record.id);
+        if ((await doc.get()).exists) continue;
+        await doc.set(record.toMap());
+        added = true;
+      }
+      return added;
+    } catch (_) {
+      return null;
+    }
   }
 }

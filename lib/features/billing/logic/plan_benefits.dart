@@ -3,7 +3,6 @@ import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// What each plan's card on the Plans screen lists. Family and Business
@@ -18,7 +17,6 @@ class PlanBenefits {
     loc.planFeatureRecordsLimit(RecordRepository.freeRecordLimit),
     loc.planFeatureCategoriesLimit(CategoryRepository.freeCategoryLimit),
     loc.planFeatureContractsLimit(ContractRepository.freeLimit),
-    loc.planFeatureCareJobsLimit(CareRepository.freeLimit),
     loc.planFeatureAutoReminders,
   ];
 
@@ -59,8 +57,8 @@ class PlanBenefits {
           // Each forwarded email is read by the model, so forwarding is
           // part of the paid plans (functions/forward-inbox.js).
           loc.forwardTileTitle,
-          // Three items each on the Free plan, no limit on the paid ones.
-          loc.planFeatureCancelAndCare,
+          // Three contracts on the Free plan, no limit on the paid ones.
+          loc.planFeatureCancelNoLimit,
           loc.planFeatureUnlimitedRecords,
           loc.planFeatureUnlimitedCategories,
           loc.planFeatureCustomGroups,

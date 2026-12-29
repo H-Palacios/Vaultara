@@ -8,7 +8,8 @@ import 'dart:async';
 import 'package:vaultara/features/assistant/view/ask_vaultara_screen.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/services/contract_record_sync.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
+import 'package:vaultara/features/records/services/old_care_jobs_mover.dart';
+import 'package:vaultara/features/records/services/return_reminders.dart';
 import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
 import 'package:flutter/material.dart';
@@ -95,7 +96,7 @@ class ShellState extends State<Shell> {
     LostWalletPlanRepository.start();
     ContractRepository.start();
     ContractRecordSync.start();
-    CareRepository.start();
+    ReturnReminders.start();
     FamilyReminderSync.attach();
     ReferralLinkService.attach();
     HouseholdRepository.start();
@@ -106,6 +107,7 @@ class ShellState extends State<Shell> {
     ShareIntake.pending.addListener(_onShared);
     VoiceQuestionLink.start();
     VoiceQuestionLink.pending.addListener(_onVoiceQuestion);
+    unawaited(OldCareJobsMover.run());
     // The monthly encrypted backup, when it is on and due.
     unawaited(BackupRunner.runIfDue());
     _preload();

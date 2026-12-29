@@ -55,13 +55,12 @@ void main() {
     PlanStore.setForTest(const PlanState(tier: PlanTier.premium));
     await tester.pumpWidget(_host(const ProfileToolsSection(isPremium: true)));
     expect(find.byType(PremiumLockIcon), findsNothing);
-    // All five tools are there.
+    // All four tools are there.
     final loc = await AppLocalizations.delegate.load(const Locale('en'));
     for (final title in [
       loc.assistantTitle,
       loc.lostWalletTitle,
       loc.contractsTitle,
-      loc.careTitle,
       loc.sharedLinksTitle,
     ]) {
       expect(find.text(title), findsOneWidget, reason: title);

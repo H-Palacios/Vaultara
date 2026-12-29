@@ -7,21 +7,20 @@ void main() {
   Map<String, dynamic> row(String id, Map<String, dynamic> data) =>
       <String, dynamic>{'id': id, 'data': BackupCodec.encode(data)};
 
-  test('contracts, care and lost or stolen plans are in a backup', () {
+  test('contracts and lost or stolen plans are in a backup', () {
     expect(
       BackupSnapshot.collections,
-      containsAll(<String>['records', 'lifePlans', 'contracts', 'careThings']),
+      containsAll(<String>['records', 'lifePlans', 'contracts']),
     );
     expect(
       BackupSnapshot.countOf(<String, dynamic>{
         'records': <Object?>[row('a', <String, dynamic>{'name': 'Passport'})],
         'contracts': <Object?>[row('b', <String, dynamic>{'name': 'Gym'})],
-        'careThings': <Object?>[row('c', <String, dynamic>{'name': 'Polo'})],
         'lifePlans': <Object?>[
           row('d', <String, dynamic>{'event': 'lostWallet'}),
         ],
       }),
-      4,
+      3,
     );
   });
 
@@ -33,6 +32,16 @@ void main() {
           row('b', <String, dynamic>{'event': 'moving'}),
           row('c', <String, dynamic>{'event': 'divorce'}),
         ],
+      }),
+      1,
+    );
+  });
+
+  test('a car in an older backup counts, and a new backup has none', () {
+    expect(BackupSnapshot.collections, isNot(contains('careThings')));
+    expect(
+      BackupSnapshot.countOf(<String, dynamic>{
+        'careThings': <Object?>[row('c', <String, dynamic>{'name': 'Polo'})],
       }),
       1,
     );
