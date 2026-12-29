@@ -55,8 +55,8 @@ const MAX_EVENTS = 2000;
 const ALARM_HOUR = 9;
 
 // What the user chose to put in their calendar link. Unknown or odd values
-// fall back to the defaults: renew-by events, trips, contracts to cancel and
-// care jobs on, names shown, every person and category.
+// fall back to the defaults: renew-by events, trips and the last days to cancel
+// and to return something on, names shown, every person and category.
 const DEFAULT_OPTIONS = { renew: true, trips: true, tools: true, hideNames: false, people: null, categories: null };
 const PERSON_ID = /^[A-Za-z0-9_-]{1,128}$/;
 const CATEGORY_KEY = /^[a-z_]{2,40}$/;
@@ -90,9 +90,17 @@ function filterRecords(records, options) {
   });
 }
 
-// Contracts and care jobs are the user's own, so they go with "me".
-function wantsTools(options) {
-  return options.tools && (!options.people || options.people.includes("me"));
+// Contracts are the user's own, so they go with "me".
+function withContracts(options) {
+  return !options.people || options.people.includes("me");
+}
+
+// The records with a last day to return something. A locked one keeps its name
+// to itself.
+function toReturn(records, offsetMinutes) {
+  return records
+    .filter((r) => Number.isFinite(r.returnMs))
+    .map((r) => ({ id: r.id, name: r.locked ? null : r.name, returnDay: dayNumber(r.returnMs, offsetMinutes) }));
 }
 
 // The pet or person each record is for, by the id of the record. A locked
@@ -355,8 +363,9 @@ function buildCalendar(records, { offsetMinutes, strings, now, options = DEFAULT
     }
   }
 
-  if (wantsTools(options)) {
+  if (options.tools) {
     for (const date of tools) {
+      if (date.kind === "cancel" && !withContracts(options)) continue;
       push("BEGIN:VEVENT");
       push(`UID:${escapeText(`${date.uid}@vaultara.app`)}`);
       push(`DTSTAMP:${stamp}`);
@@ -469,19 +478,21 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
 
     const now = Date.now();
     const options = cleanOptions(feedSnap.data()?.options);
-    const { records, people } = await loadRecords(uid, userData, { withPeople: wantsTools(options) });
+    const { records, people } = await loadRecords(uid, userData, { withPeople: options.tools });
     const trips = options.trips ? await loadTrips(uid, now) : [];
     const offsetMinutes = userOffset(userData);
-    const tools = wantsTools(options)
+    const chosen = filterRecords(records, options);
+    const tools = options.tools
       ? await loadToolDates({
           userRef: db.collection("users").doc(uid),
           offset: offsetMinutes,
           today: todayNumber(offsetMinutes, now),
           holders: holdersOf(records, people),
+          toReturn: toReturn(chosen, offsetMinutes),
           me: { residence: typeof userData.residence === "string" ? userData.residence.trim().toUpperCase() || null : null },
         })
       : [];
-    const body = buildCalendar(filterRecords(records, options), {
+    const body = buildCalendar(chosen, {
       offsetMinutes,
       strings: summaryStrings(userLanguage(userData)),
       now,
@@ -513,4 +524,4 @@ exports.calendarFeed = onRequest({ maxInstances: FEED_MAX_INSTANCES, memory: "25
 });
 
 
-exports._test = { buildCalendar, cleanOptions, filterRecords, holdersOf };
+exports._test = { buildCalendar, cleanOptions, filterRecords, holdersOf, toReturn };

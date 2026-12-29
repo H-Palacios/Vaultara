@@ -38,14 +38,6 @@
   "calendarTripHidden": "ጉዞ",
   "calendarCancelTitle": "ለመሰረዝ የመጨረሻ ቀን · {name}",
   "calendarCancelHidden": "በጊዜው ይሰርዙ",
-  "calendarCareHidden": "የመኪና እና የቤት እንክብካቤ",
-  "careJobService": "ሰርቪስ",
-  "careJobTyres": "ጎማዎች",
-  "careJobBattery": "ባትሪ",
-  "careJobBrakes": "ፍሬን",
-  "careJobSmokeAlarm": "የጭስ ማንቂያ",
-  "careJobWaterHeater": "የውሃ ማሞቂያ",
-  "careJobGas": "የጋዝ ምርመራ",
-  "careJobAircon": "አየር ማቀዝቀዣ",
-  "careJobPests": "ተባይ መከላከል"
+  "calendarReturnTitle": "ለመመለስ የመጨረሻ ቀን · {name}",
+  "calendarReturnHidden": "ለመመለስ የመጨረሻ ቀን"
 }

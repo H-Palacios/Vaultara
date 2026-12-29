@@ -38,14 +38,6 @@
   "calendarTripHidden": "Ուղևորություն",
   "calendarCancelTitle": "Չեղարկելու վերջին օրը՝ · {name}",
   "calendarCancelHidden": "Չեղարկեք ժամանակին",
-  "calendarCareHidden": "Մեքենայի և տան խնամք",
-  "careJobService": "Սպասարկում",
-  "careJobTyres": "Անվադողեր",
-  "careJobBattery": "Մարտկոց",
-  "careJobBrakes": "Արգելակներ",
-  "careJobSmokeAlarm": "Ծխի ազդանշան",
-  "careJobWaterHeater": "Ջրատաքացուցիչ",
-  "careJobGas": "Գազի ստուգում",
-  "careJobAircon": "Օդորակիչ",
-  "careJobPests": "Վնասատուների դեմ պայքար"
+  "calendarReturnTitle": "Վերադարձնելու վերջին օրը · {name}",
+  "calendarReturnHidden": "Վերադարձնելու վերջին օրը"
 }

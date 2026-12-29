@@ -1,34 +1,17 @@
-// Ask Vaultara protocol 24: Cancel in time (contracts that renew by
-// themselves) and Car and home care (jobs that come back). Ivy reads both
-// and gives the same days as the app. From protocol 25 she can change them
-// too, see assistant-cancel-and-care-changes.js.
+// Ask Vaultara protocol 24: Cancel in time, the contracts that renew by
+// themselves. Ivy reads them and gives the same days as the app. From
+// protocol 25 she can change them too, see assistant-cancel-in-time.js.
 //
 // Built with helpers from assistant.js passed in, like assistant-todo.js.
 
-const buildReader = require("./contracts-and-care");
+const buildReader = require("./contract-list");
 const { withoutHolder } = require("./holder-in-name");
 
-const MAX_VISITS = 5;
-
-const JOB_WORDS = {
-  service: "service",
-  tyres: "tyres",
-  battery: "battery",
-  brakes: "brakes",
-  smokeAlarm: "smoke alarm",
-  waterHeater: "water heater",
-  gas: "gas check",
-  aircon: "air conditioner",
-  pests: "pest control",
-};
 const NOTICE_WORDS = { days: "days", workingDays: "working days", months: "months", fullMonths: "full calendar months" };
 
 module.exports = function build(h) {
   const { isoDay } = h;
-  // Long numbers in a note, such as an invoice number, are not needed to
-  // answer and are hidden.
-  const hideNumbers = h.redactNumbers || ((text) => text);
-  const { contracts, careThings } = buildReader(h);
+  const { contracts } = buildReader(h);
 
   const LIST_CONTRACTS = {
     name: "list_contracts",
@@ -40,20 +23,9 @@ module.exports = function build(h) {
     input_schema: { type: "object", properties: {} },
   };
 
-  const LIST_CARE = {
-    name: "list_care",
-    description:
-      "What the user looks after in Car and home care: each car or home (thing_id) with its jobs (job_id), the records that go with it such as the licence disc and the insurance, when each job was last done, when it is due " +
-      "(due_estimated means the date comes from how much they drive), the distance it is due at, whether it is still under guarantee, what was spent, and the last visits with what they cost. A job with once true does not come back. " +
-      "Use it for \"when is my car due for a service\", \"what did I spend on the car\" or \"what needs doing at home\".",
-    input_schema: { type: "object", properties: {} },
-  };
-
-  const TOOLS = [LIST_CONTRACTS, LIST_CARE];
+  const TOOLS = [LIST_CONTRACTS];
   const NAMES = new Set(TOOLS.map((t) => t.name));
 
-  const unitOf = (thing) => (thing.miles ? "miles" : "km");
-  const jobName = (task) => task.ownName || JOB_WORDS[task.job] || "job";
   const costText = (item) => (item.cost === null ? null : `${item.cost} ${item.currency || ""}`.trim());
   const noticeText = (notice) => `${notice.amount} ${NOTICE_WORDS[notice.unit]}`;
 
@@ -136,85 +108,8 @@ module.exports = function build(h) {
     };
   }
 
-  function visitView(thing, v) {
-    return {
-      on: isoDay(v.day),
-      ...(v.distance === null ? {} : { at: `${v.distance} ${unitOf(thing)}` }),
-      ...(v.cost === null ? {} : { cost: costText(v) }),
-      ...(v.by ? { by: v.by } : {}),
-      ...(v.note ? { note: hideNumbers(v.note) } : {}),
-      ...(v.guaranteeDay === null || v.guaranteeDay === undefined ? {} : { guarantee_until: isoDay(v.guaranteeDay) }),
-    };
-  }
-
-  // The newest time a job was done that is still under guarantee.
-  function guaranteeOf(ctx, task) {
-    const visit = task.visits.find((v) => Number.isInteger(v.guaranteeDay) && v.guaranteeDay >= ctx.today);
-    return visit ? { under_guarantee_until: isoDay(visit.guaranteeDay) } : {};
-  }
-
-  // The records that go with a thing, such as the licence disc and the
-  // insurance of a car. A locked one only says that it is locked.
-  async function recordsOf(ctx, thing) {
-    if (!thing.recordIds.length || typeof ctx.records !== "function") return {};
-    const all = await ctx.records();
-    const linked = thing.recordIds.map((id) => all.find((r) => r.id === id)).filter(Boolean);
-    return linked.length
-      ? { records: linked.map((r) => ({ record_id: r.id, name: r.locked ? "Locked record" : r.name, expires: isoDay(r.day), days_left: r.day - ctx.today })) }
-      : {};
-  }
-
-  // What was spent on a thing per currency, over its whole history and in
-  // the year of today, so nobody has to add up visits.
-  function spentOn(ctx, thing) {
-    const year = isoDay(ctx.today).slice(0, 4);
-    const all = {};
-    const now = {};
-    for (const task of thing.tasks) {
-      for (const v of task.visits) {
-        if (v.cost === null || !v.currency) continue;
-        all[v.currency] = Math.round(((all[v.currency] || 0) + v.cost) * 100) / 100;
-        if (isoDay(v.day).startsWith(year)) now[v.currency] = round((now[v.currency] || 0) + v.cost);
-      }
-    }
-    return Object.keys(all).length ? { spent_in_all: all, spent_this_year: now } : {};
-  }
-
-  async function listCare(ctx) {
-    const things = await careThings(ctx);
-    return {
-      today: isoDay(ctx.today),
-      things: await Promise.all(things.map(async (t) => ({
-        thing_id: t.id,
-        name: t.name,
-        kind: t.kind,
-        ...(t.model ? { model: t.model } : {}),
-        ...(await recordsOf(ctx, t)),
-        ...(t.kind === "home" ? {} : { unit: unitOf(t) }),
-        ...(t.readings.length ? { dashboard: `${t.readings[0].value} ${unitOf(t)} on ${isoDay(t.readings[0].day)}` } : {}),
-        ...spentOn(ctx, t),
-        // A job that was done once is only in the history, unless it can
-        // still be repaired for free.
-        jobs: t.tasks.filter((task) => !task.finished || guaranteeOf(ctx, task).under_guarantee_until).map((task) => ({
-          job_id: task.id,
-          name: jobName(task),
-          ...(task.finished ? { once: true, state: "done" } : task.once ? { once: true } : {}),
-          ...guaranteeOf(ctx, task),
-          ...(task.everyMonths ? { every_months: task.everyMonths } : {}),
-          ...(task.everyDistance ? { every_distance: `${task.everyDistance} ${unitOf(t)}` } : {}),
-          ...(task.due.day === null ? {} : { due: isoDay(task.due.day), days_left: task.due.daysLeft }),
-          ...(task.due.estimated ? { due_estimated: true } : {}),
-          ...(task.due.atDistance === null ? {} : { due_at: `${task.due.atDistance} ${unitOf(t)}`, distance_passed: task.due.distancePassed }),
-          times_done: task.visits.length,
-          visits: task.visits.slice(0, MAX_VISITS).map((v) => visitView(t, v)),
-        })),
-      }))),
-    };
-  }
-
   async function run(ctx, name) {
     if (name === "list_contracts") return listContracts(ctx);
-    if (name === "list_care") return listCare(ctx);
     return undefined;
   }
 
@@ -226,10 +121,8 @@ module.exports = function build(h) {
     "Cancel in time (Profile > Smart tools, open_screen cancel_in_time): contracts that renew by themselves. The user adds when it renews and the notice period from the contract, and the app works out the last day to cancel, reminds them a week before and the day before, and prepares a cancellation email they send themselves. For questions about these contracts call list_contracts and answer from it. " +
       "Never guess a notice period or a last day: when notice_unknown, tell them to look for the notice period in the contract or ask the company. Say that public holidays are not counted when the notice is in working days. To add or change a contract, or to write the cancellation, open the screen. You cannot cancel anything for them and must never say that you did.",
     "Writing a cancellation: when the user shares a cancellation text and asks for a better one, write it as a short, polite and firm email in the language of the text. Keep every name, date and number exactly as given, ask for written confirmation, and add no reason, law or claim the user did not give.",
-    "Car and home care (Profile > Smart tools, open_screen care): jobs that come back, such as a car service or a smoke alarm battery, by date, by distance or whichever comes first, with a history of what was done and what it cost. Call list_care and answer from it. When due_estimated is true, say it is an estimate from how much they drive. " +
-      "Never tell the user how often a car or appliance needs a service from your own knowledge: the manual or the sticker from the garage says it.",
-    "The Free plan has 3 contracts and 3 care jobs; the paid plans have no limit. Reading a contract or an invoice from a photo, and saving the history as a PDF, are on paid plans.",
+    "The Free plan has 3 contracts; the paid plans have no limit. Reading a contract from a photo is on paid plans.",
   ];
 
-  return { TOOLS, NAMES, run, step, GUIDE, contracts, careThings, unitOf, jobName, noticeText, visitView };
+  return { TOOLS, NAMES, run, step, GUIDE, contracts, noticeText };
 };

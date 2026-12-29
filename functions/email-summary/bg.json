@@ -38,14 +38,6 @@
   "calendarTripHidden": "Пътуване",
   "calendarCancelTitle": "Последен ден за отказ · {name}",
   "calendarCancelHidden": "Откажете навреме",
-  "calendarCareHidden": "Грижа за кола и дом",
-  "careJobService": "Сервиз",
-  "careJobTyres": "Гуми",
-  "careJobBattery": "Акумулатор",
-  "careJobBrakes": "Спирачки",
-  "careJobSmokeAlarm": "Датчик за дим",
-  "careJobWaterHeater": "Бойлер",
-  "careJobGas": "Проверка на газта",
-  "careJobAircon": "Климатик",
-  "careJobPests": "Борба с вредители"
+  "calendarReturnTitle": "Последен ден за връщане · {name}",
+  "calendarReturnHidden": "Последен ден за връщане"
 }

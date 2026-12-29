@@ -38,14 +38,6 @@
   "calendarTripHidden": "Reis",
   "calendarCancelTitle": "Viimane päev tühistamiseks · {name}",
   "calendarCancelHidden": "Tühista õigel ajal",
-  "calendarCareHidden": "Auto ja kodu hooldus",
-  "careJobService": "Hooldus",
-  "careJobTyres": "Rehvid",
-  "careJobBattery": "Aku",
-  "careJobBrakes": "Pidurid",
-  "careJobSmokeAlarm": "Suitsuandur",
-  "careJobWaterHeater": "Veeboiler",
-  "careJobGas": "Gaasikontroll",
-  "careJobAircon": "Kliimaseade",
-  "careJobPests": "Kahjuritõrje"
+  "calendarReturnTitle": "Viimane päev tagastamiseks · {name}",
+  "calendarReturnHidden": "Viimane päev tagastamiseks"
 }

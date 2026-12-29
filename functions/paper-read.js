@@ -1,5 +1,6 @@
-// Reads the text of a contract (Cancel in time) or a garage invoice (Car and
-// home care), so the user does not have to type it. Paid plans only.
+// Reads the text of a contract (Cancel in time) or a slip or invoice from a
+// shop (a warranty or a guarantee), so the user does not have to type it. Paid
+// plans only.
 //
 // Only text is sent here, never the photo. The phone reads the photo, and
 // hides long numbers before calling this. The text is not stored or logged,
@@ -25,8 +26,8 @@ const PER_HOUR = 20;
 const PER_DAY = 60;
 const TEXT_MAX = 8000;
 const NAME_MAX = 60;
-const WORK_MAX = 200;
-const DISTANCE_MAX = 9999999;
+const RETURN_DAYS_MAX = 365;
+const GUARANTEE_MONTHS_MAX = 120;
 const REPEATS = [1, 3, 6, 12];
 
 const COMMON = [
@@ -52,16 +53,17 @@ const PROMPTS = {
     "Reply with JSON only, no other text:",
     "{\"name\": string|null, \"company\": string|null, \"companyLine\": string|null, \"date\": string|null, \"dateLine\": string|null, \"noticeAmount\": number|null, \"noticeUnit\": string|null, \"noticeLine\": string|null, \"repeatMonths\": number|null, \"repeatLine\": string|null, \"cost\": number|null, \"costLine\": string|null, \"currency\": string|null}",
   ].join("\n"),
-  service: [
-    "You read the text of an invoice or job card for work on a car or a home.",
+  slip: [
+    "You read the text of a slip, a receipt or an invoice from a shop.",
     ...COMMON,
-    "- company is the garage or business that did the work.",
-    "- date is the day the work was done, or the invoice date. It is not a due date.",
-    "- distance is what the car's dashboard showed, as a whole number without the unit.",
+    "- name is what was bought, in a few words in the language of the locale you are given, such as \"Running shoes\", at most 60 characters. With several things on it, take the most expensive one. Without a person's name or any number.",
+    "- company is the shop.",
+    "- date is the day it was bought, or the invoice date. It is not a due date.",
     "- cost is the total that was paid, including tax.",
-    "- work is what was done, in a few words in the language of the locale you are given, at most 200 characters, without a person's name or any registration number.",
+    "- returnDays is within how many days it can be returned or exchanged, only when the text says so. Give weeks as days.",
+    "- guaranteeMonths is how long the guarantee or warranty lasts in months, only when the text says so. Give years as months.",
     "Reply with JSON only, no other text:",
-    "{\"company\": string|null, \"companyLine\": string|null, \"date\": string|null, \"dateLine\": string|null, \"distance\": number|null, \"distanceLine\": string|null, \"cost\": number|null, \"costLine\": string|null, \"currency\": string|null, \"work\": string|null}",
+    "{\"name\": string|null, \"company\": string|null, \"companyLine\": string|null, \"date\": string|null, \"dateLine\": string|null, \"cost\": number|null, \"costLine\": string|null, \"currency\": string|null, \"returnDays\": number|null, \"returnDaysLine\": string|null, \"guaranteeMonths\": number|null, \"guaranteeMonthsLine\": string|null}",
   ].join("\n"),
 };
 
@@ -107,6 +109,15 @@ function shortText(value, max) {
   if (typeof value !== "string") return null;
   const text = value.replace(/\s+/g, " ").trim();
   return text && text.length <= max && !text.includes("#") ? text : null;
+}
+
+// A number of days or months that is printed in its line, as it is or as weeks
+// or years ([per] in each). Written out in words it cannot be compared, and
+// the user checks it.
+function countOf(value, line, max, per) {
+  if (!Number.isInteger(value) || value < 1 || value > max || !line) return null;
+  const numbers = (line.match(/\d+/g) || []).map(Number);
+  return !numbers.length || numbers.includes(value) || numbers.some((n) => n * per === value) ? value : null;
 }
 
 // Checks the answer against the text it came from.
@@ -155,9 +166,10 @@ function parseAnswer(raw, text, kind) {
     }
   }
 
+  const name = shortText(data.name, NAME_MAX);
+  if (name && !/\d{3,}/.test(name)) out.name = name;
+
   if (kind === "contract") {
-    const name = shortText(data.name, NAME_MAX);
-    if (name && !/\d{3,}/.test(name)) out.name = name;
     const notice = noticeOf(data.noticeAmount, data.noticeUnit);
     const noticeLine = lineOf("notice");
     if (notice && noticeLine) {
@@ -171,14 +183,10 @@ function parseAnswer(raw, text, kind) {
     }
     if (REPEATS.includes(data.repeatMonths) && lineOf("repeat")) out.repeatMonths = data.repeatMonths;
   } else {
-    const distance = data.distance;
-    const distanceLine = lineOf("distance");
-    if (Number.isInteger(distance) && distance > 0 && distance <= DISTANCE_MAX && distanceLine
-        && digitsOf(distanceLine).includes(String(distance))) {
-      out.distance = distance;
-    }
-    const work = shortText(data.work, WORK_MAX);
-    if (work) out.work = work;
+    const returnDays = countOf(data.returnDays, lineOf("returnDays"), RETURN_DAYS_MAX, 7);
+    if (returnDays) out.returnDays = returnDays;
+    const guaranteeMonths = countOf(data.guaranteeMonths, lineOf("guaranteeMonths"), GUARANTEE_MONTHS_MAX, 12);
+    if (guaranteeMonths) out.guaranteeMonths = guaranteeMonths;
   }
   return Object.keys(out).length ? out : null;
 }

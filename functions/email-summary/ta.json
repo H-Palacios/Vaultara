@@ -38,14 +38,6 @@
   "calendarTripHidden": "பயணம்",
   "calendarCancelTitle": "ரத்து செய்ய கடைசி நாள் · {name}",
   "calendarCancelHidden": "சரியான நேரத்தில் ரத்து செய்யுங்கள்",
-  "calendarCareHidden": "கார் மற்றும் வீட்டுப் பராமரிப்பு",
-  "careJobService": "சர்வீஸ்",
-  "careJobTyres": "டயர்கள்",
-  "careJobBattery": "பேட்டரி",
-  "careJobBrakes": "பிரேக்குகள்",
-  "careJobSmokeAlarm": "புகை எச்சரிக்கை",
-  "careJobWaterHeater": "வாட்டர் ஹீட்டர்",
-  "careJobGas": "எரிவாயு சோதனை",
-  "careJobAircon": "ஏர் கண்டிஷனர்",
-  "careJobPests": "பூச்சிக் கட்டுப்பாடு"
+  "calendarReturnTitle": "திருப்பித் தர கடைசி நாள் · {name}",
+  "calendarReturnHidden": "திருப்பித் தர கடைசி நாள்"
 }

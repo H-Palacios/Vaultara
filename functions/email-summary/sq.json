@@ -38,14 +38,6 @@
   "calendarTripHidden": "Udhëtim",
   "calendarCancelTitle": "Dita e fundit për të anuluar · {name}",
   "calendarCancelHidden": "Anuloni në kohë",
-  "calendarCareHidden": "Kujdesi për makinën dhe shtëpinë",
-  "careJobService": "Servis",
-  "careJobTyres": "Goma",
-  "careJobBattery": "Bateri",
-  "careJobBrakes": "Frena",
-  "careJobSmokeAlarm": "Alarm tymi",
-  "careJobWaterHeater": "Bojler",
-  "careJobGas": "Kontroll gazi",
-  "careJobAircon": "Kondicioner",
-  "careJobPests": "Kontroll i dëmtuesve"
+  "calendarReturnTitle": "Dita e fundit për ta kthyer · {name}",
+  "calendarReturnHidden": "Dita e fundit për ta kthyer"
 }

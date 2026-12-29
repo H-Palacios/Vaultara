@@ -1,6 +1,7 @@
 // Run with: node functions/test/retired-features.test.js (no packages needed)
 // What the Document pack and Life events left behind is removed, Lost or
-// stolen plans stay, and nothing of either feature is left on the server.
+// stolen plans stay, and nothing of these features or of Car and home care is
+// left on the server.
 const Module = require("module");
 const path = require("path");
 const fs = require("fs");
@@ -80,11 +81,20 @@ function fakeDb(links, plans) {
   assert.doesNotMatch(read("storage.rules"), /\/packs\//);
   assert.doesNotMatch(read("hosting/privacy/index.html"), /life event|document pack/i);
 
-  // The rules take Lost or stolen plans only, and the two new collections.
+  // Car and home care is gone too. The app moves what people had there to
+  // their records, so the old jobs can still be read and deleted, not written.
+  for (const file of server) assert.doesNotMatch(read(`functions/${file}`), /careThings|home care|list_care|propose_care|careJob/i, file);
+  for (const file of fs.readdirSync(path.join(root, "functions/email-summary"))) assert.doesNotMatch(read(`functions/email-summary/${file}`), /careJob|calendarCare/, file);
+  const care = /match \/careThings\/\{\w+\} \{([^}]*)\}/.exec(read("firestore.rules"))[1];
+  assert.match(care, /allow read, delete: if isOwner\(uid\);/);
+  assert.match(care, /allow create, update: if false;/);
+  assert.doesNotMatch(read("hosting/privacy/index.html"), /home care|care history|recalled/i);
+
+  // The rules take Lost or stolen plans only, and Cancel in time.
   const rules = read("firestore.rules");
   assert.match(rules, /d\.event == 'lostWallet'/);
   assert.doesNotMatch(rules, /'bereavement'/);
-  for (const name of ["contracts", "careThings"]) assert.ok(rules.includes(`match /${name}/{`), name);
+  assert.ok(rules.includes("match /contracts/{"));
   console.log("retired features: all checks passed");
 })().catch((err) => {
   console.error(err);

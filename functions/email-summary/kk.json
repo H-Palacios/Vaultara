@@ -38,14 +38,6 @@
   "calendarTripHidden": "Сапар",
   "calendarCancelTitle": "Бас тартудың соңғы күні · {name}",
   "calendarCancelHidden": "Уақытында бас тартыңыз",
-  "calendarCareHidden": "Көлік пен үй күтімі",
-  "careJobService": "Қызмет көрсету",
-  "careJobTyres": "Шиналар",
-  "careJobBattery": "Аккумулятор",
-  "careJobBrakes": "Тежегіштер",
-  "careJobSmokeAlarm": "Түтін дабылы",
-  "careJobWaterHeater": "Су жылытқыш",
-  "careJobGas": "Газ тексеру",
-  "careJobAircon": "Кондиционер",
-  "careJobPests": "Зиянкестермен күрес"
+  "calendarReturnTitle": "Қайтарудың соңғы күні · {name}",
+  "calendarReturnHidden": "Қайтарудың соңғы күні"
 }

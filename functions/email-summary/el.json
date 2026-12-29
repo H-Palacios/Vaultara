@@ -38,14 +38,6 @@
   "calendarTripHidden": "Ταξίδι",
   "calendarCancelTitle": "Τελευταία μέρα ακύρωσης · {name}",
   "calendarCancelHidden": "Ακύρωση εγκαίρως",
-  "calendarCareHidden": "Φροντίδα αυτοκινήτου και σπιτιού",
-  "careJobService": "Σέρβις",
-  "careJobTyres": "Ελαστικά",
-  "careJobBattery": "Μπαταρία",
-  "careJobBrakes": "Φρένα",
-  "careJobSmokeAlarm": "Ανιχνευτής καπνού",
-  "careJobWaterHeater": "Θερμοσίφωνας",
-  "careJobGas": "Έλεγχος αερίου",
-  "careJobAircon": "Κλιματιστικό",
-  "careJobPests": "Απεντόμωση"
+  "calendarReturnTitle": "Τελευταία μέρα για επιστροφή · {name}",
+  "calendarReturnHidden": "Τελευταία μέρα για επιστροφή"
 }

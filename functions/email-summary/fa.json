@@ -38,14 +38,6 @@
   "calendarTripHidden": "سفر",
   "calendarCancelTitle": "آخرین روز لغو · {name}",
   "calendarCancelHidden": "لغو به‌موقع",
-  "calendarCareHidden": "مراقبت از خودرو و خانه",
-  "careJobService": "سرویس",
-  "careJobTyres": "لاستیک‌ها",
-  "careJobBattery": "باتری",
-  "careJobBrakes": "ترمزها",
-  "careJobSmokeAlarm": "هشدار دود",
-  "careJobWaterHeater": "آبگرمکن",
-  "careJobGas": "بررسی گاز",
-  "careJobAircon": "کولر گازی",
-  "careJobPests": "دفع آفات"
+  "calendarReturnTitle": "آخرین روز برای پس دادن · {name}",
+  "calendarReturnHidden": "آخرین روز برای پس دادن"
 }

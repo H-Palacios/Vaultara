@@ -38,14 +38,6 @@
   "calendarTripHidden": "Аялал",
   "calendarCancelTitle": "Цуцлах сүүлийн өдөр · {name}",
   "calendarCancelHidden": "Цагтаа цуцлаарай",
-  "calendarCareHidden": "Машин ба гэрийн арчилгаа",
-  "careJobService": "Үйлчилгээ",
-  "careJobTyres": "Дугуй",
-  "careJobBattery": "Аккумулятор",
-  "careJobBrakes": "Тоормос",
-  "careJobSmokeAlarm": "Утаа мэдрэгч",
-  "careJobWaterHeater": "Ус халаагч",
-  "careJobGas": "Хийн шалгалт",
-  "careJobAircon": "Агааржуулагч",
-  "careJobPests": "Хортон шавж устгал"
+  "calendarReturnTitle": "Буцаах сүүлийн өдөр · {name}",
+  "calendarReturnHidden": "Буцаах сүүлийн өдөр"
 }

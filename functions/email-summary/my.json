@@ -38,14 +38,6 @@
   "calendarTripHidden": "ခရီး",
   "calendarCancelTitle": "ပယ်ဖျက်နိုင်သည့် နောက်ဆုံးရက် · {name}",
   "calendarCancelHidden": "အချိန်မီ ပယ်ဖျက်ပါ",
-  "calendarCareHidden": "ကားနှင့် အိမ် ပြုစုစောင့်ရှောက်မှု",
-  "careJobService": "ဆားဗစ်",
-  "careJobTyres": "တာယာ",
-  "careJobBattery": "ဘက်ထရီ",
-  "careJobBrakes": "ဘရိတ်",
-  "careJobSmokeAlarm": "မီးခိုးအချက်ပေး",
-  "careJobWaterHeater": "ရေပူစက်",
-  "careJobGas": "ဂတ်စ်စစ်ဆေးမှု",
-  "careJobAircon": "အဲကွန်း",
-  "careJobPests": "ပိုးမွှားနှိမ်နင်းရေး"
+  "calendarReturnTitle": "ပြန်အပ်နိုင်သည့် နောက်ဆုံးရက် · {name}",
+  "calendarReturnHidden": "ပြန်အပ်နိုင်သည့် နောက်ဆုံးရက်"
 }

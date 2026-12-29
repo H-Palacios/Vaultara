@@ -112,17 +112,12 @@ class AssistantActionPreview {
       case 'trip_add':
       case 'pet_add':
       case 'contract_add':
-      case 'care_thing_add':
-      case 'care_task_add':
         return loc.assistantDoneAdded;
       case 'record_edit':
       case 'person_edit':
       case 'trip_edit':
       case 'contract_edit':
       case 'contract_decision':
-      case 'care_thing_edit':
-      case 'care_task_edit':
-      case 'care_reading':
         return loc.assistantDoneUpdated;
       case 'record_renew':
         return loc.assistantDoneRenewed;
@@ -131,8 +126,6 @@ class AssistantActionPreview {
       case 'trip_delete':
       case 'person_delete':
       case 'contract_delete':
-      case 'care_thing_delete':
-      case 'care_task_delete':
         return loc.assistantDoneRemoved;
       default:
         return null;
@@ -228,22 +221,6 @@ class AssistantActionPreview {
         return 'contract_decision';
       case AssistantActionType.contractLetter:
         return 'contract_letter';
-      case AssistantActionType.careThingAdd:
-        return 'care_thing_add';
-      case AssistantActionType.careThingEdit:
-        return 'care_thing_edit';
-      case AssistantActionType.careThingDelete:
-        return 'care_thing_delete';
-      case AssistantActionType.careTaskAdd:
-        return 'care_task_add';
-      case AssistantActionType.careTaskEdit:
-        return 'care_task_edit';
-      case AssistantActionType.careTaskDelete:
-        return 'care_task_delete';
-      case AssistantActionType.careDone:
-        return 'care_done';
-      case AssistantActionType.careReading:
-        return 'care_reading';
       case AssistantActionType.toolCalendar:
         return 'tool_calendar';
     }
@@ -291,14 +268,6 @@ class AssistantActionPreview {
       case AssistantActionType.contractDelete:
       case AssistantActionType.contractDecision:
       case AssistantActionType.contractLetter:
-      case AssistantActionType.careThingAdd:
-      case AssistantActionType.careThingEdit:
-      case AssistantActionType.careThingDelete:
-      case AssistantActionType.careTaskAdd:
-      case AssistantActionType.careTaskEdit:
-      case AssistantActionType.careTaskDelete:
-      case AssistantActionType.careDone:
-      case AssistantActionType.careReading:
       case AssistantActionType.toolCalendar:
         return AssistantUpkeepPreviews.build(context, action);
       case AssistantActionType.remind:
@@ -708,6 +677,21 @@ class AssistantActionPreview {
         ),
       );
     }
+    final slip = action.slip;
+    if (slip != null) {
+      final place = KeptInText.of(loc, slip.keptIn, slip.keptAt);
+      rows.addAll(<AssistantChangeRow>[
+        if (slip.shop != null)
+          AssistantChangeRow(label: loc.detailsProvider, after: slip.shop!),
+        if (slip.returnBy != null)
+          AssistantChangeRow(
+            label: loc.returnByLabel,
+            after: f.date(slip.returnBy!),
+          ),
+        if (place != null)
+          AssistantChangeRow(label: loc.keptInTitle, after: place),
+      ]);
+    }
     // A number read from a photo in the chat, kept on this phone.
     final number = AssistantPhotoDraft.maskedNumber;
     if (number != null) {
@@ -893,12 +877,27 @@ class AssistantActionPreview {
         ),
       );
     }
-    if (c.keptIn != null) {
+    if (c.returnBy != null) {
+      final day = c.returnBy!.value;
+      rows.add(
+        AssistantChangeRow(
+          label: loc.returnByLabel,
+          before: record?.returnBy == null ? null : f.date(record!.returnBy!),
+          after: day == null ? loc.assistantValueNone : f.date(day),
+        ),
+      );
+    }
+    if (c.keptIn != null || c.keptAt != null) {
       rows.add(
         AssistantChangeRow(
           label: loc.keptInTitle,
-          before: record == null ? null : KeptInText.label(loc, record.place),
-          after: KeptInText.label(loc, c.keptIn!.value),
+          before: record == null
+              ? null
+              : KeptInText.of(loc, record.place, record.keptAt) ??
+                    loc.keptInNone,
+          after:
+              KeptInText.of(loc, c.keptIn?.value, c.keptAt?.value) ??
+              loc.keptInNone,
         ),
       );
     }

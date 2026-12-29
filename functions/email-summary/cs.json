@@ -38,14 +38,6 @@
   "calendarTripHidden": "Cesta",
   "calendarCancelTitle": "Poslední den pro zrušení · {name}",
   "calendarCancelHidden": "Zrušte včas",
-  "calendarCareHidden": "Péče o auto a dům",
-  "careJobService": "Servis",
-  "careJobTyres": "Pneumatiky",
-  "careJobBattery": "Baterie",
-  "careJobBrakes": "Brzdy",
-  "careJobSmokeAlarm": "Hlásič kouře",
-  "careJobWaterHeater": "Ohřívač vody",
-  "careJobGas": "Kontrola plynu",
-  "careJobAircon": "Klimatizace",
-  "careJobPests": "Hubení škůdců"
+  "calendarReturnTitle": "Poslední den pro vrácení · {name}",
+  "calendarReturnHidden": "Poslední den pro vrácení"
 }

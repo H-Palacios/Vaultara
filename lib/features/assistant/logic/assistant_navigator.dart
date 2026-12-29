@@ -22,9 +22,6 @@ import 'package:vaultara/features/records/view/records/records_screen.dart';
 import 'package:vaultara/features/reminders/view/notification_settings_screen.dart';
 import 'package:vaultara/features/security/view/devices_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
-import 'package:vaultara/features/care/view/care_history_screen.dart';
-import 'package:vaultara/features/care/view/care_screen.dart';
 import 'package:vaultara/features/statement/view/find_payments_screen.dart';
 import 'package:vaultara/features/tools/logic/lost_wallet_rules.dart';
 import 'package:vaultara/features/tools/view/lost_wallet_screen.dart';
@@ -221,18 +218,6 @@ class AssistantNavigator {
       case 'find_payments':
         _push(context, const FindPaymentsScreen());
         return true;
-      case 'care':
-        _push(context, const CareScreen());
-        return true;
-      case 'care_history':
-        final id = action.targetId;
-        _push(
-          context,
-          id != null && CareRepository.byId(id) != null
-              ? CareHistoryScreen(thingId: id)
-              : const CareScreen(),
-        );
-        return true;
       case 'tutorial':
         final id = action.targetId;
         if (id == null || !TutorialIds.all.contains(id)) return false;
@@ -275,7 +260,6 @@ class AssistantNavigator {
   static bool needsTarget(String screen) =>
       screen == 'record' ||
       screen == 'renew' ||
-      screen == 'care_history' ||
       screen == 'trip' ||
       screen == 'tutorial' ||
       screen == 'pet';

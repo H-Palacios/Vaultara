@@ -38,14 +38,6 @@
   "calendarTripHidden": "ప్రయాణం",
   "calendarCancelTitle": "రద్దు చేయడానికి చివరి రోజు · {name}",
   "calendarCancelHidden": "సమయానికి రద్దు చేయండి",
-  "calendarCareHidden": "కారు మరియు ఇంటి సంరక్షణ",
-  "careJobService": "సర్వీస్",
-  "careJobTyres": "టైర్లు",
-  "careJobBattery": "బ్యాటరీ",
-  "careJobBrakes": "బ్రేకులు",
-  "careJobSmokeAlarm": "పొగ అలారం",
-  "careJobWaterHeater": "వాటర్ హీటర్",
-  "careJobGas": "గ్యాస్ తనిఖీ",
-  "careJobAircon": "ఎయిర్ కండిషనర్",
-  "careJobPests": "పురుగుల నివారణ"
+  "calendarReturnTitle": "తిరిగి ఇవ్వడానికి చివరి రోజు · {name}",
+  "calendarReturnHidden": "తిరిగి ఇవ్వడానికి చివరి రోజు"
 }

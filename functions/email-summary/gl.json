@@ -38,14 +38,6 @@
   "calendarTripHidden": "Viaxe",
   "calendarCancelTitle": "Último día para cancelar · {name}",
   "calendarCancelHidden": "Cancela a tempo",
-  "calendarCareHidden": "Coidado do coche e da casa",
-  "careJobService": "Revisión",
-  "careJobTyres": "Pneumáticos",
-  "careJobBattery": "Batería",
-  "careJobBrakes": "Freos",
-  "careJobSmokeAlarm": "Detector de fume",
-  "careJobWaterHeater": "Quentador de auga",
-  "careJobGas": "Revisión do gas",
-  "careJobAircon": "Aire acondicionado",
-  "careJobPests": "Control de pragas"
+  "calendarReturnTitle": "Último día para devolvelo · {name}",
+  "calendarReturnHidden": "Último día para devolvelo"
 }

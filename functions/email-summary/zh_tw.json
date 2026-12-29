@@ -38,14 +38,6 @@
   "calendarTripHidden": "旅行",
   "calendarCancelTitle": "可取消的最後一天 · {name}",
   "calendarCancelHidden": "準時取消",
-  "calendarCareHidden": "汽車與居家保養",
-  "careJobService": "保養",
-  "careJobTyres": "輪胎",
-  "careJobBattery": "電池",
-  "careJobBrakes": "煞車",
-  "careJobSmokeAlarm": "煙霧警報器",
-  "careJobWaterHeater": "熱水器",
-  "careJobGas": "瓦斯檢查",
-  "careJobAircon": "冷氣",
-  "careJobPests": "害蟲防治"
+  "calendarReturnTitle": "最後退貨日 · {name}",
+  "calendarReturnHidden": "最後退貨日"
 }

@@ -38,14 +38,6 @@
   "calendarTripHidden": "પ્રવાસ",
   "calendarCancelTitle": "રદ કરવાનો છેલ્લો દિવસ · {name}",
   "calendarCancelHidden": "સમયસર રદ કરો",
-  "calendarCareHidden": "કાર અને ઘરની સંભાળ",
-  "careJobService": "સર્વિસ",
-  "careJobTyres": "ટાયર",
-  "careJobBattery": "બેટરી",
-  "careJobBrakes": "બ્રેક",
-  "careJobSmokeAlarm": "સ્મોક અલાર્મ",
-  "careJobWaterHeater": "વૉટર હીટર",
-  "careJobGas": "ગૅસ તપાસ",
-  "careJobAircon": "ઍર કન્ડિશનર",
-  "careJobPests": "જીવાત નિયંત્રણ"
+  "calendarReturnTitle": "પાછું આપવાનો છેલ્લો દિવસ · {name}",
+  "calendarReturnHidden": "પાછું આપવાનો છેલ્લો દિવસ"
 }

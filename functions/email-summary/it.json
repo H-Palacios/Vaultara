@@ -38,14 +38,6 @@
   "calendarTripHidden": "Viaggio",
   "calendarCancelTitle": "Ultimo giorno per disdire · {name}",
   "calendarCancelHidden": "Disdici in tempo",
-  "calendarCareHidden": "Cura di auto e casa",
-  "careJobService": "Tagliando",
-  "careJobTyres": "Pneumatici",
-  "careJobBattery": "Batteria",
-  "careJobBrakes": "Freni",
-  "careJobSmokeAlarm": "Rilevatore di fumo",
-  "careJobWaterHeater": "Scaldabagno",
-  "careJobGas": "Controllo del gas",
-  "careJobAircon": "Condizionatore",
-  "careJobPests": "Disinfestazione"
+  "calendarReturnTitle": "Ultimo giorno per restituirlo · {name}",
+  "calendarReturnHidden": "Ultimo giorno per restituirlo"
 }

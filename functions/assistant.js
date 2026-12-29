@@ -206,6 +206,8 @@ const RECORD_FIELDS = [
   "costCurrency",
   "inWallet",
   "keptIn",
+  "keptAt",
+  "returnBy",
   "reminderOffsetDays",
   "leadDays",
   "issuedIn",
@@ -230,6 +232,13 @@ const RECORD_FIELD_NAMES = [
   "in_wallet",
   "lost_card_number",
   "kept_in",
+  // From protocol 28, see assistant-returns.js.
+  "shop",
+  "bought_on",
+  "return_days",
+  "return_by",
+  "guarantee_months",
+  "kept_at",
 ];
 
 const DATE_PATTERN = /^(\d{4})-(\d{2})-(\d{2})$/;
@@ -820,13 +829,13 @@ const TOOLS_V17 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V17 = new Set(TOOLS_V17.map((t) => t.name));
-// Protocol 24: Cancel in time and Car and home care. Read here already, as
-// the to-do list of protocol 18 shows their dates too.
-const V24 = require("./assistant-cancel-and-care")({ str, isoDay, dayNumber, toMillis, logger, redactNumbers });
+// Protocol 24: Cancel in time. Read here already, as the to-do list of
+// protocol 18 shows its dates too.
+const V24 = require("./assistant-contract-list")({ str, isoDay, dayNumber, toMillis, logger });
 // Protocol 18: trip readiness with deadlines, the to-do list and reminding
 // a household member.
 const { displayNameFor } = require("./household");
-const V18 = require("./assistant-travel-and-reminders")({ admin, str, isoDay, pushAction, draftReady, displayNameFor, cancelAndCare: V24 });
+const V18 = require("./assistant-travel-and-reminders")({ admin, str, isoDay, pushAction, draftReady, displayNameFor, cancelInTime: V24 });
 const TOOLS_V18 = [
   ...TOOLS_V17.filter((t) => t.name !== "suggest_replies"),
   ...V18.TOOLS.map(V17.withFields),
@@ -903,13 +912,13 @@ const TOOLS_V23 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V23 = new Set(TOOLS_V23.map((t) => t.name));
-// Protocol 24: the screens and tools of Cancel in time and Car and home care.
-const SCREENS_V24 = [...SCREENS_V16, "cancel_in_time", "care"];
+// Protocol 24: the screen and tools of Cancel in time.
+const SCREENS_V24 = [...SCREENS_V16, "cancel_in_time"];
 function withV24Screens(tool) {
   if (tool.name !== "open_screen") return tool;
   return {
     ...tool,
-    description: tool.description + " cancel_in_time opens Cancel in time; care opens Car and home care.",
+    description: tool.description + " cancel_in_time opens Cancel in time.",
     input_schema: {
       ...tool.input_schema,
       properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V24 } },
@@ -922,9 +931,9 @@ const TOOLS_V24 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V24 = new Set(TOOLS_V24.map((t) => t.name));
-// Protocol 25: changing Cancel in time and Car and home care from the chat,
-// and renewing by scanning the new document.
-const V25 = require("./assistant-cancel-and-care-changes")({
+// Protocol 25: changing Cancel in time from the chat, and renewing by scanning
+// the new document.
+const V25 = require("./assistant-cancel-in-time")({
   str,
   has,
   isoDay,
@@ -934,14 +943,14 @@ const V25 = require("./assistant-cancel-and-care-changes")({
   draftReady,
   upkeep: V24,
 });
-const SCREENS_V25 = [...SCREENS_V24, "care_history", "renew"];
+const SCREENS_V25 = [...SCREENS_V24, "renew"];
 function withV25Screens(tool) {
   if (tool.name !== "open_screen") return tool;
   return {
     ...tool,
     description:
       tool.description +
-      " care_history opens the history of one car or home: give its thing_id as id. renew opens Mark as renewed for a record, where the new document can be scanned: give its record_id as id.",
+      " renew opens Mark as renewed for a record, where the new document can be scanned: give its record_id as id.",
     input_schema: {
       ...tool.input_schema,
       properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V25 } },
@@ -955,10 +964,10 @@ const TOOLS_V25 = [
 ];
 const NAMES_V25 = new Set(TOOLS_V25.map((t) => t.name));
 // Protocol 26: free trials, prices that went up, payments found in a bank
-// statement, how to cancel with a company, recalls, guarantees, one-time
-// jobs and the records of a car. The tools have the names of protocol 25
-// with more to fill in, so an older app never gets a card it cannot show.
-const V26 = require("./assistant-cancel-and-care-changes")({
+// statement and how to cancel with a company. The tools have the names of
+// protocol 25 with more to fill in, so an older app never gets a card it
+// cannot show.
+const V26 = require("./assistant-cancel-in-time")({
   str,
   has,
   isoDay,
@@ -970,15 +979,15 @@ const V26 = require("./assistant-cancel-and-care-changes")({
   more: true,
 });
 const SCREENS_V26 = [...SCREENS_V25, "find_payments"];
-// Cancel in time and Car and home care have tutorials of their own.
-const TUTORIALS_V26 = [...TUTORIALS, "cancel_in_time", "care"];
+// Cancel in time has a tutorial of its own.
+const TUTORIALS_V26 = [...TUTORIALS, "cancel_in_time"];
 function withV26Screens(tool) {
   if (tool.name !== "open_screen") return tool;
   return {
     ...tool,
     description:
       tool.description +
-      " find_payments opens Find what I pay for, where the user picks a bank statement and ticks the payments to follow. tutorial can also play cancel_in_time (Cancel in time) and care (Car and home care).",
+      " find_payments opens Find what I pay for, where the user picks a bank statement and ticks the payments to follow. tutorial can also play cancel_in_time (Cancel in time).",
     input_schema: {
       ...tool.input_schema,
       properties: { ...tool.input_schema.properties, screen: { type: "string", enum: SCREENS_V26 } },
@@ -991,6 +1000,16 @@ const TOOLS_V26 = [
   SUGGEST_REPLIES,
 ];
 const NAMES_V26 = new Set(TOOLS_V26.map((t) => t.name));
+// Protocol 28: the last day to return something and where the slip is, on a
+// warranty or a guarantee, with a tutorial of its own.
+const V28 = require("./assistant-returns")({ str, has, isoDay, parseDay, parseDatePhrase });
+const TUTORIALS_V28 = [...TUTORIALS_V26, "returns"];
+function withV28Tutorial(tool) {
+  return tool.name === "open_screen"
+    ? { ...tool, description: tool.description + " It can also play returns (Warranties and guarantees)." }
+    : tool;
+}
+const TOOLS_V28 = TOOLS_V26.map(V28.withFields).map(withV28Tutorial);
 let webSearchOff = false;
 
 // Sent when a turn ended with no words and no card.
@@ -1424,6 +1443,9 @@ class UserData {
       currency: CURRENCY_PATTERN.test(currency) ? currency : null,
       inWallet: data.inWallet === true,
       keptIn: keptInOf(data),
+      // A place in the user's own words, when it is none of the others.
+      keptAt: keptInOf(data) ? null : str(data.keptAt, 40) || null,
+      returnDay: toMillis(data.returnBy) === null ? null : dayNumber(toMillis(data.returnBy), this.offset),
       reminderDays: reminder !== null && reminder >= 0 ? reminder : null,
       leadDays: lead !== null && lead > 0 && lead <= MAX_LEAD_DAYS ? lead : null,
       issuedIn: countryCode(data.issuedIn),
@@ -1462,6 +1484,7 @@ class UserData {
       out.person = record.shared ? null : await this.personName(record.holderId);
       if (record.issuedIn) out.issued_in = record.issuedIn;
       if (record.provider) out.provider = record.provider;
+      Object.assign(out, V28.view(this, record));
     }
     if (withDetails) {
       out.repeats_every_months = record.repeatMonths;
@@ -1722,6 +1745,16 @@ async function parseRecordFields(ctx, input, { record = null, creating = false }
     delete out.inWallet;
   }
 
+  const slip = V28.read(ctx, input, { group: has(out, "group") ? out.groupKey : record?.group, creating });
+  if (slip.error) return slip;
+  Object.assign(out, slip.fields);
+  // One place at a time: the user's own words, or one of the others.
+  if (out.keptAt && has(out, "keptIn")) delete out.keptIn;
+  if (out.guaranteeUntil) {
+    if (!out.expiryDate) out.expiryDate = out.guaranteeUntil;
+    delete out.guaranteeUntil;
+  }
+
   return { fields: out };
 }
 
@@ -1749,6 +1782,8 @@ function dropUnchanged(record, fields) {
   same("inWallet", record.inWallet);
   same("lostLine", record.lostLine || null);
   same("keptIn", record.keptIn || null);
+  same("keptAt", record.keptAt || null);
+  same("returnBy", record.returnDay === null || record.returnDay === undefined ? null : isoDay(record.returnDay));
   if (!record.locked && has(out, "personId") && out.personId === record.holderId) {
     delete out.personId;
     delete out.person;
@@ -1955,6 +1990,9 @@ async function proposeRecord(ctx, input, actions) {
     repeatMonths: f.repeatMonths ?? null,
     locked: f.locked === true,
     inWallet: has(f, "inWallet") ? f.inWallet : undefined,
+    ...(ctx.v28
+      ? { shop: f.shop ?? undefined, returnBy: f.returnBy ?? undefined, keptIn: f.keptIn ?? undefined, keptAt: f.keptAt ?? undefined }
+      : {}),
   });
   if (failed) return failed;
   return {
@@ -1964,6 +2002,7 @@ async function proposeRecord(ctx, input, actions) {
     ...(spoken && f.expiryDate ? { date_read_as: f.expiryDate } : {}),
     ...(filled.length ? { filled_from_earlier: { record: remembered.from, details: filled } } : {}),
     ...(review.notes.length ? { notes: review.notes } : {}),
+    ...V28.notes(f),
   };
 }
 
@@ -1997,7 +2036,7 @@ async function proposeUpdateRecord(ctx, input, actions) {
     changes,
   });
   if (failed) return failed;
-  return { ...draftReady(), changes: Object.keys(changes) };
+  return { ...draftReady(), changes: Object.keys(changes), ...V28.notes(changes) };
 }
 
 async function proposeRenewRecord(ctx, input, actions) {
@@ -2411,7 +2450,7 @@ async function openScreen(ctx, input, actions) {
   const action = { type: "open", screen };
   if (screen === "tutorial") {
     const tutorial = str(input?.id);
-    const tutorials = ctx.v26 ? TUTORIALS_V26 : TUTORIALS;
+    const tutorials = ctx.v28 ? TUTORIALS_V28 : ctx.v26 ? TUTORIALS_V26 : TUTORIALS;
     if (!tutorials.includes(tutorial)) return { error: `Give the tutorial key as id: ${tutorials.join(", ")}.` };
     action.id = tutorial;
   } else if (screen === "lost_wallet") {
@@ -2423,10 +2462,6 @@ async function openScreen(ctx, input, actions) {
       action.screen = "life_event";
       action.id = answer && ctx.v13 ? `${LOST_WALLET}:${answer}` : LOST_WALLET;
     }
-  } else if (screen === "care_history") {
-    const thing = (await V24.careThings(ctx)).find((t) => t.id === str(input?.id));
-    if (!thing) return { error: "Give the thing_id from list_care." };
-    action.id = thing.id;
   } else if (screen === "record" || screen === "renew") {
     const record = await ctx.findRecord(input?.id);
     if (!record) return { error: "Give the record id from list_records." };
@@ -2587,7 +2622,7 @@ async function runToolCore(ctx, name, input, actions) {
 }
 
 // Built once when the module loads, so it may only use its own arguments.
-function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false, v24 = false, v25 = false, v26 = false) {
+function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = false, v10 = false, v13 = false, v14 = false, v15 = false, v16 = false, v17 = false, v18 = false, v19 = false, v20 = false, v21 = false, v22 = false, v23 = false, v24 = false, v25 = false, v26 = false, v28 = false) {
   const lines = [
     "You are Ivy, the assistant inside the Vaultara app, which tracks expiry dates of documents, cards, licences, permits and policies. Your name is Ivy; if asked who you are, say you are Ivy, Vaultara's assistant. When the user calls you by name (\"Ivy, ...\", \"Hey Ivy\"), treat the rest as their request.",
     "Help with the user's own records, people, trips and renewals in Vaultara, and answer questions about how the app works and where things are. Politely decline unrelated topics in one sentence.",
@@ -2694,6 +2729,7 @@ function staticPrompt(v2, v3 = false, v4 = false, v5 = false, v6 = false, v7 = f
   if (v22) lines.push(...V22.GUIDE);
   if (v23) lines.push(...V23.GUIDE);
   if (v24) lines.push(...(v26 ? V26.GUIDE : v25 ? V25.GUIDE : V24.GUIDE));
+  if (v28) lines.push(...V28.GUIDE);
   return lines.join("\n");
 }
 
@@ -2719,6 +2755,7 @@ const STATIC_PROMPT_V23 = staticPrompt(true, true, true, true, true, true, true,
 const STATIC_PROMPT_V24 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V25 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 const STATIC_PROMPT_V26 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
+const STATIC_PROMPT_V28 = staticPrompt(true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true, true);
 
 // From protocol 19 a new pet's chip, vet and documents go on its card, so
 // the protocol 17 line saying they are added later on the pet's page is
@@ -2792,6 +2829,7 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
     if (ctx.talk && ctx.v22) dynamic.push(V22.TALK_GUIDE);
     if (ctx.talk && ctx.v23) dynamic.push(V23.TALK_GUIDE);
     if (ctx.talk && ctx.v25) dynamic.push((ctx.v26 ? V26 : V25).TALK_GUIDE);
+    if (ctx.talk && ctx.v28) dynamic.push(V28.TALK_GUIDE);
     if (ctx.v26) {
       dynamic.push(
         ctx.webSearch
@@ -2811,7 +2849,7 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
   return [
     {
       type: "text",
-      text: ctx.v26 && v10 ? STATIC_PROMPT_V26 : ctx.v25 && v10 ? STATIC_PROMPT_V25 : ctx.v24 && v10 ? STATIC_PROMPT_V24 : ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
+      text: ctx.v28 && v10 ? STATIC_PROMPT_V28 : ctx.v26 && v10 ? STATIC_PROMPT_V26 : ctx.v25 && v10 ? STATIC_PROMPT_V25 : ctx.v24 && v10 ? STATIC_PROMPT_V24 : ctx.v23 && v10 ? STATIC_PROMPT_V23 : ctx.v22 && v10 ? STATIC_PROMPT_V22 : ctx.v21 && v10 ? STATIC_PROMPT_V21 : ctx.v20 && v10 ? STATIC_PROMPT_V20 : ctx.v19 && v10 ? STATIC_PROMPT_V19 : ctx.v18 && v10 ? STATIC_PROMPT_V18 : ctx.v17 && v10 ? STATIC_PROMPT_V17 : ctx.v16 && v10 ? STATIC_PROMPT_V16 : ctx.v15 && v10 ? STATIC_PROMPT_V15 : ctx.v14 && v10 ? STATIC_PROMPT_V14 : ctx.v13 && v10 ? STATIC_PROMPT_V13 : v10 ? STATIC_PROMPT_V10 : v7 ? STATIC_PROMPT_V7 : v6 ? STATIC_PROMPT_V6 : v5 ? STATIC_PROMPT_V5 : v4 ? STATIC_PROMPT_V4 : v3 ? STATIC_PROMPT_V3 : v2 ? STATIC_PROMPT_V2 : STATIC_PROMPT_V1,
       cache_control: { type: "ephemeral" },
     },
     { type: "text", text: dynamic.join("\n") },
@@ -2955,7 +2993,7 @@ const COMPLEX_HINTS = new RegExp(
       "reise\\w*", "reis", "voyage\\w*", "viajes?", "viage[mn]s?", "viaggi\\w*", "visum",
       "planifi\\w*", "planear", "planen", "planeje\\w*",
       "how (?:do|can|should) i renew", "how to renew", "renewal steps", "next step",
-      "how (?:do|can|should) i cancel", "how to cancel", "recall(?:s|ed)?",
+      "how (?:do|can|should) i cancel", "how to cancel",
     ].join("|") +
     ")\\b",
   "i",
@@ -2980,8 +3018,6 @@ const SMART_TOOLS = new Set([
   "tidy_records",
   "cost_forecast",
   "propose_add_contract",
-  "propose_add_care_thing",
-  "propose_care_done",
 ]);
 
 function lastUserText(messages) {
@@ -3177,6 +3213,7 @@ exports.askVaultara = onCall(
     const v25 = version >= 25 && intent === "chat";
     const v26 = version >= 26 && intent === "chat";
     const v27 = version >= 27 && intent === "chat";
+    const v28 = version >= 28 && intent === "chat";
     const v7 = version >= 7 && intent === "chat";
     const v8 = version >= 8 && intent === "chat";
     const v9 = version >= 9;
@@ -3234,6 +3271,7 @@ exports.askVaultara = onCall(
     ctx.v26 = v26;
     // Version 27: a contract that is paid more often than it renews.
     ctx.v27 = v27;
+    ctx.v28 = v28;
     // Version 21: the phone's security check-up (which items are still to
     // do), and the latest message, so text read from a photo can never ask
     // for a change.
@@ -3246,7 +3284,7 @@ exports.askVaultara = onCall(
     ctx.learned = v11 ? await ctx.learnedWords() : [];
     ctx.lostPlanList = v7 ? await ctx.activeLostPlans() : [];
     const system = systemPrompt(ctx, lang, intent, v2, v3, v4, v5, v6, v7, v10);
-    const baseTools = v26 ? TOOLS_V26 : v25 ? TOOLS_V25 : v24 ? TOOLS_V24 : v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
+    const baseTools = v28 ? TOOLS_V28 : v26 ? TOOLS_V26 : v25 ? TOOLS_V25 : v24 ? TOOLS_V24 : v23 ? TOOLS_V23 : v22 ? TOOLS_V22 : v21 ? TOOLS_V21 : v20 ? TOOLS_V20 : v19 ? TOOLS_V19 : v18 ? TOOLS_V18 : v17 ? TOOLS_V17 : v16 ? TOOLS_V16 : v15 ? TOOLS_V15 : v14 ? TOOLS_V14 : v13 ? TOOLS_V13 : v12 ? TOOLS_V12 : v11 ? TOOLS_V11 : v10 ? TOOLS_V10 : v8 ? TOOLS_V8 : v7 ? TOOLS_V7 : v6 ? TOOLS_V6 : v5 ? TOOLS_V5 : v4 ? TOOLS_V4 : v3 ? TOOLS_V3 : v2 ? TOOLS_V2 : TOOLS_V1;
     const groupTools = withNameConfirmed(v9 ? withGroupsV9(baseTools) : baseTools);
     const tools = ctx.webSearch ? [...groupTools, COACH_MODULE.WEB_SEARCH_TOOL] : groupTools;
     const allowed = v26 ? NAMES_V26 : v25 ? NAMES_V25 : v24 ? NAMES_V24 : v23 ? NAMES_V23 : v22 ? NAMES_V22 : v21 ? NAMES_V21 : v20 ? NAMES_V20 : v19 ? NAMES_V19 : v18 ? NAMES_V18 : v17 ? NAMES_V17 : v16 ? NAMES_V16 : v15 ? NAMES_V15 : v14 ? NAMES_V14 : v13 ? NAMES_V13 : v12 ? NAMES_V12 : v11 ? NAMES_V11 : v10 ? NAMES_V10 : v8 ? NAMES_V8 : v7 ? NAMES_V7 : v6 ? NAMES_V6 : v5 ? NAMES_V5 : v4 ? NAMES_V4 : v3 ? NAMES_V3 : v2 ? NAMES_V2 : NAMES_V1;
@@ -3477,7 +3515,11 @@ exports._test = {
   NAMES_V26,
   SCREENS_V26,
   TUTORIALS_V26,
+  V28,
+  TOOLS_V28,
+  TUTORIALS_V28,
   STATIC_PROMPT_V26,
+  STATIC_PROMPT_V28,
   STATIC_PROMPT_V16,
   STATIC_PROMPT_V17,
   STATIC_PROMPT_V18,

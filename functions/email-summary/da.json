@@ -38,14 +38,6 @@
   "calendarTripHidden": "Rejse",
   "calendarCancelTitle": "Sidste dag at opsige · {name}",
   "calendarCancelHidden": "Opsig i tide",
-  "calendarCareHidden": "Pleje af bil og hjem",
-  "careJobService": "Service",
-  "careJobTyres": "Dæk",
-  "careJobBattery": "Batteri",
-  "careJobBrakes": "Bremser",
-  "careJobSmokeAlarm": "Røgalarm",
-  "careJobWaterHeater": "Vandvarmer",
-  "careJobGas": "Gaseftersyn",
-  "careJobAircon": "Klimaanlæg",
-  "careJobPests": "Skadedyrsbekæmpelse"
+  "calendarReturnTitle": "Sidste dag for returnering · {name}",
+  "calendarReturnHidden": "Sidste dag for returnering"
 }

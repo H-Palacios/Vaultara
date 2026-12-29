@@ -38,14 +38,6 @@
   "calendarTripHidden": "Tafiya",
   "calendarCancelTitle": "Rana ta ƙarshe ta sokewa · {name}",
   "calendarCancelHidden": "Soke a kan lokaci",
-  "calendarCareHidden": "Kula da mota da gida",
-  "careJobService": "Sabis",
-  "careJobTyres": "Tayoyi",
-  "careJobBattery": "Baturi",
-  "careJobBrakes": "Birki",
-  "careJobSmokeAlarm": "Ƙararrawar hayaƙi",
-  "careJobWaterHeater": "Na'urar dumama ruwa",
-  "careJobGas": "Duba gas",
-  "careJobAircon": "Na'urar sanyaya iska",
-  "careJobPests": "Kashe ƙwari"
+  "calendarReturnTitle": "Ranar ƙarshe ta mayarwa · {name}",
+  "calendarReturnHidden": "Ranar ƙarshe ta mayarwa"
 }

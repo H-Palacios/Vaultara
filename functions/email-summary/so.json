@@ -38,14 +38,6 @@
   "calendarTripHidden": "Safar",
   "calendarCancelTitle": "Maalinta ugu dambaysa ee joojinta · {name}",
   "calendarCancelHidden": "Jooji waqtigeeda",
-  "calendarCareHidden": "Daryeelka gaariga iyo guriga",
-  "careJobService": "Adeeg",
-  "careJobTyres": "Taayirro",
-  "careJobBattery": "Baytari",
-  "careJobBrakes": "Bareegyo",
-  "careJobSmokeAlarm": "Digniinta qiiqa",
-  "careJobWaterHeater": "Kululeeyaha biyaha",
-  "careJobGas": "Hubinta gaaska",
-  "careJobAircon": "Qaboojiye",
-  "careJobPests": "Xakamaynta cayayaanka"
+  "calendarReturnTitle": "Maalinta ugu dambeysa ee celinta · {name}",
+  "calendarReturnHidden": "Maalinta ugu dambeysa ee celinta"
 }

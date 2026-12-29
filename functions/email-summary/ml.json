@@ -38,14 +38,6 @@
   "calendarTripHidden": "യാത്ര",
   "calendarCancelTitle": "റദ്ദാക്കാനുള്ള അവസാന ദിവസം · {name}",
   "calendarCancelHidden": "സമയത്ത് റദ്ദാക്കുക",
-  "calendarCareHidden": "കാറിന്റെയും വീടിന്റെയും പരിപാലനം",
-  "careJobService": "സർവീസ്",
-  "careJobTyres": "ടയറുകൾ",
-  "careJobBattery": "ബാറ്ററി",
-  "careJobBrakes": "ബ്രേക്കുകൾ",
-  "careJobSmokeAlarm": "പുക അലാറം",
-  "careJobWaterHeater": "വാട്ടർ ഹീറ്റർ",
-  "careJobGas": "ഗ്യാസ് പരിശോധന",
-  "careJobAircon": "എയർ കണ്ടീഷണർ",
-  "careJobPests": "കീടനിയന്ത്രണം"
+  "calendarReturnTitle": "തിരികെ നൽകാനുള്ള അവസാന ദിവസം · {name}",
+  "calendarReturnHidden": "തിരികെ നൽകാനുള്ള അവസാന ദിവസം"
 }

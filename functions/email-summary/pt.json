@@ -38,14 +38,6 @@
   "calendarTripHidden": "Viagem",
   "calendarCancelTitle": "Último dia para cancelar · {name}",
   "calendarCancelHidden": "Cancelar a tempo",
-  "calendarCareHidden": "Cuidados do carro e da casa",
-  "careJobService": "Revisão",
-  "careJobTyres": "Pneus",
-  "careJobBattery": "Bateria",
-  "careJobBrakes": "Travões",
-  "careJobSmokeAlarm": "Detetor de fumo",
-  "careJobWaterHeater": "Esquentador",
-  "careJobGas": "Verificação do gás",
-  "careJobAircon": "Ar condicionado",
-  "careJobPests": "Controlo de pragas"
+  "calendarReturnTitle": "Último dia para devolver · {name}",
+  "calendarReturnHidden": "Último dia para devolver"
 }

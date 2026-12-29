@@ -36,17 +36,16 @@ const open = async (ctx, input) => {
   assert.deepStrictEqual((await open(now, { screen: "lost_wallet" })).action, { type: "open", screen: "lost_wallet" });
   assert.deepStrictEqual((await open(now, { screen: "lost_wallet", id: "moving" })).action, { type: "open", screen: "lost_wallet" });
   assert.deepStrictEqual((await open(now, { screen: "cancel_in_time" })).action, { type: "open", screen: "cancel_in_time" });
-  assert.deepStrictEqual((await open(now, { screen: "care" })).action, { type: "open", screen: "care" });
 
   // Older versions know Lost or stolen by its older name, and do not have
-  // the two new screens.
+  // Cancel in time.
   assert.deepStrictEqual((await open(before, { screen: "lost_wallet", id: "lost" })).action, { type: "open", screen: "life_event", id: "lostWallet:lost" });
   assert.deepStrictEqual((await open(before, { screen: "lost_wallet" })).action, { type: "open", screen: "life_event", id: "lostWallet" });
-  assert.match((await open(before, { screen: "care" })).result.error, /screen must be one of/);
+  assert.match((await open(before, { screen: "cancel_in_time" })).result.error, /screen must be one of/);
 
   // The features that are gone cannot be opened or prepared any more.
   for (const ctx of [now, before]) {
-    for (const screen of ["life_events", "life_event", "proof_pack"]) {
+    for (const screen of ["life_events", "life_event", "proof_pack", "care", "care_history"]) {
       assert.match((await open(ctx, { screen, id: "moving" })).result.error, /screen must be one of/, screen);
     }
     assert.match((await open(ctx, { screen: "tutorial", id: "life_events" })).result.error, /tutorial key/);
@@ -63,16 +62,17 @@ const open = async (ctx, input) => {
   assert.strictEqual(t.TOOLS_V24.at(-1).name, "suggest_replies");
 
   // The tutorials Ivy offers are the ones the app has. Those of Cancel in time
-  // and Car and home care are only for apps that have them.
+  // and of returning something are only for apps that have them.
   const ids = [...fs.readFileSync(path.join(__dirname, "../../lib/features/tutorials/data/models/tutorial_ids.dart"), "utf8").matchAll(/ = '([a-z_]+)';/g)].map((m) => m[1]).sort();
   const offered = t.TOOLS_V24.find((tool) => tool.name === "open_screen").description.match(/give its key as id: ([a-z_, ]+)\./)[1].split(", ").sort();
-  const own = ["cancel_in_time", "care"];
+  const own = ["cancel_in_time", "returns"];
   assert.deepStrictEqual(offered, ids.filter((id) => !own.includes(id)));
-  assert.deepStrictEqual([...t.TUTORIALS_V26].sort(), ids);
+  assert.deepStrictEqual([...t.TUTORIALS_V28].sort(), ids);
+  assert.deepStrictEqual([...t.TUTORIALS_V26].sort(), ids.filter((id) => id !== "returns"));
   for (const id of own) {
     assert.match((await open(now, { screen: "tutorial", id })).result.error, /tutorial key/, `an older app has no ${id} tutorial`);
     const actions = [];
-    await t.runTool({ ...now, v25: true, v26: true }, "open_screen", { screen: "tutorial", id }, actions, t.NAMES_V26);
+    await t.runTool({ ...now, v25: true, v26: true, v28: true }, "open_screen", { screen: "tutorial", id }, actions, t.NAMES_V26);
     assert.deepStrictEqual(actions[0], { type: "open", screen: "tutorial", id });
   }
 

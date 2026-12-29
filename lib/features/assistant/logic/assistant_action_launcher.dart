@@ -131,7 +131,7 @@ class AssistantActionLauncher {
     final categoryKey = action.categoryKey!;
     final defaults = RecordDefaults.forGroup(groupKey);
     final cost = action.renewalCost;
-    return TrackedItem(
+    final record = TrackedItem(
       name: normaliseTitleCase(action.name!),
       expiryDate: DateUtils.dateOnly(action.expiryDate!),
       categoryKey: categoryKey,
@@ -156,6 +156,7 @@ class AssistantActionLauncher {
       reminderBaseId:
           reminderBaseId ?? DateTime.now().millisecondsSinceEpoch % 2147483647,
     );
+    return action.slip?.addTo(record) ?? record;
   }
 
   /// Room for one record's reminders, as the import leaves between records,
@@ -343,14 +344,6 @@ class AssistantActionLauncher {
         case AssistantActionType.contractDelete:
         case AssistantActionType.contractDecision:
         case AssistantActionType.contractLetter:
-        case AssistantActionType.careThingAdd:
-        case AssistantActionType.careThingEdit:
-        case AssistantActionType.careThingDelete:
-        case AssistantActionType.careTaskAdd:
-        case AssistantActionType.careTaskEdit:
-        case AssistantActionType.careTaskDelete:
-        case AssistantActionType.careDone:
-        case AssistantActionType.careReading:
         case AssistantActionType.toolCalendar:
           return await AssistantUpkeepLauncher.run(
             context,
@@ -1075,6 +1068,14 @@ class AssistantActionLauncher {
           changes.lostLine != null && changes.lostLine!.value == null,
       keptIn: changes.keptIn?.value,
       clearKeptIn: changes.keptIn != null && changes.keptIn!.value == null,
+      keptAt: changes.keptAt?.value,
+      // Nowhere at all, or one of the ready-made places instead.
+      clearKeptAt:
+          (changes.keptAt ?? changes.keptIn) != null &&
+          changes.keptAt?.value == null,
+      returnBy: changes.returnBy?.value,
+      clearReturnBy:
+          changes.returnBy != null && changes.returnBy!.value == null,
     );
 
     await RecordRepository.updateRecord(record, updated);

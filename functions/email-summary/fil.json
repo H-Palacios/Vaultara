@@ -38,14 +38,6 @@
   "calendarTripHidden": "Biyahe",
   "calendarCancelTitle": "Huling araw para mag-cancel · {name}",
   "calendarCancelHidden": "Mag-cancel sa tamang oras",
-  "calendarCareHidden": "Alaga sa kotse at bahay",
-  "careJobService": "Service",
-  "careJobTyres": "Gulong",
-  "careJobBattery": "Baterya",
-  "careJobBrakes": "Preno",
-  "careJobSmokeAlarm": "Smoke alarm",
-  "careJobWaterHeater": "Water heater",
-  "careJobGas": "Pagsusuri ng gas",
-  "careJobAircon": "Aircon",
-  "careJobPests": "Pest control"
+  "calendarReturnTitle": "Huling araw para isauli · {name}",
+  "calendarReturnHidden": "Huling araw para isauli"
 }

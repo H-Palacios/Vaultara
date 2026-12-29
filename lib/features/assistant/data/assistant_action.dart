@@ -1,4 +1,5 @@
 import 'package:vaultara/core/data/models/kept_in.dart';
+import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/assistant/data/assistant_pet_details.dart';
 import 'package:vaultara/features/assistant/data/assistant_account_cards.dart';
 import 'package:vaultara/features/assistant/data/assistant_safety_cards.dart';
@@ -9,6 +10,7 @@ import 'package:vaultara/features/guides/data/renewal_plan.dart';
 import 'package:vaultara/features/pets/data/pet.dart';
 import 'package:vaultara/features/pets/data/pet_type.dart';
 import 'package:vaultara/features/records/data/models/record_prefill.dart';
+import 'package:vaultara/features/records/data/models/slip_fields.dart';
 import 'package:vaultara/features/travel/data/saved_trip.dart';
 import 'package:vaultara/features/travel/data/trip_purpose.dart';
 
@@ -67,22 +69,14 @@ enum AssistantActionType {
   /// working on, without saying the whole number again.
   numberFix,
 
-  /// From app version 25: Cancel in time and Car and home care, with what
-  /// each card carries in [AssistantAction.upkeep], and one of their dates in
-  /// the phone's calendar.
+  /// From app version 25: Cancel in time, with what each card carries in
+  /// [AssistantAction.upkeep], and a last day to cancel in the phone's
+  /// calendar.
   contractAdd,
   contractEdit,
   contractDelete,
   contractDecision,
   contractLetter,
-  careThingAdd,
-  careThingEdit,
-  careThingDelete,
-  careTaskAdd,
-  careTaskEdit,
-  careTaskDelete,
-  careDone,
-  careReading,
   toolCalendar,
 }
 
@@ -116,6 +110,11 @@ class AssistantRecordChanges {
   /// Where the card or document is kept (KeptIn); a null value clears it.
   final AssistantValue<String>? keptIn;
 
+  /// A place the user named, and the last day to return something. From app
+  /// version 28.
+  final AssistantValue<String>? keptAt;
+  final AssistantValue<DateTime>? returnBy;
+
   const AssistantRecordChanges({
     this.name,
     this.groupKey,
@@ -133,6 +132,8 @@ class AssistantRecordChanges {
     this.inWallet,
     this.lostLine,
     this.keptIn,
+    this.keptAt,
+    this.returnBy,
   });
 
   bool get isEmpty =>
@@ -149,7 +150,9 @@ class AssistantRecordChanges {
       locked == null &&
       inWallet == null &&
       lostLine == null &&
-      keptIn == null;
+      keptIn == null &&
+      keptAt == null &&
+      returnBy == null;
 
   static AssistantRecordChanges? fromMap(Object? raw) {
     if (raw is! Map) return null;
@@ -190,6 +193,12 @@ class AssistantRecordChanges {
           raw.containsKey('keptIn') &&
               (raw['keptIn'] == null || KeptIn.clean(raw['keptIn']) != null)
           ? AssistantValue<String>(KeptIn.clean(raw['keptIn']))
+          : null,
+      keptAt: raw.containsKey('keptAt')
+          ? AssistantValue<String>(KeptIn.cleanOwn(raw['keptAt']))
+          : null,
+      returnBy: raw.containsKey('returnBy')
+          ? AssistantValue<DateTime>(AssistantAction.date(raw['returnBy']))
           : null,
     );
     if (changes.groupKey != null && changes.categoryKey == null) return null;
@@ -309,8 +318,6 @@ class AssistantAction {
     'lost_wallet',
     'cancel_in_time',
     'find_payments',
-    'care',
-    'care_history',
     'renew',
     'tutorial',
     'pets',
@@ -452,10 +459,14 @@ class AssistantAction {
   final String? editAnchor2;
   final String? editDigits2;
 
-  /// A card about a contract, a car, a home or one of their jobs. [name] is
-  /// what it is called now and [newName] what it will be called.
+  /// A card about a contract. [name] is what it is called now and [newName]
+  /// what it will be called.
   final AssistantUpkeep? upkeep;
   final String? newName;
+
+  /// The shop, the last day to return it and where the slip is, for a new
+  /// warranty or guarantee.
+  final SlipFields? slip;
 
   const AssistantAction({
     required this.type,
@@ -545,6 +556,7 @@ class AssistantAction {
     this.editAnchor2,
     this.editDigits2,
     this.upkeep,
+    this.slip,
     this.newName,
   });
 
@@ -989,6 +1001,12 @@ class AssistantAction {
       repeatMonths: repeat(raw['repeatMonths']),
       locked: raw['locked'] == true,
       inWallet: raw['inWallet'] is bool ? raw['inWallet'] as bool : null,
+      slip: SlipFields.of(
+        shop: text(raw['shop'], TrackedItem.maxProvider),
+        returnBy: date(raw['returnBy']),
+        keptIn: raw['keptIn'],
+        keptAt: raw['keptAt'],
+      ),
     );
   }
 
@@ -1221,5 +1239,6 @@ class AssistantAction {
         holderId: holderId ?? personId,
         notes: notes,
         reference: reference,
+        slip: slip,
       );
 }

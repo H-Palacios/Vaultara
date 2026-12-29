@@ -1,7 +1,7 @@
 // Ask Vaultara "what do I need to do?" (protocol 18): one list, soonest
 // first, across records that expired or expire soon, trips coming up with
 // problems, pets' documents, the Lost or stolen plan, contracts to cancel
-// and jobs on a car or a home (protocol 24).
+// (protocol 24) and what can still go back to the shop (protocol 28).
 //
 // Built with helpers from assistant.js passed in, like assistant-trip-checklists-and-sharing.js.
 
@@ -10,15 +10,16 @@ const MAX_DAYS = 365;
 const MAX_ITEMS = 25;
 // Expired longer ago than this is left out: it was most likely replaced.
 const EXPIRED_WINDOW = 60;
+const RETURN_GROUP = "warranties";
 
 module.exports = function build(h) {
-  const { str, isoDay, travel, cancelAndCare } = h;
+  const { str, isoDay, travel, cancelInTime } = h;
 
   const GET_TO_DO = {
     name: "get_to_do",
     description:
       "Everything the user has to do in the next days (default 30): records that expired in the last 60 days or expire soon " +
-      "(with whose they are, people and pets), trips leaving in that time with their problems, the last day to cancel a contract, jobs due on a car or a home, " +
+      "(with whose they are, people and pets), trips leaving in that time with their problems, the last day to cancel a contract, the last day to return something that was bought (return_item, with where the slip is), " +
       "and a Lost or stolen plan in progress with its next step. Sorted by date. Use it for \"what do I need to do\", \"what is coming up\" or a weekly or monthly overview.",
     input_schema: {
       type: "object",
@@ -52,6 +53,18 @@ module.exports = function build(h) {
     const items = [];
 
     for (const r of await ctx.records()) {
+      if (ctx.v28 && r.group === RETURN_GROUP && Number.isInteger(r.returnDay) && r.returnDay >= today && r.returnDay <= until) {
+        const place = r.locked ? null : r.keptAt || r.keptIn;
+        items.push({
+          date: isoDay(r.returnDay),
+          sort: r.returnDay,
+          kind: "return_item",
+          record_id: r.id,
+          name: r.locked ? "Locked record" : r.name,
+          ...(place ? { slip_is_in: place } : {}),
+          days_left: r.returnDay - today,
+        });
+      }
       if (r.day > until || r.day < today - EXPIRED_WINDOW) continue;
       if (r.repeatMonths && r.day < today) continue;
       const whose = r.shared
@@ -88,7 +101,7 @@ module.exports = function build(h) {
     }
 
     if (ctx.v24) {
-      for (const c of await cancelAndCare.contracts(ctx)) {
+      for (const c of await cancelInTime.contracts(ctx)) {
         if (c.lastDay === undefined || c.lastDay > until || c.state === "kept") continue;
         items.push({
           date: isoDay(c.lastDay),
@@ -99,22 +112,6 @@ module.exports = function build(h) {
           ...(c.inTrial ? { free_trial: true } : {}),
           days_left: c.daysLeft,
         });
-      }
-      for (const thing of await cancelAndCare.careThings(ctx)) {
-        for (const task of thing.tasks) {
-          const due = task.due;
-          if (!due.distancePassed && (due.day === null || due.day > until)) continue;
-          items.push({
-            date: due.distancePassed && due.day === null ? null : isoDay(due.day),
-            sort: due.distancePassed ? Math.min(today, due.day ?? today) : due.day,
-            kind: "care_job",
-            name: cancelAndCare.jobName(task),
-            thing: thing.name,
-            ...(due.estimated ? { due_estimated: true } : {}),
-            ...(due.distancePassed ? { distance_passed: true, due_at: `${due.atDistance} ${cancelAndCare.unitOf(thing)}` } : {}),
-            days_left: due.daysLeft,
-          });
-        }
       }
     }
 

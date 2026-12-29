@@ -38,14 +38,6 @@
   "calendarTripHidden": "ভ্রমণ",
   "calendarCancelTitle": "বাতিলের শেষ দিন · {name}",
   "calendarCancelHidden": "সময়মতো বাতিল",
-  "calendarCareHidden": "গাড়ি ও বাড়ির যত্ন",
-  "careJobService": "সার্ভিস",
-  "careJobTyres": "টায়ার",
-  "careJobBattery": "ব্যাটারি",
-  "careJobBrakes": "ব্রেক",
-  "careJobSmokeAlarm": "ধোঁয়া অ্যালার্ম",
-  "careJobWaterHeater": "ওয়াটার হিটার",
-  "careJobGas": "গ্যাস পরীক্ষা",
-  "careJobAircon": "এয়ার কন্ডিশনার",
-  "careJobPests": "পোকামাকড় দমন"
+  "calendarReturnTitle": "ফেরত দেওয়ার শেষ দিন · {name}",
+  "calendarReturnHidden": "ফেরত দেওয়ার শেষ দিন"
 }

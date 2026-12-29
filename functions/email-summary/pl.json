@@ -38,14 +38,6 @@
   "calendarTripHidden": "Podróż",
   "calendarCancelTitle": "Ostatni dzień na wypowiedzenie · {name}",
   "calendarCancelHidden": "Wypowiedz na czas",
-  "calendarCareHidden": "Dbanie o auto i dom",
-  "careJobService": "Przegląd",
-  "careJobTyres": "Opony",
-  "careJobBattery": "Akumulator",
-  "careJobBrakes": "Hamulce",
-  "careJobSmokeAlarm": "Czujnik dymu",
-  "careJobWaterHeater": "Podgrzewacz wody",
-  "careJobGas": "Kontrola gazu",
-  "careJobAircon": "Klimatyzacja",
-  "careJobPests": "Zwalczanie szkodników"
+  "calendarReturnTitle": "Ostatni dzień na zwrot · {name}",
+  "calendarReturnHidden": "Ostatni dzień na zwrot"
 }

@@ -38,14 +38,6 @@
   "calendarTripHidden": "Matka",
   "calendarCancelTitle": "Viimeinen irtisanomispäivä · {name}",
   "calendarCancelHidden": "Irtisano ajoissa",
-  "calendarCareHidden": "Auton ja kodin huolto",
-  "careJobService": "Huolto",
-  "careJobTyres": "Renkaat",
-  "careJobBattery": "Akku",
-  "careJobBrakes": "Jarrut",
-  "careJobSmokeAlarm": "Palovaroitin",
-  "careJobWaterHeater": "Lämminvesivaraaja",
-  "careJobGas": "Kaasutarkastus",
-  "careJobAircon": "Ilmastointilaite",
-  "careJobPests": "Tuholaistorjunta"
+  "calendarReturnTitle": "Viimeinen palautuspäivä · {name}",
+  "calendarReturnHidden": "Viimeinen palautuspäivä"
 }

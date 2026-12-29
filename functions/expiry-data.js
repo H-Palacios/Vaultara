@@ -16,6 +16,8 @@ const RECORD_FIELDS = [
   "renewalCost",
   "costCurrency",
   "categoryKey",
+  "subcategoryName",
+  "returnBy",
 ];
 
 function functionsBase() {
@@ -103,6 +105,8 @@ function readRecord(doc, source) {
     reminderOffsetDays: Number.isInteger(offset) && offset >= 0 && offset <= 365 ? offset : null,
     cost: Number.isFinite(cost) && cost > 0 && /^[A-Z]{3}$/.test(currency) ? cost : null,
     currency: /^[A-Z]{3}$/.test(currency) ? currency : null,
+    // The last day to return something, for a warranty or a guarantee.
+    returnMs: data.subcategoryName === "warranties" ? toMillis(data.returnBy) : null,
     categoryKey: typeof data.categoryKey === "string" && /^[a-z_]{2,40}$/.test(data.categoryKey) ? data.categoryKey : null,
   };
 }

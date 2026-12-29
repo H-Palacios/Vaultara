@@ -38,14 +38,6 @@
   "calendarTripHidden": "سفر",
   "calendarCancelTitle": "منسوخ کرنے کا آخری دن · {name}",
   "calendarCancelHidden": "وقت پر منسوخ کریں",
-  "calendarCareHidden": "گاڑی اور گھر کی دیکھ بھال",
-  "careJobService": "سروس",
-  "careJobTyres": "ٹائر",
-  "careJobBattery": "بیٹری",
-  "careJobBrakes": "بریک",
-  "careJobSmokeAlarm": "دھوئیں کا الارم",
-  "careJobWaterHeater": "واٹر ہیٹر",
-  "careJobGas": "گیس کی جانچ",
-  "careJobAircon": "ایئر کنڈیشنر",
-  "careJobPests": "کیڑوں کی روک تھام"
+  "calendarReturnTitle": "واپس کرنے کا آخری دن · {name}",
+  "calendarReturnHidden": "واپس کرنے کا آخری دن"
 }

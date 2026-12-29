@@ -76,9 +76,9 @@ assert.deepStrictEqual(
   { renew: true, trips: true, tools: true, hideNames: false, people: ["ok_id"], categories: null },
 );
 
-// The last day to cancel a contract and the day a job is due.
+// The last day to cancel a contract and the last day to return something.
 const fs = require("fs");
-const { toolDates, toolTitle, JOB_KEYS } = require("../calendar-tool-dates");
+const { toolDates, toolTitle } = require("../calendar-tool-dates");
 const { summaryStrings } = require("../email-summary");
 const number = (y, m, d) => day(y, m, d) / 86400000;
 const today = number(2026, 12, 26);
@@ -88,26 +88,23 @@ const contracts = [
   { id: "old", name: "Old phone", state: "cancelled" },
   { id: "fibre", name: "Fibre", state: "notice_unknown" },
 ];
-const due = (values) => ({ day: null, distancePassed: false, ...values });
-const things = [
-  {
-    id: "polo", name: "Polo, blue",
-    tasks: [
-      { id: "s", job: "service", ownName: null, due: due({ day: number(2027, 6, 1) }) },
-      { id: "t", job: "tyres", ownName: null, due: due({ day: number(2027, 9, 1), distancePassed: true }) },
-      { id: "w", job: "own", ownName: "Wipers", due: due({}) },
-    ],
-  },
+const toReturn = [
+  { id: "shoes", name: "Shoes, black", returnDay: number(2027, 1, 3) },
+  { id: "phone", name: "Phone", returnDay: today },
+  { id: "late", name: "Kettle", returnDay: number(2026, 12, 25) },
+  { id: "none", name: "Fridge", returnDay: null },
+  { id: "locked", name: null, returnDay: number(2027, 6, 1) },
 ];
-const tools = toolDates(contracts, things, today);
-assert.deepStrictEqual(tools.map((d) => [d.uid, d.day - today]), [["care-polo-t", 0], ["cancel-gym", 35], ["care-polo-s", 157], ["cancel-kept", 373]]);
+const tools = toolDates(contracts, toReturn, today);
+assert.deepStrictEqual(tools.map((d) => [d.uid, d.day - today]), [["return-phone", 0], ["return-shoes", 8], ["cancel-gym", 35], ["return-locked", 157], ["cancel-kept", 373]]);
 
 const english = summaryStrings("en");
 const withTools = buildCalendar([], { ...opts, strings: english, options: cleanOptions({}), tools });
 assert.ok(withTools.includes("SUMMARY:Last day to cancel \u00b7 Gym\r\n"));
 assert.ok(withTools.includes("UID:cancel-gym@vaultara.app") && withTools.includes("DTSTART;VALUE=DATE:20270130"));
-assert.ok(withTools.includes("SUMMARY:Service · Polo\\, blue\r\n"), "a comma in a name does not break the event");
-assert.ok(!withTools.includes("Old phone") && !withTools.includes("Fibre"));
+assert.ok(withTools.includes("SUMMARY:Last day to return it \u00b7 Shoes\\, black\r\n"), "a comma in a name does not break the event");
+assert.ok(withTools.includes("UID:return-locked@vaultara.app") && withTools.includes("SUMMARY:Last day to return it\r\n"), "a locked record has no name");
+assert.ok(!/Old phone|Fibre|Kettle|Fridge/.test(withTools));
 
 // The insurance of two pets has the same name, so the pet stands behind it,
 // never in brackets. A locked record says nothing.
@@ -134,11 +131,21 @@ assert.deepStrictEqual(toolDates(pets, [], 1, holders).map((d) => d.name), [
   "Car Insurance (Toyota Corolla)",
 ]);
 const namesHidden = buildCalendar([], { ...opts, strings: english, options: cleanOptions({ hideNames: true }), tools });
-assert.ok(!/Gym|Polo|Service/.test(namesHidden) && namesHidden.includes("SUMMARY:Cancel in time") && namesHidden.includes("SUMMARY:Car and home care"));
+assert.ok(!/Gym|Shoes|Phone/.test(namesHidden) && namesHidden.includes("SUMMARY:Cancel in time") && namesHidden.includes("SUMMARY:Last day to return it"));
 const none = (options) => !buildCalendar([], { ...opts, options: cleanOptions(options), tools }).includes("VEVENT");
 assert.ok(none({ tools: false }), "switched off");
-assert.ok(none({ people: ["kid"] }), "they are the user's own");
-assert.ok(!none({ people: ["me", "kid"] }));
+// Contracts are the user's own. What can go back follows the record it is on.
+const forKid = buildCalendar([], { ...opts, strings: english, options: cleanOptions({ people: ["kid"] }), tools });
+assert.ok(!forKid.includes("UID:cancel-") && forKid.includes("UID:return-shoes@"));
+assert.ok(buildCalendar([], { ...opts, strings: english, options: cleanOptions({ people: ["me", "kid"] }), tools }).includes("UID:cancel-gym@"));
+const { toReturn: goingBack, filterRecords: chosen } = require("../calendar")._test;
+const bought = [
+  { id: "bike", name: "Bike", holderId: "kid", locked: false, returnMs: day(2027, 1, 3) },
+  { id: "safe", name: "Safe", holderId: null, locked: true, returnMs: day(2027, 1, 4) },
+  { id: "passport", name: "Passport", holderId: "kid", locked: false, returnMs: null },
+];
+assert.deepStrictEqual(goingBack(chosen(bought, cleanOptions({ people: ["kid"] })), 0), [{ id: "bike", name: "Bike", returnDay: number(2027, 1, 3) }]);
+assert.deepStrictEqual(goingBack(chosen(bought, cleanOptions({ people: ["me"] })), 0), [{ id: "safe", name: null, returnDay: number(2027, 1, 4) }], "a locked record gives no name away");
 
 // Every language has the words, and they are the words of the app.
 const arb = (code) => JSON.parse(fs.readFileSync(path.join(__dirname, `../../lib/l10n/app_${code}.arb`), "utf8"));
@@ -149,8 +156,9 @@ for (const code of files) {
   const words = summaryStrings(code);
   assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, false), app.contractLastDay.replace(" {date}", " \u00b7 Gym"), code);
   assert.strictEqual(toolTitle({ kind: "cancel", name: "Gym" }, words, true), app.contractsTitle, code);
-  assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job: "gas" }, words, true), app.careTitle, code);
-  for (const [job, key] of Object.entries(JOB_KEYS)) assert.strictEqual(toolTitle({ kind: "care", name: "Polo", job }, words, false), `${app[key]} · Polo`, `${code} ${job}`);
+  assert.strictEqual(toolTitle({ kind: "return", name: "Shoes" }, words, false), `${app.returnByLabel} \u00b7 Shoes`, code);
+  assert.strictEqual(toolTitle({ kind: "return", name: "Shoes" }, words, true), app.returnByLabel, code);
+  assert.strictEqual(toolTitle({ kind: "return", name: null }, words, false), app.returnByLabel, code);
 }
 
 console.log("calendar: all checks passed");

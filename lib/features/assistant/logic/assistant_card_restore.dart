@@ -3,7 +3,6 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/data/assistant_message.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 
 /// Brings back cards that were never confirmed when an older chat is
 /// opened, as long as they are still safe to confirm: less than a week old
@@ -22,17 +21,14 @@ class AssistantCardRestore {
     return record == null ? 'gone' : stampOf(record);
   }
 
-  /// The fingerprint of what [action] is about: its record, or its contract,
-  /// car or home.
+  /// The fingerprint of what [action] is about: its record or its contract.
   static String? stampForAction(
     AssistantAction action, {
     String? Function(String? recordId) record = stampFor,
   }) {
     final id = action.upkeep?.id;
     if (id == null) return record(action.recordId);
-    final signature =
-        ContractRepository.byId(id)?.signature ??
-        CareRepository.byId(id)?.signature;
+    final signature = ContractRepository.byId(id)?.signature;
     return signature == null ? 'gone' : _fnv(signature);
   }
 
@@ -52,6 +48,8 @@ class AssistantCardRestore {
       r.locked,
       r.inWallet,
       r.keptIn,
+      r.keptAt,
+      r.returnBy?.millisecondsSinceEpoch,
       r.lostLine,
       r.issuedIn,
       r.provider,

@@ -38,14 +38,6 @@
   "calendarTripHidden": "Ferð",
   "calendarCancelTitle": "Síðasti dagur til að segja upp · {name}",
   "calendarCancelHidden": "Segðu upp í tíma",
-  "calendarCareHidden": "Umhirða bíls og heimilis",
-  "careJobService": "Þjónusta",
-  "careJobTyres": "Dekk",
-  "careJobBattery": "Rafgeymir",
-  "careJobBrakes": "Bremsur",
-  "careJobSmokeAlarm": "Reykskynjari",
-  "careJobWaterHeater": "Vatnshitari",
-  "careJobGas": "Gasskoðun",
-  "careJobAircon": "Loftkæling",
-  "careJobPests": "Meindýraeyðing"
+  "calendarReturnTitle": "Síðasti skiladagur · {name}",
+  "calendarReturnHidden": "Síðasti skiladagur"
 }

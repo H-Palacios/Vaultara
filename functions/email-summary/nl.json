@@ -38,14 +38,6 @@
   "calendarTripHidden": "Reis",
   "calendarCancelTitle": "Laatste dag om op te zeggen · {name}",
   "calendarCancelHidden": "Op tijd opzeggen",
-  "calendarCareHidden": "Onderhoud van auto en huis",
-  "careJobService": "Onderhoudsbeurt",
-  "careJobTyres": "Banden",
-  "careJobBattery": "Accu",
-  "careJobBrakes": "Remmen",
-  "careJobSmokeAlarm": "Rookmelder",
-  "careJobWaterHeater": "Boiler",
-  "careJobGas": "Gascontrole",
-  "careJobAircon": "Airco",
-  "careJobPests": "Ongediertebestrijding"
+  "calendarReturnTitle": "Laatste dag om het terug te brengen · {name}",
+  "calendarReturnHidden": "Laatste dag om het terug te brengen"
 }

@@ -38,14 +38,6 @@
   "calendarTripHidden": "旅行",
   "calendarCancelTitle": "可取消的最后一天 · {name}",
   "calendarCancelHidden": "按时取消",
-  "calendarCareHidden": "汽车和家居保养",
-  "careJobService": "保养",
-  "careJobTyres": "轮胎",
-  "careJobBattery": "电池",
-  "careJobBrakes": "刹车",
-  "careJobSmokeAlarm": "烟雾报警器",
-  "careJobWaterHeater": "热水器",
-  "careJobGas": "燃气检查",
-  "careJobAircon": "空调",
-  "careJobPests": "害虫防治"
+  "calendarReturnTitle": "最后退货日 · {name}",
+  "calendarReturnHidden": "最后退货日"
 }

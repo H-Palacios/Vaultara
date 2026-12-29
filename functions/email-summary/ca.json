@@ -38,14 +38,6 @@
   "calendarTripHidden": "Viatge",
   "calendarCancelTitle": "Últim dia per cancel·lar · {name}",
   "calendarCancelHidden": "Cancel·la a temps",
-  "calendarCareHidden": "Cura del cotxe i la casa",
-  "careJobService": "Revisió",
-  "careJobTyres": "Pneumàtics",
-  "careJobBattery": "Bateria",
-  "careJobBrakes": "Frens",
-  "careJobSmokeAlarm": "Detector de fum",
-  "careJobWaterHeater": "Escalfador d'aigua",
-  "careJobGas": "Revisió del gas",
-  "careJobAircon": "Aire condicionat",
-  "careJobPests": "Control de plagues"
+  "calendarReturnTitle": "Últim dia per tornar-ho · {name}",
+  "calendarReturnHidden": "Últim dia per tornar-ho"
 }

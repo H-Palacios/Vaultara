@@ -38,14 +38,6 @@
   "calendarTripHidden": "Potovanje",
   "calendarCancelTitle": "Zadnji dan za odpoved · {name}",
   "calendarCancelHidden": "Odpovejte pravočasno",
-  "calendarCareHidden": "Skrb za avto in dom",
-  "careJobService": "Servis",
-  "careJobTyres": "Pnevmatike",
-  "careJobBattery": "Akumulator",
-  "careJobBrakes": "Zavore",
-  "careJobSmokeAlarm": "Detektor dima",
-  "careJobWaterHeater": "Grelnik vode",
-  "careJobGas": "Pregled plina",
-  "careJobAircon": "Klimatska naprava",
-  "careJobPests": "Zatiranje škodljivcev"
+  "calendarReturnTitle": "Zadnji dan za vračilo · {name}",
+  "calendarReturnHidden": "Zadnji dan za vračilo"
 }

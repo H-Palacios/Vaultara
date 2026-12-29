@@ -38,14 +38,6 @@
   "calendarTripHidden": "Bidaia",
   "calendarCancelTitle": "Bertan behera uzteko azken eguna · {name}",
   "calendarCancelHidden": "Utzi garaiz",
-  "calendarCareHidden": "Auto eta etxearen zaintza",
-  "careJobService": "Berrikuspena",
-  "careJobTyres": "Gurpilak",
-  "careJobBattery": "Bateria",
-  "careJobBrakes": "Balaztak",
-  "careJobSmokeAlarm": "Ke-detektagailua",
-  "careJobWaterHeater": "Ur-berogailua",
-  "careJobGas": "Gas-berrikuspena",
-  "careJobAircon": "Aire girotua",
-  "careJobPests": "Izurriteen kontrola"
+  "calendarReturnTitle": "Itzultzeko azken eguna · {name}",
+  "calendarReturnHidden": "Itzultzeko azken eguna"
 }

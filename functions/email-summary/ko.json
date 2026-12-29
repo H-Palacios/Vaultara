@@ -38,14 +38,6 @@
   "calendarTripHidden": "여행",
   "calendarCancelTitle": "해지할 수 있는 마지막 날 · {name}",
   "calendarCancelHidden": "제때 해지하기",
-  "calendarCareHidden": "자동차 및 집 관리",
-  "careJobService": "정비",
-  "careJobTyres": "타이어",
-  "careJobBattery": "배터리",
-  "careJobBrakes": "브레이크",
-  "careJobSmokeAlarm": "연기 감지기",
-  "careJobWaterHeater": "온수기",
-  "careJobGas": "가스 점검",
-  "careJobAircon": "에어컨",
-  "careJobPests": "해충 방제"
+  "calendarReturnTitle": "반품 마지막 날 · {name}",
+  "calendarReturnHidden": "반품 마지막 날"
 }

@@ -3,8 +3,6 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/features/family/logic/record_display_name.dart';
 import 'package:vaultara/features/home/logic/tools_due_soon.dart';
 import 'package:vaultara/features/travel/data/countries.dart';
@@ -12,9 +10,9 @@ import 'package:vaultara/features/travel/data/trip_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 /// Starter questions for an empty chat, built from the user's own records,
-/// contracts, car and home jobs and trips so the first screen fits them. Falls back to the general
-/// examples when there is nothing personal to suggest. Locked records are
-/// never named. A record is named the way the rest of the app names it, so a
+/// contracts and trips so the first screen fits them. Falls back to the
+/// general examples when there is nothing personal to suggest. Locked records
+/// are never named. A record is named the way the rest of the app names it, so a
 /// pet's record reads "Luna's Flea and Tick Treatment" and not the saved
 /// "Flea and Tick Treatment (Luna)".
 class AssistantSuggestions {
@@ -23,14 +21,13 @@ class AssistantSuggestions {
   static const int max = 4;
   static const int soonDays = 60;
 
-  /// [records], [contracts] and [things] are the user's own; they are only
-  /// given in tests.
+  /// [records] and [contracts] are the user's own; they are only given in
+  /// tests.
   static List<String> build(
     AppLocalizations loc, {
     DateTime? now,
     Iterable<TrackedItem>? records,
     List<RenewingContract>? contracts,
-    List<CareThing>? things,
   }) {
     final today = _day(now ?? DateTime.now());
     final out = <String>[];
@@ -67,11 +64,6 @@ class AssistantSuggestions {
     if (contract != null) {
       out.add(loc.assistantSuggestCancelBy(ContractName.of(contract, loc)));
     }
-    final care = ToolsDueSoon.task(
-      things ?? CareRepository.things.value,
-      now: today,
-    );
-    if (care != null) out.add(loc.assistantSuggestCareNext(care.$1.name));
 
     final upcoming = TripRepository.trips.value
         .where((t) => !t.end.isBefore(today))

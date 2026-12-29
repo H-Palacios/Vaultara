@@ -38,14 +38,6 @@
   "calendarTripHidden": "Подорож",
   "calendarCancelTitle": "Останній день для скасування · {name}",
   "calendarCancelHidden": "Скасування вчасно",
-  "calendarCareHidden": "Догляд за авто й домом",
-  "careJobService": "Обслуговування",
-  "careJobTyres": "Шини",
-  "careJobBattery": "Акумулятор",
-  "careJobBrakes": "Гальма",
-  "careJobSmokeAlarm": "Датчик диму",
-  "careJobWaterHeater": "Водонагрівач",
-  "careJobGas": "Перевірка газу",
-  "careJobAircon": "Кондиціонер",
-  "careJobPests": "Боротьба зі шкідниками"
+  "calendarReturnTitle": "Останній день для повернення · {name}",
+  "calendarReturnHidden": "Останній день для повернення"
 }

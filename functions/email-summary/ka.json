@@ -38,14 +38,6 @@
   "calendarTripHidden": "მოგზაურობა",
   "calendarCancelTitle": "გაუქმების ბოლო დღე · {name}",
   "calendarCancelHidden": "გააუქმეთ დროულად",
-  "calendarCareHidden": "მანქანისა და სახლის მოვლა",
-  "careJobService": "სერვისი",
-  "careJobTyres": "საბურავები",
-  "careJobBattery": "აკუმულატორი",
-  "careJobBrakes": "მუხრუჭები",
-  "careJobSmokeAlarm": "კვამლის სიგნალიზაცია",
-  "careJobWaterHeater": "წყლის გამაცხელებელი",
-  "careJobGas": "გაზის შემოწმება",
-  "careJobAircon": "კონდიციონერი",
-  "careJobPests": "მავნებლებთან ბრძოლა"
+  "calendarReturnTitle": "დაბრუნების ბოლო დღე · {name}",
+  "calendarReturnHidden": "დაბრუნების ბოლო დღე"
 }

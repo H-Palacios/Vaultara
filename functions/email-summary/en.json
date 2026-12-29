@@ -38,14 +38,6 @@
   "calendarTripHidden": "Trip",
   "calendarCancelTitle": "Last day to cancel · {name}",
   "calendarCancelHidden": "Cancel in time",
-  "calendarCareHidden": "Car and home care",
-  "careJobService": "Service",
-  "careJobTyres": "Tyres",
-  "careJobBattery": "Battery",
-  "careJobBrakes": "Brakes",
-  "careJobSmokeAlarm": "Smoke alarm",
-  "careJobWaterHeater": "Water heater",
-  "careJobGas": "Gas check",
-  "careJobAircon": "Air conditioner",
-  "careJobPests": "Pest control"
+  "calendarReturnTitle": "Last day to return it · {name}",
+  "calendarReturnHidden": "Last day to return it"
 }

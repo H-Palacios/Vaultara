@@ -26,8 +26,6 @@ const NEEDS_OWN_WORDS = new Set([
   "propose_delete_contract",
   "propose_contract_decision",
   "propose_cancellation_email",
-  "propose_delete_care_thing",
-  "propose_delete_care_job",
 ]);
 
 function latestUserText(messages) {

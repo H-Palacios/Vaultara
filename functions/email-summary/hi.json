@@ -38,14 +38,6 @@
   "calendarTripHidden": "यात्रा",
   "calendarCancelTitle": "रद्द करने का आखिरी दिन · {name}",
   "calendarCancelHidden": "समय पर रद्द करें",
-  "calendarCareHidden": "कार और घर की देखभाल",
-  "careJobService": "सर्विस",
-  "careJobTyres": "टायर",
-  "careJobBattery": "बैटरी",
-  "careJobBrakes": "ब्रेक",
-  "careJobSmokeAlarm": "स्मोक अलार्म",
-  "careJobWaterHeater": "वॉटर हीटर",
-  "careJobGas": "गैस जाँच",
-  "careJobAircon": "एयर कंडीशनर",
-  "careJobPests": "कीट नियंत्रण"
+  "calendarReturnTitle": "लौटाने का आखिरी दिन · {name}",
+  "calendarReturnHidden": "लौटाने का आखिरी दिन"
 }

@@ -38,14 +38,6 @@
   "calendarTripHidden": "Reise",
   "calendarCancelTitle": "Letzter Kündigungstag · {name}",
   "calendarCancelHidden": "Rechtzeitig kündigen",
-  "calendarCareHidden": "Auto- und Hauspflege",
-  "careJobService": "Inspektion",
-  "careJobTyres": "Reifen",
-  "careJobBattery": "Batterie",
-  "careJobBrakes": "Bremsen",
-  "careJobSmokeAlarm": "Rauchmelder",
-  "careJobWaterHeater": "Warmwasserbereiter",
-  "careJobGas": "Gasprüfung",
-  "careJobAircon": "Klimaanlage",
-  "careJobPests": "Schädlingsbekämpfung"
+  "calendarReturnTitle": "Letzter Tag für die Rückgabe · {name}",
+  "calendarReturnHidden": "Letzter Tag für die Rückgabe"
 }

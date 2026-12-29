@@ -1,9 +1,6 @@
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/logic/care_job_details.dart';
-import 'package:vaultara/features/care/logic/next_job.dart';
 
 /// What the user decided about a contract.
 enum ContractDecision { keep, cancelled, undo }
@@ -93,13 +90,10 @@ class AssistantContractChanges {
   }
 }
 
-/// What a card about Cancel in time or Car and home care carries. [id] is
-/// the contract, or the car or home; null for a new one.
+/// What a card about Cancel in time carries. [id] is the contract; null for a
+/// new one.
 class AssistantUpkeep {
   final String? id;
-
-  /// The job a card is about.
-  final String? taskId;
 
   /// A new contract. Its id is empty.
   final RenewingContract? contract;
@@ -109,62 +103,18 @@ class AssistantUpkeep {
   /// The cancellation email as Ivy wrote it. Null for the standard one.
   final String? letter;
 
-  /// A new car or home.
-  final CareKind? kind;
-
-  /// Miles or kilometres. Null leaves it as it is, or to the country for a
-  /// new one.
-  final bool? miles;
-
-  /// The jobs that come with a new thing, or the one job a card adds or
-  /// changes.
-  final List<CareJobDetails> jobs;
-  final CareVisit? visit;
-  final DistanceReading? reading;
-
-  /// A job that is done once: the one a card adds or changes, or what the
-  /// garage said comes next when a job is marked as done.
-  final NextJob? nextJob;
-
-  /// The make and model. Null leaves it as it is.
-  final AssistantValue<String>? model;
-
-  /// The records to link to a car or a home, with their names, and the ones
-  /// to take off again.
-  final List<(String, String)> records;
-  final List<String> unlinked;
-
   /// The user said it really is a second one like it, so the check for the
   /// same one is not made again.
   final bool second;
 
   const AssistantUpkeep({
     this.id,
-    this.taskId,
     this.contract,
     this.contractChanges,
     this.decision,
     this.letter,
-    this.kind,
-    this.miles,
-    this.jobs = const <CareJobDetails>[],
-    this.visit,
-    this.reading,
-    this.nextJob,
-    this.model,
-    this.records = const <(String, String)>[],
-    this.unlinked = const <String>[],
     this.second = false,
   });
 
-  /// The records of [thing] after this card.
-  List<String> recordIdsFor(CareThing thing) => <String>[
-    for (final id in thing.recordIds)
-      if (!unlinked.contains(id)) id,
-    for (final (id, _) in records)
-      if (!thing.recordIds.contains(id)) id,
-  ].take(CareThing.maxRecords).toList();
-
-  bool sameTargetAs(AssistantUpkeep other) =>
-      id == other.id && taskId == other.taskId;
+  bool sameTargetAs(AssistantUpkeep other) => id == other.id;
 }

@@ -1,5 +1,5 @@
 {
-  "about": "The same cases are checked in functions/test/cancel-and-care.test.js and in test/contract_last_day_test.dart, test/next_payments_test.dart and test/care_due_test.dart, so Ivy and the app always give the same day.",
+  "about": "The same cases are checked in functions/test/cancel-in-time.test.js and leaving-the-account-next.test.js and in test/contract_last_day_test.dart and test/next_payments_test.dart, so Ivy and the app always give the same day.",
   "contracts": [
     { "case": "30 days before a yearly renewal", "today": "2026-12-26", "renewsOn": "2027-03-01", "repeatMonths": 12, "amount": 30, "unit": "days", "state": "open", "renews": "2027-03-01", "lastDay": "2027-01-30", "daysLeft": 35 },
     { "case": "the last day is today", "today": "2026-12-26", "renewsOn": "2027-01-25", "repeatMonths": 12, "amount": 30, "unit": "days", "state": "open", "renews": "2027-01-25", "lastDay": "2026-12-26", "daysLeft": 0 },
@@ -15,16 +15,6 @@
     { "case": "a free trial that takes money tomorrow", "today": "2027-01-09", "renewsOn": "2027-01-10", "repeatMonths": 1, "amount": null, "unit": null, "trialUntil": "2027-01-10", "state": "open", "renews": "2027-01-10", "lastDay": "2027-01-09", "daysLeft": 0 },
     { "case": "a free trial with its own notice period", "today": "2026-12-26", "renewsOn": "2027-01-10", "repeatMonths": 1, "amount": 3, "unit": "days", "trialUntil": "2027-01-10", "state": "open", "renews": "2027-01-10", "lastDay": "2027-01-07", "daysLeft": 12 },
     { "case": "a free trial that is over is a contract like any other", "today": "2027-01-11", "renewsOn": "2027-01-10", "repeatMonths": 1, "amount": null, "unit": null, "trialUntil": "2027-01-10", "state": "noticeUnknown", "renews": "2027-02-10", "lastDay": null, "daysLeft": null }
-  ],
-  "care": [
-    { "case": "by date only", "today": "2026-12-26", "everyMonths": 12, "lastOn": "2026-02-28", "readings": [], "due": "2027-02-28", "estimated": false, "passed": false },
-    { "case": "the distance comes first", "today": "2026-12-26", "everyMonths": 12, "everyDistance": 15000, "lastOn": "2026-06-01", "lastDistance": 60000, "readings": [["2026-12-01", 72000], ["2026-06-01", 60000]], "due": "2027-01-16", "estimated": true, "passed": false },
-    { "case": "the date comes first", "today": "2026-12-26", "everyMonths": 6, "everyDistance": 15000, "lastOn": "2026-08-01", "lastDistance": 60000, "readings": [["2026-12-01", 62000], ["2026-08-01", 60000]], "due": "2027-02-01", "estimated": false, "passed": false },
-    { "case": "already driven further", "today": "2026-12-26", "everyMonths": null, "everyDistance": 10000, "lastOn": "2026-03-01", "lastDistance": 50000, "readings": [["2026-12-20", 60000], ["2026-03-01", 50000]], "due": null, "estimated": false, "passed": true },
-    { "case": "two readings a week apart say nothing yet", "today": "2026-12-26", "everyMonths": null, "everyDistance": 10000, "lastOn": "2026-12-10", "lastDistance": 50000, "readings": [["2026-12-17", 50400], ["2026-12-10", 50000]], "due": null, "estimated": false, "passed": false },
-    { "case": "a job that is done once, by date", "today": "2026-12-26", "everyMonths": null, "everyDistance": null, "lastOn": "2026-12-20", "lastDistance": null, "dueOn": "2027-04-01", "dueAt": null, "readings": [], "due": "2027-04-01", "estimated": false, "passed": false },
-    { "case": "a job that is done once, by distance", "today": "2026-12-26", "everyMonths": null, "everyDistance": null, "lastOn": "2026-12-01", "lastDistance": 62000, "dueOn": null, "dueAt": 67000, "readings": [["2026-12-01", 62000], ["2026-08-23", 57000]], "due": "2027-03-11", "estimated": true, "passed": false },
-    { "case": "a job that is done once and is due now", "today": "2026-12-26", "everyMonths": null, "everyDistance": null, "lastOn": "2026-10-01", "lastDistance": null, "dueOn": "2027-06-01", "dueAt": 61000, "readings": [["2026-12-20", 61500]], "due": "2027-06-01", "estimated": false, "passed": true }
   ],
   "payments": [
     { "case": "what renews every month is paid that day", "today": "2026-12-28", "renewsOn": "2026-11-05", "repeatMonths": 1, "days": ["2027-01-05"] },

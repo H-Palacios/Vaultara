@@ -38,14 +38,6 @@
   "calendarTripHidden": "Reise",
   "calendarCancelTitle": "Siste dag å seie opp · {name}",
   "calendarCancelHidden": "Sei opp i tide",
-  "calendarCareHidden": "Stell av bil og heim",
-  "careJobService": "Service",
-  "careJobTyres": "Dekk",
-  "careJobBattery": "Batteri",
-  "careJobBrakes": "Bremser",
-  "careJobSmokeAlarm": "Røykvarslar",
-  "careJobWaterHeater": "Varmtvassberedar",
-  "careJobGas": "Gasskontroll",
-  "careJobAircon": "Klimaanlegg",
-  "careJobPests": "Skadedyrkontroll"
+  "calendarReturnTitle": "Siste dag for retur · {name}",
+  "calendarReturnHidden": "Siste dag for retur"
 }

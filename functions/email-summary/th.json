@@ -38,14 +38,6 @@
   "calendarTripHidden": "การเดินทาง",
   "calendarCancelTitle": "วันสุดท้ายที่ยกเลิกได้ · {name}",
   "calendarCancelHidden": "ยกเลิกให้ทันเวลา",
-  "calendarCareHidden": "การดูแลรถและบ้าน",
-  "careJobService": "เข้าศูนย์",
-  "careJobTyres": "ยาง",
-  "careJobBattery": "แบตเตอรี่",
-  "careJobBrakes": "เบรก",
-  "careJobSmokeAlarm": "เครื่องตรวจจับควัน",
-  "careJobWaterHeater": "เครื่องทำน้ำอุ่น",
-  "careJobGas": "ตรวจแก๊ส",
-  "careJobAircon": "แอร์",
-  "careJobPests": "กำจัดแมลง"
+  "calendarReturnTitle": "วันสุดท้ายที่คืนของได้ · {name}",
+  "calendarReturnHidden": "วันสุดท้ายที่คืนของได้"
 }

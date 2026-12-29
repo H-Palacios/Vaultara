@@ -38,14 +38,6 @@
   "calendarTripHidden": "ගමන",
   "calendarCancelTitle": "අවලංගු කළ හැකි අවසන් දිනය · {name}",
   "calendarCancelHidden": "නියමිත වේලාවට අවලංගු කරන්න",
-  "calendarCareHidden": "මෝටර් රථය සහ නිවස රැකබලා ගැනීම",
-  "careJobService": "සේවාව",
-  "careJobTyres": "ටයර්",
-  "careJobBattery": "බැටරිය",
-  "careJobBrakes": "තිරිංග",
-  "careJobSmokeAlarm": "දුම් අනතුරු ඇඟවීම",
-  "careJobWaterHeater": "ජල තාපකය",
-  "careJobGas": "ගෑස් පරීක්ෂාව",
-  "careJobAircon": "වායු සමීකරණය",
-  "careJobPests": "පළිබෝධ පාලනය"
+  "calendarReturnTitle": "ආපසු දීමට අවසාන දිනය · {name}",
+  "calendarReturnHidden": "ආපසු දීමට අවසාන දිනය"
 }

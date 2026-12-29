@@ -1,5 +1,5 @@
 // Run with: node functions/test/paper-read.test.js (no packages needed)
-// Reading a contract or an invoice: only paid plans, only the two kinds of
+// Reading a contract or a slip from a shop: only paid plans, only the two kinds of
 // paper, and nothing in the answer that is not printed in the text.
 const Module = require("module");
 const path = require("path");
@@ -47,7 +47,15 @@ const contract = [
   "Monthly fee R 499.00",
   "Member ########",
 ].join("\n");
-const invoice = ["MAIN ROAD GARAGE", "Date: 10/01/2026   Km: 45 210", "Major service, front brake pads", "TOTAL incl VAT  R 2,350.50"].join("\n");
+const slip = [
+  "SPORT & STREET  Walmer Park",
+  "Date: 10/12/2026   Till 4",
+  "Running shoes size 9        R 1,899.00",
+  "Socks 3 pack                R 149.50",
+  "TOTAL incl VAT  R 2,048.50",
+  "Returns within 30 days with this slip",
+  "2 year manufacturer warranty on shoes",
+].join("\n");
 const call = (data) => readPaper({ auth: { uid: "u" }, data: { today: "2026-12-26", locale: "en", ...data } });
 
 (async () => {
@@ -82,27 +90,42 @@ const call = (data) => readPaper({ auth: { uid: "u" }, data: { today: "2026-12-2
   // A notice that makes no sense is left out.
   assert.strictEqual(t.parseAnswer(JSON.stringify({ noticeAmount: 40, noticeUnit: "months", noticeLine: words }), words, "contract"), null);
 
-  // An invoice: amounts and distances with spaces and commas.
-  answer = JSON.stringify({
-    company: "Main Road Garage", date: "2026-01-10", dateLine: "Date: 10/01/2026   Km: 45 210",
-    distance: 45210, distanceLine: "Date: 10/01/2026 Km: 45 210", cost: 2350.5, costLine: "TOTAL incl VAT R 2,350.50", currency: "ZAR",
-    work: "Major service, front brake pads",
+  // A slip: what was bought, the total, and how long it can go back.
+  const slipAnswer = {
+    name: "Running shoes", company: "Sport & Street", companyLine: "SPORT & STREET Walmer Park",
+    date: "2026-12-10", dateLine: "Date: 10/12/2026 Till 4", cost: 2048.5, costLine: "TOTAL incl VAT R 2,048.50", currency: "ZAR",
+    returnDays: 30, returnDaysLine: "Returns within 30 days with this slip",
+    guaranteeMonths: 24, guaranteeMonthsLine: "2 year manufacturer warranty on shoes",
+  };
+  answer = JSON.stringify(slipAnswer);
+  assert.deepStrictEqual(await call({ kind: "slip", text: slip }), {
+    ok: true, name: "Running shoes", company: "Sport & Street", date: "2026-12-10", cost: 2048.5, currency: "ZAR",
+    returnDays: 30, guaranteeMonths: 24,
   });
-  assert.deepStrictEqual(await call({ kind: "service", text: invoice }), {
-    ok: true, company: "Main Road Garage", date: "2026-01-10", cost: 2350.5, currency: "ZAR", distance: 45210, work: "Major service, front brake pads",
-  });
+  assert.match(asked.at(-1).system, /only when the text says so/);
+  // Days or a guarantee that are not on the slip never reach the form.
+  const read = (more) => t.parseAnswer(JSON.stringify({ ...slipAnswer, ...more }), slip, "slip");
+  assert.ok(!("returnDays" in read({ returnDays: 14 })), "14 is not printed there");
+  assert.ok(!("returnDays" in read({ returnDaysLine: "Exchange within 30 days" })), "that line is not on the slip");
+  assert.ok(!("guaranteeMonths" in read({ guaranteeMonths: 12 })), "two years is not twelve months");
+  assert.ok(!("returnDays" in read({ returnDays: 30, returnDaysLine: null })));
+  assert.ok(!("returnDays" in read({ returnDays: 9999 })));
+  // Weeks are days, and a slip never fills in a notice period.
+  const weeks = "Exchanges within 2 weeks";
+  assert.deepStrictEqual(t.parseAnswer(JSON.stringify({ returnDays: 14, returnDaysLine: weeks, noticeAmount: 2, noticeUnit: "months", noticeLine: weeks }), weeks, "slip"), { returnDays: 14 });
+
   // Numbers printed in another script are the same numbers.
   assert.strictEqual(t.plainDigits("٤٥٢١٠ كم, ४५ कि.मी."), "45210 كم, 45 कि.मी.");
 
   // An unusable answer says so instead of failing.
   answer = "I could not read this.";
-  assert.deepStrictEqual(await call({ kind: "service", text: invoice }), { ok: false });
+  assert.deepStrictEqual(await call({ kind: "slip", text: slip }), { ok: false });
 
   // Who may use it, and for what.
   const refused = async (request, code) => assert.rejects(async () => readPaper(request), (e) => e.code === code);
   const before = asked.length;
   await refused({ data: { kind: "contract", text: contract } }, "unauthenticated");
-  await refused({ auth: { uid: "u" }, data: { kind: "passport", text: contract } }, "invalid-argument");
+  await refused({ auth: { uid: "u" }, data: { kind: "service", text: contract } }, "invalid-argument");
   await refused({ auth: { uid: "u" }, data: { kind: "toString", text: contract } }, "invalid-argument");
   await refused({ auth: { uid: "u" }, data: { kind: "contract", text: "short" } }, "invalid-argument");
   plan = "free";

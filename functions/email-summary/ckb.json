@@ -38,14 +38,6 @@
   "calendarTripHidden": "گەشت",
   "calendarCancelTitle": "دوا ڕۆژی هەڵوەشاندنەوە · {name}",
   "calendarCancelHidden": "لە کاتی خۆیدا هەڵیبوەشێنەوە",
-  "calendarCareHidden": "چاودێری ئۆتۆمبێل و ماڵ",
-  "careJobService": "سێرڤیس",
-  "careJobTyres": "تایە",
-  "careJobBattery": "پاتری",
-  "careJobBrakes": "برێک",
-  "careJobSmokeAlarm": "ئاگادارکەرەوەی دووکەڵ",
-  "careJobWaterHeater": "گەرمکەری ئاو",
-  "careJobGas": "پشکنینی غاز",
-  "careJobAircon": "ساردکەرەوە",
-  "careJobPests": "بنبڕکردنی مێروو"
+  "calendarReturnTitle": "دوایین ڕۆژ بۆ گەڕاندنەوەی · {name}",
+  "calendarReturnHidden": "دوایین ڕۆژ بۆ گەڕاندنەوەی"
 }

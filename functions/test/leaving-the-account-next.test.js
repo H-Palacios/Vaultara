@@ -21,9 +21,9 @@ Module._load = function (request, parent, isMain) {
   return load.call(this, request, parent, isMain);
 };
 
-const cases = require("./contract-and-care-days.json");
+const cases = require("./contract-days.json");
 const { paymentDays } = require("../contract-days");
-const { PAYMENT_DAYS } = require("../contracts-and-care");
+const { PAYMENT_DAYS } = require("../contract-list");
 const t = require("../assistant")._test;
 
 const day = (iso) => Math.round(Date.parse(`${iso}T00:00:00Z`) / 86400000);

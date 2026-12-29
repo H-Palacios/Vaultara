@@ -38,14 +38,6 @@
   "calendarTripHidden": "Perjalanan",
   "calendarCancelTitle": "Hari terakhir membatalkan · {name}",
   "calendarCancelHidden": "Batalkan tepat pada masanya",
-  "calendarCareHidden": "Penjagaan kereta dan rumah",
-  "careJobService": "Servis",
-  "careJobTyres": "Tayar",
-  "careJobBattery": "Bateri",
-  "careJobBrakes": "Brek",
-  "careJobSmokeAlarm": "Penggera asap",
-  "careJobWaterHeater": "Pemanas air",
-  "careJobGas": "Pemeriksaan gas",
-  "careJobAircon": "Penghawa dingin",
-  "careJobPests": "Kawalan perosak"
+  "calendarReturnTitle": "Hari terakhir untuk memulangkannya · {name}",
+  "calendarReturnHidden": "Hari terakhir untuk memulangkannya"
 }

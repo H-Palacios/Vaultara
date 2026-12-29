@@ -5,15 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:vaultara/core/view/widgets/action_feedback_snackbar.dart';
 import 'package:vaultara/features/assistant/data/assistant_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_action_launcher.dart';
-import 'package:vaultara/features/assistant/logic/assistant_care_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_contract_action.dart';
 import 'package:vaultara/features/assistant/logic/assistant_tool_calendar_action.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Hands each app version 25 card to the class that carries it out, once
-/// the contracts and the cars and homes have been read.
+/// Hands each card about Cancel in time to the class that carries it out,
+/// once the contracts have been read.
 class AssistantUpkeepLauncher {
   const AssistantUpkeepLauncher._();
 
@@ -25,22 +23,11 @@ class AssistantUpkeepLauncher {
     required void Function(AssistantUndo undo) onUndo,
   }) async {
     ContractRepository.start();
-    CareRepository.start();
     await _ready(ContractRepository.loaded);
-    await _ready(CareRepository.loaded);
     if (!context.mounted) return AssistantApplyResult.failed;
-    switch (action.type) {
-      case AssistantActionType.contractAdd:
-      case AssistantActionType.contractEdit:
-      case AssistantActionType.contractDelete:
-      case AssistantActionType.contractDecision:
-      case AssistantActionType.contractLetter:
-        return AssistantContractAction.run(context, action, onUndo: onUndo);
-      case AssistantActionType.toolCalendar:
-        return AssistantToolCalendarAction.add(context, action);
-      default:
-        return AssistantCareAction.run(context, action, onUndo: onUndo);
-    }
+    return action.type == AssistantActionType.toolCalendar
+        ? AssistantToolCalendarAction.add(context, action)
+        : AssistantContractAction.run(context, action, onUndo: onUndo);
   }
 
   /// Waits for the first list, so something that is only still on its way is
@@ -62,8 +49,8 @@ class AssistantUpkeepLauncher {
     }
   }
 
-  /// The contract, car, home or job is not there any more, or changed so
-  /// that the card no longer fits.
+  /// The contract is not there any more, or changed so that the card no
+  /// longer fits.
   static AssistantApplyResult notPossible(BuildContext context) => _say(
     context,
     AppLocalizations.of(context)!.assistantActionNotPossible,

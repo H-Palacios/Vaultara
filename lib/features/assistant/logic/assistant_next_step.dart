@@ -75,18 +75,6 @@ class AssistantNextSteps {
         return <AssistantNextStep>[
           AssistantNextStep(loc.assistantSuggestTripReady(place)),
         ];
-      case AssistantActionType.careThingAdd:
-        if (name.isEmpty || (action.upkeep?.jobs.isNotEmpty ?? true)) {
-          return const <AssistantNextStep>[];
-        }
-        return <AssistantNextStep>[
-          AssistantNextStep(
-            '${loc.careAddTask} · $name',
-            '[The app] The user tapped: ${loc.careAddTask}. Add a job to '
-            '$name in Car and home care with propose_add_care_job. Ask which '
-            'job it is, how often it is due and when it was last done.',
-          ),
-        ];
       default:
         return const <AssistantNextStep>[];
     }

@@ -38,14 +38,6 @@
   "calendarTripHidden": "Turas",
   "calendarCancelTitle": "Lá deireanach le cealú · {name}",
   "calendarCancelHidden": "Cealaigh in am",
-  "calendarCareHidden": "Cúram cairr agus tí",
-  "careJobService": "Seirbhís",
-  "careJobTyres": "Boinn",
-  "careJobBattery": "Ceallra",
-  "careJobBrakes": "Coscáin",
-  "careJobSmokeAlarm": "Aláram deataigh",
-  "careJobWaterHeater": "Téitheoir uisce",
-  "careJobGas": "Seiceáil gáis",
-  "careJobAircon": "Aerchóiritheoir",
-  "careJobPests": "Rialú lotnaidí"
+  "calendarReturnTitle": "An lá deireanach lena thabhairt ar ais · {name}",
+  "calendarReturnHidden": "An lá deireanach lena thabhairt ar ais"
 }

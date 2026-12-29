@@ -38,14 +38,6 @@
   "calendarTripHidden": "Resa",
   "calendarCancelTitle": "Sista dagen att säga upp · {name}",
   "calendarCancelHidden": "Säg upp i tid",
-  "calendarCareHidden": "Skötsel av bil och hem",
-  "careJobService": "Service",
-  "careJobTyres": "Däck",
-  "careJobBattery": "Batteri",
-  "careJobBrakes": "Bromsar",
-  "careJobSmokeAlarm": "Brandvarnare",
-  "careJobWaterHeater": "Varmvattenberedare",
-  "careJobGas": "Gaskontroll",
-  "careJobAircon": "Luftkonditionering",
-  "careJobPests": "Skadedjursbekämpning"
+  "calendarReturnTitle": "Sista dag för retur · {name}",
+  "calendarReturnHidden": "Sista dag för retur"
 }
