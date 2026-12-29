@@ -1,24 +1,25 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/view/widgets/due_card.dart';
+import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_name.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
 import 'package:vaultara/features/cancel_in_time/view/cancel_in_time_screen.dart';
 import 'package:vaultara/features/cancel_in_time/view/contract_text.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/logic/care_due.dart';
-import 'package:vaultara/features/care/view/care_screen.dart';
-import 'package:vaultara/features/care/view/care_text.dart';
-import 'package:vaultara/features/care/view/care_thing_card.dart';
 import 'package:vaultara/features/home/logic/tools_due_soon.dart';
+import 'package:vaultara/features/records/view/record_opener.dart';
+import 'package:vaultara/features/records/view/return_text.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// What cannot wait from Cancel in time and Car and home care: the contract
-/// with the soonest last day and the job that is due first, both within a
-/// month. Shows nothing when neither is close.
+/// What cannot wait: the contract with the soonest last day to cancel, within
+/// a month, and what has to go back to the shop first, within two weeks.
+/// Shows nothing when neither is close.
 class HomeToolsDue extends StatelessWidget {
   /// True in the Home tour, where your own things stay hidden.
   final bool sample;
@@ -26,7 +27,15 @@ class HomeToolsDue extends StatelessWidget {
   /// Today, for the tests.
   final DateTime? now;
 
-  const HomeToolsDue({super.key, this.sample = false, this.now});
+  /// The user's own records are used; these are only given in tests.
+  final List<TrackedItem>? records;
+
+  const HomeToolsDue({
+    super.key,
+    this.sample = false,
+    this.now,
+    this.records,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -34,7 +43,7 @@ class HomeToolsDue extends StatelessWidget {
     return ListenableBuilder(
       listenable: Listenable.merge([
         ContractRepository.contracts,
-        CareRepository.things,
+        RecordRepository.changes,
       ]),
       builder: (context, _) {
         final loc = AppLocalizations.of(context)!;
@@ -42,15 +51,15 @@ class HomeToolsDue extends StatelessWidget {
           ContractRepository.contracts.value,
           now: now,
         );
-        final care = ToolsDueSoon.task(
-          CareRepository.things.value,
+        final toReturn = ToolsDueSoon.toReturn(
+          records ?? RecordRepository.allActive(),
           now: now,
         );
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             if (contract != null) _contract(context, loc, contract),
-            if (care != null) _care(context, loc, care.$1, care.$2),
+            if (toReturn != null) _toReturn(context, loc, toReturn),
           ],
         );
       },
@@ -77,21 +86,17 @@ class HomeToolsDue extends StatelessWidget {
     );
   }
 
-  Widget _care(
+  Widget _toReturn(
     BuildContext context,
     AppLocalizations loc,
-    CareThing thing,
-    CareTask task,
-  ) {
-    final due = CareDue.of(task, thing, now: now);
-    return DueCard(
-      icon: CareText.icon(thing.kind),
-      colour: CareThingCard.colour(context, due),
-      title: '${CareText.job(loc, task)} · ${thing.name}',
-      subtitle: CareText.due(context, loc, due, thing),
-      onTap: () => Navigator.of(
-        context,
-      ).push(MaterialPageRoute<void>(builder: (_) => const CareScreen())),
-    );
-  }
+    TrackedItem record,
+  ) => DueCard(
+    icon: ReturnText.icon,
+    colour: ReturnText.colour(record, now: now),
+    title: ReturnText.title(loc, record),
+    subtitle: ReturnText.subtitle(loc, record),
+    onTap: () => unawaited(
+      RecordOpener.open(context, record, isPremium: PlanStore.isPaid),
+    ),
+  );
 }

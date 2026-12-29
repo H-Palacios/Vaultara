@@ -4,23 +4,26 @@ import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/scan/services/document_reader.dart';
 
 /// Which paper is read, and so which details are looked for.
-enum PaperKind { contract, service }
+enum PaperKind { contract, slip }
 
-/// What Ivy found in the text of a contract or a garage invoice. Everything
-/// is optional and shown to the user to check before it is saved.
+/// What Ivy found in the text of a contract or a slip. Everything is optional
+/// and shown to the user to check before it is saved.
 class PaperReading {
   final String? name;
   final String? company;
 
-  /// When a contract renews, or when the work was done.
+  /// When a contract renews, or the day something was bought.
   final DateTime? date;
   final int? noticeAmount;
   final String? noticeUnit;
   final int? repeatMonths;
   final double? cost;
   final String? currency;
-  final int? distance;
-  final String? work;
+
+  /// How many days the slip gives to take it back, and how many months the
+  /// guarantee lasts.
+  final int? returnDays;
+  final int? guaranteeMonths;
 
   const PaperReading({
     this.name,
@@ -31,8 +34,8 @@ class PaperReading {
     this.repeatMonths,
     this.cost,
     this.currency,
-    this.distance,
-    this.work,
+    this.returnDays,
+    this.guaranteeMonths,
   });
 
   bool get isEmpty =>
@@ -41,14 +44,17 @@ class PaperReading {
       date == null &&
       noticeAmount == null &&
       cost == null &&
-      distance == null &&
-      work == null;
+      returnDays == null &&
+      guaranteeMonths == null;
 
   static String? _text(Object? value) {
     if (value is! String) return null;
     final text = value.trim();
     return text.isEmpty ? null : text;
   }
+
+  static int? _count(Object? value, int max) =>
+      value is num && value >= 1 && value <= max ? value.toInt() : null;
 
   static PaperReading? fromMap(Object? data) {
     if (data is! Map || data['ok'] != true) return null;
@@ -57,7 +63,6 @@ class PaperReading {
     final notice = data['noticeAmount'];
     final repeat = data['repeatMonths'];
     final cost = data['cost'];
-    final distance = data['distance'];
     return PaperReading(
       name: _text(data['name']),
       company: _text(data['company']),
@@ -67,13 +72,13 @@ class PaperReading {
       repeatMonths: repeat is num ? repeat.toInt() : null,
       cost: cost is num && cost > 0 ? cost.toDouble() : null,
       currency: _text(data['currency']),
-      distance: distance is num && distance > 0 ? distance.toInt() : null,
-      work: _text(data['work']),
+      returnDays: _count(data['returnDays'], 365),
+      guaranteeMonths: _count(data['guaranteeMonths'], 120),
     );
   }
 }
 
-/// Reads the text of a contract or an invoice online, on a paid plan.
+/// Reads the text of a contract or a slip online, on a paid plan.
 ///
 /// The photo stays on the phone. Only its text is sent, with long numbers
 /// hidden first, and nothing is stored. The user agrees once before the

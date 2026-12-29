@@ -8,11 +8,10 @@ import 'package:vaultara/features/calendar/view/widgets/calendar_list_view.dart'
 import 'package:vaultara/features/calendar/view/widgets/tool_date_card.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/notice_period.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-// The last day to cancel a contract and the day a job on a car or a home is
-// due, in the app's calendar. functions/test/calendar.test.js checks the
+// The last day to cancel a contract and the last day to return something, in
+// the app's calendar. functions/test/calendar.test.js checks the
 // same days for the calendar link.
 
 final AppLocalizations loc = lookupAppLocalizations(const Locale('en'));
@@ -29,60 +28,16 @@ Widget _app(Widget child) => MaterialApp(
 
 RenewingContract _contract(
   String id, {
-  DateTime? renewsOn,
   NoticePeriod? notice = const NoticePeriod(30, NoticeUnit.days),
   DateTime? keptUntil,
   DateTime? cancelledOn,
 }) => RenewingContract(
   id: id,
   name: id,
-  renewsOn: renewsOn ?? DateTime(2027, 3, 1),
+  renewsOn: DateTime(2027, 3, 1),
   notice: notice,
   keptUntil: keptUntil,
   cancelledOn: cancelledOn,
-);
-
-CareTask _task(
-  String id,
-  CareJob job, {
-  int? months,
-  int? distance,
-  required CareVisit last,
-}) => CareTask(
-  id: id,
-  job: job,
-  everyMonths: months,
-  everyDistance: distance,
-  visits: <CareVisit>[last],
-);
-
-final CareThing _polo = CareThing(
-  id: 'polo',
-  kind: CareKind.car,
-  name: 'Polo',
-  readings: <DistanceReading>[DistanceReading(DateTime(2026, 12, 20), 61000)],
-  tasks: <CareTask>[
-    _task(
-      'service',
-      CareJob.service,
-      months: 12,
-      last: CareVisit(on: DateTime(2026, 6, 1)),
-    ),
-    // 61 000 is past 60 000, so it is due now.
-    _task(
-      'tyres',
-      CareJob.tyres,
-      distance: 10000,
-      last: CareVisit(on: DateTime(2026, 6, 1), distance: 50000),
-    ),
-    // One reading says nothing about how much the car drives.
-    _task(
-      'brakes',
-      CareJob.brakes,
-      distance: 90000,
-      last: CareVisit(on: DateTime(2026, 6, 1), distance: 50000),
-    ),
-  ],
 );
 
 TrackedItem _record(String name, DateTime expiry) => TrackedItem(
@@ -95,6 +50,21 @@ TrackedItem _record(String name, DateTime expiry) => TrackedItem(
   reminderBaseId: 1,
 );
 
+/// Something that was bought, with the last day to take it back.
+TrackedItem _bought(String name, DateTime? returnBy, {bool locked = false}) =>
+    TrackedItem(
+      id: name,
+      name: name,
+      expiryDate: DateTime(2028, 1, 1),
+      categoryKey: 'memberships_and_subscriptions',
+      categoryLabel: 'Memberships and subscriptions',
+      subcategoryName: 'warranties',
+      reminderBaseId: 1,
+      returnBy: returnBy,
+      keptAt: 'Kitchen drawer',
+      locked: locked,
+    );
+
 void main() {
   final dates = ToolDates.from(
     contracts: <RenewingContract>[
@@ -103,15 +73,24 @@ void main() {
       _contract('Phone', cancelledOn: DateTime(2026, 12, 1)),
       _contract('Fibre', notice: null),
     ],
-    things: <CareThing>[_polo],
+    records: <TrackedItem>[
+      _bought('Phone', today),
+      _bought('Shoes', DateTime(2027, 1, 9)),
+      _bought('Kettle', DateTime(2026, 12, 25)),
+      _bought('Fridge', null),
+      // Only a warranty or a guarantee can go back to the shop.
+      _record('Passport', DateTime(2027, 5, 1)).copyWith(
+        returnBy: DateTime(2027, 2, 1),
+      ),
+    ],
     now: today,
   );
 
-  test('every contract and job with a day is on it, and no other', () {
+  test('every last day that is still to come is on it, and no other', () {
     expect(dates.map((d) => (d.uid, d.date)), <(String, DateTime)>[
-      ('care-polo-tyres', today),
+      ('return-Phone', today),
+      ('return-Shoes', DateTime(2027, 1, 9)),
       ('cancel-Gym', DateTime(2027, 1, 30)),
-      ('care-polo-service', DateTime(2027, 6, 1)),
       // Kept this year, so the next chance is the one that counts.
       ('cancel-Insurance', DateTime(2028, 1, 31)),
     ]);
@@ -134,26 +113,16 @@ void main() {
       'Gym',
     );
     expect(index.toolsForDay(DateTime(2027, 1, 2)), isEmpty);
-    expect(index.toolsInMonth(DateTime(2027, 1)), hasLength(1));
+    expect(
+      index.toolsInMonth(DateTime(2027, 1)).map((d) => d.uid),
+      <String>['return-Shoes', 'cancel-Gym'],
+    );
     expect(index.toolsInMonth(DateTime(2028, 6)), isEmpty);
     // What a day holds of records alone is as it was.
     expect(index.countForDay(DateTime(2027, 1, 30)), 1);
   });
 
   test('in the list they stand between the records, by date', () {
-    final overdue = CareThing(
-      id: 'home',
-      kind: CareKind.home,
-      name: 'Home',
-      tasks: <CareTask>[
-        _task(
-          'smoke',
-          CareJob.smokeAlarm,
-          months: 12,
-          last: CareVisit(on: DateTime(2025, 10, 1)),
-        ),
-      ],
-    );
     final sections = CalendarListView.sections(
       ExpiryIndex.fromRecords(
         <TrackedItem>[
@@ -162,7 +131,7 @@ void main() {
         ],
         tools: ToolDates.from(
           contracts: <RenewingContract>[_contract('Gym')],
-          things: <CareThing>[overdue],
+          records: <TrackedItem>[_bought('Shoes', DateTime(2027, 1, 1))],
           now: today,
         ),
         now: today,
@@ -176,15 +145,13 @@ void main() {
     String name(CalendarListItem item) =>
         item.entry?.record.name ??
         item.tool!.contract?.name ??
-        item.tool!.thing!.name;
+        item.tool!.record!.name;
     expect(
       <String, List<String>>{
         for (final s in sections) s.key: s.value.map(name).toList(),
       },
       <String, List<String>>{
-        // An overdue job still has to be done, so it is not under expired.
-        'this week': <String>['Home'],
-        'next week': <String>['Visa'],
+        'next week': <String>['Shoes', 'Visa'],
         '2027-1': <String>['Gym', 'Passport'],
       },
     );
@@ -206,8 +173,36 @@ void main() {
       findsOneWidget,
     );
     expect(find.text(loc.contractsTitle), findsNWidgets(2));
-    expect(find.text('Service · Polo'), findsOneWidget);
-    expect(find.text(loc.careDistancePassed('60,000 km')), findsOneWidget);
+    expect(
+      find.text(loc.returnByTitle('Shoes', '9 January 2027')),
+      findsOneWidget,
+    );
+    // What to take, and where it is.
+    expect(
+      find.text('${loc.returnTakeSlip}\n${loc.keptInTitle} · Kitchen drawer'),
+      findsNWidgets(2),
+    );
+  });
+
+  testWidgets('a locked record says neither its name nor its place', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      _app(
+        ToolDateCard(
+          date: ToolDates.from(
+            contracts: const <RenewingContract>[],
+            records: <TrackedItem>[
+              _bought('Ring', DateTime(2027, 1, 9), locked: true),
+            ],
+            now: today,
+          ).single,
+        ),
+      ),
+    );
+    expect(find.textContaining('Ring'), findsNothing);
+    expect(find.textContaining('Kitchen'), findsNothing);
+    expect(find.textContaining(loc.assistantLockedRecord), findsOneWidget);
   });
 
   test('the calendar link has them unless they are turned off', () {

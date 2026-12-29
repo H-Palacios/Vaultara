@@ -6,9 +6,10 @@ import 'package:vaultara/features/scan/services/paper_reader.dart';
 import 'package:vaultara/features/sharing/sharing_support.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
-/// Takes a photo of a contract or an invoice and gives back what Ivy read
-/// in it. Null when the user stopped, or when nothing useful was found: then
-/// [onNothing] runs, so the form can say so.
+/// Takes a photo of a contract or a slip and gives back what Ivy read in it.
+/// Null when the user stopped, or when nothing useful was found: then
+/// [onNothing] runs, so the form can say so. [onPhoto] gets the photo itself,
+/// for a form that keeps it.
 class PaperPhoto {
   const PaperPhoto._();
 
@@ -16,6 +17,7 @@ class PaperPhoto {
     BuildContext context, {
     required PaperKind kind,
     required VoidCallback onNothing,
+    ValueChanged<String>? onPhoto,
   }) async {
     if (!PlanStore.isPaid) {
       await openPlans(context);
@@ -28,6 +30,7 @@ class PaperPhoto {
     if (!context.mounted) return null;
     final scan = await DocumentScanner.scan(context);
     if (scan == null || !context.mounted) return null;
+    if (scan.hasImage) onPhoto?.call(scan.imagePath);
     final loc = AppLocalizations.of(context)!;
     final locale = Localizations.localeOf(context).toString();
     final reading = scan.rawText.trim().isEmpty

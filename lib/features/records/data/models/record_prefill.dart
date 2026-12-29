@@ -1,3 +1,5 @@
+import 'package:vaultara/features/records/data/models/slip_fields.dart';
+
 class RecordPrefill {
   final String? name;
   final String? categoryKey;
@@ -11,6 +13,10 @@ class RecordPrefill {
   /// reference number field and is never sent anywhere first.
   final String? reference;
 
+  /// The shop, the last day to return it and where the slip is, for a
+  /// warranty or a guarantee.
+  final SlipFields? slip;
+
   const RecordPrefill({
     this.name,
     this.categoryKey,
@@ -20,6 +26,7 @@ class RecordPrefill {
     this.holderId,
     this.notes,
     this.reference,
+    this.slip,
   });
 
   bool get isEmpty =>
@@ -29,5 +36,6 @@ class RecordPrefill {
       expiryDate == null &&
       holderId == null &&
       (notes == null || notes!.trim().isEmpty) &&
-      (reference == null || reference!.trim().isEmpty);
+      (reference == null || reference!.trim().isEmpty) &&
+      slip == null;
 }

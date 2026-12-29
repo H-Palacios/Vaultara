@@ -34,6 +34,9 @@ class KeptIn {
     'store_cards',
   };
 
+  /// The longest place the user can type, such as the kitchen drawer.
+  static const int maxOwn = 40;
+
   /// The longest phone number for blocking a lost card.
   static const int maxLostLine = 40;
 
@@ -41,6 +44,14 @@ class KeptIn {
     if (value is! String) return null;
     if (value == phoneCase) return wallet;
     return values.contains(value) ? value : null;
+  }
+
+  /// A place as typed, on one line.
+  static String? cleanOwn(Object? value) {
+    if (value is! String) return null;
+    final text = value.replaceAll(RegExp(r'\s+'), ' ').trim();
+    if (text.isEmpty) return null;
+    return text.length > maxOwn ? text.substring(0, maxOwn).trim() : text;
   }
 
   /// A phone number as typed, keeping only what a dialler understands.

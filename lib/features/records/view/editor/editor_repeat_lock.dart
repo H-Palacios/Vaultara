@@ -5,8 +5,6 @@ import 'package:vaultara/core/util/repeat_dates.dart';
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/l10n/plural_labels.dart';
-import 'package:vaultara/features/records/view/kept_in_text.dart';
-import 'package:vaultara/core/view/widgets/app_sheet.dart';
 
 class EditorRepeatField extends StatelessWidget {
   final int? value;
@@ -165,113 +163,6 @@ class EditorLeadField extends StatelessWidget {
   }
 }
 
-/// Where the record is kept: a wallet, a bag, a car and so on. Lost my
-/// wallet uses it to list what went missing.
-class EditorWalletTile extends StatelessWidget {
-  final String? value;
-  final bool enabled;
-  final ValueChanged<String?> onChanged;
-
-  const EditorWalletTile({
-    super.key,
-    required this.value,
-    required this.enabled,
-    required this.onChanged,
-  });
-
-  Future<void> _pick(BuildContext context) async {
-    final loc = AppLocalizations.of(context)!;
-    final picked = await AppSheet.show<String>(
-      context: context,
-      wideStyle: WideSheetStyle.dialog,
-      showDragHandle: true,
-      builder: (sheetContext) {
-        final scheme = Theme.of(sheetContext).colorScheme;
-        Widget option(String? place) {
-          final selected = place == value;
-          return ListTile(
-            leading: Icon(
-              KeptInText.icon(place),
-              color: selected ? scheme.primary : scheme.onSurfaceVariant,
-            ),
-            title: Text(
-              KeptInText.label(loc, place),
-              style: TextStyle(
-                fontWeight: selected ? FontWeight.w800 : FontWeight.w600,
-              ),
-            ),
-            trailing: selected
-                ? Icon(Icons.check_rounded, color: scheme.primary)
-                : null,
-            onTap: () => Navigator.of(sheetContext).pop(place ?? ''),
-          );
-        }
-
-        return SingleChildScrollView(
-          padding: const EdgeInsets.only(bottom: 16),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
-                child: Text(
-                  loc.keptInTitle,
-                  style: const TextStyle(
-                    fontSize: 17,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
-                child: Text(
-                  loc.keptInSubtitle,
-                  style: TextStyle(
-                    fontSize: 13,
-                    height: 1.35,
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-              ),
-              for (final place in KeptIn.values) option(place),
-              option(null),
-            ],
-          ),
-        );
-      },
-    );
-    if (picked == null) return;
-    onChanged(picked.isEmpty ? null : picked);
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final loc = AppLocalizations.of(context)!;
-    final scheme = Theme.of(context).colorScheme;
-
-    return ListTile(
-      contentPadding: const EdgeInsets.symmetric(horizontal: 4),
-      enabled: enabled,
-      onTap: enabled ? () => _pick(context) : null,
-      leading: Icon(KeptInText.icon(value), color: scheme.primary),
-      title: Text(
-        loc.keptInTitle,
-        style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w700),
-      ),
-      subtitle: Text(
-        value == null ? loc.keptInSubtitle : KeptInText.label(loc, value),
-        style: TextStyle(
-          fontSize: 12.5,
-          color: value == null ? scheme.onSurfaceVariant : scheme.primary,
-          fontWeight: value == null ? null : FontWeight.w700,
-        ),
-      ),
-      trailing: Icon(Icons.unfold_more_rounded, color: scheme.onSurfaceVariant),
-    );
-  }
-}
-
 /// The number to call to block a card if it is lost. Banks print it on the
 /// back of the card, which is gone by the time it is needed.
 class EditorLostLineField extends StatelessWidget {
@@ -301,6 +192,8 @@ class EditorLostLineField extends StatelessWidget {
             AppInputDecorations.field(
               context,
               labelText: loc.lostLineLabel,
+              hintText: loc.lostLineHint,
+              showLabel: controller.text.isNotEmpty,
               prefixIcon: const Icon(Icons.phone_in_talk_rounded),
             ).copyWith(
               helperText: loc.lostLineHelper,

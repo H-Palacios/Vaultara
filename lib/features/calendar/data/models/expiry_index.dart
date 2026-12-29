@@ -25,7 +25,7 @@ class ExpiryIndex {
   /// Days a reminder goes off, with the records it is for.
   final Map<DateTime, List<TrackedItem>> remindersByDay;
 
-  /// The days from Cancel in time and Car and home care, by date.
+  /// The last days to cancel and to return something, by date.
   final List<ToolDate> tools;
 
   const ExpiryIndex({

@@ -85,6 +85,8 @@ void openAddRecord(
         locked: draft.locked,
         inWallet: draft.inWallet,
         keptIn: draft.keptIn,
+        keptAt: draft.keptAt,
+        returnBy: draft.returnBy,
         lostLine: draft.lostLine,
         issuedIn: draft.issuedIn,
         provider: draft.provider,

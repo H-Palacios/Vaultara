@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-/// Something from Cancel in time or Car and home care that is due: its icon,
-/// what it is, when, and a dot in the colour of how close it is. Shown on
-/// Home and in the calendar.
+/// Something with a last day, such as a contract to cancel or something to
+/// return: its icon, what it is, when, and a dot in the colour of how close it
+/// is. Shown on Home and in the calendar.
 class DueCard extends StatelessWidget {
   final IconData icon;
   final Color colour;

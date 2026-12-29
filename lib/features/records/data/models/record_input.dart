@@ -26,6 +26,12 @@ class RecordInput {
   /// Where it is kept, one of KeptIn.values.
   final String? keptIn;
 
+  /// A place the user typed, when none of those is chosen.
+  final String? keptAt;
+
+  /// The last day the shop takes it back.
+  final DateTime? returnBy;
+
   /// The phone number for blocking it if it is lost.
   final String? lostLine;
 
@@ -69,6 +75,8 @@ class RecordInput {
     this.locked = false,
     this.inWallet = false,
     this.keptIn,
+    this.keptAt,
+    this.returnBy,
     this.lostLine,
     this.issuedIn,
     this.provider,

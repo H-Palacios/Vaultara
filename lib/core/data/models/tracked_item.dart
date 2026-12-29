@@ -3,6 +3,7 @@ import 'package:vaultara/core/data/models/sealed_references.dart';
 import 'package:vaultara/core/data/models/renewal_entry.dart';
 import 'package:vaultara/core/data/models/record_attachment.dart';
 import 'package:vaultara/core/data/models/kept_in.dart';
+import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/core/util/repeat_dates.dart';
 
 class TrackedItem {
@@ -39,6 +40,13 @@ class TrackedItem {
   /// Where the user keeps it, one of [KeptIn.values]. Older records only
   /// have [inWallet]; use [place] to read either.
   final String? keptIn;
+
+  /// A place the user typed, such as the kitchen drawer. Only set when none
+  /// of the places in [keptIn] is chosen.
+  final String? keptAt;
+
+  /// The last day the shop takes it back, for a warranty or a guarantee.
+  final DateTime? returnBy;
 
   /// The phone number to call to block it if it is lost, for cards.
   final String? lostLine;
@@ -151,6 +159,8 @@ class TrackedItem {
     this.locked = false,
     this.inWallet = false,
     String? keptIn,
+    String? keptAt,
+    DateTime? returnBy,
     String? lostLine,
     String? issuedIn,
     String? provider,
@@ -168,6 +178,10 @@ class TrackedItem {
     this.updatedAt,
   }) : reminderSteps = cleanSteps(reminderSteps),
        keptIn = KeptIn.clean(keptIn),
+       keptAt = inWallet || KeptIn.clean(keptIn) != null
+           ? null
+           : KeptIn.cleanOwn(keptAt),
+       returnBy = returnBy == null ? null : Dates.only(returnBy),
        lostLine = KeptIn.cleanLine(lostLine),
        issuedIn = cleanCountry(issuedIn),
        provider = cleanProvider(provider),
@@ -248,6 +262,10 @@ class TrackedItem {
     bool? inWallet,
     String? keptIn,
     bool clearKeptIn = false,
+    String? keptAt,
+    bool clearKeptAt = false,
+    DateTime? returnBy,
+    bool clearReturnBy = false,
     String? lostLine,
     bool clearLostLine = false,
     String? issuedIn,
@@ -278,6 +296,11 @@ class TrackedItem {
       if (inWallet && nextPlace != KeptIn.wallet) nextPlace = KeptIn.wallet;
       if (!inWallet && nextPlace == KeptIn.wallet) nextPlace = null;
     }
+    // A place the user typed takes the place of a ready-made one.
+    if (keptAt != null) {
+      nextPlace = null;
+      nextWallet = false;
+    }
     return TrackedItem(
       id: id ?? this.id,
       name: name ?? this.name,
@@ -307,6 +330,8 @@ class TrackedItem {
       locked: locked ?? this.locked,
       inWallet: nextWallet,
       keptIn: nextPlace,
+      keptAt: clearKeptAt ? null : (keptAt ?? this.keptAt),
+      returnBy: clearReturnBy ? null : (returnBy ?? this.returnBy),
       lostLine: clearLostLine ? null : (lostLine ?? this.lostLine),
       issuedIn: clearIssuedIn ? null : (issuedIn ?? this.issuedIn),
       provider: clearProvider ? null : (provider ?? this.provider),
@@ -360,6 +385,8 @@ class TrackedItem {
       'locked': locked,
       'inWallet': inWallet,
       'keptIn': keptIn,
+      'keptAt': keptAt,
+      'returnBy': returnBy == null ? null : Timestamp.fromDate(returnBy!),
       'lostLine': lostLine,
       'issuedIn': issuedIn,
       'provider': provider,
@@ -471,6 +498,8 @@ class TrackedItem {
       locked: map['locked'] == true,
       inWallet: map['inWallet'] == true,
       keptIn: map['keptIn'] is String ? map['keptIn'] as String : null,
+      keptAt: map['keptAt'] is String ? map['keptAt'] as String : null,
+      returnBy: _readTime(map['returnBy']),
       lostLine: map['lostLine'] is String ? map['lostLine'] as String : null,
       issuedIn: cleanCountry(map['issuedIn']),
       provider: cleanProvider(map['provider']),

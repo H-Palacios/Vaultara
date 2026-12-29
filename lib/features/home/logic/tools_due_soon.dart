@@ -1,10 +1,11 @@
+import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/logic/care_due.dart';
+import 'package:vaultara/features/records/logic/return_day.dart';
 
-/// What cannot wait from Cancel in time and Car and home care, both within a
-/// month: for Home, and for the first questions in Ask Ivy.
+/// What cannot wait: the contract that has to be cancelled first, within a
+/// month, and what has to go back to the shop first, within two weeks. For
+/// Home, and for the first questions in Ask Ivy.
 class ToolsDueSoon {
   const ToolsDueSoon._();
 
@@ -24,21 +25,16 @@ class ToolsDueSoon {
     return best;
   }
 
-  /// The job that is due first, with the car or home it is on.
-  static (CareThing, CareTask)? task(
-    List<CareThing> things, {
+  /// The record with the soonest last day to return it.
+  static TrackedItem? toReturn(
+    Iterable<TrackedItem> records, {
     DateTime? now,
   }) {
-    (CareThing, CareTask)? best;
-    int? bestDays;
-    for (final thing in things) {
-      for (final task in thing.openTasks) {
-        final due = CareDue.of(task, thing, now: now);
-        if (!due.isSoon) continue;
-        final days = due.distancePassed ? -1 : due.daysLeft!;
-        if (bestDays != null && days >= bestDays) continue;
-        best = (thing, task);
-        bestDays = days;
+    TrackedItem? best;
+    for (final record in records) {
+      if (!ReturnDay.isSoon(record, now: now)) continue;
+      if (best == null || record.returnBy!.isBefore(best.returnBy!)) {
+        best = record;
       }
     }
     return best;

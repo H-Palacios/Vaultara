@@ -22,6 +22,11 @@ class KeptInText {
     return loc.keptInNone;
   }
 
+  /// The place of a record: one of the ready-made ones, or the one the user
+  /// typed. Null when neither is set.
+  static String? of(AppLocalizations loc, String? place, String? own) =>
+      place == null ? own : label(loc, place);
+
   static IconData icon(String? place) {
     switch (place) {
       case KeptIn.wallet:

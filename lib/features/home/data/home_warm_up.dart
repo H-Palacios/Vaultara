@@ -6,7 +6,6 @@ import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/features/billing/data/repositories/plan_repository.dart';
 import 'package:vaultara/features/home/data/home_overview_loader.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/tools/data/lost_wallet_plan_repository.dart';
 import 'package:vaultara/features/travel/data/trip_repository.dart';
 
@@ -83,7 +82,7 @@ class HomeWarmUp {
     _quietly(CategoryRepository.fillFromPhoneCopy()),
     _quietly(_trips()),
     _quietly(_lostWallet()),
-    _quietly(_tools()),
+    _quietly(_contracts()),
   ]);
 
   /// A lost or stolen wallet in progress, so its card is on Home when it
@@ -93,14 +92,10 @@ class HomeWarmUp {
     return untilTrue(LostWalletPlanRepository.loaded);
   }
 
-  /// Contracts and care that may be due soon, for the same reason.
-  static Future<void> _tools() {
+  /// Contracts that may have to be cancelled soon, for the same reason.
+  static Future<void> _contracts() {
     ContractRepository.start();
-    CareRepository.start();
-    return Future.wait<void>([
-      untilTrue(ContractRepository.loaded),
-      untilTrue(CareRepository.loaded),
-    ]);
+    return untilTrue(ContractRepository.loaded);
   }
 
   /// The trips, so the trip card shows the next trip, or the invitation

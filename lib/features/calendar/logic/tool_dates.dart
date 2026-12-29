@@ -1,22 +1,21 @@
+import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/util/dates.dart';
 import 'package:vaultara/features/calendar/data/models/tool_date.dart';
 import 'package:vaultara/features/cancel_in_time/data/renewing_contract.dart';
 import 'package:vaultara/features/cancel_in_time/logic/contract_status.dart';
-import 'package:vaultara/features/care/data/care_thing.dart';
-import 'package:vaultara/features/care/logic/care_due.dart';
+import 'package:vaultara/features/records/logic/return_day.dart';
 
-/// The days Cancel in time and Car and home care put on the calendar, the
-/// same ones their own screens show. functions/calendar-tool-dates.js makes
-/// the same list for the calendar link.
+/// The last days to cancel and to return something, for the calendar.
+/// functions/calendar-tool-dates.js makes the same list for the calendar
+/// link.
 class ToolDates {
   const ToolDates._();
 
-  /// The next last day to cancel of every contract that has one, and the day
-  /// every job is due, by date. A job that is due by distance has no day of
-  /// its own: it is due now, so it is on today until it is done.
+  /// The next last day to cancel of every contract that has one, and every
+  /// last day to return something that is still to come, by date.
   static List<ToolDate> from({
     required Iterable<RenewingContract> contracts,
-    required Iterable<CareThing> things,
+    required Iterable<TrackedItem> records,
     DateTime? now,
   }) {
     final today = Dates.only(now ?? DateTime.now());
@@ -25,11 +24,9 @@ class ToolDates {
       final deadline = ContractStatus.of(contract, now: today).deadline;
       if (deadline != null) out.add(ToolDate.contract(deadline, contract));
     }
-    for (final thing in things) {
-      for (final task in thing.openTasks) {
-        final due = CareDue.of(task, thing, now: today);
-        final day = due.distancePassed ? today : due.date;
-        if (day != null) out.add(ToolDate.care(day, thing, task));
+    for (final record in records) {
+      if (ReturnDay.isOpen(record, now: today)) {
+        out.add(ToolDate.toReturn(record.returnBy!, record));
       }
     }
     return out..sort((a, b) {

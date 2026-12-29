@@ -1,6 +1,7 @@
 import 'package:vaultara/core/data/models/tracked_item.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/util/repeat_dates.dart';
+import 'package:vaultara/features/records/logic/return_day.dart';
 import 'package:vaultara/features/travel/data/nationality_repository.dart';
 
 /// Which country a record's group asks for.
@@ -359,6 +360,7 @@ class RecordDetails {
     return record.copyWith(
       clearIssuedIn: countryKind(record.subcategoryName) == null,
       clearProvider: providerKind(record.subcategoryName) == null,
+      clearReturnBy: !ReturnDay.asksFor(record.subcategoryName),
     );
   }
 }

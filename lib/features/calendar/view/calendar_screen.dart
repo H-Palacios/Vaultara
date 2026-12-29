@@ -9,7 +9,6 @@ import 'package:vaultara/core/layout/adaptive_columns.dart';
 import 'package:vaultara/core/services/records_live_sync.dart';
 import 'package:vaultara/core/util/safe_locale.dart';
 import 'package:vaultara/features/cancel_in_time/data/contract_repository.dart';
-import 'package:vaultara/features/care/data/care_repository.dart';
 import 'package:vaultara/features/costs/logic/cost_forecast.dart';
 import 'package:vaultara/features/costs/logic/cost_format.dart';
 import 'package:vaultara/features/guides/view/renewal_guide_sheet.dart';
@@ -69,12 +68,6 @@ class _CalendarScreenState extends State<CalendarScreen>
 
   RecordsLiveSync? _sync;
 
-  /// Changes when a contract or a care job does.
-  final Listenable _tools = Listenable.merge(<Listenable>[
-    ContractRepository.contracts,
-    CareRepository.things,
-  ]);
-
   @override
   bool get wantKeepAlive => true;
 
@@ -94,8 +87,7 @@ class _CalendarScreenState extends State<CalendarScreen>
         },
       )..start();
       ContractRepository.start();
-      CareRepository.start();
-      _tools.addListener(_refresh);
+      ContractRepository.contracts.addListener(_refresh);
     }
 
     _refresh();
@@ -104,7 +96,7 @@ class _CalendarScreenState extends State<CalendarScreen>
   @override
   void dispose() {
     _sync?.dispose();
-    _tools.removeListener(_refresh);
+    ContractRepository.contracts.removeListener(_refresh);
     super.dispose();
   }
 

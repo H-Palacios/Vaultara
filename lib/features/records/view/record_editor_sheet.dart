@@ -34,6 +34,7 @@ import 'package:vaultara/features/tutorials/launchers/insights_tutorial_launcher
 import 'package:vaultara/core/theme/app_input_decorations.dart';
 import 'package:vaultara/features/records/data/enums/record_editor_mode.dart';
 import 'package:vaultara/features/records/data/models/record_input.dart';
+import 'package:vaultara/features/records/data/models/slip_fields.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/data/repositories/group_repository.dart';
@@ -55,7 +56,9 @@ import 'package:vaultara/features/scan/logic/scan_parser.dart';
 import 'package:vaultara/features/records/logic/name_validator.dart';
 import 'package:vaultara/features/scan/services/document_scanner.dart';
 import 'package:vaultara/features/scan/services/holder_names.dart';
+import 'package:vaultara/features/scan/services/paper_reader.dart';
 import 'package:vaultara/features/scan/services/scan_second_look.dart';
+import 'package:vaultara/features/scan/view/paper_photo.dart';
 import 'package:vaultara/features/records/view/editor/editor_actions_row.dart';
 import 'package:vaultara/features/records/view/editor/editor_expiry_help.dart';
 import 'package:vaultara/features/scan/logic/document_names.dart';
@@ -65,9 +68,15 @@ import 'package:vaultara/features/records/view/editor/editor_category_group_fiel
 import 'package:vaultara/features/records/view/editor/editor_free_limit_banner.dart';
 import 'package:vaultara/features/records/view/editor/editor_more_details.dart';
 import 'package:vaultara/features/records/view/editor/editor_details_fields.dart';
+import 'package:vaultara/features/records/data/last_slip_place.dart';
+import 'package:vaultara/features/records/logic/kept_places.dart';
 import 'package:vaultara/features/records/logic/record_details.dart';
+import 'package:vaultara/features/records/logic/return_day.dart';
+import 'package:vaultara/features/records/logic/slip_details.dart';
 import 'package:vaultara/features/records/view/editor/editor_contract_fields.dart';
+import 'package:vaultara/features/records/view/editor/editor_kept_place.dart';
 import 'package:vaultara/features/records/view/editor/editor_repeat_lock.dart';
+import 'package:vaultara/features/records/view/editor/editor_return_fields.dart';
 import 'package:vaultara/features/records/logic/record_lock.dart';
 import 'package:vaultara/features/records/view/editor/editor_notes_expiry_fields.dart';
 import 'package:vaultara/features/records/view/editor/editor_reminders_section.dart';
@@ -228,6 +237,15 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
   int? repeatMonths;
   bool locked = false;
   String? keptIn;
+
+  /// A place the user typed, when [keptIn] is none of the ready-made ones.
+  String? keptAt;
+
+  /// The last day the shop takes it back, for a warranty or a guarantee, the
+  /// day on the slip, and whether something was read from the slip.
+  DateTime? returnBy;
+  DateTime? _boughtOn;
+  bool _slipRead = false;
   late final TextEditingController lostLineController;
 
   /// The country that issued it (or where a vehicle is registered), and
@@ -333,6 +351,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     keptIn = draft == null
         ? null
         : (draft.keptIn ?? (draft.inWallet ? KeptIn.wallet : null));
+    keptAt = draft?.keptAt;
+    returnBy = draft?.returnBy;
     lostLineController = TextEditingController(text: draft?.lostLine ?? '');
     issuedIn = draft?.issuedIn;
     _issuedTouched = draft?.issuedIn != null;
@@ -384,6 +404,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
         repeatMonths != null ||
         locked ||
         keptIn != null ||
+        keptAt != null ||
         lostLineController.text.trim().isNotEmpty ||
         providerController.text.trim().isNotEmpty ||
         referenceController.text.trim().isNotEmpty ||
@@ -975,7 +996,9 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     }
     if (!_walletTouched) {
       keptIn = defaults.inWallet ? KeptIn.wallet : null;
+      keptAt = null;
       if (defaults.inWallet) filled = true;
+      if (ReturnDay.asksFor(groupKey)) unawaited(_fillSlipPlace());
     }
     if (!reminderTouched && reminderOffsetDays == null) {
       reminderOffsetDays = RecordDefaults.reminderDays;
@@ -993,6 +1016,81 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       _defaultsHintGroup = null;
     }
   }
+
+  /// The slip usually goes where the last one went.
+  Future<void> _fillSlipPlace() async {
+    final (place, own) = await LastSlipPlace.read();
+    if (!mounted ||
+        _walletTouched ||
+        !ReturnDay.asksFor(selectedSubcategory) ||
+        (place == null && own == null)) {
+      return;
+    }
+    final wasDirty = _isDirty();
+    setState(() {
+      keptIn = place;
+      keptAt = own;
+    });
+    // Filled in by the app, so leaving the form does not ask about it.
+    if (!wasDirty) _initialSignature = _signature();
+  }
+
+  /// Fills in the shop, the price and the days from a photo of the slip, and
+  /// keeps the photo with the record. What the user typed stays.
+  Future<void> _readSlip() async {
+    final loc = AppLocalizations.of(context)!;
+    final reading = await PaperPhoto.read(
+      context,
+      kind: PaperKind.slip,
+      onNothing: () =>
+          ActionFeedbackSnackbar.showNotice(context, loc.scanFoundNothing),
+      onPhoto: _keepSlipPhoto,
+    );
+    if (reading == null || !mounted) return;
+    final slip = SlipDetails.of(reading);
+    setState(() {
+      _slipRead = true;
+      _boughtOn = slip.boughtOn;
+      returnBy = slip.returnBy ?? returnBy;
+      if (providerController.text.trim().isEmpty && slip.shop != null) {
+        providerController.text = slip.shop!;
+      }
+      if (nameController.text.trim().isEmpty && slip.name != null) {
+        nameController.text = slip.name!;
+      }
+      if ((renewalCost ?? 0) <= 0 && slip.cost != null) {
+        renewalCost = slip.cost;
+        costCurrency = slip.currency;
+      }
+      final ends = slip.guaranteeUntil;
+      if (expiryDate == null && ends != null) {
+        expiryDate = ends;
+        expiryController.text = ShortDate.format(context, ends);
+        expiryError = null;
+      }
+    });
+  }
+
+  void _keepSlipPhoto(String path) {
+    final limit = AttachmentRepository.limitFor(isPremium: isPremium);
+    if (newAttachmentPaths.contains(path) ||
+        attachments.length + newAttachmentPaths.length >= limit) {
+      return;
+    }
+    setState(() => newAttachmentPaths = <String>[...newAttachmentPaths, path]);
+  }
+
+  Widget _keptPlace() => EditorKeptPlace(
+    place: keptIn,
+    own: keptAt,
+    typedBefore: KeptPlaces.typed(RecordRepository.allActive()),
+    enabled: !isSaving,
+    onChanged: (place, own) => setState(() {
+      _walletTouched = true;
+      keptIn = place;
+      keptAt = own;
+    }),
+  );
 
   String _formatDate(DateTime date) {
     final tag = Localizations.localeOf(context).toString();
@@ -1285,7 +1383,21 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     return null;
   }
 
+  void _applySlip(SlipFields? slip) {
+    if (slip == null) return;
+    returnBy = slip.returnBy ?? returnBy;
+    if (slip.shop != null && providerController.text.trim().isEmpty) {
+      providerController.text = slip.shop!;
+    }
+    if (slip.hasPlace) {
+      _walletTouched = true;
+      keptIn = slip.keptIn;
+      keptAt = slip.keptAt;
+    }
+  }
+
   void _applyPrefill(RecordPrefill p, {bool overwrite = false}) {
+    _applySlip(p.slip);
     final String? name = p.name?.trim();
     if (name != null &&
         name.isNotEmpty &&
@@ -1612,6 +1724,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
           locked: locked,
           inWallet: keptIn == KeptIn.wallet,
           keptIn: keptIn,
+          keptAt: keptAt,
+          returnBy: ReturnDay.asksFor(groupForSave) ? returnBy : null,
           lostLine: KeptIn.cleanLine(lostLineController.text),
           issuedIn: RecordDetails.countryKind(selectedSubcategory) == null
               ? null
@@ -1635,6 +1749,9 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       return;
     }
 
+    if (ReturnDay.asksFor(groupForSave)) {
+      unawaited(LastSlipPlace.save(keptIn, keptAt));
+    }
     final nationality = scannedNationality;
     if (nationality != null) {
       unawaited(NationalityRepository.fillFromScan(holderId, nationality));
@@ -1745,6 +1862,8 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
       noticeController.text,
       locked,
       keptIn,
+      keptAt,
+      returnBy?.millisecondsSinceEpoch,
       lostLineController.text.trim(),
       issuedIn,
       providerController.text.trim(),
@@ -1813,10 +1932,16 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
     final bool showScan = !isEditMode && !isReminderTutorialMode;
     final bool showExtras = !isReminderTutorialMode;
 
+    // A warranty or a guarantee asks for the slip under its expiry date.
+    final bool asksReturn =
+        showExtras &&
+        !isAnyTutorialMode &&
+        ReturnDay.asksFor(selectedSubcategory);
+
     final int extrasFilled = [
       repeatMonths != null && RepeatDates.usesRepeat(selectedSubcategory),
       locked,
-      keptIn != null,
+      !asksReturn && (keptIn != null || keptAt != null),
       providerController.text.trim().isNotEmpty,
       referenceController.text.trim().isNotEmpty,
       notesController.text.trim().isNotEmpty,
@@ -1953,14 +2078,7 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
                 enabled: !isSaving,
                 onChanged: _onLockChanged,
               ),
-              EditorWalletTile(
-                value: keptIn,
-                enabled: !isSaving,
-                onChanged: (value) => setState(() {
-                  _walletTouched = true;
-                  keptIn = value;
-                }),
-              ),
+              if (!asksReturn) _keptPlace(),
               if (KeptIn.cardGroups.contains(selectedSubcategory) ||
                   lostLineController.text.trim().isNotEmpty)
                 EditorLostLineField(
@@ -2177,6 +2295,19 @@ class _RecordEditorSheetState extends State<_RecordEditorSheet> {
                                   enabled: !isSaving,
                                   onPicked: _setExpiry,
                                 ),
+                              if (asksReturn) ...[
+                                const SizedBox(height: 10),
+                                EditorReturnFields(
+                                  returnBy: returnBy,
+                                  boughtOn: _boughtOn,
+                                  readFromSlip: _slipRead,
+                                  enabled: !isSaving,
+                                  onPhoto: _readSlip,
+                                  onReturnBy: (day) =>
+                                      setState(() => returnBy = day),
+                                  place: _keptPlace(),
+                                ),
+                              ],
                               const SizedBox(height: 4),
                             ],
                           ),
