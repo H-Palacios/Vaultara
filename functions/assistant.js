@@ -8,6 +8,7 @@ const { admin, ENFORCE_APP_CHECK, consumeRateLimit, consumeRateLimitUntil, budge
 const { isPaid } = require("./plans");
 const { cleanLanguage, userLanguage, userOffset, dayNumber, todayNumber, dayToDate } = require("./expiry-data");
 const { aliasMatches, typoAliasMatches, fold } = require("./assistant-synonyms");
+const { isOldCategory, categoryNow, groupsNow } = require("./moved-groups");
 const typo = require("./typo");
 
 const ANTHROPIC_API_KEY = defineSecret("ANTHROPIC_API_KEY");
@@ -133,6 +134,10 @@ const GROUPS_V9 = {
   pet_treatments: "pets_and_animals",
   pet_checkups: "pets_and_animals",
 };
+
+// Where the groups are from protocol 29 on. An older app only takes a card
+// with the category it knows itself, so it keeps the list above.
+const GROUPS_V29 = groupsNow(GROUPS_V9);
 
 const SCREENS = [
   "home",
@@ -712,7 +717,7 @@ const V10 = require("./assistant-categories-and-groups")({
   draftReady,
   LOCKED_LABEL,
   countryCode,
-  groups: () => GROUPS_V9,
+  groups: (ctx) => ctx?.groups || GROUPS_V9,
 });
 const TOOLS_V10 = [
   ...TOOLS_V8.map((t) => (t.name === "propose_setting" ? PROPOSE_SETTING_V10 : t)).filter((t) => t.name !== "suggest_replies"),
@@ -1083,7 +1088,7 @@ const LOST_WALLET_GUIDE_V7 =
 
 const APP_GUIDE = [
   "How Vaultara works. Use this to answer questions about the app. If something is not covered here or by the tools, say you are not sure instead of guessing.",
-  "- Vaultara tracks expiry dates of records (passports, ID cards, licences, permits, visas, insurance policies, bank and store cards, leases, subscriptions, medical aid cards, prescriptions, vaccinations, memberships and warranties) and reminds the user before they expire.",
+  "- Vaultara tracks expiry dates of records (passports, ID cards, licences, permits, visas, insurance policies, bank and store cards, leases, subscriptions, health insurance or medical aid cards, prescriptions, vaccinations, memberships and warranties) and reminds the user before they expire.",
   "- Bottom tabs: Home, Categories (all records, sorted into categories and groups), Insights and Calendar. The round + button in the middle of the bottom bar adds a record. On a tablet held sideways the tabs are in a bar on the left, with the + at its top. There is no Records tab.",
   "- Home: search bar for records, the Ask Ivy button (sparkle icon), the profile picture which opens Profile, a greeting by first name, Next expiry (the record that expires next with how long is left, Renew and Renewal checklist, and a chip for expired records), then Coming up: how many records expire in the next 30 days, with See all, and up to five rows grouped under Within 7 days and Within 30 days. Each row has a coloured dot, the name, the date and how many days are left, and a \"Start renewing by\" line for records with a lead time. Tap a row to open the record. When nothing is due in 30 days it says \"All clear until\" the next expiry date. Locked records show only \"Locked record\", pinned categories, and the \"Planning a trip?\" card which opens Travel check. Pull down to refresh. The overall numbers (records, expired, due in 30 days, no reminder) are at the top of Insights.",
   "- Adding a record: tap +, choose a category and group, enter the name and expiry date and choose a reminder. A passport, ID or licence disc can be scanned to fill the form; scanning happens on the phone. \"More details\" has: Renews by itself (for what can), Renewal takes about, notes, renewal cost, whose record it is, photos and PDF files, Lock this record, In my wallet, and Shared with household.",
@@ -1427,18 +1432,22 @@ class UserData {
     const repeat = Number(data.repeatMonths);
     const reminder = intOrNull(data.reminderOffsetDays);
     const lead = intOrNull(data.leadDays);
+    const group = str(data.subcategoryName, 80);
+    const savedCategory = str(data.categoryKey, 80);
+    // The saved name of the category is that of the old one after a move.
+    const moved = this.v29 === true && isOldCategory(group, savedCategory);
     return {
       id: doc.id,
       name,
       day: dayNumber(ms, this.offset),
-      categoryKey: str(data.categoryKey, 80),
-      categoryLabel: str(data.categoryLabel, 80),
-      group: str(data.subcategoryName, 80),
+      categoryKey: moved ? categoryNow(group, savedCategory) : savedCategory,
+      categoryLabel: moved ? "" : str(data.categoryLabel, 80),
+      group,
       notes: str(data.notes, 1000),
       locked: data.locked === true,
       holderId: !shared && typeof data.holderId === "string" ? data.holderId : null,
       shared,
-      repeatMonths: Number.isInteger(repeat) && repeat > 0 && usesRepeat(str(data.subcategoryName, 80), GROUPS_V9) ? repeat : null,
+      repeatMonths: Number.isInteger(repeat) && repeat > 0 && usesRepeat(group, GROUPS_V9) ? repeat : null,
       cost: Number.isFinite(cost) && cost > 0 && CURRENCY_PATTERN.test(currency) ? cost : null,
       currency: CURRENCY_PATTERN.test(currency) ? currency : null,
       inWallet: data.inWallet === true,
@@ -2829,6 +2838,7 @@ function systemPrompt(ctx, lang, intent, v2, v3 = false, v4 = false, v5 = false,
     if (ctx.talk && ctx.v22) dynamic.push(V22.TALK_GUIDE);
     if (ctx.talk && ctx.v23) dynamic.push(V23.TALK_GUIDE);
     if (ctx.talk && ctx.v25) dynamic.push((ctx.v26 ? V26 : V25).TALK_GUIDE);
+    if (ctx.v29) dynamic.push(V28.PLACE_GUIDE);
     if (ctx.talk && ctx.v28) dynamic.push(V28.TALK_GUIDE);
     if (ctx.v26) {
       dynamic.push(
@@ -3214,6 +3224,7 @@ exports.askVaultara = onCall(
     const v26 = version >= 26 && intent === "chat";
     const v27 = version >= 27 && intent === "chat";
     const v28 = version >= 28 && intent === "chat";
+    const v29 = version >= 29;
     const v7 = version >= 7 && intent === "chat";
     const v8 = version >= 8 && intent === "chat";
     const v9 = version >= 9;
@@ -3251,7 +3262,7 @@ exports.askVaultara = onCall(
     ctx.here = v6 ? countryCode(request.data?.here) : null;
     ctx.lostPlans = v7;
     ctx.tutorials = v8;
-    ctx.groups = v9 ? GROUPS_V9 : GROUPS;
+    ctx.groups = v29 ? GROUPS_V29 : v9 ? GROUPS_V9 : GROUPS;
     ctx.v10 = v10;
     ctx.v11 = v11;
     ctx.v12 = v12;
@@ -3272,6 +3283,8 @@ exports.askVaultara = onCall(
     // Version 27: a contract that is paid more often than it renews.
     ctx.v27 = v27;
     ctx.v28 = v28;
+    // Version 29: warranties and guarantees are in Insurance and cover.
+    ctx.v29 = v29;
     // Version 21: the phone's security check-up (which items are still to
     // do), and the latest message, so text read from a photo can never ask
     // for a change.
@@ -3472,6 +3485,7 @@ exports._test = {
   runTool,
   UserData,
   GROUPS_V9,
+  GROUPS_V29,
   groupMatches,
   resolveGroup,
   TOOLS_V10,

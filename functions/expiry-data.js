@@ -1,4 +1,5 @@
 const { admin } = require("./shared");
+const { categoryNow } = require("./moved-groups");
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const MAX_OFFSET_MINUTES = 14 * 60;
@@ -107,7 +108,9 @@ function readRecord(doc, source) {
     currency: /^[A-Z]{3}$/.test(currency) ? currency : null,
     // The last day to return something, for a warranty or a guarantee.
     returnMs: data.subcategoryName === "warranties" ? toMillis(data.returnBy) : null,
-    categoryKey: typeof data.categoryKey === "string" && /^[a-z_]{2,40}$/.test(data.categoryKey) ? data.categoryKey : null,
+    categoryKey: typeof data.categoryKey === "string" && /^[a-z_]{2,40}$/.test(data.categoryKey)
+      ? categoryNow(data.subcategoryName, data.categoryKey)
+      : null,
   };
 }
 
@@ -184,4 +187,6 @@ module.exports = {
   dayToDate,
   monthStartDay,
   loadRecords,
+  // For unit tests only.
+  _test: { readRecord },
 };

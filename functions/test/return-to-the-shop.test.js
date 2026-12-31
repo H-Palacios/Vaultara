@@ -125,7 +125,7 @@ const base = {
   const number = (text, pattern) => Number(text.match(pattern)[1]);
   assert.strictEqual(number(app("core", "data", "models", "kept_in.dart"), /maxOwn = (\d+);/), 40);
   assert.match(app("features", "records", "logic", "return_day.dart"), /group = 'warranties';/);
-  assert.match(app("features", "assistant", "services", "assistant_service.dart"), /protocolVersion = 28;/);
+  assert.ok(number(app("features", "assistant", "services", "assistant_service.dart"), /protocolVersion = (\d+);/) >= 28);
   assert.strictEqual(require(path.join(root, "calendar-tool-dates")).RETURN_GROUP, own.GROUP);
   console.log("return to the shop: all checks passed");
 })().catch((err) => {

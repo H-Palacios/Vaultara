@@ -81,6 +81,7 @@ class GroupSuggester {
 
   static const List<String> _medicalCard = <String>[
     'medical aid card',
+    'health insurance card',
     'medical card',
     'health card',
     'medical aid membership',

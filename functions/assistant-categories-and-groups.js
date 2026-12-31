@@ -77,8 +77,20 @@ function cleanItemName(value) {
   return { name: titleCase(text) };
 }
 
+// Groups whose name in the app is not the words of their key.
+const GROUP_NAMES = {
+  vehicle_insurances: "vehicle insurance",
+  property_insurances: "property insurance",
+  life_insurances: "life insurance",
+  health_insurances: "health insurance",
+  travel_insurances: "travel insurance",
+  pet_insurances: "pet insurance",
+  medical_aid_cards: "health insurance cards",
+  warranties: "warranties and guarantees",
+};
+
 function readable(key) {
-  return String(key || "").replace(/_/g, " ");
+  return GROUP_NAMES[key] || String(key || "").replace(/_/g, " ");
 }
 
 module.exports = function makeV10(h) {
@@ -122,7 +134,7 @@ module.exports = function makeV10(h) {
     }
 
     const presetGroups = (categoryKey) =>
-      Object.entries(groups())
+      Object.entries(groups(ctx))
         .filter(([, c]) => c === categoryKey)
         .map(([g]) => ({ key: g, name: readable(g), yours: false }));
 

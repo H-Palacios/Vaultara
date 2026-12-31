@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/core/data/category_appearance.dart';
+import 'package:vaultara/core/data/moved_groups.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/search/text_search.dart';
 import 'package:vaultara/core/util/stable_key.dart';
@@ -269,6 +270,19 @@ void main() {
       ).allMatches(js.substring(start, end)))
         m.group(1)!: m.group(2)!,
     };
+    // The groups that have moved, which are the same ones in the app.
+    final moves = RegExp(
+      r'(\w+): \{ from: "(\w+)", to: "(\w+)" \}',
+    ).allMatches(File('functions/moved-groups.js').readAsStringSync());
+    expect(moves, isNotEmpty);
+    for (final move in moves) {
+      final group = move.group(1)!;
+      final from = move.group(2)!;
+      final to = move.group(3)!;
+      expect(pairs[group], from, reason: 'an older app keeps $group there');
+      expect(MovedGroups.categoryOf(group, from), to);
+      pairs[group] = to;
+    }
     PresetCatalog.groupsByCategory.forEach((category, groups) {
       for (final group in groups) {
         expect(pairs[group], category, reason: group);

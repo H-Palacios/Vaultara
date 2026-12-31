@@ -139,6 +139,11 @@ module.exports = function build(h) {
     "The slip: tell the user once to keep the paper one, because some shops only accept the original. A photo with the record helps when the paper fades, and an invoice that came by email is the original, so it can be forwarded to Vaultara. When they ask where a slip is, look the record up and say its place.",
   ];
 
+  // From protocol 29, see moved-groups.js.
+  const PLACE_GUIDE =
+    "In Categories, Warranties and guarantees is a group in Insurance and cover. It used to be in Memberships and subscriptions, and what was saved there moved with it. " +
+    "The group medical_aid_cards is called Health insurance cards. Some countries say medical aid card for it: use the user's own word.";
+
   const TALK_GUIDE = [
     "Talk mode, something that was bought:",
     "- Ask one thing at a time: how many days the shop gives, then how long the guarantee is, then where the slip is.",
@@ -146,5 +151,5 @@ module.exports = function build(h) {
     "- When they ask where a slip is, say the place first.",
   ].join("\n");
 
-  return { withFields, read, notes, view, GUIDE, TALK_GUIDE, FIELD_NAMES, GROUP };
+  return { withFields, read, notes, view, GUIDE, PLACE_GUIDE, TALK_GUIDE, FIELD_NAMES, GROUP };
 };

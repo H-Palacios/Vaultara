@@ -92,7 +92,7 @@ const GROUP_ALIASES = {
   electrical_compliance_certificates: ["electrical certificate", "coc", "electrical compliance"],
   fire_equipment_services: ["fire extinguisher", "fire equipment", "extinguisher"],
   firearm_licences: ["firearm", "gun licence", "gun license", "waffenschein", "permis de port d'arme"],
-  medical_aid_cards: ["medical aid", "medical aid card", "health card", "ehic", "gesundheitskarte", "carte vitale"],
+  medical_aid_cards: ["medical aid", "medical aid card", "health insurance card", "health card", "ehic", "gesundheitskarte", "carte vitale"],
   prescriptions: ["prescription", "script", "rezept", "ordonnance", "receta", "ricetta"],
   vaccinations: ["vaccine", "vaccination", "vaccination card", "yellow fever", "impfpass", "carnet de vaccination"],
   medical_certificates: ["medical certificate", "sick note", "doctor's note", "fitness certificate"],
