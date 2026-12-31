@@ -145,7 +145,7 @@ class TourSamples {
   static TrackedItem guarantee(AppLocalizations loc) => _record(
     id: 'tour-guarantee',
     name: loc.subcategoryWarranties,
-    categoryKey: 'memberships_and_subscriptions',
+    categoryKey: 'insurance_and_cover',
     groupKey: ReturnDay.group,
     days: 726,
     keptIn: KeptIn.home,

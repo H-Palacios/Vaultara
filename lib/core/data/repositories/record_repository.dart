@@ -8,6 +8,7 @@ import 'package:vaultara/l10n/app_localizations.dart';
 
 import 'package:vaultara/core/navigation/navigator_key.dart';
 import 'package:vaultara/core/analytics/analytics_service.dart';
+import 'package:vaultara/core/data/moved_groups.dart';
 import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/features/reminders/services/reminder_scheduler.dart';
@@ -941,7 +942,10 @@ class RecordRepository {
       );
 
       if (!isKnownCustom) {
-        categoryKey = _resolveCategoryKeyFromLabel(record.categoryLabel);
+        categoryKey = MovedGroups.categoryOf(
+          record.subcategoryName,
+          _resolveCategoryKeyFromLabel(record.categoryLabel),
+        );
       }
     }
 

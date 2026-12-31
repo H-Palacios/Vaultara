@@ -168,7 +168,7 @@ class OldCareJobs {
             'care-$id-$key-guarantee',
             title,
             day: until,
-            category: 'memberships_and_subscriptions',
+            category: 'insurance_and_cover',
             group: ReturnDay.group,
             notes: <String>[_line(visit)],
             provider: _text(visit['by']),

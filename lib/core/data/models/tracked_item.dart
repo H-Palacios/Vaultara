@@ -1,4 +1,5 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:vaultara/core/data/moved_groups.dart';
 import 'package:vaultara/core/data/models/sealed_references.dart';
 import 'package:vaultara/core/data/models/renewal_entry.dart';
 import 'package:vaultara/core/data/models/record_attachment.dart';
@@ -10,7 +11,13 @@ class TrackedItem {
   String? id;
   final String name;
   final DateTime expiryDate;
+
+  /// Where its group is now, which can be another category than the one it was
+  /// saved with. See [MovedGroups].
   final String categoryKey;
+
+  /// The name of the category when it was saved, for a category that is gone.
+  /// Empty when its group has moved, because it is the name of the old one.
   final String categoryLabel;
   final String subcategoryName;
   final String? notes;
@@ -140,8 +147,8 @@ class TrackedItem {
     this.id,
     required this.name,
     required this.expiryDate,
-    required this.categoryKey,
-    required this.categoryLabel,
+    required String categoryKey,
+    required String categoryLabel,
     required this.subcategoryName,
     this.notes,
     required this.reminderBaseId,
@@ -176,7 +183,11 @@ class TrackedItem {
     this.createdAt,
     this.updatedBy,
     this.updatedAt,
-  }) : reminderSteps = cleanSteps(reminderSteps),
+  }) : categoryKey = MovedGroups.categoryOf(subcategoryName, categoryKey),
+       categoryLabel = MovedGroups.isOld(subcategoryName, categoryKey)
+           ? ''
+           : categoryLabel,
+       reminderSteps = cleanSteps(reminderSteps),
        keptIn = KeptIn.clean(keptIn),
        keptAt = inWallet || KeptIn.clean(keptIn) != null
            ? null

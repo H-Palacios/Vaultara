@@ -68,14 +68,15 @@ class RecordIdentityEdit {
   }
 
   /// [record] with the name, category and group from the form. The category
-  /// label is replaced only when the category changed, so the label of a
-  /// record that was not moved stays as it was saved.
+  /// label is replaced only when the category changed or when it has none, so
+  /// the label of a record that was not moved stays as it was saved.
   static TrackedItem apply(TrackedItem record, RecordInput draft) {
-    final bool newCategory = draft.categoryKey != record.categoryKey;
+    final bool newLabel =
+        draft.categoryKey != record.categoryKey || record.categoryLabel.isEmpty;
     return record.copyWith(
       name: draft.name,
       categoryKey: draft.categoryKey,
-      categoryLabel: newCategory ? draft.categoryLabel : null,
+      categoryLabel: newLabel ? draft.categoryLabel : null,
       subcategoryName: draft.subcategoryName,
     );
   }

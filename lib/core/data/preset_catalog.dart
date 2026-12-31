@@ -53,6 +53,7 @@ class PresetCatalog {
           'life_insurances',
           'health_insurances',
           'travel_insurances',
+          'warranties',
         ],
         'banking_and_cards': <String>['debit_and_credit_cards', 'store_cards'],
         'work_and_professional': <String>[
@@ -76,7 +77,6 @@ class PresetCatalog {
           'gym_memberships',
           'club_memberships',
           'subscriptions',
-          'warranties',
         ],
         'pets_and_animals': <String>[
           'pet_vaccinations',
@@ -198,6 +198,8 @@ class PresetCatalog {
         return loc.subcategoryHealthInsurances;
       case 'travel_insurances':
         return loc.subcategoryTravelInsurances;
+      case 'warranties':
+        return loc.subcategoryWarranties;
 
       case 'debit_and_credit_cards':
         return loc.subcategoryDebitAndCreditCards;
@@ -242,8 +244,6 @@ class PresetCatalog {
         return loc.subcategoryClubMemberships;
       case 'subscriptions':
         return loc.subcategorySubscriptions;
-      case 'warranties':
-        return loc.subcategoryWarranties;
 
       case 'pet_vaccinations':
         return loc.subcategoryPetVaccinations;

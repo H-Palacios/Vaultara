@@ -8,6 +8,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/data/preset_catalog.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 
 /// Lets Gemini answer "what's expiring?" from Vaultara, when the user turns
@@ -117,7 +118,9 @@ class GeminiShare {
       for (final r in shared.take(maxRecords))
         <String, String>{
           'name': r.name.trim(),
-          'type': r.categoryLabel.trim(),
+          'type': r.categoryLabel.trim().isEmpty
+              ? PresetCatalog.readableKey(r.categoryKey)
+              : r.categoryLabel.trim(),
           'expiry': _date(r.expiryDate),
         },
     ];

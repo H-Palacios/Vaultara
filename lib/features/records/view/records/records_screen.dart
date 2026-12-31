@@ -18,6 +18,7 @@ import 'package:vaultara/l10n/app_localizations.dart';
 import 'package:vaultara/core/data/category_resolver.dart';
 import 'package:vaultara/core/data/item_lifecycle_manager.dart';
 import 'package:vaultara/core/data/models/category_item.dart';
+import 'package:vaultara/core/data/moved_groups.dart';
 import 'package:vaultara/core/data/repositories/record_repository.dart';
 import 'package:vaultara/core/search/text_search.dart';
 import 'package:vaultara/core/view/widgets/screen_header.dart';
@@ -569,7 +570,10 @@ class _RecordsScreenState extends State<RecordsScreen> {
                               .collection('users/${user.uid}/records')
                               .where(
                                 'categoryKey',
-                                isEqualTo: widget.category.key,
+                                whereIn: MovedGroups.savedUnder(
+                                  widget.groupKey,
+                                  widget.category.key,
+                                ),
                               )
                               .where(
                                 'subcategoryName',

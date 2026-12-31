@@ -1,5 +1,6 @@
 import 'package:vaultara/core/data/models/kept_in.dart';
 import 'package:vaultara/core/data/models/tracked_item.dart';
+import 'package:vaultara/core/data/moved_groups.dart';
 import 'package:vaultara/features/assistant/data/assistant_pet_details.dart';
 import 'package:vaultara/features/assistant/data/assistant_account_cards.dart';
 import 'package:vaultara/features/assistant/data/assistant_safety_cards.dart';
@@ -159,7 +160,7 @@ class AssistantRecordChanges {
     final changes = AssistantRecordChanges(
       name: AssistantAction.text(raw['name'], 60),
       groupKey: AssistantAction.text(raw['groupKey'], 80),
-      categoryKey: AssistantAction.text(raw['categoryKey'], 80),
+      categoryKey: AssistantAction.categoryOf(raw),
       expiryDate: AssistantAction.date(raw['expiryDate']),
       notes: raw.containsKey('notes')
           ? AssistantValue<String>(AssistantAction.text(raw['notes'], 4000))
@@ -571,6 +572,15 @@ class AssistantAction {
     return trimmed.length > max ? trimmed.substring(0, max) : trimmed;
   }
 
+  /// The category on a card. A card in an older chat, or from an older
+  /// server, can name the one its group was in before.
+  static String? categoryOf(Map<dynamic, dynamic> raw) {
+    final category = text(raw['categoryKey'], 80);
+    final group = text(raw['groupKey'], 80);
+    if (category == null || group == null) return category;
+    return MovedGroups.categoryOf(group, category);
+  }
+
   static DateTime? date(Object? value) {
     if (value is! String) return null;
     final match = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$').firstMatch(value.trim());
@@ -954,7 +964,7 @@ class AssistantAction {
         if (ids.length >= maxMove) break;
       }
     }
-    final categoryKey = text(raw['categoryKey'], 80);
+    final categoryKey = categoryOf(raw);
     final groupKey = text(raw['groupKey'], 80);
     final groupName = text(raw['groupName'], 80);
     if (ids.isEmpty || categoryKey == null) return null;
@@ -986,7 +996,7 @@ class AssistantAction {
       type: AssistantActionType.add,
       name: name,
       groupKey: text(raw['groupKey'], 80),
-      categoryKey: text(raw['categoryKey'], 80),
+      categoryKey: categoryOf(raw),
       group: text(raw['group'], 60),
       expiryDate: date(raw['expiryDate']),
       personId: text(raw['personId'], 200),
