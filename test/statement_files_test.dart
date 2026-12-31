@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vaultara/features/import/logic/import_date_parser.dart';
 import 'package:vaultara/features/statement/logic/currency_statements.dart';
+import 'package:vaultara/features/statement/logic/statement_progress.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
 
 import 'statement_pdf_samples.dart';
@@ -36,12 +37,13 @@ void main() {
     List<String> paths, {
     String home = 'ZAR',
     List<ReadStatement> before = const <ReadStatement>[],
+    bool Function(StatementProgress progress)? onProgress,
   }) => StatementFiles.read(
     paths,
     before: before,
     order: ImportDateOrder.dayFirst,
     homeCurrency: home,
-    onPage: (_) => true,
+    onProgress: onProgress ?? ((_) => true),
     askPassword: (name, {required wasWrong}) =>
         fail('$name is not locked with a password'),
     now: DateTime(2026, 12, 27),
@@ -79,6 +81,32 @@ void main() {
     final both = await read(<String>[photo, save('a.pdf', openPdf)]);
     expect(both.problem, StatementProblem.unreadable, reason: 'it is said');
     expect(both.statements.single.payments, hasLength(2));
+  });
+
+  test('it says which file it reads and how many there are', () async {
+    final told = <String>[];
+    await read(
+      <String>[
+        save('Statement October 2026.csv', _csv.codeUnits),
+        save('Statement November 2026.pdf', openPdf),
+      ],
+      onProgress: (now) {
+        told.add('${now.name} ${now.file}/${now.files} ${now.page}');
+        return true;
+      },
+    );
+    expect(told, <String>[
+      'Statement October 2026 1/2 null',
+      'Statement November 2026 2/2 null',
+    ]);
+  });
+
+  test('a file that is not wanted any more is not read', () async {
+    final result = await read(
+      <String>[save('october.csv', _csv.codeUnits)],
+      onProgress: (_) => false,
+    );
+    expect(result.statements.expand((money) => money.payments), isEmpty);
   });
 
   test('years of statements are all read, one file for each month', () async {

@@ -16,6 +16,7 @@ import 'package:vaultara/features/statement/services/statement_files.dart';
 import 'package:vaultara/features/statement/view/failed_payments_card.dart';
 import 'package:vaultara/features/statement/view/find_payments_screen.dart';
 import 'package:vaultara/features/statement/view/found_payment_row.dart';
+import 'package:vaultara/features/statement/view/waiting_payment_row.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
 // The screen of Find what I pay for: what is ticked for the user, what
@@ -280,6 +281,24 @@ void main() {
   testWidgets('says over which days it looked, in full', (tester) async {
     await _show(tester, _result(overview: _overview));
     expect(find.text('1 October 2026 - 30 November 2026'), findsOneWidget);
+  });
+
+  testWidgets('says how many payments it found and over which days', (
+    tester,
+  ) async {
+    PlanStore.current.value = const PlanState(tier: PlanTier.premium);
+    await _show(
+      tester,
+      _result(
+        overview: _overview,
+        payments: <RepeatingPayment>[_paid('Gym', 50), _paid('Music', 10)],
+      ),
+    );
+    expect(find.text('2 payments found'), findsOneWidget);
+    expect(find.text('1 October 2026 - 30 November 2026'), findsOneWidget);
+    // Nothing is being read, so nothing waits and nothing runs.
+    expect(find.byType(WaitingPaymentRow), findsNothing);
+    expect(find.byType(LinearProgressIndicator), findsNothing);
   });
 
   testWidgets('the user can choose another currency, and the ticks stay', (

@@ -12,6 +12,7 @@ import 'package:vaultara/features/scan/services/page_words.dart';
 import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/statement_currency.dart';
 import 'package:vaultara/features/statement/logic/statement_payment.dart';
+import 'package:vaultara/features/statement/logic/statement_progress.dart';
 import 'package:vaultara/features/statement/logic/statement_reader.dart';
 import 'package:vaultara/features/statement/logic/statement_table.dart';
 import 'package:vaultara/features/statement/services/statement_pdf.dart';
@@ -106,15 +107,16 @@ class StatementFiles {
   }
 
   /// Reads [paths] and finds what is paid again and again. [homeCurrency] is
-  /// that of the user, for a statement that does not say its own. [onPage]
-  /// runs for each page or file that is read, and gives back false to stop.
+  /// that of the user, for a statement that does not say its own.
+  /// [onProgress] runs for each file, and for each page of a file that is read
+  /// page by page, and gives back false to stop.
   /// [askPassword] runs for a file that is locked. [before] is what was read
   /// already, to add these to.
   static Future<StatementResult> read(
     List<String> paths, {
     required ImportDateOrder order,
     required String homeCurrency,
-    required bool Function(int page) onPage,
+    required bool Function(StatementProgress progress) onProgress,
     required AskStatementPassword askPassword,
     List<ReadStatement> before = const <ReadStatement>[],
     DateTime? now,
@@ -122,8 +124,16 @@ class StatementFiles {
     final pdf = StatementPdf(askPassword);
     final statements = <ReadStatement>[...before];
     StatementProblem? problem;
-    var page = 0;
-    for (final path in paths) {
+    for (final (index, path) in paths.indexed) {
+      bool tell({int? page, int pages = 0}) => onProgress(
+        StatementProgress.of(
+          path,
+          file: index + 1,
+          files: paths.length,
+          page: page,
+          pages: pages,
+        ),
+      );
       final file = await ImportFileSource.fromPath(path);
       final bytes = file.bytes;
       final read = bytes == null
@@ -136,7 +146,7 @@ class StatementFiles {
               moneyOf: (pages) =>
                   compute(StatementReader.readRequest, (pages, order, now)),
               order: order,
-              onPage: (_) => onPage(++page),
+              tell: tell,
             );
       final failed = read.problem;
       if (failed != null) {
@@ -185,7 +195,8 @@ class StatementFiles {
     );
   }
 
-  /// The payments in one file, or why it could not be read.
+  /// The payments in one file, or why it could not be read. [tell] says how
+  /// far it is, and gives back false to stop.
   static Future<_Read> _readFile(
     String path,
     Uint8List bytes,
@@ -193,11 +204,11 @@ class StatementFiles {
     required StatementPdf pdf,
     required Future<_Money> Function(StatementPages pages) moneyOf,
     required ImportDateOrder order,
-    required bool Function(int page) onPage,
+    required bool Function({int? page, int pages}) tell,
   }) async {
     switch (ImportFileSniffer.detect(bytes, extension)) {
       case ImportFileKind.pdf:
-        if (!onPage(1)) return const _Read.failed(null);
+        if (!tell()) return const _Read.failed(null);
         final text = await pdf.open(bytes, path.split('/').last);
         if (text == null) return const _Read.failed(StatementProblem.password);
         if (text.isTooBig) {
@@ -211,7 +222,7 @@ class StatementFiles {
         final seen = await PageWords.ofPdf(
           bytes,
           longestSide: text.longestSide,
-          onPage: onPage,
+          onPage: (page) => tell(page: page, pages: text.pages.length),
         );
         return seen == null
             ? _Read(pages, money)
@@ -221,7 +232,7 @@ class StatementFiles {
         // than a photo of it.
         return const _Read.failed(StatementProblem.unreadable);
       default:
-        if (!onPage(1)) return const _Read.failed(null);
+        if (!tell()) return const _Read.failed(null);
         final result = await compute(ImportFileReader.readRequest, (
           bytes,
           extension,

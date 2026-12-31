@@ -21,11 +21,14 @@ import 'package:vaultara/features/platform/secure_screen.dart';
 import 'package:vaultara/features/statement/logic/currency_statements.dart';
 import 'package:vaultara/features/statement/logic/payments_to_follow.dart';
 import 'package:vaultara/features/statement/logic/statement_currency.dart';
+import 'package:vaultara/features/statement/logic/statement_progress.dart';
 import 'package:vaultara/features/statement/services/statement_files.dart';
 import 'package:vaultara/features/statement/view/failed_payments_card.dart';
 import 'package:vaultara/features/statement/view/found_payments_card.dart';
 import 'package:vaultara/features/statement/view/statement_currency_row.dart';
 import 'package:vaultara/features/statement/view/statement_password_sheet.dart';
+import 'package:vaultara/features/statement/view/statement_progress_card.dart';
+import 'package:vaultara/features/statement/view/waiting_payments_card.dart';
 import 'package:vaultara/features/travel/view/travel_widgets.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
@@ -70,8 +73,12 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
   /// not say its own.
   String? _chosen;
 
-  /// The page that is being read, or null when nothing is.
-  int? _page;
+  /// How far reading is, or null when nothing is being read.
+  StatementProgress? _progress;
+
+  /// The statements were read just now, and the payments still have to take
+  /// their places.
+  bool _justRead = false;
   bool _saving = false;
   bool _started = false;
 
@@ -100,7 +107,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     _show(result);
   }
 
-  bool get _busy => _page != null || _saving;
+  bool get _busy => _progress != null || _saving;
 
   bool get _hasResult => _statements.any(
     (money) => money.payments.isNotEmpty || !money.overview.isEmpty,
@@ -187,7 +194,11 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     final country = View.of(context).platformDispatcher.locale.countryCode;
     final before = _files;
     setState(() {
-      _page = 1;
+      _progress = StatementProgress.of(
+        paths.isEmpty ? '' : paths.first,
+        file: 1,
+        files: paths.length,
+      );
       _problem = null;
       _statements = const <CurrencyStatements>[];
       _found = const <PaymentToFollow>[];
@@ -205,9 +216,9 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
         homeCurrency:
             _chosen ??
             CostField.defaultCurrency(Localizations.localeOf(context)),
-        onPage: (page) {
+        onProgress: (progress) {
           if (!mounted) return false;
-          setState(() => _page = page);
+          setState(() => _progress = progress);
           return true;
         },
         askPassword: (name, {required wasWrong}) async => mounted
@@ -228,7 +239,8 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     }
     if (!mounted) return;
     setState(() {
-      _page = null;
+      _progress = null;
+      _justRead = true;
       _show(result, premium: premium);
     });
   }
@@ -288,7 +300,7 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
 
   Widget _screen(BuildContext context) {
     final loc = AppLocalizations.of(context)!;
-    final page = _page;
+    final progress = _progress;
     return Scaffold(
       body: WideCentered(
         child: SafeArea(
@@ -311,10 +323,15 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
                             : null,
                       ),
                       const SizedBox(height: 12),
-                      if (page != null) ...[
-                        const LinearProgressIndicator(),
-                        const SizedBox(height: 8),
-                        Text(loc.findPaymentsReading(page)),
+                      if (progress != null || _found.isNotEmpty)
+                        StatementProgressCard(
+                          progress: progress,
+                          found: _found.length,
+                          days: _daysText(context),
+                        ),
+                      if (progress != null) ...[
+                        ..._paidAgain(loc),
+                        const WaitingPaymentsCard(),
                       ] else ...[
                         if (!_hasResult) ...[
                           HintBanner(
@@ -357,22 +374,15 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
     AppLocalizations loc,
     bool premium,
   ) {
-    final small = TextStyle(
-      fontSize: 13,
-      height: 1.35,
-      color: Theme.of(context).colorScheme.onSurfaceVariant,
-    );
+    final small = _small(context);
     final problem = _problem;
-    final days = _days();
+    final days = _daysText(context);
     return <Widget>[
-      if (days != null) ...[
-        Text(
-          '${TravelText.date(context, days.$1)} - '
-          '${TravelText.date(context, days.$2)}',
-          style: small,
-        ),
+      if (_found.isEmpty && days != null) ...[
+        Text(days, style: small),
         const SizedBox(height: 8),
-      ],
+      ] else if (problem != null || _statements.any((money) => !money.isSure))
+        const SizedBox(height: 12),
       for (final money in _statements)
         if (!money.isSure) ...[
           StatementCurrencyRow(
@@ -398,14 +408,15 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
           ),
         )
       else ...[
-        FormLabel(loc.statementComesBack),
-        if (_found.any((payment) => payment.isNew)) ...[
-          Text(loc.statementTickHelp, style: small),
-          const SizedBox(height: 8),
-        ],
+        ..._paidAgain(
+          loc,
+          canTick: _found.any((payment) => payment.isNew),
+        ),
         FoundPaymentsCard(
           found: _found,
           ticked: _ticked,
+          arriving: _justRead,
+          onArrived: () => _justRead = false,
           onTick: (payment, on) => _tick(payment, on, premium),
         ),
       ],
@@ -432,6 +443,31 @@ class _FindPaymentsScreenState extends State<FindPaymentsScreen> {
           ),
         ],
     ];
+  }
+
+  /// The words over what is paid again and again. They are the same while the
+  /// statements are read, so the card under them stays in its place.
+  List<Widget> _paidAgain(AppLocalizations loc, {bool canTick = true}) =>
+      <Widget>[
+        FormLabel(loc.statementComesBack),
+        if (canTick) ...[
+          Text(loc.statementTickHelp, style: _small(context)),
+          const SizedBox(height: 8),
+        ],
+      ];
+
+  static TextStyle _small(BuildContext context) => TextStyle(
+    fontSize: 13,
+    height: 1.35,
+    color: Theme.of(context).colorScheme.onSurfaceVariant,
+  );
+
+  /// "1 October 2026 - 30 November 2026", or null when no statement says it.
+  String? _daysText(BuildContext context) {
+    final days = _days();
+    if (days == null) return null;
+    return '${TravelText.date(context, days.$1)} - '
+        '${TravelText.date(context, days.$2)}';
   }
 
   /// The first and the last day on all the statements together.
