@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "Uzturēšanās atļaujas",
   "subcategoryDrivingLicences": "Vadītāja apliecības",
   "subcategoryVehicleRegistrations": "Transportlīdzekļu reģistrācija",
-  "subcategoryRoadworthyCertificates": "Tehniskās kārtības apliecības",
+  "subcategoryRoadworthyCertificates": "Tehniskās apskates dokumenti",
   "subcategoryVisas": "Vīzas",
   "subcategoryStudyPermits": "Studiju atļaujas",
   "subcategoryWorkPermits": "Darba atļaujas",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "Izraksts tiek nolasīts šajā tālrunī. Tas netiek saglabāts un netiek sūtīts.",
   "findPaymentsTip": "Izvēlieties PDF no savas bankas lietotnes vai kopīgojiet to no turienes ar Vaultara. Jo vairāk mēnešu izvēlēsieties, jo vairāk tiks atrasts. Vienlaikus varat izvēlēties vairākus failus.",
   "findPaymentsPick": "Izvēlēties izrakstus",
-  "findPaymentsReading": "Lasa {page}. lapu",
   "findPaymentsNothing": "Atkārtoti maksājumi netika atrasti. Mēģiniet ar vairāk mēnešiem.",
   "findPaymentsPassword": "Šim izrakstam ir vajadzīga parole. Izvēlieties to vēlreiz un ievadiet paroli.",
   "findPaymentsUnreadable": "Šajā failā neizdevās nolasīt maksājumus. Mēģiniet ar PDF no savas bankas lietotnes.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Ievadiet paroli vēlreiz",
   "photoLockConfirmHint": "Ievadiet pēdējo grupu",
   "tripNameHint": "Ievadiet ceļojuma nosaukumu (nav obligāts)",
-  "lostLineHint": "Ievadiet tālruņa numuru"
+  "lostLineHint": "Ievadiet tālruņa numuru",
+  "statementReadingFile": "Lasa {name}",
+  "statementFileOf": "Izraksts {number} no {total}",
+  "statementPageOf": "Lapa {page} no {total}",
+  "statementPaymentsFound": "{count, plural, zero{Atrasti {count} maksājumu} one{Atrasts {count} maksājums} other{Atrasti {count} maksājumi}}"
 }

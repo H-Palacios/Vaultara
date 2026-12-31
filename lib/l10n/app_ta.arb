@@ -73,7 +73,7 @@
   "categoryTravelAndImmigration": "பயணம் மற்றும் குடிவரவு",
   "categoryBankingAndCards": "வங்கி மற்றும் அட்டைகள்",
   "categoryInsuranceAndCover": "காப்பீடு மற்றும் பாதுகாப்பு",
-  "categoryWorkAndProfessional": "வேலை மற்றும் தொழில்முறை",
+  "categoryWorkAndProfessional": "வேலை மற்றும் தொழில்",
   "categoryPropertyAndHousing": "சொத்து மற்றும் வீடமைப்பு",
   "subcategoryPassports": "கடவுச்சீட்டுகள்",
   "subcategoryIdCards": "அடையாள அட்டைகள்",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "அறிக்கை இந்த போனிலேயே படிக்கப்படுகிறது. அது சேமிக்கப்படாது, அனுப்பப்படாது.",
   "findPaymentsTip": "உங்கள் வங்கி ஆப்பிலிருந்து PDF ஐத் தேர்ந்தெடுக்கவும், அல்லது அங்கிருந்து Vaultara உடன் பகிரவும். அதிக மாதங்களைத் தேர்ந்தெடுத்தால் அதிகம் கிடைக்கும். ஒரே நேரத்தில் பல கோப்புகளைத் தேர்ந்தெடுக்கலாம்.",
   "findPaymentsPick": "அறிக்கைகளைத் தேர்ந்தெடு",
-  "findPaymentsReading": "பக்கம் {page} படிக்கப்படுகிறது",
   "findPaymentsNothing": "திரும்ப வரும் கட்டணங்கள் கிடைக்கவில்லை. அதிக மாதங்களை முயற்சிக்கவும்.",
   "findPaymentsPassword": "இந்த அறிக்கைக்கு அதன் கடவுச்சொல் தேவை. மீண்டும் தேர்ந்தெடுத்து கடவுச்சொல்லை உள்ளிடவும்.",
   "findPaymentsUnreadable": "இந்தக் கோப்பில் கட்டணங்களைப் படிக்க முடியவில்லை. உங்கள் வங்கி ஆப்பில் உள்ள PDF ஐ முயற்சிக்கவும்.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "கடவுச்சொல்லை மீண்டும் உள்ளிடவும்",
   "photoLockConfirmHint": "கடைசிக் குழுவை உள்ளிடவும்",
   "tripNameHint": "பயணப் பெயரை உள்ளிடவும் (விருப்பம்)",
-  "lostLineHint": "தொலைபேசி எண்ணை உள்ளிடவும்"
+  "lostLineHint": "தொலைபேசி எண்ணை உள்ளிடவும்",
+  "statementReadingFile": "{name} படிக்கப்படுகிறது",
+  "statementFileOf": "{total} இல் {number} ஆவது அறிக்கை",
+  "statementPageOf": "{total} இல் {page} ஆவது பக்கம்",
+  "statementPaymentsFound": "{count, plural, one{1 கட்டணம் கிடைத்தது} other{{count} கட்டணங்கள் கிடைத்தன}}"
 }

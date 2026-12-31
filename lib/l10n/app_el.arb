@@ -80,7 +80,7 @@
   "subcategoryResidencePermits": "Άδειες διαμονής",
   "subcategoryDrivingLicences": "Άδειες οδήγησης",
   "subcategoryVehicleRegistrations": "Άδειες κυκλοφορίας",
-  "subcategoryRoadworthyCertificates": "Πιστοποιητικά καταλληλότητας",
+  "subcategoryRoadworthyCertificates": "Δελτία τεχνικού ελέγχου",
   "subcategoryVisas": "Βίζες",
   "subcategoryStudyPermits": "Άδειες σπουδών",
   "subcategoryWorkPermits": "Άδειες εργασίας",
@@ -4352,7 +4352,6 @@
   "findPaymentsPrivate": "Το αντίγραφο διαβάζεται σε αυτό το τηλέφωνο. Δεν αποθηκεύεται και δεν στέλνεται.",
   "findPaymentsTip": "Επιλέξτε το PDF από την εφαρμογή της τράπεζάς σας ή κοινοποιήστε το από εκεί στο Vaultara. Όσο περισσότερους μήνες επιλέξετε, τόσο περισσότερα βρίσκονται. Μπορείτε να επιλέξετε πολλά αρχεία μαζί.",
   "findPaymentsPick": "Επιλογή αντιγράφων",
-  "findPaymentsReading": "Ανάγνωση σελίδας {page}",
   "findPaymentsNothing": "Δεν βρέθηκαν πληρωμές που επαναλαμβάνονται. Δοκιμάστε περισσότερους μήνες.",
   "findPaymentsPassword": "Αυτό το αντίγραφο χρειάζεται τον κωδικό του. Επιλέξτε το ξανά και εισαγάγετε τον κωδικό.",
   "findPaymentsUnreadable": "Δεν διαβάστηκαν πληρωμές σε αυτό το αρχείο. Δοκιμάστε το PDF από την εφαρμογή της τράπεζάς σας.",
@@ -4417,5 +4416,9 @@
   "passwordAgainHint": "Εισαγάγετε ξανά τον κωδικό πρόσβασης",
   "photoLockConfirmHint": "Εισαγάγετε την τελευταία ομάδα",
   "tripNameHint": "Εισαγάγετε το όνομα του ταξιδιού (προαιρετικό)",
-  "lostLineHint": "Εισαγάγετε τον αριθμό τηλεφώνου"
+  "lostLineHint": "Εισαγάγετε τον αριθμό τηλεφώνου",
+  "statementReadingFile": "Ανάγνωση {name}",
+  "statementFileOf": "Αντίγραφο {number} από {total}",
+  "statementPageOf": "Σελίδα {page} από {total}",
+  "statementPaymentsFound": "{count, plural, one{Βρέθηκε 1 πληρωμή} other{Βρέθηκαν {count} πληρωμές}}"
 }

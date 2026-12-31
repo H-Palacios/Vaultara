@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "સ્ટેટમેન્ટ આ ફોન પર જ વંચાય છે. તે સાચવવામાં કે મોકલવામાં આવતું નથી.",
   "findPaymentsTip": "તમારી બેંકની ઍપમાંથી PDF પસંદ કરો, અથવા ત્યાંથી Vaultara સાથે શેર કરો. જેટલા વધુ મહિના પસંદ કરશો, તેટલું વધુ મળશે. તમે એકસાથે ઘણી ફાઇલો પસંદ કરી શકો છો.",
   "findPaymentsPick": "સ્ટેટમેન્ટ પસંદ કરો",
-  "findPaymentsReading": "પાનું {page} વંચાય છે",
   "findPaymentsNothing": "ફરી થતી કોઈ ચુકવણી મળી નથી. વધુ મહિના અજમાવો.",
   "findPaymentsPassword": "આ સ્ટેટમેન્ટને તેનો પાસવર્ડ જોઈએ છે. તેને ફરી પસંદ કરો અને પાસવર્ડ દાખલ કરો.",
   "findPaymentsUnreadable": "આ ફાઇલમાં કોઈ ચુકવણી વાંચી શકાઈ નથી. તમારી બેંકની ઍપની PDF અજમાવો.",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "પાસવર્ડ ફરીથી દાખલ કરો",
   "photoLockConfirmHint": "છેલ્લું જૂથ દાખલ કરો",
   "tripNameHint": "ટ્રિપનું નામ દાખલ કરો (વૈકલ્પિક)",
-  "lostLineHint": "ફોન નંબર દાખલ કરો"
+  "lostLineHint": "ફોન નંબર દાખલ કરો",
+  "statementReadingFile": "{name} વંચાય છે",
+  "statementFileOf": "{total}માંથી {number} નંબરનું સ્ટેટમેન્ટ",
+  "statementPageOf": "{total}માંથી {page} નંબરનું પાનું",
+  "statementPaymentsFound": "{count, plural, one{1 ચુકવણી મળી} other{{count} ચુકવણીઓ મળી}}"
 }

@@ -2363,7 +2363,7 @@
   "petCardTitle": "{name} · កាតសត្វចិញ្ចឹម",
   "petCareBody": "បន្ថែមការរំលឹកដែលធ្វើឡើងវិញដោយខ្លួនឯង។",
   "petCareCheckup": "ការពិនិត្យដោយពេទ្យសត្វ",
-  "petCareFlea": "ការព្យាបាលចៃ និងឆ្កេ",
+  "petCareFlea": "ការព្យាបាលចៃឆ្កែ និងដង្កែ",
   "petCareTitle": "ការរំលឹកការថែទាំ",
   "petCareWorming": "ថ្នាំទម្លាក់ព្រូន",
   "petPlanAdd": "បន្ថែមកាលបរិច្ឆេទទាំងនេះទៅការរំលឹករបស់ខ្ញុំ",
@@ -2398,7 +2398,7 @@
   "savingsMonthly": "ទុកប្រហែល {amount} ក្នុងមួយខែសម្រាប់ការបន្តរបស់អ្នក។",
   "savingsSpent": "បានបង់ឆ្នាំនេះ",
   "subcategoryPetCheckups": "ការពិនិត្យដោយពេទ្យសត្វ",
-  "subcategoryPetTreatments": "ការព្យាបាលចៃ ឆ្កេ និងព្រូន",
+  "subcategoryPetTreatments": "ការព្យាបាលចៃឆ្កែ ដង្កែ និងព្រូន",
   "tourBusinessHistoryBody": "មើលថាអ្នកណាបានបន្ថែម ផ្លាស់ប្ដូរ ឬលុបកំណត់ត្រាដែលបានចែករំលែក ហើយនាំចេញជា PDF សម្រាប់សវនកម្ម។",
   "tripEntryTitle": "ព័ត៌មានលម្អិតនៃការចូល",
   "petNameHint": "បញ្ចូលឈ្មោះសត្វចិញ្ចឹម",
@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "របាយការណ៍ត្រូវបានអាននៅលើទូរសព្ទនេះ។ វាមិនត្រូវបានរក្សាទុក ឬផ្ញើទេ។",
   "findPaymentsTip": "ជ្រើសរើស PDF ពីកម្មវិធីធនាគាររបស់អ្នក ឬចែករំលែកពីទីនោះទៅ Vaultara។ កាលណាអ្នកជ្រើសរើសខែកាន់តែច្រើន នោះរកឃើញកាន់តែច្រើន។ អ្នកអាចជ្រើសរើសឯកសារច្រើនក្នុងពេលតែមួយ។",
   "findPaymentsPick": "ជ្រើសរើសរបាយការណ៍",
-  "findPaymentsReading": "កំពុងអានទំព័រ {page}",
   "findPaymentsNothing": "រកមិនឃើញការបង់ប្រាក់ដដែលៗទេ។ សាកល្បងខែច្រើនជាងនេះ។",
   "findPaymentsPassword": "របាយការណ៍ធនាគារនេះត្រូវការពាក្យសម្ងាត់របស់វា។ ជ្រើសរើសវាម្តងទៀត ហើយបញ្ចូលពាក្យសម្ងាត់។",
   "findPaymentsUnreadable": "មិនអាចអានការបង់ប្រាក់ក្នុងឯកសារនេះបានទេ។ សាកល្បង PDF ពីកម្មវិធីធនាគាររបស់អ្នក។",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "បញ្ចូលពាក្យសម្ងាត់ម្តងទៀត",
   "photoLockConfirmHint": "បញ្ចូលក្រុមចុងក្រោយ",
   "tripNameHint": "បញ្ចូលឈ្មោះដំណើរ (មិនចាំបាច់)",
-  "lostLineHint": "បញ្ចូលលេខទូរស័ព្ទ"
+  "lostLineHint": "បញ្ចូលលេខទូរស័ព្ទ",
+  "statementReadingFile": "កំពុងអាន {name}",
+  "statementFileOf": "របាយការណ៍ {number} នៃ {total}",
+  "statementPageOf": "ទំព័រ {page} នៃ {total}",
+  "statementPaymentsFound": "{count, plural, other{រកឃើញការបង់ប្រាក់ {count}}}"
 }

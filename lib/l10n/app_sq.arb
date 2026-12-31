@@ -4359,7 +4359,6 @@
   "findPaymentsPrivate": "Pasqyra lexohet në këtë telefon. Nuk ruhet dhe nuk dërgohet.",
   "findPaymentsTip": "Zgjidhni PDF-në nga aplikacioni i bankës suaj, ose ndajeni që andej me Vaultara. Sa më shumë muaj të zgjidhni, aq më shumë gjendet. Mund të zgjidhni disa skedarë njëherësh.",
   "findPaymentsPick": "Zgjidh pasqyrat",
-  "findPaymentsReading": "Po lexohet faqja {page}",
   "findPaymentsNothing": "Nuk u gjetën pagesa që përsëriten. Provoni më shumë muaj.",
   "findPaymentsPassword": "Kjo pasqyrë kërkon fjalëkalimin e saj. Zgjidheni përsëri dhe shkruani fjalëkalimin.",
   "findPaymentsUnreadable": "Në këtë skedar nuk u lexua asnjë pagesë. Provoni PDF-në nga aplikacioni i bankës suaj.",
@@ -4424,5 +4423,9 @@
   "passwordAgainHint": "Shkruani përsëri fjalëkalimin",
   "photoLockConfirmHint": "Shkruani grupin e fundit",
   "tripNameHint": "Shkruani emrin e udhëtimit (opsional)",
-  "lostLineHint": "Shkruani numrin e telefonit"
+  "lostLineHint": "Shkruani numrin e telefonit",
+  "statementReadingFile": "Po lexohet {name}",
+  "statementFileOf": "Pasqyra {number} nga {total}",
+  "statementPageOf": "Faqja {page} nga {total}",
+  "statementPaymentsFound": "{count, plural, one{U gjet 1 pagesë} other{U gjetën {count} pagesa}}"
 }

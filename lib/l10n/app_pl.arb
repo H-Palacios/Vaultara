@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "Zezwolenia na pobyt",
   "subcategoryDrivingLicences": "Prawa jazdy",
   "subcategoryVehicleRegistrations": "Rejestracje pojazdów",
-  "subcategoryRoadworthyCertificates": "Certyfikaty zdatności drogowej",
+  "subcategoryRoadworthyCertificates": "Badania techniczne pojazdów",
   "subcategoryVisas": "Wizy",
   "subcategoryStudyPermits": "Zezwolenia na naukę",
   "subcategoryWorkPermits": "Zezwolenia na pracę",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "Wyciąg jest odczytywany na tym telefonie. Nie jest zapisywany ani wysyłany.",
   "findPaymentsTip": "Wybierz PDF z aplikacji swojego banku albo udostępnij go stamtąd do Vaultara. Im więcej miesięcy wybierzesz, tym więcej się znajdzie. Możesz wybrać kilka plików naraz.",
   "findPaymentsPick": "Wybierz wyciągi",
-  "findPaymentsReading": "Odczytywanie strony {page}",
   "findPaymentsNothing": "Nie znaleziono powtarzających się płatności. Spróbuj z większą liczbą miesięcy.",
   "findPaymentsPassword": "Ten wyciąg wymaga hasła. Wybierz go ponownie i wpisz hasło.",
   "findPaymentsUnreadable": "W tym pliku nie udało się odczytać płatności. Spróbuj z plikiem PDF z aplikacji swojego banku.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "Wpisz hasło jeszcze raz",
   "photoLockConfirmHint": "Wpisz ostatnią grupę",
   "tripNameHint": "Wpisz nazwę podróży (opcjonalnie)",
-  "lostLineHint": "Wpisz numer telefonu"
+  "lostLineHint": "Wpisz numer telefonu",
+  "statementReadingFile": "Odczytywanie pliku {name}",
+  "statementFileOf": "Wyciąg {number} z {total}",
+  "statementPageOf": "Strona {page} z {total}",
+  "statementPaymentsFound": "{count, plural, one{Znaleziono 1 płatność} few{Znaleziono {count} płatności} many{Znaleziono {count} płatności} other{Znaleziono {count} płatności}}"
 }

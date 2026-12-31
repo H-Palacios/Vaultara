@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Perjalanan dan imigresen",
   "categoryBankingAndCards": "Perbankan dan kad",
   "categoryInsuranceAndCover": "Insurans dan perlindungan",
-  "categoryWorkAndProfessional": "Kerja dan profesional",
+  "categoryWorkAndProfessional": "Kerja dan profesion",
   "categoryPropertyAndHousing": "Harta dan perumahan",
   "subcategoryPassports": "Pasport",
   "subcategoryIdCards": "Kad pengenalan",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "Penyata dibaca pada telefon ini. Ia tidak disimpan dan tidak dihantar.",
   "findPaymentsTip": "Pilih PDF daripada aplikasi bank anda, atau kongsikannya dari sana ke Vaultara. Lebih banyak bulan yang anda pilih, lebih banyak yang ditemui. Anda boleh memilih beberapa fail serentak.",
   "findPaymentsPick": "Pilih penyata",
-  "findPaymentsReading": "Membaca halaman {page}",
   "findPaymentsNothing": "Tiada bayaran berulang ditemui. Cuba lebih banyak bulan.",
   "findPaymentsPassword": "Penyata ini memerlukan kata laluannya. Pilih semula dan masukkan kata laluan.",
   "findPaymentsUnreadable": "Tiada bayaran dapat dibaca dalam fail ini. Cuba PDF daripada aplikasi bank anda.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "Masukkan kata laluan sekali lagi",
   "photoLockConfirmHint": "Masukkan kumpulan terakhir",
   "tripNameHint": "Masukkan nama perjalanan (pilihan)",
-  "lostLineHint": "Masukkan nombor telefon"
+  "lostLineHint": "Masukkan nombor telefon",
+  "statementReadingFile": "Membaca {name}",
+  "statementFileOf": "Penyata {number} daripada {total}",
+  "statementPageOf": "Halaman {page} daripada {total}",
+  "statementPaymentsFound": "{count, plural, other{{count} bayaran ditemui}}"
 }

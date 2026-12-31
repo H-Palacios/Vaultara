@@ -4359,7 +4359,6 @@
   "findPaymentsPrivate": "Laburpena telefono honetan irakurtzen da. Ez da gordetzen, ezta bidaltzen ere.",
   "findPaymentsTip": "Aukeratu PDFa zure bankuaren aplikaziotik, edo partekatu handik Vaultara aplikaziora. Zenbat eta hilabete gehiago aukeratu, orduan eta gehiago aurkituko da. Hainbat fitxategi batera aukera ditzakezu.",
   "findPaymentsPick": "Aukeratu laburpenak",
-  "findPaymentsReading": "{page}. orria irakurtzen",
   "findPaymentsNothing": "Ez da errepikatzen den ordainketarik aurkitu. Saiatu hilabete gehiagorekin.",
   "findPaymentsPassword": "Laburpen honek pasahitza behar du. Aukeratu berriro eta idatzi pasahitza.",
   "findPaymentsUnreadable": "Ezin izan da ordainketarik irakurri fitxategi honetan. Saiatu zure bankuaren aplikazioko PDFarekin.",
@@ -4424,5 +4423,9 @@
   "passwordAgainHint": "Idatzi pasahitza berriro",
   "photoLockConfirmHint": "Idatzi azken taldea",
   "tripNameHint": "Idatzi bidaiaren izena (aukerakoa)",
-  "lostLineHint": "Idatzi telefono-zenbakia"
+  "lostLineHint": "Idatzi telefono-zenbakia",
+  "statementReadingFile": "{name} irakurtzen",
+  "statementFileOf": "Laburpena {number}/{total}",
+  "statementPageOf": "Orria {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{Ordainketa 1 aurkitu da} other{{count} ordainketa aurkitu dira}}"
 }

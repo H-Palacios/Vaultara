@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "Leidimai gyventi",
   "subcategoryDrivingLicences": "Vairuotojo pažymėjimai",
   "subcategoryVehicleRegistrations": "Transporto registracija",
-  "subcategoryRoadworthyCertificates": "Techninės būklės pažymos",
+  "subcategoryRoadworthyCertificates": "Techninės apžiūros pažymos",
   "subcategoryVisas": "Vizos",
   "subcategoryStudyPermits": "Leidimai studijuoti",
   "subcategoryWorkPermits": "Leidimai dirbti",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "Išrašas skaitomas šiame telefone. Jis neįrašomas ir nesiunčiamas.",
   "findPaymentsTip": "Pasirinkite PDF iš savo banko programėlės arba iš ten bendrinkite jį su Vaultara. Kuo daugiau mėnesių pasirinksite, tuo daugiau bus rasta. Vienu metu galite pasirinkti kelis failus.",
   "findPaymentsPick": "Pasirinkti išrašus",
-  "findPaymentsReading": "Skaitomas {page} puslapis",
   "findPaymentsNothing": "Pasikartojančių mokėjimų nerasta. Pabandykite daugiau mėnesių.",
   "findPaymentsPassword": "Šiam išrašui reikia slaptažodžio. Pasirinkite jį dar kartą ir įveskite slaptažodį.",
   "findPaymentsUnreadable": "Šiame faile nepavyko perskaityti mokėjimų. Pabandykite PDF iš savo banko programėlės.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Įveskite slaptažodį dar kartą",
   "photoLockConfirmHint": "Įveskite paskutinę grupę",
   "tripNameHint": "Įveskite kelionės pavadinimą (nebūtina)",
-  "lostLineHint": "Įveskite telefono numerį"
+  "lostLineHint": "Įveskite telefono numerį",
+  "statementReadingFile": "Skaitomas failas {name}",
+  "statementFileOf": "Išrašas {number} iš {total}",
+  "statementPageOf": "Puslapis {page} iš {total}",
+  "statementPaymentsFound": "{count, plural, one{Rastas {count} mokėjimas} few{Rasti {count} mokėjimai} many{Rasta {count} mokėjimo} other{Rasta {count} mokėjimų}}"
 }

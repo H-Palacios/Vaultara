@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "Извлечението се чете на този телефон. Не се запазва и не се изпраща.",
   "findPaymentsTip": "Изберете PDF файла от приложението на банката си или го споделете оттам с Vaultara. Колкото повече месеца изберете, толкова повече ще се намери. Можете да изберете няколко файла наведнъж.",
   "findPaymentsPick": "Избор на извлечения",
-  "findPaymentsReading": "Чете се страница {page}",
   "findPaymentsNothing": "Не са намерени повтарящи се плащания. Опитайте с повече месеци.",
   "findPaymentsPassword": "За това извлечение е нужна паролата му. Изберете го отново и въведете паролата.",
   "findPaymentsUnreadable": "В този файл не можаха да се прочетат плащания. Опитайте с PDF файла от приложението на банката си.",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "Въведете паролата отново",
   "photoLockConfirmHint": "Въведете последната група",
   "tripNameHint": "Въведете името на пътуването (по избор)",
-  "lostLineHint": "Въведете телефонния номер"
+  "lostLineHint": "Въведете телефонния номер",
+  "statementReadingFile": "Чете се {name}",
+  "statementFileOf": "Извлечение {number} от {total}",
+  "statementPageOf": "Страница {page} от {total}",
+  "statementPaymentsFound": "{count, plural, one{Намерено е 1 плащане} other{Намерени са {count} плащания}}"
 }

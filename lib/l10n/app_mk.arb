@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Патување и имиграција",
   "categoryBankingAndCards": "Банкарство и картички",
   "categoryInsuranceAndCover": "Осигурување и покритие",
-  "categoryWorkAndProfessional": "Работа и професионално",
+  "categoryWorkAndProfessional": "Работа и професија",
   "categoryPropertyAndHousing": "Имот и домување",
   "subcategoryPassports": "Пасоши",
   "subcategoryIdCards": "Лични карти",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "Изводот се чита на овој телефон. Не се зачувува и не се испраќа.",
   "findPaymentsTip": "Изберете го PDF од апликацијата на вашата банка или споделете го оттаму со Vaultara. Колку повеќе месеци ќе изберете, толку повеќе ќе се најде. Можете да изберете повеќе датотеки одеднаш.",
   "findPaymentsPick": "Избери изводи",
-  "findPaymentsReading": "Се чита страница {page}",
   "findPaymentsNothing": "Не се најдени плаќања што се повторуваат. Обидете се со повеќе месеци.",
   "findPaymentsPassword": "За овој извод е потребна лозинка. Изберете го повторно и внесете ја лозинката.",
   "findPaymentsUnreadable": "Во оваа датотека не можеа да се прочитаат плаќања. Обидете се со PDF од апликацијата на вашата банка.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Внесете ја лозинката повторно",
   "photoLockConfirmHint": "Внесете ја последната група",
   "tripNameHint": "Внесете го името на патувањето (по избор)",
-  "lostLineHint": "Внесете го телефонскиот број"
+  "lostLineHint": "Внесете го телефонскиот број",
+  "statementReadingFile": "Се чита {name}",
+  "statementFileOf": "Извод {number} од {total}",
+  "statementPageOf": "Страница {page} од {total}",
+  "statementPaymentsFound": "{count, plural, one{Најдено е {count} плаќање} other{Најдени се {count} плаќања}}"
 }

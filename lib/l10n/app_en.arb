@@ -86,11 +86,11 @@
   "subcategoryWorkPermits": "Work permits",
   "subcategoryDebitAndCreditCards": "Debit and credit cards",
   "subcategoryStoreCards": "Store cards",
-  "subcategoryVehicleInsurances": "Vehicle insurances",
-  "subcategoryPropertyInsurances": "Property insurances",
-  "subcategoryLifeInsurances": "Life insurances",
-  "subcategoryHealthInsurances": "Health insurances",
-  "subcategoryTravelInsurances": "Travel insurances",
+  "subcategoryVehicleInsurances": "Vehicle insurance",
+  "subcategoryPropertyInsurances": "Property insurance",
+  "subcategoryLifeInsurances": "Life insurance",
+  "subcategoryHealthInsurances": "Health insurance",
+  "subcategoryTravelInsurances": "Travel insurance",
   "subcategoryProfessionalLicences": "Professional licences",
   "subcategoryWorkAccessCards": "Work access cards",
   "subcategoryLeaseAgreements": "Lease agreements",
@@ -8530,7 +8530,7 @@
   "@lifeTaskWalletSubscriptions": {
     "description": "A step in a lost wallet plan. Imperative, short."
   },
-  "lifeTaskWalletLoyalty": "Replace other cards, like medical aid, transport and loyalty cards, and move any balance",
+  "lifeTaskWalletLoyalty": "Replace other cards, like health insurance, transport and loyalty cards, and move any balance",
   "@lifeTaskWalletLoyalty": {
     "description": "A step in a lost wallet plan. Imperative, short."
   },
@@ -9516,7 +9516,7 @@
   "@subcategoryFireEquipmentServices": {
     "description": "Name of a built-in group of records inside a category."
   },
-  "subcategoryMedicalAidCards": "Medical aid cards",
+  "subcategoryMedicalAidCards": "Health insurance cards",
   "@subcategoryMedicalAidCards": {
     "description": "Name of a built-in group of records inside a category."
   },
@@ -14289,14 +14289,6 @@
   "findPaymentsPrivate": "The statement is read on this phone. It is not saved and not sent.",
   "findPaymentsTip": "Pick the PDF from your bank app, or share it from there to Vaultara. The more months you pick, the more it finds. You can pick several files at once.",
   "findPaymentsPick": "Pick statements",
-  "findPaymentsReading": "Reading page {page}",
-  "@findPaymentsReading": {
-    "placeholders": {
-      "page": {
-        "type": "int"
-      }
-    }
-  },
   "findPaymentsNothing": "No payments that come back were found. Try more months.",
   "findPaymentsPassword": "This statement needs its password. Pick it again and enter the password.",
   "findPaymentsUnreadable": "No payments could be read in this file. Try the PDF from your bank app.",
@@ -14441,5 +14433,43 @@
   "passwordAgainHint": "Enter the password again",
   "photoLockConfirmHint": "Enter the last group",
   "tripNameHint": "Enter the trip name (optional)",
-  "lostLineHint": "Enter the phone number"
+  "lostLineHint": "Enter the phone number",
+  "statementReadingFile": "Reading {name}",
+  "@statementReadingFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "statementFileOf": "Statement {number} of {total}",
+  "@statementFileOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statementPageOf": "Page {page} of {total}",
+  "@statementPageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statementPaymentsFound": "{count, plural, one{1 payment found} other{{count} payments found}}",
+  "@statementPaymentsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

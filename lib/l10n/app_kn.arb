@@ -59,7 +59,7 @@
   "categoryTravelAndImmigration": "ಪ್ರಯಾಣ ಮತ್ತು ವಲಸೆ",
   "categoryBankingAndCards": "ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಕಾರ್ಡ್‌ಗಳು",
   "categoryInsuranceAndCover": "ವಿಮೆ ಮತ್ತು ರಕ್ಷಣೆ",
-  "categoryWorkAndProfessional": "ಕೆಲಸ ಮತ್ತು ವೃತ್ತಿಪರ",
+  "categoryWorkAndProfessional": "ಕೆಲಸ ಮತ್ತು ವೃತ್ತಿ",
   "categoryPropertyAndHousing": "ಆಸ್ತಿ ಮತ್ತು ವಸತಿ",
   "subcategoryPassports": "ಪಾಸ್‌ಪೋರ್ಟ್‌ಗಳು",
   "subcategoryIdCards": "ಗುರುತಿನ ಕಾರ್ಡ್‌ಗಳು",
@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಅನ್ನು ಈ ಫೋನ್‌ನಲ್ಲೇ ಓದಲಾಗುತ್ತದೆ. ಅದನ್ನು ಉಳಿಸುವುದಿಲ್ಲ ಮತ್ತು ಕಳುಹಿಸುವುದಿಲ್ಲ.",
   "findPaymentsTip": "ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ಆ್ಯಪ್‌ನಿಂದ PDF ಆಯ್ಕೆಮಾಡಿ, ಅಥವಾ ಅಲ್ಲಿಂದ Vaultara ಗೆ ಹಂಚಿಕೊಳ್ಳಿ. ಹೆಚ್ಚು ತಿಂಗಳು ಆಯ್ಕೆಮಾಡಿದಷ್ಟೂ ಹೆಚ್ಚು ಸಿಗುತ್ತದೆ. ಒಂದೇ ಬಾರಿಗೆ ಹಲವು ಫೈಲ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಬಹುದು.",
   "findPaymentsPick": "ಸ್ಟೇಟ್‌ಮೆಂಟ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
-  "findPaymentsReading": "ಪುಟ {page} ಓದಲಾಗುತ್ತಿದೆ",
   "findPaymentsNothing": "ಮರುಕಳಿಸುವ ಪಾವತಿಗಳು ಸಿಗಲಿಲ್ಲ. ಹೆಚ್ಚು ತಿಂಗಳು ಪ್ರಯತ್ನಿಸಿ.",
   "findPaymentsPassword": "ಈ ಸ್ಟೇಟ್‌ಮೆಂಟ್‌ಗೆ ಅದರ ಪಾಸ್‌ವರ್ಡ್ ಬೇಕು. ಮತ್ತೆ ಆಯ್ಕೆಮಾಡಿ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ.",
   "findPaymentsUnreadable": "ಈ ಫೈಲ್‌ನಲ್ಲಿ ಪಾವತಿಗಳನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ. ನಿಮ್ಮ ಬ್ಯಾಂಕಿನ ಆ್ಯಪ್‌ನ PDF ಪ್ರಯತ್ನಿಸಿ.",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಮತ್ತೆ ನಮೂದಿಸಿ",
   "photoLockConfirmHint": "ಕೊನೆಯ ಗುಂಪನ್ನು ನಮೂದಿಸಿ",
   "tripNameHint": "ಪ್ರಯಾಣದ ಹೆಸರನ್ನು ನಮೂದಿಸಿ (ಐಚ್ಛಿಕ)",
-  "lostLineHint": "ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ"
+  "lostLineHint": "ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+  "statementReadingFile": "{name} ಓದಲಾಗುತ್ತಿದೆ",
+  "statementFileOf": "{total} ರಲ್ಲಿ {number} ನೇ ಸ್ಟೇಟ್‌ಮೆಂಟ್",
+  "statementPageOf": "{total} ರಲ್ಲಿ {page} ನೇ ಪುಟ",
+  "statementPaymentsFound": "{count, plural, one{1 ಪಾವತಿ ಸಿಕ್ಕಿದೆ} other{{count} ಪಾವತಿಗಳು ಸಿಕ್ಕಿವೆ}}"
 }

@@ -80,7 +80,7 @@
   "subcategoryResidencePermits": "居留许可",
   "subcategoryDrivingLicences": "驾驶执照",
   "subcategoryVehicleRegistrations": "车辆登记",
-  "subcategoryRoadworthyCertificates": "车辆合格证",
+  "subcategoryRoadworthyCertificates": "车辆年检证明",
   "subcategoryVisas": "签证",
   "subcategoryStudyPermits": "学习许可",
   "subcategoryWorkPermits": "工作许可",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "对账单在这部手机上读取，不会保存，也不会发送。",
   "findPaymentsTip": "选择银行应用中的 PDF，或从银行应用分享到 Vaultara。选择的月份越多，找到的就越多。你可以一次选择多个文件。",
   "findPaymentsPick": "选择对账单",
-  "findPaymentsReading": "正在读取第 {page} 页",
   "findPaymentsNothing": "没有找到重复的付款。请尝试更多月份。",
   "findPaymentsPassword": "此对账单需要密码。请重新选择并输入密码。",
   "findPaymentsUnreadable": "无法读取此文件中的付款。请尝试银行应用中的 PDF。",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "输入密码以确认",
   "photoLockConfirmHint": "输入最后一组",
   "tripNameHint": "输入行程名称（可选）",
-  "lostLineHint": "输入电话号码"
+  "lostLineHint": "输入电话号码",
+  "statementReadingFile": "正在读取 {name}",
+  "statementFileOf": "第 {number} 份对账单，共 {total} 份",
+  "statementPageOf": "第 {page} 页，共 {total} 页",
+  "statementPaymentsFound": "{count, plural, other{找到 {count} 笔付款}}"
 }

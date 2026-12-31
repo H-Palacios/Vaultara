@@ -82,7 +82,7 @@
   "subcategoryVehicleRegistrations": "Fahrzeugzulassungen",
   "subcategoryRoadworthyCertificates": "TÜV-Bescheinigungen",
   "subcategoryVisas": "Visa",
-  "subcategoryStudyPermits": "Studiengenehmigungen",
+  "subcategoryStudyPermits": "Studienerlaubnisse",
   "subcategoryWorkPermits": "Arbeitserlaubnisse",
   "subcategoryDebitAndCreditCards": "Debit- und Kreditkarten",
   "subcategoryStoreCards": "Kundenkarten",
@@ -92,7 +92,7 @@
   "subcategoryHealthInsurances": "Krankenversicherungen",
   "subcategoryTravelInsurances": "Reiseversicherungen",
   "subcategoryProfessionalLicences": "Berufslizenzen",
-  "subcategoryWorkAccessCards": "Arbeitszugangskarten",
+  "subcategoryWorkAccessCards": "Firmenausweise",
   "subcategoryLeaseAgreements": "Mietverträge",
   "subcategoryAccessCardsAndTags": "Zugangskarten und Anhänger",
   "searchCategories": "Kategorien durchsuchen",
@@ -4376,7 +4376,6 @@
   "findPaymentsPrivate": "Der Kontoauszug wird auf diesem Handy gelesen. Er wird nicht gespeichert und nicht gesendet.",
   "findPaymentsTip": "Wähle die PDF-Datei aus deiner Banking-App oder teile sie von dort mit Vaultara. Je mehr Monate du wählst, desto mehr wird gefunden. Du kannst mehrere Dateien auf einmal wählen.",
   "findPaymentsPick": "Kontoauszüge wählen",
-  "findPaymentsReading": "Seite {page} wird gelesen",
   "findPaymentsNothing": "Es wurden keine wiederkehrenden Zahlungen gefunden. Versuche es mit mehr Monaten.",
   "findPaymentsPassword": "Dieser Kontoauszug braucht sein Passwort. Wähle ihn noch einmal aus und gib das Passwort ein.",
   "findPaymentsUnreadable": "In dieser Datei konnten keine Zahlungen gelesen werden. Versuche es mit der PDF-Datei aus deiner Banking-App.",
@@ -4441,5 +4440,9 @@
   "passwordAgainHint": "Gib das Passwort noch einmal ein",
   "photoLockConfirmHint": "Gib die letzte Gruppe ein",
   "tripNameHint": "Gib den Namen der Reise ein (optional)",
-  "lostLineHint": "Gib die Telefonnummer ein"
+  "lostLineHint": "Gib die Telefonnummer ein",
+  "statementReadingFile": "{name} wird gelesen",
+  "statementFileOf": "Kontoauszug {number} von {total}",
+  "statementPageOf": "Seite {page} von {total}",
+  "statementPaymentsFound": "{count, plural, one{1 Zahlung gefunden} other{{count} Zahlungen gefunden}}"
 }

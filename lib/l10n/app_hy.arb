@@ -76,7 +76,7 @@
   "subcategoryResidencePermits": "Կացության թույլտվություններ",
   "subcategoryDrivingLicences": "Վարորդական վկայականներ",
   "subcategoryVehicleRegistrations": "Տրանսպորտային միջոցի գրանցումներ",
-  "subcategoryRoadworthyCertificates": "Երթևեկության պիտանիության վկայագրեր",
+  "subcategoryRoadworthyCertificates": "Տեխնիկական զննության վկայագրեր",
   "subcategoryVisas": "Վիզաներ",
   "subcategoryStudyPermits": "Ուսման թույլտվություններ",
   "subcategoryWorkPermits": "Աշխատանքի թույլտվություններ",
@@ -4359,7 +4359,6 @@
   "findPaymentsPrivate": "Քաղվածքը կարդացվում է այս հեռախոսում։ Այն չի պահվում և չի ուղարկվում։",
   "findPaymentsTip": "Ընտրեք PDF ֆայլը ձեր բանկի հավելվածից կամ այնտեղից կիսվեք դրանով Vaultara-ի հետ։ Որքան շատ ամիս ընտրեք, այնքան շատ բան կգտնվի։ Կարող եք միանգամից մի քանի ֆայլ ընտրել։",
   "findPaymentsPick": "Ընտրել քաղվածքներ",
-  "findPaymentsReading": "Կարդացվում է {page} էջը",
   "findPaymentsNothing": "Կրկնվող վճարումներ չգտնվեցին։ Փորձեք ավելի շատ ամիսներ։",
   "findPaymentsPassword": "Այս քաղվածքին պետք է իր գաղտնաբառը։ Նորից ընտրեք այն և մուտքագրեք գաղտնաբառը։",
   "findPaymentsUnreadable": "Այս ֆայլում վճարումներ կարդալ չհաջողվեց։ Փորձեք ձեր բանկի հավելվածի PDF ֆայլը։",
@@ -4424,5 +4423,9 @@
   "passwordAgainHint": "Մուտքագրեք գաղտնաբառը նորից",
   "photoLockConfirmHint": "Մուտքագրեք վերջին խումբը",
   "tripNameHint": "Մուտքագրեք ճամփորդության անունը (ըստ ցանկության)",
-  "lostLineHint": "Մուտքագրեք հեռախոսահամարը"
+  "lostLineHint": "Մուտքագրեք հեռախոսահամարը",
+  "statementReadingFile": "Կարդացվում է {name}",
+  "statementFileOf": "Քաղվածք {number}/{total}",
+  "statementPageOf": "Էջ {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{Գտնվել է 1 վճարում} other{Գտնվել է {count} վճարում}}"
 }

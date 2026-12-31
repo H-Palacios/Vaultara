@@ -73,7 +73,7 @@
   "categoryTravelAndImmigration": "Rejser og immigration",
   "categoryBankingAndCards": "Bank og kort",
   "categoryInsuranceAndCover": "Forsikring og dækning",
-  "categoryWorkAndProfessional": "Arbejde og professionelt",
+  "categoryWorkAndProfessional": "Arbejde og erhverv",
   "categoryPropertyAndHousing": "Ejendom og bolig",
   "subcategoryPassports": "Pas",
   "subcategoryIdCards": "ID-kort",
@@ -2444,7 +2444,7 @@
   "tourBusiness3Body": "Hver måned viser en rapport, hvad der er gyldigt, hvad der udløber, og hvad der mangler.",
   "tourBusiness4Title": "Bed om en opdatering",
   "tourBusiness4Body": "Send et link, så uploader medarbejderne selv det fornyede dokument.",
-  "categoryHealthAndMedical": "Sundhed og lægeligt",
+  "categoryHealthAndMedical": "Sundhed og medicin",
   "categoryMembershipsAndSubscriptions": "Medlemskaber og abonnementer",
   "categoryPetsAndAnimals": "Kæledyr og dyr",
   "subcategoryFirearmLicences": "Våbentilladelser",
@@ -4376,7 +4376,6 @@
   "findPaymentsPrivate": "Kontoudtoget læses på denne telefon. Det gemmes ikke og sendes ikke.",
   "findPaymentsTip": "Vælg PDF-filen fra din banks app, eller del den derfra til Vaultara. Jo flere måneder du vælger, jo mere bliver fundet. Du kan vælge flere filer på én gang.",
   "findPaymentsPick": "Vælg kontoudtog",
-  "findPaymentsReading": "Læser side {page}",
   "findPaymentsNothing": "Der blev ikke fundet betalinger, der kommer igen. Prøv flere måneder.",
   "findPaymentsPassword": "Dette kontoudtog kræver en adgangskode. Vælg det igen, og indtast adgangskoden.",
   "findPaymentsUnreadable": "Der kunne ikke læses betalinger i denne fil. Prøv PDF-filen fra din banks app.",
@@ -4441,5 +4440,9 @@
   "passwordAgainHint": "Indtast adgangskoden igen",
   "photoLockConfirmHint": "Indtast den sidste gruppe",
   "tripNameHint": "Indtast rejsens navn (valgfrit)",
-  "lostLineHint": "Indtast telefonnummeret"
+  "lostLineHint": "Indtast telefonnummeret",
+  "statementReadingFile": "Læser {name}",
+  "statementFileOf": "Kontoudtog {number} af {total}",
+  "statementPageOf": "Side {page} af {total}",
+  "statementPaymentsFound": "{count, plural, one{1 betaling fundet} other{{count} betalinger fundet}}"
 }

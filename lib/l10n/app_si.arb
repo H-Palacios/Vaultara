@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "ගමන් සහ සංක්‍රමණය",
   "categoryBankingAndCards": "බැංකු සහ කාඩ්පත්",
   "categoryInsuranceAndCover": "රක්ෂණ සහ ආවරණය",
-  "categoryWorkAndProfessional": "වැඩ සහ වෘත්තීය",
+  "categoryWorkAndProfessional": "රැකියාව සහ වෘත්තිය",
   "categoryPropertyAndHousing": "දේපළ සහ නිවාස",
   "subcategoryPassports": "ගමන් බලපත්‍ර",
   "subcategoryIdCards": "හැඳුනුම්පත්",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "ප්‍රකාශය මෙම දුරකථනයේම කියවයි. එය සුරකින්නේ හෝ යවන්නේ නැත.",
   "findPaymentsTip": "ඔබේ බැංකු යෙදුමෙන් PDF එක තෝරන්න, නැතහොත් එතැනින් Vaultara වෙත බෙදා ගන්න. ඔබ තෝරන මාස ගණන වැඩි වන තරමට වැඩියෙන් හමු වේ. එකවර ගොනු කිහිපයක් තෝරා ගත හැක.",
   "findPaymentsPick": "ප්‍රකාශ තෝරන්න",
-  "findPaymentsReading": "{page} පිටුව කියවමින්",
   "findPaymentsNothing": "නැවත කෙරෙන ගෙවීම් හමු නොවීය. තවත් මාස උත්සාහ කරන්න.",
   "findPaymentsPassword": "මෙම ප්‍රකාශයට එහි මුරපදය අවශ්‍යයි. නැවත තෝරා මුරපදය ඇතුළත් කරන්න.",
   "findPaymentsUnreadable": "මෙම ගොනුවේ ගෙවීම් කියවිය නොහැකි විය. ඔබේ බැංකු යෙදුමේ PDF එක උත්සාහ කරන්න.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "මුරපදය නැවත ඇතුළත් කරන්න",
   "photoLockConfirmHint": "අවසාන කොටස ඇතුළත් කරන්න",
   "tripNameHint": "ගමනේ නම ඇතුළත් කරන්න (අත්‍යවශ්‍ය නොවේ)",
-  "lostLineHint": "දුරකථන අංකය ඇතුළත් කරන්න"
+  "lostLineHint": "දුරකථන අංකය ඇතුළත් කරන්න",
+  "statementReadingFile": "{name} කියවමින්",
+  "statementFileOf": "ප්‍රකාශය {total}න් {number}",
+  "statementPageOf": "පිටුව {total}න් {page}",
+  "statementPaymentsFound": "{count, plural, one{ගෙවීම් 1ක් හමු විය} other{ගෙවීම් {count}ක් හමු විය}}"
 }

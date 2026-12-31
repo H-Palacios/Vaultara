@@ -80,7 +80,7 @@
   "subcategoryResidencePermits": "Vibali vya makazi",
   "subcategoryDrivingLicences": "Leseni za kuendesha",
   "subcategoryVehicleRegistrations": "Usajili wa magari",
-  "subcategoryRoadworthyCertificates": "Vyeti vya ustahiki wa barabara",
+  "subcategoryRoadworthyCertificates": "Vyeti vya ukaguzi wa magari",
   "subcategoryVisas": "Viza",
   "subcategoryStudyPermits": "Vibali vya masomo",
   "subcategoryWorkPermits": "Vibali vya kazi",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "Taarifa inasomwa kwenye simu hii. Haihifadhiwi na haitumwi.",
   "findPaymentsTip": "Chagua PDF kutoka programu ya benki yako, au ishiriki kutoka huko kwenda Vaultara. Ukichagua miezi mingi zaidi, vinapatikana vingi zaidi. Unaweza kuchagua faili kadhaa kwa pamoja.",
   "findPaymentsPick": "Chagua taarifa",
-  "findPaymentsReading": "Inasoma ukurasa wa {page}",
   "findPaymentsNothing": "Hakuna malipo yanayojirudia yaliyopatikana. Jaribu miezi zaidi.",
   "findPaymentsPassword": "Taarifa hii inahitaji nenosiri lake. Ichague tena na uweke nenosiri.",
   "findPaymentsUnreadable": "Hakuna malipo yaliyosomeka katika faili hii. Jaribu PDF kutoka programu ya benki yako.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "Weka nenosiri tena",
   "photoLockConfirmHint": "Weka kundi la mwisho",
   "tripNameHint": "Weka jina la safari (hiari)",
-  "lostLineHint": "Weka nambari ya simu"
+  "lostLineHint": "Weka nambari ya simu",
+  "statementReadingFile": "Inasoma {name}",
+  "statementFileOf": "Taarifa {number} kati ya {total}",
+  "statementPageOf": "Ukurasa {page} kati ya {total}",
+  "statementPaymentsFound": "{count, plural, one{Malipo 1 yamepatikana} other{Malipo {count} yamepatikana}}"
 }

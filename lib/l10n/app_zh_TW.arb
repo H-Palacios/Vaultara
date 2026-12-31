@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "居留許可",
   "subcategoryDrivingLicences": "駕駛執照",
   "subcategoryVehicleRegistrations": "車輛登記",
-  "subcategoryRoadworthyCertificates": "行車合格證",
+  "subcategoryRoadworthyCertificates": "車輛檢驗證明",
   "subcategoryVisas": "簽證",
   "subcategoryStudyPermits": "學習許可",
   "subcategoryWorkPermits": "工作許可",
@@ -4338,7 +4338,6 @@
   "findPaymentsPrivate": "對帳單在這支手機上讀取，不會儲存，也不會傳送。",
   "findPaymentsTip": "選擇銀行應用程式中的 PDF，或從銀行應用程式分享到 Vaultara。選擇的月份越多，找到的就越多。你可以一次選擇多個檔案。",
   "findPaymentsPick": "選擇對帳單",
-  "findPaymentsReading": "正在讀取第 {page} 頁",
   "findPaymentsNothing": "沒有找到重複的付款。請嘗試更多月份。",
   "findPaymentsPassword": "此對帳單需要密碼。請重新選擇並輸入密碼。",
   "findPaymentsUnreadable": "無法讀取此檔案中的付款。請嘗試銀行應用程式中的 PDF。",
@@ -4403,5 +4402,9 @@
   "passwordAgainHint": "輸入密碼以確認",
   "photoLockConfirmHint": "輸入最後一組",
   "tripNameHint": "輸入旅程名稱（選填）",
-  "lostLineHint": "輸入電話號碼"
+  "lostLineHint": "輸入電話號碼",
+  "statementReadingFile": "正在讀取 {name}",
+  "statementFileOf": "第 {number} 份對帳單，共 {total} 份",
+  "statementPageOf": "第 {page} 頁，共 {total} 頁",
+  "statementPaymentsFound": "{count, plural, other{找到 {count} 筆付款}}"
 }

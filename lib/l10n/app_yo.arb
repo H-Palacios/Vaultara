@@ -2433,7 +2433,7 @@
   "subcategoryPetVaccinations": "Abẹ́rẹ́ àjẹsára ẹran ọ̀sìn",
   "subcategoryPetLicences": "Ìwé àṣẹ ẹran ọ̀sìn",
   "subcategoryPetMicrochips": "Ìforúkọsílẹ̀ microchip",
-  "subcategoryPetInsurances": "Ìdánilójú ẹran ọ̀sìn",
+  "subcategoryPetInsurances": "Iṣeduro ẹran ọ̀sìn",
   "subcategoryPetPassports": "Ìwé ìrìnnà ẹran ọ̀sìn",
   "petsTitle": "Ẹran ọ̀sìn",
   "petsTileSubtitle": "Ìwé, microchip àti dókítà ẹranko fún ẹran ọ̀sìn kọ̀ọ̀kan",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "A ń ka ìwé náà lórí fóònù yìí. A kì í tọ́jú rẹ̀, a kì í sì í fi ránṣẹ́.",
   "findPaymentsTip": "Yan PDF láti inú áàpù báńkì rẹ, tàbí pín in láti ibẹ̀ sí Vaultara. Bí oṣù tí o yàn bá ṣe pọ̀ tó, bẹ́ẹ̀ ni ohun tí a máa rí ṣe máa pọ̀ tó. O lè yan fáìlì púpọ̀ lẹ́ẹ̀kan náà.",
   "findPaymentsPick": "Yan àwọn ìwé àkọsílẹ̀",
-  "findPaymentsReading": "A ń ka ojú ìwé {page}",
   "findPaymentsNothing": "A kò rí owó sísan tó ń padà wá. Gbìyànjú oṣù púpọ̀ sí i.",
   "findPaymentsPassword": "Ìwé yìí nílò ọ̀rọ̀ aṣínà rẹ̀. Tún yàn án kí o sì tẹ ọ̀rọ̀ aṣínà náà.",
   "findPaymentsUnreadable": "A kò lè ka owó sísan kankan nínú fáìlì yìí. Gbìyànjú PDF láti inú áàpù báńkì rẹ.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "Tẹ ọ̀rọ̀ aṣínà náà lẹ́ẹ̀kansí",
   "photoLockConfirmHint": "Tẹ ẹgbẹ́ ìkẹyìn",
   "tripNameHint": "Tẹ orúkọ ìrìn àjò (kò pọn dandan)",
-  "lostLineHint": "Tẹ nọ́ńbà fóònù"
+  "lostLineHint": "Tẹ nọ́ńbà fóònù",
+  "statementReadingFile": "A ń ka {name}",
+  "statementFileOf": "Ìwé {number} nínú {total}",
+  "statementPageOf": "Ojú ìwé {page} nínú {total}",
+  "statementPaymentsFound": "{count, plural, other{A rí ìsanwó {count}}}"
 }

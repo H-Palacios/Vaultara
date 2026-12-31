@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Matkustus ja maahanmuutto",
   "categoryBankingAndCards": "Pankki ja kortit",
   "categoryInsuranceAndCover": "Vakuutus ja turva",
-  "categoryWorkAndProfessional": "Työ ja ammatillinen",
+  "categoryWorkAndProfessional": "Työ ja ammatti",
   "categoryPropertyAndHousing": "Kiinteistöt ja asuminen",
   "subcategoryPassports": "Passit",
   "subcategoryIdCards": "Henkilökortit",
@@ -2431,7 +2431,7 @@
   "tourBusiness3Body": "Joka kuukausi raportti näyttää, mikä on voimassa, mikä päättymässä ja mitä puuttuu.",
   "tourBusiness4Title": "Pyydä päivitystä",
   "tourBusiness4Body": "Lähetä linkki, niin henkilöstö lataa uusitun asiakirjan itse.",
-  "categoryHealthAndMedical": "Terveys ja lääkinnällinen",
+  "categoryHealthAndMedical": "Terveys ja lääkintä",
   "categoryMembershipsAndSubscriptions": "Jäsenyydet ja tilaukset",
   "categoryPetsAndAnimals": "Lemmikit ja eläimet",
   "subcategoryFirearmLicences": "Aseluvat",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "Tiliote luetaan tässä puhelimessa. Sitä ei tallenneta eikä lähetetä.",
   "findPaymentsTip": "Valitse PDF pankkisi sovelluksesta tai jaa se sieltä Vaultaraan. Mitä enemmän kuukausia valitset, sitä enemmän löytyy. Voit valita useita tiedostoja kerralla.",
   "findPaymentsPick": "Valitse tiliotteet",
-  "findPaymentsReading": "Luetaan sivua {page}",
   "findPaymentsNothing": "Toistuvia maksuja ei löytynyt. Kokeile useampaa kuukautta.",
   "findPaymentsPassword": "Tämä tiliote tarvitsee salasanan. Valitse se uudelleen ja anna salasana.",
   "findPaymentsUnreadable": "Tästä tiedostosta ei voitu lukea maksuja. Kokeile pankkisi sovelluksen PDF-tiedostoa.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Anna salasana uudelleen",
   "photoLockConfirmHint": "Anna viimeinen ryhmä",
   "tripNameHint": "Anna matkan nimi (valinnainen)",
-  "lostLineHint": "Anna puhelinnumero"
+  "lostLineHint": "Anna puhelinnumero",
+  "statementReadingFile": "Luetaan tiedostoa {name}",
+  "statementFileOf": "Tiliote {number}/{total}",
+  "statementPageOf": "Sivu {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{Löytyi 1 maksu} other{Löytyi {count} maksua}}"
 }

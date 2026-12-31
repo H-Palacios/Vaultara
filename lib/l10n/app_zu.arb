@@ -2420,7 +2420,7 @@
   "subcategoryMedicalCertificates": "Izitifiketi zezokwelapha",
   "subcategoryGymMemberships": "Ubulungu bejimu",
   "subcategoryClubMemberships": "Ubulungu bekilabhu",
-  "subcategorySubscriptions": "Okubhalisile",
+  "subcategorySubscriptions": "Okubhaliselwe",
   "subcategoryWarranties": "Iziqinisekiso",
   "subcategoryPetVaccinations": "Imijovo yezilwane zasekhaya",
   "subcategoryPetLicences": "Amalayisense ezilwane zasekhaya",
@@ -4337,7 +4337,6 @@
   "findPaymentsPrivate": "Isitatimende sifundwa kule foni. Asilondolozwa futhi asithunyelwa.",
   "findPaymentsTip": "Khetha i-PDF ku-app yebhange lakho, noma yabelane ngayo usuka lapho uye ku-Vaultara. Uma ukhetha izinyanga eziningi, kutholakala okuningi. Ungakhetha amafayela amaningana ngesikhathi esisodwa.",
   "findPaymentsPick": "Khetha izitatimende",
-  "findPaymentsReading": "Kufundwa ikhasi {page}",
   "findPaymentsNothing": "Azikho izinkokhelo eziphindaphindayo ezitholakele. Zama izinyanga eziningi.",
   "findPaymentsPassword": "Lesi sitatimende sidinga iphasiwedi yaso. Sikhethe futhi bese ufaka iphasiwedi.",
   "findPaymentsUnreadable": "Azikho izinkokhelo ezifundekile kuleli fayela. Zama i-PDF evela ku-app yebhange lakho.",
@@ -4402,5 +4401,9 @@
   "passwordAgainHint": "Faka iphasiwedi futhi",
   "photoLockConfirmHint": "Faka iqembu lokugcina",
   "tripNameHint": "Faka igama lohambo (akuphoqelekile)",
-  "lostLineHint": "Faka inombolo yocingo"
+  "lostLineHint": "Faka inombolo yocingo",
+  "statementReadingFile": "Kufundwa {name}",
+  "statementFileOf": "Isitatimende {number}/{total}",
+  "statementPageOf": "Ikhasi {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{Kutholwe inkokhelo e-1} other{Kutholwe izinkokhelo ezingu-{count}}}"
 }

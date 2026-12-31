@@ -80,7 +80,7 @@
   "subcategoryResidencePermits": "滞在許可証",
   "subcategoryDrivingLicences": "運転免許証",
   "subcategoryVehicleRegistrations": "車両登録",
-  "subcategoryRoadworthyCertificates": "車検証明書",
+  "subcategoryRoadworthyCertificates": "車検証",
   "subcategoryVisas": "ビザ",
   "subcategoryStudyPermits": "留学許可",
   "subcategoryWorkPermits": "就労許可",
@@ -4357,7 +4357,6 @@
   "findPaymentsPrivate": "明細はこの端末で読み取ります。保存も送信もされません。",
   "findPaymentsTip": "銀行アプリのPDFを選ぶか、銀行アプリからVaultaraに共有してください。選ぶ月数が多いほど、多く見つかります。一度に複数のファイルを選べます。",
   "findPaymentsPick": "明細を選ぶ",
-  "findPaymentsReading": "{page}ページ目を読み取り中",
   "findPaymentsNothing": "繰り返しの支払いは見つかりませんでした。期間を長くしてお試しください。",
   "findPaymentsPassword": "この明細にはパスワードが必要です。もう一度選んでパスワードを入力してください。",
   "findPaymentsUnreadable": "このファイルから支払いを読み取れませんでした。銀行アプリのPDFをお試しください。",
@@ -4422,5 +4421,9 @@
   "passwordAgainHint": "パスワードをもう一度入力",
   "photoLockConfirmHint": "最後のグループを入力",
   "tripNameHint": "旅行名を入力（任意）",
-  "lostLineHint": "電話番号を入力"
+  "lostLineHint": "電話番号を入力",
+  "statementReadingFile": "{name}を読み取っています",
+  "statementFileOf": "明細 {number}/{total}",
+  "statementPageOf": "{page}/{total}ページ",
+  "statementPaymentsFound": "{count, plural, other{{count}件の支払いが見つかりました}}"
 }

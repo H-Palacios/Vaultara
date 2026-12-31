@@ -73,7 +73,7 @@
   "categoryTravelAndImmigration": "Putovanja i imigracija",
   "categoryBankingAndCards": "Bankarstvo i kartice",
   "categoryInsuranceAndCover": "Osiguranje i pokriće",
-  "categoryWorkAndProfessional": "Rad i profesionalno",
+  "categoryWorkAndProfessional": "Posao i profesija",
   "categoryPropertyAndHousing": "Nekretnine i stanovanje",
   "subcategoryPassports": "Pasoši",
   "subcategoryIdCards": "Lične karte",
@@ -92,7 +92,7 @@
   "subcategoryHealthInsurances": "Zdravstveno osiguranje",
   "subcategoryTravelInsurances": "Putno osiguranje",
   "subcategoryProfessionalLicences": "Profesionalne licence",
-  "subcategoryWorkAccessCards": "Kartice za pristup radu",
+  "subcategoryWorkAccessCards": "Kartice za pristup radnom mjestu",
   "subcategoryLeaseAgreements": "Ugovori o zakupu",
   "subcategoryAccessCardsAndTags": "Kartice i oznake za pristup",
   "searchCategories": "Pretraži kategorije",
@@ -4376,7 +4376,6 @@
   "findPaymentsPrivate": "Izvod se čita na ovom telefonu. Ne čuva se i ne šalje.",
   "findPaymentsTip": "Odaberite PDF iz aplikacije vaše banke ili ga odatle podijelite u Vaultara. Što više mjeseci odaberete, to se više pronađe. Možete odabrati više datoteka odjednom.",
   "findPaymentsPick": "Odaberi izvode",
-  "findPaymentsReading": "Čita se stranica {page}",
   "findPaymentsNothing": "Nisu pronađena plaćanja koja se ponavljaju. Probajte više mjeseci.",
   "findPaymentsPassword": "Za ovaj izvod je potrebna lozinka. Odaberite ga ponovo i unesite lozinku.",
   "findPaymentsUnreadable": "U ovoj datoteci nije bilo moguće pročitati plaćanja. Probajte PDF iz aplikacije vaše banke.",
@@ -4441,5 +4440,9 @@
   "passwordAgainHint": "Unesite lozinku ponovo",
   "photoLockConfirmHint": "Unesite posljednju grupu",
   "tripNameHint": "Unesite naziv putovanja (nije obavezno)",
-  "lostLineHint": "Unesite broj telefona"
+  "lostLineHint": "Unesite broj telefona",
+  "statementReadingFile": "Čita se {name}",
+  "statementFileOf": "Izvod {number} od {total}",
+  "statementPageOf": "Stranica {page} od {total}",
+  "statementPaymentsFound": "{count, plural, one{Pronađeno {count} plaćanje} few{Pronađena {count} plaćanja} other{Pronađeno {count} plaćanja}}"
 }

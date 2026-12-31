@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Perjalanan dan imigrasi",
   "categoryBankingAndCards": "Perbankan dan kartu",
   "categoryInsuranceAndCover": "Asuransi dan perlindungan",
-  "categoryWorkAndProfessional": "Pekerjaan dan profesional",
+  "categoryWorkAndProfessional": "Pekerjaan dan profesi",
   "categoryPropertyAndHousing": "Properti dan perumahan",
   "subcategoryPassports": "Paspor",
   "subcategoryIdCards": "Kartu identitas",
@@ -4350,7 +4350,6 @@
   "findPaymentsPrivate": "Rekening koran dibaca di ponsel ini. Tidak disimpan dan tidak dikirim.",
   "findPaymentsTip": "Pilih PDF dari aplikasi bank Anda, atau bagikan dari sana ke Vaultara. Makin banyak bulan yang Anda pilih, makin banyak yang ditemukan. Anda bisa memilih beberapa file sekaligus.",
   "findPaymentsPick": "Pilih rekening koran",
-  "findPaymentsReading": "Membaca halaman {page}",
   "findPaymentsNothing": "Tidak ditemukan pembayaran berulang. Coba lebih banyak bulan.",
   "findPaymentsPassword": "Rekening koran ini memerlukan kata sandinya. Pilih lagi dan masukkan kata sandi.",
   "findPaymentsUnreadable": "Tidak ada pembayaran yang bisa dibaca di file ini. Coba PDF dari aplikasi bank Anda.",
@@ -4415,5 +4414,9 @@
   "passwordAgainHint": "Masukkan kata sandi lagi",
   "photoLockConfirmHint": "Masukkan grup terakhir",
   "tripNameHint": "Masukkan nama perjalanan (opsional)",
-  "lostLineHint": "Masukkan nomor telepon"
+  "lostLineHint": "Masukkan nomor telepon",
+  "statementReadingFile": "Membaca {name}",
+  "statementFileOf": "Rekening koran {number} dari {total}",
+  "statementPageOf": "Halaman {page} dari {total}",
+  "statementPaymentsFound": "{count, plural, other{{count} pembayaran ditemukan}}"
 }

@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "ໃບແຈ້ງຍອດຖືກອ່ານຢູ່ໃນໂທລະສັບນີ້. ບໍ່ໄດ້ບັນທຶກ ແລະ ບໍ່ໄດ້ສົ່ງ.",
   "findPaymentsTip": "ເລືອກ PDF ຈາກແອັບທະນາຄານຂອງທ່ານ ຫຼື ແບ່ງປັນຈາກບ່ອນນັ້ນໄປທີ່ Vaultara. ຍິ່ງເລືອກຫຼາຍເດືອນ ຍິ່ງພົບຫຼາຍ. ທ່ານເລືອກຫຼາຍໄຟລ໌ພ້ອມກັນໄດ້.",
   "findPaymentsPick": "ເລືອກໃບແຈ້ງຍອດ",
-  "findPaymentsReading": "ກຳລັງອ່ານໜ້າ {page}",
   "findPaymentsNothing": "ບໍ່ພົບການຈ່າຍທີ່ຊ້ຳກັນ. ລອງຫຼາຍເດືອນຂຶ້ນ.",
   "findPaymentsPassword": "ໃບແຈ້ງຍອດນີ້ຕ້ອງການລະຫັດຜ່ານ. ເລືອກມັນອີກຄັ້ງ ແລ້ວປ້ອນລະຫັດຜ່ານ.",
   "findPaymentsUnreadable": "ອ່ານການຈ່າຍໃນໄຟລ໌ນີ້ບໍ່ໄດ້. ລອງ PDF ຈາກແອັບທະນາຄານຂອງທ່ານ.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "ປ້ອນລະຫັດຜ່ານອີກຄັ້ງ",
   "photoLockConfirmHint": "ປ້ອນກຸ່ມສຸດທ້າຍ",
   "tripNameHint": "ປ້ອນຊື່ການເດີນທາງ (ບໍ່ບັງຄັບ)",
-  "lostLineHint": "ປ້ອນເບີໂທລະສັບ"
+  "lostLineHint": "ປ້ອນເບີໂທລະສັບ",
+  "statementReadingFile": "ກຳລັງອ່ານ {name}",
+  "statementFileOf": "ໃບແຈ້ງຍອດ {number} ຈາກ {total}",
+  "statementPageOf": "ໜ້າ {page} ຈາກ {total}",
+  "statementPaymentsFound": "{count, plural, other{ພົບການຈ່າຍເງິນ {count} ລາຍການ}}"
 }

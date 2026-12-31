@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "Дозволи на проживання",
   "subcategoryDrivingLicences": "Водійські посвідчення",
   "subcategoryVehicleRegistrations": "Реєстрація транспортних засобів",
-  "subcategoryRoadworthyCertificates": "Сертифікати придатності",
+  "subcategoryRoadworthyCertificates": "Документи про техогляд",
   "subcategoryVisas": "Візи",
   "subcategoryStudyPermits": "Дозволи на навчання",
   "subcategoryWorkPermits": "Дозволи на роботу",
@@ -85,7 +85,7 @@
   "subcategoryHealthInsurances": "Медичне страхування",
   "subcategoryTravelInsurances": "Туристичне страхування",
   "subcategoryProfessionalLicences": "Професійні ліцензії",
-  "subcategoryWorkAccessCards": "Картки доступу до роботи",
+  "subcategoryWorkAccessCards": "Перепустки на роботу",
   "subcategoryLeaseAgreements": "Договори оренди",
   "subcategoryAccessCardsAndTags": "Картки та мітки доступу",
   "searchCategories": "Пошук категорій",
@@ -4362,7 +4362,6 @@
   "findPaymentsPrivate": "Виписка читається на цьому телефоні. Вона не зберігається і не надсилається.",
   "findPaymentsTip": "Виберіть PDF із застосунку свого банку або поділіться ним звідти з Vaultara. Що більше місяців ви виберете, то більше знайдеться. Можна вибрати кілька файлів одразу.",
   "findPaymentsPick": "Вибрати виписки",
-  "findPaymentsReading": "Читається сторінка {page}",
   "findPaymentsNothing": "Повторюваних платежів не знайдено. Спробуйте більше місяців.",
   "findPaymentsPassword": "Для цієї виписки потрібен пароль. Виберіть її ще раз і введіть пароль.",
   "findPaymentsUnreadable": "Не вдалося прочитати платежі в цьому файлі. Спробуйте PDF із застосунку свого банку.",
@@ -4427,5 +4426,9 @@
   "passwordAgainHint": "Введіть пароль ще раз",
   "photoLockConfirmHint": "Введіть останню групу",
   "tripNameHint": "Введіть назву поїздки (необов'язково)",
-  "lostLineHint": "Введіть номер телефону"
+  "lostLineHint": "Введіть номер телефону",
+  "statementReadingFile": "Читається {name}",
+  "statementFileOf": "Виписка {number} з {total}",
+  "statementPageOf": "Сторінка {page} з {total}",
+  "statementPaymentsFound": "{count, plural, one{Знайдено {count} платіж} few{Знайдено {count} платежі} many{Знайдено {count} платежів} other{Знайдено {count} платежу}}"
 }

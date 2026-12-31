@@ -69,7 +69,7 @@
   "incorrectPassword": "Kalmar sirri ba daidai ba",
   "signIn": "Shiga",
   "categoryPersonalIdentification": "Shaidar kai",
-  "categoryDrivingAndVehicles": "Tuki da motoci",
+  "categoryDrivingAndVehicles": "Tuƙi da motoci",
   "categoryTravelAndImmigration": "Tafiya da shige da fice",
   "categoryBankingAndCards": "Harkokin banki da katuna",
   "categoryInsuranceAndCover": "Inshora da kariya",
@@ -78,7 +78,7 @@
   "subcategoryPassports": "Fasfo",
   "subcategoryIdCards": "Katunan shaida",
   "subcategoryResidencePermits": "Izinin zama",
-  "subcategoryDrivingLicences": "Lasin tuki",
+  "subcategoryDrivingLicences": "Lasisin tuƙi",
   "subcategoryVehicleRegistrations": "Rajistar motoci",
   "subcategoryRoadworthyCertificates": "Takardun cancanta na mota",
   "subcategoryVisas": "Biza",
@@ -4357,7 +4357,6 @@
   "findPaymentsPrivate": "Ana karanta bayanin a wannan waya. Ba a adana shi kuma ba a aika shi.",
   "findPaymentsTip": "Zaɓi PDF daga manhajar bankinka, ko ka tura shi daga can zuwa Vaultara. Yawan watannin da ka zaɓa, yawan abin da za a samu. Za ka iya zaɓar fayiloli da yawa lokaci guda.",
   "findPaymentsPick": "Zaɓi bayanan asusu",
-  "findPaymentsReading": "Ana karanta shafi na {page}",
   "findPaymentsNothing": "Ba a sami biyan da yake maimaituwa ba. Gwada ƙarin watanni.",
   "findPaymentsPassword": "Wannan bayanin asusu yana buƙatar kalmar sirrinsa. Sake zaɓar shi ka shigar da kalmar sirrin.",
   "findPaymentsUnreadable": "Ba a iya karanta biya a wannan fayil ba. Gwada PDF daga manhajar bankinka.",
@@ -4422,5 +4421,9 @@
   "passwordAgainHint": "Shigar da kalmar sirri kuma",
   "photoLockConfirmHint": "Shigar da rukuni na ƙarshe",
   "tripNameHint": "Shigar da sunan tafiya (zaɓi)",
-  "lostLineHint": "Shigar da lambar waya"
+  "lostLineHint": "Shigar da lambar waya",
+  "statementReadingFile": "Ana karanta {name}",
+  "statementFileOf": "Bayanin asusu {number} cikin {total}",
+  "statementPageOf": "Shafi na {page} cikin {total}",
+  "statementPaymentsFound": "{count, plural, one{An sami biya 1} other{An sami biya {count}}}"
 }

@@ -85,7 +85,7 @@
   "subcategoryHealthInsurances": "ประกันสุขภาพ",
   "subcategoryTravelInsurances": "ประกันการเดินทาง",
   "subcategoryProfessionalLicences": "ใบอนุญาตวิชาชีพ",
-  "subcategoryWorkAccessCards": "บัตรผ่านการทำงาน",
+  "subcategoryWorkAccessCards": "บัตรผ่านเข้าที่ทำงาน",
   "subcategoryLeaseAgreements": "สัญญาเช่า",
   "subcategoryAccessCardsAndTags": "บัตรและแท็กการเข้าใช้งาน",
   "searchCategories": "ค้นหาหมวดหมู่",
@@ -4362,7 +4362,6 @@
   "findPaymentsPrivate": "รายการเดินบัญชีถูกอ่านในโทรศัพท์เครื่องนี้ ไม่มีการบันทึกหรือส่งออกไป",
   "findPaymentsTip": "เลือก PDF จากแอปธนาคารของคุณ หรือแชร์จากที่นั่นไปยัง Vaultara ยิ่งเลือกหลายเดือนก็ยิ่งพบมากขึ้น คุณเลือกหลายไฟล์พร้อมกันได้",
   "findPaymentsPick": "เลือกรายการเดินบัญชี",
-  "findPaymentsReading": "กำลังอ่านหน้า {page}",
   "findPaymentsNothing": "ไม่พบการชำระเงินที่เกิดซ้ำ ลองใช้หลายเดือนขึ้น",
   "findPaymentsPassword": "รายการเดินบัญชีนี้ต้องใช้รหัสผ่าน เลือกอีกครั้งแล้วป้อนรหัสผ่าน",
   "findPaymentsUnreadable": "อ่านการชำระเงินในไฟล์นี้ไม่ได้ ลองใช้ PDF จากแอปธนาคารของคุณ",
@@ -4427,5 +4426,9 @@
   "passwordAgainHint": "ป้อนรหัสผ่านอีกครั้ง",
   "photoLockConfirmHint": "ป้อนกลุ่มสุดท้าย",
   "tripNameHint": "ป้อนชื่อทริป (ไม่บังคับ)",
-  "lostLineHint": "ป้อนหมายเลขโทรศัพท์"
+  "lostLineHint": "ป้อนหมายเลขโทรศัพท์",
+  "statementReadingFile": "กำลังอ่าน {name}",
+  "statementFileOf": "รายการเดินบัญชีที่ {number} จาก {total}",
+  "statementPageOf": "หน้า {page} จาก {total}",
+  "statementPaymentsFound": "{count, plural, other{พบการชำระเงิน {count} รายการ}}"
 }

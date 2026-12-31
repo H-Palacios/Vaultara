@@ -73,7 +73,7 @@
   "categoryTravelAndImmigration": "Reisimine ja immigratsioon",
   "categoryBankingAndCards": "Pangandus ja kaardid",
   "categoryInsuranceAndCover": "Kindlustus ja kaitse",
-  "categoryWorkAndProfessional": "Töö ja professionaalne",
+  "categoryWorkAndProfessional": "Töö ja elukutse",
   "categoryPropertyAndHousing": "Kinnisvara ja eluasemed",
   "subcategoryPassports": "Passid",
   "subcategoryIdCards": "Isikutunnistused",
@@ -4471,7 +4471,6 @@
   "findPaymentsPrivate": "Väljavõtet loetakse selles telefonis. Seda ei salvestata ega saadeta.",
   "findPaymentsTip": "Vali PDF oma panga rakendusest või jaga seda sealt Vaultaraga. Mida rohkem kuid valid, seda rohkem leitakse. Saad valida korraga mitu faili.",
   "findPaymentsPick": "Vali väljavõtted",
-  "findPaymentsReading": "Loen lehte {page}",
   "findPaymentsNothing": "Korduvaid makseid ei leitud. Proovi rohkemate kuudega.",
   "findPaymentsPassword": "See väljavõte vajab parooli. Vali see uuesti ja sisesta parool.",
   "findPaymentsUnreadable": "Sellest failist ei saanud makseid lugeda. Proovi oma panga rakenduse PDF-faili.",
@@ -4536,5 +4535,9 @@
   "passwordAgainHint": "Sisesta parool uuesti",
   "photoLockConfirmHint": "Sisesta viimane rühm",
   "tripNameHint": "Sisesta reisi nimi (valikuline)",
-  "lostLineHint": "Sisesta telefoninumber"
+  "lostLineHint": "Sisesta telefoninumber",
+  "statementReadingFile": "Loen faili {name}",
+  "statementFileOf": "Väljavõte {number}/{total}",
+  "statementPageOf": "Leht {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{Leiti 1 makse} other{Leiti {count} makset}}"
 }

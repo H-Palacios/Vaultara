@@ -73,7 +73,7 @@
   "categoryTravelAndImmigration": "Paglalakbay at imigrasyon",
   "categoryBankingAndCards": "Pagbabangko at mga card",
   "categoryInsuranceAndCover": "Seguro at proteksyon",
-  "categoryWorkAndProfessional": "Trabaho at propesyonal",
+  "categoryWorkAndProfessional": "Trabaho at propesyon",
   "categoryPropertyAndHousing": "Ari-arian at pabahay",
   "subcategoryPassports": "Mga pasaporte",
   "subcategoryIdCards": "Mga ID card",
@@ -4357,7 +4357,6 @@
   "findPaymentsPrivate": "Binabasa ang statement sa teleponong ito. Hindi ito sine-save at hindi ipinapadala.",
   "findPaymentsTip": "Piliin ang PDF mula sa app ng bangko mo, o i-share ito mula roon papunta sa Vaultara. Kapag mas maraming buwan ang pinili mo, mas marami ang mahahanap. Puwede kang pumili ng ilang file nang sabay.",
   "findPaymentsPick": "Pumili ng mga statement",
-  "findPaymentsReading": "Binabasa ang pahina {page}",
   "findPaymentsNothing": "Walang nakitang bayad na umuulit. Subukan ang mas maraming buwan.",
   "findPaymentsPassword": "Kailangan ng statement na ito ang password nito. Piliin ito ulit at ilagay ang password.",
   "findPaymentsUnreadable": "Walang nabasang bayad sa file na ito. Subukan ang PDF mula sa app ng bangko mo.",
@@ -4422,5 +4421,9 @@
   "passwordAgainHint": "Ilagay ulit ang password",
   "photoLockConfirmHint": "Ilagay ang huling grupo",
   "tripNameHint": "Ilagay ang pangalan ng biyahe (opsyonal)",
-  "lostLineHint": "Ilagay ang numero ng telepono"
+  "lostLineHint": "Ilagay ang numero ng telepono",
+  "statementReadingFile": "Binabasa ang {name}",
+  "statementFileOf": "Statement {number} ng {total}",
+  "statementPageOf": "Pahina {page} ng {total}",
+  "statementPaymentsFound": "{count, plural, one{{count} bayad ang nahanap} other{{count} bayad ang nahanap}}"
 }

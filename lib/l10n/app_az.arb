@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "Çıxarış bu telefonda oxunur. Saxlanmır və göndərilmir.",
   "findPaymentsTip": "Bank tətbiqinizdən PDF faylını seçin və ya oradan Vaultara ilə paylaşın. Nə qədər çox ay seçsəniz, o qədər çox tapılır. Bir dəfəyə bir neçə fayl seçə bilərsiniz.",
   "findPaymentsPick": "Çıxarışları seç",
-  "findPaymentsReading": "{page}-ci səhifə oxunur",
   "findPaymentsNothing": "Təkrarlanan ödəniş tapılmadı. Daha çox ay sınayın.",
   "findPaymentsPassword": "Bu çıxarış üçün şifrə lazımdır. Onu yenidən seçin və şifrəni daxil edin.",
   "findPaymentsUnreadable": "Bu faylda ödənişləri oxumaq olmadı. Bank tətbiqinizdən PDF faylını sınayın.",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "Parolu yenidən daxil edin",
   "photoLockConfirmHint": "Son qrupu daxil edin",
   "tripNameHint": "Səfərin adını daxil edin (könüllü)",
-  "lostLineHint": "Telefon nömrəsini daxil edin"
+  "lostLineHint": "Telefon nömrəsini daxil edin",
+  "statementReadingFile": "{name} oxunur",
+  "statementFileOf": "Çıxarış {number}/{total}",
+  "statementPageOf": "Səhifə {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{1 ödəniş tapıldı} other{{count} ödəniş tapıldı}}"
 }

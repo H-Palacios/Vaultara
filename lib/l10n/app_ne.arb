@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "यात्रा र आप्रवासन",
   "categoryBankingAndCards": "बैंकिङ र कार्डहरू",
   "categoryInsuranceAndCover": "बीमा र सुरक्षा",
-  "categoryWorkAndProfessional": "काम र व्यावसायिक",
+  "categoryWorkAndProfessional": "काम र पेसा",
   "categoryPropertyAndHousing": "सम्पत्ति र आवास",
   "subcategoryPassports": "पासपोर्ट",
   "subcategoryIdCards": "परिचय पत्र",
@@ -2433,8 +2433,8 @@
   "subcategoryPetVaccinations": "घरपालुवा जनावरको खोप",
   "subcategoryPetLicences": "घरपालुवा जनावरको इजाजतपत्र",
   "subcategoryPetMicrochips": "माइक्रोचिप दर्ता",
-  "subcategoryPetInsurances": "घरपालुवा जनावरको बिमा",
-  "subcategoryPetPassports": "घरपालुवा जनावरको राहदानी",
+  "subcategoryPetInsurances": "घरपालुवा जनावरको बीमा",
+  "subcategoryPetPassports": "घरपालुवा जनावरको पासपोर्ट",
   "petsTitle": "घरपालुवा जनावर",
   "petsTileSubtitle": "हरेक घरपालुवा जनावरका कागजात, माइक्रोचिप र पशु चिकित्सक",
   "petsNotMembers": "घरपालुवा जनावर तपाईंका सदस्यमा गनिँदैनन्।",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "स्टेटमेन्ट यही फोनमा पढिन्छ। यो सुरक्षित गरिँदैन र पठाइँदैन।",
   "findPaymentsTip": "आफ्नो बैंकको एपबाट PDF छान्नुहोस्, वा त्यहीँबाट Vaultara मा सेयर गर्नुहोस्। जति धेरै महिना छान्नुहुन्छ, त्यति धेरै भेटिन्छ। तपाईं एकै पटक धेरै फाइल छान्न सक्नुहुन्छ।",
   "findPaymentsPick": "स्टेटमेन्ट छान्नुहोस्",
-  "findPaymentsReading": "पृष्ठ {page} पढ्दै",
   "findPaymentsNothing": "दोहोरिने भुक्तानी भेटिएन। थप महिना प्रयास गर्नुहोस्।",
   "findPaymentsPassword": "यो स्टेटमेन्टलाई यसको पासवर्ड चाहिन्छ। फेरि छान्नुहोस् र पासवर्ड प्रविष्ट गर्नुहोस्।",
   "findPaymentsUnreadable": "यो फाइलमा भुक्तानी पढ्न सकिएन। आफ्नो बैंकको एपको PDF प्रयास गर्नुहोस्।",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "पासवर्ड फेरि प्रविष्ट गर्नुहोस्",
   "photoLockConfirmHint": "अन्तिम समूह प्रविष्ट गर्नुहोस्",
   "tripNameHint": "यात्राको नाम प्रविष्ट गर्नुहोस् (ऐच्छिक)",
-  "lostLineHint": "फोन नम्बर प्रविष्ट गर्नुहोस्"
+  "lostLineHint": "फोन नम्बर प्रविष्ट गर्नुहोस्",
+  "statementReadingFile": "{name} पढ्दै",
+  "statementFileOf": "{total} मध्ये स्टेटमेन्ट {number}",
+  "statementPageOf": "{total} मध्ये पृष्ठ {page}",
+  "statementPaymentsFound": "{count, plural, one{1 भुक्तानी भेटियो} other{{count} भुक्तानी भेटिए}}"
 }

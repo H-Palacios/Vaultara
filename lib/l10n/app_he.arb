@@ -73,7 +73,7 @@
   "subcategoryResidencePermits": "אישורי שהייה",
   "subcategoryDrivingLicences": "רישיונות נהיגה",
   "subcategoryVehicleRegistrations": "רישום כלי רכב",
-  "subcategoryRoadworthyCertificates": "אישורי כשירות",
+  "subcategoryRoadworthyCertificates": "אישורי טסט לרכב",
   "subcategoryVisas": "אשרות",
   "subcategoryStudyPermits": "אישורי לימודים",
   "subcategoryWorkPermits": "אישורי עבודה",
@@ -4350,7 +4350,6 @@
   "findPaymentsPrivate": "דף החשבון נקרא בטלפון הזה. הוא לא נשמר ולא נשלח.",
   "findPaymentsTip": "בחרו את קובץ ה-PDF מאפליקציית הבנק שלכם, או שתפו אותו משם אל Vaultara. ככל שתבחרו יותר חודשים, כך יימצא יותר. אפשר לבחור כמה קבצים בבת אחת.",
   "findPaymentsPick": "בחירת דפי חשבון",
-  "findPaymentsReading": "קורא את עמוד {page}",
   "findPaymentsNothing": "לא נמצאו תשלומים חוזרים. נסו יותר חודשים.",
   "findPaymentsPassword": "לדף החשבון הזה דרושה הסיסמה שלו. בחרו אותו שוב והזינו את הסיסמה.",
   "findPaymentsUnreadable": "לא ניתן היה לקרוא תשלומים בקובץ הזה. נסו את קובץ ה-PDF מאפליקציית הבנק שלכם.",
@@ -4415,5 +4414,9 @@
   "passwordAgainHint": "הזינו את הסיסמה שוב",
   "photoLockConfirmHint": "הזינו את הקבוצה האחרונה",
   "tripNameHint": "הזינו את שם הנסיעה (אופציונלי)",
-  "lostLineHint": "הזינו את מספר הטלפון"
+  "lostLineHint": "הזינו את מספר הטלפון",
+  "statementReadingFile": "קורא את {name}",
+  "statementFileOf": "דף חשבון {number} מתוך {total}",
+  "statementPageOf": "עמוד {page} מתוך {total}",
+  "statementPaymentsFound": "{count, plural, one{נמצא תשלום אחד} two{נמצאו שני תשלומים} other{נמצאו {count} תשלומים}}"
 }

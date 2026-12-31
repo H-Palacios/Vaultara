@@ -85,7 +85,7 @@
   "subcategoryStudyPermits": "Studijní povolení",
   "subcategoryWorkPermits": "Pracovní povolení",
   "subcategoryDebitAndCreditCards": "Debetní a kreditní karty",
-  "subcategoryStoreCards": "Obchodní karty",
+  "subcategoryStoreCards": "Karty obchodů",
   "subcategoryVehicleInsurances": "Pojištění vozidel",
   "subcategoryPropertyInsurances": "Pojištění majetku",
   "subcategoryLifeInsurances": "Životní pojištění",
@@ -4376,7 +4376,6 @@
   "findPaymentsPrivate": "Výpis se čte v tomto telefonu. Neukládá se a nikam se neposílá.",
   "findPaymentsTip": "Vyberte PDF z aplikace své banky nebo ho odtud sdílejte do Vaultara. Čím více měsíců vyberete, tím více se najde. Můžete vybrat několik souborů najednou.",
   "findPaymentsPick": "Vybrat výpisy",
-  "findPaymentsReading": "Čte se strana {page}",
   "findPaymentsNothing": "Nenašly se žádné opakované platby. Zkuste více měsíců.",
   "findPaymentsPassword": "Tento výpis potřebuje heslo. Vyberte ho znovu a zadejte heslo.",
   "findPaymentsUnreadable": "V tomto souboru se nepodařilo přečíst žádné platby. Zkuste PDF z aplikace své banky.",
@@ -4441,5 +4440,9 @@
   "passwordAgainHint": "Zadejte heslo znovu",
   "photoLockConfirmHint": "Zadejte poslední skupinu",
   "tripNameHint": "Zadejte název cesty (volitelné)",
-  "lostLineHint": "Zadejte telefonní číslo"
+  "lostLineHint": "Zadejte telefonní číslo",
+  "statementReadingFile": "Čte se {name}",
+  "statementFileOf": "Výpis {number} z {total}",
+  "statementPageOf": "Strana {page} z {total}",
+  "statementPaymentsFound": "{count, plural, one{Nalezena 1 platba} few{Nalezeny {count} platby} many{Nalezeno {count} platby} other{Nalezeno {count} plateb}}"
 }

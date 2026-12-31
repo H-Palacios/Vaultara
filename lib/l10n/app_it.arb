@@ -72,8 +72,8 @@
   "subcategoryIdCards": "Carte d’identità",
   "subcategoryResidencePermits": "Permessi di soggiorno",
   "subcategoryDrivingLicences": "Patenti di guida",
-  "subcategoryVehicleRegistrations": "Registrazioni dei veicoli",
-  "subcategoryRoadworthyCertificates": "Certificati di idoneità stradale",
+  "subcategoryVehicleRegistrations": "Immatricolazioni dei veicoli",
+  "subcategoryRoadworthyCertificates": "Certificati di revisione dei veicoli",
   "subcategoryVisas": "Visti",
   "subcategoryStudyPermits": "Permessi di studio",
   "subcategoryWorkPermits": "Permessi di lavoro",
@@ -4350,7 +4350,6 @@
   "findPaymentsPrivate": "L'estratto conto viene letto su questo telefono. Non viene salvato né inviato.",
   "findPaymentsTip": "Scegli il PDF dall'app della tua banca, oppure condividilo da lì con Vaultara. Più mesi scegli, più cose trova. Puoi scegliere più file insieme.",
   "findPaymentsPick": "Scegli estratti conto",
-  "findPaymentsReading": "Lettura della pagina {page}",
   "findPaymentsNothing": "Non sono stati trovati pagamenti che si ripetono. Prova con più mesi.",
   "findPaymentsPassword": "Questo estratto conto ha bisogno della sua password. Sceglilo di nuovo e inserisci la password.",
   "findPaymentsUnreadable": "In questo file non è stato possibile leggere pagamenti. Prova con il PDF dell'app della tua banca.",
@@ -4415,5 +4414,9 @@
   "passwordAgainHint": "Inserisci di nuovo la password",
   "photoLockConfirmHint": "Inserisci l'ultimo gruppo",
   "tripNameHint": "Inserisci il nome del viaggio (facoltativo)",
-  "lostLineHint": "Inserisci il numero di telefono"
+  "lostLineHint": "Inserisci il numero di telefono",
+  "statementReadingFile": "Lettura di {name}",
+  "statementFileOf": "Estratto conto {number} di {total}",
+  "statementPageOf": "Pagina {page} di {total}",
+  "statementPaymentsFound": "{count, plural, one{1 pagamento trovato} other{{count} pagamenti trovati}}"
 }

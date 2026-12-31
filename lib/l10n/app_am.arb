@@ -4383,7 +4383,6 @@
   "findPaymentsPrivate": "መግለጫው የሚነበበው በዚህ ስልክ ላይ ነው። አይቀመጥም፣ አይላክምም።",
   "findPaymentsTip": "ከባንክ መተግበሪያዎ PDF ይምረጡ፣ ወይም ከዚያ ወደ Vaultara ያጋሩት። ብዙ ወራት በመረጡ ቁጥር የበለጠ ይገኛል። በአንድ ጊዜ ብዙ ፋይሎችን መምረጥ ይችላሉ።",
   "findPaymentsPick": "መግለጫዎችን ይምረጡ",
-  "findPaymentsReading": "ገጽ {page} እየተነበበ ነው",
   "findPaymentsNothing": "የሚደጋገሙ ክፍያዎች አልተገኙም። ተጨማሪ ወራት ይሞክሩ።",
   "findPaymentsPassword": "ይህ መግለጫ የይለፍ ቃሉን ይፈልጋል። እንደገና ይምረጡትና የይለፍ ቃሉን ያስገቡ።",
   "findPaymentsUnreadable": "በዚህ ፋይል ውስጥ ክፍያዎች ሊነበቡ አልቻሉም። ከባንክ መተግበሪያዎ የPDF ፋይል ይሞክሩ።",
@@ -4448,5 +4447,9 @@
   "passwordAgainHint": "የይለፍ ቃሉን እንደገና ያስገቡ",
   "photoLockConfirmHint": "የመጨረሻውን ቡድን ያስገቡ",
   "tripNameHint": "የጉዞውን ስም ያስገቡ (አማራጭ)",
-  "lostLineHint": "የስልክ ቁጥሩን ያስገቡ"
+  "lostLineHint": "የስልክ ቁጥሩን ያስገቡ",
+  "statementReadingFile": "{name} በማንበብ ላይ",
+  "statementFileOf": "መግለጫ {number} ከ{total}",
+  "statementPageOf": "ገጽ {page} ከ{total}",
+  "statementPaymentsFound": "{count, plural, one{1 ክፍያ ተገኝቷል} other{{count} ክፍያዎች ተገኝተዋል}}"
 }

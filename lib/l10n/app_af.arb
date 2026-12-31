@@ -69,7 +69,7 @@
   "categoryTravelAndImmigration": "Reis en immigrasie",
   "categoryBankingAndCards": "Bankwese en kaarte",
   "categoryInsuranceAndCover": "Versekering en dekking",
-  "categoryWorkAndProfessional": "Werk en professioneel",
+  "categoryWorkAndProfessional": "Werk en beroep",
   "categoryPropertyAndHousing": "Eiendom en behuising",
   "subcategoryPassports": "Paspoorte",
   "subcategoryIdCards": "ID-kaarte",
@@ -2650,7 +2650,7 @@
   "savingsLeftOut": "Koste in geldeenhede sonder 'n koers word uitgelaat.",
   "savingsMonthly": "Sit sowat {amount} per maand opsy vir jou hernuwings.",
   "savingsSpent": "Hierdie jaar betaal",
-  "subcategoryPetCheckups": "Veearts-ondersoeke",
+  "subcategoryPetCheckups": "Veeartsondersoeke",
   "subcategoryPetTreatments": "Vlooi-, bosluis- en wurmbehandelings",
   "tourBusinessHistoryBody": "Sien wie gedeelde rekords bygevoeg, verander of uitgevee het, en voer dit uit as 'n PDF vir 'n oudit.",
   "tripEntryTitle": "Toegangsbesonderhede",
@@ -4383,7 +4383,6 @@
   "findPaymentsPrivate": "Die staat word op hierdie foon gelees. Dit word nie gestoor nie en nie gestuur nie.",
   "findPaymentsTip": "Kies die PDF uit jou bank se toep, of deel dit van daar af na Vaultara. Hoe meer maande jy kies, hoe meer word gevind. Jy kan verskeie lêers gelyk kies.",
   "findPaymentsPick": "Kies state",
-  "findPaymentsReading": "Lees bladsy {page}",
   "findPaymentsNothing": "Geen betalings wat terugkom is gevind nie. Probeer meer maande.",
   "findPaymentsPassword": "Hierdie staat se wagwoord is nodig. Kies dit weer en voer die wagwoord in.",
   "findPaymentsUnreadable": "Geen betalings kon in hierdie lêer gelees word nie. Probeer die PDF uit jou bank se toep.",
@@ -4448,5 +4447,9 @@
   "passwordAgainHint": "Voer die wagwoord weer in",
   "photoLockConfirmHint": "Voer die laaste groep in",
   "tripNameHint": "Voer die reisnaam in (opsioneel)",
-  "lostLineHint": "Voer die telefoonnommer in"
+  "lostLineHint": "Voer die telefoonnommer in",
+  "statementReadingFile": "Lees tans {name}",
+  "statementFileOf": "Staat {number} van {total}",
+  "statementPageOf": "Bladsy {page} van {total}",
+  "statementPaymentsFound": "{count, plural, one{1 betaling gevind} other{{count} betalings gevind}}"
 }

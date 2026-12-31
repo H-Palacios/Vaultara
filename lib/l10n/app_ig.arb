@@ -2583,7 +2583,7 @@
   "petCardTitle": "{name} · Kaadị anụ ụlọ",
   "petCareBody": "Tinye ncheta na-ekwughachi n'onwe ya.",
   "petCareCheckup": "Nlele dọkịta anụmanụ",
-  "petCareFlea": "Ọgwụ maka ụkwụ na akọrọ",
+  "petCareFlea": "Ọgwụ ụmụ ahụhụ",
   "petCareTitle": "Ncheta nlekọta",
   "petCareWorming": "Ọgwụ ikpuru",
   "petPlanAdd": "Tinye ụbọchị ndị a na ncheta m",
@@ -2618,7 +2618,7 @@
   "savingsMonthly": "Debe ihe dị ka {amount} kwa ọnwa maka mmeghari gị.",
   "savingsSpent": "Akwụrụ n'afọ a",
   "subcategoryPetCheckups": "Nlele dọkịta anụmanụ",
-  "subcategoryPetTreatments": "Ọgwụ maka ụkwụ, akọrọ na ikpuru",
+  "subcategoryPetTreatments": "Ọgwụ ụmụ ahụhụ na ikpuru",
   "tourBusinessHistoryBody": "Hụ onye tinyere, gbanwee ma ọ bụ hichapụ ndekọ ekekọrịtara, ma bupụ ya dịka PDF maka nyocha.",
   "tripEntryTitle": "Nkọwa ịbanye",
   "petNameHint": "Tinye aha anụ ụlọ",
@@ -4350,7 +4350,6 @@
   "findPaymentsPrivate": "A na-agụ ndekọ ahụ na ekwentị a. A naghị echekwa ya, a naghịkwa eziga ya.",
   "findPaymentsTip": "Họrọ PDF sitere na ngwa ụlọ akụ gị, ma ọ bụ si ebe ahụ kesaa ya na Vaultara. Ka ị na-ahọrọ ọnwa karịa, ka a na-ahụkwu ihe. Ị nwere ike ịhọrọ ọtụtụ faịlụ otu mgbe.",
   "findPaymentsPick": "Họrọ ndekọ",
-  "findPaymentsReading": "Na-agụ ibe {page}",
   "findPaymentsNothing": "Ahụghị ịkwụ ụgwọ na-alọghachi. Nwaa ọnwa ndị ọzọ.",
   "findPaymentsPassword": "Ndekọ a chọrọ paswọọdụ ya. Họrọ ya ọzọ ma tinye paswọọdụ.",
   "findPaymentsUnreadable": "Enweghị ike ịgụ ịkwụ ụgwọ na faịlụ a. Nwaa PDF sitere na ngwa ụlọ akụ gị.",
@@ -4415,5 +4414,9 @@
   "passwordAgainHint": "Tinye okwuntughe ahụ ọzọ",
   "photoLockConfirmHint": "Tinye otu ikpeazụ",
   "tripNameHint": "Tinye aha njem (nhọrọ)",
-  "lostLineHint": "Tinye nọmba ekwentị"
+  "lostLineHint": "Tinye nọmba ekwentị",
+  "statementReadingFile": "Na-agụ {name}",
+  "statementFileOf": "Ndekọ {number} n'ime {total}",
+  "statementPageOf": "Ibe {page} n'ime {total}",
+  "statementPaymentsFound": "{count, plural, other{Achọtara ịkwụ ụgwọ {count}}}"
 }

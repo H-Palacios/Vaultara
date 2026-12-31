@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Саякат жана иммиграция",
   "categoryBankingAndCards": "Банк жана карталар",
   "categoryInsuranceAndCover": "Камсыздандыруу жана коргоо",
-  "categoryWorkAndProfessional": "Иш жана кесиптик",
+  "categoryWorkAndProfessional": "Иш жана кесип",
   "categoryPropertyAndHousing": "Мүлк жана турак жай",
   "subcategoryPassports": "Паспорттор",
   "subcategoryIdCards": "Жеке күбөлүктөр",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "Көчүрмө ушул телефондо окулат. Ал сакталбайт жана жөнөтүлбөйт.",
   "findPaymentsTip": "Банкыңыздын колдонмосунан PDF файлын тандаңыз же аны ошол жерден Vaultara менен бөлүшүңүз. Канчалык көп ай тандасаңыз, ошончолук көп табылат. Бир эле учурда бир нече файл тандай аласыз.",
   "findPaymentsPick": "Көчүрмөлөрдү тандоо",
-  "findPaymentsReading": "{page}-бет окулууда",
   "findPaymentsNothing": "Кайталанган төлөмдөр табылган жок. Көбүрөөк ай колдонуп көрүңүз.",
   "findPaymentsPassword": "Бул көчүрмөгө сырсөз керек. Аны кайра тандап, сырсөзүн киргизиңиз.",
   "findPaymentsUnreadable": "Бул файлдан төлөмдөрдү окуу мүмкүн болгон жок. Банкыңыздын колдонмосундагы PDF файлын колдонуп көрүңүз.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Сырсөздү кайра киргизиңиз",
   "photoLockConfirmHint": "Акыркы топту киргизиңиз",
   "tripNameHint": "Сапардын атын киргизиңиз (милдеттүү эмес)",
-  "lostLineHint": "Телефон номерин киргизиңиз"
+  "lostLineHint": "Телефон номерин киргизиңиз",
+  "statementReadingFile": "{name} окулууда",
+  "statementFileOf": "Көчүрмө {number}/{total}",
+  "statementPageOf": "Бет {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{1 төлөм табылды} other{{count} төлөм табылды}}"
 }

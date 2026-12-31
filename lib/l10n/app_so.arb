@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Safar iyo socdaal",
   "categoryBankingAndCards": "Bangiyada iyo kaararka",
   "categoryInsuranceAndCover": "Caymis iyo dabool",
-  "categoryWorkAndProfessional": "Shaqo iyo xirfadeed",
+  "categoryWorkAndProfessional": "Shaqo iyo xirfad",
   "categoryPropertyAndHousing": "Hanti iyo hoy",
   "subcategoryPassports": "Baasaboorrada",
   "subcategoryIdCards": "Kaararka aqoonsiga",
@@ -4345,7 +4345,6 @@
   "findPaymentsPrivate": "Warqadda waxaa lagu akhriyaa taleefankan. Lama kaydiyo lamana diro.",
   "findPaymentsTip": "Ka dooro PDF-ka abka bangigaaga, ama halkaas uga wadaag Vaultara. Mar kasta oo aad bilo badan doorato, wax badan ayaa la helayaa. Waxaad hal mar dooran kartaa dhowr fayl.",
   "findPaymentsPick": "Dooro warqadaha",
-  "findPaymentsReading": "Akhrinaya bogga {page}",
   "findPaymentsNothing": "Lama helin lacag bixin soo noqnoqota. Isku day bilo badan.",
   "findPaymentsPassword": "Warqaddan waxay u baahan tahay furaheeda sirta ah. Mar kale dooro oo geli furaha sirta ah.",
   "findPaymentsUnreadable": "Lacag bixin lagama akhrin karin faylkan. Isku day PDF-ka abka bangigaaga.",
@@ -4410,5 +4409,9 @@
   "passwordAgainHint": "Geli erayga sirta mar kale",
   "photoLockConfirmHint": "Geli kooxda ugu dambeysa",
   "tripNameHint": "Geli magaca safarka (ikhtiyaari)",
-  "lostLineHint": "Geli lambarka telefoonka"
+  "lostLineHint": "Geli lambarka telefoonka",
+  "statementReadingFile": "Akhrinaya {name}",
+  "statementFileOf": "Warqad {number} ee {total}",
+  "statementPageOf": "Bogga {page} ee {total}",
+  "statementPaymentsFound": "{count, plural, one{1 lacag bixin ayaa la helay} other{{count} lacag bixin ayaa la helay}}"
 }

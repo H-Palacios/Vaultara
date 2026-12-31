@@ -66,7 +66,7 @@
   "categoryTravelAndImmigration": "Utazás és bevándorlás",
   "categoryBankingAndCards": "Bank és kártyák",
   "categoryInsuranceAndCover": "Biztosítás és védelem",
-  "categoryWorkAndProfessional": "Munka és szakmai",
+  "categoryWorkAndProfessional": "Munka és hivatás",
   "categoryPropertyAndHousing": "Ingatlan és lakhatás",
   "subcategoryPassports": "Útlevelek",
   "subcategoryIdCards": "Személyi igazolványok",
@@ -2431,7 +2431,7 @@
   "tourBusiness3Body": "Minden hónapban egy jelentés mutatja, mi érvényes, mi jár le, és mi hiányzik.",
   "tourBusiness4Title": "Frissítés kérése",
   "tourBusiness4Body": "Küldj egy hivatkozást, és a munkatárs maga tölti fel a megújított dokumentumot.",
-  "categoryHealthAndMedical": "Egészség és orvosi",
+  "categoryHealthAndMedical": "Egészség és gyógyászat",
   "categoryMembershipsAndSubscriptions": "Tagságok és előfizetések",
   "categoryPetsAndAnimals": "Háziállatok és állatok",
   "subcategoryFirearmLicences": "Fegyvertartási engedélyek",
@@ -4363,7 +4363,6 @@
   "findPaymentsPrivate": "A kivonatot ez a telefon olvassa be. Nem mentjük és nem küldjük el.",
   "findPaymentsTip": "Válaszd ki a PDF-et a bankod alkalmazásából, vagy oszd meg onnan a Vaultara alkalmazással. Minél több hónapot választasz, annál többet találunk. Egyszerre több fájlt is választhatsz.",
   "findPaymentsPick": "Kivonatok kiválasztása",
-  "findPaymentsReading": "{page}. oldal olvasása",
   "findPaymentsNothing": "Nem találtunk ismétlődő fizetést. Próbáld több hónappal.",
   "findPaymentsPassword": "Ehhez a számlakivonathoz jelszó kell. Válaszd ki újra, és add meg a jelszót.",
   "findPaymentsUnreadable": "Ebben a fájlban nem sikerült fizetéseket olvasni. Próbáld a bankod alkalmazásából származó PDF-fel.",
@@ -4428,5 +4427,9 @@
   "passwordAgainHint": "Add meg újra a jelszót",
   "photoLockConfirmHint": "Add meg az utolsó csoportot",
   "tripNameHint": "Add meg az utazás nevét (nem kötelező)",
-  "lostLineHint": "Add meg a telefonszámot"
+  "lostLineHint": "Add meg a telefonszámot",
+  "statementReadingFile": "{name} olvasása",
+  "statementFileOf": "Kivonat {number}/{total}",
+  "statementPageOf": "Oldal {page}/{total}",
+  "statementPaymentsFound": "{count, plural, one{1 fizetés található} other{{count} fizetés található}}"
 }

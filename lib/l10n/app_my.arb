@@ -2217,7 +2217,7 @@
   "subcategoryWarranties": "အာမခံချက်များ",
   "subcategoryPetVaccinations": "အိမ်မွေးတိရစ္ဆာန် ကာကွယ်ဆေး",
   "subcategoryPetLicences": "အိမ်မွေးတိရစ္ဆာန် လိုင်စင်",
-  "subcategoryPetMicrochips": "မိုက်ခရိုချစ် မှတ်ပုံတင်ခြင်း",
+  "subcategoryPetMicrochips": "မိုက်ခရိုချစ်ပ် မှတ်ပုံတင်ခြင်း",
   "subcategoryPetInsurances": "အိမ်မွေးတိရစ္ဆာန် အာမခံ",
   "subcategoryPetPassports": "အိမ်မွေးတိရစ္ဆာန် နိုင်ငံကူးလက်မှတ်",
   "petsTitle": "အိမ်မွေးတိရစ္ဆာန်များ",
@@ -4130,7 +4130,6 @@
   "findPaymentsPrivate": "ရှင်းတမ်းကို ဤဖုန်းပေါ်တွင်သာ ဖတ်သည်။ သိမ်းဆည်းခြင်းမရှိ၊ ပို့ခြင်းလည်း မရှိပါ။",
   "findPaymentsTip": "သင့်ဘဏ်အက်ပ်မှ PDF ကို ရွေးပါ သို့မဟုတ် ထိုနေရာမှ Vaultara သို့ မျှဝေပါ။ လပိုများစွာ ရွေးလေလေ ပိုများစွာ တွေ့လေလေ ဖြစ်သည်။ ဖိုင်များစွာကို တစ်ပြိုင်နက် ရွေးနိုင်သည်။",
   "findPaymentsPick": "ရှင်းတမ်းများ ရွေးရန်",
-  "findPaymentsReading": "စာမျက်နှာ {page} ကို ဖတ်နေသည်",
   "findPaymentsNothing": "ထပ်ခါထပ်ခါ ပေးချေမှုများ မတွေ့ပါ။ လပိုများစွာဖြင့် စမ်းကြည့်ပါ။",
   "findPaymentsPassword": "ဤစာရင်းရှင်းတမ်းအတွက် စကားဝှက် လိုအပ်သည်။ ထပ်ရွေးပြီး စကားဝှက် ထည့်ပါ။",
   "findPaymentsUnreadable": "ဤဖိုင်တွင် ငွေပေးချေမှုများကို ဖတ်၍မရပါ။ သင့်ဘဏ်အက်ပ်မှ PDF ဖြင့် စမ်းကြည့်ပါ။",
@@ -4195,5 +4194,9 @@
   "passwordAgainHint": "စကားဝှက်ကို ထပ်မံ ထည့်ပါ",
   "photoLockConfirmHint": "နောက်ဆုံးအုပ်စုကို ထည့်ပါ",
   "tripNameHint": "ခရီးအမည်ကို ထည့်ပါ (မဖြစ်မနေမလို)",
-  "lostLineHint": "ဖုန်းနံပါတ်ကို ထည့်ပါ"
+  "lostLineHint": "ဖုန်းနံပါတ်ကို ထည့်ပါ",
+  "statementReadingFile": "{name} ကို ဖတ်နေသည်",
+  "statementFileOf": "ရှင်းတမ်း {total} ခုအနက် {number}",
+  "statementPageOf": "စာမျက်နှာ {total} မျက်နှာအနက် {page}",
+  "statementPaymentsFound": "{count, plural, other{ငွေပေးချေမှု {count} ခု တွေ့ရှိသည်}}"
 }
