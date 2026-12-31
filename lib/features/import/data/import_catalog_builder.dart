@@ -5,6 +5,7 @@ import 'package:vaultara/core/data/repositories/category_repository.dart';
 import 'package:vaultara/core/data/repositories/group_repository.dart';
 import 'package:vaultara/l10n/app_localizations.dart';
 
+import '../logic/former_names.dart';
 import '../logic/import_catalog.dart';
 
 class ImportCatalogBuilder {
@@ -65,6 +66,7 @@ class ImportCatalogBuilder {
             labels: <String>{
               groupKey.replaceAll('_', ' '),
               ...?ImportCatalog.presetGroupAliases[groupKey],
+              ...?FormerNames.groups[groupKey],
               for (final loc in locales) _groupLabel(loc, groupKey),
             },
           ),
@@ -80,6 +82,7 @@ class ImportCatalogBuilder {
           labels: <String>{
             categoryKey.replaceAll('_', ' '),
             ...?ImportCatalog.presetCategoryAliases[categoryKey],
+            ...?FormerNames.categories[categoryKey],
             for (final loc in locales) _categoryLabel(loc, categoryKey),
           },
           groups: groups,

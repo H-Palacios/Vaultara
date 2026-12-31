@@ -70,6 +70,8 @@ class ImportCatalog {
           'cover',
           'policy',
           'policies',
+          'warranties',
+          'guarantees',
         ],
         'banking_and_cards': <String>[
           'banking',
@@ -103,7 +105,6 @@ class ImportCatalog {
         'memberships_and_subscriptions': <String>[
           'memberships',
           'subscriptions',
-          'warranties',
           'clubs',
         ],
         'pets_and_animals': <String>[
@@ -306,6 +307,7 @@ class ImportCatalog {
         ],
         'medical_aid_cards': <String>[
           'medical aid card',
+          'health insurance card',
           'medical card',
           'health card',
         ],
